@@ -84,7 +84,7 @@ Vùng đã chọn được ghi nhớ riêng cho không gian Model và cho từng
 | **WebP** | Tệp nhỏ nhất cho web | Cùng chất lượng 95%, nén tốt hơn JPEG |
 | **PDF** | Tài liệu sẵn sàng in | Hình ảnh nhúng trong thùng chứa PDF ở DPI của Quality đã chọn, có kích thước để trang được in theo đúng tỷ lệ vật lý thực |
 
-Tệp được xuất có tên `kulman-<timestamp>.<phần mở rộng>` và tự động tải xuống.
+Tệp xuất có tên `kulman-<số>.<đuôi>` — số là thời điểm xuất tính bằng mili giây, và tệp JPEG kết thúc bằng `.jpg` — và được tải xuống ngay.
 
 ## Độ phân giải và nền xuất
 

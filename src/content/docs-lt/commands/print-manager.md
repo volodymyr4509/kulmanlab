@@ -86,7 +86,7 @@ Pasirinkta sritis pamenama atskirai modelio erdvei ir kiekvienam maketui, kol pe
 | **WebP** | Mažiausiam failui internetui | Ta pati 95% kokybė, geresnis suspaudimas nei JPEG |
 | **PDF** | Dokumentams, paruoštiems spausdinti | Vaizdas įterptas į PDF konteinerį pasirinktos Quality DPI, dydintas taip, kad puslapis būtų spausdinamas tikruoju fiziniu masteliu |
 
-Eksportuotas failas pavadinamas `kulman-<timestamp>.<ext>` ir atsisiunčiamas automatiškai.
+Eksportuotas failas vadinasi `kulman-<skaičius>.<plėtinys>` — skaičius yra eksporto laikas milisekundėmis, o JPEG failai baigiasi `.jpg` — ir atsisiunčiamas iš karto.
 
 ## Eksporto skiriamoji geba ir fonas
 

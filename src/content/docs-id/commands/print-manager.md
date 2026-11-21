@@ -84,7 +84,7 @@ Area yang dipilih diingat secara terpisah untuk ruang Model dan setiap layout hi
 | **WebP** | File terkecil untuk web | Kualitas 95% yang sama, kompresi lebih baik dari JPEG |
 | **PDF** | Dokumen siap cetak | Gambar tertanam dalam wadah PDF pada DPI dari Quality yang dipilih, berukuran agar halaman dicetak pada skala fisik sebenarnya |
 
-File yang diekspor diberi nama `kulman-<cap waktu>.<ekstensi>` dan diunduh secara otomatis.
+File yang diekspor bernama `kulman-<angka>.<ekstensi>` — angka itu waktu ekspor dalam milidetik, dan file JPEG berakhiran `.jpg` — dan langsung diunduh.
 
 ## Resolusi ekspor dan latar belakang
 

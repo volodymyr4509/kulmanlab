@@ -4494,7 +4494,7 @@ The chosen area is remembered separately for Model space and for each layout unt
 | **WebP** | Smallest file for web | Same 95% quality, better compression than JPEG |
 | **PDF** | Print-ready documents | Image embedded inside a PDF container at the selected Quality's DPI, sized so the page prints at true physical scale |
 
-The exported file is named `kulman-<timestamp>.<ext>` and downloads automatically.
+The exported file is named `kulman-<number>.<ext>` — the number is the export time in milliseconds, and JPEG files end in `.jpg` — and downloads straight away.
 
 ## Export resolution and background
 

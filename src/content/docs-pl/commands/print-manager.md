@@ -84,7 +84,7 @@ Wybrany obszar jest zapamiętywany osobno dla przestrzeni modelu i dla każdego 
 | **WebP** | Najmniejszy plik na strony internetowe | Ta sama jakość 95%, lepsza kompresja niż JPEG |
 | **PDF** | Dokumenty gotowe do druku | Obraz osadzony w kontenerze PDF przy DPI wybranej Quality, o rozmiarze zapewniającym wydruk strony w prawdziwej skali fizycznej |
 
-Eksportowany plik nosi nazwę `kulman-<znacznik_czasu>.<rozszerzenie>` i pobiera się automatycznie.
+Wyeksportowany plik nazywa się `kulman-<liczba>.<rozszerzenie>` — liczba to czas eksportu w milisekundach, a pliki JPEG kończą się na `.jpg` — i jest pobierany od razu.
 
 ## Rozdzielczość eksportu i tło
 

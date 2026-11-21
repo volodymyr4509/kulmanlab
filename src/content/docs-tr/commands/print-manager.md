@@ -84,7 +84,7 @@ Seçilen alan, sayfayı yeniden yükleyene kadar Model uzayı ve her düzen içi
 | **WebP** | Web için en küçük dosya | Aynı %95 kalite, JPEG'den daha iyi sıkıştırma |
 | **PDF** | Baskıya hazır belgeler | Seçilen Quality'nin DPI'ında PDF kapsayıcısına gömülü, sayfanın gerçek fiziksel ölçekte basılmasını sağlayacak boyutta görüntü |
 
-Dışa aktarılan dosya `kulman-<zaman_damgası>.<uzantı>` olarak adlandırılır ve otomatik indirilir.
+Dışa aktarılan dosya `kulman-<sayı>.<uzantı>` adını taşır — sayı, dışa aktarma zamanının milisaniye cinsinden değeridir ve JPEG dosyaları `.jpg` ile biter — ve hemen indirilir.
 
 ## Çözünürlük ve Arka Plan
 

@@ -84,7 +84,7 @@ Ana tuna yankin da aka zaɓa daban ga sararin Model da kowane shimfida har sai k
 | **WebP** | Fayil mafi ƙaranci don yanar gizo | Inganci 95% iri ɗaya, matsawa mafi kyau fiye da JPEG |
 | **PDF** | Takardu a shirye don bugawa | Hoto an haɗa a cikin akwatin PDF a DPI na Quality da aka zaɓa, an auna girmansa domin a buga shafi a ainihin girman zahiri |
 
-Fayil ɗin da aka fitar ana masa suna `kulman-<timestamp>.<ext>` kuma yana sauka kai tsaye.
+Ana sa wa fayil ɗin da aka fitar suna `kulman-<lamba>.<ƙari>` — lambar ita ce lokacin fitarwa a milliseconds, kuma fayilolin JPEG suna ƙarewa da `.jpg` — kuma ana saukar da shi nan take.
 
 ## Ƙuduri na fitarwa da bango
 

@@ -84,7 +84,7 @@ La zone choisie est mémorisée séparément pour l'espace objet et pour chaque 
 | **WebP** | Fichier plus petit pour le web | Même qualité 95%, meilleure compression que JPEG |
 | **PDF** | Documents prêts à imprimer | Image intégrée dans un conteneur PDF au DPI de la Qualité sélectionnée, dimensionnée pour que la page s'imprime à l'échelle physique réelle |
 
-Le fichier exporté est nommé `kulman-<horodatage>.<ext>` et se télécharge automatiquement.
+Le fichier exporté s’appelle `kulman-<nombre>.<ext>` — le nombre est l’heure d’export en millisecondes, et les fichiers JPEG se terminent par `.jpg` — et se télécharge aussitôt.
 
 ## Résolution et fond d'export
 

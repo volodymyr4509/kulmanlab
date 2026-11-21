@@ -84,7 +84,7 @@ Ang piniling area ay hiwalay na naaalala para sa Model space at para sa bawat la
 | **WebP** | Pinakamaliit na file para sa web | Parehong 95% quality, mas mahusay na compression kaysa JPEG |
 | **PDF** | Mga print-ready na dokumento | Naka-embed na larawan sa loob ng PDF container sa DPI ng napiling Quality, sinukat para ma-print ang page sa tunay na physical scale |
 
-Ang na-export na file ay pinangalanang `kulman-<timestamp>.<ext>` at awtomatikong nada-download.
+Ang na-export na file ay pinangalanang `kulman-<numero>.<ext>` — ang numero ay ang oras ng pag-export sa milliseconds, at nagtatapos sa `.jpg` ang mga JPEG file — at agad na dina-download.
 
 ## Export resolution at background
 

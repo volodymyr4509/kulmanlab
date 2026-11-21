@@ -84,7 +84,7 @@ Valittu alue muistetaan erikseen mallitilalle ja jokaiselle asettelulle, kunnes 
 | **WebP** | Pienin tiedosto webiin | Sama 95 % laatu, parempi pakkaus kuin JPEG |
 | **PDF** | Tulostusvalmiit asiakirjat | Kuva upotettu PDF-säiliöön valitun Quality-asetuksen DPI:llä, mitoitettuna niin että sivu tulostuu todellisessa fyysisessä mittakaavassa |
 
-Viety tiedosto nimetään `kulman-<aikaleima>.<tiedostopääte>` ja latautuu automaattisesti.
+Viety tiedosto nimetään `kulman-<luku>.<pääte>`, jossa luku on viennin ajankohta millisekunteina ja JPEG-tiedostot päättyvät `.jpg` — ja se ladataan heti.
 
 ## Vientiresoluutio ja tausta
 

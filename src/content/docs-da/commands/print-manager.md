@@ -84,7 +84,7 @@ Det valgte område huskes separat for modelrummet og for hvert layout, indtil du
 | **WebP** | Mindste fil til web | Samme 95% kvalitet, bedre komprimering end JPEG |
 | **PDF** | Printklare dokumenter | Billede indlejret i en PDF-beholder ved den valgte Quality's DPI, dimensioneret så siden printes i sand fysisk skala |
 
-Den eksporterede fil hedder `kulman-<tidsstempel>.<filtype>` og downloades automatisk.
+Den eksporterede fil hedder `kulman-<tal>.<endelse>` — tallet er eksporttidspunktet i millisekunder, og JPEG-filer ender på `.jpg` — og hentes med det samme.
 
 ## Eksportopløsning og baggrund
 

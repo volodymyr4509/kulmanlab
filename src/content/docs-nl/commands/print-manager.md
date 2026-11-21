@@ -84,7 +84,7 @@ Het gekozen gebied wordt apart onthouden voor de modelruimte en voor elke lay-ou
 | **WebP** | Kleinste bestand voor het web | Zelfde 95% kwaliteit, betere compressie dan JPEG |
 | **PDF** | Afdrukklare documenten | Afbeelding ingebed in een PDF-container op de DPI van de gekozen Quality, zo gedimensioneerd dat de pagina op ware fysieke schaal wordt afgedrukt |
 
-Het geëxporteerde bestand heet `kulman-<timestamp>.<ext>` en wordt automatisch gedownload.
+Het geëxporteerde bestand heet `kulman-<getal>.<ext>` — het getal is het exporttijdstip in milliseconden, en JPEG-bestanden eindigen op `.jpg` — en wordt meteen gedownload.
 
 ## Exportresolutie en achtergrond
 

@@ -84,7 +84,7 @@ L'area scelta viene ricordata separatamente per lo spazio Modello e per ogni lay
 | **WebP** | File più piccolo per il web | Stessa qualità 95%, compressione migliore di JPEG |
 | **PDF** | Documenti pronti per la stampa | Immagine incorporata in un contenitore PDF al DPI della Qualità selezionata, dimensionata perché la pagina venga stampata alla vera scala fisica |
 
-Il file esportato si chiama `kulman-<timestamp>.<ext>` e viene scaricato automaticamente.
+Il file esportato si chiama `kulman-<numero>.<est>` — il numero è l’istante dell’esportazione in millisecondi e i file JPEG terminano in `.jpg` — e viene scaricato subito.
 
 ## Risoluzione e sfondo di esportazione
 

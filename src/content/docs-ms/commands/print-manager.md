@@ -84,7 +84,7 @@ Kawasan yang dipilih diingati secara berasingan bagi ruang Model dan setiap susu
 | **WebP** | Fail terkecil untuk web | Kualiti 95% yang sama, mampatan lebih baik dari JPEG |
 | **PDF** | Dokumen sedia cetak | Imej terbenam dalam bekas PDF pada DPI Quality yang dipilih, bersaiz supaya halaman dicetak pada skala fizikal sebenar |
 
-Fail yang dieksport dinamakan `kulman-<timestamp>.<ext>` dan dimuat turun secara automatik.
+Fail yang dieksport dinamakan `kulman-<nombor>.<sambungan>` — nombor ialah masa eksport dalam milisaat, dan fail JPEG berakhir dengan `.jpg` — dan dimuat turun serta-merta.
 
 ## Resolusi dan latar belakang eksport
 

@@ -86,7 +86,7 @@ Zvolená oblast se pamatuje zvlášť pro modelový prostor a pro každé rozvr�
 | **WebP** | Nejmenší soubor pro web | Stejná 95% kvalita, lepší komprese než JPEG |
 | **PDF** | Dokumenty připravené k tisku | Obrázek vložený do kontejneru PDF v DPI zvolené Quality, dimenzovaný tak, aby se stránka tiskla ve skutečném fyzickém měřítku |
 
-Exportovaný soubor se jmenuje `kulman-<timestamp>.<ext>` a stáhne se automaticky.
+Exportovaný soubor se jmenuje `kulman-<číslo>.<přípona>` — číslo je čas exportu v milisekundách a soubory JPEG končí na `.jpg` — a stáhne se okamžitě.
 
 ## Rozlišení exportu a pozadí
 

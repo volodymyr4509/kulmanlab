@@ -84,7 +84,7 @@ Der gewählte Bereich wird bis zum Neuladen der Seite getrennt für den Modellbe
 | **WebP** | Kleinste Datei für Web | Gleiche 95% Qualität, bessere Komprimierung als JPEG |
 | **PDF** | Druckfertige Dokumente | Bild eingebettet in einen PDF-Container bei der DPI der gewählten Qualität, so bemessen, dass die Seite in wahrem physischem Maßstab gedruckt wird |
 
-Die exportierte Datei wird als `kulman-<Zeitstempel>.<Erweiterung>` benannt und automatisch heruntergeladen.
+Die exportierte Datei heißt `kulman-<Zahl>.<Endung>` — die Zahl ist der Exportzeitpunkt in Millisekunden, JPEG-Dateien enden auf `.jpg` — und wird sofort heruntergeladen.
 
 ## Exportauflösung und Hintergrund
 

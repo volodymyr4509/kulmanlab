@@ -84,7 +84,7 @@ Eneo lililochaguliwa hukumbukwa kivyake kwa nafasi ya Model na kwa kila mpangili
 | **WebP** | Faili ndogo zaidi kwa wavuti | Ubora 95% uleule, ubanishaji bora kuliko JPEG |
 | **PDF** | Nyaraka tayari kuchapishwa | Picha imewekwa ndani ya chombo cha PDF kwa DPI ya Quality iliyochaguliwa, kwa ukubwa unaofanya ukurasa kuchapishwa kwa kipimo halisi cha kimwili |
 
-Faili iliyosafirishwa inaitwa `kulman-<timestamp>.<ext>` na hupakuliwa kiotomatiki.
+Faili iliyosafirishwa huitwa `kulman-<nambari>.<kiendelezi>` — nambari ni wakati wa kusafirisha kwa milisekunde, na faili za JPEG huishia `.jpg` — na hupakuliwa mara moja.
 
 ## Azimio la kusafirisha na mandharinyuma
 
