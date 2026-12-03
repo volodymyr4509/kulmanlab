@@ -34,7 +34,7 @@ La commande `Angle` mesure l'angle intérieur à un sommet formé par deux segme
 2. **Cliquez sur le premier point** — une extrémité de l'angle. Ou tapez `X,Y` et appuyez sur **Entrée** pour une coordonnée exacte.
 3. **Cliquez sur le sommet** — le coin où les deux bras se rejoignent. La saisie de coordonnées fonctionne aussi ici.
 4. **Cliquez sur le troisième point** — la deuxième extrémité de l'angle. La saisie de coordonnées fonctionne aussi ici. Placer ce point affiche le résultat.
-5. **Cliquez à nouveau** (optionnel) pour démarrer une nouvelle mesure depuis ce clic comme nouveau premier point.
+5. **Cliquez n'importe où ou appuyez sur une touche** pour masquer le résultat et terminer la commande.
 
 ## Convention de l'angle intérieur
 
@@ -44,9 +44,9 @@ La commande calcule l'angle en utilisant le produit scalaire des deux rayons dep
 - L'ordre dans lequel vous cliquez sur les extrémités n'affecte pas le résultat — seule la position du sommet importe.
 - Les points colinéaires (les trois sur la même ligne) renvoient 0° ou 180°.
 
-## Enchaîner les mesures
+## Après le résultat
 
-Après l'affichage du résultat, cliquer immédiatement démarre la mesure suivante — le point sélectionné devient le nouveau premier point. La commande ne se termine jamais automatiquement jusqu'à ce que vous appuyiez sur `Échap`.
+Le résultat reste dans l'invite jusqu'à votre prochain clic ou appui sur une touche, qui termine la commande. Pour mesurer à nouveau, relancez `Angle` (**Entrée** ou **Espace** sans rien taper répète la dernière commande).
 
 ## Angle vs Distance
 
@@ -75,7 +75,7 @@ Au lieu de cliquer, tapez une position exacte pour l'un des trois points :
 | `,` | Verrouiller X et passer à la saisie Y |
 | `Retour arrière` | Supprimer le dernier caractère saisi |
 | `Entrée` | Confirmer la coordonnée saisie |
-| `Échap` | Annuler et revenir à l'étape 2 |
+| `Échap` | Annuler et quitter |
 
 ## Notes
 

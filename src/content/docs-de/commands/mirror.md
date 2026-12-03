@@ -1,6 +1,6 @@
 ---
 title: Befehl mirror — Entitäten über eine Zwei-Punkt-Achse spiegeln
-description: Der Befehl mirror spiegelt ausgewählte Entitäten über eine durch zwei Klicks definierte Spiegelachse. Die Originale bleiben immer erhalten — mirror erstellt neue gespiegelte Kopien. Die Spiegelachse kann in jedem Winkel liegen und rastet in 45°-Schritten ein.
+description: Der Befehl mirror spiegelt ausgewählte Entitäten über eine durch zwei Klicks definierte Spiegelachse. Standardmäßig bleiben die Originale erhalten und gespiegelte Kopien kommen hinzu. Die Achse kann in jedem Winkel liegen und rastet am Winkelraster-Schritt ein.
 keywords: [CAD mirror Befehl, Entitäten spiegeln CAD, Spiegelsymmetrie CAD, Objekte spiegeln CAD, Spiegelachse CAD, kulmanlab]
 group: edit
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Mirror
 
-Der Befehl `Spiegeln` erstellt gespiegelte Kopien ausgewählter Entitäten, die über eine Zwei-Punkt-Achse reflektiert werden. Die Originale bleiben **immer erhalten** — im Gegensatz zu [Move](../move/) oder [Rotate](../rotate/) verändert mirror keine vorhandenen Entitäten; es werden nur neue hinzugefügt.
+Der Befehl `Spiegeln` reflektiert ausgewählte Entitäten über eine Zwei-Punkt-Achse. Standardmäßig behält er die Originale und fügt gespiegelte Kopien hinzu; ist **Kopie** ausgeschaltet, klappt er die ausgewählten Objekte an Ort und Stelle um.
 
 ## Zwei Möglichkeiten zum Starten
 
@@ -35,11 +35,15 @@ Der Befehl `Spiegeln` erstellt gespiegelte Kopien ausgewählter Entitäten, die 
 
 Eine Live-Vorschau der gespiegelten Kopien folgt dem Cursor, während Sie den zweiten Achsenpunkt positionieren.
 
+## Kopie-Option
+
+Beide Achsen-Abfragen zeigen `[Kopie=ein]`. Geben Sie `K` ein, um umzuschalten: Bei `aus` werden die Originale durch ihre Spiegelbilder ersetzt, statt erhalten zu bleiben. Mirror startet jedes Mal mit eingeschalteter Kopie. Der Buchstabe folgt der Sprache der Oberfläche.
+
 ## Spiegelachse
 
 Die Achse ist eine unendliche Linie durch die zwei angeklickten Punkte. Sie kann in jedem Winkel liegen:
 
-- Bewegen Sie den Cursor nah an eine **45°-Einrastachse** (0°, 45°, 90°, 135°, …) und die Achse rastet auf diesen Winkel ein — nützlich für saubere horizontale, vertikale oder diagonale Spiegelungen.
+- Bewegen Sie den Cursor nah an eine **Winkelraster-Richtung** (standardmäßig 45°-Schritte) und die Achse rastet auf diesen Winkel ein — nützlich für saubere horizontale, vertikale oder diagonale Spiegelungen.
 - Klicken Sie außerhalb der Einrastzone für eine freie Winkelachse.
 
 ## Koordinateneingabe
@@ -60,6 +64,7 @@ Bei jedem Achsenpunkt-Schritt können Sie eine genaue Position anstelle eines Kl
 | `,` | X sperren und zu Y-Eingabe wechseln |
 | `Backspace` | Letztes getipptes Zeichen löschen |
 | `Enter` | Getippte Koordinate bestätigen |
+| `K` | Kopie ein- oder ausschalten (Achsen-Abfragen) |
 | `Escape` | Abbrechen und zurücksetzen |
 
 ## Auswahl während des Befehls
@@ -89,6 +94,6 @@ Jeder Entitätstyp wird unterstützt. Geometrie wird mathematisch über die Achs
 
 | | mirror | copy |
 |---|--------|------|
-| Originale | Immer erhalten | Immer erhalten |
+| Originale | Erhalten, außer wenn Kopie aus ist | Immer erhalten |
 | Neue Entitätsposition | Über eine Achse reflektiert | Um einen Verschiebungsvektor versetzt |
 | Am besten für | Symmetrische Designs, bilaterale Merkmale | Geometrie in beliebiger Richtung wiederholen |

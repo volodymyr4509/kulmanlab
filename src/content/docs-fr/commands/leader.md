@@ -8,7 +8,7 @@ order: 1
 
 # Leader
 
-La commande `LigneRepère` dessine une annotation multirépère en quatre étapes : une pointe de flèche touchant une entité, une ligne de répère coudée au niveau d'une brisure, une ancre de texte et un libellé saisi. De toutes les commandes d'annotation, Leader est la seule qui inclut une phase de saisie de texte interactive avec un curseur clignotant.
+La commande `LigneRepère` dessine une annotation multirépère en quatre étapes : une pointe de flèche touchant une entité, une ligne de répère coudée au niveau d'une brisure, une ancre de texte et un libellé saisi. Le libellé se tape dans l'éditeur de texte.
 
 ## Anatomie d'un multirépère
 
@@ -29,9 +29,9 @@ La commande `LigneRepère` dessine une annotation multirépère en quatre étape
 
 1. Tapez `LigneRepère` dans le terminal ou cliquez sur **Leader** dans la barre d'outils.
 2. **Cliquez sur la pointe de flèche**, ou tapez `X,Y` et appuyez sur **Entrée** pour une coordonnée exacte.
-3. **Cliquez sur la brisure** — le coude dans le répère. L'angle se verrouille par incréments de 45° ; tapez une longueur et appuyez sur **Entrée** pour un placement précis. Ou tapez `X,Y` pour une coordonnée absolue.
+3. **Cliquez sur la brisure** — le coude dans le répère. Le verrouillage d'angle s'applique (le pas réglé avec **ANGL**, 45° par défaut) ; tapez une longueur et appuyez sur **Entrée** pour un placement précis. Ou tapez `X,Y` pour une coordonnée absolue.
 4. **Cliquez sur la position du texte** — où le libellé sera ancré. Mêmes options : clic, verrouillage d'angle + longueur, ou `X,Y`.
-5. **Tapez le libellé** — l'aperçu sur le canevas se met à jour en temps réel avec un curseur clignotant. Appuyez sur **Entrée** pour placer.
+5. **Tapez le libellé** dans l'éditeur de texte, qui s'ouvre à la position du texte. Appuyez sur **Échap** pour le valider et fermer l'éditeur.
 
 ## Saisie de coordonnées (toutes les phases de points)
 
@@ -44,7 +44,7 @@ La commande `LigneRepère` dessine une annotation multirépère en quatre étape
 
 ## Verrouillage d'angle (étapes 3 et 4)
 
-Après chaque point placé, la commande s'accroche aux axes à 45° lorsque le curseur est suffisamment éloigné. Pendant le verrouillage :
+Après chaque point placé, la commande s'accroche au pas de repérage angulaire (45° par défaut) lorsque le curseur est suffisamment éloigné. Pendant le verrouillage :
 - L'aperçu s'accroche à l'axe.
 - Tapez une longueur et appuyez sur **Entrée** pour placer le point suivant à cette distance exacte.
 
@@ -52,15 +52,7 @@ Le verrouillage d'angle et la saisie de coordonnées sont mutuellement exclusifs
 
 ## Édition du libellé de texte
 
-Pendant la saisie du libellé à l'étape 5, vous pouvez naviguer et modifier le texte avant de le placer :
-
-| Touche | Action |
-|--------|--------|
-| Tout caractère imprimable | Insérer à la position du curseur |
-| `←` / `→` | Déplacer le curseur à gauche ou à droite |
-| `Retour arrière` | Supprimer le caractère à gauche du curseur |
-| `Suppr` | Supprimer le caractère à droite du curseur |
-| `Entrée` | Placer le répère |
+Le libellé se tape dans le même [éditeur de texte](../../interface/text-editor/) que celui de [Text](../text/), en **rich** mode : **Entrée** insère un saut de ligne et **Échap** valide le libellé et ferme l'éditeur.
 
 ## Direction automatique du texte
 
@@ -85,23 +77,15 @@ Aucun ajustement manuel n'est nécessaire — déplacez le curseur du côté où
 | `Retour arrière` | Supprimer le dernier caractère saisi |
 | `Entrée` | Confirmer la coordonnée ou distance saisie |
 
-**Phase de saisie du texte**
+Tant que l'éditeur de texte est ouvert, ses propres touches s'appliquent — voir [Éditeur de texte](../../interface/text-editor/).
 
 | Touche | Action |
 |--------|--------|
-| Caractère imprimable | Insérer au curseur |
-| `←` / `→` | Déplacer le curseur |
-| `Retour arrière` | Supprimer à gauche |
-| `Suppr` | Supprimer à droite |
-| `Entrée` | Placer le répère |
-
-| Touche | Action |
-|--------|--------|
-| `Échap` | Annuler et revenir à l'étape 2 |
+| `Échap` | Annuler la commande (phases de points), ou valider le libellé (éditeur de texte) |
 
 ## Modifier un répère existant
 
-**Double-cliquez** sur un multirépère placé pour rouvrir l'éditeur de texte en **rich** mode. En rich mode vous pouvez appliquer gras, italique, et des substitutions de police ou hauteur par caractère, et insérer des sauts de ligne avec `Enter`. Appuyez sur **Échap** pour valider et fermer.
+**Double-cliquez** sur un multirépère placé pour rouvrir l'éditeur de texte en **rich** mode. En rich mode vous pouvez appliquer gras, italique, souligné et barré, ainsi que des substitutions de police ou hauteur par caractère, et insérer des sauts de ligne avec `Enter`. Appuyez sur **Échap** pour valider et fermer.
 
 Voir [Éditeur de texte — rich mode](../../interface/text-editor/#rich-mode) pour la référence complète.
 
@@ -109,6 +93,7 @@ Voir [Éditeur de texte — rich mode](../../interface/text-editor/#rich-mode) p
 
 - Pour ajouter un bras de pointe de flèche supplémentaire à un répère existant : [LeaderAdd](../leader-add/)
 - Pour supprimer un bras d'un répère qui en a deux ou plus : [LeaderRemove](../leader-remove/)
+- Pour choisir les valeurs par défaut (pointe, palier, attache et texte) des nouveaux repères : [LeaderStyle](../leader-style/)
 
 ## Compatibilité DXF
 

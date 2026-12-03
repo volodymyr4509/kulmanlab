@@ -8,11 +8,11 @@ order: 5
 
 # HatchAdd
 
-`HatchAdd` 命令打开系统的文件选择框以上传 `.pat` 填充图案文件，无需先打开 [Hatch Manager](../hatch-manager/) 对话框。这与 Hatch Manager 中 **Add .pat File** 按钮触发的上传完全相同——HatchAdd 只是从终端直达那里的一条捷径。
+`HatchAdd` 命令打开系统的文件选择框以上传 `.pat` 填充图案文件，无需先打开 [Hatch Manager](../hatch-manager/) 对话框。这与 Hatch Manager 中 **添加 .pat 文件**按钮触发的上传完全相同——HatchAdd 只是从终端直达那里的一条捷径。
 
 ## 上传图案文件
 
-1. 在终端输入 `HatchAdd`，或点击 [Hatch Manager](../hatch-manager/) 对话框底部的 **Add .pat File**。
+1. 在终端输入 `HatchAdd`，或点击 [Hatch Manager](../hatch-manager/) 对话框底部的**添加 .pat 文件**。
 2. 在系统选择框中选择一个 `.pat` 文件。只接受标准的填充图案格式。
 
 文件选择框一打开，命令即告结束——之后没有任何提示、点击或终端输入。文件一经选定，图案便完成注册并出现在 **User** 分组中。

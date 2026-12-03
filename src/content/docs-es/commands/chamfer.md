@@ -31,6 +31,8 @@ Chamfer funciona con entidades **Line y Polyline**.
                 │
 ```
 
+Ambas distancias se recuerdan: la próxima vez, cada solicitud aparece rellenada con el último valor — presiona **Enter** para aceptarlo o escribe uno nuevo.
+
 ## Selección de lado
 
 Cuando dos líneas se cruzan, el chamfer se aplica en la esquina definida por las posiciones de clic — la parte de cada entidad en el **mismo lado que el cursor** se mantiene.

@@ -31,6 +31,8 @@ Chamfer fonctionne sur les entités **Line et Polyline**.
                 │
 ```
 
+Les deux distances sont mémorisées : la fois suivante, chaque invite est pré-remplie avec la dernière valeur — appuyez sur **Entrée** pour la reprendre, ou tapez-en une nouvelle.
+
 ## Sélection du côté
 
 Lorsque deux lignes se croisent, le chanfrein est appliqué sur l'angle défini par les positions de clic — la portion de chaque entité du **même côté que le curseur** est conservée.

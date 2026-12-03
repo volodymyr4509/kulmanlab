@@ -13,7 +13,8 @@ El comando `Deshacer` revierte el último cambio en el dibujo — un paso por in
 ## Cómo deshacer
 
 - Escribe `Deshacer` en el terminal, o
-- Haz clic en el botón de la barra de herramientas **Undo**.
+- Haz clic en el botón de la barra de herramientas **Undo**, o
+- Presiona `Ctrl+Z` (`Cmd+Z` en macOS).
 
 Cada invocación revierte una acción registrada. Invócalo repetidamente para retroceder más.
 

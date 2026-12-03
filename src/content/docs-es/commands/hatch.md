@@ -103,7 +103,7 @@ Una vista previa de arrastre muestra el contorno como un contorno discontinuo en
 
 Los hatch se **importan** desde entidades `HATCH`: KulmanLab lee la geometría del contorno junto con el nombre, la escala y el ángulo del patrón (códigos de grupo DXF 70/41/52) — **no** lee las propias definiciones de líneas del patrón que se insertan en el archivo. En su lugar, el nombre del patrón se busca en la propia biblioteca de patrones de KulmanLab (predeterminados incorporados más lo que hayas subido en [Hatch Manager](../hatch-manager/)). Un nombre que no esté en tu biblioteca recurre a ANSI31 para que el dibujo se siga leyendo como hatched, y se registra un aviso una sola vez.
 
-Los bucles delimitados por spline escritos por otras aplicaciones (tipo de arista de contorno DXF 4) todavía no se leen.
+Los bucles delimitados por spline (tipo de arista de contorno DXF 4) también se leen.
 
 Los sombreados se **exportan** a DXF como entidades `HATCH`. Los bucles del contorno salen junto al nombre del patrón (código de grupo 2), la marca de relleno sólido (70) y el ángulo y la escala de ese sombreado (52/41), y, a diferencia de la importación, también se escriben en línea las definiciones de línea ya resueltas del patrón (78, con 53/43/44/45/46/79/49). La asimetría es deliberada: KulmanLab puede resolver un nombre contra su propia biblioteca, pero la aplicación que recibe el archivo quizá no tenga ese patrón, así que las líneas viajan con él.
 

@@ -15,7 +15,7 @@ La commande `Effacer` supprime les entités sélectionnées du dessin. Les suppr
 **Pré-sélectionner, puis supprimer** — le chemin le plus rapide :
 
 1. Sélectionnez une ou plusieurs entités sur le canevas.
-2. Tapez `Effacer` dans le terminal, cliquez sur le bouton **Delete** de la barre d'outils, **ou appuyez directement sur la touche `Suppr`**.
+2. Tapez `Effacer` dans le terminal, cliquez sur le bouton **Delete** de la barre d'outils, **ou appuyez directement sur la touche `Suppr` ou `Retour arrière`**.
 
 Les entités sont supprimées instantanément — aucune étape de confirmation supplémentaire.
 
@@ -27,7 +27,7 @@ Les entités sont supprimées instantanément — aucune étape de confirmation 
 
 ## Raccourci clavier global
 
-La touche `Suppr` du clavier agit comme un **raccourci global** — si des entités sont actuellement sélectionnées, appuyer dessus les supprime immédiatement, même sans ouvrir la commande Delete dans le terminal. C'est le flux de travail de suppression en une seule étape le plus rapide :
+La touche `Suppr` ou `Retour arrière` agit comme un **raccourci global** — si des entités sont actuellement sélectionnées, appuyer sur l'une ou l'autre les supprime immédiatement (`Retour arrière` modifie plutôt la ligne de commande pendant que vous y tapez), même sans ouvrir la commande Delete dans le terminal. C'est le flux de travail de suppression en une seule étape le plus rapide :
 
 ```
 Cliquer sur l'entité → appuyer sur Suppr → terminé

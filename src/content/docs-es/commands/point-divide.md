@@ -24,7 +24,7 @@ El comando `DividirConPuntos` coloca [puntos](../point/) que dividen un objeto e
 - En un objeto cerrado —círculo, polilínea cerrada, elipse completa o spline cerrado— los puntos dan toda la vuelta desde su inicio, que también recibe un punto: un círculo empieza en el ángulo 0 y una polilínea cerrada en su primer vértice. 5 tramos dan 5 puntos.
 - Un número fuera de 2–32767 se rechaza: el terminal dice por qué y lo borra para que vuelvas a escribir.
 
-Retroceso borra el último dígito. Escape empieza de nuevo, para elegir otro objeto. Enter o Space antes de elegir un objeto termina el comando.
+Retroceso borra el último dígito. Escape cancela el comando. Enter o Space antes de elegir un objeto termina el comando.
 
 ---
 

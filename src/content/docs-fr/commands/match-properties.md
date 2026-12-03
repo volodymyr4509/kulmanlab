@@ -32,14 +32,14 @@ Cliquez sur le bouton **Match Properties** dans la barre d'outils (icône roulea
 
 ## Quelles propriétés sont copiées
 
-MatchProperties copie les propriétés appartenant à une classe de base partagée entre la source et la cible. Au minimum, **tous les types d'entité** partagent ces propriétés :
+Ce qui est copié dépend de ce que la source et la cible ont en commun :
 
-| Propriété | Description |
-|-----------|-------------|
-| **Couleur** | L'index de couleur de l'entité (inclut "Par Calque" / "Par Bloc") |
-| **Calque** | Le calque auquel appartient l'entité |
+| Propriété | Copiée entre |
+|-----------|--------------|
+| **Couleur**, **Calque** | Deux entités quelconques |
+| **Épaisseur de ligne**, **Type de ligne**, **Échelle type de ligne** | Deux quelconques parmi : lignes, polylignes, cercles, arcs, ellipses, splines, cotes, repères — pas forcément du même type |
 
-Quand la source et la cible sont du même type d'entité (ex. toutes deux des cotes), des propriétés supplémentaires spécifiques au type sont aussi copiées — par exemple, la hauteur du texte, la taille de la flèche, la configuration des lignes d'extension.
+Quand la source et la cible sont du même genre (deux cotes, par exemple), leurs propriétés propres au type sont aussi copiées — hauteur du texte, taille de flèche, réglages des lignes d'attache, etc.
 
 La géométrie (coordonnées, rayon, longueur, etc.) n'est jamais affectée.
 

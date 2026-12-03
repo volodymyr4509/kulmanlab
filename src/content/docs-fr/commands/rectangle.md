@@ -83,7 +83,7 @@ Parce que le rectangle est une polyligne, la sélection fonctionne de la même f
 
 ## Commandes d'édition supportées
 
-Toutes les commandes d'édition de polyligne s'appliquent. Trim et Extend sont réservés aux [Line](../line/) et ne fonctionnent pas sur les rectangles :
+Toutes les commandes d'édition de polyligne s'appliquent. Un rectangle est une polyligne fermée : [Trim](../trim/) peut donc le couper, mais [Extend](../extend/) n'a aucune extrémité à prolonger :
 
 | Commande | Ce qui arrive au rectangle |
 |----------|---------------------------|
@@ -93,6 +93,7 @@ Toutes les commandes d'édition de polyligne s'appliquent. Trim et Extend sont r
 | [Mirror](../mirror/) | Symétrise les quatre sommets par rapport à l'axe de symétrie |
 | [Scale](../scale/) | Met à l'échelle les quatre sommets uniformément depuis le point de base |
 | [Offset](../offset/) | Crée un rectangle parallèle (intérieur ou extérieur) à une distance fixe |
+| [Trim](../trim/) | Supprime une portion entre deux intersections, laissant une polyligne ouverte |
 | [Delete](../delete/) | Supprime le rectangle du dessin |
 
 ## Propriétés
@@ -124,7 +125,7 @@ Quand un rectangle est sélectionné, le panneau des propriétés affiche les m�
 | Comment tracer | 2 clics (coins) | Cliquer chaque sommet | Cliquer chaque extrémité |
 | Type d'entité | `LWPOLYLINE` fermée | `LWPOLYLINE` ouverte ou fermée | `LINE` par segment |
 | Côtés toujours orthogonaux | Oui (à la création) | Non | Non |
-| Trim / Extend | Non | Non | Oui |
+| Trim / Extend | Trim seulement | Trim ; Extend si ouverte | Oui |
 | Idéal pour | Boîtes, cadres, zones rectangulaires | Contours et chemins arbitraires | Segments individuels, lignes de construction |
 
 ## DXF — entité LWPOLYLINE

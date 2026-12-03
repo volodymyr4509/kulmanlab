@@ -24,7 +24,7 @@ A spline's offset is drawn as a new smooth spline through points at the set dist
 4. **Move the cursor** to the side where the copy should appear — a live preview follows.
 5. **Click** to place the offset copy.
 
-After each placement the command returns to step 3 at the **same distance**, ready for the next offset. Press **Enter** or **Space** while waiting to pick the next entity to finish the command, or **Escape** to reset back to the distance-entry step.
+After each placement the command returns to step 3 at the **same distance**, ready for the next offset. Press **Enter** or **Space** while waiting to pick the next entity to finish the command, or **Escape** to cancel it.
 
 ```
   Distance: 10
@@ -42,6 +42,7 @@ After each placement the command returns to step 3 at the **same distance**, rea
 | **Arc** | Concentric arc at a new radius; same angular span preserved |
 | **Ellipse** | Both semi-axes increased or decreased by the same distance |
 | **Polyline** | Each segment offset independently; adjacent offset segments are mitered at corners |
+| **Spline** | A curve running parallel to the original at the offset distance |
 
 For **Circle**, **Arc**, and **Ellipse**: if the inward offset would reduce any radius or semi-axis to zero or below, the offset is not applied.
 
@@ -58,13 +59,13 @@ For **Circle**, **Arc**, and **Ellipse**: if the inward offset would reduce any 
 
 ## Workflow note
 
-The distance stays set until you press **Escape**. This makes it efficient to offset many entities at the same spacing — type the distance once, then click and pick side for each entity in turn.
+The distance stays set while the command runs, and is offered again the next time you start it. This makes it efficient to offset many entities at the same spacing — type the distance once, then click and pick side for each entity in turn.
 
 ## Offset vs Copy
 
 | | Offset | Copy |
 |---|--------|------|
 | Displacement | Perpendicular to the entity's geometry | Arbitrary vector (base → destination) |
-| Supported entities | Line, Circle, Arc, Ellipse, Polyline | All entity types |
+| Supported entities | Line, Circle, Arc, Ellipse, Polyline, Spline | All entity types |
 | Distance input | Typed before selecting the entity | Typed or clicked after selecting |
 | Best for | Parallel lines, concentric circles, inset/outset paths | Placing duplicates at arbitrary positions |

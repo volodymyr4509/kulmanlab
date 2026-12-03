@@ -57,7 +57,7 @@ Con 1 fila y 1 columna no se crean copias — el comando termina sin modificar e
 | `0`–`9`, `.`, `-` | Introduce dígitos para el espaciado de filas/columnas (`-` solo como primer carácter) |
 | `Backspace` | Elimina el último carácter escrito de la solicitud actual |
 | `Enter` | Confirma la solicitud actual y avanza a la siguiente |
-| `Escape` | Borra los valores de filas/columnas/espaciado escritos y vuelve a la fase de selección |
+| `Escape` | Cancela el comando |
 
 ## Selección durante el comando
 

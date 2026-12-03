@@ -1,6 +1,6 @@
 ---
 title: Comando Copy — Duplicar Entidades numa Nova Posição
-description: O comando Copy cria duplicatas transladadas de entidades selecionadas deixando os originais no lugar. Suporta pré-seleção, bloqueio de ângulo e entrada de distância exata. As cópias são posicionadas e o comando termina; os originais permanecem inalterados.
+description: O comando Copy cria duplicatas transladadas de entidades selecionadas deixando os originais no lugar. Suporta pré-seleção, bloqueio de ângulo e entrada de distância exata. O comando continua posicionando cópias até você encerrá-lo; os originais permanecem inalterados.
 keywords: [comando copy CAD, duplicar entidades CAD, copiar objetos CAD, clonar geometria CAD, bloqueio ângulo cópia, distância exata cópia, kulmanlab]
 group: edit
 order: 2
@@ -47,7 +47,7 @@ No passo do ponto base ou destino, digite uma posição exata em vez de clicar:
 
 ## Bloqueio de ângulo e distância exata
 
-Após o ponto base ser definido o comando encaixa em eixos a 45° (0°, 45°, 90°, 135°, …) quando o cursor está suficientemente longe e próximo do eixo. Enquanto bloqueado, digite uma distância e pressione **Enter** para posicionar as cópias exatamente nesse deslocamento.
+Após o ponto base ser definido o comando encaixa no passo de rastreamento de ângulo (45° por padrão, definido em **ANGL**) quando o cursor está suficientemente longe e próximo do eixo. Enquanto bloqueado, digite uma distância e pressione **Enter** para posicionar as cópias exatamente nesse deslocamento.
 
 | Tecla | Ação |
 |-------|------|
@@ -65,6 +65,7 @@ Após o ponto base ser definido o comando encaixa em eixos a 45° (0°, 45°, 90
 | `,` | Bloqueia X e passa para entrada Y |
 | `Backspace` | Apaga o último caractere digitado |
 | `Enter` | Confirma coordenada ou aplica cópia à distância digitada |
+| `Enter` / `Espaço` (nada digitado) | Encerra depois de posicionar cópias |
 | `Escape` | Cancela e reinicia |
 
 ## Seleção durante o comando
@@ -76,9 +77,9 @@ Após o ponto base ser definido o comando encaixa em eixos a 45° (0°, 45°, 90
 | **Arrastar à esquerda** (cruzamento) | Adiciona entidades que cruzam o limite do retângulo |
 | **Enter** / **Espaço** | Confirma a seleção |
 
-## Após a cópia
+## Posicionar várias cópias
 
-Os **originais permanecem selecionados** — as novas cópias são adicionadas ao desenho mas a seleção é limpa e o comando termina. Para trabalhar imediatamente com as cópias, execute Copy novamente na seleção, ou inicie um novo comando.
+O comando permanece ativo após uma cópia: cada novo destino posiciona outro conjunto, medido a partir do mesmo ponto base. Pressione **Enter** ou **Espaço** para encerrar (quando nada está sendo digitado), o que também limpa a seleção, ou pressione **Escape**.
 
 ## Copy vs Move
 
@@ -86,7 +87,7 @@ Os **originais permanecem selecionados** — as novas cópias são adicionadas a
 |---|------|------|
 | Originais | Permanecem no lugar | Removidos da posição original |
 | Contagem resultante | Aumenta pelo número de entidades copiadas | Inalterada |
-| Após a operação | Originais ainda selecionados | Entidades movidas selecionadas na nova posição |
+| Após a operação | O comando continua posicionando cópias até ser encerrado | O comando termina, entidades movidas selecionadas |
 | Ideal para | Geometria repetida, layouts simétricos | Reposicionamento de geometria |
 
 ## Entidades suportadas

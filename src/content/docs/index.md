@@ -18,8 +18,8 @@ Welcome to the **KulmanLab CAD** command reference. [KulmanLab CAD](https://kulm
 | [Polyline](./commands/polyline/) | Draw a multi-segment open path |
 | [Rectangle](./commands/rectangle/) | Draw an axis-aligned rectangle |
 | [Polygon](./commands/polygon/) | Draw a regular polygon from its center or an edge |
-| [Circle](./commands/circle/) | Draw a circle by center and radius |
-| [Arc](./commands/arc/) | Draw an arc through three points |
+| [Circle](./commands/circle/) | Draw a circle from its center and radius or diameter, or through two or three points |
+| [Arc](./commands/arc/) | Draw an arc through three points, or from its start, center, end, angle, length, direction or radius |
 | [Ellipse](./commands/ellipse/) | Draw an ellipse by center and two axes |
 | [Hatch](./commands/hatch/) | Fill the region enclosing a picked point with a pattern |
 | [Text](./commands/text/) | Place a text label on the canvas |
@@ -137,13 +137,13 @@ Welcome to the **KulmanLab CAD** command reference. [KulmanLab CAD](https://kulm
 
 ## Recovery
 
-If the app crashes on every startup (for example, after working with extremely large coordinates), you can clear all locally stored data by appending `?reset` to the URL:
+If the app crashes on every startup (for example, after working with extremely large coordinates), you can clear all locally stored data by appending `?resetKulmanLocalStorage` to the URL:
 
 ```
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-This deletes everything from the browser's local database and starts a fresh blank drawing. The `?reset` parameter removes itself from the URL automatically. Use this as a last resort when [WipeStorage](./commands/wipestorage/) is unreachable because the app won't load at all.
+This deletes everything from the browser's local database and starts a fresh blank drawing. The `?resetKulmanLocalStorage` parameter removes itself from the URL automatically. Use this as a last resort when [WipeStorage](./commands/wipestorage/) is unreachable because the app won't load at all.
 
 ## How commands work
 

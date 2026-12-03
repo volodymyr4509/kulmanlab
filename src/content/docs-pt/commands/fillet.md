@@ -1,6 +1,6 @@
 ---
 title: Comando Fillet — Arredondar um Canto com um Arco Tangente
-description: O comando Fillet arredonda um canto entre dois segmentos Line, Arc ou Polyline com um arco tangente de um raio especificado. Arredondar o próprio canto de uma polilinha insere o arco diretamente nela; arredondar através de uma polilinha aberta funde ambos os lados em uma nova polilinha.
+description: O comando Fillet arredonda um canto entre dois segmentos Line, Arc, Circle ou Polyline com um arco tangente de um raio especificado. Arredondar o próprio canto de uma polilinha insere o arco diretamente nela; arredondar através de uma polilinha aberta funde ambos os lados em uma nova polilinha.
 keywords: [comando fillet CAD, arredondar canto CAD, arco de filete, arco tangente, filete de polilinha, filete de arco, kulmanlab]
 group: edit
 order: 11
@@ -8,15 +8,15 @@ order: 11
 
 # Fillet
 
-O comando `Concordar` arredonda um canto entre dois segmentos [Line](../line/), [Arc](../arc/) ou [Polyline](../polyline/) inserindo um arco tangente de um dado raio, aparando (ou fundindo) as entidades escolhidas até esse ponto.
+O comando `Concordar` arredonda um canto entre dois segmentos [Line](../line/), [Arc](../arc/), [Circle](../circle/) ou [Polyline](../polyline/) inserindo um arco tangente de um dado raio, aparando (ou fundindo) as entidades escolhidas até esse ponto.
 
-O Fillet funciona com entidades **Line, Arc e Polyline** — incluindo os segmentos retos ou de arco de uma polilinha.
+O Fillet funciona com entidades **Line, Arc, Circle e Polyline** — incluindo os segmentos retos ou de arco de uma polilinha.
 
 ## Usar fillet
 
 1. Digite `Concordar` no terminal ou clique no botão **Fillet** na barra de ferramentas.
 2. **Digite o raio do filete** e pressione **Enter**.
-3. **Clique na primeira linha, arco ou segmento de polilinha** — a porção que você clica determina qual lado de qualquer interseção é mantido.
+3. **Clique na primeira linha, arco, círculo ou segmento de polilinha** — a porção que você clica determina qual lado de qualquer interseção é mantido.
 4. **Passe o cursor sobre a segunda entidade** — uma pré-visualização de arco tracejado mostra o filete resultante. Mova o cursor para o lado que deseja manter.
 5. **Clique** para aplicar.
 
@@ -34,6 +34,12 @@ Quando duas entidades se cruzam, o filete é aplicado no canto definido pelas po
 
 - Clique próximo de uma extremidade da primeira entidade para selecionar essa metade.
 - Mova o cursor para a metade desejada da segunda entidade — a pré-visualização tracejada atualiza em tempo real.
+
+## Círculos e raio 0
+
+- Um **círculo** nunca é aparado: ele fica inteiro, a outra peça é aparada até ele, e o filete é um arco separado. Dois círculos recebem apenas o arco entre eles.
+- Um raio **0** não acrescenta arco: as duas peças são aparadas ou estendidas para se encontrarem num canto vivo. Dois círculos não têm nada a aparar, por isso são recusados.
+- Entre uma linha e um arco, ou dois arcos, o lado do canto em que você clicou é o lado mantido.
 
 ## O que o comando cria
 
@@ -65,7 +71,8 @@ Se os dois segmentos escolhidos já se encontram tangencialmente em um vértice 
 | Line | Sim |
 | Arc | Sim |
 | Polyline (segmento reto ou de arco) | Sim |
-| Circle, Ellipse | Não |
+| Circle | Sim — fica inteiro |
+| Ellipse | Não |
 | Text, Spline, Dimension, Leader | Não |
 
 ## Fillet vs Chamfer
@@ -75,4 +82,4 @@ Se os dois segmentos escolhidos já se encontram tangencialmente em um vértice 
 | Tipo de canto | Arco arredondado | Corte reto |
 | Entrada | Um raio | Duas distâncias (d1, d2) |
 | Entidade inserida | Arc | Line |
-| Entidades suportadas | Line, Arc e Polyline (segmentos retos ou de arco) | Line e Polyline (apenas segmentos retos) |
+| Entidades suportadas | Line, Arc, Circle e Polyline (segmentos retos ou de arco) | Line e Polyline (apenas segmentos retos) |

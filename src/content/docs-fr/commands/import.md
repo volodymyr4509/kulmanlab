@@ -14,7 +14,7 @@ La commande **Import** charge un dessin existant depuis le système de fichiers 
 
 1. Cliquez sur le bouton **Import** dans la barre d'outils (icône dossier) dans le panneau Fichier en haut de l'écran.
 2. Le sélecteur de fichiers du navigateur s'ouvre. Naviguez jusqu'à votre fichier de dessin et sélectionnez-le.
-3. Le dessin se charge immédiatement sur le canevas. La vue s'ajuste automatiquement à toutes les entités.
+3. Le dessin se charge sur le canevas et la vue s'ajuste automatiquement à toutes les entités. Pour les gros fichiers, une barre défile sous la barre d'outils jusqu'à l'apparition du dessin.
 
 Vous pouvez également glisser-déposer un fichier directement sur le canevas.
 
@@ -70,7 +70,7 @@ KulmanLab rouvre automatiquement le fichier modifié le plus récemment quand la
 
 | Problème | Cause probable | Solution |
 |----------|----------------|----------|
-| Le canevas est vide après l'import | Les entités DXF utilisent des types non pris en charge (ex. INSERT) | Les entités ont été ignorées — le terminal liste chaque type ignoré avec un nombre, par exemple `Could not read INSERT: 12`. Un fichier qui n'est pas du tout un dessin valide signale `Could not read <file>: not a valid drawing file` |
+| Le canevas est vide après l'import | Le fichier ne contient que des types d'entités non lus | Ceux-ci sont ignorés — le terminal liste chaque type ignoré avec un nombre, par exemple `Could not read 3DFACE: 12`. Un fichier qui n'est pas du tout un dessin valide signale `Could not read <file>: not a valid drawing file` |
 | Le bouton Import ne fait rien | Le navigateur a bloqué le sélecteur de fichiers | Cliquez à nouveau sur le bouton ; certains navigateurs nécessitent un nouveau geste de l'utilisateur |
 | Les cotes semblent incorrectes | DXF d'un outil qui écrit une géométrie de cotes non standard | Réexportez depuis l'application d'origine en utilisant une version DXF récente |
 

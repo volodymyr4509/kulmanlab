@@ -41,7 +41,7 @@ Les lignes parallèles ne peuvent pas former une cote angulaire ; la commande ig
 
 | Touche | Action |
 |--------|--------|
-| `Échap` | Annuler et revenir à la première sélection |
+| `Échap` | Annuler la commande |
 
 ## Détails de comportement
 

@@ -31,7 +31,7 @@ Die Ellipse wird nach Schritt 4 platziert und der Befehl endet.
 
 **Mittelpunkt (Schritt 2):** klicken oder `X,Y` für eine genaue Position eingeben.
 
-**Erster Achsenendpunkt (Schritt 3):** klicken oder `X,Y` für eine genaue Koordinate eingeben. Die Winkelsperre rastet auch an 45°-Schritten ein — bei Sperre eine Länge eingeben und **Enter** drücken, um den Endpunkt bei diesem exakten Abstand zu platzieren.
+**Erster Achsenendpunkt (Schritt 3):** klicken oder `X,Y` für eine genaue Koordinate eingeben. Die Winkelsperre rastet auch am Winkelraster-Schritt (standardmäßig 45°) ein — bei Sperre eine Länge eingeben und **Enter** drücken, um den Endpunkt bei diesem exakten Abstand zu platzieren.
 
 **Zweite Achse (Schritt 4):** Texteingabe der Länge ist immer verfügbar — keine Winkelsperre erforderlich. Die Richtung ist bereits senkrecht zur ersten Achse fixiert; die Eingabe legt nur die Länge fest.
 

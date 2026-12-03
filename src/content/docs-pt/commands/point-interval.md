@@ -24,7 +24,7 @@ O comando `PontosPorIntervalo` coloca [pontos](../point/) a uma distância fixa 
 - Num objeto fechado — círculo, polilinha fechada, elipse inteira ou spline fechada — mede-se a partir do início do próprio objeto, onde quer que você clique: um círculo a partir do ângulo 0 no sentido anti-horário, uma polilinha fechada a partir do primeiro vértice. Os pontos param antes do início.
 - Um comprimento de 0 ou menos, maior que o objeto ou que daria mais de 32767 pontos é recusado: o terminal diz por quê e o apaga para você digitar de novo.
 
-Backspace apaga o último caractere. Esc recomeça, para escolher outro objeto. Enter ou Space antes de escolher um objeto encerra o comando.
+Backspace apaga o último caractere. Esc cancela o comando. Enter ou Space antes de escolher um objeto encerra o comando.
 
 ---
 

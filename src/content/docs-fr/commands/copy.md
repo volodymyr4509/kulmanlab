@@ -1,6 +1,6 @@
 ---
 title: Commande Copy — Dupliquer des entités à une nouvelle position
-description: La commande Copy crée des duplicatas traduits des entités sélectionnées tout en laissant les originaux en place. Supporte la pré-sélection, le verrouillage d'angle et la saisie de distance exacte. Les copies sont placées et la commande se termine ; les originaux restent inchangés.
+description: La commande Copy crée des duplicatas traduits des entités sélectionnées tout en laissant les originaux en place. Supporte la pré-sélection, le verrouillage d'angle et la saisie de distance exacte. La commande continue à placer des copies jusqu'à ce que vous la terminiez ; les originaux restent inchangés.
 keywords: [commande copy CAO, dupliquer entités CAO, copier objets CAO, cloner géométrie CAO, verrouillage angle copie, distance exacte copie, kulmanlab]
 group: edit
 order: 2
@@ -47,7 +47,7 @@ Un aperçu fantôme des copies suit le curseur du point de base vers la destinat
 
 ## Verrouillage d'angle et distance exacte
 
-Une fois le point de base défini, la commande se cale sur les axes à 45° (0°, 45°, 90°, 135°, …) lorsque le curseur est suffisamment loin et proche de l'axe. Pendant le verrouillage, tapez une distance et appuyez sur **Entrée** pour placer les copies exactement à ce décalage.
+Une fois le point de base défini, la commande se cale sur le pas de repérage angulaire (45° par défaut, réglé avec **ANGL**) lorsque le curseur est suffisamment loin et proche de l'axe. Pendant le verrouillage, tapez une distance et appuyez sur **Entrée** pour placer les copies exactement à ce décalage.
 
 | Touche | Action |
 |--------|--------|
@@ -65,6 +65,7 @@ Une fois le point de base défini, la commande se cale sur les axes à 45° (0°
 | `,` | Verrouiller X et passer à la saisie Y |
 | `Retour arrière` | Supprimer le dernier caractère saisi |
 | `Entrée` | Confirmer la coordonnée ou appliquer la copie à la distance saisie |
+| `Entrée` / `Espace` (rien de saisi) | Terminer après avoir placé des copies |
 | `Échap` | Annuler et réinitialiser |
 
 ## Sélection pendant la commande
@@ -76,9 +77,9 @@ Une fois le point de base défini, la commande se cale sur les axes à 45° (0°
 | **Glisser à gauche** (croisement) | Ajoute les entités qui intersectent la limite du cadre |
 | **Entrée** / **Espace** | Confirme la sélection |
 
-## Après la copie
+## Placer plusieurs copies
 
-Les **originaux restent sélectionnés** — les nouvelles copies sont ajoutées au dessin mais la sélection est effacée et la commande se termine. Pour travailler immédiatement avec les copies, relancez Copy sur la sélection, ou démarrez une nouvelle commande.
+La commande reste active après une copie : chaque nouvelle destination place un jeu supplémentaire, mesuré depuis le même point de base. Appuyez sur **Entrée** ou **Espace** pour terminer (quand aucune saisie n'est en cours), ce qui efface aussi la sélection, ou appuyez sur **Échap**.
 
 ## Copy vs Move
 
@@ -86,7 +87,7 @@ Les **originaux restent sélectionnés** — les nouvelles copies sont ajoutées
 |---|------|------|
 | Originaux | Restent en place | Supprimés de la position originale |
 | Nombre de résultats | Augmente du nombre d'entités copiées | Inchangé |
-| Après l'opération | Originaux toujours sélectionnés | Entités déplacées sélectionnées à la nouvelle position |
+| Après l'opération | La commande continue à placer des copies jusqu'à ce qu'elle soit terminée | La commande se termine, entités déplacées sélectionnées |
 | Idéal pour | Répéter la géométrie, mises en page symétriques | Repositionner la géométrie |
 
 ## Entités supportées

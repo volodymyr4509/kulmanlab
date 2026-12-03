@@ -18,8 +18,8 @@ order: 1
 | [Polyline](./commands/polyline/) | 绘制多段开放路径 |
 | [Rectangle](./commands/rectangle/) | 绘制轴对齐矩形 |
 | [Polygon](./commands/polygon/) | 从中心或边绘制正多边形 |
-| [Circle](./commands/circle/) | 通过圆心和半径绘制圆 |
-| [Arc](./commands/arc/) | 通过三点绘制圆弧 |
+| [Circle](./commands/circle/) | 通过圆心和半径或直径，或通过两点、三点绘制圆 |
+| [Arc](./commands/arc/) | 通过三点，或根据起点、圆心、终点、角度、长度、方向或半径绘制圆弧 |
 | [Ellipse](./commands/ellipse/) | 通过圆心和两轴绘制椭圆 |
 | [Hatch](./commands/hatch/) | 用图案填充包围点击点的区域 |
 | [Text](./commands/text/) | 在画布上放置文字标签 |
@@ -44,6 +44,8 @@ order: 1
 | [Fillet](./commands/fillet/) | 用切弧将两条直线、圆弧或多段线线段之间的角连接为圆角 |
 | [Chamfer](./commands/chamfer/) | 在两条直线或多段线之间切出直线斜角 |
 | [Explode](./commands/explode/) | 将多段线分解为直线和圆弧，或将块分解为其绘制的内容 |
+| [Clipboard Copy](./commands/clipboard-copy/) | 将选区复制到系统剪贴板 |
+| [Clipboard Paste](./commands/clipboard-paste/) | 从系统剪贴板粘贴图元 |
 | [Undo](./commands/undo/) | 撤销上一步操作 |
 | [Redo](./commands/redo/) | 重做上一步撤销的操作 |
 | [Array Grid](./commands/array-grid/) | 按行列的矩形网格重复图元 |
@@ -98,6 +100,7 @@ order: 1
 | [Zoom In](./commands/zoom-in/) | 放大视口 |
 | [Zoom Out](./commands/zoom-out/) | 缩小视口 |
 | [Fit](./commands/fit/) | 将所有图元适应到视口中 |
+| [Object Snap Settings](./commands/object-snap-settings/) | 在一个窗口中管理控制栏的全部设置 |
 
 ## 测量
 
@@ -116,6 +119,7 @@ order: 1
 | [Font Manager](./commands/font-manager/) | 浏览、选择字体，并上传自定义 TTF 字体 |
 | [FontAdd](./commands/font-add/) | 直接从命令行上传自定义 TTF 字体 |
 | [Hatch Manager](./commands/hatch-manager/) | 浏览 hatch 图案库并上传 .pat 文件 |
+| [HatchAdd](./commands/hatch-add/) | 从命令行上传 .pat 图案文件 |
 | [TextStyle 文字样式](./commands/text-style/) | 为新文字创建和管理命名文字样式 |
 | [LeaderStyle 引线样式](./commands/leader-style/) | 创建和管理命名多重引线样式 |
 | [DimensionStyle 标注样式](./commands/dimension-style/) | 为新标注创建和管理命名样式 |
@@ -133,13 +137,13 @@ order: 1
 
 ## 恢复
 
-如果应用程序在每次启动时崩溃（例如，在处理极大坐标后），可以在 URL 末尾追加 `?reset` 以清除所有本地存储数据：
+如果应用程序在每次启动时崩溃（例如，在处理极大坐标后），可以在 URL 末尾追加 `?resetKulmanLocalStorage` 以清除所有本地存储数据：
 
 ```
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-这将删除浏览器本地数据库中的所有内容并开始一个全新的空白图形。`?reset` 参数会自动从 URL 中移除。当[Wipe Storage](./commands/wipestorage/)命令因应用无法加载而无法访问时，请使用此方法作为最后手段。
+这将删除浏览器本地数据库中的所有内容并开始一个全新的空白图形。`?resetKulmanLocalStorage` 参数会自动从 URL 中移除。当[Wipe Storage](./commands/wipestorage/)命令因应用无法加载而无法访问时，请使用此方法作为最后手段。
 
 ## 命令的工作方式
 

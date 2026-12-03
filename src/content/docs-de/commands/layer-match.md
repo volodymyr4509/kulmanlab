@@ -31,7 +31,7 @@ Der Befehl `LayerWieQuelle` weist den Layer ausgewählter Entitäten neu zu, sod
 | Taste | Aktion |
 |-------|--------|
 | `Enter` / `Space` | Zielauswahl bestätigen und zur Quellauswahl-Phase wechseln |
-| `Escape` | Zurücksetzen — zur Zielauswahl zurückkehren oder ganz abbrechen |
+| `Escape` | Den Befehl abbrechen |
 
 ## Verhaltensdetails
 

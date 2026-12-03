@@ -17,7 +17,7 @@ El comando `QuitarBrazoDirectriz` elimina un brazo de punta de flecha de una mul
 3. **Mueve el cursor cerca del brazo** que deseas eliminar — el brazo más cercano se resalta con un marcador.
 4. **Haz clic** para eliminar ese brazo.
 
-El brazo se elimina y el comando permanece activo — puedes hacer clic de inmediato en otra referencia (o en la misma) para eliminar más brazos. Presiona **Enter**, **Space** o **Escape** para terminar.
+El brazo se elimina y el comando sigue en la misma referencia, así que puedes eliminar más brazos suyos. Termina solo cuando queda un brazo; presiona **Enter**, **Space** o **Escape** para terminar antes. Para trabajar con otra referencia, ejecuta el comando de nuevo.
 
 ```
   Antes:                   Después:

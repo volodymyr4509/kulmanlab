@@ -1,6 +1,6 @@
 ---
 title: Gestionnaire d'exportation — Télécharger des Dessins en DXF ou JSON
-description: "Téléchargez le dessin courant en DXF ou JSON, en cochant par type d’entité ce qui y va. Les deux contiennent géométrie, texte, cotes, repères, hachures, solides et références de bloc, ainsi que calques et types de ligne."
+description: "Téléchargez le dessin courant en DXF ou JSON, en cochant les types d’entités et les styles à inclure. Les deux contiennent géométrie, texte, cotes, repères, hachures, solides et références de bloc, ainsi que calques et types de ligne."
 keywords: [exporter DXF, exporter fichier CAO, télécharger DXF navigateur, enregistrer DXF en ligne, exporter JSON CAO, export KulmanLab, télécharger fichier CAO, export DXF, enregistrer dessin en fichier, téléchargement DXF]
 group: file
 order: 6
@@ -8,33 +8,33 @@ order: 6
 
 # Gestionnaire d'exportation
 
-La commande `GestionnaireExport` télécharge le dessin courant sur votre système de fichiers. Deux formats côte à côte — **DXF** pour la compatibilité avec les autres outils CAO et **JSON** pour des sauvegardes fidèles au sein de KulmanLab CAD — chacun avec sa propre liste de ce qu'il faut mettre dans le fichier.
+La commande `GestionnaireExport` télécharge le dessin courant sur votre système de fichiers, en **DXF** pour la compatibilité avec les autres outils CAO ou en **JSON** pour des sauvegardes fidèles au sein de KulmanLab CAD. Une seule liste de cases à cocher décide de ce qui va dans le fichier.
 
 ## Comment exporter
 
 1. Cliquez sur le bouton **Export** de la barre d'outils (icône de téléchargement) dans le panneau fichier, ou tapez `GestionnaireExport` dans le terminal.
-2. La fenêtre **Export Manager** s'ouvre sur deux colonnes, **JSON** et **DXF**, chacune listant les types d'entités du dessin avec une case à cocher et un décompte.
+2. La fenêtre **Export Manager** s'ouvre avec une liste des types d'entités du dessin et une liste de ses styles, chaque ligne ayant une case à cocher et un nombre.
 3. Décochez ce que vous voulez laisser de côté. Tout est coché au départ.
-4. Cliquez sur **Export JSON** ou **Export DXF**. Le fichier arrive dans votre dossier de téléchargements et la fenêtre se ferme.
+4. Cliquez sur **Exporter en JSON** ou **Exporter en DXF**. Le fichier arrive dans votre dossier de téléchargements et la fenêtre se ferme.
 
 Appuyez sur `Échap` pour fermer la fenêtre sans exporter.
 
 ## Choisir ce qui est exporté
 
-Les deux colonnes listent les mêmes types d'entités, chacun avec le nombre présent dans le dessin :
+La liste **Objet** a une ligne pour chaque type que le dessin contient réellement, parmi :
 
-Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text · Radius Dimensions · Diameter Dimensions · Angular Dimensions · Linear Dimensions · Leaders · Hatches
+Lignes · Cercles · Arcs · Ellipses · Polylignes · Splines · Points · Textes · Cotes de rayon · Cotes de diamètre · Cotes angulaires · Cotes linéaires · Lignes de repère · Hachures · Solides · Références de bloc
 
-Tout est coché à l'ouverture, un export immédiat vous donne donc le dessin entier. Décochez un type pour l'exclure de ce fichier-là seulement.
+La liste **Style** a trois lignes : styles de texte, styles de repère et styles de cote. En décocher une ne laisse dans le fichier que ses styles intégrés, comme `Standard`.
 
-- **Les deux colonnes sont indépendantes.** Décocher Hatches côté DXF ne change rien à ce que produit **Export JSON** : chaque format garde sa propre sélection.
-- **Ce que vous n'avez pas est grisé.** Une ligne dont le décompte vaut `0` ne peut pas être cochée ; la liste sert donc aussi d'inventaire rapide du dessin.
-- **Les décomptes sont un instantané.** Pris à l'ouverture, ils ne se mettent pas à jour si le dessin change derrière. Fermez et rouvrez pour les rafraîchir.
+- **Une seule sélection sert les deux formats.** Ce que vous décochez est exclu, que vous cliquiez sur **Exporter en JSON** ou sur **Exporter en DXF**.
+- **La case dans l'en-tête d'une liste** coche ou décoche toute la liste.
+- **Les décomptes sont un instantané.** Ils sont pris à l'ouverture de la fenêtre. Fermez et rouvrez pour les rafraîchir.
 - **Rien n'est supprimé.** Décocher ne façonne que le fichier exporté ; le dessin lui-même reste intact.
 
-**Linear Dimensions** couvre les cotations linéaires, alignées et continues : un seul type d'entité créé par trois commandes différentes. Rayon, diamètre et angle ont chacun leur ligne.
+**Cotes linéaires** couvre les cotations linéaires, alignées et continues : un seul type d'entité créé par trois commandes différentes. Rayon, diamètre et angle ont chacun leur ligne.
 
-Pour un fichier de découpe, décochez Text, les quatre lignes de cotation, Leaders et Hatches, puis cliquez sur **Export DXF** — voir [préparer un DXF pour la découpe laser](/fr/blog/prepare-dxf-for-laser-cutting/).
+Pour un fichier de découpe, décochez les textes, les lignes de cotation, les lignes de repère et les hachures, puis cliquez sur **Exporter en DXF** : vous obtenez la géométrie de découpe et rien d'autre — voir [préparer un DXF pour la découpe laser](/fr/blog/prepare-dxf-for-laser-cutting/).
 
 ## Choisir un format
 
@@ -66,10 +66,10 @@ Chaque type d'entité est inclus :
 Chaque type d'entité est inclus :
 
 - Lines, Circles, Arcs, Ellipses, Polylines (exportées en `LWPOLYLINE`), Splines, Points
-- Text
-- Cotes (linéaire, alignée, continue, rayon, diamètre, angle)
-- Leaders (multileaders)
-- Hatches, y compris leur motif, échelle, angle et origine
+- Text, écrit en `MTEXT` avec sa mise en forme par segment — police, hauteur, gras, italique, souligné, barré
+- Cotes (linéaire, alignée, continue, rayon, diamètre, angle), en entités `DIMENSION` standard
+- Leaders, en `MULTILEADER`
+- Hatches, avec leur motif, échelle, angle et origine
 - Layers et Linetypes
 - Les présentations, avec leur nom, leur format de papier et leur ordre d’onglets, tout ce qui est dessiné sur chacune, et leurs fenêtres avec échelle et verrouillage — une présentation revient donc intacte quand le fichier est rouvert
 - Solides en `SOLID`, et références de bloc en `INSERT` avec leurs valeurs d’attribut, leurs blocs étant écrits comme définitions de bloc
@@ -77,6 +77,10 @@ Chaque type d'entité est inclus :
 Le fichier est écrit en DXF AC1032 : un dessin exporté depuis KulmanLab s'ouvre donc avec son annotation intacte dans les autres outils compatibles DXF, au lieu d'arriver en géométrie nue.
 
 Ce que chaque logiciel destinataire en fait ensuite varie toujours — la prise en charge du DXF diffère d'un outil à l'autre, et un plus ancien peut ignorer des entités qu'un plus récent lit. Si un dessin doit être identique partout, [Gestionnaire d'impression](../print-manager/) le capture plutôt en PDF ou en image.
+
+## Unités DXF
+
+La liste **Unités DXF**, sous les listes, indique l'unité que déclare le fichier : millimètres (par défaut), centimètres, mètres, pouces, pieds ou sans unité. Les nombres sont écrits exactement tels que dessinés ; seule l'unité déclarée change, et c'est elle qu'une découpeuse laser ou un autre outil CAO lit pour dimensionner la pièce. Votre dernier choix est reproposé jusqu'au rechargement de la page.
 
 ## Nom du fichier exporté
 

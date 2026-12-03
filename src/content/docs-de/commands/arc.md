@@ -1,6 +1,6 @@
 ---
 title: Arc-Befehl — Drei-Punkt-Bögen mit der Umkreismethode zeichnen
-description: Der Arc-Befehl zeichnet einen Kreisbogen durch genau drei geklickte Punkte mithilfe der Umkreisgeometrie. Start- und End-Griffpunkte ermöglichen das Ziehen der Bogenendpunkte nach der Platzierung. Vollständiger DXF-Austausch als ARC-Elemente.
+description: Der Arc-Befehl zeichnet einen Kreisbogen durch drei Punkte oder auf neun weitere Arten aus Start, Mittelpunkt, Ende, Winkel, Länge, Richtung oder Radius. Start- und End-Griffpunkte ermöglichen das Ziehen der Bogenendpunkte nach der Platzierung. Vollständiger DXF-Austausch als ARC-Elemente.
 keywords: [CAD-Bogenbefehl, Drei-Punkt-Bogen CAD, Umkreis-Bogen, Bogen zeichnen CAD, ARC DXF-Element, Bogen-Griffpunkt-Bearbeitung, kulmanlab]
 group: shapes
 order: 5
@@ -8,7 +8,7 @@ order: 5
 
 # Arc
 
-Der `Bogen`-Befehl zeichnet einen Kreisbogen durch drei von Ihnen geklickte Punkte. Der Bogen wird als eindeutiger Umkreis berechnet, der alle drei Punkte passiert — Mittelpunkt oder Radius müssen nicht direkt angegeben werden. Der Bogen verläuft vom ersten Klick bis zum dritten Klick, wobei er durch den zweiten Klick geht.
+Standardmäßig zeichnet der `Bogen`-Befehl einen Kreisbogen durch drei von Ihnen geklickte Punkte. Dieser Bogen wird als eindeutiger Umkreis berechnet, der alle drei Punkte passiert — Mittelpunkt oder Radius müssen nicht direkt angegeben werden. Der Bogen verläuft vom ersten Klick bis zum dritten Klick, wobei er durch den zweiten Klick geht.
 
 ## Einen Bogen zeichnen
 
@@ -30,6 +30,8 @@ Während Sie den dritten Punkt positionieren, verbindet eine Linienvorschau die 
 > **Kollineare Punkte**: Wenn alle drei Punkte auf einer Geraden liegen, kann der Bogen nicht berechnet werden und es wird kein Element platziert. Verschieben Sie den zweiten Punkt von der Linie weg und versuchen Sie es erneut.
 
 ## Weitere Möglichkeiten, einen Bogen zu zeichnen
+
+Der Pfeil an der Schaltfläche **Arc** (oder langes Gedrückthalten der Schaltfläche) listet alle Arten mit je einem Symbol auf: 3 Punkte; Start, Mittelpunkt, Ende / Winkel / Länge; Start, Ende, Winkel / Richtung / Radius; sowie Mittelpunkt, Start, Ende / Winkel / Länge. Die Wahl eines Eintrags beginnt einen Bogen auf diese Art, und die Schaltfläche zeigt sie anschließend an. Der Befehl startet so, wie der letzte Bogen gezeichnet wurde, bis die Seite neu geladen wird.
 
 Standard sind drei Punkte. Bei manchen Abfragen zeigt das Terminal Optionen in eckigen Klammern, etwa `[Center=false]` — geben Sie den Buchstaben der Option ein, um sie einzuschalten (`[Center=true]`), und noch einmal, um sie auszuschalten. Kombiniert zeichnen sie den Bogen auf sechs weitere Arten:
 
@@ -128,7 +130,7 @@ Das Ziehen eines Start- oder End-Griffpunkts positioniert ihn an die Zielpositio
 |---|-----|--------|
 | Spanne | Partiell — vom ersten bis zum dritten Klick | Vollständige 360° |
 | Eingabemethode | Drei Punkte auf der Kurve | Mittelpunkt + Radius (klicken oder eingeben) |
-| Texteingabe | X,Y-Koordinate für jeden Punkt | Radiuswert (Mittelpunkt akzeptiert auch X,Y) |
+| Texteingabe | X,Y für Punkte; bei manchen Arten Winkel, Sehnenlänge, Radius oder Richtung | Radius oder Durchmesser |
 | Größe nach Platzierung ändern | Start-/End-Griffpunkte ziehen | Beliebigen Kardinal-Griffpunkt ziehen |
 | Geeignet für | Abrundungen, abgerundete Ecken, Bogenpfade | Vollständige Löcher, runde Merkmale |
 

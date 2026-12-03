@@ -46,7 +46,7 @@ En el paso del punto base o del destino, escribe una posición exacta en lugar d
 
 ## Bloqueo de ángulo y distancia exacta
 
-Después de establecer el punto base, el comando busca un eje de ajuste de 45° (0°, 45°, 90°, 135°, …). La dirección se **bloquea** cuando el cursor está suficientemente lejos de la base y dentro de un ancho de agarre del eje. Mientras está bloqueado:
+Después de establecer el punto base, el comando busca el paso de rastreo de ángulo configurado con **ANGL** (45° de forma predeterminada). La dirección se **bloquea** cuando el cursor está suficientemente lejos de la base y dentro de un ancho de agarre del eje. Mientras está bloqueado:
 
 - La vista previa fantasma se ajusta al eje.
 - Escribe una distancia y presiona **Enter** para mover exactamente esa distancia a lo largo de la dirección bloqueada.
@@ -98,7 +98,7 @@ Las entidades movidas permanecen seleccionadas en su nueva posición. Esto signi
 |---|------|------|
 | Posición original | Vacía — las entidades ya no están allí | Conservada — los originales permanecen en su lugar |
 | Cantidad de resultado | El mismo número de entidades | Un conjunto adicional por operación |
-| Selección después | Entidades movidas seleccionadas en la nueva posición | Entidades copiadas seleccionadas en la nueva posición |
+| Selección después | Entidades movidas seleccionadas en la nueva posición | Sin selección al terminar el comando |
 | Mejor para | Reposicionar geometría | Duplicar geometría |
 
 ## Entidades admitidas

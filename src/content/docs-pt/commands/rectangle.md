@@ -73,7 +73,7 @@ Arrastar um grip de canto transforma o retângulo em um quadrilátero não retan
 
 ## Comandos de edição suportados
 
-Todos os comandos de edição de polilinhas se aplicam. Trim e Extend são apenas para [Linha](../line/) e não funcionam em retângulos:
+Todos os comandos de edição de polilinhas se aplicam. Um retângulo é uma polilinha fechada, então o [Trim](../trim/) pode cortá-lo, mas o [Extend](../extend/) não tem ponta para esticar:
 
 | Comando | O que acontece com o retângulo |
 |---------|-------------------------------|
@@ -83,6 +83,7 @@ Todos os comandos de edição de polilinhas se aplicam. Trim e Extend são apena
 | [Mirror](../mirror/) | Reflete todos os quatro vértices em relação ao eixo espelho |
 | [Scale](../scale/) | Escala todos os quatro vértices uniformemente a partir do ponto base |
 | [Offset](../offset/) | Cria um retângulo paralelo (interno ou externo) a uma distância fixa |
+| [Trim](../trim/) | Remove um trecho entre duas interseções, deixando uma polilinha aberta |
 | [Delete](../delete/) | Remove o retângulo do desenho |
 
 ## Rectangle vs Polilinha vs Linha
@@ -92,7 +93,7 @@ Todos os comandos de edição de polilinhas se aplicam. Trim e Extend são apena
 | Como desenhar | 2 cliques (cantos) | Clique em cada vértice | Clique em cada endpoint |
 | Tipo de entidade | `LWPOLYLINE` fechada | `LWPOLYLINE` aberta ou fechada | `LINE` por segmento |
 | Lados sempre ortogonais | Sim (na criação) | Não | Não |
-| Trim / Extend | Não | Não | Sim |
+| Trim / Extend | Apenas Trim | Trim; Extend quando aberta | Sim |
 | Ideal para | Caixas, molduras, áreas retangulares | Contornos e caminhos arbitrários | Segmentos individuais, linhas de construção |
 
 ## DXF — entidade LWPOLYLINE

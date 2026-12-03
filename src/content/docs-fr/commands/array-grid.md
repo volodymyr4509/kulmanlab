@@ -57,7 +57,7 @@ Avec 1 ligne et 1 colonne, aucune copie n'est créée — la commande se termine
 | `0`–`9`, `.`, `-` | Saisit des chiffres pour l'espacement des lignes/colonnes (`-` uniquement en premier caractère) |
 | `Retour arrière` | Supprime le dernier caractère saisi de l'invite actuelle |
 | `Entrée` | Confirme l'invite actuelle et avance à la suivante |
-| `Échap` | Efface les valeurs de lignes/colonnes/espacement saisies et revient à la phase de sélection |
+| `Échap` | Annuler la commande |
 
 ## Sélection pendant la commande
 

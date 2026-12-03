@@ -1,6 +1,6 @@
 ---
 title: mirror — Reflejar entidades a través de un eje de dos puntos
-description: El comando mirror refleja las entidades seleccionadas a través de una línea de espejo definida por dos clics. Los originales siempre se conservan — Mirror crea nuevas copias reflejadas. El eje de espejo puede estar en cualquier ángulo y se ajusta a incrementos de 45°.
+description: El comando mirror refleja las entidades seleccionadas a través de una línea de espejo definida por dos clics. De forma predeterminada se conservan los originales y se añaden copias reflejadas. El eje puede estar en cualquier ángulo y se bloquea en el paso de rastreo de ángulo.
 keywords: [comando mirror CAD, reflejar entidades CAD, simetría espejo CAD, voltear objetos CAD, eje de espejo CAD, kulmanlab]
 group: edit
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Mirror
 
-El comando `Simetría` crea copias reflejadas de las entidades seleccionadas a través de un eje de dos puntos. Los originales **siempre se conservan** — a diferencia de [Move](../move/) o [Rotate](../rotate/), Mirror nunca modifica las entidades existentes; solo añade nuevas.
+El comando `Simetría` refleja las entidades seleccionadas a través de un eje de dos puntos. De forma predeterminada conserva los originales y añade copias reflejadas; con **Copia** desactivada, voltea los objetos seleccionados en su sitio.
 
 ## Dos formas de iniciarlo
 
@@ -35,11 +35,15 @@ El comando `Simetría` crea copias reflejadas de las entidades seleccionadas a t
 
 Una vista previa en tiempo real de las copias reflejadas sigue al cursor mientras posicionas el segundo punto del eje.
 
+## Opción Copia
+
+Las dos solicitudes del eje muestran `[Copia=activado]`. Escribe `C` para cambiarlo: desactivada, los originales se sustituyen por sus imágenes reflejadas en lugar de conservarse. Simetría empieza cada vez con Copia activada. La letra sigue el idioma de la interfaz.
+
 ## Eje de espejo
 
 El eje es una línea infinita a través de los dos puntos en los que se hizo clic. Puede estar en cualquier ángulo:
 
-- Mueve el cursor cerca de un **eje de ajuste de 45°** (0°, 45°, 90°, 135°, …) y el eje se bloquea en ese ángulo — útil para reflexiones horizontales, verticales o diagonales limpias.
+- Mueve el cursor cerca de una **dirección de rastreo de ángulo** (pasos de 45° de forma predeterminada) y el eje se bloquea en ese ángulo — útil para reflexiones horizontales, verticales o diagonales limpias.
 - Haz clic fuera de la zona de ajuste para un eje de ángulo libre.
 
 ## Entrada de coordenadas
@@ -60,6 +64,7 @@ En cualquier paso de punto del eje, escribe una posición exacta en lugar de hac
 | `,` | Bloquear X y pasar a la entrada de Y |
 | `Backspace` | Eliminar el último carácter escrito |
 | `Enter` | Confirmar la coordenada escrita |
+| `C` | Activar o desactivar Copia (solicitudes del eje) |
 | `Escape` | Cancelar y restablecer |
 
 ## Selección durante el comando
@@ -89,6 +94,6 @@ Se admite todo tipo de entidad. La geometría se refleja a través del eje matem
 
 | | Mirror | Copy |
 |---|--------|------|
-| Originales | Siempre conservados | Siempre conservados |
+| Originales | Conservados, salvo con Copia desactivada | Siempre conservados |
 | Posición de la nueva entidad | Reflejada a través de un eje | Desplazada por un vector de traslación |
 | Mejor para | Diseños simétricos, características bilaterales | Repetir geometría en cualquier dirección |

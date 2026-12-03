@@ -41,7 +41,7 @@ Las líneas paralelas no pueden formar una cota angular; el comando ignora el se
 
 | Tecla | Acción |
 |-------|--------|
-| `Escape` | Cancelar y volver a la primera selección |
+| `Escape` | Cancelar el comando |
 
 ## Detalles de comportamiento
 

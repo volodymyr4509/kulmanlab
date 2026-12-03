@@ -25,8 +25,8 @@ Cada rectángulo es una entidad `DIMENSION` independiente. Comparten la misma po
 ## Iniciar una cadena
 
 1. Escribe `dimcontinue` en el terminal o haz clic en el botón **Dimension Continue** de la barra de herramientas.
-2. **Si se acaba de colocar una cota** — el comando la toma automáticamente como base (no se necesita clic).
-3. **Si no existe una cota reciente** — haz clic en cualquier cota existente para usarla como base.
+2. **La base se elige por ti** — la última cota lineal o alineada del dibujo, sin necesidad de hacer clic.
+3. **Solo si el dibujo no tiene ninguna** se te pide hacer clic en una cota base.
 4. **Haz clic en el siguiente origen de línea de extensión** — una vista previa muestra la nueva cota mientras mueves el cursor. O escribe `X,Y` y presiona **Enter** para una coordenada exacta.
 5. Sigue haciendo clic (o escribiendo) para extender la cadena. Cada cota colocada se convierte automáticamente en la nueva base.
 6. Presiona **Enter**, **Space** o **Escape** para finalizar la cadena.
@@ -42,7 +42,8 @@ Cada rectángulo es una entidad `DIMENSION` independiente. Comparten la misma po
 | Desplazamiento y extensión de las líneas de extensión | Sí |
 | Alineación de texto | Sí |
 | Nombre de estilo | Sí |
-| Color, Capa | No heredado — usa la capa actual |
+| Color, tipo de línea, grosor de línea | Sí |
+| Capa | No — usa la capa actual |
 
 ## Bloqueo de dirección de medición
 

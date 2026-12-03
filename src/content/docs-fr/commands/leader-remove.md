@@ -17,7 +17,7 @@ La commande `SupprimerBrasRepère` supprime un bras de pointe de flèche d'un mu
 3. **Déplacez le curseur près du bras** que vous souhaitez supprimer — le bras le plus proche est mis en évidence avec un marqueur.
 4. **Cliquez** pour supprimer ce bras.
 
-Le bras est supprimé et la commande reste active — vous pouvez immédiatement cliquer sur un autre répère (ou le même) pour supprimer d'autres bras. Appuyez sur **Entrée**, **Espace** ou **Échap** pour terminer.
+Le bras est supprimé et la commande reste sur le même repère, vous pouvez donc supprimer d'autres de ses bras. Elle se termine d'elle-même quand il ne reste qu'un bras ; appuyez sur **Entrée**, **Espace** ou **Échap** pour terminer plus tôt. Pour travailler sur un autre repère, relancez la commande.
 
 ```
   Avant :                  Après :

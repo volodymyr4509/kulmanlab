@@ -1,6 +1,6 @@
 ---
 title: Scale — Redimensionner des entités autour d'un point de base
-description: La commande Scale redimensionne les entités sélectionnées uniformément par un facteur saisi autour d'un point de base fixe. Le facteur est toujours saisi au clavier — il n'y a pas de mise à l'échelle par clic. Un facteur supérieur à 1 agrandit ; inférieur à 1 réduit. Tous les types d'entités sont supportés.
+description: La commande Scale redimensionne les entités sélectionnées uniformément autour d'un point de base fixe. Tapez le facteur ou réglez-le en déplaçant le curseur, avec un aperçu en direct. Un facteur supérieur à 1 agrandit ; inférieur à 1 réduit. Tous les types d'entités sont supportés.
 keywords: [commande scale CAO, redimensionner entités CAO, mise à l'échelle objets CAO, scale uniforme CAO, facteur d'échelle CAO, agrandir réduire CAO, kulmanlab]
 group: edit
 order: 5
@@ -8,7 +8,7 @@ order: 5
 
 # Scale
 
-La commande `Échelle` redimensionne les entités sélectionnées uniformément autour d'un point de base. Toutes les distances depuis le point de base sont multipliées par le facteur d'échelle — un facteur de `2` double toutes les dimensions, `0.5` les divise par deux. Le facteur est toujours saisi en tapant ; il n'y a pas de mise à l'échelle par clic.
+La commande `Échelle` redimensionne les entités sélectionnées uniformément autour d'un point de base. Toutes les distances depuis le point de base sont multipliées par le facteur d'échelle — un facteur de `2` double toutes les dimensions, `0.5` les divise par deux. Vous pouvez taper le facteur ou le régler avec le curseur.
 
 ## Deux façons de démarrer
 
@@ -17,14 +17,14 @@ La commande `Échelle` redimensionne les entités sélectionnées uniformément 
 1. Sélectionnez une ou plusieurs entités sur le canevas.
 2. Tapez `Échelle` dans le terminal ou cliquez sur le bouton **Scale** de la barre d'outils.
 3. **Cliquez sur le point de base** — le point fixe qui ne bouge pas pendant la mise à l'échelle. Ou tapez `X,Y` et appuyez sur **Entrée** pour une coordonnée exacte.
-4. **Tapez le facteur d'échelle** et appuyez sur **Entrée**.
+4. **Déplacez le curseur et cliquez** pour régler le facteur, ou **tapez-le** et appuyez sur **Entrée**.
 
 **Activer, puis sélectionner** — démarrez la commande sans rien de sélectionné :
 
 1. Tapez `Échelle` ou cliquez sur le bouton de la barre d'outils.
 2. **Sélectionnez les objets** — cliquez pour basculer, ou faites glisser pour sélectionner par zone.
 3. Appuyez sur **Entrée** ou **Espace** pour confirmer la sélection.
-4. **Cliquez sur le point de base** (la saisie de coordonnées est disponible), puis tapez le facteur.
+4. **Cliquez sur le point de base** (la saisie de coordonnées est disponible), puis réglez le facteur par glissement ou tapez-le.
 
 ```
   Base ●                Base ●
@@ -34,33 +34,38 @@ La commande `Échelle` redimensionne les entités sélectionnées uniformément 
 
 ## Saisir le facteur d'échelle
 
-Après que le point de base est placé, le terminal affiche `entrez le facteur d'échelle :` et attend la saisie au clavier :
+Après que le point de base est placé, le terminal affiche `Saisissez le facteur d'échelle ou [Copie=désactivé] :` et attend la saisie au clavier :
 
 | Touche | Action |
 |--------|--------|
 | `0`–`9`, `.` | Ajouter un chiffre au facteur |
-| `-` | Facteur négatif (premier caractère uniquement — inverse puis met à l'échelle) |
 | `Retour arrière` | Supprimer le dernier caractère saisi |
-| `Entrée` | Appliquer la mise à l'échelle au facteur saisi |
+| `C` | Activer ou désactiver Copie |
+| `Entrée` / `Espace` | Appliquer la mise à l'échelle au facteur saisi |
 
-Le facteur doit être non nul. Valeurs courantes :
+Le facteur doit être un nombre positif ; un signe moins est ignoré. Valeurs courantes :
 
 | Facteur | Effet |
 |---------|-------|
 | `2` | Double toutes les dimensions |
 | `0.5` | Divise toutes les dimensions par deux |
 | `1.5` | Augmente de 50% |
-| `-1` | Symétrise par rapport au point de base (équivalent à une rotation de 180°) |
 
-Il n'y a pas d'aperçu en direct pendant la saisie — le résultat mis à l'échelle n'apparaît qu'après avoir appuyé sur **Entrée**.
+La sélection est affichée en aperçu à sa nouvelle taille pendant que vous déplacez le curseur ou tapez. Pendant le glissement, le facteur vaut 1 quand le curseur est à une distance du point de base égale à la moitié du plus grand côté de la sélection, et 2 au double de cette distance ; l'invite l'affiche.
+
+## Option Copie
+
+À l'invite du facteur, tapez `C` pour passer de `[Copie=désactivé]` à `[Copie=activé]` : les objets mis à l'échelle sont ajoutés comme copies et les originaux restent tels quels. Chaque Scale démarre avec Copie désactivée.
 
 ## Référence clavier
 
 | Touche | Action |
 |--------|--------|
 | `Entrée` / `Espace` | Confirmer la sélection |
-| `0`–`9`, `.`, `-` | Démarrer la saisie de coordonnée X (phase point de base), ou facteur d'échelle (phase facteur) |
+| `0`–`9`, `.`, `-` | Démarrer la saisie de coordonnée X (phase point de base) |
+| `0`–`9`, `.` | Taper le facteur d'échelle (phase facteur) |
 | `,` | Verrouiller X et passer à la saisie Y (phase point de base) |
+| `C` | Activer ou désactiver Copie (phase facteur) |
 | `Retour arrière` | Supprimer le dernier caractère saisi |
 | `Entrée` | Confirmer la coordonnée ou appliquer la mise à l'échelle |
 | `Échap` | Annuler et réinitialiser |

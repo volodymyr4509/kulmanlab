@@ -69,7 +69,7 @@ Presionar una tecla en la pregunta de escala aplica la alineación de inmediato 
 | `Enter` / `Space` (en el paso S2) | Omitir la rotación — aplicar una alineación de solo traslación usando S1 y D1 |
 | `Y` | Aplicar la alineación con escala |
 | `N` / `Enter` (en la pregunta de escala) | Aplicar la alineación sin escala |
-| `Escape` | Mientras se colocan puntos: descarta los puntos y vuelve a la fase de selección; sin nada seleccionado: cancela el comando |
+| `Escape` | Cancelar el comando |
 
 ## Selección durante el comando
 
@@ -97,4 +97,4 @@ Las entidades alineadas permanecen seleccionadas en su nueva posición, y el com
 
 ## Entidades admitidas
 
-Align funciona con todo tipo de entidad admitida por Move, Rotate y Scale — se aplican en secuencia las mismas operaciones `translate`, `Girar` y `Escalar` que usan esos comandos, por lo que ninguna queda excluida.
+Align funciona con todo tipo de entidad admitida por Move, Rotate y Scale — se aplican en secuencia las mismas operaciones `translate`, `rotate` y `scale` que usan esos comandos, por lo que ninguna queda excluida.

@@ -60,7 +60,7 @@ order: 7
 | `Enter` | 提交值并关闭编辑器 |
 | 多行 | 不支持 |
 
-请参阅[文字编辑器 — 简单模式](../../interface/text-editor/#simple-mode)获取完整参考。
+请参阅[文字编辑器 — 简单模式](../../interface/text-editor/#简单模式)获取完整参考。
 
 ## DXF — DIMENSION 半径实体
 

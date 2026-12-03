@@ -13,7 +13,8 @@ El comando `Rehacer` avanza por el historial de deshacer, reaplicando acciones q
 ## Cómo rehacer
 
 - Escribe `Rehacer` en el terminal, o
-- Haz clic en el botón de la barra de herramientas **Redo**.
+- Haz clic en el botón de la barra de herramientas **Redo**, o
+- Presiona `Ctrl+Shift+Z` (`Cmd+Shift+Z` en macOS).
 
 Cada invocación reaaplica una acción deshecha previamente. Invócalo repetidamente para avanzar por todas las entradas de redo disponibles.
 

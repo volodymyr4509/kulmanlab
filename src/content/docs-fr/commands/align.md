@@ -19,7 +19,7 @@ La commande `Aligner` repositionne les entités sélectionnées à l'aide d'une 
 3. **Cliquez sur le premier point source (S1)**, puis **sur le premier point destination (D1)**.
 4. **Cliquez sur le second point source (S2)**, ou appuyez sur **Entrée** ou **Espace** pour appliquer dès maintenant un alignement de translation seule.
 5. **Cliquez sur le second point destination (D2)**.
-6. Répondez à l'invite de mise à l'échelle : appuyez sur **Y** pour redimensionner, ou **N** / **Entrée** pour conserver la taille d'origine.
+6. Répondez à l'invite de mise à l'échelle : appuyez sur **O** pour redimensionner, ou **N** / **Entrée** pour conserver la taille d'origine.
 
 **Activer, puis sélectionner** — démarrez la commande sans rien de sélectionné :
 
@@ -55,8 +55,8 @@ Une fois D1 placé, appuyez sur **Entrée** ou **Espace** au lieu de cliquer sur
 Une fois S2 et D2 tous deux placés :
 
 - **Angle de rotation** — la différence entre la direction destination (`D1 → D2`) et la direction source (`S1 → S2`).
-- **Invite de mise à l'échelle** — `scale objects to alignment points? [Yes/No] <N>` apparaît, avec **No** par défaut :
-  - Appuyez sur **Y** pour aussi redimensionner uniformément la sélection autour de D1 afin que la distance `S1–S2` devienne la distance `D1–D2`.
+- **Invite de mise à l'échelle** — `Mettre les objets à l'échelle des points d'alignement ? [Oui/Non] <N>` apparaît, avec **Non** par défaut :
+  - Appuyez sur **O** pour aussi redimensionner uniformément la sélection autour de D1 afin que la distance `S1–S2` devienne la distance `D1–D2`.
   - Appuyez sur **N** ou **Entrée** pour conserver la taille d'origine — seules la translation et la rotation sont appliquées.
 
 Appuyer sur une touche à l'invite de mise à l'échelle applique immédiatement l'alignement — il n'y a pas d'étape de confirmation séparée après avoir choisi Oui ou Non.
@@ -67,9 +67,9 @@ Appuyer sur une touche à l'invite de mise à l'échelle applique immédiatement
 |--------|--------|
 | `Entrée` / `Espace` | Confirmer la sélection et avancer à la phase S1 |
 | `Entrée` / `Espace` (à l'étape S2) | Ignorer la rotation — appliquer un alignement de translation seule avec S1 et D1 |
-| `Y` | Appliquer l'alignement avec mise à l'échelle |
+| `O` | Appliquer l'alignement avec mise à l'échelle |
 | `N` / `Entrée` (à l'invite de mise à l'échelle) | Appliquer l'alignement sans mise à l'échelle |
-| `Échap` | Pendant le placement des points : abandonne les points et revient à la phase de sélection ; sans rien de sélectionné : annule la commande |
+| `Échap` | Annuler la commande |
 
 ## Sélection pendant la commande
 

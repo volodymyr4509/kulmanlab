@@ -1,6 +1,6 @@
 ---
 title: Comando Line — Desenhar, Encadear, Aparar e Estender Linhas
-description: O comando Line desenha segmentos de linha reta individuais que podem ser encadeados ponta a ponta. Linhas são o único tipo de entidade em que Trim e Extend funcionam. Round-trip DXF completo como entidades LINE.
+description: O comando Line desenha segmentos de linha reta individuais que podem ser encadeados ponta a ponta. As cadeias podem ser fechadas ou desfeitas durante o desenho. Round-trip DXF completo como entidades LINE.
 keywords: [CAD comando line, desenhar linha reta CAD, encadear segmentos linha, trim linha CAD, estender linha CAD, travamento ângulo CAD, entidade DXF LINE, kulmanlab]
 group: shapes
 order: 1
@@ -26,6 +26,15 @@ O comando `Linha` desenha segmentos de linha reta individuais armazenados como e
 
 Precisa de um único segmento? Pressione **Enter**, **Espaço** ou **Escape** logo após o passo 3.
 
+## Fechar e Desfazer
+
+Durante o encadeamento, o prompt oferece opções entre colchetes; digite a letra correspondente:
+
+- **Desfazer** (`D`), a partir do primeiro segmento, remove a última linha e continua de onde ela começou. É um desfazer de verdade, então `Ctrl+Z` não traz a linha de volta.
+- **Fechar** (`F`), a partir do segundo segmento, desenha uma linha de volta ao início da cadeia e encerra o comando.
+
+As letras seguem o idioma da interface.
+
 ## Entrada de coordenadas
 
 Em vez de clicar, digite uma posição exata para o ponto de início ou qualquer ponto subsequente:
@@ -37,10 +46,10 @@ Em vez de clicar, digite uma posição exata para o ponto de início ou qualquer
 
 ## Travamento de ângulo e entrada de comprimento exato
 
-Enquanto você move o cursor após posicionar um ponto, o comando observa um eixo de encaixe de 45° (0°, 45°, 90°, 135°, …). O ângulo **trava** quando:
+Enquanto você move o cursor após posicionar um ponto, o comando observa o passo de rastreamento de ângulo definido em **ANGL** na barra de controle (45° por padrão: 0°, 45°, 90°, …; também pode ser 10°, 20°, 30°, 90°, um ângulo personalizado ou desligado). O ângulo **trava** quando:
 
-- o cursor está pelo menos **5 × tamanho do grip** da âncora, **e**
-- está dentro de **1 tamanho de grip** de distância perpendicular do eixo mais próximo.
+- o cursor está pelo menos **2 × tamanho do grip** da âncora, **e**
+- está dentro de **1 tamanho de grip** de distância perpendicular da direção mais próxima.
 
 Quando travado, a prévia encaixa no eixo e você pode digitar um comprimento exato:
 
@@ -61,6 +70,8 @@ Mover de volta próximo ao ponto âncora desengata o travamento.
 |-------|------|
 | `0`–`9`, `.`, `-` | Começa a entrada de coordenada X, ou distância com ângulo travado |
 | `,` | Bloqueia X e move para entrada Y |
+| `D` | Desfaz o último segmento (a partir do primeiro segmento, sem entrada em andamento) |
+| `F` | Fecha a cadeia e sai (a partir do segundo segmento, sem entrada em andamento) |
 | `Backspace` | Exclui o último caractere digitado |
 | `Enter` | Confirma a coordenada ou comprimento digitado, ou termina a cadeia se nada foi digitado |
 | `Espaço` | O mesmo que `Enter` — termina a cadeia, a menos que um comprimento esteja sendo digitado, caso em que confirma esse comprimento |
@@ -88,7 +99,7 @@ Esticar um endpoint nunca afeta o outro. Isso difere da edição de grips de [Po
 
 ## Comandos de edição suportados
 
-Linhas são a **única** entidade em que [Trim](../trim/) e [Extend](../extend/) operam. Todos os comandos de transformação padrão também se aplicam:
+Linhas funcionam com [Trim](../trim/), [Extend](../extend/) e todos os comandos de transformação padrão:
 
 | Comando | O que acontece com a linha |
 |---------|--------------------------|
@@ -98,8 +109,8 @@ Linhas são a **única** entidade em que [Trim](../trim/) e [Extend](../extend/)
 | [Mirror](../mirror/) | Reflete ambos os endpoints em relação ao eixo espelho |
 | [Scale](../scale/) | Escala ambos os endpoints uniformemente a partir do ponto base |
 | [Offset](../offset/) | Cria uma linha paralela a distância perpendicular fixa |
-| [Trim](../trim/) | Corta a linha nas interseções — **apenas linhas** |
-| [Extend](../extend/) | Estica o endpoint mais próximo até atingir um limite — **apenas linhas** |
+| [Trim](../trim/) | Corta a linha nas interseções |
+| [Extend](../extend/) | Estica o endpoint mais próximo até atingir um limite |
 | [Delete](../delete/) | Remove a linha do desenho |
 
 ## Propriedades
@@ -130,7 +141,7 @@ Todos os campos são editáveis diretamente no painel sem executar novamente o c
 | | Linha | Polilinha |
 |---|-------|-----------|
 | Contagem de entidades | Uma `LINE` por segmento | Uma `LWPOLYLINE` para todo o caminho |
-| Trim / Extend | Sim — segmento por segmento | Não |
+| Trim / Extend | Sim | Sim |
 | Forma fechada | Não | Sim (flag de fechamento) |
 | Edição com grips | Estique endpoints individuais | Mova qualquer vértice ao longo do caminho |
 | Ideal para | Linhas de construção, segmentos únicos, geometria a aparar | Contornos, perfis, formas a manter inteiras |

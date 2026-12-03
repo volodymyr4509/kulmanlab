@@ -1,6 +1,6 @@
 ---
 title: Export-Manager — Zeichnungen als DXF oder JSON herunterladen
-description: "Laden Sie die aktuelle Zeichnung als DXF oder JSON herunter und haken Sie je Entitätstyp an, was hinein soll. Beide enthalten Geometrie, Text, Bemaßungen, Führungslinien, Schraffuren, Solids und Blockreferenzen sowie Layer und Linientypen."
+description: "Laden Sie die aktuelle Zeichnung als DXF oder JSON herunter und haken Sie an, welche Entitätstypen und Stile hineinsollen. Beide enthalten Geometrie, Text, Bemaßungen, Führungslinien, Schraffuren, Solids und Blockreferenzen sowie Layer und Linientypen."
 keywords: [DXF exportieren, CAD-Datei exportieren, DXF im Browser herunterladen, DXF online speichern, JSON-CAD exportieren, KulmanLab Export, CAD-Datei herunterladen, DXF-Export, Zeichnung in Datei speichern, DXF-Download]
 group: file
 order: 6
@@ -8,33 +8,33 @@ order: 6
 
 # Export-Manager
 
-Der Befehl `Exportmanager` lädt die aktuelle Zeichnung auf Ihr Dateisystem herunter. Zwei Formate stehen nebeneinander — **DXF** für die Kompatibilität mit anderen CAD-Werkzeugen und **JSON** für verlustfreie Sicherungen innerhalb von KulmanLab CAD — und jedes hat seine eigene Checkliste dessen, was in die Datei kommt.
+Der Befehl `Exportmanager` lädt die aktuelle Zeichnung auf Ihr Dateisystem herunter, als **DXF** für die Kompatibilität mit anderen CAD-Werkzeugen oder als **JSON** für verlustfreie Sicherungen innerhalb von KulmanLab CAD. Eine einzige Checkliste bestimmt, was in die Datei kommt.
 
 ## So exportieren Sie
 
 1. Klicken Sie auf die Schaltfläche **Export** in der Symbolleiste (Download-Symbol) im Dateibereich, oder geben Sie `Exportmanager` im Terminal ein.
-2. Das Popup **Export Manager** öffnet sich mit zwei Spalten, **JSON** und **DXF**, die jeweils die Elementtypen der Zeichnung mit Kontrollkästchen und Anzahl auflisten.
+2. Das Popup **Export Manager** öffnet sich mit einer Liste der Elementtypen der Zeichnung und einer Liste ihrer Stile, jede Zeile mit Kontrollkästchen und Anzahl.
 3. Haken Sie ab, was weggelassen werden soll. Anfangs ist alles angehakt.
-4. Klicken Sie auf **Export JSON** oder **Export DXF**. Die Datei landet in Ihrem Standard-Download-Ordner und das Popup schließt sich.
+4. Klicken Sie auf **JSON exportieren** oder **DXF exportieren**. Die Datei landet in Ihrem Standard-Download-Ordner und das Popup schließt sich.
 
 Drücken Sie `Escape`, um das Popup ohne Export zu schließen.
 
 ## Auswählen, was exportiert wird
 
-Beide Spalten listen dieselben Elementtypen auf, jeweils mit der Anzahl in der Zeichnung:
+Die Liste **Objekt** hat eine Zeile für jeden Typ, den die Zeichnung tatsächlich enthält, aus:
 
-Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text · Radius Dimensions · Diameter Dimensions · Angular Dimensions · Linear Dimensions · Leaders · Hatches
+Linien · Kreise · Bögen · Ellipsen · Polylinien · Splines · Punkte · Text · Radiusbemaßungen · Durchmesserbemaßungen · Winkelbemaßungen · Lineare Bemaßungen · Führungslinien · Schraffuren · Solids · Blockreferenzen
 
-Beim Öffnen ist alles angehakt, ein sofortiger Export liefert also die ganze Zeichnung. Nehmen Sie den Haken weg, um einen Typ aus genau dieser Datei herauszuhalten.
+Die Liste **Stil** hat drei Zeilen: Textstile, Führungsstile und Bemaßungsstile. Wird eine abgewählt, bleiben in der Datei nur ihre eingebauten Stile, etwa `Standard`.
 
-- **Die beiden Spalten sind unabhängig.** Hatches unter DXF abzuwählen ändert nichts daran, was **Export JSON** erzeugt — jedes Format behält seine eigene Auswahl.
-- **Was Sie nicht haben, ist ausgegraut.** Eine Zeile mit der Anzahl `0` lässt sich nicht anhaken, die Liste ist damit zugleich eine schnelle Bestandsaufnahme der Zeichnung.
-- **Die Zahlen sind eine Momentaufnahme.** Sie entstehen beim Öffnen und aktualisieren sich nicht, wenn sich die Zeichnung dahinter ändert. Zum Auffrischen schließen und erneut öffnen.
+- **Eine Auswahl gilt für beide Formate.** Was Sie abwählen, wird weggelassen, egal ob Sie auf **JSON exportieren** oder **DXF exportieren** klicken.
+- **Das Kontrollkästchen im Kopf einer Liste** hakt die ganze Liste an oder ab.
+- **Die Zahlen sind eine Momentaufnahme.** Sie entstehen beim Öffnen des Popups. Zum Auffrischen schließen und erneut öffnen.
 - **Es wird nichts gelöscht.** Das Abwählen formt nur die exportierte Datei; die Zeichnung selbst bleibt unangetastet.
 
-**Linear Dimensions** umfasst lineare, ausgerichtete und fortgesetzte Bemaßungen: ein Elementtyp, erzeugt von drei verschiedenen Befehlen. Radius, Durchmesser und Winkel haben je eine eigene Zeile.
+**Lineare Bemaßungen** umfasst lineare, ausgerichtete und fortgesetzte Bemaßungen: ein Elementtyp, erzeugt von drei verschiedenen Befehlen. Radius, Durchmesser und Winkel haben je eine eigene Zeile.
 
-Für eine Schnittdatei nehmen Sie die Haken bei Text, den vier Bemaßungszeilen, Leaders und Hatches weg und klicken **Export DXF** — siehe [eine DXF fürs Laserschneiden vorbereiten](/de/blog/prepare-dxf-for-laser-cutting/).
+Für eine Schnittdatei nehmen Sie die Haken bei Text, den Bemaßungszeilen, Führungslinien und Schraffuren weg und klicken **DXF exportieren** — siehe [eine DXF fürs Laserschneiden vorbereiten](/de/blog/prepare-dxf-for-laser-cutting/).
 
 ## Format auswählen
 
@@ -77,6 +77,10 @@ Jeder Elementtyp ist enthalten:
 Die Datei wird als AC1032-DXF geschrieben, sodass eine aus KulmanLab exportierte Zeichnung in anderen DXF-fähigen Werkzeugen mit intakter Beschriftung öffnet, statt als nackte Geometrie anzukommen.
 
 Was das empfangende Programm dann daraus macht, ist weiterhin unterschiedlich — die DXF-Unterstützung fällt je nach Werkzeug anders aus, und ein älteres ignoriert womöglich Elemente, die ein neueres liest. Muss eine Zeichnung überall identisch aussehen, hält [Druck-Manager](../print-manager/) sie stattdessen als PDF oder Bild fest.
+
+## DXF-Einheiten
+
+Die Liste **DXF-Einheiten** unter den Listen legt fest, welche Einheit die Datei angibt: Millimeter (Standard), Zentimeter, Meter, Zoll, Fuß oder Ohne Einheit. Die Zahlen werden genau wie gezeichnet geschrieben; nur die angegebene Einheit ändert sich, und diese liest ein Laserschneider oder ein anderes CAD-Werkzeug, um das Teil zu dimensionieren. Ihre letzte Wahl wird wieder angeboten, bis die Seite neu geladen wird.
 
 ## Name der exportierten Datei
 

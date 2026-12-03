@@ -8,7 +8,7 @@ order: 3
 
 # PageManager
 
-La commande `GestionnairePages` ouvre le dialogue de configuration de page pour la mise en page active, vous permettant de changer le format du papier, l'orientation et l'échelle entre les unités de dessin et les millimètres.
+La commande `GestionnairePages` ouvre le dialogue de configuration de page pour une mise en page, vous permettant de changer le format du papier, l'orientation et l'échelle entre les unités de dessin et le papier.
 
 ## Ouvrir le Gestionnaire de Pages
 
@@ -19,9 +19,10 @@ La commande `GestionnairePages` ouvre le dialogue de configuration de page pour 
 
 | Réglage | Description |
 |---------|-------------|
+| **Présentation** | La mise en page à laquelle s'appliquent les réglages |
 | **Format du papier** | Taille de feuille standard (A4, A3, A2, Letter, etc.) |
 | **Orientation** | Portrait ou paysage |
-| **Échelle** | Unités de dessin par mm — contrôle la correspondance entre les coordonnées du modèle et le papier |
+| **Échelle** | Correspondance entre les unités de dessin et le papier : choisissez dans la liste, ou saisissez la vôtre sous la forme tant de mm ou de pouces = tant d'unités |
 
 Changer la taille du papier ou l'échelle redimensionne tous les viewports existants dans la mise en page proportionnellement pour que leurs positions restent correctes.
 

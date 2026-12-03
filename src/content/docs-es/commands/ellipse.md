@@ -31,7 +31,7 @@ La elipse se coloca después del paso 4 y el comando termina.
 
 **Centro (paso 2):** haz clic o escribe `X,Y` para una posición exacta.
 
-**Extremo del primer eje (paso 3):** haz clic, o escribe `X,Y` para una coordenada exacta. El bloqueo de ángulo también se ajusta a incrementos de 45° — mientras está bloqueado, escribe una longitud y presiona **Enter** para colocar el extremo a esa distancia exacta.
+**Extremo del primer eje (paso 3):** haz clic, o escribe `X,Y` para una coordenada exacta. El bloqueo de ángulo también se ajusta al paso de rastreo de ángulo (45° de forma predeterminada) — mientras está bloqueado, escribe una longitud y presiona **Enter** para colocar el extremo a esa distancia exacta.
 
 **Segundo eje (paso 4):** la longitud escrita siempre está disponible — no se requiere bloqueo de ángulo. La dirección ya está fijada perpendicular al primer eje; escribir solo establece la longitud.
 

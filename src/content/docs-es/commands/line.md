@@ -1,6 +1,6 @@
 ---
 title: Comando line — Dibujar, encadenar, recortar y extender líneas
-description: El comando line dibuja segmentos de línea recta individuales que se pueden encadenar de extremo a extremo. Las líneas son el único tipo de entidad en el que funcionan Trim y Extend. Ida y vuelta completa en DXF como entidades LINE.
+description: El comando line dibuja segmentos de línea recta individuales que se pueden encadenar de extremo a extremo. Las cadenas se pueden cerrar o deshacer mientras dibujas. Ida y vuelta completa en DXF como entidades LINE.
 keywords: [comando line CAD, dibujar línea recta CAD, encadenar segmentos de línea, recortar línea CAD, extender línea CAD, bloqueo de ángulo CAD, entidad DXF LINE, kulmanlab]
 group: shapes
 order: 1
@@ -26,6 +26,15 @@ El comando `Línea` dibuja segmentos de línea recta individuales almacenados co
 
 ¿Solo necesitas un único segmento? Presiona **Enter**, **Espacio** o **Escape** justo después del paso 3.
 
+## Cerrar y deshacer
+
+Mientras encadenas, la solicitud ofrece opciones entre corchetes; escribe la letra indicada:
+
+- **Deshacer** (`D`), a partir del primer segmento, elimina la última línea y continúa desde donde empezaba. Es un deshacer real, así que `Ctrl+Z` no devuelve la línea.
+- **Cerrar** (`C`), a partir del segundo segmento, dibuja una línea de vuelta al comienzo de la cadena y finaliza el comando.
+
+Las letras siguen el idioma de la interfaz; aquí se muestran las de la interfaz en español.
+
 ## Entrada de coordenadas
 
 En lugar de hacer clic, escribe una posición exacta para el inicio o cualquier punto posterior:
@@ -37,10 +46,10 @@ En lugar de hacer clic, escribe una posición exacta para el inicio o cualquier 
 
 ## Bloqueo de ángulo y entrada de longitud exacta
 
-Al mover el cursor después de colocar un punto, el comando busca un eje de ajuste de 45° (0°, 45°, 90°, 135°, …). El ángulo se **bloquea** cuando:
+Al mover el cursor después de colocar un punto, el comando busca el paso de rastreo de ángulo configurado con **ANGL** en la barra de control (45° de forma predeterminada: 0°, 45°, 90°, …; también puede ser 10°, 20°, 30°, 90°, un ángulo personalizado o estar desactivado). El ángulo se **bloquea** cuando:
 
-- el cursor está al menos **5 × tamaño de agarre** del ancla, **y**
-- está dentro de **1 tamaño de agarre** de distancia perpendicular del eje más cercano.
+- el cursor está al menos **2 × tamaño de agarre** del ancla, **y**
+- está dentro de **1 tamaño de agarre** de distancia perpendicular de la dirección más cercana.
 
 Cuando está bloqueado, la vista previa se ajusta al eje y puedes introducir una longitud exacta:
 
@@ -61,6 +70,8 @@ Volver cerca del punto de ancla desactiva el bloqueo.
 |-----|--------|
 | `0`–`9`, `.`, `-` | Iniciar la entrada de coordenada X, o distancia cuando el ángulo está bloqueado |
 | `,` | Bloquear X y pasar a la entrada de Y |
+| `D` | Deshacer el último segmento (a partir del primero, sin entrada en curso) |
+| `C` | Cerrar la cadena y salir (a partir del segundo segmento, sin entrada en curso) |
 | `Backspace` | Eliminar el último carácter escrito |
 | `Enter` | Confirmar la coordenada o longitud escrita, o terminar la cadena si no hay nada escrito |
 | `Space` | Igual que `Enter` — termina la cadena, salvo que se esté escribiendo una longitud, en cuyo caso confirma esa longitud |
@@ -88,7 +99,7 @@ Estirar un punto final nunca afecta al otro. Esto difiere de la edición con aga
 
 ## Comandos de edición admitidos
 
-Las líneas son la **única** entidad en la que operan [Trim](../trim/) y [Extend](../extend/). También se aplican todos los comandos de transformación estándar:
+Las líneas funcionan con [Trim](../trim/), [Extend](../extend/) y todos los comandos de transformación estándar:
 
 | Comando | Qué ocurre con una línea |
 |---------|------------------------|
@@ -98,8 +109,8 @@ Las líneas son la **única** entidad en la que operan [Trim](../trim/) y [Exten
 | [Mirror](../mirror/) | Refleja ambos puntos finales a través del eje de espejo |
 | [Scale](../scale/) | Escala ambos puntos finales uniformemente desde el punto base |
 | [Offset](../offset/) | Crea una línea paralela a una distancia perpendicular fija |
-| [Trim](../trim/) | Corta la línea en las intersecciones — **solo líneas** |
-| [Extend](../extend/) | Estira el punto final más cercano hasta alcanzar un límite — **solo líneas** |
+| [Trim](../trim/) | Corta la línea en las intersecciones |
+| [Extend](../extend/) | Estira el punto final más cercano hasta alcanzar un límite |
 | [Delete](../delete/) | Elimina la línea del dibujo |
 
 ## Propiedades
@@ -130,7 +141,7 @@ Todos los campos son editables directamente en el panel sin volver a ejecutar el
 | | Line | Polyline |
 |---|------|---------|
 | Cantidad de entidades | Un `LINE` por segmento | Un `LWPOLYLINE` para toda la trayectoria |
-| Trim / Extend | Sí — segmento por segmento | No |
+| Trim / Extend | Sí | Sí |
 | Forma cerrada | No | Sí (indicador de cierre) |
 | Edición con agarres | Estirar puntos finales individuales | Mover cualquier vértice a lo largo de la trayectoria |
 | Mejor para | Líneas de construcción, segmentos individuales, geometría que recortarás | Contornos, perfiles, formas que mantienes completas |

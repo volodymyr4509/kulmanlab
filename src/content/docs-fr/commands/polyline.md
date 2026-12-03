@@ -1,6 +1,6 @@
 ---
 title: Polyline — Tracer un chemin multi-segments en une entité
-description: La commande Polyline trace n'importe quel nombre de segments connectés stockés comme une seule entité LWPOLYLINE. Les poignées de sommet et de milieu de segment permettent de remodeler toute partie du chemin après création. Supporte l'offset ; ne supporte pas Trim ni Extend.
+description: La commande Polyline trace n'importe quel nombre de segments droits ou d'arc connectés, stockés comme une seule entité LWPOLYLINE. La touche A active le mode Arc. Les poignées de sommet et de milieu de segment permettent de remodeler toute partie du chemin après création.
 keywords: [commande polyline CAO, tracer polyligne CAO, chemin multi-segments CAO, LWPOLYLINE DXF, remodeler polyligne, poignée sommet CAO, offset polyligne, kulmanlab]
 group: shapes
 order: 2
@@ -29,11 +29,20 @@ Les polylignes peuvent également être **fermées** : la commande [Rectangle](.
 
 Appuyer sur **Échap** à tout moment abandonne tous les points placés et quitte la commande.
 
+## Clore et Retour
+
+- **Retour** (`R`), dès le premier segment, retire le dernier segment et reprend depuis le sommet précédent.
+- **Clore** (`C`), dès le deuxième segment, ajoute un segment jusqu'au premier sommet et termine une polyligne fermée. En mode Arc, le segment de fermeture est un arc tangent au précédent.
+
+Les lettres suivent la langue de l'interface.
+
 ## Tracer un segment d'arc
 
-Appuyez sur **A** à tout moment après le premier sommet pour basculer le mode Arc — le même modèle d'option en ligne que l'option Copy de Rotate utilise. L'invite affiche l'état actuel sous la forme `[Arc=true]` / `[Arc=false]` ; appuyer à nouveau sur **A** le fait basculer en arrière, de sorte que les segments droits et d'arc peuvent être librement mélangés dans une polyligne.
+Appuyez sur **A** à tout moment après le premier sommet pour basculer le mode Arc — le même modèle d'option en ligne que l'option Copie de [Rotate](../rotate/) utilise. L'invite affiche l'état actuel sous la forme `[Arc=activé]` / `[Arc=désactivé]` ; appuyer à nouveau sur **A** le fait basculer en arrière, de sorte que les segments droits et d'arc peuvent être librement mélangés dans une polyligne.
 
 Lorsque le mode Arc est actif, chaque nouveau segment est un arc à continuation tangentielle — il commence tangent à ce qui précédait juste avant (la direction du segment de ligne précédent, ou la tangente de fin de l'arc précédent) ; le tout premier segment est orienté par défaut vers l'est, n'ayant rien auquel être tangent.
+
+Revenir à `[Arc=désactivé]` reprend les segments droits depuis le dernier sommet, et vous pouvez rebasculer pour un autre arc — le nombre de bascules dans une même polyligne n'est pas limité.
 
 ## Saisie de coordonnées
 
@@ -46,7 +55,7 @@ Au lieu de cliquer, tapez une position exacte pour tout sommet :
 
 ## Verrouillage d'angle et longueur de segment exacte
 
-La même logique de verrouillage à 45° que la commande [Line](../line/#angle-locking-and-exact-length-input) s'applique entre deux points consécutifs. Quand verrouillé sur un axe :
+La même logique de verrouillage d'angle que la commande [Line](../line/#verrouillage-dangle-et-saisie-de-longueur-exacte) s'applique entre deux points consécutifs. Quand verrouillé sur un axe :
 
 | Touche | Action |
 |--------|--------|
@@ -64,6 +73,8 @@ La longueur accumulée courante apparaît dans le terminal en temps réel. Cliqu
 | `0`–`9`, `.`, `-` | Démarrer la saisie de coordonnée X, ou longueur de segment quand l'angle est verrouillé |
 | `,` | Verrouiller X et passer à la saisie Y |
 | `A` | Basculer le mode Arc pour le segment suivant (après le premier sommet, sans saisie en cours) |
+| `R` | Retirer le dernier segment (dès le premier segment, sans saisie en cours) |
+| `C` | Clore la polyligne et terminer (dès le deuxième segment, sans saisie en cours) |
 | `Retour arrière` | Supprimer le dernier caractère saisi |
 | `Entrée` | Confirmer la coordonnée ou longueur saisie, ou terminer la polyligne si rien n'est saisi et ≥ 2 points existent |
 | `Espace` | Terminer la polyligne (identique à Entrée quand aucune saisie n'est en cours) |
@@ -80,6 +91,8 @@ Une polyligne sélectionnée affiche deux types de poignées :
 
 La poignée de milieu de segment est propre aux polylignes — elle permet de faire glisser un segment individuel latéralement sans changer sa longueur. Sur une [Line](../line/), la poignée de point médian active plutôt la commande Move pour l'entité entière.
 
+Un **segment d'arc** a les mêmes poignées qu'un segment droit — faire glisser un sommet d'extrémité ou la poignée de milieu remodèle l'arc, en gardant son bulge (angle inclus) et en le réajustant par la nouvelle position, comme le font les poignées d'une entité [Arc](../arc/).
+
 Il n'y a pas de poignée unique "déplacer toute la polyligne". Pour déplacer tout le chemin, utilisez la commande [Move](../move/).
 
 ## Sélectionner des polylignes
@@ -94,7 +107,7 @@ Parce qu'une polyligne est une seule entité, une sélection par croisement qui 
 
 ## Commandes d'édition supportées
 
-Les polylignes supportent toute transformation générale, ainsi que l'offset, le trim, l'extend, le fillet et le chamfer (pour le chamfer, seuls les segments droits comptent) :
+Les polylignes supportent toute transformation générale, ainsi que l'offset, le trim, l'extend, le fillet et le chamfer — les segments d'arc sont entièrement pris en charge par tous, sauf Chamfer, qui ne sélectionne que des segments **droits** (un segment d'arc ne peut pas être chanfreiné — utilisez [Fillet](../fillet/), ou raccourcissez-le d'abord) :
 
 | Commande | Ce qui arrive à la polyligne |
 |----------|------------------------------|
@@ -149,5 +162,7 @@ Quand une polyligne est sélectionnée, le panneau des propriétés affiche :
 ## DXF — entité LWPOLYLINE
 
 Les polylignes sont enregistrées comme entités `LWPOLYLINE` dans le fichier DXF. Toutes les propriétés — coordonnées des sommets, indicateur de fermeture, couleur, calque, type de ligne, échelle de type de ligne et épaisseur — font l'aller-retour sans perte. Les rectangles dessinés avec la commande [Rectangle](../rectangle/) sont également enregistrés comme `LWPOLYLINE` (fermé, quatre sommets) et sont indiscernables au niveau DXF.
+
+Chaque sommet porte aussi un **bulge** (code de groupe DXF 42) — 0 pour un segment droit vers le sommet suivant, ou la valeur signée (tangente du quart de l'angle) pour un segment courbe (positif en sens antihoraire, négatif en sens horaire). Les bulges font l'aller-retour sans perte : une polyligne avec arcs importée du DXF d'une autre application s'affiche, se sélectionne, s'édite par poignées, s'ajuste, se prolonge et se hachure exactement comme une polyligne tracée ici avec l'option Arc.
 
 Les entités `LWPOLYLINE` de toute application compatible DXF (LibreCAD, FreeCAD, etc.) sont relues comme des polylignes entièrement éditables dans l'éditeur.

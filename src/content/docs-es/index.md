@@ -18,8 +18,8 @@ Bienvenido a la referencia de comandos de **KulmanLab CAD**. [KulmanLab CAD](htt
 | [Polyline](./commands/polyline/) | Dibuja un camino abierto de múltiples segmentos |
 | [Rectangle](./commands/rectangle/) | Dibuja un rectángulo alineado con los ejes |
 | [Polygon](./commands/polygon/) | Dibuja un polígono regular desde su centro o un lado |
-| [Circle](./commands/circle/) | Dibuja un círculo por centro y radio |
-| [Arc](./commands/arc/) | Dibuja un arco a través de tres puntos |
+| [Circle](./commands/circle/) | Dibuja un círculo por su centro y radio o diámetro, o por dos o tres puntos |
+| [Arc](./commands/arc/) | Dibuja un arco por tres puntos, o a partir de su inicio, centro, final, ángulo, longitud, dirección o radio |
 | [Ellipse](./commands/ellipse/) | Dibuja una elipse por centro y dos ejes |
 | [Hatch](./commands/hatch/) | Rellena la región que rodea a un punto pulsado con un patrón |
 | [Text](./commands/text/) | Coloca una etiqueta de texto en el lienzo |
@@ -44,6 +44,8 @@ Bienvenido a la referencia de comandos de **KulmanLab CAD**. [KulmanLab CAD](htt
 | [Fillet](./commands/fillet/) | Redondea una esquina entre dos líneas, arcos o segmentos de polilínea con un arco tangente |
 | [Chamfer](./commands/chamfer/) | Corta una esquina diagonal recta entre dos líneas o polilíneas |
 | [Explode](./commands/explode/) | Descomponer una polilínea en líneas y arcos, o un bloque en lo que dibuja |
+| [Clipboard Copy](./commands/clipboard-copy/) | Copia la selección al portapapeles del sistema |
+| [Clipboard Paste](./commands/clipboard-paste/) | Pega entidades desde el portapapeles del sistema |
 | [Undo](./commands/undo/) | Deshace la última acción |
 | [Redo](./commands/redo/) | Rehace la última acción deshecha |
 | [Array Grid](./commands/array-grid/) | Repite entidades en una cuadrícula rectangular de filas y columnas |
@@ -98,6 +100,7 @@ Bienvenido a la referencia de comandos de **KulmanLab CAD**. [KulmanLab CAD](htt
 | [Zoom In](./commands/zoom-in/) | Acerca la ventana gráfica |
 | [Zoom Out](./commands/zoom-out/) | Aleja la ventana gráfica |
 | [Fit](./commands/fit/) | Ajusta todas las entidades a la ventana gráfica |
+| [Object Snap Settings](./commands/object-snap-settings/) | Todos los ajustes de la barra de control en una sola ventana |
 
 ## Medir
 
@@ -116,6 +119,7 @@ Bienvenido a la referencia de comandos de **KulmanLab CAD**. [KulmanLab CAD](htt
 | [Font Manager](./commands/font-manager/) | Explora, selecciona y sube fuentes TTF personalizadas |
 | [FontAdd](./commands/font-add/) | Sube una fuente TTF personalizada directamente desde el terminal |
 | [Hatch Manager](./commands/hatch-manager/) | Explora la biblioteca de patrones de hatch y sube archivos .pat |
+| [HatchAdd](./commands/hatch-add/) | Sube un archivo de patrones .pat desde el terminal |
 | [EstiloTexto](./commands/text-style/) | Crear y administrar estilos de texto con nombre para texto nuevo |
 | [EstiloGuía](./commands/leader-style/) | Crear y administrar estilos de directriz múltiple con nombre |
 | [EstiloCota](./commands/dimension-style/) | Crear y administrar estilos con nombre para cotas nuevas |
@@ -133,13 +137,13 @@ Bienvenido a la referencia de comandos de **KulmanLab CAD**. [KulmanLab CAD](htt
 
 ## Recuperación
 
-Si la aplicación falla en cada inicio (por ejemplo, después de trabajar con coordenadas extremadamente grandes), puedes borrar todos los datos almacenados localmente añadiendo `?reset` a la URL:
+Si la aplicación falla en cada inicio (por ejemplo, después de trabajar con coordenadas extremadamente grandes), puedes borrar todos los datos almacenados localmente añadiendo `?resetKulmanLocalStorage` a la URL:
 
 ```
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Esto elimina todo de la base de datos local del navegador e inicia un dibujo en blanco nuevo. El parámetro `?reset` se elimina automáticamente de la URL. Usa esto como último recurso cuando [WipeStorage](./commands/wipestorage/) no sea accesible porque la aplicación no carga.
+Esto elimina todo de la base de datos local del navegador e inicia un dibujo en blanco nuevo. El parámetro `?resetKulmanLocalStorage` se elimina automáticamente de la URL. Usa esto como último recurso cuando [WipeStorage](./commands/wipestorage/) no sea accesible porque la aplicación no carga.
 
 ## Cómo funcionan los comandos
 

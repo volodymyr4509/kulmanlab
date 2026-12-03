@@ -8,15 +8,15 @@ order: 11
 
 # Fillet
 
-La commande `Raccord` arrondit un angle entre deux segments [Line](../line/), [Arc](../arc/) ou [Polyline](../polyline/) en insérant un arc tangent d'un rayon donné, en raccordant (ou en fusionnant) les entités choisies jusqu'à ce point.
+La commande `Raccord` arrondit un angle entre deux segments [Line](../line/), [Arc](../arc/), [Circle](../circle/) ou [Polyline](../polyline/) en insérant un arc tangent d'un rayon donné, en raccordant (ou en fusionnant) les entités choisies jusqu'à ce point.
 
-Fillet fonctionne avec les entités **Line, Arc et Polyline** — y compris les segments droits ou d'arc d'une polyligne.
+Fillet fonctionne avec les entités **Line, Arc, Circle et Polyline** — y compris les segments droits ou d'arc d'une polyligne.
 
 ## Utiliser fillet
 
 1. Tapez `Raccord` dans le terminal ou cliquez sur le bouton **Fillet** de la barre d'outils.
 2. **Tapez le rayon du congé** et appuyez sur **Entrée**.
-3. **Cliquez sur la première ligne, arc ou segment de polyligne** — la portion sur laquelle vous cliquez détermine quel côté de l'intersection est conservé.
+3. **Cliquez sur la première ligne, arc, cercle ou segment de polyligne** — la portion sur laquelle vous cliquez détermine quel côté de l'intersection est conservé.
 4. **Survolez la deuxième entité** — un aperçu d'arc en pointillés montre le congé résultant. Déplacez le curseur vers le côté que vous souhaitez conserver.
 5. **Cliquez** pour appliquer.
 
@@ -34,6 +34,12 @@ Lorsque deux entités se croisent, le congé est appliqué sur l'angle défini p
 
 - Cliquez près d'une extrémité de la première entité pour sélectionner cette moitié.
 - Déplacez le curseur vers la moitié souhaitée de la deuxième entité — l'aperçu en pointillés se met à jour en temps réel.
+
+## Cercles et rayon 0
+
+- Un **cercle** n'est jamais raccourci : il reste entier, l'autre élément est ajusté jusqu'à lui, et le congé est un arc distinct. Deux cercles reçoivent simplement l'arc entre eux.
+- Un rayon de **0** n'ajoute aucun arc : les deux éléments sont ajustés ou prolongés pour se rejoindre en un angle vif. Deux cercles n'ont rien à ajuster, ils sont donc refusés.
+- Entre une ligne et un arc, ou deux arcs, le côté du coin sur lequel vous avez cliqué est celui qui est conservé.
 
 ## Ce que la commande crée
 
@@ -65,7 +71,8 @@ Si les deux segments sélectionnés se rejoignent déjà tangentiellement en un 
 | Line | Oui |
 | Arc | Oui |
 | Polyline (segment droit ou arc) | Oui |
-| Circle, Ellipse | Non |
+| Circle | Oui — laissé entier |
+| Ellipse | Non |
 | Text, Spline, Dimension, Leader | Non |
 
 ## Fillet vs Chamfer

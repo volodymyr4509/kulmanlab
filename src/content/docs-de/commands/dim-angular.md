@@ -41,7 +41,7 @@ Parallele Linien können keine Winkelbemaßung bilden; der Befehl ignoriert den 
 
 | Taste | Aktion |
 |-------|--------|
-| `Escape` | Abbrechen und zur ersten Auswahl zurückkehren |
+| `Escape` | Den Befehl abbrechen |
 
 ## Verhaltensdetails
 

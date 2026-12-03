@@ -13,7 +13,8 @@ La commande `Annuler` inverse la dernière modification apportée au dessin — 
 ## Comment annuler
 
 - Tapez `Annuler` dans le terminal, ou
-- Cliquez sur le bouton **Undo** de la barre d'outils.
+- Cliquez sur le bouton **Undo** de la barre d'outils, ou
+- Appuyez sur `Ctrl+Z` (`Cmd+Z` sur macOS).
 
 Chaque invocation inverse une action enregistrée. Invoquez-la à plusieurs reprises pour reculer davantage.
 

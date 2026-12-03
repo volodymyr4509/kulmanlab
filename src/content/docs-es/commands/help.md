@@ -16,40 +16,31 @@ Haz clic en el botón **Help** de la barra de herramientas o escribe `Ayuda` en 
 
 ## Qué hay en el panel de ayuda
 
-### Navegación
-| Atajo | Acción |
-|-------|--------|
-| `Scroll wheel` | Acercar / alejar |
-| `Middle click + drag` | Desplazar la vista |
-| `Double middle click` | Ajustar todas las entidades a la pantalla |
+**Navegación**
 
-### Comandos
-| Atajo | Acción |
-|-------|--------|
-| Escribir | Empieza a escribir un nombre de comando — las sugerencias aparecen en el lienzo |
-| `Delete` | Eliminar todas las entidades seleccionadas |
-| `Enter` / `Space` | Confirmar comando o entrada |
-| `Enter` / `Space` (inactivo) | Repetir el último comando usado |
-| `Escape` | Cancelar el comando actual o borrar la selección |
+- Usa la rueda para hacer zoom en el cursor; arrastra con el botón central para desplazar la vista.
+- Haz doble clic con el botón central para ajustar todo el dibujo a la pantalla.
 
-### Selección
-| Atajo | Acción |
-|-------|--------|
-| `Left click` | Seleccionar una entidad |
-| `Drag →` | Seleccionar solo entidades **completamente dentro** del área de arrastre |
-| `Drag ←` | Seleccionar cualquier entidad que **toque** el área de arrastre |
-| `Left click grip` | Editar un vértice o extremo directamente |
+**Comandos**
 
-### Consejos de dibujo
-- **Puntos de ajuste** — el cursor se ajusta automáticamente a los extremos cercanos de las entidades.
-- **Ángulo fijo** — mueve el cursor lo suficientemente lejos en una dirección para bloquearlo a incrementos de 45°.
-- **Longitud exacta** — mientras el ángulo está bloqueado, escribe un número y presiona `Enter` para establecer una distancia exacta.
+- Simplemente empieza a escribir el nombre de un comando: **Tab** recorre las sugerencias y **Enter** o **Space** lo ejecuta.
+- **Enter** o **Space** sin nada escrito repite el último comando; **↑** / **↓** recuperan los anteriores.
+- La barra inferior muestra siempre lo que el comando activo espera a continuación.
+- **Escape** cancela el comando o borra la selección.
 
----
+**Selección** — arrastra hacia la derecha para seleccionar solo lo que está totalmente dentro, hacia la izquierda para seleccionar todo lo que toque el recuadro.
 
-## Versión
+**Dibujo**
 
-La versión actual de la aplicación se muestra en la esquina superior izquierda del panel de ayuda (p. ej. `KULMAN 2026.04.15`).
+- El cursor se ajusta a los extremos e intersecciones cercanos.
+- Muévelo lo suficiente en una dirección para bloquear el ángulo (pasos de 45° de forma predeterminada), luego escribe una longitud y presiona **Enter**.
+- La mayoría de las solicitudes aceptan valores escritos: un punto como X,Y, un radio, un ángulo o un factor de escala.
+
+**Archivos** — cada cambio se guarda automáticamente en el navegador; vuelve a abrir dibujos anteriores desde el [File Manager](../file-manager/). Exporta a `.dxf` para otras aplicaciones CAD, o a `.json` para conservarlo todo tal como está.
+
+**Presentaciones** — haz clic derecho en una pestaña de presentación para renombrarla o eliminarla, o para configurar su página. [ViewportRectangle](../viewport-rectangle/) y [ViewportCopy](../viewport-copy/) solo funcionan en una pestaña de presentación.
+
+El panel muestra además la versión de compilación, con un botón para copiarla.
 
 ---
 

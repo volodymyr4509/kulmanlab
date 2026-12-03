@@ -1,6 +1,6 @@
 ---
-title: Comando Circle — Desenhar Círculos por Centro e Raio
-description: O comando Circle posiciona um círculo clicando num ponto central e depois clicando ou digitando o raio. Quatro grips cardinais permitem redimensionar o raio arrastando sem precisar executar o comando novamente. Compatibilidade DXF completa como entidades CIRCLE.
+title: Comando Circle — Centro, Diâmetro, 2 e 3 Pontos
+description: O comando Circle desenha um círculo pelo centro e raio ou diâmetro, pelas duas pontas de um diâmetro ou por três pontos. Os grips redimensionam arrastando, e ele vai e volta pelo DXF como entidade CIRCLE.
 keywords: [comando circle CAD, desenhar círculo CAD, entrada raio círculo, redimensionar círculo grip, entidade CIRCLE DXF, kulmanlab]
 group: shapes
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Circle
 
-O comando `Círculo` desenha um círculo definido por um ponto central e um raio. Após o centro ser clicado você pode definir o raio clicando num segundo ponto no canvas ou digitando um número exato — ambas as opções estão disponíveis simultaneamente.
+O comando `Círculo` desenha um círculo de uma entre quatro formas; centro e raio é a inicial. Após o centro ser clicado você pode definir o raio clicando num segundo ponto no canvas ou digitando um número exato — ambas as opções estão disponíveis simultaneamente.
 
 ## Desenhar um círculo
 
@@ -50,12 +50,25 @@ Após o centro ser posicionado, digitar constrói imediatamente um valor de raio
 
 O valor acumulado é mostrado no prompt do terminal (ex.: `enter radius of circle: 25`). A pré-visualização atualiza para mostrar o raio digitado enquanto o cursor controla a direção do marcador da linha de raio.
 
+## Outras formas de desenhar um círculo
+
+| Forma | Como | Depois escolha |
+|---|---|---|
+| Centro, raio | o padrão | centro, depois raio |
+| Centro, diâmetro | pressione `D` no prompt do raio | centro, depois diâmetro |
+| 2 pontos | digite `2P` no primeiro prompt | as duas pontas de um diâmetro |
+| 3 pontos | digite `3P` no primeiro prompt | três pontos no círculo |
+
+Também é possível escolher a forma pela seta no botão **Circle**, ou mantendo o botão pressionado. O comando começa da forma como o último círculo foi desenhado, até a página ser recarregada. Três pontos em uma mesma linha não formam um círculo, então você pode escolher o terceiro de novo. As letras das opções seguem o idioma da interface.
+
 ## Referência de teclado
 
 | Tecla | Ação |
 |-------|------|
 | `0`–`9`, `.`, `-` | Inicia entrada de coordenada X (fase centro), ou dígito de raio (fase raio) |
 | `,` | Bloqueia X e passa para entrada Y (fase centro) |
+| `2P`, `3P` | Muda para a forma de 2 pontos ou de 3 pontos (primeiro prompt) |
+| `D` | Informa um diâmetro em vez de um raio (prompt do raio) |
 | `Backspace` | Apaga o último caractere digitado |
 | `Enter` | Confirma coordenada ou raio digitado |
 | `Escape` | Cancela e reinicia |
@@ -118,8 +131,8 @@ Todos os quatro grips cardinais se comportam de forma idêntica — o novo raio 
 | | Circle | Arc |
 |---|--------|-----|
 | Extensão | 360° completo | Parcial — definido por ângulo inicial e final |
-| Como desenhar | Centro + raio | Três pontos na curva |
-| Entrada digitada | Valor do raio | Nenhuma — somente clique |
+| Como desenhar | Centro + raio | Três pontos na curva, ou [outras formas](../arc/) |
+| Entrada digitada | Raio ou diâmetro | Ângulo, comprimento da corda, raio ou direção, conforme a forma |
 | Grip de redimensionamento | 4 pontos cardinais | Pontos de início e fim (ângulo + raio) |
 | Cotagem | Raio: [Dim Radius](../dim-radius/) · Diâmetro: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
 | Ideal para | Furos completos, círculos de parafusos, elementos redondos | Chanfros, curvas parciais, percursos curvos |

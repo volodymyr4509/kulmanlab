@@ -31,7 +31,7 @@ A elipse é posicionada após o passo 4 e o comando termina.
 
 **Centro (passo 2):** clique ou digite `X,Y` para uma posição exata.
 
-**Ponto final do primeiro eixo (passo 3):** clique, ou digite `X,Y` para uma coordenada exata. O bloqueio de ângulo também encaixa em incrementos de 45° — enquanto bloqueado, digite um comprimento e pressione **Enter** para posicionar o ponto final a essa distância exata.
+**Ponto final do primeiro eixo (passo 3):** clique, ou digite `X,Y` para uma coordenada exata. O bloqueio de ângulo também encaixa no passo de rastreamento de ângulo (45° por padrão) — enquanto bloqueado, digite um comprimento e pressione **Enter** para posicionar o ponto final a essa distância exata.
 
 **Segundo eixo (passo 4):** o comprimento digitado está sempre disponível — sem necessidade de bloqueio de ângulo. A direção já está fixada perpendicular ao primeiro eixo; a digitação define apenas o comprimento.
 

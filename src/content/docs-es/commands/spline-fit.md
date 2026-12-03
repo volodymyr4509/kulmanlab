@@ -72,9 +72,10 @@ No hay un agarre de "mover toda la spline". Para trasladar la spline completa, u
 | [Mirror](../mirror/) | Refleja todos los puntos de ajuste respecto al eje de simetría |
 | [Scale](../scale/) | Escala todos los puntos de ajuste uniformemente desde el punto base |
 | [Trim](../trim/) | Corta el spline en sus intersecciones: cada tramo es la misma curva sobre una parte de sí misma |
+| [Offset](../offset/) | Crea un spline a una distancia fija de este |
 | [Delete](../delete/) | Elimina la spline |
 
-Los splines admiten **Trim**, pero no **Offset** ni **Extend**.
+Los splines admiten **Trim** y **Offset**, pero no **Extend**.
 
 ## Propiedades
 

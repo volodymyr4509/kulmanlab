@@ -1,6 +1,6 @@
 ---
-title: Circle-Befehl — Kreise durch Mittelpunkt und Radius zeichnen
-description: Der Circle-Befehl platziert einen Kreis durch Klicken eines Mittelpunkts und anschließendes Klicken oder Eingeben des Radius. Vier Kardinal-Griffpunkte ermöglichen das Ändern des Radius durch Ziehen ohne erneutes Ausführen des Befehls. Vollständiger DXF-Austausch als CIRCLE-Elemente.
+title: Circle-Befehl — Mittelpunkt, Durchmesser, 2P und 3P
+description: Der Circle-Befehl zeichnet einen Kreis aus Mittelpunkt und Radius oder Durchmesser, aus den zwei Enden eines Durchmessers oder durch drei Punkte. Griffpunkte ändern seine Größe durch Ziehen, und er wird als CIRCLE-Element über DXF übertragen.
 keywords: [CAD-Kreisbefehl, Kreis zeichnen CAD, Kreisradius-Eingabe, Kreis-Griffpunkt-Größenänderung, CIRCLE DXF-Element, dimradius Kreis, kulmanlab]
 group: shapes
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Circle
 
-Der `Kreis`-Befehl zeichnet einen Kreis, der durch einen Mittelpunkt und einen Radius definiert wird. Nachdem der Mittelpunkt geklickt wurde, können Sie den Radius entweder durch Klicken eines zweiten Punktes auf der Zeichenfläche oder durch Eingabe einer genauen Zahl festlegen — beide Optionen sind gleichzeitig verfügbar.
+Der `Kreis`-Befehl zeichnet einen Kreis auf eine von vier Arten; zu Beginn gilt Mittelpunkt und Radius. Nachdem der Mittelpunkt geklickt wurde, können Sie den Radius entweder durch Klicken eines zweiten Punktes auf der Zeichenfläche oder durch Eingabe einer genauen Zahl festlegen — beide Optionen sind gleichzeitig verfügbar.
 
 ## Einen Kreis zeichnen
 
@@ -50,12 +50,25 @@ Nachdem der Mittelpunkt platziert wurde, baut die Texteingabe sofort einen Radiu
 
 Der akkumulierte Wert wird in der Terminal-Eingabeaufforderung angezeigt (z. B. `enter radius of circle: 25`). Die Vorschau aktualisiert sich, um den eingegebenen Radius zu zeigen, während der Mauszeiger die Richtung der Radiuslinie steuert.
 
+## Weitere Möglichkeiten, einen Kreis zu zeichnen
+
+| Art | Wie | Dann wählen |
+|---|---|---|
+| Mittelpunkt, Radius | Standard | Mittelpunkt, dann Radius |
+| Mittelpunkt, Durchmesser | bei der Radius-Abfrage `D` drücken | Mittelpunkt, dann Durchmesser |
+| 2 Punkte | bei der ersten Abfrage `2P` eingeben | die zwei Enden eines Durchmessers |
+| 3 Punkte | bei der ersten Abfrage `3P` eingeben | drei Punkte auf dem Kreis |
+
+Sie können die Art auch über den Pfeil an der Schaltfläche **Circle** wählen oder indem Sie die Schaltfläche gedrückt halten. Der Befehl startet so, wie der letzte Kreis gezeichnet wurde, bis die Seite neu geladen wird. Drei Punkte auf einer Geraden ergeben keinen Kreis, daher können Sie den dritten neu wählen. Die Buchstaben der Optionen folgen der Sprache der Oberfläche.
+
 ## Tastaturübersicht
 
 | Taste | Aktion |
 |-------|--------|
 | `0`–`9`, `.`, `-` | X-Koordinateneingabe starten (Mittelpunkt-Phase) oder Radius-Ziffer (Radius-Phase) |
 | `,` | X sperren und zu Y-Eingabe wechseln (Mittelpunkt-Phase) |
+| `2P`, `3P` | Zur Zeichenart 2 Punkte oder 3 Punkte wechseln (erste Abfrage) |
+| `D` | Durchmesser statt Radius angeben (Radius-Abfrage) |
 | `Backspace` | Zuletzt eingegebenes Zeichen löschen |
 | `Enter` | Eingegebene Koordinate oder Radius bestätigen |
 | `Escape` | Abbrechen und zurücksetzen |
@@ -118,8 +131,8 @@ Alle vier Kardinal-Griffpunkte verhalten sich identisch — der neue Radius ents
 | | Circle | Arc |
 |---|--------|-----|
 | Spanne | Vollständige 360° | Partiell — durch Start- und Endwinkel definiert |
-| Wie zeichnen | Mittelpunkt + Radius | Drei Punkte auf der Kurve |
-| Texteingabe | Radiuswert | Keine — nur per Klick |
+| Wie zeichnen | Mittelpunkt + Radius | Drei Punkte auf der Kurve oder [andere Arten](../arc/) |
+| Texteingabe | Radius oder Durchmesser | Winkel, Sehnenlänge, Radius oder Richtung, je nach Art |
 | Griffpunkt-Größenänderung | 4 Kardinalpunkte | Start- und Endpunkte (Winkel + Radius) |
 | Bemaßung | Radius: [Dim Radius](../dim-radius/) · Durchmesser: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
 | Geeignet für | Vollständige Löcher, Lochkreise, runde Merkmale | Abrundungen, Teilkurven, Bogenpfade |

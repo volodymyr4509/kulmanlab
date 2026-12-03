@@ -1,6 +1,6 @@
 ---
-title: Comando Circle — Dibujar Círculos por Centro y Radio
-description: El comando Circle coloca un círculo haciendo clic en un punto central y luego haciendo clic o escribiendo el radio. Cuatro puntos de control cardinales permiten redimensionar el radio arrastrando sin volver a ejecutar el comando. Exportación completa a DXF como entidades CIRCLE.
+title: Comando Circle — Centro, Diámetro, 2 y 3 Puntos
+description: El comando Circle dibuja un círculo a partir de su centro y radio o diámetro, de los dos extremos de un diámetro o a través de tres puntos. Los puntos de control lo redimensionan arrastrando, y se exporta a DXF como entidad CIRCLE sin pérdida.
 keywords: [comando circle CAD, dibujar círculo CAD, entrada de radio de círculo, redimensionar círculo con punto de control, entidad CIRCLE DXF, dimradius círculo, kulmanlab]
 group: shapes
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Circle
 
-El comando `Círculo` dibuja un círculo definido por un punto central y un radio. Después de hacer clic en el centro, puedes establecer el radio haciendo clic en un segundo punto en el lienzo o escribiendo un número exacto — ambas opciones están disponibles al mismo tiempo.
+El comando `Círculo` dibuja un círculo de una de cuatro formas; centro y radio es la inicial. Después de hacer clic en el centro, puedes establecer el radio haciendo clic en un segundo punto en el lienzo o escribiendo un número exacto — ambas opciones están disponibles al mismo tiempo.
 
 ## Dibujar un círculo
 
@@ -50,12 +50,25 @@ Después de colocar el centro, escribir inmediatamente acumula un valor de radio
 
 El valor acumulado se muestra en el indicador del terminal (p. ej. `enter radius of circle: 25`). La vista previa se actualiza para mostrar el radio escrito mientras el cursor controla la dirección del marcador de la línea de radio.
 
+## Otras formas de dibujar un círculo
+
+| Forma | Cómo | Después se indica |
+|---|---|---|
+| Centro, radio | la predeterminada | el centro y luego el radio |
+| Centro, diámetro | presiona `D` en la solicitud del radio | el centro y luego el diámetro |
+| 2 puntos | escribe `2P` en la primera solicitud | los dos extremos de un diámetro |
+| 3 puntos | escribe `3P` en la primera solicitud | tres puntos del círculo |
+
+También puedes elegir la forma desde la flecha del botón **Circle**, o manteniendo pulsado el botón. El comando arranca de la forma en que se dibujó el último círculo, hasta que se recarga la página. Tres puntos en una misma línea no forman un círculo, así que puedes volver a indicar el tercero. Las letras de las opciones siguen el idioma de la interfaz.
+
 ## Referencia de teclado
 
 | Tecla | Acción |
 |-------|--------|
 | `0`–`9`, `.`, `-` | Iniciar entrada de coordenada X (fase de centro), o dígito de radio (fase de radio) |
 | `,` | Bloquear X y pasar a la entrada Y (fase de centro) |
+| `2P`, `3P` | Cambiar a la forma de 2 puntos o 3 puntos (primera solicitud) |
+| `D` | Dar un diámetro en lugar de un radio (solicitud del radio) |
 | `Backspace` | Eliminar el último carácter escrito |
 | `Enter` | Confirmar coordenada escrita o radio |
 | `Escape` | Cancelar y restablecer |
@@ -118,8 +131,8 @@ Los cuatro puntos de control cardinales se comportan de manera idéntica — el 
 | | Circle | Arc |
 |---|--------|-----|
 | Extensión | 360° completo | Parcial — definido por ángulo de inicio y fin |
-| Cómo dibujar | Centro + radio | Tres puntos en la curva |
-| Entrada escrita | Valor del radio | Ninguna — solo clic |
+| Cómo dibujar | Centro + radio | Tres puntos en la curva, u [otras formas](../arc/) |
+| Entrada escrita | Radio o diámetro | Ángulo, longitud de cuerda, radio o dirección, según la forma |
 | Punto de control de redimensionado | 4 puntos cardinales | Puntos de inicio y fin (ángulo + radio) |
 | Acotación | Radio: [Dim Radius](../dim-radius/) · Diámetro: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
 | Mejor para | Agujeros completos, círculos de pernos, elementos redondos | Filetes, curvas parciales, caminos arqueados |

@@ -1,6 +1,6 @@
 ---
 title: Comando Delete — Remover Entidades do Desenho no KulmanLab CAD
-description: O comando Delete remove as entidades selecionadas permanentemente (desfazível). Entidades pré-selecionadas são deletadas instantaneamente sem etapa de confirmação. A tecla Delete funciona como atalho global mesmo sem ativar o comando. Suporta seleção única e por área.
+description: O comando Delete remove as entidades selecionadas permanentemente (desfazível). Entidades pré-selecionadas são deletadas instantaneamente sem etapa de confirmação. As teclas Delete e Backspace funcionam como atalho global mesmo sem ativar o comando. Suporta seleção única e por área.
 keywords: [comando delete CAD, remover entidades CAD, apagar objetos CAD, tecla delete CAD, desfazer delete CAD, kulmanlab]
 group: edit
 order: 7
@@ -15,7 +15,7 @@ O comando `Apagar` remove as entidades selecionadas do desenho. As exclusões s�
 **Pré-selecionar, depois excluir** — o caminho mais rápido:
 
 1. Selecione uma ou mais entidades no canvas.
-2. Digite `Apagar` no terminal, clique no botão **Delete** na barra de ferramentas, **ou pressione a tecla `Delete`** diretamente.
+2. Digite `Apagar` no terminal, clique no botão **Delete** na barra de ferramentas, **ou pressione a tecla `Delete` ou `Backspace`** diretamente.
 
 As entidades são removidas instantaneamente — sem etapa de confirmação adicional.
 
@@ -27,7 +27,7 @@ As entidades são removidas instantaneamente — sem etapa de confirmação adic
 
 ## Atalho da tecla Delete
 
-A tecla `Delete` no teclado funciona como **atalho global** — se houver entidades selecionadas, pressioná-la as exclui imediatamente, mesmo sem abrir o comando Delete no terminal. Este é o fluxo de trabalho de exclusão mais rápido em um único passo:
+A tecla `Delete` ou `Backspace` funciona como **atalho global** — se houver entidades selecionadas, pressionar qualquer uma delas as exclui imediatamente (enquanto você digita na linha de comando, `Backspace` edita o texto), mesmo sem abrir o comando Delete no terminal. Este é o fluxo de trabalho de exclusão mais rápido em um único passo:
 
 ```
 Clique na entidade → pressione Delete → pronto

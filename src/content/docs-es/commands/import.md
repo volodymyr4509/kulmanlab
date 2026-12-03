@@ -14,7 +14,7 @@ El comando **Import** carga un dibujo existente desde el sistema de archivos loc
 
 1. Haz clic en el botón **Import** de la barra de herramientas (icono de carpeta) en el panel File en la parte superior de la pantalla.
 2. Se abre el selector de archivos del navegador. Navega hasta tu archivo de dibujo y selecciónalo.
-3. El dibujo se carga en el lienzo de inmediato. La vista se ajusta automáticamente a todas las entidades.
+3. El dibujo se carga en el lienzo y la vista se ajusta automáticamente a todas las entidades. Con archivos grandes, una barra recorre la parte inferior de la barra de herramientas hasta que aparece el dibujo.
 
 Como alternativa, puedes arrastrar y soltar un archivo directamente sobre el lienzo.
 
@@ -70,7 +70,7 @@ KulmanLab reabre automáticamente el archivo editado más recientemente cuando s
 
 | Problema | Causa probable | Solución |
 |---------|-------------|-----|
-| El lienzo está vacío tras importar | Las entidades DXF usan tipos no admitidos (p. ej. INSERT) | Las entidades fueron omitidas — el terminal lista cada tipo omitido con su número, por ejemplo `Could not read INSERT: 12`. Un archivo que no es un dibujo válido informa `Could not read <file>: not a valid drawing file` |
+| El lienzo está vacío tras importar | El archivo solo contiene tipos de entidad que no se leen | Se omiten — el terminal lista cada tipo omitido con su número, por ejemplo `Could not read 3DFACE: 12`. Un archivo que no es un dibujo válido informa `Could not read <file>: not a valid drawing file` |
 | El botón Import no hace nada | El navegador bloqueó el selector de archivos | Haz clic en el botón una vez más; algunos navegadores requieren un nuevo gesto del usuario |
 | Las dimensiones se ven incorrectas | DXF de una herramienta que escribe geometría de dimensiones no estándar | Vuelve a exportar desde la aplicación de origen usando una versión DXF actual |
 

@@ -24,7 +24,7 @@ La commande `DiviserParPoints` place des [points](../point/) qui divisent un obj
 - Sur un objet fermé — cercle, polyligne fermée, ellipse complète ou spline fermée — les points font tout le tour depuis son début, qui reçoit aussi un point : un cercle commence à l’angle 0, une polyligne fermée à son premier sommet. 5 segments donnent 5 points.
 - Un nombre hors de 2–32767 est refusé : le terminal en donne la raison et l’efface pour que vous puissiez retaper.
 
-Retour arrière efface le dernier chiffre. Échap recommence, pour choisir un autre objet. Entrée ou Espace avant d’avoir choisi un objet termine la commande.
+Retour arrière efface le dernier chiffre. Échap annule la commande. Entrée ou Espace avant d’avoir choisi un objet termine la commande.
 
 ---
 

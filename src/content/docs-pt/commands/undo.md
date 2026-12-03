@@ -13,7 +13,8 @@ O comando `Desfazer` reverte a última alteração no desenho — uma etapa por 
 ## Como executar undo
 
 - Digite `Desfazer` no terminal, ou
-- Clique no botão **Undo** na barra de ferramentas.
+- Clique no botão **Undo** na barra de ferramentas, ou
+- Pressione `Ctrl+Z` (`Cmd+Z` no macOS).
 
 Cada invocação reverte uma ação registrada. Invoque repetidamente para voltar mais longe.
 

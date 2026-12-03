@@ -16,7 +16,7 @@ La commande `AjouterBrasRepère` ajoute un nouveau bras de pointe de flèche à 
 2. **Cliquez sur un multirépère existant** pour le sélectionner.
 3. **Cliquez sur la nouvelle pointe de flèche**, ou tapez `X,Y` et appuyez sur **Entrée** pour une coordonnée exacte. Une ligne d'aperçu s'affiche du curseur jusqu'à la brisure du répère.
 
-Le bras est placé et la commande reste active — vous pouvez immédiatement cliquer sur un autre répère pour ajouter d'autres bras. Appuyez sur **Entrée**, **Espace** ou **Échap** pour terminer.
+Le bras est placé et la commande reste sur le même repère : chaque nouveau clic lui ajoute un autre bras. Appuyez sur **Entrée** ou **Espace** pour terminer une fois au moins un bras ajouté, ou sur **Échap** à tout moment. Pour travailler sur un autre repère, relancez la commande.
 
 ```
   Avant :                        Après :

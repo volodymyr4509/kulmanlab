@@ -13,7 +13,8 @@ O comando `Refazer` avança pelo histórico de desfazer, reaplicando ações rev
 ## Como executar redo
 
 - Digite `Refazer` no terminal, ou
-- Clique no botão **Redo** na barra de ferramentas.
+- Clique no botão **Redo** na barra de ferramentas, ou
+- Pressione `Ctrl+Shift+Z` (`Cmd+Shift+Z` no macOS).
 
 Cada invocação reaaplica uma ação previamente desfeita. Invoque repetidamente para avançar por todas as entradas de redo disponíveis.
 

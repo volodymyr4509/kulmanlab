@@ -1,6 +1,6 @@
 ---
 title: Polyline — Caminho com Múltiplos Segmentos como Entidade Única
-description: O comando Polyline desenha qualquer número de segmentos conectados armazenados como uma única entidade LWPOLYLINE. Grips de vértice e ponto médio de segmento permitem remodelar qualquer parte do caminho após a criação. Suporta offset; não suporta trim ou extend.
+description: O comando Polyline desenha qualquer número de segmentos conectados armazenados como uma única entidade LWPOLYLINE. Grips de vértice e ponto médio de segmento permitem remodelar qualquer parte do caminho após a criação. Suporta offset, trim e extend.
 keywords: [CAD comando polyline, desenhar polilinha CAD, caminho multi-segmento CAD, LWPOLYLINE DXF, remodelar polilinha, grip vértice CAD, offset polilinha, kulmanlab]
 group: shapes
 order: 2
@@ -29,6 +29,13 @@ Polilinhas também podem ser **fechadas**: o comando [Retângulo](../rectangle/)
 
 Pressionar **Escape** a qualquer momento descarta todos os pontos posicionados e sai do comando.
 
+## Fechar e Desfazer
+
+- **Desfazer** (`D`), a partir do primeiro segmento, retira o último segmento e continua do vértice anterior.
+- **Fechar** (`F`), a partir do segundo segmento, traça mais um segmento de volta ao primeiro vértice e finaliza uma polilinha fechada. No modo Arc, o segmento de fechamento é um arco tangente ao último.
+
+As letras seguem o idioma da interface.
+
 ## Desenhando um segmento de arco
 
 Pressione **A** a qualquer momento após o primeiro vértice para alternar o modo Arc — o mesmo padrão de opção inline que a opção Copy do Rotate usa. O prompt mostra o estado atual como `[Arc=true]` / `[Arc=false]`; pressionar **A** novamente o reverte, para que segmentos retos e de arco possam ser livremente misturados em uma polilinha.
@@ -46,7 +53,7 @@ Em vez de clicar, digite uma posição exata para qualquer vértice:
 
 ## Travamento de ângulo e comprimento exato do segmento
 
-A mesma lógica de encaixe de 45° do comando [Linha](../line/) se aplica entre dois pontos consecutivos. Quando travado em um eixo:
+A mesma lógica de travamento de ângulo do comando [Linha](../line/) se aplica entre dois pontos consecutivos. Quando travado em um eixo:
 
 | Tecla | Ação |
 |-------|------|
@@ -64,6 +71,8 @@ O comprimento acumulado atual aparece no prompt do terminal em tempo real. Clica
 | `0`–`9`, `.`, `-` | Começa a entrada de coordenada X, ou comprimento do segmento com ângulo travado |
 | `,` | Bloqueia X e move para entrada Y |
 | `A` | Alterna o modo Arc para o próximo segmento (após o primeiro vértice, sem entrada em andamento) |
+| `D` | Desfaz o último segmento (a partir do primeiro segmento, sem entrada em andamento) |
+| `F` | Fecha a polilinha e termina (a partir do segundo segmento, sem entrada em andamento) |
 | `Backspace` | Exclui o último caractere digitado |
 | `Enter` | Confirma a coordenada ou comprimento digitado, ou termina a polilinha se nada digitado e ≥ 2 pontos existem |
 | `Espaço` | Termina a polilinha (igual a Enter quando nenhuma entrada está em andamento) |

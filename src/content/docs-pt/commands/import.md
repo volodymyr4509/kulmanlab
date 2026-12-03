@@ -14,7 +14,7 @@ O comando **Import** carrega um desenho existente do seu sistema de arquivos loc
 
 1. Clique no botão **Import** na barra de ferramentas (ícone de pasta) no painel Arquivo no topo da tela.
 2. O seletor de arquivos do navegador se abre. Navegue até o arquivo de desenho e selecione-o.
-3. O desenho é carregado no canvas imediatamente. A viewport se ajusta automaticamente a todas as entidades.
+3. O desenho é carregado no canvas e a viewport se ajusta automaticamente a todas as entidades. Em arquivos grandes, uma barra percorre a área abaixo da barra de ferramentas até o desenho aparecer.
 
 Alternativamente, você pode arrastar e soltar um arquivo diretamente no canvas.
 
@@ -50,7 +50,7 @@ Definições de camada e tabelas de tipo de linha também são importadas do arq
 
 Os layouts também são importados, cada um com seu tamanho de papel, suas viewports e entidades, e suas abas abrem na ordem do próprio arquivo. O que está desenhado num layout — um carimbo, uma moldura, notas — fica nesse layout em vez de ir parar no espaço do modelo.
 
-Entidades que usam tipos DXF não suportados são silenciosamente ignoradas — o restante do desenho ainda é carregado.
+Entidades que usam tipos DXF não suportados são ignoradas e listadas no terminal — o restante do desenho ainda é carregado.
 
 ## Nomenclatura de arquivos e armazenamento
 
@@ -70,7 +70,7 @@ O KulmanLab reabre automaticamente o arquivo editado mais recentemente quando a 
 
 | Problema | Causa provável | Solução |
 |----------|---------------|---------|
-| Canvas vazio após importação | Entidades DXF usam tipos não suportados (ex.: INSERT) | As entidades foram ignoradas — o terminal lista cada tipo ignorado com uma contagem, por exemplo `Could not read INSERT: 12`. Um arquivo que não é um desenho válido informa `Could not read <file>: not a valid drawing file` |
+| Canvas vazio após importação | O arquivo contém apenas tipos de entidade que não são lidos | Eles são ignorados — o terminal lista cada tipo ignorado com uma contagem, por exemplo `Could not read 3DFACE: 12`. Um arquivo que não é um desenho válido informa `Could not read <file>: not a valid drawing file` |
 | Botão Import não faz nada | Navegador bloqueou o seletor de arquivo | Clique no botão mais uma vez; alguns navegadores requerem um novo gesto do usuário |
 | Cotas parecem erradas | DXF de uma ferramenta que escreve geometria de cota não padrão | Re-exporte do aplicativo fonte usando uma versão DXF atual |
 

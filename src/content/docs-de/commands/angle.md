@@ -34,7 +34,7 @@ Der `Winkel`-Befehl misst den Innenwinkel an einem Scheitelpunkt, der durch zwei
 2. **Ersten Punkt klicken** — ein Armende des Winkels. Oder geben Sie `X,Y` ein und drücken Sie **Enter** für eine genaue Koordinate.
 3. **Scheitelpunkt klicken** — die Ecke, an der sich die beiden Arme treffen. Koordinateneingabe funktioniert hier ebenfalls.
 4. **Dritten Punkt klicken** — das zweite Armende. Koordinateneingabe funktioniert hier ebenfalls. Das Platzieren dieses Punktes gibt das Ergebnis aus.
-5. **Erneut klicken** (optional), um eine neue Messung von diesem Klick als neuem ersten Punkt zu starten.
+5. **Irgendwohin klicken oder eine beliebige Taste drücken**, um das Ergebnis auszublenden und den Befehl zu beenden.
 
 ## Konvention des Innenwinkels
 
@@ -44,9 +44,9 @@ Der Befehl berechnet den Winkel mithilfe des Skalarprodukts der beiden Strahlen 
 - Die Reihenfolge, in der Sie die Endpunkte klicken, hat keinen Einfluss auf das Ergebnis — nur die Scheitelpunktposition ist relevant.
 - Kollineare Punkte (alle drei auf einer Linie) ergeben 0° oder 180°.
 
-## Messungen verketten
+## Nach dem Ergebnis
 
-Nachdem das Ergebnis erscheint, startet ein Klick sofort die nächste Messung — der geklickte Punkt wird zum neuen ersten Punkt. Der Befehl beendet sich nie automatisch, bis Sie `Escape` drücken.
+Das Ergebnis bleibt in der Eingabeaufforderung stehen, bis Sie das nächste Mal klicken oder eine Taste drücken; damit endet der Befehl. Um erneut zu messen, rufen Sie `Winkel` noch einmal auf (**Enter** oder **Space** ohne Eingabe wiederholt den letzten Befehl).
 
 ## Angle vs Distance
 
@@ -75,7 +75,7 @@ Statt zu klicken, geben Sie eine genaue Position für jeden der drei Punkte ein:
 | `,` | X sperren und zu Y-Eingabe wechseln |
 | `Backspace` | Zuletzt eingegebenes Zeichen löschen |
 | `Enter` | Eingegebene Koordinate bestätigen |
-| `Escape` | Abbrechen und auf Schritt 2 zurücksetzen |
+| `Escape` | Abbrechen und beenden |
 
 ## Hinweise
 

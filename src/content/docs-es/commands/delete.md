@@ -15,7 +15,7 @@ El comando `Borrar` elimina las entidades seleccionadas del dibujo. Las eliminac
 **Preseleccionar, luego eliminar** — la ruta más rápida:
 
 1. Selecciona una o más entidades en el lienzo.
-2. Escribe `Borrar` en el terminal, haz clic en el botón **Delete** de la barra de herramientas, **o presiona la tecla `Delete`** directamente.
+2. Escribe `Borrar` en el terminal, haz clic en el botón **Delete** de la barra de herramientas, **o presiona la tecla `Delete` o `Backspace`** directamente.
 
 Las entidades se eliminan instantáneamente — sin paso adicional de confirmación.
 
@@ -27,7 +27,7 @@ Las entidades se eliminan instantáneamente — sin paso adicional de confirmaci
 
 ## Atajo de teclado Delete
 
-La tecla `Delete` del teclado actúa como un **atajo global** — si hay entidades seleccionadas actualmente, presionarla las elimina inmediatamente, incluso sin abrir el comando Delete en el terminal. Este es el flujo de trabajo de eliminación más rápido en un solo paso:
+La tecla `Delete` o `Backspace` actúa como un **atajo global** — si hay entidades seleccionadas actualmente, presionar cualquiera de las dos las elimina inmediatamente (mientras escribes en la línea de comandos, `Backspace` edita ese texto), incluso sin abrir el comando Delete en el terminal. Este es el flujo de trabajo de eliminación más rápido en un solo paso:
 
 ```
 Haz clic en la entidad → presiona la tecla Delete → listo
@@ -44,7 +44,7 @@ Haz clic en la entidad → presiona la tecla Delete → listo
 
 ## Recuperar entidades eliminadas
 
-Las eliminaciones son deshaciblcs con el comando [Undo](../undo/) (escribe `Deshacer` o usa el botón de la barra de herramientas). Se pueden revertir hasta **20 pasos** por archivo, y el historial persiste entre recargas de página. Si has superado 20 eliminaciones sin guardar, las eliminaciones anteriores no se pueden recuperar.
+Las eliminaciones son deshacibles con el comando [Undo](../undo/) (escribe `Deshacer` o usa el botón de la barra de herramientas). Se pueden revertir hasta **20 pasos** por archivo, y el historial persiste entre recargas de página. Si has superado 20 eliminaciones sin guardar, las eliminaciones anteriores no se pueden recuperar.
 
 ## Entidades compatibles
 

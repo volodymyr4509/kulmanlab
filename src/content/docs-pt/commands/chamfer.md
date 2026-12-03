@@ -31,6 +31,8 @@ O Chamfer funciona em entidades **Line e Polyline**.
                 │
 ```
 
+As duas distâncias são lembradas: na próxima vez, cada prompt vem preenchido com o último valor — pressione **Enter** para aceitá-lo ou digite um novo.
+
 ## Seleção do lado
 
 Quando duas linhas se cruzam, o chanfro é aplicado no canto definido pelas posições de clique — a porção de cada entidade no **mesmo lado do cursor** é mantida.
@@ -77,4 +79,4 @@ A linha inserida herda as configurações atuais de espessura de linha, cor, cam
 | Tipo de canto | Corte reto | Arco arredondado |
 | Entrada | Duas distâncias (d1, d2) | Um raio |
 | Entidade inserida | Line | Arc |
-| Entidades suportadas | Line e Polyline (apenas segmentos retos) | Line, Arc e Polyline (segmentos retos ou de arco) |
+| Entidades suportadas | Line e Polyline (apenas segmentos retos) | Line, Arc, Circle e Polyline (segmentos retos ou de arco) |

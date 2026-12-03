@@ -1,6 +1,6 @@
 ---
 title: Commande Mirror — Symétriser des entités par rapport à un axe
-description: La commande Mirror symétrise les entités sélectionnées par rapport à une ligne de symétrie définie par deux clics. Les originaux sont toujours conservés — Mirror crée de nouvelles copies symétriques. L'axe peut être à n'importe quel angle et se verrouille à des incréments de 45°.
+description: La commande Mirror symétrise les entités sélectionnées par rapport à une ligne de symétrie définie par deux clics. Par défaut, les originaux sont conservés et des copies symétriques sont ajoutées. L'axe peut être à n'importe quel angle et se verrouille sur le pas de repérage angulaire.
 keywords: [commande mirror CAO, symétriser entités CAO, symétrie axiale CAO, retourner objets CAO, axe de symétrie CAO, kulmanlab]
 group: edit
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Mirror
 
-La commande `Miroir` crée des copies symétriques des entités sélectionnées réfléchies par rapport à un axe défini par deux points. Les originaux sont **toujours conservés** — contrairement à [Move](../move/) ou [Rotate](../rotate/), Mirror ne modifie jamais les entités existantes ; elle en ajoute seulement de nouvelles.
+La commande `Miroir` réfléchit les entités sélectionnées par rapport à un axe défini par deux points. Par défaut, elle conserve les originaux et ajoute des copies symétriques ; avec **Copie** désactivée, elle retourne les objets sélectionnés sur place.
 
 ## Deux façons de démarrer
 
@@ -35,11 +35,15 @@ La commande `Miroir` crée des copies symétriques des entités sélectionnées 
 
 Un aperçu en direct des copies symétriques suit le curseur pendant que vous positionnez le deuxième point de l'axe.
 
+## Option Copie
+
+Les deux invites de l'axe affichent `[Copie=activé]`. Tapez `C` pour la basculer : avec `désactivé`, les originaux sont remplacés par leurs images symétriques au lieu d'être conservés. Mirror démarre à chaque fois avec Copie activée. La lettre suit la langue de l'interface.
+
 ## Axe de symétrie
 
 L'axe est une ligne infinie passant par les deux points cliqués. Il peut être à n'importe quel angle :
 
-- Déplacez le curseur près d'un **axe de verrouillage à 45°** (0°, 45°, 90°, 135°, …) et l'axe se verrouille à cet angle — utile pour des réflexions horizontales, verticales ou diagonales nettes.
+- Déplacez le curseur près d'une **direction de repérage angulaire** (pas de 45° par défaut) et l'axe se verrouille à cet angle — utile pour des réflexions horizontales, verticales ou diagonales nettes.
 - Cliquez loin de la zone de verrouillage pour un axe en angle libre.
 
 ## Saisie de coordonnées
@@ -60,6 +64,7 @@ L'axe est une ligne infinie passant par les deux points cliqués. Il peut être 
 | `,` | Verrouiller X et passer à la saisie Y |
 | `Retour arrière` | Supprimer le dernier caractère saisi |
 | `Entrée` | Confirmer la coordonnée saisie |
+| `C` | Activer ou désactiver Copie (invites de l'axe) |
 | `Échap` | Annuler et réinitialiser |
 
 ## Sélection pendant la commande
@@ -89,6 +94,6 @@ Tous les types d'entités sont supportés. La géométrie est réfléchie par ra
 
 | | Mirror | Copy |
 |---|--------|------|
-| Originaux | Toujours conservés | Toujours conservés |
+| Originaux | Conservés, sauf si Copie est désactivée | Toujours conservés |
 | Position de la nouvelle entité | Réfléchie par rapport à un axe | Décalée par un vecteur de déplacement |
 | Idéal pour | Conceptions symétriques, éléments bilatéraux | Répéter la géométrie dans n'importe quelle direction |

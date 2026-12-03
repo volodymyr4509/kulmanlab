@@ -31,7 +31,7 @@ El comando `IgualarCapa` reasigna la capa de las entidades seleccionadas para qu
 | Tecla | Acción |
 |-----|--------|
 | `Enter` / `Space` | Confirmar la selección de destino y avanzar a la fase de selección de fuente |
-| `Escape` | Restablecer — volver a la selección de destino o cancelar por completo |
+| `Escape` | Cancelar el comando |
 
 ## Detalles de comportamiento
 

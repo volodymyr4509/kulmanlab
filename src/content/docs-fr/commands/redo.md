@@ -13,7 +13,8 @@ La commande `Rétablir` avance dans l'historique des annulations, rétablissant 
 ## Comment rétablir
 
 - Tapez `Rétablir` dans le terminal, ou
-- Cliquez sur le bouton **Redo** de la barre d'outils.
+- Cliquez sur le bouton **Redo** de la barre d'outils, ou
+- Appuyez sur `Ctrl+Shift+Z` (`Cmd+Shift+Z` sur macOS).
 
 Chaque invocation rétablit une action précédemment annulée. Invoquez-la à plusieurs reprises pour avancer dans toutes les entrées de rétablissement disponibles.
 

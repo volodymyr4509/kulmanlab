@@ -13,7 +13,8 @@ Der `Rückgängig`-Befehl macht die letzte Änderung an der Zeichnung rückgäng
 ## So verwenden Sie Undo
 
 - Geben Sie `Rückgängig` im Terminal ein, oder
-- Klicken Sie auf die **Undo**-Schaltfläche in der Werkzeugleiste.
+- Klicken Sie auf die **Undo**-Schaltfläche in der Werkzeugleiste, oder
+- Drücken Sie `Ctrl+Z` (`Cmd+Z` unter macOS).
 
 Jede Ausführung macht eine aufgezeichnete Aktion rückgängig. Führen Sie den Befehl wiederholt aus, um weiter zurückzugehen.
 

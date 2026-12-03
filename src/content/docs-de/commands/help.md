@@ -16,40 +16,31 @@ Klicken Sie auf die Schaltfläche **Help** in der Symbolleiste oder geben Sie `H
 
 ## Inhalt des Hilfe-Panels
 
-### Navigation
-| Tastenkombination | Aktion |
-|-------------------|--------|
-| `Scroll wheel` | Vergrößern / Verkleinern |
-| `Middle click + drag` | Ansicht verschieben |
-| `Double middle click` | Alle Elemente an den Bildschirm anpassen |
+**Navigation**
 
-### Befehle
-| Tastenkombination | Aktion |
-|-------------------|--------|
-| Tippen | Befehlsnamen eingeben — Vorschläge erscheinen auf der Zeichenfläche |
-| `Delete` | Alle ausgewählten Elemente löschen |
-| `Enter` / `Space` | Befehl oder Eingabe bestätigen |
-| `Enter` / `Space` (im Leerlauf) | Letzten verwendeten Befehl wiederholen |
-| `Escape` | Aktuellen Befehl abbrechen oder Auswahl aufheben |
+- Mit dem Scrollrad am Mauszeiger zoomen; mit der mittleren Maustaste ziehen, um die Ansicht zu verschieben.
+- Doppelklick mit der mittleren Taste passt die ganze Zeichnung ins Fenster ein.
 
-### Auswahl
-| Tastenkombination | Aktion |
-|-------------------|--------|
-| `Left click` | Element auswählen |
-| `Drag →` | Nur Elemente auswählen, die **vollständig innerhalb** des Ziehbereichs liegen |
-| `Drag ←` | Jedes Element auswählen, das den Ziehbereich **berührt** |
-| `Left click grip` | Scheitelpunkt oder Endpunkt direkt bearbeiten |
+**Befehle**
 
-### Zeichentipps
-- **Einrastpunkte** — der Mauszeiger rastet automatisch an nahe gelegenen Elementendpunkten ein.
-- **Winkelsperre** — Mauszeiger weit genug in eine Richtung bewegen, um auf 45°-Schritte zu sperren.
-- **Exakte Länge** — während der Winkel gesperrt ist, eine Zahl eingeben und `Enter` drücken, um einen genauen Abstand festzulegen.
+- Tippen Sie einfach einen Befehlsnamen ein: **Tab** wechselt durch die Vorschläge, **Enter** oder **Space** führt ihn aus.
+- **Enter** oder **Space** ohne Eingabe wiederholt den letzten Befehl; **↑** / **↓** rufen frühere wieder auf.
+- Die untere Leiste zeigt immer, was der aktive Befehl als Nächstes erwartet.
+- **Escape** bricht den Befehl ab oder hebt die Auswahl auf.
 
----
+**Auswahl** — nach rechts ziehen, um nur auszuwählen, was vollständig innerhalb liegt, nach links, um alles auszuwählen, was der Rahmen berührt.
 
-## Version
+**Zeichnen**
 
-Die aktuelle App-Version wird in der oberen linken Ecke des Hilfe-Panels angezeigt (z. B. `KULMAN 2026.04.15`).
+- Der Cursor rastet an nahen Endpunkten und Schnittpunkten ein.
+- Bewegen Sie ihn weit genug in eine Richtung, um den Winkel zu sperren (standardmäßig 45°-Schritte), geben Sie dann eine Länge ein und drücken Sie **Enter**.
+- Die meisten Abfragen akzeptieren getippte Werte: einen Punkt als X,Y, einen Radius, einen Winkel oder einen Skalierfaktor.
+
+**Dateien** — jede Änderung wird automatisch im Browser gespeichert; frühere Zeichnungen öffnen Sie über den [File Manager](../file-manager/) wieder. Exportieren Sie nach `.dxf` für andere CAD-Programme oder nach `.json`, um alles so zu behalten, wie es ist.
+
+**Layouts** — Rechtsklick auf einen Layout-Tab, um ihn umzubenennen, zu löschen oder seine Seite einzurichten. [ViewportRectangle](../viewport-rectangle/) und [ViewportCopy](../viewport-copy/) funktionieren nur auf einem Layout-Tab.
+
+Das Panel zeigt außerdem die Build-Version mit einer Schaltfläche zum Kopieren.
 
 ---
 

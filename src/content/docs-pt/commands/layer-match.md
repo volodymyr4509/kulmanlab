@@ -31,7 +31,7 @@ O comando `IgualarCamada` reatribui a camada das entidades selecionadas para cor
 | Tecla | Ação |
 |-------|------|
 | `Enter` / `Espaço` | Confirma a seleção alvo e avança para a fase de pick da fonte |
-| `Escape` | Reinicia — volta à seleção alvo ou cancela completamente |
+| `Escape` | Cancela o comando |
 
 ## Detalhes de comportamento
 

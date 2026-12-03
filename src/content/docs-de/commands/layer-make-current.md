@@ -16,6 +16,8 @@ Der Befehl `LayerAktuellSetzen` setzt den **aktuellen Zeichnungslayer** auf den 
 2. **Klicken Sie auf eine beliebige Entität** auf der Zeichenfläche.
 3. Der aktuelle Layer wird auf den Layer dieser Entität aktualisiert. Der Befehl endet sofort.
 
+Haben Sie bereits Objekte ausgewählt, die alle auf einem Layer liegen, macht der Befehl diesen Layer sofort zum aktuellen, ohne Klick.
+
 ## Verhaltensdetails
 
 - Wenn Sie auf die leere Zeichenfläche klicken (keine Entität getroffen), zeigt das Terminal `no object found` an und der Befehl bleibt aktiv, damit Sie es erneut versuchen können.

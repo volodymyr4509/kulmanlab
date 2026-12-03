@@ -46,7 +46,7 @@ Un aperçu fantôme de toutes les entités sélectionnées suit le curseur du po
 
 ## Verrouillage d'angle et distance exacte
 
-Une fois le point de base défini, la commande surveille un axe de verrouillage à 45° (0°, 45°, 90°, 135°, …). La direction **se verrouille** lorsque le curseur est suffisamment loin de la base et à moins d'une largeur de poignée de l'axe. Pendant le verrouillage :
+Une fois le point de base défini, la commande surveille le pas de repérage angulaire réglé avec **ANGL** (45° par défaut). La direction **se verrouille** lorsque le curseur est suffisamment loin de la base et à moins d'une largeur de poignée de l'axe. Pendant le verrouillage :
 
 - L'aperçu fantôme se cale sur l'axe.
 - Tapez une distance et appuyez sur **Entrée** pour déplacer exactement de cette distance dans la direction verrouillée.
@@ -98,7 +98,7 @@ Les entités déplacées restent sélectionnées à leur nouvelle position. Cela
 |---|------|------|
 | Position originale | Libérée — les entités n'y sont plus | Conservée — les originaux restent en place |
 | Nombre de résultats | Même nombre d'entités | Un ensemble supplémentaire par opération |
-| Sélection après | Entités déplacées sélectionnées à la nouvelle position | Entités copiées sélectionnées à la nouvelle position |
+| Sélection après | Entités déplacées sélectionnées à la nouvelle position | Aucune sélection une fois la commande terminée |
 | Idéal pour | Repositionner la géométrie | Dupliquer la géométrie |
 
 ## Entités supportées

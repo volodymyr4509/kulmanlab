@@ -16,6 +16,8 @@ El comando `HacerCapaActual` establece la **capa de dibujo actual** a la capa a 
 2. **Haz clic en cualquier entidad** del lienzo.
 3. La capa actual se actualiza para coincidir con la capa de esa entidad. El comando finaliza de inmediato.
 
+Si ya tienes objetos seleccionados y todos están en una misma capa, al ejecutar el comando esa capa pasa a ser la actual al instante, sin hacer clic.
+
 ## Detalles de comportamiento
 
 - Si haces clic en el lienzo vacío (sin entidad), el terminal muestra `no object found` y el comando permanece activo para que puedas intentarlo de nuevo.

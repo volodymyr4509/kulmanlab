@@ -32,7 +32,7 @@ Bei den Basispunkt- und Zielschritten können Sie statt zu klicken eine exakte K
 
 ## Winkelsperre und exakter Abstand
 
-Nachdem der Basispunkt gesetzt wurde, rastet der Befehl an 45°-Achsen (0°, 45°, 90°, 135°, …) ein, wenn der Cursor ausgerichtet ist. Während der Sperre:
+Nachdem der Basispunkt gesetzt wurde, rastet der Befehl am Winkelraster-Schritt (standardmäßig 45°) ein, wenn der Cursor ausgerichtet ist. Während der Sperre:
 
 - Die Vorschau rastet an der Achse ein.
 - Geben Sie einen Abstand ein und drücken Sie **Enter**, um die Kopie exakt in diesem Versatz entlang der gesperrten Richtung zu platzieren.

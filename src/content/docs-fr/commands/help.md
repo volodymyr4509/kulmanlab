@@ -16,40 +16,31 @@ Cliquez sur le bouton **Help** dans la barre d'outils ou tapez `Aide` dans le te
 
 ## Ce que contient le panneau d'aide
 
-### Navigation
-| Raccourci | Action |
-|-----------|--------|
-| `Molette de défilement` | Zoomer / Dézoomer |
-| `Clic central + glisser` | Déplacer la vue |
-| `Double clic central` | Ajuster toutes les entités à l'écran |
+**Navigation**
 
-### Commandes
-| Raccourci | Action |
-|-----------|--------|
-| Taper | Commencez à taper un nom de commande — des suggestions apparaissent sur le canevas |
-| `Suppr` | Supprimer toutes les entités sélectionnées |
-| `Entrée` / `Espace` | Confirmer la commande ou la saisie |
-| `Entrée` / `Espace` (inactif) | Répéter la dernière commande utilisée |
-| `Échap` | Annuler la commande actuelle ou effacer la sélection |
+- La molette zoome sur le curseur ; faites glisser avec le bouton du milieu pour déplacer la vue.
+- Double-cliquez avec le bouton du milieu pour afficher tout le dessin.
 
-### Sélection
-| Raccourci | Action |
-|-----------|--------|
-| `Clic gauche` | Sélectionner une entité |
-| `Glisser →` | Sélectionner uniquement les entités **complètement à l'intérieur** de la zone de glissement |
-| `Glisser ←` | Sélectionner toute entité qui **touche** la zone de glissement |
-| `Clic gauche sur poignée` | Modifier un sommet ou une extrémité directement |
+**Commandes**
 
-### Conseils de dessin
-- **Points d'accrochage** — le curseur s'accroche automatiquement aux extrémités proches des entités.
-- **Angle fixe** — déplacez le curseur suffisamment loin dans une direction pour le verrouiller par incréments de 45°.
-- **Longueur exacte** — pendant que l'angle est verrouillé, tapez un nombre et appuyez sur `Entrée` pour définir une distance exacte.
+- Commencez simplement à taper le nom d'une commande : **Tab** parcourt les suggestions, **Entrée** ou **Espace** la lance.
+- **Entrée** ou **Espace** sans rien taper répète la dernière commande ; **↑** / **↓** rappellent les précédentes.
+- La barre du bas indique toujours ce que la commande active attend.
+- **Échap** annule la commande ou efface la sélection.
 
----
+**Sélection** — faites glisser vers la droite pour ne sélectionner que ce qui est entièrement dans le cadre, vers la gauche pour tout ce qu'il touche.
 
-## Version
+**Dessin**
 
-La version actuelle de l'application est affichée dans le coin supérieur gauche du panneau d'aide (ex. `KULMAN 2026.04.15`).
+- Le curseur s'accroche aux extrémités et intersections proches.
+- Déplacez le curseur assez loin dans une direction pour verrouiller l'angle (pas de 45° par défaut), puis tapez une longueur et appuyez sur **Entrée**.
+- La plupart des invites acceptent des valeurs tapées : un point en X,Y, un rayon, un angle ou un facteur d'échelle.
+
+**Fichiers** — chaque modification est enregistrée automatiquement dans le navigateur ; rouvrez vos anciens dessins depuis le [Gestionnaire de fichiers](../file-manager/). Exportez en `.dxf` pour d'autres logiciels de CAO, ou en `.json` pour tout conserver tel quel.
+
+**Présentations** — cliquez droit sur un onglet de présentation pour le renommer, le supprimer ou régler sa mise en page. [FenêtreRectangulaire](../viewport-rectangle/) et [CopierFenêtre](../viewport-copy/) ne fonctionnent que dans un onglet de présentation.
+
+Le panneau affiche aussi la version de l'application, avec un bouton pour la copier.
 
 ---
 

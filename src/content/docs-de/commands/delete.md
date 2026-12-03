@@ -15,7 +15,7 @@ Der `Löschen`-Befehl entfernt ausgewählte Elemente aus der Zeichnung. Löschun
 **Vorauswahl, dann löschen** — der schnellste Weg:
 
 1. Ein oder mehrere Elemente auf der Zeichenfläche auswählen.
-2. `Löschen` im Terminal eingeben, auf die Schaltfläche **Delete** in der Symbolleiste klicken **oder direkt die `Delete`-Taste drücken**.
+2. `Löschen` im Terminal eingeben, auf die Schaltfläche **Delete** in der Symbolleiste klicken **oder direkt die Taste `Delete` oder `Backspace` drücken**.
 
 Elemente werden sofort entfernt — kein zusätzlicher Bestätigungsschritt.
 
@@ -27,7 +27,7 @@ Elemente werden sofort entfernt — kein zusätzlicher Bestätigungsschritt.
 
 ## Delete-Tastenkombination
 
-Die `Delete`-Taste auf der Tastatur wirkt als **globale Tastenkombination** — wenn Elemente aktuell ausgewählt sind, löscht sie diese sofort, auch ohne den Delete-Befehl im Terminal zu öffnen. Dies ist der schnellste einstufige Lösch-Workflow:
+Die Taste `Delete` oder `Backspace` wirkt als **globale Tastenkombination** — wenn Elemente aktuell ausgewählt sind, löscht jede der beiden diese sofort (während Sie in der Befehlszeile tippen, bearbeitet `Backspace` stattdessen die Eingabe), auch ohne den Delete-Befehl im Terminal zu öffnen. Dies ist der schnellste einstufige Lösch-Workflow:
 
 ```
 Element klicken → Delete-Taste drücken → fertig

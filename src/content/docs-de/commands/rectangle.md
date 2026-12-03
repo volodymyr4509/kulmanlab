@@ -83,7 +83,7 @@ Da das Rechteck eine Polylinie ist, funktioniert die Auswahl auf die gleiche Wei
 
 ## Unterstützte Bearbeitungsbefehle
 
-Alle Polylinie-Bearbeitungsbefehle sind anwendbar. Trim und Extend sind nur für [Line](../line/) verfügbar und funktionieren nicht bei Rechtecken:
+Alle Polylinie-Bearbeitungsbefehle sind anwendbar. Ein Rechteck ist eine geschlossene Polylinie, daher kann [Trim](../trim/) es schneiden, [Extend](../extend/) hat aber kein Ende zum Strecken:
 
 | Befehl | Auswirkung auf das Rechteck |
 |--------|-----------------------------|
@@ -93,6 +93,7 @@ Alle Polylinie-Bearbeitungsbefehle sind anwendbar. Trim und Extend sind nur für
 | [Mirror](../mirror/) | Spiegelt alle vier Eckpunkte an der Spiegelachse |
 | [Scale](../scale/) | Skaliert alle vier Eckpunkte gleichmäßig vom Basispunkt aus |
 | [Offset](../offset/) | Erstellt ein paralleles (nach innen oder außen versetztes) Rechteck in einem festen Abstand |
+| [Trim](../trim/) | Entfernt einen Abschnitt zwischen zwei Schnittpunkten und hinterlässt eine offene Polylinie |
 | [Delete](../delete/) | Entfernt das Rechteck aus der Zeichnung |
 
 ## Eigenschaften
@@ -124,7 +125,7 @@ Wenn ein Rechteck ausgewählt ist, zeigt das Eigenschaftenpanel dieselben Felder
 | Zeichenmethode | 2 Klicks (Ecken) | Jeden Eckpunkt anklicken | Jeden Endpunkt anklicken |
 | Entitätstyp | Geschlossene `LWPOLYLINE` | Offene oder geschlossene `LWPOLYLINE` | `LINE` pro Segment |
 | Seiten immer orthogonal | Ja (bei Erstellung) | Nein | Nein |
-| Trim / Extend | Nein | Nein | Ja |
+| Trim / Extend | Nur Trim | Trim; Extend, wenn offen | Ja |
 | Optimal für | Kästen, Rahmen, rechteckige Flächen | Beliebige Umrisse und Pfade | Einzelne Segmente, Hilfslinien |
 
 ## DXF — LWPOLYLINE-Entität

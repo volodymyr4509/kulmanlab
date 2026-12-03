@@ -34,7 +34,7 @@ O comando `Ângulo` mede o ângulo interior num vértice formado por dois segmen
 2. **Clique no primeiro ponto** — uma extremidade do ângulo. Ou digite `X,Y` e pressione **Enter** para uma coordenada exata.
 3. **Clique no vértice** — o canto onde os dois braços se encontram. A entrada de coordenadas também funciona aqui.
 4. **Clique no terceiro ponto** — a segunda extremidade do braço. A entrada de coordenadas também funciona aqui. Ao colocar este ponto o resultado é impresso.
-5. **Clique novamente** (opcional) para iniciar uma nova medição a partir desse clique como novo primeiro ponto.
+5. **Clique em qualquer lugar ou pressione qualquer tecla** para dispensar o resultado e terminar o comando.
 
 ## Convenção do ângulo interior
 
@@ -44,9 +44,9 @@ O comando calcula o ângulo usando o produto escalar dos dois raios a partir do 
 - A ordem em que clica nos pontos finais não afeta o resultado — apenas a posição do vértice é relevante.
 - Pontos colineares (todos os três numa linha) retornam 0° ou 180°.
 
-## Encadeamento de medições
+## Depois do resultado
 
-Após o resultado aparecer, clicar inicia imediatamente a próxima medição — o ponto clicado torna-se o novo primeiro ponto. O comando nunca sai automaticamente até pressionar `Escape`.
+O resultado fica no prompt até o próximo clique ou tecla, que termina o comando. Para medir de novo, execute `Ângulo` outra vez (**Enter** ou **Espaço** sem nada digitado repete o último comando).
 
 ## Angle vs Distance
 
@@ -75,7 +75,7 @@ Em vez de clicar, digite uma posição exata para qualquer um dos três pontos:
 | `,` | Bloqueia X e passa para entrada Y |
 | `Backspace` | Apaga o último caractere digitado |
 | `Enter` | Confirma a coordenada digitada |
-| `Escape` | Cancela e volta ao passo 2 |
+| `Escape` | Cancela e sai |
 
 ## Notas
 

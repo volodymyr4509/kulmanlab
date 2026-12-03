@@ -8,7 +8,7 @@ order: 3
 
 # PageManager
 
-Der Befehl `Seitenmanager` öffnet den Seiten-Einstellungsdialog für das aktive Layout und ermöglicht Ihnen, das Papierformat, die Ausrichtung und den Maßstab zwischen Zeichnungseinheiten und Millimetern zu ändern.
+Der Befehl `Seitenmanager` öffnet den Seiten-Einstellungsdialog für ein Layout und ermöglicht Ihnen, das Papierformat, die Ausrichtung und den Maßstab zwischen Zeichnungseinheiten und Papier zu ändern.
 
 ## Den Seitenmanager öffnen
 
@@ -19,9 +19,10 @@ Der Befehl `Seitenmanager` öffnet den Seiten-Einstellungsdialog für das aktive
 
 | Einstellung | Beschreibung |
 |-------------|-------------|
+| **Layout** | Für welches Layout die Einstellungen gelten |
 | **Papierformat** | Standardblattgröße (A4, A3, A2, Letter usw.) |
 | **Ausrichtung** | Hochformat oder Querformat |
-| **Maßstab** | Zeichnungseinheiten pro mm — steuert die Zuordnung von Modellkoordinaten zu Papier |
+| **Maßstab** | Wie Zeichnungseinheiten auf das Papier abgebildet werden: aus der Liste wählen oder selbst eingeben, als so viele mm oder Zoll = so viele Einheiten |
 
 Das Ändern des Papierformats oder des Maßstabs skaliert alle vorhandenen Ansichtsfenster im Layout proportional um, sodass ihre Positionen korrekt bleiben.
 

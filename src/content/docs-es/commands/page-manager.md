@@ -8,7 +8,7 @@ order: 3
 
 # PageManager
 
-El comando `GestorDePáginas` abre el diálogo de configuración de página para el diseño activo, permitiéndote cambiar el formato del papel, la orientación y la escala entre unidades de dibujo y milímetros.
+El comando `GestorDePáginas` abre el diálogo de configuración de página para un diseño, permitiéndote cambiar el formato del papel, la orientación y la escala entre las unidades de dibujo y el papel.
 
 ## Abrir el Administrador de Páginas
 
@@ -19,9 +19,10 @@ El comando `GestorDePáginas` abre el diálogo de configuración de página para
 
 | Ajuste | Descripción |
 |---------|-------------|
+| **Presentación** | A qué diseño se aplican los ajustes |
 | **Formato de papel** | Tamaño de hoja estándar (A4, A3, A2, Letter, etc.) |
 | **Orientación** | Vertical u horizontal |
-| **Escala** | Unidades de dibujo por mm — controla cómo se mapean las coordenadas del modelo al papel |
+| **Escala** | Cómo se corresponden las unidades de dibujo con el papel: elige de la lista o escribe la tuya como tantos mm o pulgadas = tantas unidades |
 
 Cambiar el tamaño del papel o la escala redimensiona todos los viewports existentes en el diseño proporcionalmente para que sus posiciones permanezcan correctas.
 

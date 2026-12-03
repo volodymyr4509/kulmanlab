@@ -39,7 +39,7 @@ O comando `Área` mede a área delimitada e o perímetro de um polígono definid
 
 ## Bloqueio de ângulo e distância exata
 
-Depois de o primeiro vértice ser colocado, mover-se em direção a um dos incrementos de rastreio de ângulo configurados (10°, 15°, 20°, 30°, 45° ou 90°, ajustáveis na lista suspensa da barra de ferramentas) bloqueia a próxima aresta nessa direção:
+Depois de o primeiro vértice ser colocado, mover-se em direção a um dos incrementos de rastreio de ângulo (o passo de **ANGL**: 10°, 20°, 30°, 45°, 90° ou um ângulo personalizado; também pode estar desligado) bloqueia a próxima aresta nessa direção:
 
 - A pré-visualização da aresta encaixa na direção bloqueada, e um indicador de rastreio de ângulo é desenhado no vértice de ancoragem.
 - Digite um comprimento e pressione **Enter** para colocar o próximo vértice exatamente a essa distância ao longo da direção bloqueada.
@@ -66,7 +66,7 @@ Depois de o primeiro vértice ser colocado, mover-se em direção a um dos incre
 | Número de cliques | 3 ou mais, fechado com Enter | 2 | 3 |
 | Formato do resultado | `12.3456  Perimeter: 45.6789` | `12.3456` (unidades) | `45.0000°` |
 | Pré-visualização no canvas | Polígono preenchido com aresta de fecho tracejada | Linha do primeiro ponto ao cursor | Duas linhas do vértice ao cursor |
-| Após o resultado | Dispensa com qualquer entrada, depois o comando termina | Um clique encadeia uma nova medição | Um clique encadeia uma nova medição |
+| Após o resultado | Qualquer entrada termina o comando | Qualquer entrada termina o comando | Qualquer entrada termina o comando |
 | Ideal para | Regiões delimitadas, área de uma divisão ou painel | Comprimento de um segmento ou lacuna | Ângulo de abertura entre dois elementos |
 
 ## Entrada de coordenadas
@@ -86,12 +86,12 @@ Em vez de clicar, digite uma posição exata para qualquer vértice:
 | `,` | Bloqueia X e passa para entrada Y |
 | `Backspace` | Apaga o último carácter digitado |
 | `Enter` / `Espaço` | Confirma uma coordenada ou comprimento digitado (apenas Enter); com 3 ou mais vértices e sem entrada pendente, fecha o polígono |
-| `Escape` | Ao selecionar vértices: descarta os pontos e recomeça no primeiro ponto; assim que o resultado é mostrado: dispensa-o e termina o comando |
+| `Escape` | Termina o comando; os vértices já colocados são descartados |
 
 ## Notas
 
 - A área é calculada com a fórmula do sapateiro (shoelace) e é sempre apresentada como um valor positivo, independentemente da ordem dos cliques.
 - Polígonos autointersectantes (arestas que se cruzam) ainda produzem um resultado numérico, mas o valor pode não corresponder à região visualmente delimitada — mantenha uma ordem de cliques sem cruzamentos para uma área significativa.
 - Os resultados são exibidos apenas no **terminal e como um destaque temporário no canvas** — nada é adicionado ao desenho de forma permanente.
-- Ao contrário de Distance e Angle, Area **não** encadeia automaticamente uma nova medição — depois de dispensar o resultado, execute `Área` novamente para medir outro polígono.
+- Como Distance e Angle, Area não inicia uma nova medição sozinho — execute `Área` novamente para medir outro polígono.
 - A precisão é sempre de 4 casas decimais tanto para a área como para o perímetro, nas mesmas unidades das coordenadas do desenho (sem conversão de unidades).

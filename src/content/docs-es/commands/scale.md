@@ -1,6 +1,6 @@
 ---
 title: Scale — Redimensionar Entidades Alrededor de un Punto Base
-description: El comando Scale redimensiona las entidades seleccionadas uniformemente mediante un factor escrito alrededor de un punto base fijo. El factor siempre se introduce por teclado — no hay escala por clic. Un factor mayor que 1 agranda; menor que 1 reduce. Se admiten todos los tipos de entidades.
+description: El comando Scale redimensiona las entidades seleccionadas uniformemente mediante un factor escrito alrededor de un punto base fijo. Escribe el factor o fíjalo moviendo el cursor, con vista previa en vivo. Un factor mayor que 1 agranda; menor que 1 reduce. Se admiten todos los tipos de entidades.
 keywords: [comando scale CAD, redimensionar entidades CAD, escalar objetos CAD, escala uniforme CAD, factor de escala CAD, agrandar reducir CAD, kulmanlab]
 group: edit
 order: 5
@@ -8,7 +8,7 @@ order: 5
 
 # Scale
 
-El comando `Escalar` redimensiona las entidades seleccionadas uniformemente alrededor de un punto base. Todas las distancias desde el punto base se multiplican por el factor de escala — un factor de `2` duplica todas las dimensiones, `0.5` las reduce a la mitad. El factor siempre se introduce escribiéndolo; no hay escala por clic.
+El comando `Escalar` redimensiona las entidades seleccionadas uniformemente alrededor de un punto base. Todas las distancias desde el punto base se multiplican por el factor de escala — un factor de `2` duplica todas las dimensiones, `0.5` las reduce a la mitad. Puedes escribir el factor o fijarlo con el cursor.
 
 ## Dos formas de empezar
 
@@ -17,14 +17,14 @@ El comando `Escalar` redimensiona las entidades seleccionadas uniformemente alre
 1. Selecciona una o más entidades en el lienzo.
 2. Escribe `Escalar` en el terminal o haz clic en el botón de la barra de herramientas **Scale**.
 3. **Haz clic en el punto base** — el punto fijo que no se mueve durante el escalado. O escribe `X,Y` y pulsa **Enter** para una coordenada exacta.
-4. **Escribe el factor de escala** y pulsa **Enter**.
+4. **Mueve el cursor y haz clic** para fijar el factor, o **escríbelo** y pulsa **Enter**.
 
 **Activar y luego seleccionar** — inicia el comando sin nada seleccionado:
 
 1. Escribe `Escalar` o haz clic en el botón de la barra de herramientas.
 2. **Selecciona objetos** — haz clic para alternar, o arrastra para seleccionar por área.
 3. Pulsa **Enter** o **Space** para confirmar la selección.
-4. **Haz clic en el punto base** (entrada de coordenadas disponible) y luego escribe el factor.
+4. **Haz clic en el punto base** (entrada de coordenadas disponible) y luego arrastra o escribe el factor.
 
 ```
   Base ●                Base ●
@@ -39,28 +39,33 @@ Después de colocar el punto base, el terminal muestra `enter scale factor:` y e
 | Tecla | Acción |
 |-------|--------|
 | `0`–`9`, `.` | Añadir dígito al factor |
-| `-` | Factor negativo (solo como primer carácter — invierte y luego escala) |
 | `Backspace` | Borrar el último carácter escrito |
-| `Enter` | Aplicar la escala al factor escrito |
+| `C` | Activar o desactivar Copia |
+| `Enter` / `Space` | Aplicar la escala al factor escrito |
 
-El factor debe ser distinto de cero. Valores habituales:
+El factor debe ser un número positivo; el signo menos se ignora. Valores habituales:
 
 | Factor | Efecto |
 |--------|--------|
 | `2` | Duplica todas las dimensiones |
 | `0.5` | Reduce todas las dimensiones a la mitad |
 | `1.5` | Aumenta un 50% |
-| `-1` | Refleja respecto al punto base (equivale a una rotación de 180°) |
 
-No hay vista previa en vivo mientras se escribe — el resultado escalado aparece solo después de pulsar **Enter**.
+La selección se previsualiza con su nuevo tamaño mientras mueves el cursor o escribes. Al arrastrar, el factor es 1 cuando el cursor está a una distancia del punto base igual a la mitad del lado más largo de la selección y 2 al doble de esa distancia, y la solicitud lo muestra.
+
+## Opción Copia
+
+En la solicitud del factor, escribe `C` para pasar de `[Copia=desactivado]` a `[Copia=activado]`: los objetos escalados se añaden como copias y los originales quedan como están. Cada Escalar empieza con Copia desactivada.
 
 ## Referencia de teclado
 
 | Tecla | Acción |
 |-------|--------|
 | `Enter` / `Space` | Confirmar selección |
-| `0`–`9`, `.`, `-` | Comenzar entrada de coordenada X (fase de punto base), o factor de escala (fase de factor) |
+| `0`–`9`, `.`, `-` | Comenzar entrada de coordenada X (fase de punto base) |
+| `0`–`9`, `.` | Escribir el factor de escala (fase de factor) |
 | `,` | Fijar X y pasar a entrada Y (fase de punto base) |
+| `C` | Activar o desactivar Copia (fase de factor) |
 | `Backspace` | Borrar el último carácter escrito |
 | `Enter` | Confirmar coordenada o aplicar escala |
 | `Escape` | Cancelar y reiniciar |

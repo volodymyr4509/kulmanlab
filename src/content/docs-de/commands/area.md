@@ -39,7 +39,7 @@ Der `Fläche`-Befehl misst die eingeschlossene Fläche und den Umfang eines Poly
 
 ## Winkelsperre und exakte Distanz
 
-Nachdem der erste Eckpunkt platziert wurde, rastet die Bewegung in Richtung eines der eingestellten Winkelraster-Schritte (10°, 15°, 20°, 30°, 45° oder 90°, über das Dropdown in der Symbolleiste einstellbar) auf diese Richtung ein:
+Nachdem der erste Eckpunkt platziert wurde, rastet die Bewegung in Richtung eines der eingestellten Winkelraster-Schritte (der **ANGL**-Schritt: 10°, 20°, 30°, 45°, 90° oder ein eigener Winkel; er kann auch ausgeschaltet sein) auf diese Richtung ein:
 
 - Die Kantenvorschau rastet auf die gesperrte Richtung ein, und am Ankerpunkt wird eine Winkelraster-Anzeige eingeblendet.
 - Geben Sie eine Länge ein und drücken Sie **Enter**, um den nächsten Eckpunkt in genau diesem Abstand entlang der gesperrten Richtung zu platzieren.
@@ -66,7 +66,7 @@ Nachdem der erste Eckpunkt platziert wurde, rastet die Bewegung in Richtung eine
 | Anzahl der Klicks | 3 oder mehr, mit Enter geschlossen | 2 | 3 |
 | Ergebnisformat | `12.3456  Perimeter: 45.6789` | `12.3456` (Einheiten) | `45.0000°` |
 | Zeichenflächenvorschau | Gefülltes Polygon mit gestrichelter Schließkante | Linie vom ersten Punkt zum Mauszeiger | Zwei Linien vom Scheitelpunkt zum Mauszeiger |
-| Nach dem Ergebnis | Mit beliebiger Eingabe ausblenden, dann endet der Befehl | Klick verkettet eine neue Messung | Klick verkettet eine neue Messung |
+| Nach dem Ergebnis | Beliebige Eingabe beendet den Befehl | Beliebige Eingabe beendet den Befehl | Beliebige Eingabe beendet den Befehl |
 | Geeignet für | Eingeschlossene Bereiche, Raum- oder Plattenfläche | Länge einer Lücke oder eines Segments | Öffnungswinkel zwischen zwei Merkmalen |
 
 ## Koordinateneingabe
@@ -86,12 +86,12 @@ Anstatt zu klicken, eine genaue Position für jeden Eckpunkt eingeben:
 | `,` | X sperren und zu Y-Eingabe wechseln |
 | `Backspace` | Zuletzt eingegebenes Zeichen löschen |
 | `Enter` / `Space` | Eingegebene Koordinate oder Länge bestätigen (nur Enter); schließt bei 3+ Eckpunkten ohne ausstehende Eingabe das Polygon |
-| `Escape` | Während der Eckpunktauswahl: platzierte Punkte verwerfen und beim ersten Punkt neu beginnen; nach Anzeige des Ergebnisses: ausblenden und Befehl beenden |
+| `Escape` | Den Befehl beenden; bisher platzierte Eckpunkte werden verworfen |
 
 ## Hinweise
 
 - Die Fläche wird mit der [Gauß'schen Trapezformel](https://de.wikipedia.org/wiki/Gau%C3%9Fsche_Trapezformel) berechnet und immer als positiver Wert ausgegeben, unabhängig von der Klickreihenfolge.
 - Selbstüberschneidende Polygone (sich kreuzende Kanten) liefern weiterhin ein numerisches Ergebnis, das aber möglicherweise nicht der visuell eingeschlossenen Region entspricht — für ein aussagekräftiges Ergebnis Kanten nicht kreuzen lassen.
 - Ergebnisse werden **nur im Terminal und als vorübergehende Hervorhebung auf der Zeichenfläche** angezeigt — der Zeichnung wird kein dauerhaftes Element hinzugefügt.
-- Anders als Distance und Angle verkettet sich Area **nicht** automatisch zu einer neuen Messung — nach dem Ausblenden des Ergebnisses `Fläche` erneut aufrufen, um ein weiteres Polygon zu messen.
+- Wie Distance und Angle beginnt Area nicht von selbst eine neue Messung — `Fläche` erneut aufrufen, um ein weiteres Polygon zu messen.
 - Die Genauigkeit beträgt immer 4 Dezimalstellen für Fläche und Umfang, in denselben Einheiten wie die Zeichnungskoordinaten (keine Einheitenumrechnung).

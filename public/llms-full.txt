@@ -3921,7 +3921,7 @@ The moved entities remain selected at their new position. This means you can imm
 |---|------|------|
 | Original position | Vacated — entities are no longer there | Kept — originals stay in place |
 | Result count | Same number of entities | One additional set per operation |
-| Selection after | Moved entities selected at new position | Copied entities selected at new position |
+| Selection after | Moved entities selected at new position | Nothing selected once the command finishes |
 | Best for | Repositioning geometry | Duplicating geometry |
 
 ## Supported entities
@@ -4034,7 +4034,7 @@ A spline's offset is drawn as a new smooth spline through points at the set dist
 4. **Move the cursor** to the side where the copy should appear — a live preview follows.
 5. **Click** to place the offset copy.
 
-After each placement the command returns to step 3 at the **same distance**, ready for the next offset. Press **Enter** or **Space** while waiting to pick the next entity to finish the command, or **Escape** to reset back to the distance-entry step.
+After each placement the command returns to step 3 at the **same distance**, ready for the next offset. Press **Enter** or **Space** while waiting to pick the next entity to finish the command, or **Escape** to cancel it.
 
 ```
   Distance: 10
@@ -4052,6 +4052,7 @@ After each placement the command returns to step 3 at the **same distance**, rea
 | **Arc** | Concentric arc at a new radius; same angular span preserved |
 | **Ellipse** | Both semi-axes increased or decreased by the same distance |
 | **Polyline** | Each segment offset independently; adjacent offset segments are mitered at corners |
+| **Spline** | A curve running parallel to the original at the offset distance |
 
 For **Circle**, **Arc**, and **Ellipse**: if the inward offset would reduce any radius or semi-axis to zero or below, the offset is not applied.
 
@@ -4068,14 +4069,14 @@ For **Circle**, **Arc**, and **Ellipse**: if the inward offset would reduce any 
 
 ## Workflow note
 
-The distance stays set until you press **Escape**. This makes it efficient to offset many entities at the same spacing — type the distance once, then click and pick side for each entity in turn.
+The distance stays set while the command runs, and is offered again the next time you start it. This makes it efficient to offset many entities at the same spacing — type the distance once, then click and pick side for each entity in turn.
 
 ## Offset vs Copy
 
 | | Offset | Copy |
 |---|--------|------|
 | Displacement | Perpendicular to the entity's geometry | Arbitrary vector (base → destination) |
-| Supported entities | Line, Circle, Arc, Ellipse, Polyline | All entity types |
+| Supported entities | Line, Circle, Arc, Ellipse, Polyline, Spline | All entity types |
 | Distance input | Typed before selecting the entity | Typed or clicked after selecting |
 | Best for | Parallel lines, concentric circles, inset/outset paths | Placing duplicates at arbitrary positions |
 
@@ -6188,8 +6189,8 @@ Welcome to the **KulmanLab CAD** command reference. [KulmanLab CAD](https://kulm
 | [Polyline](https://kulmanlab.com/docs/commands/polyline/) | Draw a multi-segment open path |
 | [Rectangle](https://kulmanlab.com/docs/commands/rectangle/) | Draw an axis-aligned rectangle |
 | [Polygon](https://kulmanlab.com/docs/commands/polygon/) | Draw a regular polygon from its center or an edge |
-| [Circle](https://kulmanlab.com/docs/commands/circle/) | Draw a circle by center and radius |
-| [Arc](https://kulmanlab.com/docs/commands/arc/) | Draw an arc through three points |
+| [Circle](https://kulmanlab.com/docs/commands/circle/) | Draw a circle from its center and radius or diameter, or through two or three points |
+| [Arc](https://kulmanlab.com/docs/commands/arc/) | Draw an arc through three points, or from its start, center, end, angle, length, direction or radius |
 | [Ellipse](https://kulmanlab.com/docs/commands/ellipse/) | Draw an ellipse by center and two axes |
 | [Hatch](https://kulmanlab.com/docs/commands/hatch/) | Fill the region enclosing a picked point with a pattern |
 | [Text](https://kulmanlab.com/docs/commands/text/) | Place a text label on the canvas |
@@ -6307,13 +6308,13 @@ Welcome to the **KulmanLab CAD** command reference. [KulmanLab CAD](https://kulm
 
 ## Recovery
 
-If the app crashes on every startup (for example, after working with extremely large coordinates), you can clear all locally stored data by appending `?reset` to the URL:
+If the app crashes on every startup (for example, after working with extremely large coordinates), you can clear all locally stored data by appending `?resetKulmanLocalStorage` to the URL:
 
 ```
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-This deletes everything from the browser's local database and starts a fresh blank drawing. The `?reset` parameter removes itself from the URL automatically. Use this as a last resort when [WipeStorage](https://kulmanlab.com/docs/commands/wipestorage/) is unreachable because the app won't load at all.
+This deletes everything from the browser's local database and starts a fresh blank drawing. The `?resetKulmanLocalStorage` parameter removes itself from the URL automatically. Use this as a last resort when [WipeStorage](https://kulmanlab.com/docs/commands/wipestorage/) is unreachable because the app won't load at all.
 
 ## How commands work
 

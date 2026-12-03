@@ -16,7 +16,7 @@ El comando `AñadirBrazoDirectriz` añade un nuevo brazo de punta de flecha a un
 2. **Haz clic en una multireferencia existente** para seleccionarla.
 3. **Haz clic en la nueva punta de flecha**, o escribe `X,Y` y presiona **Enter** para una coordenada exacta. Una línea de vista previa se muestra desde el cursor hasta el quiebre de la referencia.
 
-El brazo se coloca y el comando permanece activo — puedes hacer clic de inmediato en otra referencia para añadir más brazos. Presiona **Enter**, **Space** o **Escape** para terminar.
+El brazo se coloca y el comando sigue en la misma referencia, así que cada nueva selección le añade otro brazo. Presiona **Enter** o **Space** para terminar una vez añadido al menos un brazo, o **Escape** en cualquier momento. Para trabajar con otra referencia, ejecuta el comando de nuevo.
 
 ```
   Antes:                         Después:

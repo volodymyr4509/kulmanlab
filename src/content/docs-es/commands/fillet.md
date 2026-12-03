@@ -1,6 +1,6 @@
 ---
 title: Comando Fillet — Redondear una Esquina con un Arco Tangente
-description: El comando Fillet redondea una esquina entre dos segmentos Line, Arc o Polyline con un arco tangente de un radio especificado. Redondear la propia esquina de una polilínea inserta el arco directamente en ella; redondear a través de una polilínea abierta fusiona ambos lados en una nueva polilínea.
+description: El comando Fillet redondea una esquina entre dos segmentos Line, Arc, Circle o Polyline con un arco tangente de un radio especificado. Redondear la propia esquina de una polilínea inserta el arco directamente en ella; redondear a través de una polilínea abierta fusiona ambos lados en una nueva polilínea.
 keywords: [comando fillet CAD, redondear esquina CAD, arco de filete, arco tangente, filete de polilínea, filete de arco, kulmanlab]
 group: edit
 order: 11
@@ -8,15 +8,15 @@ order: 11
 
 # Fillet
 
-El comando `Empalme` redondea una esquina entre dos segmentos [Line](../line/), [Arc](../arc/) o [Polyline](../polyline/) insertando un arco tangente de un radio dado, recortando (o fusionando) las entidades elegidas hasta ese punto.
+El comando `Redondeo` redondea una esquina entre dos segmentos [Line](../line/), [Arc](../arc/), [Circle](../circle/) o [Polyline](../polyline/) insertando un arco tangente de un radio dado, recortando (o fusionando) las entidades elegidas hasta ese punto.
 
-Fillet funciona con entidades **Line, Arc y Polyline** — incluyendo los segmentos rectos o de arco de una polilínea.
+Fillet funciona con entidades **Line, Arc, Circle y Polyline** — incluyendo los segmentos rectos o de arco de una polilínea.
 
 ## Usar fillet
 
-1. Escribe `Empalme` en el terminal o haz clic en el botón **Fillet** de la barra de herramientas.
+1. Escribe `Redondeo` en el terminal o haz clic en el botón **Fillet** de la barra de herramientas.
 2. **Escribe el radio del filete** y presiona **Enter**.
-3. **Haz clic en la primera línea, arco o segmento de polilínea** — la parte donde haces clic determina qué lado de cualquier intersección se mantiene.
+3. **Haz clic en la primera línea, arco, círculo o segmento de polilínea** — la parte donde haces clic determina qué lado de cualquier intersección se mantiene.
 4. **Pasa el cursor sobre la segunda entidad** — una vista previa de arco discontinuo muestra el filete resultante. Mueve el cursor hacia el lado que quieres mantener.
 5. **Haz clic** para aplicar.
 
@@ -34,6 +34,12 @@ Cuando dos entidades se cruzan, el filete se aplica en la esquina definida por l
 
 - Haz clic cerca de un extremo de la primera entidad para seleccionar esa mitad.
 - Mueve el cursor hacia la mitad deseada de la segunda entidad — la vista previa discontinua se actualiza en vivo.
+
+## Círculos y radio 0
+
+- Un **círculo** nunca se recorta: queda entero, la otra pieza se recorta hasta él y el filete es un arco aparte. Entre dos círculos solo se añade el arco.
+- Un radio de **0** no añade ningún arco: las dos piezas se recortan o extienden hasta encontrarse en una esquina viva. Dos círculos no tienen nada que recortar, así que se rechazan.
+- Entre una línea y un arco, o entre dos arcos, se conserva el lado de la esquina en el que hiciste clic.
 
 ## Qué crea el comando
 
@@ -65,7 +71,8 @@ Si los dos segmentos elegidos ya se encuentran tangencialmente en un vértice co
 | Line | Sí |
 | Arc | Sí |
 | Polyline (segmento recto o de arco) | Sí |
-| Circle, Ellipse | No |
+| Circle | Sí — se deja entero |
+| Ellipse | No |
 | Text, Spline, Dimension, Leader | No |
 
 ## Fillet vs Chamfer

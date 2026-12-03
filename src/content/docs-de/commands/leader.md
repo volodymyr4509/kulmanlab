@@ -8,7 +8,7 @@ order: 1
 
 # Leader
 
-Der Befehl `Führungslinie` zeichnet eine Mehrfachführungslinien-Anmerkung in vier Schritten: eine Pfeilspitze, die ein Merkmal berührt, eine Führungslinie, die sich an einem Knickpunkt biegt, einen Textanker und eine getippte Beschriftung. Von allen Anmerkungsbefehlen ist Leader der einzige mit einer interaktiven Texteingabephase mit blinkender Cursor-Vorschau.
+Der Befehl `Führungslinie` zeichnet eine Mehrfachführungslinien-Anmerkung in vier Schritten: eine Pfeilspitze, die ein Merkmal berührt, eine Führungslinie, die sich an einem Knickpunkt biegt, einen Textanker und eine getippte Beschriftung. Die Beschriftung wird im Texteditor eingegeben.
 
 ## Aufbau einer Mehrfachführungslinie
 
@@ -29,9 +29,9 @@ Der Befehl `Führungslinie` zeichnet eine Mehrfachführungslinien-Anmerkung in v
 
 1. Geben Sie `Führungslinie` im Terminal ein oder klicken Sie auf die Schaltfläche **Leader** in der Symbolleiste.
 2. **Klicken Sie auf die Pfeilspitze** oder geben Sie `X,Y` ein und drücken Sie **Enter** für eine genaue Koordinate.
-3. **Klicken Sie auf den Knickpunkt** — den Bogen in der Führungslinie. Der Winkel rastet in 45°-Schritten ein; geben Sie eine Länge ein und drücken Sie **Enter** für präzise Platzierung. Oder geben Sie `X,Y` für eine absolute Koordinate ein.
+3. **Klicken Sie auf den Knickpunkt** — den Bogen in der Führungslinie. Die Winkelsperre gilt (der mit **ANGL** eingestellte Schritt, standardmäßig 45°); geben Sie eine Länge ein und drücken Sie **Enter** für präzise Platzierung. Oder geben Sie `X,Y` für eine absolute Koordinate ein.
 4. **Klicken Sie auf die Textposition** — wo die Beschriftung verankert wird. Dieselben Optionen gelten: klicken, Winkelsperre + Länge oder `X,Y`.
-5. **Geben Sie den Beschriftungstext ein** — die Vorschau auf der Zeichenfläche aktualisiert sich live mit einem blinkenden Cursor. Drücken Sie **Enter** zum Platzieren.
+5. **Geben Sie die Beschriftung** im Texteditor ein, der sich an der Textposition öffnet. Drücken Sie **Escape**, um sie zu übernehmen und den Editor zu schließen.
 
 ## Koordinateneingabe (alle Punktphasen)
 
@@ -44,7 +44,7 @@ Bei jedem Punktauswahlschritt (Spitze, Knick, Textposition) können Sie anstelle
 
 ## Winkelsperre (Schritte 3 und 4)
 
-Nach jedem platzierten Punkt rastet der Befehl auf 45°-Achsen ein, wenn der Cursor weit genug entfernt ist. Während die Sperre aktiv ist:
+Nach jedem platzierten Punkt rastet der Befehl auf den Winkelraster-Schritt (standardmäßig 45°) ein, wenn der Cursor weit genug entfernt ist. Während die Sperre aktiv ist:
 - Die Vorschau rastet auf die Achse ein.
 - Geben Sie eine Länge ein und drücken Sie **Enter**, um den nächsten Punkt in genau diesem Abstand zu platzieren.
 
@@ -52,15 +52,7 @@ Winkelsperre und Koordinateneingabe schließen sich gegenseitig aus — sobald S
 
 ## Textbeschriftung bearbeiten
 
-Während Sie die Beschriftung in Schritt 5 eingeben, können Sie den Text navigieren und bearbeiten, bevor Sie ihn platzieren:
-
-| Taste | Aktion |
-|-------|--------|
-| Beliebiges druckbares Zeichen | An der Cursorposition einfügen |
-| `←` / `→` | Cursor nach links oder rechts bewegen |
-| `Backspace` | Zeichen links vom Cursor löschen |
-| `Delete` | Zeichen rechts vom Cursor löschen |
-| `Enter` | Führungslinie platzieren |
+Die Beschriftung wird im selben [Texteditor](../../interface/text-editor/) eingegeben, den auch [Text](../text/) verwendet, im **rich** mode: **Enter** fügt einen Zeilenumbruch ein, und **Escape** übernimmt die Beschriftung und schließt den Editor.
 
 ## Automatische Textausrichtung
 
@@ -85,19 +77,11 @@ Keine manuelle Anpassung nötig — bewegen Sie den Cursor auf die Seite, auf de
 | `Backspace` | Letztes getipptes Zeichen löschen |
 | `Enter` | Getippte Koordinate oder Entfernung bestätigen |
 
-**Texteingabephase**
+Während der Texteditor geöffnet ist, gelten seine eigenen Tasten — siehe [Texteditor](../../interface/text-editor/).
 
 | Taste | Aktion |
 |-------|--------|
-| Druckbares Zeichen | An Cursorposition einfügen |
-| `←` / `→` | Cursor bewegen |
-| `Backspace` | Links löschen |
-| `Delete` | Rechts löschen |
-| `Enter` | Führungslinie platzieren |
-
-| Taste | Aktion |
-|-------|--------|
-| `Escape` | Abbrechen und auf Schritt 2 zurücksetzen |
+| `Escape` | Den Befehl abbrechen (Punktphasen) oder die Beschriftung übernehmen (Texteditor) |
 
 ## Eine vorhandene Führungslinie bearbeiten
 

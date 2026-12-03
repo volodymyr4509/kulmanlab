@@ -16,7 +16,7 @@ O comando `AdicionarBraçoChamada` adiciona um novo braço com ponta de seta a u
 2. **Clique em um multileader existente** para selecioná-lo.
 3. **Clique na nova ponta da seta**, ou digite `X,Y` e pressione **Enter** para uma coordenada exata. Uma linha de prévia é exibida do cursor ao dogleg do leader.
 
-O braço é posicionado e o comando permanece ativo — você pode imediatamente clicar em outro leader para adicionar mais braços. Pressione **Enter**, **Espaço** ou **Escape** para terminar.
+O braço é posicionado e o comando permanece na mesma chamada, então cada novo ponto acrescenta outro braço a ela. Pressione **Enter** ou **Espaço** para terminar depois de adicionar pelo menos um braço, ou **Escape** a qualquer momento. Para trabalhar em outra chamada, execute o comando novamente.
 
 ```
   Antes:                         Depois:

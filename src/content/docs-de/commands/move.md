@@ -46,7 +46,7 @@ Beim Basispunkt- oder Zielschritt geben Sie eine genaue Position anstelle eines 
 
 ## Winkelsperre und genaue Entfernung
 
-Nachdem der Basispunkt gesetzt ist, überwacht der Befehl eine 45°-Einrastachse (0°, 45°, 90°, 135°, …). Die Richtung **sperrt** wenn der Cursor weit genug vom Basispunkt entfernt und innerhalb einer Griffbreite der Achse ist. Bei aktiver Sperre:
+Nachdem der Basispunkt gesetzt ist, überwacht der Befehl den mit **ANGL** eingestellten Winkelraster-Schritt (standardmäßig 45°). Die Richtung **sperrt** wenn der Cursor weit genug vom Basispunkt entfernt und innerhalb einer Griffbreite der Achse ist. Bei aktiver Sperre:
 
 - Die Geistervorschau rastet auf die Achse ein.
 - Geben Sie eine Entfernung ein und drücken Sie **Enter**, um genau so weit entlang der gesperrten Richtung zu verschieben.
@@ -98,7 +98,7 @@ Die verschobenen Entitäten bleiben an ihrer neuen Position ausgewählt. Das bed
 |---|------|------|
 | Ursprüngliche Position | Aufgegeben — Entitäten sind nicht mehr dort | Behalten — Originale bleiben an Ort und Stelle |
 | Anzahl der Ergebnisse | Gleiche Anzahl an Entitäten | Ein zusätzlicher Satz pro Operation |
-| Auswahl danach | Verschobene Entitäten an neuer Position ausgewählt | Kopierte Entitäten an neuer Position ausgewählt |
+| Auswahl danach | Verschobene Entitäten an neuer Position ausgewählt | Nach Befehlsende ist nichts ausgewählt |
 | Am besten für | Geometrie neupositionieren | Geometrie duplizieren |
 
 ## Unterstützte Entitäten

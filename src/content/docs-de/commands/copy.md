@@ -1,6 +1,6 @@
 ---
 title: Copy-Befehl — Elemente an einer neuen Position duplizieren
-description: Der Copy-Befehl erstellt verschobene Duplikate ausgewählter Elemente, während die Originale an ihrer Position verbleiben. Unterstützt Vorauswahl, Winkelsperre und genaue Abstandseingabe. Die Kopien werden platziert und der Befehl endet; Originale bleiben unverändert.
+description: Der Copy-Befehl erstellt verschobene Duplikate ausgewählter Elemente, während die Originale an ihrer Position verbleiben. Unterstützt Vorauswahl, Winkelsperre und genaue Abstandseingabe. Der Befehl platziert so lange Kopien, bis Sie ihn beenden; Originale bleiben unverändert.
 keywords: [CAD-Kopierbefehl, Elemente duplizieren CAD, Objekte kopieren CAD, Geometrie klonen CAD, Winkelsperre kopieren, exakter Abstand kopieren, kulmanlab]
 group: edit
 order: 2
@@ -47,7 +47,7 @@ Beim Basispunkt- oder Ziel-Schritt eine genaue Position eingeben anstatt zu klic
 
 ## Winkelsperre und exakter Abstand
 
-Nachdem der Basispunkt gesetzt wurde, rastet der Befehl an 45°-Achsen (0°, 45°, 90°, 135°, …) ein, wenn der Mauszeiger weit genug entfernt und nahe der Achse ist. Bei Sperre einen Abstand eingeben und **Enter** drücken, um die Kopien genau an diesem Versatz zu platzieren.
+Nachdem der Basispunkt gesetzt wurde, rastet der Befehl am Winkelraster-Schritt (standardmäßig 45°, einstellbar mit **ANGL**) ein, wenn der Mauszeiger weit genug entfernt und nahe der Achse ist. Bei Sperre einen Abstand eingeben und **Enter** drücken, um die Kopien genau an diesem Versatz zu platzieren.
 
 | Taste | Aktion |
 |-------|--------|
@@ -65,6 +65,7 @@ Nachdem der Basispunkt gesetzt wurde, rastet der Befehl an 45°-Achsen (0°, 45�
 | `,` | X sperren und zu Y-Eingabe wechseln |
 | `Backspace` | Zuletzt eingegebenes Zeichen löschen |
 | `Enter` | Koordinate bestätigen oder Kopie beim eingegebenen Abstand anwenden |
+| `Enter` / `Space` (nichts eingegeben) | Nach dem Platzieren der Kopien fertigstellen |
 | `Escape` | Abbrechen und zurücksetzen |
 
 ## Auswahl während des Befehls
@@ -76,9 +77,9 @@ Nachdem der Basispunkt gesetzt wurde, rastet der Befehl an 45°-Achsen (0°, 45�
 | **Nach links ziehen** (Kreuzung) | Fügt Elemente hinzu, die die Rahmengrenze schneiden |
 | **Enter** / **Space** | Bestätigt die Auswahl |
 
-## Nach dem Kopieren
+## Mehrere Kopien platzieren
 
-Die **Originale bleiben ausgewählt** — die neuen Kopien werden der Zeichnung hinzugefügt, aber die Auswahl wird gelöscht und der Befehl endet. Um sofort mit den Kopien zu arbeiten, führen Sie Copy erneut auf der Auswahl aus oder starten Sie einen neuen Befehl.
+Der Befehl bleibt nach einer Kopie aktiv: Jedes weitere Ziel platziert einen weiteren Satz, gemessen vom selben Basispunkt. Drücken Sie **Enter** oder **Space**, um fertigzustellen (wenn nichts eingegeben wird), wodurch auch die Auswahl aufgehoben wird, oder drücken Sie **Escape**.
 
 ## Copy vs Move
 
@@ -86,7 +87,7 @@ Die **Originale bleiben ausgewählt** — die neuen Kopien werden der Zeichnung 
 |---|------|------|
 | Originale | Bleiben an ihrer Position | Werden von der ursprünglichen Position entfernt |
 | Ergebnisanzahl | Erhöht sich um die Anzahl der kopierten Elemente | Unverändert |
-| Nach der Operation | Originale noch ausgewählt | Verschobene Elemente an neuer Position ausgewählt |
+| Nach der Operation | Befehl platziert weitere Kopien, bis er beendet wird | Befehl endet, verschobene Elemente ausgewählt |
 | Geeignet für | Geometrie wiederholen, symmetrische Layouts | Geometrie neu positionieren |
 
 ## Unterstützte Elemente

@@ -25,8 +25,8 @@ Chaque rectangle est une entité `DIMENSION` indépendante. Elles partagent la m
 ## Démarrer une chaîne
 
 1. Tapez `dimcontinue` dans le terminal ou cliquez sur **Dimension Continue** dans la barre d'outils.
-2. **Si une cote vient d'être placée** — la commande la prend automatiquement comme base (aucun clic nécessaire).
-3. **Si aucune cote récente n'existe** — cliquez sur n'importe quelle cote existante pour l'utiliser comme base.
+2. **La base est choisie pour vous** — la dernière cote linéaire ou alignée du dessin, sans aucun clic.
+3. **Ce n'est que si le dessin n'en a aucune** qu'on vous demande de cliquer une cote de base.
 4. **Cliquez sur l'origine suivante de la ligne d'extension** — un aperçu montre la nouvelle cote pendant que vous déplacez le curseur. Ou tapez `X,Y` et appuyez sur **Entrée** pour une coordonnée exacte.
 5. Continuez à cliquer (ou à taper) pour étendre la chaîne. Chaque cote placée devient automatiquement la nouvelle base.
 6. Appuyez sur **Entrée**, **Espace** ou **Échap** pour terminer la chaîne.
@@ -42,7 +42,8 @@ Chaque rectangle est une entité `DIMENSION` indépendante. Elles partagent la m
 | Décalage et extension des lignes d'extension | Oui |
 | Alignement du texte | Oui |
 | Nom du style | Oui |
-| Couleur, Calque | Non hérité — utilise le calque courant |
+| Couleur, type de ligne, épaisseur de ligne | Oui |
+| Calque | Non — utilise le calque courant |
 
 ## Verrouillage de la direction de mesure
 

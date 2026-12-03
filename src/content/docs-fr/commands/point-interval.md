@@ -24,7 +24,7 @@ La commande `PointsParIntervalle` place des [points](../point/) à distance fixe
 - Sur un objet fermé — cercle, polyligne fermée, ellipse complète ou spline fermée — la mesure part du début propre de l’objet, où que vous cliquiez : un cercle depuis l’angle 0 dans le sens antihoraire, une polyligne fermée depuis son premier sommet. Les points s’arrêtent avant le début.
 - Une longueur de 0 ou moins, plus grande que l’objet ou qui donnerait plus de 32767 points est refusée : le terminal en donne la raison et l’efface pour que vous puissiez retaper.
 
-Retour arrière efface le dernier caractère. Échap recommence, pour choisir un autre objet. Entrée ou Espace avant d’avoir choisi un objet termine la commande.
+Retour arrière efface le dernier caractère. Échap annule la commande. Entrée ou Espace avant d’avoir choisi un objet termine la commande.
 
 ---
 

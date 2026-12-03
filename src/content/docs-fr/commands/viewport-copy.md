@@ -32,7 +32,7 @@ Aux étapes du point de base et de la destination, vous pouvez taper une coordon
 
 ## Verrouillage d'angle et distance exacte
 
-Après avoir défini le point de base, la commande s'accroche aux axes à 45° (0°, 45°, 90°, 135°, …) quand le curseur s'aligne. Pendant le verrouillage :
+Après avoir défini le point de base, la commande s'accroche au pas de repérage angulaire (45° par défaut) quand le curseur s'aligne. Pendant le verrouillage :
 
 - L'aperçu s'accroche à l'axe.
 - Tapez une distance et appuyez sur **Entrée** pour placer la copie exactement à ce décalage dans la direction verrouillée.

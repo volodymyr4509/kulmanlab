@@ -31,7 +31,7 @@ L'ellipse est placée après l'étape 4 et la commande se termine.
 
 **Centre (étape 2) :** cliquez ou tapez `X,Y` pour une position exacte.
 
-**Extrémité du premier axe (étape 3) :** cliquez, ou tapez `X,Y` pour une coordonnée exacte. Le verrouillage d'angle se cale également sur des incréments de 45° — pendant le verrouillage, tapez une longueur et appuyez sur **Entrée** pour placer l'extrémité à cette distance exacte.
+**Extrémité du premier axe (étape 3) :** cliquez, ou tapez `X,Y` pour une coordonnée exacte. Le verrouillage d'angle se cale également sur le pas de repérage angulaire (45° par défaut) — pendant le verrouillage, tapez une longueur et appuyez sur **Entrée** pour placer l'extrémité à cette distance exacte.
 
 **Second axe (étape 4) :** la longueur tapée est toujours disponible — aucun verrouillage d'angle requis. La direction est déjà fixée perpendiculairement au premier axe ; taper ne définit que la longueur.
 

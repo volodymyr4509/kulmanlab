@@ -1,6 +1,6 @@
 ---
 title: Distance — Medir la Distancia en Línea Recta Entre Dos Puntos
-description: El comando Distance mide la distancia euclidiana entre dos puntos seleccionados y muestra el resultado con 4 decimales. Haz clic de nuevo después del resultado para encadenar una nueva medición desde el último punto.
+description: El comando Distance mide la distancia euclidiana entre dos puntos seleccionados y muestra el resultado con 4 decimales.
 keywords: [medir distancia CAD, comando distance, medición punto a punto, distancia en línea recta, medición CAD kulmanlab]
 group: measure
 order: 2
@@ -29,13 +29,13 @@ El comando `Distancia` mide la distancia en línea recta (euclidiana) entre dos 
 1. Escribe `Distancia` en el terminal o haz clic en el botón **Distance** de la barra de herramientas.
 2. **Haz clic en el primer punto**, o escribe `X,Y` y presiona **Enter** para una coordenada exacta.
 3. **Haz clic en el segundo punto** — la distancia medida aparece en el terminal. La entrada de coordenadas también funciona aquí.
-4. **Haz clic de nuevo** (opcional) para iniciar una nueva medición. El comando permanece activo.
+4. **Haz clic en cualquier lugar o presiona cualquier tecla** para descartar el resultado y finalizar el comando.
 
-Presiona `Escape` en cualquier momento para volver al paso 2.
+Presiona `Escape` en cualquier momento para cancelar el comando.
 
-## Encadenar mediciones
+## Después del resultado
 
-Después de mostrar el resultado, hacer clic inmediatamente inicia la siguiente medición — el punto seleccionado se convierte en el nuevo primer punto. Esto permite medir una secuencia de distancias sin reactivar el comando.
+El resultado permanece en la solicitud hasta tu siguiente clic o pulsación de tecla, que finaliza el comando. Para volver a medir, ejecuta `Distancia` de nuevo (**Enter** o **Space** sin nada escrito repite el último comando).
 
 ## Distance vs Angle
 
@@ -64,7 +64,7 @@ En lugar de hacer clic, escribe una posición exacta para cualquiera de los punt
 | `,` | Bloquear X y pasar a la entrada Y |
 | `Backspace` | Eliminar el último carácter escrito |
 | `Enter` | Confirmar coordenada escrita |
-| `Escape` | Cancelar y volver al paso 2 |
+| `Escape` | Cancelar y salir |
 
 ## Notas
 

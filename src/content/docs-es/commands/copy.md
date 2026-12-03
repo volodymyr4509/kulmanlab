@@ -1,6 +1,6 @@
 ---
 title: Comando Copy — Duplicar Entidades en una Nueva Posición
-description: El comando Copy crea duplicados trasladados de las entidades seleccionadas dejando los originales en su lugar. Admite preselección, bloqueo de ángulo y entrada de distancia exacta. Las copias se colocan y el comando termina; los originales permanecen sin cambios.
+description: El comando Copy crea duplicados trasladados de las entidades seleccionadas dejando los originales en su lugar. Admite preselección, bloqueo de ángulo y entrada de distancia exacta. El comando sigue colocando copias hasta que lo finalizas; los originales permanecen sin cambios.
 keywords: [comando copy CAD, duplicar entidades CAD, copiar objetos CAD, clonar geometría CAD, bloqueo de ángulo copy, distancia exacta copy, kulmanlab]
 group: edit
 order: 2
@@ -47,7 +47,7 @@ En el paso de punto base o destino, escribe una posición exacta en lugar de hac
 
 ## Bloqueo de ángulo y distancia exacta
 
-Después de establecer el punto base, el comando se ajusta a ejes de 45° (0°, 45°, 90°, 135°, …) cuando el cursor está lo suficientemente lejos y cerca del eje. Mientras está bloqueado, escribe una distancia y presiona **Enter** para colocar las copias exactamente en ese desplazamiento.
+Después de establecer el punto base, el comando se ajusta al paso de rastreo de ángulo (45° de forma predeterminada, se configura con **ANGL**) cuando el cursor está lo suficientemente lejos y cerca del eje. Mientras está bloqueado, escribe una distancia y presiona **Enter** para colocar las copias exactamente en ese desplazamiento.
 
 | Tecla | Acción |
 |-------|--------|
@@ -65,6 +65,7 @@ Después de establecer el punto base, el comando se ajusta a ejes de 45° (0°, 
 | `,` | Bloquear X y pasar a la entrada Y |
 | `Backspace` | Eliminar el último carácter escrito |
 | `Enter` | Confirmar coordenada o aplicar copia a la distancia escrita |
+| `Enter` / `Space` (sin nada escrito) | Finalizar después de colocar copias |
 | `Escape` | Cancelar y restablecer |
 
 ## Selección durante el comando
@@ -76,9 +77,9 @@ Después de establecer el punto base, el comando se ajusta a ejes de 45° (0°, 
 | **Arrastra a la izquierda** (cruzado) | Agrega entidades que intersectan el límite del recuadro |
 | **Enter** / **Space** | Confirma la selección |
 
-## Después de copiar
+## Colocar varias copias
 
-Los **originales permanecen seleccionados** — las nuevas copias se agregan al dibujo, pero la selección se borra y el comando termina. Para trabajar con las copias inmediatamente, vuelve a ejecutar Copy en la selección o inicia un nuevo comando.
+El comando permanece activo después de una copia: cada nuevo destino coloca otro juego, medido desde el mismo punto base. Presiona **Enter** o **Space** para terminar (cuando no se está escribiendo nada), lo que además borra la selección, o presiona **Escape**.
 
 ## Copy vs Move
 
@@ -86,7 +87,7 @@ Los **originales permanecen seleccionados** — las nuevas copias se agregan al 
 |---|------|------|
 | Originales | Permanecen en su lugar | Se eliminan de la posición original |
 | Número de entidades | Aumenta con las entidades copiadas | Sin cambios |
-| Después de la operación | Originales aún seleccionados | Entidades movidas seleccionadas en la nueva posición |
+| Después de la operación | El comando sigue colocando copias hasta que se finaliza | El comando termina, con las entidades movidas seleccionadas |
 | Mejor para | Repetir geometría, composiciones simétricas | Reposicionar geometría |
 
 ## Entidades compatibles

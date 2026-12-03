@@ -1,6 +1,6 @@
 ---
-title: Commande Circle — Tracer des cercles par centre et rayon
-description: La commande Circle place un cercle en cliquant sur un point central puis en cliquant ou saisissant le rayon. Quatre poignées cardinales permettent de redimensionner le rayon par glissement sans relancer la commande. Aller-retour DXF complet en tant qu'entités CIRCLE.
+title: Commande Circle — Centre, diamètre, 2 et 3 points
+description: La commande Circle trace un cercle à partir de son centre et de son rayon ou diamètre, des deux extrémités d'un diamètre, ou par trois points. Les poignées le redimensionnent par glissement, et il fait l'aller-retour DXF en tant qu'entité CIRCLE.
 keywords: [commande circle CAO, tracer cercle CAO, saisie rayon cercle, redimensionner cercle poignée, entité CIRCLE DXF, dimradius cercle, kulmanlab]
 group: shapes
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Circle
 
-La commande `Cercle` trace un cercle défini par un point central et un rayon. Après avoir cliqué sur le centre, vous pouvez définir le rayon soit en cliquant sur un deuxième point du canevas, soit en tapant un nombre exact — les deux options sont disponibles simultanément.
+La commande `Cercle` trace un cercle de l'une de quatre façons ; centre et rayon est celle de départ. Après avoir cliqué sur le centre, vous pouvez définir le rayon soit en cliquant sur un deuxième point du canevas, soit en tapant un nombre exact — les deux options sont disponibles simultanément.
 
 ## Tracer un cercle
 
@@ -48,12 +48,25 @@ Après avoir placé le centre, taper immédiatement accumule une valeur de rayon
 | `Retour arrière` | Supprimer le dernier caractère saisi |
 | `Entrée` | Placer le cercle au rayon saisi |
 
+## Autres façons de tracer un cercle
+
+| Façon | Comment | Puis cliquez |
+|---|---|---|
+| Centre, rayon | par défaut | centre, puis rayon |
+| Centre, diamètre | appuyez sur `D` à l'invite du rayon | centre, puis diamètre |
+| 2 points | tapez `2P` à la première invite | les deux extrémités d'un diamètre |
+| 3 points | tapez `3P` à la première invite | trois points du cercle |
+
+Vous pouvez aussi choisir la façon avec la flèche du bouton **Circle**, ou par un appui prolongé sur le bouton. La commande démarre de la façon dont le dernier cercle a été tracé, jusqu'au rechargement de la page. Trois points alignés ne font pas de cercle : vous pouvez alors choisir à nouveau le troisième. Les lettres des options suivent la langue de l'interface.
+
 ## Référence clavier
 
 | Touche | Action |
 |--------|--------|
 | `0`–`9`, `.`, `-` | Démarrer la saisie de coordonnée X (phase centre), ou chiffre de rayon (phase rayon) |
 | `,` | Verrouiller X et passer à la saisie Y (phase centre) |
+| `2P`, `3P` | Passer au tracé par 2 ou 3 points (première invite) |
+| `D` | Donner un diamètre au lieu d'un rayon (invite du rayon) |
 | `Retour arrière` | Supprimer le dernier caractère saisi |
 | `Entrée` | Confirmer la coordonnée ou le rayon saisi |
 | `Échap` | Annuler et réinitialiser |
@@ -116,8 +129,8 @@ Les quatre poignées cardinales se comportent de manière identique — le nouve
 | | Circle | Arc |
 |---|--------|-----|
 | Étendue | 360° complet | Partiel — défini par angle de début et de fin |
-| Comment tracer | Centre + rayon | Trois points sur la courbe |
-| Saisie | Valeur du rayon | Aucune — clic uniquement |
+| Comment tracer | Centre + rayon | Trois points sur la courbe, ou [d'autres façons](../arc/) |
+| Saisie | Rayon ou diamètre | Angle, longueur de corde, rayon ou direction, selon la façon |
 | Poignée de redimensionnement | 4 points cardinaux | Points de début et de fin (angle + rayon) |
 | Cotation | Rayon : [Dim Radius](../dim-radius/) · Diamètre : [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
 | Idéal pour | Trous complets, cercles de boulons, éléments ronds | Congés, courbes partielles, chemins arqués |

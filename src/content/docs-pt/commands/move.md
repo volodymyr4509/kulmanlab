@@ -46,7 +46,7 @@ Na etapa do ponto base ou destino, digite uma posição exata em vez de clicar:
 
 ## Travamento de ângulo e distância exata
 
-Após o ponto base ser definido, o comando procura um eixo de encaixe de 45° (0°, 45°, 90°, 135°, …). A direção **trava** quando o cursor está suficientemente longe da base e dentro de uma largura de grip do eixo. Enquanto travado:
+Após o ponto base ser definido, o comando observa o passo de rastreamento de ângulo definido em **ANGL** (45° por padrão). A direção **trava** quando o cursor está suficientemente longe da base e dentro de uma largura de grip do eixo. Enquanto travado:
 
 - A prévia fantasma encaixa no eixo.
 - Digite uma distância e pressione **Enter** para mover exatamente essa distância na direção travada.
@@ -98,7 +98,7 @@ As entidades movidas permanecem selecionadas na nova posição. Isso significa q
 |---|------|--------|
 | Posição original | Esvaziada — as entidades não estão mais lá | Mantida — os originais permanecem no lugar |
 | Contagem de resultado | Mesmo número de entidades | Um conjunto adicional por operação |
-| Seleção após | Entidades movidas selecionadas na nova posição | Entidades copiadas selecionadas na nova posição |
+| Seleção após | Entidades movidas selecionadas na nova posição | Nada selecionado após o fim do comando |
 | Ideal para | Reposicionar geometria | Duplicar geometria |
 
 ## Entidades suportadas

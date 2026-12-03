@@ -55,8 +55,8 @@ Depois de D1 ser colocado, pressione **Enter** ou **Espaço** em vez de clicar n
 Assim que S2 e D1 estiverem ambos colocados:
 
 - **Ângulo de rotação** — a diferença entre a direção de destino (`D1 → D2`) e a direção de origem (`S1 → S2`).
-- **Pedido de escala** — aparece `scale objects to alignment points? [Yes/No] <N>`, com **No** como predefinição:
-  - Pressione **Y** para também escalar a seleção uniformemente em torno de D1, de modo que a distância `S1–S2` se torne a distância `D1–D2`.
+- **Pedido de escala** — aparece `Escalar os objetos para os pontos de alinhamento? [Sim/Não] <N>`, com **No** como predefinição:
+  - Pressione **S** para também escalar a seleção uniformemente em torno de D1, de modo que a distância `S1–S2` se torne a distância `D1–D2`.
   - Pressione **N** ou **Enter** para manter o tamanho original — apenas translação e rotação são aplicadas.
 
 Pressionar uma tecla no pedido de escala aplica o alinhamento imediatamente — não há um passo de confirmação separado depois de escolher Sim ou Não.
@@ -67,9 +67,9 @@ Pressionar uma tecla no pedido de escala aplica o alinhamento imediatamente — 
 |-------|------|
 | `Enter` / `Espaço` | Confirma a seleção e avança para a fase S1 |
 | `Enter` / `Espaço` (no passo S2) | Salta a rotação — aplica um alinhamento apenas de translação usando S1 e D1 |
-| `Y` | Aplica o alinhamento com escala |
+| `S` | Aplica o alinhamento com escala |
 | `N` / `Enter` (no pedido de escala) | Aplica o alinhamento sem escala |
-| `Escape` | Ao colocar pontos: descarta os pontos e volta à fase de seleção; sem nada selecionado: cancela o comando |
+| `Escape` | Cancela o comando |
 
 ## Seleção durante o comando
 

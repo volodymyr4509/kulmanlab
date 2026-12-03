@@ -31,6 +31,8 @@ Chamfer funktioniert mit **Line- und Polyline**-Elementen.
                 │
 ```
 
+Beide Abstände werden gespeichert: Beim nächsten Mal ist jede Abfrage mit dem letzten Wert vorbelegt — drücken Sie **Enter**, um ihn zu übernehmen, oder geben Sie einen neuen ein.
+
 ## Seitenauswahl
 
 Wenn sich zwei Linien kreuzen, wird die Fase an der durch die Klickpositionen definierten Ecke angewendet — der Teil jedes Elements auf **der Seite des Mauszeigers** wird behalten.

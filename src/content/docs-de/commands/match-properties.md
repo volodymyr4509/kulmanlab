@@ -32,14 +32,14 @@ Klicken Sie auf die Schaltfläche **Match Properties** in der Symbolleiste (Farb
 
 ## Welche Eigenschaften werden kopiert
 
-MatchProperties kopiert Eigenschaften, die zu einer gemeinsamen Basisklasse zwischen Quelle und Ziel gehören. Mindestens teilen **alle Entitätstypen** diese Eigenschaften:
+Was kopiert wird, hängt davon ab, was Quelle und Ziel gemeinsam haben:
 
-| Eigenschaft | Beschreibung |
-|-------------|-------------|
-| **Farbe** | Der Farbindex der Entität (einschließlich „By Layer" / „By Block") |
-| **Layer** | Der Layer, zu dem die Entität gehört |
+| Eigenschaft | Kopiert zwischen |
+|-------------|------------------|
+| **Farbe**, **Layer** | beliebigen zwei Entitäten |
+| **Linienstärke**, **Linientyp**, **Linientypfaktor** | je zwei von: Linien, Polylinien, Kreisen, Bögen, Ellipsen, Splines, Bemaßungen, Führungslinien — sie müssen nicht vom selben Typ sein |
 
-Wenn Quelle und Ziel denselben Entitätstyp haben (z.B. beide Bemaßungen), werden auch zusätzliche typspezifische Eigenschaften kopiert — zum Beispiel Texthöhe, Pfeilspitzengröße, Einstellungen für Hilfslinien.
+Sind Quelle und Ziel von derselben Art (z. B. beide Bemaßungen), werden auch ihre typspezifischen Eigenschaften kopiert — Texthöhe, Pfeilspitzengröße, Einstellungen für Hilfslinien und Ähnliches.
 
 Geometrie (Koordinaten, Radius, Länge usw.) wird nie beeinflusst.
 

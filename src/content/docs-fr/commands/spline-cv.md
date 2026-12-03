@@ -73,9 +73,10 @@ Il n'y a pas de poignée "déplacer toute la spline". Pour translater toute la s
 | [Mirror](../mirror/) | Symétrise tous les SC par rapport à l'axe de symétrie |
 | [Scale](../scale/) | Met à l'échelle tous les SC uniformément depuis le point de base |
 | [Trim](../trim/) | Coupe la spline à ses intersections — chaque morceau est la même courbe sur une portion d'elle-même |
+| [Offset](../offset/) | Crée une spline à une distance fixée de celle-ci |
 | [Delete](../delete/) | Supprime la spline |
 
-Les splines prennent en charge **Trim**, mais pas **Offset** ni **Extend**.
+Les splines prennent en charge **Trim** et **Offset**, mais pas **Extend**.
 
 ## Propriétés
 

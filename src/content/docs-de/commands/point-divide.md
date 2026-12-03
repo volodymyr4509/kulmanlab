@@ -24,7 +24,7 @@ Der Befehl `MitPunktenTeilen` setzt [Punkte](../point/), die ein Objekt in gleic
 - Bei einem geschlossenen Objekt — Kreis, geschlossene Polylinie, ganze Ellipse oder geschlossener Spline — laufen die Punkte ringsum ab seinem Anfang, der ebenfalls einen Punkt bekommt: Ein Kreis beginnt bei Winkel 0, eine geschlossene Polylinie an ihrem ersten Eckpunkt. 5 Abschnitte ergeben 5 Punkte.
 - Eine Zahl außerhalb von 2–32767 wird abgelehnt: Das Terminal nennt den Grund und leert die Eingabe, damit Sie neu tippen können.
 
-Backspace löscht die letzte Ziffer. Escape fängt von vorn an, sodass Sie ein anderes Objekt wählen können. Enter oder Space, bevor ein Objekt gewählt ist, beendet den Befehl.
+Backspace löscht die letzte Ziffer. Escape bricht den Befehl ab. Enter oder Space, bevor ein Objekt gewählt ist, beendet den Befehl.
 
 ---
 

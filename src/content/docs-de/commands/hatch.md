@@ -103,7 +103,7 @@ Eine Zieh-Vorschau zeigt die Randkontur als gestrichelte Umrisslinie statt als d
 
 Hatch-Elemente werden aus `HATCH`-Elementen **importiert**: KulmanLab liest die Randgeometrie zusammen mit Mustername, Skalierung und Winkel (DXF-Gruppencodes 70/41/52) — es liest **nicht** die eigenen Linien-Definitionen des Musters, die inline in die Datei geschrieben werden. Stattdessen wird der Mustername in KulmanLabs eigener Musterbibliothek nachgeschlagen (eingebaute Standards plus alles, was Sie im [Hatch Manager](../hatch-manager/) hochgeladen haben). Ein Name, der nicht in Ihrer Bibliothek ist, fällt auf ANSI31 zurück, sodass die Zeichnung weiterhin schraffiert erscheint, und ein Hinweis wird einmal protokolliert.
 
-Splinebegrenzte Schleifen, die von anderen Anwendungen geschrieben wurden (DXF-Randkantentyp 4), werden noch nicht gelesen.
+Splinebegrenzte Schleifen (DXF-Randkantentyp 4) werden ebenfalls gelesen.
 
 Schraffuren werden als `HATCH`-Elemente nach DXF **exportiert**. Die Randschleifen gehen zusammen mit dem Musternamen (Gruppencode 2), dem Vollflächen-Flag (70) sowie Winkel und Maßstab dieser Schraffur (52/41) hinaus — und anders als beim Import werden auch die aufgelösten Musterlinien inline geschrieben (78, mit 53/43/44/45/46/79/49). Die Asymmetrie ist Absicht: KulmanLab kann einen Namen in der eigenen Bibliothek auflösen, die empfangende Anwendung hat dieses Muster aber vielleicht nicht — also reisen die Linien mit.
 

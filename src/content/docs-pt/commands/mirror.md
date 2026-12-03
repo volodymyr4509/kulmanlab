@@ -1,6 +1,6 @@
 ---
 title: Comando Mirror — Espelhar Entidades em relação a um Eixo
-description: O comando Mirror espelha as entidades selecionadas em relação a uma linha de eixo definida por dois cliques. Os originais são sempre mantidos — Mirror cria novas cópias espelhadas. O eixo de espelhamento pode ter qualquer ângulo e encaixa em incrementos de 45°.
+description: O comando Mirror espelha as entidades selecionadas em relação a um eixo definido por dois cliques. Por padrão, os originais são mantidos e cópias espelhadas são adicionadas. O eixo pode ter qualquer ângulo e trava no passo de rastreamento de ângulo.
 keywords: [CAD comando mirror, espelhar entidades CAD, simetria mirror CAD, inverter objetos CAD, eixo espelho CAD, kulmanlab]
 group: edit
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Mirror
 
-O comando `Espelhar` cria cópias espelhadas das entidades selecionadas refletidas em relação a um eixo de dois pontos. Os originais são **sempre mantidos** — diferentemente de [Move](../move/) ou [Rotate](../rotate/), Mirror nunca modifica as entidades existentes; apenas adiciona novas.
+O comando `Espelhar` reflete as entidades selecionadas em relação a um eixo de dois pontos. Por padrão, mantém os originais e adiciona cópias espelhadas; com **Cópia** desativada, inverte os objetos selecionados no próprio lugar.
 
 ## Duas formas de iniciar
 
@@ -35,11 +35,15 @@ O comando `Espelhar` cria cópias espelhadas das entidades selecionadas refletid
 
 Uma prévia ao vivo das cópias espelhadas segue o cursor enquanto você posiciona o segundo ponto do eixo.
 
+## Opção Cópia
+
+Os dois prompts do eixo mostram `[Cópia=true]`. Digite `C` para alternar: com `false`, os originais são substituídos por suas imagens espelhadas em vez de mantidos. O Mirror começa sempre com Cópia ativada. A letra segue o idioma da interface.
+
 ## Eixo de espelhamento
 
 O eixo é uma linha infinita através dos dois pontos clicados. Pode ter qualquer ângulo:
 
-- Mova o cursor próximo a um **eixo de encaixe de 45°** (0°, 45°, 90°, 135°, …) e o eixo trava nesse ângulo — útil para reflexões horizontais, verticais ou diagonais limpas.
+- Mova o cursor próximo a uma **direção de rastreamento de ângulo** (passos de 45° por padrão) e o eixo trava nesse ângulo — útil para reflexões horizontais, verticais ou diagonais limpas.
 - Clique longe da zona de encaixe para um eixo de ângulo livre.
 
 ## Entrada de coordenadas
@@ -60,6 +64,7 @@ Em qualquer etapa de ponto do eixo, digite uma posição exata em vez de clicar:
 | `,` | Bloqueia X e move para entrada Y |
 | `Backspace` | Exclui o último caractere digitado |
 | `Enter` | Confirma a coordenada digitada |
+| `C` | Ativa ou desativa Cópia (prompts do eixo) |
 | `Escape` | Cancela e reinicia |
 
 ## Seleção durante o comando
@@ -89,6 +94,6 @@ Todos os tipos de entidade são suportados. A geometria é refletida em relaçã
 
 | | Mirror | Copiar |
 |---|--------|--------|
-| Originais | Sempre mantidos | Sempre mantidos |
+| Originais | Mantidos, a menos que Cópia esteja desativada | Sempre mantidos |
 | Posição da nova entidade | Refletida em relação a um eixo | Deslocada por um vetor de deslocamento |
 | Ideal para | Designs simétricos, elementos bilaterais | Geometria repetida em qualquer direção |

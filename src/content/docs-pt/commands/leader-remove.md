@@ -17,7 +17,7 @@ O comando `RemoverBraçoChamada` remove um braço com seta de um multileader exi
 3. **Mova o cursor próximo ao braço** que deseja remover — o braço mais próximo é destacado com um marcador.
 4. **Clique** para remover esse braço.
 
-O braço é removido e o comando permanece ativo — você pode imediatamente clicar em outro leader (ou no mesmo) para remover mais braços. Pressione **Enter**, **Espaço** ou **Escape** para terminar.
+O braço é removido e o comando permanece na mesma chamada, para que você possa remover mais braços dela. Ele termina sozinho quando resta um braço; pressione **Enter**, **Espaço** ou **Escape** para terminar antes. Para trabalhar em outra chamada, execute o comando novamente.
 
 ```
   Antes:                    Depois:
@@ -37,7 +37,7 @@ O comando mede a distância perpendicular do cursor aos segmentos de linha de ca
 | Tecla | Ação |
 |-------|------|
 | `Enter` / `Espaço` | Termina a remoção de braços |
-| `Escape` | Cancela e reinicia |
+| `Escape` | Termina o comando |
 
 ## Notas
 

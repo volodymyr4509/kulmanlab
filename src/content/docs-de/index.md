@@ -18,8 +18,8 @@ Willkommen bei der **KulmanLab CAD** Befehlsreferenz. [KulmanLab CAD](https://ku
 | [Polyline](./commands/polyline/) | Mehrsegmentigen offenen Pfad zeichnen |
 | [Rectangle](./commands/rectangle/) | Achsenparalleles Rechteck zeichnen |
 | [Polygon](./commands/polygon/) | Ein regelmäßiges Vieleck aus Mittelpunkt oder Kante zeichnen |
-| [Circle](./commands/circle/) | Kreis durch Mittelpunkt und Radius zeichnen |
-| [Arc](./commands/arc/) | Bogen durch drei Punkte zeichnen |
+| [Circle](./commands/circle/) | Kreis aus Mittelpunkt und Radius oder Durchmesser oder durch zwei oder drei Punkte zeichnen |
+| [Arc](./commands/arc/) | Bogen durch drei Punkte oder aus Startpunkt, Mittelpunkt, Endpunkt, Winkel, Länge, Richtung oder Radius zeichnen |
 | [Ellipse](./commands/ellipse/) | Ellipse durch Mittelpunkt und zwei Achsen zeichnen |
 | [Hatch](./commands/hatch/) | Den Bereich um einen angeklickten Punkt mit einem Muster füllen |
 | [Text](./commands/text/) | Textbeschriftung auf der Zeichenfläche platzieren |
@@ -44,6 +44,8 @@ Willkommen bei der **KulmanLab CAD** Befehlsreferenz. [KulmanLab CAD](https://ku
 | [Fillet](./commands/fillet/) | Ecke zwischen zwei Linien, Bögen oder Polylinien-Segmenten mit einem Tangentenbogen abrunden |
 | [Chamfer](./commands/chamfer/) | Gerade diagonale Ecke zwischen zwei Linien oder Polylinien schneiden |
 | [Explode](./commands/explode/) | Eine Polylinie in Linien und Bögen zerlegen, oder einen Block in das, was er zeichnet |
+| [Clipboard Copy](./commands/clipboard-copy/) | Auswahl in die Zwischenablage des Systems kopieren |
+| [Clipboard Paste](./commands/clipboard-paste/) | Elemente aus der Zwischenablage des Systems einfügen |
 | [Undo](./commands/undo/) | Letzte Aktion rückgängig machen |
 | [Redo](./commands/redo/) | Zuletzt rückgängig gemachte Aktion wiederherstellen |
 | [Array Grid](./commands/array-grid/) | Elemente in einem rechteckigen Raster aus Zeilen und Spalten wiederholen |
@@ -98,6 +100,7 @@ Willkommen bei der **KulmanLab CAD** Befehlsreferenz. [KulmanLab CAD](https://ku
 | [Zoom In](./commands/zoom-in/) | Ansichtsfenster vergrößern |
 | [Zoom Out](./commands/zoom-out/) | Ansichtsfenster verkleinern |
 | [Fit](./commands/fit/) | Alle Elemente in das Ansichtsfenster einpassen |
+| [Object Snap Settings](./commands/object-snap-settings/) | Alle Einstellungen der Steuerleiste in einem Fenster |
 
 ## Messen
 
@@ -116,6 +119,7 @@ Willkommen bei der **KulmanLab CAD** Befehlsreferenz. [KulmanLab CAD](https://ku
 | [Font Manager](./commands/font-manager/) | Schriftarten durchsuchen, auswählen und eigene TTF-Dateien hochladen |
 | [FontAdd](./commands/font-add/) | Eigene TTF-Schriftart direkt aus dem Terminal hochladen |
 | [Hatch Manager](./commands/hatch-manager/) | Die Hatch-Musterbibliothek durchsuchen und .pat-Dateien hochladen |
+| [HatchAdd](./commands/hatch-add/) | Eine .pat-Musterdatei aus dem Terminal hochladen |
 | [Textstil](./commands/text-style/) | Benannte Textstile für neuen Text erstellen und verwalten |
 | [Führungsstil](./commands/leader-style/) | Benannte Multileader-Stile erstellen und verwalten |
 | [Bemaßungsstil](./commands/dimension-style/) | Benannte Stile für neue Bemaßungen erstellen und verwalten |
@@ -133,13 +137,13 @@ Willkommen bei der **KulmanLab CAD** Befehlsreferenz. [KulmanLab CAD](https://ku
 
 ## Wiederherstellung
 
-Wenn die App bei jedem Start abstürzt (zum Beispiel nach der Arbeit mit extrem großen Koordinaten), können Sie alle lokal gespeicherten Daten löschen, indem Sie `?reset` an die URL anhängen:
+Wenn die App bei jedem Start abstürzt (zum Beispiel nach der Arbeit mit extrem großen Koordinaten), können Sie alle lokal gespeicherten Daten löschen, indem Sie `?resetKulmanLocalStorage` an die URL anhängen:
 
 ```
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Dies löscht alles aus der lokalen Browser-Datenbank und beginnt eine neue leere Zeichnung. Der Parameter `?reset` entfernt sich automatisch aus der URL. Verwenden Sie dies als letztes Mittel, wenn [WipeStorage](./commands/wipestorage/) nicht erreichbar ist, weil die App gar nicht lädt.
+Dies löscht alles aus der lokalen Browser-Datenbank und beginnt eine neue leere Zeichnung. Der Parameter `?resetKulmanLocalStorage` entfernt sich automatisch aus der URL. Verwenden Sie dies als letztes Mittel, wenn [WipeStorage](./commands/wipestorage/) nicht erreichbar ist, weil die App gar nicht lädt.
 
 ## So funktionieren Befehle
 

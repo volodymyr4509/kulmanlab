@@ -17,7 +17,7 @@ Der Befehl `FührungsarmEntfernen` entfernt einen Pfeilspitzen-Arm von einer vor
 3. **Bewegen Sie den Cursor in die Nähe des Arms**, den Sie entfernen möchten — der nächstgelegene Arm wird mit einer Markierung hervorgehoben.
 4. **Klicken**, um diesen Arm zu entfernen.
 
-Der Arm wird entfernt und der Befehl bleibt aktiv — Sie können sofort auf eine andere Führungslinie (oder dieselbe) klicken, um weitere Arme zu entfernen. Drücken Sie **Enter**, **Space** oder **Escape** zum Beenden.
+Der Arm wird entfernt und der Befehl bleibt bei derselben Führungslinie, sodass Sie weitere ihrer Arme entfernen können. Er endet von selbst, wenn nur noch ein Arm übrig ist; drücken Sie **Enter**, **Space** oder **Escape**, um früher zu beenden. Für eine andere Führungslinie rufen Sie den Befehl erneut auf.
 
 ```
   Vorher:                   Nachher:

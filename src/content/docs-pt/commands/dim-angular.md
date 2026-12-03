@@ -41,7 +41,7 @@ Linhas paralelas não podem formar uma cota angular; o comando ignora o segundo 
 
 | Tecla | Ação |
 |-------|------|
-| `Escape` | Cancela e volta ao primeiro pick |
+| `Escape` | Cancela o comando |
 
 ## Detalhes de comportamento
 

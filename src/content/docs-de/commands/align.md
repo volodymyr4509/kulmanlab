@@ -69,7 +69,7 @@ Das Drücken einer Taste bei der Skalierungsabfrage wendet die Ausrichtung sofor
 | `Enter` / `Space` (im S2-Schritt) | Drehung überspringen — reine Verschiebung mit S1 und D1 anwenden |
 | `Y` | Ausrichtung mit Skalierung anwenden |
 | `N` / `Enter` (bei der Skalierungsabfrage) | Ausrichtung ohne Skalierung anwenden |
-| `Escape` | Während der Punktauswahl: verwirft die Punkte und kehrt zur Auswahlphase zurück; ohne Auswahl: bricht den Befehl ab |
+| `Escape` | Den Befehl abbrechen |
 
 ## Auswahl während des Befehls
 

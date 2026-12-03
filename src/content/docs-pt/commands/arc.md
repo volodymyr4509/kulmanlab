@@ -1,6 +1,6 @@
 ---
 title: Arc — Desenhar Arcos de Três Pontos pelo Método da Circunferência
-description: O comando Arc desenha um arco circular através de exatamente três pontos clicados usando geometria de circunferência. Os grips de início e fim permitem arrastar os pontos finais para um novo ângulo e raio após o posicionamento. Compatibilidade DXF completa como entidades ARC.
+description: O comando Arc desenha um arco circular por três pontos, ou de outras nove formas a partir de início, centro, fim, ângulo, comprimento, direção ou raio. Os grips de início e fim permitem arrastar os pontos finais para um novo ângulo e raio. Compatibilidade DXF completa como entidades ARC.
 keywords: [comando arc CAD, arco de três pontos CAD, arco circunferência, desenhar arco CAD, entidade ARC DXF, edição grip arco, kulmanlab]
 group: shapes
 order: 5
@@ -8,7 +8,7 @@ order: 5
 
 # Arc
 
-O comando `Arco` desenha um arco circular através de três pontos que você clica. O arco é calculado como a circunferência única que passa pelos três pontos — sem necessidade de especificar centro ou raio diretamente. O arco vai do primeiro clique ao terceiro clique, passando pelo segundo.
+Por padrão, o comando `Arco` desenha um arco circular através de três pontos que você clica. Esse arco é calculado como a circunferência única que passa pelos três pontos — sem necessidade de especificar centro ou raio diretamente. O arco vai do primeiro clique ao terceiro clique, passando pelo segundo.
 
 ## Desenhar um arco
 
@@ -30,6 +30,8 @@ Uma pré-visualização em linha conecta os dois primeiros cliques enquanto voc�
 > **Pontos colineares**: se os três pontos estiverem numa linha reta o arco não pode ser calculado e nenhuma entidade é posicionada. Mova o segundo ponto para fora da linha e tente novamente.
 
 ## Outras formas de desenhar um arco
+
+A seta no botão **Arc** (ou manter o botão pressionado) lista todas as formas, cada uma com um ícone: 3 pontos; Início, centro, fim / ângulo / comprimento; Início, fim, ângulo / direção / raio; e Centro, início, fim / ângulo / comprimento. Escolher uma inicia um arco dessa forma, e o botão passa a mostrá-la. O comando começa da forma como o último arco foi desenhado, até a página ser recarregada.
 
 Três pontos é o padrão. Em alguns prompts o terminal mostra opções entre colchetes, como `[Center=false]` — digite a letra da opção para ativá-la (`[Center=true]`) e de novo para desativá-la. Combinadas, desenham o arco de mais seis formas:
 
@@ -128,7 +130,7 @@ Arrastar um grip de início ou fim reposiciona-o no local de arraste e recalcula
 |---|-----|--------|
 | Extensão | Parcial — do primeiro ao terceiro clique | 360° completo |
 | Método de entrada | Três pontos na curva | Centro + raio (clique ou digitação) |
-| Entrada digitada | Coordenada X,Y para cada ponto | Valor do raio (o centro também aceita X,Y) |
+| Entrada digitada | X,Y para pontos; ângulo, comprimento da corda, raio ou direção em algumas formas | Raio ou diâmetro |
 | Redimensionar após posicionamento | Arrastar grips de início/fim | Arrastar qualquer grip cardinal |
 | Ideal para | Chanfros, cantos arredondados, percursos em curva | Furos completos, elementos redondos |
 

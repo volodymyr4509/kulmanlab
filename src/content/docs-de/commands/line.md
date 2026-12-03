@@ -1,6 +1,6 @@
 ---
 title: Befehl line — Linien zeichnen, verketten, trimmen und verlängern
-description: Der Befehl line zeichnet einzelne gerade Liniensegmente, die end-to-end verkettet werden können. Linien sind der einzige Entitätstyp, auf den Trim und Extend wirken. Vollständiger DXF-Roundtrip als LINE-Entitäten.
+description: Der Befehl line zeichnet einzelne gerade Liniensegmente, die end-to-end verkettet werden können. Ketten lassen sich beim Zeichnen schließen oder zurücknehmen. Vollständiger DXF-Roundtrip als LINE-Entitäten.
 keywords: [CAD line Befehl, gerade Linie zeichnen CAD, Liniensegmente verketten, Linie trimmen CAD, Linie verlängern CAD, Winkelsperre CAD, DXF LINE Entität, kulmanlab]
 group: shapes
 order: 1
@@ -26,6 +26,15 @@ Der Befehl `Linie` zeichnet einzelne gerade Liniensegmente, die als separate `LI
 
 Benötigen Sie nur ein einzelnes Segment? Drücken Sie **Enter**, **Space** oder **Escape** direkt nach Schritt 3.
 
+## Schließen und Zurück
+
+Während des Verkettens bietet die Eingabeaufforderung Optionen in eckigen Klammern an; geben Sie den jeweiligen Buchstaben ein:
+
+- **Zurück** (`Z`), ab dem ersten Segment, entfernt die letzte Linie und fährt dort fort, wo sie begann. Es ist ein echtes Rückgängig, `Ctrl+Z` holt die Linie also nicht zurück.
+- **Schließen** (`S`), ab dem zweiten Segment, zeichnet eine Linie zurück zum Anfang der Kette und beendet den Befehl.
+
+Die Buchstaben folgen der Sprache der Oberfläche.
+
 ## Koordinateneingabe
 
 Anstatt zu klicken, geben Sie eine genaue Position für den Start oder einen nachfolgenden Punkt ein:
@@ -37,10 +46,10 @@ Anstatt zu klicken, geben Sie eine genaue Position für den Start oder einen nac
 
 ## Winkelsperre und genaue Längeneingabe
 
-Wenn Sie den Cursor nach dem Platzieren eines Punktes bewegen, überwacht der Befehl eine 45°-Einrastachse (0°, 45°, 90°, 135°, …). Der Winkel **sperrt** wenn:
+Wenn Sie den Cursor nach dem Platzieren eines Punktes bewegen, überwacht der Befehl den mit **ANGL** in der Steuerleiste eingestellten Winkelraster-Schritt (standardmäßig 45°: 0°, 45°, 90°, …; möglich sind auch 10°, 20°, 30°, 90°, ein eigener Winkel oder aus). Der Winkel **sperrt** wenn:
 
-- der Cursor mindestens **5 × Griffgröße** vom Anker entfernt ist, **und**
-- er sich innerhalb von **1 Griffgröße** senkrechtem Abstand von der nächsten Achse befindet.
+- der Cursor mindestens **2 × Griffgröße** vom Anker entfernt ist, **und**
+- er sich innerhalb von **1 Griffgröße** senkrechtem Abstand von der nächsten Richtung befindet.
 
 Bei gesperrter Ansicht rastet die Vorschau auf die Achse ein und Sie können eine genaue Länge eingeben:
 
@@ -61,6 +70,8 @@ Das Zurückbewegen des Cursors in die Nähe des Ankerpunktes hebt die Sperre auf
 |-------|--------|
 | `0`–`9`, `.`, `-` | X-Koordinateneingabe starten oder Entfernung bei Winkelsperre |
 | `,` | X sperren und zu Y-Eingabe wechseln |
+| `Z` | Letztes Segment zurücknehmen (ab dem ersten Segment, ohne laufende Eingabe) |
+| `S` | Kette schließen und beenden (ab dem zweiten Segment, ohne laufende Eingabe) |
 | `Backspace` | Letztes getipptes Zeichen löschen |
 | `Enter` | Getippte Koordinate oder Länge bestätigen, oder Kette beenden wenn nichts getippt |
 | `Space` | Wie `Enter` — beendet die Kette, es sei denn, es wird gerade eine Länge eingegeben, dann wird stattdessen diese Länge bestätigt |
@@ -88,7 +99,7 @@ Das Strecken eines Endpunktes beeinflusst den anderen nie. Dies unterscheidet si
 
 ## Unterstützte Bearbeitungsbefehle
 
-Linien sind die **einzige** Entität, auf die [Trim](../trim/) und [Extend](../extend/) wirken. Alle standardmäßigen Transformationsbefehle gelten ebenfalls:
+Linien funktionieren mit [Trim](../trim/), [Extend](../extend/) und allen standardmäßigen Transformationsbefehlen:
 
 | Befehl | Wirkung auf eine Linie |
 |--------|------------------------|
@@ -98,8 +109,8 @@ Linien sind die **einzige** Entität, auf die [Trim](../trim/) und [Extend](../e
 | [Mirror](../mirror/) | Spiegelt beide Endpunkte über die Spiegelachse |
 | [Scale](../scale/) | Skaliert beide Endpunkte gleichmäßig vom Basispunkt aus |
 | [Offset](../offset/) | Erstellt eine parallele Linie in einem festen senkrechten Abstand |
-| [Trim](../trim/) | Schneidet die Linie an Schnittpunkten — **nur Linien** |
-| [Extend](../extend/) | Streckt den nächstgelegenen Endpunkt bis zu einer Grenze — **nur Linien** |
+| [Trim](../trim/) | Schneidet die Linie an Schnittpunkten |
+| [Extend](../extend/) | Streckt den nächstgelegenen Endpunkt bis zu einer Grenze |
 | [Delete](../delete/) | Entfernt die Linie aus der Zeichnung |
 
 ## Eigenschaften
@@ -130,7 +141,7 @@ Alle Felder können direkt im Panel bearbeitet werden, ohne den Befehl erneut au
 | | Linie | Polylinie |
 |---|-------|----------|
 | Entitätsanzahl | Eine `LINE` pro Segment | Eine `LWPOLYLINE` für den gesamten Pfad |
-| Trim / Extend | Ja — Segment für Segment | Nein |
+| Trim / Extend | Ja | Ja |
 | Geschlossene Form | Nein | Ja (Schließen-Flag) |
 | Griffpunkt-Bearbeitung | Einzelne Endpunkte strecken | Jeden Scheitelpunkt entlang des Pfades verschieben |
 | Am besten für | Konstruktionslinien, einzelne Segmente, Geometrie zum Trimmen | Konturen, Umrisse, Formen, die ganz bleiben |

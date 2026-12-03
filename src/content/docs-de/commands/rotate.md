@@ -60,7 +60,7 @@ Bei aktiviertem Copy bleibt die ursprüngliche Auswahl unverändert an ihrem Pla
 Winkel folgen der **DXF-Konvention**:
 
 - **Positive** Werte drehen in Zeichnungskoordinaten (Y nach oben) **gegen den Uhrzeigersinn**.
-- Auf dem Bildschirm, wo die Y-Achse invertiert ist (Y nach unten), erscheinen positive Winkel **im Uhrzeigersinn**.
+- Der Bildschirm zeigt dieselbe Richtung: Ein positiver Winkel dreht gegen den Uhrzeigersinn.
 
 Häufige Werte: `90` = Vierteldrehung, `180` = halbe Drehung, `-90` = entgegengesetzte Vierteldrehung.
 

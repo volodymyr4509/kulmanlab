@@ -32,14 +32,14 @@ Haz clic en el botón **Match Properties** de la barra de herramientas (icono de
 
 ## Qué propiedades se copian
 
-MatchProperties copia propiedades que pertenecen a una clase base compartida entre la fuente y el destino. Como mínimo, **todos los tipos de entidad** comparten estas propiedades:
+Lo que se copia depende de lo que tengan en común la fuente y el destino:
 
-| Propiedad | Descripción |
-|----------|-------------|
-| **Color** | El índice de color de la entidad (incluye "Por Capa" / "Por Bloque") |
-| **Layer** | La capa a la que pertenece la entidad |
+| Propiedad | Se copia entre |
+|----------|----------------|
+| **Color**, **Layer** | Dos entidades cualesquiera |
+| **Lineweight**, **Linetype**, **Linetype Scale** | Dos cualesquiera de: líneas, polilíneas, círculos, arcos, elipses, splines, cotas, directrices — no tienen que ser del mismo tipo |
 
-Cuando la fuente y el destino son del mismo tipo de entidad (p. ej. ambos son dimensiones), también se copian propiedades adicionales específicas del tipo — por ejemplo, la altura del texto, el tamaño de la flecha, la configuración de las líneas de extensión.
+Cuando la fuente y el destino son de la misma clase (ambos cotas, por ejemplo), también se copian las propiedades específicas del tipo — altura del texto, tamaño de la flecha, configuración de las líneas de extensión y similares.
 
 La geometría (coordenadas, radio, longitud, etc.) nunca se ve afectada.
 

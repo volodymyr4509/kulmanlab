@@ -16,6 +16,8 @@ O comando `TornarCamadaAtual` define a **camada de desenho atual** para a camada
 2. **Clique em qualquer entidade** no canvas.
 3. A camada atual é atualizada para corresponder à camada dessa entidade. O comando termina imediatamente.
 
+Se você já tiver objetos selecionados e todos estiverem em uma mesma camada, executar o comando torna essa camada atual de imediato, sem clique.
+
 ## Detalhes de comportamento
 
 - Se você clicar no canvas vazio (nenhuma entidade encontrada), o terminal mostra `nenhum objeto encontrado` e o comando permanece ativo para que você possa tentar novamente.

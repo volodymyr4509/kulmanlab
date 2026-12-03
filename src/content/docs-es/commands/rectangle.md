@@ -84,7 +84,7 @@ Dado que el rectángulo es una polilínea, la selección funciona de la misma ma
 
 ## Comandos de edición compatibles
 
-Se aplican todos los comandos de edición de polilíneas. Trim y Extend son exclusivos de [Line](../line/) y no funcionan en rectángulos:
+Se aplican todos los comandos de edición de polilíneas. Un rectángulo es una polilínea cerrada, así que [Trim](../trim/) puede cortarlo, pero [Extend](../extend/) no tiene ningún extremo que alargar:
 
 | Comando | Qué ocurre con el rectángulo |
 |---------|------------------------------|
@@ -94,6 +94,7 @@ Se aplican todos los comandos de edición de polilíneas. Trim y Extend son excl
 | [Mirror](../mirror/) | Refleja los cuatro vértices respecto al eje de simetría |
 | [Scale](../scale/) | Escala los cuatro vértices uniformemente desde el punto base |
 | [Offset](../offset/) | Crea un rectángulo paralelo (interior o exterior) a una distancia fija |
+| [Trim](../trim/) | Elimina un tramo entre dos intersecciones y deja una polilínea abierta |
 | [Delete](../delete/) | Elimina el rectángulo del dibujo |
 
 ## Propiedades
@@ -125,7 +126,7 @@ Cuando un rectángulo está seleccionado, el panel de propiedades muestra los mi
 | Cómo dibujar | 2 clics (esquinas) | Clic en cada vértice | Clic en cada extremo |
 | Tipo de entidad | `LWPOLYLINE` cerrada | `LWPOLYLINE` abierta o cerrada | `LINE` por segmento |
 | Lados siempre ortogonales | Sí (en la creación) | No | No |
-| Trim / Extend | No | No | Sí |
+| Trim / Extend | Solo Trim | Trim; Extend si está abierta | Sí |
 | Ideal para | Cajas, marcos, áreas rectangulares | Contornos y trayectorias arbitrarias | Segmentos individuales, líneas de construcción |
 
 ## DXF — entidad LWPOLYLINE

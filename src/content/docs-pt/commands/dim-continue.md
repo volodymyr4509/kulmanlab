@@ -25,8 +25,8 @@ Cada retângulo é uma entidade `DIMENSION` separada. Compartilham a mesma posi�
 ## Iniciar uma cadeia
 
 1. Digite `dimcontinue` no terminal ou clique no botão **Dimension Continue** na barra de ferramentas.
-2. **Se uma cota acabou de ser posicionada** — o comando a recolhe automaticamente como base (sem clique necessário).
-3. **Se não houver cota recente** — clique em qualquer cota existente para usá-la como base.
+2. **A base é escolhida para você** — a última cota linear ou alinhada do desenho, sem clique.
+3. **Somente se o desenho não tiver nenhuma** é pedido que você clique numa cota base.
 4. **Clique no próximo ponto de extensão** — uma pré-visualização mostra a nova cota enquanto você move o cursor. Ou digite `X,Y` e pressione **Enter** para uma coordenada exata.
 5. Continue clicando (ou digitando) para estender a cadeia. Cada cota posicionada torna-se automaticamente a nova base.
 6. Pressione **Enter**, **Espaço**, ou **Escape** para terminar a cadeia.
@@ -42,7 +42,8 @@ Cada retângulo é uma entidade `DIMENSION` separada. Compartilham a mesma posi�
 | Deslocamento e extensão das linhas de extensão | Sim |
 | Alinhamento do texto | Sim |
 | Nome do estilo | Sim |
-| Cor, Camada | Não herdados — usa a camada atual |
+| Cor, tipo de linha, espessura de linha | Sim |
+| Camada | Não — usa a camada atual |
 
 ## Bloqueio da direção de medição
 

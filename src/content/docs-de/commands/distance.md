@@ -1,6 +1,6 @@
 ---
 title: Distance — Geradlinigen Abstand zwischen zwei Punkten messen
-description: Der Distance-Befehl misst den euklidischen Abstand zwischen zwei geklickten Punkten und zeigt das Ergebnis auf 4 Dezimalstellen an. Nach dem Ergebnis erneut klicken, um eine neue Messung vom letzten Punkt aus zu verketten.
+description: Der Distance-Befehl misst den euklidischen Abstand zwischen zwei geklickten Punkten und zeigt das Ergebnis auf 4 Dezimalstellen an.
 keywords: [CAD-Abstandsmessung, distance-Befehl, Punkt-zu-Punkt-Messung, geradliniger Abstand, kulmanlab CAD-Messung]
 group: measure
 order: 2
@@ -29,13 +29,13 @@ Der `Abstand`-Befehl misst den geradlinigen (euklidischen) Abstand zwischen zwei
 1. Geben Sie `Abstand` im Terminal ein oder klicken Sie auf die Schaltfläche **Distance** in der Symbolleiste.
 2. **Ersten Punkt klicken**, oder geben Sie `X,Y` ein und drücken Sie **Enter** für eine genaue Koordinate.
 3. **Zweiten Punkt klicken** — der gemessene Abstand erscheint im Terminal. Koordinateneingabe funktioniert hier ebenfalls.
-4. **Erneut klicken** (optional), um eine neue Messung zu starten. Der Befehl bleibt aktiv.
+4. **Irgendwohin klicken oder eine beliebige Taste drücken**, um das Ergebnis auszublenden und den Befehl zu beenden.
 
-Drücken Sie jederzeit `Escape`, um auf Schritt 2 zurückzusetzen.
+Drücken Sie jederzeit `Escape`, um den Befehl abzubrechen.
 
-## Messungen verketten
+## Nach dem Ergebnis
 
-Nachdem das Ergebnis angezeigt wird, startet ein Klick sofort die nächste Messung — der geklickte Punkt wird zum neuen ersten Punkt. Dies ermöglicht die Messung einer Folge von Abständen, ohne den Befehl erneut zu aktivieren.
+Das Ergebnis bleibt in der Eingabeaufforderung stehen, bis Sie das nächste Mal klicken oder eine Taste drücken; damit endet der Befehl. Um erneut zu messen, rufen Sie `Abstand` noch einmal auf (**Enter** oder **Space** ohne Eingabe wiederholt den letzten Befehl).
 
 ## Distance vs Angle
 
@@ -64,7 +64,7 @@ Anstatt zu klicken, eine genaue Position für jeden der Punkte eingeben:
 | `,` | X sperren und zu Y-Eingabe wechseln |
 | `Backspace` | Zuletzt eingegebenes Zeichen löschen |
 | `Enter` | Eingegebene Koordinate bestätigen |
-| `Escape` | Abbrechen und auf Schritt 2 zurücksetzen |
+| `Escape` | Abbrechen und beenden |
 
 ## Hinweise
 

@@ -1,6 +1,6 @@
 ---
 title: Distance — Medir a Distância em Linha Reta entre Dois Pontos
-description: O comando Distance mede a distância euclidiana (em linha reta) entre dois pontos clicados e exibe o resultado no terminal com 4 casas decimais. Clique novamente após o resultado para encadear uma nova medição a partir do último ponto.
+description: O comando Distance mede a distância euclidiana (em linha reta) entre dois pontos clicados e exibe o resultado no terminal com 4 casas decimais.
 keywords: [CAD medir distância, comando distance, medição ponto a ponto, distância em linha reta, kulmanlab]
 group: measure
 order: 2
@@ -29,13 +29,13 @@ O comando `Distância` mede a distância em linha reta (euclidiana) entre dois p
 1. Digite `Distância` no terminal ou clique no botão **Distance** na barra de ferramentas.
 2. **Clique no primeiro ponto**, ou digite `X,Y` e pressione **Enter** para uma coordenada exata.
 3. **Clique no segundo ponto** — a distância medida aparece no terminal. A entrada de coordenadas também funciona aqui.
-4. **Clique novamente** (opcional) para iniciar uma nova medição. O comando permanece ativo.
+4. **Clique em qualquer lugar ou pressione qualquer tecla** para dispensar o resultado e terminar o comando.
 
-Pressione `Escape` a qualquer momento para voltar ao passo 2.
+Pressione `Escape` a qualquer momento para cancelar o comando.
 
-## Encadeamento de medições
+## Depois do resultado
 
-Após o resultado ser mostrado, clicar inicia imediatamente a próxima medição — o ponto clicado torna-se o novo primeiro ponto. Isso permite medir uma sequência de distâncias sem reativar o comando.
+O resultado fica no prompt até o próximo clique ou tecla, que termina o comando. Para medir de novo, execute `Distância` outra vez (**Enter** ou **Espaço** sem nada digitado repete o último comando).
 
 ## Distance vs Angle
 
@@ -64,7 +64,7 @@ Em vez de clicar, digite uma posição exata para qualquer um dos pontos:
 | `,` | Bloqueia X e passa para entrada Y |
 | `Backspace` | Apaga o último caractere digitado |
 | `Enter` | Confirma a coordenada digitada |
-| `Escape` | Cancela e volta ao passo 2 |
+| `Escape` | Cancela e sai |
 
 ## Notas
 

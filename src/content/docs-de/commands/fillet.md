@@ -8,15 +8,15 @@ order: 11
 
 # Fillet
 
-Der `Abrunden`-Befehl rundet eine Ecke zwischen zwei [Line](../line/)-, [Arc](../arc/)- oder [Polyline](../polyline/)-Segmenten ab, indem er einen Tangentenbogen des angegebenen Radius einfügt und die gewählten Elemente bis zu diesem Punkt zurückschneidet (oder zusammenführt).
+Der `Abrunden`-Befehl rundet eine Ecke zwischen zwei [Line](../line/)-, [Arc](../arc/)-, [Circle](../circle/)- oder [Polyline](../polyline/)-Segmenten ab, indem er einen Tangentenbogen des angegebenen Radius einfügt und die gewählten Elemente bis zu diesem Punkt zurückschneidet (oder zusammenführt).
 
-Fillet funktioniert mit **Line-, Arc- und Polyline**-Elementen — einschließlich der geraden und Bogensegmente einer Polylinie.
+Fillet funktioniert mit **Line-, Arc-, Circle- und Polyline**-Elementen — einschließlich der geraden und Bogensegmente einer Polylinie.
 
 ## Fillet verwenden
 
 1. Geben Sie `Abrunden` im Terminal ein oder klicken Sie auf die Schaltfläche **Fillet** in der Symbolleiste.
 2. **Fillet-Radius eingeben** und **Enter** drücken.
-3. **Erste Linie, Bogen oder Polylinien-Segment klicken** — der geklickte Bereich bestimmt, welche Seite eines Schnittpunkts behalten wird.
+3. **Erste Linie, Bogen, Kreis oder Polylinien-Segment klicken** — der geklickte Bereich bestimmt, welche Seite eines Schnittpunkts behalten wird.
 4. **Über das zweite Element hovern** — eine gestrichelte Bogenvorschau zeigt das resultierende Fillet. Bewegen Sie den Mauszeiger auf die Seite, die Sie behalten möchten.
 5. **Klicken**, um anzuwenden.
 
@@ -34,6 +34,12 @@ Wenn sich zwei Elemente kreuzen, wird das Fillet an der durch die Klickpositione
 
 - Klicken Sie nahe einem Ende des ersten Elements, um diese Hälfte auszuwählen.
 - Bewegen Sie den Mauszeiger zur gewünschten Hälfte des zweiten Elements — die gestrichelte Vorschau wird live aktualisiert.
+
+## Kreise und Radius 0
+
+- Ein **Kreis** wird nie gekürzt: Er bleibt ganz, das andere Stück wird bis zu ihm gekürzt, und das Fillet ist ein separater Bogen. Zwei Kreise erhalten einfach den Bogen zwischen sich.
+- Ein Radius von **0** fügt keinen Bogen ein: Die beiden Stücke werden so gekürzt oder verlängert, dass sie sich in einer scharfen Ecke treffen. Bei zwei Kreisen gibt es nichts zu kürzen, daher werden sie abgelehnt.
+- Zwischen einer Linie und einem Bogen oder zwei Bögen wird die Seite der Ecke behalten, die Sie angeklickt haben.
 
 ## Was der Befehl erstellt
 
@@ -65,7 +71,8 @@ Wenn sich die beiden gewählten Segmente an einem gemeinsamen Eckpunkt bereits t
 | Line | Ja |
 | Arc | Ja |
 | Polyline (gerades oder Bogensegment) | Ja |
-| Circle, Ellipse | Nein |
+| Circle | Ja — bleibt ganz |
+| Ellipse | Nein |
 | Text, Spline, Dimension, Leader | Nein |
 
 ## Fillet vs Chamfer

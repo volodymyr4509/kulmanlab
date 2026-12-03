@@ -24,7 +24,7 @@ Der Befehl `PunkteImAbstand` setzt [Punkte](../point/) in festem Abstand entlang
 - Bei einem geschlossenen Objekt — Kreis, geschlossene Polylinie, ganze Ellipse oder geschlossener Spline — wird ab dem eigenen Anfang des Objekts gemessen, egal wo Sie klicken: ein Kreis ab Winkel 0 gegen den Uhrzeigersinn, eine geschlossene Polylinie ab ihrem ersten Eckpunkt. Die Punkte enden vor dem Anfang.
 - Eine Länge von 0 oder weniger, eine längere als das Objekt oder eine, die mehr als 32767 Punkte ergäbe, wird abgelehnt: Das Terminal nennt den Grund und leert die Eingabe, damit Sie neu tippen können.
 
-Backspace löscht das letzte Zeichen. Escape fängt von vorn an, sodass Sie ein anderes Objekt wählen können. Enter oder Space, bevor ein Objekt gewählt ist, beendet den Befehl.
+Backspace löscht das letzte Zeichen. Escape bricht den Befehl ab. Enter oder Space, bevor ein Objekt gewählt ist, beendet den Befehl.
 
 ---
 

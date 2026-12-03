@@ -98,7 +98,7 @@ The moved entities remain selected at their new position. This means you can imm
 |---|------|------|
 | Original position | Vacated — entities are no longer there | Kept — originals stay in place |
 | Result count | Same number of entities | One additional set per operation |
-| Selection after | Moved entities selected at new position | Copied entities selected at new position |
+| Selection after | Moved entities selected at new position | Nothing selected once the command finishes |
 | Best for | Repositioning geometry | Duplicating geometry |
 
 ## Supported entities

@@ -103,7 +103,7 @@ Un aperçu de glissement affiche le contour comme un contour en pointillés au l
 
 Les hatchs sont **importés** depuis des entités `HATCH` : KulmanLab lit la géométrie du contour ainsi que le nom, l'échelle et l'angle du motif (codes de groupe DXF 70/41/52) — il ne lit **pas** les définitions de lignes propres du motif intégrées dans le fichier. À la place, le nom du motif est recherché dans la propre bibliothèque de motifs de KulmanLab (valeurs par défaut intégrées plus tout ce que vous avez téléversé dans [Hatch Manager](../hatch-manager/)). Un nom absent de votre bibliothèque revient à ANSI31 afin que le dessin continue à se lire comme hachuré, et une note est enregistrée une fois.
 
-Les boucles délimitées par des splines écrites par d'autres applications (type de bord de contour DXF 4) ne sont pas encore lues.
+Les boucles délimitées par des splines (type de bord de contour DXF 4) sont lues également.
 
 Les hachures s'**exportent** en DXF sous forme d'entités `HATCH`. Les boucles de contour partent avec le nom du motif (code de groupe 2), l'indicateur de remplissage plein (70) ainsi que l'angle et l'échelle propres à cette hachure (52/41) — et, contrairement au chemin d'import, les définitions de lignes résolues du motif sont également écrites en ligne (78, avec 53/43/44/45/46/79/49). L'asymétrie est voulue : KulmanLab sait résoudre un nom dans sa propre bibliothèque, mais l'application qui reçoit le fichier n'a peut-être pas ce motif, donc les lignes voyagent avec lui.
 

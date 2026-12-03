@@ -1,6 +1,6 @@
 ---
 title: Comando PageManager — Editar Formato de Papel e Escala do Layout
-description: O comando PageManager abre o painel de configurações de página para o layout ativo, onde você pode alterar o formato do papel, a orientação e a escala das unidades de desenho.
+description: O comando PageManager abre o painel de configurações de página para um layout, onde você pode alterar o formato do papel, a orientação e a escala das unidades de desenho.
 keywords: [page manager, configurações de layout, formato de papel, escala de desenho, espaço de layout, kulmanlab]
 group: layouts
 order: 3
@@ -8,7 +8,7 @@ order: 3
 
 # PageManager
 
-O comando `GerenciadorPáginas` abre a caixa de diálogo de configurações de página para o layout ativo, permitindo que você altere o formato do papel, a orientação e a escala entre unidades de desenho e milímetros.
+O comando `GerenciadorPáginas` abre a caixa de diálogo de configurações de página para um layout, permitindo que você altere o formato do papel, a orientação e a escala entre unidades de desenho e papel.
 
 ## Abrindo o Page Manager
 
@@ -19,9 +19,10 @@ O comando `GerenciadorPáginas` abre a caixa de diálogo de configurações de p
 
 | Configuração | Descrição |
 |-------------|-----------|
+| **Layout** | A qual layout as configurações se aplicam |
 | **Formato do papel** | Tamanho de folha padrão (A4, A3, A2, Carta, etc.) |
 | **Orientação** | Retrato ou Paisagem |
-| **Escala** | Unidades de desenho por mm — controla como as coordenadas do modelo mapeiam para o papel |
+| **Escala** | Como as unidades de desenho são mapeadas para o papel: escolha na lista ou digite a sua como tantos mm ou polegadas = tantas unidades |
 
 Alterar o tamanho do papel ou a escala redimensiona proporcionalmente todos os viewports existentes no layout para que suas posições permaneçam corretas.
 

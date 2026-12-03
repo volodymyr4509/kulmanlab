@@ -1,6 +1,6 @@
 ---
 title: Comando offset — Crear copias paralelas a una distancia fija
-description: El comando offset crea una copia paralela de una Line, Circle, Arc, Ellipse o Polyline a una distancia escrita. La distancia se introduce una vez y se reutiliza para múltiples desplazamientos. Un clic lateral determina en qué dirección aparece la copia. Se admiten cinco tipos de entidad.
+description: El comando offset crea una copia paralela de una Line, Circle, Arc, Ellipse, Polyline o Spline a una distancia escrita. La distancia se introduce una vez y se reutiliza para múltiples desplazamientos. Un clic lateral determina en qué dirección aparece la copia.
 keywords: [comando offset CAD, copia paralela CAD, desplazar línea CAD, desplazar círculo CAD, desplazar polilínea CAD, desplazamiento concéntrico, kulmanlab]
 group: edit
 order: 10
@@ -8,9 +8,13 @@ order: 10
 
 # Offset
 
-El comando `Desfase` crea una copia paralela de una entidad a una distancia perpendicular fija. Escribe la distancia una vez, luego haz clic en las entidades y elige un lado — el comando permanece listo a la misma distancia para que puedas desplazar múltiples objetos en una sola sesión.
+El comando `Desfase` crea una copia paralela de una entidad a una distancia perpendicular fija, o mueve la entidad hasta allí. Escribe la distancia una vez, luego haz clic en las entidades y elige un lado — el comando permanece listo a la misma distancia para que puedas desplazar múltiples objetos en una sola sesión.
 
-Tipos de entidad admitidos: **Line, Circle, Arc, Ellipse, Polyline** (incluidos los rectángulos).
+Tipos de entidad admitidos: **Line, Circle, Arc, Ellipse, Polyline** (incluidos los rectángulos) y **Spline**.
+
+La solicitud de distancia muestra `[Copia=activado]`. Escribe `C` para desactivarla, y cada desfase ocupará el lugar del objeto que indiques en vez de añadirse a su lado; vuelve a estar activada la próxima vez que inicies Desfase. La última distancia usada aparece ya rellenada: presiona **Enter** para aceptarla o simplemente escribe una nueva.
+
+El desfase de un spline se dibuja como un nuevo spline suave que pasa por puntos situados a la distancia indicada del original. Donde la curva es demasiado cerrada para esa distancia, se eliminan los bucles, así que el resultado puede salir en varias piezas.
 
 ## Usar offset
 
@@ -20,7 +24,7 @@ Tipos de entidad admitidos: **Line, Circle, Arc, Ellipse, Polyline** (incluidos 
 4. **Mueve el cursor** al lado donde debe aparecer la copia — una vista previa en tiempo real la sigue.
 5. **Haz clic** para colocar la copia desplazada.
 
-Después de cada colocación, el comando vuelve al paso 3 con la **misma distancia**, listo para el siguiente desplazamiento. Presiona **Enter** o **Space** en reposo para finalizar el comando, o **Escape** para restablecer de vuelta al paso de entrada de distancia.
+Después de cada colocación, el comando vuelve al paso 3 con la **misma distancia**, listo para el siguiente desplazamiento. Presiona **Enter** o **Space** en reposo para finalizar el comando, o **Escape** para cancelar el comando.
 
 ```
   Distancia: 10
@@ -38,6 +42,7 @@ Después de cada colocación, el comando vuelve al paso 3 con la **misma distanc
 | **Arc** | Arco concéntrico a un nuevo radio; mismo arco angular conservado |
 | **Ellipse** | Ambos semiejes aumentados o reducidos por la misma distancia |
 | **Polyline** | Cada segmento desplazado independientemente; los segmentos desplazados adyacentes se ensamblan en las esquinas |
+| **Spline** | Curva paralela a la original a la distancia de desfase |
 
 Para **Circle**, **Arc** y **Ellipse**: si el desplazamiento hacia adentro reduciría cualquier radio o semieje a cero o menos, el desplazamiento no se aplica.
 
@@ -46,20 +51,21 @@ Para **Circle**, **Arc** y **Ellipse**: si el desplazamiento hacia adentro reduc
 | Tecla | Acción |
 |-----|--------|
 | `0`–`9`, `.` | Añadir dígito al valor de distancia |
+| `C` | Activar o desactivar Copia (solicitud de distancia) |
 | `Backspace` | Eliminar el último carácter escrito |
 | `Enter` / `Space` (al escribir una distancia) | Confirmar la distancia escrita y avanzar a la selección de entidad |
 | `Enter` / `Space` (en reposo, esperando la siguiente entidad) | Finalizar el comando Offset |
-| `Escape` | Restablecer al paso de entrada de distancia |
+| `Escape` | Cancelar el comando |
 
 ## Nota sobre el flujo de trabajo
 
-La distancia permanece establecida hasta que presionas **Escape**. Esto hace que sea eficiente desplazar muchas entidades al mismo espaciado — escribe la distancia una vez, luego haz clic y elige el lado para cada entidad sucesivamente.
+La distancia permanece establecida mientras el comando está activo y se vuelve a ofrecer la próxima vez que lo inicies. Esto hace que sea eficiente desplazar muchas entidades al mismo espaciado — escribe la distancia una vez, luego haz clic y elige el lado para cada entidad sucesivamente.
 
 ## Offset vs Copy
 
 | | Offset | Copy |
 |---|--------|------|
 | Desplazamiento | Perpendicular a la geometría de la entidad | Vector arbitrario (base → destino) |
-| Entidades admitidas | Line, Circle, Arc, Ellipse, Polyline | Todos los tipos de entidad |
+| Entidades admitidas | Line, Circle, Arc, Ellipse, Polyline, Spline | Todos los tipos de entidad |
 | Entrada de distancia | Escrita antes de seleccionar la entidad | Escrita o haciendo clic después de seleccionar |
 | Mejor para | Líneas paralelas, círculos concéntricos, trayectorias de contorno interior/exterior | Colocar duplicados en posiciones arbitrarias |

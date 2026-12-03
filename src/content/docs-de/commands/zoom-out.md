@@ -21,9 +21,9 @@ Klicken Sie auf die **Zoom Out**-Schaltfläche in der Werkzeugleiste oder geben 
 | 1,50× | 1,00× |
 | 2,25× | 1,50× |
 | 10,00× | 6,67× |
-| 0,015× | 0,01× (Untergrenze) |
+| Bereits so weit herausgezoomt wie möglich | Keine Änderung |
 
-Die Zoomstufe wird immer in der **unteren rechten Ecke** der Zeichenfläche angezeigt. Die Untergrenze beträgt **0,01×**; weitere Schritte haben keine Wirkung.
+Die Zoomstufe wird immer in der **unteren rechten Ecke** der Zeichenfläche angezeigt. Es gibt keine feste Untergrenze: Das Herauszoomen endet dort, wo die Ansicht den Zeichenraum gerade ausfüllt; sie hängt also von der Fenstergröße ab.
 
 ## Zoom Out-Schaltfläche vs. Scrollrad
 

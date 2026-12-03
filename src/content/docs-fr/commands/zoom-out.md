@@ -21,9 +21,9 @@ Cliquez sur le bouton **Zoom Out** dans la barre d'outils ou tapez `ZoomArrière
 | 1,50× | 1,00× |
 | 2,25× | 1,50× |
 | 10,00× | 6,67× |
-| 0,015× | 0,01× (limite minimale) |
+| Déjà au plus loin possible | Aucun changement |
 
-Le niveau de zoom est toujours affiché dans le **coin inférieur droit** du canevas. La limite inférieure est **0,01×** ; les étapes suivantes ne font rien.
+Le niveau de zoom est toujours affiché dans le **coin inférieur droit** du canevas. Il n'y a pas de valeur minimale fixe : le zoom arrière s'arrête là où la vue remplit juste l'espace de dessin, il dépend donc de la taille de la fenêtre.
 
 ## Bouton Zoom Out vs molette de souris
 

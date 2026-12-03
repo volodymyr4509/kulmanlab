@@ -1,6 +1,6 @@
 ---
 title: Befehl polyline — Mehrsegment-Pfade als einzelne Entität zeichnen
-description: Der Befehl polyline zeichnet beliebig viele verbundene Segmente, die als eine LWPOLYLINE-Entität gespeichert werden. Scheitelpunkt- und Segment-Mittelpunkt-Griffpunkte ermöglichen die Umformung jedes Teils des Pfades nach der Erstellung. Unterstützt offset; unterstützt kein trim oder extend.
+description: Der Befehl polyline zeichnet beliebig viele verbundene gerade oder Bogensegmente, die als eine LWPOLYLINE-Entität gespeichert werden. Der Bogenmodus erzeugt tangential fortgesetzte Bogensegmente. Scheitelpunkt- und Segment-Mittelpunkt-Griffpunkte ermöglichen die Umformung jedes Teils des Pfades nach der Erstellung.
 keywords: [CAD polyline Befehl, Polylinie zeichnen CAD, mehrsegmentiger Pfad CAD, LWPOLYLINE DXF, Polylinie umformen, Scheitelpunkt-Griffpunkt CAD, Polylinie versetzen, kulmanlab]
 group: shapes
 order: 2
@@ -29,9 +29,16 @@ Polylinien können auch **geschlossen** werden: Der Befehl [Rectangle](../rectan
 
 Das Drücken von **Escape** jederzeit verwirft alle platzierten Punkte und beendet den Befehl.
 
+## Schließen und Zurück
+
+- **Zurück** (`Z`), ab dem ersten Segment, nimmt das letzte Segment zurück und fährt vom Scheitelpunkt davor fort.
+- **Schließen** (`S`), ab dem zweiten Segment, führt ein weiteres Segment zurück zum ersten Scheitelpunkt und beendet eine geschlossene Polylinie. Im Bogenmodus ist das schließende Segment ein Bogen tangential zum letzten.
+
+Die Buchstaben folgen der Sprache der Oberfläche.
+
 ## Ein Bogensegment zeichnen
 
-Drücken Sie an jedem Punkt nach dem ersten Scheitelpunkt **A**, um den Bogenmodus umzuschalten — dasselbe Inline-Optionsmuster, das Rotates Copy-Option verwendet. Die Eingabeaufforderung zeigt den aktuellen Status als `[Arc=true]` / `[Arc=false]`; erneutes Drücken von **A** schaltet ihn zurück, sodass sich gerade und Bogensegmente frei in einer Polylinie mischen lassen.
+Drücken Sie an jedem Punkt nach dem ersten Scheitelpunkt **B**, um den Bogenmodus umzuschalten — dasselbe Inline-Optionsmuster, das Rotates Copy-Option verwendet. Die Eingabeaufforderung zeigt den aktuellen Status als `[Bogen=ein]` / `[Bogen=aus]`; erneutes Drücken von **B** schaltet ihn zurück, sodass sich gerade und Bogensegmente frei in einer Polylinie mischen lassen.
 
 Bei aktiviertem Bogenmodus ist jedes neue Segment ein tangential fortgesetzter Bogen — er beginnt tangential zu dem, was direkt davor kam (die Richtung des vorherigen Liniensegments oder die Endtangente des vorherigen Bogens); das allererste Segment verläuft standardmäßig nach Osten, da nichts vorhanden ist, wozu es tangential sein könnte.
 
@@ -46,7 +53,7 @@ Anstatt zu klicken, geben Sie eine genaue Position für jeden Scheitelpunkt ein:
 
 ## Winkelsperre und genaue Segmentlänge
 
-Dieselbe 45°-Einrastlogik wie beim Befehl [Line](../line/#angle-locking-and-exact-length-input) gilt zwischen zwei aufeinanderfolgenden Punkten. Bei gesperrter Achse:
+Dieselbe Winkelsperr-Logik wie beim Befehl [Line](../line/#winkelsperre-und-genaue-längeneingabe) gilt zwischen zwei aufeinanderfolgenden Punkten. Bei gesperrter Achse:
 
 | Taste | Aktion |
 |-------|--------|
@@ -63,7 +70,9 @@ Die aktuell angesammelte Länge erscheint in Echtzeit in der Terminal-Eingabeauf
 |-------|--------|
 | `0`–`9`, `.`, `-` | X-Koordinateneingabe starten oder Segmentlänge bei Winkelsperre |
 | `,` | X sperren und zu Y-Eingabe wechseln |
-| `A` | Bogenmodus für das nächste Segment umschalten (nach dem ersten Scheitelpunkt, ohne laufende Eingabe) |
+| `B` | Bogenmodus für das nächste Segment umschalten (nach dem ersten Scheitelpunkt, ohne laufende Eingabe) |
+| `Z` | Letztes Segment zurücknehmen (ab dem ersten Segment, ohne laufende Eingabe) |
+| `S` | Polylinie schließen und beenden (ab dem zweiten Segment, ohne laufende Eingabe) |
 | `Backspace` | Letztes getipptes Zeichen löschen |
 | `Enter` | Getippte Koordinate oder Länge bestätigen, oder Polylinie beenden wenn nichts getippt und ≥ 2 Punkte vorhanden |
 | `Space` | Polylinie beenden (wie Enter, wenn keine Eingabe läuft) |

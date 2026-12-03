@@ -1,6 +1,6 @@
 ---
 title: Scale — Entitäten gleichmäßig um einen Basispunkt skalieren
-description: Der Scale-Befehl skaliert ausgewählte Entitäten gleichmäßig um einen festgelegten Basispunkt mit einem eingegebenen Faktor. Der Faktor wird immer über die Tastatur eingegeben — es gibt kein Klicken zum Festlegen der Skalierung. Ein Faktor größer als 1 vergrößert; kleiner als 1 verkleinert. Jeder Entitätstyp wird unterstützt.
+description: Der Scale-Befehl skaliert ausgewählte Entitäten gleichmäßig um einen festgelegten Basispunkt. Geben Sie den Faktor ein oder legen Sie ihn durch Bewegen des Mauszeigers mit Live-Vorschau fest. Ein Faktor größer als 1 vergrößert; kleiner als 1 verkleinert. Jeder Entitätstyp wird unterstützt.
 keywords: [CAD Scale-Befehl, Entitäten skalieren CAD, Objekte skalieren CAD, gleichmäßige Skalierung CAD, Skalierungsfaktor CAD, vergrößern verkleinern CAD, kulmanlab]
 group: edit
 order: 5
@@ -8,7 +8,7 @@ order: 5
 
 # Scale
 
-Der `Skalieren`-Befehl skaliert ausgewählte Entitäten gleichmäßig um einen Basispunkt. Alle Abstände vom Basispunkt werden mit dem Skalierungsfaktor multipliziert — ein Faktor von `2` verdoppelt alle Abmessungen, `0.5` halbiert sie. Der Faktor wird immer durch Tastatureingabe festgelegt; es gibt kein Klicken zum Festlegen der Skalierung.
+Der `Skalieren`-Befehl skaliert ausgewählte Entitäten gleichmäßig um einen Basispunkt. Alle Abstände vom Basispunkt werden mit dem Skalierungsfaktor multipliziert — ein Faktor von `2` verdoppelt alle Abmessungen, `0.5` halbiert sie. Sie können den Faktor eingeben oder mit dem Mauszeiger festlegen.
 
 ## Zwei Startmöglichkeiten
 
@@ -17,14 +17,14 @@ Der `Skalieren`-Befehl skaliert ausgewählte Entitäten gleichmäßig um einen B
 1. Wählen Sie eine oder mehrere Entitäten auf der Zeichenfläche aus.
 2. Geben Sie `Skalieren` im Terminal ein oder klicken Sie auf die **Scale**-Schaltfläche in der Werkzeugleiste.
 3. **Klicken Sie den Basispunkt** — den festen Punkt, der sich während der Skalierung nicht bewegt. Oder geben Sie `X,Y` ein und drücken Sie **Enter** für eine exakte Koordinate.
-4. **Geben Sie den Skalierungsfaktor ein** und drücken Sie **Enter**.
+4. **Bewegen Sie den Mauszeiger und klicken Sie**, um den Faktor festzulegen, oder **geben Sie ihn ein** und drücken Sie **Enter**.
 
 **Zuerst aktivieren, dann auswählen** — starten Sie den Befehl ohne Auswahl:
 
 1. Geben Sie `Skalieren` ein oder klicken Sie auf die Werkzeugleistenschaltfläche.
 2. **Objekte auswählen** — einzeln anklicken oder per Bereich ziehen.
 3. Drücken Sie **Enter** oder **Space**, um die Auswahl zu bestätigen.
-4. **Klicken Sie den Basispunkt** (Koordinateneingabe verfügbar), dann geben Sie den Faktor ein.
+4. **Klicken Sie den Basispunkt** (Koordinateneingabe verfügbar), dann ziehen Sie den Faktor auf oder geben ihn ein.
 
 ```
   Basis ●                Basis ●
@@ -34,33 +34,38 @@ Der `Skalieren`-Befehl skaliert ausgewählte Entitäten gleichmäßig um einen B
 
 ## Skalierungsfaktor eingeben
 
-Nachdem der Basispunkt gesetzt wurde, zeigt das Terminal `Skalierungsfaktor eingeben:` und wartet auf Tastatureingabe:
+Nachdem der Basispunkt gesetzt wurde, zeigt das Terminal `Skalierfaktor eingeben oder [Kopie=aus]:`:
 
 | Taste | Aktion |
 |-------|--------|
 | `0`–`9`, `.` | Ziffer zum Faktor hinzufügen |
-| `-` | Negativer Faktor (nur als erstes Zeichen — invertiert dann skaliert) |
 | `Backspace` | Letztes eingegebenes Zeichen löschen |
-| `Enter` | Skalierung mit dem eingegebenen Faktor anwenden |
+| `K` | Kopie ein- oder ausschalten |
+| `Enter` / `Space` | Skalierung mit dem eingegebenen Faktor anwenden |
 
-Der Faktor darf nicht null sein. Häufige Werte:
+Der Faktor muss eine positive Zahl sein; ein Minuszeichen wird ignoriert. Häufige Werte:
 
 | Faktor | Auswirkung |
 |--------|------------|
 | `2` | Verdoppelt alle Abmessungen |
 | `0.5` | Halbiert alle Abmessungen |
 | `1.5` | Vergrößert um 50 % |
-| `-1` | Spiegelt am Basispunkt (entspricht einer 180°-Drehung) |
 
-Es gibt keine Live-Vorschau während der Eingabe — das skalierte Ergebnis erscheint erst nach dem Drücken von **Enter**.
+Die Auswahl wird in ihrer neuen Größe als Vorschau angezeigt, während Sie den Mauszeiger bewegen oder tippen. Beim Aufziehen ist der Faktor 1, wenn der Mauszeiger um die halbe längere Seite der Auswahl vom Basispunkt entfernt ist, und 2 beim doppelten Abstand; die Eingabeaufforderung zeigt ihn an.
+
+## Kopie-Option
+
+Geben Sie bei der Faktor-Abfrage `K` ein, um `[Kopie=aus]` auf `[Kopie=ein]` umzuschalten: Die skalierten Objekte werden als Kopien hinzugefügt, und die Originale bleiben, wie sie sind. Jedes Scale startet mit ausgeschalteter Kopie.
 
 ## Tastaturübersicht
 
 | Taste | Aktion |
 |-------|--------|
 | `Enter` / `Space` | Auswahl bestätigen |
-| `0`–`9`, `.`, `-` | X-Koordinateneingabe starten (Basispunktphase) oder Skalierungsfaktor (Faktorphase) |
+| `0`–`9`, `.`, `-` | X-Koordinateneingabe starten (Basispunktphase) |
+| `0`–`9`, `.` | Skalierungsfaktor eingeben (Faktorphase) |
 | `,` | X sperren und zu Y-Eingabe wechseln (Basispunktphase) |
+| `K` | Kopie ein- oder ausschalten (Faktorphase) |
 | `Backspace` | Letztes eingegebenes Zeichen löschen |
 | `Enter` | Koordinate bestätigen oder Skalierung anwenden |
 | `Escape` | Abbrechen und zurücksetzen |

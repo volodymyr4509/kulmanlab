@@ -32,14 +32,14 @@ Clique no botão **Match Properties** na barra de ferramentas (ícone de rolo de
 
 ## Quais propriedades são copiadas
 
-MatchProperties copia propriedades que pertencem a uma classe base compartilhada entre origem e destino. No mínimo, **todos os tipos de entidade** compartilham estas propriedades:
+O que é copiado depende do que a origem e o destino têm em comum:
 
-| Propriedade | Descrição |
-|-------------|-----------|
-| **Cor** | O índice de cor da entidade (inclui "Por Camada" / "Por Bloco") |
-| **Camada** | A camada à qual a entidade pertence |
+| Propriedade | Copiada entre |
+|-------------|---------------|
+| **Cor**, **Camada** | Quaisquer duas entidades |
+| **Espessura de linha**, **Tipo de linha**, **Escala do tipo de linha** | Quaisquer duas entre: linhas, polilinhas, círculos, arcos, elipses, splines, cotas, chamadas — não precisam ser do mesmo tipo |
 
-Quando origem e destino são do mesmo tipo de entidade (ex.: ambos são cotas), propriedades adicionais específicas do tipo também são copiadas — por exemplo altura do texto, tamanho da seta, configurações de linhas de extensão.
+Quando origem e destino são da mesma espécie (ambos cotas, por exemplo), as propriedades específicas do tipo também são copiadas — altura do texto, tamanho da seta, configurações de linhas de extensão e semelhantes.
 
 A geometria (coordenadas, raio, comprimento, etc.) nunca é afetada.
 

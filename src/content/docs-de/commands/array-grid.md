@@ -57,7 +57,7 @@ Bei 1 Zeile und 1 Spalte werden keine Kopien erstellt — der Befehl endet, ohne
 | `0`–`9`, `.`, `-` | Ziffern für Zeilen-/Spaltenabstand eingeben (`-` nur als erstes Zeichen) |
 | `Backspace` | Zuletzt eingegebenes Zeichen der aktuellen Eingabe löschen |
 | `Enter` | Aktuelle Eingabe bestätigen und zur nächsten wechseln |
-| `Escape` | Eingegebene Zeilen-/Spalten-/Abstandswerte löschen und zur Auswahlphase zurückkehren |
+| `Escape` | Den Befehl abbrechen |
 
 ## Auswahl während des Befehls
 

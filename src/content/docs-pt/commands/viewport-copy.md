@@ -32,7 +32,7 @@ Nas etapas do ponto base e destino você pode digitar uma coordenada exata em ve
 
 ## Travamento de ângulo e distância exata
 
-Após o ponto base ser definido, o comando encaixa nos eixos de 45° (0°, 45°, 90°, 135°, …) quando o cursor se alinha. Enquanto travado:
+Após o ponto base ser definido, o comando encaixa no passo de rastreamento de ângulo (45° por padrão) quando o cursor se alinha. Enquanto travado:
 
 - A prévia encaixa no eixo.
 - Digite uma distância e pressione **Enter** para posicionar a cópia exatamente nesse offset na direção travada.

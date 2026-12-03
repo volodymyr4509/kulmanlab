@@ -13,7 +13,8 @@ Der `Wiederholen`-Befehl bewegt sich vorwärts durch den Undo-Verlauf und stellt
 ## So verwenden Sie Redo
 
 - Geben Sie `Wiederholen` im Terminal ein, oder
-- Klicken Sie auf die **Redo**-Schaltfläche in der Werkzeugleiste.
+- Klicken Sie auf die **Redo**-Schaltfläche in der Werkzeugleiste, oder
+- Drücken Sie `Ctrl+Shift+Z` (`Cmd+Shift+Z` unter macOS).
 
 Jede Ausführung stellt eine zuvor rückgängig gemachte Aktion wieder her. Führen Sie den Befehl wiederholt aus, um schrittweise durch alle verfügbaren Redo-Einträge vorwärts zu gehen.
 

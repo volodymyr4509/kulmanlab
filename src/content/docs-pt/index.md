@@ -18,8 +18,8 @@ Bem-vindo à referência de comandos do **KulmanLab CAD**. O [KulmanLab CAD](htt
 | [Polyline](./commands/polyline/) | Desenha um caminho aberto com múltiplos segmentos |
 | [Rectangle](./commands/rectangle/) | Desenha um retângulo alinhado aos eixos |
 | [Polygon](./commands/polygon/) | Desenhe um polígono regular a partir do centro ou de um lado |
-| [Circle](./commands/circle/) | Desenha um círculo pelo centro e raio |
-| [Arc](./commands/arc/) | Desenha um arco por três pontos |
+| [Circle](./commands/circle/) | Desenha um círculo pelo centro e raio ou diâmetro, ou por dois ou três pontos |
+| [Arc](./commands/arc/) | Desenha um arco por três pontos, ou a partir do início, centro, fim, ângulo, comprimento, direção ou raio |
 | [Ellipse](./commands/ellipse/) | Desenha uma elipse pelo centro e dois eixos |
 | [Hatch](./commands/hatch/) | Preenche a região que envolve um ponto clicado com um padrão |
 | [Text](./commands/text/) | Coloca uma etiqueta de texto na tela |
@@ -44,6 +44,8 @@ Bem-vindo à referência de comandos do **KulmanLab CAD**. O [KulmanLab CAD](htt
 | [Fillet](./commands/fillet/) | Arredonda um canto entre duas linhas, arcos ou segmentos de polilinha com um arco tangente |
 | [Chamfer](./commands/chamfer/) | Cria um chanfro diagonal entre duas linhas ou polilinhas |
 | [Explode](./commands/explode/) | Separar uma polilinha em linhas e arcos, ou um bloco no que ele desenha |
+| [Clipboard Copy](./commands/clipboard-copy/) | Copia a seleção para a área de transferência do sistema |
+| [Clipboard Paste](./commands/clipboard-paste/) | Cola entidades da área de transferência do sistema |
 | [Undo](./commands/undo/) | Desfaz a última ação |
 | [Redo](./commands/redo/) | Refaz a última ação desfeita |
 | [Array Grid](./commands/array-grid/) | Repete entidades em uma grade retangular de linhas e colunas |
@@ -98,6 +100,7 @@ Bem-vindo à referência de comandos do **KulmanLab CAD**. O [KulmanLab CAD](htt
 | [Zoom In](./commands/zoom-in/) | Amplia a viewport |
 | [Zoom Out](./commands/zoom-out/) | Reduz a viewport |
 | [Fit](./commands/fit/) | Ajusta todas as entidades na viewport |
+| [Object Snap Settings](./commands/object-snap-settings/) | Todas as configurações da barra de controle em uma única janela |
 
 ## Medir
 
@@ -116,6 +119,7 @@ Bem-vindo à referência de comandos do **KulmanLab CAD**. O [KulmanLab CAD](htt
 | [Font Manager](./commands/font-manager/) | Navegue, selecione e envie fontes TTF personalizadas |
 | [FontAdd](./commands/font-add/) | Envie uma fonte TTF personalizada diretamente pelo terminal |
 | [Hatch Manager](./commands/hatch-manager/) | Navegue pela biblioteca de padrões de hatch e envie arquivos .pat |
+| [HatchAdd](./commands/hatch-add/) | Envia um arquivo de padrões .pat pelo terminal |
 | [EstiloTexto](./commands/text-style/) | Criar e gerenciar estilos de texto nomeados para novos textos |
 | [EstiloGuia](./commands/leader-style/) | Criar e gerenciar estilos de multileader nomeados |
 | [EstiloCota](./commands/dimension-style/) | Criar e gerenciar estilos nomeados para novas cotas |
@@ -133,13 +137,13 @@ Bem-vindo à referência de comandos do **KulmanLab CAD**. O [KulmanLab CAD](htt
 
 ## Recuperação
 
-Se o aplicativo travar a cada inicialização (por exemplo, após trabalhar com coordenadas extremamente grandes), você pode apagar todos os dados armazenados localmente adicionando `?reset` à URL:
+Se o aplicativo travar a cada inicialização (por exemplo, após trabalhar com coordenadas extremamente grandes), você pode apagar todos os dados armazenados localmente adicionando `?resetKulmanLocalStorage` à URL:
 
 ```
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Isso exclui tudo do banco de dados local do navegador e inicia um novo desenho em branco. O parâmetro `?reset` é removido automaticamente da URL. Use como último recurso quando [Wipe Storage](./commands/wipestorage/) não estiver acessível porque o aplicativo não carrega.
+Isso exclui tudo do banco de dados local do navegador e inicia um novo desenho em branco. O parâmetro `?resetKulmanLocalStorage` é removido automaticamente da URL. Use como último recurso quando [Wipe Storage](./commands/wipestorage/) não estiver acessível porque o aplicativo não carrega.
 
 ## Como os comandos funcionam
 

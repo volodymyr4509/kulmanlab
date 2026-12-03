@@ -31,7 +31,7 @@ La commande `AppliquerCalqueSource` réassigne le calque des entités sélection
 | Touche | Action |
 |--------|--------|
 | `Entrée` / `Espace` | Confirmer la sélection cible et passer à la phase de sélection source |
-| `Échap` | Réinitialiser — revenir à la sélection cible ou annuler complètement |
+| `Échap` | Annuler la commande |
 
 ## Détails de comportement
 

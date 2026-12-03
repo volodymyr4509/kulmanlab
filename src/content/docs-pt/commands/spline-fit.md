@@ -64,9 +64,10 @@ Não há um grip "mover toda a spline". Para transladar a spline inteira, use o 
 | [Mirror](../mirror/) | Reflete todos os pontos de ajuste em relação ao eixo espelho |
 | [Scale](../scale/) | Escala todos os pontos de ajuste uniformemente a partir do ponto base |
 | [Trim](../trim/) | Corta a spline em suas interseções — cada pedaço é a mesma curva sobre um trecho menor |
+| [Offset](../offset/) | Cria uma spline a uma distância definida desta |
 | [Delete](../delete/) | Remove a spline |
 
-As splines oferecem suporte a **Trim**, mas não a **Offset** nem **Extend**.
+As splines oferecem suporte a **Trim** e **Offset**, mas não a **Extend**.
 
 ## Spline Fit vs Spline CV — qual usar
 

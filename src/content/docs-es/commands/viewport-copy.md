@@ -32,7 +32,7 @@ En los pasos de punto base y destino puedes escribir una coordenada exacta en lu
 
 ## Bloqueo de ángulo y distancia exacta
 
-Después de establecer el punto base, el comando se ajusta a ejes de 45° (0°, 45°, 90°, 135°, …) cuando el cursor se alinea. Mientras está bloqueado:
+Después de establecer el punto base, el comando se ajusta al paso de rastreo de ángulo (45° de forma predeterminada) cuando el cursor se alinea. Mientras está bloqueado:
 
 - La vista previa se ajusta al eje.
 - Escribe una distancia y pulsa **Enter** para colocar la copia exactamente a ese desplazamiento a lo largo de la dirección bloqueada.

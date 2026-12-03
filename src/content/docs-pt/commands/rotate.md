@@ -60,7 +60,7 @@ Com Copy ativado, aplicar a rotação deixa a seleção original intacta no luga
 Os ângulos seguem a **convenção DXF**:
 
 - Valores **positivos** giram **no sentido anti-horário** nas coordenadas do desenho (Y para cima).
-- Na tela, onde o eixo Y é invertido (Y para baixo), ângulos positivos aparecem **no sentido horário**.
+- A tela mostra o mesmo sentido: um ângulo positivo gira no sentido anti-horário.
 
 Valores comuns: `90` = quarto de volta, `180` = meia volta, `-90` = quarto de volta oposto.
 

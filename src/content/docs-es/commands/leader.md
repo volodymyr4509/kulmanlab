@@ -8,7 +8,7 @@ order: 1
 
 # Leader
 
-El comando `Directriz` dibuja una anotación multireferencia en cuatro pasos: una punta de flecha que toca una característica, una línea de referencia que se dobla en un quiebre, un ancla de texto y una etiqueta escrita. De todos los comandos de anotación, Leader es el único que incluye una fase interactiva de entrada de texto con una vista previa de cursor parpadeante.
+El comando `Directriz` dibuja una anotación multireferencia en cuatro pasos: una punta de flecha que toca una característica, una línea de referencia que se dobla en un quiebre, un ancla de texto y una etiqueta escrita. La etiqueta se escribe en el editor de texto.
 
 ## Anatomía de una multireferencia
 
@@ -29,9 +29,9 @@ El comando `Directriz` dibuja una anotación multireferencia en cuatro pasos: un
 
 1. Escribe `Directriz` en el terminal o haz clic en el botón **Leader** de la barra de herramientas.
 2. **Haz clic en la punta de flecha**, o escribe `X,Y` y presiona **Enter** para una coordenada exacta.
-3. **Haz clic en el quiebre** — el doblez en la referencia. El ángulo se bloquea en incrementos de 45°; escribe una longitud y presiona **Enter** para una colocación precisa. O escribe `X,Y` para introducir una coordenada absoluta.
+3. **Haz clic en el quiebre** — el doblez en la referencia. Se aplica el bloqueo de ángulo (el paso configurado con **ANGL**, 45° de forma predeterminada); escribe una longitud y presiona **Enter** para una colocación precisa. O escribe `X,Y` para introducir una coordenada absoluta.
 4. **Haz clic en la posición del texto** — donde se ancla la etiqueta. Se aplican las mismas opciones: clic, bloqueo de ángulo + longitud, o `X,Y`.
-5. **Escribe el texto de la etiqueta** — la vista previa en el lienzo se actualiza en tiempo real con un cursor parpadeante. Presiona **Enter** para colocar.
+5. **Escribe la etiqueta** en el editor de texto, que se abre en la posición del texto. Presiona **Escape** para confirmarla y cerrar el editor.
 
 ## Entrada de coordenadas (todas las fases de puntos)
 
@@ -44,7 +44,7 @@ En cualquier paso de selección de punto (punta, quiebre, posición del texto) p
 
 ## Bloqueo de ángulo (pasos 3 y 4)
 
-Después de cada punto colocado, el comando se ajusta a ejes de 45° cuando el cursor está suficientemente lejos. Mientras está bloqueado:
+Después de cada punto colocado, el comando se ajusta al paso de rastreo de ángulo (45° de forma predeterminada) cuando el cursor está suficientemente lejos. Mientras está bloqueado:
 - La vista previa se ajusta al eje.
 - Escribe una longitud y presiona **Enter** para colocar el siguiente punto a esa distancia exacta.
 
@@ -52,15 +52,7 @@ El bloqueo de ángulo y la entrada de coordenadas son mutuamente excluyentes —
 
 ## Edición de la etiqueta de texto
 
-Mientras escribes la etiqueta en el paso 5, puedes navegar y editar el texto antes de colocarlo:
-
-| Tecla | Acción |
-|-----|--------|
-| Cualquier carácter imprimible | Insertar en la posición del cursor |
-| `←` / `→` | Mover el cursor a la izquierda o derecha |
-| `Backspace` | Eliminar el carácter a la izquierda del cursor |
-| `Delete` | Eliminar el carácter a la derecha del cursor |
-| `Enter` | Colocar la referencia |
+La etiqueta se escribe en el mismo [editor de texto](../../interface/text-editor/) que usa [Text](../text/), en **rich** mode: **Enter** inserta un salto de línea y **Escape** confirma la etiqueta y cierra el editor.
 
 ## Dirección automática del texto
 
@@ -85,23 +77,15 @@ No se necesita ajuste manual — mueve el cursor al lado donde quieres la etique
 | `Backspace` | Eliminar el último carácter escrito |
 | `Enter` | Confirmar la coordenada o distancia escrita |
 
-**Fase de entrada de texto**
+Mientras el editor de texto está abierto, se aplican sus propias teclas — consulta [Editor de Texto](../../interface/text-editor/).
 
 | Tecla | Acción |
 |-----|--------|
-| Carácter imprimible | Insertar en el cursor |
-| `←` / `→` | Mover el cursor |
-| `Backspace` | Eliminar a la izquierda |
-| `Delete` | Eliminar a la derecha |
-| `Enter` | Colocar la referencia |
-
-| Tecla | Acción |
-|-----|--------|
-| `Escape` | Cancelar y restablecer al paso 2 |
+| `Escape` | Cancelar el comando (fases de puntos) o confirmar la etiqueta (editor de texto) |
 
 ## Editar una referencia existente
 
-**Haz doble clic** en una multireferencia colocada para reabrir el editor de texto en **rich** mode. En rich mode puedes aplicar negrita, cursiva y anulaciones de fuente o altura por carácter, e insertar saltos de línea con `Enter`. Pulsa **Escape** para confirmar y cerrar.
+**Haz doble clic** en una multireferencia colocada para reabrir el editor de texto en **rich** mode. En rich mode puedes aplicar negrita, cursiva, subrayado y tachado, además de anulaciones de fuente o altura por carácter, e insertar saltos de línea con `Enter`. Pulsa **Escape** para confirmar y cerrar.
 
 Consulta [Editor de Texto — rich mode](../../interface/text-editor/#rich-mode) para la referencia completa.
 
@@ -109,6 +93,7 @@ Consulta [Editor de Texto — rich mode](../../interface/text-editor/#rich-mode)
 
 - Para añadir un brazo de punta de flecha extra a una referencia existente: [LeaderAdd](../leader-add/)
 - Para eliminar un brazo de una referencia que tiene dos o más: [LeaderRemove](../leader-remove/)
+- Para elegir los valores predeterminados de punta de flecha, rellano, anclaje y texto de las nuevas referencias: [LeaderStyle](../leader-style/)
 
 ## Compatibilidad con DXF
 

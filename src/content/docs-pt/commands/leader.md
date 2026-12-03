@@ -8,7 +8,7 @@ order: 1
 
 # Leader
 
-O comando `Chamada` desenha uma anotação multileader em quatro etapas: uma seta que toca um elemento, uma linha guia que se dobra no dogleg, uma âncora de texto e uma etiqueta digitada. De todos os comandos de anotação, Leader é o único que inclui uma fase interativa de entrada de texto com prévia do cursor piscante.
+O comando `Chamada` desenha uma anotação multileader em quatro etapas: uma seta que toca um elemento, uma linha guia que se dobra no dogleg, uma âncora de texto e uma etiqueta digitada. A etiqueta é digitada no editor de texto.
 
 ## Anatomia de um multileader
 
@@ -29,9 +29,9 @@ O comando `Chamada` desenha uma anotação multileader em quatro etapas: uma set
 
 1. Digite `Chamada` no terminal ou clique no botão **Leader** na barra de ferramentas.
 2. **Clique na ponta da seta**, ou digite `X,Y` e pressione **Enter** para uma coordenada exata.
-3. **Clique no dogleg** — a dobra no leader. O ângulo trava em incrementos de 45°; digite um comprimento e pressione **Enter** para posicionamento preciso. Ou digite `X,Y` para uma coordenada absoluta.
+3. **Clique no dogleg** — a dobra no leader. Vale o travamento de ângulo (o passo definido em **ANGL**, 45° por padrão); digite um comprimento e pressione **Enter** para posicionamento preciso. Ou digite `X,Y` para uma coordenada absoluta.
 4. **Clique na posição do texto** — onde a etiqueta é ancorada. As mesmas opções se aplicam: clique, travamento de ângulo + comprimento, ou `X,Y`.
-5. **Digite o texto da etiqueta** — a prévia no canvas atualiza em tempo real com um cursor piscante. Pressione **Enter** para posicionar.
+5. **Digite a etiqueta** no editor de texto, que abre na posição do texto. Pressione **Escape** para confirmá-la e fechar o editor.
 
 ## Entrada de coordenadas (todas as fases de posicionamento de ponto)
 
@@ -44,7 +44,7 @@ Em qualquer etapa de seleção de ponto (ponta, dogleg, posição do texto) voc�
 
 ## Travamento de ângulo (etapas 3 e 4)
 
-Após cada ponto posicionado, o comando encaixa nos eixos de 45° quando o cursor está suficientemente longe. Enquanto travado:
+Após cada ponto posicionado, o comando encaixa no passo de rastreamento de ângulo (45° por padrão) quando o cursor está suficientemente longe. Enquanto travado:
 - A prévia encaixa no eixo.
 - Digite um comprimento e pressione **Enter** para posicionar o próximo ponto nessa distância exata.
 
@@ -52,15 +52,7 @@ O travamento de ângulo e a entrada de coordenadas são mutuamente exclusivos �
 
 ## Edição da etiqueta de texto
 
-Enquanto digita a etiqueta na etapa 5, você pode navegar e editar o texto antes de posicioná-lo:
-
-| Tecla | Ação |
-|-------|------|
-| Qualquer caractere imprimível | Insere na posição do cursor |
-| `←` / `→` | Move o cursor para esquerda ou direita |
-| `Backspace` | Exclui o caractere à esquerda do cursor |
-| `Delete` | Exclui o caractere à direita do cursor |
-| `Enter` | Posiciona o leader |
+A etiqueta é digitada no mesmo [editor de texto](../../interface/text-editor/) que o [Text](../text/) usa, em **rich** mode: **Enter** insere uma quebra de linha e **Escape** confirma a etiqueta e fecha o editor.
 
 ## Direção automática do texto
 
@@ -85,19 +77,11 @@ Nenhum ajuste manual necessário — mova o cursor para o lado onde deseja a eti
 | `Backspace` | Exclui o último caractere digitado |
 | `Enter` | Confirma a coordenada ou distância digitada |
 
-**Fase de entrada de texto**
+Enquanto o editor de texto está aberto, valem as teclas dele — veja [Editor de Texto](../../interface/text-editor/).
 
 | Tecla | Ação |
 |-------|------|
-| Caractere imprimível | Insere no cursor |
-| `←` / `→` | Move o cursor |
-| `Backspace` | Exclui à esquerda |
-| `Delete` | Exclui à direita |
-| `Enter` | Posiciona o leader |
-
-| Tecla | Ação |
-|-------|------|
-| `Escape` | Cancela e reinicia para a etapa 2 |
+| `Escape` | Cancela o comando (fases de ponto), ou confirma a etiqueta (editor de texto) |
 
 ## Editar um leader existente
 

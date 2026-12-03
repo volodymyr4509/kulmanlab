@@ -14,7 +14,7 @@ Der Befehl **Import** lädt eine vorhandene Zeichnung von Ihrem lokalen Dateisys
 
 1. Klicken Sie auf die Schaltfläche **Import** in der Symbolleiste (Ordner-Symbol) im Datei-Panel oben auf dem Bildschirm.
 2. Die Dateiauswahl Ihres Browsers öffnet sich. Navigieren Sie zu Ihrer Zeichnungsdatei und wählen Sie sie aus.
-3. Die Zeichnung wird sofort auf der Zeichenfläche geladen. Die Ansicht passt sich automatisch allen Objekten an.
+3. Die Zeichnung wird auf die Zeichenfläche geladen, und die Ansicht passt sich automatisch allen Objekten an. Bei großen Dateien läuft unter der Symbolleiste ein Balken, bis die Zeichnung erscheint.
 
 Alternativ können Sie eine Datei direkt auf die Zeichenfläche ziehen und ablegen.
 
@@ -70,7 +70,7 @@ KulmanLab öffnet beim Laden der Seite automatisch die zuletzt bearbeitete Datei
 
 | Problem | Wahrscheinliche Ursache | Lösung |
 |---------|------------------------|--------|
-| Zeichenfläche ist nach dem Import leer | DXF-Entitäten verwenden nicht unterstützte Typen (z.B. INSERT) | Die Entitäten wurden übersprungen — das Terminal listet jeden übersprungenen Typ mit Anzahl auf, zum Beispiel `Could not read INSERT: 12`. Eine Datei, die gar keine gültige Zeichnung ist, meldet `Could not read <file>: not a valid drawing file` |
+| Zeichenfläche ist nach dem Import leer | Die Datei enthält nur Entitätstypen, die nicht gelesen werden | Diese werden übersprungen — das Terminal listet jeden übersprungenen Typ mit Anzahl auf, zum Beispiel `Could not read 3DFACE: 12`. Eine Datei, die gar keine gültige Zeichnung ist, meldet `Could not read <file>: not a valid drawing file` |
 | Import-Schaltfläche reagiert nicht | Browser hat die Dateiauswahl blockiert | Klicken Sie die Schaltfläche erneut; manche Browser erfordern eine neue Benutzergeste |
 | Bemaßungen sehen falsch aus | DXF aus einem Werkzeug, das nicht standardkonforme Bemaßungsgeometrie schreibt | Aus der Quellanwendung erneut mit einer aktuellen DXF-Version exportieren |
 

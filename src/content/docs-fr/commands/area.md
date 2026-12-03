@@ -39,7 +39,7 @@ La commande `Aire` mesure l'aire délimitée et le périmètre d'un polygone dé
 
 ## Verrouillage d'angle et distance exacte
 
-Une fois le premier sommet placé, se déplacer vers l'un des incréments de suivi d'angle configurés (10°, 15°, 20°, 30°, 45° ou 90°, réglables via le menu déroulant de la barre d'outils) verrouille la prochaine arête sur cette direction :
+Une fois le premier sommet placé, se déplacer vers l'un des pas de repérage angulaire (le pas **ANGL** : 10°, 20°, 30°, 45°, 90° ou un angle personnalisé ; il peut aussi être désactivé) verrouille la prochaine arête sur cette direction :
 
 - L'aperçu de l'arête s'aligne sur la direction verrouillée, et un indicateur de suivi d'angle s'affiche au sommet d'ancrage.
 - Tapez une longueur et appuyez sur **Entrée** pour placer le prochain sommet exactement à cette distance le long de la direction verrouillée.
@@ -66,7 +66,7 @@ Une fois le premier sommet placé, se déplacer vers l'un des incréments de sui
 | Nombre de clics | 3 ou plus, fermé avec Entrée | 2 | 3 |
 | Format du résultat | `12.3456  Perimeter: 45.6789` | `12.3456` (unités) | `45.0000°` |
 | Aperçu sur le canevas | Polygone rempli avec arête de fermeture pointillée | Ligne du premier point au curseur | Deux lignes du sommet au curseur |
-| Après le résultat | Se masque avec n'importe quelle saisie, puis la commande se termine | Un clic enchaîne une nouvelle mesure | Un clic enchaîne une nouvelle mesure |
+| Après le résultat | Toute saisie termine la commande | Toute saisie termine la commande | Toute saisie termine la commande |
 | Idéal pour | Régions délimitées, surface d'une pièce ou d'un panneau | Longueur d'un espace ou segment | Angle d'ouverture entre deux éléments |
 
 ## Saisie de coordonnées
@@ -86,12 +86,12 @@ Au lieu de cliquer, tapez une position exacte pour n'importe quel sommet :
 | `,` | Verrouiller X et passer à la saisie Y |
 | `Retour arrière` | Supprimer le dernier caractère saisi |
 | `Entrée` / `Espace` | Confirmer une coordonnée ou une longueur saisie (Entrée uniquement) ; avec 3 sommets ou plus et aucune saisie en attente, ferme le polygone |
-| `Échap` | Pendant la sélection des sommets : abandonne les points et recommence au premier point ; une fois le résultat affiché : le masque et termine la commande |
+| `Échap` | Terminer la commande ; les sommets déjà placés sont abandonnés |
 
 ## Remarques
 
 - L'aire est calculée avec la [formule du lacet](https://fr.wikipedia.org/wiki/Formule_du_lacet) et est toujours indiquée comme une valeur positive, quel que soit l'ordre des clics.
 - Les polygones auto-intersectants (arêtes qui se croisent) produisent tout de même un résultat numérique, mais la valeur peut ne pas correspondre à la région visuellement délimitée — évitez les croisements pour une aire significative.
 - Les résultats sont affichés uniquement dans le **terminal et comme surlignage temporaire sur le canevas** — rien n'est ajouté au dessin de façon permanente.
-- Contrairement à Distance et Angle, Area n'enchaîne **pas** automatiquement une nouvelle mesure — une fois le résultat masqué, relancez `Aire` pour mesurer un autre polygone.
+- Comme Distance et Angle, Area ne démarre pas de nouvelle mesure d'elle-même — relancez `Aire` pour mesurer un autre polygone.
 - La précision est toujours de 4 décimales pour l'aire et le périmètre, dans les mêmes unités que les coordonnées du dessin (sans conversion d'unités).

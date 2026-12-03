@@ -1,6 +1,6 @@
 ---
 title: Distance — Mesurer la Distance en Ligne Droite Entre Deux Points
-description: La commande Distance mesure la distance euclidienne entre deux points sélectionnés et affiche le résultat avec 4 décimales. Cliquez à nouveau après le résultat pour enchaîner une nouvelle mesure depuis le dernier point.
+description: La commande Distance mesure la distance euclidienne entre deux points sélectionnés et affiche le résultat avec 4 décimales.
 keywords: [mesurer distance CAO, commande distance, mesure point à point, distance en ligne droite, mesure CAO kulmanlab]
 group: measure
 order: 2
@@ -29,13 +29,13 @@ La commande `Distance` mesure la distance en ligne droite (euclidienne) entre de
 1. Tapez `Distance` dans le terminal ou cliquez sur le bouton **Distance** dans la barre d'outils.
 2. **Cliquez sur le premier point**, ou tapez `X,Y` et appuyez sur **Entrée** pour une coordonnée exacte.
 3. **Cliquez sur le deuxième point** — la distance mesurée apparaît dans le terminal. La saisie de coordonnées fonctionne aussi ici.
-4. **Cliquez à nouveau** (optionnel) pour démarrer une nouvelle mesure. La commande reste active.
+4. **Cliquez n'importe où ou appuyez sur une touche** pour masquer le résultat et terminer la commande.
 
-Appuyez sur `Échap` à tout moment pour revenir à l'étape 2.
+Appuyez sur `Échap` à tout moment pour annuler la commande.
 
-## Enchaîner les mesures
+## Après le résultat
 
-Après l'affichage du résultat, cliquer immédiatement démarre la mesure suivante — le point sélectionné devient le nouveau premier point. Cela permet de mesurer une séquence de distances sans réactiver la commande.
+Le résultat reste dans l'invite jusqu'à votre prochain clic ou appui sur une touche, qui termine la commande. Pour mesurer à nouveau, relancez `Distance` (**Entrée** ou **Espace** sans rien taper répète la dernière commande).
 
 ## Distance vs Angle
 
@@ -64,7 +64,7 @@ Au lieu de cliquer, tapez une position exacte pour l'un ou l'autre des points :
 | `,` | Verrouiller X et passer à la saisie Y |
 | `Retour arrière` | Supprimer le dernier caractère saisi |
 | `Entrée` | Confirmer la coordonnée saisie |
-| `Échap` | Annuler et revenir à l'étape 2 |
+| `Échap` | Annuler et quitter |
 
 ## Notes
 

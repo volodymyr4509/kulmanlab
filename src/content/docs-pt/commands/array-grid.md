@@ -57,7 +57,7 @@ Com 1 linha e 1 coluna, nenhuma cópia é criada — o comando termina sem alter
 | `0`–`9`, `.`, `-` | Insere dígitos para o espaçamento de linhas/colunas (`-` apenas como primeiro caractere) |
 | `Backspace` | Apaga o último caractere digitado do prompt atual |
 | `Enter` | Confirma o prompt atual e avança para o próximo |
-| `Escape` | Limpa os valores de linhas/colunas/espaçamento digitados e volta para a fase de seleção |
+| `Escape` | Cancela o comando |
 
 ## Seleção durante o comando
 

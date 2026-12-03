@@ -25,8 +25,8 @@ Jedes Rechteck ist ein separates `DIMENSION`-Element. Sie teilen die gleiche Bem
 ## Eine Kette starten
 
 1. Geben Sie `dimcontinue` im Terminal ein oder klicken Sie auf die Schaltfläche **Dimension Continue** in der Symbolleiste.
-2. **Wenn gerade eine Bemaßung platziert wurde** — der Befehl nimmt sie automatisch als Basis (kein Klick erforderlich).
-3. **Wenn keine aktuelle Bemaßung vorhanden ist** — klicken Sie auf eine vorhandene Bemaßung, um sie als Basis zu verwenden.
+2. **Die Basis wird für Sie gewählt** — die letzte lineare oder ausgerichtete Bemaßung der Zeichnung, ohne Klick.
+3. **Nur wenn die Zeichnung keine enthält**, werden Sie aufgefordert, eine Basisbemaßung anzuklicken.
 4. **Nächsten Maßhilfslinien-Ursprung klicken** — eine Vorschau zeigt die neue Bemaßung während der Mausbewegung. Oder geben Sie `X,Y` ein und drücken Sie **Enter** für eine genaue Koordinate.
 5. Weiterklicken (oder eingeben), um die Kette zu verlängern. Jede platzierte Bemaßung wird automatisch zur neuen Basis.
 6. **Enter**, **Space** oder **Escape** drücken, um die Kette zu beenden.
@@ -42,7 +42,8 @@ Jedes Rechteck ist ein separates `DIMENSION`-Element. Sie teilen die gleiche Bem
 | Maßhilfslinienversatz und -verlängerung | Ja |
 | Textausrichtung | Ja |
 | Stilname | Ja |
-| Farbe, Ebene | Nicht übernommen — verwendet aktuelle Ebene |
+| Farbe, Linientyp, Linienstärke | Ja |
+| Ebene | Nein — verwendet die aktuelle Ebene |
 
 ## Sperrung der Messrichtung
 

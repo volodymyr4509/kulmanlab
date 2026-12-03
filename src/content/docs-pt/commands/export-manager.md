@@ -1,6 +1,6 @@
 ---
 title: Export Manager — Baixar Desenhos como DXF ou JSON
-description: "Baixe o desenho atual como DXF ou JSON, marcando por tipo de entidade o que entra. Ambos levam geometria, texto, cotas, chamadas, hachuras, sólidos e referências de bloco, além de layers e tipos de linha."
+description: "Baixe o desenho atual como DXF ou JSON, marcando quais tipos de entidade e estilos entram. Ambos levam geometria, texto, cotas, chamadas, hachuras, sólidos e referências de bloco, além de layers e tipos de linha."
 keywords: [exportar DXF, exportar arquivo CAD, baixar DXF navegador, salvar DXF online, exportar JSON CAD, exportação KulmanLab, baixar arquivo CAD, exportação DXF, salvar desenho em arquivo, download DXF]
 group: file
 order: 6
@@ -8,33 +8,33 @@ order: 6
 
 # Export Manager
 
-O comando `GerenciadorExportação` baixa o desenho atual para o seu sistema de arquivos. Dois formatos ficam lado a lado — **DXF** para compatibilidade com outras ferramentas CAD e **JSON** para salvamentos de fidelidade total dentro do KulmanLab CAD — e cada um tem sua própria lista do que colocar no arquivo.
+O comando `GerenciadorExportação` baixa o desenho atual para o seu sistema de arquivos, como **DXF** para compatibilidade com outras ferramentas CAD ou como **JSON** para salvamentos de fidelidade total dentro do KulmanLab CAD. Uma única lista de marcação decide o que entra no arquivo.
 
 ## Como exportar
 
 1. Clique no botão **Export** da barra de ferramentas (ícone de download) no painel de arquivos, ou digite `GerenciadorExportação` no terminal.
-2. A janela **Export Manager** abre com duas colunas, **JSON** e **DXF**, cada uma listando os tipos de entidade do desenho com uma caixa de seleção e uma contagem.
+2. A janela **Export Manager** abre com uma lista dos tipos de entidade do desenho e uma lista dos seus estilos, cada linha com uma caixa de seleção e uma contagem.
 3. Desmarque o que quiser deixar de fora. Tudo começa marcado.
-4. Clique em **Export JSON** ou **Export DXF**. O arquivo baixa para sua pasta padrão e a janela fecha.
+4. Clique em **Exportar JSON** ou **Exportar DXF**. O arquivo baixa para sua pasta padrão e a janela fecha.
 
 Pressione `Escape` para fechar o popup sem exportar.
 
 ## Escolher o que exportar
 
-As duas colunas listam os mesmos tipos de entidade, cada um com quantos existem no desenho:
+A lista **Objeto** tem uma linha para cada tipo que o desenho realmente contém, entre:
 
-Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text · Radius Dimensions · Diameter Dimensions · Angular Dimensions · Linear Dimensions · Leaders · Hatches
+Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text · Radius Dimensions · Diameter Dimensions · Angular Dimensions · Linear Dimensions · Leaders · Hatches · Solids · Block References
 
-Tudo fica marcado quando a janela abre, então exportar de imediato entrega o desenho inteiro. Desmarque um tipo para deixá-lo fora daquele arquivo apenas.
+A lista **Estilo** tem três linhas: estilos de texto, estilos de chamada e estilos de cota. Desmarcar um deles deixa no arquivo apenas seus estilos integrados, como `Standard`.
 
-- **As duas colunas são independentes.** Desmarcar Hatches no lado DXF não muda o que **Export JSON** produz — cada formato guarda sua própria seleção.
-- **O que você não tem aparece esmaecido.** Uma linha com contagem `0` não pode ser marcada, então a lista serve também como inventário rápido do desenho.
-- **As contagens são um instantâneo.** São tiradas quando a janela abre e não se atualizam se o desenho mudar por trás. Feche e reabra para renová-las.
+- **Uma seleção vale para os dois formatos.** O que você desmarca fica de fora quer você clique em **Exportar JSON** ou em **Exportar DXF**.
+- **A caixa no cabeçalho de uma lista** marca ou desmarca a lista inteira.
+- **As contagens são um instantâneo.** São tiradas quando a janela abre. Feche e reabra para renová-las.
 - **Nada é apagado.** Desmarcar molda apenas o arquivo exportado; o desenho em si fica intacto.
 
 **Linear Dimensions** cobre cotas lineares, alinhadas e contínuas: um mesmo tipo de entidade criado por três comandos diferentes. Raio, diâmetro e ângulo têm cada um sua linha.
 
-Para um arquivo de corte, desmarque Text, as quatro linhas de cotas, Leaders e Hatches e clique em **Export DXF** — veja [preparar um DXF para corte a laser](/pt/blog/prepare-dxf-for-laser-cutting/).
+Para um arquivo de corte, desmarque Text, as linhas de cotas, Leaders e Hatches e clique em **Exportar DXF**, que entrega apenas a geometria de corte — veja [preparar um DXF para corte a laser](/pt/blog/prepare-dxf-for-laser-cutting/).
 
 ## Escolhendo um formato
 
@@ -77,6 +77,10 @@ Cada tipo de entidade está incluído:
 O arquivo é escrito como DXF AC1032, então um desenho exportado do KulmanLab abre com sua anotação intacta em outras ferramentas compatíveis com DXF, em vez de chegar como geometria nua.
 
 O que cada aplicação receptora faz com ele depois ainda varia — o suporte a DXF difere entre ferramentas, e uma mais antiga pode ignorar entidades que uma mais nova lê. Se um desenho precisa parecer idêntico em todo lugar, o [Print Manager](../print-manager/) o captura como PDF ou imagem.
+
+## Unidades DXF
+
+A lista **Unidades DXF**, abaixo das listas, define qual unidade o arquivo declara: Milímetros (o padrão), Centímetros, Metros, Polegadas, Pés ou Sem unidade. Os números são gravados exatamente como desenhados; só muda a unidade declarada, que é o que uma cortadora a laser ou outra ferramenta CAD lê para dimensionar a peça. Sua última escolha é oferecida novamente até a página ser recarregada.
 
 ## Nome do arquivo exportado
 

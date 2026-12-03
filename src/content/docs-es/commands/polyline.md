@@ -1,6 +1,6 @@
 ---
 title: polyline — Dibujar trayectorias multisegmento como una entidad
-description: El comando polyline dibuja cualquier número de segmentos conectados almacenados como una sola entidad LWPOLYLINE. Los agarres de vértice y de punto medio de segmento permiten reformar cualquier parte de la trayectoria después de su creación. Admite offset; no admite trim ni extend.
+description: El comando polyline dibuja cualquier número de segmentos conectados almacenados como una sola entidad LWPOLYLINE. Los agarres de vértice y de punto medio de segmento permiten reformar cualquier parte de la trayectoria después de su creación. Admite offset, trim y extend.
 keywords: [comando polyline CAD, dibujar polilínea CAD, trayectoria multisegmento CAD, DXF LWPOLYLINE, reformar polilínea, agarre de vértice CAD, desplazar polilínea, kulmanlab]
 group: shapes
 order: 2
@@ -29,6 +29,13 @@ Las polilíneas también pueden ser **cerradas**: el comando [Rectangle](../rect
 
 Presionar **Escape** en cualquier momento descarta todos los puntos colocados y sale del comando.
 
+## Cerrar y deshacer
+
+- **Deshacer** (`D`), a partir del primer segmento, retira el último segmento y continúa desde el vértice anterior.
+- **Cerrar** (`C`), a partir del segundo segmento, traza un segmento más de vuelta al primer vértice y termina una polilínea cerrada. En modo Arc, el segmento de cierre es un arco tangente al último.
+
+Las letras siguen el idioma de la interfaz; aquí se muestran las de la interfaz en español.
+
 ## Dibujar un segmento de arco
 
 Presiona **A** en cualquier momento después del primer vértice para alternar el modo Arc — el mismo patrón de opción en línea que usa la opción Copy de Rotate. La solicitud muestra el estado actual como `[Arc=true]` / `[Arc=false]`; presionar **A** de nuevo lo revierte, de modo que los segmentos rectos y de arco pueden mezclarse libremente en una polilínea.
@@ -46,7 +53,7 @@ En lugar de hacer clic, escribe una posición exacta para cualquier vértice:
 
 ## Bloqueo de ángulo y longitud exacta de segmento
 
-Se aplica la misma lógica de ajuste de 45° que el comando [Line](../line/#angle-locking-and-exact-length-input) entre dos puntos consecutivos. Cuando está bloqueado en un eje:
+Se aplica la misma lógica de bloqueo de ángulo que el comando [Line](../line/#bloqueo-de-ángulo-y-entrada-de-longitud-exacta) entre dos puntos consecutivos. Cuando está bloqueado en un eje:
 
 | Tecla | Acción |
 |-----|--------|
@@ -64,6 +71,8 @@ La longitud acumulada actual aparece en el indicador del terminal en tiempo real
 | `0`–`9`, `.`, `-` | Iniciar la entrada de coordenada X, o longitud de segmento cuando el ángulo está bloqueado |
 | `,` | Bloquear X y pasar a la entrada de Y |
 | `A` | Alternar el modo Arc para el siguiente segmento (después del primer vértice, sin entrada en curso) |
+| `D` | Deshacer el último segmento (a partir del primero, sin entrada en curso) |
+| `C` | Cerrar la polilínea y terminar (a partir del segundo segmento, sin entrada en curso) |
 | `Backspace` | Eliminar el último carácter escrito |
 | `Enter` | Confirmar la coordenada o longitud escrita, o terminar la polilínea si no hay nada escrito y existen ≥ 2 puntos |
 | `Space` | Terminar la polilínea (igual que Enter cuando no hay entrada en progreso) |
