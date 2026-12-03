@@ -1,5 +1,5 @@
 ---
-title: "De bedste CAD-programmer i 2026: 12 muligheder sammenlignet"
+title: "Bedste CAD-programmer 2026: 12 muligheder sammenlignet"
 description: "En praktisk sammenligning af den CAD-software, der er værd at overveje i 2026 — fra AutoCAD og SolidWorks til gratis, open source og browserbaserede værktøjer — med ærlige styrker og svagheder for hvert enkelt."
 keywords: [bedste CAD-program 2026, bedste CAD-software, gratis CAD-program, CAD i browseren, CAD online, DXF-editor, AutoCAD-alternativ, 2D CAD-software, CAD open source, CAD sammenligning]
 date: 2026-08-24

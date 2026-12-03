@@ -1,5 +1,5 @@
 ---
-title: "Sechseck oder Lochkreis in CAD zeichnen (Polygon und polares Array)"
+title: "Sechseck oder Lochkreis in CAD zeichnen"
 description: "Zeichnen Sie ein regelmäßiges Vieleck aus Mittelpunkt und Radius oder aus einer Kante und wiederholen Sie dann Bohrungen auf einem Teilkreis mit einem polaren Array — kostenlos im Browser, mit exakt eingegebenen Werten."
 keywords: [Sechseck in CAD zeichnen, regelmäßiges Vieleck CAD, polares Array CAD, Lochkreis zeichnen, Lochbild CAD, Kreismuster CAD, Sechskantmutter zeichnen, Achteck zeichnen CAD, Teilkreisdurchmesser PCD, kostenloses CAD Polygon-Werkzeug]
 date: 2026-10-11

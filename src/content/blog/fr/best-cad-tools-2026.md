@@ -1,5 +1,5 @@
 ---
-title: "Les meilleurs logiciels de CAO en 2026 : 12 options comparées"
+title: "Meilleurs logiciels de CAO 2026 : 12 options comparées"
 description: "Un comparatif pratique des logiciels de CAO à considérer en 2026 — d'AutoCAD et SolidWorks aux outils gratuits, open source et fonctionnant dans le navigateur — avec les forces et les faiblesses réelles de chacun."
 keywords: [meilleur logiciel CAO 2026, meilleurs logiciels CAO, logiciel CAO gratuit, CAO navigateur, éditeur CAO en ligne, éditeur DXF, alternative AutoCAD, logiciel CAO 2D, CAO open source, comparatif CAO]
 date: 2026-08-24

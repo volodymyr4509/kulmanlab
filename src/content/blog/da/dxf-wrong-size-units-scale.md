@@ -1,5 +1,5 @@
 ---
-title: "Derfor åbnede din DXF i den forkerte størrelse (og sådan retter du det)"
+title: "DXF åbnet i forkert størrelse? Sådan retter du det"
 description: "En DXF, der åbner 25,4 gange for lille eller 1000 gange for stor, er en enhedsforveksling, ikke en ødelagt fil. Sådan finder du forholdet, skalerer om og kontrollerer."
 keywords: [DXF forkert skala, DXF forkert størrelse, DXF enheder, DXF mm eller tommer, DXF importeret for lille, DXF skalafaktor, DXF 25.4, ret DXF-skala, DXF enheder passer ikke, skalér DXF om]
 date: 2026-09-04
