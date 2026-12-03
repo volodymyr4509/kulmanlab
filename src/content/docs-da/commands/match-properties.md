@@ -32,14 +32,14 @@ Klik på **Match Properties**-knappen (malerulleikon) i Streg-panelet, eller skr
 
 ## Hvilke egenskaber der kopieres
 
-MatchProperties kopierer egenskaber der tilhører en delt basisklasse mellem kilden og målet. Som minimum deler **alle entitetstyper** disse egenskaber:
+Hvad der kopieres, afhænger af, hvad kilden og målet har til fælles:
 
-| Egenskab | Beskrivelse |
+| Egenskab | Kopieres mellem |
 |----------|-------------|
-| **Farve** | Entitetens farveindeks (inkluderer "By Layer" / "By Block") |
-| **Lag** | Laget entiteten tilhører |
+| **Farve**, **Lag** | Alle to entiteter |
+| **Linjetykkelse**, **Linetype**, **Linetype Scale** | To vilkårlige af: linjer, polylinjer, cirkler, buer, ellipser, splines, mål, henvisninger — de behøver ikke være af samme type |
 
-Når kilden og målet er samme entitetstype (f.eks. begge er mål), kopieres også yderligere typespecifikke egenskaber — for eksempel teksthøjde, pilstørrelse, hjælpelinjeindstillinger.
+Når kilden og målet er af samme slags (for eksempel begge mål), kopieres deres typespecifikke egenskaber også — teksthøjde, pilstørrelse, hjælpelinjeindstillinger og lignende.
 
 Geometri (koordinater, radius, længde osv.) påvirkes aldrig.
 

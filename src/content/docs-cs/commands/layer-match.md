@@ -31,7 +31,7 @@ Příkaz `LayerMatch` přiřadí vybraným objektům hladinu zdrojového objektu
 | Klávesa | Akce |
 |---------|------|
 | `Enter` / `Space` | Potvrdí výběr cílů a přejde do fáze výběru zdroje |
-| `Escape` | Reset — návrat k výběru cílů, nebo úplné zrušení |
+| `Escape` | Zruší příkaz |
 
 ## Podrobnosti chování
 

@@ -24,7 +24,7 @@ Kommandoen `InndelMedPunkter` plasserer [punkter](../point/) som deler et objekt
 - På et lukket objekt — en sirkel, lukket polylinje, hel ellipse eller lukket spline — går punktene hele veien rundt fra starten, som også får et punkt: en sirkel starter ved vinkel 0, en lukket polylinje ved første knutepunkt. 5 stykker gir 5 punkter.
 - Et tall utenfor 2–32767 avvises: terminalen sier hvorfor og tømmer det, så du kan skrive på nytt.
 
-Backspace sletter siste siffer. Escape starter på nytt, så du kan velge et annet objekt. Enter eller Space før et objekt er valgt, avslutter kommandoen.
+Backspace sletter siste siffer. Escape avbryter kommandoen. Enter eller Space før et objekt er valgt, avslutter kommandoen.
 
 ---
 

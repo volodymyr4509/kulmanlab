@@ -12,11 +12,23 @@ Lệnh `dimcontinue` nối tiếp các kích thước mới từ **đường gi�
 ## Bắt đầu chuỗi
 
 1. Gõ `dimcontinue` trong terminal hoặc nhấp nút **Dimension Continue** trên thanh công cụ.
-2. **Nếu vừa đặt một kích thước** — lệnh tự động chọn nó làm cơ sở (không cần nhấp).
-3. **Nếu không có kích thước gần đây** — nhấp bất kỳ kích thước hiện có nào để dùng làm cơ sở.
+2. **Cơ sở được chọn sẵn cho bạn** — kích thước thẳng hoặc nghiêng cuối cùng trong bản vẽ, không cần nhấp.
+3. **Chỉ khi bản vẽ không có kích thước nào như vậy** bạn mới được yêu cầu nhấp một kích thước cơ sở.
 4. **Nhấp điểm gốc gióng tiếp theo** — bản xem trước hiển thị kích thước mới khi di chuyển con trỏ. Hoặc gõ `X,Y` rồi nhấn **Enter** để nhập tọa độ chính xác.
 5. Tiếp tục nhấp (hoặc gõ) để kéo dài chuỗi.
 6. Nhấn **Enter**, **Space** hoặc **Escape** để kết thúc chuỗi.
+
+## Chuỗi kích thước trông thế nào
+
+```
+  |←— 3.00 —→|←— 2.50 —→|←— 4.00 —→|
+  |           |           |           |
+  ●           ●           ●           ●
+  p1        p2 (ext2 gốc   p3           p4
+           → điểm đầu mới)
+```
+
+Mỗi đoạn là một thực thể `DIMENSION` riêng. Chúng có cùng vị trí đường kích thước và hướng đo.
 
 ## Thuộc tính kế thừa từ kích thước cơ sở
 
@@ -26,7 +38,11 @@ Lệnh `dimcontinue` nối tiếp các kích thước mới từ **đường gi�
 | Khoảng lệch đường kích thước | Có |
 | Kích thước mũi tên | Có |
 | Chiều cao văn bản | Có |
-| Màu, Lớp | Không — dùng lớp hiện tại |
+| Khoảng lệch và phần vượt của đường gióng | Có |
+| Căn chỉnh văn bản | Có |
+| Tên kiểu | Có |
+| Màu, kiểu đường, độ dày nét | Có |
+| Lớp | Không — dùng lớp hiện tại |
 
 ## Khóa hướng đo
 
@@ -46,6 +62,18 @@ Hướng đo của chuỗi được **cố định theo góc của kích thướ
 | `Enter` | Xác nhận tọa độ đã gõ, hoặc kết thúc chuỗi nếu không có nhập liệu |
 | `Space` / `Escape` | Kết thúc chuỗi |
 
+Bạn không thể đổi hướng giữa chuỗi. Hãy bắt đầu [Dimension Linear](../dim-linear/) hoặc [Dimension Aligned](../dim-aligned/) mới để đo theo hướng khác.
+
+## So với bắt đầu kích thước mới
+
+| | Dimension Continue | Dimension Linear / Aligned |
+|---|-------------------|--------------------------|
+| Điểm đầu | Cố định tại ext2 của cơ sở cuối | Nhấp ở bất kỳ đâu |
+| Góc | Khóa theo cơ sở | Tự do |
+| Khoảng lệch | Kế thừa từ cơ sở | Đặt bằng con trỏ hoặc gõ |
+| Kiểu | Kế thừa từ cơ sở | Kiểu hiện hành |
+| Tốt nhất cho | Đo cộng dồn dọc một hàng | Kích thước đầu tiên hoặc đổi hướng |
+
 ## Chỉnh sửa nhãn sau khi đặt — chế độ đơn giản
 
 **Nhấp đúp** vào bất kỳ kích thước nào trong chuỗi để mở trình soạn thảo văn bản ở chế độ **đơn giản**. Mỗi đoạn là độc lập và có thể được chỉnh sửa riêng lẻ.
@@ -57,7 +85,7 @@ Hướng đo của chuỗi được **cố định theo góc của kích thướ
 | `Enter` | Xác nhận giá trị và đóng trình soạn thảo |
 | Nhiều dòng | Không được hỗ trợ |
 
-Xem [Trình Soạn Thảo Văn Bản — chế độ đơn giản](../../interface/text-editor/#simple-mode) để tham khảo đầy đủ.
+Xem [Trình Soạn Thảo Văn Bản — chế độ đơn giản](../../interface/text-editor/#chế-độ-đơn-giản) để tham khảo đầy đủ.
 
 ## DXF — thực thể DIMENSION
 

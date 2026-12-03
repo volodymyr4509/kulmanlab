@@ -31,7 +31,7 @@ Kommandoen `LagSomKilde` tildeler laget for markerede entiteter på ny til at ma
 | Tast | Handling |
 |-----|--------|
 | `Enter` / `Space` | Bekræft målmarkering og gå videre til kildevalg-fasen |
-| `Escape` | Nulstil — vend tilbage til målmarkering eller annullér helt |
+| `Escape` | Annullér kommandoen |
 
 ## Adfærdsdetaljer
 

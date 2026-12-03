@@ -8,7 +8,7 @@ order: 6
 
 # Dimension Continue
 
-Kommandoen `dimcontinue` kæder nye mål fra **den anden hjælpelinje** til et eksisterende mål. Hvert nye segment placeres langs samme måleakse og med samme mållinjeforskydning som basen. Alle stilegenskaber — pilstørrelse, teksthøjde, hjælpelinjelængder — kopieres automatisk fra basen.
+Kommandoen `MålFortsæt` kæder nye mål fra **den anden hjælpelinje** til et eksisterende mål. Hvert nye segment placeres langs samme måleakse og med samme mållinjeforskydning som basen. Alle stilegenskaber — pilstørrelse, teksthøjde, hjælpelinjelængder — kopieres automatisk fra basen.
 
 ## Sådan ser kædede mål ud
 
@@ -24,9 +24,9 @@ Hvert rektangel er en separat `DIMENSION`-entitet. De deler samme mållinjeposit
 
 ## Starte en kæde
 
-1. Skriv `dimcontinue` i terminalen eller klik på **Dimension Continue**-knappen i værktøjslinjen.
-2. **Hvis et mål netop er blevet placeret** — kommandoen samler det automatisk op som base (intet klik nødvendigt).
-3. **Hvis der ikke findes noget nyligt mål** — klik et eksisterende mål for at bruge det som base.
+1. Skriv `MålFortsæt` i terminalen eller klik på **Dimension Continue**-knappen i værktøjslinjen.
+2. **Basen vælges for dig** — det sidste lineære eller parallelle mål i tegningen, uden at du behøver klikke.
+3. **Kun hvis tegningen ikke har noget**, bliver du bedt om at klikke et basismål.
 4. **Klik oprindelsen af den næste hjælpelinje** — en forhåndsvisning viser det nye mål, mens du flytter markøren. Eller skriv `X,Y` og tryk **Enter** for en eksakt koordinat.
 5. Fortsæt med at klikke (eller skrive) for at forlænge kæden. Hvert placeret mål bliver automatisk den nye base.
 6. Tryk **Enter**, **Space** eller **Escape** for at afslutte kæden.
@@ -42,7 +42,8 @@ Hvert rektangel er en separat `DIMENSION`-entitet. De deler samme mållinjeposit
 | Hjælpelinjeforskydning og -forlængelse | Ja |
 | Tekstjustering | Ja |
 | Stilnavn | Ja |
-| Farve, Lag | Arves ikke — bruger det aktuelle lag |
+| Farve, linjetype, linjetykkelse | Ja |
+| Lag | Nej — bruger det aktuelle lag |
 
 ## Låsning af måleretning
 
@@ -85,7 +86,7 @@ Du kan ikke ændre retningen midt i kæden. Start et nyt [Dimension Linear](../d
 | `Enter` | Bekræfter værdien og lukker editoren |
 | Flerlinje | Understøttes ikke |
 
-Se [Tekstredigering — simpel tilstand](../../interface/text-editor/#simple-mode) for den fulde reference.
+Se [Tekstredigering — simpel tilstand](../../interface/text-editor/#simpel-tilstand) for den fulde reference.
 
 ## DXF — DIMENSION-entiteter
 

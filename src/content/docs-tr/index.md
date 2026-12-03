@@ -18,8 +18,8 @@ order: 1
 | [Polyline](./commands/polyline/) | Çok segmentli yol çizer |
 | [Rectangle](./commands/rectangle/) | Eksenlere paralel dikdörtgen çizer |
 | [Polygon](./commands/polygon/) | Merkezden veya kenardan düzgün çokgen çizin |
-| [Circle](./commands/circle/) | Merkez ve yarıçapa göre daire çizer |
-| [Arc](./commands/arc/) | Üç nokta üzerinden yay çizer |
+| [Circle](./commands/circle/) | Merkez ve yarıçap ya da çaptan veya iki ya da üç noktadan daire çizer |
+| [Arc](./commands/arc/) | Üç noktadan ya da başlangıç, merkez, bitiş, açı, uzunluk, yön veya yarıçaptan yay çizer |
 | [Ellipse](./commands/ellipse/) | Merkez ve iki eksen üzerinden elips çizer |
 | [Hatch](./commands/hatch/) | Tıklanan bir noktayı çevreleyen bölgeyi bir desenle doldurur |
 | [Text](./commands/text/) | Tuvale metin etiketi yerleştirir |
@@ -44,6 +44,8 @@ order: 1
 | [Fillet](./commands/fillet/) | İki çizgi, yay veya çoklu çizgi segmenti arasındaki köşeyi teğet yayla yuvarlar |
 | [Chamfer](./commands/chamfer/) | İki çizgi veya çoklu çizgi arasına düz köşegen pah kesar |
 | [Explode](./commands/explode/) | Bir polyline'ı çizgi ve yaylara, bir bloğu da çizdiği parçalara ayırın |
+| [Clipboard Copy](./commands/clipboard-copy/) | Seçimi sistem panosuna kopyalar |
+| [Clipboard Paste](./commands/clipboard-paste/) | Sistem panosundaki nesneleri yapıştırır |
 | [Undo](./commands/undo/) | Son işlemi geri alır |
 | [Redo](./commands/redo/) | Son geri alınan işlemi yineler |
 | [Array Grid](./commands/array-grid/) | Nesneleri satır ve sütunlardan oluşan dikdörtgen bir ızgarada tekrarlar |
@@ -98,6 +100,7 @@ order: 1
 | [Zoom In](./commands/zoom-in/) | Görünümü yakınlaştırır |
 | [Zoom Out](./commands/zoom-out/) | Görünümü uzaklaştırır |
 | [Fit](./commands/fit/) | Tüm nesneleri görünüm penceresine sığdırır |
+| [Object Snap Settings](./commands/object-snap-settings/) | Kontrol çubuğundaki tüm ayarlar tek pencerede |
 
 ## Ölçüm
 
@@ -133,13 +136,13 @@ order: 1
 
 ## Kurtarma
 
-Uygulama her başlatmada çöküyorsa (örneğin çok büyük koordinatlarla çalışmadan sonra), URL'ye `?reset` ekleyerek tüm yerel olarak kaydedilen verileri temizleyebilirsiniz:
+Uygulama her başlatmada çöküyorsa (örneğin çok büyük koordinatlarla çalışmadan sonra), URL'ye `?resetKulmanLocalStorage` ekleyerek tüm yerel olarak kaydedilen verileri temizleyebilirsiniz:
 
 ```
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Bu işlem tarayıcının yerel veritabanından her şeyi siler ve yeni boş bir çizim başlatır. `?reset` parametresi URL'den otomatik olarak kaldırılır. Bunu yalnızca [Wipe Storage](./commands/wipestorage/) kullanılamadığında, yani uygulama hiç yüklenmediğinde son çare olarak kullanın.
+Bu işlem tarayıcının yerel veritabanından her şeyi siler ve yeni boş bir çizim başlatır. `?resetKulmanLocalStorage` parametresi URL'den otomatik olarak kaldırılır. Bunu yalnızca [Wipe Storage](./commands/wipestorage/) kullanılamadığında, yani uygulama hiç yüklenmediğinde son çare olarak kullanın.
 
 ## Komutlar Nasıl Çalışır
 

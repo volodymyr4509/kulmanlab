@@ -1,6 +1,6 @@
 ---
 title: Arc-kommando — Tegn Trepunktsbuer med Omskrevet Cirkel-metoden
-description: Arc-kommandoen tegner en cirkelbue gennem præcis tre klikkede punkter ved hjælp af omskrevet cirkel-geometri. Start- og slutgreb lader dig trække bueenderne til en ny vinkel og radius efter placering. Fuld DXF-rundtur som ARC-entiteter.
+description: Arc-kommandoen tegner en cirkelbue gennem tre punkter, eller på ni andre måder ud fra start, centrum, slut, vinkel, længde, retning eller radius. Start- og slutgreb lader dig trække bueenderne til en ny vinkel og radius efter placering. Fuld DXF-rundtur som ARC-entiteter.
 keywords: [CAD arc-kommando, trepunktsbue CAD, omskrevet cirkel bue, tegn bue CAD, ARC DXF-entitet, buegrep-redigering, kulmanlab]
 group: shapes
 order: 5
@@ -8,7 +8,7 @@ order: 5
 
 # Arc
 
-Kommandoen `Bue` tegner en cirkelbue gennem tre punkter, du klikker. Buen beregnes som den unikke omskrevne cirkel, der går gennem alle tre punkter — ikke nødvendigt at angive et centrum eller en radius direkte. Buen går fra det første klik til det tredje klik, gennem det andet.
+Som standard tegner kommandoen `Bue` en cirkelbue gennem tre punkter, du klikker. Den bue beregnes som den unikke omskrevne cirkel, der går gennem alle tre punkter — ikke nødvendigt at angive et centrum eller en radius direkte. Buen går fra det første klik til det tredje klik, gennem det andet.
 
 ## Tegne en bue
 
@@ -31,23 +31,25 @@ En linjeforhåndsvisning forbinder de to første klik, mens du positionerer det 
 
 ## Andre måder at tegne en bue på
 
-Tre punkter er standard. Ved nogle prompter viser terminalen valg i firkantede klammer, f.eks. `[Center=false]` — skriv valgets bogstav for at slå det til (`[Center=true]`) og igen for at slå det fra. Kombineret tegner de buen på seks måder til:
+Pilen på **Arc**-knappen (eller at holde knappen nede) viser alle måder med et ikon for hver: **3 punkter**; **Start, centrum, slut** / **vinkel** / **længde**; **Start, slut, vinkel** / **retning** / **radius**; og **Centrum, start, slut** / **vinkel** / **længde**. Vælger du en, starter en bue på den måde, og knappen viser den derefter. Kommandoen starter på den måde, den sidste bue blev tegnet på, indtil siden genindlæses.
+
+Tre punkter er standard. Ved nogle prompter viser terminalen valg i firkantede klammer, f.eks. `[Center=fra]` — skriv valgets bogstav for at slå det til (`[Center=til]`) og igen for at slå det fra. Kombineret tegner de buen på seks måder til:
 
 | Metode | Slå til | Sidste trin |
 |---|---|---|
-| Start, Center, End | `C` | slutpunkt |
-| Start, Center, Angle | `C`, `A` | vinkel |
-| Start, Center, Length | `C`, `L` | kordelængde |
-| Start, End, Angle | `E` | vinkel |
-| Start, End, Direction | `E`, `D` | tangentretning |
-| Start, End, Radius | `E`, `R` | radius |
+| Start, centrum, slut | `C` | slutpunkt |
+| Start, centrum, vinkel | `C`, `V` | vinkel |
+| Start, centrum, længde | `C`, `L` | kordelængde |
+| Start, slut, vinkel | `S` | vinkel |
+| Start, slut, retning | `S`, `R` | tangentretning |
+| Start, slut, radius | `S`, `A` | radius |
 
-- I sidste trin af hver metode undtagen Start, Center, End kan du enten skrive et tal og trykke **Enter** eller **Space**, eller flytte markøren og klikke — markøren læses som tallet (en retning for en vinkel eller tangentretning, en afstand for en kordelængde eller radius).
+- I sidste trin af hver metode undtagen Start, centrum, slut kan du enten skrive et tal og trykke **Enter** eller **Space**, eller flytte markøren og klikke — markøren læses som tallet (en retning for en vinkel eller tangentretning, en afstand for en kordelængde eller radius).
 - En positiv vinkel går mod uret fra starten, en negativ med uret. En vinkel på 0° eller hele omdrejninger giver ingen bue, og terminalen siger det.
 - En positiv kordelængde eller radius tager den korte vej rundt, en negativ den lange. En korde længere end diameteren eller en radius under halvdelen af kordens længde afvises, og terminalen oplyser grænsen.
-- Start, Center, End bruger kun retningen af slutpunktet fra centrum: buen går mod uret fra starten til, hvor den retning rammer cirklen. Tangentretningen er kursen i grader fra X-aksen, som buen forlader sin start i.
+- Start, centrum, slut bruger kun retningen af slutpunktet fra centrum: buen går mod uret fra starten til, hvor den retning rammer cirklen. Tangentretningen er kursen i grader fra X-aksen, som buen forlader sin start i.
 - For at vælge centrum før startpunktet skriver du `C` ved allerførste prompt.
-- Valgenes bogstaver følger grænsefladens sprog; her vises de engelske.
+- Valgenes bogstaver følger grænsefladens sprog.
 
 ## Koordinatindtastning
 
@@ -66,7 +68,7 @@ Ved hvert af de tre trin kan du indtaste en eksakt position i stedet for at klik
 | `,` | Lås X og gå til Y-indtastning |
 | `Backspace` | Slet sidst skrevne tegn |
 | `Enter` | Bekræft indtastet koordinat |
-| `C` `E` `A` `L` `D` `R` | Slå et valg til eller fra: `C` Center, `E` End, `A` Angle, `L` Length, `D` Direction, `R` Radius |
+| `C` `S` `V` `L` `R` `A` | Slå et valg til eller fra: `C` Center, `S` Slut, `V` Vinkel, `L` Længde, `R` Retning, `A` Radius |
 | `Escape` | Kassér alle placerede punkter og afslut |
 
 ## Grebredigering — justere endepunkter og radius
@@ -128,7 +130,7 @@ At trække et start- eller slutgreb genplacerer det til trækpositionen og genbe
 |---|-----|--------|
 | Spænd | Delvist — fra første til tredje klik | Fuld 360° |
 | Inputmetode | Tre punkter på kurven | Centrum + radius (klik eller skriv) |
-| Indtastet input | X,Y-koordinat for hvert punkt | Radiusværdi (centrum accepterer også X,Y) |
+| Indtastet input | X,Y for punkter; vinkel, kordelængde, radius eller retning på nogle måder | Radius eller diameter |
 | Størrelsesændring efter placering | Træk start-/slutgreb | Træk et hvilket som helst kardinalgreb |
 | Bedst til | Afrundinger, afrundede hjørner, buede baner | Fulde huller, runde elementer |
 

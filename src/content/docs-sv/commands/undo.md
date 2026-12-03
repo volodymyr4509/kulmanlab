@@ -13,7 +13,8 @@ order: 13
 ## Så ångrar du
 
 - Skriv `Ångra` i terminalen, eller
-- Klicka på **Undo**-knappen i verktygsfältet.
+- Klicka på **Undo**-knappen i verktygsfältet, eller
+- Tryck `Ctrl+Z` (`Cmd+Z` på macOS).
 
 Varje anrop ångrar en registrerad åtgärd. Anropa det upprepade gånger för att stega längre tillbaka.
 

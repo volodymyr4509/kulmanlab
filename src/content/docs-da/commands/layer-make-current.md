@@ -16,8 +16,10 @@ Kommandoen `LagGørAktuelt` sætter det **aktuelle tegnelag** til, hvilket lag d
 2. **Klik en hvilken som helst entitet** på lærredet.
 3. Det aktuelle lag opdateres til at matche den entitets lag. Kommandoen afsluttes straks.
 
+Har du allerede markeret objekter, og ligger de alle på ét lag, gør kommandoen straks det lag aktuelt uden klik.
+
 ## Adfærdsdetaljer
 
-- Hvis du klikker på et tomt lærred (ingen entitet ramt), viser terminalen `no object found`, og kommandoen forbliver aktiv, så du kan prøve igen.
+- Hvis du klikker på et tomt lærred (ingen entitet ramt), viser terminalen `Intet objekt fundet`, og kommandoen forbliver aktiv, så du kan prøve igen.
 - Kun den aktuelle lagindstilling ændres — ingen entiteter modificeres.
 - Det opdaterede lag afspejles i lagvælgeren i værktøjslinjen.

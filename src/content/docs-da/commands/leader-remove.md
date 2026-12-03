@@ -17,7 +17,7 @@ Kommandoen `HenvisningFjern` fjerner én pilespidsarm fra en eksisterende multil
 3. **Flyt markøren nær den arm**, du vil fjerne — den nærmeste arm fremhæves med en markør.
 4. **Klik** for at fjerne den arm.
 
-Armen fjernes, og kommandoen forbliver aktiv — du kan straks klikke en anden leder (eller den samme) for at fjerne flere arme. Tryk **Enter**, **Space** eller **Escape** for at afslutte.
+Armen fjernes, og kommandoen bliver på samme henvisning, så du kan fjerne flere af dens arme. Den slutter selv, når der er én arm tilbage; tryk **Enter**, **Space** eller **Escape** for at afslutte før. For at arbejde på en anden henvisning skal du køre kommandoen igen.
 
 ```
   Før:                      Efter:

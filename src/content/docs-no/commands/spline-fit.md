@@ -72,9 +72,10 @@ Det finnes ikke noe "flytt hele splinen"-grep. For å flytte hele splinen, bruk 
 | [Mirror](../mirror/) | Speilvender alle tilpasningspunkter over speilaksen |
 | [Scale](../scale/) | Skalerer alle tilpasningspunkter jevnt fra basispunktet |
 | [Trim](../trim/) | Klipper splinen ved skjæringspunktene — hver bit er samme kurve over en mindre del av seg selv |
+| [Offset](../offset/) | Oppretter en spline i en angitt avstand fra denne |
 | [Delete](../delete/) | Fjerner splinen |
 
-Splines støtter **Trim**, men ikke **Offset** eller **Extend**.
+Splines støtter **Trim** og **Offset**, men ikke **Extend**.
 
 ## Egenskaper
 

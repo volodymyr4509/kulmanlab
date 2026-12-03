@@ -1,6 +1,6 @@
 ---
 title: Export Manager — Çizimleri DXF veya JSON Olarak İndirin
-description: "Geçerli çizimi DXF veya JSON olarak indirin; her nesne türü için nelerin gireceğini işaretleyin. İkisi de geometri, metin, ölçüler, açıklama çizgileri, taramalar, dolgulu katılar ve blok referanslarıyla birlikte katmanları ve çizgi tiplerini taşır."
+description: "Geçerli çizimi DXF veya JSON olarak indirin; hangi nesne türlerinin ve stillerin gireceğini işaretleyin. İkisi de geometri, metin, ölçüler, açıklama çizgileri, taramalar, dolgulu katılar ve blok referanslarıyla birlikte katmanları ve çizgi tiplerini taşır."
 keywords: [DXF dışa aktar, CAD dosyası dışa aktar, tarayıcıda DXF indir, DXF online kaydet, JSON CAD dışa aktar, KulmanLab dışa aktarma, CAD dosyası indir, DXF dışa aktarma, çizimi dosyaya kaydet, DXF indirme]
 group: file
 order: 6
@@ -8,12 +8,12 @@ order: 6
 
 # Export Manager
 
-`DışaAktarmaYöneticisi` komutu geçerli çizimi dosya sisteminize indirir. İki biçim yan yana durur — diğer CAD araçlarıyla uyum için **DXF** ve KulmanLab CAD içinde tam sadakatli kayıtlar için **JSON** — ve her birinin dosyaya neyin konacağına dair kendi listesi vardır.
+`DışaAktarmaYöneticisi` komutu geçerli çizimi, diğer CAD araçlarıyla uyum için **DXF** veya KulmanLab CAD içinde tam sadakatli kayıtlar için **JSON** olarak dosya sisteminize indirir. Dosyaya neyin gireceğine tek bir onay listesi karar verir.
 
 ## Nasıl dışa aktarılır
 
 1. Dosya panelinde araç çubuğundaki **Export** düğmesine (indirme simgesi) tıklayın veya terminale `DışaAktarmaYöneticisi` yazın.
-2. **Export Manager** penceresi iki sütunla açılır, **JSON** ve **DXF**; her biri çizimin varlık türlerini bir onay kutusu ve sayıyla listeler.
+2. **Export Manager** penceresi, çizimin nesne türlerinin bir listesi ve stillerinin bir listesiyle açılır; her satırda bir onay kutusu ve sayı bulunur.
 3. Dışarıda bırakmak istediklerinizin işaretini kaldırın. Başlangıçta hepsi işaretlidir.
 4. **Export JSON** ya da **Export DXF** düğmesine tıklayın. Dosya varsayılan indirme klasörünüze iner ve pencere kapanır.
 
@@ -21,20 +21,20 @@ Dışa aktarmadan açılır pencereyi kapatmak için `Escape` tuşuna basın.
 
 ## Neyin dışa aktarılacağını seçme
 
-İki sütun da aynı varlık türlerini listeler, her birinin yanında çizimdeki adediyle:
+**Nesne** listesinde, aşağıdakilerden çizimin gerçekten barındırdığı her tür için bir satır vardır:
 
-Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text · Radius Dimensions · Diameter Dimensions · Angular Dimensions · Linear Dimensions · Leaders · Hatches
+Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text · Radius Dimensions · Diameter Dimensions · Angular Dimensions · Linear Dimensions · Leaders · Hatches · Solids · Block References
 
-Pencere açıldığında hepsi işaretlidir, dolayısıyla hemen dışa aktarmak size çizimin tamamını verir. Bir türün işaretini kaldırırsanız yalnızca o dosyanın dışında kalır.
+**Stil** listesinde üç satır vardır: metin stilleri, kılavuz stilleri ve ölçü stilleri. Birinin işaretini kaldırmak, dosyada yalnızca `Standard` gibi yerleşik stillerini bırakır.
 
-- **İki sütun birbirinden bağımsızdır.** DXF tarafında Hatches işaretini kaldırmak **Export JSON** çıktısını değiştirmez; her biçim kendi seçimini tutar.
-- **Sahip olmadığınız tür soluk görünür.** Adedi `0` olan satır işaretlenemez, böylece liste aynı zamanda çizimin hızlı bir dökümü olur.
-- **Sayılar anlık bir görüntüdür.** Pencere açıldığında alınır ve arkada çizim değişirse güncellenmez. Yenilemek için kapatıp yeniden açın.
+- **Tek seçim iki biçime de uygulanır.** İşaretini kaldırdığınız şey, ister **Export JSON** ister **Export DXF** düğmesine tıklayın, dışarıda bırakılır.
+- **Listenin başlığındaki onay kutusu** tüm listeyi işaretler veya işaretini kaldırır.
+- **Sayılar anlık bir görüntüdür.** Pencere açıldığında alınır. Yenilemek için kapatıp yeniden açın.
 - **Hiçbir şey silinmez.** İşaretin kaldırılması yalnızca dışa aktarılan dosyayı biçimlendirir; çizimin kendisine dokunulmaz.
 
-**Linear Dimensions**, doğrusal, hizalanmış ve sürdürülmüş ölçüleri kapsar: üç farklı komutun ürettiği tek bir varlık türü. Yarıçap, çap ve açı ise ayrı satırlara sahiptir.
+**Linear Dimensions**, doğrusal, hizalanmış ve sürdürülmüş ölçüleri kapsar: üç farklı komutun ürettiği tek bir nesne türü. Yarıçap, çap ve açı ölçüleri ise ayrı satırlara sahiptir.
 
-Kesim dosyası için Text, dört ölçü satırı, Leaders ve Hatches işaretlerini kaldırıp **Export DXF** düğmesine basın — bkz. [lazer kesim için DXF hazırlama](/tr/blog/prepare-dxf-for-laser-cutting/).
+Kesim dosyası işini kolaylaştıran budur. Text, ölçü satırları, Leaders ve Hatches işaretlerini kaldırın; **Export DXF** size yalnızca kesim geometrisini verir — bkz. [lazer kesim için DXF hazırlama](/tr/blog/prepare-dxf-for-laser-cutting/).
 
 ## Format seçimi
 
@@ -77,6 +77,10 @@ Her varlık türü dahildir:
 Dosya AC1032 DXF olarak yazılır; böylece KulmanLab'dan dışa aktarılan bir çizim, çıplak geometri olarak varmak yerine DXF okuyabilen diğer araçlarda açıklamaları yerinde açılır.
 
 Alıcı uygulamanın bununla ne yapacağı yine de değişir — DXF desteği araçtan araca farklıdır ve eski bir sürüm, yeni bir sürümün okuduğu varlıkları yok sayabilir. Bir çizimin her yerde birebir aynı görünmesi gerekiyorsa, [Print Manager](../print-manager/) onu bunun yerine PDF veya görüntü olarak yakalar.
+
+## DXF birimleri
+
+Listelerin altındaki **DXF birimleri** listesi dosyanın hangi birimi bildirdiğini belirler: milimetre (varsayılan), santimetre, metre, inç, fit veya birimsiz. Sayılar tam olarak çizildiği gibi yazılır; yalnızca bildirilen birim değişir. Bir lazer kesici veya başka bir CAD aracı parçayı boyutlandırmak için bunu okur. Son seçiminiz, sayfa yeniden yüklenene kadar yeniden sunulur.
 
 ## Dışa aktarılan dosyanın adı
 

@@ -73,9 +73,10 @@ Seçili bir CV spline, kontrol noktası başına bir tutamaç gösterir:
 | [Mirror](../mirror/) | Tüm CV'leri yansıtma ekseni üzerinden yansıtır |
 | [Scale](../scale/) | Tüm CV'leri temel noktadan düzgün şekilde ölçekler |
 | [Trim](../trim/) | Spline'ı kesişimlerinde keser — her parça kendisinin daha küçük bir bölümü olan aynı eğridir |
+| [Offset](../offset/) | Bundan belirli bir mesafede bir spline oluşturur |
 | [Delete](../delete/) | Spline'ı kaldırır |
 
-Spline'lar **Trim**'i destekler, ancak **Offset** ve **Extend**'i desteklemez.
+Spline'lar **Trim** ve **Offset**'i destekler, ancak **Extend**'i desteklemez.
 
 ## Özellikler
 

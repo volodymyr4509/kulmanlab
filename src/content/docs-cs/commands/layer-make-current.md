@@ -16,8 +16,10 @@ Příkaz `LayerMakeCurrent` nastaví **aktuální kreslicí hladinu** na hladinu
 2. **Klikněte na libovolný objekt** na plátně.
 3. Aktuální hladina se změní podle hladiny tohoto objektu. Příkaz okamžitě skončí.
 
+Pokud už máte vybrané objekty a všechny jsou na jedné hladině, spuštění příkazu tuto hladinu ihned nastaví jako aktuální, bez klikání.
+
 ## Podrobnosti chování
 
-- Pokud kliknete na prázdné plátno (nezasáhnete žádný objekt), terminál zobrazí `no object found` a příkaz zůstane aktivní, takže to můžete zkusit znovu.
+- Pokud kliknete na prázdné plátno (nezasáhnete žádný objekt), terminál zobrazí `Nenalezen žádný objekt` a příkaz zůstane aktivní, takže to můžete zkusit znovu.
 - Mění se pouze nastavení aktuální hladiny — žádné objekty se neupravují.
 - Aktualizovaná hladina se odráží ve výběru hladiny v panelu nástrojů.

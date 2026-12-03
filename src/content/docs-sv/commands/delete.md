@@ -15,7 +15,7 @@ order: 7
 **Förval, sedan borttagning** — den snabbaste vägen:
 
 1. Välj en eller flera entiteter på ritytan.
-2. Skriv `Radera` i terminalen, klicka på **Delete**-knappen i verktygsfältet, **eller tryck direkt på `Delete`-tangenten**.
+2. Skriv `Radera` i terminalen, klicka på **Delete**-knappen i verktygsfältet, **eller tryck direkt på tangenten `Delete` eller `Backspace`**.
 
 Entiteter tas bort omedelbart — inget ytterligare bekräftelsesteg.
 
@@ -27,7 +27,7 @@ Entiteter tas bort omedelbart — inget ytterligare bekräftelsesteg.
 
 ## Genväg med Delete-tangenten
 
-`Delete`-tangenten på tangentbordet fungerar som en **global genväg** — om några entiteter för tillfället är valda, tar ett tryck på den bort dem omedelbart, även utan att öppna Delete-kommandot i terminalen. Detta är det snabbaste enstegsflödet för borttagning:
+Tangenten `Delete` eller `Backspace` fungerar som en **global genväg** — om några entiteter för tillfället är valda tar ett tryck på någon av dem bort dem omedelbart (`Backspace` redigerar i stället kommandoraden medan du skriver där), även utan att öppna Delete-kommandot i terminalen. Detta är det snabbaste enstegsflödet för borttagning:
 
 ```
 Klicka på entitet → tryck på Delete-tangenten → klart

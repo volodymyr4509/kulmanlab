@@ -1,6 +1,6 @@
 ---
 title: Copy Komutu — KulmanLab CAD'de Nesneleri Yeni Konuma Kopyala
-description: Copy komutu, seçili nesnelerin öteleme kopyalarını oluşturarak orijinalleri yerinde bırakır. Ön seçimi, açı kilidini ve kesin mesafe girişini destekler. Orijinaller değişmeden kalır.
+description: Copy komutu, seçili nesnelerin öteleme kopyalarını oluşturarak orijinalleri yerinde bırakır. Ön seçimi, açı kilidini ve kesin mesafe girişini destekler. Komut siz bitirene kadar kopya yerleştirmeye devam eder; orijinaller değişmeden kalır.
 keywords: [CAD copy komutu, nesneleri kopyala CAD, nesneleri çoğalt CAD, geometriyi klonla CAD, copy açı kilidi, kesin mesafe copy, kulmanlab]
 group: edit
 order: 2
@@ -47,7 +47,7 @@ Temel nokta veya hedef nokta adımında tıklamak yerine kesin konum girin:
 
 ## Açı Kilidi ve Kesin Mesafe
 
-Temel noktayı ayarladıktan sonra, imleç yeterince uzakta ve eksen yakınında olduğunda komut 45°'lik eksen açılarına (0°, 45°, 90°, 135°, …) kilitlenir. Kilitlendiğinde, kopyaları tam olarak bu kaymaya yerleştirmek için mesafeyi yazın ve **Enter** tuşuna basın.
+Temel noktayı ayarladıktan sonra, imleç yeterince uzakta ve eksen yakınında olduğunda komut açı izleme adımına (varsayılan 45°, **ANGL** ile ayarlanır) kilitlenir. Kilitlendiğinde, kopyaları tam olarak bu kaymaya yerleştirmek için mesafeyi yazın ve **Enter** tuşuna basın.
 
 | Tuş | İşlem |
 |-----|-------|
@@ -65,6 +65,7 @@ Temel noktayı ayarladıktan sonra, imleç yeterince uzakta ve eksen yakınında
 | `,` | X'i kilitler ve Y girişine geçer |
 | `Backspace` | Son girilen karakteri siler |
 | `Enter` | Koordinatı onaylar veya girilen mesafeye kopya uygular |
+| `Enter` / `Boşluk` (hiçbir şey yazılmamışken) | Kopyaları yerleştirdikten sonra bitirir |
 | `Escape` | İptal eder ve sıfırlar |
 
 ## Komut Sırasında Nesne Seçimi
@@ -76,9 +77,9 @@ Temel noktayı ayarladıktan sonra, imleç yeterince uzakta ve eksen yakınında
 | **Sola sürükleme** (çapraz) | Çerçeve sınırını kesen nesneleri ekler |
 | **Enter** / **Boşluk** | Seçimi onaylar |
 
-## Kopyaladıktan Sonra
+## Birkaç Kopya Yerleştirme
 
-Orijinaller yerlerinde kalır — yeni kopyalar çizime eklenir ve komut tamamlanır. Kopyalar üzerinde hemen çalışmak için yeni seçimde Copy veya başka bir komut çalıştırın.
+Komut bir kopyadan sonra aktif kalır: her yeni hedef nokta, aynı temel noktadan ölçülen bir set daha yerleştirir. Bitirmek için (hiçbir şey yazılmıyorken) **Enter** veya **Boşluk** tuşuna basın; bu seçimi de temizler. **Escape** tuşuna da basabilirsiniz.
 
 ## Copy - Move Karşılaştırması
 
@@ -86,6 +87,7 @@ Orijinaller yerlerinde kalır — yeni kopyalar çizime eklenir ve komut tamamla
 |---|------|------|
 | Orijinaller | Yerinde kalır | Orijinal konumdan kaldırılır |
 | Sonuç sayısı | Kopyalanan nesne sayısı kadar artar | Değişmez |
+| İşlemden sonra | Komut bitirilene kadar kopya yerleştirmeye devam eder | Komut sona erer, taşınan nesneler seçili kalır |
 | En iyi | Tekrarlayan geometri, simetrik yerleşimler | Geometriyi yeniden konumlandırma |
 
 ## Desteklenen Nesneler

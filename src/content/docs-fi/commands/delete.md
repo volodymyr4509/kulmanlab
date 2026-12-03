@@ -15,7 +15,7 @@ Komento `Poista` poistaa valitut entiteetit piirustuksesta. Poistot tallennetaan
 **Valitse ensin, poista sitten** — nopein tapa:
 
 1. Valitse yksi tai useampi entiteetti piirtoalueella.
-2. Kirjoita `Poista` terminaaliin, napsauta **Delete**-painiketta työkalurivillä, **tai paina suoraan `Delete`-näppäintä**.
+2. Kirjoita `Poista` terminaaliin, napsauta **Delete**-painiketta työkalurivillä, **tai paina suoraan `Delete`- tai `Backspace`-näppäintä**.
 
 Entiteetit poistetaan välittömästi — ei ylimääräistä vahvistusvaihetta.
 
@@ -27,7 +27,7 @@ Entiteetit poistetaan välittömästi — ei ylimääräistä vahvistusvaihetta.
 
 ## Delete-näppäimen pikakomento
 
-Näppäimistön `Delete`-näppäin toimii **globaalina pikakomentona** — jos entiteettejä on parhaillaan valittuna, sen painaminen poistaa ne välittömästi, jopa avaamatta Delete-komentoa terminaalissa. Tämä on nopein yksivaiheinen poistotyönkulku:
+`Delete`- tai `Backspace`-näppäin toimii **globaalina pikakomentona** — jos entiteettejä on parhaillaan valittuna, kumman tahansa painaminen poistaa ne välittömästi (kun kirjoitat komentoriville, `Backspace` muokkaa sen sijaan komentoriviä), jopa avaamatta Delete-komentoa terminaalissa. Tämä on nopein yksivaiheinen poistotyönkulku:
 
 ```
 Napsauta entiteettiä → paina Delete-näppäintä → valmis

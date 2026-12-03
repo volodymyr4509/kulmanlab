@@ -1,6 +1,6 @@
 ---
-title: Lệnh Circle — Vẽ Hình Tròn Theo Tâm và Bán Kính
-description: Lệnh Circle đặt hình tròn bằng cách bấm điểm tâm rồi bấm hoặc nhập bán kính. Bốn điểm kéo hướng chính cho phép thay đổi kích thước bán kính bằng cách kéo mà không cần chạy lại lệnh. Lưu DXF đầy đủ dưới dạng thực thể CIRCLE.
+title: Lệnh Circle — Hình Tròn Theo Tâm, Đường Kính, 2 và 3 Điểm
+description: Lệnh Circle vẽ hình tròn từ tâm và bán kính hoặc đường kính, từ hai đầu một đường kính, hoặc qua ba điểm. Điểm kéo thay đổi kích thước bằng cách kéo, và lưu DXF đầy đủ dưới dạng thực thể CIRCLE.
 keywords: [lệnh circle CAD, vẽ hình tròn CAD, nhập bán kính hình tròn, thay đổi kích thước hình tròn điểm kéo, thực thể CIRCLE DXF, kulmanlab]
 group: shapes
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Circle
 
-Lệnh `HìnhTròn` vẽ hình tròn được xác định bởi điểm tâm và bán kính. Sau khi tâm được bấm, bạn có thể đặt bán kính bằng cách bấm điểm thứ hai trên canvas hoặc nhập số chính xác — cả hai tùy chọn đều hoạt động đồng thời.
+Lệnh `HìnhTròn` vẽ hình tròn theo một trong bốn cách; tâm và bán kính là cách ban đầu. Sau khi tâm được bấm, bạn có thể đặt bán kính bằng cách bấm điểm thứ hai trên canvas hoặc nhập số chính xác — cả hai tùy chọn đều hoạt động đồng thời.
 
 ## Vẽ Hình Tròn
 
@@ -46,12 +46,25 @@ Sau khi tâm được đặt, nhập ngay lập tức để tạo giá trị bá
 | `Backspace` | Xóa ký tự cuối cùng đã nhập |
 | `Enter` | Đặt hình tròn ở bán kính đã nhập |
 
+## Các Cách Khác Để Vẽ Hình Tròn
+
+| Cách | Thực hiện | Sau đó chọn |
+|---|---|---|
+| Tâm, bán kính | mặc định | tâm, rồi bán kính |
+| Tâm, đường kính | nhấn `D` ở lời nhắc bán kính | tâm, rồi đường kính |
+| 2 điểm | gõ `2P` ở lời nhắc đầu tiên | hai đầu của một đường kính |
+| 3 điểm | gõ `3P` ở lời nhắc đầu tiên | ba điểm trên đường tròn |
+
+Bạn cũng có thể chọn cách vẽ từ mũi tên trên nút **Hình tròn**, hoặc nhấn giữ nút. Lệnh bắt đầu theo cách đã vẽ hình tròn gần nhất, cho đến khi trang được tải lại. Ba điểm trên một đường thẳng không tạo được hình tròn, nên bạn có thể chọn lại điểm thứ ba. Chữ cái của các tùy chọn theo ngôn ngữ giao diện.
+
 ## Tham Khảo Phím Tắt
 
 | Phím | Hành Động |
 |------|-----------|
 | `0`–`9`, `.`, `-` | Bắt đầu nhập tọa độ X (giai đoạn tâm), hoặc chữ số bán kính |
 | `,` | Khóa X và chuyển sang nhập Y (giai đoạn tâm) |
+| `2P`, `3P` | Chuyển sang cách vẽ 2 điểm hoặc 3 điểm (lời nhắc đầu tiên) |
+| `D` | Nhập đường kính thay cho bán kính (lời nhắc bán kính) |
 | `Backspace` | Xóa ký tự cuối cùng đã nhập |
 | `Enter` | Xác nhận tọa độ đã nhập hoặc bán kính |
 | `Escape` | Hủy và đặt lại |
@@ -114,9 +127,10 @@ Tất cả bốn điểm kéo hướng chính hoạt động giống nhau — b�
 | | Circle | Arc |
 |---|--------|-----|
 | Khoảng | Đầy đủ 360° | Một phần — xác định bởi góc bắt đầu và kết thúc |
-| Cách vẽ | Tâm + bán kính | Ba điểm trên đường cong |
-| Nhập bằng bàn phím | Giá trị bán kính | Không — chỉ bấm |
+| Cách vẽ | Tâm + bán kính | Ba điểm trên đường cong, hoặc [các cách khác](../arc/) |
+| Giá trị gõ vào | Bán kính hoặc đường kính | Góc, độ dài dây cung, bán kính hoặc hướng, tùy cách vẽ |
 | Điểm kéo thay đổi kích thước | 4 điểm hướng chính | Điểm đầu và cuối |
+| Đo kích thước | Bán kính: [Dim Radius](../dim-radius/) · Đường kính: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
 | Tốt nhất cho | Lỗ tròn đầy đủ, đặc điểm tròn | Bo góc, đường cong một phần |
 
 ## DXF — Thực Thể CIRCLE

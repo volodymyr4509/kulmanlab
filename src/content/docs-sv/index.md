@@ -18,8 +18,8 @@ Välkommen till **KulmanLab CAD**-kommandoreferensen. [KulmanLab CAD](https://ku
 | [Polyline](./commands/polyline/) | Rita en öppen bana med flera segment |
 | [Rectangle](./commands/rectangle/) | Rita en axeljusterad rektangel |
 | [Polygon](./commands/polygon/) | Rita en regelbunden månghörning från centrum eller en kant |
-| [Circle](./commands/circle/) | Rita en cirkel med centrum och radie |
-| [Arc](./commands/arc/) | Rita en cirkelbåge genom tre punkter |
+| [Circle](./commands/circle/) | Rita en cirkel utifrån centrum och radie eller diameter, eller genom två eller tre punkter |
+| [Arc](./commands/arc/) | Rita en båge genom tre punkter, eller utifrån start, centrum, slut, vinkel, längd, riktning eller radie |
 | [Ellipse](./commands/ellipse/) | Rita en ellips med centrum och två axlar |
 | [Hatch](./commands/hatch/) | Fyll området runt en klickad punkt med ett mönster |
 | [Text](./commands/text/) | Placera en textetikett på ritytan |
@@ -41,9 +41,11 @@ Välkommen till **KulmanLab CAD**-kommandoreferensen. [KulmanLab CAD](https://ku
 | [Trim](./commands/trim/) | Klipp ett linjesegment vid dess skärningspunkter |
 | [Extend](./commands/extend/) | Förläng en linje till närmaste gränsskärning |
 | [Offset](./commands/offset/) | Skapa en parallell kopia av en entitet på ett givet avstånd |
-| [Fillet](./commands/fillet/) | Runda ett hörn mellan två linjer, bågar eller polylinjesegment med en tangentiell båge |
+| [Fillet](./commands/fillet/) | Runda ett hörn mellan två linjer, bågar, cirklar eller polylinjesegment med en tangentiell båge |
 | [Chamfer](./commands/chamfer/) | Skär av ett rakt diagonalt hörn mellan två linjer eller polylinjer |
 | [Explode](./commands/explode/) | Dela upp en polylinje i linjer och bågar, eller ett block i det det ritar |
+| [Clipboard Copy](./commands/clipboard-copy/) | Kopiera markeringen till systemets urklipp |
+| [Clipboard Paste](./commands/clipboard-paste/) | Klistra in entiteter från systemets urklipp |
 | [Undo](./commands/undo/) | Ångra den senaste åtgärden |
 | [Redo](./commands/redo/) | Gör om den senast ångrade åtgärden |
 | [Array Grid](./commands/array-grid/) | Upprepa entiteter i ett rektangulärt rutnät av rader och kolumner |
@@ -81,7 +83,7 @@ Välkommen till **KulmanLab CAD**-kommandoreferensen. [KulmanLab CAD](https://ku
 |---------|-------------|
 | [ViewportRectangle](./commands/viewport-rectangle/) | Skapa ett viewport i ett papperslayout genom att klicka på två hörn |
 | [ViewportCopy](./commands/viewport-copy/) | Duplicera ett viewport till en ny position |
-| [PageManager](./commands/page-manager/) | Redigera pappersstorlek och skala för det aktiva layoutet |
+| [PageManager](./commands/page-manager/) | Redigera pappersstorlek och skala för en layout |
 
 ## Block
 
@@ -98,6 +100,7 @@ Välkommen till **KulmanLab CAD**-kommandoreferensen. [KulmanLab CAD](https://ku
 | [Zoom In](./commands/zoom-in/) | Zooma in viewporten |
 | [Zoom Out](./commands/zoom-out/) | Zooma ut viewporten |
 | [Fit](./commands/fit/) | Anpassa alla entiteter till viewporten |
+| [Object Snap Settings](./commands/object-snap-settings/) | Alla kontrollfältets inställningar i ett fönster |
 
 ## Mät
 
@@ -116,6 +119,7 @@ Välkommen till **KulmanLab CAD**-kommandoreferensen. [KulmanLab CAD](https://ku
 | [Font Manager](./commands/font-manager/) | Bläddra bland, välj och ladda upp anpassade TTF-typsnitt |
 | [FontAdd](./commands/font-add/) | Ladda upp ett anpassat TTF-typsnitt direkt från terminalen |
 | [Hatch Manager](./commands/hatch-manager/) | Bläddra i hatch-mönsterbiblioteket och ladda upp .pat-filer |
+| [HatchAdd](./commands/hatch-add/) | Ladda upp en .pat-mönsterfil från terminalen |
 | [Textstil](./commands/text-style/) | Skapa och hantera namngivna textstilar för ny text |
 | [Ledarstil](./commands/leader-style/) | Skapa och hantera namngivna multileaderstilar |
 | [Måttstil](./commands/dimension-style/) | Skapa och hantera namngivna stilar för nya mått |
@@ -133,13 +137,13 @@ Välkommen till **KulmanLab CAD**-kommandoreferensen. [KulmanLab CAD](https://ku
 
 ## Återställning
 
-Om appen kraschar vid varje uppstart (till exempel efter att ha arbetat med extremt stora koordinater) kan du rensa all lokalt lagrad data genom att lägga till `?reset` i URL:en:
+Om appen kraschar vid varje uppstart (till exempel efter att ha arbetat med extremt stora koordinater) kan du rensa all lokalt lagrad data genom att lägga till `?resetKulmanLocalStorage` i URL:en:
 
 ```
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Detta raderar allt från webbläsarens lokala databas och startar en ny tom ritning. Parametern `?reset` tas automatiskt bort från URL:en. Använd detta som en sista utväg när [WipeStorage](./commands/wipestorage/) inte går att nå eftersom appen inte laddas alls.
+Detta raderar allt från webbläsarens lokala databas och startar en ny tom ritning. Parametern `?resetKulmanLocalStorage` tas automatiskt bort från URL:en. Använd detta som en sista utväg när [WipeStorage](./commands/wipestorage/) inte går att nå eftersom appen inte laddas alls.
 
 ## Så här fungerar kommandon
 

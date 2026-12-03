@@ -13,7 +13,8 @@ order: 14
 ## Nasıl Yinelenir
 
 - Terminale `Yinele` yazın, veya
-- **Redo** araç çubuğu düğmesine tıklayın.
+- **Redo** araç çubuğu düğmesine tıklayın, veya
+- `Ctrl+Shift+Z` (macOS'ta `Cmd+Shift+Z`) tuşlarına basın.
 
 Her çağrı, daha önce geri alınan bir işlemi yeniden uygular. Mevcut tüm redo girişlerinde ileri adım atmak için tekrar tekrar çağırın.
 

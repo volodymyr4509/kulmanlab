@@ -86,7 +86,7 @@ Kohdistimen puoli (ylä-/alapuoli vaakasuoralle, vasen/oikea pystysuoralle) mä�
 | `Enter` | Vahvistaa arvon ja sulkee editorin |
 | Monirivinen | Ei tuettu |
 
-Katso [Tekstieditori — yksinkertainen tila](../../interface/text-editor/#simple-mode) täydellistä referenssiä varten.
+Katso [Tekstieditori — yksinkertainen tila](../../interface/text-editor/#yksinkertainen-tila) täydellistä referenssiä varten.
 
 ## Mittojen ketjuttaminen
 

@@ -24,7 +24,7 @@ order: 17
 - Suljetussa objektissa — ympyrässä, suljetussa murtoviivassa, täydessä ellipsissä tai suljetussa splinessä — pisteet kiertävät koko matkan sen alusta, joka saa myös pisteen: ympyrä alkaa kulmasta 0, suljettu murtoviiva ensimmäisestä kärjestään. 5 osaa antaa 5 pistettä.
 - Alueen 2–32767 ulkopuolinen luku hylätään: terminaali kertoo syyn ja tyhjentää sen, jotta voit kirjoittaa uudelleen.
 
-Backspace poistaa viimeisen numeron. Escape aloittaa alusta, joten voit valita toisen objektin. Enter tai Space ennen objektin valintaa lopettaa komennon.
+Backspace poistaa viimeisen numeron. Escape peruuttaa komennon. Enter tai Space ennen objektin valintaa lopettaa komennon.
 
 ---
 

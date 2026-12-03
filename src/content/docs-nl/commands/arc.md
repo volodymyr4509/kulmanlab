@@ -1,6 +1,6 @@
 ---
 title: Arc Command — Teken Boogsegmenten met de Cirkelomschrijving
-description: Het commando Arc tekent een cirkelboog door precies drie geklikte punten met behulp van de omgeschreven cirkel (circumcircle). Start- en eindgrips laten u de uiteinden van de boog naar een nieuwe hoek en radius slepen na plaatsing. Volledige DXF-roundtrip als ARC-entiteiten.
+description: Het commando Arc tekent een cirkelboog door drie punten, of op negen andere manieren vanuit begin, middelpunt, einde, hoek, lengte, richting of radius. Start- en eindgrips laten u de uiteinden van de boog naar een nieuwe hoek en radius slepen na plaatsing. Volledige DXF-roundtrip als ARC-entiteiten.
 keywords: [CAD boog commando, drie punts boog CAD, omgeschreven cirkel boog, boog tekenen CAD, ARC DXF entiteit, boog grip bewerken, kulmanlab]
 group: shapes
 order: 5
@@ -8,7 +8,7 @@ order: 5
 
 # Arc
 
-Het commando `Boog` tekent een cirkelboog door drie punten die u klikt. De boog wordt berekend als de unieke omgeschreven cirkel (circumcircle) die door alle drie de punten gaat — er hoeft geen middelpunt of radius direct te worden opgegeven. De boog loopt van de eerste klik naar de derde klik, via de tweede.
+Standaard tekent het commando `Boog` een cirkelboog door drie punten die u klikt. Die boog wordt berekend als de unieke omgeschreven cirkel (circumcircle) die door alle drie de punten gaat — er hoeft geen middelpunt of radius direct te worden opgegeven. De boog loopt van de eerste klik naar de derde klik, via de tweede.
 
 ## Een boog tekenen
 
@@ -31,23 +31,25 @@ Een lijnpreview verbindt de eerste twee klikken terwijl u het derde punt positio
 
 ## Andere manieren om een boog te tekenen
 
-Drie punten is de standaard. Bij sommige prompts toont de terminal opties tussen vierkante haken, zoals `[Center=false]` — typ de letter van de optie om hem aan te zetten (`[Center=true]`) en nogmaals om hem uit te zetten. Gecombineerd tekenen ze de boog op zes andere manieren:
+De pijl op de knop **Arc** (of de knop ingedrukt houden) toont alle manieren, elk met een pictogram: 3 punten; Begin, middelpunt, eind / hoek / lengte; Begin, eind, hoek / richting / radius; en Middelpunt, begin, eind / hoek / lengte. Als u er een kiest, start een boog op die manier en toont de knop die keuze. Het commando start op de manier waarop de laatste boog is getekend, totdat de pagina opnieuw wordt geladen.
+
+Drie punten is de standaard. Bij sommige prompts toont de terminal opties tussen vierkante haken, zoals `[Middelpunt=uit]` — typ de letter van de optie om hem aan te zetten (`[Middelpunt=aan]`) en nogmaals om hem uit te zetten. Gecombineerd tekenen ze de boog op zes andere manieren:
 
 | Methode | Aanzetten | Laatste stap |
 |---|---|---|
-| Start, Center, End | `C` | eindpunt |
-| Start, Center, Angle | `C`, `A` | hoek |
-| Start, Center, Length | `C`, `L` | koordelengte |
-| Start, End, Angle | `E` | hoek |
-| Start, End, Direction | `E`, `D` | raakrichting |
-| Start, End, Radius | `E`, `R` | straal |
+| Begin, middelpunt, eind | `M` | eindpunt |
+| Begin, middelpunt, hoek | `M`, `H` | hoek |
+| Begin, middelpunt, lengte | `M`, `L` | koordelengte |
+| Begin, eind, hoek | `E` | hoek |
+| Begin, eind, richting | `E`, `R` | raakrichting |
+| Begin, eind, radius | `E`, `S` | straal |
 
-- In de laatste stap van elke methode behalve Start, Center, End typt u een getal en drukt u op **Enter** of **Space**, of beweegt u de cursor en klikt u — de cursor wordt gelezen als dat getal (een richting voor een hoek of raakrichting, een afstand voor een koordelengte of straal).
+- In de laatste stap van elke methode behalve Begin, middelpunt, eind typt u een getal en drukt u op **Enter** of **Space**, of beweegt u de cursor en klikt u — de cursor wordt gelezen als dat getal (een richting voor een hoek of raakrichting, een afstand voor een koordelengte of straal).
 - Een positieve hoek loopt vanaf het begin tegen de klok in, een negatieve met de klok mee. Een hoek van 0° of hele omwentelingen levert geen boog op en de terminal meldt dat.
 - Een positieve koordelengte of straal neemt de korte weg, een negatieve de lange. Een koorde langer dan de diameter of een straal kleiner dan de halve koorde wordt geweigerd en de terminal noemt de grens.
-- Start, Center, End gebruikt alleen de richting van het eindpunt vanuit het middelpunt: de boog loopt vanaf het begin tegen de klok in tot waar die richting de cirkel snijdt. De raakrichting is de richting, in graden vanaf de X-as, waarin de boog zijn begin verlaat.
-- Om het middelpunt vóór het beginpunt te kiezen, typt u `C` bij de allereerste prompt.
-- De optieletters volgen de taal van de interface; hier staan de Engelse.
+- Begin, middelpunt, eind gebruikt alleen de richting van het eindpunt vanuit het middelpunt: de boog loopt vanaf het begin tegen de klok in tot waar die richting de cirkel snijdt. De raakrichting is de richting, in graden vanaf de X-as, waarin de boog zijn begin verlaat.
+- Om het middelpunt vóór het beginpunt te kiezen, typt u `M` bij de allereerste prompt.
+- De optieletters volgen de taal van de interface.
 
 ## Coördinaatinvoer
 
@@ -66,7 +68,7 @@ Bij elk van de drie stappen kunt u in plaats van klikken een exacte positie type
 | `,` | Vergrendel X en ga naar Y-invoer |
 | `Backspace` | Verwijder laatst getypte teken |
 | `Enter` | Bevestig getypte coördinaat |
-| `C` `E` `A` `L` `D` `R` | Optie aan- of uitzetten: `C` Center, `E` End, `A` Angle, `L` Length, `D` Direction, `R` Radius |
+| `M` `E` `H` `L` `R` `S` | Optie aan- of uitzetten: `M` Middelpunt, `E` Einde, `H` Hoek, `L` Lengte, `R` Richting, `S` Straal |
 | `Escape` | Verwijder alle geplaatste punten en sluit af |
 
 ## Grip bewerken — uiteinden en radius aanpassen
@@ -128,7 +130,7 @@ Het slepen van een start- of eindgrip verplaatst deze naar de sleeplocatie en be
 |---|-----|--------|
 | Spanne | Gedeeltelijk — eerste tot derde klik | Volledige 360° |
 | Invoermethode | Drie punten op de curve | Middelpunt + radius (klikken of typen) |
-| Getypte invoer | X,Y-coördinaat voor elk punt | Radiuswaarde (middelpunt accepteert ook X,Y) |
+| Getypte invoer | X,Y voor punten; bij sommige manieren hoek, koordelengte, richting of radius | Radius of diameter |
 | Formaat wijzigen na plaatsing | Sleep start-/eindgrips | Sleep elke kardinale grip |
 | Beste voor | Afrondingen, afgeronde hoeken, gebogen paden | Volledige gaten, ronde elementen |
 

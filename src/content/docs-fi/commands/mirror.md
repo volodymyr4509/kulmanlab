@@ -1,6 +1,6 @@
 ---
 title: Mirror-komento — Peilaa Entiteettejä Kahden Pisteen Akselin Yli
-description: Mirror-komento peilaa valitut entiteetit kahden napsautuksen määrittelemän peiliviivan yli. Alkuperäiset säilytetään aina — Mirror luo uusia peilattuja kopioita. Peiliakseli voi olla missä tahansa kulmassa ja tarttuu 45°:n lisäyksiin.
+description: Mirror-komento peilaa valitut entiteetit kahden napsautuksen määrittelemän peiliviivan yli. Oletuksena alkuperäiset säilytetään ja peilatut kopiot lisätään. Akseli voi olla missä tahansa kulmassa ja lukittuu kulmaseurannan askeleeseen.
 keywords: [CAD mirror-komento, peilaa entiteettejä CAD, peilisymmetria CAD, käännä objekteja CAD, peiliakseli CAD, kulmanlab]
 group: edit
 order: 4
@@ -8,14 +8,14 @@ order: 4
 
 # Mirror
 
-Komento `Peilaa` luo peilattuja kopioita valituista entiteeteistä heijastettuna kahden pisteen akselin yli. Alkuperäiset **säilytetään aina** — toisin kuin [Move](../move/) tai [Rotate](../rotate/), Mirror ei koskaan muuta olemassa olevia entiteettejä; se vain lisää uusia.
+Komento `Peilaa` peilaa valitut entiteetit kahden pisteen akselin yli. Oletuksena se säilyttää alkuperäiset ja lisää peilatut kopiot; kun **Kopio** on pois päältä, se kääntää valitut objektit paikallaan.
 
 ## Kaksi tapaa aloittaa
 
 **Valitse ensin, peilaa sitten** — valitse entiteetit ensin, aktivoi sitten:
 
 1. Valitse yksi tai useampi entiteetti piirtoalueella.
-2. Kirjoita `Peilaa` terminaaliin tai napsauta **Mirror**-painiketta työkalurivillä.
+2. Kirjoita `Peilaa` terminaaliin tai napsauta **Peilaa**-painiketta työkalurivillä.
 3. **Napsauta peiliakselin ensimmäistä pistettä**, tai kirjoita `X,Y` ja paina **Enter** tarkkaa koordinaattia varten.
 4. **Napsauta toista pistettä** — peilatut kopiot sijoitetaan ja komento päättyy. Koordinaattien syöttö toimii myös täällä.
 
@@ -35,11 +35,15 @@ Komento `Peilaa` luo peilattuja kopioita valituista entiteeteistä heijastettuna
 
 Elävä esikatselu peilatuista kopioista seuraa kohdistinta, kun sijoitat toista akselipistettä.
 
+## Kopiovaihtoehto
+
+Molemmat akselikehotteet näyttävät `[Kopio=päällä]`. Vaihda se kirjoittamalla `K`: tilassa `pois` alkuperäiset korvataan peilikuvillaan eikä niitä säilytetä. Peilaa alkaa joka kerta kopio päällä. Kirjain seuraa käyttöliittymän kieltä.
+
 ## Peiliakseli
 
 Akseli on ääretön viiva kahden napsautetun pisteen kautta. Se voi olla missä tahansa kulmassa:
 
-- Siirrä kohdistin lähelle **45°:n tartunta-akselia** (0°, 45°, 90°, 135° …) ja akseli lukittuu kyseiseen kulmaan — hyödyllinen puhtaita vaaka-, pysty- tai diagonaaliheijastuksia varten.
+- Siirrä kohdistin lähelle **kulmaseurannan suuntaa** (oletuksena 45°:n välein) ja akseli lukittuu kyseiseen kulmaan — hyödyllinen puhtaita vaaka-, pysty- tai diagonaaliheijastuksia varten.
 - Napsauta tartunta-alueen ulkopuolella vapaata kulma-akselia varten.
 
 ## Koordinaattien syöttö
@@ -60,6 +64,7 @@ Kummassakin akselipisteen vaiheessa voit kirjoittaa tarkan sijainnin napsauttami
 | `,` | Lukitse X ja siirry Y:n syöttöön |
 | `Backspace` | Poista viimeksi kirjoitettu merkki |
 | `Enter` | Vahvista kirjoitettu koordinaatti |
+| `K` | Kytke kopio päälle tai pois (akselikehotteet) |
 | `Escape` | Peruuta ja nollaa |
 
 ## Valinta komennon aikana
@@ -89,6 +94,6 @@ Kaikki entiteettityypit tuetaan. Geometria heijastetaan matemaattisesti akselin 
 
 | | Mirror | Copy |
 |---|--------|------|
-| Alkuperäiset | Aina säilytetty | Aina säilytetty |
+| Alkuperäiset | Säilytetään, ellei kopio ole pois päältä | Aina säilytetty |
 | Uuden entiteetin sijainti | Heijastettu akselin yli | Siirretty siirtymävektorilla |
 | Paras käyttö | Symmetriset suunnittelut, kaksipuoliset ominaisuudet | Geometrian toistaminen mihin tahansa suuntaan |

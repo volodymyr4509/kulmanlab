@@ -46,7 +46,7 @@ Temel nokta veya hedef nokta adımında tıklamak yerine kesin konum girin:
 
 ## Açı Kilidi ve Kesin Mesafe
 
-Temel noktayı ayarladıktan sonra komut 45°'lik yakalama eksenlerini (0°, 45°, 90°, 135°, …) izler. Yön şu durumda **kilitlenir**: imleç tabanından yeterince uzakta ve eksen boyutunun bir tutamaç boyutu içindeyse. Kilitlendiğinde:
+Temel noktayı ayarladıktan sonra komut **ANGL** ile ayarlanan açı izleme adımını (varsayılan 45°) izler. Yön şu durumda **kilitlenir**: imleç tabanından yeterince uzakta ve eksen boyutunun bir tutamaç boyutu içindeyse. Kilitlendiğinde:
 
 - Önizleme hayaleti eksene yapışır.
 - Kesin mesafe boyunca taşımak için mesafeyi yazın ve **Enter** tuşuna basın.
@@ -98,6 +98,7 @@ Taşınan nesneler yeni konumlarında seçili kalır. Bu şu anlama gelir:
 |---|------|------|
 | Orijinal konum | Boşaltıldı — nesneler artık orada değil | Korundu — orijinaller yerinde kalır |
 | Sonuç sayısı | Aynı nesne sayısı | İşlem başına bir ekstra set |
+| İşlemden sonraki seçim | Taşınan nesneler yeni konumda seçili | Komut bittiğinde hiçbir şey seçili değil |
 | En iyi | Geometriyi yeniden konumlandırma | Geometriyi çoğaltma |
 
 ## Desteklenen Nesneler

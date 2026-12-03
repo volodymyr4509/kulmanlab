@@ -19,7 +19,7 @@ order: 6
 3. **Klicka på den första källpunkten (S1)**, klicka sedan på **den första målpunkten (D1)**.
 4. **Klicka på den andra källpunkten (S2)**, eller tryck **Enter** eller **Space** för att direkt tillämpa en justering med enbart förflyttning.
 5. **Klicka på den andra målpunkten (D2)**.
-6. Svara på skalningsfrågan: tryck **Y** för att skala, eller **N** / **Enter** för att behålla originalstorleken.
+6. Svara på skalningsfrågan: tryck **J** för att skala, eller **N** / **Enter** för att behålla originalstorleken.
 
 **Aktivera, välj sedan** — starta kommandot utan att något är valt:
 
@@ -55,8 +55,8 @@ Efter att D1 placerats, tryck **Enter** eller **Space** istället för att klick
 När både S2 och D2 är placerade:
 
 - **Rotationsvinkel** — skillnaden mellan målriktningen (`D1 → D2`) och källriktningen (`S1 → S2`).
-- **Skalningsfråga** — `scale objects to alignment points? [Yes/No] <N>` visas, med **No** som standard:
-  - Tryck **Y** för att också skala valet enhetligt runt D1 så att avståndet `S1–S2` blir avståndet `D1–D2`.
+- **Skalningsfråga** — `Skala objekten till justeringspunkterna? [Ja/Nej] <N>` visas, med **Nej** som standard:
+  - Tryck **J** för att också skala valet enhetligt runt D1 så att avståndet `S1–S2` blir avståndet `D1–D2`.
   - Tryck **N** eller **Enter** för att behålla originalstorleken — endast förflyttning och rotation tillämpas.
 
 Att trycka på valfri tangent vid skalningsfrågan tillämpar justeringen omedelbart — det finns inget separat bekräftelsesteg efter att ha valt Ja eller Nej.
@@ -67,9 +67,9 @@ Att trycka på valfri tangent vid skalningsfrågan tillämpar justeringen omedel
 |-----|--------|
 | `Enter` / `Space` | Bekräftar valet och går vidare till S1-fasen |
 | `Enter` / `Space` (i S2-steget) | Hoppar över rotation — tillämpar en justering med enbart förflyttning med S1 och D1 |
-| `Y` | Tillämpar justeringen med skalning |
+| `J` | Tillämpar justeringen med skalning |
 | `N` / `Enter` (vid skalningsfrågan) | Tillämpar justeringen utan skalning |
-| `Escape` | Vid placering av punkter: förkastar punkterna och återgår till valfasen; utan något valt: avbryter kommandot |
+| `Escape` | Avbryter kommandot |
 
 ## Val under kommandot
 

@@ -1,6 +1,6 @@
 ---
-title: Circle Command — Teken Cirkels met Middelpunt en Radius
-description: Het commando Circle plaatst een cirkel door op een middelpunt te klikken en vervolgens de radius te klikken of te typen. Vier kardinale grips laten u de radius aanpassen door te slepen, zonder het commando opnieuw uit te voeren. Volledige DXF-roundtrip als CIRCLE-entiteiten.
+title: Circle Command — Middelpunt-, Diameter-, 2P- en 3P-cirkels
+description: Het commando Circle tekent een cirkel vanuit middelpunt en radius of diameter, vanuit twee uiteinden van een diameter of door drie punten. Grips passen de grootte aan door te slepen, en de cirkel gaat als CIRCLE-entiteit door de DXF-roundtrip.
 keywords: [CAD cirkel commando, cirkel tekenen CAD, cirkel radius invoer, cirkel grip aanpassen, CIRCLE DXF entiteit, dimradius cirkel, kulmanlab]
 group: shapes
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Circle
 
-Het commando `Cirkel` tekent een cirkel bepaald door een middelpunt en een radius. Nadat het middelpunt is geklikt, kunt u de radius instellen door een tweede punt op het canvas te klikken of door een exact getal te typen — beide opties zijn tegelijk beschikbaar.
+Het commando `Cirkel` tekent een cirkel op een van vier manieren; middelpunt en radius is de beginmanier. Nadat het middelpunt is geklikt, kunt u de radius instellen door een tweede punt op het canvas te klikken of door een exact getal te typen — beide opties zijn tegelijk beschikbaar.
 
 ## Een cirkel tekenen
 
@@ -48,7 +48,18 @@ Nadat het middelpunt is geplaatst, bouwt het typen direct een radiuswaarde op:
 | `Backspace` | Verwijder het laatst getypte teken |
 | `Enter` | Plaats de cirkel op de getypte radius |
 
-De opgebouwde waarde wordt getoond in de terminalprompt (bijv. `enter radius of circle: 25`). De preview toont de getypte radius, terwijl de cursor de richting van de radiuslijnmarkering bepaalt.
+De opgebouwde waarde wordt getoond in de terminalprompt (bijv. `Voer straal in of [Diameter=uit]: 25`). De preview toont de getypte radius, terwijl de cursor de richting van de radiuslijnmarkering bepaalt.
+
+## Andere manieren om een cirkel te tekenen
+
+| Manier | Hoe | Daarna kiezen |
+|---|---|---|
+| Middelpunt, straal | de standaard | middelpunt, dan radius |
+| Middelpunt, diameter | druk op `D` bij de radiusprompt | middelpunt, dan diameter |
+| 2 punten | typ `2P` bij de eerste prompt | de twee uiteinden van een diameter |
+| 3 punten | typ `3P` bij de eerste prompt | drie punten op de cirkel |
+
+U kunt de manier ook kiezen via de pijl op de knop **Circle**, of door de knop ingedrukt te houden. Het commando start op de manier waarop de laatste cirkel is getekend, totdat de pagina opnieuw wordt geladen. Drie punten op één lijn leveren geen cirkel op, dus u kunt het derde punt opnieuw kiezen. De optieletters volgen de taal van de interface.
 
 ## Toetsenbordreferentie
 
@@ -56,6 +67,8 @@ De opgebouwde waarde wordt getoond in de terminalprompt (bijv. `enter radius of 
 |-----|--------|
 | `0`–`9`, `.`, `-` | Start X-coördinaatinvoer (middelpuntfase), of radiuscijfer (radiusfase) |
 | `,` | Vergrendel X en ga naar Y-invoer (middelpuntfase) |
+| `2P`, `3P` | Overschakelen naar tekenen met 2 punten of 3 punten (eerste prompt) |
+| `D` | Een diameter opgeven in plaats van een radius (radiusprompt) |
 | `Backspace` | Verwijder laatst getypte teken |
 | `Enter` | Bevestig getypte coördinaat of radius |
 | `Escape` | Annuleer en reset |
@@ -118,8 +131,8 @@ Alle vier kardinale grips gedragen zich identiek — de nieuwe radius is gelijk 
 | | Circle | Arc |
 |---|--------|-----|
 | Spanne | Volledige 360° | Gedeeltelijk — bepaald door start- en eindhoek |
-| Hoe te tekenen | Middelpunt + radius | Drie punten op de curve |
-| Getypte invoer | Radiuswaarde | Geen — alleen klikken |
+| Hoe te tekenen | Middelpunt + radius | Drie punten op de curve, of [andere manieren](../arc/) |
+| Getypte invoer | Radius of diameter | Hoek, koordelengte, richting of radius, afhankelijk van de manier |
 | Grip om formaat aan te passen | 4 kardinale punten | Start- en eindpunt (hoek + radius) |
 | Maatvoering | Radius: [Dim Radius](../dim-radius/) · Diameter: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
 | Beste voor | Volledige gaten, boutcirkels, ronde elementen | Afrondingen, gedeeltelijke curves, gebogen paden |

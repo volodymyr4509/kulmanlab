@@ -1,6 +1,6 @@
 ---
 title: Arc-komento — Piirrä Kolmipisteisiä Kaaria KulmanLab CAD:issa
-description: Arc-komento piirtää ympyrän kaaren kolmen napsautetun pisteen kautta käyttäen ympäri piirtävän ympyrän geometriaa. Alku- ja loppukahvat antavat vetää kaaren päätepisteitä uuteen kulmaan ja säteeseen sijoituksen jälkeen. Täysi DXF-edestakainen matka ARC-entiteetteinä.
+description: Arc-komento piirtää ympyrän kaaren kolmen pisteen kautta tai yhdeksällä muulla tavalla alusta, keskipisteestä, lopusta, kulmasta, pituudesta, suunnasta tai säteestä. Alku- ja loppukahvat antavat vetää päätepisteitä uuteen kulmaan ja säteeseen. Täysi DXF-edestakainen matka ARC-entiteetteinä.
 keywords: [CAD arc-komento, kolmipisteinen kaari CAD, ympäri piirtävä ympyrä kaari, piirrä kaari CAD, ARC DXF-entiteetti, kaaren kahvamuokkaus, kulmanlab]
 group: shapes
 order: 5
@@ -8,11 +8,11 @@ order: 5
 
 # Arc
 
-Komento `Kaari` piirtää ympyrän kaaren kolmen napsauttamasi pisteen kautta. Kaari lasketaan ainutlaatuisena kaikkien kolmen pisteen kautta kulkevana ympäri piirtävänä ympyränä — keskipistettä tai sädettä ei tarvitse määrittää suoraan. Kaari kulkee ensimmäisestä napsautuksesta kolmanteen napsautukseen, toisen kautta.
+Oletuksena komento `Kaari` piirtää ympyrän kaaren kolmen napsauttamasi pisteen kautta. Tämä kaari lasketaan ainutlaatuisena kaikkien kolmen pisteen kautta kulkevana ympäri piirtävänä ympyränä — keskipistettä tai sädettä ei tarvitse määrittää suoraan. Kaari kulkee ensimmäisestä napsautuksesta kolmanteen napsautukseen, toisen kautta.
 
 ## Kaaren piirtäminen
 
-1. Kirjoita `Kaari` terminaaliin tai napsauta **Arc**-painiketta työkalurivillä.
+1. Kirjoita `Kaari` terminaaliin tai napsauta **Kaari**-painiketta työkalurivillä.
 2. **Napsauta ensimmäistä pistettä** — kaaren toinen pää. Tai kirjoita `X,Y` ja paina **Enter** tarkkaa koordinaattia varten.
 3. **Napsauta toista pistettä** — piste, jonka kautta kaaren on kuljettava (ohjaa kaarevuutta ja suuntaa). Koordinaattien syöttö toimii myös täällä.
 4. **Napsauta kolmatta pistettä** — kaaren toinen pää. Kaari sijoitetaan ja komento päättyy. Koordinaattien syöttö toimii myös täällä.
@@ -31,23 +31,25 @@ Viivan esikatselu yhdistää kaksi ensimmäistä napsautusta, kun sijoitat kolma
 
 ## Muita tapoja piirtää kaari
 
-Oletus on kolme pistettä. Joissakin kehotteissa terminaali näyttää valintoja hakasulkeissa, esimerkiksi `[Center=false]` — kirjoita valinnan kirjain kytkeäksesi sen päälle (`[Center=true]`) ja uudelleen pois. Yhdistelemällä niitä kaaren voi piirtää kuudella muulla tavalla:
+**Kaari**-painikkeen nuoli (tai painikkeen pitäminen pohjassa) näyttää kaikki tavat kuvakkeineen: 3 pistettä; Alku, keskipiste, loppu / kulma / pituus; Alku, loppu, kulma / suunta / säde; sekä Keskipiste, alku, loppu / kulma / pituus. Valinta aloittaa kaaren sillä tavalla, ja painike näyttää sen jälkeen valitun tavan. Komento alkaa samalla tavalla, jolla viimeisin kaari piirrettiin, kunnes sivu ladataan uudelleen.
+
+Oletus on kolme pistettä. Joissakin kehotteissa terminaali näyttää valintoja hakasulkeissa, esimerkiksi `[Keskipiste=pois]` — kirjoita valinnan kirjain kytkeäksesi sen päälle (`[Keskipiste=päällä]`) ja uudelleen pois. Yhdistelemällä niitä kaaren voi piirtää kuudella muulla tavalla:
 
 | Tapa | Kytke päälle | Viimeinen vaihe |
 |---|---|---|
-| Start, Center, End | `C` | loppupiste |
-| Start, Center, Angle | `C`, `A` | kulma |
-| Start, Center, Length | `C`, `L` | jänteen pituus |
-| Start, End, Angle | `E` | kulma |
-| Start, End, Direction | `E`, `D` | tangenttisuunta |
-| Start, End, Radius | `E`, `R` | säde |
+| Alku, keskipiste, loppu | `K` | loppupiste |
+| Alku, keskipiste, kulma | `K`, `K` | kulma |
+| Alku, keskipiste, pituus | `K`, `P` | jänteen pituus |
+| Alku, loppu, kulma | `L` | kulma |
+| Alku, loppu, suunta | `L`, `S` | tangenttisuunta |
+| Alku, loppu, säde | `L`, `D` | säde |
 
-- Jokaisen tavan viimeisessä vaiheessa paitsi Start, Center, End kirjoita luku ja paina **Enter** tai **Space**, tai liikuta kursoria ja napsauta — kursori luetaan kyseisenä lukuna (suunta kulmalle tai tangenttisuunnalle, etäisyys jänteen pituudelle tai säteelle).
+- Jokaisen tavan viimeisessä vaiheessa paitsi Alku, keskipiste, loppu kirjoita luku ja paina **Enter** tai **Space**, tai liikuta kohdistinta ja napsauta — kohdistin luetaan kyseisenä lukuna (suunta kulmalle tai tangenttisuunnalle, etäisyys jänteen pituudelle tai säteelle).
 - Positiivinen kulma kulkee alusta vastapäivään, negatiivinen myötäpäivään. Kulma 0° tai täydet kierrokset eivät tee kaarta, ja terminaali kertoo sen.
 - Positiivinen jänteen pituus tai säde valitsee lyhyemmän reitin, negatiivinen pidemmän. Halkaisijaa pidempi jänne tai säde alle puolet jänteestä hylätään, ja terminaali kertoo rajan.
-- Start, Center, End käyttää vain loppupisteen suuntaa keskipisteestä: kaari kulkee alusta vastapäivään siihen, missä tuo suunta kohtaa ympyrän. Tangenttisuunta on suunta asteina X-akselista, johon kaari lähtee alustaan.
-- Valitaksesi keskipisteen ennen alkupistettä kirjoita `C` aivan ensimmäisessä kehotteessa.
-- Valintojen kirjaimet seuraavat käyttöliittymän kieltä; tässä näytetään englanninkieliset.
+- Alku, keskipiste, loppu käyttää vain loppupisteen suuntaa keskipisteestä: kaari kulkee alusta vastapäivään siihen, missä tuo suunta kohtaa ympyrän. Tangenttisuunta on suunta asteina X-akselista, johon kaari lähtee alustaan.
+- Valitaksesi keskipisteen ennen alkupistettä kirjoita `K` aivan ensimmäisessä kehotteessa.
+- Valintojen kirjaimet seuraavat käyttöliittymän kieltä.
 
 ## Koordinaattien syöttö
 
@@ -66,7 +68,7 @@ Missä tahansa kolmesta vaiheesta voit kirjoittaa tarkan sijainnin napsauttamise
 | `,` | Lukitse X ja siirry Y:n syöttöön |
 | `Backspace` | Poista viimeksi kirjoitettu merkki |
 | `Enter` | Vahvista kirjoitettu koordinaatti |
-| `C` `E` `A` `L` `D` `R` | Valinnan kytkeminen päälle tai pois: `C` Center, `E` End, `A` Angle, `L` Length, `D` Direction, `R` Radius |
+| `K` `L` `P` `S` `D` | Valinnan kytkeminen päälle tai pois: `K` Keskipiste (ensimmäisissä kehotteissa) tai Kulma (myöhemmissä), `L` Loppu, `P` Pituus, `S` Suunta, `D` Säde |
 | `Escape` | Hylkää kaikki sijoitetut pisteet ja poistu |
 
 ## Kahvamuokkaus — päätepisteiden ja säteen säätö
@@ -128,7 +130,7 @@ Alku- tai loppukahvan vetäminen sijoittaa sen vetokohtaan ja laskee uudelleen s
 |---|-----|--------|
 | Kaari | Osittainen — ensimmäisestä kolmanteen napsautukseen | Täysi 360° |
 | Syöttötapa | Kolme pistettä käyrällä | Keskipiste + säde (napsauta tai kirjoita) |
-| Kirjoitettu syöte | X,Y-koordinaatti jokaiselle pisteelle | Sädearvo (keskipiste hyväksyy myös X,Y:n) |
+| Kirjoitettu syöte | X,Y pisteille; joissakin tavoissa kulma, jänteen pituus, säde tai suunta | Säde tai halkaisija |
 | Koon muutos sijoituksen jälkeen | Vedä alku-/loppukahvoja | Vedä mitä tahansa pääsuunnan kahvaa |
 | Paras käyttö | Pyöristykset, pyöristetyt kulmat, kaarevat polut | Täydet reiät, pyöreät ominaisuudet |
 

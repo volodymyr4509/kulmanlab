@@ -34,7 +34,7 @@ Kommandoen `Vinkel` måler innvendig vinkel ved et toppunkt dannet av to linjese
 2. **Klikk det første punktet** — den ene armenden av vinkelen. Eller skriv `X,Y` og trykk **Enter** for en eksakt koordinat.
 3. **Klikk toppunktet** — hjørnet der de to armene møtes. Koordinatinntasting fungerer også her.
 4. **Klikk det tredje punktet** — den andre armenden. Koordinatinntasting fungerer også her. Å plassere dette punktet skriver ut resultatet.
-5. **Klikk igjen** (valgfritt) for å starte en ny måling fra det klikket som det nye første punktet.
+5. **Klikk hvor som helst eller trykk en hvilken som helst tast** for å fjerne resultatet og avslutte kommandoen.
 
 ## Konvensjon for innvendig vinkel
 
@@ -44,9 +44,9 @@ Kommandoen beregner vinkelen ved hjelp av skalarproduktet av de to strålene fra
 - Rekkefølgen du klikker endepunktene i påvirker ikke resultatet — kun toppunktets posisjon betyr noe.
 - Kollineære punkter (alle tre på én linje) gir 0° eller 180°.
 
-## Kjede målinger
+## Etter resultatet
 
-Etter at resultatet vises, starter et nytt klikk umiddelbart den neste målingen — det klikkede punktet blir det nye første punktet. Kommandoen avsluttes aldri automatisk før du trykker `Escape`.
+Resultatet blir stående i ledeteksten til neste klikk eller tastetrykk, som avslutter kommandoen. For å måle på nytt kjører du `Vinkel` igjen (**Enter** eller **Space** uten noe skrevet gjentar siste kommando).
 
 ## Angle vs Distance
 
@@ -75,7 +75,7 @@ I stedet for å klikke kan du skrive inn en eksakt posisjon for noen av de tre p
 | `,` | Lås X og gå til Y-inntasting |
 | `Backspace` | Slett sist skrevne tegn |
 | `Enter` | Bekreft skrevet koordinat |
-| `Escape` | Avbryt og gå tilbake til steg 2 |
+| `Escape` | Avbryt og avslutt |
 
 ## Merknader
 

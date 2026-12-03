@@ -52,7 +52,7 @@ Lệnh `dimaligned` đặt một kích thước đo **khoảng cách thực sự
 | `Enter` | Xác nhận giá trị và đóng trình soạn thảo |
 | Nhiều dòng | Không được hỗ trợ |
 
-Xem [Trình Soạn Thảo Văn Bản — chế độ đơn giản](../../interface/text-editor/#simple-mode) để tham khảo đầy đủ.
+Xem [Trình Soạn Thảo Văn Bản — chế độ đơn giản](../../interface/text-editor/#chế-độ-đơn-giản) để tham khảo đầy đủ.
 
 ## Nối tiếp kích thước
 

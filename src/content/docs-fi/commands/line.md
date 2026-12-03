@@ -1,6 +1,6 @@
 ---
 title: Line-komento — Piirrä, Ketjuta, Leikkaa ja Jatka Viivoja
-description: Line-komento piirtää yksittäisiä suoria viivasegmenttejä, jotka voidaan ketjuttaa päästä päähän. Viivat ovat ainoa entiteettityyppi, jolla Trim ja Extend toimivat. Täysi DXF-edestakainen matka LINE-entiteetteinä.
+description: Line-komento piirtää yksittäisiä suoria viivasegmenttejä, jotka voidaan ketjuttaa päästä päähän. Ketjun voi sulkea tai kumota piirtäessä. Täysi DXF-edestakainen matka LINE-entiteetteinä.
 keywords: [CAD line-komento, piirrä suora viiva CAD, ketjuta viivasegmentit, leikkaa viiva CAD, jatka viivaa CAD, kulmalukitus CAD, DXF LINE-entiteetti, kulmanlab]
 group: shapes
 order: 1
@@ -12,7 +12,7 @@ Komento `Viiva` piirtää yksittäisiä suoria viivasegmenttejä, jotka tallenne
 
 ## Viivojen piirtäminen
 
-1. Kirjoita `Viiva` terminaaliin tai napsauta **Line**-painiketta työkalurivillä.
+1. Kirjoita `Viiva` terminaaliin tai napsauta **Viiva**-painiketta työkalurivillä.
 2. **Napsauta alkupistettä**, tai kirjoita `X,Y` ja paina **Enter** tarkkaa koordinaattia varten.
 3. **Napsauta loppupistettä** — segmentti sijoitetaan ja päätepisteestä tulee seuraava alkupiste. Koordinaattien syöttö toimii myös täällä.
 4. Jatka napsauttamista (tai kirjoittamista) ketjuttaaksesi lisää segmenttejä.
@@ -26,6 +26,15 @@ Komento `Viiva` piirtää yksittäisiä suoria viivasegmenttejä, jotka tallenne
 
 Tarvitsetko vain yhden segmentin? Paina **Enter**, **Space** tai **Escape** heti vaiheen 3 jälkeen.
 
+## Sulje ja kumoa
+
+Ketjutuksen aikana kehote näyttää valintoja hakasulkeissa; kirjoita valinnan kirjain:
+
+- **Kumoa** (`K`), ensimmäisestä segmentistä alkaen, poistaa viimeisen viivan ja jatkaa sen alkukohdasta. Se on todellinen kumoaminen, joten `Ctrl+Z` ei tuo viivaa takaisin.
+- **Sulje** (`S`), toisesta segmentistä alkaen, piirtää viivan takaisin ketjun alkuun ja päättää komennon.
+
+Kirjaimet seuraavat käyttöliittymän kieltä.
+
 ## Koordinaattien syöttö
 
 Napsauttamisen sijaan voit kirjoittaa tarkan sijainnin alulle tai mille tahansa seuraavalle pisteelle:
@@ -37,10 +46,10 @@ Napsauttamisen sijaan voit kirjoittaa tarkan sijainnin alulle tai mille tahansa 
 
 ## Kulmalukitus ja tarkan pituuden syöttö
 
-Kun siirrät kohdistinta pisteen sijoittamisen jälkeen, komento tarkkailee 45°:n tartunta-akselia (0°, 45°, 90°, 135° …). Kulma **lukittuu**, kun:
+Kun siirrät kohdistinta pisteen sijoittamisen jälkeen, komento tarkkailee ohjauspalkin **ANGL**-asetuksella valittua kulmaseurannan askelta (oletuksena 45°: 0°, 45°, 90° …; se voi olla myös 10°, 20°, 30°, 90°, mukautettu kulma tai pois). Kulma **lukittuu**, kun:
 
-- kohdistin on vähintään **5 × kahvan koko** ankkurista, **ja**
-- se on **1 kahvan koon** sisällä kohtisuorasta etäisyydestä lähimpään akseliin.
+- kohdistin on vähintään **2 × kahvan koko** ankkurista, **ja**
+- se on **1 kahvan koon** sisällä kohtisuorasta etäisyydestä lähimpään suuntaan.
 
 Kun se on lukittu, esikatselu tarttuu akseliin ja voit syöttää tarkan pituuden:
 
@@ -51,7 +60,7 @@ Kun se on lukittu, esikatselu tarttuu akseliin ja voit syöttää tarkan pituude
 | `Backspace` | Poista viimeksi kirjoitettu merkki |
 | `Enter` | Sijoita päätepiste kirjoitetulle etäisyydelle |
 
-Kertynyt arvo näytetään elävästi terminaalissa (esim. `click end point or enter length: 12.5`). Napsauta lukittuna, ja napsautus projisoidaan akselille, joten päätepiste on aina tarkalleen sillä.
+Kertynyt arvo näytetään elävästi terminaalissa (esim. `Valitse loppupiste tai syötä pituus: 12.5`). Napsauta lukittuna, ja napsautus projisoidaan akselille, joten päätepiste on aina tarkalleen sillä.
 
 Siirtyminen takaisin lähelle ankkuripistettä vapauttaa lukituksen.
 
@@ -61,6 +70,8 @@ Siirtyminen takaisin lähelle ankkuripistettä vapauttaa lukituksen.
 |-----|--------|
 | `0`–`9`, `.`, `-` | Aloita X-koordinaatin syöttö, tai etäisyys kulmalukittuna |
 | `,` | Lukitse X ja siirry Y:n syöttöön |
+| `K` | Kumoa viimeinen segmentti (ensimmäisestä segmentistä alkaen, kun syöttöä ei ole kesken) |
+| `S` | Sulje ketju ja poistu (toisesta segmentistä alkaen, kun syöttöä ei ole kesken) |
 | `Backspace` | Poista viimeksi kirjoitettu merkki |
 | `Enter` | Vahvista kirjoitettu koordinaatti tai pituus, tai viimeistele ketju jos mitään ei ole kirjoitettu |
 | `Space` | Sama kuin `Enter` — viimeistelee ketjun, paitsi jos pituutta ollaan parhaillaan kirjoittamassa, jolloin se vahvistaa sen pituuden |
@@ -88,7 +99,7 @@ Yhden päätepisteen venyttäminen ei koskaan vaikuta toiseen. Tämä eroaa [Pol
 
 ## Tuetut muokkauskomennot
 
-Viivat ovat **ainoa** entiteetti, jolla [Trim](../trim/) ja [Extend](../extend/) toimivat. Kaikki standardit muunnoskomennot pätevät myös:
+Viivat toimivat [Trim](../trim/)- ja [Extend](../extend/)-komentojen sekä kaikkien standardien muunnoskomentojen kanssa:
 
 | Komento | Mitä viivalle tapahtuu |
 |---------|------------------------|
@@ -98,8 +109,8 @@ Viivat ovat **ainoa** entiteetti, jolla [Trim](../trim/) ja [Extend](../extend/)
 | [Mirror](../mirror/) | Peilaa molemmat päätepisteet peiliakselin yli |
 | [Scale](../scale/) | Skaalaa molempia päätepisteitä yhtenäisesti perustepisteestä |
 | [Offset](../offset/) | Luo rinnakkaisen viivan kiinteällä kohtisuoralla etäisyydellä |
-| [Trim](../trim/) | Leikkaa viivan leikkauspisteistä — **vain viivat** |
-| [Extend](../extend/) | Venyttää lähimmän päätepisteen ulottumaan rajaan — **vain viivat** |
+| [Trim](../trim/) | Leikkaa viivan leikkauspisteistä |
+| [Extend](../extend/) | Venyttää lähimmän päätepisteen ulottumaan rajaan |
 | [Delete](../delete/) | Poistaa viivan piirustuksesta |
 
 ## Ominaisuudet
@@ -130,7 +141,7 @@ Kaikkia kenttiä voidaan muokata suoraan paneelissa ajamatta komentoa uudelleen.
 | | Line | Polyline |
 |---|------|---------|
 | Entiteettien määrä | Yksi `LINE` per segmentti | Yksi `LWPOLYLINE` koko polulle |
-| Trim / Extend | Kyllä — segmentti kerrallaan | Ei |
+| Trim / Extend | Kyllä | Kyllä |
 | Suljettu muoto | Ei | Kyllä (close-lippu) |
 | Kahvamuokkaus | Venytä yksittäisiä päätepisteitä | Siirrä mitä tahansa kärkeä polkua pitkin |
 | Paras käyttö | Apuviivat, yksittäiset segmentit, geometria jota aiot leikata | Ääriviivat, muodot joita pidät kokonaisina |

@@ -74,7 +74,7 @@ Bir tutamacı sürüklemek tüm eğriyi yeniden uydurur, yalnızca komşu segmen
 | [Trim](../trim/) | Spline'ı kesişimlerinde keser — her parça kendisinin daha küçük bir bölümü olan aynı eğridir |
 | [Delete](../delete/) | Spline'ı kaldırır |
 
-Spline'lar **Trim**'i destekler, ancak **Offset** ve **Extend**'i desteklemez.
+Spline'lar **Trim** ve **Offset**'i destekler, ancak **Extend**'i desteklemez.
 
 ## Özellikler
 

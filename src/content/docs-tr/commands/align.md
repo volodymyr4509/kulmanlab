@@ -19,7 +19,7 @@ order: 6
 3. **İlk kaynak noktayı (S1) tıklayın**, ardından **ilk hedef noktayı (D1) tıklayın**.
 4. **İkinci kaynak noktayı (S2) tıklayın**, veya hemen yalnızca taşıma içeren bir hizalama uygulamak için **Enter** veya **Boşluk** tuşuna basın.
 5. **İkinci hedef noktayı (D2) tıklayın**.
-6. Ölçekleme istemini yanıtlayın: ölçeklemek için **Y** tuşuna, orijinal boyutu korumak için **N** / **Enter** tuşuna basın.
+6. Ölçekleme istemini yanıtlayın: ölçeklemek için **E** tuşuna, orijinal boyutu korumak için **H** / **Enter** tuşuna basın.
 
 **Etkinleştir, sonra seç** — seçim olmadan komutu başlatın:
 
@@ -28,7 +28,7 @@ order: 6
 3. Seçimi onaylamak için **Enter** veya **Boşluk** tuşuna basın.
 4. Yukarıdaki gibi S1 → D1 → S2 → D2 → ölçekleme istemiyle devam edin.
 
-> Terminal, belirsizlik olmaması için yalnızca yeterli sayıda harfe ihtiyaç duyar — `al` yazıp **Enter** tuşuna basmak Align'ı doğrudan etkinleştirir, çünkü başka hiçbir komut adı bu iki harfle başlamaz.
+> Terminal, belirsizlik olmaması için yalnızca yeterli sayıda harfe ihtiyaç duyar — `hi` yazıp **Enter** tuşuna basmak Hizala'yı doğrudan etkinleştirir, çünkü başka hiçbir komut adı bu iki harfle başlamaz.
 
 ## Bir Hizalamanın Anatomisi
 
@@ -55,9 +55,9 @@ D1 yerleştirildikten sonra, ikinci bir kaynak noktayı tıklamak yerine **Enter
 S2 ve D2'nin ikisi de yerleştirildiğinde:
 
 - **Döndürme açısı** — hedef yönü (`D1 → D2`) ile kaynak yönü (`S1 → S2`) arasındaki fark.
-- **Ölçekleme istemi** — `scale objects to alignment points? [Yes/No] <N>` görüntülenir, varsayılan olarak **No**:
-  - `S1–S2` mesafesinin `D1–D2` mesafesi olması için seçimi D1 etrafında tek biçimli olarak da ölçeklemek üzere **Y** tuşuna basın.
-  - Orijinal boyutu korumak için **N** veya **Enter** tuşuna basın — yalnızca taşıma ve döndürme uygulanır.
+- **Ölçekleme istemi** — `Nesneler hizalama noktalarına göre ölçeklensin mi? [Evet/Hayır] <H>` görüntülenir, varsayılan olarak **Hayır**:
+  - `S1–S2` mesafesinin `D1–D2` mesafesi olması için seçimi D1 etrafında tek biçimli olarak da ölçeklemek üzere **E** tuşuna basın.
+  - Orijinal boyutu korumak için **H** veya **Enter** tuşuna basın — yalnızca taşıma ve döndürme uygulanır.
 
 Ölçekleme isteminde bir tuşa basmak, hizalamayı hemen uygular — Evet veya Hayır seçtikten sonra ayrı bir onay adımı yoktur.
 
@@ -67,9 +67,9 @@ S2 ve D2'nin ikisi de yerleştirildiğinde:
 |-----|-------|
 | `Enter` / `Boşluk` | Seçimi onaylar ve S1 aşamasına geçer |
 | `Enter` / `Boşluk` (S2 adımında) | Döndürmeyi atlar — S1 ve D1 kullanarak yalnızca taşıma içeren bir hizalama uygular |
-| `Y` | Hizalamayı ölçeklemeyle uygular |
-| `N` / `Enter` (ölçekleme isteminde) | Hizalamayı ölçeklemeden uygular |
-| `Escape` | Nokta seçerken: noktaları iptal eder ve seçim aşamasına döner; seçim yokken: komutu iptal eder |
+| `E` | Hizalamayı ölçeklemeyle uygular |
+| `H` / `Enter` (ölçekleme isteminde) | Hizalamayı ölçeklemeden uygular |
+| `Escape` | Komutu iptal eder |
 
 ## Komut Sırasında Nesne Seçimi
 
@@ -97,4 +97,4 @@ Hizalanan nesneler yeni konumlarında seçili kalır ve komut otomatik olarak so
 
 ## Desteklenen Nesneler
 
-Align, Move, Rotate ve Scale tarafından desteklenen tüm nesne türleriyle çalışır — bu komutların kullandığı aynı `translate`, `Döndür` ve `Ölçekle` işlemleri sırayla uygulanır, bu nedenle hiçbiri hariç tutulmaz.
+Align, Move, Rotate ve Scale tarafından desteklenen tüm nesne türleriyle çalışır — bu komutların kullandığı aynı `translate`, `rotate` ve `scale` işlemleri sırayla uygulanır, bu nedenle hiçbiri hariç tutulmaz.

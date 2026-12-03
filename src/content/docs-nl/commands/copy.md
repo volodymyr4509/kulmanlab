@@ -1,6 +1,6 @@
 ---
 title: Copy Command — Dupliceer Entiteiten op een Nieuwe Positie
-description: Het commando Copy maakt verplaatste duplicaten van geselecteerde entiteiten en laat de originelen op hun plaats. Ondersteunt vooraf selecteren, hoekvergrendeling en exacte afstandsinvoer. De kopieën worden geplaatst en het commando sluit af; originelen blijven ongewijzigd.
+description: Het commando Copy maakt verplaatste duplicaten van geselecteerde entiteiten en laat de originelen op hun plaats. Ondersteunt vooraf selecteren, hoekvergrendeling en exacte afstandsinvoer. Het commando blijft kopieën plaatsen totdat u het beëindigt; originelen blijven ongewijzigd.
 keywords: [CAD copy commando, entiteiten dupliceren CAD, objecten kopiëren CAD, geometrie klonen CAD, hoekvergrendeling kopiëren, exacte afstand kopiëren, kulmanlab]
 group: edit
 order: 2
@@ -47,7 +47,7 @@ Bij de stap voor basispunt of bestemming kunt u in plaats van klikken een exacte
 
 ## Hoekvergrendeling en exacte afstand
 
-Nadat het basispunt is ingesteld, klikt het commando vast op assen van 45° (0°, 45°, 90°, 135°, …) wanneer de cursor ver genoeg weg en dicht bij de as is. Terwijl vergrendeld, typt u een afstand en drukt u op **Enter** om de kopieën op precies die verschuiving te plaatsen.
+Nadat het basispunt is ingesteld, klikt het commando vast op de hoekvolgstap (standaard 45°, in te stellen met **ANGL**) wanneer de cursor ver genoeg weg en dicht bij de as is. Terwijl vergrendeld, typt u een afstand en drukt u op **Enter** om de kopieën op precies die verschuiving te plaatsen.
 
 | Toets | Actie |
 |-----|--------|
@@ -65,6 +65,7 @@ Nadat het basispunt is ingesteld, klikt het commando vast op assen van 45° (0°
 | `,` | Vergrendel X en ga naar Y-invoer |
 | `Backspace` | Verwijder laatst getypte teken |
 | `Enter` | Bevestig coördinaat of pas kopie toe op getypte afstand |
+| `Enter` / `Spatie` (niets getypt) | Beëindigen na het plaatsen van kopieën |
 | `Escape` | Annuleer en reset |
 
 ## Selectie tijdens het commando
@@ -76,9 +77,9 @@ Nadat het basispunt is ingesteld, klikt het commando vast op assen van 45° (0°
 | **Sleep naar links** (kruisend) | Voegt entiteiten toe die de rand van het vak snijden |
 | **Enter** / **Spatie** | Bevestigt de selectie |
 
-## Na het kopiëren
+## Meerdere kopieën plaatsen
 
-De **originelen blijven geselecteerd** — de nieuwe kopieën worden aan de tekening toegevoegd, maar de selectie wordt gewist en het commando sluit af. Om direct met de kopieën te werken, voert u Copy opnieuw uit op de selectie, of start u een nieuw commando.
+Het commando blijft actief na een kopie: elke volgende bestemming plaatst nog een set, gemeten vanaf hetzelfde basispunt. Druk op **Enter** of **Spatie** om te beëindigen (wanneer er niets wordt getypt), wat ook de selectie wist, of druk op **Escape**.
 
 ## Copy versus Move
 
@@ -86,7 +87,7 @@ De **originelen blijven geselecteerd** — de nieuwe kopieën worden aan de teke
 |---|------|------|
 | Originelen | Blijven op hun plaats | Verwijderd van de oorspronkelijke positie |
 | Aantal resultaten | Neemt toe met het aantal gekopieerde entiteiten | Ongewijzigd |
-| Na bewerking | Originelen nog steeds geselecteerd | Verplaatste entiteiten geselecteerd op nieuwe positie |
+| Na bewerking | Commando blijft kopieën plaatsen tot het wordt beëindigd | Commando eindigt, verplaatste entiteiten geselecteerd |
 | Beste voor | Geometrie herhalen, symmetrische layouts | Geometrie herpositioneren |
 
 ## Ondersteunde entiteiten

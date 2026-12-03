@@ -31,6 +31,8 @@ Chamfer werkt op **Line- en Polyline**-entiteiten.
                 │
 ```
 
+Beide afstanden worden onthouden: de volgende keer is elke prompt ingevuld met de laatste waarde — druk op **Enter** om die over te nemen, of typ een nieuwe.
+
 ## Zijde selecteren
 
 Wanneer twee lijnen elkaar kruisen, wordt de chamfer toegepast op de hoek die door de klikposities wordt bepaald — het deel van elke entiteit aan **dezelfde kant als de cursor** blijft behouden.
@@ -77,4 +79,4 @@ De ingevoegde lijn erft de huidige instellingen voor lijndikte, kleur, laag en l
 | Hoektype | Rechte snede | Afgeronde boog |
 | Invoer | Twee afstanden (d1, d2) | Eén radius |
 | Ingevoegde entiteit | Line | Arc |
-| Ondersteunde entiteiten | Lines en Polylines (alleen rechte segmenten) | Lines, Arcs en Polylines (rechte of boogsegmenten) |
+| Ondersteunde entiteiten | Lines en Polylines (alleen rechte segmenten) | Lines, Arcs, Circles en Polylines (rechte of boogsegmenten) |

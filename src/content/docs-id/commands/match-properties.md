@@ -32,14 +32,14 @@ Klik tombol toolbar **Match Properties** (ikon roller cat) di panel Garis, atau 
 
 ## Properti apa yang disalin
 
-MatchProperties menyalin properti yang termasuk dalam kelas dasar bersama antara sumber dan target. Minimal, **semua tipe entitas** berbagi properti ini:
+Apa yang disalin bergantung pada kesamaan sumber dan target:
 
-| Properti | Deskripsi |
-|----------|-------------|
-| **Color** | Indeks warna entitas (termasuk "By Layer" / "By Block") |
-| **Layer** | Layer tempat entitas berada |
+| Properti | Disalin antara |
+|----------|----------------|
+| **Color**, **Layer** | Dua entitas apa pun |
+| **Lineweight**, **Linetype**, **Linetype Scale** | Dua mana pun dari: garis, polyline, lingkaran, busur, elips, spline, dimensi, leader — tidak harus bertipe sama |
 
-Ketika sumber dan target adalah tipe entitas yang sama (mis. keduanya dimensi), properti tambahan yang spesifik untuk tipe tersebut juga disalin — misalnya tinggi teks, ukuran panah, pengaturan garis ekstensi.
+Ketika sumber dan target sejenis (misalnya keduanya dimensi), properti khusus tipenya juga disalin — tinggi teks, ukuran panah, pengaturan garis ekstensi, dan semacamnya.
 
 Geometri (koordinat, radius, panjang, dll.) tidak pernah dipengaruhi.
 

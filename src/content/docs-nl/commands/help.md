@@ -16,40 +16,31 @@ Klik op de werkbalkknop **Help** of typ `Help` in de terminal. Het Help-paneel o
 
 ## Wat staat er in het Help-paneel
 
-### Navigatie
-| Snelkoppeling | Actie |
-|----------|--------|
-| `Scrollwiel` | In- / uitzoomen |
-| `Middelste klik + slepen` | De weergave verschuiven |
-| `Dubbele middelste klik` | Alle entiteiten passend op het scherm |
+**Navigatie**
 
-### Commando's
-| Snelkoppeling | Actie |
-|----------|--------|
-| Typen | Begin een commandonaam te typen — suggesties verschijnen op het canvas |
-| `Delete` | Verwijder alle geselecteerde entiteiten |
-| `Enter` / `Spatie` | Commando of invoer bevestigen |
-| `Enter` / `Spatie` (inactief) | Herhaal het laatst gebruikte commando |
-| `Escape` | Huidig commando annuleren of selectie wissen |
+- Scrollen zoomt op de cursor; slepen met de middelste knop verschuift het beeld.
+- Dubbelklik met de middelste knop om de hele tekening passend te tonen.
 
-### Selectie
-| Snelkoppeling | Actie |
-|----------|--------|
-| `Linkerklik` | Selecteer een entiteit |
-| `Slepen →` | Selecteer alleen entiteiten die **volledig binnen** het sleepgebied vallen |
-| `Slepen ←` | Selecteer elke entiteit die het sleepgebied **raakt** |
-| `Linkerklik op grip` | Bewerk een hoekpunt of eindpunt direct |
+**Opdrachten**
 
-### Tekentips
-- **Snappunten** — de cursor snapt automatisch naar nabijgelegen eindpunten van entiteiten.
-- **Vaste hoek** — beweeg de cursor ver genoeg in één richting om te vergrendelen op stappen van 45°.
-- **Exacte lengte** — terwijl de hoek vergrendeld is, typ een getal en druk op **Enter** om een exacte afstand in te stellen.
+- Begin gewoon een commandonaam te typen: **Tab** bladert door de suggesties, **Enter** of **Spatie** voert hem uit.
+- **Enter** of **Spatie** zonder invoer herhaalt het laatste commando; **↑** / **↓** halen eerdere terug.
+- De onderste balk toont altijd wat het actieve commando verwacht.
+- **Escape** annuleert het commando of wist de selectie.
 
----
+**Selectie** — sleep naar rechts om alleen te selecteren wat helemaal binnen het kader valt, naar links alles wat het kader raakt.
 
-## Versie
+**Tekenen**
 
-De huidige app-versie wordt weergegeven in de linkerbovenhoek van het Help-paneel (bijv. `KULMAN 2026.04.15`).
+- De cursor snapt naar nabije eindpunten en snijpunten.
+- Beweeg ver genoeg in één richting om de hoek te vergrendelen (standaard stappen van 45°), typ dan een lengte en druk op **Enter**.
+- De meeste prompts accepteren getypte waarden: een punt als X,Y, een straal, een hoek of een schaalfactor.
+
+**Bestanden** — elke wijziging wordt automatisch in de browser opgeslagen; open eerdere tekeningen via [Bestandsbeheer](../file-manager/). Exporteer naar `.dxf` voor andere CAD-programma's, of naar `.json` om alles precies te bewaren.
+
+**Layouts** — klik met rechts op een layouttabblad om het te hernoemen, te verwijderen of de pagina in te stellen. [VensterRechthoek](../viewport-rectangle/) en [VensterKopiëren](../viewport-copy/) werken alleen op een layouttabblad.
+
+Het paneel toont ook de buildversie, met een knop om die te kopiëren.
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: Polyline Commando — Meerdere Segmenten als Eén Entiteit Tekenen
-description: Het Polyline-commando tekent een willekeurig aantal verbonden segmenten, opgeslagen als één LWPOLYLINE-entiteit. Hoekpunt- en segmentmiddelpuntgrips laten u elk deel van het pad na aanmaak hervormen. Ondersteunt offset; ondersteunt geen trim of extend.
+description: Het Polyline-commando tekent een willekeurig aantal verbonden rechte of boogsegmenten, opgeslagen als één LWPOLYLINE-entiteit. Hoekpunt- en segmentmiddelpuntgrips laten u elk deel van het pad na aanmaak hervormen. Met B schakelt u de boogmodus voor rakende boogsegmenten in. Ondersteunt offset, trim, extend, fillet en chamfer.
 keywords: [CAD polyline commando, polylijn tekenen CAD, pad met meerdere segmenten CAD, LWPOLYLINE DXF, polylijn hervormen, hoekpunt grip CAD, polylijn offset, kulmanlab]
 group: shapes
 order: 2
@@ -29,11 +29,28 @@ Polylijnen kunnen ook **gesloten** zijn: het [Rectangle](../rectangle/)-commando
 
 Op elk moment op **Escape** drukken verwijdert alle geplaatste punten en sluit het commando af.
 
+## Sluiten en ongedaan maken
+
+- **Ongedaan maken** (`O`), vanaf het eerste segment, neemt het laatste segment terug en gaat verder vanaf het hoekpunt ervoor.
+- **Sluiten** (`S`), vanaf het tweede segment, trekt nog een segment terug naar het eerste hoekpunt en voltooit een gesloten polylijn. In de boogmodus is het sluitsegment een boog die raakt aan het vorige.
+
+De letters volgen de taal van de interface.
+
 ## Een boogsegment tekenen
 
-Druk op **A** op elk moment na het eerste hoekpunt om de Arc-modus te schakelen — hetzelfde inline-optiepatroon dat de Copy-optie van Rotate gebruikt. De prompt toont de huidige status als `[Arc=true]` / `[Arc=false]`; nogmaals op **A** drukken schakelt het terug, zodat rechte en boogsegmenten vrij kunnen worden gemengd in één polylijn.
+Druk op **B** op elk moment na het eerste hoekpunt om de boogmodus te schakelen — hetzelfde inline-optiepatroon dat de optie `Kopie` van [Rotate](../rotate/) gebruikt. De prompt toont de huidige status als `[Boog=aan]` / `[Boog=uit]`; nogmaals op **B** drukken schakelt het terug, zodat u rechte en boogsegmenten vrij kunt mengen in één polylijn.
 
-Wanneer de Arc-modus aan staat, is elk nieuw segment een tangentieel vervolgboog — deze begint tangentieel aan wat er net voor kwam (de richting van het vorige rechte segment, of de eindtangens van de vorige boog); het allereerste segment wijst standaard naar het oosten, omdat er niets is om tangentieel aan te zijn.
+```
+  ●──────●
+  1e     2e  ← druk op B: [Boog=aan]
+          ╲
+           ╲   boogsegment (bezig)
+            ●  ← klik om toe te voegen
+```
+
+Wanneer de boogmodus aan staat, is elk nieuw segment een **tangentieel vervolgboog** — het standaard booggedrag, zonder subopties voor middelpunt, radius of richting. De boog begint rakend aan wat er net voor kwam: aan de richting van het vorige segment als dat een lijn was, of aan het einde van de vorige boog als dat een boog was. Het allereerste segment van een polylijn (zonder eerder segment om aan te raken) wijst standaard naar het oosten.
+
+Terugschakelen naar `[Boog=uit]` hervat rechte segmenten vanaf waar het laatste hoekpunt terechtkwam, en u kunt opnieuw schakelen voor nog een boog — er is geen limiet aan het aantal keren binnen één polylijn.
 
 ## Coördinaatinvoer
 
@@ -46,7 +63,7 @@ In plaats van te klikken, kunt u een exacte positie typen voor elk hoekpunt:
 
 ## Hoekvergrendeling en exacte segmentlengte
 
-Dezelfde 45°-vanglogica als bij het [Line](../line/#angle-locking-and-exact-length-input)-commando geldt tussen elke twee opeenvolgende punten. Bij vergrendeling op een as:
+Dezelfde hoekvergrendelingslogica als bij het [Line](../line/#hoekvergrendeling-en-exacte-lengte-invoer)-commando geldt tussen elke twee opeenvolgende punten. Bij vergrendeling op een as:
 
 | Toets | Actie |
 |-----|--------|
@@ -63,7 +80,9 @@ De opgebouwde lengte wordt live weergegeven in de terminalprompt. Klikken tijden
 |-----|--------|
 | `0`–`9`, `.`, `-` | X-coördinaatinvoer starten, of segmentlengte bij hoekvergrendeling |
 | `,` | X vergrendelen en doorgaan naar Y-invoer |
-| `A` | Arc-modus schakelen voor het volgende segment (na het eerste hoekpunt, zonder lopende invoer) |
+| `B` | Boogmodus schakelen voor het volgende segment (na het eerste hoekpunt, zonder lopende invoer) |
+| `O` | Het laatste segment ongedaan maken (vanaf het eerste segment, zonder lopende invoer) |
+| `S` | De polylijn sluiten en voltooien (vanaf het tweede segment, zonder lopende invoer) |
 | `Backspace` | Laatst getypte teken verwijderen |
 | `Enter` | Getypt coördinaat of lengte bevestigen, of de polylijn voltooien als er niets is getypt en ≥ 2 punten bestaan |
 | `Spatie` | Polylijn voltooien (hetzelfde als Enter zonder lopende invoer) |
@@ -80,6 +99,8 @@ Een geselecteerde polylijn toont twee soorten grips:
 
 De segmentmiddelpuntgrip is uniek voor polylijnen — hiermee kunt u een individueel segment zijwaarts verschuiven zonder de lengte te wijzigen. Bij een [Line](../line/) activeert de middelpuntgrip in plaats daarvan het Move-commando voor de hele entiteit.
 
+Een **boogsegment** grijpt op dezelfde manier als een recht segment — het slepen van een eindhoekpunt of de segmentmiddelpuntgrip vervormt de boog, waarbij de bulge (ingesloten hoek) constant blijft en de boog opnieuw door de nieuwe positie wordt gepast, hetzelfde gedrag als bij de grips van een [Arc](../arc/)-entiteit.
+
 Er is geen enkele grip om "de hele polylijn te verplaatsen". Gebruik het [Move](../move/)-commando om het hele pad te verplaatsen.
 
 ## Polylijnen selecteren
@@ -94,7 +115,7 @@ Omdat een polylijn één entiteit is, selecteert een kruisende selectie die een 
 
 ## Ondersteunde bewerkingscommando's
 
-Polylijnen ondersteunen elke algemene transformatie, plus offset, trim, extend, fillet en chamfer (bij chamfer tellen alleen rechte segmenten mee):
+Polylijnen ondersteunen elke algemene transformatie, plus offset, trim, extend, fillet en chamfer — boogsegmenten worden door al deze volledig ondersteund, behalve door Chamfer, dat alleen een **recht** segment kiest (een boogsegment kan niet worden afgeschuind — gebruik in plaats daarvan [Fillet](../fillet/), of snijd het eerst terug):
 
 | Commando | Wat er gebeurt met de polylijn |
 |---------|------------------------------|
@@ -103,11 +124,11 @@ Polylijnen ondersteunen elke algemene transformatie, plus offset, trim, extend, 
 | [Rotate](../rotate/) | Draait alle hoekpunten rond het gekozen basispunt |
 | [Mirror](../mirror/) | Spiegelt alle hoekpunten over de spiegelas |
 | [Scale](../scale/) | Schaalt alle hoekpunten uniform vanaf het basispunt |
-| [Offset](../offset/) | Maakt een parallelle polylijn op een vaste loodrechte afstand |
+| [Offset](../offset/) | Maakt een parallelle polylijn op een vaste loodrechte afstand — boogsegmenten krijgen een nieuwe radius, net als een zelfstandige [Arc](../arc/) |
 | [Trim](../trim/) | Verwijdert het deel tussen twee snijpunten, bij rechte en boogsegmenten gelijk |
-| [Extend](../extend/) | Verlengt het eerste of laatste segment tot de volgende rand |
+| [Extend](../extend/) | Verlengt het eerste of laatste segment tot de volgende rand — een boogvormig eindsegment groeit langs zijn eigen cirkel |
 | [Fillet](../fillet/) | Rondt een hoek af tussen twee **aangrenzende** segmenten, recht of boog, met een raakboog die als nieuw bulge-segment in de polylijn wordt ingevoegd |
-| [Chamfer](../chamfer/) | Schuint een hoek af tussen twee aangrenzende rechte segmenten |
+| [Chamfer](../chamfer/) | Schuint alleen een hoek af tussen twee **aangrenzende rechte** segmenten; een boogsegment op die hoek wordt bij het kiezen overgeslagen |
 | [Explode](../explode/) | Splitst de polylijn op in zelfstandige lijn- en boogentiteiten, één per segment |
 | [Delete](../delete/) | Verwijdert de polylijn uit de tekening |
 
@@ -141,7 +162,7 @@ Wanneer een polylijn is geselecteerd, toont het eigenschappenpaneel:
 |---|---------|------|
 | Aantal entiteiten | Eén `LWPOLYLINE` voor het hele pad | Eén `LINE` per segment |
 | Gesloten vorm | Ja (sluitvlag) | Nee |
-| Boogsegmenten | Ja, per segment via de `Arc`-schakelaar | Nee — een gebogen segment heeft een aparte [Arc](../arc/)-entiteit nodig |
+| Boogsegmenten | Ja, per segment via de `Boog`-schakelaar | Nee — een gebogen segment heeft een aparte [Arc](../arc/)-entiteit nodig |
 | Trim / Extend | Ja | Ja — segment voor segment |
 | Segmentmiddelpuntgrip | Verplaatst het hele segment | Activeert Move voor de entiteit |
 | Ideaal voor | Omtrekken, contouren, vormen die u heel houdt | Constructielijnen, geometrie die u gaat bijsnijden |
@@ -149,5 +170,7 @@ Wanneer een polylijn is geselecteerd, toont het eigenschappenpaneel:
 ## DXF — LWPOLYLINE-entiteit
 
 Polylijnen worden opgeslagen als `LWPOLYLINE`-entiteiten in het DXF-bestand. Alle eigenschappen — hoekpuntcoördinaten, sluitvlag, kleur, laag, lijntype, lijntypeschaal en dikte — blijven zonder verlies behouden bij de roundtrip. Rechthoeken getekend met het [Rectangle](../rectangle/)-commando worden ook opgeslagen als `LWPOLYLINE` (gesloten, vier hoekpunten) en zijn op DXF-niveau niet te onderscheiden.
+
+Elk hoekpunt draagt ook een **bulge** (DXF-groepscode 42) — 0 voor een recht segment naar het volgende hoekpunt, of de getekende bulgewaarde (tangens van een kwart van de hoek) voor een gebogen segment (positief draait tegen de klok in, negatief met de klok mee). Bulges doorlopen de roundtrip zonder verlies, dus een uit een andere CAD-toepassing geïmporteerde polylijn met boogsegmenten wordt precies zo weergegeven, geselecteerd, met grips bewerkt, getrimd, verlengd en gearceerd als een hier met de boogoptie getekende.
 
 `LWPOLYLINE`-entiteiten uit elke DXF-compatibele toepassing (LibreCAD, FreeCAD, enz.) worden bij het inlezen volledig bewerkbare polylijnen in de editor.

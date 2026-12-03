@@ -77,7 +77,7 @@ Kohdistimen puoli määrää, kummalla puolella mittaviiva näkyy.
 | `Enter` | Vahvistaa arvon ja sulkee editorin |
 | Monirivinen | Ei tuettu |
 
-Katso [Tekstieditori — yksinkertainen tila](../../interface/text-editor/#simple-mode) täydellistä referenssiä varten.
+Katso [Tekstieditori — yksinkertainen tila](../../interface/text-editor/#yksinkertainen-tila) täydellistä referenssiä varten.
 
 ## Mittojen ketjuttaminen
 

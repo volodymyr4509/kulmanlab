@@ -21,9 +21,9 @@ Klik tombol toolbar **Zoom Out** atau ketik `Perkecil` di terminal. Zoom diterap
 | 1.50× | 1.00× |
 | 2.25× | 1.50× |
 | 10.00× | 6.67× |
-| 0.015× | 0.01× (dibatasi) |
+| Sudah sejauh mungkin | Tidak berubah |
 
-Tingkat zoom selalu ditampilkan di **sudut kanan bawah** kanvas. Batas bawah adalah **0.01×**; langkah lebih lanjut tidak melakukan apa-apa.
+Tingkat zoom selalu ditampilkan di **sudut kanan bawah** kanvas. Tidak ada angka batas bawah yang tetap: zoom out berhenti saat tampilan pas mengisi ruang gambar, jadi bergantung pada ukuran jendela.
 
 ## Tombol zoom-out vs roda gulir
 

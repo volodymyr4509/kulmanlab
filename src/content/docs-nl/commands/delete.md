@@ -15,7 +15,7 @@ Het commando `Wissen` verwijdert geselecteerde entiteiten uit de tekening. Verwi
 **Eerst selecteren, dan verwijderen** — de snelste route:
 
 1. Selecteer een of meer entiteiten op het canvas.
-2. Typ `Wissen` in de terminal, klik op de werkbalkknop **Delete**, **of druk direct op de `Delete`-toets**.
+2. Typ `Wissen` in de terminal, klik op de werkbalkknop **Delete**, **of druk direct op de `Delete`- of `Backspace`-toets**.
 
 Entiteiten worden direct verwijderd — geen extra bevestigingsstap.
 
@@ -27,7 +27,7 @@ Entiteiten worden direct verwijderd — geen extra bevestigingsstap.
 
 ## Sneltoets Delete
 
-De `Delete`-toets op het toetsenbord werkt als een **globale sneltoets** — als er momenteel entiteiten zijn geselecteerd, verwijdert het indrukken ervan deze direct, zelfs zonder het commando Delete in de terminal te openen. Dit is de snelste werkwijze voor verwijdering in één stap:
+De `Delete`- of `Backspace`-toets werkt als een **globale sneltoets** — als er momenteel entiteiten zijn geselecteerd, verwijdert het indrukken van een van beide deze direct (`Backspace` bewerkt in plaats daarvan de opdrachtregel terwijl u daar typt), zelfs zonder het commando Delete in de terminal te openen. Dit is de snelste werkwijze voor verwijdering in één stap:
 
 ```
 Klik op entiteit → druk op Delete-toets → klaar

@@ -24,7 +24,7 @@ order: 17
 - Kapalı bir nesnede — daire, kapalı polyline, tam elips veya kapalı spline — noktalar başlangıcından itibaren tam tur atar ve başlangıç da bir nokta alır: daire 0 açısından, kapalı polyline ilk köşesinden başlar. 5 parça 5 nokta verir.
 - 2–32767 dışındaki bir sayı reddedilir: terminal nedenini söyler ve yeniden yazabilmeniz için siler.
 
-Backspace son rakamı siler. Escape baştan başlar, böylece başka bir nesne seçebilirsiniz. Nesne seçilmeden önce Enter veya Space komutu bitirir.
+Backspace son rakamı siler. Escape komutu iptal eder. Nesne seçilmeden önce Enter veya Space komutu bitirir.
 
 ---
 

@@ -14,7 +14,7 @@ order: 1
 
 1. Ekranın üstündeki Dosya panelindeki araç çubuğunda **Import** düğmesine (klasör simgesi) tıklayın.
 2. Tarayıcınızın dosya seçici penceresi açılır. Çizim dosyanıza gidin ve seçin.
-3. Çizim hemen tuvale yüklenir. Görünüm penceresi tüm nesnelere otomatik olarak sığdırılır.
+3. Çizim tuvale yüklenir ve görünüm penceresi tüm nesnelere otomatik olarak sığdırılır. Büyük dosyalarda, çizim görünene kadar araç çubuğunun altında bir ilerleme çubuğu hareket eder.
 
 Alternatif olarak, bir dosyayı doğrudan tuvale sürükleyip bırakabilirsiniz.
 
@@ -70,7 +70,7 @@ KulmanLab, sayfa yüklendiğinde en son düzenlenen dosyayı otomatik olarak yen
 
 | Sorun | Olası neden | Çözüm |
 |---------|-------------|-----|
-| İçe aktarma sonrası tuval boş | DXF nesneleri desteklenmeyen türleri kullanıyor (örn. INSERT) | Nesneler atlandı — terminal atlanan her türü sayısıyla listeler, örneğin `Could not read INSERT: 12`. Geçerli bir çizim olmayan bir dosya şunu bildirir: `Could not read <file>: not a valid drawing file` |
+| İçe aktarma sonrası tuval boş | Dosyada yalnızca okunmayan nesne türleri var | Bunlar atlanır — terminal atlanan her türü sayısıyla listeler, örneğin `3DFACE okunamadı: 12`. Geçerli bir çizim olmayan bir dosya `<file> okunamadı: geçerli bir çizim dosyası değil` bildirir |
 | Import düğmesi hiçbir şey yapmıyor | Tarayıcı dosya seçiciyi engelledi | Düğmeye bir kez daha tıklayın; bazı tarayıcılar yeni bir kullanıcı hareketi gerektirir |
 | Ölçüler yanlış görünüyor | DXF, standart dışı ölçü geometrisi yazan bir araçtan | Kaynak uygulamadan güncel DXF sürümü kullanarak yeniden dışa aktarın |
 

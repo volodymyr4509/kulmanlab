@@ -17,7 +17,7 @@ Kommandoen `HenvisningFjern` fjerner én pilspissarm fra en eksisterende multile
 3. **Flytt markøren nær armen** du vil fjerne — den nærmeste armen uthevet med en markør.
 4. **Klikk** for å fjerne den armen.
 
-Armen fjernes og kommandoen forblir aktiv — du kan umiddelbart klikke en annen leder (eller den samme) for å fjerne flere armer. Trykk **Enter**, **Space** eller **Escape** for å avslutte.
+Armen fjernes og kommandoen blir stående på samme leder, så du kan fjerne flere av armene. Den avsluttes av seg selv når én arm er igjen; trykk **Enter**, **Space** eller **Escape** for å avslutte tidligere. For å jobbe med en annen leder kjører du kommandoen på nytt.
 
 ```
   Før:                      Etter:

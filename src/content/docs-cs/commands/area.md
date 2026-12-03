@@ -26,20 +26,20 @@ Příkaz `area` měří uzavřenou plochu a obvod mnohoúhelníku určeného tř
 
 - **Vrcholy** — každý kliknutý (nebo zadaný) bod se stane vrcholem mnohoúhelníku; potvrzené hrany se kreslí plně a vnitřek se vyplní průsvitným zvýrazněním.
 - **Náhledové hrany** — čárkované čáry ukazují čekající hranu z posledního vrcholu ke kurzoru a uzavírací hranu z kurzoru zpět k prvnímu vrcholu, takže tvar uvidíte ještě před potvrzením.
-- **Uzavírací hrana** — na první bod už znovu neklikáte; stisknutím Enter se mnohoúhelník uzavře automaticky.
+- **Uzavírací hrana** — na první bod už znovu neklikáte; stisknutím Enter nebo Space se mnohoúhelník uzavře automaticky.
 
 ## Měření plochy
 
 1. Napište `area` do terminálu nebo klikněte na tlačítko **Area** v panelu nástrojů (spodní řádek panelu Measure).
 2. **Klikněte na první bod**, nebo napište `X,Y` a stiskněte **Enter** pro přesnou souřadnici.
 3. **Klikejte na další vrcholy** postupně kolem tvaru. Zadávání souřadnic funguje v každém kroku.
-4. Jakmile umístíte alespoň **3 body**, stiskněte **Enter** (bez rozepsané souřadnice nebo vzdálenosti) — mnohoúhelník se uzavře a vypočítá se výsledek.
+4. Jakmile umístíte alespoň **3 body**, stiskněte **Enter** nebo **Space** (bez rozepsané souřadnice nebo vzdálenosti) — mnohoúhelník se uzavře a vypočítá se výsledek.
 5. Terminál vypíše `Area: <hodnota>  Perimeter: <hodnota>` a uzavřený mnohoúhelník — výplň, obrys i úchyty vrcholů — zůstane na plátně zvýrazněný.
 6. **Klikněte kamkoli, stiskněte libovolnou klávesu nebo `Escape`** pro zavření výsledku a ukončení příkazu.
 
 ## Zámek úhlu a přesná vzdálenost
 
-Po umístění prvního vrcholu zamkne pohyb směrem k jednomu z nastavených přírůstků sledování úhlu (10°, 15°, 20°, 30°, 45° nebo 90°, nastavených rozbalovací nabídkou v panelu nástrojů) další hranu do tohoto směru:
+Po umístění prvního vrcholu zamkne pohyb směrem k jednomu z nastavených přírůstků sledování úhlu (krok **ANGL**: 10°, 20°, 30°, 45°, 90° nebo vlastní úhel; lze ho i vypnout) další hranu do tohoto směru:
 
 - Náhled hrany se přichytí k zamčenému směru a u kotevního vrcholu se vykreslí indikátor sledování úhlu.
 - Napište délku a stiskněte **Enter** — další vrchol se umístí přesně v této vzdálenosti podél zamčeného směru.
@@ -54,7 +54,7 @@ Po umístění prvního vrcholu zamkne pohyb směrem k jednomu z nastavených p�
 
 ## Uzavření mnohoúhelníku
 
-- Enter tvar uzavře, až když je umístěno **3 a více** vrcholů — s menším počtem nemá žádný účinek.
+- Enter nebo Space tvar uzavře, až když je umístěno **3 a více** vrcholů — s menším počtem nemá žádný účinek.
 - Hrana od posledního vrcholu zpět k prvnímu se přidá automaticky a započítá se do plochy i do obvodu.
 - Body lze umístit v libovolném pořadí (po směru i proti směru hodinových ručiček) — výsledek je v obou případech stejný.
 
@@ -63,10 +63,10 @@ Po umístění prvního vrcholu zamkne pohyb směrem k jednomu z nastavených p�
 | | Area | Distance | Angle |
 |---|------|---------|-------|
 | Co měří | Uzavřenou plochu a obvod mnohoúhelníku | Délku přímé spojnice | Vnitřní úhel ve vrcholu |
-| Počet kliknutí | 3 nebo více, uzavřeno klávesou Enter | 2 | 3 |
+| Počet kliknutí | 3 nebo více, uzavřeno klávesou Enter nebo Space | 2 | 3 |
 | Formát výsledku | `12.3456  Perimeter: 45.6789` | `12.3456` (jednotky) | `45.0000°` |
 | Náhled na plátně | Vyplněný mnohoúhelník s čárkovanou uzavírací hranou | Úsečka od prvního bodu ke kurzoru | Dvě úsečky z vrcholu k oběma koncům |
-| Po výsledku | Zavře se jakýmkoli vstupem, poté se příkaz ukončí | Kliknutím zřetězíte nové měření | Kliknutím zřetězíte nové měření |
+| Po výsledku | Jakýkoli vstup příkaz ukončí | Jakýkoli vstup příkaz ukončí | Jakýkoli vstup příkaz ukončí |
 | Nejvhodnější pro | Uzavřené oblasti, plochu místnosti či panelu | Délku mezery nebo úseku | Otevírací úhel mezi dvěma prvky |
 
 ## Zadávání souřadnic
@@ -86,12 +86,12 @@ Místo klikání můžete napsat přesnou polohu kteréhokoli vrcholu:
 | `,` | Zamkne X a přejde na zadávání Y |
 | `Backspace` | Smaže poslední zadaný znak |
 | `Enter` / `Space` | Potvrdí zadanou souřadnici nebo délku (pouze Enter); se 3+ vrcholy a bez rozepsaného zadání uzavře mnohoúhelník |
-| `Escape` | Při výběru vrcholů je zahodí a začne znovu od prvního bodu; po zobrazení výsledku jej zavře a příkaz ukončí |
+| `Escape` | Ukončí příkaz; dosud umístěné vrcholy se zahodí |
 
 ## Poznámky
 
 - Plocha se počítá [Gaussovým vzorcem pro plochu (shoelace)](https://en.wikipedia.org/wiki/Shoelace_formula) a vždy se uvádí jako kladná hodnota, bez ohledu na pořadí kliknutí.
 - Samoprotínající se mnohoúhelníky (hrany, které se kříží) také vrátí číselný výsledek, ale hodnota nemusí odpovídat opticky uzavřené oblasti — pro smysluplnou plochu zachovejte pořadí kliknutí bez křížení.
 - Výsledky se zobrazují **pouze v terminálu a jako dočasné zvýraznění na plátně** — do výkresu se nepřidává žádný trvalý objekt.
-- Na rozdíl od Distance a Angle se Area **nezřetězuje** automaticky do nového měření — po zavření výsledku spusťte `area` znovu pro změření dalšího mnohoúhelníku.
+- Stejně jako Distance a Angle ani Area nezahájí nové měření sama — pro změření dalšího mnohoúhelníku spusťte `area` znovu.
 - Přesnost je vždy 4 desetinná místa pro plochu i obvod, ve stejných jednotkách jako souřadnice výkresu (bez převodu jednotek).

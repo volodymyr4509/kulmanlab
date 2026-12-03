@@ -31,6 +31,8 @@ Chamfer bekerja pada entitas **Line dan Polyline**.
                 │
 ```
 
+Kedua jarak diingat: lain kali tiap prompt sudah terisi dengan nilai terakhir — tekan **Enter** untuk memakainya, atau ketik yang baru.
+
 ## Pemilihan sisi
 
 Ketika dua garis berpotongan, chamfer diterapkan pada sudut yang ditentukan oleh posisi klik — bagian dari masing-masing entitas pada **sisi yang sama dengan kursor** dipertahankan.
@@ -77,4 +79,4 @@ Garis yang disisipkan mewarisi pengaturan ketebalan garis, warna, layer, dan tip
 | Tipe sudut | Potongan lurus | Busur membulat |
 | Input | Dua jarak (d1, d2) | Satu radius |
 | Entitas yang disisipkan | Line | Arc |
-| Entitas yang didukung | Line dan Polyline (hanya segmen lurus) | Line, Arc, dan Polyline (segmen lurus atau busur) |
+| Entitas yang didukung | Line dan Polyline (hanya segmen lurus) | Line, Arc, Circle, dan Polyline (segmen lurus atau busur) |

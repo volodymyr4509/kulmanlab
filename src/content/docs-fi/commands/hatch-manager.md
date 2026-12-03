@@ -1,6 +1,6 @@
 ---
 title: Hatch Manager -komento — Selaa ja lataa .pat-kuvioita
-description: Hatch Manager -komento avaa valintaikkunan hatch-kuvioiden selaamiseen suoralla näyteesikatselulla, ja omien .pat-kuviotiedostojen lataamiseen. Ladatut tiedostot tallennetaan selaimeen ja ne peittävät samannimiset sisäänrakennetut kuviot.
+description: Hatch Manager -komento avaa valintaikkunan hatch-kuvioiden selaamiseen suoralla näyteesikatselulla, ja omien .pat-kuviotiedostojen lataamiseen. Ladatut kuviot tallennetaan selaimeen ja ne peittävät samannimiset sisäänrakennetut kuviot.
 keywords: [hatch manager, mukautettu hatch-kuvio CAD, lataa pat-tiedosto, acad.pat, hatch-kuviokirjasto, ANSI31, kulmanlab]
 group: style
 order: 4
@@ -18,24 +18,24 @@ Kirjoita `Viivoitustenhallinta` päätteeseen. Tämä on eri asia kuin kuvionval
 
 | Ryhmä | Sisältö |
 |-------|---------|
-| **User** | Kuvioita omista ladatuista `.pat`-tiedostoistasi, alaryhmiteltynä sen mukaan, mistä tiedostosta kukin kuvio on peräisin (näytetään vasta kun olet ladannut yhden) |
+| **User** | `.pat`-tiedostoista lisäämäsi kuviot nimen mukaan lueteltuina (näytetään vasta kun olet lisännyt yhden) |
 | **Standard** | `SOLID` sekä tämän piirustuksen oma kuviotaulukko — jokainen uusi piirustus alkaa samasta sisäänrakennetusta kirjastosta, aivan kuten sen tasot ja viivatyypit |
 
 Napsauta mitä tahansa kuviota luettelossa (tai käytä `↑`/`↓`) esikatsellaksesi sitä oikealla — näyte, joka on piirretty samalla koodilla, jolla piirtoalue täytetään, joten se on tarkalleen se, mitä piirustus näyttää, sekä kuvion nimi, kuvaus ja viivojen määrä.
 
 ## Mukautetun kuviotiedoston lataaminen
 
-1. Napsauta **Add .pat File** valintaikkunan alatunnisteessa.
-2. Valitse `.pat`-tiedosto — tavallinen hatch-kuviomuoto. Yksi tiedosto määrittää usein monta nimettyä kuviota kerralla; ne kaikki näkyvät erillisinä merkintöinä ryhmiteltynä kyseisen tiedoston nimen alle.
-3. Ladatut tiedostot tallennetaan pysyvästi selaimeen (IndexedDB), lajiteltuna viimeksi lisätty ensin, ja ne ladataan automaattisesti uudelleen seuraavalla kerralla, kun avaat KulmanLab CAD:n.
+1. Napsauta **Lisää .pat-tiedosto** valintaikkunan alatunnisteessa.
+2. Valitse `.pat`-tiedosto — tavallinen hatch-kuviomuoto. Yksi tiedosto määrittää usein monta nimettyä kuviota kerralla; ne kaikki näkyvät erillisinä merkintöinä **User**-ryhmässä nimen mukaan lueteltuina. Itse tiedostoa ei säilytetä.
+3. Kuviot tallennetaan pysyvästi selaimeen (IndexedDB), ja ne ladataan automaattisesti uudelleen seuraavalla kerralla, kun avaat KulmanLab CAD:n.
 
 Tiedoston lataaminen, joka määrittää saman nimisen kuvion kuin sisäänrakennettu, **peittää** oletuksen — tämä on tuettu tapa saada Autodeskin viralliset kuviomääritykset: lataa oikea `acad.pat`, ja sen versiot ANSI31:stä ja muista vakionimistä ottavat paikan KulmanLabin omilta likiarvoilta.
 
 Jos piirustus viittaa kuvion nimeen, jota ei ole kirjastossasi — tuotu DXF:stä, joka käytti kuviota `acad.pat`-tiedostosta, jota et ole ladannut — hatch renderöityy silti, käyttäen `ANSI31`-kuviota sijaisena, sen sijaan että palautuisi litteään, kuviottomaan täyttöön.
 
-## Kuviotiedoston poistaminen
+## Kuvion poistaminen
 
-Napsauta **×**-merkkiä tiedoston nimen vieressä **User**-ryhmässä poistaaksesi sen ja jokaisen sen määrittämän kuvion. Mikä tahansa hatch, joka jo käyttää jotain näistä kuvioista, palautuu heti `ANSI31`-kuvioon. Sisäänrakennettuja **Standard**-kuvioita ei voi poistaa.
+Napsauta **×**-merkkiä kuvion vieressä **User**-ryhmässä poistaaksesi sen. Jokainen kuvio poistetaan erikseen. Sitä käyttävä hatch palautuu `ANSI31`-kuvioon, ellei piirustuksessa ole samannimistä sisäänrakennettua kuviota. Sisäänrakennettuja **Standard**-kuvioita ei voi poistaa.
 
 ## Näppäinviitteet
 

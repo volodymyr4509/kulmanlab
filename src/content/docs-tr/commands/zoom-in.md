@@ -1,6 +1,6 @@
 ---
 title: "Zoom In Komutu — Görünüm Penceresini Adım Başına 1,5× Büyüt"
-description: "Zoom In komutu, mevcut yakınlaştırma seviyesini 1,5× ile çarpar ve hemen çıkar. Görünüm penceresi orta noktasına göre ortalanır. Yakınlaştırma aralığı 0,01–10.000. Bunun yerine imlece doğru yakınlaştırmak için kaydırma tekerleğini kullanın."
+description: "Zoom In komutu, mevcut yakınlaştırma seviyesini 1,5× ile çarpar ve hemen çıkar. Görünüm penceresi orta noktasına göre ortalanır. 10.000×'e kadar yakınlaştırır. Bunun yerine imlece doğru yakınlaştırmak için kaydırma tekerleğini kullanın."
 keywords: [CAD zoom in, görünümü büyüt, yakınlaştır CAD komutu, "1,5x yakınlaştırma adımı", kulmanlab]
 group: navigate
 order: 2

@@ -15,7 +15,7 @@ Komento `Kierrä` kiertää valittuja entiteettejä perustepisteen ympäri. Mä�
 **Valitse ensin, kierrä sitten** — valitse entiteetit ensin, aktivoi sitten:
 
 1. Valitse yksi tai useampi entiteetti piirtoalueella.
-2. Kirjoita `Kierrä` terminaaliin tai napsauta **Rotate**-painiketta työkalurivillä.
+2. Kirjoita `Kierrä` terminaaliin tai napsauta **Kierrä**-painiketta työkalurivillä.
 3. **Napsauta perustepistettä** — kierron keskus. Tai kirjoita `X,Y` ja paina **Enter** tarkkaa koordinaattia varten.
 4. **Kirjoita kulma ja paina Enter**, tai **napsauta** asettaaksesi kulman kohdistimen suunnasta.
 
@@ -45,22 +45,22 @@ Kierrettyjen entiteettien elävä haamuesikatselu seuraa kohdistimen kulmaa peru
 |-----|--------|
 | `0`–`9`, `.` | Lisää numero kulma-arvoon |
 | `-` | Negatiivinen kulma (vain ensimmäinen merkki) |
-| `C` | Vaihda Copy-tila (ennen kuin kirjoitat mitään numeroita) |
+| `K` | Vaihda kopiotila (ennen kuin kirjoitat mitään numeroita) |
 | `Backspace` | Poista viimeksi kirjoitettu merkki |
 | `Enter` | Sovella kierto kirjoitetulle kulmalle |
 
 ## Kopion kierto
 
-Paina **C** kulmakehotteessa — ennen kuin kirjoitat mitään numeroita — vaihtaaksesi **Copy**-tilan, saman sisäisen vaihtoehtomallin, jota [Polyline](../polyline/)n Arc-vaihtoehto käyttää. Kehote näyttää nykyisen tilan muodossa `[Copy=true]` / `[Copy=false]`, ja **C**:n painaminen uudelleen vaihtaa sen takaisin.
+Paina **K** kulmakehotteessa — ennen kuin kirjoitat mitään numeroita — vaihtaaksesi **Kopio**-tilan, saman sisäisen vaihtoehtomallin, jota [Polyline](../polyline/)-komennon kaarivaihtoehto käyttää. Kehote näyttää nykyisen tilan muodossa `[Kopio=päällä]` / `[Kopio=pois]`, ja **K**:n painaminen uudelleen vaihtaa sen takaisin.
 
-Kun Copy on päällä, kierron soveltaminen jättää alkuperäisen valinnan koskemattomaksi paikoilleen ja lisää sen sijaan uusia, kierrettyjä kopioita jokaisesta valitusta entiteetistä. Kun Copy on pois päältä (oletus), valinta kiertyy paikallaan tavalliseen tapaan.
+Kun Kopio on päällä, kierron soveltaminen jättää alkuperäisen valinnan koskemattomaksi paikoilleen ja lisää sen sijaan uusia, kierrettyjä kopioita jokaisesta valitusta entiteetistä. Kun Kopio on pois päältä (oletus), valinta kiertyy paikallaan tavalliseen tapaan.
 
 ## Kulman suunta
 
 Kulmat noudattavat **DXF-käytäntöä**:
 
 - **Positiiviset** arvot kiertävät **vastapäivään** piirustuskoordinaateissa (Y-ylös).
-- Näytöllä, jossa Y-akseli on käänteinen (Y-alas), positiiviset kulmat näkyvät **myötäpäivään**.
+- Näyttö näyttää saman suunnan: positiivinen kulma kiertää vastapäivään.
 
 Yleiset arvot: `90` = neljännesikierros, `180` = puolikierros, `-90` = vastakkainen neljännesikierros.
 
@@ -71,7 +71,7 @@ Yleiset arvot: `90` = neljännesikierros, `180` = puolikierros, `-90` = vastakka
 | `Enter` / `Space` | Vahvista valinta |
 | `0`–`9`, `.`, `-` | Aloita X-koordinaatin syöttö (perustepistevaihe), tai kulma-arvo (kulmavaihe) |
 | `,` | Lukitse X ja siirry Y:n syöttöön (perustepistevaihe) |
-| `C` | Vaihda Copy-tila (kulmavaihe, ennen kuin kirjoitat mitään numeroita) |
+| `K` | Vaihda kopiotila (kulmavaihe, ennen kuin kirjoitat mitään numeroita) |
 | `Backspace` | Poista viimeksi kirjoitettu merkki |
 | `Enter` | Vahvista koordinaatti tai sovella kierto |
 | `Escape` | Peruuta ja nollaa |

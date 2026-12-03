@@ -1,6 +1,6 @@
 ---
 title: PageManager-kommando — Rediger Papirstørrelse og Skala for Layout
-description: PageManager-kommandoen åpner sideinnstillingspanelet for det aktive layoutet, der du kan endre papirformat, orientering og tegneenhetsskala.
+description: PageManager-kommandoen åpner sideinnstillingspanelet for et layout, der du kan endre papirformat, orientering og tegneenhetsskala.
 keywords: [page manager, layoutinnstillinger, papirstørrelse, tegneskala, layout-rom, kulmanlab]
 group: layouts
 order: 3
@@ -8,7 +8,7 @@ order: 3
 
 # PageManager
 
-Kommandoen `Sidebehandler` åpner sideinnstillingsdialogen for det aktive layoutet, slik at du kan endre papirformatet, orienteringen og skalaen mellom tegneenheter og millimeter.
+Kommandoen `Sidebehandler` åpner sideinnstillingsdialogen for et layout, slik at du kan endre papirformatet, orienteringen og skalaen mellom tegneenheter og papir.
 
 ## Åpne Page Manager
 
@@ -19,9 +19,10 @@ Kommandoen `Sidebehandler` åpner sideinnstillingsdialogen for det aktive layout
 
 | Innstilling | Beskrivelse |
 |---------|-------------|
+| **Oppsett** | Hvilket layout innstillingene gjelder for |
 | **Papirformat** | Standard arkstørrelse (A4, A3, A2, Letter osv.) |
 | **Orientering** | Stående eller liggende |
-| **Skala** | Tegneenheter per mm — styrer hvordan modellkoordinater tilordnes papiret |
+| **Skala** | Hvordan tegneenheter tilordnes papiret: velg fra listen, eller skriv din egen som så mange mm eller tommer = så mange enheter |
 
 Å endre papirstørrelsen eller skalaen skalerer alle eksisterende viewporter i layoutet proporsjonalt slik at posisjonene deres forblir korrekte.
 

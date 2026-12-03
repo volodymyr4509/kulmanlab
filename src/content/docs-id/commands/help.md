@@ -16,40 +16,31 @@ Klik tombol toolbar **Help** atau ketik `Bantuan` di terminal. Panel bantuan lan
 
 ## Apa yang ada di panel bantuan
 
-### Navigasi
-| Pintasan | Aksi |
-|----------|--------|
-| `Scroll wheel` | Zoom masuk / keluar |
-| `Middle click + drag` | Geser tampilan |
-| `Double middle click` | Sesuaikan semua entitas ke layar |
+**Navigasi**
 
-### Perintah
-| Pintasan | Aksi |
-|----------|--------|
-| Ketik | Mulai mengetik nama perintah — saran muncul di kanvas |
-| `Delete` | Hapus semua entitas yang dipilih |
-| `Enter` / `Space` | Konfirmasi perintah atau input |
-| `Enter` / `Space` (idle) | Ulangi perintah terakhir yang digunakan |
-| `Escape` | Batalkan perintah saat ini atau hapus seleksi |
+- Gulir untuk zoom di posisi kursor; seret dengan tombol tengah untuk menggeser.
+- Klik dua kali tombol tengah untuk memuat seluruh gambar di layar.
 
-### Seleksi
-| Pintasan | Aksi |
-|----------|--------|
-| `Left click` | Pilih entitas |
-| `Drag →` | Pilih hanya entitas yang **sepenuhnya berada di dalam** area seret |
-| `Drag ←` | Pilih entitas mana pun yang **menyentuh** area seret |
-| `Left click grip` | Edit vertex atau titik akhir secara langsung |
+**Perintah**
 
-### Tips menggambar
-- **Titik snap** — kursor secara otomatis snap ke titik akhir entitas terdekat.
-- **Sudut tetap** — gerakkan kursor cukup jauh ke satu arah untuk mengunci ke kelipatan 45°.
-- **Panjang tepat** — saat sudut terkunci, ketik angka dan tekan `Enter` untuk mengatur jarak tepat.
+- Cukup mulai mengetik nama perintah: **Tab** memutar saran, **Enter** atau **Space** menjalankannya.
+- **Enter** atau **Space** tanpa mengetik apa pun mengulang perintah terakhir; **↑** / **↓** memanggil yang sebelumnya.
+- Bilah bawah selalu menunjukkan apa yang diminta perintah aktif.
+- **Escape** membatalkan perintah atau menghapus pilihan.
 
----
+**Pemilihan** — seret ke kanan untuk memilih hanya yang sepenuhnya di dalam, ke kiri untuk memilih apa pun yang tersentuh kotak.
 
-## Versi
+**Menggambar**
 
-Versi aplikasi saat ini ditampilkan di sudut kiri atas panel bantuan (mis. `KULMAN 2026.04.15`).
+- Kursor menempel ke ujung dan perpotongan terdekat.
+- Gerakkan kursor cukup jauh ke satu arah untuk mengunci sudut (kelipatan 45° secara bawaan), lalu ketik panjang dan tekan **Enter**.
+- Sebagian besar prompt menerima nilai ketikan: titik sebagai X,Y, jari-jari, sudut, atau faktor skala.
+
+**Berkas** — setiap perubahan tersimpan otomatis di peramban; buka kembali gambar lama dari [File Manager](../file-manager/). Ekspor ke `.dxf` untuk aplikasi CAD lain, atau ke `.json` agar semuanya tetap sama.
+
+**Tata Letak** — klik kanan tab tata letak untuk mengganti nama, menghapusnya, atau mengatur halamannya. [ViewportRectangle](../viewport-rectangle/) dan [ViewportCopy](../viewport-copy/) hanya bekerja di tab tata letak.
+
+Panel ini juga menampilkan versi build, dengan tombol untuk menyalinnya.
 
 ---
 

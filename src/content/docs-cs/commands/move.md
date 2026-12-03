@@ -46,7 +46,7 @@ V kroku základního bodu nebo cíle můžete místo klikání napsat přesnou p
 
 ## Zamykání úhlu a přesná vzdálenost
 
-Po nastavení základního bodu příkaz sleduje osu přichycení po 45° (0°, 45°, 90°, 135°, …). Směr se **zamkne**, když je kurzor dostatečně daleko od základu a v rámci jedné šířky úchytu od osy. Při zamknutí:
+Po nastavení základního bodu příkaz sleduje krok sledování úhlu nastavený přes **ANGL** (výchozí 45°). Směr se **zamkne**, když je kurzor dostatečně daleko od základu a v rámci jedné šířky úchytu od osy. Při zamknutí:
 
 - Náhled přiskočí k ose.
 - Napište vzdálenost a stiskněte **Enter**, čímž posunete přesně o tolik podél zamčeného směru.
@@ -98,7 +98,7 @@ Přesunuté objekty zůstanou vybrané na nové pozici. To znamená, že můžet
 |---|------|------|
 | Původní pozice | Uvolněna — objekty tam už nejsou | Zachována — originály zůstávají na místě |
 | Počet výsledků | Stejný počet objektů | Jedna další sada na operaci |
-| Výběr potom | Přesunuté objekty vybrané na nové pozici | Zkopírované objekty vybrané na nové pozici |
+| Výběr potom | Přesunuté objekty vybrané na nové pozici | Po dokončení příkazu není nic vybráno |
 | Nejvhodnější pro | Přemístění geometrie | Duplikování geometrie |
 
 ## Podporované objekty

@@ -13,7 +13,7 @@ Perintah `Poligon` menggambar poligon beraturan — semua sisi dan sudut sama �
 ## Menggambar poligon
 
 1. Ketik `Poligon` di terminal lalu masukkan **jumlah sisi** — bilangan bulat dari 3 hingga 1024 — dan tekan **Enter** atau **Space**. Prompt terisi otomatis dengan jumlah terakhir yang dipakai (4 untuk pertama kali); mulai mengetik untuk menggantinya. Nilai lain ditolak dan tetap di prompt untuk diperbaiki.
-2. **Klik pusat**, atau ketik `X,Y` dan tekan **Enter** untuk koordinat tepat. Tekan `E` dulu untuk memulai dari sebuah sisi (lihat di bawah).
+2. **Klik pusat**, atau ketik `X,Y` dan tekan **Enter** untuk koordinat tepat. Tekan `S` dulu untuk memulai dari sebuah sisi (lihat di bawah).
 3. **Klik radius** — poligon ditampilkan langsung — atau ketik radius lalu tekan **Enter** atau **Space**.
 4. Poligon ditempatkan dan perintah selesai.
 
@@ -21,10 +21,10 @@ Perintah `Poligon` menggambar poligon beraturan — semua sisi dan sudut sama �
 
 | Opsi | Tombol | Efek |
 |---|---|---|
-| Edge | `E` | Titik pertama menjadi salah satu ujung sisi, bukan pusat. Pilih ujung kedua; sudut lainnya dibangun berlawanan arah jarum jam, di sebelah kiri sisi dari ujung pertama ke kedua. Tekan `E` lagi untuk kembali ke pusat. |
-| Inside | `I` | Aktif secara bawaan dan dipertahankan dari satu poligon ke berikutnya. Aktif: sudut berada pada lingkaran berradius yang diberikan. Nonaktif: poligon berada di luar lingkaran itu, dengan titik tengah tiap sisi di atasnya. |
+| Sisi | `S` | Titik pertama menjadi salah satu ujung sisi, bukan pusat. Pilih ujung kedua; sudut lainnya dibangun berlawanan arah jarum jam, di sebelah kiri sisi dari ujung pertama ke kedua. Tekan `S` lagi untuk kembali ke pusat. |
+| Dalam | `D` | Aktif secara bawaan dan dipertahankan dari satu poligon ke berikutnya. Aktif: sudut berada pada lingkaran berradius yang diberikan. Nonaktif: poligon berada di luar lingkaran itu, dengan titik tengah tiap sisi di atasnya. |
 
-- Klik menempatkan sudut (Inside aktif) atau titik tengah sisi (Inside nonaktif) tepat di posisi kursor, sehingga kursor juga menentukan orientasi.
+- Klik menempatkan sudut (Dalam aktif) atau titik tengah sisi (Dalam nonaktif) tepat di posisi kursor, sehingga kursor juga menentukan orientasi.
 - Radius yang diketik tidak punya arah untuk dibidik, jadi poligon diletakkan dengan sisi terbawahnya mendatar — kecuali penguncian sudut aktif, maka ia mengikuti sudut terkunci.
 - Setiap opsi ditawarkan pada langkahnya sendiri dan dapat dialihkan bahkan saat angka sedang diketik.
 
@@ -33,8 +33,8 @@ Perintah `Poligon` menggambar poligon beraturan — semua sisi dan sudut sama �
 | Tombol | Aksi |
 |---|---|
 | `0`–`9`, `.` | Ketik jumlah sisi, radius, koordinat, atau panjang |
-| `E` | Aktifkan atau nonaktifkan Edge (langkah titik pertama) |
-| `I` | Aktifkan atau nonaktifkan Inside (langkah radius) |
+| `S` | Aktifkan atau nonaktifkan Sisi (langkah titik pertama) |
+| `D` | Aktifkan atau nonaktifkan Dalam (langkah radius) |
 | `Enter` / `Space` | Konfirmasi jumlah sisi atau radius |
 | `Escape` | Batal |
 

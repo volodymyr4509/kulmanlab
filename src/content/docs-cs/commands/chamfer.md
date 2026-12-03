@@ -31,6 +31,8 @@ Chamfer funguje na objektech **Line a Polyline**.
                 │
 ```
 
+Obě vzdálenosti se pamatují: příště je každá výzva předvyplněná poslední hodnotou — stisknutím **Enter** ji převezmete, nebo napište novou.
+
 ## Volba strany
 
 Když se dvě úsečky protínají, zkosení se použije na roh určený polohami kliknutí — zachová se část každého objektu na **stejné straně jako kurzor**.
@@ -75,4 +77,4 @@ Vložená úsečka zdědí aktuální nastavení tloušťky čáry, barvy, hladi
 | Typ rohu | Přímý řez | Zaoblený oblouk |
 | Vstup | Dvě vzdálenosti (d1, d2) | Jeden poloměr |
 | Vložený objekt | Line | Arc |
-| Podporované objekty | Úsečky a Polyline (pouze přímé segmenty) | Úsečky, oblouky a Polyline (přímé i obloukové segmenty) |
+| Podporované objekty | Úsečky a Polyline (pouze přímé segmenty) | Úsečky, oblouky, kružnice a Polyline (přímé i obloukové segmenty) |

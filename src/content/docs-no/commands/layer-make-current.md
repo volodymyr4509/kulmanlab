@@ -16,6 +16,8 @@ Kommandoen `LagGjørGjeldende` setter **gjeldende tegnelag** til uansett hvilket
 2. **Klikk en hvilken som helst entitet** på lerretet.
 3. Gjeldende lag oppdateres til å samsvare med den entitetens lag. Kommandoen avsluttes umiddelbart.
 
+Hvis du allerede har markert objekter og alle ligger på ett lag, gjør kommandoen det laget gjeldende med en gang, uten klikk.
+
 ## Oppførselsdetaljer
 
 - Hvis du klikker på et tomt lerret (ingen entitet treffes), viser terminalen `no object found`, og kommandoen forblir aktiv slik at du kan prøve igjen.

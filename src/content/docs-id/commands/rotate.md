@@ -1,6 +1,6 @@
 ---
 title: Perintah Rotate — Memutar Entitas di Sekitar Titik Dasar
-description: Perintah Rotate memutar entitas yang dipilih di sekitar titik dasar yang dipilih. Sudut dapat diketik secara tepat atau ditetapkan dengan mengklik — arah kursor dari titik dasar ke klik menentukan sudutnya. Sudut positif berlawanan arah jarum jam dalam koordinat DXF.
+description: Perintah Rotate memutar entitas yang dipilih di sekitar titik dasar yang dipilih. Sudut dapat diketik secara tepat atau ditetapkan dengan mengklik. Sakelar Salin (tekan S) memutar duplikat alih-alih aslinya. Sudut positif berlawanan arah jarum jam dalam koordinat DXF.
 keywords: [perintah putar CAD, memutar entitas CAD, memutar objek sudut, rotasi berlawanan arah jarum jam CAD, sudut yang diketik putar, kulmanlab]
 group: edit
 order: 3
@@ -45,22 +45,22 @@ Pratinjau bayangan langsung dari entitas yang diputar mengikuti sudut kursor set
 |-----|--------|
 | `0`–`9`, `.` | Tambahkan digit ke nilai sudut |
 | `-` | Sudut negatif (karakter pertama saja) |
-| `C` | Alihkan mode Copy (sebelum mengetik digit apa pun) |
+| `S` | Alihkan mode Salin (sebelum mengetik digit apa pun) |
 | `Backspace` | Hapus karakter terakhir yang diketik |
 | `Enter` | Terapkan rotasi pada sudut yang diketik |
 
 ## Memutar salinan
 
-Tekan **C** pada prompt sudut — sebelum mengetik digit apa pun — untuk mengalihkan mode **Copy**, pola opsi inline yang sama yang digunakan opsi Arc [Polyline](../polyline/). Prompt menampilkan status saat ini sebagai `[Copy=true]` / `[Copy=false]`, dan menekan **C** lagi akan membaliknya.
+Tekan **S** pada prompt sudut — sebelum mengetik digit apa pun — untuk mengalihkan mode **Salin**, pola opsi inline yang sama yang digunakan opsi Busur [Polyline](../polyline/). Prompt menampilkan status saat ini sebagai `[Salin=aktif]` / `[Salin=nonaktif]`, dan menekan **S** lagi akan membaliknya.
 
-Dengan Copy aktif, menerapkan rotasi membiarkan seleksi asli tetap di tempatnya tanpa perubahan dan sebagai gantinya menambahkan salinan baru yang diputar dari setiap entitas yang dipilih. Dengan Copy nonaktif (default), seleksi berputar di tempat seperti biasa.
+Dengan Salin aktif, menerapkan rotasi membiarkan seleksi asli tetap di tempatnya tanpa perubahan dan sebagai gantinya menambahkan salinan baru yang diputar dari setiap entitas yang dipilih. Dengan Salin nonaktif (default), seleksi berputar di tempat seperti biasa.
 
 ## Arah sudut
 
 Sudut mengikuti **konvensi DXF**:
 
 - Nilai **positif** memutar **berlawanan arah jarum jam** dalam koordinat gambar (Y-atas).
-- Di layar, di mana sumbu Y dibalik (Y-bawah), sudut positif tampak **searah jarum jam**.
+- Layar menunjukkan arah yang sama: sudut positif berputar berlawanan arah jarum jam.
 
 Nilai umum: `90` = seperempat putaran, `180` = setengah putaran, `-90` = seperempat putaran berlawanan.
 
@@ -71,7 +71,7 @@ Nilai umum: `90` = seperempat putaran, `180` = setengah putaran, `-90` = seperem
 | `Enter` / `Space` | Konfirmasi seleksi |
 | `0`–`9`, `.`, `-` | Mulai entri koordinat X (fase titik dasar), atau nilai sudut (fase sudut) |
 | `,` | Kunci X dan pindah ke entri Y (fase titik dasar) |
-| `C` | Alihkan mode Copy (fase sudut, sebelum mengetik digit apa pun) |
+| `S` | Alihkan mode Salin (fase sudut, sebelum mengetik digit apa pun) |
 | `Backspace` | Hapus karakter terakhir yang diketik |
 | `Enter` | Konfirmasi koordinat atau terapkan rotasi |
 | `Escape` | Batal dan reset |

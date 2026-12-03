@@ -12,9 +12,9 @@ Komento `Suorakulmio` piirtää akseleihin kohdistetun suorakulmion, jonka mää
 
 ## Suorakulmion piirtäminen
 
-1. Kirjoita `Suorakulmio` terminaaliin tai napsauta **Rectangle**-painiketta työkalurivillä.
+1. Kirjoita `Suorakulmio` terminaaliin tai napsauta **Suorakulmio**-painiketta työkalurivillä.
 2. **Napsauta ensimmäistä kulmaa**, tai kirjoita `X,Y` ja paina **Enter** tarkkaa koordinaattia varten.
-3. **Napsauta vastakkaista kulmaa** — suorakulmio sijoitetaan välittömästi ja komento päättyy. Koordinaattien syöttö toimii myös täällä. Tai paina sen sijaan `D` kirjoittaaksesi tarkan leveyden ja korkeuden — katso [Mittojen syöttö](#mittojen-syöttö) alla.
+3. **Napsauta vastakkaista kulmaa** — suorakulmio sijoitetaan välittömästi ja komento päättyy. Koordinaattien syöttö toimii myös täällä. Tai paina sen sijaan `M` kirjoittaaksesi tarkan leveyden ja korkeuden — katso [Mittojen syöttö](#mittojen-syöttö) alla.
 
 ```
   ● (ensimmäinen napsautus)────────────┐
@@ -37,14 +37,14 @@ Kummassakin kulmavaiheessa voit kirjoittaa tarkan sijainnin:
 
 ## Mittojen syöttö
 
-Sen sijaan, että napsauttaisit toista kulmaa, paina `D` heti ensimmäisen kulman jälkeen vaihtaaksesi kirjoitettuun leveys-×-korkeus-syöttöön:
+Sen sijaan, että napsauttaisit toista kulmaa, paina `M` heti ensimmäisen kulman jälkeen vaihtaaksesi kirjoitettuun leveys-×-korkeus-syöttöön:
 
 1. **Kirjoita leveys** ja paina **Enter**.
 2. **Kirjoita korkeus** ja paina **Enter** — kehote pyytää nyt valitsemaan suunnan suorakulmiolle.
 3. **Siirrä kohdistinta** ensimmäisen kulman ympärillä — suorakulmio esikatsellaan elävästi siinä neljänneksessä (ylävasen, yläoikea, alavasen, alaoikea), jonka päällä kohdistin kulloinkin on.
 4. **Napsauta** sijoittaaksesi sen kyseiseen suuntaan.
 
-Paina `D` uudelleen suunnanvalintavaiheessa syöttääksesi leveyden ja korkeuden uudelleen, valmiiksi täytettynä juuri kirjoittamallasi.
+Paina `M` uudelleen suunnanvalintavaiheessa syöttääksesi leveyden ja korkeuden uudelleen, valmiiksi täytettynä juuri kirjoittamallasi.
 
 Leveys ja korkeus muistetaan viimeksi mitoitetusta suorakulmiosta: molemmissa kehotteissa edellinen arvo näkyy valmiiksi täytettynä ja valmiina vahvistettavaksi **Enter**-näppäimellä, tai voit vain alkaa kirjoittaa korvataksesi sen uudella luvulla.
 
@@ -54,7 +54,7 @@ Leveys ja korkeus muistetaan viimeksi mitoitetusta suorakulmiosta: molemmissa ke
 |-----|--------|
 | `0`–`9`, `.`, `-` | Aloita X-koordinaatin syöttö, tai (Mittojen syöttö -tilassa) leveys-/korkeuskenttä |
 | `,` | Lukitse X ja siirry Y:n syöttöön |
-| `D` | Ensimmäisen kulman jälkeen: vaihda Mittojen syöttöön; suunnanvalintavaiheessa: syötä leveys/korkeus uudelleen |
+| `M` | Ensimmäisen kulman jälkeen: vaihda Mittojen syöttöön; suunnanvalintavaiheessa: syötä leveys/korkeus uudelleen |
 | `Enter` | Vahvista kirjoitettu koordinaatti, leveys tai korkeus |
 | `Escape` | Peruuta |
 
@@ -83,7 +83,7 @@ Koska suorakulmio on polylinja, valinta toimii samalla tavalla:
 
 ## Tuetut muokkauskomennot
 
-Kaikki polylinjan muokkauskomennot pätevät. Trim ja Extend ovat vain [Line](../line/)-entiteeteille eivätkä toimi suorakulmioissa:
+Kaikki polylinjan muokkauskomennot pätevät. Suorakulmio on suljettu polylinja, joten [Trim](../trim/) voi leikata sitä, mutta [Extend](../extend/)-komennolla ei ole venytettävää päätä:
 
 | Komento | Mitä suorakulmiolle tapahtuu |
 |---------|-------------------------------|
@@ -93,6 +93,7 @@ Kaikki polylinjan muokkauskomennot pätevät. Trim ja Extend ovat vain [Line](..
 | [Mirror](../mirror/) | Peilaa kaikki neljä kärkeä peiliakselin yli |
 | [Scale](../scale/) | Skaalaa kaikkia neljää kärkeä yhtenäisesti perustepisteestä |
 | [Offset](../offset/) | Luo rinnakkaisen (sisään- tai ulospäin suuntautuvan) suorakulmion kiinteällä etäisyydellä |
+| [Trim](../trim/) | Poistaa kahden leikkauspisteen välisen osan, jolloin jää avoin polylinja |
 | [Delete](../delete/) | Poistaa suorakulmion piirustuksesta |
 
 ## Ominaisuudet
@@ -124,7 +125,7 @@ Kun suorakulmio on valittu, ominaisuuspaneeli näyttää samat kentät kuin mik�
 | Piirtotapa | 2 napsautusta (kulmat) | Napsauta jokainen kärki | Napsauta jokainen päätepiste |
 | Entiteettityyppi | Suljettu `LWPOLYLINE` | Avoin tai suljettu `LWPOLYLINE` | `LINE` per segmentti |
 | Sivut aina ortogonaaliset | Kyllä (luotaessa) | Ei | Ei |
-| Trim / Extend | Ei | Ei | Kyllä |
+| Trim / Extend | Vain Trim | Trim; Extend kun avoin | Kyllä |
 | Paras käyttö | Laatikot, kehykset, suorakulmaiset alueet | Mielivaltaiset ääriviivat ja polut | Yksittäiset segmentit, apuviivat |
 
 ## DXF — LWPOLYLINE-entiteetti

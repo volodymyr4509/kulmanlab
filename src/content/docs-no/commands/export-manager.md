@@ -1,6 +1,6 @@
 ---
 title: Export Manager — Last ned tegninger som DXF eller JSON
-description: "Last ned gjeldende tegning som DXF eller JSON, og huk av per entitetstype hva som skal med. Begge inneholder geometri, tekst, mål, ledere, skravurer, solider og blokkreferanser, samt lag og linjetyper."
+description: "Last ned gjeldende tegning som DXF eller JSON, og huk av hvilke entitetstyper og stiler som skal med. Begge inneholder geometri, tekst, mål, ledere, skravurer, solider og blokkreferanser, samt lag og linjetyper."
 keywords: [eksporter DXF, eksporter CAD-fil, last ned DXF nettleser, lagre DXF online, eksporter JSON CAD, KulmanLab eksport, last ned CAD-fil, DXF-eksport, lagre tegning som fil, DXF-nedlasting]
 group: file
 order: 6
@@ -8,33 +8,33 @@ order: 6
 
 # Export Manager
 
-Kommandoen `Eksportbehandler` laster den gjeldende tegningen ned til filsystemet ditt. To formater står side om side — **DXF** for kompatibilitet med andre CAD-verktøy og **JSON** for helt tro lagringer inne i KulmanLab CAD — og hvert har sin egen sjekkliste over hva som skal i filen.
+Kommandoen `Eksportbehandler` laster den gjeldende tegningen ned til filsystemet ditt, som **DXF** for kompatibilitet med andre CAD-verktøy eller som **JSON** for helt tro lagringer inne i KulmanLab CAD. Én sjekkliste bestemmer hva som kommer med i filen.
 
 ## Slik eksporterer du
 
 1. Klikk på verktøylinjeknappen **Export** (nedlastingsikon) i filpanelet, eller skriv `Eksportbehandler` i terminalen.
-2. Popup-vinduet **Export Manager** åpnes med to kolonner, **JSON** og **DXF**, som hver lister tegningens elementtyper med avkryssingsboks og antall.
+2. Popup-vinduet **Export Manager** åpnes med en liste over tegningens entitetstyper og en liste over stilene, der hver rad har en avkryssingsboks og et antall.
 3. Fjern haken ved det du vil utelate. Alt er avkrysset til å begynne med.
-4. Klikk **Export JSON** eller **Export DXF**. Filen lastes ned til standardmappen din, og vinduet lukkes.
+4. Klikk **Eksporter JSON** eller **Eksporter DXF**. Filen lastes ned til standardmappen din, og vinduet lukkes.
 
 Trykk `Escape` for å lukke popup-vinduet uten å eksportere.
 
 ## Velge hva som eksporteres
 
-Begge kolonner lister de samme elementtypene, hver med antallet i tegningen:
+Listen **Objekt** har en rad for hver type tegningen faktisk inneholder, blant:
 
-Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text · Radius Dimensions · Diameter Dimensions · Angular Dimensions · Linear Dimensions · Leaders · Hatches
+Linje · Sirkel · Bue · Ellipse · Polylinje · Spline · Punkt · Tekst · MålRadius · MålDiameter · MålVinkel · MålLineært · Henvisning · Skravering · 2D-flate · Blokkreferanse
 
-Alt er avkrysset når vinduet åpnes, så eksporterer du med én gang, får du hele tegningen. Fjern haken ved en type for å holde den utenfor akkurat den filen.
+Listen **Stil** har tre rader: tekststiler, ledelinjestiler og målstiler. Fjerner du haken ved en av dem, blir bare de innebygde stilene, for eksempel `Standard`, med i filen.
 
-- **De to kolonnene er uavhengige.** Å fjerne haken ved Hatches under DXF endrer ikke hva **Export JSON** lager — hvert format beholder sitt eget valg.
-- **En type du ikke har, er nedtonet.** En rad med antall `0` kan ikke krysses av, så lista fungerer også som en rask opptelling av tegningen.
-- **Tallene er et øyeblikksbilde.** De tas når vinduet åpnes, og oppdateres ikke om tegningen endrer seg bak. Lukk og åpne på nytt for å friske dem opp.
+- **Ett valg gjelder begge formatene.** Det du fjerner haken ved, utelates enten du klikker **Eksporter JSON** eller **Eksporter DXF**.
+- **Avkryssingsboksen i overskriften til en liste** huker av eller fjerner haken for hele listen.
+- **Tallene er et øyeblikksbilde.** De tas når vinduet åpnes. Lukk og åpne på nytt for å friske dem opp.
 - **Ingenting slettes.** Avkryssingen former bare den eksporterte filen; selve tegningen røres ikke.
 
-**Linear Dimensions** dekker lineære, tilpassede og fortsatte mål: én elementtype laget av tre ulike kommandoer. Radius, diameter og vinkel har hver sin rad.
+**MålLineært** dekker lineære, justerte og fortsatte mål: én entitetstype laget av tre ulike kommandoer. Radius, diameter og vinkel har hver sin rad.
 
-For en skjærefil fjerner du haken ved Text, de fire målradene, Leaders og Hatches og klikker **Export DXF** — se [å forberede en DXF for laserskjæring](/no/blog/prepare-dxf-for-laser-cutting/).
+Dette gjør en skjærefil enkel. Fjern haken ved Tekst, målradene, Henvisning og Skravering, så gir **Eksporter DXF** deg skjæregeometri og ingenting annet — se [å forberede en DXF for laserskjæring](/no/blog/prepare-dxf-for-laser-cutting/).
 
 ## Velge et format
 
@@ -66,10 +66,10 @@ Alle entitetstyper er inkludert:
 Alle entitetstyper er inkludert:
 
 - Lines, Circles, Arcs, Ellipses, Polylines (eksportert som `LWPOLYLINE`), Splines, Points
-- Text
-- Mål (lineær, justert, fortsatt, radius, diameter, vinkel)
-- Leaders (multi-ledelinjer)
-- Hatches, inkludert mønster, skalering, vinkel og origo
+- Text, skrevet som `MTEXT` med formateringen for hver tekstdel — skrift, høyde, fet, kursiv, understreking, gjennomstreking
+- Mål (lineær, justert, fortsatt, radius, diameter, vinkel), som vanlige `DIMENSION`-entiteter
+- Leaders, som `MULTILEADER`
+- Hatches, med mønster, skalering, vinkel og origo
 - Layers og Linetypes
 - Layouter med navn, papirstørrelse og fanerekkefølge, alt som er tegnet på hver, og visningsvinduene deres med målestokk og lås — så en layout kommer tilbake uendret når filen åpnes igjen
 - Solider som `SOLID`, og blokkreferanser som `INSERT` med attributtverdiene sine; blokkene skrives som blokkdefinisjoner
@@ -77,6 +77,10 @@ Alle entitetstyper er inkludert:
 Filen skrives som AC1032-DXF, så en tegning eksportert fra KulmanLab åpnes med påtegningene sine i behold i andre DXF-kyndige verktøy i stedet for å komme fram som ren geometri.
 
 Hva hvert mottakerprogram så gjør med den, varierer fortsatt — DXF-støtten er ulik fra verktøy til verktøy, og et eldre kan overse elementer som et nyere leser. Må en tegning se lik ut overalt, fanger [Print Manager](../print-manager/) den heller som PDF eller bilde.
+
+## DXF-enheter
+
+Listen **DXF-enheter** under de to listene angir hvilken enhet filen oppgir: Millimeter (standard), Centimeter, Meter, Tommer, Fot eller Uten enhet. Tallene skrives nøyaktig som tegnet; bare den oppgitte enheten endres, og det er den en laserskjærer eller et annet CAD-verktøy leser for å dimensjonere delen. Det siste valget ditt foreslås igjen til siden lastes inn på nytt.
 
 ## Navn på eksportert fil
 

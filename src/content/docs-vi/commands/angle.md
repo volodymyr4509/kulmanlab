@@ -34,7 +34,7 @@ Lệnh `Góc` đo góc nội tại tại đỉnh được tạo bởi hai đoạ
 2. **Bấm điểm đầu tiên** — một đầu của góc. Hoặc nhập `X,Y` và nhấn **Enter** cho tọa độ chính xác.
 3. **Bấm đỉnh** — góc nơi hai cánh gặp nhau. Nhập tọa độ cũng được.
 4. **Bấm điểm thứ ba** — đầu cánh thứ hai. Nhập tọa độ cũng được. Đặt điểm này in kết quả.
-5. **Bấm lại** (tùy chọn) để bắt đầu phép đo mới từ điểm bấm đó làm điểm đầu tiên mới.
+5. **Bấm vào bất kỳ đâu hoặc nhấn phím bất kỳ** để ẩn kết quả và kết thúc lệnh.
 
 ## Quy Ước Góc Nội Tại
 
@@ -44,9 +44,9 @@ Lệnh tính góc bằng tích vô hướng của hai tia từ đỉnh:
 - Thứ tự bấm các điểm đầu không ảnh hưởng đến kết quả — chỉ vị trí đỉnh mới quan trọng.
 - Các điểm thẳng hàng (cả ba trên một đường) trả về 0° hoặc 180°.
 
-## Nối Tiếp Các Phép Đo
+## Sau Kết Quả
 
-Sau khi kết quả xuất hiện, bấm ngay lập tức bắt đầu phép đo tiếp theo — điểm bấm trở thành điểm đầu tiên mới. Lệnh không tự thoát cho đến khi bạn nhấn `Escape`.
+Kết quả nằm trên dòng nhắc cho đến lần bấm hoặc nhấn phím tiếp theo của bạn, và thao tác đó kết thúc lệnh. Để đo lại, chạy lại `Góc` (**Enter** hoặc **Space** khi chưa gõ gì sẽ lặp lại lệnh cuối).
 
 ## Angle vs Distance
 
@@ -75,7 +75,7 @@ Thay vì bấm, nhập vị trí chính xác cho bất kỳ trong ba điểm:
 | `,` | Khóa X và chuyển sang nhập Y |
 | `Backspace` | Xóa ký tự cuối cùng đã nhập |
 | `Enter` | Xác nhận tọa độ đã nhập |
-| `Escape` | Hủy và đặt lại về bước 2 |
+| `Escape` | Hủy và thoát |
 
 ## Lưu Ý
 

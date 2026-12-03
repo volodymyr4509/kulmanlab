@@ -103,7 +103,7 @@ Pratinjau seret menampilkan batas sebagai garis putus-putus alih-alih isian soli
 
 Hatch **diimpor** dari entitas `HATCH`: KulmanLab membaca geometri batas beserta nama, skala, dan sudut pola (kode grup DXF 70/41/52) — KulmanLab **tidak** membaca definisi garis pola sendiri yang ditulis secara inline dalam file. Sebagai gantinya, nama pola dicari di pustaka pola KulmanLab sendiri (default bawaan ditambah apa pun yang telah Anda unggah di [Hatch Manager](../hatch-manager/)). Nama yang tidak ada di pustaka Anda akan kembali ke ANSI31 sehingga gambar tetap terbaca sebagai hatched, dan catatan dicatat sekali.
 
-Loop yang dibatasi spline yang ditulis oleh aplikasi lain (tipe tepi batas DXF 4) belum dibaca.
+Loop yang dibatasi spline (tipe tepi batas DXF 4) juga dibaca.
 
 Arsiran **diekspor** ke DXF sebagai entitas `HATCH`. Loop batasnya keluar bersama nama pola (kode grup 2), penanda isian padat (70), serta sudut dan skala arsiran itu sendiri (52/41) — dan berbeda dengan jalur impor, definisi garis pola yang sudah diuraikan juga ditulis di dalamnya (78, dengan 53/43/44/45/46/79/49). Ketimpangan itu disengaja: KulmanLab bisa menelusuri nama di pustakanya sendiri, tetapi aplikasi yang menerima berkas mungkin tidak punya pola tersebut, jadi garis-garisnya ikut serta.
 

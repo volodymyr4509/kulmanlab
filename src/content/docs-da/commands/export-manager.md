@@ -1,6 +1,6 @@
 ---
 title: Export Manager — Download tegninger som DXF eller JSON
-description: "Download den aktuelle tegning som DXF eller JSON, og sæt flueben pr. entitetstype ved det, der skal med. Begge indeholder geometri, tekst, mål, ledere, skraveringer, solider og blokreferencer samt lag og linjetyper."
+description: "Download den aktuelle tegning som DXF eller JSON, og sæt flueben ved de entitetstyper og typografier, der skal med. Begge indeholder geometri, tekst, mål, ledere, skraveringer, solider og blokreferencer samt lag og linjetyper."
 keywords: [eksportér DXF, eksportér CAD-fil, download DXF i browser, gem DXF online, eksportér JSON CAD, KulmanLab eksport, download CAD-fil, DXF-eksport, gem tegning som fil, DXF-download]
 group: file
 order: 6
@@ -8,33 +8,33 @@ order: 6
 
 # Export Manager
 
-Kommandoen `Eksportstyring` henter den aktuelle tegning ned på dit filsystem. To formater ligger side om side — **DXF** til kompatibilitet med andre CAD-værktøjer og **JSON** til fuldtro gemninger inde i KulmanLab CAD — og hvert har sin egen tjekliste over, hvad der skal i filen.
+Kommandoen `Eksportstyring` henter den aktuelle tegning ned på dit filsystem som **DXF** til kompatibilitet med andre CAD-værktøjer eller som **JSON** til fuldtro gemninger inde i KulmanLab CAD. Én tjekliste bestemmer, hvad der kommer i filen.
 
 ## Sådan eksporterer du
 
 1. Klik på værktøjslinjeknappen **Export** (downloadikon) i filpanelet, eller skriv `Eksportstyring` i terminalen.
-2. Popuppen **Export Manager** åbner med to kolonner, **JSON** og **DXF**, der hver viser tegningens elementtyper med et afkrydsningsfelt og et antal.
+2. Popuppen **Eksportstyring** åbner med en liste over tegningens entitetstyper og en liste over dens typografier, hver række med et afkrydsningsfelt og et antal.
 3. Fjern fluebenet ved det, du vil udelade. Alt er sat til fra start.
-4. Klik **Export JSON** eller **Export DXF**. Filen hentes til din standardmappe, og popuppen lukker.
+4. Klik **Eksporter JSON** eller **Eksporter DXF**. Filen hentes til din standardmappe, og popuppen lukker.
 
 Tryk på `Escape` for at lukke popup'en uden at eksportere.
 
 ## Vælg hvad der skal eksporteres
 
-Begge kolonner viser de samme elementtyper, hver med et antal af, hvor mange der er i tegningen:
+Listen **Objekt** har en række for hver type, tegningen faktisk indeholder, blandt:
 
-Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text · Radius Dimensions · Diameter Dimensions · Angular Dimensions · Linear Dimensions · Leaders · Hatches
+Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text · Radius Dimensions · Diameter Dimensions · Angular Dimensions · Linear Dimensions · Leaders · Hatches · Solids · Block References
 
-Alt er afkrydset, når popuppen åbner, så eksporterer du med det samme, får du hele tegningen. Fjern fluebenet ved en type for at udelade den fra netop den fil.
+Listen **Stil** har tre rækker: teksttypografier, ledelinjetypografier og måltypografier. Fjerner du fluebenet ved en, kommer kun dens indbyggede typografier, såsom `Standard`, med i filen.
 
-- **De to kolonner er uafhængige.** At fjerne fluebenet ved Hatches under DXF ændrer ikke, hvad **Export JSON** producerer — hvert format har sit eget valg.
-- **En type, du ikke har, er nedtonet.** En række med antallet `0` kan ikke afkrydses, så listen fungerer også som en hurtig opgørelse over tegningen.
-- **Tallene er et øjebliksbillede.** De tages, når popuppen åbner, og opdateres ikke, hvis tegningen ændrer sig bagved. Luk og åbn igen for at forny dem.
+- **Ét valg gælder begge formater.** Det, du fjerner fluebenet ved, udelades, uanset om du klikker **Eksporter JSON** eller **Eksporter DXF**.
+- **Afkrydsningsfeltet i en listes overskrift** sætter eller fjerner flueben i hele listen.
+- **Tallene er et øjebliksbillede.** De tages, når popuppen åbner. Luk og åbn igen for at forny dem.
 - **Intet slettes.** Fluebenene former kun den eksporterede fil; selve tegningen røres ikke.
 
 **Linear Dimensions** dækker lineære, tilpassede og fortsatte mål: én elementtype skabt af tre forskellige kommandoer. Radius, diameter og vinkel har hver sin række.
 
-Til en skærefil fjerner du fluebenet ved Text, de fire målrækker, Leaders og Hatches og klikker **Export DXF** — se [at forberede en DXF til laserskæring](/da/blog/prepare-dxf-for-laser-cutting/).
+Det gør en skærefil ligetil. Fjern fluebenet ved Text, målrækkerne, Leaders og Hatches, og **Eksporter DXF** giver dig skæregeometri og intet andet — se [at forberede en DXF til laserskæring](/da/blog/prepare-dxf-for-laser-cutting/).
 
 ## Valg af format
 
@@ -77,6 +77,10 @@ Alle entitetstyper er inkluderet:
 Filen skrives som AC1032 DXF, så en tegning eksporteret fra KulmanLab åbner med sine påtegninger i behold i andre DXF-kyndige værktøjer i stedet for at ankomme som ren geometri.
 
 Hvad hvert modtagende program så gør med den, varierer stadig — DXF-understøttelse er forskellig fra værktøj til værktøj, og et ældre kan ignorere elementer, som et nyere læser. Skal en tegning se identisk ud alle steder, fanger [Print Manager](../print-manager/) den i stedet som PDF eller billede.
+
+## DXF-enheder
+
+Listen **DXF-enheder** under listerne angiver, hvilken enhed filen erklærer: **Millimeter** (standard), **Centimeter**, **Meter**, **Tommer**, **Fod** eller **Uden enhed**. Tallene skrives præcis som tegnet; kun den erklærede enhed ændres, og det er den, en laserskærer eller et andet CAD-værktøj læser for at dimensionere emnet. Dit sidste valg foreslås igen, indtil siden genindlæses.
 
 ## Navn på den eksporterede fil
 

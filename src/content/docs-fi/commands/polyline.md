@@ -1,7 +1,7 @@
 ---
 title: Polyline-komento — Piirrä Monisegmenttisiä Polkuja
-description: Polyline-komento piirtää minkä tahansa määrän yhdistettyjä segmenttejä tallennettuna yhtenä LWPOLYLINE-entiteettinä. Kärki- ja segmentin keskipistekahvat antavat muotoilla mitä tahansa polun osaa uudelleen luomisen jälkeen. Tukee offsetia; ei tue trimiä tai extendiä.
-keywords: [CAD polyline-komento, piirrä murtoviiva CAD, monisegmenttinen polku CAD, LWPOLYLINE DXF, muotoile murtoviiva uudelleen, kärkikahva CAD, offset murtoviiva, kulmanlab]
+description: Moniviiva-komento piirtää minkä tahansa määrän suoria tai kaarisegmenttejä tallennettuna yhtenä LWPOLYLINE-entiteettinä. Vaihda kaaritila K-näppäimellä tangentiaalisia kaaria varten. Kärki- ja keskipistekahvat muotoilevat mitä tahansa polun osaa luomisen jälkeen.
+keywords: [CAD polyline-komento, piirrä murtoviiva CAD, monisegmenttinen polku CAD, murtoviivan kaarisegmentti, LWPOLYLINE bulge, LWPOLYLINE DXF, muotoile murtoviiva uudelleen, kärkikahva CAD, offset murtoviiva, kulmanlab]
 group: shapes
 order: 2
 ---
@@ -14,7 +14,7 @@ Polylinjat voivat olla myös **suljettuja**: [Rectangle](../rectangle/)-komento 
 
 ## Polylinjan piirtäminen
 
-1. Kirjoita `Moniviiva` terminaaliin tai napsauta **Polyline**-painiketta työkalurivillä.
+1. Kirjoita `Moniviiva` terminaaliin tai napsauta **Moniviiva**-painiketta työkalurivillä.
 2. **Napsauta ensimmäistä pistettä**, tai kirjoita `X,Y` ja paina **Enter** tarkkaa koordinaattia varten.
 3. **Napsauta jokaista seuraavaa pistettä** — jokainen napsautus lisää segmentin. Koordinaattien syöttö toimii jokaisessa vaiheessa.
 4. Paina **Enter** tai **Space** viimeistelläksesi (vaatii vähintään 2 sijoitettua pistettä).
@@ -29,11 +29,28 @@ Polylinjat voivat olla myös **suljettuja**: [Rectangle](../rectangle/)-komento 
 
 **Escape**-näppäimen painaminen milloin tahansa hylkää kaikki sijoitetut pisteet ja poistuu komennosta.
 
+## Sulje ja kumoa
+
+- **Peruuta** (`P`), ensimmäisestä segmentistä alkaen, poistaa viimeisen segmentin ja jatkaa sitä edeltävästä kärjestä.
+- **Sulje** (`S`), toisesta segmentistä alkaen, vetää vielä yhden segmentin takaisin ensimmäiseen kärkeen ja viimeistelee suljetun polylinjan. Kaaritilassa sulkeva segmentti on viimeiseen segmenttiin tangentiaalinen kaari.
+
+Kirjaimet seuraavat käyttöliittymän kieltä.
+
 ## Kaarisegmentin piirtäminen
 
-Paina **A** milloin tahansa ensimmäisen kärjen jälkeen vaihtaaksesi Arc-tilan — sama sisäinen vaihtoehtomalli, jota Rotaten Copy-vaihtoehto käyttää. Kehote näyttää nykyisen tilan muodossa `[Arc=true]` / `[Arc=false]`; **A**:n painaminen uudelleen vaihtaa sen takaisin, joten suoria ja kaarisegmenttejä voi vapaasti sekoittaa yhdessä polylinjassa.
+Paina **K** milloin tahansa ensimmäisen kärjen jälkeen vaihtaaksesi kaaritilan — sama sisäinen vaihtoehtomalli, jota [Rotate](../rotate/)-komennon kopiovaihtoehto käyttää. Kehote näyttää nykyisen tilan muodossa `[Kaari=päällä]` / `[Kaari=pois]`; **K**:n painaminen uudelleen vaihtaa sen takaisin, joten suoria ja kaarisegmenttejä voi vapaasti sekoittaa yhdessä polylinjassa.
 
-Kun Arc-tila on päällä, jokainen uusi segmentti on tangentiaalinen jatkokaari — se alkaa tangentiaalisesti siitä, mikä tuli juuri ennen sitä (edellisen suoran segmentin suunta tai edellisen kaaren päätangentti); aivan ensimmäinen segmentti osoittaa oletuksena itään, koska sillä ei ole mitään, mihin olla tangentiaalinen.
+```
+  ●──────●
+  1.     2.  ← paina K: [Kaari=päällä]
+          ╲
+           ╲   kaarisegmentti (käynnissä)
+            ●  ← napsauta lisätäksesi
+```
+
+Kun kaaritila on päällä, jokainen uusi segmentti on **tangentiaalinen jatkokaari** — oletuskaari ilman keskipisteen, säteen tai suunnan alivalintoja. Kaari alkaa tangentiaalisesti siitä, mikä tuli juuri ennen sitä: edellisen suoran segmentin suunnasta tai edellisen kaaren päätangentista. Aivan ensimmäinen segmentti osoittaa oletuksena itään, koska sillä ei ole mitään, mihin olla tangentiaalinen.
+
+Vaihtaminen takaisin tilaan `[Kaari=pois]` jatkaa suorilla segmenteillä viimeisestä kärjestä, ja tilaa voi vaihtaa uudelleen niin monta kertaa kuin haluat.
 
 ## Koordinaattien syöttö
 
@@ -46,7 +63,7 @@ Napsauttamisen sijaan voit kirjoittaa tarkan sijainnin mille tahansa kärjelle:
 
 ## Kulmalukitus ja tarkka segmentin pituus
 
-Sama 45°:n tartuntalogiikka kuin [Line](../line/#angle-locking-and-exact-length-input)-komennossa pätee kahden peräkkäisen pisteen välillä. Kun lukittu akseliin:
+Sama kulmalukituslogiikka kuin [Line](../line/#kulmalukitus-ja-tarkan-pituuden-syöttö)-komennossa pätee kahden peräkkäisen pisteen välillä. Kun lukittu akseliin:
 
 | Näppäin | Toiminto |
 |-----|--------|
@@ -63,7 +80,9 @@ Nykyinen kertynyt pituus näkyy terminaalin kehotteessa reaaliajassa. Napsauta l
 |-----|--------|
 | `0`–`9`, `.`, `-` | Aloita X-koordinaatin syöttö, tai segmentin pituus kulmalukittuna |
 | `,` | Lukitse X ja siirry Y:n syöttöön |
-| `A` | Vaihda Arc-tila seuraavalle segmentille (ensimmäisen kärjen jälkeen, ilman meneillään olevaa syötettä) |
+| `K` | Vaihda kaaritila seuraavalle segmentille (ensimmäisen kärjen jälkeen, ilman meneillään olevaa syötettä) |
+| `P` | Kumoa viimeinen segmentti (ensimmäisestä segmentistä alkaen, ilman meneillään olevaa syötettä) |
+| `S` | Sulje polylinja ja viimeistele (toisesta segmentistä alkaen, ilman meneillään olevaa syötettä) |
 | `Backspace` | Poista viimeksi kirjoitettu merkki |
 | `Enter` | Vahvista kirjoitettu koordinaatti tai pituus, tai viimeistele polylinja jos mitään ei ole kirjoitettu ja ≥ 2 pistettä on olemassa |
 | `Space` | Viimeistele polylinja (sama kuin Enter kun syöte ei ole käynnissä) |
@@ -80,6 +99,8 @@ Valittu polylinja näyttää kaksi kahvatyyppiä:
 
 Segmentin keskipistekahva on ainutlaatuinen polylinjoille — sen avulla voit liu'uttaa yksittäistä segmenttiä sivuttain muuttamatta sen pituutta. [Line](../line/)-entiteetillä keskipistekahva sen sijaan aktivoi Move-komennon koko entiteetille.
 
+**Kaarisegmentin** kahvat toimivat kuten suoran segmentin — päätepisteen kärjen tai segmentin keskipistekahvan vetäminen muotoilee kaarta uudelleen pitäen sen bulge-arvon (sisäkulman) vakiona ja sovittaen sen uuden sijainnin kautta, samoin kuin [Arc](../arc/)-entiteetin omat kahvat.
+
 Yhtä "siirrä koko polylinja" -kahvaa ei ole. Siirtääksesi koko polun, käytä [Move](../move/)-komentoa.
 
 ## Polylinjojen valitseminen
@@ -94,7 +115,7 @@ Koska polylinja on yksi entiteetti, risteysvalinta, joka koskettaa mitä tahansa
 
 ## Tuetut muokkauskomennot
 
-Polylinjat tukevat jokaista yleistä muunnosta sekä offsetia, trimiä, extendiä, filletiä ja chamferia (chamferissa lasketaan vain suorat segmentit):
+Polylinjat tukevat jokaista yleistä muunnosta sekä offsetia, trimiä, extendiä, filletiä ja chamferia — kaarisegmentit tuetaan täysin kaikissa paitsi Chamferissa, joka valitsee vain **suoran** segmentin (kaarisegmenttiä ei voi viistää — käytä sen sijaan [Fillet](../fillet/)-komentoa tai leikkaa se ensin pois):
 
 | Komento | Mitä polylinjalle tapahtuu |
 |---------|------------------------------|
@@ -103,11 +124,11 @@ Polylinjat tukevat jokaista yleistä muunnosta sekä offsetia, trimiä, extendi�
 | [Rotate](../rotate/) | Kiertää kaikkia kärkiä valitun perustepisteen ympäri |
 | [Mirror](../mirror/) | Peilaa kaikki kärjet peiliakselin yli |
 | [Scale](../scale/) | Skaalaa kaikkia kärkiä yhtenäisesti perustepisteestä |
-| [Offset](../offset/) | Luo rinnakkaisen polylinjan kiinteällä kohtisuoralla etäisyydellä |
+| [Offset](../offset/) | Luo rinnakkaisen polylinjan kiinteällä kohtisuoralla etäisyydellä — kaarisegmentit siirtyvät uudelle säteelle kuten itsenäinen [Arc](../arc/) |
 | [Trim](../trim/) | Poistaa osan kahden leikkauspisteen välillä, sekä suorilla että kaarisegmenteillä |
-| [Extend](../extend/) | Jatkaa ensimmäistä tai viimeistä segmenttiä seuraavaan rajaan |
+| [Extend](../extend/) | Jatkaa ensimmäistä tai viimeistä segmenttiä seuraavaan rajaan — päässä oleva kaarisegmentti kasvaa omaa ympyräänsä pitkin |
 | [Fillet](../fillet/) | Pyöristää kulman kahden **vierekkäisen** segmentin välillä, suoran tai kaaren, tangenttikaarella, joka lisätään polylinjaan uutena bulge-segmenttinä |
-| [Chamfer](../chamfer/) | Viistää kulman kahden vierekkäisen suoran segmentin välillä |
+| [Chamfer](../chamfer/) | Viistää kulman vain kahden **vierekkäisen suoran** segmentin välillä; kulman kaarisegmentti ohitetaan valittaessa |
 | [Explode](../explode/) | Pilkkoo polylinen itsenäisiksi viiva- ja kaarielementeiksi, yksi per segmentti |
 | [Delete](../delete/) | Poistaa polylinjan piirustuksesta |
 
@@ -149,5 +170,7 @@ Kun polylinja on valittu, ominaisuuspaneeli näyttää:
 ## DXF — LWPOLYLINE-entiteetti
 
 Polylinjat tallennetaan `LWPOLYLINE`-entiteetteinä DXF-tiedostossa. Kaikki ominaisuudet — kärkien koordinaatit, close-lippu, väri, taso, linetype, linetype-mittakaava ja paksuus — säilyvät edestakaisessa matkassa ilman häviötä. [Rectangle](../rectangle/)-komennolla piirretyt suorakulmiot tallennetaan myös `LWPOLYLINE`-muodossa (suljettu, neljä kärkeä) eivätkä ole erotettavissa DXF-tasolla.
+
+Jokaisella kärjellä on myös **bulge**-arvo (DXF-ryhmäkoodi 42) — 0 suoralle segmentille seuraavaan kärkeen tai kaarevalle etumerkillinen neljänneskulman tangentti (positiivinen kaartaa vastapäivään, negatiivinen myötäpäivään). Bulge-arvot säilyvät häviöttä, joten toisen CAD-sovelluksen DXF:stä tuotu kaarisegmenttejä sisältävä polylinja piirtyy, valitaan, muokataan kahvoista, leikataan, jatketaan ja viivoitetaan täsmälleen kuten täällä Kaari-valinnalla piirretty.
 
 `LWPOLYLINE`-entiteetit mistä tahansa DXF-yhteensopivasta sovelluksesta (LibreCAD, FreeCAD jne.) luetaan takaisin täysin muokattavina polylinjoina editorissa.

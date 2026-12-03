@@ -1,6 +1,6 @@
 ---
-title: Příkaz Circle — kreslení kružnic podle středu a poloměru
-description: Příkaz Circle umístí kružnici kliknutím na střed a poté kliknutím nebo zadáním poloměru. Čtyři kvadrantové úchyty umožňují měnit poloměr tažením bez opětovného spuštění příkazu. Plná výměna dat s DXF jako objekty CIRCLE.
+title: Příkaz Circle — střed, průměr, 2 a 3 body
+description: Příkaz Circle kreslí kružnici ze středu a poloměru nebo průměru, ze dvou konců průměru nebo třemi body. Úchyty mění její velikost tažením a přes DXF se přenáší jako objekt CIRCLE.
 keywords: [CAD příkaz kružnice, kreslení kružnice CAD, zadání poloměru kružnice, změna velikosti kružnice úchytem, objekt CIRCLE DXF, kóta poloměru kružnice, kulmanlab]
 group: shapes
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Circle
 
-Příkaz `circle` kreslí kružnici určenou středem a poloměrem. Po kliknutí na střed můžete poloměr nastavit buď kliknutím na druhý bod na plátně, nebo zadáním přesného čísla — obě možnosti jsou aktivní současně.
+Příkaz `circle` kreslí kružnici jedním ze čtyř způsobů; výchozí je střed a poloměr. Po kliknutí na střed můžete poloměr nastavit buď kliknutím na druhý bod na plátně, nebo zadáním přesného čísla — obě možnosti jsou aktivní současně.
 
 ## Kreslení kružnice
 
@@ -48,7 +48,18 @@ Po umístění středu se psaním okamžitě sestavuje hodnota poloměru:
 | `Backspace` | Smaže poslední zadaný znak |
 | `Enter` | Umístí kružnici se zadaným poloměrem |
 
-Nashromážděná hodnota se zobrazuje ve výzvě terminálu (např. `enter radius of circle: 25`). Náhled se aktualizuje a ukazuje zadaný poloměr, zatímco kurzor řídí směr značky úsečky poloměru.
+Nashromážděná hodnota se zobrazuje ve výzvě terminálu (např. `Zadejte poloměr nebo [Průměr (D)=vypnuto]: 25`). Náhled se aktualizuje a ukazuje zadaný poloměr, zatímco kurzor řídí směr značky úsečky poloměru.
+
+## Další způsoby kreslení kružnice
+
+| Způsob | Jak | Poté určete |
+|---|---|---|
+| Střed, poloměr | výchozí | střed, pak poloměr |
+| Střed, průměr | stiskněte `D` u výzvy k poloměru | střed, pak průměr |
+| 2 body | napište `2P` u první výzvy | dva konce průměru |
+| 3 body | napište `3P` u první výzvy | tři body na kružnici |
+
+Způsob lze vybrat i šipkou u tlačítka **Kružnice** nebo podržením tlačítka. Příkaz začíná způsobem, jakým byla nakreslena poslední kružnice, dokud se stránka znovu nenačte. Tři body na jedné přímce kružnici nevytvoří, třetí bod tedy můžete vybrat znovu. Písmena voleb se řídí jazykem rozhraní.
 
 ## Přehled kláves
 
@@ -56,6 +67,8 @@ Nashromážděná hodnota se zobrazuje ve výzvě terminálu (např. `enter radi
 |---------|------|
 | `0`–`9`, `.`, `-` | Zahájí zadávání souřadnice X (fáze středu), nebo číslici poloměru (fáze poloměru) |
 | `,` | Zamkne X a přejde na zadávání Y (fáze středu) |
+| `2P`, `3P` | Přepne na kreslení 2 body nebo 3 body (první výzva) |
+| `D` | Zadání průměru místo poloměru (výzva k poloměru) |
 | `Backspace` | Smaže poslední zadaný znak |
 | `Enter` | Potvrdí zadanou souřadnici nebo poloměr |
 | `Escape` | Zruší a resetuje |
@@ -118,8 +131,8 @@ Všechny čtyři kvadrantové úchyty se chovají stejně — nový poloměr se 
 | | Circle | Arc |
 |---|--------|-----|
 | Rozsah | Celých 360° | Částečný — určený počátečním a koncovým úhlem |
-| Jak kreslit | Střed + poloměr | Tři body na křivce |
-| Zadání z klávesnice | Hodnota poloměru | Žádné — pouze klikání |
+| Jak kreslit | Střed + poloměr | Tři body na křivce nebo [jiné způsoby](../arc/) |
+| Zadání z klávesnice | Poloměr nebo průměr | Úhel, délka tětivy, poloměr nebo směr, podle způsobu |
 | Úchyt pro změnu velikosti | 4 kvadrantové body | Počáteční a koncový bod (úhel + poloměr) |
 | Kótování | Poloměr: [Dim Radius](../dim-radius/) · Průměr: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
 | Nejvhodnější pro | Plné otvory, roztečné kružnice šroubů, kulaté prvky | Zaoblení, částečné křivky, klenuté trasy |

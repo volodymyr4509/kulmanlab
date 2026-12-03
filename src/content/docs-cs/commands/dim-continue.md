@@ -25,8 +25,8 @@ Každý obdélník je samostatný objekt `DIMENSION`. Sdílejí stejnou polohu k
 ## Zahájení řetězu
 
 1. Napište `dimcontinue` do terminálu nebo klikněte na tlačítko **Dimension Continue** v panelu nástrojů.
-2. **Pokud byla právě umístěna kóta** — příkaz ji automaticky převezme jako základ (kliknutí není potřeba).
-3. **Pokud žádná nedávná kóta neexistuje** — klikněte na libovolnou existující kótu a použijte ji jako základ.
+2. **Základ se vybere za vás** — poslední lineární nebo zarovnaná kóta ve výkresu, bez klikání.
+3. **Jen když ve výkresu žádná není**, budete vyzváni ke kliknutí na základní kótu.
 4. **Klikněte na počátek další rozměrové čáry** — při pohybu kurzoru náhled ukazuje novou kótu. Nebo napište `X,Y` a stiskněte **Enter** pro přesnou souřadnici.
 5. Dalším klikáním (nebo psaním) řetěz prodlužujete. Každá umístěná kóta se automaticky stane novým základem.
 6. Řetěz dokončíte stisknutím **Enter**, **Space** nebo **Escape**.
@@ -42,7 +42,8 @@ Každý obdélník je samostatný objekt `DIMENSION`. Sdílejí stejnou polohu k
 | Odsazení a přesah rozměrových čar | Ano |
 | Zarovnání textu | Ano |
 | Název stylu | Ano |
-| Barva, hladina | Nedědí se — použije se aktuální hladina |
+| Barva, typ čáry, tloušťka čáry | Ano |
+| Hladina | Ne — použije se aktuální hladina |
 
 ## Zamčení směru měření
 

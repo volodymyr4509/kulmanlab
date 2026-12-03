@@ -55,10 +55,10 @@ Pokud bod, na který jste klikli, není uzavřen, nebo má hranice mezeru, termi
 
 | Zpráva | Význam |
 |--------|--------|
-| "no boundary found" | Z vybraného bodu nebylo v žádném směru nic zasaženo — v okolí není žádná hranice |
-| "point is not enclosed" | V okolí hranice existuje, ale tvar, který tvoří, neobsahuje bod, na který jste klikli |
-| "boundary is open" | Nejbližší hranice má někde mezeru — obtáhněte ji a zkontrolujte, že každý spoj přesně navazuje |
-| "boundary too complex" | Smyčku hranice se nepodařilo uzavřít v rámci limitu průchodu — obvykle změť překrývajících se objektů |
+| "Nenalezena žádná hranice" | Z vybraného bodu nebylo v žádném směru nic zasaženo — v okolí není žádná hranice |
+| "Bod neleží v uzavřené oblasti" | V okolí hranice existuje, ale tvar, který tvoří, neobsahuje bod, na který jste klikli |
+| "Hranice není uzavřená" | Nejbližší hranice má někde mezeru — obtáhněte ji a zkontrolujte, že každý spoj přesně navazuje |
+| "Hranice je příliš složitá" | Smyčku hranice se nepodařilo uzavřít v rámci limitu průchodu — obvykle změť překrývajících se objektů |
 
 Příkaz zůstává po neúspěšném výběru aktivní — přečtěte si zprávu, opravte výkres nebo klikněte jinam a zkuste to znovu.
 
@@ -103,7 +103,7 @@ Náhled tažení ukazuje hranici jako přerušovaný obrys místo plné výplně
 
 Šrafy se **importují** z objektů `HATCH`: KulmanLab čte geometrii hranice spolu s názvem vzoru, měřítkem a úhlem (skupinové kódy DXF 70/41/52) — **nečte** vlastní definice čar vzoru zapsané přímo v souboru. Místo toho se název vzoru vyhledá ve vlastní knihovně vzorů KulmanLab (vestavěné výchozí plus cokoli, co jste nahráli v [Hatch Manager](../hatch-manager/)). Název, který ve vaší knihovně není, se vrátí k ANSI31, aby výkres stále vypadal vyšrafovaně, a jednou se zapíše poznámka.
 
-Smyčky ohraničené splinem zapsané jinými aplikacemi (typ hrany DXF 4) se zatím nečtou.
+Smyčky ohraničené splinem (typ hrany DXF 4) se čtou také.
 
 Šrafy se do DXF **exportují** jako objekty `HATCH`. Smyčky hranice se zapíšou s názvem vzoru (skupinový kód 2), příznakem plné výplně (70) a vlastním úhlem a měřítkem této šrafy (52/41) — a na rozdíl od importu se inline zapíšou i vyřešené definice čar vzoru (78, s 53/43/44/45/46/79/49). Asymetrie je záměrná: KulmanLab dokáže vyřešit název proti vlastní knihovně, ale aplikace, která soubor přijme, ten vzor mít nemusí, takže čáry putují s ním.
 

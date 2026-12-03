@@ -19,7 +19,7 @@ Lệnh `CănChỉnh` định vị lại các thực thể đã chọn bằng m�
 3. **Nhấp điểm nguồn thứ nhất (S1)**, rồi **nhấp điểm đích thứ nhất (D1)**.
 4. **Nhấp điểm nguồn thứ hai (S2)**, hoặc nhấn **Enter** hoặc **Space** để áp dụng ngay một căn chỉnh chỉ dịch chuyển.
 5. **Nhấp điểm đích thứ hai (D2)**.
-6. Trả lời câu hỏi thu phóng: nhấn **Y** để thu phóng, hoặc **N** / **Enter** để giữ nguyên kích thước gốc.
+6. Trả lời câu hỏi thu phóng: nhấn **C** để thu phóng, hoặc **K** / **Enter** để giữ nguyên kích thước gốc.
 
 **Kích hoạt, rồi chọn** — bắt đầu lệnh khi không có gì được chọn:
 
@@ -28,7 +28,7 @@ Lệnh `CănChỉnh` định vị lại các thực thể đã chọn bằng m�
 3. Nhấn **Enter** hoặc **Space** để xác nhận lựa chọn.
 4. Tiếp tục với S1 → D1 → S2 → D2 → câu hỏi thu phóng như trên.
 
-> Terminal chỉ cần đủ số chữ cái để không gây nhầm lẫn — gõ `al` rồi nhấn **Enter** sẽ kích hoạt Align trực tiếp, vì không có lệnh nào khác bắt đầu bằng hai chữ cái đó.
+> Terminal chỉ cần đủ chữ để nhận ra lệnh — `al` là tên tắt của lệnh này, nên gõ `al` rồi nhấn **Enter** sẽ kích hoạt `CănChỉnh` trực tiếp.
 
 ## Cấu Trúc Một Phép Căn Chỉnh
 
@@ -55,11 +55,11 @@ Sau khi đặt D1, nhấn **Enter** hoặc **Space** thay vì nhấp điểm ngu
 Khi cả S2 và D2 đã được đặt:
 
 - **Góc xoay** — chênh lệch giữa hướng đích (`D1 → D2`) và hướng nguồn (`S1 → S2`).
-- **Câu hỏi thu phóng** — `scale objects to alignment points? [Yes/No] <N>` xuất hiện, với **No** là mặc định:
-  - Nhấn **Y** để đồng thời thu phóng đồng nhất vùng chọn quanh D1 sao cho khoảng cách `S1–S2` trở thành khoảng cách `D1–D2`.
-  - Nhấn **N** hoặc **Enter** để giữ nguyên kích thước gốc — chỉ áp dụng dịch chuyển và xoay.
+- **Câu hỏi thu phóng** — `Co giãn đối tượng theo các điểm căn chỉnh? [Có/Không] <K>` xuất hiện, với **Không** là mặc định:
+  - Nhấn **C** để đồng thời thu phóng đồng nhất vùng chọn quanh D1 sao cho khoảng cách `S1–S2` trở thành khoảng cách `D1–D2`.
+  - Nhấn **K** hoặc **Enter** để giữ nguyên kích thước gốc — chỉ áp dụng dịch chuyển và xoay.
 
-Nhấn bất kỳ phím nào tại câu hỏi thu phóng sẽ áp dụng phép căn chỉnh ngay lập tức — không có bước xác nhận riêng sau khi chọn Yes hoặc No.
+Nhấn bất kỳ phím nào tại câu hỏi thu phóng sẽ áp dụng phép căn chỉnh ngay lập tức — không có bước xác nhận riêng sau khi chọn Có hoặc Không.
 
 ## Tham Khảo Phím Tắt
 
@@ -67,9 +67,9 @@ Nhấn bất kỳ phím nào tại câu hỏi thu phóng sẽ áp dụng phép c
 |------|-----------|
 | `Enter` / `Space` | Xác nhận lựa chọn và chuyển sang giai đoạn S1 |
 | `Enter` / `Space` (ở bước S2) | Bỏ qua xoay — áp dụng căn chỉnh chỉ dịch chuyển bằng S1 và D1 |
-| `Y` | Áp dụng căn chỉnh kèm thu phóng |
-| `N` / `Enter` (tại câu hỏi thu phóng) | Áp dụng căn chỉnh không thu phóng |
-| `Escape` | Khi đang đặt điểm: bỏ các điểm đã đặt và quay lại giai đoạn chọn; khi không có gì được chọn: hủy lệnh |
+| `C` | Áp dụng căn chỉnh kèm thu phóng |
+| `K` / `Enter` (tại câu hỏi thu phóng) | Áp dụng căn chỉnh không thu phóng |
+| `Escape` | Hủy lệnh |
 
 ## Lựa Chọn Trong Khi Thực Hiện Lệnh
 
@@ -97,4 +97,4 @@ Các thực thể đã căn chỉnh vẫn được chọn tại vị trí mới,
 
 ## Thực Thể Được Hỗ Trợ
 
-Align hoạt động trên mọi loại thực thể mà Move, Rotate và Scale hỗ trợ — các thao tác `translate`, `Xoay` và `ThuPhóng` giống hệt mà các lệnh đó sử dụng được áp dụng tuần tự, vì vậy không loại nào bị loại trừ.
+Align hoạt động trên mọi loại thực thể mà Move, Rotate và Scale hỗ trợ — các thao tác `translate`, `rotate` và `scale` giống hệt mà các lệnh đó sử dụng được áp dụng tuần tự, vì vậy không loại nào bị loại trừ.

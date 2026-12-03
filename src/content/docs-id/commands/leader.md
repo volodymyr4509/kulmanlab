@@ -8,7 +8,7 @@ order: 1
 
 # Leader
 
-Perintah `Penunjuk` menggambar anotasi multileader dalam empat langkah: kepala panah yang menyentuh fitur, garis leader yang membelok pada dogleg, jangkar teks, dan label yang diketik. Dari semua perintah anotasi, Leader adalah satu-satunya yang menyertakan fase input teks interaktif dengan pratinjau kursor berkedip.
+Perintah `Penunjuk` menggambar anotasi multileader dalam empat langkah: kepala panah yang menyentuh fitur, garis leader yang membelok pada dogleg, jangkar teks, dan label yang diketik. Label diketik di editor teks.
 
 ## Anatomi multileader
 
@@ -29,9 +29,9 @@ Perintah `Penunjuk` menggambar anotasi multileader dalam empat langkah: kepala p
 
 1. Ketik `Penunjuk` di terminal atau klik tombol toolbar **Leader**.
 2. **Klik ujung kepala panah**, atau ketik `X,Y` dan tekan **Enter** untuk koordinat tepat.
-3. **Klik dogleg** — tikungan di leader. Sudut terkunci ke kelipatan 45°; ketik panjang dan tekan **Enter** untuk penempatan tepat. Atau ketik `X,Y` untuk memasukkan koordinat absolut.
+3. **Klik dogleg** — tikungan di leader. Penguncian sudut berlaku (langkah yang diatur dengan **ANGL**, 45° secara bawaan); ketik panjang dan tekan **Enter** untuk penempatan tepat. Atau ketik `X,Y` untuk memasukkan koordinat absolut.
 4. **Klik posisi teks** — tempat label dijangkarkan. Opsi yang sama berlaku: klik, kunci sudut + panjang, atau `X,Y`.
-5. **Ketik teks label** — pratinjau kanvas diperbarui secara langsung dengan kursor berkedip. Tekan **Enter** untuk menempatkan.
+5. **Ketik label** di editor teks, yang terbuka di posisi teks. Tekan **Escape** untuk mengonfirmasi dan menutup editor.
 
 ## Entri koordinat (semua fase pengambilan titik)
 
@@ -44,7 +44,7 @@ Pada langkah pengambilan titik mana pun (ujung, dogleg, posisi teks), Anda dapat
 
 ## Penguncian sudut (langkah 3 dan 4)
 
-Setelah setiap titik yang ditempatkan, perintah snap ke sumbu 45° ketika kursor cukup jauh. Saat terkunci:
+Setelah setiap titik yang ditempatkan, perintah snap ke langkah pelacakan sudut (45° secara bawaan) ketika kursor cukup jauh. Saat terkunci:
 - Pratinjau snap ke sumbu.
 - Ketik panjang dan tekan **Enter** untuk menempatkan titik berikutnya pada jarak tepat tersebut.
 
@@ -52,15 +52,7 @@ Penguncian sudut dan entri koordinat bersifat saling eksklusif — setelah Anda 
 
 ## Pengeditan label teks
 
-Saat mengetik label di langkah 5, Anda dapat menavigasi dan mengedit teks sebelum menempatkan:
-
-| Tombol | Aksi |
-|-----|--------|
-| Karakter yang dapat dicetak mana saja | Sisipkan pada posisi kursor |
-| `←` / `→` | Gerakkan kursor ke kiri atau kanan |
-| `Backspace` | Hapus karakter di sebelah kiri kursor |
-| `Delete` | Hapus karakter di sebelah kanan kursor |
-| `Enter` | Tempatkan leader |
+Label diketik di [editor teks](../../interface/text-editor/) yang sama dengan yang dipakai [Text](../text/), dalam mode **kaya**: **Enter** menyisipkan jeda baris dan **Escape** mengonfirmasi label serta menutup editor.
 
 ## Arah teks otomatis
 
@@ -85,31 +77,24 @@ Tidak perlu penyesuaian manual — gerakkan kursor ke sisi di mana Anda ingin la
 | `Backspace` | Hapus karakter terakhir yang diketik |
 | `Enter` | Konfirmasi koordinat atau jarak yang diketik |
 
-**Fase input teks**
+Saat editor teks terbuka, tombolnya sendiri yang berlaku — lihat [Text Editor](../../interface/text-editor/).
 
 | Tombol | Aksi |
 |-----|--------|
-| Karakter yang dapat dicetak | Sisipkan pada kursor |
-| `←` / `→` | Gerakkan kursor |
-| `Backspace` | Hapus ke kiri |
-| `Delete` | Hapus ke kanan |
-| `Enter` | Tempatkan leader |
-
-| Tombol | Aksi |
-|-----|--------|
-| `Escape` | Batal dan reset ke langkah 2 |
+| `Escape` | Batalkan perintah (fase titik), atau konfirmasi label (editor teks) |
 
 ## Mengedit leader yang ada
 
 **Klik dua kali** multileader yang ditempatkan untuk membuka kembali editor teks dalam mode **kaya**. Dalam mode kaya Anda dapat menerapkan tebal, miring, dan penggantian font atau tinggi per karakter, serta menyisipkan jeda baris dengan `Enter`. Tekan **Escape** untuk mengonfirmasi dan menutup.
 
-Lihat [Text Editor — mode kaya](../../interface/text-editor/#rich-mode) untuk referensi lengkap.
+Lihat [Text Editor — mode kaya](../../interface/text-editor/#mode-kaya) untuk referensi lengkap.
 
 ## Menambah dan menghapus lengan
 
 - Untuk menambahkan lengan kepala panah tambahan ke leader yang ada: [LeaderAdd](../leader-add/)
 - Untuk menghapus lengan dari leader yang memiliki dua atau lebih: [LeaderRemove](../leader-remove/)
+- Untuk memilih bawaan mata panah, landasan, lekatan, dan teks bagi leader baru: [LeaderStyle](../leader-style/)
 
 ## Kompatibilitas DXF
 
-KulmanLab membaca dan menulis entitas `MLEADER` beserta rekaman `MLEADERSTYLE` bernama. Mata panah, lengan, geometri landasan, teks, lekatan, rotasi, bingkai, dan gaya terkait dipertahankan jika didukung DXF. Kelola nilai bawaan penunjuk baru melalui [LeaderStyle](../leader-style/).
+KulmanLab membaca dan menulis entitas `MLEADER` beserta rekaman `MLEADERSTYLE` bernama. Mata panah, lengan, geometri landasan, teks, lekatan, rotasi, bingkai, dan gaya terkait dipertahankan jika didukung DXF.

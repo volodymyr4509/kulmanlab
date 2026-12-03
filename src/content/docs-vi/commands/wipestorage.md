@@ -1,6 +1,6 @@
 ---
 title: Lệnh Wipe Storage — Xóa Tất Cả Dữ Liệu Trình Duyệt
-description: Lệnh wipestorage xóa vĩnh viễn tất cả tệp, lớp, kiểu đường và lịch sử hoàn tác được lưu trong trình duyệt. Yêu cầu gõ YES để xác nhận. Dùng khi đặt lại cơ sở dữ liệu cục bộ bị hỏng hoặc quá đầy.
+description: Lệnh wipestorage xóa vĩnh viễn tất cả tệp, lớp, kiểu đường và lịch sử hoàn tác được lưu trong trình duyệt. Yêu cầu gõ XOA để xác nhận. Dùng khi đặt lại cơ sở dữ liệu cục bộ bị hỏng hoặc quá đầy.
 group: file
 order: 7
 ---
@@ -22,10 +22,10 @@ Hành động này không thể hoàn tác. Tất cả tệp được lưu trong
 ## Cách chạy
 
 1. Gõ `XóaBộNhớ` trong terminal và nhấn **Enter**.
-2. Terminal nhắc: *Wipe all browser local storage? Type YES to confirm*
-3. Gõ `YES` (bất kỳ chữ hoa nào) và nhấn **Enter**.
+2. Terminal nhắc: *Xóa toàn bộ bộ nhớ cục bộ của trình duyệt? Gõ XOA để xác nhận:*
+3. Gõ `XOA` (chữ hoa hay thường đều được) và nhấn **Enter**.
 
-Ứng dụng xóa cơ sở dữ liệu và tải lại trang. Nếu bạn gõ bất cứ thứ gì khác ngoài `YES` và nhấn **Enter**, hoặc nhấn **Escape**, lệnh bị hủy và không có gì bị xóa.
+Ứng dụng xóa cơ sở dữ liệu và tải lại trang. Nếu bạn gõ bất cứ thứ gì khác ngoài `XOA` và nhấn **Enter**, hoặc nhấn **Escape**, lệnh bị hủy và không có gì bị xóa.
 
 ## Những gì bị xóa
 

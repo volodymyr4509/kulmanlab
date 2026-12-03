@@ -1,6 +1,6 @@
 ---
 title: Mirror-kommando — Spejlvend Entiteter over en Topunktsakse
-description: Mirror-kommandoen spejlvender markerede entiteter over en spejllinje defineret af to klik. Originalerne bevares altid — Mirror opretter nye spejlvendte kopier. Spejlaksen kan være i en hvilken som helst vinkel og fæstner til 45°-intervaller.
+description: Mirror-kommandoen spejlvender markerede entiteter over en spejllinje defineret af to klik. Som standard bevares originalerne, og spejlvendte kopier tilføjes. Aksen kan være i en hvilken som helst vinkel og låser til vinkelsporingstrinnet.
 keywords: [CAD mirror-kommando, spejlvend entiteter CAD, spejlsymmetri CAD, vend objekter CAD, spejlakse CAD, kulmanlab]
 group: edit
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Mirror
 
-Kommandoen `Spejl` opretter spejlvendte kopier af markerede entiteter reflekteret over en topunktsakse. Originalerne **bevares altid** — i modsætning til [Move](../move/) eller [Rotate](../rotate/) ændrer Mirror aldrig eksisterende entiteter; den tilføjer kun nye.
+Kommandoen `Spejl` spejlvender markerede entiteter over en topunktsakse. Som standard bevarer den originalerne og tilføjer spejlvendte kopier; med **Kopi** slået fra vender den de markerede objekter på stedet.
 
 ## To måder at starte på
 
@@ -35,11 +35,15 @@ Kommandoen `Spejl` opretter spejlvendte kopier af markerede entiteter reflektere
 
 En levende forhåndsvisning af de spejlvendte kopier følger markøren, mens du positionerer det andet aksepunkt.
 
+## Kopi-valget
+
+Begge akseprompter viser `[Kopi=til]`. Skriv `K` for at skifte: med `fra` erstattes originalerne af deres spejlbilleder i stedet for at blive bevaret. Mirror starter hver gang med Kopi slået til. Bogstavet følger grænsefladens sprog.
+
 ## Spejlaksen
 
 Aksen er en uendelig linje gennem de to klikkede punkter. Den kan være i en hvilken som helst vinkel:
 
-- Flyt markøren tæt på en **45°-fæsteakse** (0°, 45°, 90°, 135° …), og aksen låses til den vinkel — nyttigt til rene horisontale, vertikale eller diagonale spejlinger.
+- Flyt markøren tæt på en **vinkelsporingsretning** (45°-trin som standard), og aksen låses til den vinkel — nyttigt til rene horisontale, vertikale eller diagonale spejlinger.
 - Klik væk fra fæstezonen for en fri vinkelakse.
 
 ## Koordinatindtastning
@@ -60,6 +64,7 @@ Ved hvert aksepunkt-trin kan du indtaste en eksakt position i stedet for at klik
 | `,` | Lås X og gå til Y-indtastning |
 | `Backspace` | Slet sidst skrevne tegn |
 | `Enter` | Bekræft indtastet koordinat |
+| `K` | Slå Kopi til eller fra (akseprompter) |
 | `Escape` | Annullér og nulstil |
 
 ## Markering under kommandoen
@@ -89,6 +94,6 @@ Alle entitetstyper understøttes. Geometri reflekteres matematisk over aksen:
 
 | | Mirror | Copy |
 |---|--------|------|
-| Originaler | Altid bevaret | Altid bevaret |
+| Originaler | Bevaret, medmindre Kopi er slået fra | Altid bevaret |
 | Ny entitetsposition | Reflekteret over en akse | Forskudt med en forskydningsvektor |
 | Bedst til | Symmetriske designs, bilaterale elementer | Gentagelse af geometri i en hvilken som helst retning |

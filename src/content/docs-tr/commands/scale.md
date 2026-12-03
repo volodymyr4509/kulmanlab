@@ -1,6 +1,6 @@
 ---
 title: Scale Komutu — Nesneleri Temel Noktaya Göre Eşit Ölçekle
-description: Scale komutu, seçili nesneleri temel noktaya göre eşit şekilde büyütür veya küçültür. 1'den büyük faktör büyütür, küçük faktör küçültür. Negatif faktör (-1) ayna görüntüsü gibi davranır.
+description: Scale komutu seçili nesneleri sabit bir temel nokta etrafında yazılan çarpanla eşit ölçekler. Çarpanı yazın veya imleci hareket ettirerek canlı önizlemeyle belirleyin. 1'den büyük çarpan büyütür, küçük olan küçültür. Her nesne türü desteklenir.
 keywords: [CAD scale komutu, nesneleri ölçekle CAD, ölçek faktörü, eşit ölçekleme CAD, büyüt küçült, kulmanlab]
 group: edit
 order: 5
@@ -17,7 +17,7 @@ order: 5
 1. Tuvalde bir veya daha fazla nesne seçin.
 2. Terminale `Ölçekle` yazın veya araç çubuğundaki **Scale** düğmesine basın.
 3. **Temel noktayı tıklayın** veya kesin koordinat için `X,Y` yazıp **Enter** tuşuna basın.
-4. **Faktörü girin ve Enter tuşuna basın** veya faktörü tabandan uzaklıkla belirlemek için **tıklayın**.
+4. Faktörü belirlemek için **imleci hareket ettirip tıklayın** ya da **yazıp** **Enter** tuşuna basın.
 
 **Etkinleştir, sonra seç** — seçim olmadan komutu başlatın:
 
@@ -35,24 +35,38 @@ Temel noktayı ayarladıktan sonra canlı önizleme hayaleti imleç faktörünü
 
 ## Ölçek Faktörü Girişi
 
-Temel noktayı ayarladıktan sonra istediğiniz zaman sayısal faktör girin.
+Temel nokta yerleştirildikten sonra terminal `Ölçek çarpanını girin veya [Kopya=kapalı]:` gösterir ve klavye girişini bekler:
 
-| Giriş | Sonuç |
+| Tuş | İşlem |
+|-----|-------|
+| `0`–`9`, `.` | Faktöre rakam ekler |
+| `Backspace` | Son yazılan karakteri siler |
+| `K` | Kopya seçeneğini açar veya kapatır |
+| `Enter` / `Boşluk` | Yazılan faktörle ölçeklemeyi uygular |
+
+Faktör pozitif bir sayı olmalıdır; eksi işareti yok sayılır. Yaygın değerler:
+
+| Faktör | Etki |
 |-------|-------|
-| `2` | İki katına büyütür |
-| `0.5` | Yarıya küçültür |
+| `2` | Tüm boyutları iki katına çıkarır |
+| `0.5` | Tüm boyutları yarıya indirir |
 | `1.5` | %50 büyütür |
-| `-1` | Temel noktaya göre aynalar (ölçek = 1, yön tersine çevrilir) |
 
-**Tıklamayla faktör** — girilen değer yoksa, tıklama temel noktadan tıklamaya olan mesafeye göre normalleştirilmiş faktörü ayarlar.
+İmleci hareket ettirirken veya yazarken seçim yeni boyutuyla önizlenir. Sürüklerken, imleç temel noktadan seçimin uzun kenarının yarısı kadar uzaktayken faktör 1, bu mesafenin iki katında 2'dir ve istem bunu gösterir.
+
+## Kopya seçeneği
+
+Faktör isteminde `[Kopya=kapalı]` seçeneğini `[Kopya=açık]` yapmak için `K` yazın: ölçeklenen nesneler kopya olarak eklenir, orijinaller olduğu gibi kalır. Her Scale, Kopya kapalı olarak başlar.
 
 ## Klavye Referansı
 
 | Tuş | İşlem |
 |-----|-------|
 | `Enter` / `Boşluk` | Seçimi onaylar |
-| `0`–`9`, `.`, `-` | Temel nokta aşamasında X koordinatı veya faktör değerini başlatır |
+| `0`–`9`, `.`, `-` | X koordinatı girişini başlatır (temel nokta aşaması) |
+| `0`–`9`, `.` | Ölçek faktörünü yazar (faktör aşaması) |
 | `,` | X'i kilitler ve Y girişine geçer (temel nokta aşaması) |
+| `K` | Kopya seçeneğini açar veya kapatır (faktör aşaması) |
 | `Backspace` | Son girilen karakteri siler |
 | `Enter` | Koordinatı onaylar veya ölçeği uygular |
 | `Escape` | İptal eder ve sıfırlar |
@@ -72,7 +86,7 @@ Temel noktayı ayarladıktan sonra istediğiniz zaman sayısal faktör girin.
 |-------|-----------|
 | Çizgi | Her iki uç nokta tabana göre ölçeklenir |
 | Daire | Merkez ölçeklenir; yarıçap faktörle çarpılır |
-| Yay | Merkez ölçeklenir; yarıçap faktörle çarpılır |
+| Yay | Merkez ölçeklenir; yarıçap faktörle çarpılır; açılar değişmez |
 | Elips | Merkez ölçeklenir; her iki yarıçap faktörle çarpılır |
 | Çoklu çizgi / Dikdörtgen | Her köşe tabana göre ölçeklenir |
 | Metin | Ekleme noktası ölçeklenir; metin yüksekliği faktörle çarpılır |

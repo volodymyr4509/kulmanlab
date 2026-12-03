@@ -1,6 +1,6 @@
 ---
 title: Perintah Mirror — Memantulkan Entitas Melintasi Sumbu Dua Titik
-description: Perintah Mirror memantulkan entitas yang dipilih melintasi garis cermin yang ditentukan oleh dua klik. Aslinya selalu dipertahankan — Mirror membuat salinan yang dicerminkan yang baru. Sumbu cermin dapat berada pada sudut mana saja dan snap ke kelipatan 45°.
+description: Perintah Mirror memantulkan entitas yang dipilih melintasi garis cermin yang ditentukan oleh dua klik. Secara bawaan aslinya dipertahankan dan salinan cerminan ditambahkan. Sumbu dapat berada pada sudut mana saja dan terkunci ke langkah pelacakan sudut.
 keywords: [perintah cermin CAD, memantulkan entitas CAD, simetri cermin CAD, membalik objek CAD, sumbu cermin CAD, kulmanlab]
 group: edit
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Mirror
 
-Perintah `Cermin` membuat salinan yang dicerminkan dari entitas yang dipilih, dipantulkan melintasi sumbu dua titik. Aslinya **selalu dipertahankan** — tidak seperti [Move](../move/) atau [Rotate](../rotate/), Mirror tidak pernah memodifikasi entitas yang sudah ada; hanya menambahkan yang baru.
+Perintah `Cermin` memantulkan entitas yang dipilih melintasi sumbu dua titik. Secara bawaan aslinya dipertahankan dan salinan cerminan ditambahkan; dengan **Salin** dimatikan, objek terpilih dibalik di tempat.
 
 ## Dua cara memulai
 
@@ -35,11 +35,15 @@ Perintah `Cermin` membuat salinan yang dicerminkan dari entitas yang dipilih, di
 
 Pratinjau langsung dari salinan yang dicerminkan mengikuti kursor saat Anda memposisikan titik sumbu kedua.
 
+## Opsi Salin
+
+Kedua prompt sumbu menampilkan `[Salin=aktif]`. Ketik `S` untuk mengalihkannya: saat `nonaktif`, aslinya diganti oleh bayangan cerminnya alih-alih dipertahankan. Mirror selalu dimulai dengan Salin aktif. Huruf ini mengikuti bahasa antarmuka.
+
 ## Sumbu cermin
 
 Sumbu adalah garis tak terbatas melalui dua titik yang diklik. Sumbu dapat berada pada sudut mana saja:
 
-- Gerakkan kursor dekat **sumbu snap 45°** (0°, 45°, 90°, 135°, …) dan sumbu terkunci ke sudut tersebut — berguna untuk refleksi horizontal, vertikal, atau diagonal yang bersih.
+- Gerakkan kursor dekat **arah pelacakan sudut** (kelipatan 45° secara bawaan) dan sumbu terkunci ke sudut tersebut — berguna untuk refleksi horizontal, vertikal, atau diagonal yang bersih.
 - Klik menjauh dari zona snap untuk sumbu sudut bebas.
 
 ## Entri koordinat
@@ -60,6 +64,7 @@ Pada langkah titik sumbu mana pun, ketik posisi tepat alih-alih mengklik:
 | `,` | Kunci X dan pindah ke entri Y |
 | `Backspace` | Hapus karakter terakhir yang diketik |
 | `Enter` | Konfirmasi koordinat yang diketik |
+| `S` | Aktifkan atau nonaktifkan Salin (prompt sumbu) |
 | `Escape` | Batal dan reset |
 
 ## Seleksi selama perintah
@@ -89,6 +94,6 @@ Setiap tipe entitas didukung. Geometri dipantulkan melintasi sumbu secara matema
 
 | | Mirror | Copy |
 |---|--------|------|
-| Aslinya | Selalu dipertahankan | Selalu dipertahankan |
+| Aslinya | Dipertahankan, kecuali Salin nonaktif | Selalu dipertahankan |
 | Posisi entitas baru | Dipantulkan melintasi sumbu | Diimbangi dengan vektor perpindahan |
 | Terbaik untuk | Desain simetris, fitur bilateral | Mengulang geometri ke arah mana saja |

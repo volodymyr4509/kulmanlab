@@ -31,7 +31,7 @@ Perintah `LapisanSamakan` menetapkan ulang layer entitas yang dipilih agar sesua
 | Tombol | Aksi |
 |-----|--------|
 | `Enter` / `Space` | Konfirmasi seleksi target dan beralih ke fase pengambilan sumber |
-| `Escape` | Reset — kembali ke seleksi target atau batal sepenuhnya |
+| `Escape` | Batalkan perintah |
 
 ## Detail perilaku
 

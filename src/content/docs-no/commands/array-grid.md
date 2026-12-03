@@ -57,7 +57,7 @@ Med 1 rad og 1 kolonne opprettes ingen kopier — kommandoen avsluttes uten å e
 | `0`–`9`, `.`, `-` | Skriv sifre for rad-/kolonneavstand (`-` kun som første tegn) |
 | `Backspace` | Slett sist skrevne tegn i gjeldende ledetekst |
 | `Enter` | Bekreft gjeldende ledetekst og gå videre til neste |
-| `Escape` | Fjern de inntastede verdiene for rader/kolonner/avstand og gå tilbake til markeringsfasen |
+| `Escape` | Avbryt kommandoen |
 
 ## Markering under kommandoen
 

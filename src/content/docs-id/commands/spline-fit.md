@@ -72,9 +72,10 @@ Tidak ada grip "pindahkan seluruh spline". Untuk menerjemahkan seluruh spline, g
 | [Mirror](../mirror/) | Memantulkan semua titik fit melintasi sumbu cermin |
 | [Scale](../scale/) | Menskalakan semua titik fit secara seragam dari titik dasar |
 | [Trim](../trim/) | Memotong spline pada perpotongannya — setiap potongan adalah kurva yang sama pada bagian yang lebih kecil |
+| [Offset](../offset/) | Membuat spline pada jarak tertentu dari spline ini |
 | [Delete](../delete/) | Menghapus spline |
 
-Spline mendukung **Trim**, tetapi tidak mendukung **Offset** atau **Extend**.
+Spline mendukung **Trim** dan **Offset**, tetapi tidak mendukung **Extend**.
 
 ## Properti
 

@@ -1,6 +1,6 @@
 ---
 title: "Mirror-kommandot — Spegla entiteter över en tvåpunktsaxel"
-description: "Mirror-kommandot speglar valda entiteter över en spegellinje definierad av två klick. Originalen behålls alltid — Mirror skapar nya speglade kopior. Spegelaxeln kan ha vilken vinkel som helst och fångas till 45°-steg."
+description: "Mirror-kommandot speglar valda entiteter över en spegellinje definierad av två klick. Som standard behålls originalen och speglade kopior läggs till. Axeln kan ha vilken vinkel som helst och låses till vinkelspårningssteget."
 keywords: [CAD mirror-kommando, spegla entiteter CAD, spegelsymmetri CAD, vänd objekt CAD, spegelaxel CAD, kulmanlab]
 group: edit
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Mirror
 
-`Spegla`-kommandot skapar speglade kopior av valda entiteter, reflekterade över en tvåpunktsaxel. Originalen **behålls alltid** — till skillnad från [Move](../move/) eller [Rotate](../rotate/) ändrar Mirror aldrig befintliga entiteter; den lägger bara till nya.
+`Spegla`-kommandot speglar valda entiteter över en tvåpunktsaxel. Som standard behåller det originalen och lägger till speglade kopior; med **Kopia** avstängt vänder det de valda objekten på plats.
 
 ## Två sätt att starta
 
@@ -35,11 +35,15 @@ order: 4
 
 En levande förhandsvisning av de speglade kopiorna följer markören medan du placerar den andra axelpunkten.
 
+## Alternativet Kopia
+
+Båda axeluppmaningarna visar `[Kopia=på]`. Skriv `K` för att växla: med `av` ersätts originalen av sina spegelbilder i stället för att behållas. Mirror startar med Kopia påslaget varje gång. Bokstaven följer gränssnittets språk.
+
 ## Spegelaxel
 
 Axeln är en oändlig linje genom de två klickade punkterna. Den kan ha vilken vinkel som helst:
 
-- Flytta markören nära en **45°-fångningsaxel** (0°, 45°, 90°, 135°, …) så låses axeln till den vinkeln — användbart för rena horisontella, vertikala eller diagonala speglingar.
+- Flytta markören nära en **vinkelspårningsriktning** (steg om 45° som standard) så låses axeln till den vinkeln — användbart för rena horisontella, vertikala eller diagonala speglingar.
 - Klicka utanför fångningszonen för en axel med fri vinkel.
 
 ## Koordinatinmatning
@@ -60,6 +64,7 @@ I vart och ett av axelpunktsstegen kan du skriva en exakt position istället fö
 | `,` | Låser X och går vidare till Y-inmatning |
 | `Backspace` | Tar bort senast skrivna tecken |
 | `Enter` | Bekräftar inskriven koordinat |
+| `K` | Slår Kopia på eller av (axeluppmaningarna) |
 | `Escape` | Avbryter och återställer |
 
 ## Val under kommandot
@@ -89,6 +94,6 @@ Alla entitetstyper stöds. Geometrin reflekteras matematiskt över axeln:
 
 | | Mirror | Copy |
 |---|--------|------|
-| Original | Behålls alltid | Behålls alltid |
+| Original | Behålls, om inte Kopia är av | Behålls alltid |
 | Ny entitets position | Speglad över en axel | Förskjuten med en förflyttningsvektor |
 | Bäst för | Symmetriska konstruktioner, bilaterala detaljer | Upprepa geometri i valfri riktning |

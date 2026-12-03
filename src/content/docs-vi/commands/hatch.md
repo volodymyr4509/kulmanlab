@@ -103,7 +103,7 @@ Bản xem trước khi kéo hiển thị đường viền dưới dạng đườ
 
 Hatch được **nhập** từ các thực thể `HATCH`: KulmanLab đọc hình học đường viền cùng với tên, tỷ lệ và góc của mẫu (mã nhóm DXF 70/41/52) — nó **không** đọc các định nghĩa đường riêng của mẫu được viết inline trong tệp. Thay vào đó, tên mẫu được tra cứu trong thư viện mẫu riêng của KulmanLab (các mặc định tích hợp cộng với bất cứ thứ gì bạn đã tải lên trong [Hatch Manager](../hatch-manager/)). Một tên không có trong thư viện của bạn sẽ quay về ANSI31 để bản vẽ vẫn được đọc là đã hatch, và một ghi chú được ghi log một lần.
 
-Các vòng bị giới hạn bởi spline được viết bởi các ứng dụng khác (loại cạnh viền DXF 4) chưa được đọc.
+Các vòng bị giới hạn bởi spline (loại cạnh viền DXF 4) cũng được đọc.
 
 Mặt cắt gạch được **xuất** sang DXF dưới dạng đối tượng `HATCH`. Các vòng biên đi ra kèm tên mẫu (mã nhóm 2), cờ tô đặc (70) cùng góc và tỷ lệ của chính mặt cắt đó (52/41) — và khác với đường nhập, các định nghĩa đường của mẫu đã được phân giải cũng được ghi vào trong tệp (78, cùng 53/43/44/45/46/79/49). Sự bất đối xứng này là có chủ ý: KulmanLab có thể tra tên trong thư viện của mình, nhưng ứng dụng nhận tệp có thể không có mẫu đó, nên các đường đi kèm theo.
 

@@ -24,7 +24,7 @@ order: 18
 - Kapalı bir nesnede — daire, kapalı polyline, tam elips veya kapalı spline — nereye tıklarsanız tıklayın ölçüm nesnenin kendi başlangıcından başlar: daire 0 açısından saat yönünün tersine, kapalı polyline ilk köşesinden. Noktalar başlangıca varmadan durur.
 - 0 veya daha küçük, nesneden uzun ya da 32767'den fazla nokta verecek bir uzunluk reddedilir: terminal nedenini söyler ve yeniden yazabilmeniz için siler.
 
-Backspace son karakteri siler. Escape baştan başlar, böylece başka bir nesne seçebilirsiniz. Nesne seçilmeden önce Enter veya Space komutu bitirir.
+Backspace son karakteri siler. Escape komutu iptal eder. Nesne seçilmeden önce Enter veya Space komutu bitirir.
 
 ---
 

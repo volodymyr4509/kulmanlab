@@ -58,7 +58,7 @@ Kun **Arc**- og **Circle**-entiteter kan markeres.
 | `Enter` | Bekræfter værdien og lukker editoren |
 | Flerlinje | Understøttes ikke |
 
-Se [Tekstredigering — simpel tilstand](../../interface/text-editor/#simple-mode) for den fulde reference.
+Se [Tekstredigering — simpel tilstand](../../interface/text-editor/#simpel-tilstand) for den fulde reference.
 
 ## DXF — DIMENSION diameter-entitet
 

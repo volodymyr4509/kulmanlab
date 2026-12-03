@@ -24,7 +24,7 @@ Příkaz `RozdělitBody` umístí [body](../point/), které rozdělí objekt na 
 - Na uzavřeném objektu — kružnici, uzavřené polylinii, celé elipse nebo uzavřeném spline — body vedou dokola od jeho začátku, kde je také bod: kružnice začíná v úhlu 0, uzavřená polylinie v prvním vrcholu. 5 úseků dá 5 bodů.
 - Číslo mimo rozsah 2–32767 se odmítne: terminál řekne proč a vymaže ho, abyste mohli psát znovu.
 
-Backspace smaže poslední číslici. Escape začne znovu, takže můžete vybrat jiný objekt. Enter nebo Space před výběrem objektu příkaz ukončí.
+Backspace smaže poslední číslici. Escape příkaz zruší. Enter nebo Space před výběrem objektu příkaz ukončí.
 
 ---
 

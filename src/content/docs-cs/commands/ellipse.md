@@ -31,7 +31,7 @@ Elipsa se umístí po kroku 4 a příkaz se ukončí.
 
 **Střed (krok 2):** klikněte, nebo napište `X,Y` pro přesnou polohu.
 
-**Koncový bod první osy (krok 3):** klikněte, nebo napište `X,Y` pro přesnou souřadnici. Zamknutí úhlu také přichytává k násobkům 45° — při zamknutí napište délku a stiskněte **Enter**, čímž bod umístíte přesně na danou vzdálenost.
+**Koncový bod první osy (krok 3):** klikněte, nebo napište `X,Y` pro přesnou souřadnici. Zamknutí úhlu také přichytává ke kroku sledování úhlu (výchozí 45°) — při zamknutí napište délku a stiskněte **Enter**, čímž bod umístíte přesně na danou vzdálenost.
 
 **Druhá osa (krok 4):** napsaná délka je vždy k dispozici — zámek úhlu není potřeba. Směr je již pevně kolmý k první ose; psaní nastavuje pouze délku.
 

@@ -32,14 +32,14 @@ Napsauta **Match Properties**-painiketta (maalitelakuvake) Viiva-paneelissa, tai
 
 ## Mitkä ominaisuudet kopioidaan
 
-MatchProperties kopioi ominaisuudet, jotka kuuluvat lähteen ja kohteen väliseen jaettuun perusluokkaan. Vähintään **kaikki entiteettityypit** jakavat nämä ominaisuudet:
+Se, mitä kopioidaan, riippuu siitä, mitä yhteistä lähteellä ja kohteella on:
 
-| Ominaisuus | Kuvaus |
-|----------|-------------|
-| **Väri** | Entiteetin väri-indeksi (sisältää "By Layer" / "By Block") |
-| **Taso** | Taso, johon entiteetti kuuluu |
+| Ominaisuus | Kopioidaan näiden välillä |
+|----------|----------------|
+| **Väri**, **Taso** | Mitkä tahansa kaksi entiteettiä |
+| **Viivapaksuus**, **Viivatyyppi**, **Viivatyypin mittakaava** | Mitkä tahansa kaksi näistä: viivat, moniviivat, ympyrät, kaaret, ellipsit, splinit, mitat, viitenuolet — niiden ei tarvitse olla samaa tyyppiä |
 
-Kun lähde ja kohde ovat samaa entiteettityyppiä (esim. molemmat ovat mittoja), myös lisätyyppikohtaiset ominaisuudet kopioidaan — esimerkiksi tekstin korkeus, nuolen koko, apuviiva-asetukset.
+Kun lähde ja kohde ovat samaa lajia (esimerkiksi molemmat mittoja), myös niiden tyyppikohtaiset ominaisuudet kopioidaan — tekstin korkeus, nuolen koko, apuviiva-asetukset ja vastaavat.
 
 Geometriaan (koordinaatit, säde, pituus jne.) ei koskaan vaikuteta.
 

@@ -1,6 +1,6 @@
 ---
 title: Rotate-kommando — Rotér Entiteter omkring et Basispunkt
-description: Rotate-kommandoen roterer markerede entiteter omkring et valgt basispunkt. Vinklen kan indtastes præcist eller sættes ved at klikke — markørretningen fra basispunktet til klikket afgør vinklen. Positive vinkler er mod uret i DXF-koordinater.
+description: Rotate-kommandoen roterer markerede entiteter omkring et valgt basispunkt. Vinklen kan indtastes præcist eller sættes ved at klikke — markørretningen fra basispunktet til klikket afgør vinklen. Et Kopi-valg (tryk K) roterer duplikater i stedet for originalerne. Positive vinkler er mod uret i DXF-koordinater.
 keywords: [CAD rotate-kommando, rotér entiteter CAD, rotér objekter vinkel, rotation mod uret CAD, indtastet vinkel rotation, kulmanlab]
 group: edit
 order: 3
@@ -45,22 +45,22 @@ En levende spøgelsesforhåndsvisning af de roterede entiteter følger markørvi
 |-----|--------|
 | `0`–`9`, `.` | Tilføj ciffer til vinkelværdien |
 | `-` | Negativ vinkel (kun første tegn) |
-| `C` | Skift Copy-tilstand (inden du skriver nogen tal) |
+| `K` | Skift Kopi-tilstand (inden du skriver nogen tal) |
 | `Backspace` | Slet sidst skrevne tegn |
 | `Enter` | Anvend rotationen ved den indtastede vinkel |
 
 ## Roter en kopi
 
-Tryk **C** ved vinkelprompten — inden du skriver nogen tal — for at skifte **Copy**-tilstand, samme inline-indstillingsmønster som [Polyline](../polyline/)s Arc-indstilling bruger. Prompten viser den aktuelle tilstand som `[Copy=true]` / `[Copy=false]`, og at trykke **C** igen skifter den tilbage.
+Tryk **K** ved vinkelprompten — inden du skriver nogen tal — for at skifte **Kopi**-tilstand, samme inline-indstillingsmønster som [Polyline](../polyline/)s Bue-indstilling bruger. Prompten viser den aktuelle tilstand som `[Kopi=til]` / `[Kopi=fra]`, og at trykke **K** igen skifter den tilbage.
 
-Med Copy slået til efterlader anvendelse af rotationen den oprindelige markering uændret på plads og tilføjer i stedet nye, roterede kopier af hver markeret entitet. Med Copy slået fra (standard) roterer markeringen på plads som sædvanligt.
+Med Kopi slået til efterlader anvendelse af rotationen den oprindelige markering uændret på plads og tilføjer i stedet nye, roterede kopier af hver markeret entitet. Med Kopi slået fra (standard) roterer markeringen på plads som sædvanligt.
 
 ## Vinkelretning
 
 Vinkler følger **DXF-konventionen**:
 
 - **Positive** værdier roterer **mod uret** i tegnekoordinater (Y-op).
-- På skærmen, hvor Y-aksen er inverteret (Y-ned), vises positive vinkler **med uret**.
+- Skærmen viser samme retning: en positiv vinkel drejer mod uret.
 
 Almindelige værdier: `90` = kvart omdrejning, `180` = halv omdrejning, `-90` = modsat kvart omdrejning.
 
@@ -71,7 +71,7 @@ Almindelige værdier: `90` = kvart omdrejning, `180` = halv omdrejning, `-90` = 
 | `Enter` / `Space` | Bekræft markering |
 | `0`–`9`, `.`, `-` | Start X-koordinatindtastning (basispunkt-fasen), eller vinkelværdi (vinkelfasen) |
 | `,` | Lås X og gå til Y-indtastning (basispunkt-fasen) |
-| `C` | Skift Copy-tilstand (vinkelfasen, inden du skriver nogen tal) |
+| `K` | Skift Kopi-tilstand (vinkelfasen, inden du skriver nogen tal) |
 | `Backspace` | Slet sidst skrevne tegn |
 | `Enter` | Bekræft koordinat eller anvend rotation |
 | `Escape` | Annullér og nulstil |

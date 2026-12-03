@@ -26,7 +26,7 @@ Lệnh `DiệnTích` đo diện tích khép kín và chu vi của một đa giá
 
 - **Đỉnh** — mỗi điểm bấm (hoặc nhập) trở thành một đỉnh của đa giác; các cạnh đã xác nhận được vẽ bằng nét liền và phần bên trong được tô bằng màu làm nổi bật bán trong suốt.
 - **Cạnh xem trước** — các nét đứt hiển thị cạnh đang chờ từ đỉnh cuối cùng đến con trỏ, và cạnh khép kín từ con trỏ quay về đỉnh đầu tiên.
-- **Cạnh khép kín** — bạn không bao giờ bấm lại điểm đầu tiên; nhấn Enter sẽ tự động khép kín đa giác.
+- **Cạnh khép kín** — bạn không bao giờ bấm lại điểm đầu tiên; nhấn Enter hoặc Space sẽ tự động khép kín đa giác.
 
 ## Đo Diện Tích
 
@@ -39,7 +39,7 @@ Lệnh `DiệnTích` đo diện tích khép kín và chu vi của một đa giá
 
 ## Khóa Góc và Khoảng Cách Chính Xác
 
-Sau khi đặt đỉnh đầu tiên, di chuyển theo hướng một trong các bước theo dõi góc đã cấu hình (10°, 15°, 20°, 30°, 45°, hoặc 90°, có thể đặt qua danh sách thả xuống trên thanh công cụ) sẽ khóa cạnh tiếp theo theo hướng đó:
+Sau khi đặt đỉnh đầu tiên, di chuyển theo hướng một trong các bước theo dõi góc đã cấu hình (bước **ANGL**: 10°, 20°, 30°, 45°, 90° hoặc góc tùy chỉnh; cũng có thể tắt) sẽ khóa cạnh tiếp theo theo hướng đó:
 
 - Bản xem trước cạnh sẽ khớp vào hướng đã khóa, và một chỉ báo theo dõi góc được vẽ tại đỉnh neo.
 - Nhập một độ dài và nhấn **Enter** để đặt đỉnh tiếp theo chính xác ở khoảng cách đó dọc theo hướng đã khóa.
@@ -54,7 +54,7 @@ Sau khi đặt đỉnh đầu tiên, di chuyển theo hướng một trong các 
 
 ## Khép Kín Đa Giác
 
-- Enter chỉ khép kín hình dạng sau khi đã đặt **3 đỉnh trở lên** — với số lượng ít hơn, nó không có tác dụng.
+- Enter hoặc Space chỉ khép kín hình dạng sau khi đã đặt **3 đỉnh trở lên** — với số lượng ít hơn, nó không có tác dụng.
 - Cạnh từ đỉnh cuối cùng quay về đỉnh đầu tiên được tự động thêm vào và được tính vào cả diện tích lẫn chu vi.
 - Các điểm có thể được đặt theo bất kỳ thứ tự nào (theo chiều kim đồng hồ hoặc ngược lại) — kết quả giống nhau.
 
@@ -63,10 +63,10 @@ Sau khi đặt đỉnh đầu tiên, di chuyển theo hướng một trong các 
 | | Area | Distance | Angle |
 |---|------|------|------|
 | Đo gì | Diện tích & chu vi của đa giác khép kín | Chiều dài đường thẳng | Góc nội tại tại đỉnh |
-| Số lần bấm | 3 trở lên, khép kín bằng Enter | 2 | 3 |
+| Số lần bấm | 3 trở lên, khép kín bằng Enter hoặc Space | 2 | 3 |
 | Định dạng kết quả | `12.3456  Perimeter: 45.6789` | `12.3456` (đơn vị) | `45.0000°` |
 | Bản xem trước trên canvas | Đa giác được tô màu với cạnh khép kín nét đứt | Đường từ điểm đầu đến con trỏ | Hai đường từ đỉnh đến con trỏ |
-| Sau kết quả | Ẩn đi khi có bất kỳ đầu vào nào, sau đó lệnh kết thúc | Bấm để nối tiếp phép đo mới | Bấm để nối tiếp phép đo mới |
+| Sau kết quả | Đầu vào bất kỳ kết thúc lệnh | Đầu vào bất kỳ kết thúc lệnh | Đầu vào bất kỳ kết thúc lệnh |
 | Tốt nhất cho | Khu vực khép kín, diện tích phòng hoặc tấm | Chiều dài khoảng hở hoặc đoạn | Góc mở giữa hai đặc điểm |
 
 ## Nhập Tọa Độ
@@ -86,12 +86,12 @@ Thay vì bấm, nhập vị trí chính xác cho bất kỳ đỉnh nào:
 | `,` | Khóa X và chuyển sang nhập Y |
 | `Backspace` | Xóa ký tự cuối cùng đã nhập |
 | `Enter` / `Space` | Xác nhận tọa độ hoặc độ dài đã nhập (chỉ Enter); với 3+ đỉnh và không có đầu vào đang chờ, khép kín đa giác |
-| `Escape` | Khi đang chọn đỉnh: bỏ các điểm đã đặt và bắt đầu lại từ điểm đầu tiên; sau khi kết quả hiển thị: ẩn kết quả và kết thúc lệnh |
+| `Escape` | Kết thúc lệnh; các đỉnh đã đặt bị bỏ |
 
 ## Lưu Ý
 
-- Diện tích được tính bằng công thức shoelace và luôn được báo cáo dưới dạng giá trị dương, bất kể thứ tự bấm.
+- Diện tích được tính bằng [công thức shoelace](https://en.wikipedia.org/wiki/Shoelace_formula) và luôn được báo cáo dưới dạng giá trị dương, bất kể thứ tự bấm.
 - Các đa giác tự cắt (các cạnh giao nhau) vẫn tạo ra kết quả số, nhưng giá trị có thể không khớp với khu vực được khép kín về mặt hình ảnh — hãy giữ thứ tự bấm không giao nhau để có diện tích có ý nghĩa.
 - Kết quả chỉ được hiển thị trong **terminal và dưới dạng làm nổi bật tạm thời trên canvas** — không có gì được thêm vĩnh viễn vào bản vẽ.
-- Không giống như Distance và Angle, Area **không** tự động nối tiếp sang phép đo mới — sau khi ẩn kết quả, hãy chạy lại `DiệnTích` để đo một đa giác khác.
+- Giống Distance và Angle, Area không tự bắt đầu phép đo mới — hãy chạy lại `DiệnTích` để đo một đa giác khác.
 - Độ chính xác luôn là 4 chữ số thập phân cho cả diện tích và chu vi, theo cùng đơn vị với tọa độ bản vẽ (không có chuyển đổi đơn vị).

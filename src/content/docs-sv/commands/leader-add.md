@@ -16,7 +16,7 @@ order: 2
 2. **Klicka på en befintlig multileader** för att markera den.
 3. **Klicka på den nya pilspetsen**, eller skriv `X,Y` och tryck **Enter** för en exakt koordinat. En förhandsvisningslinje visas från markören till leaderns dogleg-punkt.
 
-Armen placeras och kommandot förblir aktivt — du kan omedelbart klicka på en annan leader för att lägga till fler armar. Tryck **Enter**, **Space** eller **Escape** för att avsluta.
+Armen placeras och kommandot stannar på samma hänvisning, så varje ytterligare klick lägger till en arm till på den. Tryck **Enter** eller **Space** för att avsluta när minst en arm har lagts till, eller **Escape** när som helst. Kör kommandot igen för att arbeta med en annan hänvisning.
 
 ```
   Före:                          Efter:

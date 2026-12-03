@@ -16,7 +16,7 @@ Kommandoen `HenvisningLeggTil` legger til en ny pilspissarm på en eksisterende 
 2. **Klikk en eksisterende multileader** for å velge den.
 3. **Klikk den nye pilspissen**, eller skriv `X,Y` og trykk **Enter** for en eksakt koordinat. En forhåndsvisningslinje vises fra markøren til lederens dogleg.
 
-Armen plasseres og kommandoen forblir aktiv — du kan umiddelbart klikke en annen leder for å legge til flere armer. Trykk **Enter**, **Space** eller **Escape** for å avslutte.
+Armen plasseres og kommandoen blir stående på samme leder, så hvert nye klikk legger til enda en arm på den. Trykk **Enter** eller **Space** for å avslutte når minst én arm er lagt til, eller **Escape** når som helst. For å jobbe med en annen leder kjører du kommandoen på nytt.
 
 ```
   Før:                            Etter:

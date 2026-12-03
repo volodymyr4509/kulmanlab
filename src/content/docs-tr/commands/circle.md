@@ -1,6 +1,6 @@
 ---
-title: Circle Komutu — KulmanLab CAD'de Merkez ve Yarıçapla Daire Çiz
-description: Circle komutu, merkez noktasını tıklayarak ardından yarıçapı tıklayarak veya girerek daire yerleştirir. Dört kardinal tutamaç, komutu yeniden başlatmadan yarıçapı sürükleyerek değiştirmeye olanak tanır. DXF CIRCLE nesneleri olarak tam round-trip.
+title: Circle Komutu — Merkez, Çap, 2 ve 3 Noktalı Daireler
+description: Circle komutu merkez ve yarıçap ya da çaptan, bir çapın iki ucundan veya üç noktadan daire çizer. Tutamaçlar sürükleyerek yeniden boyutlandırır ve DXF'te CIRCLE nesnesi olarak round-trip yapar.
 keywords: [CAD circle komutu, CAD daire çiz, daire yarıçap girişi, tutamaçla daire yeniden boyutlandır, DXF CIRCLE nesnesi, daire yarıçap ölçüsü, kulmanlab]
 group: shapes
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Circle
 
-`Daire` komutu, merkez nokta ve yarıçapla tanımlanmış daire çizer. Merkezi tıkladıktan sonra yarıçapı ya tuvalde ikinci bir noktayı tıklayarak ya da kesin bir sayı girerek ayarlayabilirsiniz — her iki seçenek de aynı anda kullanılabilir.
+`Daire` komutu daireyi dört yoldan biriyle çizer; başlangıçtaki yol merkez ve yarıçaptır. Merkezi tıkladıktan sonra yarıçapı ya tuvalde ikinci bir noktayı tıklayarak ya da kesin bir sayı girerek ayarlayabilirsiniz — her iki seçenek de aynı anda kullanılabilir.
 
 ## Daire Çizimi
 
@@ -48,7 +48,18 @@ Merkezi yerleştirdikten sonra giriş hemen yarıçap değerini oluşturur:
 | `Backspace` | Son girilen karakteri siler |
 | `Enter` | Dairey girilen yarıçapla yerleştirir |
 
-Biriktirilen değer terminal isteminde görüntülenir (örneğin `enter radius of circle: 25`). Yarıçap çizgisi işaretçisinin yönünü kontrol ederken önizleme girilen yarıçapı gösterecek şekilde güncellenir.
+Biriktirilen değer terminal isteminde görüntülenir (örneğin `Yarıçap girin veya [Çap (D)=kapalı]: 25`). Yarıçap çizgisi işaretçisinin yönünü kontrol ederken önizleme girilen yarıçapı gösterecek şekilde güncellenir.
+
+## Daire çizmenin diğer yolları
+
+| Yol | Nasıl | Sonra seçin |
+|---|---|---|
+| Merkez, yarıçap | varsayılan | merkez, sonra yarıçap |
+| Merkez, çap | yarıçap isteminde `D` tuşuna basın | merkez, sonra çap |
+| 2 nokta | ilk istemde `2P` yazın | bir çapın iki ucu |
+| 3 nokta | ilk istemde `3P` yazın | daire üzerinde üç nokta |
+
+Yolu **Circle** düğmesindeki oktan veya düğmeyi basılı tutarak da seçebilirsiniz. Komut, sayfa yeniden yüklenene kadar son dairenin çizildiği yolla başlar. Tek bir doğru üzerindeki üç nokta daire oluşturmaz, bu yüzden üçüncüyü yeniden seçebilirsiniz. Seçenek harfleri arayüz diline uyar.
 
 ## Klavye Referansı
 
@@ -56,6 +67,8 @@ Biriktirilen değer terminal isteminde görüntülenir (örneğin `enter radius 
 |-----|-------|
 | `0`–`9`, `.`, `-` | X koordinatı girişini başlatır (merkez aşaması) veya yarıçap rakamı (yarıçap aşaması) |
 | `,` | X'i kilitler ve Y girişine geçer (merkez aşaması) |
+| `2P`, `3P` | 2 nokta veya 3 nokta çizim yoluna geçer (ilk istem) |
+| `D` | Yarıçap yerine çap verir (yarıçap istemi) |
 | `Backspace` | Son girilen karakteri siler |
 | `Enter` | Girilen koordinatı veya yarıçapı onaylar |
 | `Escape` | İptal eder ve sıfırlar |
@@ -118,8 +131,8 @@ Dört kardinal tutamacın tamamı aynı şekilde davranır — yeni yarıçap, m
 | | Circle | Arc |
 |---|--------|-----|
 | Kapsam | Tam 360° | Kısmi — başlangıç ve bitiş açısıyla tanımlanır |
-| Nasıl çizilir | Merkez + yarıçap | Eğri üzerinde üç nokta |
-| Klavye girişi | Yarıçap değeri | Yok — yalnızca tıklama |
+| Nasıl çizilir | Merkez + yarıçap | Eğri üzerinde üç nokta veya [diğer yollar](../arc/) |
+| Klavye girişi | Yarıçap veya çap | Yönteme göre açı, kiriş uzunluğu, yarıçap veya yön |
 | Yeniden boyutlandırma tutamacı | 4 kardinal nokta | Başlangıç ve bitiş noktaları (açı + yarıçap) |
 | Ölçüler | Yarıçap: [Dim Radius](../dim-radius/) · Çap: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
 | En iyi | Tam delikler, cıvata delikleri, dairesel özellikler | Yuvarlamalar, kısmi eğriler, yay yolları |

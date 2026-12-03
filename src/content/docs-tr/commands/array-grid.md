@@ -35,7 +35,7 @@ order: 15
   [A] [A] [A]   <- satır 0: orijinal seçim, kopyalar sağa doğru
 ```
 
-> Terminal siz yazarken eşleşen komutları önerir, bu yüzden birkaç harf yeter — ancak `arr` artık hem Array Grid hem de Array Polar ile eşleşiyor; yazmaya devam edin ya da listeden birini seçin.
+> Terminal siz yazarken eşleşen komutları önerir, bu yüzden birkaç harf yeter — yazmaya devam edin ya da listeden birini seçin.
 
 ## Satırlar, sütunlar ve boşluk
 
@@ -57,7 +57,7 @@ order: 15
 | `0`–`9`, `.`, `-` | Satır/sütun boşluğu için rakam girer (`-` yalnızca ilk karakter olarak) |
 | `Backspace` | Geçerli istemin son yazılan karakterini siler |
 | `Enter` | Geçerli istemi onaylar ve bir sonrakine geçer |
-| `Escape` | Yazılan satır/sütun/boşluk değerlerini temizler ve seçim aşamasına döner |
+| `Escape` | Komutu iptal eder |
 
 ## Komut Sırasında Nesne Seçimi
 

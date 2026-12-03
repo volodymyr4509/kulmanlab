@@ -70,6 +70,15 @@ No prompt do fator, digite `C` para mudar `[Cópia=desativado]` para `[Cópia=at
 | `Enter` | Confirma coordenada ou aplica a escala |
 | `Escape` | Cancela e reinicia |
 
+## Seleção durante o comando
+
+| Método | Comportamento |
+|--------|--------------|
+| **Clique** | Alterna a entidade sob o cursor |
+| **Arrastar direita** (estrita) | Adiciona entidades completamente dentro da caixa |
+| **Arrastar esquerda** (cruzada) | Adiciona entidades que intersectam a caixa |
+| **Enter** / **Espaço** | Confirma a seleção |
+
 ## O que é escalado
 
 Todos os tipos de entidade são suportados. Cada entidade escala sua geometria relativa ao ponto base:

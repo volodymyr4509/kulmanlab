@@ -1,6 +1,6 @@
 ---
 title: Copy-komento — Monista Entiteettejä Uuteen Sijaintiin
-description: Copy-komento luo siirrettyjä kaksoiskappaleita valituista entiteeteistä säilyttäen alkuperäiset paikoillaan. Tukee esivalintaa, kulmalukitusta ja tarkkaa etäisyyssyöttöä. Kopiot sijoitetaan ja komento päättyy; alkuperäiset pysyvät muuttumattomina.
+description: Copy-komento luo siirrettyjä kaksoiskappaleita valituista entiteeteistä säilyttäen alkuperäiset paikoillaan. Tukee esivalintaa, kulmalukitusta ja tarkkaa etäisyyssyöttöä. Komento sijoittaa kopioita, kunnes lopetat sen; alkuperäiset pysyvät muuttumattomina.
 keywords: [CAD copy-komento, monista entiteettejä CAD, kopioi objekteja CAD, kloonaa geometria CAD, kulmalukittu kopio, tarkka etäisyys kopio, kulmanlab]
 group: edit
 order: 2
@@ -47,7 +47,7 @@ Perustepiste- tai kohdevaiheessa voit kirjoittaa tarkan sijainnin napsauttamisen
 
 ## Kulmalukitus ja tarkka etäisyys
 
-Kun perustepiste on asetettu, komento tarttuu 45°:n akseleihin (0°, 45°, 90°, 135° …), kun kohdistin on tarpeeksi kaukana ja lähellä akselia. Lukittuna, kirjoita etäisyys ja paina **Enter** sijoittaaksesi kopiot tarkalleen kyseiselle siirtymälle.
+Kun perustepiste on asetettu, komento tarttuu kulmaseurannan askeleeseen (oletuksena 45°, asetetaan **ANGL**-asetuksella), kun kohdistin on tarpeeksi kaukana ja lähellä akselia. Lukittuna kirjoita etäisyys ja paina **Enter** sijoittaaksesi kopiot tarkalleen kyseiselle siirtymälle.
 
 | Näppäin | Toiminto |
 |-----|--------|
@@ -65,6 +65,7 @@ Kun perustepiste on asetettu, komento tarttuu 45°:n akseleihin (0°, 45°, 90°
 | `,` | Lukitse X ja siirry Y:n syöttöön |
 | `Backspace` | Poista viimeksi kirjoitettu merkki |
 | `Enter` | Vahvista koordinaatti tai sovella kopio kirjoitetulle etäisyydelle |
+| `Enter` / `Space` (mitään ei kirjoitettu) | Lopeta kopioiden sijoittamisen jälkeen |
 | `Escape` | Peruuta ja nollaa |
 
 ## Valinta komennon aikana
@@ -76,9 +77,9 @@ Kun perustepiste on asetettu, komento tarttuu 45°:n akseleihin (0°, 45°, 90°
 | **Vedä vasemmalle** (risteys) | Lisää laatikon rajan leikkaavat entiteetit |
 | **Enter** / **Space** | Vahvistaa valinnan |
 
-## Kopioinnin jälkeen
+## Useiden kopioiden sijoittaminen
 
-**Alkuperäiset pysyvät valittuina** — uudet kopiot lisätään piirustukseen, mutta valinta poistetaan ja komento päättyy. Työskennelläksesi kopioiden kanssa heti, aja Copy uudelleen valintaan, tai aloita uusi komento.
+Komento pysyy aktiivisena kopion jälkeen: jokainen uusi kohde sijoittaa uuden sarjan, mitattuna samasta perustepisteestä. Lopeta painamalla **Enter** tai **Space** (kun mitään ei olla kirjoittamassa), mikä myös tyhjentää valinnan, tai paina **Escape**.
 
 ## Copy vs Move
 
@@ -86,7 +87,7 @@ Kun perustepiste on asetettu, komento tarttuu 45°:n akseleihin (0°, 45°, 90°
 |---|------|------|
 | Alkuperäiset | Pysyvät paikoillaan | Poistetaan alkuperäisestä sijainnista |
 | Tulosmäärä | Kasvaa kopioitujen entiteettien määrällä | Muuttumaton |
-| Toiminnon jälkeen | Alkuperäiset edelleen valittuina | Siirretyt entiteetit valittuina uudessa sijainnissa |
+| Toiminnon jälkeen | Komento sijoittaa kopioita, kunnes lopetat sen | Komento päättyy, siirretyt entiteetit valittuina |
 | Paras käyttö | Geometrian toistaminen, symmetriset asettelut | Geometrian uudelleensijoittaminen |
 
 ## Tuetut entiteetit

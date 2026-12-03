@@ -1,6 +1,6 @@
 ---
 title: Wipe Storage Komutu — Tarayıcı Deposundan Tüm Çizimleri Temizle
-description: Wipe Storage komutu, tarayıcının yerel deposunda kaydedilen tüm çizimleri siler. İşlem geri alınamaz — temizlemeden önce önemli çizimleri Export ile kaydedin.
+description: Wipe Storage komutu tarayıcıda kayıtlı tüm dosyaları, katmanları, çizgi türlerini ve geri alma geçmişini kalıcı olarak siler. Onaylamak için EVET yazmak gerekir. İşlem geri alınamaz.
 keywords: [CAD wipestorage komutu, tarayıcı deposunu temizle CAD, tüm çizimleri sil, CAD verilerini sıfırla, kulmanlab]
 group: file
 order: 7
@@ -8,12 +8,15 @@ order: 7
 
 # Wipe Storage
 
-`DepolamayıTemizle` komutu, tarayıcının yerel deposundaki tüm çizimleri ve kaydedilen verileri siler. İşlem **geri alınamaz** — kullanmadan önce önemli çizimleri [Export Manager](../export-manager/) ile kaydedin.
+`DepolamayıTemizle` komutu, KulmanLab CAD için **tarayıcıda saklanan tüm verileri** kalıcı olarak siler — kayıtlı her dosya, katman ve çizgi türü tablosu ve geri alma geçmişi. Ardından sayfa otomatik olarak yeniden yüklenir. İşlem **geri alınamaz** — kullanmadan önce saklamak istediğiniz çizimleri [Export Manager](../export-manager/) ile `.json` veya `.dxf` olarak kaydedin.
 
 ## Depoyu Temizleme
 
-1. Terminale `DepolamayıTemizle` yazın veya **Wipe Storage** düğmesine basın.
-2. Görüntülenen iletişim kutusunda onaylayın — tüm çizimler silinir ve yeni boş çizim başlatılır.
+1. Terminale `DepolamayıTemizle` yazın ve **Enter** tuşuna basın.
+2. Terminal şunu sorar: *Tarayıcının tüm yerel depolaması temizlensin mi? Onaylamak için EVET yazın:*
+3. `EVET` yazın (büyük/küçük harf fark etmez) ve **Enter** tuşuna basın.
+
+Uygulama veritabanını siler ve sayfayı yeniden yükler. `EVET` dışında bir şey yazıp **Enter** tuşuna basarsanız veya **Escape** tuşuna basarsanız komut iptal edilir ve hiçbir şey silinmez.
 
 ## Ne Zaman Kullanılır
 
@@ -29,4 +32,4 @@ order: 7
 |---|-------------|----------|
 | Ne siler | Depodan tüm çizimleri | Hiçbir şey — sadece boş tuval açar |
 | Geçerli çizim | Silinir | Depoda korunur |
-| Geri alınabilir | Hayır | Evet değil, ama silmez |
+| Geri alınabilir | Hayır | Silme yapmaz |

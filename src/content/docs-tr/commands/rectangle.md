@@ -14,7 +14,7 @@ order: 3
 
 1. Terminale `Dikdörtgen` yazın veya araç çubuğundaki **Rectangle** düğmesine tıklayın.
 2. **Birinci köşeyi tıklayın** veya tam koordinat için `X,Y` yazıp **Enter** tuşuna basın.
-3. **Karşıt köşeyi tıklayın** — dikdörtgen anında yerleştirilir ve komut çıkar. Koordinat girişi burada da çalışır. Ya da tam bir genişlik ve yükseklik girmek için bunun yerine `D` tuşuna basın — aşağıdaki [Ölçü Girişi](#ölçü-girişi) bölümüne bakın.
+3. **Karşıt köşeyi tıklayın** — dikdörtgen anında yerleştirilir ve komut çıkar. Koordinat girişi burada da çalışır. Ya da tam bir genişlik ve yükseklik girmek için bunun yerine `B` tuşuna basın — aşağıdaki [Ölçü Girişi](#ölçü-girişi) bölümüne bakın.
 
 ```
   ● (birinci tıklama)────────────┐
@@ -37,14 +37,14 @@ Her iki köşe adımında da tam konum yazabilirsiniz:
 
 ## Ölçü Girişi
 
-İkinci bir köşeyi tıklamak yerine, yazılı genişlik × yükseklik girişine geçmek için birinci köşeden hemen sonra `D` tuşuna basın:
+İkinci bir köşeyi tıklamak yerine, yazılı genişlik × yükseklik girişine geçmek için birinci köşeden hemen sonra `B` tuşuna basın (istem `[Boyutlar=…]` seçeneğini gösterir):
 
 1. **Genişliği yazın** ve **Enter** tuşuna basın.
 2. **Yüksekliği yazın** ve **Enter** tuşuna basın — istem artık dikdörtgen için bir yön seçmenizi ister.
 3. **İmleci** birinci köşe etrafında **hareket ettirin** — dikdörtgen, imlecin o an üzerinde bulunduğu çeyrekte (sol üst, sağ üst, sol alt, sağ alt) canlı olarak önizlenir.
 4. **Tıklayın** — o yönde yerleştirilir.
 
-Yön seçimi adımında genişlik ve yüksekliği, az önce yazdığınızla önceden doldurulmuş şekilde yeniden girmek için `D` tuşuna tekrar basın.
+Yön seçimi adımında genişlik ve yüksekliği, az önce yazdığınızla önceden doldurulmuş şekilde yeniden girmek için `B` tuşuna tekrar basın.
 
 Genişlik ve yükseklik, en son ölçülendirdiğiniz dikdörtgenden hatırlanır: her iki istemde de önceki değer önceden doldurulmuş ve **Enter** ile onaylanmaya hazır olarak görünür, ya da yeni bir sayıyla değiştirmek için doğrudan yazmaya başlayabilirsiniz.
 
@@ -54,7 +54,7 @@ Genişlik ve yükseklik, en son ölçülendirdiğiniz dikdörtgenden hatırlanı
 |-----|--------|
 | `0`–`9`, `.`, `-` | X koordinatı girişini, ya da (Ölçü Girişi modunda) genişlik/yükseklik alanını başlatır |
 | `,` | X'i kilitler ve Y girişine geçer |
-| `D` | Birinci köşeden sonra Ölçü Girişine geçer; yön adımında genişlik/yüksekliği yeniden girer |
+| `B` | Birinci köşeden sonra Ölçü Girişine geçer; yön adımında genişlik/yüksekliği yeniden girer |
 | `Enter` | Yazılan koordinatı, genişliği veya yüksekliği onaylar |
 | `Escape` | İptal eder |
 
@@ -83,7 +83,7 @@ Dikdörtgen bir çoklu çizgi olduğundan, seçim aynı şekilde çalışır:
 
 ## Desteklenen Düzenleme Komutları
 
-Tüm çoklu çizgi düzenleme komutları geçerlidir. Trim ve Extend yalnızca [Çizgi](../line/) için olup dikdörtgenlerde çalışmaz:
+Tüm çoklu çizgi düzenleme komutları geçerlidir. Dikdörtgen kapalı bir çoklu çizgidir; bu yüzden [Trim](../trim/) onu kesebilir, ancak [Extend](../extend/) için uzatılacak bir uç yoktur:
 
 | Komut | Dikdörtgene ne olur |
 |---------|-------------------------------|
@@ -93,6 +93,7 @@ Tüm çoklu çizgi düzenleme komutları geçerlidir. Trim ve Extend yalnızca [
 | [Mirror](../mirror/) | Dört köşenin tamamını yansıtma ekseni üzerinden yansıtır |
 | [Scale](../scale/) | Dört köşenin tamamını temel noktadan düzgün şekilde ölçekler |
 | [Offset](../offset/) | Sabit mesafede paralel (içe veya dışa) dikdörtgen oluşturur |
+| [Trim](../trim/) | İki kesişim arasındaki bölümü kaldırır ve açık bir çoklu çizgi bırakır |
 | [Delete](../delete/) | Dikdörtgeni çizimden kaldırır |
 
 ## Özellikler
@@ -124,7 +125,7 @@ Bir dikdörtgen seçildiğinde özellikler paneli, herhangi bir çoklu çizgiyle
 | Nasıl çizilir | 2 tıklama (köşeler) | Her köşeyi tıklayın | Her uç noktayı tıklayın |
 | Nesne türü | Kapalı `LWPOLYLINE` | Açık veya kapalı `LWPOLYLINE` | Segment başına `LINE` |
 | Kenarlar her zaman dik açılı | Evet (oluşturulduğunda) | Hayır | Hayır |
-| Trim / Extend | Hayır | Hayır | Evet |
+| Trim / Extend | Yalnızca Trim | Trim; açıkken Extend | Evet |
 | En iyi | Kutular, çerçeveler, dikdörtgen alanlar | Keyfi ana hatlar ve yollar | Münferit segmentler, yapım çizgileri |
 
 ## DXF — LWPOLYLINE nesnesi

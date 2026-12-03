@@ -71,6 +71,16 @@ Um retângulo selecionado mostra grips em cada vértice e no ponto médio de cad
 
 Arrastar um grip de canto transforma o retângulo em um quadrilátero não retangular. Se você só precisa de um retângulo de tamanho diferente, arraste um canto mantendo os lados aproximadamente ortogonais, ou exclua-o e desenhe um novo.
 
+## Selecionando retângulos
+
+Como o retângulo é uma polilinha, a seleção funciona da mesma forma:
+
+| Método | Comportamento |
+|--------|--------------|
+| **Clique** | Seleciona se o clique cair em qualquer um dos quatro lados |
+| **Arrastar direita** (estrita) | Os quatro vértices devem estar dentro da caixa de seleção |
+| **Arrastar esquerda** (cruzada) | Qualquer lado que cruze a borda da caixa seleciona o retângulo inteiro |
+
 ## Comandos de edição suportados
 
 Todos os comandos de edição de polilinhas se aplicam. Um retângulo é uma polilinha fechada, então o [Trim](../trim/) pode cortá-lo, mas o [Extend](../extend/) não tem ponta para esticar:
@@ -85,6 +95,28 @@ Todos os comandos de edição de polilinhas se aplicam. Um retângulo é uma pol
 | [Offset](../offset/) | Cria um retângulo paralelo (interno ou externo) a uma distância fixa |
 | [Trim](../trim/) | Remove um trecho entre duas interseções, deixando uma polilinha aberta |
 | [Delete](../delete/) | Remove o retângulo do desenho |
+
+## Propriedades
+
+Quando um retângulo é selecionado, o painel de propriedades mostra os mesmos campos de qualquer polilinha:
+
+**Gerais**
+
+| Propriedade | Padrão | Significado |
+|-------------|--------|-------------|
+| Cor | 256 (ByLayer) | Índice de cor ACI |
+| Camada | `0` | Atribuição de camada |
+| Tipo de linha | ByLayer | Padrão de tipo de linha com nome |
+| Escala do tipo de linha | 1 | Fator de escala no padrão de tipo de linha |
+| Espessura | 0 | Espessura de extrusão |
+
+**Geometria**
+
+| Propriedade | Significado |
+|-------------|-------------|
+| Fechada | Sempre `true` para um retângulo |
+| Número de vértices | Sempre `4` para um retângulo não modificado |
+| Vértices | Coordenadas dos quatro cantos |
 
 ## Rectangle vs Polilinha vs Linha
 

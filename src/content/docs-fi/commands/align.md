@@ -19,7 +19,7 @@ Komento `Tasaa` sijoittaa valitut entiteetit uudelleen käyttäen yhtä tai kaht
 3. **Napsauta ensimmäistä lähdepistettä (S1)**, napsauta sitten **ensimmäistä kohdepistettä (D1)**.
 4. **Napsauta toista lähdepistettä (S2)**, tai paina **Enter** tai **Space** käyttääksesi vain siirtoa nyt.
 5. **Napsauta toista kohdepistettä (D2)**.
-6. Vastaa skaalauskysymykseen: paina **Y** skaalataksesi, tai **N** / **Enter** säilyttääksesi alkuperäisen koon.
+6. Vastaa skaalauskysymykseen: paina **K** skaalataksesi, tai **E** / **Enter** säilyttääksesi alkuperäisen koon.
 
 **Aktivoi, valitse sitten** — aloita komento ilman mitään valittuna:
 
@@ -55,11 +55,11 @@ Kun D1 on sijoitettu, paina **Enter** tai **Space** napsauttamatta toista lähde
 Kun sekä S2 että D2 on sijoitettu:
 
 - **Kiertokulma** — ero kohdesuunnan (`D1 → D2`) ja lähdesuunnan (`S1 → S2`) välillä.
-- **Skaalauskysymys** — `scale objects to alignment points? [Yes/No] <N>` ilmestyy, oletuksena **No**:
-  - Paina **Y** skaalataksesi myös valinnan yhtenäisesti D1:n ympäri niin, että etäisyys `S1–S2` muuttuu etäisyydeksi `D1–D2`.
-  - Paina **N** tai **Enter** säilyttääksesi alkuperäisen koon — vain siirto ja kierto sovelletaan.
+- **Skaalauskysymys** — `Skaalataanko objektit tasauspisteisiin? [Kyllä/Ei] <E>` ilmestyy, oletuksena **Ei**:
+  - Paina **K** skaalataksesi myös valinnan yhtenäisesti D1:n ympäri niin, että etäisyys `S1–S2` muuttuu etäisyydeksi `D1–D2`.
+  - Paina **E** tai **Enter** säilyttääksesi alkuperäisen koon — vain siirto ja kierto sovelletaan.
 
-Näppäimen painaminen skaalauskysymyksessä soveltaa kohdistuksen välittömästi — Yes- tai No-valinnan jälkeen ei ole erillistä vahvistusvaihetta.
+Näppäimen painaminen skaalauskysymyksessä soveltaa kohdistuksen välittömästi — Kyllä- tai Ei-valinnan jälkeen ei ole erillistä vahvistusvaihetta.
 
 ## Näppäinreferenssi
 
@@ -67,9 +67,9 @@ Näppäimen painaminen skaalauskysymyksessä soveltaa kohdistuksen välittömäs
 |-----|--------|
 | `Enter` / `Space` | Vahvista valinta ja siirry S1-vaiheeseen |
 | `Enter` / `Space` (S2-vaiheessa) | Ohita kierto — sovella vain siirto käyttäen S1:tä ja D1:tä |
-| `Y` | Sovella kohdistus skaalauksella |
-| `N` / `Enter` (skaalauskysymyksessä) | Sovella kohdistus ilman skaalausta |
-| `Escape` | Pisteitä valittaessa: hylkää ne ja palaa valintavaiheeseen; jos mitään ei ole valittu: peruuta komento |
+| `K` | Sovella kohdistus skaalauksella |
+| `E` / `Enter` (skaalauskysymyksessä) | Sovella kohdistus ilman skaalausta |
+| `Escape` | Peruuta komento |
 
 ## Valinta komennon aikana
 
@@ -97,4 +97,4 @@ Kohdistetut entiteetit pysyvät valittuina uudessa sijainnissaan, ja komento pä
 
 ## Tuetut entiteetit
 
-Align toimii kaikilla entiteettityypeillä, joita Move, Rotate ja Scale tukevat — samat toiminnot `translate`, `Kierrä` ja `Skaalaa`, joita nämä komennot käyttävät, sovelletaan järjestyksessä, joten mitään ei jätetä pois.
+Align toimii kaikilla entiteettityypeillä, joita Move, Rotate ja Scale tukevat — samat toiminnot `translate`, `rotate` ja `scale`, joita nämä komennot käyttävät, sovelletaan järjestyksessä, joten mitään ei jätetä pois.

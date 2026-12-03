@@ -1,6 +1,6 @@
 ---
 title: Export Manager — Lataa piirustuksia DXF- tai JSON-muodossa
-description: "Lataa nykyinen piirustus DXF- tai JSON-muodossa ja valitse entiteettityypeittäin, mitä tiedostoon tulee. Molemmissa on geometria, teksti, mitat, johtoviivat, viivoitukset, solidit ja lohkoviittaukset sekä tasot ja viivatyypit."
+description: "Lataa nykyinen piirustus DXF- tai JSON-muodossa ja valitse, mitkä entiteettityypit ja tyylit tulevat mukaan. Molemmissa on geometria, teksti, mitat, johtoviivat, viivoitukset, solidit ja lohkoviittaukset sekä tasot ja viivatyypit."
 keywords: [vie DXF, vie CAD-tiedosto, lataa DXF selaimessa, tallenna DXF verkossa, vie JSON CAD, KulmanLab vienti, lataa CAD-tiedosto, DXF-vienti, tallenna piirustus tiedostoon, DXF-lataus]
 group: file
 order: 6
@@ -8,33 +8,33 @@ order: 6
 
 # Export Manager
 
-Komento `Vienninhallinta` lataa nykyisen piirustuksen tiedostojärjestelmääsi. Kaksi muotoa vierekkäin — **DXF** yhteensopivuuteen muiden CAD-työkalujen kanssa ja **JSON** täysin tarkkoihin tallennuksiin KulmanLab CAD:n sisällä — ja kummallakin on oma tarkistuslistansa siitä, mitä tiedostoon pannaan.
+Komento `Vienninhallinta` lataa nykyisen piirustuksen tiedostojärjestelmääsi joko **DXF**-muodossa yhteensopivuuteen muiden CAD-työkalujen kanssa tai **JSON**-muodossa täysin tarkkoihin tallennuksiin KulmanLab CAD:n sisällä. Yksi tarkistuslista päättää, mitä tiedostoon tulee.
 
 ## Näin viet
 
 1. Napsauta työkalurivin **Export**-painiketta (latauskuvake) tiedostopaneelissa, tai kirjoita `Vienninhallinta` terminaaliin.
-2. **Export Manager** -ikkuna avautuu kahtena sarakkeena, **JSON** ja **DXF**, joissa kummassakin luetellaan piirustuksen objektityypit valintaruudun ja lukumäärän kera.
+2. **Vienninhallinta**-ikkuna avautuu, ja siinä on luettelo piirustuksen entiteettityypeistä ja luettelo sen tyyleistä; jokaisella rivillä on valintaruutu ja lukumäärä.
 3. Poista rasti siltä, minkä haluat jättää pois. Aluksi kaikki on rastitettu.
-4. Napsauta **Export JSON** tai **Export DXF**. Tiedosto latautuu oletuskansioosi ja ikkuna sulkeutuu.
+4. Napsauta **Vie JSON** tai **Vie DXF**. Tiedosto latautuu oletuslatauskansioosi ja ikkuna sulkeutuu.
 
 Paina `Escape` sulkeaksesi ponnahdusikkunan viemättä mitään.
 
 ## Vietävän sisällön valinta
 
-Molemmat sarakkeet luettelevat samat objektityypit, kunkin kohdalla lukumäärä piirustuksessa:
+**Objekti**-luettelossa on rivi jokaiselle tyypille, jota piirustuksessa todella on, näistä:
 
-Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text · Radius Dimensions · Diameter Dimensions · Angular Dimensions · Linear Dimensions · Leaders · Hatches
+Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text · Radius Dimensions · Diameter Dimensions · Angular Dimensions · Linear Dimensions · Leaders · Hatches · Solids · Block References
 
-Ikkunan avautuessa kaikki on rastitettu, joten heti vieminen antaa koko piirustuksen. Poista rasti tyypiltä, niin se jää pois juuri siitä tiedostosta.
+**Tyyli**-luettelossa on kolme riviä: tekstityylit, viitenuolityylit ja mittatyylit. Rastin poistaminen jättää tiedostoon vain kyseisen lajin sisäänrakennetut tyylit, kuten `Standard`.
 
-- **Sarakkeet ovat toisistaan riippumattomat.** Hatches-rastin poisto DXF:n puolelta ei muuta sitä, mitä **Export JSON** tuottaa — kummallakin muodolla on oma valintansa.
-- **Tyyppi jota sinulla ei ole, näkyy himmennettynä.** Riviä jonka lukumäärä on `0` ei voi rastittaa, joten lista toimii samalla piirustuksen pikainventaariona.
-- **Lukumäärät ovat tilannekuva.** Ne otetaan ikkunan avautuessa eivätkä päivity, jos piirustus muuttuu taustalla. Päivitä sulkemalla ja avaamalla uudelleen.
+- **Yksi valinta koskee molempia muotoja.** Se, minkä rastin poistat, jää pois napsautitpa **Vie JSON** tai **Vie DXF**.
+- **Luettelon otsikon valintaruutu** rastittaa koko luettelon tai poistaa kaikki sen rastit.
+- **Lukumäärät ovat tilannekuva.** Ne otetaan ikkunan avautuessa. Päivitä sulkemalla ja avaamalla uudelleen.
 - **Mitään ei poisteta.** Rastin poisto muovaa vain vietyä tiedostoa; itse piirustukseen ei kosketa.
 
 **Linear Dimensions** kattaa lineaariset, kohdistetut ja jatketut mitat: yksi objektityyppi, jonka kolme eri komentoa luo. Säteellä, halkaisijalla ja kulmalla on kullakin oma rivinsä.
 
-Leikkaustiedostoa varten poista rastit kohdista Text, neljä mittariviä, Leaders ja Hatches ja napsauta **Export DXF** — katso [DXF:n valmistelu laserleikkaukseen](/fi/blog/prepare-dxf-for-laser-cutting/).
+Leikkaustiedostoa varten poista rastit kohdista Text, mittarivit, Leaders ja Hatches ja napsauta **Vie DXF** — jolloin saat vain leikkausgeometrian; katso [DXF:n valmistelu laserleikkaukseen](/fi/blog/prepare-dxf-for-laser-cutting/).
 
 ## Muodon valitseminen
 
@@ -77,6 +77,10 @@ Jokainen entiteettityyppi sisältyy:
 Tiedosto kirjoitetaan AC1032-DXF-muodossa, joten KulmanLabista viety piirustus avautuu muissa DXF:ää tukevissa työkaluissa merkintöineen eikä saavu paljaana geometriana.
 
 Se, mitä kukin vastaanottava sovellus sillä sitten tekee, vaihtelee yhä — DXF-tuki on erilainen eri työkaluissa, ja vanhempi voi ohittaa objekteja, jotka uudempi lukee. Jos piirustuksen on näytettävä kaikkialla samalta, [Print Manageria](../print-manager/) tallentaa sen sen sijaan PDF:nä tai kuvana.
+
+## DXF-yksiköt
+
+Luetteloiden alla oleva **DXF-yksiköt**-valikko kertoo, minkä yksikön tiedosto ilmoittaa: Millimetrit (oletus), Senttimetrit, Metrit, Tuumat, Jalat tai Ei yksikköä. Luvut kirjoitetaan täsmälleen piirretyssä muodossa; vain ilmoitettu yksikkö muuttuu, ja juuri sen perusteella laserleikkuri tai muu CAD-työkalu määrittää kappaleen koon. Viimeisin valintasi tarjotaan uudelleen, kunnes sivu ladataan uudelleen.
 
 ## Viedyn tiedoston nimi
 

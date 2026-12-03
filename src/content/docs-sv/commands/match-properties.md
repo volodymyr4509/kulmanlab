@@ -32,14 +32,14 @@ Klicka på verktygsfältsknappen **Match Properties** (ikon med målarrulle) i L
 
 ## Vilka egenskaper kopieras
 
-MatchProperties kopierar egenskaper som tillhör en delad basklass mellan källan och målet. Som lägst delar **alla entitetstyper** dessa egenskaper:
+Vad som kopieras beror på vad källan och målet har gemensamt:
 
-| Egenskap | Beskrivning |
-|----------|-------------|
-| **Color** | Entitetens färgindex (inkluderar "By Layer" / "By Block") |
-| **Layer** | Lagret som entiteten tillhör |
+| Egenskap | Kopieras mellan |
+|----------|-----------------|
+| **Color**, **Layer** | Två valfria entiteter |
+| **Lineweight**, **Linetype**, **Linetype Scale** | Två valfria av: linjer, polylinjer, cirklar, bågar, ellipser, splines, mått, hänvisningar — de behöver inte vara av samma typ |
 
-När källan och målet är av samma entitetstyp (t.ex. båda är dimensioner) kopieras även ytterligare typspecifika egenskaper — till exempel texthöjd, pilstorlek, inställningar för förlängningslinjer.
+När källan och målet är av samma slag (till exempel båda mått) kopieras även deras typspecifika egenskaper — texthöjd, pilstorlek, inställningar för förlängningslinjer och liknande.
 
 Geometri (koordinater, radie, längd, etc.) påverkas aldrig.
 

@@ -24,7 +24,7 @@ Lệnh `ĐiểmTheoKhoảng` đặt các [điểm](../point/) cách nhau một k
 - Trên đối tượng kín — đường tròn, polyline kín, elip đầy đủ hoặc spline kín — việc đo bắt đầu từ điểm đầu của chính đối tượng, dù bạn nhấp ở đâu: đường tròn từ góc 0 ngược chiều kim đồng hồ, polyline kín từ đỉnh đầu tiên. Các điểm dừng trước điểm bắt đầu.
 - Độ dài bằng 0 hoặc nhỏ hơn, dài hơn đối tượng, hoặc cho hơn 32767 điểm bị từ chối: terminal nêu lý do và xóa nó để bạn gõ lại.
 
-Backspace xóa ký tự cuối. Escape bắt đầu lại để chọn đối tượng khác. Enter hoặc Space trước khi chọn đối tượng sẽ kết thúc lệnh.
+Backspace xóa ký tự cuối. Escape hủy lệnh. Enter hoặc Space trước khi chọn đối tượng sẽ kết thúc lệnh.
 
 ---
 

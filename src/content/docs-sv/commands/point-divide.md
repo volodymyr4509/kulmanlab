@@ -24,7 +24,7 @@ Kommandot `DelaMedPunkter` placerar [punkter](../point/) som delar ett objekt i 
 - På ett slutet objekt — en cirkel, sluten polylinje, hel ellips eller sluten spline — går punkterna hela vägen runt från dess start, som också får en punkt: en cirkel börjar vid vinkel 0, en sluten polylinje vid dess första nod. 5 delar ger 5 punkter.
 - Ett tal utanför 2–32767 avvisas: terminalen säger varför och rensar det, så att du kan skriva igen.
 
-Backsteg raderar sista siffran. Escape börjar om, så att du kan välja ett annat objekt. Enter eller Space innan ett objekt är valt avslutar kommandot.
+Backsteg raderar sista siffran. Escape avbryter kommandot. Enter eller Space innan ett objekt är valt avslutar kommandot.
 
 ---
 

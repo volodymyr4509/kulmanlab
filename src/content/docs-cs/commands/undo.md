@@ -13,7 +13,8 @@ Příkaz `undo` vrátí poslední změnu ve výkresu — jeden krok na jedno vyv
 ## Jak provést undo
 
 - Napište `undo` do terminálu, nebo
-- klikněte na tlačítko **Undo** v panelu nástrojů.
+- klikněte na tlačítko **Undo** v panelu nástrojů, nebo
+- stiskněte `Ctrl+Z` (`Cmd+Z` v macOS).
 
 Každé vyvolání vrátí jednu zaznamenanou akci. Opakovaným vyvoláním se vracíte dál zpět.
 

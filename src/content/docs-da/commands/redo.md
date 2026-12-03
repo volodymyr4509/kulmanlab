@@ -13,7 +13,8 @@ Kommandoen `GentagHandling` bevæger sig fremad gennem fortryd-historikken og ge
 ## Sådan gør du om
 
 - Skriv `GentagHandling` i terminalen, eller
-- Klik på **Redo**-knappen i værktøjslinjen.
+- Klik på **Redo**-knappen i værktøjslinjen, eller
+- Tryk `Ctrl+Shift+Z` (`Cmd+Shift+Z` på macOS).
 
 Hver kaldelse genanvender én tidligere fortrudt handling. Kald den gentagne gange for at bevæge dig fremad gennem alle tilgængelige gør om-poster.
 

@@ -1,31 +1,34 @@
 ---
 title: PageManager — Kağıt Boyutunu ve Yerleşim Ölçeğini Yapılandır
-description: PageManager komutu, aktif kağıt yerleşiminin veya görünüm penceresinin kağıt boyutunu, yönünü ve ölçeğini düzenlemek için bir iletişim kutusu açar.
-keywords: [CAD page manager komutu, kağıt boyutu CAD, yerleşim ölçeği CAD, baskı ayarları CAD, kulmanlab]
+description: PageManager komutu bir yerleşimin sayfa ayarları panelini açar; kâğıt biçimini, yönlendirmeyi ve çizim birimi ölçeğini değiştirebilirsiniz.
+keywords: [sayfa yöneticisi, yerleşim ayarları, kağıt boyutu, çizim ölçeği, yerleşim uzayı, kulmanlab]
 group: layouts
 order: 3
 ---
 
 # PageManager
 
-`page manager` komutu, aktif kağıt yerleşiminin parametrelerini — kağıt boyutu, yönelim (dikey/yatay) ve ölçek — yapılandırmak için sayfa yöneticisini açar.
+`SayfaYöneticisi` komutu bir yerleşimin sayfa ayarları penceresini açar; kâğıt biçimini, yönlendirmeyi ve çizim birimleriyle kâğıt arasındaki ölçeği değiştirebilirsiniz.
 
 ## Sayfa Yöneticisini Açma
 
-Terminale `page manager` yazın veya **PageManager** düğmesine tıklayın — yerleşim ayarları paneli açılır.
+- Terminale `SayfaYöneticisi` yazın, **veya**
+- Alttaki bir yerleşim sekmesine sağ tıklayıp **Sayfa yöneticisi**'ni seçin.
 
-## Kullanılabilir Ayarlar
+## Ayarlar
 
-| Parametre | Açıklama |
-|-----------|---------|
-| Kağıt boyutu | Standart boyutlar (A4, A3, A2, A1, A0, Letter vb.) veya özel |
-| Yönelim | Dikey veya yatay |
-| Ölçek | Yerleşimde model uzayı ölçeği (örneğin 1:50, 1:100) |
+| Ayar | Açıklama |
+|------|----------|
+| **Yerleşim** | Ayarların uygulanacağı yerleşim |
+| **Sayfa boyutu** | Standart kâğıt boyutu (A4, A3, A2, Letter vb.) |
+| **Yönlendirme** | Dikey veya Yatay |
+| **Ölçek** | Çizim birimlerinin kâğıda nasıl eşlendiği: listeden seçin ya da şu kadar mm veya inç = şu kadar birim biçiminde kendiniz yazın |
 
-## Kağıt Yerleşimleri
+Kâğıt boyutunu veya ölçeği değiştirmek, konumları doğru kalsın diye yerleşimdeki tüm mevcut görünüm pencerelerini orantılı olarak yeniden ölçekler.
 
-KulmanLab CAD tek bir çizimde birden fazla kağıt yerleşimini destekler. Her yerleşimin kendi kağıt boyutu ve ölçeği olabilir.
+## Notlar
 
-Yerleşimler arasında geçiş yapmak için ekranın altındaki sekmeleri kullanın.
-
-Yerleşimleri yeniden sıralamak için bir sekmeyi sekme çubuğu boyunca sürükleyip olması gereken yere bırakın; Model ilk sırada kalır. Yeni sıra kaydedilir, geri alınabilir ve DXF'e yazılır.
+- PageManager yalnızca kâğıt yerleşimlerine uygulanır. Model uzayında kullanılamaz.
+- Yeni bir yerleşim eklemek için alttaki sekme çubuğunda **+** düğmesine tıklayın.
+- Bir yerleşimi yeniden adlandırmak veya silmek için sekmesine sağ tıklayın.
+- Yerleşimleri yeniden sıralamak için bir sekmeyi sekme çubuğu boyunca sürükleyip olması gereken yere bırakın; Model ilk sırada kalır. Yeni sıra kaydedilir, geri alınabilir ve DXF'e yazılır.

@@ -13,7 +13,8 @@ Het `OpnieuwUitvoeren`-commando gaat voorwaarts door de undo-geschiedenis en pas
 ## Hoe u opnieuw toepast
 
 - Typ `OpnieuwUitvoeren` in de terminal, of
-- Klik op de **Redo**-werkbalkknop.
+- Klik op de **Redo**-werkbalkknop, of
+- Druk op `Ctrl+Shift+Z` (`Cmd+Shift+Z` op macOS).
 
 Elke aanroep past één eerder ongedaan gemaakte actie opnieuw toe. Roep het herhaaldelijk aan om voorwaarts te stappen door alle beschikbare redo-items.
 

@@ -1,6 +1,6 @@
 ---
 title: Lệnh Arc — Vẽ Cung Ba Điểm Sử Dụng Phương Pháp Circumcircle
-description: Lệnh Arc vẽ cung tròn qua đúng ba điểm bấm sử dụng hình học circumcircle. Điểm kéo đầu và cuối cho phép kéo các điểm cuối cung về vị trí mới sau khi đặt. Lưu DXF đầy đủ dưới dạng thực thể ARC.
+description: Lệnh Arc vẽ cung tròn qua ba điểm, hoặc theo chín cách khác từ điểm đầu, tâm, điểm cuối, góc, độ dài, hướng hoặc bán kính. Điểm kéo đầu và cuối cho phép kéo các điểm cuối cung sang góc và bán kính mới. Lưu DXF đầy đủ dưới dạng thực thể ARC.
 keywords: [lệnh cung CAD, cung ba điểm CAD, circumcircle arc, vẽ cung CAD, thực thể ARC DXF, chỉnh sửa điểm kéo cung, kulmanlab]
 group: shapes
 order: 5
@@ -8,7 +8,7 @@ order: 5
 
 # Arc
 
-Lệnh `CungTròn` vẽ cung tròn qua ba điểm bạn bấm. Cung được tính toán là circumcircle duy nhất đi qua cả ba điểm — không cần chỉ định tâm hay bán kính trực tiếp. Cung chạy từ lần bấm đầu tiên đến lần bấm thứ ba, đi qua điểm thứ hai.
+Mặc định, lệnh `CungTròn` vẽ cung tròn qua ba điểm bạn bấm. Cung đó được tính toán là circumcircle duy nhất đi qua cả ba điểm — không cần chỉ định tâm hay bán kính trực tiếp. Cung chạy từ lần bấm đầu tiên đến lần bấm thứ ba, đi qua điểm thứ hai.
 
 ## Vẽ Cung
 
@@ -31,23 +31,25 @@ Xem trước đường thẳng kết nối hai lần bấm đầu tiên trong kh
 
 ## Các cách khác để vẽ cung
 
-Ba điểm là mặc định. Ở một số lời nhắc, terminal hiển thị các tùy chọn trong ngoặc vuông, như `[Center=false]` — gõ chữ cái của tùy chọn để bật (`[Center=true]`) và gõ lại để tắt. Kết hợp lại, chúng vẽ cung theo sáu cách nữa:
+Nút mũi tên trên nút **Cung tròn** (hoặc nhấn giữ nút) liệt kê mọi cách, mỗi cách có một biểu tượng: **3 điểm**; **Điểm đầu, tâm, điểm cuối / góc / chiều dài**; **Điểm đầu, điểm cuối, góc / hướng / bán kính**; và **Tâm, điểm đầu, điểm cuối / góc / chiều dài**. Chọn một cách sẽ bắt đầu cung theo cách đó, và nút sau đó hiển thị cách ấy. Lệnh bắt đầu theo cách đã vẽ cung gần nhất, cho đến khi trang được tải lại.
+
+Ba điểm là mặc định. Ở một số lời nhắc, terminal hiển thị các tùy chọn trong ngoặc vuông, như `[Tâm=tắt]` — gõ chữ cái của tùy chọn để bật (`[Tâm=bật]`) và gõ lại để tắt. Kết hợp lại, chúng vẽ cung theo sáu cách nữa:
 
 | Phương pháp | Bật | Bước cuối |
 |---|---|---|
-| Start, Center, End | `C` | điểm cuối |
-| Start, Center, Angle | `C`, `A` | góc |
-| Start, Center, Length | `C`, `L` | độ dài dây cung |
-| Start, End, Angle | `E` | góc |
-| Start, End, Direction | `E`, `D` | hướng tiếp tuyến |
-| Start, End, Radius | `E`, `R` | bán kính |
+| Điểm đầu, tâm, điểm cuối | `T` | điểm cuối |
+| Điểm đầu, tâm, góc | `T`, `G` | góc |
+| Điểm đầu, tâm, chiều dài | `T`, `D` | độ dài dây cung |
+| Điểm đầu, điểm cuối, góc | `C` | góc |
+| Điểm đầu, điểm cuối, hướng | `C`, `H` | hướng tiếp tuyến |
+| Điểm đầu, điểm cuối, bán kính | `C`, `B` | bán kính |
 
-- Ở bước cuối của mọi phương pháp trừ Start, Center, End, gõ một số rồi nhấn **Enter** hoặc **Space**, hoặc di chuyển con trỏ và nhấp — con trỏ được đọc như số đó (một hướng cho góc hoặc hướng tiếp tuyến, một khoảng cách cho độ dài dây cung hoặc bán kính).
+- Ở bước cuối của mọi phương pháp trừ Điểm đầu, tâm, điểm cuối, gõ một số rồi nhấn **Enter** hoặc **Space**, hoặc di chuyển con trỏ và nhấp — con trỏ được đọc như số đó (một hướng cho góc hoặc hướng tiếp tuyến, một khoảng cách cho độ dài dây cung hoặc bán kính).
 - Góc dương đi ngược chiều kim đồng hồ từ điểm đầu, góc âm theo chiều kim đồng hồ. Góc 0° hoặc các vòng đầy đủ không tạo ra cung và terminal sẽ báo.
 - Độ dài dây cung hoặc bán kính dương đi đường ngắn, số âm đi đường dài. Dây cung dài hơn đường kính hoặc bán kính nhỏ hơn nửa dây cung bị từ chối và terminal nêu giới hạn.
-- Start, Center, End chỉ dùng hướng của điểm cuối tính từ tâm: cung đi ngược chiều kim đồng hồ từ điểm đầu đến nơi hướng đó cắt đường tròn. Hướng tiếp tuyến là hướng, tính bằng độ từ trục X, mà cung rời điểm đầu của nó.
-- Để chọn tâm trước điểm đầu, gõ `C` ở lời nhắc đầu tiên.
-- Chữ cái của các tùy chọn theo ngôn ngữ giao diện; ở đây hiển thị chữ cái tiếng Anh.
+- Cách Điểm đầu, tâm, điểm cuối chỉ dùng hướng của điểm cuối tính từ tâm: cung đi ngược chiều kim đồng hồ từ điểm đầu đến nơi hướng đó cắt đường tròn. Hướng tiếp tuyến là hướng, tính bằng độ từ trục X, mà cung rời điểm đầu của nó.
+- Để chọn tâm trước điểm đầu, gõ `T` ở lời nhắc đầu tiên.
+- Chữ cái của các tùy chọn theo ngôn ngữ giao diện.
 
 ## Nhập Tọa Độ
 
@@ -66,7 +68,7 @@ Tại bất kỳ trong ba bước nào, bạn có thể nhập vị trí chính 
 | `,` | Khóa X và chuyển sang nhập Y |
 | `Backspace` | Xóa ký tự cuối cùng đã nhập |
 | `Enter` | Xác nhận tọa độ đã nhập |
-| `C` `E` `A` `L` `D` `R` | Bật hoặc tắt tùy chọn: `C` Center, `E` End, `A` Angle, `L` Length, `D` Direction, `R` Radius |
+| `T` `C` `G` `D` `H` `B` | Bật hoặc tắt tùy chọn: `T` Tâm, `C` Cuối, `G` Góc, `D` Độ dài, `H` Hướng, `B` Bán kính |
 | `Escape` | Bỏ tất cả điểm đã đặt và thoát |
 
 ## Chỉnh Sửa Điểm Kéo — Điều Chỉnh Điểm Cuối và Bán Kính
@@ -125,7 +127,8 @@ Cung được chọn có ba điểm kéo:
 | | Arc | Circle |
 |---|-----|--------|
 | Khoảng | Một phần — từ bấm đầu đến bấm thứ ba | Đầy đủ 360° |
-| Phương thức nhập | Ba điểm trên đường cong | Tâm + bán kính |
+| Phương thức nhập | Ba điểm trên đường cong | Tâm + bán kính (bấm hoặc gõ) |
+| Giá trị gõ vào | X,Y cho các điểm; góc, độ dài dây cung, bán kính hoặc hướng ở một số cách | Bán kính hoặc đường kính |
 | Chỉnh sửa sau đặt | Kéo điểm kéo đầu/cuối | Kéo bất kỳ điểm kéo hướng chính |
 | Tốt nhất cho | Bo góc, góc tròn, đường vòng cung | Lỗ tròn đầy đủ, đặc điểm tròn |
 

@@ -24,7 +24,7 @@ De opdracht `VerdeelMetPunten` plaatst [punten](../point/) die een object in stu
 - Op een gesloten object — cirkel, gesloten polylijn, volledige ellips of gesloten spline — gaan de punten helemaal rond vanaf het begin, dat ook een punt krijgt: een cirkel begint bij hoek 0, een gesloten polylijn bij het eerste hoekpunt. 5 stukken geven 5 punten.
 - Een getal buiten 2–32767 wordt geweigerd: de terminal zegt waarom en wist het, zodat u opnieuw kunt typen.
 
-Backspace wist het laatste cijfer. Escape begint opnieuw, zodat u een ander object kunt kiezen. Enter of Space voordat een object is gekozen, beëindigt de opdracht.
+Backspace wist het laatste cijfer. Escape annuleert de opdracht. Enter of Space voordat een object is gekozen, beëindigt de opdracht.
 
 ---
 

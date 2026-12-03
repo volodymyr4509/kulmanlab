@@ -1,6 +1,6 @@
 ---
-title: Circle-kommandot — Rita cirklar via centrum och radie
-description: Circle-kommandot placerar en cirkel genom att klicka på en centrumpunkt och sedan klicka eller skriva radien. Fyra kardinalgrepp låter dig ändra radien genom att dra utan att köra kommandot på nytt. Fullständig DXF-rundtur som CIRCLE-entiteter.
+title: Circle-kommandot — Centrum, diameter, 2P och 3P
+description: Circle-kommandot ritar en cirkel utifrån centrum och radie eller diameter, utifrån två ändar av en diameter, eller genom tre punkter. Grepp ändrar storleken genom att dra, och den bevaras genom DXF som CIRCLE-entitet.
 keywords: [CAD cirkelkommando, rita cirkel CAD, radieinmatning cirkel, ändra storlek cirkelgrepp, CIRCLE DXF-entitet, dimradius cirkel, kulmanlab]
 group: shapes
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Circle
 
-`Cirkel`-kommandot ritar en cirkel definierad av en centrumpunkt och en radie. Efter att centrum har klickats kan du ange radien antingen genom att klicka på en andra punkt på ritytan eller genom att skriva ett exakt tal — båda alternativen är aktiva samtidigt.
+`Cirkel`-kommandot ritar en cirkel på ett av fyra sätt; centrum och radie är utgångsläget. Efter att centrum har klickats kan du ange radien antingen genom att klicka på en andra punkt på ritytan eller genom att skriva ett exakt tal — båda alternativen är aktiva samtidigt.
 
 ## Rita en cirkel
 
@@ -50,12 +50,25 @@ Efter att centrum har placerats bygger inmatning omedelbart upp ett radievärde:
 
 Det ackumulerade värdet visas i terminalprompten (t.ex. `enter radius of circle: 25`). Förhandsvisningen uppdateras för att visa den skrivna radien medan markören styr riktningen på radielinjemarkören.
 
+## Andra sätt att rita en cirkel
+
+| Sätt | Så gör du | Välj sedan |
+|---|---|---|
+| Centrum, radie | standard | centrum, sedan radie |
+| Centrum, diameter | tryck `D` vid radieuppmaningen | centrum, sedan diameter |
+| 2 punkter | skriv `2P` vid första uppmaningen | de två ändarna av en diameter |
+| 3 punkter | skriv `3P` vid första uppmaningen | tre punkter på cirkeln |
+
+Du kan också välja sätt med pilen på knappen **Cirkel**, eller genom att hålla knappen intryckt. Kommandot startar på det sätt den senaste cirkeln ritades, tills sidan laddas om. Tre punkter på en linje ger ingen cirkel, så du kan välja den tredje på nytt. Alternativens bokstäver följer gränssnittets språk.
+
 ## Tangentbordsreferens
 
 | Tangent | Åtgärd |
 |-----|--------|
 | `0`–`9`, `.`, `-` | Starta X-koordinatinmatning (centrumfasen), eller radiesiffra (radiefasen) |
 | `,` | Lås X och gå till Y-inmatning (centrumfasen) |
+| `2P`, `3P` | Byt till 2-punkts- eller 3-punktssättet (första uppmaningen) |
+| `D` | Ange diameter i stället för radie (radieuppmaningen) |
 | `Backspace` | Ta bort senast skrivna tecken |
 | `Enter` | Bekräfta inmatad koordinat eller radie |
 | `Escape` | Avbryt och återställ |
@@ -118,8 +131,8 @@ Alla fyra kardinalgrepp beter sig identiskt — den nya radien blir avståndet f
 | | Circle | Arc |
 |---|--------|-----|
 | Omfång | Fullständiga 360° | Delvis — definierad av start- och slutvinkel |
-| Hur man ritar | Centrum + radie | Tre punkter på kurvan |
-| Skriven inmatning | Radievärde | Ingen — endast klick |
+| Hur man ritar | Centrum + radie | Tre punkter på kurvan, eller [andra sätt](../arc/) |
+| Skriven inmatning | Radie eller diameter | Vinkel, kordalängd, radie eller riktning, beroende på sätt |
 | Storleksgrepp | 4 kardinalpunkter | Start- och slutpunkter (vinkel + radie) |
 | Måttsättning | Radie: [Dim Radius](../dim-radius/) · Diameter: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
 | Bäst för | Fullständiga hål, bultcirklar, runda former | Avfasningar, delvisa kurvor, bågformade vägar |

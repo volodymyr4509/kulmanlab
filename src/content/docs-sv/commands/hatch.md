@@ -103,7 +103,7 @@ En dra-förhandsvisning visar konturen som en streckad kontur i stället för en
 
 Hatchar **importeras** från `HATCH`-entiteter: KulmanLab läser konturgeometrin tillsammans med mönstrets namn, skala och vinkel (DXF-gruppkoder 70/41/52) — den läser **inte** mönstrets egna linjedefinitioner som är inbäddade i filen. Istället slås mönsternamnet upp i KulmanLabs eget mönsterbibliotek (inbyggda standarder plus allt du har laddat upp i [Hatch Manager](../hatch-manager/)). Ett namn som inte finns i ditt bibliotek faller tillbaka till ANSI31 så att ritningen fortfarande läses som hatchad, och en anteckning loggas en gång.
 
-Splinbegränsade slingor skrivna av andra applikationer (DXF-gränskanttyp 4) läses ännu inte.
+Splinebegränsade slingor (DXF-gränskanttyp 4) läses också.
 
 Skrafferingar **exporteras** till DXF som `HATCH`-objekt. Gränsslingorna följer med mönsternamnet (gruppkod 2), flaggan för heltäckande fyllning (70) och den här skrafferingens egen vinkel och skala (52/41) — och till skillnad från importvägen skrivs även mönstrets upplösta linjedefinitioner in i filen (78, med 53/43/44/45/46/79/49). Asymmetrin är avsiktlig: KulmanLab kan slå upp ett namn i sitt eget bibliotek, men programmet som tar emot filen har kanske inte det mönstret, så linjerna följer med.
 

@@ -30,10 +30,11 @@ Lệnh `KhớpLớp` gán lại lớp của các thực thể đã chọn để 
 | Phím | Hành động |
 |------|-----------|
 | `Enter` / `Space` | Xác nhận lựa chọn mục tiêu và chuyển sang giai đoạn chọn nguồn |
-| `Escape` | Đặt lại — quay lại chọn mục tiêu hoặc hủy hoàn toàn |
+| `Escape` | Hủy lệnh |
 
 ## Chi tiết hành vi
 
 - Chỉ thuộc tính `lớp` được thay đổi — màu sắc, kiểu đường, độ dày đường và hình học không bị ảnh hưởng.
 - Đối tượng nguồn không bị sửa đổi.
 - Lệnh kết thúc sau khi nguồn được nhấp.
+- Nhấp vào canvas trống trong giai đoạn chọn nguồn không có tác dụng.

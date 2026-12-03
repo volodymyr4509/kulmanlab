@@ -18,24 +18,24 @@ Terminale `TaramaYöneticisi` yazın. Bu, bir hatch'in **Pattern** çipine tıkl
 
 | Grup | İçerik |
 |------|--------|
-| **User** | Kendi yüklediğiniz `.pat` dosyalarından gelen desenler, her desenin hangi dosyadan geldiğine göre alt gruplanmış (yalnızca birini yükledikten sonra gösterilir) |
+| **User** | `.pat` dosyalarından eklediğiniz desenler, ada göre listelenir (yalnızca birini ekledikten sonra gösterilir) |
 | **Standard** | `SOLID` artı bu çizimin kendi desen tablosu — her yeni çizim, katmanları ve çizgi türleri gibi aynı yerleşik kitaplıkla başlar |
 
 Listedeki herhangi bir desene tıklayın (veya `↑`/`↓` kullanın) sağda önizlemek için — tuvalin doldurulduğu aynı kodla çizilmiş bir örnek, bu yüzden çizimin göstereceği şey tam olarak budur, artı desenin adı, açıklaması ve çizgi sayısı.
 
 ## Özel Bir Desen Dosyası Yükleme
 
-1. İletişim kutusunun alt bilgisinde **Add .pat File**'a tıklayın.
-2. Bir `.pat` dosyası seçin — standart hatch desen formatı. Tek bir dosya genellikle birçok adlı deseni aynı anda tanımlar; hepsi o dosyanın adı altında gruplandırılmış ayrı girişler olarak görünür.
-3. Yüklenen dosyalar tarayıcıda (IndexedDB) kalıcı olarak saklanır, en son eklenen önce sıralanır ve bir sonraki KulmanLab CAD'i açtığınızda otomatik olarak yeniden yüklenir.
+1. İletişim kutusunun alt bilgisinde **.pat dosyası ekle** düğmesine tıklayın.
+2. Bir `.pat` dosyası seçin — standart hatch desen formatı. Tek bir dosya genellikle birçok adlı deseni aynı anda tanımlar; hepsi **User** grubunda ada göre listelenen ayrı girişler olarak görünür. Dosyanın kendisi saklanmaz.
+3. Desenler tarayıcıda (IndexedDB) kalıcı olarak saklanır ve KulmanLab CAD'i bir sonraki açışınızda otomatik olarak yeniden yüklenir.
 
 Yerleşik bir desenle aynı ada sahip bir desen tanımlayan bir dosya yüklemek varsayılanın **önüne geçer** — bu, Autodesk'in yetkili desen tanımlarını almanın desteklenen yoludur: gerçek bir `acad.pat` yükleyin ve ANSI31'in ve diğer standart adların sürümleri KulmanLab'ın kendi yaklaşık değerlerinin yerini alır.
 
 Bir çizim, kitaplığınızda olmayan bir desen adına atıfta bulunuyorsa — yüklemediğiniz bir `acad.pat`'ten gelen bir desen kullanan bir DXF'den içe aktarılmışsa — hatch, düz, desensiz bir dolguya geri dönmek yerine, yer tutucu olarak `ANSI31`'i kullanarak yine de işlenir.
 
-## Bir Desen Dosyasını Kaldırma
+## Bir Deseni Kaldırma
 
-**User** grubundaki bir dosya adının yanındaki **×**'e tıklayarak onu ve tanımladığı her deseni kaldırın. Bu desenlerden birini zaten kullanan herhangi bir hatch hemen `ANSI31`'e geri döner. Yerleşik **Standard** desenler kaldırılamaz.
+**User** grubundaki bir desenin yanındaki **×**'e tıklayarak onu kaldırın. Her desen tek başına kaldırılır. Onu kullanan herhangi bir hatch, çizimde aynı adlı yerleşik bir desen yoksa `ANSI31`'e geri döner. Yerleşik **Standard** desenler kaldırılamaz.
 
 ## Klavye Referansı
 

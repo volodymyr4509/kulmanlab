@@ -1,6 +1,6 @@
 ---
 title: "Scale-kommandot — Skala om entiteter jämnt kring en basspunkt"
-description: "Scale-kommandot skalar om valda entiteter jämnt med en inskriven faktor kring en fast basspunkt. Faktorn matas alltid in via tangentbordet — det går inte att ställa in skalan genom att klicka. En faktor större än 1 förstorar; mindre än 1 förminskar. Alla entitetstyper stöds."
+description: "Scale-kommandot skalar om valda entiteter jämnt med en faktor kring en fast basspunkt. Skriv faktorn eller ställ in den genom att flytta markören, med levande förhandsvisning. En faktor större än 1 förstorar; mindre än 1 förminskar. Alla entitetstyper stöds."
 keywords: [CAD scale-kommando, skala om entiteter CAD, skala objekt CAD, enhetlig skalning CAD, skalfaktor CAD, förstora förminska CAD, kulmanlab]
 group: edit
 order: 5
@@ -8,7 +8,7 @@ order: 5
 
 # Scale
 
-`Skala`-kommandot skalar om valda entiteter jämnt kring en basspunkt. Alla avstånd från basspunkten multipliceras med skalfaktorn — en faktor på `2` fördubblar alla mått, `0.5` halverar dem. Faktorn matas alltid in genom att skriva; det går inte att klicka sig till en skala.
+`Skala`-kommandot skalar om valda entiteter jämnt kring en basspunkt. Alla avstånd från basspunkten multipliceras med skalfaktorn — en faktor på `2` fördubblar alla mått, `0.5` halverar dem. Du kan skriva faktorn eller ställa in den med markören.
 
 ## Två sätt att starta
 
@@ -17,14 +17,14 @@ order: 5
 1. Välj en eller flera entiteter på ritytan.
 2. Skriv `Skala` i terminalen eller klicka på **Scale**-knappen i verktygsfältet.
 3. **Klicka på basspunkten** — den fasta punkten som inte flyttas under skalningen. Eller skriv `X,Y` och tryck **Enter** för en exakt koordinat.
-4. **Skriv skalfaktorn** och tryck **Enter**.
+4. **Flytta markören och klicka** för att ställa in faktorn, eller **skriv den** och tryck **Enter**.
 
 **Aktivera, välj sedan** — starta kommandot utan att något är valt:
 
 1. Skriv `Skala` eller klicka på verktygsfältsknappen.
 2. **Välj objekt** — klicka för att växla, eller dra för att välja med ett område.
 3. Tryck **Enter** eller **Space** för att bekräfta valet.
-4. **Klicka på basspunkten** (koordinatinmatning tillgänglig), skriv sedan faktorn.
+4. **Klicka på basspunkten** (koordinatinmatning tillgänglig), dra eller skriv sedan faktorn.
 
 ```
   Bas ●                 Bas ●
@@ -34,33 +34,38 @@ order: 5
 
 ## Skriva in skalfaktorn
 
-När basspunkten är placerad visar terminalen `enter scale factor:` och väntar på inmatning från tangentbordet:
+När basspunkten är placerad visar terminalen `Skriv skalfaktor eller [Kopia=av]:` och väntar på inmatning från tangentbordet:
 
 | Tangent | Åtgärd |
 |-----|--------|
 | `0`–`9`, `.` | Lägger till en siffra i faktorn |
-| `-` | Negativ faktor (endast första tecknet — inverterar och skalar sedan) |
 | `Backspace` | Tar bort senast skrivna tecken |
-| `Enter` | Utför skalningen med den inskrivna faktorn |
+| `K` | Slår Kopia på eller av |
+| `Enter` / `Space` | Utför skalningen med den inskrivna faktorn |
 
-Faktorn måste vara skild från noll. Vanliga värden:
+Faktorn måste vara ett positivt tal; ett minustecken ignoreras. Vanliga värden:
 
 | Faktor | Effekt |
 |--------|--------|
 | `2` | Fördubblar alla mått |
 | `0.5` | Halverar alla mått |
 | `1.5` | Ökar med 50 % |
-| `-1` | Speglar över basspunkten (motsvarar en 180°-rotation) |
 
-Det finns ingen levande förhandsvisning medan du skriver — det skalade resultatet visas först efter att du tryckt **Enter**.
+Markeringen förhandsvisas i sin nya storlek medan du flyttar markören eller skriver. Medan du drar är faktorn 1 när markören är en halv av markeringens längre sida från basspunkten och 2 på det dubbla avståndet, och uppmaningen visar den.
+
+## Alternativet Kopia
+
+Vid faktoruppmaningen skriver du `K` för att växla `[Kopia=av]` till `[Kopia=på]`: de skalade objekten läggs till som kopior och originalen förblir som de är. Varje Scale startar med Kopia avstängt.
 
 ## Snabbreferens tangentbord
 
 | Tangent | Åtgärd |
 |-----|--------|
 | `Enter` / `Space` | Bekräftar valet |
-| `0`–`9`, `.`, `-` | Startar X-koordinatinmatning (basspunktsfasen), eller skalfaktor (faktorfasen) |
+| `0`–`9`, `.`, `-` | Startar X-koordinatinmatning (basspunktsfasen) |
+| `0`–`9`, `.` | Skriv skalfaktorn (faktorfasen) |
 | `,` | Låser X och går vidare till Y-inmatning (basspunktsfasen) |
+| `K` | Slår Kopia på eller av (faktorfasen) |
 | `Backspace` | Tar bort senast skrivna tecken |
 | `Enter` | Bekräftar koordinat eller utför skalningen |
 | `Escape` | Avbryter och återställer |

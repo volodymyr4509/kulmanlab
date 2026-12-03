@@ -20,12 +20,23 @@ Lệnh `SaoChépKhungNhìn` sao chép một khung nhìn đến vị trí mới, 
 
 Sau khi đặt, lệnh vẫn hoạt động — nhấp điểm đích khác để đặt bản sao khác của cùng khung nhìn. Nhấn **Enter**, **Space** hoặc **Escape** để kết thúc.
 
+## Nhập tọa độ
+
+Ở bước điểm cơ sở và điểm đích, bạn có thể gõ tọa độ chính xác: gõ X, nhấn `,`, gõ Y, nhấn **Enter**.
+
 ## Khóa góc và khoảng cách chính xác
 
-Sau khi điểm cơ sở được đặt, lệnh bắt điểm vào các trục 45° khi con trỏ căn chỉnh. Khi bị khóa:
+Sau khi điểm cơ sở được đặt, lệnh bắt điểm vào bước theo dõi góc (mặc định 45°) khi con trỏ căn chỉnh. Khi bị khóa:
 
 - Bản xem trước bắt điểm vào trục.
 - Gõ khoảng cách rồi nhấn **Enter** để đặt bản sao chính xác ở khoảng lệch đó theo hướng bị khóa.
+
+| Phím | Hành động |
+|------|-----------|
+| `0`–`9`, `.` | Thêm chữ số vào khoảng cách |
+| `-` | Khoảng cách âm (đảo hướng; chỉ là ký tự đầu tiên) |
+| `Backspace` | Xóa ký tự cuối |
+| `Enter` | Đặt bản sao ở khoảng cách đã gõ |
 
 ## Tham khảo phím tắt
 

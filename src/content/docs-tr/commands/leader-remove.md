@@ -17,7 +17,7 @@ order: 3
 3. **İmleci kaldırmak istediğiniz kola yaklaştırın** — en yakın kol işaretleyiciyle vurgulanır.
 4. **Tıklayın** ve o kolu kaldırın.
 
-Kol kaldırılır ve komut aktif kalır — hemen başka bir göstergeye (veya aynısına) tıklayarak daha fazla kol kaldırabilirsiniz. Tamamlamak için **Enter**, **Boşluk** veya **Escape** tuşuna basın.
+Kol kaldırılır ve komut aynı kılavuzda kalır; böylece onun başka kollarını da kaldırabilirsiniz. Tek kol kaldığında kendiliğinden sona erer; daha erken bitirmek için **Enter**, **Boşluk** veya **Escape** tuşuna basın. Başka bir kılavuz üzerinde çalışmak için komutu yeniden çalıştırın.
 
 ```
   Önce:                          Sonra:

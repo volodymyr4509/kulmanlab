@@ -8,7 +8,7 @@ order: 1
 
 # Leader
 
-Komento `Viitenuoli` piirtää multileader-merkinnän neljässä vaiheessa: nuolenkärki, joka koskettaa ominaisuutta, johdinlinja, joka taittuu doglegistä, tekstiankkuri ja kirjoitettu merkintä. Kaikista merkintäkomennoista Leader on ainoa, joka sisältää interaktiivisen tekstinsyöttövaiheen vilkkuvalla kohdistimen esikatselulla.
+Komento `Viitenuoli` piirtää multileader-merkinnän neljässä vaiheessa: nuolenkärki, joka koskettaa ominaisuutta, johdinlinja, joka taittuu doglegistä, tekstiankkuri ja kirjoitettu merkintä. Merkintä kirjoitetaan tekstieditorissa.
 
 ## Multileaderin anatomia
 
@@ -29,9 +29,9 @@ Komento `Viitenuoli` piirtää multileader-merkinnän neljässä vaiheessa: nuol
 
 1. Kirjoita `Viitenuoli` terminaaliin tai napsauta **Leader**-painiketta työkalurivillä.
 2. **Napsauta nuolenkärkeä**, tai kirjoita `X,Y` ja paina **Enter** tarkkaa koordinaattia varten.
-3. **Napsauta doglegiä** — johdinlinjan taite. Kulma lukittuu 45°:n lisäyksiin; kirjoita pituus ja paina **Enter** tarkkaa sijoittelua varten. Tai kirjoita `X,Y` syöttääksesi absoluuttisen koordinaatin.
+3. **Napsauta doglegiä** — johdinlinjan taite. Kulmalukitus on käytössä (askel asetetaan **ANGL**-asetuksella, oletuksena 45°); kirjoita pituus ja paina **Enter** tarkkaa sijoittelua varten. Tai kirjoita `X,Y` syöttääksesi absoluuttisen koordinaatin.
 4. **Napsauta tekstin sijaintia** — missä merkintä ankkuroituu. Samat vaihtoehdot pätevät: napsauta, kulmalukitus + pituus, tai `X,Y`.
-5. **Kirjoita merkinnän teksti** — piirtoalueen esikatselu päivittyy elävästi vilkkuvalla kohdistimella. Paina **Enter** sijoittaaksesi.
+5. **Kirjoita merkintä** tekstieditoriin, joka avautuu tekstin sijaintiin. Vahvista se ja sulje editori painamalla **Escape**.
 
 ## Koordinaattien syöttö (kaikki pistevaiheet)
 
@@ -44,7 +44,7 @@ Missä tahansa pisteen sijoitusvaiheessa (kärki, dogleg, tekstin sijainti) voit
 
 ## Kulmalukitus (vaiheet 3 ja 4)
 
-Jokaisen sijoitetun pisteen jälkeen komento tarttuu 45°:n akseleihin, kun kohdistin on tarpeeksi kaukana. Lukittuna:
+Jokaisen sijoitetun pisteen jälkeen komento tarttuu kulmaseurannan askeleeseen (oletuksena 45°), kun kohdistin on tarpeeksi kaukana. Lukittuna:
 - Esikatselu tarttuu akseliin.
 - Kirjoita pituus ja paina **Enter** sijoittaaksesi seuraavan pisteen tarkalleen kyseiselle etäisyydelle.
 
@@ -52,15 +52,7 @@ Kulmalukitus ja koordinaattien syöttö sulkevat toisensa pois — kun kirjoitat
 
 ## Tekstimerkinnän muokkaaminen
 
-Kirjoittaessasi merkintää vaiheessa 5, voit navigoida ja muokata tekstiä ennen sen sijoittamista:
-
-| Näppäin | Toiminto |
-|-----|--------|
-| Mikä tahansa tulostettava merkki | Lisää kohdistimen kohdalle |
-| `←` / `→` | Siirrä kohdistinta vasemmalle tai oikealle |
-| `Backspace` | Poista kohdistimen vasemmalla puolella oleva merkki |
-| `Delete` | Poista kohdistimen oikealla puolella oleva merkki |
-| `Enter` | Sijoita johdin |
+Merkintä kirjoitetaan samassa [tekstieditorissa](../../interface/text-editor/), jota [Text](../text/) käyttää, **rikkaassa** tilassa: **Enter** lisää rivinvaihdon ja **Escape** vahvistaa merkinnän ja sulkee editorin.
 
 ## Automaattinen tekstin suunta
 
@@ -85,25 +77,17 @@ Manuaalista säätöä ei tarvita — siirrä kohdistin puolelle, jolla haluat m
 | `Backspace` | Poista viimeksi kirjoitettu merkki |
 | `Enter` | Vahvista kirjoitettu koordinaatti tai etäisyys |
 
-**Tekstinsyöttövaihe**
+Kun tekstieditori on auki, sen omat näppäimet ovat voimassa — katso [Tekstieditori](../../interface/text-editor/).
 
 | Näppäin | Toiminto |
 |-----|--------|
-| Tulostettava merkki | Lisää kohdistimen kohdalle |
-| `←` / `→` | Siirrä kohdistinta |
-| `Backspace` | Poista vasemmalta |
-| `Delete` | Poista oikealta |
-| `Enter` | Sijoita johdin |
-
-| Näppäin | Toiminto |
-|-----|--------|
-| `Escape` | Peruuta ja nollaa vaiheeseen 2 |
+| `Escape` | Peruuta komento (pistevaiheet) tai vahvista merkintä (tekstieditori) |
 
 ## Olemassa olevan johtimen muokkaaminen
 
-**Kaksoisnapsauta** sijoitettua multileaderia avataksesi tekstieditorin uudelleen **rikkaassa** tilassa. Rikkaassa tilassa voit soveltaa lihavointia, kursivointia ja merkkikohtaisia fontti- tai korkeusohituksia, ja lisätä rivinvaihtoja `Enter`-näppäimellä. Paina **Escape** vahvistaaksesi ja sulkeaksesi.
+**Kaksoisnapsauta** sijoitettua multileaderia avataksesi tekstieditorin uudelleen **rikkaassa** tilassa. Rikkaassa tilassa voit soveltaa lihavointia, kursivointia, alleviivausta ja yliviivausta sekä merkkikohtaisia fontti- tai korkeusohituksia, ja lisätä rivinvaihtoja `Enter`-näppäimellä. Paina **Escape** vahvistaaksesi ja sulkeaksesi.
 
-Katso [Tekstieditori — rikas tila](../../interface/text-editor/#rich-mode) täydellistä referenssiä varten.
+Katso [Tekstieditori — rikas tila](../../interface/text-editor/#rikas-tila) täydellistä referenssiä varten.
 
 ## Haarojen lisääminen ja poistaminen
 

@@ -13,7 +13,8 @@ Kommandoen `GjørOm` beveger seg fremover gjennom angre-historikken, og bruker p
 ## Slik gjør du om
 
 - Skriv `GjørOm` i terminalen, eller
-- Klikk på **Redo**-knappen i verktøylinjen.
+- Klikk på **Redo**-knappen i verktøylinjen, eller
+- Trykk `Ctrl+Shift+Z` (`Cmd+Shift+Z` på macOS).
 
 Hver kalling bruker på nytt én tidligere angret handling. Kall den gjentatte ganger for å bevege deg fremover gjennom alle tilgjengelige redo-oppføringer.
 

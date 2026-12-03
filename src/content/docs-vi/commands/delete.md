@@ -15,7 +15,7 @@ Lệnh `Xóa` xóa các đối tượng được chọn khỏi bản vẽ. Việ
 **Chọn trước, rồi xóa** — cách nhanh nhất:
 
 1. Chọn một hoặc nhiều đối tượng trên canvas.
-2. Nhập `Xóa` trong terminal, bấm nút **Delete** trên thanh công cụ, **hoặc nhấn phím `Delete`** trực tiếp.
+2. Nhập `Xóa` trong terminal, bấm nút **Delete** trên thanh công cụ, **hoặc nhấn phím `Delete` hay `Backspace`** trực tiếp.
 
 Các đối tượng bị xóa ngay lập tức — không cần bước xác nhận thêm.
 
@@ -27,7 +27,7 @@ Các đối tượng bị xóa ngay lập tức — không cần bước xác nh
 
 ## Phím Tắt Delete
 
-Phím `Delete` trên bàn phím hoạt động như **phím tắt toàn cục** — nếu có đối tượng nào đang được chọn, nhấn nó sẽ xóa ngay lập tức, ngay cả khi không mở lệnh Delete trong terminal. Đây là quy trình xóa nhanh nhất một bước:
+Phím `Delete` hoặc `Backspace` hoạt động như **phím tắt toàn cục** — nếu có đối tượng nào đang được chọn, nhấn một trong hai sẽ xóa ngay lập tức (khi bạn đang gõ trên dòng lệnh thì `Backspace` sửa dòng lệnh), ngay cả khi không mở lệnh Delete trong terminal. Đây là quy trình xóa nhanh nhất một bước:
 
 ```
 Bấm đối tượng → nhấn phím Delete → xong

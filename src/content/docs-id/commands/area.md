@@ -26,7 +26,7 @@ Perintah `Luas` mengukur luas yang tertutup dan keliling poligon yang ditentukan
 
 - **Vertex** — setiap titik yang diklik (atau diketik) menjadi vertex poligon; sisi yang telah dikonfirmasi digambar dengan garis solid dan bagian dalam diisi dengan sorotan tembus pandang.
 - **Sisi pratinjau** — garis putus-putus menunjukkan sisi yang tertunda dari vertex terakhir ke kursor, dan sisi penutup dari kursor kembali ke vertex pertama.
-- **Sisi penutup** — Anda tidak pernah mengklik titik pertama lagi; menekan Enter menutup poligon secara otomatis.
+- **Sisi penutup** — Anda tidak pernah mengklik titik pertama lagi; menekan Enter atau Space menutup poligon secara otomatis.
 
 ## Mengukur luas
 
@@ -39,7 +39,7 @@ Perintah `Luas` mengukur luas yang tertutup dan keliling poligon yang ditentukan
 
 ## Kunci sudut dan jarak tepat
 
-Setelah vertex pertama ditempatkan, bergerak ke arah salah satu increment pelacakan sudut yang dikonfigurasi (10°, 15°, 20°, 30°, 45°, atau 90°, dapat disetel melalui dropdown toolbar) mengunci sisi berikutnya ke arah tersebut:
+Setelah vertex pertama ditempatkan, bergerak ke arah salah satu increment pelacakan sudut yang dikonfigurasi (langkah **ANGL**: 10°, 20°, 30°, 45°, 90°, atau sudut kustom; bisa juga mati) mengunci sisi berikutnya ke arah tersebut:
 
 - Pratinjau sisi menempel ke arah yang terkunci, dan indikator pelacakan sudut digambar di vertex jangkar.
 - Ketik panjang dan tekan **Enter** untuk menempatkan vertex berikutnya tepat pada jarak tersebut sepanjang arah yang terkunci.
@@ -54,7 +54,7 @@ Setelah vertex pertama ditempatkan, bergerak ke arah salah satu increment pelaca
 
 ## Menutup poligon
 
-- Enter hanya menutup bentuk setelah **3 atau lebih** vertex ditempatkan — dengan lebih sedikit, tidak berpengaruh.
+- Enter atau Space hanya menutup bentuk setelah **3 atau lebih** vertex ditempatkan — dengan lebih sedikit, tidak berpengaruh.
 - Sisi dari vertex terakhir kembali ke yang pertama ditambahkan secara otomatis dan dihitung baik dalam luas maupun keliling.
 - Titik dapat ditempatkan dalam urutan apa pun (searah atau berlawanan arah jarum jam) — hasilnya identik.
 
@@ -63,10 +63,10 @@ Setelah vertex pertama ditempatkan, bergerak ke arah salah satu increment pelaca
 | | Area | Distance | Angle |
 |---|------|---------|-------|
 | Yang diukur | Luas & keliling poligon tertutup | Panjang garis lurus | Sudut interior pada vertex |
-| Jumlah klik | 3 atau lebih, ditutup dengan Enter | 2 | 3 |
+| Jumlah klik | 3 atau lebih, ditutup dengan Enter atau Space | 2 | 3 |
 | Format hasil | `12.3456  Perimeter: 45.6789` | `12.3456` (satuan) | `45.0000°` |
-| Pratinjau kanvas | Poligon terisi dengan sisi penutup putus-putus | Garis dari titik pertama ke kursor | Dua garis dari vertex ke kursor |
-| Setelah hasil | Dihilangkan dengan input apa pun, lalu perintah berakhir | Klik merantai pengukuran baru | Klik merantai pengukuran baru |
+| Pratinjau kanvas | Poligon terisi dengan sisi penutup putus-putus | Garis dari titik pertama ke kursor | Dua garis dari vertex ke kedua ujung |
+| Setelah hasil | Input apa pun mengakhiri perintah | Input apa pun mengakhiri perintah | Input apa pun mengakhiri perintah |
 | Terbaik untuk | Wilayah tertutup, luas ruangan atau panel | Panjang celah atau segmen | Sudut pembuka antara dua fitur |
 
 ## Entri koordinat
@@ -86,12 +86,12 @@ Alih-alih mengklik, ketik posisi tepat untuk vertex mana pun:
 | `,` | Kunci X dan pindah ke entri Y |
 | `Backspace` | Hapus karakter terakhir yang diketik |
 | `Enter` / `Space` | Konfirmasi koordinat atau panjang yang diketik (hanya Enter); dengan 3+ vertex dan tanpa entri yang tertunda, menutup poligon |
-| `Escape` | Saat memilih vertex: membuang titik dan memulai lagi di titik pertama; setelah hasil ditampilkan: menghilangkannya dan mengakhiri perintah |
+| `Escape` | Akhiri perintah; vertex yang sudah ditempatkan dibuang |
 
 ## Catatan
 
-- Luas dihitung dengan rumus shoelace dan selalu dilaporkan sebagai nilai positif, terlepas dari urutan klik.
+- Luas dihitung dengan [rumus shoelace](https://en.wikipedia.org/wiki/Shoelace_formula) dan selalu dilaporkan sebagai nilai positif, terlepas dari urutan klik.
 - Poligon yang berpotongan sendiri (sisi yang saling silang) tetap menghasilkan hasil numerik, tetapi nilainya mungkin tidak sesuai dengan wilayah yang tertutup secara visual — pertahankan urutan klik tanpa persilangan untuk luas yang bermakna.
 - Hasil hanya ditampilkan di **terminal dan sebagai sorotan sementara di kanvas** — tidak ada yang ditambahkan secara permanen ke gambar.
-- Berbeda dengan Distance dan Angle, Area **tidak** secara otomatis merantai ke pengukuran baru — setelah menghilangkan hasil, jalankan `Luas` lagi untuk mengukur poligon lain.
+- Seperti Distance dan Angle, Area tidak memulai pengukuran baru dengan sendirinya — jalankan `Luas` lagi untuk mengukur poligon lain.
 - Presisi selalu 4 desimal untuk luas maupun keliling, dalam satuan yang sama dengan koordinat gambar (tidak ada konversi satuan).

@@ -12,7 +12,8 @@ Lệnh `LàmLại` tiến về phía trước trong lịch sử hoàn tác, áp 
 ## Cách làm lại
 
 - Gõ `LàmLại` trong terminal, hoặc
-- Nhấp nút **Redo** trên thanh công cụ.
+- Nhấp nút **Redo** trên thanh công cụ, hoặc
+- Nhấn `Ctrl+Shift+Z` (`Cmd+Shift+Z` trên macOS).
 
 Mỗi lần gọi áp dụng lại một hành động đã bị hoàn tác trước đó. Gọi nhiều lần để tiến về phía trước qua tất cả các mục làm lại có sẵn.
 

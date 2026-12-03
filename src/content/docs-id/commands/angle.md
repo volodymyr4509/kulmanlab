@@ -34,7 +34,7 @@ Perintah `Sudut` mengukur sudut interior pada vertex yang dibentuk oleh dua segm
 2. **Klik titik pertama** — salah satu ujung lengan sudut. Atau ketik `X,Y` dan tekan **Enter** untuk koordinat tepat.
 3. **Klik vertex** — sudut di mana dua lengan bertemu. Entri koordinat juga berfungsi di sini.
 4. **Klik titik ketiga** — ujung lengan kedua. Entri koordinat juga berfungsi di sini. Menempatkan titik ini mencetak hasilnya.
-5. **Klik lagi** (opsional) untuk memulai pengukuran baru dari klik tersebut sebagai titik pertama baru.
+5. **Klik di mana saja atau tekan tombol apa saja** untuk menghilangkan hasil dan mengakhiri perintah.
 
 ## Konvensi sudut interior
 
@@ -44,9 +44,9 @@ Perintah menghitung sudut menggunakan hasil kali titik dari dua sinar dari verte
 - Urutan Anda mengklik titik akhir tidak memengaruhi hasilnya — hanya posisi vertex yang penting.
 - Titik segaris (ketiga titik pada satu garis) mengembalikan 0° atau 180°.
 
-## Merantai pengukuran
+## Setelah hasil
 
-Setelah hasilnya muncul, mengklik segera memulai pengukuran berikutnya — titik yang diklik menjadi titik pertama baru. Perintah tidak pernah keluar secara otomatis sampai Anda menekan `Escape`.
+Hasil tetap ada di prompt sampai klik atau penekanan tombol berikutnya, yang mengakhiri perintah. Untuk mengukur lagi, jalankan `Sudut` lagi (**Enter** atau **Space** tanpa mengetik apa pun mengulang perintah terakhir).
 
 ## Angle vs Distance
 
@@ -75,7 +75,7 @@ Alih-alih mengklik, ketik posisi tepat untuk salah satu dari tiga titik:
 | `,` | Kunci X dan pindah ke entri Y |
 | `Backspace` | Hapus karakter terakhir yang diketik |
 | `Enter` | Konfirmasi koordinat yang diketik |
-| `Escape` | Batal dan reset ke langkah 2 |
+| `Escape` | Batal dan keluar |
 
 ## Catatan
 

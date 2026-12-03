@@ -57,7 +57,7 @@ Dengan 1 baris dan 1 kolom, tidak ada salinan yang dibuat — perintah keluar ta
 | `0`–`9`, `.`, `-` | Masukkan digit untuk jarak baris/kolom (`-` hanya sebagai karakter pertama) |
 | `Backspace` | Hapus karakter terakhir yang diketik pada prompt saat ini |
 | `Enter` | Konfirmasi prompt saat ini dan lanjut ke berikutnya |
-| `Escape` | Hapus nilai baris/kolom/jarak yang diketik dan kembali ke fase seleksi |
+| `Escape` | Batalkan perintah |
 
 ## Seleksi selama perintah
 

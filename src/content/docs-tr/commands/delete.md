@@ -15,7 +15,7 @@ order: 7
 **Önce seç, sonra sil** — en hızlı yol:
 
 1. Tuvalde bir veya daha fazla nesne seçin.
-2. Terminale `Sil` yazın, **Delete** araç çubuğu düğmesine tıklayın **veya doğrudan `Delete` tuşuna basın**.
+2. Terminale `Sil` yazın, **Delete** araç çubuğu düğmesine tıklayın **veya doğrudan `Delete` ya da `Backspace` tuşuna basın**.
 
 Nesneler anında kaldırılır — ek onay adımı yoktur.
 
@@ -27,7 +27,7 @@ Nesneler anında kaldırılır — ek onay adımı yoktur.
 
 ## Delete Tuşu Kısayolu
 
-Klavyedeki `Delete` tuşu **genel kısayol** olarak işlev görür — herhangi bir nesne seçiliyse, Delete komutunu terminalde açmaya gerek kalmadan anında siler. Bu, en hızlı tek adımlı silme iş akışıdır:
+`Delete` veya `Backspace` tuşu **genel kısayol** olarak işlev görür — herhangi bir nesne seçiliyse, ikisinden birine basmak Delete komutunu terminalde açmaya gerek kalmadan onları anında siler (komut satırına yazarken `Backspace` bunun yerine satırı düzenler). Bu, en hızlı tek adımlı silme iş akışıdır:
 
 ```
 Nesneyi tıkla → Delete tuşuna bas → tamamlandı

@@ -13,7 +13,7 @@ order: 10
 ## Çokgen çizme
 
 1. Terminale `Çokgen` yazın ve **kenar sayısını** girin — 3 ile 1024 arasında bir tam sayı — ardından **Enter** veya **Space** tuşuna basın. İstem, en son kullandığınız sayıyla önceden doldurulur (ilk seferde 4); değiştirmek için yazmaya başlayın. Başka her şey reddedilir ve düzeltmeniz için istemde kalır.
-2. **Merkeze tıklayın** ya da kesin koordinat için `X,Y` yazıp **Enter** tuşuna basın. Bunun yerine bir kenardan başlamak için önce `E` tuşuna basın (aşağıya bakın).
+2. **Merkeze tıklayın** ya da kesin koordinat için `X,Y` yazıp **Enter** tuşuna basın. Bunun yerine bir kenardan başlamak için önce `K` tuşuna basın (aşağıya bakın).
 3. **Yarıçapa tıklayın** — çokgen canlı önizlenir — ya da yarıçapı yazıp **Enter** veya **Space** tuşuna basın.
 4. Çokgen yerleştirilir ve komut sona erer.
 
@@ -21,10 +21,10 @@ order: 10
 
 | Seçenek | Tuş | Etki |
 |---|---|---|
-| Edge | `E` | İlk nokta, merkez yerine bir kenarın bir ucu olur. İkinci ucu seçin; kalan köşeler saat yönünün tersine, ilk uçtan ikinciye giden kenarın solunda oluşturulur. Merkeze dönmek için `E` tuşuna tekrar basın. |
-| Inside | `I` | Varsayılan olarak açıktır ve bir çokgenden diğerine korunur. Açık: köşeler verilen yarıçaplı daire üzerindedir. Kapalı: çokgen o dairenin dışındadır ve her kenarın ortası daire üzerindedir. |
+| Kenar | `K` | İlk nokta, merkez yerine bir kenarın bir ucu olur. İkinci ucu seçin; kalan köşeler saat yönünün tersine, ilk uçtan ikinciye giden kenarın solunda oluşturulur. Merkeze dönmek için `K` tuşuna tekrar basın. |
+| İç | `İ` | Varsayılan olarak açıktır ve bir çokgenden diğerine korunur. Açık: köşeler verilen yarıçaplı daire üzerindedir. Kapalı: çokgen o dairenin dışındadır ve her kenarın ortası daire üzerindedir. |
 
-- Tıklama, bir köşeyi (Inside açık) ya da bir kenarın ortasını (Inside kapalı) tam imlecin olduğu yere koyar; yani imleç yönelimi de belirler.
+- Tıklama, bir köşeyi (İç açık) ya da bir kenarın ortasını (İç kapalı) tam imlecin olduğu yere koyar; yani imleç yönelimi de belirler.
 - Yazılan yarıçapın nişan alacağı bir yön yoktur, bu yüzden çokgen en alt kenarı yatay olacak şekilde durur — açı kilidi açıksa kilitli açıyı izler.
 - Her seçenek kendi adımında sunulur ve bir sayı yazılırken bile değiştirilebilir.
 
@@ -33,8 +33,8 @@ order: 10
 | Tuş | İşlem |
 |---|---|
 | `0`–`9`, `.` | Kenar sayısını, yarıçapı, bir koordinatı veya uzunluğu yazma |
-| `E` | Edge'i açma veya kapatma (ilk nokta adımı) |
-| `I` | Inside'ı açma veya kapatma (yarıçap adımı) |
+| `K` | Kenar seçeneğini açma veya kapatma (ilk nokta adımı) |
+| `İ` | İç seçeneğini açma veya kapatma (yarıçap adımı) |
 | `Enter` / `Space` | Kenar sayısını veya yarıçapı onaylama |
 | `Escape` | İptal |
 

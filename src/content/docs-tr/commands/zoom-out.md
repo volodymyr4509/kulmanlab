@@ -21,9 +21,9 @@ Araç çubuğundaki **Zoom Out** düğmesine tıklayın veya terminale `Uzaklaş
 | 1,50× | 1,00× |
 | 2,25× | 1,50× |
 | 10,00× | 6,67× |
-| 0,015× | 0,01× (alt sınırda) |
+| Zaten olabildiğince uzakta | Değişmez |
 
-Yakınlaştırma seviyesi her zaman tuvalde gösterilir. Alt sınır **0,01×**'dir; sonraki adımlar hiçbir şey yapmaz.
+Yakınlaştırma seviyesi her zaman tuvalin **sağ alt köşesinde** gösterilir. Sabit bir alt sayı yoktur: uzaklaştırma, görünüm çizim alanını tam doldurduğunda durur, bu yüzden pencere boyutuna bağlıdır.
 
 ## Araç Çubuğu Uzaklaştırma - Kaydırma Tekerleği Karşılaştırması
 

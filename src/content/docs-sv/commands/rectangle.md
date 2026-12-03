@@ -83,7 +83,7 @@ Eftersom rektangeln är en polylinje fungerar markering på samma sätt:
 
 ## Kompatibla redigeringskommandon
 
-Alla polylinjeredigeringskommandon gäller. Trim och Extend fungerar endast på [Line](../line/) och fungerar inte på rektanglar:
+Alla polylinjeredigeringskommandon gäller. En rektangel är en sluten polylinje, så [Trim](../trim/) kan klippa den men [Extend](../extend/) har ingen ände att förlänga:
 
 | Kommando | Vad som händer med rektangeln |
 |---------|-------------------------------|
@@ -93,6 +93,7 @@ Alla polylinjeredigeringskommandon gäller. Trim och Extend fungerar endast på 
 | [Mirror](../mirror/) | Speglar alla fyra hörnpunkter över spegelaxeln |
 | [Scale](../scale/) | Skalar alla fyra hörnpunkter enhetligt från baspunkten |
 | [Offset](../offset/) | Skapar en parallell (inre eller yttre) rektangel på ett fast avstånd |
+| [Trim](../trim/) | Tar bort en sträcka mellan två skärningspunkter och lämnar en öppen polylinje |
 | [Delete](../delete/) | Tar bort rektangeln från ritningen |
 
 ## Egenskaper
@@ -124,7 +125,7 @@ När en rektangel är vald visar egenskapspanelen samma fält som för vilken po
 | Hur man ritar | 2 klick (hörn) | Klicka på varje hörnpunkt | Klicka på varje ändpunkt |
 | Entitetstyp | Sluten `LWPOLYLINE` | Öppen eller sluten `LWPOLYLINE` | `LINE` per segment |
 | Sidor alltid ortogonala | Ja (vid skapandet) | Nej | Nej |
-| Trim / Extend | Nej | Nej | Ja |
+| Trim / Extend | Endast Trim | Trim; Extend när den är öppen | Ja |
 | Bäst för | Boxar, ramar, rektangulära ytor | Godtyckliga konturer och vägar | Enskilda segment, konstruktionslinjer |
 
 ## DXF — LWPOLYLINE-entitet

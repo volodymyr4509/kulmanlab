@@ -1,6 +1,6 @@
 ---
 title: LayerMakeCurrent Komutu — Geçerli Katmanı Nesneye Göre Ayarla
-description: LayerMakeCurrent komutu, tıkladığınız nesnenin katmanına göre geçerli aktif katmanı ayarlar. Katman yöneticisini açmadan katmanlar arasında geçiş yapmak için kullanışlıdır.
+description: LayerMakeCurrent komutu, geçerli çizim katmanını tıklanan nesnenin katmanına ayarlar.
 keywords: [CAD layer make current komutu, geçerli katmanı ayarla CAD, katman değiştir CAD, kulmanlab]
 group: layer
 order: 2
@@ -8,25 +8,18 @@ order: 2
 
 # LayerMakeCurrent
 
-`layer make current` komutu, mevcut bir nesneye tıklayarak geçerli aktif katmanı ayarlar. Yeni katman araç çubuğundaki ilgili alanda görüntülenir ve sonraki tüm nesneler bu katmanda çizilir.
+`KatmanıGeçerliYap` komutu, **geçerli çizim katmanını** tıklanan nesnenin ait olduğu katmana ayarlar. Yeni nesneler bundan sonra otomatik olarak o katmanda çizilir.
 
-## Geçerli Katmanı Ayarlama
+## Kullanım
 
-1. Terminale `layer make current` yazın veya **LayerMakeCurrent** düğmesine basın.
-2. **Bir nesneye tıklayın** — geçerli katman tıklanan nesnenin katmanına değişir.
+1. Terminale `KatmanıGeçerliYap` yazın veya araç çubuğundaki **Katmanı geçerli yap** düğmesine (damlalık simgesi) tıklayın.
+2. Tuvalde **herhangi bir nesneye tıklayın**.
+3. Geçerli katman o nesnenin katmanına güncellenir. Komut hemen sona erer.
 
-Komut tıklamadan hemen sonra tamamlanır.
+Zaten seçili nesneleriniz varsa ve hepsi tek bir katmandaysa, komutu çalıştırmak o katmanı tıklama gerekmeden hemen geçerli yapar.
 
-## Kullanım Senaryoları
+## Davranış ayrıntıları
 
-- Birden fazla katmanınız var ve mevcut bir nesneyle aynı katmanda çizmek istiyorsunuz.
-- Katman adını hatırlamıyorsunuz — o katmandaki nesneye tıklamanız yeterli.
-- [Layer Manager](../layer-manager/)'ı açıp ada göre aramaktan daha hızlı.
-
-## İlgili Katman Komutları
-
-| Komut | Ne yapar |
-|-------|----------|
-| [LayerMatch](../layer-match/) | Seçili nesneleri başka bir nesnenin katmanına taşır |
-| [LayerIsolate](../layer-isolate/) | Seçili nesnelerin bulunduğu katmanlar dışındaki tüm katmanları dondurur |
-| [LayerUnfreezeAll](../layer-unfreeze-all/) | Tüm katmanları çözer |
+- Tuvalin boş bir yerine tıklarsanız (hiçbir nesneye denk gelmezse) terminal `Nesne bulunamadı` gösterir ve yeniden deneyebilmeniz için komut etkin kalır.
+- Yalnızca geçerli katman ayarı değişir — hiçbir nesne değiştirilmez.
+- Güncellenen katman araç çubuğundaki katman seçiciye yansır.

@@ -18,8 +18,8 @@ Velkommen til **KulmanLab CAD**s kommandoreferanse. [KulmanLab CAD](https://kulm
 | [Polyline](./commands/polyline/) | Tegn en åpen bane med flere segmenter |
 | [Rectangle](./commands/rectangle/) | Tegn et aksejustert rektangel |
 | [Polygon](./commands/polygon/) | Tegn en regulær mangekant fra sentrum eller en kant |
-| [Circle](./commands/circle/) | Tegn en sirkel med senter og radius |
-| [Arc](./commands/arc/) | Tegn en bue gjennom tre punkter |
+| [Circle](./commands/circle/) | Tegn en sirkel fra senter og radius eller diameter, eller gjennom to eller tre punkter |
+| [Arc](./commands/arc/) | Tegn en bue gjennom tre punkter, eller fra start, sentrum, slutt, vinkel, lengde, retning eller radius |
 | [Ellipse](./commands/ellipse/) | Tegn en ellipse med senter og to akser |
 | [Hatch](./commands/hatch/) | Fyll området rundt et klikket punkt med et mønster |
 | [Text](./commands/text/) | Plasser en tekstetikett på lerretet |
@@ -45,9 +45,11 @@ Velkommen til **KulmanLab CAD**s kommandoreferanse. [KulmanLab CAD](https://kulm
 | [Trim](./commands/trim/) | Trim et linjesegment ved skjæringspunktene |
 | [Extend](./commands/extend/) | Forleng en linje til nærmeste grenseskjæring |
 | [Offset](./commands/offset/) | Lag en parallell kopi av en entitet i en gitt avstand |
-| [Fillet](./commands/fillet/) | Avrund et hjørne mellom to linjer, buer eller polylinjesegmenter med en tangentbue |
+| [Fillet](./commands/fillet/) | Avrund et hjørne mellom to linjer, buer, sirkler eller polylinjesegmenter med en tangentbue |
 | [Chamfer](./commands/chamfer/) | Skjær et rett diagonalt hjørne mellom to linjer eller polylinjer |
 | [Explode](./commands/explode/) | Del opp en polylinje i linjer og buer, eller en blokk i det den tegner |
+| [Clipboard Copy](./commands/clipboard-copy/) | Kopier markeringen til systemets utklippstavle |
+| [Clipboard Paste](./commands/clipboard-paste/) | Lim inn entiteter fra systemets utklippstavle |
 | [Undo](./commands/undo/) | Angre siste handling |
 | [Redo](./commands/redo/) | Gjenta siste angrede handling |
 
@@ -81,7 +83,7 @@ Velkommen til **KulmanLab CAD**s kommandoreferanse. [KulmanLab CAD](https://kulm
 |---------|-------------|
 | [ViewportRectangle](./commands/viewport-rectangle/) | Opprett en viewport i et papirlayout ved å klikke to hjørner |
 | [ViewportCopy](./commands/viewport-copy/) | Dupliser en viewport til en ny posisjon |
-| [PageManager](./commands/page-manager/) | Rediger papirstørrelse og skala for det aktive layoutet |
+| [PageManager](./commands/page-manager/) | Rediger papirstørrelse og skala for et layout |
 
 ## Blokker
 
@@ -98,6 +100,7 @@ Velkommen til **KulmanLab CAD**s kommandoreferanse. [KulmanLab CAD](https://kulm
 | [Zoom In](./commands/zoom-in/) | Zoom inn viewporten |
 | [Zoom Out](./commands/zoom-out/) | Zoom ut viewporten |
 | [Fit](./commands/fit/) | Tilpass alle entiteter til viewporten |
+| [Object Snap Settings](./commands/object-snap-settings/) | Alle innstillingene i kontrollinjen i ett vindu |
 
 ## Mål
 
@@ -116,6 +119,7 @@ Velkommen til **KulmanLab CAD**s kommandoreferanse. [KulmanLab CAD](https://kulm
 | [Font Manager](./commands/font-manager/) | Bla gjennom, velg og last opp egne TTF-skrifttyper |
 | [FontAdd](./commands/font-add/) | Last opp en egendefinert TTF-skrift direkte fra terminalen |
 | [Hatch Manager](./commands/hatch-manager/) | Bla gjennom hatch-mønsterbiblioteket og last opp .pat-filer |
+| [HatchAdd](./commands/hatch-add/) | Last opp en .pat-mønsterfil fra terminalen |
 | [Tekststil](./commands/text-style/) | Opprett og administrer navngitte tekststiler for ny tekst |
 | [Ledelinjestil](./commands/leader-style/) | Opprett og administrer navngitte multilederstiler |
 | [Målstil](./commands/dimension-style/) | Opprett og administrer navngitte stiler for nye mål |
@@ -133,13 +137,13 @@ Velkommen til **KulmanLab CAD**s kommandoreferanse. [KulmanLab CAD](https://kulm
 
 ## Gjenoppretting
 
-Hvis appen krasjer ved hver oppstart (for eksempel etter å ha jobbet med ekstremt store koordinater), kan du fjerne all lokalt lagret data ved å legge til en parameter i URL-en:
+Hvis appen krasjer ved hver oppstart (for eksempel etter å ha jobbet med ekstremt store koordinater), kan du fjerne all lokalt lagret data ved å legge til `?resetKulmanLocalStorage` i URL-en:
 
 ```
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Dette sletter alt fra nettleserens lokale database og starter en ny, tom tegning. Parameteren fjerner seg selv fra URL-en automatisk. Bruk dette som en siste utvei når [WipeStorage](./commands/wipestorage/) er utilgjengelig fordi appen ikke laster i det hele tatt.
+Dette sletter alt fra nettleserens lokale database og starter en ny, tom tegning. Parameteren `?resetKulmanLocalStorage` fjerner seg selv fra URL-en automatisk. Bruk dette som en siste utvei når [WipeStorage](./commands/wipestorage/) er utilgjengelig fordi appen ikke laster i det hele tatt.
 
 ## Slik fungerer kommandoer
 

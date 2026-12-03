@@ -31,7 +31,7 @@ Elips ditempatkan setelah langkah 4 dan perintah keluar.
 
 **Pusat (langkah 2):** klik atau ketik `X,Y` untuk posisi tepat.
 
-**Titik akhir sumbu pertama (langkah 3):** klik, atau ketik `X,Y` untuk koordinat tepat. Penguncian sudut juga snap ke kelipatan 45° — saat terkunci, ketik panjang dan tekan **Enter** untuk menempatkan titik akhir pada jarak tepat tersebut.
+**Titik akhir sumbu pertama (langkah 3):** klik, atau ketik `X,Y` untuk koordinat tepat. Penguncian sudut juga snap ke langkah pelacakan sudut (45° secara bawaan) — saat terkunci, ketik panjang dan tekan **Enter** untuk menempatkan titik akhir pada jarak tepat tersebut.
 
 **Sumbu kedua (langkah 4):** panjang yang diketik selalu tersedia — tidak perlu kunci sudut. Arahnya sudah tetap tegak lurus ke sumbu pertama; mengetik hanya menetapkan panjang.
 

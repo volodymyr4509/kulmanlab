@@ -55,10 +55,10 @@ Als het punt waarop u klikte niet omsloten is, of de rand heeft een opening, leg
 
 | Bericht | Betekenis |
 |---------|-----------|
-| "no boundary found" | Er werd in geen enkele richting vanaf het aangeklikte punt iets geraakt — er is helemaal geen rand in de buurt |
-| "point is not enclosed" | Er bestaat een rand in de buurt, maar de vorm die deze vormt bevat het punt waarop u klikte niet |
-| "boundary is open" | De dichtstbijzijnde rand heeft ergens een opening — volg deze en controleer of elke verbinding exact is |
-| "boundary too complex" | De randlus kon niet worden gesloten binnen de doorloopgrens — meestal een kluwen van overlappende entiteiten |
+| "Geen grens gevonden" | Er werd in geen enkele richting vanaf het aangeklikte punt iets geraakt — er is helemaal geen rand in de buurt |
+| "Punt is niet ingesloten" | Er bestaat een rand in de buurt, maar de vorm die deze vormt bevat het punt waarop u klikte niet |
+| "Grens is open" | De dichtstbijzijnde rand heeft ergens een opening — volg deze en controleer of elke verbinding exact is |
+| "Grens te complex" | De randlus kon niet worden gesloten binnen de doorloopgrens — meestal een kluwen van overlappende entiteiten |
 
 Het commando blijft actief na een mislukte klik — lees het bericht, corrigeer de tekening of klik elders, en probeer opnieuw.
 
@@ -103,7 +103,7 @@ Een sleepvoorbeeld toont de rand als een gestippelde omtrek in plaats van een vo
 
 Hatches worden **geïmporteerd** vanuit `HATCH`-entiteiten: KulmanLab leest de randgeometrie samen met de naam, schaal en hoek van het patroon (DXF-groepscodes 70/41/52) — het leest **niet** de eigen lijndefinities van het patroon die inline in het bestand worden geschreven. In plaats daarvan wordt de patroonnaam opgezocht in KulmanLabs eigen patroonbibliotheek (ingebouwde standaarden plus alles wat u heeft geüpload in [Hatch Manager](../hatch-manager/)). Een naam die niet in uw bibliotheek staat, valt terug op ANSI31 zodat de tekening nog steeds als gehatcht leest, en er wordt eenmalig een opmerking gelogd.
 
-Splinebegrensde lussen die door andere toepassingen zijn geschreven (DXF-randtype 4) worden nog niet gelezen.
+Splinebegrensde lussen (DXF-randtype 4) worden ook gelezen.
 
 Arceringen worden als `HATCH`-entiteiten naar DXF **geëxporteerd**. De randlussen gaan mee met de patroonnaam (groepscode 2), de vlakvullingsvlag (70) en de eigen hoek en schaal van die arcering (52/41) — en anders dan bij het importeren worden ook de opgeloste patroonlijnen in het bestand geschreven (78, met 53/43/44/45/46/79/49). Die asymmetrie is bewust: KulmanLab kan een naam in zijn eigen bibliotheek opzoeken, maar de toepassing die het bestand ontvangt heeft dat patroon misschien niet, dus reizen de lijnen mee.
 

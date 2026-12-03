@@ -1,6 +1,6 @@
 ---
 title: Rotate-commando — Roteer entiteiten rond een basispunt
-description: Het Rotate-commando roteert geselecteerde entiteiten rond een gekozen basispunt. De hoek kan precies worden getypt of ingesteld door te klikken — de cursorrichting vanaf het basispunt naar de klik bepaalt de hoek. Positieve hoeken zijn tegen de klok in DXF-coördinaten.
+description: Het Rotate-commando roteert geselecteerde entiteiten rond een gekozen basispunt. De hoek kan precies worden getypt of door te klikken worden ingesteld. Een Kopie-schakelaar (druk op K) roteert duplicaten in plaats van de originelen. Positieve hoeken zijn tegen de klok in DXF-coördinaten.
 keywords: [CAD rotate commando, entiteiten roteren CAD, objecten roteren hoek, tegen de klok in rotatie CAD, getypte hoek roteren, kulmanlab]
 group: edit
 order: 3
@@ -45,22 +45,22 @@ Een live spookpreview van de geroteerde entiteiten volgt de cursorhoek nadat het
 |-----|--------|
 | `0`–`9`, `.` | Voeg cijfer toe aan de hoekwaarde |
 | `-` | Negatieve hoek (alleen als eerste teken) |
-| `C` | Copy-modus schakelen (voordat u cijfers typt) |
+| `K` | Kopie-modus schakelen (voordat u cijfers typt) |
 | `Backspace` | Verwijder het laatst getypte teken |
 | `Enter` | Pas rotatie toe met de getypte hoek |
 
 ## Een kopie roteren
 
-Druk op **C** bij de hoekprompt — voordat u cijfers typt — om de **Copy**-modus te schakelen, hetzelfde inline-optiepatroon dat [Polyline](../polyline/)'s Arc-optie gebruikt. De prompt toont de huidige status als `[Copy=true]` / `[Copy=false]`, en nogmaals op **C** drukken schakelt het terug.
+Druk op **K** bij de hoekprompt — voordat u cijfers typt — om de **Kopie**-modus te schakelen, hetzelfde inline-optiepatroon dat de `Boog`-optie van [Polyline](../polyline/) gebruikt. De prompt toont de huidige status als `[Kopie=aan]` / `[Kopie=uit]`, en nogmaals op **K** drukken schakelt het terug.
 
-Met Copy aan blijft de oorspronkelijke selectie ongewijzigd op zijn plaats staan bij het toepassen van de rotatie, en worden er in plaats daarvan nieuwe, geroteerde kopieën van elke geselecteerde entiteit toegevoegd. Met Copy uit (standaard) roteert de selectie zoals gebruikelijk op zijn plaats.
+Met Kopie aan blijft de oorspronkelijke selectie ongewijzigd op zijn plaats staan bij het toepassen van de rotatie, en worden er in plaats daarvan nieuwe, geroteerde kopieën van elke geselecteerde entiteit toegevoegd. Met Kopie uit (standaard) roteert de selectie zoals gebruikelijk op zijn plaats.
 
 ## Hoekrichting
 
 Hoeken volgen de **DXF-conventie**:
 
 - **Positieve** waarden roteren **tegen de klok in** in tekeningcoördinaten (Y-omhoog).
-- Op het scherm, waar de Y-as omgekeerd is (Y-omlaag), lijken positieve hoeken **met de klok mee** te draaien.
+- Het scherm toont dezelfde richting: een positieve hoek draait tegen de klok in.
 
 Veelgebruikte waarden: `90` = kwartslag, `180` = halve slag, `-90` = tegenovergestelde kwartslag.
 
@@ -71,7 +71,7 @@ Veelgebruikte waarden: `90` = kwartslag, `180` = halve slag, `-90` = tegenoverge
 | `Enter` / `Space` | Bevestig selectie |
 | `0`–`9`, `.`, `-` | Start X-coördinaatinvoer (basispuntfase), of hoekwaarde (hoekfase) |
 | `,` | Vergrendel X en ga naar Y-invoer (basispuntfase) |
-| `C` | Copy-modus schakelen (hoekfase, voordat u cijfers typt) |
+| `K` | Kopie-modus schakelen (hoekfase, voordat u cijfers typt) |
 | `Backspace` | Verwijder laatst getypte teken |
 | `Enter` | Bevestig coördinaat of pas rotatie toe |
 | `Escape` | Annuleren en resetten |

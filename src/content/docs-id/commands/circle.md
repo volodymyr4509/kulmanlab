@@ -1,6 +1,6 @@
 ---
-title: Circle — Menggambar Lingkaran Berdasarkan Pusat dan Radius
-description: Perintah Circle menempatkan lingkaran dengan mengklik titik pusat lalu mengklik atau mengetik radius. Empat grip kardinal memungkinkan Anda mengubah ukuran radius dengan menyeret tanpa menjalankan ulang perintah. Dukungan penuh DXF sebagai entitas CIRCLE.
+title: Circle — Lingkaran Pusat, Diameter, 2 Titik, dan 3 Titik
+description: Perintah Circle menggambar lingkaran dari pusat dan radius atau diameter, dari dua ujung diameter, atau melalui tiga titik. Grip mengubah ukurannya dengan menyeret, dan tersimpan ke DXF sebagai entitas CIRCLE.
 keywords: [perintah lingkaran CAD, menggambar lingkaran CAD, input radius lingkaran, ubah ukuran lingkaran grip, entitas DXF CIRCLE, dimradius lingkaran, kulmanlab]
 group: shapes
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Circle
 
-Perintah `Lingkaran` menggambar lingkaran yang ditentukan oleh titik pusat dan radius. Setelah pusat diklik, Anda dapat mengatur radius dengan mengklik titik kedua di kanvas atau mengetik angka tepat — kedua opsi tersedia secara bersamaan.
+Perintah `Lingkaran` menggambar lingkaran dengan salah satu dari empat cara; pusat dan radius adalah cara awalnya. Setelah pusat diklik, Anda dapat mengatur radius dengan mengklik titik kedua di kanvas atau mengetik angka tepat — kedua opsi tersedia secara bersamaan.
 
 ## Menggambar lingkaran
 
@@ -48,7 +48,18 @@ Setelah pusat ditempatkan, mengetik segera membangun nilai radius:
 | `Backspace` | Hapus karakter terakhir yang diketik |
 | `Enter` | Tempatkan lingkaran pada radius yang diketik |
 
-Nilai yang terakumulasi ditampilkan di prompt terminal (mis. `masukkan radius lingkaran: 25`). Pratinjau memperbarui untuk menampilkan radius yang diketik sementara kursor mengontrol arah penanda garis radius.
+Nilai yang terakumulasi ditampilkan di prompt terminal (mis. `Ketik jari-jari atau [Diameter=nonaktif]: 25`). Pratinjau memperbarui untuk menampilkan radius yang diketik sementara kursor mengontrol arah penanda garis radius.
+
+## Cara lain menggambar lingkaran
+
+| Cara | Caranya | Lalu pilih |
+|---|---|---|
+| Pusat, jari-jari | bawaan | pusat, lalu radius |
+| Pusat, diameter | tekan `D` pada prompt radius | pusat, lalu diameter |
+| 2 titik | ketik `2P` pada prompt pertama | kedua ujung diameter |
+| 3 titik | ketik `3P` pada prompt pertama | tiga titik pada lingkaran |
+
+Anda juga bisa memilih caranya dari panah pada tombol **Circle**, atau dengan menahan tombol itu. Perintah dimulai dengan cara lingkaran terakhir digambar, sampai halaman dimuat ulang. Tiga titik pada satu garis tidak membentuk lingkaran, jadi Anda bisa memilih ulang titik ketiga. Huruf opsi mengikuti bahasa antarmuka.
 
 ## Referensi keyboard
 
@@ -56,6 +67,8 @@ Nilai yang terakumulasi ditampilkan di prompt terminal (mis. `masukkan radius li
 |-----|--------|
 | `0`–`9`, `.`, `-` | Mulai entri koordinat X (fase pusat), atau digit radius (fase radius) |
 | `,` | Kunci X dan pindah ke entri Y (fase pusat) |
+| `2P`, `3P` | Beralih ke cara menggambar 2 titik atau 3 titik (prompt pertama) |
+| `D` | Beri diameter alih-alih radius (prompt radius) |
 | `Backspace` | Hapus karakter terakhir yang diketik |
 | `Enter` | Konfirmasi koordinat atau radius yang diketik |
 | `Escape` | Batal dan reset |
@@ -118,8 +131,8 @@ Keempat grip kardinal berperilaku identik — radius baru sama dengan jarak dari
 | | Circle | Arc |
 |---|--------|-----|
 | Rentang | Penuh 360° | Sebagian — ditentukan oleh sudut awal dan akhir |
-| Cara menggambar | Pusat + radius | Tiga titik pada kurva |
-| Input yang diketik | Nilai radius | Tidak ada — hanya klik |
+| Cara menggambar | Pusat + radius | Tiga titik pada kurva, atau [cara lain](../arc/) |
+| Input yang diketik | Radius atau diameter | Sudut, panjang tali busur, radius, atau arah, tergantung caranya |
 | Grip ubah ukuran | 4 titik kardinal | Titik awal dan akhir (sudut + radius) |
 | Dimensi | Radius: [Dim Radius](../dim-radius/) · Diameter: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
 | Terbaik untuk | Lubang penuh, lingkaran baut, fitur bulat | Fillet, kurva sebagian, jalur melengkung |

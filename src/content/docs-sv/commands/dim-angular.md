@@ -41,7 +41,7 @@ Parallella linjer kan inte bilda ett vinkelmått; kommandot ignorerar det andra 
 
 | Tangent | Åtgärd |
 |-----|--------|
-| `Escape` | Avbryt och återgå till första valet |
+| `Escape` | Avbryt kommandot |
 
 ## Beteendedetaljer
 

@@ -1,6 +1,6 @@
 ---
 title: Line — Menggambar, Merangkai, Memotong dan Memperpanjang Garis
-description: Perintah Line menggambar segmen garis lurus individual yang dapat dirangkai ujung ke ujung. Garis adalah satu-satunya tipe entitas yang dapat dioperasikan oleh Trim dan Extend. Dukungan penuh DXF sebagai entitas LINE.
+description: Perintah Line menggambar segmen garis lurus individual yang dapat dirangkai ujung ke ujung. Rantai dapat ditutup atau dibatalkan saat menggambar. Dukungan penuh DXF sebagai entitas LINE.
 keywords: [perintah garis CAD, menggambar garis lurus CAD, merangkai segmen garis, potong garis CAD, perpanjang garis CAD, kunci sudut CAD, entitas DXF LINE, kulmanlab]
 group: shapes
 order: 1
@@ -26,6 +26,15 @@ Perintah `Garis` menggambar segmen garis lurus individual yang disimpan sebagai 
 
 Hanya perlu satu segmen? Tekan **Enter**, **Space**, atau **Escape** segera setelah langkah 3.
 
+## Tutup dan Batal
+
+Saat merangkai, prompt menawarkan opsi dalam tanda kurung siku; ketik huruf yang ditunjukkan:
+
+- **Batal** (`B`), sejak segmen pertama, menghapus garis terakhir dan melanjutkan dari titik awal garis itu. Ini undo sungguhan, jadi `Ctrl+Z` tidak akan mengembalikan garis tersebut.
+- **Tutup** (`T`), sejak segmen kedua, menggambar garis kembali ke titik awal rantai dan mengakhiri perintah.
+
+Huruf-huruf ini mengikuti bahasa antarmuka.
+
 ## Entri koordinat
 
 Alih-alih mengklik, ketik posisi tepat untuk titik awal atau titik berikutnya:
@@ -37,10 +46,10 @@ Alih-alih mengklik, ketik posisi tepat untuk titik awal atau titik berikutnya:
 
 ## Penguncian sudut dan input panjang tepat
 
-Saat Anda menggerakkan kursor setelah menempatkan titik, perintah memantau sumbu snap 45° (0°, 45°, 90°, 135°, …). Sudut **terkunci** ketika:
+Saat Anda menggerakkan kursor setelah menempatkan titik, perintah memantau langkah pelacakan sudut yang diatur dengan **ANGL** di bilah kontrol (45° secara bawaan: 0°, 45°, 90°, …; bisa juga 10°, 20°, 30°, 90°, sudut kustom, atau mati). Sudut **terkunci** ketika:
 
-- kursor setidaknya **5 × ukuran grip** dari jangkar, **dan**
-- kursor berada dalam **1 ukuran grip** dari jarak tegak lurus ke sumbu terdekat.
+- kursor setidaknya **2 × ukuran grip** dari jangkar, **dan**
+- kursor berada dalam **1 ukuran grip** dari jarak tegak lurus ke arah terdekat.
 
 Saat terkunci, pratinjau snap ke sumbu dan Anda dapat memasukkan panjang tepat:
 
@@ -51,7 +60,7 @@ Saat terkunci, pratinjau snap ke sumbu dan Anda dapat memasukkan panjang tepat:
 | `Backspace` | Hapus karakter terakhir yang diketik |
 | `Enter` | Tempatkan titik akhir pada jarak yang diketik |
 
-Nilai yang terakumulasi ditampilkan secara langsung di terminal (mis. `klik titik akhir atau masukkan panjang: 12.5`). Klik saat terkunci dan klik diproyeksikan ke sumbu, sehingga titik akhir selalu tepat berada di atasnya.
+Nilai yang terakumulasi ditampilkan secara langsung di terminal (mis. `Pilih titik akhir atau ketik panjang: 12.5`). Klik saat terkunci dan klik diproyeksikan ke sumbu, sehingga titik akhir selalu tepat berada di atasnya.
 
 Bergerak kembali dekat titik jangkar menonaktifkan kunci.
 
@@ -61,6 +70,8 @@ Bergerak kembali dekat titik jangkar menonaktifkan kunci.
 |-----|--------|
 | `0`–`9`, `.`, `-` | Mulai entri koordinat X, atau jarak saat sudut terkunci |
 | `,` | Kunci X dan pindah ke entri Y |
+| `B` | Batalkan segmen terakhir (sejak segmen pertama, tanpa input yang sedang berlangsung) |
+| `T` | Tutup rantai dan keluar (sejak segmen kedua, tanpa input yang sedang berlangsung) |
 | `Backspace` | Hapus karakter terakhir yang diketik |
 | `Enter` | Konfirmasi koordinat atau panjang yang diketik, atau selesaikan rantai jika tidak ada yang diketik |
 | `Space` | Sama seperti `Enter` — menyelesaikan rantai, kecuali sedang mengetik panjang, dalam hal ini panjang tersebut yang dikonfirmasi |
@@ -88,7 +99,7 @@ Meregangkan satu titik akhir tidak pernah memengaruhi titik akhir lainnya. Ini b
 
 ## Perintah edit yang didukung
 
-Garis adalah entitas **satu-satunya** yang dapat dioperasikan oleh [Trim](../trim/) dan [Extend](../extend/). Semua perintah transformasi standar juga berlaku:
+Garis bekerja dengan [Trim](../trim/), [Extend](../extend/), dan semua perintah transformasi standar:
 
 | Perintah | Apa yang terjadi pada garis |
 |---------|------------------------|
@@ -98,8 +109,8 @@ Garis adalah entitas **satu-satunya** yang dapat dioperasikan oleh [Trim](../tri
 | [Mirror](../mirror/) | Memantulkan kedua titik akhir melintasi sumbu cermin |
 | [Scale](../scale/) | Menskalakan kedua titik akhir secara seragam dari titik dasar |
 | [Offset](../offset/) | Membuat garis paralel pada jarak tegak lurus yang tetap |
-| [Trim](../trim/) | Memotong garis pada perpotongan — **hanya garis** |
-| [Extend](../extend/) | Meregangkan titik akhir terdekat untuk mencapai batas — **hanya garis** |
+| [Trim](../trim/) | Memotong garis pada perpotongan |
+| [Extend](../extend/) | Meregangkan titik akhir terdekat untuk mencapai batas |
 | [Delete](../delete/) | Menghapus garis dari gambar |
 
 ## Properti
@@ -130,7 +141,7 @@ Semua field dapat diedit langsung di panel tanpa menjalankan ulang perintah.
 | | Line | Polyline |
 |---|------|---------|
 | Jumlah entitas | Satu `LINE` per segmen | Satu `LWPOLYLINE` untuk seluruh jalur |
-| Trim / Extend | Ya — segmen demi segmen | Tidak |
+| Trim / Extend | Ya | Ya |
 | Bentuk tertutup | Tidak | Ya (flag close) |
 | Pengeditan grip | Regangkan titik akhir individual | Pindahkan vertex mana saja di sepanjang jalur |
 | Terbaik untuk | Garis konstruksi, segmen tunggal, geometri yang akan dipotong | Kontur, garis luar, bentuk yang dijaga utuh |

@@ -13,7 +13,8 @@ Komento `Kumoa` peruuttaa viimeisimmän piirustuksen muutoksen — yksi askel pe
 ## Näin kumoat
 
 - Kirjoita `Kumoa` terminaaliin, tai
-- Napsauta **Undo**-painiketta työkalurivillä.
+- Napsauta **Undo**-painiketta työkalurivillä, tai
+- Paina `Ctrl+Z` (macOS:ssä `Cmd+Z`).
 
 Jokainen kutsu peruuttaa yhden tallennetun toiminnon. Kutsu sitä toistuvasti askeltaaksesi kauemmas taaksepäin.
 

@@ -8,11 +8,11 @@ order: 5
 
 # HatchAdd
 
-Příkaz `HatchAdd` otevře systémový dialog pro výběr souboru a nahraje soubor vzorů šraf `.pat`, aniž byste museli nejprve otevírat dialog [Hatch Manager](../hatch-manager/). Je to stejné nahrání, jaké spouští tlačítko **Add .pat File** v Hatch Manageru — HatchAdd je jen přímá cesta k němu z terminálu.
+Příkaz `HatchAdd` otevře systémový dialog pro výběr souboru a nahraje soubor vzorů šraf `.pat`, aniž byste museli nejprve otevírat dialog [Hatch Manager](../hatch-manager/). Je to stejné nahrání, jaké spouští tlačítko **Přidat soubor šraf .pat** v Hatch Manageru — HatchAdd je jen přímá cesta k němu z terminálu.
 
 ## Nahrání souboru vzorů
 
-1. Napište `HatchAdd` do terminálu, nebo klikněte na **Add .pat File** v patičce dialogu [Hatch Manager](../hatch-manager/).
+1. Napište `HatchAdd` do terminálu, nebo klikněte na **Přidat soubor šraf .pat** v patičce dialogu [Hatch Manager](../hatch-manager/).
 2. V systémovém dialogu vyberte soubor `.pat`. Přijímá se pouze standardní formát vzorů šraf.
 
 Příkaz skončí, jakmile se otevře dialog výběru souboru — žádná další výzva, kliknutí ani vstup v terminálu. Vzory se zaregistrují a objeví se ve skupině **User**, jakmile je soubor vybrán.

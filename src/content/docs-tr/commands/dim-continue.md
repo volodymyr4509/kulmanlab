@@ -8,7 +8,7 @@ order: 6
 
 # Dimension Continue
 
-`dimcontinue` komutu, mevcut bir ölçünün **ikinci uzatma çizgisinden** yeni ölçüler zinciri oluşturur. Her yeni segment aynı ölçüm ekseni üzerinde ve temel ölçüyle aynı ölçü çizgisi kaydırmasında yerleştirilir. Tüm stil özellikleri — ok boyutu, metin yüksekliği, uzatma çizgisi uzunlukları — temel ölçüden otomatik olarak kopyalanır.
+`ÖlçüSürekli` komutu, mevcut bir ölçünün **ikinci uzatma çizgisinden** yeni ölçüler zinciri oluşturur. Her yeni segment aynı ölçüm ekseni üzerinde ve temel ölçüyle aynı ölçü çizgisi kaydırmasında yerleştirilir. Tüm stil özellikleri — ok boyutu, metin yüksekliği, uzatma çizgisi uzunlukları — temel ölçüden otomatik olarak kopyalanır.
 
 ## Zincirleme Ölçülerin Görünümü
 
@@ -24,9 +24,9 @@ Her dikdörtgen ayrı bir `DIMENSION` nesnesidir. Aynı ölçü çizgisi konumun
 
 ## Zinciri Başlatma
 
-1. Terminale `dimcontinue` yazın veya araç çubuğundaki **Dimension Continue** düğmesine tıklayın.
-2. **Bir ölçü az önce yerleştirildiyse** — komut onu otomatik olarak temel olarak alır (tıklama gerekmez).
-3. **Son zamanlarda yerleştirilmiş ölçü yoksa** — temel olarak kullanmak için mevcut bir ölçüyü tıklayın.
+1. Terminale `ÖlçüSürekli` yazın veya araç çubuğundaki **Dimension Continue** düğmesine tıklayın.
+2. **Temel sizin için seçilir** — çizimdeki son doğrusal veya hizalı ölçü; tıklama gerekmez.
+3. **Yalnızca çizimde hiç yoksa** temel bir ölçüyü tıklamanız istenir.
 4. **Sonraki uzatma çizgisi başlangıç noktasını tıklayın** — imleci hareket ettirdikçe önizleme yeni ölçüyü gösterir. Ya da tam koordinat için `X,Y` yazıp **Enter** tuşuna basın.
 5. Zinciri uzatmak için tıklamaya (veya yazmaya) devam edin. Yerleştirilen her ölçü otomatik olarak yeni temel olur.
 6. Zinciri tamamlamak için **Enter**, **Boşluk** veya **Escape** tuşuna basın.
@@ -42,7 +42,8 @@ Her dikdörtgen ayrı bir `DIMENSION` nesnesidir. Aynı ölçü çizgisi konumun
 | Uzatma çizgisi kaydırması ve uzatması | Evet |
 | Metin hizalaması | Evet |
 | Stil adı | Evet |
-| Renk, Katman | Miras alınmaz — mevcut katmanı kullanır |
+| Renk, çizgi türü, çizgi kalınlığı | Evet |
+| Katman | Hayır — mevcut katmanı kullanır |
 
 ## Ölçüm Yönü Kilitleme
 

@@ -31,7 +31,7 @@ Elips adım 4 sonrasında yerleştirilir ve komut çıkar.
 
 **Merkez (adım 2):** tıklayın veya tam konum için `X,Y` yazın.
 
-**Birinci eksen ucu (adım 3):** tıklayın veya tam koordinat için `X,Y` yazın. Açı kilitleme aynı zamanda 45° artışlara yakalanır — kilitliyken, ucu tam o mesafeye yerleştirmek için bir uzunluk yazıp **Enter** tuşuna basın.
+**Birinci eksen ucu (adım 3):** tıklayın veya tam koordinat için `X,Y` yazın. Açı kilitleme aynı zamanda açı izleme adımına (varsayılan 45°) yakalanır — kilitliyken, ucu tam o mesafeye yerleştirmek için bir uzunluk yazıp **Enter** tuşuna basın.
 
 **İkinci eksen (adım 4):** yazılan uzunluk her zaman kullanılabilir — açı kilidi gerekmez. Yön zaten birinci eksene dik olarak sabitlenmiştir; yazma yalnızca uzunluğu belirler.
 

@@ -14,7 +14,7 @@ Kommandoen **Import** laster en eksisterende tegning fra det lokale filsystemet 
 
 1. Klikk på **Import**-knappen (mappeikon) i File-panelet øverst på skjermen.
 2. Nettleserens filvelger åpnes. Naviger til tegnefilen din og velg den.
-3. Tegningen lastes inn på lerretet umiddelbart. Viewporten tilpasser alle entiteter automatisk.
+3. Tegningen lastes inn på lerretet, og viewporten tilpasser alle entiteter automatisk. For store filer sveiper en stolpe under verktøylinjen til tegningen vises.
 
 Alternativt kan du dra og slippe en fil direkte på lerretet.
 
@@ -70,7 +70,7 @@ KulmanLab åpner automatisk den sist redigerte filen på nytt når siden lastes 
 
 | Problem | Sannsynlig årsak | Løsning |
 |---------|-------------|-----|
-| Lerretet er tomt etter import | DXF-entiteter bruker typer som ikke støttes (f.eks. INSERT) | Entitetene ble hoppet over — terminalen lister hver hoppet over type med antall, for eksempel `Could not read INSERT: 12`. En fil som slett ikke er en gyldig tegning, melder `Could not read <file>: not a valid drawing file` |
+| Lerretet er tomt etter import | Filen inneholder bare entitetstyper som ikke leses | De hoppes over — terminalen lister hver hoppet over type med antall, for eksempel `Could not read 3DFACE: 12`. En fil som slett ikke er en gyldig tegning, melder `Could not read <file>: not a valid drawing file` |
 | Import-knappen gjør ingenting | Nettleseren blokkerte filvelgeren | Klikk knappen én gang til; noen nettlesere krever en ny brukerhandling |
 | Mål ser feil ut | DXF fra et verktøy som skriver ikke-standard mål-geometri | Eksporter på nytt fra kildeapplikasjonen med en nyere DXF-versjon |
 

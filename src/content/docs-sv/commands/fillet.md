@@ -1,6 +1,6 @@
 ---
 title: Fillet-kommandot — Runda ett hörn med en tangentiell båge
-description: Fillet-kommandot rundar ett hörn mellan två Line-, Arc- eller Polyline-segment med en tangentiell båge av angiven radie. Att runda en polylinjes eget hörn infogar bågen direkt i den; att runda över en öppen polylinje slår ihop båda sidorna till en ny polylinje.
+description: Fillet-kommandot rundar ett hörn mellan två Line-, Arc-, Circle- eller Polyline-segment med en tangentiell båge av angiven radie. Att runda en polylinjes eget hörn infogar bågen direkt i den; att runda över en öppen polylinje slår ihop båda sidorna till en ny polylinje.
 keywords: [CAD fillet-kommando, runda hörn CAD, fillet-båge, tangentiell båge, polyline fillet, båge fillet, kulmanlab]
 group: edit
 order: 11
@@ -8,15 +8,15 @@ order: 11
 
 # Fillet
 
-`Avrunda`-kommandot rundar ett hörn mellan två [Line](../line/)-, [Arc](../arc/)- eller [Polyline](../polyline/)-segment genom att infoga en tangentiell båge med en given radie, och klipper tillbaka (eller slår ihop) de valda entiteterna till den punkten.
+`Avrunda`-kommandot rundar ett hörn mellan två [Line](../line/)-, [Arc](../arc/)-, [Circle](../circle/)- eller [Polyline](../polyline/)-segment genom att infoga en tangentiell båge med en given radie, och klipper tillbaka (eller slår ihop) de valda entiteterna till den punkten.
 
-Fillet fungerar på **Line-, Arc- och Polyline**-entiteter — inklusive en polylinjes egna raka eller bågsegment.
+Fillet fungerar på **Line-, Arc-, Circle- och Polyline**-entiteter — inklusive en polylinjes egna raka eller bågsegment.
 
 ## Använda fillet
 
 1. Skriv `Avrunda` i terminalen eller klicka på **Fillet**-knappen i verktygsfältet.
 2. **Skriv in fillet-radien** och tryck på **Enter**.
-3. **Klicka på den första linjen, bågen eller polylinjesegmentet** — den del du klickar på avgör vilken sida av en eventuell skärning som behålls.
+3. **Klicka på den första linjen, bågen, cirkeln eller polylinjesegmentet** — den del du klickar på avgör vilken sida av en eventuell skärning som behålls.
 4. **Hovra över den andra entiteten** — en streckad bågförhandsgranskning visar den resulterande filleten. Flytta markören till den sida du vill behålla.
 5. **Klicka** för att verkställa.
 
@@ -34,6 +34,12 @@ När två entiteter korsar varandra tillämpas filleten på det hörn som defini
 
 - Klicka nära ena änden av den första entiteten för att välja den halvan.
 - Flytta markören till önskad halva av den andra entiteten — den streckade förhandsgranskningen uppdateras live.
+
+## Cirklar och radie 0
+
+- En **cirkel** klipps aldrig: den förblir hel, den andra delen klipps mot den, och filleten blir en separat båge. Två cirklar får bara bågen mellan sig.
+- Radien **0** lägger inte till någon båge: de två delarna klipps eller förlängs så att de möts i ett skarpt hörn. Två cirklar har inget att klippa, så de avvisas.
+- Mellan en linje och en båge, eller två bågar, behålls den sida av hörnet som du klickade på.
 
 ## Vad kommandot skapar
 
@@ -65,7 +71,8 @@ Om de två valda segmenten redan möts tangentiellt vid en delad vertex — ett 
 | Line | Ja |
 | Arc | Ja |
 | Polyline (rakt eller bågsegment) | Ja |
-| Circle, Ellipse | Nej |
+| Circle | Ja — förblir hel |
+| Ellipse | Nej |
 | Text, Spline, Dimension, Leader | Nej |
 
 ## Fillet jämfört med Chamfer
@@ -75,4 +82,4 @@ Om de två valda segmenten redan möts tangentiellt vid en delad vertex — ett 
 | Hörntyp | Rundad båge | Rakt snitt |
 | Inmatning | En radie | Två avstånd (d1, d2) |
 | Infogad entitet | Arc | Line |
-| Entiteter som stöds | Lines, Arcs och Polylines (raka eller bågsegment) | Lines och Polylines (endast raka segment) |
+| Entiteter som stöds | Lines, Arcs, Circles och Polylines (raka eller bågsegment) | Lines och Polylines (endast raka segment) |

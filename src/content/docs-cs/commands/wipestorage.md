@@ -1,6 +1,6 @@
 ---
 title: Příkaz Wipe Storage — vymazání všech dat prohlížeče v KulmanLab CAD
-description: Příkaz wipestorage trvale smaže všechny soubory, hladiny, typy čar a historii undo uložené v prohlížeči. K potvrzení vyžaduje napsání YES. Použijte při resetu poškozené nebo přeplněné lokální databáze.
+description: Příkaz wipestorage trvale smaže všechny soubory, hladiny, typy čar a historii undo uložené v prohlížeči. K potvrzení vyžaduje napsání ANO. Použijte při resetu poškozené nebo přeplněné lokální databáze.
 keywords: [CAD wipe storage, vymazání dat prohlížeče CAD, reset CAD aplikace, smazání lokálních souborů CAD, kulmanlab wipestorage]
 group: file
 order: 7
@@ -23,10 +23,10 @@ Tuto akci nelze vrátit zpět. Všechny soubory uložené v prohlížeči se sma
 ## Jak jej spustit
 
 1. Napište `wipestorage` do terminálu a stiskněte **Enter**.
-2. Terminál se zeptá: *Wipe all browser local storage? Type YES to confirm*
-3. Napište `YES` (na velikosti písmen nezáleží) a stiskněte **Enter**.
+2. Terminál se zeptá: *Vymazat celé místní úložiště prohlížeče? Pro potvrzení napište ANO:*
+3. Napište `ANO` (na velikosti písmen nezáleží) a stiskněte **Enter**.
 
-Aplikace databázi smaže a stránku znovu načte. Pokud napíšete cokoli jiného než `YES` a stisknete **Enter**, nebo stisknete **Escape**, příkaz se zruší a nic se nesmaže.
+Aplikace databázi smaže a stránku znovu načte. Pokud napíšete cokoli jiného než `ANO` a stisknete **Enter**, nebo stisknete **Escape**, příkaz se zruší a nic se nesmaže.
 
 ## Co se smaže
 

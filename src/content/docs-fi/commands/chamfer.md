@@ -31,6 +31,8 @@ Chamfer toimii **Line- ja Polyline**-entiteeteillä.
                 │
 ```
 
+Molemmat etäisyydet muistetaan: seuraavalla kerralla kumpikin kehote on täytetty viimeisellä arvolla — hyväksy se painamalla **Enter** tai kirjoita uusi.
+
 ## Puolen valinta
 
 Kun kaksi viivaa leikkaavat toisensa, chamfer sovelletaan napsautuspisteiden määrittelemään kulmaan — kummankin entiteetin osa **samalla puolella kuin kohdistin** säilytetään.
@@ -77,4 +79,4 @@ Lisätty viiva perii nykyiset lineweight-, väri-, taso- ja linetype-asetukset.
 | Kulman tyyppi | Suora leikkaus | Pyöristetty kaari |
 | Syöte | Kaksi etäisyyttä (d1, d2) | Yksi säde |
 | Lisätty entiteetti | Line | Arc |
-| Tuetut entiteetit | Lines ja Polylines (vain suorat segmentit) | Lines, Arcs ja Polylines (suorat tai kaarisegmentit) |
+| Tuetut entiteetit | Lines ja Polylines (vain suorat segmentit) | Lines, Arcs, Circles ja Polylines (suorat tai kaarisegmentit) |

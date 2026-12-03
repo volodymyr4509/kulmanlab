@@ -1,6 +1,6 @@
 ---
 title: Distance Komutu — İki Nokta Arasındaki Düz Çizgi Mesafesini Ölç
-description: Distance komutu, iki tıklanan nokta arasındaki Öklid mesafesini ölçer ve sonucu terminalde 4 ondalık basamak hassasiyetle görüntüler. Sonucun ardından tekrar tıklayarak son noktadan yeni bir ölçüm zinciri başlatın.
+description: Distance komutu, iki tıklanan nokta arasındaki Öklid mesafesini ölçer ve sonucu terminalde 4 ondalık basamak hassasiyetle görüntüler.
 keywords: [CAD mesafe ölç, distance komutu, noktadan noktaya ölçüm, düz çizgi mesafesi, kulmanlab CAD ölçümü]
 group: measure
 order: 2
@@ -29,13 +29,13 @@ order: 2
 1. Terminale `Mesafe` yazın veya araç çubuğundaki **Distance** düğmesine tıklayın.
 2. **Birinci noktayı tıklayın** veya tam koordinat için `X,Y` yazıp **Enter** tuşuna basın.
 3. **İkinci noktayı tıklayın** — ölçülen mesafe terminalde görünür. Koordinat girişi burada da çalışır.
-4. **Tekrar tıklayın** (isteğe bağlı) yeni bir ölçüm başlatmak için. Komut aktif kalır.
+4. Sonucu kapatıp komutu sonlandırmak için **herhangi bir yere tıklayın veya herhangi bir tuşa basın**.
 
-Sıfırlamak için istediğiniz zaman `Escape` tuşuna basın.
+Komutu iptal etmek için istediğiniz zaman `Escape` tuşuna basın.
 
-## Zincirleme Ölçümler
+## Sonuçtan Sonra
 
-Sonuç göründükten sonra, hemen tıklamak bir sonraki ölçümü başlatır — tıklanan nokta yeni birinci nokta olur. Bu, komutu yeniden etkinleştirmeden bir dizi mesafeyi ölçmenizi sağlar.
+Sonuç, bir sonraki tıklamanıza veya tuş basışınıza kadar istemde kalır; bu da komutu sonlandırır. Yeniden ölçmek için `Mesafe` komutunu tekrar çalıştırın (hiçbir şey yazmadan **Enter** veya **Boşluk** son komutu tekrarlar).
 
 ## Distance - Angle Karşılaştırması
 
@@ -64,7 +64,7 @@ Tıklamak yerine her iki nokta için de tam konumu yazın:
 | `,` | X'i kilitler ve Y girişine geçer |
 | `Backspace` | Son girilen karakteri siler |
 | `Enter` | Yazılan koordinatı onaylar |
-| `Escape` | İptal eder ve adım 2'ye sıfırlar |
+| `Escape` | İptal eder ve çıkar |
 
 ## Notlar
 

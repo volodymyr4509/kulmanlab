@@ -17,7 +17,7 @@ Perintah `PenunjukHapus` menghapus satu lengan kepala panah dari multileader yan
 3. **Gerakkan kursor dekat lengan** yang ingin dihapus — lengan terdekat disorot dengan penanda.
 4. **Klik** untuk menghapus lengan tersebut.
 
-Lengan dihapus dan perintah tetap aktif — Anda dapat segera mengklik leader lain (atau yang sama) untuk menghapus lebih banyak lengan. Tekan **Enter**, **Space**, atau **Escape** untuk selesai.
+Lengan dihapus dan perintah tetap pada leader yang sama, sehingga Anda bisa menghapus lengannya yang lain. Perintah berakhir sendiri saat tersisa satu lengan; tekan **Enter**, **Space**, atau **Escape** untuk selesai lebih awal. Untuk mengerjakan leader lain, jalankan perintah lagi.
 
 ```
   Sebelum:                   Sesudah:

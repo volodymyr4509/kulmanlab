@@ -54,6 +54,14 @@ Arrastar um grip re-ajusta a curva inteira, não apenas os segmentos adjacentes.
 
 Não há um grip "mover toda a spline". Para transladar a spline inteira, use o comando [Move](../move/).
 
+## Selecionando splines por pontos de ajuste
+
+| Método | Comportamento |
+|--------|--------------|
+| **Clique** | Seleciona se o clique cair perto de qualquer ponto da curva |
+| **Arrastar direita** (estrita) | Todos os pontos de amostra ao longo da curva devem estar dentro da caixa de seleção |
+| **Arrastar esquerda** (cruzada) | Qualquer parte da curva que cruze a borda da caixa de seleção a seleciona |
+
 ## Comandos de edição suportados
 
 | Comando | O que acontece com a spline |
@@ -68,6 +76,26 @@ Não há um grip "mover toda a spline". Para transladar a spline inteira, use o 
 | [Delete](../delete/) | Remove a spline |
 
 As splines oferecem suporte a **Trim** e **Offset**, mas não a **Extend**.
+
+## Propriedades
+
+**Gerais**
+
+| Propriedade | Padrão | Significado |
+|-------------|--------|-------------|
+| Cor | 256 (ByLayer) | Índice de cor ACI |
+| Camada | `0` | Atribuição de camada |
+| Tipo de linha | ByLayer | Padrão de tipo de linha com nome |
+| Escala do tipo de linha | 1 | Fator de escala no padrão de tipo de linha |
+| Espessura | 0 | Espessura de extrusão |
+
+**Geometria**
+
+| Propriedade | Significado |
+|-------------|-------------|
+| Grau | Grau do polinômio — sempre 3 (cúbica) |
+| Pontos de ajuste | Coordenadas de todos os pontos clicados por onde a curva passa |
+| Vértices de controle | CVs calculados internamente, usados para desenhar a curva |
 
 ## Spline Fit vs Spline CV — qual usar
 

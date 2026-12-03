@@ -1,6 +1,6 @@
 ---
 title: PageManager — Redigera pappersstorlek och skala för layout
-description: PageManager-kommandot öppnar sidinställningspanelen för det aktiva layoutet, där du kan ändra pappersformat, orientering och ritningsenhetsskala.
+description: PageManager-kommandot öppnar sidinställningspanelen för en layout, där du kan ändra pappersformat, orientering och ritningsenhetsskala.
 keywords: [sidhanterare, layoutinställningar, pappersstorlek, ritningsskala, layoututrymme, kulmanlab]
 group: layouts
 order: 3
@@ -8,7 +8,7 @@ order: 3
 
 # PageManager
 
-`Sidhanterare`-kommandot öppnar dialogrutan för sidinställningar för det aktiva layoutet, där du kan ändra pappersformatet, orienteringen och skalan mellan ritningsenheter och millimeter.
+`Sidhanterare`-kommandot öppnar dialogrutan för sidinställningar för en layout, där du kan ändra pappersformatet, orienteringen och skalan mellan ritningsenheter och papper.
 
 ## Öppna Page Manager
 
@@ -19,9 +19,10 @@ order: 3
 
 | Inställning | Beskrivning |
 |---------|-------------|
-| **Pappersstorlek** | Standardarkstorlek (A4, A3, A2, Letter, etc.) |
+| **Layout** | Vilken layout inställningarna gäller |
+| **Sidstorlek** | Standardarkstorlek (A4, A3, A2, Letter, etc.) |
 | **Orientering** | Stående eller Liggande |
-| **Skala** | Ritningsenheter per mm — styr hur modellkoordinater mappas till papperet |
+| **Skala** | Hur ritningsenheter mappas till papperet: välj i listan, eller skriv in en egen som så många mm eller tum = så många enheter |
 
 Att ändra pappersstorleken eller skalan skalar om alla befintliga viewportar i layoutet proportionellt så att deras positioner förblir korrekta.
 

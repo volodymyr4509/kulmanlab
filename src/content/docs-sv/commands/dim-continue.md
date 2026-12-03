@@ -8,7 +8,7 @@ order: 6
 
 # Dimension Continue
 
-`dimcontinue`-kommandot kedjar nya mått från den **andra hjälplinjen** i ett befintligt mått. Varje nytt segment placeras längs samma mätaxel och med samma måttlinjeavstånd som basen. Alla stilegenskaper — pilstorlek, texthöjd, hjälplinjelängder — kopieras automatiskt från basen.
+`MåttFortsatt`-kommandot kedjar nya mått från den **andra hjälplinjen** i ett befintligt mått. Varje nytt segment placeras längs samma mätaxel och med samma måttlinjeavstånd som basen. Alla stilegenskaper — pilstorlek, texthöjd, hjälplinjelängder — kopieras automatiskt från basen.
 
 ## Så ser kedjade mått ut
 
@@ -24,9 +24,9 @@ Varje rektangel är en separat `DIMENSION`-entitet. De delar samma måttlinjepos
 
 ## Starta en kedja
 
-1. Skriv `dimcontinue` i terminalen eller klicka på **Dimension Continue**-knappen i verktygsfältet.
-2. **Om ett mått nyss placerats** — kommandot hämtar det automatiskt som bas (inget klick behövs).
-3. **Om inget nyligen skapat mått finns** — klicka på ett befintligt mått för att använda det som bas.
+1. Skriv `MåttFortsatt` i terminalen eller klicka på **Dimension Continue**-knappen i verktygsfältet.
+2. **Basen väljs åt dig** — det senaste linjära eller inriktade måttet i ritningen, utan att något klick behövs.
+3. **Bara om ritningen saknar mått** ombeds du klicka på ett basmått.
 4. **Klicka på nästa hjälplinjeursprung** — en förhandsvisning visar det nya måttet medan du rör markören. Eller skriv `X,Y` och tryck **Enter** för en exakt koordinat.
 5. Fortsätt klicka (eller skriva) för att förlänga kedjan. Varje placerat mått blir automatiskt den nya basen.
 6. Tryck **Enter**, **Space** eller **Escape** för att avsluta kedjan.
@@ -42,7 +42,8 @@ Varje rektangel är en separat `DIMENSION`-entitet. De delar samma måttlinjepos
 | Hjälplinjeavstånd och förlängning | Ja |
 | Textjustering | Ja |
 | Stilnamn | Ja |
-| Färg, Lager | Ärvs inte — använder aktuellt lager |
+| Färg, linjetyp, linjebredd | Ja |
+| Lager | Nej — använder aktuellt lager |
 
 ## Låsning av mätriktning
 

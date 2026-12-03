@@ -18,8 +18,8 @@ Welkom bij de **KulmanLab CAD**-opdrachtreferentie. [KulmanLab CAD](https://kulm
 | [Polyline](./commands/polyline/) | Teken een open pad met meerdere segmenten |
 | [Rectangle](./commands/rectangle/) | Teken een aslijn-uitgelijnde rechthoek |
 | [Polygon](./commands/polygon/) | Teken een regelmatige veelhoek vanuit het middelpunt of een zijde |
-| [Circle](./commands/circle/) | Teken een cirkel op basis van middelpunt en straal |
-| [Arc](./commands/arc/) | Teken een boog door drie punten |
+| [Circle](./commands/circle/) | Teken een cirkel vanuit middelpunt en straal of diameter, of door twee of drie punten |
+| [Arc](./commands/arc/) | Teken een boog door drie punten, of vanuit begin, middelpunt, einde, hoek, lengte, richting of straal |
 | [Ellipse](./commands/ellipse/) | Teken een ellips op basis van middelpunt en twee assen |
 | [Hatch](./commands/hatch/) | Vul het gebied rond een aangeklikt punt met een patroon |
 | [Text](./commands/text/) | Plaats een tekstlabel op het canvas |
@@ -41,9 +41,11 @@ Welkom bij de **KulmanLab CAD**-opdrachtreferentie. [KulmanLab CAD](https://kulm
 | [Trim](./commands/trim/) | Snijd een lijnsegment bij zijn snijpunten |
 | [Extend](./commands/extend/) | Verleng een lijn tot het dichtstbijzijnde snijpunt |
 | [Offset](./commands/offset/) | Maak een parallelle kopie van een entiteit op een bepaalde afstand |
-| [Fillet](./commands/fillet/) | Rond een hoek tussen twee lijnen, bogen of polylijnsegmenten af met een raakboog |
+| [Fillet](./commands/fillet/) | Rond een hoek tussen twee lijnen, bogen, cirkels of polylijnsegmenten af met een raakboog |
 | [Chamfer](./commands/chamfer/) | Snijd een rechte diagonale hoek tussen twee lijnen of polylijnen |
 | [Explode](./commands/explode/) | Een polylijn opsplitsen in lijnen en bogen, of een blok in wat het tekent |
+| [Clipboard Copy](./commands/clipboard-copy/) | Kopieer de selectie naar het systeemklembord |
+| [Clipboard Paste](./commands/clipboard-paste/) | Plak entiteiten uit het systeemklembord |
 | [Undo](./commands/undo/) | Maak de laatste actie ongedaan |
 | [Redo](./commands/redo/) | Herhaal de laatst ongedaan gemaakte actie |
 | [Array Grid](./commands/array-grid/) | Herhaal entiteiten in een rechthoekig raster van rijen en kolommen |
@@ -81,7 +83,7 @@ Welkom bij de **KulmanLab CAD**-opdrachtreferentie. [KulmanLab CAD](https://kulm
 |---------|-------------|
 | [ViewportRectangle](./commands/viewport-rectangle/) | Maak een viewport in een papierlayout door twee hoeken te kiezen |
 | [ViewportCopy](./commands/viewport-copy/) | Dupliceer een viewport naar een nieuwe positie |
-| [PageManager](./commands/page-manager/) | Bewerk papierformaat en schaal voor de actieve layout |
+| [PageManager](./commands/page-manager/) | Bewerk papierformaat en schaal voor een layout |
 
 ## Blokken
 
@@ -98,6 +100,7 @@ Welkom bij de **KulmanLab CAD**-opdrachtreferentie. [KulmanLab CAD](https://kulm
 | [Zoom In](./commands/zoom-in/) | Zoom in op de viewport |
 | [Zoom Out](./commands/zoom-out/) | Zoom uit op de viewport |
 | [Fit](./commands/fit/) | Pas alle entiteiten in de viewport |
+| [Object Snap Settings](./commands/object-snap-settings/) | Alle instellingen van de bedieningsbalk in één venster |
 
 ## Meten
 
@@ -116,6 +119,7 @@ Welkom bij de **KulmanLab CAD**-opdrachtreferentie. [KulmanLab CAD](https://kulm
 | [Font Manager](./commands/font-manager/) | Blader door, selecteer en upload aangepaste TTF-lettertypen |
 | [FontAdd](./commands/font-add/) | Upload een aangepast TTF-lettertype rechtstreeks vanuit de terminal |
 | [Hatch Manager](./commands/hatch-manager/) | Blader door de hatch-patroonbibliotheek en upload .pat-bestanden |
+| [HatchAdd](./commands/hatch-add/) | Upload een .pat-patroonbestand vanuit de terminal |
 | [Tekststijl](./commands/text-style/) | Benoemde tekststijlen voor nieuwe tekst maken en beheren |
 | [Aanwijsstijl](./commands/leader-style/) | Benoemde multileaderstijlen maken en beheren |
 | [Maatstijl](./commands/dimension-style/) | Benoemde stijlen voor nieuwe maten maken en beheren |
@@ -133,13 +137,13 @@ Welkom bij de **KulmanLab CAD**-opdrachtreferentie. [KulmanLab CAD](https://kulm
 
 ## Herstel
 
-Als de app bij elke opstart crasht (bijvoorbeeld na het werken met extreem grote coördinaten), kunt u alle lokaal opgeslagen gegevens wissen door `?reset` aan de URL toe te voegen:
+Als de app bij elke opstart crasht (bijvoorbeeld na het werken met extreem grote coördinaten), kunt u alle lokaal opgeslagen gegevens wissen door `?resetKulmanLocalStorage` aan de URL toe te voegen:
 
 ```
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Dit verwijdert alles uit de lokale database van de browser en start een nieuwe lege tekening. De parameter `?reset` verwijdert zichzelf automatisch uit de URL. Gebruik dit als laatste redmiddel wanneer [WipeStorage](./commands/wipestorage/) onbereikbaar is omdat de app helemaal niet laadt.
+Dit verwijdert alles uit de lokale database van de browser en start een nieuwe lege tekening. De parameter `?resetKulmanLocalStorage` verwijdert zichzelf automatisch uit de URL. Gebruik dit als laatste redmiddel wanneer [WipeStorage](./commands/wipestorage/) onbereikbaar is omdat de app helemaal niet laadt.
 
 ## Hoe commando's werken
 

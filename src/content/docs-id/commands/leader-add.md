@@ -16,7 +16,7 @@ Perintah `PenunjukTambah` menambahkan lengan kepala panah baru ke multileader ya
 2. **Klik multileader yang ada** untuk memilihnya.
 3. **Klik ujung kepala panah baru**, atau ketik `X,Y` dan tekan **Enter** untuk koordinat tepat. Garis pratinjau ditampilkan dari kursor ke dogleg leader.
 
-Lengan ditempatkan dan perintah tetap aktif — Anda dapat segera mengklik leader lain untuk menambahkan lebih banyak lengan. Tekan **Enter**, **Space**, atau **Escape** untuk selesai.
+Lengan ditempatkan dan perintah tetap pada leader yang sama, sehingga setiap klik berikutnya menambahkan lengan lagi padanya. Tekan **Enter** atau **Space** untuk selesai setelah setidaknya satu lengan ditambahkan, atau **Escape** kapan saja. Untuk mengerjakan leader lain, jalankan perintah lagi.
 
 ```
   Sebelum:                        Sesudah:

@@ -41,7 +41,7 @@ Rovnoběžné úsečky nemohou vytvořit úhlovou kótu; příkaz druhé kliknut
 
 | Klávesa | Akce |
 |---------|------|
-| `Escape` | Zruší a vrátí se k prvnímu výběru |
+| `Escape` | Zruší příkaz |
 
 ## Podrobnosti o chování
 

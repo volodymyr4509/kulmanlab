@@ -32,7 +32,7 @@ Bij de stappen voor basispunt en bestemming kunt u een exacte coördinaat typen 
 
 ## Hoekvergrendeling en exacte afstand
 
-Nadat het basispunt is ingesteld, snapt het commando naar assen van 45° (0°, 45°, 90°, 135°, …) wanneer de cursor uitlijnt. Terwijl vergrendeld:
+Nadat het basispunt is ingesteld, snapt het commando naar de hoekvolgstap (standaard 45°) wanneer de cursor uitlijnt. Terwijl vergrendeld:
 
 - De voorvertoning snapt naar de as.
 - Typ een afstand en druk op **Enter** om de kopie exact op die afstand langs de vergrendelde richting te plaatsen.

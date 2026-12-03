@@ -19,7 +19,7 @@ Kommandoen `Juster` omplasserer markerte entiteter ved hjelp av ett eller to par
 3. **Klikk det første kildepunktet (S1)**, deretter **klikk det første målpunktet (D1)**.
 4. **Klikk det andre kildepunktet (S2)**, eller trykk **Enter** eller **Space** for å bruke kun flytting nå.
 5. **Klikk det andre målpunktet (D2)**.
-6. Svar på skaleringsspørsmålet: trykk **Y** for å skalere, eller **N** / **Enter** for å beholde opprinnelig størrelse.
+6. Svar på skaleringsspørsmålet: trykk **J** for å skalere, eller **N** / **Enter** for å beholde opprinnelig størrelse.
 
 **Aktiver, marker deretter** — start kommandoen uten noe markert:
 
@@ -55,11 +55,11 @@ Etter at D1 er plassert, trykk **Enter** eller **Space** i stedet for å klikke 
 Når både S2 og D2 er plassert:
 
 - **Rotasjonsvinkel** — forskjellen mellom målretningen (`D1 → D2`) og kilderetningen (`S1 → S2`).
-- **Skaleringsspørsmål** — `scale objects to alignment points? [Yes/No] <N>` vises, med **No** som standard:
-  - Trykk **Y** for også å skalere markeringen jevnt rundt D1 slik at avstanden `S1–S2` blir avstanden `D1–D2`.
+- **Skaleringsspørsmål** — `Skalere objekter til justeringspunktene? [Ja/Nei] <N>` vises, med **Nei** som standard:
+  - Trykk **J** for også å skalere markeringen jevnt rundt D1 slik at avstanden `S1–S2` blir avstanden `D1–D2`.
   - Trykk **N** eller **Enter** for å beholde opprinnelig størrelse — kun flytting og rotasjon brukes.
 
-Å trykke en tast ved skaleringsspørsmålet bruker justeringen umiddelbart — det finnes ikke et separat bekreftelsessteg etter at du har valgt Yes eller No.
+Å trykke en tast ved skaleringsspørsmålet bruker justeringen umiddelbart — det finnes ikke et separat bekreftelsessteg etter at du har valgt Ja eller Nei.
 
 ## Tastaturreferanse
 
@@ -67,9 +67,9 @@ Når både S2 og D2 er plassert:
 |-----|--------|
 | `Enter` / `Space` | Bekreft markering og gå videre til S1-fasen |
 | `Enter` / `Space` (ved S2-steget) | Hopp over rotasjon — bruk kun flytting med S1 og D1 |
-| `Y` | Bruk justeringen med skalering |
+| `J` | Bruk justeringen med skalering |
 | `N` / `Enter` (ved skaleringsspørsmålet) | Bruk justeringen uten skalering |
-| `Escape` | Mens du plasserer punkter: forkast dem og gå tilbake til markeringsfasen; uten noe markert: avbryt kommandoen |
+| `Escape` | Avbryt kommandoen |
 
 ## Markering under kommandoen
 

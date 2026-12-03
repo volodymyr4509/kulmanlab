@@ -24,7 +24,7 @@ order: 18
 - Suljetussa objektissa — ympyrässä, suljetussa murtoviivassa, täydessä ellipsissä tai suljetussa splinessä — mittaus alkaa objektin omasta alusta, napsautitpa mihin tahansa: ympyrä kulmasta 0 vastapäivään, suljettu murtoviiva ensimmäisestä kärjestään. Pisteet loppuvat ennen alkua.
 - Pituus 0 tai vähemmän, objektia pidempi tai yli 32767 pistettä antava hylätään: terminaali kertoo syyn ja tyhjentää sen, jotta voit kirjoittaa uudelleen.
 
-Backspace poistaa viimeisen merkin. Escape aloittaa alusta, joten voit valita toisen objektin. Enter tai Space ennen objektin valintaa lopettaa komennon.
+Backspace poistaa viimeisen merkin. Escape peruuttaa komennon. Enter tai Space ennen objektin valintaa lopettaa komennon.
 
 ---
 

@@ -14,7 +14,7 @@ Het **Import**-commando laadt een bestaande tekening vanaf uw lokale bestandssys
 
 1. Klik op de werkbalkknop **Import** (mapicoon) in het Bestand-paneel bovenaan het scherm.
 2. De bestandskiezer van uw browser opent. Navigeer naar uw tekenbestand en selecteer het.
-3. De tekening laadt onmiddellijk op het canvas. De viewport past zich automatisch aan alle entiteiten aan.
+3. De tekening laadt op het canvas en de viewport past zich automatisch aan alle entiteiten aan. Bij grote bestanden loopt er een balk onder de werkbalk heen en weer totdat de tekening verschijnt.
 
 U kunt ook een bestand rechtstreeks naar het canvas slepen en neerzetten.
 
@@ -70,7 +70,7 @@ KulmanLab opent automatisch het meest recent bewerkte bestand opnieuw wanneer de
 
 | Probleem | Waarschijnlijke oorzaak | Oplossing |
 |---------|-------------|-----|
-| Canvas is leeg na import | DXF-entiteiten gebruiken niet-ondersteunde typen (bijv. INSERT) | De entiteiten zijn overgeslagen — de terminal toont elk overgeslagen type met een aantal, bijvoorbeeld `Could not read INSERT: 12`. Een bestand dat helemaal geen geldige tekening is, meldt `Could not read <file>: not a valid drawing file` |
+| Canvas is leeg na import | Het bestand bevat alleen entiteitstypen die niet worden gelezen | Die worden overgeslagen — de terminal toont elk overgeslagen type met een aantal, bijvoorbeeld `Kon 3DFACE niet lezen: 12`. Een bestand dat helemaal geen geldige tekening is, meldt `Kon <file> niet lezen: geen geldig tekeningbestand` |
 | Import-knop doet niets | Browser heeft de bestandskiezer geblokkeerd | Klik nogmaals op de knop; sommige browsers vereisen een nieuwe gebruikersactie |
 | Maatvoering ziet er verkeerd uit | DXF van een tool die niet-standaard maatvoeringsgeometrie schrijft | Exporteer opnieuw vanuit de bronapplicatie met een actuele DXF-versie |
 

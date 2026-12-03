@@ -1,6 +1,6 @@
 ---
 title: Mirror Commando — Entiteiten Spiegelen over een Tweepuntsas
-description: Het Mirror-commando spiegelt geselecteerde entiteiten over een spiegellijn gedefinieerd door twee klikken. De originelen blijven altijd behouden — Mirror maakt nieuwe gespiegelde kopieën. De spiegelas kan onder elke hoek staan en vangt op stappen van 45°.
+description: Het Mirror-commando spiegelt geselecteerde entiteiten over een spiegellijn gedefinieerd door twee klikken. Standaard blijven de originelen behouden en worden gespiegelde kopieën toegevoegd. De as kan onder elke hoek staan en vergrendelt op de hoekvolgstap.
 keywords: [CAD mirror commando, entiteiten spiegelen CAD, spiegelsymmetrie CAD, objecten omdraaien CAD, spiegelas CAD, kulmanlab]
 group: edit
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Mirror
 
-Het `Spiegelen`-commando maakt gespiegelde kopieën van geselecteerde entiteiten, gereflecteerd over een tweepuntsas. De originelen blijven **altijd behouden** — in tegenstelling tot [Move](../move/) of [Rotate](../rotate/) wijzigt Mirror nooit bestaande entiteiten; het voegt alleen nieuwe toe.
+Het `Spiegelen`-commando spiegelt geselecteerde entiteiten over een tweepuntsas. Standaard behoudt het de originelen en voegt gespiegelde kopieën toe; met **Kopie** uitgeschakeld klapt het de geselecteerde objecten ter plaatse om.
 
 ## Twee manieren om te starten
 
@@ -35,11 +35,15 @@ Het `Spiegelen`-commando maakt gespiegelde kopieën van geselecteerde entiteiten
 
 Een live preview van de gespiegelde kopieën volgt de cursor terwijl u het tweede aspunt positioneert.
 
+## Kopieeroptie
+
+Beide asprompts tonen `[Kopie=aan]`. Typ `K` om te wisselen: met `uit` worden de originelen vervangen door hun spiegelbeelden in plaats van behouden te blijven. Spiegelen start elke keer met Kopie aan. De letter volgt de taal van de interface.
+
 ## Spiegelas
 
 De as is een oneindige lijn door de twee aangeklikte punten. Deze kan onder elke hoek staan:
 
-- Beweeg de cursor dicht bij een **45°-vangas** (0°, 45°, 90°, 135°, …) en de as vergrendelt op die hoek — handig voor nette horizontale, verticale of diagonale spiegelingen.
+- Beweeg de cursor dicht bij een **hoekvolgrichting** (standaard stappen van 45°) en de as vergrendelt op die hoek — handig voor nette horizontale, verticale of diagonale spiegelingen.
 - Klik buiten de vangzone voor een vrije hoek.
 
 ## Coördinaatinvoer
@@ -60,6 +64,7 @@ Bij elke asstap kunt u een exacte positie typen in plaats van klikken:
 | `,` | X vergrendelen en doorgaan naar Y-invoer |
 | `Backspace` | Laatst getypte teken verwijderen |
 | `Enter` | Getypt coördinaat bevestigen |
+| `K` | Kopie aan- of uitzetten (asprompts) |
 | `Escape` | Annuleren en resetten |
 
 ## Selectie tijdens het commando
@@ -89,6 +94,6 @@ Elk entiteitstype wordt ondersteund. Geometrie wordt wiskundig gereflecteerd ove
 
 | | Mirror | Copy |
 |---|--------|------|
-| Originelen | Altijd behouden | Altijd behouden |
+| Originelen | Behouden, tenzij Kopie uit staat | Altijd behouden |
 | Positie nieuwe entiteit | Gespiegeld over een as | Verschoven met een verplaatsingsvector |
 | Ideaal voor | Symmetrische ontwerpen, bilaterale kenmerken | Herhalende geometrie in elke richting |

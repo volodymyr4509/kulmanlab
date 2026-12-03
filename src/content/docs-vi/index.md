@@ -18,8 +18,8 @@ Chào mừng bạn đến với tài liệu tham khảo lệnh **KulmanLab CAD**
 | [Polyline](./commands/polyline/) | Vẽ đường đa đoạn nhiều khúc |
 | [Rectangle](./commands/rectangle/) | Vẽ hình chữ nhật căn theo trục |
 | [Polygon](./commands/polygon/) | Vẽ đa giác đều từ tâm hoặc cạnh |
-| [Circle](./commands/circle/) | Vẽ hình tròn theo tâm và bán kính |
-| [Arc](./commands/arc/) | Vẽ cung qua ba điểm |
+| [Circle](./commands/circle/) | Vẽ hình tròn từ tâm và bán kính hoặc đường kính, hoặc qua hai hay ba điểm |
+| [Arc](./commands/arc/) | Vẽ cung qua ba điểm, hoặc từ điểm đầu, tâm, điểm cuối, góc, độ dài, hướng hoặc bán kính |
 | [Ellipse](./commands/ellipse/) | Vẽ hình elip theo tâm và hai trục |
 | [Hatch](./commands/hatch/) | Tô đầy vùng bao quanh điểm đã nhấp bằng một mẫu |
 | [Text](./commands/text/) | Đặt nhãn văn bản lên canvas |
@@ -41,9 +41,11 @@ Chào mừng bạn đến với tài liệu tham khảo lệnh **KulmanLab CAD**
 | [Trim](./commands/trim/) | Cắt đoạn đường thẳng tại các giao điểm |
 | [Extend](./commands/extend/) | Kéo dài đường thẳng đến giao điểm ranh giới gần nhất |
 | [Offset](./commands/offset/) | Tạo bản sao song song của đối tượng ở khoảng cách cho trước |
-| [Fillet](./commands/fillet/) | Bo góc giữa hai đường thẳng, cung hoặc đoạn polyline bằng cung tiếp tuyến |
+| [Fillet](./commands/fillet/) | Bo góc giữa hai đường thẳng, cung, đường tròn hoặc đoạn polyline bằng cung tiếp tuyến |
 | [Chamfer](./commands/chamfer/) | Vát góc thẳng giữa hai đường thẳng hoặc đường đa đoạn |
 | [Explode](./commands/explode/) | Tách polyline thành đường thẳng và cung, hoặc khối thành những gì nó vẽ |
+| [Clipboard Copy](./commands/clipboard-copy/) | Sao chép vùng chọn vào bộ nhớ tạm của hệ thống |
+| [Clipboard Paste](./commands/clipboard-paste/) | Dán thực thể từ bộ nhớ tạm của hệ thống |
 | [Undo](./commands/undo/) | Hoàn tác thao tác vừa thực hiện |
 | [Redo](./commands/redo/) | Làm lại thao tác vừa hoàn tác |
 | [Array Grid](./commands/array-grid/) | Lặp lại đối tượng trong lưới hình chữ nhật gồm hàng và cột |
@@ -81,7 +83,7 @@ Chào mừng bạn đến với tài liệu tham khảo lệnh **KulmanLab CAD**
 |------|-----------|
 | [ViewportRectangle](./commands/viewport-rectangle/) | Tạo khung nhìn trong bố cục giấy bằng cách chọn hai góc |
 | [ViewportCopy](./commands/viewport-copy/) | Sao chép khung nhìn sang vị trí mới |
-| [PageManager](./commands/page-manager/) | Chỉnh sửa kích thước giấy và tỉ lệ cho bố cục đang hoạt động |
+| [PageManager](./commands/page-manager/) | Chỉnh sửa kích thước giấy và tỉ lệ cho một bố cục |
 
 ## Khối
 
@@ -98,6 +100,7 @@ Chào mừng bạn đến với tài liệu tham khảo lệnh **KulmanLab CAD**
 | [Zoom In](./commands/zoom-in/) | Phóng to khung nhìn |
 | [Zoom Out](./commands/zoom-out/) | Thu nhỏ khung nhìn |
 | [Fit](./commands/fit/) | Vừa khít tất cả đối tượng vào khung nhìn |
+| [Object Snap Settings](./commands/object-snap-settings/) | Mọi thiết lập của thanh điều khiển trong một cửa sổ |
 
 ## Đo Lường
 
@@ -116,9 +119,10 @@ Chào mừng bạn đến với tài liệu tham khảo lệnh **KulmanLab CAD**
 | [Font Manager](./commands/font-manager/) | Duyệt, chọn và tải lên phông chữ TTF tùy chỉnh |
 | [FontAdd](./commands/font-add/) | Tải lên phông chữ TTF tùy chỉnh trực tiếp từ terminal |
 | [Hatch Manager](./commands/hatch-manager/) | Duyệt thư viện mẫu hatch và tải lên tệp .pat |
-| [KiểuChữ](./commands/text-style/) | Tạo và quản lý kiểu chữ có tên cho văn bản mới |
-| [KiểuĐườngDẫn](./commands/leader-style/) | Tạo và quản lý kiểu đường dẫn nhiều nhánh có tên |
-| [KiểuKíchThước](./commands/dimension-style/) | Tạo và quản lý kiểu có tên cho kích thước mới |
+| [HatchAdd](./commands/hatch-add/) | Tải lên tệp mẫu .pat từ terminal |
+| [TextStyle](./commands/text-style/) | Tạo và quản lý kiểu chữ có tên cho văn bản mới |
+| [LeaderStyle](./commands/leader-style/) | Tạo và quản lý kiểu đường dẫn nhiều nhánh có tên |
+| [DimensionStyle](./commands/dimension-style/) | Tạo và quản lý kiểu có tên cho kích thước mới |
 
 ## Tệp
 
@@ -133,13 +137,13 @@ Chào mừng bạn đến với tài liệu tham khảo lệnh **KulmanLab CAD**
 
 ## Khôi Phục
 
-Nếu ứng dụng bị lỗi khi khởi động (ví dụ: sau khi làm việc với tọa độ rất lớn), bạn có thể xóa tất cả dữ liệu được lưu trữ cục bộ bằng cách thêm `?reset` vào URL:
+Nếu ứng dụng bị lỗi khi khởi động (ví dụ: sau khi làm việc với tọa độ rất lớn), bạn có thể xóa tất cả dữ liệu được lưu trữ cục bộ bằng cách thêm `?resetKulmanLocalStorage` vào URL:
 
 ```
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Thao tác này xóa mọi thứ khỏi cơ sở dữ liệu cục bộ của trình duyệt và bắt đầu bản vẽ trống mới. Tham số `?reset` tự xóa khỏi URL sau đó. Chỉ sử dụng tính năng này như biện pháp cuối cùng khi [WipeStorage](./commands/wipestorage/) không thể truy cập do ứng dụng không tải được.
+Thao tác này xóa mọi thứ khỏi cơ sở dữ liệu cục bộ của trình duyệt và bắt đầu bản vẽ trống mới. Tham số `?resetKulmanLocalStorage` tự xóa khỏi URL sau đó. Chỉ sử dụng tính năng này như biện pháp cuối cùng khi [WipeStorage](./commands/wipestorage/) không thể truy cập do ứng dụng không tải được.
 
 ## Cách Các Lệnh Hoạt Động
 
@@ -161,12 +165,3 @@ Một số lệnh chỉnh sửa (Move, Copy, Rotate, Mirror, Scale, Delete) có 
 - Nhấn **Enter** hoặc **Space** để xác nhận chọn và tiến hành bước tiếp theo.
 
 Khi không có lệnh nào đang chạy, bạn cũng có thể chọn bằng **lasso**: nhấn vào một chỗ trống rồi kéo quanh những gì muốn chọn. Vẽ theo chiều kim đồng hồ thì chỉ lấy những gì nằm hoàn toàn bên trong; ngược chiều thì lấy cả những gì nó chạm vào. Mặc định tính năng này tắt: bật nó bằng nút **Lasso** trên thanh điều khiển.
-
-## Giao Diện
-
-| Tính Năng | Mô Tả |
-|-----------|-------|
-| [Lưới & Bắt Điểm](./interface/grid-snap/) | Hiển thị lưới tham chiếu và khóa con trỏ vào các điểm lưới |
-| [Kiểu Đường](./interface/linetype/) | Điều khiển kiểu đường nét đứt cho các đối tượng mới |
-| [Độ Dày Đường](./interface/lineweight/) | Điều khiển độ dày nét cho các đối tượng mới |
-| [Trình Chỉnh Sửa Văn Bản](./interface/text-editor/) | Định dạng văn bản nhiều dòng với chữ đậm, nghiêng và các tùy chọn khác |

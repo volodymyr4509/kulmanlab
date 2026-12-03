@@ -24,7 +24,7 @@ Perintah `TitikBerjarak` meletakkan [titik](../point/) berjarak tetap di sepanja
 - Pada objek tertutup — lingkaran, polyline tertutup, elips penuh, atau spline tertutup — pengukuran dimulai dari awal objek itu sendiri, di mana pun Anda klik: lingkaran dari sudut 0 berlawanan arah jarum jam, polyline tertutup dari simpul pertamanya. Titik berhenti sebelum awal.
 - Panjang 0 atau kurang, lebih panjang dari objek, atau yang menghasilkan lebih dari 32767 titik ditolak: terminal menyebutkan alasannya dan menghapusnya agar Anda bisa mengetik lagi.
 
-Backspace menghapus karakter terakhir. Escape memulai ulang, sehingga Anda bisa memilih objek lain. Enter atau Space sebelum objek dipilih mengakhiri perintah.
+Backspace menghapus karakter terakhir. Escape membatalkan perintah. Enter atau Space sebelum objek dipilih mengakhiri perintah.
 
 ---
 

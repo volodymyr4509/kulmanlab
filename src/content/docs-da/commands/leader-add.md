@@ -16,7 +16,7 @@ Kommandoen `HenvisningTilføj` tilføjer en ny pilespidsarm på en eksisterende 
 2. **Klik en eksisterende multileader** for at vælge den.
 3. **Klik den nye pilespids**, eller skriv `X,Y` og tryk **Enter** for en eksakt koordinat. En forhåndsvisningslinje vises fra markøren til lederens dogleg.
 
-Armen placeres, og kommandoen forbliver aktiv — du kan straks klikke en anden leder for at tilføje flere arme. Tryk **Enter**, **Space** eller **Escape** for at afslutte.
+Armen placeres, og kommandoen bliver på samme henvisning, så hvert nyt klik tilføjer endnu en arm til den. Tryk **Enter** eller **Space** for at afslutte, når mindst én arm er tilføjet, eller **Escape** når som helst. For at arbejde på en anden henvisning skal du køre kommandoen igen.
 
 ```
   Før:                            Efter:

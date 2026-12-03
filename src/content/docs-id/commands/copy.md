@@ -1,6 +1,6 @@
 ---
 title: Perintah Copy — Menduplikasi Entitas di Posisi Baru
-description: Perintah Copy membuat duplikat yang diterjemahkan dari entitas yang dipilih sambil membiarkan aslinya tetap di tempat. Mendukung pra-seleksi, penguncian sudut, dan input jarak tepat. Salinan ditempatkan dan perintah keluar; aslinya tetap tidak berubah.
+description: Perintah Copy membuat duplikat yang diterjemahkan dari entitas yang dipilih sambil membiarkan aslinya tetap di tempat. Mendukung pra-seleksi, penguncian sudut, dan input jarak tepat. Perintah terus menempatkan salinan sampai Anda menyelesaikannya; aslinya tetap tidak berubah.
 keywords: [perintah salin CAD, menduplikasi entitas CAD, menyalin objek CAD, mengkloning geometri CAD, kunci sudut salin, jarak tepat salin, kulmanlab]
 group: edit
 order: 2
@@ -47,7 +47,7 @@ Pada langkah titik dasar atau tujuan, ketik posisi tepat alih-alih mengklik:
 
 ## Penguncian sudut dan jarak tepat
 
-Setelah titik dasar ditetapkan, perintah snap ke sumbu 45° (0°, 45°, 90°, 135°, …) ketika kursor cukup jauh dan dekat dengan sumbu. Saat terkunci, ketik jarak dan tekan **Enter** untuk menempatkan salinan tepat pada offset tersebut.
+Setelah titik dasar ditetapkan, perintah snap ke langkah pelacakan sudut (45° secara bawaan, diatur dengan **ANGL**) ketika kursor cukup jauh dan dekat dengan sumbu. Saat terkunci, ketik jarak dan tekan **Enter** untuk menempatkan salinan tepat pada offset tersebut.
 
 | Tombol | Aksi |
 |-----|--------|
@@ -65,6 +65,7 @@ Setelah titik dasar ditetapkan, perintah snap ke sumbu 45° (0°, 45°, 90°, 13
 | `,` | Kunci X dan pindah ke entri Y |
 | `Backspace` | Hapus karakter terakhir yang diketik |
 | `Enter` | Konfirmasi koordinat atau terapkan salinan pada jarak yang diketik |
+| `Enter` / `Space` (tanpa mengetik apa pun) | Selesaikan setelah menempatkan salinan |
 | `Escape` | Batal dan reset |
 
 ## Seleksi selama perintah
@@ -76,9 +77,9 @@ Setelah titik dasar ditetapkan, perintah snap ke sumbu 45° (0°, 45°, 90°, 13
 | **Seret ke kiri** (persilangan) | Menambahkan entitas yang berpotongan dengan batas kotak |
 | **Enter** / **Space** | Mengonfirmasi seleksi |
 
-## Setelah penyalinan
+## Menempatkan beberapa salinan
 
-**Aslinya tetap dipilih** — salinan baru ditambahkan ke gambar tetapi seleksi dihapus dan perintah keluar. Untuk langsung bekerja dengan salinan, jalankan Copy lagi pada seleksi, atau mulai perintah baru.
+Perintah tetap aktif setelah menyalin: setiap tujuan berikutnya menempatkan satu set lagi, diukur dari titik dasar yang sama. Tekan **Enter** atau **Space** untuk selesai (saat tidak ada yang sedang diketik), yang juga menghapus seleksi, atau tekan **Escape**.
 
 ## Copy vs Move
 
@@ -86,7 +87,7 @@ Setelah titik dasar ditetapkan, perintah snap ke sumbu 45° (0°, 45°, 90°, 13
 |---|------|------|
 | Aslinya | Tetap di tempat | Dihapus dari posisi asli |
 | Jumlah hasil | Bertambah dengan jumlah entitas yang disalin | Tidak berubah |
-| Setelah operasi | Aslinya masih dipilih | Entitas yang dipindah dipilih di posisi baru |
+| Setelah operasi | Perintah terus menempatkan salinan sampai selesai | Perintah berakhir, entitas yang dipindah tetap dipilih |
 | Terbaik untuk | Mengulang geometri, layout simetris | Memposisikan ulang geometri |
 
 ## Entitas yang didukung

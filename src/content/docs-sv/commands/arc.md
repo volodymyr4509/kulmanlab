@@ -1,6 +1,6 @@
 ---
 title: Arc-kommandot — Rita trepunktsbågar med circumcircle-metoden
-description: Arc-kommandot ritar en cirkelbåge genom exakt tre klickade punkter med hjälp av circumcircle-geometri. Start- och slutgrepp låter dig dra bågens ändpunkter till en ny vinkel och radie efter placering. Fullständig DXF-rundtur som ARC-entiteter.
+description: Arc-kommandot ritar en cirkelbåge genom tre punkter, eller på nio andra sätt utifrån start, centrum, slut, vinkel, längd, riktning eller radie. Start- och slutgrepp låter dig dra bågens ändpunkter till en ny vinkel och radie efter placering. Fullständig DXF-rundtur som ARC-entiteter.
 keywords: [CAD bågkommando, trepunktsbåge CAD, circumcircle-båge, rita båge CAD, ARC DXF-entitet, redigera båggrepp, kulmanlab]
 group: shapes
 order: 5
@@ -8,7 +8,7 @@ order: 5
 
 # Arc
 
-`Båge`-kommandot ritar en cirkelbåge genom tre punkter du klickar på. Bågen beräknas som den unika circumcirkeln som går genom alla tre punkterna — inget behov av att ange centrum eller radie direkt. Bågen går från det första klicket till det tredje klicket, via det andra.
+Som standard ritar `Båge`-kommandot en cirkelbåge genom tre punkter du klickar på. Den bågen beräknas som den unika circumcirkeln som går genom alla tre punkterna — inget behov av att ange centrum eller radie direkt. Bågen går från det första klicket till det tredje klicket, via det andra.
 
 ## Rita en båge
 
@@ -31,23 +31,25 @@ En linjeförhandsvisning ansluter de två första klicken medan du positionerar 
 
 ## Andra sätt att rita en båge
 
-Tre punkter är standard. Vid vissa uppmaningar visar terminalen alternativ inom hakparenteser, som `[Center=false]` — skriv alternativets bokstav för att slå på det (`[Center=true]`) och igen för att slå av det. Kombinerade ritar de bågen på sex sätt till:
+Pilen på knappen **Båge** (eller att hålla knappen intryckt) listar alla sätt, med en ikon för vart och ett: 3 punkter; Start, centrum, slut / vinkel / längd; Start, slut, vinkel / riktning / radie; och Centrum, start, slut / vinkel / längd. Väljer du ett startas en båge på det sättet, och knappen visar det sedan. Kommandot startar på det sätt den senaste bågen ritades, tills sidan laddas om.
+
+Tre punkter är standard. Vid vissa uppmaningar visar terminalen alternativ inom hakparenteser, som `[Centrum=av]` — skriv alternativets bokstav för att slå på det (`[Centrum=på]`) och igen för att slå av det. Kombinerade ritar de bågen på sex sätt till:
 
 | Metod | Slå på | Sista steget |
 |---|---|---|
 | Start, Center, End | `C` | slutpunkt |
-| Start, Center, Angle | `C`, `A` | vinkel |
+| Start, Center, Angle | `C`, `V` | vinkel |
 | Start, Center, Length | `C`, `L` | kordalängd |
-| Start, End, Angle | `E` | vinkel |
-| Start, End, Direction | `E`, `D` | tangentriktning |
-| Start, End, Radius | `E`, `R` | radie |
+| Start, End, Angle | `S` | vinkel |
+| Start, End, Direction | `S`, `R` | tangentriktning |
+| Start, End, Radius | `S`, `A` | radie |
 
 - I sista steget i varje metod utom Start, Center, End skriver du ett tal och trycker **Enter** eller **Space**, eller flyttar markören och klickar — markören läses som talet (en riktning för en vinkel eller tangentriktning, ett avstånd för en kordalängd eller radie).
 - En positiv vinkel går moturs från starten, en negativ medurs. En vinkel på 0° eller hela varv ger ingen båge, och terminalen säger till.
 - En positiv kordalängd eller radie tar den korta vägen, en negativ den långa. En korda längre än diametern eller en radie under halva kordan avvisas, och terminalen anger gränsen.
 - Start, Center, End använder bara slutpunktens riktning från medelpunkten: bågen går moturs från starten till där riktningen möter cirkeln. Tangentriktningen är kursen, i grader från X-axeln, som bågen lämnar sin start med.
 - För att välja medelpunkten före startpunkten skriver du `C` vid allra första uppmaningen.
-- Alternativens bokstäver följer gränssnittets språk; här visas de engelska.
+- Alternativens bokstäver följer gränssnittets språk.
 
 ## Koordinatinmatning
 
@@ -66,7 +68,7 @@ Vid vilket som helst av de tre stegen kan du skriva en exakt position istället 
 | `,` | Lås X och gå till Y-inmatning |
 | `Backspace` | Ta bort senast skrivna tecken |
 | `Enter` | Bekräfta inmatad koordinat |
-| `C` `E` `A` `L` `D` `R` | Slå på eller av ett alternativ: `C` Center, `E` End, `A` Angle, `L` Length, `D` Direction, `R` Radius |
+| `C` `S` `V` `L` `R` `A` | Slå på eller av ett alternativ: `C` Centrum, `S` Slut, `V` Vinkel, `L` Längd, `R` Riktning, `A` Radie |
 | `Escape` | Kasta alla placerade punkter och avsluta |
 
 ## Redigera med grepp — justera ändpunkter och radie
@@ -128,7 +130,7 @@ Att dra ett start- eller slutgrepp flyttar det till dragpositionen och räknar o
 |---|-----|--------|
 | Omfång | Delvis — första till tredje klicket | Fullständiga 360° |
 | Inmatningsmetod | Tre punkter på kurvan | Centrum + radie (klick eller skriven) |
-| Skriven inmatning | X,Y-koordinat för varje punkt | Radievärde (centrum accepterar även X,Y) |
+| Skriven inmatning | X,Y för punkter; vinkel, kordalängd, radie eller riktning på vissa sätt | Radie eller diameter |
 | Ändra storlek efter placering | Dra start-/slutgrepp | Dra valfritt kardinalgrepp |
 | Bäst för | Avfasningar, rundade hörn, bågformade vägar | Fullständiga hål, runda former |
 

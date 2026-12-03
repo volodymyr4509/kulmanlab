@@ -18,24 +18,24 @@ Ketik `ManajerArsir` di terminal. Ini terpisah dari pemilih pola yang terbuka sa
 
 | Grup | Isi |
 |------|-----|
-| **User** | Pola dari file `.pat` Anda sendiri yang diunggah, dikelompokkan lagi berdasarkan file asal setiap pola (hanya ditampilkan setelah Anda mengunggah satu) |
+| **User** | Pola yang Anda tambahkan dari file `.pat`, didaftar menurut nama (hanya ditampilkan setelah Anda menambahkan satu) |
 | **Standard** | `SOLID` ditambah tabel pola gambar ini sendiri — setiap gambar baru dimulai dengan pustaka bawaan yang sama, sama seperti layer dan tipe garisnya |
 
 Klik pola apa pun dalam daftar (atau gunakan `↑`/`↓`) untuk melihat pratinjaunya di sebelah kanan — swatch yang digambar dengan kode yang sama dengan yang digunakan untuk mengisi kanvas, sehingga persis seperti yang akan ditampilkan gambar, ditambah nama, deskripsi, dan jumlah garis pola.
 
 ## Mengunggah File Pola Kustom
 
-1. Klik **Add .pat File** di footer dialog.
-2. Pilih file `.pat` — format pola hatch standar. Satu file sering mendefinisikan banyak pola bernama sekaligus; semuanya muncul sebagai entri terpisah yang dikelompokkan di bawah nama file tersebut.
-3. File yang diunggah disimpan secara permanen di browser (IndexedDB), diurutkan berdasarkan yang paling baru ditambahkan terlebih dahulu, dan dimuat ulang secara otomatis saat berikutnya Anda membuka KulmanLab CAD.
+1. Klik **Tambah Berkas .pat** di footer dialog.
+2. Pilih file `.pat` — format pola hatch standar. Satu file sering mendefinisikan banyak pola bernama sekaligus; semuanya muncul sebagai entri terpisah di grup **User**, didaftar menurut nama. File-nya sendiri tidak disimpan.
+3. Pola-pola disimpan secara permanen di browser (IndexedDB) dan dimuat ulang secara otomatis saat berikutnya Anda membuka KulmanLab CAD.
 
 Mengunggah file yang mendefinisikan pola dengan nama yang sama seperti pola bawaan akan **menggantikan** default — ini adalah cara yang didukung untuk mendapatkan definisi pola resmi Autodesk: unggah `acad.pat` asli, dan versi ANSI31 dan nama standar lainnya mengambil alih dari perkiraan KulmanLab sendiri.
 
 Jika gambar merujuk ke nama pola yang tidak ada di pustaka Anda — diimpor dari DXF yang menggunakan pola dari `acad.pat` yang belum Anda unggah — hatch tetap dirender, menggunakan `ANSI31` sebagai pengganti, alih-alih kembali ke isian datar tanpa pola.
 
-## Menghapus File Pola
+## Menghapus Pola
 
-Klik **×** di sebelah nama file dalam grup **User** untuk menghapusnya beserta setiap pola yang didefinisikannya. Hatch apa pun yang sudah menggunakan salah satu pola tersebut segera kembali ke `ANSI31`. Pola **Standard** bawaan tidak dapat dihapus.
+Klik **×** di sebelah pola dalam grup **User** untuk menghapusnya. Setiap pola dihapus satu per satu. Hatch apa pun yang menggunakannya kembali ke `ANSI31`, kecuali gambar memiliki pola bawaan bernama sama. Pola **Standard** bawaan tidak dapat dihapus.
 
 ## Referensi Keyboard
 

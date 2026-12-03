@@ -16,40 +16,31 @@ Klicka på verktygsfältsknappen **Help** eller skriv `Hjälp` i terminalen. Hj�
 
 ## Vad som finns i hjälppanelen
 
-### Navigering
-| Genväg | Åtgärd |
-|----------|--------|
-| `Scrollhjul` | Zooma in / ut |
-| `Mittenklick + dra` | Panorera vyn |
-| `Dubbelt mittenklick` | Anpassa alla entiteter till skärmen |
+**Navigering**
 
-### Kommandon
-| Genväg | Åtgärd |
-|----------|--------|
-| Skriv | Börja skriva ett kommandonamn — förslag visas på ritytan |
-| `Delete` | Ta bort alla markerade entiteter |
-| `Enter` / `Space` | Bekräfta kommando eller inmatning |
-| `Enter` / `Space` (inaktiv) | Upprepa det senast använda kommandot |
-| `Escape` | Avbryt det aktuella kommandot eller rensa markeringen |
+- Mushjulet zoomar vid markören; dra med mittenknappen för att flytta vyn.
+- Dubbelklicka med mittenknappen för att visa hela ritningen.
 
-### Markering
-| Genväg | Åtgärd |
-|----------|--------|
-| `Vänsterklick` | Markera en entitet |
-| `Dra →` | Markera endast entiteter som ligger **helt inom** dragområdet |
-| `Dra ←` | Markera alla entiteter som **berör** dragområdet |
-| `Vänsterklick på grepp` | Redigera en vertex eller ändpunkt direkt |
+**Kommandon**
 
-### Rittips
-- **Fångpunkter** — markören fångas automatiskt till närliggande entiteters ändpunkter.
-- **Klibbig vinkel** — flytta markören tillräckligt långt i en riktning för att låsa till steg om 45°.
-- **Exakt längd** — medan vinkeln är låst, skriv ett tal och tryck på **Enter** för att ställa in ett exakt avstånd.
+- Börja bara skriva ett kommandonamn: **Tab** bläddrar bland förslagen, **Enter** eller **Space** kör det.
+- **Enter** eller **Space** utan inmatning upprepar senaste kommandot; **↑** / **↓** hämtar tidigare.
+- Den nedre raden visar alltid vad det aktiva kommandot väntar på.
+- **Escape** avbryter kommandot eller rensar markeringen.
 
----
+**Markering** — dra åt höger för att bara välja det som ligger helt inom ramen, åt vänster för att välja allt som ramen rör.
 
-## Version
+**Ritning**
 
-Den aktuella appversionen visas i hjälppanelens övre vänstra hörn (t.ex. `KULMAN 2026.04.15`).
+- Markören fäster mot närliggande ändpunkter och skärningspunkter.
+- Flytta markören tillräckligt långt åt ett håll för att låsa vinkeln (steg om 45° som standard), skriv sedan en längd och tryck **Enter**.
+- De flesta uppmaningar tar emot inskrivna värden: en punkt som X,Y, en radie, en vinkel eller en skalfaktor.
+
+**Filer** — varje ändring sparas automatiskt i webbläsaren; öppna tidigare ritningar från [File Manager](../file-manager/). Exportera till `.dxf` för andra CAD-program, eller till `.json` för att behålla allt exakt.
+
+**Layouter** — högerklicka på en layoutflik för att byta namn, radera eller ställa in sidan. [ViewportRectangle](../viewport-rectangle/) och [ViewportCopy](../viewport-copy/) fungerar bara på en layoutflik.
+
+Panelen visar också byggversionen, med en knapp för att kopiera den.
 
 ---
 

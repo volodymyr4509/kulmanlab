@@ -1,6 +1,6 @@
 ---
-title: Circle-kommando — Tegn Cirkler med Centrum og Radius
-description: Circle-kommandoen placerer en cirkel ved at klikke et centerpunkt og derefter klikke eller indtaste radius. Fire kardinalgreb lader dig ændre radius ved at trække uden at køre kommandoen igen. Fuld DXF-rundtur som CIRCLE-entiteter.
+title: Circle-kommando — Centrum, Diameter, 2 og 3 Punkter
+description: Circle-kommandoen tegner en cirkel ud fra centrum og radius eller diameter, fra to ender af en diameter eller gennem tre punkter. Greb ændrer størrelsen ved træk, og den overlever en DXF-rundtur som CIRCLE-entitet.
 keywords: [CAD circle-kommando, tegn cirkel CAD, cirkelradius-indtastning, ændr størrelse cirkel-greb, CIRCLE DXF-entitet, dimradius cirkel, kulmanlab]
 group: shapes
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Circle
 
-Kommandoen `Cirkel` tegner en cirkel defineret af et centerpunkt og en radius. Efter at centrum er klikket, kan du sætte radius enten ved at klikke et andet punkt på lærredet eller ved at indtaste et eksakt tal — begge muligheder er aktive samtidig.
+Kommandoen `Cirkel` tegner en cirkel på en af fire måder; centrum og radius er udgangspunktet. Efter at centrum er klikket, kan du sætte radius enten ved at klikke et andet punkt på lærredet eller ved at indtaste et eksakt tal — begge muligheder er aktive samtidig.
 
 ## Tegne en cirkel
 
@@ -48,7 +48,18 @@ Efter at centrum er placeret, opbygger indtastning straks en radiusværdi:
 | `Backspace` | Slet sidst skrevne tegn |
 | `Enter` | Placér cirklen ved den indtastede radius |
 
-Den akkumulerede værdi vises i terminalprompten (f.eks. `enter radius of circle: 25`). Forhåndsvisningen opdateres for at vise den indtastede radius, mens markøren styrer retningen af radiuslinjemarkøren.
+Den akkumulerede værdi vises i terminalprompten (f.eks. `Indtast radius eller [Diameter=fra]: 25`). Forhåndsvisningen opdateres for at vise den indtastede radius, mens markøren styrer retningen af radiuslinjemarkøren.
+
+## Andre måder at tegne en cirkel på
+
+| Måde | Sådan | Vælg derefter |
+|---|---|---|
+| Centrum, radius | standard | centrum, derefter radius |
+| Centrum, diameter | tryk `D` ved radiusprompten | centrum, derefter diameter |
+| 2 punkter | skriv `2P` ved første prompt | de to ender af en diameter |
+| 3 punkter | skriv `3P` ved første prompt | tre punkter på cirklen |
+
+Du kan også vælge måden fra pilen på **Circle**-knappen eller ved at holde knappen nede. Kommandoen starter på den måde, den sidste cirkel blev tegnet på, indtil siden genindlæses. Tre punkter på én linje giver ingen cirkel, så du kan vælge det tredje igen. Valgenes bogstaver følger grænsefladens sprog.
 
 ## Tastaturreference
 
@@ -56,6 +67,8 @@ Den akkumulerede værdi vises i terminalprompten (f.eks. `enter radius of circle
 |-----|--------|
 | `0`–`9`, `.`, `-` | Start X-koordinatindtastning (centerfase), eller radius-ciffer (radiusfase) |
 | `,` | Lås X og gå til Y-indtastning (centerfase) |
+| `2P`, `3P` | Skift til 2- eller 3-punktsmåden (første prompt) |
+| `D` | Angiv en diameter i stedet for en radius (radiusprompten) |
 | `Backspace` | Slet sidst skrevne tegn |
 | `Enter` | Bekræft indtastet koordinat eller radius |
 | `Escape` | Annullér og nulstil |
@@ -118,8 +131,8 @@ Alle fire kardinalgreb opfører sig identisk — den nye radius svarer til afsta
 | | Circle | Arc |
 |---|--------|-----|
 | Spænd | Fuld 360° | Delvist — defineret af start- og slutvinkel |
-| Sådan tegner du | Centrum + radius | Tre punkter på kurven |
-| Indtastet input | Radiusværdi | Ingen — kun klik |
+| Sådan tegner du | Centrum + radius | Tre punkter på kurven eller [andre måder](../arc/) |
+| Indtastet input | Radius eller diameter | Vinkel, kordelængde, radius eller retning, afhængigt af måden |
 | Størrelsesgreb | 4 kardinalpunkter | Start- og slutpunkter (vinkel + radius) |
 | Dimensionering | Radius: [Dim Radius](../dim-radius/) · Diameter: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
 | Bedst til | Fulde huller, boltcirkler, runde elementer | Afrundinger, delvise kurver, buede baner |

@@ -41,7 +41,7 @@ Paralel çizgiler açısal ölçü oluşturamaz; çizgiler kesişmiyorsa komut i
 
 | Tuş | İşlem |
 |-----|--------|
-| `Escape` | İptal eder ve birinci seçime döner |
+| `Escape` | Komutu iptal eder |
 
 ## Davranış Ayrıntıları
 

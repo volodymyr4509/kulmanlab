@@ -31,7 +31,7 @@ order: 3
 | Tangent | Åtgärd |
 |-----|--------|
 | `Enter` / `Space` | Bekräftar målmarkeringen och går vidare till källvalsfasen |
-| `Escape` | Återställer — går tillbaka till målmarkering eller avbryter helt |
+| `Escape` | Avbryter kommandot |
 
 ## Beteendedetaljer
 

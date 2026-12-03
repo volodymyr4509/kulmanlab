@@ -25,8 +25,8 @@ Jokainen suorakulmio on erillinen `DIMENSION`-entiteetti. Ne jakavat saman mitta
 ## Ketjun aloittaminen
 
 1. Kirjoita `dimcontinue` terminaaliin tai napsauta **Dimension Continue**-painiketta työkalurivillä.
-2. **Jos mitta on juuri sijoitettu** — komento poimii sen automaattisesti perustaksi (napsautusta ei tarvita).
-3. **Jos viimeaikaista mittaa ei ole** — napsauta mitä tahansa olemassa olevaa mittaa käyttääksesi sitä perustana.
+2. **Perusta valitaan puolestasi** — piirustuksen viimeisin lineaarinen tai tasattu mitta, ilman napsautusta.
+3. **Vain jos piirustuksessa ei ole yhtään** sinua pyydetään napsauttamaan perusmittaa.
 4. **Napsauta seuraavan apuviivan lähtöpistettä** — esikatselu näyttää uuden mitan liikuttaessasi kohdistinta. Tai kirjoita `X,Y` ja paina **Enter** tarkkaa koordinaattia varten.
 5. Jatka napsauttamista (tai kirjoittamista) laajentaaksesi ketjua. Jokaisesta sijoitetusta mitasta tulee automaattisesti uusi perusta.
 6. Paina **Enter**, **Space** tai **Escape** viimeistelläksesi ketjun.
@@ -42,7 +42,8 @@ Jokainen suorakulmio on erillinen `DIMENSION`-entiteetti. Ne jakavat saman mitta
 | Apuviivan siirtymä ja pidennys | Kyllä |
 | Tekstin tasaus | Kyllä |
 | Tyylin nimi | Kyllä |
-| Väri, Taso | Ei peritä — käyttää nykyistä tasoa |
+| Väri, viivatyyppi, viivapaksuus | Kyllä |
+| Taso | Ei — käyttää nykyistä tasoa |
 
 ## Mittaussuunnan lukitus
 
@@ -85,7 +86,7 @@ Suuntaa ei voi vaihtaa kesken ketjun. Aloita uusi [Dimension Linear](../dim-line
 | `Enter` | Vahvistaa arvon ja sulkee editorin |
 | Monirivinen | Ei tuettu |
 
-Katso [Tekstieditori — yksinkertainen tila](../../interface/text-editor/#simple-mode) täydellistä referenssiä varten.
+Katso [Tekstieditori — yksinkertainen tila](../../interface/text-editor/#yksinkertainen-tila) täydellistä referenssiä varten.
 
 ## DXF — DIMENSION-entiteetit
 

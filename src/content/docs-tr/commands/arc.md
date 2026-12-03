@@ -1,6 +1,6 @@
 ---
 title: Arc Komutu — Çevrel Daire Yöntemiyle Üç Noktalı Yay Çiz
-description: Arc komutu, çevrel daire geometrisini kullanarak tam olarak üç tıklanan nokta üzerinden dairesel yay çizer. Başlangıç ve bitiş tutamaçları, yerleştirme sonrasında yayın uç noktalarını yeni açı ve yarıçapa sürüklemeye olanak tanır. DXF ARC nesneleri olarak tam round-trip.
+description: Arc komutu üç noktadan geçen ya da başlangıç, merkez, bitiş, açı, uzunluk, yön veya yarıçaptan dokuz başka yolla dairesel yay çizer. Başlangıç ve bitiş tutamaçları, yerleştirme sonrasında yayın uçlarını yeni açı ve yarıçapa sürüklemeye olanak tanır. DXF ARC nesneleri olarak tam round-trip.
 keywords: [CAD arc komutu, üç noktalı yay CAD, çevrel daire yayı, CAD yay çiz, DXF ARC nesnesi, yay tutamaç düzenleme, kulmanlab]
 group: shapes
 order: 5
@@ -8,7 +8,7 @@ order: 5
 
 # Arc
 
-`Yay` komutu, üç tıklanan nokta üzerinden dairesel yay çizer. Yay, üç noktadan da geçen benzersiz çevrel daire olarak hesaplanır — merkez veya yarıçap doğrudan belirtilmez. Yay, ikinci noktadan geçerek birinci tıklamadan üçüncüye gider.
+`Yay` komutu varsayılan olarak üç tıklanan nokta üzerinden dairesel yay çizer. Yay, üç noktadan da geçen benzersiz çevrel daire olarak hesaplanır — merkez veya yarıçap doğrudan belirtilmez. Yay, ikinci noktadan geçerek birinci tıklamadan üçüncüye gider.
 
 ## Yay Çizimi
 
@@ -31,23 +31,25 @@ order: 5
 
 ## Yay çizmenin diğer yolları
 
-Varsayılan yöntem üç noktadır. Bazı istemlerde terminal seçenekleri köşeli parantez içinde gösterir, örneğin `[Center=false]` — seçeneğin harfini yazarak açın (`[Center=true]`), tekrar yazarak kapatın. Birleştirildiklerinde yayı altı yolla daha çizerler:
+**Arc** düğmesindeki ok (veya düğmeyi basılı tutmak) her yolu kendi simgesiyle listeler: 3 nokta; Başlangıç, merkez, bitiş / açı / uzunluk; Başlangıç, bitiş, açı / yön / yarıçap; ve Merkez, başlangıç, bitiş / açı / uzunluk. Birini seçmek o yolla bir yay başlatır ve düğme artık onu gösterir. Komut, sayfa yeniden yüklenene kadar son yayın çizildiği yolla başlar.
+
+Varsayılan yöntem üç noktadır. Bazı istemlerde terminal seçenekleri köşeli parantez içinde gösterir, örneğin `[Merkez=kapalı]` — seçeneğin harfini yazarak açın (`[Merkez=açık]`), tekrar yazarak kapatın. Birleştirildiklerinde yayı altı yolla daha çizerler:
 
 | Yöntem | Aç | Son adım |
 |---|---|---|
-| Start, Center, End | `C` | bitiş noktası |
-| Start, Center, Angle | `C`, `A` | açı |
-| Start, Center, Length | `C`, `L` | kiriş uzunluğu |
-| Start, End, Angle | `E` | açı |
-| Start, End, Direction | `E`, `D` | teğet yönü |
-| Start, End, Radius | `E`, `R` | yarıçap |
+| Başlangıç, merkez, bitiş | `M` | bitiş noktası |
+| Başlangıç, merkez, açı | `M`, `A` | açı |
+| Başlangıç, merkez, uzunluk | `M`, `U` | kiriş uzunluğu |
+| Başlangıç, bitiş, açı | `B` | açı |
+| Başlangıç, bitiş, yön | `B`, `Y` | teğet yönü |
+| Başlangıç, bitiş, yarıçap | `B`, `R` | yarıçap |
 
-- Start, Center, End dışındaki her yöntemin son adımında bir sayı yazıp **Enter** veya **Space** tuşuna basın ya da imleci hareket ettirip tıklayın — imleç o sayı olarak okunur (açı veya teğet yönü için bir yön, kiriş uzunluğu veya yarıçap için bir uzaklık).
+- Başlangıç, merkez, bitiş dışındaki her yöntemin son adımında bir sayı yazıp **Enter** veya **Space** tuşuna basın ya da imleci hareket ettirip tıklayın — imleç o sayı olarak okunur (açı veya teğet yönü için bir yön, kiriş uzunluğu veya yarıçap için bir uzaklık).
 - Pozitif açı başlangıçtan saat yönünün tersine gider, negatif açı saat yönünde. 0° veya tam turlar yay oluşturmaz ve terminal bunu bildirir.
 - Pozitif kiriş uzunluğu veya yarıçap kısa yolu seçer, negatif olan uzun yolu. Çaptan uzun bir kiriş veya kirişin yarısından küçük bir yarıçap reddedilir ve terminal sınırı belirtir.
-- Start, Center, End yalnızca bitiş noktasının merkezden yönünü kullanır: yay başlangıçtan saat yönünün tersine, bu yönün daireyle buluştuğu yere kadar gider. Teğet yönü, yayın başlangıcından ayrıldığı yöndür; X ekseninden derece cinsindendir.
-- Merkezi başlangıç noktasından önce seçmek için en ilk istemde `C` yazın.
-- Seçenek harfleri arayüz diline uyar; burada gösterilenler İngilizce olanlardır.
+- Başlangıç, merkez, bitiş yalnızca bitiş noktasının merkezden yönünü kullanır: yay başlangıçtan saat yönünün tersine, bu yönün daireyle buluştuğu yere kadar gider. Teğet yönü, yayın başlangıcından ayrıldığı yöndür; X ekseninden derece cinsindendir.
+- Merkezi başlangıç noktasından önce seçmek için en ilk istemde `M` yazın.
+- Seçenek harfleri arayüz diline uyar.
 
 ## Koordinat Girişi
 
@@ -66,7 +68,7 @@ Varsayılan yöntem üç noktadır. Bazı istemlerde terminal seçenekleri köş
 | `,` | X'i kilitler ve Y girişine geçer |
 | `Backspace` | Son girilen karakteri siler |
 | `Enter` | Girilen koordinatı onaylar |
-| `C` `E` `A` `L` `D` `R` | Bir seçeneği açma veya kapatma: `C` Center, `E` End, `A` Angle, `L` Length, `D` Direction, `R` Radius |
+| `M` `B` `A` `U` `Y` `R` | Bir seçeneği açma veya kapatma: `M` Merkez, `B` Bitiş, `A` Açı, `U` Uzunluk, `Y` Yön, `R` Yarıçap |
 | `Escape` | Tüm yerleştirilen noktaları iptal eder ve çıkar |
 
 ## Tutamaç Düzenleme — Uç Noktaları ve Yarıçapı Ayarlama
@@ -128,7 +130,7 @@ Başlangıç veya bitiş tutamacını sürüklemek onu sürükleme konumuna taş
 |---|-----|--------|
 | Kapsam | Kısmi — birinci tıklamadan üçüncüye | Tam 360° |
 | Giriş yöntemi | Eğri üzerinde üç nokta | Merkez + yarıçap (tıklama veya giriş) |
-| Klavye girişi | Her nokta için X,Y koordinatı | Yarıçap değeri (merkez de X,Y kabul eder) |
+| Klavye girişi | Noktalar için X,Y; bazı yöntemlerde açı, kiriş uzunluğu, yarıçap veya yön | Yarıçap veya çap |
 | Yerleştirme sonrası yeniden boyutlandırma | Başlangıç/bitiş tutamaçlarını sürükle | Herhangi bir kardinal tutamacı sürükle |
 | En iyi | Yuvarlamalar, yuvarlak köşeler, yay yolları | Tam delikler, dairesel özellikler |
 

@@ -77,7 +77,7 @@ Markørsiden avgjør hvilken side mållinjen vises på.
 | `Enter` | Bekrefter verdien og lukker editoren |
 | Flerlinje | Støttes ikke |
 
-Se [Tekstredigering — enkel modus](../../interface/text-editor/#simple-mode) for den fullstendige referansen.
+Se [Tekstredigering — enkel modus](../../interface/text-editor/#enkel-modus) for den fullstendige referansen.
 
 ## Kjede mål
 

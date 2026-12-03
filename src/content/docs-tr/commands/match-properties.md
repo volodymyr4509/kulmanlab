@@ -32,12 +32,12 @@ Kontur panelindeki **Match Properties** araç çubuğu düğmesine (boya rulosu 
 
 ## Hangi Özellikler Kopyalanır
 
-MatchProperties, kaynak ile hedef arasındaki paylaşılan temel sınıfa ait özellikleri kopyalar. En azından **tüm nesne türleri** şu özellikleri paylaşır:
+Neyin kopyalanacağı, kaynak ile hedefin ortak yönlerine bağlıdır:
 
-| Özellik | Açıklama |
-|----------|-------------|
-| **Renk** | Nesnenin renk dizini ("Katmana Göre" / "Bloğa Göre" dahil) |
-| **Katman** | Nesnenin ait olduğu katman |
+| Özellik | Şunlar arasında kopyalanır |
+|----------|----------------|
+| **Renk**, **Katman** | Herhangi iki nesne |
+| **Çizgi kalınlığı**, **Çizgi türü**, **Çizgi türü ölçeği** | Şunlardan herhangi ikisi: çizgiler, çoklu çizgiler, daireler, yaylar, elipsler, spline'lar, ölçüler, kılavuzlar — aynı türde olmaları gerekmez |
 
 Kaynak ve hedef aynı nesne türündeyse (örneğin her ikisi de ölçü), türe özgü ek özellikler de kopyalanır — örneğin metin yüksekliği, ok boyutu, uzatma çizgisi ayarları.
 

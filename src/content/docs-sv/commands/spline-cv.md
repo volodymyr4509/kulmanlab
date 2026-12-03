@@ -73,9 +73,10 @@ Det finns inget "flytta hela splinen"-grepp. Använd [Move](../move/)-kommandot 
 | [Mirror](../mirror/) | Speglar alla styrpunkter över spegelaxeln |
 | [Scale](../scale/) | Skalar alla styrpunkter enhetligt från baspunkten |
 | [Trim](../trim/) | Klipper splinen vid dess skärningspunkter — varje bit är samma kurva över en mindre del av sig själv |
+| [Offset](../offset/) | Skapar en spline på ett inställt avstånd från den här |
 | [Delete](../delete/) | Tar bort splinen |
 
-Splines stöder **Trim**, men inte **Offset** eller **Extend**.
+Splines stöder **Trim** och **Offset**, men inte **Extend**.
 
 ## Egenskaper
 

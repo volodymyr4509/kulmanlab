@@ -15,38 +15,33 @@ Nhấp nút **Help** trên thanh công cụ hoặc gõ `TrợGiúp` trong termin
 
 ## Nội dung bảng trợ giúp
 
-### Điều hướng
-| Phím tắt | Hành động |
-|----------|----------|
-| `Bánh xe cuộn` | Phóng to / thu nhỏ |
-| `Nhấp giữa + kéo` | Di chuyển màn hình |
-| `Nhấp đúp giữa` | Vừa khung tất cả thực thể |
+**Điều hướng**
 
-### Lệnh
-| Phím tắt | Hành động |
-|----------|----------|
-| Gõ | Bắt đầu gõ tên lệnh — gợi ý xuất hiện trên canvas |
-| `Delete` | Xóa tất cả thực thể đã chọn |
-| `Enter` / `Space` | Xác nhận lệnh hoặc đầu vào |
-| `Enter` / `Space` (nhàn rỗi) | Lặp lại lệnh vừa dùng |
-| `Escape` | Hủy lệnh hiện tại hoặc bỏ chọn |
+- Cuộn chuột để thu phóng tại con trỏ; kéo bằng nút giữa để dời khung nhìn.
+- Nhấp đúp nút giữa để hiện toàn bộ bản vẽ trên màn hình.
 
-### Chọn
-| Phím tắt | Hành động |
-|----------|----------|
-| `Nhấp trái` | Chọn một thực thể |
-| `Kéo →` | Chọn chỉ các thực thể **hoàn toàn bên trong** vùng kéo |
-| `Kéo ←` | Chọn bất kỳ thực thể nào **chạm vào** vùng kéo |
-| `Nhấp trái điểm kéo` | Chỉnh sửa trực tiếp đỉnh hoặc điểm cuối |
+**Lệnh**
 
-### Mẹo vẽ
-- **Điểm bắt** — con trỏ tự động bắt vào các điểm cuối thực thể gần đó.
-- **Góc cố định** — di chuyển con trỏ đủ xa theo một hướng để khóa theo gia số 45°.
-- **Độ dài chính xác** — trong khi góc bị khóa, gõ một số và nhấn `Enter` để đặt khoảng cách chính xác.
+- Chỉ cần bắt đầu gõ tên lệnh: **Tab** để duyệt gợi ý, **Enter** hoặc **Space** để chạy.
+- **Enter** hoặc **Space** khi chưa gõ gì sẽ lặp lại lệnh cuối; **↑** / **↓** gọi lại các lệnh trước.
+- Thanh dưới cùng luôn cho biết lệnh đang chạy cần gì tiếp theo.
+- **Escape** hủy lệnh hoặc bỏ chọn.
 
-## Phiên bản
+**Lựa chọn** — kéo sang phải để chỉ chọn những gì nằm trọn trong khung, kéo sang trái để chọn mọi thứ khung chạm vào.
 
-Phiên bản ứng dụng hiện tại được hiển thị ở góc trên bên trái của bảng trợ giúp.
+**Vẽ**
+
+- Con trỏ bắt dính vào điểm cuối và giao điểm gần đó.
+- Di con trỏ đủ xa theo một hướng để khóa góc (mặc định theo bước 45°), rồi gõ độ dài và nhấn **Enter**.
+- Hầu hết lời nhắc nhận giá trị gõ vào: một điểm dạng X,Y, bán kính, góc hoặc hệ số tỷ lệ.
+
+**Tệp** — mọi thay đổi được tự động lưu trong trình duyệt; mở lại bản vẽ cũ từ [File Manager](../file-manager/). Xuất ra `.dxf` cho phần mềm CAD khác, hoặc `.json` để giữ nguyên mọi thứ.
+
+**Bố trí** — nhấp chuột phải vào thẻ bố trí để đổi tên, xóa hoặc thiết lập trang. [ViewportRectangle](../viewport-rectangle/) và [ViewportCopy](../viewport-copy/) chỉ hoạt động trên thẻ bố trí.
+
+Bảng cũng hiển thị phiên bản build, kèm nút để sao chép.
+
+---
 
 ## Liên hệ
 

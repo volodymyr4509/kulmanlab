@@ -1,6 +1,6 @@
 ---
 title: Distance — Mål Ret Linjeafstand mellem To Punkter
-description: Distance-kommandoen måler den euklidiske afstand mellem to klikkede punkter og viser resultatet med 4 decimaler. Klik igen efter resultatet for at kæde en ny måling fra det sidste punkt.
+description: Distance-kommandoen måler den euklidiske afstand mellem to klikkede punkter og viser resultatet med 4 decimaler.
 keywords: [CAD mål afstand, distance-kommando, punkt-til-punkt-måling, ret linjeafstand, kulmanlab CAD-måling]
 group: measure
 order: 2
@@ -29,13 +29,13 @@ Kommandoen `Afstand` måler den rette (euklidiske) afstand mellem to klikkede pu
 1. Skriv `Afstand` i terminalen eller klik på **Distance**-knappen i værktøjslinjen.
 2. **Klik det første punkt**, eller skriv `X,Y` og tryk **Enter** for en eksakt koordinat.
 3. **Klik det andet punkt** — den målte afstand vises i terminalen. Koordinatindtastning fungerer også her.
-4. **Klik igen** (valgfrit) for at starte en ny måling. Kommandoen forbliver aktiv.
+4. **Klik hvor som helst, eller tryk på en vilkårlig tast**, for at lukke resultatet og afslutte kommandoen.
 
-Tryk `Escape` når som helst for at nulstille til trin 2.
+Tryk `Escape` når som helst for at annullere kommandoen.
 
-## Kæde målinger
+## Efter resultatet
 
-Efter at resultatet vises, starter et nyt klik straks den næste måling — det klikkede punkt bliver det nye første punkt. Dette lader dig måle en række afstande uden at genaktivere kommandoen.
+Resultatet bliver stående i prompten, indtil du næste gang klikker eller trykker på en tast, hvilket afslutter kommandoen. For at måle igen skal du køre `Afstand` igen (**Enter** eller **Space** uden indtastning gentager sidste kommando).
 
 ## Distance vs Angle
 
@@ -64,7 +64,7 @@ I stedet for at klikke kan du indtaste en eksakt position for et af punkterne:
 | `,` | Lås X og gå til Y-indtastning |
 | `Backspace` | Slet sidst skrevne tegn |
 | `Enter` | Bekræft indtastet koordinat |
-| `Escape` | Annullér og nulstil til trin 2 |
+| `Escape` | Annullér og afslut |
 
 ## Bemærkninger
 

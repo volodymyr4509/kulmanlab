@@ -34,7 +34,7 @@ order: 3
 2. **Birinci noktayı tıklayın** — açının bir kol ucunu seçin. Ya da tam koordinat için `X,Y` yazıp **Enter** tuşuna basın.
 3. **Köşeyi tıklayın** — iki kolun birleştiği köşe noktasını seçin. Koordinat girişi burada da çalışır.
 4. **Üçüncü noktayı tıklayın** — ikinci kol ucunu seçin. Bu noktayı yerleştirmek sonucu yazdırır. Koordinat girişi burada da çalışır.
-5. **Tekrar tıklayın** (isteğe bağlı) — o tıklama yeni birinci nokta olarak yeni bir ölçüm başlatır.
+5. Sonucu kapatıp komutu sonlandırmak için **herhangi bir yere tıklayın veya herhangi bir tuşa basın**.
 
 ## İç Açı Kuralı
 
@@ -44,9 +44,9 @@ Komut, köşeden gelen iki ışının iç çarpımını kullanarak açıyı hesa
 - Uç noktalara tıklama sırası sonucu etkilemez — yalnızca köşe konumu önemlidir.
 - Doğrusal noktalar (üçü de tek çizgide) 0° veya 180° döndürür.
 
-## Zincirleme Ölçümler
+## Sonuçtan Sonra
 
-Sonuç göründükten sonra, hemen tıklamak bir sonraki ölçümü başlatır — tıklanan nokta yeni birinci nokta olur. `Escape` tuşuna basana kadar komut hiçbir zaman otomatik olarak çıkmaz.
+Sonuç, bir sonraki tıklamanıza veya tuş basışınıza kadar istemde kalır; bu da komutu sonlandırır. Yeniden ölçmek için `Açı` komutunu tekrar çalıştırın (hiçbir şey yazmadan **Enter** veya **Boşluk** son komutu tekrarlar).
 
 ## Açı - Mesafe Karşılaştırması
 
@@ -75,7 +75,7 @@ Tıklamak yerine üç noktanın herhangi biri için tam konumu yazın:
 | `,` | X'i kilitler ve Y girişine geçer |
 | `Backspace` | Son girilen karakteri siler |
 | `Enter` | Yazılan koordinatı onaylar |
-| `Escape` | İptal eder ve adım 2'ye sıfırlar |
+| `Escape` | İptal eder ve çıkar |
 
 ## Notlar
 

@@ -1,6 +1,6 @@
 ---
 title: Příkaz Polyline — kreslení vícesegmentových cest jako jednoho objektu
-description: Příkaz Polyline nakreslí libovolný počet navazujících přímých nebo obloukových segmentů uložených jako jeden objekt LWPOLYLINE. Klávesou A přepnete režim Arc pro obloukové segmenty s tečným navázáním. Úchyty vrcholů a středů segmentů umožňují po vytvoření změnit tvar kterékoli části cesty, přímé i zakřivené.
+description: Příkaz Polyline nakreslí libovolný počet navazujících přímých nebo obloukových segmentů uložených jako jeden objekt LWPOLYLINE. Klávesou O přepnete režim oblouku pro obloukové segmenty s tečným navázáním. Úchyty vrcholů a středů segmentů umožňují po vytvoření změnit tvar kterékoli části cesty, přímé i zakřivené.
 keywords: [CAD příkaz polyline, kreslení polyline CAD, vícesegmentová cesta CAD, obloukový segment polyline, LWPOLYLINE bulge, LWPOLYLINE DXF, změna tvaru polyline, úchyt vrcholu CAD, odsazení polyline, kulmanlab]
 group: shapes
 order: 2
@@ -29,21 +29,28 @@ Polyline může být také **uzavřená**: příkaz [Rectangle](../rectangle/) p
 
 Stisknutím **Escape** kdykoli zahodíte všechny umístěné body a příkaz ukončíte.
 
+## Uzavřít a Zpět
+
+- **Zpět** (`Z`), od prvního segmentu, vrátí poslední segment a pokračuje z předchozího vrcholu.
+- **Uzavřít** (`U`), od druhého segmentu, vede ještě jeden segment zpět na první vrchol a dokončí uzavřenou polyline. V režimu oblouku je uzavírací segment oblouk tečný k poslednímu.
+
+Písmena se řídí jazykem rozhraní.
+
 ## Kreslení obloukového segmentu
 
-Stiskněte **A** kdykoli po prvním vrcholu, čímž přepnete režim Arc — stejný princip vložené volby, jaký používá volba `Copy` příkazu [Rotate](../rotate/). Výzva ukazuje aktuální stav jako `[Arc=true]` / `[Arc=false]` a dalším stisknutím **A** jej vrátíte zpět, takže můžete v jedné polyline libovolně střídat přímé a obloukové segmenty.
+Stiskněte **O** kdykoli po prvním vrcholu, čímž přepnete režim oblouku — stejný princip vložené volby, jaký používá volba `Kopie` příkazu [Rotate](../rotate/). Výzva ukazuje aktuální stav jako `[Oblouk=zapnuto]` / `[Oblouk=vypnuto]` a dalším stisknutím **O** jej vrátíte zpět, takže můžete v jedné polyline libovolně střídat přímé a obloukové segmenty.
 
 ```
   ●──────●
-  1.     2.  ← stiskněte A: [Arc=true]
+  1.     2.  ← stiskněte O: [Oblouk=zapnuto]
           ╲
            ╲   obloukový segment (rozpracovaný)
             ●  ← kliknutím přidáte
 ```
 
-Když je režim Arc zapnutý, každý nový segment je **oblouk s tečným navázáním** — výchozí chování oblouku, bez dalších voleb pro střed, poloměr nebo směr. Oblouk začíná tečně k tomu, co bylo bezprostředně před ním: tečně ke směru předchozího segmentu, pokud šlo o úsečku, nebo tečně ke konci předchozího oblouku, pokud šlo o oblouk. Úplně první segment polyline (bez předchozího segmentu, k němuž by mohl být tečný) míří výchozím směrem přesně na východ.
+Když je režim oblouku zapnutý, každý nový segment je **oblouk s tečným navázáním** — výchozí chování oblouku, bez dalších voleb pro střed, poloměr nebo směr. Oblouk začíná tečně k tomu, co bylo bezprostředně před ním: tečně ke směru předchozího segmentu, pokud šlo o úsečku, nebo tečně ke konci předchozího oblouku, pokud šlo o oblouk. Úplně první segment polyline (bez předchozího segmentu, k němuž by mohl být tečný) míří výchozím směrem přesně na východ.
 
-Přepnutím zpět na `[Arc=false]` se pokračuje přímými segmenty od místa, kde skončil poslední vrchol, a můžete znovu přepnout pro další oblouk — počet přepnutí v rámci jedné polyline není omezen.
+Přepnutím zpět na `[Oblouk=vypnuto]` se pokračuje přímými segmenty od místa, kde skončil poslední vrchol, a můžete znovu přepnout pro další oblouk — počet přepnutí v rámci jedné polyline není omezen.
 
 ## Zadávání souřadnic
 
@@ -56,7 +63,7 @@ Místo klikání napište přesnou polohu libovolného vrcholu:
 
 ## Zamykání úhlu a přesná délka segmentu
 
-Mezi libovolnými dvěma po sobě jdoucími body platí stejná logika přichycení po 45° jako u příkazu [Line](../line/#zámek-úhlu-a-zadání-přesné-délky). Při zamknutí k ose:
+Mezi libovolnými dvěma po sobě jdoucími body platí stejná logika zámku úhlu jako u příkazu [Line](../line/#zámek-úhlu-a-zadání-přesné-délky). Při zamknutí k ose:
 
 | Klávesa | Akce |
 |---------|------|
@@ -73,7 +80,9 @@ Aktuální nashromážděná délka se zobrazuje ve výzvě terminálu v reáln�
 |---------|------|
 | `0`–`9`, `.`, `-` | Zahájí zadávání souřadnice X, nebo délky segmentu při zamknutém úhlu |
 | `,` | Zamkne X a přejde na zadávání Y |
-| `A` | Přepne režim Arc pro další segment (po prvním vrcholu, když neprobíhá žádné zadávání) |
+| `O` | Přepne režim oblouku pro další segment (po prvním vrcholu, když neprobíhá žádné zadávání) |
+| `Z` | Vrátí poslední segment (od prvního segmentu, když neprobíhá žádné zadávání) |
+| `U` | Uzavře polyline a dokončí (od druhého segmentu, když neprobíhá žádné zadávání) |
 | `Backspace` | Smaže poslední zadaný znak |
 | `Enter` | Potvrdí napsanou souřadnici nebo délku, nebo dokončí polyline, pokud není nic napsáno a existují ≥ 2 body |
 | `Space` | Dokončí polyline (stejné jako Enter, když neprobíhá žádné zadávání) |
@@ -153,7 +162,7 @@ Když je polyline vybrána, panel vlastností zobrazí:
 |---|---------|------|
 | Počet objektů | Jeden `LWPOLYLINE` pro celou cestu | Jeden `LINE` na segment |
 | Uzavřený tvar | Ano (příznak uzavření) | Ne |
-| Obloukové segmenty | Ano, po segmentech přes přepínač `Arc` | Ne — zakřivený segment vyžaduje samostatný objekt [Arc](../arc/) |
+| Obloukové segmenty | Ano, po segmentech přes přepínač `Oblouk` | Ne — zakřivený segment vyžaduje samostatný objekt [Arc](../arc/) |
 | Trim / Extend | Ano | Ano — po segmentech |
 | Úchyt středu segmentu | Posune celý segment | Aktivuje Move pro objekt |
 | Nejvhodnější pro | Obrysy, kontury, tvary, které držíte pohromadě | Konstrukční čáry, geometrie, kterou budete ořezávat |
@@ -162,6 +171,6 @@ Když je polyline vybrána, panel vlastností zobrazí:
 
 Polyline se v souboru DXF ukládají jako objekty `LWPOLYLINE`. Všechny vlastnosti — souřadnice vrcholů, příznak uzavření, barva, hladina, typ čáry, měřítko typu čáry a tloušťka — se přenášejí beze ztráty. Obdélníky nakreslené příkazem [Rectangle](../rectangle/) se také ukládají jako `LWPOLYLINE` (uzavřená, čtyři vrcholy) a na úrovni DXF jsou od nich nerozeznatelné.
 
-Každý vrchol nese také **vybočení (bulge)** (skupinový kód DXF 42) — 0 pro přímý segment k dalšímu vrcholu, nebo znaménkovou hodnotu vybočení odpovídající tangentě čtvrtiny úhlu pro zakřivený (kladné vybočení se stáčí proti směru hodinových ručiček, záporné po směru). Vybočení se přenášejí beze ztráty, takže polyline s obloukovými segmenty importovaná z DXF jiné CAD aplikace se vykresluje, vybírá, upravuje úchyty, ořezává, prodlužuje a šrafuje přesně jako ta, která byla nakreslena zde s volbou Arc.
+Každý vrchol nese také **vybočení (bulge)** (skupinový kód DXF 42) — 0 pro přímý segment k dalšímu vrcholu, nebo znaménkovou hodnotu vybočení odpovídající tangentě čtvrtiny úhlu pro zakřivený (kladné vybočení se stáčí proti směru hodinových ručiček, záporné po směru). Vybočení se přenášejí beze ztráty, takže polyline s obloukovými segmenty importovaná z DXF jiné CAD aplikace se vykresluje, vybírá, upravuje úchyty, ořezává, prodlužuje a šrafuje přesně jako ta, která byla nakreslena zde s volbou Oblouk.
 
 Objekty `LWPOLYLINE` z libovolné aplikace kompatibilní s DXF (LibreCAD, FreeCAD apod.) se v editoru načítají zpět jako plně editovatelné polyline.

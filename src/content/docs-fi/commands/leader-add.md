@@ -16,7 +16,7 @@ Komento `LisääViitenuolenHaara` lisää uuden nuolenkärkihaaran olemassa olev
 2. **Napsauta olemassa olevaa multileaderia** valitaksesi sen.
 3. **Napsauta uutta nuolenkärkeä**, tai kirjoita `X,Y` ja paina **Enter** tarkkaa koordinaattia varten. Esikatseluviiva näkyy kohdistimesta johtimen doglegiin.
 
-Haara sijoitetaan ja komento pysyy aktiivisena — voit heti napsauttaa toista johdinta lisätäksesi lisää haaroja. Paina **Enter**, **Space** tai **Escape** viimeistelläksesi.
+Haara sijoitetaan ja komento pysyy samassa viitenuolessa, joten jokainen uusi valinta lisää siihen uuden haaran. Lopeta painamalla **Enter** tai **Space**, kun vähintään yksi haara on lisätty, tai **Escape** milloin tahansa. Toista viitenuolta varten suorita komento uudelleen.
 
 ```
   Ennen:                          Jälkeen:

@@ -1,6 +1,6 @@
 ---
 title: Offset Komutu — Sabit Mesafede Paralel Kopya Oluştur
-description: Offset komutu, bir Çizgi, Daire, Yay, Elips veya Çoklu Çizginin yazılan mesafede paralel kopyasını oluşturur. Mesafe bir kez girilir ve birden fazla ofset için yeniden kullanılır. Taraf tıklaması kopyanın hangi yönde görüneceğini belirler. Beş nesne türü desteklenir.
+description: Offset komutu bir Çizgi, Daire, Yay, Elips, Çoklu Çizgi veya Spline'ın yazılan mesafede paralel kopyasını oluşturur. Mesafe bir kez girilir ve birden fazla ofset için yeniden kullanılır. Taraf tıklaması kopyanın hangi yönde görüneceğini belirler.
 keywords: [CAD offset komutu, paralel kopya CAD, çizgiyi ofsetle CAD, daireyi ofsetle CAD, çoklu çizgiyi ofsetle CAD, eşmerkezli ofset, kulmanlab]
 group: edit
 order: 10
@@ -8,9 +8,13 @@ order: 10
 
 # Offset
 
-`Ötele` komutu, sabit dik mesafede bir nesnenin paralel kopyasını oluşturur. Mesafeyi bir kez yazarsınız, ardından nesneleri tıklayıp taraf seçersiniz — komut, birden fazla nesneyi tek seferinde ofsete almanızı sağlamak için aynı mesafede hazır bekler.
+`Ötele` komutu, sabit dik mesafede bir nesnenin paralel kopyasını oluşturur veya nesneyi oraya taşır. Mesafeyi bir kez yazarsınız, ardından nesneleri tıklayıp taraf seçersiniz — komut, birden fazla nesneyi tek seferinde ofsete almanızı sağlamak için aynı mesafede hazır bekler.
 
-Desteklenen nesne türleri: **Çizgi, Daire, Yay, Elips, Çoklu Çizgi** (Dikdörtgenler dahil).
+Desteklenen nesne türleri: **Çizgi, Daire, Yay, Elips, Çoklu Çizgi** (Dikdörtgenler dahil) ve **Spline**.
+
+Mesafe istemi `[Kopya=açık]` gösterir. Kapatmak için `K` yazın; o zaman her ofset, seçtiğiniz nesnenin yanına eklenmek yerine onun yerini alır. Offset'i bir sonraki başlatışınızda yeniden açıktır. Kullandığınız son mesafe doldurulmuş gelir: onu almak için **Enter** tuşuna basın ya da yeni bir değer yazın.
+
+Bir spline'ın ofseti, orijinalden belirlenen mesafedeki noktalardan geçen yeni ve pürüzsüz bir spline olarak çizilir. Eğri o mesafe için fazla keskin kıvrıldığı yerlerde döngüler kesilip atılır, bu yüzden sonuç birkaç parça olarak çıkabilir.
 
 ## Offset Kullanımı
 
@@ -20,7 +24,7 @@ Desteklenen nesne türleri: **Çizgi, Daire, Yay, Elips, Çoklu Çizgi** (Dikdö
 4. **İmleci** kopyanın görünmesi gereken tarafa hareket ettirin — canlı önizleme eşlik eder.
 5. Ofset kopyasını yerleştirmek için **tıklayın**.
 
-Her yerleştirmeden sonra komut, sonraki ofset için hazır olmak üzere **aynı mesafede** adım 3'e döner. Boştayken komutu bitirmek için **Enter** veya **Boşluk**, mesafe girişi adımına sıfırlamak için ise **Escape** tuşuna basın.
+Her yerleştirmeden sonra komut, sonraki ofset için hazır olmak üzere **aynı mesafede** adım 3'e döner. Bir sonraki nesneyi seçmeyi beklerken komutu bitirmek için **Enter** veya **Boşluk**, iptal etmek için **Escape** tuşuna basın.
 
 ```
   Mesafe: 10
@@ -38,6 +42,7 @@ Her yerleştirmeden sonra komut, sonraki ofset için hazır olmak üzere **aynı
 | **Yay** | Yeni yarıçapta eşmerkezli yay; aynı açısal kapsam korunur |
 | **Elips** | Her iki yarı eksen aynı mesafede artırılır veya azaltılır |
 | **Çoklu Çizgi** | Her segment bağımsız olarak ofsete alınır; komşu ofset segmentler köşelerde gönye yapılır |
+| **Spline** | Orijinale ofset mesafesinde paralel giden bir eğri |
 
 **Daire**, **Yay** ve **Elips** için: içe ofset herhangi bir yarıçapı veya yarı ekseni sıfıra veya altına düşürürse, ofset uygulanmaz.
 
@@ -46,20 +51,21 @@ Her yerleştirmeden sonra komut, sonraki ofset için hazır olmak üzere **aynı
 | Tuş | İşlem |
 |-----|--------|
 | `0`–`9`, `.` | Mesafe değerine rakam ekler |
+| `K` | Kopya seçeneğini açar veya kapatır (mesafe istemi) |
 | `Backspace` | Son girilen karakteri siler |
 | `Enter` / `Boşluk` (mesafe girerken) | Yazılan mesafeyi onaylar ve nesne seçimine geçer |
 | `Enter` / `Boşluk` (boşta, bir sonraki nesneyi beklerken) | Offset komutunu bitirir |
-| `Escape` | Mesafe girişi adımına sıfırlar |
+| `Escape` | Komutu iptal eder |
 
 ## İş Akışı Notu
 
-**Escape** tuşuna basana kadar mesafe ayarlanmış olarak kalır. Bu, birçok nesneyi aynı aralıkta ofsete almayı verimli kılar — mesafeyi bir kez yazın, ardından her nesne için tıklayıp taraf seçin.
+Mesafe komut çalışırken ayarlı kalır ve komutu bir sonraki başlatışınızda yeniden sunulur. Bu, birçok nesneyi aynı aralıkta ofsete almayı verimli kılar — mesafeyi bir kez yazın, ardından her nesne için tıklayıp taraf seçin.
 
 ## Offset - Copy Karşılaştırması
 
 | | Offset | Copy |
 |---|--------|------|
 | Yer değiştirme | Nesnenin geometrisine dik | Keyfi vektör (temel → hedef) |
-| Desteklenen nesneler | Çizgi, Daire, Yay, Elips, Çoklu Çizgi | Tüm nesne türleri |
+| Desteklenen nesneler | Çizgi, Daire, Yay, Elips, Çoklu Çizgi, Spline | Tüm nesne türleri |
 | Mesafe girişi | Nesneyi seçmeden önce yazılır | Seçimden sonra yazılır veya tıklanır |
 | En iyi | Paralel çizgiler, eşmerkezli daireler, içe/dışa yollar | Kopyaları keyfi konumlara yerleştirme |

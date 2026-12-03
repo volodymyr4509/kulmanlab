@@ -1,6 +1,6 @@
 ---
 title: Příkaz Arc — kreslení tříbodových oblouků metodou opsané kružnice
-description: Příkaz Arc kreslí kruhový oblouk přesně třemi kliknutými body pomocí geometrie opsané kružnice. Úchyty začátku a konce umožňují po umístění přetáhnout koncové body oblouku na nový úhel a poloměr. Plná výměna dat s DXF jako objekty ARC.
+description: Příkaz Arc kreslí kruhový oblouk třemi body, nebo devíti dalšími způsoby ze začátku, středu, konce, úhlu, délky, směru či poloměru. Úchyty začátku a konce umožňují po umístění přetáhnout koncové body oblouku na nový úhel a poloměr. Plná výměna dat s DXF jako objekty ARC.
 keywords: [CAD příkaz oblouk, tříbodový oblouk CAD, oblouk opsanou kružnicí, kreslení oblouku CAD, objekt ARC DXF, úpravy oblouku úchyty, kulmanlab]
 group: shapes
 order: 5
@@ -8,7 +8,7 @@ order: 5
 
 # Arc
 
-Příkaz `arc` kreslí kruhový oblouk procházející třemi body, na které kliknete. Oblouk se vypočítá jako jediná opsaná kružnice procházející všemi třemi body — nemusíte přímo zadávat střed ani poloměr. Oblouk vede od prvního kliknutí ke třetímu a prochází druhým.
+Ve výchozím stavu příkaz `arc` kreslí kruhový oblouk procházející třemi body, na které kliknete. Tento oblouk se vypočítá jako jediná opsaná kružnice procházející všemi třemi body — nemusíte přímo zadávat střed ani poloměr. Oblouk vede od prvního kliknutí ke třetímu a prochází druhým.
 
 ## Kreslení oblouku
 
@@ -31,23 +31,25 @@ Příkaz `arc` kreslí kruhový oblouk procházející třemi body, na které kl
 
 ## Další způsoby kreslení oblouku
 
-Výchozí jsou tři body. U některých výzev terminál nabízí volby v hranatých závorkách, například `[Center=false]` — napsáním písmene volby ji zapnete (`[Center=true]`) a dalším napsáním vypnete. Jejich kombinací lze oblouk nakreslit šesti dalšími způsoby:
+Šipka u tlačítka **Oblouk** (nebo podržení tlačítka) vypíše všechny způsoby, každý s ikonou: 3 body; Začátek, střed, konec / úhel / délka; Začátek, konec, úhel / směr / poloměr; a Střed, začátek, konec / úhel / délka. Výběrem se oblouk začne tímto způsobem a tlačítko ho pak zobrazuje. Příkaz začíná způsobem, jakým byl nakreslen poslední oblouk, dokud se stránka znovu nenačte.
+
+Výchozí jsou tři body. U některých výzev terminál nabízí volby v hranatých závorkách, například `[Střed=vypnuto]` — napsáním písmene volby ji zapnete (`[Střed=zapnuto]`) a dalším napsáním vypnete. Jejich kombinací lze oblouk nakreslit šesti dalšími způsoby:
 
 | Způsob | Zapnout | Poslední krok |
 |---|---|---|
-| Start, Center, End | `C` | koncový bod |
-| Start, Center, Angle | `C`, `A` | úhel |
-| Start, Center, Length | `C`, `L` | délka tětivy |
-| Start, End, Angle | `E` | úhel |
-| Start, End, Direction | `E`, `D` | směr tečny |
-| Start, End, Radius | `E`, `R` | poloměr |
+| Začátek, střed, konec | `S` | koncový bod |
+| Začátek, střed, úhel | `S`, `U` | úhel |
+| Začátek, střed, délka | `S`, `D` | délka tětivy |
+| Začátek, konec, úhel | `K` | úhel |
+| Začátek, konec, směr | `K`, `S` | směr tečny |
+| Začátek, konec, poloměr | `K`, `P` | poloměr |
 
-- V posledním kroku každého způsobu kromě Start, Center, End buď napište číslo a stiskněte **Enter** nebo **Space**, nebo pohněte kurzorem a klikněte — kurzor se přečte jako toto číslo (směr u úhlu nebo směru tečny, vzdálenost u délky tětivy nebo poloměru).
+- V posledním kroku každého způsobu kromě Začátek, střed, konec buď napište číslo a stiskněte **Enter** nebo **Space**, nebo pohněte kurzorem a klikněte — kurzor se přečte jako toto číslo (směr u úhlu nebo směru tečny, vzdálenost u délky tětivy nebo poloměru).
 - Kladný úhel jde od začátku proti směru hodinových ručiček, záporný po směru. Úhel 0° nebo celé otáčky oblouk nevytvoří a terminál to oznámí.
 - Kladná délka tětivy nebo poloměr vezme kratší cestu, záporná delší. Tětiva delší než průměr nebo poloměr menší než polovina tětivy se odmítne a terminál uvede mez.
-- Start, Center, End používá jen směr koncového bodu od středu: oblouk jde od začátku proti směru hodinových ručiček tam, kde tento směr protne kružnici. Směr tečny je úhel ve stupních od osy X, kterým oblouk opouští svůj začátek.
-- Chcete-li zvolit střed před počátečním bodem, napište `C` hned u první výzvy.
-- Písmena voleb se řídí jazykem rozhraní; zde jsou uvedena anglická.
+- Začátek, střed, konec používá jen směr koncového bodu od středu: oblouk jde od začátku proti směru hodinových ručiček tam, kde tento směr protne kružnici. Směr tečny je úhel ve stupních od osy X, kterým oblouk opouští svůj začátek.
+- Chcete-li zvolit střed před počátečním bodem, napište `S` hned u první výzvy.
+- Písmena voleb se řídí jazykem rozhraní.
 
 ## Zadávání souřadnic
 
@@ -66,7 +68,7 @@ V kterémkoli ze tří kroků můžete místo klikání napsat přesnou polohu:
 | `,` | Zamkne X a přejde na zadávání Y |
 | `Backspace` | Smaže poslední zadaný znak |
 | `Enter` | Potvrdí zadanou souřadnici |
-| `C` `E` `A` `L` `D` `R` | Zapnutí nebo vypnutí volby: `C` Center, `E` End, `A` Angle, `L` Length, `D` Direction, `R` Radius |
+| `S` `K` `U` `D` `P` | Zapnutí nebo vypnutí volby: `S` Střed, `K` Konec, `U` Úhel, `D` Délka, `S` Směr, `P` Poloměr |
 | `Escape` | Zahodí všechny umístěné body a ukončí příkaz |
 
 ## Úpravy úchyty — úprava koncových bodů a poloměru
@@ -128,7 +130,7 @@ Přetažení úchytu začátku nebo konce jej přemístí na místo tažení a z
 |---|-----|--------|
 | Rozsah | Částečný — od prvního ke třetímu kliknutí | Celých 360° |
 | Způsob zadání | Tři body na křivce | Střed + poloměr (kliknutím nebo zadáním) |
-| Zadání z klávesnice | Souřadnice X,Y pro každý bod | Hodnota poloměru (střed rovněž přijímá X,Y) |
+| Zadání z klávesnice | X,Y pro body; v některých způsobech úhel, délka tětivy, poloměr nebo směr | Poloměr nebo průměr |
 | Změna velikosti po umístění | Přetažení úchytů začátku/konce | Přetažení libovolného kvadrantového úchytu |
 | Nejvhodnější pro | Zaoblení, zaoblené rohy, klenuté trasy | Plné otvory, kulaté prvky |
 

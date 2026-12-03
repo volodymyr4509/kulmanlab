@@ -40,7 +40,17 @@ As letras seguem o idioma da interface.
 
 Pressione **A** a qualquer momento após o primeiro vértice para alternar o modo Arc — o mesmo padrão de opção inline que a opção Copy do Rotate usa. O prompt mostra o estado atual como `[Arco=ativado]` / `[Arco=desativado]`; pressionar **A** novamente o reverte, para que segmentos retos e de arco possam ser livremente misturados em uma polilinha.
 
+```
+  ●──────●
+  1°    2°  ← pressione A: [Arco=ativado]
+          ╲
+           ╲   segmento de arco (em andamento)
+            ●  ← clique para adicionar
+```
+
 Com o modo Arc ativado, cada novo segmento é um arco de continuação tangencial — começa tangente ao que veio logo antes (a direção do segmento de linha anterior, ou a tangente final do arco anterior); o primeiríssimo segmento aponta para leste por padrão, por não ter nada a que ser tangente.
+
+Voltar para `[Arco=desativado]` retoma os segmentos retos a partir de onde o último vértice ficou, e você pode alternar de novo para outro arco — não há limite de trocas dentro de uma mesma polilinha.
 
 ## Entrada de coordenadas
 
@@ -89,6 +99,8 @@ Uma polilinha selecionada mostra dois tipos de grips:
 
 O grip de ponto médio do segmento é exclusivo das polilinhas — permite deslizar um segmento individual lateralmente sem alterar seu comprimento. Em uma [Linha](../line/), o grip de ponto médio ativa o comando Move para toda a entidade.
 
+Um **segmento de arco** tem grips como um reto — arrastar qualquer um dos vértices das pontas ou o grip de ponto médio do segmento remodela o arco, mantendo constante seu bulge (ângulo incluído) e reajustando-o pela nova posição, o mesmo comportamento dos grips de uma entidade [Arc](../arc/).
+
 Não há um grip "mover toda a polilinha". Para mover todo o caminho use o comando [Move](../move/).
 
 ## Selecionando polilinhas
@@ -122,6 +134,28 @@ Polilinhas suportam toda transformação geral, além de offset, trim, extend, f
 
 Filetar um segmento de uma polilinha contra algo diferente do seu próprio segmento vizinho não permanece uma simples edição no local — veja [Fillet](../fillet/) para o resultado (fusão em uma única nova polilinha, ligada pelo arco de filete).
 
+## Propriedades
+
+Quando uma polilinha é selecionada, o painel de propriedades mostra:
+
+**Gerais**
+
+| Propriedade | Padrão | Significado |
+|-------------|--------|-------------|
+| Cor | 256 (ByLayer) | Índice de cor ACI |
+| Camada | `0` | Atribuição de camada |
+| Tipo de linha | ByLayer | Padrão de tipo de linha com nome |
+| Escala do tipo de linha | 1 | Fator de escala no padrão de tipo de linha |
+| Espessura | 0 | Espessura de extrusão |
+
+**Geometria**
+
+| Propriedade | Significado |
+|-------------|-------------|
+| Fechada | Se o último vértice se liga de volta ao primeiro |
+| Número de vértices | Total de vértices |
+| Vértices | Lista de coordenadas de todos os vértices |
+
 ## Polyline vs Linha — quando usar qual
 
 | | Polilinha | Linha |
@@ -136,5 +170,7 @@ Filetar um segmento de uma polilinha contra algo diferente do seu próprio segme
 ## DXF — entidade LWPOLYLINE
 
 Polilinhas são salvas como entidades `LWPOLYLINE` no arquivo DXF. Todas as propriedades — coordenadas dos vértices, flag de fechamento, cor, camada, tipo de linha, escala do tipo de linha e espessura — fazem round-trip sem perda. Retângulos desenhados com o comando [Retângulo](../rectangle/) também são salvos como `LWPOLYLINE` (fechado, quatro vértices) e são indistinguíveis no nível DXF.
+
+Cada vértice também leva um **bulge** (código de grupo DXF 42) — 0 para um segmento reto até o próximo vértice, ou o valor com sinal da tangente de um quarto do ângulo para um curvo (bulge positivo varre no sentido anti-horário, negativo no horário). Os bulges vão e voltam sem perda, então uma polilinha com segmentos de arco importada do DXF de outra aplicação CAD é desenhada, selecionada, editada por grips, aparada, estendida e hachurada exatamente como uma desenhada aqui com a opção Arc.
 
 Entidades `LWPOLYLINE` de qualquer aplicação compatível com DXF (LibreCAD, FreeCAD, etc.) são lidas no editor como polilinhas totalmente editáveis.

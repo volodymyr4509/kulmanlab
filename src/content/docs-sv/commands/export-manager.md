@@ -1,6 +1,6 @@
 ---
 title: Export Manager — Ladda ner ritningar som DXF eller JSON
-description: "Ladda ner den aktuella ritningen som DXF eller JSON och bocka för per entitetstyp vad som ska med. Båda innehåller geometri, text, mått, ledare, skrafferingar, solider och blockreferenser, samt lager och linjetyper."
+description: "Ladda ner den aktuella ritningen som DXF eller JSON och bocka för vilka entitetstyper och stilar som ska med. Båda innehåller geometri, text, mått, ledare, skrafferingar, solider och blockreferenser, samt lager och linjetyper."
 keywords: [exportera DXF, exportera CAD-fil, ladda ner DXF webbläsare, spara DXF online, exportera JSON CAD, KulmanLab export, ladda ner CAD-fil, DXF-export, spara ritning som fil, DXF-nedladdning]
 group: file
 order: 6
@@ -8,33 +8,33 @@ order: 6
 
 # Export Manager
 
-Kommandot `Exporthanterare` laddar ned den aktuella ritningen till ditt filsystem. Två format står sida vid sida — **DXF** för kompatibilitet med andra CAD-verktyg och **JSON** för fullständigt trogna sparningar inuti KulmanLab CAD — och vart och ett har sin egen checklista över vad som ska in i filen.
+Kommandot `Exporthanterare` laddar ned den aktuella ritningen till ditt filsystem, som **DXF** för kompatibilitet med andra CAD-verktyg eller som **JSON** för fullständigt trogna sparningar inuti KulmanLab CAD. En checklista avgör vad som kommer med i filen.
 
 ## Så exporterar du
 
 1. Klicka på verktygsfältsknappen **Export** (nedladdningsikon) i filpanelen, eller skriv `Exporthanterare` i terminalen.
-2. Popup-fönstret **Export Manager** öppnas med två kolumner, **JSON** och **DXF**, som var för sig listar ritningens objekttyper med kryssruta och antal.
+2. Popup-fönstret **Exporthanterare** öppnas med en lista över ritningens entitetstyper och en lista över dess stilar, där varje rad har kryssruta och antal.
 3. Bocka ur det du vill utelämna. Allt är förbockat från början.
-4. Klicka på **Export JSON** eller **Export DXF**. Filen laddas ned till din standardmapp och fönstret stängs.
+4. Klicka på **Exportera JSON** eller **Exportera DXF**. Filen laddas ned till din standardmapp och fönstret stängs.
 
 Tryck på `Escape` för att stänga popup-fönstret utan att exportera.
 
 ## Välja vad som exporteras
 
-Båda kolumnerna listar samma objekttyper, var och en med antalet i ritningen:
+Listan **Objekt** har en rad för varje typ som ritningen faktiskt innehåller, bland:
 
-Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text · Radius Dimensions · Diameter Dimensions · Angular Dimensions · Linear Dimensions · Leaders · Hatches
+Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text · Radius Dimensions · Diameter Dimensions · Angular Dimensions · Linear Dimensions · Leaders · Hatches · Solids · Block References
 
-Allt är förbockat när fönstret öppnas, så exporterar du direkt får du hela ritningen. Bocka ur en typ för att hålla den utanför just den filen.
+Listan **Stil** har tre rader: textstilar, ledarstilar och måttstilar. Bockar du ur en lämnas bara dess inbyggda stilar, såsom `Standard`, kvar i filen.
 
-- **De två kolumnerna är oberoende.** Att bocka ur Hatches under DXF påverkar inte vad **Export JSON** ger — varje format behåller sitt eget val.
-- **En typ du inte har är nedtonad.** En rad med antalet `0` går inte att bocka i, så listan fungerar också som en snabb inventering av ritningen.
-- **Antalen är en ögonblicksbild.** De tas när fönstret öppnas och uppdateras inte om ritningen ändras bakom. Stäng och öppna igen för att förnya dem.
+- **Ett val gäller båda formaten.** Det du bockar ur utelämnas oavsett om du klickar på **Exportera JSON** eller **Exportera DXF**.
+- **Kryssrutan i en listas rubrik** bockar i eller ur hela listan.
+- **Antalen är en ögonblicksbild.** De tas när fönstret öppnas. Stäng och öppna igen för att förnya dem.
 - **Ingenting raderas.** Urbockningen formar bara den exporterade filen; själva ritningen lämnas orörd.
 
 **Linear Dimensions** täcker linjära, riktade och fortsatta mått: en enda objekttyp skapad av tre olika kommandon. Radie, diameter och vinkel har var sin rad.
 
-För en skärfil bockar du ur Text, de fyra måttraderna, Leaders och Hatches och klickar på **Export DXF** — se [att förbereda en DXF för laserskärning](/sv/blog/prepare-dxf-for-laser-cutting/).
+För en skärfil bockar du ur Text, måttraderna, Leaders och Hatches, så ger **Exportera DXF** enbart skärgeometri — se [att förbereda en DXF för laserskärning](/sv/blog/prepare-dxf-for-laser-cutting/).
 
 ## Välja ett format
 
@@ -66,10 +66,10 @@ Varje entitetstyp ingår:
 Varje entitetstyp ingår:
 
 - Lines, Circles, Arcs, Ellipses, Polylines (exporterade som `LWPOLYLINE`), Splines, Points
-- Text
-- Mått (linjär, justerad, fortsatt, radie, diameter, vinkel)
-- Leaders (multiledare)
-- Hatches, inklusive deras mönster, skala, vinkel och ursprung
+- Text, skriven som `MTEXT` med formatering per textavsnitt — typsnitt, höjd, fet, kursiv, understruken, genomstruken
+- Mått (linjär, justerad, fortsatt, radie, diameter, vinkel), som vanliga `DIMENSION`-objekt
+- Leaders, som `MULTILEADER`
+- Hatches, med deras mönster, skala, vinkel och ursprung
 - Layers och Linetypes
 - Layouter med namn, pappersstorlek och flikordning, allt som är ritat på varje, och deras visningsfönster med skala och lås — så att en layout kommer tillbaka oförändrad när filen öppnas igen
 - Solider som `SOLID`, och blockreferenser som `INSERT` med sina attributvärden; deras block skrivs som blockdefinitioner
@@ -77,6 +77,10 @@ Varje entitetstyp ingår:
 Filen skrivs som AC1032-DXF, så en ritning som exporterats från KulmanLab öppnas med sina anteckningar i behåll i andra DXF-kunniga verktyg i stället för att komma fram som ren geometri.
 
 Vad varje mottagande program sedan gör med den varierar fortfarande — DXF-stödet skiljer sig mellan verktyg, och ett äldre kan förbise objekt som ett nyare läser. Måste en ritning se likadan ut överallt fångar [Print Manager](../print-manager/) den i stället som PDF eller bild.
+
+## DXF-enheter
+
+Listan **DXF-enheter** under listorna anger vilken enhet filen deklarerar: Millimeter (standard), Centimeter, Meter, Tum, Fot eller Utan enhet. Talen skrivs exakt som de är ritade; bara den deklarerade enheten ändras, och det är den en laserskärare eller ett annat CAD-verktyg läser för att dimensionera detaljen. Ditt senaste val erbjuds igen tills sidan laddas om.
 
 ## Namn på exporterad fil
 

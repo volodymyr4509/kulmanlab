@@ -21,9 +21,9 @@ Klikněte na tlačítko **Zoom Out** v panelu nástrojů nebo napište `zoomout`
 | 1,50× | 1,00× |
 | 2,25× | 1,50× |
 | 10,00× | 6,67× |
-| 0,015× | 0,01× (omezeno) |
+| Už je oddáleno na maximum | Beze změny |
 
-Úroveň zvětšení se vždy zobrazuje v **pravém dolním rohu** plátna. Dolní limit je **0,01×**; další kroky nic neudělají.
+Úroveň zvětšení se vždy zobrazuje v **pravém dolním rohu** plátna. Pevná spodní hodnota neexistuje: oddalování se zastaví, když pohled právě vyplní kreslicí prostor, takže závisí na velikosti okna.
 
 ## Zoom Out v panelu nástrojů vs kolečko myši
 

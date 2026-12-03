@@ -57,7 +57,7 @@ Với 1 hàng và 1 cột, không có bản sao nào được tạo — lệnh k
 | `0`–`9`, `.`, `-` | Nhập chữ số cho khoảng cách hàng/cột (`-` chỉ là ký tự đầu tiên) |
 | `Backspace` | Xóa ký tự cuối cùng đã nhập của yêu cầu hiện tại |
 | `Enter` | Xác nhận yêu cầu hiện tại và chuyển sang yêu cầu tiếp theo |
-| `Escape` | Xóa các giá trị hàng/cột/khoảng cách đã nhập và quay lại giai đoạn chọn |
+| `Escape` | Hủy lệnh |
 
 ## Chọn Trong Lệnh
 

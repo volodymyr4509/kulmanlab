@@ -1,6 +1,6 @@
 ---
 title: "Příkaz Zoom In — zvětšení pohledu o 1,5× na krok"
-description: "Příkaz Zoom In vynásobí aktuální úroveň zvětšení 1,5× a okamžitě skončí. Vystředěno na střed okna. Rozsah zvětšení 0,01–10 000. Chcete-li přibližovat směrem ke kurzoru, použijte kolečko myši."
+description: "Příkaz Zoom In vynásobí aktuální úroveň zvětšení 1,5× a okamžitě skončí. Vystředěno na střed okna. Přibližuje až na 10 000×. Chcete-li přibližovat směrem ke kurzoru, použijte kolečko myši."
 keywords: [CAD přiblížení, zvětšení pohledu, příkaz zoom CAD, "krok zvětšení 1,5x", kulmanlab]
 group: navigate
 order: 2

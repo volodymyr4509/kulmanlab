@@ -1,6 +1,6 @@
 ---
 title: Lệnh Copy — Sao Chép Đối Tượng Đến Vị Trí Mới trong KulmanLab CAD
-description: Lệnh Copy tạo các bản sao dịch chuyển của các đối tượng được chọn trong khi để nguyên các bản gốc. Hỗ trợ chọn trước, khóa góc và nhập khoảng cách chính xác. Các bản sao được đặt và lệnh kết thúc; bản gốc không thay đổi.
+description: Lệnh Copy tạo các bản sao dịch chuyển của các đối tượng được chọn trong khi để nguyên các bản gốc. Hỗ trợ chọn trước, khóa góc và nhập khoảng cách chính xác. Lệnh tiếp tục đặt bản sao cho đến khi bạn kết thúc; bản gốc không thay đổi.
 keywords: [lệnh copy CAD, sao chép đối tượng CAD, nhân bản hình học CAD, khóa góc sao chép, khoảng cách chính xác, kulmanlab]
 group: edit
 order: 2
@@ -47,12 +47,12 @@ Tại bước điểm cơ sở hoặc điểm đích, nhập vị trí chính x�
 
 ## Khóa Góc và Khoảng Cách Chính Xác
 
-Sau khi điểm cơ sở được đặt, lệnh bắt điểm vào các trục 45° (0°, 45°, 90°, 135°, …) khi con trỏ đủ xa và gần trục. Khi khóa, nhập khoảng cách và nhấn **Enter** để đặt các bản sao ở chính xác offset đó.
+Sau khi điểm cơ sở được đặt, lệnh bắt vào bước theo dõi góc (mặc định 45°, đặt bằng **ANGL**) khi con trỏ đủ xa và gần trục. Khi khóa, nhập khoảng cách và nhấn **Enter** để đặt các bản sao ở chính xác offset đó.
 
 | Phím | Hành Động |
 |------|-----------|
 | `0`–`9`, `.` | Thêm vào giá trị khoảng cách |
-| `-` | Khoảng cách âm — đảo ngược hướng dọc theo trục |
+| `-` | Khoảng cách âm — đảo ngược hướng dọc theo trục (chỉ là ký tự đầu tiên) |
 | `Backspace` | Xóa ký tự cuối cùng đã nhập |
 | `Enter` | Đặt bản sao ở khoảng cách đã nhập |
 
@@ -65,6 +65,7 @@ Sau khi điểm cơ sở được đặt, lệnh bắt điểm vào các trục 
 | `,` | Khóa X và chuyển sang nhập Y |
 | `Backspace` | Xóa ký tự cuối cùng đã nhập |
 | `Enter` | Xác nhận tọa độ hoặc áp dụng sao chép ở khoảng cách đã nhập |
+| `Enter` / `Space` (chưa gõ gì) | Kết thúc sau khi đã đặt bản sao |
 | `Escape` | Hủy và đặt lại |
 
 ## Chọn Trong Lệnh
@@ -76,12 +77,17 @@ Sau khi điểm cơ sở được đặt, lệnh bắt điểm vào các trục 
 | **Kéo trái** (cắt ngang) | Thêm đối tượng giao với ranh giới hộp |
 | **Enter** / **Space** | Xác nhận chọn |
 
+## Đặt Nhiều Bản Sao
+
+Lệnh vẫn hoạt động sau khi sao chép: mỗi điểm đích tiếp theo đặt thêm một bộ, đo từ cùng điểm cơ sở. Nhấn **Enter** hoặc **Space** để kết thúc (khi không đang gõ gì), thao tác này cũng bỏ chọn, hoặc nhấn **Escape**.
+
 ## Copy vs Move
 
 | | Copy | Move |
 |---|------|------|
 | Bản gốc | Ở nguyên vị trí | Bị xóa khỏi vị trí ban đầu |
 | Số lượng kết quả | Tăng theo số đối tượng được sao chép | Không thay đổi |
+| Sau thao tác | Lệnh tiếp tục đặt bản sao cho đến khi kết thúc | Lệnh kết thúc, thực thể đã di chuyển vẫn được chọn |
 | Tốt nhất cho | Lặp lại hình học, bố cục đối xứng | Di chuyển lại hình học |
 
 ## Thực Thể Được Hỗ Trợ

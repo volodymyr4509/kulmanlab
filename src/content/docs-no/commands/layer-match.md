@@ -31,7 +31,7 @@ Kommandoen `LagSomKilde` tildeler laget til markerte entiteter på nytt til å s
 | Tast | Handling |
 |-----|--------|
 | `Enter` / `Space` | Bekreft målmarkering og gå videre til kildevalg-fasen |
-| `Escape` | Tilbakestill — gå tilbake til målmarkering eller avbryt helt |
+| `Escape` | Avbryt kommandoen |
 
 ## Oppførselsdetaljer
 

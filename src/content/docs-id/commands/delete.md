@@ -15,7 +15,7 @@ Perintah `Hapus` menghapus entitas yang dipilih dari gambar. Penghapusan dicatat
 **Pra-pilih, lalu hapus** — jalur tercepat:
 
 1. Pilih satu atau lebih entitas di kanvas.
-2. Ketik `Hapus` di terminal, klik tombol toolbar **Delete**, **atau tekan tombol `Delete`** secara langsung.
+2. Ketik `Hapus` di terminal, klik tombol toolbar **Delete**, **atau tekan tombol `Delete` atau `Backspace`** secara langsung.
 
 Entitas langsung dihapus — tidak ada langkah konfirmasi tambahan.
 
@@ -27,7 +27,7 @@ Entitas langsung dihapus — tidak ada langkah konfirmasi tambahan.
 
 ## Pintasan tombol Delete
 
-Tombol `Delete` pada keyboard bertindak sebagai **pintasan global** — jika ada entitas yang saat ini dipilih, menekannya langsung menghapusnya, bahkan tanpa membuka perintah Delete di terminal. Ini adalah alur kerja penghapusan satu langkah tercepat:
+Tombol `Delete` atau `Backspace` bertindak sebagai **pintasan global** — jika ada entitas yang saat ini dipilih, menekan salah satunya langsung menghapusnya (`Backspace` justru mengedit baris perintah saat Anda sedang mengetik di sana), bahkan tanpa membuka perintah Delete di terminal. Ini adalah alur kerja penghapusan satu langkah tercepat:
 
 ```
 Klik entitas → tekan tombol Delete → selesai

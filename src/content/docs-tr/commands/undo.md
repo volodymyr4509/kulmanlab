@@ -13,7 +13,8 @@ order: 13
 ## Nasıl Geri Alınır
 
 - Terminale `GeriAl` yazın, veya
-- **Undo** araç çubuğu düğmesine tıklayın.
+- **Undo** araç çubuğu düğmesine tıklayın, veya
+- `Ctrl+Z` (macOS'ta `Cmd+Z`) tuşlarına basın.
 
 Her çağrı, kayıtlı bir işlemi tersine çevirir. Daha geri gitmek için tekrar tekrar çağırın.
 

@@ -83,7 +83,7 @@ Karena persegi panjang adalah polyline, seleksi bekerja dengan cara yang sama:
 
 ## Perintah edit yang didukung
 
-Semua perintah edit polyline berlaku. Trim dan Extend hanya untuk [Line](../line/) dan tidak berfungsi pada persegi panjang:
+Semua perintah edit polyline berlaku. Persegi panjang adalah polyline tertutup, jadi [Trim](../trim/) bisa memotongnya, tetapi [Extend](../extend/) tidak punya ujung untuk diregangkan:
 
 | Perintah | Apa yang terjadi pada persegi panjang |
 |---------|-------------------------------|
@@ -93,6 +93,7 @@ Semua perintah edit polyline berlaku. Trim dan Extend hanya untuk [Line](../line
 | [Mirror](../mirror/) | Memantulkan keempat vertex melintasi sumbu cermin |
 | [Scale](../scale/) | Menskalakan keempat vertex secara seragam dari titik dasar |
 | [Offset](../offset/) | Membuat persegi panjang paralel (masuk atau keluar) pada jarak tetap |
+| [Trim](../trim/) | Menghapus satu rentang di antara dua perpotongan, menyisakan polyline terbuka |
 | [Delete](../delete/) | Menghapus persegi panjang dari gambar |
 
 ## Properti
@@ -124,7 +125,7 @@ Ketika persegi panjang dipilih, panel properti menampilkan field yang sama seper
 | Cara menggambar | 2 klik (sudut) | Klik setiap vertex | Klik setiap titik akhir |
 | Tipe entitas | `LWPOLYLINE` tertutup | `LWPOLYLINE` terbuka atau tertutup | `LINE` per segmen |
 | Sisi selalu ortogonal | Ya (saat dibuat) | Tidak | Tidak |
-| Trim / Extend | Tidak | Tidak | Ya |
+| Trim / Extend | Hanya Trim | Trim; Extend jika terbuka | Ya |
 | Terbaik untuk | Kotak, bingkai, area persegi panjang | Garis luar dan jalur bebas | Segmen individual, garis konstruksi |
 
 ## DXF — entitas LWPOLYLINE

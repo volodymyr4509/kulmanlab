@@ -13,7 +13,8 @@ Příkaz `redo` postupuje vpřed historií zpět vrácených kroků a znovu prov
 ## Jak provést redo
 
 - Napište `redo` do terminálu, nebo
-- klikněte na tlačítko **Redo** v panelu nástrojů.
+- klikněte na tlačítko **Redo** v panelu nástrojů, nebo
+- stiskněte `Ctrl+Shift+Z` (`Cmd+Shift+Z` v macOS).
 
 Každé vyvolání znovu provede jednu dříve vrácenou akci. Opakovaným vyvoláním postupujete vpřed všemi dostupnými položkami redo.
 

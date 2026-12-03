@@ -41,7 +41,7 @@ Parallelle linjer kan ikke danne et vinkelmål; kommandoen ignorerer det andet k
 
 | Tast | Handling |
 |-----|--------|
-| `Escape` | Annullér og vend tilbage til det første valg |
+| `Escape` | Annullér kommandoen |
 
 ## Adfærdsdetaljer
 
@@ -61,7 +61,7 @@ Parallelle linjer kan ikke danne et vinkelmål; kommandoen ignorerer det andet k
 | `Enter` | Bekræfter værdien og lukker editoren |
 | Flerlinje | Understøttes ikke |
 
-Se [Tekstredigering — simpel tilstand](../../interface/text-editor/#simple-mode) for den fulde reference.
+Se [Tekstredigering — simpel tilstand](../../interface/text-editor/#simpel-tilstand) for den fulde reference.
 
 ## Relaterede kommandoer
 

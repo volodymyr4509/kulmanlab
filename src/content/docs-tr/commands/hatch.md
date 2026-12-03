@@ -55,10 +55,10 @@ Tıkladığınız nokta çevrelenmemişse veya sınırda bir boşluk varsa, term
 
 | Mesaj | Anlamı |
 |-------|--------|
-| "no boundary found" | Tıklanan noktadan hiçbir yönde herhangi bir şeye rastlanmadı — yakınlarda hiç sınır yok |
-| "point is not enclosed" | Yakınlarda bir sınır var, ancak oluşturduğu şekil tıkladığınız noktayı içermiyor |
-| "boundary is open" | En yakın sınırda bir yerde bir boşluk var — izleyin ve her bağlantının tam olduğunu kontrol edin |
-| "boundary too complex" | Sınır döngüsü geçiş sınırı içinde kapatılamadı — genellikle örtüşen nesnelerin bir karmaşası |
+| "Sınır bulunamadı" | Tıklanan noktadan hiçbir yönde herhangi bir şeye rastlanmadı — yakınlarda hiç sınır yok |
+| "Nokta kapalı bir alanda değil" | Yakınlarda bir sınır var, ancak oluşturduğu şekil tıkladığınız noktayı içermiyor |
+| "Sınır açık" | En yakın sınırda bir yerde bir boşluk var — izleyin ve her bağlantının tam olduğunu kontrol edin |
+| "Sınır çok karmaşık" | Sınır döngüsü geçiş sınırı içinde kapatılamadı — genellikle örtüşen nesnelerin bir karmaşası |
 
 Komut, başarısız bir tıklamadan sonra etkin kalır — mesajı okuyun, çizimi düzeltin veya başka bir yere tıklayın ve tekrar deneyin.
 
@@ -103,7 +103,7 @@ Bir sürükleme önizlemesi, siz sürüklerken sınırı katı bir dolgu yerine 
 
 Hatch'ler `HATCH` nesnelerinden **içe aktarılır**: KulmanLab, sınır geometrisini desenin adı, ölçeği ve açısıyla birlikte okur (DXF grup kodları 70/41/52) — dosyaya satır içi olarak yazılan desenin kendi çizgi tanımlarını **okumaz**. Bunun yerine, desen adı KulmanLab'ın kendi desen kitaplığında aranır (yerleşik varsayılanlar artı [Hatch Manager](../hatch-manager/)'a yüklediğiniz her şey). Kitaplığınızda olmayan bir ad, çizimin hâlâ hatch'lenmiş olarak okunması için ANSI31'e geri döner ve bir not bir kez günlüğe kaydedilir.
 
-Diğer uygulamalar tarafından yazılan spline sınırlı döngüler (DXF sınır kenar türü 4) henüz okunmuyor.
+Spline sınırlı döngüler (DXF sınır kenar türü 4) de okunur.
 
 Taramalar DXF'e `HATCH` varlıkları olarak **aktarılır**. Sınır döngüleri, desen adı (grup kodu 2), dolu doldurma bayrağı (70) ve o taramanın kendi açısı ile ölçeği (52/41) ile birlikte dışarı çıkar — ve içe aktarma yolundan farklı olarak, desenin çözümlenmiş çizgi tanımları da dosyaya yazılır (78, 53/43/44/45/46/79/49 ile). Bu asimetri bilinçlidir: KulmanLab bir adı kendi kütüphanesinde çözebilir, ancak dosyayı alan uygulamada o desen bulunmayabilir, bu yüzden çizgiler onunla birlikte yolculuk eder.
 

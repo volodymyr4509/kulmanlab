@@ -46,7 +46,7 @@ I steget för basspunkt eller destination kan du skriva en exakt position istäl
 
 ## Vinkellås och exakt avstånd
 
-När basspunkten är satt bevakar kommandot en 45°-fångningsaxel (0°, 45°, 90°, 135°, …). Riktningen **låses** när markören är tillräckligt långt från basen och inom en greppbredd från axeln. När den är låst:
+När basspunkten är satt bevakar kommandot vinkelspårningssteget som ställs in med **ANGL** (45° som standard). Riktningen **låses** när markören är tillräckligt långt från basen och inom en greppbredd från axeln. När den är låst:
 
 - Ghost-förhandsvisningen fångas till axeln.
 - Skriv ett avstånd och tryck **Enter** för att flytta exakt så långt längs den låsta riktningen.
@@ -98,7 +98,7 @@ De flyttade entiteterna förblir valda på sin nya position. Det innebär att du
 |---|------|------|
 | Ursprunglig position | Tömd — entiteterna finns inte längre kvar där | Behålls — originalen ligger kvar |
 | Antal resultat | Samma antal entiteter | En extra uppsättning per operation |
-| Val efteråt | Flyttade entiteter valda på ny position | Kopierade entiteter valda på ny position |
+| Val efteråt | Flyttade entiteter valda på ny position | Inget valt när kommandot har avslutats |
 | Bäst för | Omplacera geometri | Duplicera geometri |
 
 ## Entiteter som stöds

@@ -16,40 +16,31 @@ Napsauta **Help**-painiketta työkalurivillä tai kirjoita `Ohje` terminaaliin. 
 
 ## Mitä ohjepaneeli sisältää
 
-### Navigointi
-| Pikanäppäin | Toiminto |
-|----------|--------|
-| `Rullan pyöritys` | Zoomaa sisään / ulos |
-| `Keskiklikkaus + veto` | Panoroi näkymää |
-| `Kaksois-keskiklikkaus` | Sovita kaikki entiteetit näytölle |
+**Navigointi**
 
-### Komennot
-| Pikanäppäin | Toiminto |
-|----------|--------|
-| Kirjoita | Aloita komennon nimen kirjoittaminen — ehdotukset ilmestyvät piirtoalueelle |
-| `Delete` | Poista kaikki valitut entiteetit |
-| `Enter` / `Space` | Vahvista komento tai syöte |
-| `Enter` / `Space` (jouten) | Toista viimeksi käytetty komento |
-| `Escape` | Peruuta nykyinen komento tai tyhjennä valinta |
+- Rulla zoomaa kohdistimen kohdalla; vedä keskipainikkeella siirtääksesi näkymää.
+- Kaksoisnapsauta keskipainikkeella sovittaaksesi koko piirustuksen näytölle.
 
-### Valinta
-| Pikanäppäin | Toiminto |
-|----------|--------|
-| `Vasen klikkaus` | Valitse entiteetti |
-| `Veto →` | Valitse vain **kokonaan vedon alueen sisällä** olevat entiteetit |
-| `Veto ←` | Valitse mikä tahansa entiteetti, joka **koskettaa** vedon aluetta |
-| `Vasen klikkaus kahvassa` | Muokkaa kärkeä tai päätepistettä suoraan |
+**Komennot**
 
-### Piirtämisen vinkit
-- **Tarttumapisteet** — kohdistin tarttuu automaattisesti lähellä oleviin entiteettien päätepisteisiin.
-- **Tarttuva kulma** — siirrä kohdistinta tarpeeksi kauas yhteen suuntaan lukitaksesi 45°:n lisäyksiin.
-- **Tarkka pituus** — kun kulma on lukittu, kirjoita numero ja paina `Enter` asettaaksesi tarkan etäisyyden.
+- Ala kirjoittaa komennon nimeä: **Tab** selaa ehdotuksia, **Enter** tai **Space** suorittaa sen.
+- **Enter** tai **Space** ilman syötettä toistaa viimeisen komennon; **↑** / **↓** hakevat aiemmat.
+- Alapalkki näyttää aina, mitä aktiivinen komento odottaa.
+- **Escape** peruu komennon tai tyhjentää valinnan.
 
----
+**Valinta** — vedä oikealle valitaksesi vain kokonaan kehyksen sisällä olevat, vasemmalle kaiken, mihin kehys koskee.
 
-## Versio
+**Piirtäminen**
 
-Nykyinen sovelluksen versio näkyy ohjepaneelin vasemmassa yläkulmassa (esim. `KULMAN 2026.04.15`).
+- Kohdistin tarttuu lähellä oleviin päätepisteisiin ja leikkauspisteisiin.
+- Siirrä kohdistinta tarpeeksi yhteen suuntaan lukitaksesi kulman (oletuksena 45°:n välein), kirjoita sitten pituus ja paina **Enter**.
+- Useimmat kehotteet hyväksyvät kirjoitetut arvot: pisteen muodossa X,Y, säteen, kulman tai skaalauskertoimen.
+
+**Tiedostot** — jokainen muutos tallentuu automaattisesti selaimeen; avaa aiemmat piirustukset [Tiedostonhallinnasta](../file-manager/). Vie `.dxf`-muotoon muita CAD-ohjelmia varten tai `.json`-muotoon säilyttääksesi kaiken sellaisenaan.
+
+**Asettelut** — napsauta asetteluvälilehteä hiiren oikealla nimetäksesi tai poistaaksesi sen tai asettaaksesi sen sivun. [ViewportRectangle](../viewport-rectangle/) ja [ViewportCopy](../viewport-copy/) toimivat vain asetteluvälilehdellä.
+
+Paneeli näyttää myös koontiversion sekä painikkeen sen kopioimiseen.
 
 ---
 

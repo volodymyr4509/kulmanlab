@@ -31,7 +31,7 @@ Ellipsen plasseres etter steg 4 og kommandoen avsluttes.
 
 **Senter (steg 2):** klikk eller skriv `X,Y` for en eksakt posisjon.
 
-**Endepunkt for første akse (steg 3):** klikk, eller skriv `X,Y` for en eksakt koordinat. Vinkellås fester også til 45°-inkrementer — mens låst, skriv en lengde og trykk **Enter** for å plassere endepunktet i nøyaktig den avstanden.
+**Endepunkt for første akse (steg 3):** klikk, eller skriv `X,Y` for en eksakt koordinat. Vinkellås fester også til vinkelsporingssteget (45° som standard) — mens låst, skriv en lengde og trykk **Enter** for å plassere endepunktet i nøyaktig den avstanden.
 
 **Andre akse (steg 4):** inntastet lengde er alltid tilgjengelig — ingen vinkellås nødvendig. Retningen er allerede fast vinkelrett på den første aksen; inntasting setter kun lengden.
 

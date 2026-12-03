@@ -31,6 +31,8 @@ Chamfer hoạt động trên các thực thể **Line và Polyline**.
                 │
 ```
 
+Cả hai khoảng cách được ghi nhớ: lần sau mỗi lời nhắc được điền sẵn giá trị cuối — nhấn **Enter** để dùng nó, hoặc gõ giá trị mới.
+
 ## Chọn Phía
 
 Khi hai đường thẳng giao nhau, chamfer được áp dụng tại góc được xác định bởi vị trí bấm — phần của mỗi thực thể **ở cùng phía với con trỏ** được giữ lại.
@@ -75,4 +77,4 @@ Một đoạn cung của polyline không bao giờ được chọn để chamfer
 | Loại góc | Cắt thẳng | Cung tròn |
 | Đầu vào | Hai khoảng cách (d1, d2) | Một bán kính |
 | Thực thể được chèn | Line | Arc |
-| Thực thể được hỗ trợ | Lines và Polylines (chỉ đoạn thẳng) | Lines, Arcs và Polylines (đoạn thẳng hoặc đoạn cung) |
+| Thực thể được hỗ trợ | Lines và Polylines (chỉ đoạn thẳng) | Lines, Arcs, Circles và Polylines (đoạn thẳng hoặc đoạn cung) |

@@ -46,7 +46,7 @@ Ved basispunkt- eller måltrinnet kan du indtaste en eksakt position i stedet fo
 
 ## Vinkellås og eksakt afstand
 
-Efter at basispunktet er sat, holder kommandoen øje med en 45°-fæsteakse (0°, 45°, 90°, 135° …). Retningen **låses**, når markøren er langt nok fra basen og inden for én grebbredde fra aksen. Mens låst:
+Efter at basispunktet er sat, holder kommandoen øje med vinkelsporingstrinnet indstillet med **ANGL** (45° som standard). Retningen **låses**, når markøren er langt nok fra basen og inden for én grebbredde fra aksen. Mens låst:
 
 - Spøgelsesforhåndsvisningen fæstner sig til aksen.
 - Skriv en afstand og tryk **Enter** for at flytte nøjagtigt så langt langs den låste retning.
@@ -98,7 +98,7 @@ De flyttede entiteter forbliver markeret på deres nye position. Det betyder, at
 |---|------|------|
 | Oprindelig position | Forladt — entiteterne er ikke længere der | Bevaret — originalerne bliver på plads |
 | Resultatantal | Samme antal entiteter | Ét ekstra sæt pr. operation |
-| Markering efterfølgende | Flyttede entiteter markeret på ny position | Kopierede entiteter markeret på ny position |
+| Markering efterfølgende | Flyttede entiteter markeret på ny position | Intet markeret, når kommandoen afsluttes |
 | Bedst til | Omplacering af geometri | Duplikering af geometri |
 
 ## Understøttede entiteter

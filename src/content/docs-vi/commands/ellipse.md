@@ -16,7 +16,36 @@ Lệnh `HìnhElip` vẽ một hình elip sử dụng ba lần nhấp: điểm t�
 3. **Nhấp điểm cuối trục đầu tiên** — đặt cả hướng và độ dài của bán trục đầu tiên.
 4. **Đặt độ dài trục thứ hai** — di chuyển con trỏ vuông góc với trục đầu tiên, sau đó nhấp hoặc gõ độ dài.
 
+```
+               ● ← điểm cuối trục đầu tiên (bước 3)
+              /
+     tâm ●  /  ← trục đầu tiên (góc bất kỳ)
+            |
+            ● ← con trỏ ở đây đặt độ dài trục thứ hai (bước 4)
+```
+
 Hình elip được đặt sau bước 4 và lệnh kết thúc.
+
+## Nhập trục — nhấp, tọa độ hoặc độ dài gõ vào
+
+**Tâm (bước 2):** nhấp hoặc gõ `X,Y` để có vị trí chính xác.
+
+**Điểm cuối trục đầu tiên (bước 3):** nhấp, hoặc gõ `X,Y` để có tọa độ chính xác. Khóa góc cũng bắt vào bước theo dõi góc (mặc định 45°) — khi khóa, gõ độ dài và nhấn **Enter** để đặt điểm cuối đúng khoảng cách đó.
+
+**Trục thứ hai (bước 4):** luôn có thể gõ độ dài — không cần khóa góc. Hướng đã cố định vuông góc với trục đầu tiên; gõ chỉ đặt độ dài.
+
+| Phím | Hành động |
+|------|-----------|
+| `0`–`9`, `.` | Thêm chữ số vào độ dài trục (giai đoạn trục thứ hai) |
+| `Backspace` | Xóa ký tự đã gõ cuối cùng |
+| `Enter` | Đặt điểm cuối trục theo độ dài đã gõ |
+
+## Nhập tọa độ (tâm và điểm cuối trục đầu tiên)
+
+1. Gõ giá trị X.
+2. Nhấn `,` — terminal hiển thị `[X], [Y{cursor}]`.
+3. Gõ giá trị Y.
+4. Nhấn **Enter** để xác nhận.
 
 ## Chỉnh sửa điểm kéo — thay đổi kích thước trục độc lập
 
@@ -28,6 +57,8 @@ Một hình elip được chọn có năm điểm kéo:
 | **Điểm cuối trục lớn** | 2 (hai đầu đối diện của trục dài hơn) | Kéo để thay đổi kích thước bán trục lớn |
 | **Điểm cuối trục nhỏ** | 2 (hai đầu đối diện của trục ngắn hơn) | Kéo để thay đổi kích thước bán trục nhỏ |
 
+Điểm kéo trục lớn và trục nhỏ độc lập với nhau — bạn có thể đổi hình dạng elip mà không cần chạy lại lệnh.
+
 ## Tham khảo phím tắt
 
 | Phím | Hành động |
@@ -37,6 +68,14 @@ Một hình elip được chọn có năm điểm kéo:
 | `Backspace` | Xóa ký tự cuối |
 | `Enter` | Xác nhận tọa độ hoặc độ dài |
 | `Escape` | Hủy và đặt lại |
+
+## Chọn hình elip
+
+| Phương pháp | Hành vi |
+|-------------|---------|
+| **Nhấp** | Chọn nếu nhấp gần đường viền hình elip |
+| **Kéo sang phải** (nghiêm ngặt) | Hộp giới hạn theo trục tọa độ của hình elip phải nằm trọn trong hộp chọn |
+| **Kéo sang trái** (cắt ngang) | Bất kỳ phần nào của đường viền cắt qua ranh giới hộp chọn đều chọn hình elip |
 
 ## Các lệnh chỉnh sửa được hỗ trợ
 
@@ -49,6 +88,37 @@ Một hình elip được chọn có năm điểm kéo:
 | [Scale](../scale/) | Chia tỉ lệ vị trí tâm và nhân cả hai bán trục |
 | [Offset](../offset/) | Tạo hình elip đồng tâm lệch ra ngoài hoặc vào trong |
 | [Delete](../delete/) | Xóa hình elip |
+
+## Thuộc tính
+
+**Chung**
+
+| Thuộc tính | Mặc định | Ý nghĩa |
+|------------|----------|---------|
+| Màu | 256 (ByLayer) | Chỉ số màu ACI |
+| Lớp | `0` | Gán lớp |
+| Kiểu nét | ByLayer | Kiểu đường nét có tên |
+| Tỷ lệ kiểu nét | 1 | Hệ số tỉ lệ của kiểu đường nét |
+| Thickness | 0 | Độ dày đùn |
+
+**Hình học**
+
+| Thuộc tính | Ý nghĩa |
+|------------|---------|
+| Tâm X / Tâm Y | Tâm của hình elip |
+| Trục lớn X / Trục lớn Y | Vector từ tâm đến điểm cuối trục lớn (mã hóa cả hướng và độ dài) |
+| Tỷ lệ trục | Tỉ số giữa bán trục nhỏ và bán trục lớn (0 < tỉ số ≤ 1) |
+| Góc bắt đầu / Góc kết thúc | Góc tham số tính bằng độ; là 0°/360° với hình elip đầy đủ |
+
+## Ellipse vs Circle — khi nào dùng cái nào
+
+| | Ellipse | Circle |
+|---|---------|--------|
+| Trục | Hai bán trục độc lập theo góc bất kỳ | Một bán kính, đối xứng |
+| Xoay | Có thể đặt theo góc bất kỳ | Không xoay |
+| Giá trị gõ vào | Độ dài từng trục | Bán kính hoặc đường kính |
+| Thay đổi kích thước bằng điểm kéo | Trục lớn và trục nhỏ độc lập | Cả bốn điểm hướng chính như nhau |
+| Tốt nhất cho | Hình nhìn xiên, đặc điểm hình bầu dục, lỗ phối cảnh | Đặc điểm tròn đối xứng |
 
 ## DXF — thực thể ELLIPSE
 

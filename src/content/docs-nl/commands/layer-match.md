@@ -31,7 +31,7 @@ Het `LaagAlsBron`-commando wijst de laag van geselecteerde entiteiten opnieuw to
 | Toets | Actie |
 |-----|--------|
 | `Enter` / `Spatie` | Doelselectie bevestigen en doorgaan naar de bronkeuzefase |
-| `Escape` | Resetten — terug naar doelselectie of volledig annuleren |
+| `Escape` | Het commando annuleren |
 
 ## Gedragsdetails
 

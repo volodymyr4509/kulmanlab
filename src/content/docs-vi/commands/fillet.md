@@ -1,6 +1,6 @@
 ---
 title: Lệnh Fillet — Bo Tròn Góc Bằng Cung Tiếp Tuyến
-description: Lệnh Fillet bo tròn góc giữa hai đoạn Line, Arc hoặc Polyline bằng một cung tiếp tuyến có bán kính xác định. Bo tròn góc của chính một polyline sẽ chèn cung trực tiếp vào trong nó; bo tròn qua một polyline hở sẽ hợp nhất cả hai phía thành một polyline mới.
+description: Lệnh Fillet bo tròn góc giữa hai đoạn Line, Arc, Circle hoặc Polyline bằng một cung tiếp tuyến có bán kính xác định. Bo tròn góc của chính một polyline sẽ chèn cung trực tiếp vào trong nó; bo tròn qua một polyline hở sẽ hợp nhất cả hai phía thành một polyline mới.
 keywords: [lệnh fillet CAD, bo tròn góc CAD, cung fillet, cung tiếp tuyến, fillet polyline, fillet cung, kulmanlab]
 group: edit
 order: 11
@@ -8,15 +8,15 @@ order: 11
 
 # Fillet
 
-Lệnh `BoTròn` bo tròn góc giữa hai đoạn [Line](../line/), [Arc](../arc/) hoặc [Polyline](../polyline/) bằng cách chèn một cung tiếp tuyến có bán kính cho trước, cắt ngắn (hoặc hợp nhất) các thực thể được chọn đến điểm đó.
+Lệnh `BoTròn` bo tròn góc giữa hai đoạn [Line](../line/), [Arc](../arc/), [Circle](../circle/) hoặc [Polyline](../polyline/) bằng cách chèn một cung tiếp tuyến có bán kính cho trước, cắt ngắn (hoặc hợp nhất) các thực thể được chọn đến điểm đó.
 
-Fillet hoạt động trên các thực thể **Line, Arc và Polyline** — bao gồm cả đoạn thẳng hoặc đoạn cung của chính một polyline.
+Fillet hoạt động trên các thực thể **Line, Arc, Circle và Polyline** — bao gồm cả đoạn thẳng hoặc đoạn cung của chính một polyline.
 
 ## Sử dụng Fillet
 
 1. Gõ `BoTròn` trong terminal hoặc nhấp nút **Fillet** trên thanh công cụ.
 2. **Gõ bán kính bo góc** và nhấn **Enter**.
-3. **Nhấp vào đường thẳng, cung hoặc đoạn polyline đầu tiên** — phần bạn nhấp xác định mặt nào của giao điểm được giữ lại.
+3. **Nhấp vào đường thẳng, cung, đường tròn hoặc đoạn polyline đầu tiên** — phần bạn nhấp xác định mặt nào của giao điểm được giữ lại.
 4. **Di chuyển con trỏ qua thực thể thứ hai** — bản xem trước cung nét đứt hiển thị kết quả bo góc. Di chuyển con trỏ sang phía muốn giữ lại.
 5. **Nhấp** để áp dụng.
 
@@ -34,6 +34,12 @@ Khi hai thực thể giao nhau, fillet được áp dụng tại góc được x
 
 - Nhấp gần một đầu của thực thể đầu tiên để chọn nửa đó.
 - Di chuyển con trỏ sang nửa mong muốn của thực thể thứ hai — bản xem trước nét đứt cập nhật trực tiếp.
+
+## Đường tròn và bán kính 0
+
+- **Đường tròn** không bao giờ bị cắt: nó được giữ nguyên, đối tượng kia được cắt tới nó, và góc bo là một cung riêng. Với hai đường tròn, chỉ có cung nối giữa chúng.
+- Bán kính **0** không thêm cung: hai đối tượng được cắt hoặc kéo dài để gặp nhau thành góc nhọn. Hai đường tròn không có gì để cắt nên bị từ chối.
+- Giữa đường thẳng và cung, hoặc hai cung, phía của góc bạn đã nhấp là phía được giữ lại.
 
 ## Những gì lệnh tạo ra
 
@@ -65,7 +71,8 @@ Nếu hai đoạn được chọn đã gặp nhau tiếp tuyến tại một đ�
 | Line | Có |
 | Arc | Có |
 | Polyline (đoạn thẳng hoặc đoạn cung) | Có |
-| Circle, Ellipse | Không |
+| Circle | Có — giữ nguyên |
+| Ellipse | Không |
 | Text, Spline, Dimension, Leader | Không |
 
 ## Fillet vs Chamfer
@@ -75,4 +82,4 @@ Nếu hai đoạn được chọn đã gặp nhau tiếp tuyến tại một đ�
 | Loại góc | Cung tròn | Vát thẳng |
 | Đầu vào | Một bán kính | Hai khoảng cách (d1, d2) |
 | Thực thể chèn | Cung | Đường thẳng |
-| Thực thể được hỗ trợ | Line, Arc và Polyline (đoạn thẳng hoặc đoạn cung) | Line và Polyline (chỉ đoạn thẳng) |
+| Thực thể được hỗ trợ | Line, Arc, Circle và Polyline (đoạn thẳng hoặc đoạn cung) | Line và Polyline (chỉ đoạn thẳng) |

@@ -15,7 +15,25 @@ Lệnh `ThêmNhánhChúThích` thêm một cánh tay mũi tên mới vào một 
 2. **Nhấp một đường dẫn đa hiện có** để chọn nó.
 3. **Nhấp đầu mũi tên mới**, hoặc gõ `X,Y` rồi nhấn **Enter** để nhập tọa độ chính xác. Đường xem trước hiển thị từ con trỏ đến đoạn gấp khúc của đường dẫn.
 
-Cánh tay được đặt và lệnh vẫn hoạt động — bạn có thể ngay lập tức nhấp vào đường dẫn khác để thêm thêm cánh tay. Nhấn **Enter**, **Space** hoặc **Escape** để kết thúc.
+Cánh tay được đặt và lệnh vẫn ở trên cùng đường dẫn đó, nên mỗi lần chọn tiếp theo thêm một cánh tay nữa. Nhấn **Enter** hoặc **Space** để kết thúc sau khi đã thêm ít nhất một cánh tay, hoặc **Escape** bất kỳ lúc nào. Muốn làm việc với đường dẫn khác, hãy chạy lại lệnh.
+
+```
+  Trước:                         Sau:
+  ◄── tay 1                      ◄── tay 1
+       \                               \
+        ●──── gấp khúc ──── chữ          ●──── gấp khúc ──── chữ
+                                       /
+                                  tay 2 ──►  (đầu mũi tên mới bạn nhấp)
+```
+
+## Nhập tọa độ cho đầu mũi tên
+
+Thay vì nhấp, bạn có thể gõ vị trí chính xác:
+
+1. Gõ giá trị X.
+2. Nhấn `,` — terminal xác nhận X đã được khóa.
+3. Gõ giá trị Y.
+4. Nhấn **Enter** để đặt.
 
 ## Tham khảo phím tắt
 

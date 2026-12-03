@@ -24,7 +24,7 @@ Příkaz `BodyPoIntervalech` umístí [body](../point/) v pevném rozestupu pod�
 - Na uzavřeném objektu — kružnici, uzavřené polylinii, celé elipse nebo uzavřeném spline — měří se od vlastního začátku objektu, ať kliknete kamkoli: kružnice od úhlu 0 proti směru hodinových ručiček, uzavřená polylinie od prvního vrcholu. Body končí před začátkem.
 - Délka 0 nebo menší, delší než objekt nebo taková, která by dala víc než 32767 bodů, se odmítne: terminál řekne proč a vymaže ji, abyste mohli psát znovu.
 
-Backspace smaže poslední znak. Escape začne znovu, takže můžete vybrat jiný objekt. Enter nebo Space před výběrem objektu příkaz ukončí.
+Backspace smaže poslední znak. Escape příkaz zruší. Enter nebo Space před výběrem objektu příkaz ukončí.
 
 ---
 

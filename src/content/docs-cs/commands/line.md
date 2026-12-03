@@ -1,6 +1,6 @@
 ---
 title: Příkaz Line — kreslení, řetězení, ořezávání a prodlužování úseček
-description: Příkaz Line kreslí jednotlivé přímé úsečky, které lze řetězit za sebou. Úsečky jsou jediným typem objektu, na kterém fungují Trim a Extend. Plná výměna dat s DXF jako objekty LINE.
+description: Příkaz Line kreslí jednotlivé přímé úsečky, které lze řetězit za sebou. Řetěz lze během kreslení uzavřít nebo vracet zpět. Plná výměna dat s DXF jako objekty LINE.
 keywords: [CAD příkaz úsečka, kreslení přímé čáry CAD, řetězení úseček, ořezání úsečky CAD, prodloužení úsečky CAD, zámek úhlu CAD, objekt LINE DXF, kulmanlab]
 group: shapes
 order: 1
@@ -26,6 +26,15 @@ Příkaz `line` kreslí jednotlivé přímé úsečky uložené jako samostatné
 
 Potřebujete jen jednu úsečku? Stiskněte **Enter**, **Space** nebo **Escape** hned po kroku 3.
 
+## Uzavřít a Zpět
+
+Při řetězení výzva nabízí volby v hranatých závorkách; napište příslušné písmeno:
+
+- **Zpět** (`Z`), od prvního segmentu, odstraní poslední úsečku a pokračuje z místa, kde začínala. Je to skutečné vrácení, takže `Ctrl+Z` úsečku neobnoví.
+- **Uzavřít** (`U`), od druhého segmentu, nakreslí úsečku zpět na začátek řetězu a ukončí příkaz.
+
+Písmena se řídí jazykem rozhraní.
+
 ## Zadávání souřadnic
 
 Místo klikání můžete napsat přesnou polohu počátečního nebo libovolného dalšího bodu:
@@ -37,10 +46,10 @@ Místo klikání můžete napsat přesnou polohu počátečního nebo libovolné
 
 ## Zámek úhlu a zadání přesné délky
 
-Když po umístění bodu pohybujete kurzorem, příkaz sleduje uchopovací osu po 45° (0°, 45°, 90°, 135°, …). Úhel se **zamkne**, když:
+Když po umístění bodu pohybujete kurzorem, příkaz sleduje krok sledování úhlu nastavený přes **ANGL** v ovládací liště (výchozí 45°: 0°, 45°, 90°, …; může být také 10°, 20°, 30°, 90°, vlastní úhel nebo vypnuto). Úhel se **zamkne**, když:
 
-- je kurzor vzdálen od kotvy alespoň **5 × velikost úchytu**, **a zároveň**
-- je ve kolmé vzdálenosti do **1 velikosti úchytu** od nejbližší osy.
+- je kurzor vzdálen od kotvy alespoň **2 × velikost úchytu**, **a zároveň**
+- je ve kolmé vzdálenosti do **1 velikosti úchytu** od nejbližšího směru.
 
 Při zamčeném úhlu se náhled přichytí k ose a můžete zadat přesnou délku:
 
@@ -51,7 +60,7 @@ Při zamčeném úhlu se náhled přichytí k ose a můžete zadat přesnou dél
 | `Backspace` | Smaže poslední zadaný znak |
 | `Enter` | Umístí koncový bod na zadanou vzdálenost |
 
-Nashromážděná hodnota se živě zobrazuje v terminálu (např. `click end point or enter length: 12.5`). Když kliknete při zamčeném úhlu, klik se promítne na osu, takže koncový bod vždy leží přesně na ní.
+Nashromážděná hodnota se živě zobrazuje v terminálu (např. `Určete koncový bod nebo zadejte délku: 12.5`). Když kliknete při zamčeném úhlu, klik se promítne na osu, takže koncový bod vždy leží přesně na ní.
 
 Návrat kurzoru blízko ke kotevnímu bodu zámek uvolní.
 
@@ -61,6 +70,8 @@ Návrat kurzoru blízko ke kotevnímu bodu zámek uvolní.
 |---------|------|
 | `0`–`9`, `.`, `-` | Zahájí zadávání souřadnice X, nebo vzdálenosti při zamčeném úhlu |
 | `,` | Zamkne X a přejde na zadávání Y |
+| `Z` | Vrátí poslední segment (od prvního segmentu, když neprobíhá zadávání) |
+| `U` | Uzavře řetěz a ukončí (od druhého segmentu, když neprobíhá zadávání) |
 | `Backspace` | Smaže poslední zadaný znak |
 | `Enter` | Potvrdí zadanou souřadnici nebo délku, nebo ukončí řetěz, pokud nic není zadáno |
 | `Space` | Totéž jako `Enter` — ukončí řetěz, pokud se právě nezadává délka; v takovém případě tuto délku potvrdí |
@@ -88,7 +99,7 @@ Natažení jednoho koncového bodu nikdy neovlivní druhý. To se liší od úpr
 
 ## Podporované editační příkazy
 
-Úsečky jsou **jediným** objektem, na který působí [Trim](../trim/) a [Extend](../extend/). Platí pro ně i všechny standardní transformační příkazy:
+Úsečky fungují s [Trim](../trim/), [Extend](../extend/) a všemi standardními transformačními příkazy:
 
 | Příkaz | Co se s úsečkou stane |
 |--------|------------------------|
@@ -98,8 +109,8 @@ Natažení jednoho koncového bodu nikdy neovlivní druhý. To se liší od úpr
 | [Mirror](../mirror/) | Zrcadlí oba koncové body podle osy zrcadlení |
 | [Scale](../scale/) | Rovnoměrně změní měřítko obou koncových bodů od základního bodu |
 | [Offset](../offset/) | Vytvoří rovnoběžnou úsečku v pevné kolmé vzdálenosti |
-| [Trim](../trim/) | Ořízne úsečku v průsečících — **pouze úsečky** |
-| [Extend](../extend/) | Natáhne nejbližší koncový bod k hranici — **pouze úsečky** |
+| [Trim](../trim/) | Ořízne úsečku v průsečících |
+| [Extend](../extend/) | Natáhne nejbližší koncový bod k hranici |
 | [Delete](../delete/) | Odstraní úsečku z výkresu |
 
 ## Vlastnosti
@@ -130,7 +141,7 @@ Všechna pole lze upravovat přímo v panelu, aniž byste museli příkaz spouš
 | | Line | Polyline |
 |---|------|---------|
 | Počet objektů | Jeden `LINE` na segment | Jedna `LWPOLYLINE` pro celou trasu |
-| Trim / Extend | Ano — po segmentech | Ne |
+| Trim / Extend | Ano | Ano |
 | Uzavřený tvar | Ne | Ano (příznak uzavření) |
 | Úpravy úchyty | Natahování jednotlivých koncových bodů | Přesun libovolného vrcholu podél trasy |
 | Nejvhodnější pro | Pomocné čáry, jednotlivé segmenty, geometrii, kterou budete ořezávat | Obrysy, tvary, které chcete zachovat vcelku |

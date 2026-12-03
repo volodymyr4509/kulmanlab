@@ -24,7 +24,7 @@ Lệnh `ChiaĐềuBằngĐiểm` đặt các [điểm](../point/) chia một đ�
 - Trên đối tượng kín — đường tròn, polyline kín, elip đầy đủ hoặc spline kín — điểm đi hết một vòng từ điểm đầu của nó, nơi cũng có một điểm: đường tròn bắt đầu ở góc 0, polyline kín ở đỉnh đầu tiên. 5 đoạn cho 5 điểm.
 - Số ngoài khoảng 2–32767 bị từ chối: terminal nêu lý do và xóa nó để bạn gõ lại.
 
-Backspace xóa chữ số cuối. Escape bắt đầu lại để chọn đối tượng khác. Enter hoặc Space trước khi chọn đối tượng sẽ kết thúc lệnh.
+Backspace xóa chữ số cuối. Escape hủy lệnh. Enter hoặc Space trước khi chọn đối tượng sẽ kết thúc lệnh.
 
 ---
 

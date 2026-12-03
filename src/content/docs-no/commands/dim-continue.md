@@ -25,8 +25,8 @@ Hvert rektangel er en egen `DIMENSION`-entitet. De deler samme mållinjeposisjon
 ## Starte en kjede
 
 1. Skriv `dimcontinue` i terminalen eller klikk på **Dimension Continue**-knappen i verktøylinjen.
-2. **Hvis et mål nettopp ble plassert** — kommandoen plukker det opp automatisk som basis (ikke nødvendig å klikke).
-3. **Hvis det ikke finnes noe nylig mål** — klikk et eksisterende mål for å bruke det som basis.
+2. **Basisen velges for deg** — det siste lineære eller justerte målet i tegningen, uten at du trenger å klikke.
+3. **Bare hvis tegningen ikke har noe**, blir du bedt om å klikke et basismål.
 4. **Klikk opprinnelsen til den neste hjelpelinjen** — en forhåndsvisning viser det nye målet mens du flytter markøren. Eller skriv `X,Y` og trykk **Enter** for en eksakt koordinat.
 5. Fortsett å klikke (eller skrive) for å forlenge kjeden. Hvert plasserte mål blir automatisk den nye basisen.
 6. Trykk **Enter**, **Space** eller **Escape** for å avslutte kjeden.
@@ -42,7 +42,8 @@ Hvert rektangel er en egen `DIMENSION`-entitet. De deler samme mållinjeposisjon
 | Hjelpelinjeforskyvning og -forlengelse | Ja |
 | Tekstjustering | Ja |
 | Stilnavn | Ja |
-| Farge, Lag | Arves ikke — bruker gjeldende lag |
+| Farge, linetype, linjetykkelse | Ja |
+| Lag | Nei — bruker gjeldende lag |
 
 ## Låsing av måleretning
 
@@ -85,7 +86,7 @@ Du kan ikke endre retningen midt i kjeden. Start et nytt [Dimension Linear](../d
 | `Enter` | Bekrefter verdien og lukker editoren |
 | Flerlinje | Støttes ikke |
 
-Se [Tekstredigering — enkel modus](../../interface/text-editor/#simple-mode) for den fullstendige referansen.
+Se [Tekstredigering — enkel modus](../../interface/text-editor/#enkel-modus) for den fullstendige referansen.
 
 ## DXF — DIMENSION-entiteter
 

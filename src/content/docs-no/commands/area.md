@@ -26,7 +26,7 @@ Kommandoen `Areal` måler omsluttet areal og omkrets av en polygon definert av t
 
 - **Hjørner** — hvert klikkede (eller inntastede) punkt blir et polygonhjørne; bekreftede kanter tegnes heltrukne, og det indre fylles med en gjennomsiktig utheving.
 - **Forhåndsvisningskanter** — stiplede linjer viser den ventende kanten fra siste hjørne til markøren, og lukkekanten fra markøren tilbake til det første hjørnet, slik at du kan se formen før du bekrefter den.
-- **Lukkekant** — du klikker aldri det første punktet igjen; å trykke Enter lukker polygonen automatisk.
+- **Lukkekant** — du klikker aldri det første punktet igjen; å trykke Enter eller Space lukker polygonen automatisk.
 
 ## Måle et areal
 
@@ -39,7 +39,7 @@ Kommandoen `Areal` måler omsluttet areal og omkrets av en polygon definert av t
 
 ## Vinkellås og eksakt avstand
 
-Etter at det første hjørnet er plassert, låses den neste kanten til retningen når du beveger deg mot ett av de konfigurerte vinkelsporingsintervallene (10°, 15°, 20°, 30°, 45° eller 90°, satt via nedtrekksmenyen i verktøylinjen):
+Etter at det første hjørnet er plassert, låses den neste kanten til retningen når du beveger deg mot ett av vinkelsporingsintervallene (**ANGL**-steget: 10°, 20°, 30°, 45°, 90° eller en egendefinert vinkel; det kan også være av):
 
 - Kantforhåndsvisningen festes til den låste retningen, og en vinkelsporingsindikator tegnes ved ankerhjørnet.
 - Skriv en lengde og trykk **Enter** for å plassere det neste hjørnet nøyaktig i den avstanden langs den låste retningen.
@@ -54,7 +54,7 @@ Etter at det første hjørnet er plassert, låses den neste kanten til retningen
 
 ## Lukke polygonen
 
-- Enter lukker formen kun når **3 eller flere** hjørner er plassert — med færre har det ingen effekt.
+- Enter eller Space lukker formen kun når **3 eller flere** hjørner er plassert — med færre har det ingen effekt.
 - Kanten fra det siste hjørnet tilbake til det første legges til automatisk og telles med i både arealet og omkretsen.
 - Punkter kan plasseres i hvilken som helst rekkefølge (med eller mot klokken) — resultatet er identisk uansett.
 
@@ -63,10 +63,10 @@ Etter at det første hjørnet er plassert, låses den neste kanten til retningen
 | | Area | Distance | Angle |
 |---|------|---------|-------|
 | Hva den måler | Omsluttet areal og omkrets av en polygon | Rett linjelengde | Innvendig vinkel ved et toppunkt |
-| Antall klikk | 3 eller flere, lukket med Enter | 2 | 3 |
+| Antall klikk | 3 eller flere, lukket med Enter eller Space | 2 | 3 |
 | Resultatformat | `12.3456  Perimeter: 45.6789` | `12.3456` (enheter) | `45.0000°` |
 | Forhåndsvisning på lerret | Fylt polygon med stiplet lukkekant | Linje fra første punkt til markøren | To linjer fra toppunktet til begge endene |
-| Etter resultat | Fjern med hvilken som helst inntasting, deretter avsluttes kommandoen | Klikk for å kjede en ny måling | Klikk for å kjede en ny måling |
+| Etter resultat | Enhver inntasting avslutter kommandoen | Enhver inntasting avslutter kommandoen | Enhver inntasting avslutter kommandoen |
 | Best til | Omsluttede områder, rom- eller panelareal | Lengden på et mellomrom eller segment | Åpningsvinkel mellom to elementer |
 
 ## Koordinatinntasting
@@ -86,12 +86,12 @@ I stedet for å klikke kan du skrive inn en eksakt posisjon for et hvilket som h
 | `,` | Lås X og gå til Y-inntasting |
 | `Backspace` | Slett sist skrevne tegn |
 | `Enter` / `Space` | Bekreft en inntastet koordinat eller lengde (kun Enter); med 3+ hjørner og ingen ventende inntasting lukkes polygonen |
-| `Escape` | Mens du plasserer hjørner, forkast dem og start på nytt ved det første punktet; når resultatet vises, fjern det og avslutt |
+| `Escape` | Avslutt kommandoen; hjørnene som er plassert så langt, forkastes |
 
 ## Merknader
 
 - Arealet beregnes med [kileformelen](https://en.wikipedia.org/wiki/Shoelace_formula) og rapporteres alltid som en positiv verdi, uansett klikkerekkefølge.
 - Selvkryssende polygoner (kanter som krysser hverandre) gir fortsatt et numerisk resultat, men verdien samsvarer kanskje ikke med det visuelt omsluttede området — hold klikkerekkefølgen ikke-kryssende for et meningsfullt areal.
 - Resultater vises **kun i terminalen og som en midlertidig utheving på lerretet** — ingenting legges til i tegningen som en permanent entitet.
-- I motsetning til Distance og Angle kjeder Area **ikke** automatisk til en ny måling — etter at du fjerner resultatet, kjør `Areal` igjen for å måle en annen polygon.
+- I likhet med Distance og Angle starter Area ikke en ny måling av seg selv — kjør `Areal` igjen for å måle en annen polygon.
 - Presisjonen er alltid 4 desimaler for både areal og omkrets, i samme enheter som tegningens koordinater (ingen enhetskonvertering).

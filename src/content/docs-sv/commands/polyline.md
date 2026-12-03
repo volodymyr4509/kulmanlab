@@ -1,6 +1,6 @@
 ---
 title: "Polyline — Rita banor med flera segment som en enda entitet"
-description: "Polyline-kommandot ritar valfritt antal sammankopplade segment lagrade som en enda LWPOLYLINE-entitet. Vertex- och segmentmittpunktsgrepp låter dig omforma valfri del av banan efter skapandet. Stöder offset; stöder inte trim eller extend."
+description: "Polyline-kommandot ritar valfritt antal sammankopplade raka eller bågsegment lagrade som en enda LWPOLYLINE-entitet. Växla Båge-läget med B för bågar med tangentiell fortsättning. Vertex- och segmentmittpunktsgrepp låter dig omforma valfri del av banan efter skapandet."
 keywords: [CAD polyline-kommando, rita polyline CAD, bana med flera segment CAD, LWPOLYLINE DXF, omforma polyline, vertexgrepp CAD, offset polyline, kulmanlab]
 group: shapes
 order: 2
@@ -29,11 +29,20 @@ Polylinjer kan också vara **slutna**: [Rectangle](../rectangle/)-kommandot anv�
 
 Att trycka på **Escape** när som helst kasserar alla placerade punkter och avslutar kommandot.
 
+## Stäng och Ångra
+
+- **Ångra** (`Å`), från och med det första segmentet, tar tillbaka det senaste segmentet och fortsätter från vertexen före det.
+- **Stäng** (`S`), från och med det andra segmentet, drar ett segment till tillbaka till den första vertexen och avslutar en sluten polylinje. I bågläget är det avslutande segmentet en båge tangentiell mot det föregående.
+
+Bokstäverna följer gränssnittets språk.
+
 ## Rita ett bågsegment
 
-Tryck på **A** när som helst efter den första vertexen för att växla Arc-läget — samma inline-alternativmönster som Rotates Copy-alternativ använder. Frågan visar det aktuella läget som `[Arc=true]` / `[Arc=false]`; att trycka på **A** igen växlar tillbaka det, så raka och bågsegment kan blandas fritt i en polyline.
+Tryck på **B** när som helst efter den första vertexen för att växla bågläget — samma inline-alternativmönster som [Rotate](../rotate/)-kommandots Kopia-alternativ använder. Uppmaningen visar det aktuella läget som `[Båge=på]` / `[Båge=av]`; att trycka på **B** igen växlar tillbaka det, så raka och bågsegment kan blandas fritt i en polyline.
 
-När Arc-läget är på är varje nytt segment en tangentiell fortsättningsbåge — den börjar tangentiellt till det som kom direkt före den (föregående linjesegments riktning, eller föregående bågens sluttangent); det allra första segmentet pekar som standard österut, eftersom det inte har något att vara tangentiellt till.
+När bågläget är på är varje nytt segment en tangentiell fortsättningsbåge — den börjar tangentiellt till det som kom direkt före den (föregående linjesegments riktning, eller föregående bågens sluttangent); det allra första segmentet pekar som standard österut, eftersom det inte har något att vara tangentiellt till.
+
+Växlar du tillbaka till `[Båge=av]` återupptas raka segment från där den senaste vertexen hamnade, och du kan växla igen för en ny båge — det finns ingen gräns för hur många gånger du byter inom en polyline.
 
 ## Koordinatinmatning
 
@@ -46,7 +55,7 @@ Istället för att klicka kan du skriva en exakt position för valfri vertex:
 
 ## Vinkellåsning och exakt segmentlängd
 
-Samma 45°-snaplogik som [Line](../line/#angle-locking-and-exact-length-input)-kommandot gäller mellan två efterföljande punkter. När låst till en axel:
+Samma vinkellåsningslogik som [Line](../line/#vinkellåsning-och-exakt-längdinmatning)-kommandot gäller mellan två efterföljande punkter. När låst till en axel:
 
 | Tangent | Åtgärd |
 |-----|--------|
@@ -63,7 +72,9 @@ Den aktuella ackumulerade längden visas i terminalens uppmaning i realtid. Att 
 |-----|--------|
 | `0`–`9`, `.`, `-` | Starta inmatning av X-koordinat, eller segmentlängd när vinkellåst |
 | `,` | Lås X och flytta till Y-inmatning |
-| `A` | Växla Arc-läge för nästa segment (efter första vertexen, utan pågående inmatning) |
+| `B` | Växla bågläge för nästa segment (efter första vertexen, utan pågående inmatning) |
+| `Å` | Ångra senaste segmentet (från och med det första segmentet, utan pågående inmatning) |
+| `S` | Stäng polylinjen och avsluta (från och med det andra segmentet, utan pågående inmatning) |
 | `Backspace` | Ta bort senast skrivna tecken |
 | `Enter` | Bekräfta skriven koordinat eller längd, eller avsluta polylinjen om inget är skrivet och ≥ 2 punkter finns |
 | `Space` | Avsluta polylinjen (samma som Enter när ingen inmatning pågår) |
@@ -80,6 +91,8 @@ En markerad polyline visar två typer av grepp:
 
 Segmentmittpunktsgreppet är unikt för polylinjer — det låter dig glida ett enskilt segment i sidled utan att ändra dess längd. På en [Line](../line/) aktiverar mittpunktsgreppet istället Move-kommandot för hela entiteten.
 
+Ett **bågsegment** har grepp på samma sätt som ett rakt — att dra endera ändvertexen eller segmentmittpunktsgreppet omformar bågen, med dess bulge (mittpunktsvinkel) konstant och anpassad genom den nya positionen, samma beteende som greppen på en [Arc](../arc/)-entitet.
+
 Det finns inget enda "flytta hela polylinjen"-grepp. Använd [Move](../move/)-kommandot för att flytta hela banan.
 
 ## Markera polylinjer
@@ -94,7 +107,7 @@ Eftersom en polyline är en enda entitet markerar en korsande markering som ber�
 
 ## Kommandon som stöds för redigering
 
-Polylinjer stöder varje allmän transformation, plus offset, trim, extend, fillet och chamfer (för chamfer räknas endast raka segment):
+Polylinjer stöder varje allmän transformation, plus offset, trim, extend, fillet och chamfer — bågsegment stöds fullt ut av alla dessa utom Chamfer, som bara väljer ett **rakt** segment (ett bågsegment kan inte fasas — använd [Fillet](../fillet/) i stället, eller klipp bort det först):
 
 | Kommando | Vad som händer med polylinjen |
 |---------|------------------------------|
@@ -103,11 +116,11 @@ Polylinjer stöder varje allmän transformation, plus offset, trim, extend, fill
 | [Rotate](../rotate/) | Roterar alla vertexer runt den valda baspunkten |
 | [Mirror](../mirror/) | Speglar alla vertexer över spegelaxeln |
 | [Scale](../scale/) | Skalar alla vertexer enhetligt från baspunkten |
-| [Offset](../offset/) | Skapar en parallell polyline på ett fast vinkelrätt avstånd |
+| [Offset](../offset/) | Skapar en parallell polyline på ett fast vinkelrätt avstånd — bågsegment förskjuts till en ny radie, precis som en fristående [Arc](../arc/) |
 | [Trim](../trim/) | Tar bort delen mellan två skärningspunkter, raka och bågsegment lika |
-| [Extend](../extend/) | Förlänger det första eller sista segmentet till nästa gräns |
+| [Extend](../extend/) | Förlänger det första eller sista segmentet till nästa gräns — ett avslutande bågsegment växer längs sin egen cirkel |
 | [Fillet](../fillet/) | Rundar ett hörn mellan två **intilliggande** segment, raka eller bågar, med en tangentiell båge som infogas i polylinjen som ett nytt bulge-segment |
-| [Chamfer](../chamfer/) | Fasar ett hörn mellan två intilliggande raka segment |
+| [Chamfer](../chamfer/) | Fasar endast ett hörn mellan två **intilliggande raka** segment; ett bågsegment i det hörnet hoppas över vid valet |
 | [Explode](../explode/) | Delar upp polylinjen i fristående linje- och bågentiteter, en per segment |
 | [Delete](../delete/) | Tar bort polylinjen från ritningen |
 
@@ -141,7 +154,7 @@ När en polyline är markerad visar egenskapspanelen:
 |---|---------|------|
 | Antal entiteter | En `LWPOLYLINE` för hela banan | En `LINE` per segment |
 | Sluten form | Ja (close-flagga) | Nej |
-| Bågsegment | Ja, per segment via `Arc`-växeln | Nej — ett böjt segment behöver en separat [Arc](../arc/)-entitet |
+| Bågsegment | Ja, per segment via `Båge`-växeln | Nej — ett böjt segment behöver en separat [Arc](../arc/)-entitet |
 | Trim / Extend | Ja | Ja — segment för segment |
 | Segmentmittpunktsgrepp | Förflyttar hela segmentet | Aktiverar Move för entiteten |
 | Bäst för | Omrids, konturer, former du behåller hela | Konstruktionslinjer, geometri du kommer klippa |
@@ -149,5 +162,7 @@ När en polyline är markerad visar egenskapspanelen:
 ## DXF — LWPOLYLINE-entitet
 
 Polylinjer sparas som `LWPOLYLINE`-entiteter i DXF-filen. Alla egenskaper — vertexkoordinater, close-flagga, färg, lager, linjetyp, linjetypsskala och tjocklek — genomgår en tur-och-retur utan förlust. Rektanglar ritade med [Rectangle](../rectangle/)-kommandot sparas också som `LWPOLYLINE` (sluten, fyra vertexer) och går inte att skilja åt på DXF-nivå.
+
+Varje vertex bär också en **bulge** (DXF-gruppkod 42) — 0 för ett rakt segment till nästa vertex, eller det teckenbehäftade värdet tangens av en fjärdedel av vinkeln för ett böjt (positivt går moturs, negativt medurs). Bulge-värden bevaras förlustfritt, så en polylinje med bågsegment importerad från ett annat CAD-programs DXF renderas, markeras, grippredigeras, klipps, förlängs och skrafferas precis som en som ritats här med Båge-alternativet.
 
 `LWPOLYLINE`-entiteter från vilken DXF-kompatibel applikation som helst (LibreCAD, FreeCAD, etc.) läses tillbaka som fullt redigerbara polylinjer i editorn.

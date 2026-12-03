@@ -1,6 +1,6 @@
 ---
 title: Export Manager — Tải xuống Bản vẽ dưới dạng DXF hoặc JSON
-description: "Tải bản vẽ hiện tại dưới dạng DXF hoặc JSON, đánh dấu theo từng loại thực thể những gì được đưa vào. Cả hai đều chứa hình học, văn bản, kích thước, đường dẫn, mặt cắt, solid và tham chiếu khối, cùng layer và kiểu đường."
+description: "Tải bản vẽ hiện tại dưới dạng DXF hoặc JSON, đánh dấu loại thực thể và kiểu nào được đưa vào. Cả hai đều chứa hình học, văn bản, kích thước, đường dẫn, mặt cắt, solid và tham chiếu khối, cùng layer và kiểu đường."
 keywords: [xuất DXF, xuất tệp CAD, tải DXF trình duyệt, lưu DXF trực tuyến, xuất JSON CAD, xuất KulmanLab, tải tệp CAD, xuất DXF, lưu bản vẽ vào tệp, tải DXF]
 group: file
 order: 6
@@ -8,33 +8,33 @@ order: 6
 
 # Export Manager
 
-Lệnh `QuảnLýXuất` tải bản vẽ hiện tại xuống hệ thống tệp của bạn. Hai định dạng đứng cạnh nhau — **DXF** để tương thích với các công cụ CAD khác và **JSON** để lưu trọn vẹn bên trong KulmanLab CAD — mỗi bên có danh sách riêng về những gì sẽ đưa vào tệp.
+Lệnh `QuảnLýXuất` tải bản vẽ hiện tại xuống hệ thống tệp của bạn, dưới dạng **DXF** để tương thích với các công cụ CAD khác hoặc **JSON** để lưu trọn vẹn bên trong KulmanLab CAD. Một danh sách tích chọn quyết định những gì đưa vào tệp.
 
 ## Cách xuất
 
 1. Nhấp nút **Export** trên thanh công cụ (biểu tượng tải xuống) trong bảng tệp, hoặc gõ `QuảnLýXuất` trong terminal.
-2. Cửa sổ **Export Manager** mở ra với hai cột, **JSON** và **DXF**, mỗi cột liệt kê các loại đối tượng của bản vẽ kèm ô tích và số lượng.
+2. Cửa sổ **Quản lý xuất** mở ra với danh sách các loại đối tượng của bản vẽ và danh sách các kiểu, mỗi hàng có ô tích và số lượng.
 3. Bỏ tích những gì bạn muốn để ra ngoài. Ban đầu mọi thứ đều được tích.
-4. Bấm **Export JSON** hoặc **Export DXF**. Tệp tải về thư mục tải xuống mặc định và cửa sổ đóng lại.
+4. Bấm **Xuất JSON** hoặc **Xuất DXF**. Tệp tải về thư mục tải xuống mặc định và cửa sổ đóng lại.
 
 Nhấn `Escape` để đóng cửa sổ bật lên mà không xuất.
 
 ## Chọn thứ sẽ xuất ra
 
-Cả hai cột đều liệt kê cùng các loại đối tượng, mỗi loại kèm số lượng có trong bản vẽ:
+Danh sách **Đối tượng** có một hàng cho mỗi loại mà bản vẽ thực sự chứa, trong số:
 
-Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text · Radius Dimensions · Diameter Dimensions · Angular Dimensions · Linear Dimensions · Leaders · Hatches
+Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text · Radius Dimensions · Diameter Dimensions · Angular Dimensions · Linear Dimensions · Leaders · Hatches · Solids · Block References
 
-Khi cửa sổ mở ra mọi thứ đều được tích, nên xuất ngay sẽ cho bạn toàn bộ bản vẽ. Bỏ tích một loại để nó nằm ngoài đúng tệp đó.
+Danh sách **Kiểu** có ba hàng: kiểu chữ, kiểu đường dẫn và kiểu kích thước. Bỏ tích một hàng sẽ chỉ để lại trong tệp các kiểu có sẵn của nó, như `Standard`.
 
-- **Hai cột độc lập với nhau.** Bỏ tích Hatches ở phía DXF không làm thay đổi thứ **Export JSON** tạo ra — mỗi định dạng giữ lựa chọn riêng.
-- **Loại bạn không có sẽ bị làm mờ.** Hàng có số lượng `0` không tích được, nên danh sách đồng thời là một bản kiểm kê nhanh của bản vẽ.
-- **Các con số là ảnh chụp tại thời điểm đó.** Chúng được lấy khi cửa sổ mở và không cập nhật nếu bản vẽ thay đổi phía sau. Đóng rồi mở lại để làm mới.
+- **Một lựa chọn dùng cho cả hai định dạng.** Những gì bạn bỏ tích sẽ bị loại ra dù bạn bấm **Xuất JSON** hay **Xuất DXF**.
+- **Ô tích ở tiêu đề danh sách** tích hoặc bỏ tích toàn bộ danh sách.
+- **Các con số là ảnh chụp tại thời điểm đó.** Chúng được lấy khi cửa sổ mở. Đóng rồi mở lại để làm mới.
 - **Không có gì bị xóa.** Việc bỏ tích chỉ định hình tệp xuất ra; bản thân bản vẽ vẫn nguyên vẹn.
 
 **Linear Dimensions** bao gồm kích thước thẳng, canh theo phương và nối tiếp: cùng một loại đối tượng do ba lệnh khác nhau tạo ra. Bán kính, đường kính và góc mỗi thứ có hàng riêng.
 
-Để làm tệp cắt, bỏ tích Text, bốn hàng kích thước, Leaders và Hatches rồi bấm **Export DXF** — xem [chuẩn bị DXF cho cắt laser](/vi/blog/prepare-dxf-for-laser-cutting/).
+Để làm tệp cắt, bỏ tích Text, các hàng kích thước, Leaders và Hatches rồi bấm **Xuất DXF** — bạn chỉ nhận được hình học để cắt, xem [chuẩn bị DXF cho cắt laser](/vi/blog/prepare-dxf-for-laser-cutting/).
 
 ## Chọn định dạng
 
@@ -77,6 +77,10 @@ Mỗi loại thực thể đều được bao gồm:
 Tệp được ghi ở dạng DXF AC1032, nên bản vẽ xuất từ KulmanLab sẽ mở ra với phần chú giải còn nguyên trong các công cụ đọc được DXF khác, thay vì đến nơi chỉ còn hình học trơ.
 
 Còn mỗi phần mềm nhận sẽ xử lý nó ra sao thì vẫn khác nhau — mức hỗ trợ DXF không giống nhau giữa các công cụ, và một bản cũ có thể bỏ qua những đối tượng mà bản mới đọc được. Nếu bản vẽ buộc phải trông y hệt ở mọi nơi, hãy dùng [Print Manager](../print-manager/) để chụp lại thành PDF hoặc ảnh.
+
+## Đơn vị DXF
+
+Danh sách **Đơn vị DXF** bên dưới các danh sách cho biết tệp khai báo đơn vị nào: Milimét (mặc định), Xentimét, Mét, Inch, Feet hoặc Không đơn vị. Các con số được ghi đúng như đã vẽ; chỉ đơn vị khai báo thay đổi, và đó là thứ máy cắt laser hoặc công cụ CAD khác đọc để xác định kích thước chi tiết. Lựa chọn cuối của bạn được đề xuất lại cho đến khi trang được tải lại.
 
 ## Tên tệp xuất
 

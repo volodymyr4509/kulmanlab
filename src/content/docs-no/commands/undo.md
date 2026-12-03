@@ -13,7 +13,8 @@ Kommandoen `Angre` reverserer den siste endringen i tegningen — ett steg per k
 ## Slik angrer du
 
 - Skriv `Angre` i terminalen, eller
-- Klikk på **Undo**-knappen i verktøylinjen.
+- Klikk på **Undo**-knappen i verktøylinjen, eller
+- Trykk `Ctrl+Z` (`Cmd+Z` på macOS).
 
 Hver kalling reverserer én registrert handling. Kall den gjentatte ganger for å gå lenger tilbake.
 

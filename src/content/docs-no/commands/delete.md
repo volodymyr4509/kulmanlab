@@ -15,7 +15,7 @@ Kommandoen `Slett` fjerner markerte entiteter fra tegningen. Slettinger registre
 **Marker først, deretter slett** — den raskeste veien:
 
 1. Marker én eller flere entiteter på lerretet.
-2. Skriv `Slett` i terminalen, klikk på **Delete**-knappen i verktøylinjen, **eller trykk `Delete`-tasten** direkte.
+2. Skriv `Slett` i terminalen, klikk på **Delete**-knappen i verktøylinjen, **eller trykk `Delete`- eller `Backspace`-tasten** direkte.
 
 Entiteter fjernes øyeblikkelig — ikke noe ekstra bekreftelsessteg.
 
@@ -27,7 +27,7 @@ Entiteter fjernes øyeblikkelig — ikke noe ekstra bekreftelsessteg.
 
 ## Delete-tastsnarvei
 
-`Delete`-tasten på tastaturet fungerer som en **global snarvei** — hvis noen entiteter er markert, fjerner et trykk dem umiddelbart, selv uten å åpne Delete-kommandoen i terminalen. Dette er den raskeste ett-stegs slettearbeidsflyten:
+Tasten `Delete` eller `Backspace` fungerer som en **global snarvei** — hvis noen entiteter er markert, fjerner et trykk på en av dem entitetene umiddelbart (`Backspace` redigerer i stedet kommandolinjen mens du skriver der), selv uten å åpne Delete-kommandoen i terminalen. Dette er den raskeste ett-stegs slettearbeidsflyten:
 
 ```
 Klikk entitet → trykk Delete-tasten → ferdig

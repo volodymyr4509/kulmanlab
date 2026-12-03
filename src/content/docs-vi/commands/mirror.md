@@ -1,13 +1,13 @@
 ---
 title: Lệnh Mirror — Phản Chiếu Thực Thể Qua Trục Hai Điểm
-description: Lệnh Mirror phản chiếu các thực thể đã chọn qua đường gương được xác định bởi hai lần nhấp. Các bản gốc luôn được giữ lại — Mirror tạo ra các bản sao được phản chiếu mới. Trục gương có thể theo bất kỳ góc nào và bắt điểm theo gia số 45°.
+description: Lệnh Mirror phản chiếu các thực thể đã chọn qua đường gương được xác định bởi hai lần nhấp. Mặc định giữ bản gốc và thêm bản sao phản chiếu. Trục có thể theo bất kỳ góc nào và khóa theo bước theo dõi góc.
 group: edit
 order: 4
 ---
 
 # Mirror
 
-Lệnh `ĐốiXứng` tạo các bản sao được phản chiếu của các thực thể đã chọn qua trục hai điểm. Các bản gốc **luôn được giữ lại** — không giống như [Move](../move/) hay [Rotate](../rotate/), Mirror không bao giờ sửa đổi thực thể hiện có; nó chỉ thêm thực thể mới.
+Lệnh `ĐốiXứng` phản chiếu các thực thể đã chọn qua trục hai điểm. Mặc định lệnh giữ bản gốc và thêm bản sao phản chiếu; khi tắt **Sao chép**, nó lật các đối tượng đã chọn tại chỗ.
 
 ## Hai cách bắt đầu
 
@@ -25,11 +25,22 @@ Lệnh `ĐốiXứng` tạo các bản sao được phản chiếu của các th
 3. Nhấn **Enter** hoặc **Space** để xác nhận lựa chọn.
 4. **Nhấp điểm đầu tiên**, sau đó **nhấp điểm thứ hai** của trục gương.
 
+Bản xem trước trực tiếp của các bản sao theo con trỏ khi bạn đặt điểm trục thứ hai.
+
+## Tùy chọn Sao chép
+
+Cả hai lời nhắc trục đều hiển thị `[Sao chép=bật]`. Gõ `S` để chuyển: khi `tắt`, bản gốc được thay bằng ảnh phản chiếu thay vì được giữ lại. Mirror luôn bắt đầu với Sao chép đang bật. Chữ cái theo ngôn ngữ giao diện.
+
 ## Trục gương
 
 Trục là đường vô hạn qua hai điểm được nhấp. Nó có thể theo bất kỳ góc nào:
 
-- Di chuyển con trỏ gần **trục bắt điểm 45°** (0°, 45°, 90°, 135°, …) và trục khóa theo góc đó.
+- Di chuyển con trỏ gần một **hướng theo dõi góc** (mặc định bước 45°) và trục khóa theo góc đó — tiện cho phản chiếu ngang, dọc hoặc chéo gọn gàng.
+- Nhấp ngoài vùng bắt để có trục góc tự do.
+
+## Nhập tọa độ
+
+Ở một trong hai bước điểm trục, gõ vị trí chính xác thay vì nhấp: gõ X, nhấn `,`, gõ Y, nhấn **Enter**.
 
 ## Tham khảo phím tắt
 
@@ -40,7 +51,17 @@ Trục là đường vô hạn qua hai điểm được nhấp. Nó có thể th
 | `,` | Khóa X và chuyển sang nhập Y |
 | `Backspace` | Xóa ký tự cuối |
 | `Enter` | Xác nhận tọa độ đã gõ |
+| `S` | Bật hoặc tắt Sao chép (lời nhắc trục) |
 | `Escape` | Hủy và đặt lại |
+
+## Chọn trong lệnh
+
+| Phương pháp | Hành vi |
+|-------------|---------|
+| **Nhấp** | Bật/tắt thực thể dưới con trỏ |
+| **Kéo sang phải** (nghiêm ngặt) | Thêm thực thể nằm trọn trong khung |
+| **Kéo sang trái** (giao cắt) | Thêm thực thể giao với khung |
+| **Enter** / **Space** | Xác nhận lựa chọn |
 
 ## Những gì được phản chiếu
 
@@ -52,11 +73,12 @@ Trục là đường vô hạn qua hai điểm được nhấp. Nó có thể th
 | Hình elip | Tâm được phản chiếu; hướng trục lớn bị đảo qua trục |
 | Đường đa đoạn / Hình chữ nhật | Mỗi đỉnh được phản chiếu |
 | Văn bản | Điểm neo được phản chiếu; chuỗi văn bản **không** bị đảo ngược |
+| Spline | Mọi đỉnh điều khiển / điểm đi qua được phản chiếu |
 
 ## Mirror vs Copy
 
 | | Mirror | Copy |
 |---|------|------|
-| Bản gốc | Luôn được giữ lại | Luôn được giữ lại |
+| Bản gốc | Được giữ, trừ khi tắt Sao chép | Luôn được giữ lại |
 | Vị trí thực thể mới | Được phản chiếu qua trục | Lệch theo vector dịch chuyển |
 | Tốt nhất cho | Thiết kế đối xứng, đặc điểm hai bên | Lặp lại hình học theo bất kỳ hướng nào |

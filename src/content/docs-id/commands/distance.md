@@ -1,6 +1,6 @@
 ---
 title: Perintah Distance — Mengukur Jarak Garis Lurus antara Dua Titik
-description: Perintah Distance mengukur jarak Euclidean antara dua titik yang diklik dan menampilkan hasilnya hingga 4 desimal. Klik lagi setelah hasilnya untuk merantai pengukuran baru dari titik terakhir.
+description: Perintah Distance mengukur jarak Euclidean antara dua titik yang diklik dan menampilkan hasilnya hingga 4 desimal.
 keywords: [CAD ukur jarak, perintah distance, pengukuran titik ke titik, jarak garis lurus, pengukuran CAD kulmanlab]
 group: measure
 order: 2
@@ -29,13 +29,13 @@ Perintah `Jarak` mengukur jarak garis lurus (Euclidean) antara dua titik yang di
 1. Ketik `Jarak` di terminal atau klik tombol toolbar **Distance**.
 2. **Klik titik pertama**, atau ketik `X,Y` dan tekan **Enter** untuk koordinat tepat.
 3. **Klik titik kedua** — jarak yang diukur muncul di terminal. Entri koordinat juga berfungsi di sini.
-4. **Klik lagi** (opsional) untuk memulai pengukuran baru. Perintah tetap aktif.
+4. **Klik di mana saja atau tekan tombol apa saja** untuk menghilangkan hasil dan mengakhiri perintah.
 
-Tekan `Escape` kapan saja untuk reset ke langkah 2.
+Tekan `Escape` kapan saja untuk membatalkan perintah.
 
-## Merantai pengukuran
+## Setelah hasil
 
-Setelah hasil ditampilkan, mengklik segera memulai pengukuran berikutnya — titik yang diklik menjadi titik pertama baru. Ini memungkinkan Anda mengukur serangkaian jarak tanpa mengaktifkan kembali perintah.
+Hasil tetap ada di prompt sampai klik atau penekanan tombol berikutnya, yang mengakhiri perintah. Untuk mengukur lagi, jalankan `Jarak` lagi (**Enter** atau **Space** tanpa mengetik apa pun mengulang perintah terakhir).
 
 ## Distance vs Angle
 
@@ -64,7 +64,7 @@ Alih-alih mengklik, ketik posisi tepat untuk salah satu titik:
 | `,` | Kunci X dan pindah ke entri Y |
 | `Backspace` | Hapus karakter terakhir yang diketik |
 | `Enter` | Konfirmasi koordinat yang diketik |
-| `Escape` | Batal dan reset ke langkah 2 |
+| `Escape` | Batal dan keluar |
 
 ## Catatan
 

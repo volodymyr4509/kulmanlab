@@ -14,7 +14,7 @@ Příkaz `splinefit` nakreslí kubický spline, který prochází každým bodem
 
 1. Napište `splinefit` do terminálu nebo klikněte na tlačítko **Spline Fit** v panelu nástrojů.
 2. **Kliknutím umísťujte proložené body** — křivka projde každým z nich. Nebo napište `X,Y` a stiskněte **Enter** pro přesnou souřadnici.
-3. Dokončíte stisknutím **Enter** (vyžadují se alespoň 2 body).
+3. Dokončíte stisknutím **Enter** nebo **Space** (vyžadují se alespoň 2 body).
 
 ```
   ●──────●──────●──────●  ← křivka prochází přesně každým kliknutím
@@ -72,9 +72,10 @@ Neexistuje úchyt „přesunout celý spline". K posunu celého splinu použijte
 | [Mirror](../mirror/) | Zrcadlí všechny proložené body podle osy zrcadlení |
 | [Scale](../scale/) | Rovnoměrně změní měřítko všech proložených bodů od základního bodu |
 | [Trim](../trim/) | Ořízne spline v jeho průsečících — každý díl je tatáž křivka na menším úseku |
+| [Offset](../offset/) | Vytvoří spline v zadané vzdálenosti od tohoto |
 | [Delete](../delete/) | Odstraní spline |
 
-Spliny podporují **Trim**, ale ne **Offset** ani **Extend**.
+Spliny podporují **Trim** a **Offset**, ale ne **Extend**.
 
 ## Vlastnosti
 

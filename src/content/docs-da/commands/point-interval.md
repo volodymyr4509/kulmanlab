@@ -24,7 +24,7 @@ Kommandoen `PunkterMedInterval` placerer [punkter](../point/) med fast afstand l
 - På et lukket objekt — en cirkel, lukket polylinje, hel ellipse eller lukket spline — måles der fra objektets egen start, uanset hvor du klikker: en cirkel fra vinkel 0 mod uret, en lukket polylinje fra dens første knudepunkt. Punkterne stopper før starten.
 - En længde på 0 eller mindre, en længere end objektet eller en, der ville give mere end 32767 punkter, afvises: terminalen siger hvorfor og rydder den, så du kan skrive igen.
 
-Backspace sletter det sidste tegn. Escape starter forfra, så du kan vælge et andet objekt. Enter eller Space, før et objekt er valgt, afslutter kommandoen.
+Backspace sletter det sidste tegn. Escape annullerer kommandoen. Enter eller Space, før et objekt er valgt, afslutter kommandoen.
 
 ---
 

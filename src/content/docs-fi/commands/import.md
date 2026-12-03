@@ -14,7 +14,7 @@ Komento **Import** lataa olemassa olevan piirustuksen paikallisesta tiedostojär
 
 1. Napsauta **Import**-painiketta (kansiokuvake) File-paneelissa näytön yläosassa.
 2. Selaimesi tiedostovalitsin avautuu. Siirry piirustustiedostoosi ja valitse se.
-3. Piirustus latautuu välittömästi piirtoalueelle. Näkymäikkuna sovittaa kaikki entiteetit automaattisesti.
+3. Piirustus latautuu piirtoalueelle, ja näkymä sovittaa kaikki entiteetit automaattisesti. Suurilla tiedostoilla työkalurivin alla kulkee palkki, kunnes piirustus näkyy.
 
 Vaihtoehtoisesti voit vetää ja pudottaa tiedoston suoraan piirtoalueelle.
 
@@ -70,7 +70,7 @@ KulmanLab avaa automaattisesti uudelleen viimeksi muokatun tiedoston sivun latau
 
 | Ongelma | Todennäköinen syy | Korjaus |
 |---------|-------------|-----|
-| Piirtoalue on tyhjä tuonnin jälkeen | DXF-entiteetit käyttävät tukemattomia tyyppejä (esim. INSERT) | Entiteetit ohitettiin — terminaali listaa jokaisen ohitetun tyypin määrineen, esimerkiksi `Could not read INSERT: 12`. Tiedosto, joka ei ole lainkaan kelvollinen piirustus, ilmoittaa `Could not read <file>: not a valid drawing file` |
+| Piirtoalue on tyhjä tuonnin jälkeen | Tiedostossa on vain entiteettityyppejä, joita ei lueta | Ne ohitetaan — terminaali listaa jokaisen ohitetun tyypin määrineen, esimerkiksi `Could not read 3DFACE: 12`. Tiedosto, joka ei ole lainkaan kelvollinen piirustus, ilmoittaa `Could not read <file>: not a valid drawing file` |
 | Import-painike ei tee mitään | Selain esti tiedostovalitsimen | Napsauta painiketta uudelleen; jotkin selaimet vaativat uuden käyttäjäeleen |
 | Mitat näyttävät väärältä | DXF työkalusta, joka kirjoittaa epästandardia mittageometriaa | Vie uudelleen lähdesovelluksesta nykyisellä DXF-versiolla |
 

@@ -1,6 +1,6 @@
 ---
 title: Distance — Mål Rett Linjeavstand mellom To Punkter
-description: Distance-kommandoen måler den euklidske avstanden mellom to klikkede punkter og viser resultatet med 4 desimaler. Klikk igjen etter resultatet for å kjede en ny måling fra det siste punktet.
+description: Distance-kommandoen måler den euklidske avstanden mellom to klikkede punkter og viser resultatet med 4 desimaler.
 keywords: [CAD mål avstand, distance-kommando, punkt-til-punkt-måling, rett linjeavstand, kulmanlab CAD-måling]
 group: measure
 order: 2
@@ -29,13 +29,13 @@ Kommandoen `Avstand` måler den rette (euklidske) avstanden mellom to klikkede p
 1. Skriv `Avstand` i terminalen eller klikk på **Distance**-knappen i verktøylinjen.
 2. **Klikk det første punktet**, eller skriv `X,Y` og trykk **Enter** for en eksakt koordinat.
 3. **Klikk det andre punktet** — den målte avstanden vises i terminalen. Koordinatinntasting fungerer også her.
-4. **Klikk igjen** (valgfritt) for å starte en ny måling. Kommandoen forblir aktiv.
+4. **Klikk hvor som helst eller trykk en hvilken som helst tast** for å fjerne resultatet og avslutte kommandoen.
 
-Trykk `Escape` når som helst for å tilbakestille til steg 2.
+Trykk `Escape` når som helst for å avbryte kommandoen.
 
-## Kjede målinger
+## Etter resultatet
 
-Etter at resultatet vises, starter et nytt klikk umiddelbart den neste målingen — det klikkede punktet blir det nye første punktet. Dette lar deg måle en rekke avstander uten å reaktivere kommandoen.
+Resultatet blir stående i ledeteksten til neste klikk eller tastetrykk, som avslutter kommandoen. For å måle på nytt kjører du `Avstand` igjen (**Enter** eller **Space** uten noe skrevet gjentar siste kommando).
 
 ## Distance vs Angle
 
@@ -64,7 +64,7 @@ I stedet for å klikke kan du skrive inn en eksakt posisjon for et av punktene:
 | `,` | Lås X og gå til Y-inntasting |
 | `Backspace` | Slett sist skrevne tegn |
 | `Enter` | Bekreft inntastet koordinat |
-| `Escape` | Avbryt og tilbakestill til steg 2 |
+| `Escape` | Avbryt og avslutt |
 
 ## Merknader
 

@@ -32,14 +32,14 @@ Klikněte na tlačítko **Match Properties** (ikona malířského válečku) v p
 
 ## Jaké vlastnosti se kopírují
 
-MatchProperties kopíruje vlastnosti, které patří do společné základní třídy zdroje a cíle. **Všechny typy objektů** minimálně sdílejí tyto vlastnosti:
+Co se zkopíruje, závisí na tom, co mají zdroj a cíl společného:
 
-| Vlastnost | Popis |
-|-----------|-------|
-| **Color** | Index barvy objektu (včetně „By Layer" / „By Block") |
-| **Layer** | Hladina, do které objekt patří |
+| Vlastnost | Kopíruje se mezi |
+|-----------|------------------|
+| **Color**, **Layer** | Libovolnými dvěma objekty |
+| **Lineweight**, **Linetype**, **Linetype Scale** | Libovolnými dvěma z: úsečky, polylinie, kružnice, oblouky, elipsy, spliny, kóty, odkazové čáry — nemusí být stejného typu |
 
-Když jsou zdroj a cíl stejného typu (např. oba jsou kóty), zkopírují se i další vlastnosti specifické pro daný typ — například výška textu, velikost šipky, nastavení přesahových čar.
+Když jsou zdroj a cíl stejného druhu (například oba kóty), zkopírují se i vlastnosti specifické pro daný typ — výška textu, velikost šipky, nastavení přesahových čar a podobně.
 
 Geometrie (souřadnice, poloměr, délka atd.) se nikdy neovlivňuje.
 

@@ -34,7 +34,7 @@ Het commando `Hoek` meet de binnenhoek bij een hoekpunt gevormd door twee lijnse
 2. **Klik op het eerste punt** — een armuiteinde van de hoek. Of typ `X,Y` en druk op **Enter** voor een exacte coördinaat.
 3. **Klik op het hoekpunt** — de hoek waar de twee armen samenkomen. Coördinaatinvoer werkt hier ook.
 4. **Klik op het derde punt** — het tweede armuiteinde. Coördinaatinvoer werkt hier ook. Het plaatsen van dit punt drukt het resultaat af.
-5. **Klik opnieuw** (optioneel) om een nieuwe meting te starten vanaf die klik als nieuw eerste punt.
+5. **Klik ergens of druk op een toets** om het resultaat te sluiten en het commando te beëindigen.
 
 ## Conventie voor de binnenhoek
 
@@ -44,9 +44,9 @@ Het commando berekent de hoek met het inproduct van de twee stralen vanaf het ho
 - De volgorde waarin u de uiteinden klikt, heeft geen invloed op het resultaat — alleen de positie van het hoekpunt is van belang.
 - Collineaire punten (alle drie op één lijn) leveren 0° of 180° op.
 
-## Metingen aan elkaar koppelen
+## Na het resultaat
 
-Nadat het resultaat verschijnt, start klikken direct de volgende meting — het geklikte punt wordt het nieuwe eerste punt. Het commando sluit nooit automatisch af totdat u op `Escape` drukt.
+Het resultaat blijft in de prompt staan tot uw volgende klik of toetsaanslag, die het commando beëindigt. Voer `Hoek` opnieuw uit om nog eens te meten (**Enter** of **Spatie** zonder invoer herhaalt het laatste commando).
 
 ## Angle versus Distance
 
@@ -75,7 +75,7 @@ In plaats van klikken kunt u een exacte positie typen voor elk van de drie punte
 | `,` | Vergrendel X en ga naar Y-invoer |
 | `Backspace` | Verwijder laatst getypte teken |
 | `Enter` | Bevestig getypte coördinaat |
-| `Escape` | Annuleer en reset naar stap 2 |
+| `Escape` | Annuleer en sluit af |
 
 ## Opmerkingen
 

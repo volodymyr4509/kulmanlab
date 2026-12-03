@@ -32,7 +32,7 @@ Ved basispunkt- og målstegene kan du skrive inn en eksakt koordinat i stedet fo
 
 ## Vinkellås og eksakt avstand
 
-Etter at basispunktet er satt, festes kommandoen til 45°-akser (0°, 45°, 90°, 135° …) når markøren justeres. Mens låst:
+Etter at basispunktet er satt, festes kommandoen til vinkelsporingssteget (45° som standard) når markøren justeres. Mens låst:
 
 - Forhåndsvisningen festes til aksen.
 - Skriv en avstand og trykk **Enter** for å plassere kopien nøyaktig ved den forskyvningen langs den låste retningen.

@@ -26,7 +26,7 @@ Komento `PintaAla` mittaa kolmen tai useamman napsautetun pisteen määrittelem�
 
 - **Kärjet** — jokaisesta napsautetusta (tai kirjoitetusta) pisteestä tulee monikulmion kärki; vahvistetut reunat piirretään yhtenäisinä ja sisäpuoli täytetään läpikuultavalla korostuksella.
 - **Esikatselureunat** — katkoviivat näyttävät odottavan reunan viimeisestä kärjestä kohdistimeen, ja sulkevan reunan kohdistimesta takaisin ensimmäiseen kärkeen, jotta näet muodon ennen sen vahvistamista.
-- **Sulkeva reuna** — et koskaan napsauta ensimmäistä pistettä uudelleen; Enter-näppäimen painaminen sulkee monikulmion automaattisesti.
+- **Sulkeva reuna** — et koskaan napsauta ensimmäistä pistettä uudelleen; Enter- tai Space-näppäimen painaminen sulkee monikulmion automaattisesti.
 
 ## Alan mittaaminen
 
@@ -39,7 +39,7 @@ Komento `PintaAla` mittaa kolmen tai useamman napsautetun pisteen määrittelem�
 
 ## Kulmalukitus ja tarkka etäisyys
 
-Kun ensimmäinen kärki on sijoitettu, seuraava reuna lukittuu suuntaan, kun liikut kohti jotakin määritettyä kulmanseurantalisäystä (10°, 15°, 20°, 30°, 45° tai 90°, asetettu työkalurivin valikosta):
+Kun ensimmäinen kärki on sijoitettu, seuraava reuna lukittuu suuntaan, kun liikut kohti jotakin kulmaseurannan askelta (**ANGL**-askel: 10°, 20°, 30°, 45°, 90° tai mukautettu kulma; se voi olla myös pois):
 
 - Reunan esikatselu tarttuu lukittuun suuntaan, ja kulmanseurannan ilmaisin piirretään ankkurikärkeen.
 - Kirjoita pituus ja paina **Enter** sijoittaaksesi seuraavan kärjen tarkalleen kyseiselle etäisyydelle lukittua suuntaa pitkin.
@@ -54,7 +54,7 @@ Kun ensimmäinen kärki on sijoitettu, seuraava reuna lukittuu suuntaan, kun lii
 
 ## Monikulmion sulkeminen
 
-- Enter sulkee muodon vain, kun **3 tai useampi** kärki on sijoitettu — vähemmällä sillä ei ole vaikutusta.
+- Enter tai Space sulkee muodon vain, kun **3 tai useampi** kärki on sijoitettu — vähemmällä sillä ei ole vaikutusta.
 - Reuna viimeisestä kärjestä takaisin ensimmäiseen lisätään automaattisesti ja lasketaan mukaan sekä alaan että piiriin.
 - Pisteitä voi sijoittaa missä tahansa järjestyksessä (myötä- tai vastapäivään) — tulos on identtinen joka tapauksessa.
 
@@ -63,10 +63,10 @@ Kun ensimmäinen kärki on sijoitettu, seuraava reuna lukittuu suuntaan, kun lii
 | | Area | Distance | Angle |
 |---|------|---------|-------|
 | Mitä se mittaa | Monikulmion sisäalue ja piiri | Suoran viivan pituus | Sisäkulma kärkipisteessä |
-| Napsautusten määrä | 3 tai useampi, suljettu Enterillä | 2 | 3 |
+| Napsautusten määrä | 3 tai useampi, suljettu Enterillä tai Spacella | 2 | 3 |
 | Tuloksen muoto | `12.3456  Perimeter: 45.6789` | `12.3456` (yksikköä) | `45.0000°` |
 | Esikatselu piirtoalueella | Täytetty monikulmio katkoviivaisella sulkevalla reunalla | Viiva ensimmäisestä pisteestä kohdistimeen | Kaksi viivaa kärkipisteestä molempiin päihin |
-| Tuloksen jälkeen | Hylkää millä tahansa syötteellä, sitten komento päättyy | Napsauta ketjuttaaksesi uuden mittauksen | Napsauta ketjuttaaksesi uuden mittauksen |
+| Tuloksen jälkeen | Mikä tahansa syöte päättää komennon | Mikä tahansa syöte päättää komennon | Mikä tahansa syöte päättää komennon |
 | Paras käyttö | Suljetut alueet, huoneen tai paneelin ala | Aukon tai segmentin pituus | Avautumiskulma kahden ominaisuuden välillä |
 
 ## Koordinaattien syöttö
@@ -86,12 +86,12 @@ Napsauttamisen sijaan voit kirjoittaa tarkan sijainnin mille tahansa kärjelle:
 | `,` | Lukitse X ja siirry Y:n syöttöön |
 | `Backspace` | Poista viimeksi kirjoitettu merkki |
 | `Enter` / `Space` | Vahvista kirjoitettu koordinaatti tai pituus (vain Enter); 3+ kärjellä ja ilman odottavaa syötettä sulkee monikulmion |
-| `Escape` | Kärkiä valittaessa, hylkää ne ja aloita uudelleen ensimmäisestä pisteestä; kun tulos näytetään, hylkää se ja poistu |
+| `Escape` | Päätä komento; tähän mennessä sijoitetut kärjet hylätään |
 
 ## Huomautuksia
 
 - Ala lasketaan [shoelace-kaavalla](https://en.wikipedia.org/wiki/Shoelace_formula) ja ilmoitetaan aina positiivisena arvona napsautusjärjestyksestä riippumatta.
 - Itseään leikkaavat monikulmiot (toisiaan leikkaavat reunat) tuottavat silti numeerisen tuloksen, mutta arvo ei välttämättä vastaa visuaalisesti suljettua aluetta — pidä napsautusjärjestys ei-leikkaavana merkityksellistä alaa varten.
 - Tulokset näytetään **vain terminaalissa ja väliaikaisena korostuksena piirtoalueella** — mitään ei lisätä piirustukseen pysyvänä entiteettinä.
-- Toisin kuin Distance ja Angle, Area **ei** ketjutu automaattisesti uuteen mittaukseen — hylättyäsi tuloksen, aja `PintaAla` uudelleen mitataksesi toisen monikulmion.
+- Kuten Distance ja Angle, Area ei aloita uutta mittausta itsestään — aja `PintaAla` uudelleen mitataksesi toisen monikulmion.
 - Tarkkuus on aina 4 desimaalia sekä alalle että piirille, samoissa yksiköissä kuin piirustuksen koordinaatit (ei yksikkömuunnosta).

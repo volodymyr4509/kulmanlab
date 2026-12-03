@@ -73,9 +73,10 @@ Er is geen "hele spline verplaatsen"-grip. Gebruik het [Move](../move/)-commando
 | [Mirror](../mirror/) | Spiegelt alle controlepunten over de spiegelas |
 | [Scale](../scale/) | Schaalt alle controlepunten uniform vanaf het basispunt |
 | [Trim](../trim/) | Knipt de spline bij zijn snijpunten — elk stuk is dezelfde curve over een kleiner deel van zichzelf |
+| [Offset](../offset/) | Maakt een spline op een ingestelde afstand van deze |
 | [Delete](../delete/) | Verwijdert de spline |
 
-Splines ondersteunen **Trim**, maar niet **Offset** of **Extend**.
+Splines ondersteunen **Trim** en **Offset**, maar niet **Extend**.
 
 ## Eigenschappen
 

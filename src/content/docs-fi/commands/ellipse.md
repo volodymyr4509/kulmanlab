@@ -31,7 +31,7 @@ Ellipsi sijoitetaan vaiheen 4 jälkeen ja komento päättyy.
 
 **Keskipiste (vaihe 2):** napsauta tai kirjoita `X,Y` tarkkaa sijaintia varten.
 
-**Ensimmäisen akselin päätepiste (vaihe 3):** napsauta, tai kirjoita `X,Y` tarkkaa koordinaattia varten. Kulmalukitus tarttuu myös 45°:n lisäyksiin — lukittuna, kirjoita pituus ja paina **Enter** sijoittaaksesi päätepisteen tarkalleen kyseiselle etäisyydelle.
+**Ensimmäisen akselin päätepiste (vaihe 3):** napsauta, tai kirjoita `X,Y` tarkkaa koordinaattia varten. Kulmalukitus tarttuu myös kulmaseurannan askeleeseen (oletuksena 45°) — lukittuna, kirjoita pituus ja paina **Enter** sijoittaaksesi päätepisteen tarkalleen kyseiselle etäisyydelle.
 
 **Toinen akseli (vaihe 4):** kirjoitettu pituus on aina käytettävissä — kulmalukitusta ei tarvita. Suunta on jo kiinnitetty kohtisuoraan ensimmäiseen akseliin nähden; kirjoittaminen asettaa vain pituuden.
 

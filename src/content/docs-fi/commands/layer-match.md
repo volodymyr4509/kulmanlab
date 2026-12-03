@@ -31,7 +31,7 @@ Komento `TasoKutenLähde` kohdistaa valittujen entiteettien tason uudelleen vast
 | Näppäin | Toiminto |
 |-----|--------|
 | `Enter` / `Space` | Vahvista kohdevalinta ja siirry lähteen valintavaiheeseen |
-| `Escape` | Nollaa — palaa kohteen valintaan tai peruuta kokonaan |
+| `Escape` | Peruuta komento |
 
 ## Käyttäytymisen yksityiskohdat
 

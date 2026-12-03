@@ -16,7 +16,7 @@ order: 2
 2. Seçmek için **mevcut çok segmentli göstergeye tıklayın**.
 3. **Yeni ok ucunu tıklayın** veya kesin koordinat için `X,Y` yazıp **Enter** tuşuna basın. Önizleme çizgisi imleçten göstergenin geçiş bölgesine uzanır.
 
-Kol yerleştirilir ve komut aktif kalır — hemen başka bir göstergeye tıklayarak daha fazla kol ekleyebilirsiniz. Tamamlamak için **Enter**, **Boşluk** veya **Escape** tuşuna basın.
+Kol yerleştirilir ve komut aynı kılavuzda kalır; böylece her yeni seçim ona bir kol daha ekler. En az bir kol eklendikten sonra bitirmek için **Enter** veya **Boşluk**, istediğiniz zaman da **Escape** tuşuna basın. Başka bir kılavuz üzerinde çalışmak için komutu yeniden çalıştırın.
 
 ```
   Önce:                                   Sonra:

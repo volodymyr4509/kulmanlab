@@ -18,8 +18,8 @@ Vítejte v přehledu příkazů **KulmanLab CAD**. [KulmanLab CAD](https://kulma
 | [Polyline](./commands/polyline/) | Nakreslí vícesegmentovou otevřenou cestu |
 | [Rectangle](./commands/rectangle/) | Nakreslí obdélník zarovnaný s osami |
 | [Polygon](./commands/polygon/) | Nakreslí pravidelný mnohoúhelník ze středu nebo z hrany |
-| [Circle](./commands/circle/) | Nakreslí kružnici podle středu a poloměru |
-| [Arc](./commands/arc/) | Nakreslí oblouk přes tři body |
+| [Circle](./commands/circle/) | Nakreslí kružnici ze středu a poloměru nebo průměru, či dvěma nebo třemi body |
+| [Arc](./commands/arc/) | Nakreslí oblouk třemi body, nebo ze začátku, středu, konce, úhlu, délky, směru či poloměru |
 | [Ellipse](./commands/ellipse/) | Nakreslí elipsu podle středu a dvou os |
 | [Hatch](./commands/hatch/) | Vyplní oblast obklopující vybraný bod vzorem |
 | [Text](./commands/text/) | Umístí na plátno textový popisek |
@@ -41,9 +41,11 @@ Vítejte v přehledu příkazů **KulmanLab CAD**. [KulmanLab CAD](https://kulma
 | [Trim](./commands/trim/) | Ořízne segment úsečky v jejích průsečících |
 | [Extend](./commands/extend/) | Prodlouží úsečku k nejbližšímu průsečíku s hranicí |
 | [Offset](./commands/offset/) | Vytvoří rovnoběžnou kopii objektu v zadané vzdálenosti |
-| [Fillet](./commands/fillet/) | Zaoblí roh mezi dvěma úsečkami, oblouky nebo segmenty polyline tečným obloukem |
+| [Fillet](./commands/fillet/) | Zaoblí roh mezi dvěma úsečkami, oblouky, kružnicemi nebo segmenty polyline tečným obloukem |
 | [Chamfer](./commands/chamfer/) | Seřízne přímý úhlopříčný roh mezi dvěma úsečkami nebo polyline |
 | [Explode](./commands/explode/) | Rozložit polylinii na úsečky a oblouky, nebo blok na to, co kreslí |
+| [Clipboard Copy](./commands/clipboard-copy/) | Zkopíruje výběr do systémové schránky |
+| [Clipboard Paste](./commands/clipboard-paste/) | Vloží objekty ze systémové schránky |
 | [Undo](./commands/undo/) | Vrátí poslední akci |
 | [Redo](./commands/redo/) | Znovu provede poslední vrácenou akci |
 | [Array Grid](./commands/array-grid/) | Zopakuje objekty v pravoúhlé mřížce řádků a sloupců |
@@ -81,7 +83,7 @@ Vítejte v přehledu příkazů **KulmanLab CAD**. [KulmanLab CAD](https://kulma
 |--------|---------|
 | [ViewportRectangle](./commands/viewport-rectangle/) | Vytvoří výřez v papírovém rozvržení výběrem dvou rohů |
 | [ViewportCopy](./commands/viewport-copy/) | Zduplikuje výřez na novou pozici |
-| [PageManager](./commands/page-manager/) | Upraví velikost papíru a měřítko aktivního rozvržení |
+| [PageManager](./commands/page-manager/) | Upraví velikost papíru a měřítko rozvržení |
 
 ## Bloky
 
@@ -98,6 +100,7 @@ Vítejte v přehledu příkazů **KulmanLab CAD**. [KulmanLab CAD](https://kulma
 | [Zoom In](./commands/zoom-in/) | Přiblíží okno |
 | [Zoom Out](./commands/zoom-out/) | Oddálí okno |
 | [Fit](./commands/fit/) | Přizpůsobí okno všem objektům |
+| [Object Snap Settings](./commands/object-snap-settings/) | Všechna nastavení ovládací lišty v jednom okně |
 
 ## Measure
 
@@ -116,6 +119,7 @@ Vítejte v přehledu příkazů **KulmanLab CAD**. [KulmanLab CAD](https://kulma
 | [Font Manager](./commands/font-manager/) | Prochází, vybírá a nahrává vlastní písma TTF |
 | [FontAdd](./commands/font-add/) | Nahraje vlastní písmo TTF přímo z terminálu |
 | [Hatch Manager](./commands/hatch-manager/) | Prochází knihovnu vzorů šraf a nahrává soubory .pat |
+| [HatchAdd](./commands/hatch-add/) | Nahraje soubor vzorů .pat z terminálu |
 | [TextStyle](./commands/text-style/) | Vytváří a spravuje pojmenované styly textu pro nový Text |
 | [LeaderStyle](./commands/leader-style/) | Vytváří a spravuje pojmenované styly multileaderů |
 | [KótovacíStyl](./commands/dimension-style/) | Vytváří a spravuje pojmenované styly pro nové kóty |
@@ -133,13 +137,13 @@ Vítejte v přehledu příkazů **KulmanLab CAD**. [KulmanLab CAD](https://kulma
 
 ## Obnovení
 
-Pokud aplikace při každém spuštění havaruje (například po práci s extrémně velkými souřadnicemi), můžete vymazat všechna lokálně uložená data přidáním `?reset` k adrese URL:
+Pokud aplikace při každém spuštění havaruje (například po práci s extrémně velkými souřadnicemi), můžete vymazat všechna lokálně uložená data přidáním `?resetKulmanLocalStorage` k adrese URL:
 
 ```
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Tím se smaže vše z lokální databáze prohlížeče a zahájí se nový prázdný výkres. Parametr `?reset` se z adresy URL sám automaticky odstraní. Použijte to jako poslední možnost, když je [WipeStorage](./commands/wipestorage/) nedostupný, protože se aplikace vůbec nenačte.
+Tím se smaže vše z lokální databáze prohlížeče a zahájí se nový prázdný výkres. Parametr `?resetKulmanLocalStorage` se z adresy URL sám automaticky odstraní. Použijte to jako poslední možnost, když je [WipeStorage](./commands/wipestorage/) nedostupný, protože se aplikace vůbec nenačte.
 
 ## Jak příkazy fungují
 

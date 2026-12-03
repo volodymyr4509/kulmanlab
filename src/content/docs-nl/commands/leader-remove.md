@@ -17,7 +17,7 @@ Het `VerwijsarmVerwijderen`-commando verwijdert één pijlarm van een bestaande 
 3. **Beweeg de cursor naar de arm** die u wilt verwijderen — de dichtstbijzijnde arm wordt gemarkeerd met een marker.
 4. **Klik** om die arm te verwijderen.
 
-De arm wordt verwijderd en het commando blijft actief — u kunt direct op een andere leader (of dezelfde) klikken om meer armen te verwijderen. Druk op **Enter**, **Spatie** of **Escape** om te voltooien.
+De arm wordt verwijderd en het commando blijft bij dezelfde leader, zodat u meer armen ervan kunt verwijderen. Het eindigt vanzelf wanneer er één arm over is; druk op **Enter**, **Spatie** of **Escape** om eerder te voltooien. Voer het commando opnieuw uit om aan een andere leader te werken.
 
 ```
   Voor:                     Na:

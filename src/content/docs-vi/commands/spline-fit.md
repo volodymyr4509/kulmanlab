@@ -17,6 +17,10 @@ Lệnh `SplineĐiểmQua` vẽ spline bậc ba đi qua mọi điểm bạn nhấ
 
 Bản xem trước trực tiếp hiển thị đường cong nội suy hiện tại khi bạn di chuyển con trỏ. Nhấn **Escape** để loại bỏ tất cả điểm và thoát.
 
+## Nhập tọa độ
+
+Thay vì nhấp, gõ vị trí chính xác cho bất kỳ điểm nào: gõ X, nhấn `,`, gõ Y, nhấn **Enter**.
+
 ## Chỉnh sửa điểm kéo — định hình lại qua điểm khớp
 
 Một spline fit được chọn hiển thị một điểm kéo cho mỗi điểm khớp:
@@ -26,6 +30,16 @@ Một spline fit được chọn hiển thị một điểm kéo cho mỗi đi�
 | **Điểm khớp** | Tại mỗi vị trí đã nhấp | Kéo để di chuyển điểm khớp đó — toàn bộ đường cong được tái nội suy để đi qua vị trí mới |
 
 Kéo một điểm kéo sẽ tái khớp toàn bộ đường cong, không chỉ các đoạn lân cận.
+
+Không có điểm kéo "di chuyển cả spline". Để dời cả spline, dùng lệnh [Move](../move/).
+
+## Chọn spline
+
+| Phương pháp | Hành vi |
+|-------------|---------|
+| **Nhấp** | Chọn nếu nhấp gần bất kỳ điểm nào trên đường cong |
+| **Kéo sang phải** (nghiêm ngặt) | Mọi điểm mẫu dọc đường cong phải nằm trong khung |
+| **Kéo sang trái** (giao cắt) | Bất kỳ phần nào của đường cong cắt đường viền khung sẽ chọn nó |
 
 ## Các lệnh chỉnh sửa được hỗ trợ
 
@@ -37,9 +51,10 @@ Kéo một điểm kéo sẽ tái khớp toàn bộ đường cong, không chỉ
 | [Mirror](../mirror/) | Phản chiếu tất cả điểm khớp qua trục phản chiếu |
 | [Scale](../scale/) | Chia tỉ lệ đồng đều tất cả điểm khớp từ điểm cơ sở |
 | [Trim](../trim/) | Cắt spline tại các giao điểm của nó — mỗi mảnh là cùng một đường cong trên một đoạn nhỏ hơn |
+| [Offset](../offset/) | Tạo spline cách spline này một khoảng đặt trước |
 | [Delete](../delete/) | Xóa spline |
 
-Spline hỗ trợ **Trim**, nhưng không hỗ trợ **Offset** hay **Extend**.
+Spline hỗ trợ **Trim** và **Offset**, nhưng không hỗ trợ **Extend**.
 
 ## Spline Fit vs Spline CV — cái nào dùng
 
@@ -59,6 +74,18 @@ Spline hỗ trợ **Trim**, nhưng không hỗ trợ **Offset** hay **Extend**.
 | `Backspace` | Xóa ký tự cuối |
 | `Enter` / `Space` | Xác nhận tọa độ đã gõ (chỉ Enter), hoặc kết thúc spline nếu không có nhập liệu và ≥ 2 điểm tồn tại |
 | `Escape` | Loại bỏ tất cả điểm và thoát |
+
+## Thuộc tính
+
+**Chung**: Color (256, ByLayer), Layer (`0`), Linetype (ByLayer), Linetype Scale (1), Thickness (0).
+
+**Hình học**
+
+| Thuộc tính | Ý nghĩa |
+|------------|---------|
+| Degree | Bậc đa thức — luôn là 3 (bậc ba) |
+| Control Vertices | Các CV được tính bên trong để vẽ đường cong |
+| Fit Points | Tọa độ mọi điểm đi qua đã nhấp |
 
 ## DXF — thực thể SPLINE (dạng điểm khớp)
 

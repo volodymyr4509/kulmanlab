@@ -1,6 +1,6 @@
 ---
 title: Příkaz Copy — duplikace objektů na novou pozici
-description: Příkaz Copy vytvoří posunuté duplikáty vybraných objektů a originály ponechá na místě. Podporuje předchozí výběr, zámek úhlu a zadání přesné vzdálenosti. Kopie se umístí a příkaz se ukončí; originály zůstanou beze změny.
+description: Příkaz Copy vytvoří posunuté duplikáty vybraných objektů a originály ponechá na místě. Podporuje předchozí výběr, zámek úhlu a zadání přesné vzdálenosti. Příkaz umísťuje kopie, dokud ho neukončíte; originály zůstanou beze změny.
 keywords: [CAD příkaz copy, duplikace objektů CAD, kopírování objektů CAD, klonování geometrie CAD, zámek úhlu kopírování, kopírování na přesnou vzdálenost, kulmanlab]
 group: edit
 order: 2
@@ -47,7 +47,7 @@ V kroku základního bodu nebo cíle můžete místo klikání napsat přesnou p
 
 ## Zámek úhlu a přesná vzdálenost
 
-Po nastavení základního bodu se příkaz přichytává k osám po 45° (0°, 45°, 90°, 135°, …), když je kurzor dostatečně daleko a blízko osy. Při zamčeném úhlu napište vzdálenost a stiskněte **Enter** — kopie se umístí přesně s tímto odsazením.
+Po nastavení základního bodu se příkaz přichytává ke kroku sledování úhlu (výchozí 45°, nastavuje se přes **ANGL**), když je kurzor dostatečně daleko a blízko osy. Při zamčeném úhlu napište vzdálenost a stiskněte **Enter** — kopie se umístí přesně s tímto odsazením.
 
 | Klávesa | Akce |
 |---------|------|
@@ -65,6 +65,7 @@ Po nastavení základního bodu se příkaz přichytává k osám po 45° (0°, 
 | `,` | Zamkne X a přejde na zadávání Y |
 | `Backspace` | Smaže poslední zadaný znak |
 | `Enter` | Potvrdí souřadnici nebo provede kopii na zadanou vzdálenost |
+| `Enter` / `Space` (nic nezadáno) | Dokončí po umístění kopií |
 | `Escape` | Zruší a resetuje |
 
 ## Výběr během příkazu
@@ -76,9 +77,9 @@ Po nastavení základního bodu se příkaz přichytává k osám po 45° (0°, 
 | **Tažení doleva** (výběr křížením) | Přidá objekty, které protínají hranici rámečku |
 | **Enter** / **Space** | Potvrdí výběr |
 
-## Po zkopírování
+## Umístění více kopií
 
-**Originály zůstanou vybrané** — nové kopie se přidají do výkresu, ale výběr se zruší a příkaz se ukončí. Chcete-li s kopiemi ihned pracovat, spusťte Copy znovu na výběru, nebo zahajte nový příkaz.
+Po zkopírování zůstává příkaz aktivní: každý další cíl umístí další sadu, měřeno od stejného základního bodu. Stisknutím **Enter** nebo **Space** dokončíte (pokud nic nepíšete), čímž se zároveň zruší výběr, nebo stiskněte **Escape**.
 
 ## Copy vs Move
 
@@ -86,7 +87,7 @@ Po nastavení základního bodu se příkaz přichytává k osám po 45° (0°, 
 |---|------|------|
 | Originály | Zůstanou na místě | Odstraní se z původní pozice |
 | Počet výsledků | Zvýší se o počet zkopírovaných objektů | Beze změny |
-| Po operaci | Originály stále vybrané | Přesunuté objekty vybrané na nové pozici |
+| Po operaci | Příkaz umísťuje kopie, dokud ho neukončíte | Příkaz skončí, přesunuté objekty zůstanou vybrané |
 | Nejvhodnější pro | Opakování geometrie, souměrná rozvržení | Přemístění geometrie |
 
 ## Podporované objekty

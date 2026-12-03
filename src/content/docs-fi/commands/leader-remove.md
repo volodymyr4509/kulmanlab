@@ -17,7 +17,7 @@ Komento `PoistaViitenuolenHaara` poistaa yhden nuolenkärkihaaran olemassa oleva
 3. **Siirrä kohdistin lähelle haaraa**, jonka haluat poistaa — lähin haara korostuu merkillä.
 4. **Napsauta** poistaaksesi kyseisen haaran.
 
-Haara poistetaan ja komento pysyy aktiivisena — voit heti napsauttaa toista johdinta (tai samaa) poistaaksesi lisää haaroja. Paina **Enter**, **Space** tai **Escape** viimeistelläksesi.
+Haara poistetaan ja komento pysyy samassa viitenuolessa, joten voit poistaa siltä lisää haaroja. Komento päättyy itsestään, kun jäljellä on yksi haara; lopeta aiemmin painamalla **Enter**, **Space** tai **Escape**. Toista viitenuolta varten suorita komento uudelleen.
 
 ```
   Ennen:                      Jälkeen:

@@ -1,6 +1,6 @@
 ---
 title: Distance — Rechte-lijnafstand Meten Tussen Twee Punten
-description: Het Distance-commando meet de Euclidische afstand tussen twee aangeklikte punten en toont het resultaat tot 4 decimalen. Klik na het resultaat opnieuw om een nieuwe meting vanaf het laatste punt aan te schakelen.
+description: Het Distance-commando meet de Euclidische afstand tussen twee aangeklikte punten en toont het resultaat tot 4 decimalen.
 keywords: [CAD afstand meten, distance commando, punt-tot-punt meting, rechte-lijnafstand, kulmanlab CAD meting]
 group: measure
 order: 2
@@ -29,13 +29,13 @@ Het `Afstand`-commando meet de rechte-lijn- (Euclidische) afstand tussen twee aa
 1. Typ `Afstand` in de terminal of klik op de **Distance**-werkbalkknop.
 2. **Klik op het eerste punt**, of typ `X,Y` en druk op **Enter** voor een exact coördinaat.
 3. **Klik op het tweede punt** — de gemeten afstand verschijnt in de terminal. Coördinaatinvoer werkt hier ook.
-4. **Klik opnieuw** (optioneel) om een nieuwe meting te starten. Het commando blijft actief.
+4. **Klik ergens of druk op een toets** om het resultaat te sluiten en het commando te beëindigen.
 
-Druk op elk moment op `Escape` om terug te gaan naar stap 2.
+Druk op elk moment op `Escape` om het commando te annuleren.
 
-## Metingen aaneenschakelen
+## Na het resultaat
 
-Nadat het resultaat is getoond, start klikken direct de volgende meting — het aangeklikte punt wordt het nieuwe eerste punt. Zo kunt u een reeks afstanden meten zonder het commando opnieuw te activeren.
+Het resultaat blijft in de prompt staan tot uw volgende klik of toetsaanslag, die het commando beëindigt. Voer `Afstand` opnieuw uit om nog eens te meten (**Enter** of **Spatie** zonder invoer herhaalt het laatste commando).
 
 ## Distance versus Angle
 
@@ -64,7 +64,7 @@ In plaats van te klikken, kunt u een exacte positie voor beide punten typen:
 | `,` | X vergrendelen en doorgaan naar Y-invoer |
 | `Backspace` | Laatst getypte teken verwijderen |
 | `Enter` | Getypt coördinaat bevestigen |
-| `Escape` | Annuleren en terug naar stap 2 |
+| `Escape` | Annuleren en afsluiten |
 
 ## Opmerkingen
 

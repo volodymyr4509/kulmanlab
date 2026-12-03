@@ -24,7 +24,7 @@ Perintah `BagiDenganTitik` meletakkan [titik](../point/) yang membagi objek menj
 - Pada objek tertutup — lingkaran, polyline tertutup, elips penuh, atau spline tertutup — titik mengelilingi seluruhnya dari awalnya, yang juga mendapat titik: lingkaran mulai di sudut 0, polyline tertutup di simpul pertamanya. 5 ruas memberi 5 titik.
 - Angka di luar 2–32767 ditolak: terminal menyebutkan alasannya dan menghapusnya agar Anda bisa mengetik lagi.
 
-Backspace menghapus digit terakhir. Escape memulai ulang, sehingga Anda bisa memilih objek lain. Enter atau Space sebelum objek dipilih mengakhiri perintah.
+Backspace menghapus digit terakhir. Escape membatalkan perintah. Enter atau Space sebelum objek dipilih mengakhiri perintah.
 
 ---
 

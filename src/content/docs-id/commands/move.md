@@ -46,7 +46,7 @@ Pada langkah titik dasar atau tujuan, ketik posisi tepat alih-alih mengklik:
 
 ## Penguncian sudut dan jarak tepat
 
-Setelah titik dasar ditetapkan, perintah memantau sumbu snap 45° (0°, 45°, 90°, 135°, …). Arah **terkunci** ketika kursor cukup jauh dari dasar dan dalam satu lebar grip dari sumbu. Saat terkunci:
+Setelah titik dasar ditetapkan, perintah memantau langkah pelacakan sudut yang diatur dengan **ANGL** (45° secara bawaan). Arah **terkunci** ketika kursor cukup jauh dari dasar dan dalam satu lebar grip dari sumbu. Saat terkunci:
 
 - Pratinjau bayangan snap ke sumbu.
 - Ketik jarak dan tekan **Enter** untuk memindahkan tepat sejauh itu sepanjang arah yang terkunci.
@@ -98,7 +98,7 @@ Entitas yang dipindah tetap dipilih di posisi barunya. Ini berarti Anda dapat se
 |---|------|------|
 | Posisi asli | Dikosongkan — entitas tidak lagi ada di sana | Dipertahankan — asli tetap di tempat |
 | Jumlah hasil | Jumlah entitas yang sama | Satu set tambahan per operasi |
-| Seleksi setelah | Entitas yang dipindah dipilih di posisi baru | Entitas yang disalin dipilih di posisi baru |
+| Seleksi setelah | Entitas yang dipindah dipilih di posisi baru | Tidak ada yang dipilih setelah perintah selesai |
 | Terbaik untuk | Memposisikan ulang geometri | Menduplikasi geometri |
 
 ## Entitas yang didukung

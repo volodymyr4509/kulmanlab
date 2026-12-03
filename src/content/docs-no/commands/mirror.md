@@ -1,6 +1,6 @@
 ---
 title: Mirror-kommando — Speilvend Entiteter over en Topunktsakse
-description: Mirror-kommandoen speilvender markerte entiteter over en speillinje definert av to klikk. Originalene beholdes alltid — Mirror oppretter nye speilvendte kopier. Speilaksen kan være i en hvilken som helst vinkel og festes til 45°-inkrementer.
+description: Mirror-kommandoen speilvender markerte entiteter over en speillinje definert av to klikk. Som standard beholdes originalene og speilvendte kopier legges til. Aksen kan ha en hvilken som helst vinkel og låses til vinkelsporingssteget.
 keywords: [CAD mirror-kommando, speilvend entiteter CAD, speilsymmetri CAD, snu objekter CAD, speilakse CAD, kulmanlab]
 group: edit
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Mirror
 
-Kommandoen `Speil` oppretter speilvendte kopier av markerte entiteter reflektert over en topunktsakse. Originalene **beholdes alltid** — i motsetning til [Move](../move/) eller [Rotate](../rotate/) endrer Mirror aldri eksisterende entiteter; den legger kun til nye.
+Kommandoen `Speil` speilvender markerte entiteter over en topunktsakse. Som standard beholder den originalene og legger til speilvendte kopier; med **Kopi** slått av snur den de markerte objektene på stedet.
 
 ## To måter å starte på
 
@@ -35,11 +35,15 @@ Kommandoen `Speil` oppretter speilvendte kopier av markerte entiteter reflektert
 
 En levende forhåndsvisning av de speilvendte kopiene følger markøren mens du posisjonerer det andre aksepunktet.
 
+## Kopi-valget
+
+Begge akseforespørslene viser `[Kopi=på]`. Skriv `K` for å bytte: med `av` erstattes originalene av speilbildene sine i stedet for å beholdes. Mirror starter med Kopi på hver gang. Bokstaven følger grensesnittets språk.
+
 ## Speilaksen
 
 Aksen er en uendelig linje gjennom de to klikkede punktene. Den kan være i en hvilken som helst vinkel:
 
-- Flytt markøren nær en **45°-festeakse** (0°, 45°, 90°, 135° …) og aksen låses til den vinkelen — nyttig for rene horisontale, vertikale eller diagonale speilvendinger.
+- Flytt markøren nær en **vinkelsporingsretning** (45°-steg som standard) og aksen låses til den vinkelen — nyttig for rene horisontale, vertikale eller diagonale speilvendinger.
 - Klikk utenfor festesonen for en fri vinkelakse.
 
 ## Koordinatinntasting
@@ -60,6 +64,7 @@ Ved hvert aksepunktsteg kan du skrive inn en eksakt posisjon i stedet for å kli
 | `,` | Lås X og gå til Y-inntasting |
 | `Backspace` | Slett sist skrevne tegn |
 | `Enter` | Bekreft inntastet koordinat |
+| `K` | Slå Kopi på eller av (akseforespørslene) |
 | `Escape` | Avbryt og tilbakestill |
 
 ## Markering under kommandoen
@@ -89,6 +94,6 @@ Alle entitetstyper støttes. Geometrien speilvendes matematisk over aksen:
 
 | | Mirror | Copy |
 |---|--------|------|
-| Originaler | Alltid beholdt | Alltid beholdt |
+| Originaler | Beholdt, med mindre Kopi er av | Alltid beholdt |
 | Ny entitetsposisjon | Speilvendt over en akse | Forskjøvet med en forskyvningsvektor |
 | Best til | Symmetriske design, bilaterale elementer | Gjenta geometri i en hvilken som helst retning |

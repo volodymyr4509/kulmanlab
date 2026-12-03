@@ -13,7 +13,8 @@ Perintah `BatalkanAksi` membalik perubahan terakhir pada gambar — satu langkah
 ## Cara membatalkan
 
 - Ketik `BatalkanAksi` di terminal, atau
-- Klik tombol toolbar **Undo**.
+- Klik tombol toolbar **Undo**, atau
+- Tekan `Ctrl+Z` (`Cmd+Z` di macOS).
 
 Setiap pemanggilan membalik satu aksi yang dicatat. Panggil berulang kali untuk mundur lebih jauh.
 

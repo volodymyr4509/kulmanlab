@@ -30,14 +30,16 @@ Nhấp nút **Match Properties** trên thanh công cụ (biểu tượng con lă
 
 ## Thuộc tính được sao chép
 
-Tối thiểu, **tất cả loại thực thể** chia sẻ các thuộc tính này:
+Những gì được sao chép tùy vào điểm chung giữa nguồn và mục tiêu:
 
-| Thuộc tính | Mô tả |
-|-----------|-------|
-| **Màu sắc** | Chỉ số màu của thực thể (bao gồm "By Layer" / "By Block") |
-| **Lớp** | Lớp mà thực thể thuộc về |
+| Thuộc tính | Sao chép giữa |
+|-----------|---------------|
+| **Color**, **Layer** | Hai thực thể bất kỳ |
+| **Lineweight**, **Linetype**, **Linetype Scale** | Hai thực thể bất kỳ trong số: đường thẳng, đa tuyến, đường tròn, cung, elip, spline, kích thước, đường dẫn — không cần cùng loại |
 
-Đối với thực thể có văn bản (**Text**, **Dimension**, **Leader**), chỉ chiều cao văn bản được sao chép — phông chữ, in đậm, in nghiêng và các cài đặt kiểu văn bản khác không được khớp.
+Khi nguồn và mục tiêu cùng loại (ví dụ đều là kích thước), các thuộc tính riêng của loại đó cũng được sao chép — chiều cao chữ, cỡ mũi tên, thiết lập đường gióng và tương tự.
+
+Hình học (tọa độ, bán kính, chiều dài, v.v.) không bao giờ bị ảnh hưởng.
 
 ## Tham khảo phím tắt
 
@@ -45,6 +47,14 @@ Tối thiểu, **tất cả loại thực thể** chia sẻ các thuộc tính n
 |------|-----------|
 | `Enter` / `Space` | Xác nhận lựa chọn vùng hoặc kết thúc lệnh |
 | `Escape` | Kết thúc áp dụng (nếu nguồn đã đặt) hoặc hủy |
+
+## Chi tiết hành vi
+
+- Bản thân thực thể nguồn không bao giờ bị sửa.
+- Mỗi lần nhấp hoặc kéo chọn áp dụng thuộc tính nguồn ngay — không có bước xác nhận.
+- Chọn theo vùng theo quy tắc chuẩn: kéo **sang phải** để chọn nghiêm ngặt (nằm trọn), kéo **sang trái** để chọn giao cắt.
+- Nhấp thực thể nguồn như mục tiêu bị bỏ qua.
+- Với thực thể có văn bản (**Text**, **Dimension**, **Leader**), chỉ chiều cao văn bản được sao chép — phông chữ, in đậm, in nghiêng và các cài đặt kiểu văn bản khác không được khớp.
 
 ## Các lệnh liên quan
 

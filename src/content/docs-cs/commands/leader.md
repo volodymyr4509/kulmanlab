@@ -8,7 +8,7 @@ order: 1
 
 # Leader
 
-Příkaz `leader` nakreslí anotaci multileader ve čtyřech krocích: šipka dotýkající se prvku, odkazová čára zalomená v zalomení, kotva textu a napsaný popisek. Ze všech příkazů pro anotace je Leader jediný, který obsahuje interaktivní fázi zadávání textu s náhledem blikajícího kurzoru.
+Příkaz `leader` nakreslí anotaci multileader ve čtyřech krocích: šipka dotýkající se prvku, odkazová čára zalomená v zalomení, kotva textu a napsaný popisek. Popisek se píše v textovém editoru.
 
 ## Anatomie multileaderu
 
@@ -29,9 +29,9 @@ Příkaz `leader` nakreslí anotaci multileader ve čtyřech krocích: šipka do
 
 1. Napište `leader` do terminálu nebo klikněte na tlačítko **Leader** v panelu nástrojů.
 2. **Klikněte na špičku šipky**, nebo napište `X,Y` a stiskněte **Enter** pro přesnou souřadnici.
-3. **Klikněte na zalomení** — ohyb odkazové čáry. Úhel se zamyká na násobky 45°; napište délku a stiskněte **Enter** pro přesné umístění. Nebo napište `X,Y` pro zadání absolutní souřadnice.
+3. **Klikněte na zalomení** — ohyb odkazové čáry. Platí zámek úhlu (krok nastavený přes **ANGL**, výchozí 45°); napište délku a stiskněte **Enter** pro přesné umístění. Nebo napište `X,Y` pro zadání absolutní souřadnice.
 4. **Klikněte na pozici textu** — kde se popisek ukotví. Platí stejné možnosti: kliknutí, zámek úhlu + délka, nebo `X,Y`.
-5. **Napište text popisku** — náhled na plátně se živě aktualizuje s blikajícím kurzorem. Stisknutím **Enter** umístíte.
+5. **Napište popisek** v textovém editoru, který se otevře na pozici textu. Stisknutím **Escape** ho potvrdíte a editor zavřete.
 
 ## Zadávání souřadnic (všechny fáze bodů)
 
@@ -44,7 +44,7 @@ V kterémkoli kroku výběru bodu (špička, zalomení, pozice textu) můžete m
 
 ## Zamykání úhlu (kroky 3 a 4)
 
-Po každém umístěném bodu příkaz přichytává k osám po 45°, pokud je kurzor dostatečně daleko. Při zamknutí:
+Po každém umístěném bodu příkaz přichytává ke kroku sledování úhlu (výchozí 45°), pokud je kurzor dostatečně daleko. Při zamknutí:
 - Náhled přiskočí k ose.
 - Napište délku a stiskněte **Enter**, čímž další bod umístíte přesně na tuto vzdálenost.
 
@@ -52,15 +52,7 @@ Zamykání úhlu a zadávání souřadnic se vzájemně vylučují — jakmile n
 
 ## Úprava textu popisku
 
-Při psaní popisku v kroku 5 můžete text před umístěním procházet a upravovat:
-
-| Klávesa | Akce |
-|---------|------|
-| Jakýkoli tisknutelný znak | Vloží na pozici kurzoru |
-| `←` / `→` | Posune kurzor doleva nebo doprava |
-| `Backspace` | Smaže znak vlevo od kurzoru |
-| `Delete` | Smaže znak vpravo od kurzoru |
-| `Enter` | Umístí odkazovou čáru |
+Popisek se píše ve stejném [textovém editoru](../../interface/text-editor/), jaký používá [Text](../text/), v **rozšířeném** režimu: **Enter** vloží zalomení řádku a **Escape** popisek potvrdí a editor zavře.
 
 ## Automatický směr textu
 
@@ -85,19 +77,11 @@ Není třeba nic ručně upravovat — přesuňte kurzor na stranu, kde chcete p
 | `Backspace` | Smaže poslední zadaný znak |
 | `Enter` | Potvrdí napsanou souřadnici nebo vzdálenost |
 
-**Fáze zadávání textu**
+Když je textový editor otevřený, platí jeho vlastní klávesy — viz [Textový editor](../../interface/text-editor/).
 
 | Klávesa | Akce |
 |---------|------|
-| Tisknutelný znak | Vloží na pozici kurzoru |
-| `←` / `→` | Posune kurzor |
-| `Backspace` | Smaže vlevo |
-| `Delete` | Smaže vpravo |
-| `Enter` | Umístí odkazovou čáru |
-
-| Klávesa | Akce |
-|---------|------|
-| `Escape` | Zruší a vrátí se ke kroku 2 |
+| `Escape` | Zruší příkaz (fáze bodů), nebo potvrdí popisek (textový editor) |
 
 ## Úprava existující odkazové čáry
 

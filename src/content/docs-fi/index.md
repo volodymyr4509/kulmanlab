@@ -18,8 +18,8 @@ Tervetuloa **KulmanLab CAD**:in komentoreferenssiin. [KulmanLab CAD](https://kul
 | [Polyline](./commands/polyline/) | Piirrä avoin useasta segmentistä koostuva polku |
 | [Rectangle](./commands/rectangle/) | Piirrä akseleihin kohdistettu suorakulmio |
 | [Polygon](./commands/polygon/) | Piirrä säännöllinen monikulmio keskipisteestä tai sivusta |
-| [Circle](./commands/circle/) | Piirrä ympyrä keskipisteen ja säteen avulla |
-| [Arc](./commands/arc/) | Piirrä kaari kolmen pisteen kautta |
+| [Circle](./commands/circle/) | Piirrä ympyrä keskipisteestä ja säteestä tai halkaisijasta, tai kahden tai kolmen pisteen kautta |
+| [Arc](./commands/arc/) | Piirrä kaari kolmen pisteen kautta tai alusta, keskipisteestä, lopusta, kulmasta, pituudesta, suunnasta tai säteestä |
 | [Ellipse](./commands/ellipse/) | Piirrä ellipsi keskipisteen ja kahden akselin avulla |
 | [Hatch](./commands/hatch/) | Täytä napsautetun pisteen ympäröivä alue kuviolla |
 | [Text](./commands/text/) | Sijoita tekstimerkintä piirtoalueelle |
@@ -45,9 +45,11 @@ Tervetuloa **KulmanLab CAD**:in komentoreferenssiin. [KulmanLab CAD](https://kul
 | [Trim](./commands/trim/) | Leikkaa viivasegmentti leikkauspisteistä |
 | [Extend](./commands/extend/) | Jatka viivaa lähimpään rajaleikkaukseen |
 | [Offset](./commands/offset/) | Luo rinnakkainen kopio entiteetistä annetulla etäisyydellä |
-| [Fillet](./commands/fillet/) | Pyöristä kulma kahden viivan, kaaren tai polylinjan segmentin välillä tangenttikaarella |
+| [Fillet](./commands/fillet/) | Pyöristä kulma kahden viivan, kaaren, ympyrän tai polylinjan segmentin välillä tangenttikaarella |
 | [Chamfer](./commands/chamfer/) | Leikkaa suora diagonaalikulma kahden viivan tai murtoviivan välille |
 | [Explode](./commands/explode/) | Pura murtoviiva viivoiksi ja kaariksi tai lohko siihen, mitä se piirtää |
+| [Clipboard Copy](./commands/clipboard-copy/) | Kopioi valinta järjestelmän leikepöydälle |
+| [Clipboard Paste](./commands/clipboard-paste/) | Liitä entiteetit järjestelmän leikepöydältä |
 | [Undo](./commands/undo/) | Kumoa viimeisin toiminto |
 | [Redo](./commands/redo/) | Tee viimeisin kumottu toiminto uudelleen |
 
@@ -81,7 +83,7 @@ Tervetuloa **KulmanLab CAD**:in komentoreferenssiin. [KulmanLab CAD](https://kul
 |---------|-------------|
 | [ViewportRectangle](./commands/viewport-rectangle/) | Luo näkymäikkuna paperiasetteluun napsauttamalla kaksi kulmaa |
 | [ViewportCopy](./commands/viewport-copy/) | Monista näkymäikkuna uuteen sijaintiin |
-| [PageManager](./commands/page-manager/) | Muokkaa aktiivisen asettelun paperikokoa ja mittakaavaa |
+| [PageManager](./commands/page-manager/) | Muokkaa asettelun paperikokoa ja mittakaavaa |
 
 ## Lohkot
 
@@ -98,6 +100,7 @@ Tervetuloa **KulmanLab CAD**:in komentoreferenssiin. [KulmanLab CAD](https://kul
 | [Zoom In](./commands/zoom-in/) | Lähennä näkymäikkunaa |
 | [Zoom Out](./commands/zoom-out/) | Loitonna näkymäikkunaa |
 | [Fit](./commands/fit/) | Sovita kaikki entiteetit näkymäikkunaan |
+| [Object Snap Settings](./commands/object-snap-settings/) | Kaikki ohjauspalkin asetukset yhdessä ikkunassa |
 
 ## Mittaus
 
@@ -116,6 +119,7 @@ Tervetuloa **KulmanLab CAD**:in komentoreferenssiin. [KulmanLab CAD](https://kul
 | [Font Manager](./commands/font-manager/) | Selaa, valitse ja lataa omia TTF-fontteja |
 | [FontAdd](./commands/font-add/) | Lataa oma TTF-fontti suoraan terminaalista |
 | [Hatch Manager](./commands/hatch-manager/) | Selaa hatch-kuviokirjastoa ja lataa .pat-tiedostoja |
+| [HatchAdd](./commands/hatch-add/) | Lataa .pat-kuviotiedosto terminaalista |
 | [Tekstityyli](./commands/text-style/) | Luo ja hallitse uuden tekstin nimettyjä tekstityylejä |
 | [OsoitinTyyli](./commands/leader-style/) | Luo ja hallitse nimettyjä moniviivatyylejä |
 | [MittaTyyli](./commands/dimension-style/) | Luo ja hallitse nimettyjä tyylejä uusille mitoille |
@@ -133,13 +137,13 @@ Tervetuloa **KulmanLab CAD**:in komentoreferenssiin. [KulmanLab CAD](https://kul
 
 ## Palautuminen
 
-Jos sovellus kaatuu joka käynnistyksellä (esimerkiksi erittäin suurten koordinaattien käsittelyn jälkeen), voit poistaa kaikki paikallisesti tallennetut tiedot lisäämällä parametrin URL-osoitteeseen:
+Jos sovellus kaatuu joka käynnistyksellä (esimerkiksi erittäin suurten koordinaattien käsittelyn jälkeen), voit poistaa kaikki paikallisesti tallennetut tiedot lisäämällä URL-osoitteeseen `?resetKulmanLocalStorage`:
 
 ```
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Tämä poistaa kaiken selaimen paikallisesta tietokannasta ja aloittaa uuden, tyhjän piirustuksen. Parametri poistaa itsensä URL-osoitteesta automaattisesti. Käytä tätä viimeisenä keinona, kun [WipeStorage](./commands/wipestorage/) ei ole käytettävissä, koska sovellus ei lataudu lainkaan.
+Tämä poistaa kaiken selaimen paikallisesta tietokannasta ja aloittaa uuden, tyhjän piirustuksen. Parametri `?resetKulmanLocalStorage` poistaa itsensä URL-osoitteesta automaattisesti. Käytä tätä viimeisenä keinona, kun [WipeStorage](./commands/wipestorage/) ei ole käytettävissä, koska sovellus ei lataudu lainkaan.
 
 ## Näin komennot toimivat
 

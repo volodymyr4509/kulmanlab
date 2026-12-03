@@ -16,6 +16,8 @@ Komento `AsetaTasoNykyiseksi` asettaa **nykyisen piirustustason** vastaamaan tas
 2. **Napsauta mitä tahansa entiteettiä** piirtoalueella.
 3. Nykyinen taso päivittyy vastaamaan kyseisen entiteetin tasoa. Komento päättyy välittömästi.
 
+Jos sinulla on jo valittuna objekteja ja ne ovat kaikki samalla tasolla, komennon suorittaminen asettaa kyseisen tason nykyiseksi heti ilman napsautusta.
+
 ## Käyttäytymisen yksityiskohdat
 
 - Jos napsautat tyhjää piirtoaluetta (mitään entiteettiä ei osu), terminaali näyttää `no object found` ja komento pysyy aktiivisena, jotta voit yrittää uudelleen.

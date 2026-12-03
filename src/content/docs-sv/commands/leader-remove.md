@@ -17,7 +17,7 @@ order: 3
 3. **Flytta markören nära armen** du vill ta bort — den närmaste armen markeras med en indikator.
 4. **Klicka** för att ta bort den armen.
 
-Armen tas bort och kommandot förblir aktivt — du kan omedelbart klicka på en annan leader (eller samma) för att ta bort fler armar. Tryck **Enter**, **Space** eller **Escape** för att avsluta.
+Armen tas bort och kommandot stannar på samma hänvisning, så du kan ta bort fler av dess armar. Det avslutas av sig självt när en arm återstår; tryck **Enter**, **Space** eller **Escape** för att avsluta tidigare. Kör kommandot igen för att arbeta med en annan hänvisning.
 
 ```
   Före:                     Efter:

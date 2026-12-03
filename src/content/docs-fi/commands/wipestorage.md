@@ -1,6 +1,6 @@
 ---
 title: Wipe Storage — Tyhjennä Kaikki Selaimen Tiedot KulmanLab CAD:issa
-description: wipestorage-komento poistaa pysyvästi kaikki selaimeen tallennetut tiedostot, tasot, linetyypit ja kumoushistorian. Vaatii YES-tekstin kirjoittamista vahvistukseksi. Käytä nollataksesi vioittuneen tai ylitäyden paikallisen tietokannan.
+description: wipestorage-komento poistaa pysyvästi kaikki selaimeen tallennetut tiedostot, tasot, linetyypit ja kumoushistorian. Vaatii vahvistukseksi sanan POISTA kirjoittamisen. Käytä nollataksesi vioittuneen tai ylitäyden paikallisen tietokannan.
 keywords: [CAD tyhjennä tallennustila, tyhjennä selaimen tiedot CAD, nollaa CAD-sovellus, poista paikalliset tiedostot CAD, kulmanlab wipestorage]
 group: file
 order: 7
@@ -23,10 +23,10 @@ Tätä toimintoa ei voi kumota. Kaikki selaimeen tallennetut tiedostot poistetaa
 ## Näin ajat sen
 
 1. Kirjoita `TyhjennäTallennustila` terminaaliin ja paina **Enter**.
-2. Terminaali kysyy: *Wipe all browser local storage? Type YES to confirm*
-3. Kirjoita `YES` (mikä tahansa kirjainkoko) ja paina **Enter**.
+2. Terminaali kysyy: *Tyhjennetäänkö selaimen koko paikallinen tallennustila? Vahvista kirjoittamalla POISTA:*
+3. Kirjoita `POISTA` (mikä tahansa kirjainkoko) ja paina **Enter**.
 
-Sovellus poistaa tietokannan ja lataa sivun uudelleen. Jos kirjoitat jotain muuta kuin `YES` ja painat **Enter**, tai painat **Escape**, komento peruutetaan eikä mitään poisteta.
+Sovellus poistaa tietokannan ja lataa sivun uudelleen. Jos kirjoitat jotain muuta kuin `POISTA` ja painat **Enter**, tai painat **Escape**, komento peruutetaan eikä mitään poisteta.
 
 ## Mitä poistetaan
 

@@ -1,6 +1,6 @@
 ---
 title: Fillet Komutu — Teğet Yayla Köşe Yuvarlama
-description: Fillet komutu, iki Çizgi, Yay veya Çoklu Çizgi segmenti arasındaki köşeyi belirtilen yarıçapta bir teğet yayla yuvarlar. Bir çoklu çizginin kendi köşesini yuvarlamak yayı doğrudan içine ekler; açık bir çoklu çizgi üzerinden yuvarlama ise her iki tarafı yeni bir çoklu çizgide birleştirir.
+description: Fillet komutu, iki Çizgi, Yay, Daire veya Çoklu Çizgi segmenti arasındaki köşeyi belirtilen yarıçapta bir teğet yayla yuvarlar. Bir çoklu çizginin kendi köşesini yuvarlamak yayı doğrudan içine ekler; açık bir çoklu çizgi üzerinden yuvarlama ise her iki tarafı yeni bir çoklu çizgide birleştirir.
 keywords: [CAD fillet komutu, köşe yuvarlama CAD, fillet yayı, teğet yay, çoklu çizgi fillet, yay fillet, kulmanlab]
 group: edit
 order: 11
@@ -8,9 +8,9 @@ order: 11
 
 # Fillet
 
-`Yuvarla` komutu, iki [Çizgi](../line/), [Yay](../arc/) veya [Çoklu Çizgi](../polyline/) segmenti arasındaki köşeyi, verilen yarıçapta bir teğet yay ekleyerek yuvarlar ve seçilen nesneleri bu noktaya kadar kırpar (veya birleştirir).
+`Yuvarla` komutu, iki [Çizgi](../line/), [Yay](../arc/), [Daire](../circle/) veya [Çoklu Çizgi](../polyline/) segmenti arasındaki köşeyi, verilen yarıçapta bir teğet yay ekleyerek yuvarlar ve seçilen nesneleri bu noktaya kadar kırpar (veya birleştirir).
 
-Fillet, **Çizgi, Yay ve Çoklu Çizgi** nesneleri üzerinde çalışır — bir çoklu çizginin kendi düz veya yay segmentleri dahil.
+Fillet, **Çizgi, Yay, Daire ve Çoklu Çizgi** nesneleri üzerinde çalışır — bir çoklu çizginin kendi düz veya yay segmentleri dahil.
 
 ## Fillet Nasıl Kullanılır
 
@@ -35,6 +35,12 @@ Fillet, **Çizgi, Yay ve Çoklu Çizgi** nesneleri üzerinde çalışır — bir
 - Birinci nesnenin bir ucuna yakın tıklayarak o yarıyı seçin.
 - İmleci ikinci nesnenin istenen yarısına getirin — kesik çizgili önizleme canlı olarak güncellenir.
 
+## Daireler ve 0 yarıçapı
+
+- Bir **daire** asla kırpılmaz: bütün kalır, diğer parça ona kadar kırpılır ve fillet ayrı bir yay olur. İki daire arasına yalnızca yay eklenir.
+- **0** yarıçapı yay eklemez: iki parça keskin bir köşede buluşacak şekilde kırpılır veya uzatılır. İki dairede kırpılacak bir şey olmadığından reddedilir.
+- Bir çizgi ile bir yay arasında ya da iki yay arasında, köşenin tıkladığınız tarafı korunur.
+
 ## Komutun Oluşturduğu
 
 Sonuç, ne seçtiğinize bağlıdır:
@@ -47,7 +53,7 @@ Eklenen veya uzatılan yay, mevcut çizgi kalınlığı, renk, katman ve çizgi 
 
 ## Yuvarlanacak Gerçek Açısı Olmayan Köşeler
 
-Seçilen iki segment paylaşılan bir köşe noktasında zaten teğetsel olarak birleşiyorsa — düz bir çoklu çizgi köşesi, veya teğetsel devam eden bir yay segmentine yumuşakça geçen bir çizgi — bir dairenin yuvarlayabileceği gerçek bir köşe yoktur. Fillet bunu algılar ve istenmeyen bir döngü çizmek yerine `cannot fillet: no tangent circle fits there` mesajıyla reddeder.
+Seçilen iki segment paylaşılan bir köşe noktasında zaten teğetsel olarak birleşiyorsa — düz bir çoklu çizgi köşesi, veya teğetsel devam eden bir yay segmentine yumuşakça geçen bir çizgi — bir dairenin yuvarlayabileceği gerçek bir köşe yoktur. Fillet bunu algılar ve istenmeyen bir döngü çizmek yerine `Yuvarlanamıyor, buraya teğet daire sığmıyor` mesajıyla reddeder.
 
 ## Klavye Referansı
 
@@ -65,7 +71,8 @@ Seçilen iki segment paylaşılan bir köşe noktasında zaten teğetsel olarak 
 | Çizgi | Evet |
 | Yay | Evet |
 | Çoklu Çizgi (düz veya yay segmenti) | Evet |
-| Daire, Elips | Hayır |
+| Daire | Evet — bütün bırakılır |
+| Elips | Hayır |
 | Metin, Spline, Ölçü, Gösterge | Hayır |
 
 ## Fillet - Chamfer Karşılaştırması
@@ -75,4 +82,4 @@ Seçilen iki segment paylaşılan bir köşe noktasında zaten teğetsel olarak 
 | Köşe türü | Yuvarlatılmış yay | Düz kesim |
 | Giriş | Tek yarıçap | İki mesafe (d1, d2) |
 | Eklenen nesne | Yay | Çizgi |
-| Desteklenen nesneler | Çizgiler, Yaylar ve Çoklu Çizgiler (düz veya yay segmentleri) | Çizgiler ve Çoklu Çizgiler (yalnızca düz segmentler) |
+| Desteklenen nesneler | Çizgiler, Yaylar, Daireler ve Çoklu Çizgiler (düz veya yay segmentleri) | Çizgiler ve Çoklu Çizgiler (yalnızca düz segmentler) |

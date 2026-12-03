@@ -1,6 +1,6 @@
 ---
-title: Circle-komento — Piirrä Ympyröitä Keskipisteen ja Säteen Avulla
-description: Circle-komento sijoittaa ympyrän napsauttamalla keskipisteen ja sitten napsauttamalla tai kirjoittamalla säteen. Neljä pääsuunnan kahvaa antaa muuttaa sädettä vetämällä ilman komennon ajamista uudelleen. Täysi DXF-edestakainen matka CIRCLE-entiteetteinä.
+title: Circle-komento — Keskipiste-, halkaisija-, 2P- ja 3P-ympyrät
+description: Circle-komento piirtää ympyrän keskipisteestä ja säteestä tai halkaisijasta, halkaisijan kahdesta päästä tai kolmen pisteen kautta. Kahvat muuttavat kokoa vetämällä, ja se säilyy DXF:n kautta CIRCLE-entiteettinä.
 keywords: [CAD circle-komento, piirrä ympyrä CAD, ympyrän säteen syöttö, muuta ympyrän kokoa kahva, CIRCLE DXF-entiteetti, dimradius ympyrä, kulmanlab]
 group: shapes
 order: 4
@@ -8,11 +8,11 @@ order: 4
 
 # Circle
 
-Komento `Ympyrä` piirtää ympyrän, jonka määrittelee keskipiste ja säde. Kun keskipiste on napsautettu, voit asettaa säteen joko napsauttamalla toista pistettä piirtoalueella tai kirjoittamalla tarkan luvun — molemmat vaihtoehdot ovat käytössä samanaikaisesti.
+Komento `Ympyrä` piirtää ympyrän yhdellä neljästä tavasta; aluksi käytössä on keskipiste ja säde. Kun keskipiste on napsautettu, voit asettaa säteen joko napsauttamalla toista pistettä piirtoalueella tai kirjoittamalla tarkan luvun — molemmat vaihtoehdot ovat käytössä samanaikaisesti.
 
 ## Ympyrän piirtäminen
 
-1. Kirjoita `Ympyrä` terminaaliin tai napsauta **Circle**-painiketta työkalurivillä.
+1. Kirjoita `Ympyrä` terminaaliin tai napsauta **Ympyrä**-painiketta työkalurivillä.
 2. **Napsauta keskipistettä**, tai kirjoita `X,Y` ja paina **Enter** tarkkaa koordinaattia varten.
 3. Aseta säde — joko:
    - **Napsauta mitä tahansa pistettä** piirtoalueella — etäisyydestä keskipisteestä tulee säde, tai
@@ -48,7 +48,18 @@ Kun keskipiste on sijoitettu, kirjoittaminen rakentaa välittömästi säteen ar
 | `Backspace` | Poista viimeksi kirjoitettu merkki |
 | `Enter` | Sijoita ympyrä kirjoitetulla säteellä |
 
-Kertynyt arvo näytetään terminaalin kehotteessa (esim. `enter radius of circle: 25`). Esikatselu päivittyy näyttämään kirjoitetun säteen, kun kohdistin ohjaa säteen viivan merkin suuntaa.
+Kertynyt arvo näytetään terminaalin kehotteessa (esim. `Syötä säde tai [Halkaisija (D)=pois]: 25`). Esikatselu päivittyy näyttämään kirjoitetun säteen, kun kohdistin ohjaa säteen viivan merkin suuntaa.
+
+## Muita tapoja piirtää ympyrä
+
+| Tapa | Miten | Valitse sitten |
+|---|---|---|
+| Keskipiste, säde | oletus | keskipiste, sitten säde |
+| Keskipiste, halkaisija | paina `D` sädekehotteessa | keskipiste, sitten halkaisija |
+| 2 pistettä | kirjoita `2P` ensimmäisessä kehotteessa | halkaisijan kaksi päätä |
+| 3 pistettä | kirjoita `3P` ensimmäisessä kehotteessa | kolme pistettä kehältä |
+
+Tavan voi valita myös **Ympyrä**-painikkeen nuolesta tai pitämällä painiketta pohjassa. Komento alkaa samalla tavalla, jolla viimeisin ympyrä piirrettiin, kunnes sivu ladataan uudelleen. Kolmesta samalla suoralla olevasta pisteestä ei synny ympyrää, joten voit valita kolmannen uudelleen. Valintojen kirjaimet seuraavat käyttöliittymän kieltä.
 
 ## Näppäinreferenssi
 
@@ -56,6 +67,8 @@ Kertynyt arvo näytetään terminaalin kehotteessa (esim. `enter radius of circl
 |-----|--------|
 | `0`–`9`, `.`, `-` | Aloita X-koordinaatin syöttö (keskipistevaihe), tai säteen numero (sädevaihe) |
 | `,` | Lukitse X ja siirry Y:n syöttöön (keskipistevaihe) |
+| `2P`, `3P` | Vaihda 2 tai 3 pisteen piirtotapaan (ensimmäinen kehote) |
+| `D` | Anna säteen sijaan halkaisija (sädekehote) |
 | `Backspace` | Poista viimeksi kirjoitettu merkki |
 | `Enter` | Vahvista kirjoitettu koordinaatti tai säde |
 | `Escape` | Peruuta ja nollaa |
@@ -118,8 +131,8 @@ Kaikki neljä pääsuunnan kahvaa käyttäytyvät identtisesti — uusi säde va
 | | Circle | Arc |
 |---|--------|-----|
 | Kaari | Täysi 360° | Osittainen — määritelty alku- ja loppukulmalla |
-| Piirtotapa | Keskipiste + säde | Kolme pistettä käyrällä |
-| Kirjoitettu syöte | Sädearvo | Ei mitään — vain napsautus |
+| Piirtotapa | Keskipiste + säde | Kolme pistettä käyrällä tai [muita tapoja](../arc/) |
+| Kirjoitettu syöte | Säde tai halkaisija | Kulma, jänteen pituus, säde tai suunta tavasta riippuen |
 | Koon muutoskahva | 4 pääsuunnan pistettä | Alku- ja loppupisteet (kulma + säde) |
 | Mitoitus | Säde: [Dim Radius](../dim-radius/) · Halkaisija: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
 | Paras käyttö | Täydet reiät, pulttiympyrät, pyöreät ominaisuudet | Pyöristykset, osittaiset käyrät, kaarevat polut |

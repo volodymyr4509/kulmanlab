@@ -13,7 +13,8 @@ Het `OngedaanMaken`-commando draait de laatste wijziging aan de tekening terug �
 ## Hoe u ongedaan maakt
 
 - Typ `OngedaanMaken` in de terminal, of
-- Klik op de **Undo**-werkbalkknop.
+- Klik op de **Undo**-werkbalkknop, of
+- Druk op `Ctrl+Z` (`Cmd+Z` op macOS).
 
 Elke aanroep draait één vastgelegde actie terug. Roep het herhaaldelijk aan om verder terug te stappen.
 

@@ -32,14 +32,14 @@ Klik op de **Match Properties**-werkbalkknop (verfrollericoon) in het Lijn-panee
 
 ## Welke eigenschappen worden gekopieerd
 
-MatchProperties kopieert eigenschappen die tot een gedeelde basisklasse tussen bron en doel behoren. Op zijn minst delen **alle entiteitstypen** deze eigenschappen:
+Wat er wordt gekopieerd, hangt af van wat bron en doel gemeen hebben:
 
-| Eigenschap | Beschrijving |
-|----------|-------------|
-| **Kleur** | De kleurindex van de entiteit (inclusief "By Layer" / "By Block") |
-| **Laag** | De laag waartoe de entiteit behoort |
+| Eigenschap | Gekopieerd tussen |
+|----------|----------------|
+| **Kleur**, **Laag** | Elke twee entiteiten |
+| **Lijndikte**, **Lijntype**, **Lijntypeschaal** | Elke twee van: lijnen, polylijnen, cirkels, bogen, ellipsen, splines, maatvoeringen, leaders — ze hoeven niet van hetzelfde type te zijn |
 
-Wanneer bron en doel hetzelfde entiteitstype zijn (bijv. beide zijn maatvoeringen), worden ook aanvullende typespecifieke eigenschappen gekopieerd — bijvoorbeeld teksthoogte, pijlgrootte, instellingen voor hulplijnen.
+Wanneer bron en doel van dezelfde soort zijn (bijvoorbeeld beide maatvoeringen), worden ook hun typespecifieke eigenschappen gekopieerd — teksthoogte, pijlgrootte, instellingen voor hulplijnen en dergelijke.
 
 Geometrie (coördinaten, radius, lengte, enz.) wordt nooit beïnvloed.
 

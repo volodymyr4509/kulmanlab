@@ -31,6 +31,8 @@ Chamfer fungerar på **Line- och Polyline**-entiteter.
                 │
 ```
 
+Båda avstånden kommer ihåg: nästa gång är varje uppmaning förifylld med det senaste värdet — tryck **Enter** för att behålla det, eller skriv ett nytt.
+
 ## Sidval
 
 När två linjer korsar varandra tillämpas chamfern på det hörn som definieras av klickpositionerna — den del av varje entitet som ligger på **samma sida som markören** behålls.
@@ -77,4 +79,4 @@ Den infogade linjen ärver de aktuella inställningarna för linjevikt, färg, l
 | Hörntyp | Rakt snitt | Rundad båge |
 | Inmatning | Två avstånd (d1, d2) | En radie |
 | Infogad entitet | Line | Arc |
-| Entiteter som stöds | Linjer och Polylines (endast raka segment) | Linjer, Arcs och Polylines (raka eller bågsegment) |
+| Entiteter som stöds | Linjer och Polylines (endast raka segment) | Lines, Arcs, Circles och Polylines (raka eller bågsegment) |

@@ -46,7 +46,7 @@ Bij de basispunt- of bestemmingsstap kunt u een exacte positie typen in plaats v
 
 ## Hoekvergrendeling en exacte afstand
 
-Nadat het basispunt is ingesteld, controleert het commando op een 45°-vangas (0°, 45°, 90°, 135°, …). De richting **vergrendelt** wanneer de cursor ver genoeg van de basis staat en binnen één grip-breedte van de as ligt. Tijdens vergrendeling:
+Nadat het basispunt is ingesteld, let het commando op de hoekvolgstap die met **ANGL** is ingesteld (standaard 45°). De richting **vergrendelt** wanneer de cursor ver genoeg van de basis staat en binnen één grip-breedte van de as ligt. Tijdens vergrendeling:
 
 - Springt de spookpreview naar de as.
 - Typ een afstand en druk op **Enter** om exact zo ver in de vergrendelde richting te verplaatsen.
@@ -98,7 +98,7 @@ De verplaatste entiteiten blijven geselecteerd op hun nieuwe positie. Dit beteke
 |---|------|------|
 | Oorspronkelijke positie | Verlaten — entiteiten staan er niet meer | Behouden — originelen blijven op hun plaats |
 | Aantal resultaten | Zelfde aantal entiteiten | Eén extra set per bewerking |
-| Selectie na afloop | Verplaatste entiteiten geselecteerd op nieuwe positie | Gekopieerde entiteiten geselecteerd op nieuwe positie |
+| Selectie na afloop | Verplaatste entiteiten geselecteerd op nieuwe positie | Niets geselecteerd zodra het commando eindigt |
 | Ideaal voor | Geometrie herpositioneren | Geometrie dupliceren |
 
 ## Ondersteunde entiteiten

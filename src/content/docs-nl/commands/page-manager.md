@@ -1,6 +1,6 @@
 ---
 title: PageManager — Papierformaat en Schaal van Layout Bewerken
-description: Het PageManager-commando opent het pagina-instellingenpaneel voor de actieve layout, waar u het papierformaat, de oriëntatie en de schaal van tekeneenheden kunt wijzigen.
+description: Het PageManager-commando opent het pagina-instellingenpaneel voor een layout, waar u het papierformaat, de oriëntatie en de schaal van tekeneenheden kunt wijzigen.
 keywords: [page manager, layout-instellingen, papierformaat, tekenschaal, layoutruimte, kulmanlab]
 group: layouts
 order: 3
@@ -8,20 +8,21 @@ order: 3
 
 # PageManager
 
-Het `Paginabeheer`-commando opent het dialoogvenster voor pagina-instellingen van de actieve layout, waarmee u het papierformaat, de oriëntatie en de schaal tussen tekeneenheden en millimeters kunt wijzigen.
+Het `Paginabeheer`-commando opent het dialoogvenster voor pagina-instellingen van een layout, waarmee u het papierformaat, de oriëntatie en de schaal tussen tekeneenheden en papier kunt wijzigen.
 
 ## De Page Manager openen
 
 - Typ `Paginabeheer` in de terminal, **of**
-- Klik met de rechtermuisknop op een layouttab onderaan en kies **Page Manager**.
+- Klik met de rechtermuisknop op een layouttab onderaan en kies **Pagina-instelling**.
 
 ## Instellingen
 
 | Instelling | Beschrijving |
 |---------|-------------|
+| **Layout** | Op welke layout de instellingen van toepassing zijn |
 | **Papierformaat** | Standaard vellformaat (A4, A3, A2, Letter, enz.) |
 | **Oriëntatie** | Staand of liggend |
-| **Schaal** | Tekeneenheden per mm — bepaalt hoe modelcoördinaten op papier worden weergegeven |
+| **Schaal** | Hoe tekeneenheden op papier worden afgebeeld: kies uit de lijst of typ uw eigen verhouding als zoveel mm of inch = zoveel eenheden |
 
 Het wijzigen van het papierformaat of de schaal herschaalt alle bestaande viewports in de layout proportioneel, zodat hun posities correct blijven.
 

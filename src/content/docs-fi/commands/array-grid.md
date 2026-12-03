@@ -57,7 +57,7 @@ Yhdellä rivillä ja yhdellä sarakkeella kopioita ei luoda — komento päätty
 | `0`–`9`, `.`, `-` | Syötä numeroita rivien/sarakkeiden välille (`-` vain ensimmäisenä merkkinä) |
 | `Backspace` | Poista nykyisen kehotteen viimeksi kirjoitettu merkki |
 | `Enter` | Vahvista nykyinen kehote ja siirry seuraavaan |
-| `Escape` | Tyhjennä kirjoitetut rivien/sarakkeiden/välin arvot ja palaa valintavaiheeseen |
+| `Escape` | Peruuta komento |
 
 ## Valinta komennon aikana
 

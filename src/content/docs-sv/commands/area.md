@@ -26,7 +26,7 @@ order: 4
 
 - **Hörn** — varje klickad (eller inskriven) punkt blir ett hörn i polygonen; bekräftade kanter ritas med heldragen linje och insidan fylls med en genomskinlig markering.
 - **Förhandsvisningskanter** — streckade linjer visar den väntande kanten från det senaste hörnet till markören, och den avslutande kanten från markören tillbaka till det första hörnet.
-- **Avslutande kant** — du klickar aldrig på den första punkten igen; att trycka på Enter stänger polygonen automatiskt.
+- **Avslutande kant** — du klickar aldrig på den första punkten igen; att trycka på Enter eller Space stänger polygonen automatiskt.
 
 ## Mäta en area
 
@@ -39,7 +39,7 @@ order: 4
 
 ## Vinkellåsning och exakt avstånd
 
-Efter att det första hörnet har placerats låser en rörelse mot ett av de konfigurerade vinkelspårningsstegen (10°, 15°, 20°, 30°, 45° eller 90°, inställbara via verktygsfältets rullgardinsmeny) nästa kant till den riktningen:
+Efter att det första hörnet har placerats låser en rörelse mot ett av de konfigurerade vinkelspårningsstegen (steget **ANGL**: 10°, 20°, 30°, 45°, 90° eller en anpassad vinkel; det kan också vara avstängt) nästa kant till den riktningen:
 
 - Kantens förhandsvisning fäster till den låsta riktningen, och en vinkelspårningsindikator ritas vid ankarhörnet.
 - Skriv en längd och tryck **Enter** för att placera nästa hörn exakt på det avståndet längs den låsta riktningen.
@@ -54,7 +54,7 @@ Efter att det första hörnet har placerats låser en rörelse mot ett av de kon
 
 ## Stänga polygonen
 
-- Enter stänger endast formen efter att **3 eller fler** hörn har placerats — med färre har det ingen effekt.
+- Enter eller Space stänger endast formen efter att **3 eller fler** hörn har placerats — med färre har det ingen effekt.
 - Kanten från det sista hörnet tillbaka till det första läggs till automatiskt och räknas med i både arean och omkretsen.
 - Punkter kan placeras i valfri ordning (medurs eller moturs) — resultatet blir detsamma.
 
@@ -63,10 +63,10 @@ Efter att det första hörnet har placerats låser en rörelse mot ett av de kon
 | | Area | Distance | Angle |
 |---|------|---------|-------|
 | Vad det mäter | Innesluten area & omkrets av en polygon | Rak längd | Inre vinkel vid en vertex |
-| Antal klick | 3 eller fler, stängs med Enter | 2 | 3 |
+| Antal klick | 3 eller fler, stängs med Enter eller Space | 2 | 3 |
 | Resultatformat | `12.3456  Perimeter: 45.6789` | `12.3456` (enheter) | `45.0000°` |
 | Förhandsvisning på ritytan | Fylld polygon med streckad avslutande kant | Linje från första punkten till markören | Två linjer från vertex till markören |
-| Efter resultatet | Avfärdas med valfri inmatning, sedan avslutas kommandot | Klick kedjar en ny mätning | Klick kedjar en ny mätning |
+| Efter resultatet | Valfri inmatning avslutar kommandot | Valfri inmatning avslutar kommandot | Valfri inmatning avslutar kommandot |
 | Bäst för | Inneslutna områden, area för ett rum eller en panel | Längden på en lucka eller ett segment | Öppningsvinkel mellan två features |
 
 ## Koordinatinmatning
@@ -86,12 +86,12 @@ Istället för att klicka kan du skriva en exakt position för valfritt hörn:
 | `,` | Låser X och går vidare till Y-inmatning |
 | `Backspace` | Tar bort senast skrivna tecken |
 | `Enter` / `Space` | Bekräftar en inskriven koordinat eller längd (endast Enter); med 3+ hörn och ingen väntande inmatning stängs polygonen |
-| `Escape` | Vid val av hörn: förkastar placerade punkter och börjar om vid första punkten; efter att resultatet visats: avfärdar det och avslutar kommandot |
+| `Escape` | Avslutar kommandot; hittills placerade hörn förkastas |
 
 ## Anmärkningar
 
-- Arean beräknas med shoelace-formeln och redovisas alltid som ett positivt värde, oavsett klickordning.
+- Arean beräknas med [shoelace-formeln](https://en.wikipedia.org/wiki/Shoelace_formula) och redovisas alltid som ett positivt värde, oavsett klickordning.
 - Självkorsande polygoner (kanter som korsar varandra) ger fortfarande ett numeriskt resultat, men värdet kanske inte motsvarar det visuellt inneslutna området — behåll en icke-korsande klickordning för en meningsfull area.
 - Resultat visas endast i **terminalen och som en tillfällig markering på ritytan** — inget läggs till permanent i ritningen.
-- Till skillnad från Distance och Angle kedjar Area **inte** automatiskt en ny mätning — efter att resultatet avfärdats, kör `Area` igen för att mäta en annan polygon.
+- Liksom Distance och Angle startar Area inte någon ny mätning av sig självt — kör `Area` igen för att mäta en annan polygon.
 - Precisionen är alltid 4 decimaler för både area och omkrets, i samma enheter som ritningens koordinater (ingen enhetskonvertering).

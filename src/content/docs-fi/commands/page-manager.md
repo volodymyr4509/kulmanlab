@@ -1,6 +1,6 @@
 ---
 title: PageManager — Muokkaa Asettelun Paperikokoa ja Mittakaavaa
-description: PageManager-komento avaa sivuasetuspaneelin aktiiviselle asettelulle, jossa voit muuttaa paperimuotoa, suuntaa ja piirustusyksiköiden mittakaavaa.
+description: PageManager-komento avaa asettelun sivuasetuspaneelin, jossa voit muuttaa paperimuotoa, suuntaa ja piirustusyksiköiden mittakaavaa.
 keywords: [page manager, asetteluasetukset, paperikoko, piirustuksen mittakaava, asettelutila, kulmanlab]
 group: layouts
 order: 3
@@ -8,7 +8,7 @@ order: 3
 
 # PageManager
 
-Komento `Sivujenhallinta` avaa sivuasetusten valintaikkunan aktiiviselle asettelulle, jonka avulla voit muuttaa paperimuotoa, suuntaa ja mittakaavaa piirustusyksiköiden ja millimetrien välillä.
+Komento `Sivujenhallinta` avaa asettelun sivuasetusten valintaikkunan, jonka avulla voit muuttaa paperimuotoa, suuntaa sekä piirustusyksiköiden ja paperin välistä mittakaavaa.
 
 ## Page Managerin avaaminen
 
@@ -19,9 +19,10 @@ Komento `Sivujenhallinta` avaa sivuasetusten valintaikkunan aktiiviselle asettel
 
 | Asetus | Kuvaus |
 |---------|-------------|
-| **Paper format** | Standardi arkkikoko (A4, A3, A2, Letter jne.) |
-| **Orientation** | Pysty- vai vaakasuunta |
-| **Scale** | Piirustusyksiköitä per mm — ohjaa miten mallikoordinaatit vastaavat paperia |
+| **Asettelu** | Mitä asettelua asetukset koskevat |
+| **Sivukoko** | Standardi arkkikoko (A4, A3, A2, Letter jne.) |
+| **Suunta** | Pysty- vai vaakasuunta |
+| **Mittakaava** | Miten piirustusyksiköt vastaavat paperia: valitse luettelosta tai kirjoita oma muodossa näin monta mm tai tuumaa = näin monta yksikköä |
 
 Paperikoon tai mittakaavan muuttaminen skaalaa kaikkia asettelun olemassa olevia näkymäikkunoita suhteessa niin, että niiden sijainnit pysyvät oikeina.
 

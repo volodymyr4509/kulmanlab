@@ -32,7 +32,7 @@ Ved basispunkt- og måltrinnene kan du indtaste en eksakt koordinat i stedet for
 
 ## Vinkellås og eksakt afstand
 
-Efter at basispunktet er sat, fæstner kommandoen sig til 45°-akser (0°, 45°, 90°, 135° …), når markøren justeres. Mens låst:
+Efter at basispunktet er sat, fæstner kommandoen sig til vinkelsporingstrinnet (45° som standard), når markøren justeres. Mens låst:
 
 - Forhåndsvisningen fæstner sig til aksen.
 - Skriv en afstand og tryk **Enter** for at placere kopien ved nøjagtigt den forskydning langs den låste retning.

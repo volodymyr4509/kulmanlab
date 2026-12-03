@@ -34,7 +34,7 @@ Komento `Kulma` mittaa sisäkulman kärkipisteessä, jonka muodostavat kaksi vii
 2. **Napsauta ensimmäistä pistettä** — kulman toinen käsivarren pää. Tai kirjoita `X,Y` ja paina **Enter** tarkkaa koordinaattia varten.
 3. **Napsauta kärkipistettä** — kulma, jossa kaksi käsivartta kohtaavat. Koordinaattien syöttö toimii myös täällä.
 4. **Napsauta kolmatta pistettä** — toinen käsivarren pää. Koordinaattien syöttö toimii myös täällä. Tämän pisteen sijoittaminen tulostaa tuloksen.
-5. **Napsauta uudelleen** (valinnaista) aloittaaksesi uuden mittauksen kyseisestä napsautuksesta uutena ensimmäisenä pisteenä.
+5. **Napsauta mihin tahansa tai paina mitä tahansa näppäintä** hylätäksesi tuloksen ja päättääksesi komennon.
 
 ## Sisäkulman käytäntö
 
@@ -44,9 +44,9 @@ Komento laskee kulman käyttäen kärkipisteestä lähtevien kahden säteen pist
 - Päätepisteiden napsautusjärjestys ei vaikuta tulokseen — vain kärkipisteen sijainti on merkittävä.
 - Kollineaariset pisteet (kaikki kolme samalla viivalla) palauttavat 0° tai 180°.
 
-## Mittausten ketjuttaminen
+## Tuloksen jälkeen
 
-Kun tulos ilmestyy, napsautus aloittaa heti seuraavan mittauksen — napsautetusta pisteestä tulee uusi ensimmäinen piste. Komento ei koskaan poistu automaattisesti ennen kuin painat `Escape`.
+Tulos pysyy kehotteessa seuraavaan napsautukseen tai näppäinpainallukseen asti, joka päättää komennon. Mittaa uudelleen ajamalla `Kulma` uudelleen (**Enter** tai **Space** ilman syötettä toistaa viimeisen komennon).
 
 ## Angle vs Distance
 
@@ -75,7 +75,7 @@ Napsauttamisen sijaan voit kirjoittaa tarkan sijainnin jollekin kolmesta pistees
 | `,` | Lukitse X ja siirry Y:n syöttöön |
 | `Backspace` | Poista viimeksi kirjoitettu merkki |
 | `Enter` | Vahvista kirjoitettu koordinaatti |
-| `Escape` | Peruuta ja palaa vaiheeseen 2 |
+| `Escape` | Peruuta ja poistu |
 
 ## Huomautuksia
 

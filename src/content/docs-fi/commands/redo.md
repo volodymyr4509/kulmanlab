@@ -13,7 +13,8 @@ Komento `TeeUudelleen` liikkuu eteenpäin kumoushistoriassa, soveltaen uudelleen
 ## Näin teet uudelleen
 
 - Kirjoita `TeeUudelleen` terminaaliin, tai
-- Napsauta **Redo**-painiketta työkalurivillä.
+- Napsauta **Redo**-painiketta työkalurivillä, tai
+- Paina `Ctrl+Shift+Z` (macOS:ssä `Cmd+Shift+Z`).
 
 Jokainen kutsu soveltaa uudelleen yhden aiemmin kumotun toiminnon. Kutsu sitä toistuvasti liikkuaksesi eteenpäin kaikkien käytettävissä olevien redo-merkintöjen läpi.
 

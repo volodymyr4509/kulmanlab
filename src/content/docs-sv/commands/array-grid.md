@@ -57,7 +57,7 @@ Med 1 rad och 1 kolumn skapas inga kopior — kommandot avslutas utan att ändra
 | `0`–`9`, `.`, `-` | Ange siffror för rad-/kolumnavstånd (`-` endast som första tecken) |
 | `Backspace` | Tar bort senast skrivna tecken i den aktuella prompten |
 | `Enter` | Bekräftar den aktuella prompten och går vidare till nästa |
-| `Escape` | Rensar de inskrivna rad-/kolumn-/avståndsvärdena och återgår till valfasen |
+| `Escape` | Avbryter kommandot |
 
 ## Val under kommandot
 

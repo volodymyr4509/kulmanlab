@@ -1,6 +1,6 @@
 ---
 title: Line Komutu — KulmanLab CAD'de Çizgi Çiz, Zincirle, Kırp ve Uzat
-description: Line komutu, uçtan uca zincirlenebilen ayrı düz çizgi segmentleri çizer. Çizgiler, Trim ve Extend işlemlerinin uygulandığı tek nesne türüdür. DXF LINE nesneleri olarak tam round-trip.
+description: Line komutu, uçtan uca zincirlenebilen ayrı düz çizgi segmentleri çizer. Zincirler çizerken kapatılabilir veya geri alınabilir. DXF LINE nesneleri olarak tam round-trip.
 keywords: [CAD line komutu, düz çizgi çiz CAD, segmentleri zincirle, çizgiyi kırp CAD, çizgiyi uzat CAD, açı kilidi CAD, DXF LINE nesnesi, kulmanlab]
 group: shapes
 order: 1
@@ -26,6 +26,15 @@ order: 1
 
 Yalnızca bir segment mi gerekiyor? 3. adımdan hemen sonra **Enter**, **Space** veya **Escape** tuşuna basın.
 
+## Kapatma ve Geri Alma
+
+Zincirleme sırasında istem, seçenekleri köşeli parantez içinde sunar; gösterilen seçeneğin harfini yazın:
+
+- **Geri al** (`G`), ilk segmentten itibaren, son çizgiyi kaldırır ve onun başladığı yerden devam eder. Bu gerçek bir geri almadır, bu yüzden `Ctrl+Z` çizgiyi geri getirmez.
+- **Kapat** (`K`), ikinci segmentten itibaren, zincirin başladığı yere bir çizgi çizer ve komutu sonlandırır.
+
+Harfler arayüz diline uyar.
+
 ## Koordinat Girişi
 
 Tıklamak yerine başlangıç veya herhangi bir sonraki nokta için kesin konum girin:
@@ -37,10 +46,10 @@ Tıklamak yerine başlangıç veya herhangi bir sonraki nokta için kesin konum 
 
 ## Açı Kilidi ve Kesin Uzunluk Girişi
 
-Bir nokta yerleştirdikten sonra imleci hareket ettirdiğinizde, komut 45°'lik yakalama eksenlerini (0°, 45°, 90°, 135°, ...) izler. Açı şu durumda **kilitlenir**:
+Bir nokta yerleştirdikten sonra imleci hareket ettirdiğinizde, komut kontrol çubuğunda **ANGL** ile ayarlanan açı izleme adımını izler (varsayılan 45°: 0°, 45°, 90°, …; 10°, 20°, 30°, 90°, özel bir açı veya kapalı da olabilir). Açı şu durumda **kilitlenir**:
 
-- İmleç çapadan en az **5 × tutamaç boyutu** uzaktaysa, **ve**
-- En yakın eksene **1 tutamaç boyutu** içinde dik mesafedeyse.
+- İmleç çapadan en az **2 × tutamaç boyutu** uzaktaysa, **ve**
+- En yakın yöne **1 tutamaç boyutu** içinde dik mesafedeyse.
 
 Kilitlendiğinde önizleme eksene yapışır ve kesin uzunluk girebilirsiniz:
 
@@ -51,7 +60,7 @@ Kilitlendiğinde önizleme eksene yapışır ve kesin uzunluk girebilirsiniz:
 | `Backspace` | Son girilen karakteri siler |
 | `Enter` | Bitiş noktasını girilen mesafeye yerleştirir |
 
-Biriktirilen değer terminalde gerçek zamanlı görüntülenir (örneğin `click end point or enter length: 12.5`). Eksen kilitliyken tıklama eksene yansıtılır, bu nedenle bitiş noktası her zaman tam olarak eksen üzerinde yer alır.
+Biriktirilen değer terminalde gerçek zamanlı görüntülenir (örneğin `Bitiş noktasını seçin veya uzunluk girin: 12.5`). Eksen kilitliyken tıklama eksene yansıtılır, bu nedenle bitiş noktası her zaman tam olarak eksen üzerinde yer alır.
 
 İmleci çapaya yakın getirmek kilidi kaldırır.
 
@@ -61,6 +70,8 @@ Biriktirilen değer terminalde gerçek zamanlı görüntülenir (örneğin `clic
 |-----|-------|
 | `0`–`9`, `.`, `-` | X koordinatı girişini veya açı kilitliyken mesafeyi başlatır |
 | `,` | X'i kilitler ve Y girişine geçer |
+| `G` | Son segmenti geri alır (ilk segmentten itibaren, devam eden giriş yokken) |
+| `K` | Zinciri kapatır ve çıkar (ikinci segmentten itibaren, devam eden giriş yokken) |
 | `Backspace` | Son girilen karakteri siler |
 | `Enter` | Girilen koordinatı veya uzunluğu onaylar ya da giriş yoksa zinciri tamamlar |
 | `Space` | `Enter` ile aynı — bir uzunluk girilmekte olmadığı sürece zinciri tamamlar; girilmekteyse bunun yerine o uzunluğu onaylar |
@@ -88,7 +99,7 @@ Bir uç noktayı uzatmak hiçbir zaman diğerini etkilemez. Bu, [Polyline](../po
 
 ## Desteklenen Düzenleme Komutları
 
-Çizgiler, [Trim](../trim/) ve [Extend](../extend/) işlemlerinin uygulandığı **tek** nesnedir. Tüm standart dönüşüm komutları da geçerlidir:
+Çizgiler [Trim](../trim/), [Extend](../extend/) ve tüm standart dönüşüm komutlarıyla çalışır:
 
 | Komut | Çizgiye ne olur |
 |-------|----------------|
@@ -98,8 +109,8 @@ Bir uç noktayı uzatmak hiçbir zaman diğerini etkilemez. Bu, [Polyline](../po
 | [Mirror](../mirror/) | Her iki uç noktayı ayna ekseni boyunca yansıtır |
 | [Scale](../scale/) | Her iki uç noktayı temel noktadan eşit ölçekler |
 | [Offset](../offset/) | Sabit dik mesafede paralel çizgi oluşturur |
-| [Trim](../trim/) | Çizgiyi kesişimlerde kırpar — **yalnızca çizgiler** |
-| [Extend](../extend/) | En yakın uç noktayı sınıra uzatır — **yalnızca çizgiler** |
+| [Trim](../trim/) | Çizgiyi kesişimlerde kırpar |
+| [Extend](../extend/) | En yakın uç noktayı sınıra uzatır |
 | [Delete](../delete/) | Çizgiyi çizimden siler |
 
 ## Özellikler
@@ -130,7 +141,7 @@ Tüm alanlar komutu yeniden başlatmadan panelde doğrudan düzenlenebilir.
 | | Line | Polyline |
 |---|------|---------|
 | Nesne sayısı | Segment başına bir `LINE` | Tüm yol için bir `LWPOLYLINE` |
-| Trim / Extend | Evet — segment bazında | Hayır |
+| Trim / Extend | Evet | Evet |
 | Kapalı şekil | Hayır | Evet (kapatma bayrağı) |
 | Tutamaç düzenleme | Ayrı uç noktaları uzatma | Yol boyunca herhangi bir köşeyi taşıma |
 | En iyi | İnşaat çizgileri, ayrı segmentler, kırpılacak geometri | Bütün kalan kontürler, ana hatlar, şekiller |

@@ -1,6 +1,6 @@
 ---
 title: Perintah Fillet — Membulatkan Sudut dengan Busur Tangen
-description: Perintah Fillet membulatkan sudut antara dua segmen Line, Arc, atau Polyline dengan busur tangen berradius tertentu. Membulatkan sudut milik polyline itu sendiri menyisipkan busur langsung ke dalamnya; membulatkan melintasi polyline terbuka menggabungkan kedua sisi menjadi polyline baru.
+description: Perintah Fillet membulatkan sudut antara dua segmen Line, Arc, Circle, atau Polyline dengan busur tangen berradius tertentu. Membulatkan sudut milik polyline itu sendiri menyisipkan busur langsung ke dalamnya; membulatkan melintasi polyline terbuka menggabungkan kedua sisi menjadi polyline baru.
 keywords: [perintah fillet CAD, membulatkan sudut CAD, busur fillet, busur tangen, fillet polyline, fillet busur, kulmanlab]
 group: edit
 order: 11
@@ -8,15 +8,15 @@ order: 11
 
 # Fillet
 
-Perintah `Fillet` membulatkan sudut antara dua segmen [Line](../line/), [Arc](../arc/), atau [Polyline](../polyline/) dengan menyisipkan busur tangen berradius tertentu, memotong (atau menggabungkan) entitas yang dipilih kembali ke titik tersebut.
+Perintah `Fillet` membulatkan sudut antara dua segmen [Line](../line/), [Arc](../arc/), [Circle](../circle/), atau [Polyline](../polyline/) dengan menyisipkan busur tangen berradius tertentu, memotong (atau menggabungkan) entitas yang dipilih kembali ke titik tersebut.
 
-Fillet bekerja pada entitas **Line, Arc, dan Polyline** — termasuk segmen lurus atau busur milik polyline itu sendiri.
+Fillet bekerja pada entitas **Line, Arc, Circle, dan Polyline** — termasuk segmen lurus atau busur milik polyline itu sendiri.
 
 ## Menggunakan fillet
 
 1. Ketik `Fillet` di terminal atau klik tombol toolbar **Fillet**.
 2. **Ketik radius fillet** dan tekan **Enter**.
-3. **Klik garis, busur, atau segmen polyline pertama** — bagian yang Anda klik menentukan sisi mana dari perpotongan mana pun yang dipertahankan.
+3. **Klik garis, busur, lingkaran, atau segmen polyline pertama** — bagian yang Anda klik menentukan sisi mana dari perpotongan mana pun yang dipertahankan.
 4. **Arahkan kursor ke entitas kedua** — pratinjau busur putus-putus menampilkan hasil fillet. Gerakkan kursor ke sisi yang ingin Anda pertahankan.
 5. **Klik** untuk menerapkan.
 
@@ -34,6 +34,12 @@ Ketika dua entitas berpotongan, fillet diterapkan pada sudut yang ditentukan ole
 
 - Klik dekat salah satu ujung entitas pertama untuk memilih setengah tersebut.
 - Gerakkan kursor ke setengah yang diinginkan dari entitas kedua — pratinjau putus-putus diperbarui secara langsung.
+
+## Lingkaran dan radius 0
+
+- **Lingkaran** tidak pernah dipotong: ia tetap utuh, bagian lainnya dipotong hingga menempel padanya, dan fillet menjadi busur terpisah. Dua lingkaran hanya mendapat busur di antaranya.
+- Radius **0** tidak menambahkan busur: kedua bagian dipotong atau diperpanjang agar bertemu di sudut tajam. Dua lingkaran tidak punya yang bisa dipotong, jadi ditolak.
+- Antara garis dan busur, atau dua busur, sisi sudut yang Anda klik adalah sisi yang dipertahankan.
 
 ## Apa yang dibuat perintah
 
@@ -65,7 +71,8 @@ Jika dua segmen yang dipilih sudah bertemu secara tangen di vertex bersama — s
 | Line | Ya |
 | Arc | Ya |
 | Polyline (segmen lurus atau busur) | Ya |
-| Circle, Ellipse | Tidak |
+| Circle | Ya — dibiarkan utuh |
+| Ellipse | Tidak |
 | Text, Spline, Dimension, Leader | Tidak |
 
 ## Fillet vs Chamfer
@@ -75,4 +82,4 @@ Jika dua segmen yang dipilih sudah bertemu secara tangen di vertex bersama — s
 | Tipe sudut | Busur membulat | Potongan lurus |
 | Input | Satu radius | Dua jarak (d1, d2) |
 | Entitas yang disisipkan | Arc | Line |
-| Entitas yang didukung | Line, Arc, dan Polyline (segmen lurus atau busur) | Line dan Polyline (hanya segmen lurus) |
+| Entitas yang didukung | Line, Arc, Circle, dan Polyline (segmen lurus atau busur) | Line dan Polyline (hanya segmen lurus) |

@@ -1,6 +1,6 @@
 ---
 title: "Zoom In-kommando — Forstørr Viewporten med 1,5× per Steg"
-description: "Zoom In-kommandoen multipliserer gjeldende zoomnivå med 1,5× og avslutter umiddelbart. Sentrert på viewportens midtpunkt. Zoomområde 0,01–10 000. Bruk rullehjulet for å zoome mot markøren i stedet."
+description: "Zoom In-kommandoen multipliserer gjeldende zoomnivå med 1,5× og avslutter umiddelbart. Sentrert på viewportens midtpunkt. Zoomer inn opptil 10 000×. Bruk rullehjulet for å zoome mot markøren i stedet."
 keywords: [CAD zoom inn, forstørr viewport, zoom-kommando CAD, 1.5x zoom-steg, kulmanlab]
 group: navigate
 order: 2

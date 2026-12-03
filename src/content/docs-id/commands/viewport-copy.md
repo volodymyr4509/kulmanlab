@@ -32,7 +32,7 @@ Pada langkah titik dasar dan tujuan, Anda dapat mengetik koordinat tepat alih-al
 
 ## Penguncian sudut dan jarak tepat
 
-Setelah titik dasar ditetapkan, perintah snap ke sumbu 45° (0°, 45°, 90°, 135°, …) ketika kursor sejajar. Saat terkunci:
+Setelah titik dasar ditetapkan, perintah snap ke langkah pelacakan sudut (45° secara bawaan) ketika kursor sejajar. Saat terkunci:
 
 - Pratinjau snap ke sumbu.
 - Ketik jarak dan tekan **Enter** untuk menempatkan salinan tepat pada offset tersebut sepanjang arah yang terkunci.

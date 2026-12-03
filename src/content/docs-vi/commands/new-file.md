@@ -21,7 +21,7 @@ Tệp mới được tạo bắt đầu với:
 - **Một lớp mặc định** có tên `0` với màu trắng và kiểu đường `Continuous`.
 - **Tên tệp được tạo**, `kulman.dxf` — hoặc `kulman (2).dxf`, `kulman (3).dxf`, … nếu tên đó đã được dùng.
 
-Tệp được lưu vào bộ nhớ trình duyệt tự động, xuất hiện trong [File Manager](../file-manager/), và có thể được [đổi tên](../file-manager/#doi-ten-mot-tep) bất cứ lúc nào.
+Tệp được lưu vào bộ nhớ trình duyệt tự động, xuất hiện trong [File Manager](../file-manager/), và có thể được [đổi tên](../file-manager/#đổi-tên-một-tệp) bất cứ lúc nào.
 
 ## Cảnh báo — công việc chưa lưu bị xóa
 

@@ -103,7 +103,7 @@ En dra-forhåndsvisning viser grensen som et stiplet omriss i stedet for en soli
 
 Hatcher **importeres** fra `HATCH`-entiteter: KulmanLab leser grensegeometrien sammen med mønsterets navn, skalering og vinkel (DXF-gruppekoder 70/41/52) — den leser **ikke** mønsterets egne linjedefinisjoner som er innebygd i filen. I stedet slås mønsternavnet opp i KulmanLabs eget mønsterbibliotek (innebygde standarder pluss alt du har lastet opp i [Hatch Manager](../hatch-manager/)). Et navn som ikke finnes i biblioteket ditt, faller tilbake til ANSI31 slik at tegningen fortsatt leses som hatchet, og et notat logges én gang.
 
-Splinebegrensede løkker skrevet av andre applikasjoner (DXF-grensekanttype 4) leses ennå ikke.
+Splinebegrensede løkker (DXF-grensekanttype 4) leses også.
 
 Skravering **eksporteres** til DXF som `HATCH`-objekter. Grenseløkkene går ut sammen med mønsternavnet (gruppekode 2), fyllflagget (70) og denne skraveringens egen vinkel og skala (52/41) — og i motsetning til importveien skrives også mønsterets oppløste linjedefinisjoner inn i filen (78, med 53/43/44/45/46/79/49). Asymmetrien er tilsiktet: KulmanLab kan slå opp et navn i sitt eget bibliotek, men programmet som mottar filen har kanskje ikke det mønsteret, så linjene reiser med.
 

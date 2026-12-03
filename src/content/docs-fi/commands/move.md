@@ -46,7 +46,7 @@ Perustepiste- tai kohdevaiheessa voit kirjoittaa tarkan sijainnin napsauttamisen
 
 ## Kulmalukitus ja tarkka etäisyys
 
-Kun perustepiste on asetettu, komento tarkkailee 45°:n tartunta-akselia (0°, 45°, 90°, 135° …). Suunta **lukittuu**, kun kohdistin on tarpeeksi kaukana perustasta ja yhden kahvan leveyden sisällä akselista. Lukittuna:
+Kun perustepiste on asetettu, komento tarkkailee **ANGL**-asetuksella valittua kulmaseurannan askelta (oletuksena 45°). Suunta **lukittuu**, kun kohdistin on tarpeeksi kaukana perustasta ja yhden kahvan leveyden sisällä akselista. Lukittuna:
 
 - Haamuesikatselu tarttuu akseliin.
 - Kirjoita etäisyys ja paina **Enter** siirtääksesi tarkalleen sen verran lukittua suuntaa pitkin.
@@ -98,7 +98,7 @@ Siirretyt entiteetit pysyvät valittuina uudessa sijainnissaan. Tämä tarkoitta
 |---|------|------|
 | Alkuperäinen sijainti | Tyhjennetty — entiteetit eivät ole enää siellä | Säilytetty — alkuperäiset pysyvät paikoillaan |
 | Tulosmäärä | Sama entiteettien määrä | Yksi lisäjoukko per toiminto |
-| Toiminnon jälkeen | Siirretyt entiteetit valittuina uudessa sijainnissa | Kopioidut entiteetit valittuina uudessa sijainnissa |
+| Toiminnon jälkeen | Siirretyt entiteetit valittuina uudessa sijainnissa | Mitään ei ole valittuna, kun komento päättyy |
 | Paras käyttö | Geometrian uudelleensijoittaminen | Geometrian monistaminen |
 
 ## Tuetut entiteetit

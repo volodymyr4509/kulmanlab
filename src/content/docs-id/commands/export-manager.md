@@ -1,6 +1,6 @@
 ---
 title: Export Manager — Unduh Gambar sebagai DXF atau JSON
-description: "Unduh gambar saat ini sebagai DXF atau JSON, centang per jenis entitas apa yang masuk. Keduanya membawa geometri, teks, dimensi, leader, arsiran, solid, dan referensi blok, beserta layer dan jenis garis."
+description: "Unduh gambar saat ini sebagai DXF atau JSON, centang jenis entitas dan gaya yang disertakan. Keduanya membawa geometri, teks, dimensi, leader, arsiran, solid, dan referensi blok, beserta layer dan jenis garis."
 keywords: [ekspor DXF, ekspor file CAD, unduh DXF browser, simpan DXF online, ekspor JSON CAD, ekspor KulmanLab, unduh file CAD, ekspor DXF, simpan gambar ke file, unduh DXF]
 group: file
 order: 6
@@ -8,33 +8,33 @@ order: 6
 
 # Export Manager
 
-Perintah `ManajerEkspor` mengunduh gambar saat ini ke sistem berkas Anda. Dua format berdampingan — **DXF** untuk kompatibilitas dengan perkakas CAD lain dan **JSON** untuk simpanan berfidelitas penuh di dalam KulmanLab CAD — dan masing-masing punya daftar centangnya sendiri tentang apa yang masuk ke berkas.
+Perintah `ManajerEkspor` mengunduh gambar saat ini ke sistem berkas Anda, sebagai **DXF** untuk kompatibilitas dengan perkakas CAD lain atau sebagai **JSON** untuk simpanan berfidelitas penuh di dalam KulmanLab CAD. Satu daftar centang menentukan apa yang masuk ke berkas.
 
 ## Cara mengekspor
 
 1. Klik tombol toolbar **Export** (ikon unduh) di panel file, atau ketik `ManajerEkspor` di terminal.
-2. Popup **Export Manager** terbuka dengan dua kolom, **JSON** dan **DXF**, masing-masing mencantumkan tipe entitas gambar dengan kotak centang dan jumlah.
+2. Popup **Manajer Ekspor** terbuka dengan daftar tipe entitas gambar dan daftar gayanya, tiap baris dengan kotak centang dan jumlah.
 3. Hilangkan centang pada yang ingin Anda tinggalkan. Semuanya tercentang di awal.
-4. Klik **Export JSON** atau **Export DXF**. Berkas terunduh ke folder unduhan bawaan dan popup tertutup.
+4. Klik **Ekspor JSON** atau **Ekspor DXF**. Berkas terunduh ke folder unduhan bawaan dan popup tertutup.
 
 Tekan `Escape` untuk menutup popup tanpa mengekspor.
 
 ## Memilih apa yang diekspor
 
-Kedua kolom mencantumkan tipe entitas yang sama, masing-masing dengan jumlahnya di gambar:
+Daftar **Objek** punya satu baris untuk tiap tipe yang benar-benar ada dalam gambar, di antara:
 
-Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text · Radius Dimensions · Diameter Dimensions · Angular Dimensions · Linear Dimensions · Leaders · Hatches
+Garis · Lingkaran · Busur · Elips · Polyline · Spline · Titik · Teks · DimensiRadius · DimensiDiameter · DimensiSudut · DimensiLinear · Penunjuk · Arsir · Solid 2D · Referensi Blok
 
-Semua tercentang saat popup terbuka, jadi mengekspor langsung memberi Anda seluruh gambar. Hilangkan centang sebuah tipe untuk mengeluarkannya dari berkas itu saja.
+Daftar **Gaya** punya tiga baris: gaya teks, gaya leader, dan gaya dimensi. Menghilangkan centang salah satunya hanya menyisakan gaya bawaannya, seperti `Standard`, di dalam berkas.
 
-- **Kedua kolom saling bebas.** Menghilangkan centang Hatches di DXF tidak mengubah apa yang dihasilkan **Export JSON** — tiap format menyimpan pilihannya sendiri.
-- **Tipe yang tidak Anda punya tampil redup.** Baris dengan jumlah `0` tidak bisa dicentang, jadi daftarnya sekaligus menjadi inventaris cepat isi gambar.
-- **Jumlahnya adalah cuplikan.** Diambil saat popup terbuka dan tidak diperbarui bila gambar berubah di belakangnya. Tutup dan buka lagi untuk menyegarkan.
+- **Satu pilihan berlaku untuk kedua format.** Yang centangnya Anda hilangkan ditinggalkan, baik Anda mengklik **Ekspor JSON** maupun **Ekspor DXF**.
+- **Kotak centang di judul daftar** mencentang atau menghilangkan centang seluruh daftar.
+- **Jumlahnya adalah cuplikan.** Diambil saat popup terbuka. Tutup dan buka lagi untuk menyegarkan.
 - **Tidak ada yang dihapus.** Menghilangkan centang hanya membentuk berkas hasil ekspor; gambarnya sendiri tidak tersentuh.
 
-**Linear Dimensions** mencakup dimensi linear, sejajar, dan berlanjut: satu tipe entitas yang dibuat oleh tiga perintah berbeda. Radius, diameter, dan sudut masing-masing punya barisnya sendiri.
+**DimensiLinear** mencakup dimensi linear, sejajar, dan berlanjut: satu tipe entitas yang dibuat oleh tiga perintah berbeda. Dimensi radius, diameter, dan sudut masing-masing punya barisnya sendiri.
 
-Untuk berkas potong, hilangkan centang Text, keempat baris dimensi, Leaders, dan Hatches lalu klik **Export DXF** — lihat [menyiapkan DXF untuk pemotongan laser](/id/blog/prepare-dxf-for-laser-cutting/).
+Untuk berkas potong, hilangkan centang Teks, baris-baris dimensi, Penunjuk, dan Arsir lalu klik **Ekspor DXF**, sehingga hanya geometri potong yang tersisa — lihat [menyiapkan DXF untuk pemotongan laser](/id/blog/prepare-dxf-for-laser-cutting/).
 
 ## Memilih format
 
@@ -77,6 +77,10 @@ Setiap jenis entitas disertakan:
 Berkas ditulis sebagai DXF AC1032, jadi gambar yang diekspor dari KulmanLab terbuka dengan anotasinya utuh di perkakas lain yang mendukung DXF, bukan tiba sebagai geometri telanjang.
 
 Apa yang kemudian dilakukan tiap aplikasi penerima terhadapnya tetap berbeda-beda — dukungan DXF tidak sama antar perkakas, dan yang lebih lama bisa mengabaikan entitas yang dibaca yang lebih baru. Kalau sebuah gambar harus tampak identik di mana pun, [Print Manager](../print-manager/) justru menangkapnya sebagai PDF atau gambar.
+
+## Satuan DXF
+
+Daftar **Satuan DXF** di bawah daftar-daftar tersebut menentukan satuan yang dinyatakan berkas: Milimeter (bawaan), Sentimeter, Meter, Inci, Kaki, atau Tanpa satuan. Angkanya ditulis persis seperti digambar; hanya satuan yang dinyatakan yang berubah, dan itulah yang dibaca pemotong laser atau perkakas CAD lain untuk menentukan ukuran benda. Pilihan terakhir Anda ditawarkan lagi sampai halaman dimuat ulang.
 
 ## Nama file yang diekspor
 

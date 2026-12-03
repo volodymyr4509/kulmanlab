@@ -8,7 +8,7 @@ order: 1
 
 # Leader
 
-Kommandoen `Henvisning` tegner en multileader-annotasjon i fire steg: en pilspiss som berører et element, en lederlinje som bøyer ved en dogleg, et tekstanker og en inntastet etikett. Av alle annotasjonskommandoene er Leader den eneste som inkluderer en interaktiv tekstinntastingsfase med en blinkende markørforhåndsvisning.
+Kommandoen `Henvisning` tegner en multileader-annotasjon i fire steg: en pilspiss som berører et element, en lederlinje som bøyer ved en dogleg, et tekstanker og en inntastet etikett. Etiketten skrives i teksteditoren.
 
 ## Anatomien til en multileader
 
@@ -29,9 +29,9 @@ Kommandoen `Henvisning` tegner en multileader-annotasjon i fire steg: en pilspis
 
 1. Skriv `Henvisning` i terminalen eller klikk på **Leader**-knappen i verktøylinjen.
 2. **Klikk pilspissen**, eller skriv `X,Y` og trykk **Enter** for en eksakt koordinat.
-3. **Klikk doglegen** — bøyen i lederlinjen. Vinkelen låses til 45°-inkrementer; skriv en lengde og trykk **Enter** for presis plassering. Eller skriv `X,Y` for å angi en absolutt koordinat.
+3. **Klikk doglegen** — bøyen i lederlinjen. Vinkellås gjelder (steget satt med **ANGL**, 45° som standard); skriv en lengde og trykk **Enter** for presis plassering. Eller skriv `X,Y` for å angi en absolutt koordinat.
 4. **Klikk tekstposisjonen** — der etiketten forankres. De samme alternativene gjelder: klikk, vinkellås + lengde, eller `X,Y`.
-5. **Skriv etikettteksten** — forhåndsvisningen på lerretet oppdateres live med en blinkende markør. Trykk **Enter** for å plassere.
+5. **Skriv etiketten** i teksteditoren, som åpnes ved tekstposisjonen. Trykk **Escape** for å bekrefte den og lukke editoren.
 
 ## Koordinatinntasting (alle punktfaser)
 
@@ -44,7 +44,7 @@ I hvert punktplasseringssteg (spiss, dogleg, tekstposisjon) kan du skrive inn en
 
 ## Vinkellås (steg 3 og 4)
 
-Etter hvert plassert punkt festes kommandoen til 45°-akser når markøren er langt nok unna. Mens låst:
+Etter hvert plassert punkt festes kommandoen til vinkelsporingssteget (45° som standard) når markøren er langt nok unna. Mens låst:
 - Forhåndsvisningen festes til aksen.
 - Skriv en lengde og trykk **Enter** for å plassere det neste punktet i nøyaktig den avstanden.
 
@@ -52,15 +52,7 @@ Vinkellås og koordinatinntasting utelukker hverandre — når du skriver et sif
 
 ## Redigere tekstetiketten
 
-Mens du skriver etiketten i steg 5, kan du navigere og redigere teksten før du plasserer den:
-
-| Tast | Handling |
-|-----|--------|
-| Ethvert utskrivbart tegn | Sett inn ved markørposisjonen |
-| `←` / `→` | Flytt markøren til venstre eller høyre |
-| `Backspace` | Slett tegnet til venstre for markøren |
-| `Delete` | Slett tegnet til høyre for markøren |
-| `Enter` | Plasser lederen |
+Etiketten skrives i den samme [teksteditoren](../../interface/text-editor/) som [Text](../text/) bruker, i **rik** modus: **Enter** setter inn et linjeskift, og **Escape** bekrefter etiketten og lukker editoren.
 
 ## Automatisk tekstretning
 
@@ -85,30 +77,23 @@ Ingen manuell justering nødvendig — flytt markøren til siden der du vil ha e
 | `Backspace` | Slett sist skrevne tegn |
 | `Enter` | Bekreft inntastet koordinat eller avstand |
 
-**Tekstinntastingsfase**
+Mens teksteditoren er åpen, gjelder dens egne taster — se [Tekstredigering](../../interface/text-editor/).
 
 | Tast | Handling |
 |-----|--------|
-| Utskrivbart tegn | Sett inn ved markøren |
-| `←` / `→` | Flytt markøren |
-| `Backspace` | Slett til venstre |
-| `Delete` | Slett til høyre |
-| `Enter` | Plasser lederen |
-
-| Tast | Handling |
-|-----|--------|
-| `Escape` | Avbryt og tilbakestill til steg 2 |
+| `Escape` | Avbryt kommandoen (punktfasene), eller bekreft etiketten (teksteditoren) |
 
 ## Redigere en eksisterende leder
 
-**Dobbeltklikk** en plassert multileader for å åpne teksteditoren på nytt i **rik** modus. I rik modus kan du bruke fet, kursiv og per-tegn skrift- eller høydeoverstyringer, og sette inn linjeskift med `Enter`. Trykk **Escape** for å bekrefte og lukke.
+**Dobbeltklikk** en plassert multileader for å åpne teksteditoren på nytt i **rik** modus. I rik modus kan du bruke fet, kursiv, understreking og gjennomstreking, samt per-tegn skrift- eller høydeoverstyringer, og sette inn linjeskift med `Enter`. Trykk **Escape** for å bekrefte og lukke.
 
-Se [Tekstredigering — rik modus](../../interface/text-editor/#rich-mode) for den fullstendige referansen.
+Se [Tekstredigering — rik modus](../../interface/text-editor/#rik-modus) for den fullstendige referansen.
 
 ## Legge til og fjerne armer
 
 - For å legge til en ekstra pilspissarm på en eksisterende leder: [LeaderAdd](../leader-add/)
 - For å fjerne en arm fra en leder som har to eller flere: [LeaderRemove](../leader-remove/)
+- For å velge standarder for pilspiss, anslag, feste og tekst for nye henvisninger: [LeaderStyle](../leader-style/)
 
 ## DXF-kompatibilitet
 

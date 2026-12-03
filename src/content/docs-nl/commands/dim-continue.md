@@ -25,8 +25,8 @@ Elk rechthoekje is een aparte `DIMENSION`-entiteit. Ze delen dezelfde maatlijnpo
 ## Een keten starten
 
 1. Typ `dimcontinue` in de terminal of klik op de **Dimension Continue**-werkbalkknop.
-2. **Als er net een maatvoering is geplaatst** — het commando neemt deze automatisch als basis (geen klik nodig).
-3. **Als er geen recente maatvoering bestaat** — klik op een bestaande maatvoering om deze als basis te gebruiken.
+2. **De basis wordt voor u gekozen** — de laatste lineaire of uitgelijnde maatvoering in de tekening, zonder klik.
+3. **Alleen als de tekening er geen heeft** wordt u gevraagd een basismaatvoering aan te klikken.
 4. **Klik op de oorsprong van de volgende hulplijn** — een preview toont de nieuwe maatvoering terwijl u de cursor beweegt. Of typ `X,Y` en druk op **Enter** voor een exact coördinaat.
 5. Blijf klikken (of typen) om de keten te verlengen. Elke geplaatste maatvoering wordt automatisch de nieuwe basis.
 6. Druk op **Enter**, **Spatie** of **Escape** om de keten af te ronden.
@@ -42,7 +42,8 @@ Elk rechthoekje is een aparte `DIMENSION`-entiteit. Ze delen dezelfde maatlijnpo
 | Hulplijnverschuiving en -verlenging | Ja |
 | Tekstuitlijning | Ja |
 | Stijlnaam | Ja |
-| Kleur, laag | Niet geërfd — gebruikt de huidige laag |
+| Kleur, lijntype, lijndikte | Ja |
+| Laag | Nee — gebruikt de huidige laag |
 
 ## Vergrendeling van meetrichting
 

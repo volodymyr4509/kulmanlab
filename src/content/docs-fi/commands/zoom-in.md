@@ -1,6 +1,6 @@
 ---
 title: "Zoom In -komento — Suurenna Näkymäikkunaa 1.5x per Askel"
-description: "Zoom In -komento kertoo nykyisen zoomtason 1,5x:llä ja päättyy välittömästi. Keskitetty näkymäikkunan keskipisteeseen. Zoomausalue 0,01–10 000. Käytä rullan pyöritystä zoomataksesi kohdistinta kohti sen sijaan."
+description: "Zoom In -komento kertoo nykyisen zoomtason 1,5x:llä ja päättyy välittömästi. Keskitetty näkymäikkunan keskipisteeseen. Lähentää enintään 10 000-kertaiseksi. Käytä rullan pyöritystä zoomataksesi kohdistinta kohti sen sijaan."
 keywords: [CAD zoomaa sisään, suurenna näkymäikkunaa, zoom-komento CAD, 1.5x zoom-askel, kulmanlab]
 group: navigate
 order: 2

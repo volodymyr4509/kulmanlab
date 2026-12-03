@@ -17,7 +17,7 @@ Příkaz `LeaderRemove` odebere jedno rameno se šipkou z existující vícenás
 3. **Přesuňte kurzor k ramenu**, které chcete odebrat — nejbližší rameno se zvýrazní značkou.
 4. **Kliknutím** toto rameno odeberete.
 
-Rameno se odebere a příkaz zůstane aktivní — můžete okamžitě kliknout na další odkazovou čáru (nebo tu samou) a odebrat další ramena. Dokončíte stisknutím **Enter**, **Space** nebo **Escape**.
+Rameno se odebere a příkaz zůstane u téže odkazové čáry, takže můžete odebrat další její ramena. Sám skončí, když zbude jedno rameno; dříve dokončíte stisknutím **Enter**, **Space** nebo **Escape**. Chcete-li pracovat s jinou odkazovou čárou, spusťte příkaz znovu.
 
 ```
   Před:                     Po:

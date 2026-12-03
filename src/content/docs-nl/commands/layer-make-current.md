@@ -16,8 +16,10 @@ Het `LaagHuidigMaken`-commando stelt de **huidige tekenlaag** in op de laag waar
 2. **Klik op een entiteit** op het canvas.
 3. De huidige laag wordt bijgewerkt naar de laag van die entiteit. Het commando sluit onmiddellijk af.
 
+Als u al objecten hebt geselecteerd die allemaal op één laag staan, maakt het uitvoeren van het commando die laag meteen actief, zonder klik.
+
 ## Gedragsdetails
 
-- Als u op een leeg deel van het canvas klikt (geen entiteit geraakt), toont de terminal `no object found` en blijft het commando actief zodat u het opnieuw kunt proberen.
+- Als u op een leeg deel van het canvas klikt (geen entiteit geraakt), toont de terminal `Geen object gevonden` en blijft het commando actief zodat u het opnieuw kunt proberen.
 - Alleen de instelling voor de huidige laag wordt gewijzigd — er worden geen entiteiten aangepast.
 - De bijgewerkte laag wordt weergegeven in de laagkiezer in de werkbalk.

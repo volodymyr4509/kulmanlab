@@ -19,7 +19,7 @@ Perintah `Sejajarkan` memposisikan ulang entitas yang dipilih menggunakan satu a
 3. **Klik titik sumber pertama (S1)**, lalu **klik titik tujuan pertama (D1)**.
 4. **Klik titik sumber kedua (S2)**, atau tekan **Enter** atau **Space** untuk langsung menerapkan perataan translasi saja.
 5. **Klik titik tujuan kedua (D2)**.
-6. Jawab prompt penskalaan: tekan **Y** untuk menskalakan, atau **N** / **Enter** untuk mempertahankan ukuran asli.
+6. Jawab prompt penskalaan: tekan **Y** untuk menskalakan, atau **T** / **Enter** untuk mempertahankan ukuran asli.
 
 **Aktifkan, lalu pilih** — mulai perintah tanpa ada yang dipilih:
 
@@ -55,11 +55,11 @@ Setelah D1 ditempatkan, tekan **Enter** atau **Space** alih-alih mengklik titik 
 Setelah S2 dan D2 ditempatkan:
 
 - **Sudut rotasi** — selisih antara arah tujuan (`D1 → D2`) dan arah sumber (`S1 → S2`).
-- **Prompt penskalaan** — `scale objects to alignment points? [Yes/No] <N>` muncul, dengan **No** sebagai default:
+- **Prompt penskalaan** — `Skalakan objek ke titik penyejajaran? [Ya/Tidak] <T>` muncul, dengan **Tidak** sebagai default:
   - Tekan **Y** untuk juga menskalakan seleksi secara seragam di sekitar D1 sehingga jarak `S1–S2` menjadi jarak `D1–D2`.
-  - Tekan **N** atau **Enter** untuk mempertahankan ukuran asli — hanya translasi dan rotasi yang diterapkan.
+  - Tekan **T** atau **Enter** untuk mempertahankan ukuran asli — hanya translasi dan rotasi yang diterapkan.
 
-Menekan tombol apa pun di prompt penskalaan langsung menerapkan perataan — tidak ada langkah konfirmasi terpisah setelah memilih Yes atau No.
+Menekan tombol apa pun di prompt penskalaan langsung menerapkan perataan — tidak ada langkah konfirmasi terpisah setelah memilih Ya atau Tidak.
 
 ## Referensi keyboard
 
@@ -68,8 +68,8 @@ Menekan tombol apa pun di prompt penskalaan langsung menerapkan perataan — tid
 | `Enter` / `Space` | Konfirmasi seleksi dan lanjut ke fase S1 |
 | `Enter` / `Space` (di langkah S2) | Lewati rotasi — terapkan perataan translasi saja menggunakan S1 dan D1 |
 | `Y` | Terapkan perataan dengan penskalaan |
-| `N` / `Enter` (di prompt penskalaan) | Terapkan perataan tanpa penskalaan |
-| `Escape` | Saat menempatkan titik: membuang titik dan kembali ke fase seleksi; tanpa apa pun yang dipilih: membatalkan perintah |
+| `T` / `Enter` (di prompt penskalaan) | Terapkan perataan tanpa penskalaan |
+| `Escape` | Batalkan perintah |
 
 ## Seleksi selama perintah
 
@@ -97,4 +97,4 @@ Entitas yang diratakan tetap dipilih di posisi barunya, dan perintah berakhir se
 
 ## Entitas yang didukung
 
-Align bekerja pada setiap tipe entitas yang didukung oleh Move, Rotate, dan Scale — operasi `translate`, `Putar`, dan `Skala` yang sama yang digunakan perintah-perintah tersebut diterapkan secara berurutan, sehingga tidak ada yang dikecualikan.
+Align bekerja pada setiap tipe entitas yang didukung oleh Move, Rotate, dan Scale — operasi `translate`, `rotate`, dan `scale` yang sama yang digunakan perintah-perintah tersebut diterapkan secara berurutan, sehingga tidak ada yang dikecualikan.

@@ -1,6 +1,6 @@
 ---
 title: "Distance-kommandot — Mät raka avstånd mellan två punkter"
-description: "Distance-kommandot mäter det euklidiska avståndet mellan två klickade punkter och visar resultatet med 4 decimalers precision. Klicka igen efter resultatet för att kedja en ny mätning från den senaste punkten."
+description: "Distance-kommandot mäter det euklidiska avståndet mellan två klickade punkter och visar resultatet med 4 decimalers precision."
 keywords: [CAD mät avstånd, distance-kommando, punkt-till-punkt-mätning, rakt avstånd, kulmanlab CAD-mätning]
 group: measure
 order: 2
@@ -29,13 +29,13 @@ order: 2
 1. Skriv `Avstånd` i terminalen eller klicka på **Distance**-knappen i verktygsfältet.
 2. **Klicka på första punkten**, eller skriv `X,Y` och tryck **Enter** för en exakt koordinat.
 3. **Klicka på andra punkten** — det uppmätta avståndet visas i terminalen. Koordinatinmatning fungerar även här.
-4. **Klicka igen** (valfritt) för att starta en ny mätning. Kommandot förblir aktivt.
+4. **Klicka var som helst eller tryck på valfri tangent** för att avfärda resultatet och avsluta kommandot.
 
-Tryck **Escape** när som helst för att återställa till steg 2.
+Tryck på `Escape` när som helst för att avbryta kommandot.
 
-## Kedja mätningar
+## Efter resultatet
 
-Efter att resultatet visats startar ett klick omedelbart nästa mätning — den klickade punkten blir den nya första punkten. Detta gör att du kan mäta en serie avstånd utan att återaktivera kommandot.
+Resultatet står kvar i uppmaningen tills du klickar eller trycker på en tangent, vilket avslutar kommandot. Kör `Avstånd` igen för att mäta på nytt (**Enter** eller **Space** utan inmatning upprepar senaste kommandot).
 
 ## Distance jämfört med Angle
 
@@ -64,7 +64,7 @@ Istället för att klicka kan du skriva en exakt position för endera punkten:
 | `,` | Låser X och går vidare till Y-inmatning |
 | `Backspace` | Tar bort senast skrivna tecken |
 | `Enter` | Bekräftar den inskrivna koordinaten |
-| `Escape` | Avbryter och återställer till steg 2 |
+| `Escape` | Avbryter och avslutar |
 
 ## Anmärkningar
 

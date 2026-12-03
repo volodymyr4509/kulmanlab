@@ -18,24 +18,24 @@ Skriv `Skrafferingshanterare` i terminalen. Detta är skilt från mönstervälja
 
 | Grupp | Innehåll |
 |-------|----------|
-| **User** | Mönster från dina egna uppladdade `.pat`-filer, undergrupperade efter vilken fil varje mönster kom från (visas först efter att du laddat upp en) |
+| **User** | Mönster som du lagt till från `.pat`-filer, listade efter namn (visas först när du har lagt till ett) |
 | **Standard** | `SOLID` plus denna rittings egen mönstertabell — varje ny ritning börjar med samma inbyggda bibliotek, precis som dess lager och linjetyper |
 
 Klicka på vilket mönster som helst i listan (eller använd `↑`/`↓`) för att förhandsvisa det till höger — en swatch ritad med samma kod som ritytan fylls med, så det är exakt vad ritningen kommer att visa, plus mönstrets namn, beskrivning och linjeantal.
 
 ## Ladda upp en anpassad mönsterfil
 
-1. Klicka på **Add .pat File** i dialogrutans sidfot.
-2. Välj en `.pat`-fil — standardformatet för hatch-mönster. En enskild fil definierar ofta många namngivna mönster samtidigt; de visas alla som separata poster grupperade under den filens namn.
-3. Uppladdade filer sparas permanent i webbläsaren (IndexedDB), sorterade med senast tillagda först, och laddas automatiskt om nästa gång du öppnar KulmanLab CAD.
+1. Klicka på **Lägg till .pat-fil** i dialogrutans sidfot.
+2. Välj en `.pat`-fil — standardformatet för hatch-mönster. En enskild fil definierar ofta många namngivna mönster samtidigt; de visas alla som separata poster i gruppen **User**, listade efter namn. Själva filen sparas inte.
+3. Mönstren sparas permanent i webbläsaren (IndexedDB) och laddas automatiskt om nästa gång du öppnar KulmanLab CAD.
 
 Att ladda upp en fil som definierar ett mönster med samma namn som ett inbyggt **skuggar** standardvärdet — detta är det stödda sättet att få Autodesks officiella mönsterdefinitioner: ladda upp en riktig `acad.pat`, så tar dess versioner av ANSI31 och de andra standardnamnen över från KulmanLabs egna approximationer.
 
 Om en ritning refererar till ett mönsternamn som inte finns i ditt bibliotek — importerat från en DXF som använde ett mönster från en `acad.pat` du inte laddat upp — renderas hatchen ändå, med `ANSI31` som ersättning, i stället för att falla tillbaka till en platt, mönsterlös fyllning.
 
-## Ta bort en mönsterfil
+## Ta bort ett mönster
 
-Klicka på **×** bredvid ett filnamn i gruppen **User** för att ta bort den tillsammans med varje mönster den definierade. Varje hatch som redan använder ett av dessa mönster faller omedelbart tillbaka till `ANSI31`. Inbyggda **Standard**-mönster kan inte tas bort.
+Klicka på **×** bredvid ett mönster i gruppen **User** för att ta bort det. Varje mönster tas bort för sig. En hatch som använder det faller tillbaka till `ANSI31`, såvida inte ritningen har ett inbyggt mönster med samma namn. Inbyggda **Standard**-mönster kan inte tas bort.
 
 ## Tangentbordsreferens
 

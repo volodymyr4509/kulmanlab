@@ -1,6 +1,6 @@
 ---
 title: Lệnh Line — Vẽ, Nối Tiếp, Cắt và Kéo Dài Đường Thẳng
-description: Lệnh Line vẽ các đoạn đường thẳng riêng lẻ có thể nối tiếp đầu cuối. Đường thẳng là loại thực thể duy nhất mà Cắt và Kéo Dài hoạt động. Hỗ trợ DXF đầy đủ dưới dạng thực thể LINE.
+description: Lệnh Line vẽ các đoạn đường thẳng riêng lẻ có thể nối tiếp đầu cuối. Chuỗi có thể được đóng hoặc hoàn tác ngay khi vẽ. Hỗ trợ DXF đầy đủ dưới dạng thực thể LINE.
 group: shapes
 order: 1
 ---
@@ -17,16 +17,49 @@ Lệnh `ĐườngThẳng` vẽ các đoạn đường thẳng riêng lẻ đư�
 4. Tiếp tục nhấp (hoặc gõ) để nối thêm đoạn.
 5. Nhấn **Enter**, **Space**, hoặc **Escape** để dừng.
 
+```
+  ●──────────●──────────●──────────●
+ đầu       nhấp lần 2  nhấp lần 3  Enter/Space để kết thúc
+            (tự thành điểm đầu tiếp theo)
+```
+
+Chỉ cần một đoạn? Nhấn **Enter**, **Space** hoặc **Escape** ngay sau bước 3.
+
+## Đóng và Hoàn tác
+
+Khi đang nối tiếp, lời nhắc đưa ra các tùy chọn trong ngoặc vuông; gõ chữ cái tương ứng:
+
+- **Hoàn tác** (`H`), từ đoạn đầu tiên trở đi, xóa đường cuối và tiếp tục từ điểm đầu của nó. Đây là hoàn tác thật, nên `Ctrl+Z` sẽ không đưa đường đó trở lại.
+- **Đóng** (`D`), từ đoạn thứ hai trở đi, vẽ một đường về nơi chuỗi bắt đầu và kết thúc lệnh.
+
+Chữ cái theo ngôn ngữ giao diện.
+
+## Nhập tọa độ
+
+Thay vì nhấp, gõ vị trí chính xác cho điểm đầu hoặc bất kỳ điểm tiếp theo:
+
+1. Gõ giá trị X (chữ số, `.` hoặc `-`).
+2. Nhấn `,` — terminal hiển thị `[X], [Y{con trỏ}]`.
+3. Gõ giá trị Y.
+4. Nhấn **Enter** để đặt điểm.
+
 ## Khóa góc và nhập độ dài chính xác
 
-Lệnh theo dõi trục bắt điểm 45° (0°, 45°, 90°, 135°, …). Khi bị khóa, bản xem trước bắt điểm vào trục và bạn có thể nhập độ dài chính xác:
+Khi bạn di chuyển con trỏ sau khi đặt một điểm, lệnh theo dõi bước góc đặt bằng **ANGL** trên thanh điều khiển (mặc định 45°: 0°, 45°, 90°, …; cũng có thể là 10°, 20°, 30°, 90°, góc tùy chỉnh hoặc tắt). Góc **khóa** khi:
+
+- con trỏ cách điểm neo ít nhất **2 × kích thước điểm kéo**, **và**
+- khoảng cách vuông góc tới hướng gần nhất không quá **1 kích thước điểm kéo**.
+
+Khi khóa, bản xem trước bắt vào trục và bạn có thể nhập độ dài chính xác:
 
 | Phím | Hành động |
 |------|-----------|
 | `0`–`9`, `.` | Thêm chữ số vào giá trị độ dài |
-| `-` | Độ dài âm — đảo ngược hướng dọc theo trục |
+| `-` | Độ dài âm — đảo ngược hướng dọc theo trục (chỉ là ký tự đầu tiên) |
 | `Backspace` | Xóa ký tự cuối |
 | `Enter` | Đặt điểm cuối tại khoảng cách đã gõ |
+
+Giá trị đang gõ hiển thị trực tiếp trong terminal. Nhấp khi đang khóa thì điểm nhấp được chiếu lên trục, nên điểm cuối luôn nằm đúng trên trục. Di con trỏ trở lại gần điểm neo sẽ nhả khóa.
 
 ## Chỉnh sửa điểm kéo — kéo dài điểm cuối
 
@@ -42,14 +75,26 @@ Lệnh theo dõi trục bắt điểm 45° (0°, 45°, 90°, 135°, …). Khi b�
 |------|-----------|
 | `0`–`9`, `.`, `-` | Bắt đầu nhập tọa độ X, hoặc khoảng cách khi góc bị khóa |
 | `,` | Khóa X và chuyển sang nhập Y |
+| `H` | Hoàn tác đoạn cuối (từ đoạn đầu tiên, khi không đang nhập) |
+| `D` | Đóng chuỗi và thoát (từ đoạn thứ hai, khi không đang nhập) |
 | `Backspace` | Xóa ký tự cuối |
 | `Enter` | Xác nhận tọa độ hoặc độ dài, hoặc kết thúc chuỗi |
 | `Space` | Giống như `Enter` — kết thúc chuỗi, trừ khi đang nhập độ dài, trong trường hợp đó nó xác nhận độ dài đó thay vào |
 | `Escape` | Kết thúc chuỗi và thoát |
 
+Kéo một điểm cuối không bao giờ ảnh hưởng đến điểm kia. Điều này khác với chỉnh sửa điểm kéo của [Polyline](../polyline/), nơi di chuyển một đỉnh làm đổi hình cả đường.
+
+## Chọn đường thẳng
+
+| Phương pháp | Hành vi |
+|-------------|---------|
+| **Nhấp** | Chọn đường nếu điểm nhấp nằm trong khoảng bắt của đoạn |
+| **Kéo sang phải** (nghiêm ngặt) | Chỉ chọn khi cả hai điểm cuối nằm trong khung |
+| **Kéo sang trái** (giao cắt) | Chọn nếu bất kỳ phần nào của đoạn cắt đường viền khung |
+
 ## Các lệnh chỉnh sửa được hỗ trợ
 
-Đường thẳng là thực thể **duy nhất** mà [Trim](../trim/) và [Extend](../extend/) hoạt động:
+Đường thẳng dùng được với [Trim](../trim/), [Extend](../extend/) và mọi lệnh biến đổi tiêu chuẩn:
 
 | Lệnh | Tác dụng với đường thẳng |
 |------|------------------------|
@@ -62,6 +107,39 @@ Lệnh theo dõi trục bắt điểm 45° (0°, 45°, 90°, 135°, …). Khi b�
 | [Trim](../trim/) | Cắt đường thẳng tại giao điểm |
 | [Extend](../extend/) | Kéo dài điểm cuối gần nhất đến ranh giới |
 | [Delete](../delete/) | Xóa đường thẳng khỏi bản vẽ |
+
+## Thuộc tính
+
+Khi một đường được chọn, bảng thuộc tính hiển thị mọi trường mà bản ghi DXF `LINE` mang theo:
+
+**Chung**
+
+| Thuộc tính | Mặc định | Ý nghĩa |
+|------------|----------|---------|
+| Color | 256 (ByLayer) | Chỉ số màu ACI |
+| Layer | `0` | Gán lớp |
+| Linetype | ByLayer | Kiểu đường nét có tên |
+| Linetype Scale | 1 | Hệ số tỉ lệ trên kiểu đường nét |
+| Thickness | 0 | Độ dày đùn |
+
+**Hình học**
+
+| Thuộc tính | Ý nghĩa |
+|------------|---------|
+| Start X / Start Y | Tọa độ điểm cuối thứ nhất |
+| End X / End Y | Tọa độ điểm cuối thứ hai |
+
+Mọi trường đều sửa trực tiếp được trong bảng mà không cần chạy lại lệnh.
+
+## Line vs Polyline — khi nào dùng cái nào
+
+| | Line | Polyline |
+|---|------|---------|
+| Số thực thể | Một `LINE` mỗi đoạn | Một `LWPOLYLINE` cho cả đường |
+| Trim / Extend | Có | Có |
+| Hình khép kín | Không | Có (cờ đóng) |
+| Chỉnh bằng điểm kéo | Kéo từng điểm cuối | Di chuyển bất kỳ đỉnh nào |
+| Tốt nhất cho | Đường dựng hình, đoạn đơn, hình bạn sẽ cắt xén | Đường bao, hình bạn giữ nguyên khối |
 
 ## DXF — thực thể LINE
 

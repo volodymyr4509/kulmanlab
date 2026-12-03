@@ -1,6 +1,6 @@
 ---
 title: Polyline — Menggambar Jalur Multi-Segmen sebagai Satu Entitas
-description: Perintah Polyline menggambar sejumlah segmen yang terhubung yang disimpan sebagai satu entitas LWPOLYLINE. Grip vertex dan titik tengah segmen memungkinkan Anda membentuk ulang bagian mana pun dari jalur setelah dibuat. Mendukung offset; tidak mendukung trim atau extend.
+description: Perintah Polyline menggambar sejumlah segmen lurus atau busur yang terhubung sebagai satu entitas LWPOLYLINE. Alihkan mode Arc dengan B untuk segmen busur kelanjutan tangen. Grip vertex dan titik tengah segmen memungkinkan Anda membentuk ulang bagian mana pun dari jalur setelah dibuat.
 keywords: [perintah polyline CAD, menggambar polyline CAD, jalur multi-segmen CAD, DXF LWPOLYLINE, membentuk ulang polyline, grip vertex CAD, offset polyline, kulmanlab]
 group: shapes
 order: 2
@@ -29,11 +29,28 @@ Polyline juga bisa **ditutup**: perintah [Rectangle](../rectangle/) menggunakan 
 
 Menekan **Escape** kapan saja akan membuang semua titik yang ditempatkan dan keluar dari perintah.
 
+## Tutup dan Urungkan
+
+- **Urungkan** (`U`), sejak segmen pertama, menarik kembali segmen terakhir dan melanjutkan dari vertex sebelumnya.
+- **Tutup** (`T`), sejak segmen kedua, menjalankan satu segmen lagi kembali ke vertex pertama dan menyelesaikan polyline tertutup. Dalam mode Arc, segmen penutupnya adalah busur yang bersinggungan dengan segmen terakhir.
+
+Huruf-huruf ini mengikuti bahasa antarmuka.
+
 ## Menggambar segmen busur
 
-Tekan **A** kapan saja setelah titik pertama untuk mengalihkan mode Arc — pola opsi inline yang sama yang digunakan opsi Copy pada Rotate. Prompt menampilkan status saat ini sebagai `[Arc=true]` / `[Arc=false]`; menekan **A** lagi akan membaliknya, sehingga segmen lurus dan busur dapat dicampur secara bebas dalam satu polyline.
+Tekan **B** kapan saja setelah titik pertama untuk mengalihkan mode Arc — pola opsi inline yang sama yang digunakan opsi Salin pada [Rotate](../rotate/). Prompt menampilkan status saat ini sebagai `[Busur=aktif]` / `[Busur=nonaktif]`; menekan **B** lagi akan membaliknya, sehingga segmen lurus dan busur dapat dicampur secara bebas dalam satu polyline.
+
+```
+  ●──────●
+  1st    2nd  ← tekan B: [Busur=aktif]
+          ╲
+           ╲   segmen busur (sedang berlangsung)
+            ●  ← klik untuk menambah
+```
 
 Saat mode Arc aktif, setiap segmen baru adalah busur kelanjutan tangen — dimulai bersinggungan dengan apa yang datang tepat sebelumnya (arah segmen garis sebelumnya, atau tangen akhir busur sebelumnya); segmen paling pertama secara default mengarah ke timur, karena tidak ada apa pun untuk disinggungnya.
+
+Mengalihkan kembali ke `[Busur=nonaktif]` melanjutkan segmen lurus dari vertex terakhir, dan Anda bisa mengalihkannya lagi untuk busur lain — tidak ada batas berapa kali Anda berganti dalam satu polyline.
 
 ## Entri koordinat
 
@@ -46,7 +63,7 @@ Alih-alih mengklik, ketik posisi tepat untuk vertex mana saja:
 
 ## Penguncian sudut dan panjang segmen tepat
 
-Logika snap 45° yang sama seperti perintah [Line](../line/#angle-locking-and-exact-length-input) berlaku antara dua titik berturutan mana pun. Saat terkunci ke sumbu:
+Logika penguncian sudut yang sama seperti perintah [Line](../line/#penguncian-sudut-dan-input-panjang-tepat) berlaku antara dua titik berturutan mana pun. Saat terkunci ke sumbu:
 
 | Tombol | Aksi |
 |-----|--------|
@@ -63,7 +80,9 @@ Panjang yang terakumulasi saat ini muncul di prompt terminal secara real time. M
 |-----|--------|
 | `0`–`9`, `.`, `-` | Mulai entri koordinat X, atau panjang segmen saat sudut terkunci |
 | `,` | Kunci X dan pindah ke entri Y |
-| `A` | Alihkan mode Arc untuk segmen berikutnya (setelah titik pertama, tanpa input yang sedang berlangsung) |
+| `B` | Alihkan mode Arc untuk segmen berikutnya (setelah titik pertama, tanpa input yang sedang berlangsung) |
+| `U` | Urungkan segmen terakhir (sejak segmen pertama, tanpa input yang sedang berlangsung) |
+| `T` | Tutup polyline dan selesaikan (sejak segmen kedua, tanpa input yang sedang berlangsung) |
 | `Backspace` | Hapus karakter terakhir yang diketik |
 | `Enter` | Konfirmasi koordinat atau panjang yang diketik, atau selesaikan polyline jika tidak ada yang diketik dan ≥ 2 titik ada |
 | `Space` | Selesaikan polyline (sama dengan Enter saat tidak ada input yang sedang berlangsung) |
@@ -80,6 +99,8 @@ Polyline yang dipilih menampilkan dua jenis grip:
 
 Grip titik tengah segmen unik untuk polyline — memungkinkan Anda menggeser segmen individual ke samping tanpa mengubah panjangnya. Pada [Line](../line/), grip titik tengah justru mengaktifkan perintah Move untuk seluruh entitas.
 
+**Segmen busur** punya grip yang sama seperti segmen lurus — menyeret salah satu vertex ujung atau grip titik tengah segmen membentuk ulang busur, mempertahankan bulge-nya (sudut tercakup) dan menyesuaikannya melalui posisi baru, perilaku yang sama dengan grip entitas [Arc](../arc/).
+
 Tidak ada grip "pindahkan seluruh polyline". Untuk memindahkan seluruh jalur, gunakan perintah [Move](../move/).
 
 ## Memilih polyline
@@ -94,7 +115,7 @@ Karena polyline adalah satu entitas, seleksi persilangan yang menyentuh segmen m
 
 ## Perintah edit yang didukung
 
-Polyline mendukung setiap transformasi umum, ditambah offset, trim, extend, fillet, dan chamfer (untuk chamfer hanya segmen lurus yang dihitung):
+Polyline mendukung setiap transformasi umum, ditambah offset, trim, extend, fillet, dan chamfer — segmen busur didukung penuh oleh semuanya kecuali Chamfer, yang hanya memilih segmen **lurus** (segmen busur tidak bisa di-chamfer — gunakan [Fillet](../fillet/), atau potong dulu):
 
 | Perintah | Apa yang terjadi pada polyline |
 |---------|------------------------------|
@@ -149,5 +170,7 @@ Ketika polyline dipilih, panel properti menampilkan:
 ## DXF — entitas LWPOLYLINE
 
 Polyline disimpan sebagai entitas `LWPOLYLINE` dalam file DXF. Semua properti — koordinat vertex, flag close, warna, layer, tipe garis, skala tipe garis, dan ketebalan — dapat dipertukarkan tanpa kehilangan data. Persegi panjang yang digambar dengan perintah [Rectangle](../rectangle/) juga disimpan sebagai `LWPOLYLINE` (tertutup, empat vertex) dan tidak dapat dibedakan pada level DXF.
+
+Setiap vertex juga membawa **bulge** (kode grup DXF 42) — 0 untuk segmen lurus ke vertex berikutnya, atau nilai bulge bertanda (tangen seperempat sudut) untuk segmen melengkung (bulge positif menyapu berlawanan arah jarum jam, negatif searah). Bulge dipertukarkan tanpa kehilangan, sehingga polyline bersegmen busur yang diimpor dari DXF aplikasi CAD lain dirender, dipilih, diedit grip, dipotong, diperpanjang, dan diarsir persis seperti yang digambar di sini dengan opsi Arc.
 
 Entitas `LWPOLYLINE` dari aplikasi yang kompatibel dengan DXF mana pun (LibreCAD, FreeCAD, dll.) dibaca kembali sebagai polyline yang sepenuhnya dapat diedit di editor.

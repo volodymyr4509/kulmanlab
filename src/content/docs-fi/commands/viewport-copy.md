@@ -32,7 +32,7 @@ Perustepiste- ja kohdevaiheissa voit kirjoittaa tarkan koordinaatin napsauttamis
 
 ## Kulmalukitus ja tarkka etäisyys
 
-Kun perustepiste on asetettu, komento tarttuu 45°:n akseleihin (0°, 45°, 90°, 135° …), kun kohdistin kohdistuu. Lukittuna:
+Kun perustepiste on asetettu, komento tarttuu kulmaseurannan askeleeseen (oletuksena 45°), kun kohdistin kohdistuu. Lukittuna:
 
 - Esikatselu tarttuu akseliin.
 - Kirjoita etäisyys ja paina **Enter** sijoittaaksesi kopion tarkalleen kyseiselle siirtymälle lukittua suuntaa pitkin.

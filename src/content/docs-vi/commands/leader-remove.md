@@ -16,7 +16,20 @@ Lệnh `XóaNhánhChúThích` xóa một cánh tay mũi tên khỏi một đư�
 3. **Di chuyển con trỏ gần cánh tay** muốn xóa — cánh tay gần nhất được tô sáng bằng dấu hiệu.
 4. **Nhấp** để xóa cánh tay đó.
 
-Lệnh vẫn hoạt động sau khi xóa — bạn có thể ngay lập tức nhấp vào đường dẫn khác (hoặc cùng đường dẫn) để xóa thêm cánh tay. Nhấn **Enter**, **Space** hoặc **Escape** để kết thúc.
+Cánh tay bị xóa và lệnh vẫn ở trên cùng đường dẫn đó, nên bạn có thể xóa thêm cánh tay của nó. Lệnh tự kết thúc khi chỉ còn một cánh tay; nhấn **Enter**, **Space** hoặc **Escape** để kết thúc sớm hơn. Muốn làm việc với đường dẫn khác, hãy chạy lại lệnh.
+
+```
+  Trước:                    Sau:
+  ◄── tay 1                 ◄── tay 1
+       \                          \
+        ●──── gấp khúc ──── chữ     ●──── gấp khúc ──── chữ
+       /
+  tay 2 ──►  ← cánh tay này bị xóa
+```
+
+## Cách xác định cánh tay gần nhất
+
+Lệnh đo khoảng cách vuông góc từ con trỏ đến các đoạn thẳng của từng cánh tay (gồm cả đoạn từ điểm cuối cùng của cánh tay đến đoạn gấp khúc). Cánh tay có khoảng cách nhỏ nhất được tô sáng và sẽ bị xóa khi bạn nhấp.
 
 ## Tham khảo phím tắt
 

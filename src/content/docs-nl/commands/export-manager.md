@@ -1,6 +1,6 @@
 ---
 title: Export Manager — Tekeningen downloaden als DXF of JSON
-description: "Download de huidige tekening als DXF of JSON en vink per entiteitstype aan wat erin gaat. Beide bevatten geometrie, tekst, maten, leaders, arceringen, solids en blokverwijzingen, plus lagen en lijntypes."
+description: "Download de huidige tekening als DXF of JSON en vink aan welke entiteitstypen en stijlen erin gaan. Beide bevatten geometrie, tekst, maten, leaders, arceringen, solids en blokverwijzingen, plus lagen en lijntypes."
 keywords: [DXF exporteren, CAD-bestand exporteren, DXF downloaden in browser, DXF online opslaan, JSON CAD exporteren, KulmanLab export, CAD-bestand downloaden, DXF-export, tekening opslaan als bestand, DXF-download]
 group: file
 order: 6
@@ -8,33 +8,33 @@ order: 6
 
 # Export Manager
 
-Het commando `Exportbeheer` downloadt de huidige tekening naar je bestandssysteem. Twee formaten staan naast elkaar — **DXF** voor compatibiliteit met andere CAD-gereedschappen en **JSON** voor volledig getrouwe opslag binnen KulmanLab CAD — en elk heeft zijn eigen lijstje van wat er in het bestand komt.
+Het commando `Exportbeheer` downloadt de huidige tekening naar je bestandssysteem, als **DXF** voor compatibiliteit met andere CAD-gereedschappen of als **JSON** voor volledig getrouwe opslag binnen KulmanLab CAD. Eén checklist bepaalt wat er in het bestand komt.
 
 ## Zo exporteert u
 
 1. Klik op de **Export**-werkbalkknop (downloadpictogram) in het bestandspaneel, of typ `Exportbeheer` in de terminal.
-2. De pop-up **Export Manager** opent met twee kolommen, **JSON** en **DXF**, die elk de entiteitstypen van de tekening tonen met een vinkje en een aantal.
+2. De pop-up **Export Manager** opent met een lijst van de entiteitstypen van de tekening en een lijst van haar stijlen, elke rij met een vinkje en een aantal.
 3. Vink uit wat je wilt weglaten. Alles staat om te beginnen aan.
-4. Klik **Export JSON** of **Export DXF**. Het bestand komt in je standaard downloadmap en de pop-up sluit.
+4. Klik **JSON exporteren** of **DXF exporteren**. Het bestand komt in je standaard downloadmap en de pop-up sluit.
 
 Druk op `Escape` om de pop-up te sluiten zonder te exporteren.
 
 ## Kiezen wat er geëxporteerd wordt
 
-Beide kolommen tonen dezelfde entiteitstypen, elk met het aantal ervan in de tekening:
+De lijst **Object** heeft een rij voor elk type dat de tekening werkelijk bevat, uit:
 
-Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text · Radius Dimensions · Diameter Dimensions · Angular Dimensions · Linear Dimensions · Leaders · Hatches
+Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text · Radius Dimensions · Diameter Dimensions · Angular Dimensions · Linear Dimensions · Leaders · Hatches · Solids · Block References
 
-Bij het openen staat alles aangevinkt, dus meteen exporteren geeft je de hele tekening. Vink een type uit om het alleen uit dát bestand te houden.
+De lijst **Stijl** heeft drie rijen: tekststijlen, leaderstijlen en maatstijlen. Vink je er een uit, dan blijven alleen de ingebouwde stijlen ervan, zoals `Standard`, in het bestand.
 
-- **De twee kolommen staan los van elkaar.** Hatches uitvinken onder DXF verandert niets aan wat **Export JSON** oplevert — elk formaat houdt zijn eigen selectie.
-- **Wat je niet hebt, is grijs.** Een rij met aantal `0` kun je niet aanvinken, waardoor de lijst meteen een snelle inventaris van de tekening is.
-- **De aantallen zijn een momentopname.** Ze worden bij het openen genomen en lopen niet mee als de tekening erachter verandert. Sluiten en heropenen ververst ze.
+- **Eén selectie geldt voor beide formaten.** Wat je uitvinkt, wordt weggelaten, of je nu **JSON exporteren** of **DXF exporteren** klikt.
+- **Het vinkje in de kop van een lijst** vinkt de hele lijst aan of uit.
+- **De aantallen zijn een momentopname.** Ze worden bij het openen genomen. Sluiten en heropenen ververst ze.
 - **Er wordt niets verwijderd.** Uitvinken vormt alleen het geëxporteerde bestand; de tekening zelf blijft ongemoeid.
 
 **Linear Dimensions** dekt lineaire, uitgelijnde en doorlopende maatvoering: één entiteitstype dat door drie verschillende commando's wordt gemaakt. Straal, diameter en hoek hebben elk hun eigen rij.
 
-Voor een snijbestand vink je Text, de vier maatvoeringsrijen, Leaders en Hatches uit en klik je **Export DXF** — zie [een DXF voorbereiden voor lasersnijden](/nl/blog/prepare-dxf-for-laser-cutting/).
+Voor een snijbestand vink je Text, de maatvoeringsrijen, Leaders en Hatches uit en klik je **DXF exporteren** — zie [een DXF voorbereiden voor lasersnijden](/nl/blog/prepare-dxf-for-laser-cutting/).
 
 ## Een formaat kiezen
 
@@ -77,6 +77,10 @@ Elk entiteitstype is inbegrepen:
 Het bestand wordt als AC1032-DXF geschreven, zodat een uit KulmanLab geëxporteerde tekening in andere DXF-geschikte gereedschappen met haar annotatie intact opent in plaats van als kale geometrie aan te komen.
 
 Wat elk ontvangend programma er vervolgens mee doet, verschilt nog steeds — DXF-ondersteuning loopt per gereedschap uiteen, en een ouder programma negeert misschien entiteiten die een nieuwer wel leest. Moet een tekening overal identiek ogen, dan legt [Print Manager](../print-manager/) haar in plaats daarvan vast als PDF of afbeelding.
+
+## DXF-eenheden
+
+De lijst **DXF-eenheden** onder de lijsten bepaalt welke eenheid het bestand opgeeft: Millimeter (standaard), Centimeter, Meter, Inch, Voet of Zonder eenheid. De getallen worden precies zo geschreven als getekend; alleen de opgegeven eenheid verandert, en die leest een lasersnijder of een ander CAD-gereedschap om het onderdeel op maat te brengen. Je laatste keuze wordt opnieuw aangeboden totdat de pagina opnieuw wordt geladen.
 
 ## Naam van het geëxporteerde bestand
 

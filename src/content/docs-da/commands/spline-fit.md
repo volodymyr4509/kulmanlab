@@ -72,9 +72,10 @@ Der findes ikke noget "flyt hele splinen"-greb. For at flytte hele splinen, brug
 | [Mirror](../mirror/) | Spejler alle fit-punkter over spejlaksen |
 | [Scale](../scale/) | Skalerer alle fit-punkter ensartet fra basispunktet |
 | [Trim](../trim/) | Klipper splinen ved dens skæringspunkter — hvert stykke er den samme kurve over en mindre del af sig selv |
+| [Offset](../offset/) | Opretter en spline i en angivet afstand fra denne |
 | [Delete](../delete/) | Fjerner splinen |
 
-Splines understøtter **Trim**, men ikke **Offset** eller **Extend**.
+Splines understøtter **Trim** og **Offset**, men ikke **Extend**.
 
 ## Egenskaber
 

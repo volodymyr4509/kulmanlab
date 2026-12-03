@@ -18,24 +18,24 @@ Skriv `Skraveringsbehandler` i terminalen. Dette er atskilt fra mønstervelgeren
 
 | Gruppe | Innhold |
 |--------|---------|
-| **User** | Mønstre fra dine egne opplastede `.pat`-filer, undergruppert etter hvilken fil hvert mønster kom fra (vises først etter at du har lastet opp én) |
+| **User** | Mønstre du har lagt til fra `.pat`-filer, listet etter navn (vises først etter at du har lagt til ett) |
 | **Standard** | `SOLID` pluss denne tegningens egen mønstertabell — hver ny tegning starter med det samme innebygde biblioteket, akkurat som lagene og linjetypene dens |
 
 Klikk på et hvilket som helst mønster i listen (eller bruk `↑`/`↓`) for å forhåndsvise det til høyre — en swatch tegnet med samme kode som lerretet fylles med, så det er nøyaktig det tegningen vil vise, pluss navn, beskrivelse og linjeantall for mønsteret.
 
 ## Laste opp en tilpasset mønsterfil
 
-1. Klikk på **Add .pat File** i bunnteksten på dialogen.
-2. Velg en `.pat`-fil — det vanlige hatch-mønsterformatet. En enkelt fil definerer ofte mange navngitte mønstre samtidig; de vises alle som separate oppføringer gruppert under navnet på den filen.
-3. Opplastede filer lagres permanent i nettleseren (IndexedDB), sortert med sist tilføyde først, og lastes automatisk inn på nytt neste gang du åpner KulmanLab CAD.
+1. Klikk på **Legg til .pat-fil** i bunnteksten på dialogen.
+2. Velg en `.pat`-fil — det vanlige hatch-mønsterformatet. En enkelt fil definerer ofte mange navngitte mønstre samtidig; de vises alle som separate oppføringer i gruppen **User**, listet etter navn. Selve filen tas ikke vare på.
+3. Mønstrene lagres permanent i nettleseren (IndexedDB) og lastes automatisk inn på nytt neste gang du åpner KulmanLab CAD.
 
 Å laste opp en fil som definerer et mønster med samme navn som et innebygd, **overskygger** standarden — dette er den støttede måten å få Autodesks offisielle mønsterdefinisjoner på: last opp en ekte `acad.pat`, og versjonene dens av ANSI31 og de andre standardnavnene overtar fra KulmanLabs egne tilnærminger.
 
 Hvis en tegning refererer til et mønsternavn som ikke finnes i biblioteket ditt — importert fra en DXF som brukte et mønster fra en `acad.pat` du ikke har lastet opp — gjengis hatchen likevel, med `ANSI31` som erstatning, i stedet for å falle tilbake til en flat, mønsterløs fylling.
 
-## Fjerne en mønsterfil
+## Fjerne et mønster
 
-Klikk på **×** ved siden av et filnavn i **User**-gruppen for å fjerne den sammen med hvert mønster den definerte. Enhver hatch som allerede bruker ett av disse mønstrene, faller umiddelbart tilbake til `ANSI31`. Innebygde **Standard**-mønstre kan ikke fjernes.
+Klikk på **×** ved siden av et mønster i **User**-gruppen for å fjerne det. Hvert mønster fjernes for seg. Enhver skravering som bruker det, faller tilbake til `ANSI31`, med mindre tegningen har et innebygd mønster med samme navn. Innebygde **Standard**-mønstre kan ikke fjernes.
 
 ## Tastaturreferanse
 

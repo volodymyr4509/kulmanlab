@@ -14,7 +14,7 @@ Het `Rechthoek`-commando tekent een aslijn-uitgelijnde rechthoek, gedefinieerd d
 
 1. Typ `Rechthoek` in de terminal of klik op de **Rectangle**-werkbalkknop.
 2. **Klik de eerste hoek** aan, of typ `X,Y` en druk op **Enter** voor een exacte coördinaat.
-3. **Klik de tegenoverliggende hoek** aan — de rechthoek wordt direct geplaatst en het commando sluit af. Coördinaatinvoer werkt hier ook. Of druk in plaats daarvan op `D` om een exacte breedte en hoogte te typen — zie [Afmetingeninvoer](#afmetingeninvoer) hieronder.
+3. **Klik de tegenoverliggende hoek** aan — de rechthoek wordt direct geplaatst en het commando sluit af. Coördinaatinvoer werkt hier ook. Of druk in plaats daarvan op `A` om een exacte breedte en hoogte te typen — zie [Afmetingeninvoer](#afmetingeninvoer) hieronder.
 
 ```
   ● (eerste klik)────────────┐
@@ -37,14 +37,14 @@ Bij elke hoekstap kunt u een exacte positie typen:
 
 ## Afmetingeninvoer
 
-In plaats van een tweede hoek aan te klikken, drukt u direct na de eerste hoek op `D` om over te schakelen naar getypte breedte-×-hoogte-invoer:
+In plaats van een tweede hoek aan te klikken, drukt u direct na de eerste hoek op `A` om over te schakelen naar getypte breedte-×-hoogte-invoer:
 
 1. **Typ de breedte** en druk op **Enter**.
 2. **Typ de hoogte** en druk op **Enter** — de prompt vraagt nu om een richting voor de rechthoek te kiezen.
 3. **Beweeg de cursor** rond de eerste hoek — de rechthoek wordt live in het kwadrant getoond (linksboven, rechtsboven, linksonder, rechtsonder) waar de cursor zich boven bevindt.
 4. **Klik** om hem in die richting te plaatsen.
 
-Druk bij de richtingsstap opnieuw op `D` om de breedte en hoogte opnieuw in te voeren, vooraf ingevuld met wat u zojuist heeft getypt.
+Druk bij de richtingsstap opnieuw op `A` om de breedte en hoogte opnieuw in te voeren, vooraf ingevuld met wat u zojuist heeft getypt.
 
 De breedte en hoogte worden onthouden van de laatst bemaatte rechthoek: bij beide prompts verschijnt de vorige waarde vooraf ingevuld en klaar om te bevestigen met **Enter**, of u kunt gewoon beginnen met typen om deze door een nieuw getal te vervangen.
 
@@ -54,7 +54,7 @@ De breedte en hoogte worden onthouden van de laatst bemaatte rechthoek: bij beid
 |-----|--------|
 | `0`–`9`, `.`, `-` | Start X-coördinaatinvoer, of (in Afmetingeninvoer-modus) het breedte-/hoogteveld |
 | `,` | Vergrendel X en ga naar Y-invoer |
-| `D` | Na de eerste hoek: schakel naar Afmetingeninvoer; bij de richtingsstap: breedte/hoogte opnieuw invoeren |
+| `A` | Na de eerste hoek: schakel naar Afmetingeninvoer; bij de richtingsstap: breedte/hoogte opnieuw invoeren |
 | `Enter` | Bevestig getypte coördinaat, breedte of hoogte |
 | `Escape` | Annuleren |
 
@@ -83,7 +83,7 @@ Omdat de rechthoek een polylijn is, werkt selectie op dezelfde manier:
 
 ## Ondersteunde bewerkingscommando's
 
-Alle polylijn-bewerkingscommando's zijn van toepassing. Trim en Extend werken alleen op [Line](../line/) en niet op rechthoeken:
+Alle polylijn-bewerkingscommando's zijn van toepassing. Een rechthoek is een gesloten polylijn, dus [Trim](../trim/) kan hem snijden, maar [Extend](../extend/) heeft geen uiteinde om te verlengen:
 
 | Commando | Wat er met de rechthoek gebeurt |
 |---------|-------------------------------|
@@ -93,6 +93,7 @@ Alle polylijn-bewerkingscommando's zijn van toepassing. Trim en Extend werken al
 | [Mirror](../mirror/) | Spiegelt alle vier hoekpunten over de spiegelas |
 | [Scale](../scale/) | Schaalt alle vier hoekpunten uniform vanaf het basispunt |
 | [Offset](../offset/) | Maakt een parallelle (naar binnen of buiten verschoven) rechthoek op een vaste afstand |
+| [Trim](../trim/) | Verwijdert een stuk tussen twee snijpunten, waarna een open polylijn overblijft |
 | [Delete](../delete/) | Verwijdert de rechthoek uit de tekening |
 
 ## Eigenschappen
@@ -124,7 +125,7 @@ Wanneer een rechthoek is geselecteerd, toont het eigenschappenpaneel dezelfde ve
 | Hoe tekenen | 2 klikken (hoeken) | Klik elk hoekpunt | Klik elk eindpunt |
 | Entiteitstype | Gesloten `LWPOLYLINE` | Open of gesloten `LWPOLYLINE` | `LINE` per segment |
 | Zijden altijd orthogonaal | Ja (bij aanmaak) | Nee | Nee |
-| Trim / Extend | Nee | Nee | Ja |
+| Trim / Extend | Alleen Trim | Trim; Extend wanneer open | Ja |
 | Beste voor | Dozen, kaders, rechthoekige gebieden | Willekeurige contouren en paden | Losse segmenten, hulplijnen |
 
 ## DXF — LWPOLYLINE-entiteit

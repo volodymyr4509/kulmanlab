@@ -72,9 +72,10 @@ Yhtä "siirrä koko spline" -kahvaa ei ole. Siirtääksesi koko splinen, käytä
 | [Mirror](../mirror/) | Peilaa kaikki sovituspisteet peiliakselin yli |
 | [Scale](../scale/) | Skaalaa kaikkia sovituspisteitä yhtenäisesti perustepisteestä |
 | [Trim](../trim/) | Leikkaa splinen sen leikkauspisteistä — kukin pala on sama käyrä pienemmällä osuudella |
+| [Offset](../offset/) | Luo splinen asetetulle etäisyydelle tästä |
 | [Delete](../delete/) | Poistaa splinen |
 
-Splinet tukevat **Trim**-komentoa, mutta eivät **Offset**- tai **Extend**-komentoa.
+Splinet tukevat **Trim**- ja **Offset**-komentoja, mutta eivät **Extend**-komentoa.
 
 ## Ominaisuudet
 

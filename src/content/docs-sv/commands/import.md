@@ -14,7 +14,7 @@ order: 1
 
 1. Klicka på verktygsfältsknappen **Import** (mappikon) i File-panelen högst upp på skärmen.
 2. Webbläsarens filväljare öppnas. Navigera till din ritningsfil och välj den.
-3. Ritningen laddas omedelbart in på ritytan. Vyporten anpassas automatiskt efter alla entiteter.
+3. Ritningen laddas in på ritytan och vyporten anpassas automatiskt efter alla entiteter. För stora filer sveper en stapel under verktygsfältet tills ritningen visas.
 
 Alternativt kan du dra och släppa en fil direkt på ritytan.
 
@@ -70,7 +70,7 @@ KulmanLab öppnar automatiskt den senast redigerade filen när sidan laddas. Om 
 
 | Problem | Trolig orsak | Åtgärd |
 |---------|-------------|-----|
-| Ritytan är tom efter import | DXF-entiteterna använder typer som inte stöds (t.ex. INSERT) | Entiteterna hoppades över — terminalen listar varje överhoppad typ med antal, till exempel `Could not read INSERT: 12`. En fil som inte alls är en giltig ritning rapporterar `Could not read <file>: not a valid drawing file` |
+| Ritytan är tom efter import | Filen innehåller bara entitetstyper som inte läses | De hoppas över — terminalen listar varje överhoppad typ med antal, till exempel `Could not read 3DFACE: 12`. En fil som inte alls är en giltig ritning rapporterar `Could not read <file>: not a valid drawing file` |
 | Import-knappen gör ingenting | Webbläsaren blockerade filväljaren | Klicka på knappen en gång till — vissa webbläsare kräver en ny användargest |
 | Dimensioner ser fel ut | DXF från ett verktyg som skriver icke-standardiserad dimensionsgeometri | Exportera på nytt från källprogrammet med en aktuell DXF-version |
 

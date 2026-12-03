@@ -21,9 +21,9 @@ Klikk på **Zoom Out**-knappen i verktøylinjen eller skriv `ZoomUt` i terminale
 | 1,50× | 1,00× |
 | 2,25× | 1,50× |
 | 10,00× | 6,67× |
-| 0,015× | 0,01× (gulv) |
+| Allerede så langt ute som mulig | Ingen endring |
 
-Zoomnivået vises alltid i **nedre høyre hjørne** av lerretet. Den nedre grensen er **0,01×**; ytterligere steg gjør ingenting.
+Zoomnivået vises alltid i **nedre høyre hjørne** av lerretet. Det finnes ikke noe fast nedre tall: utzoomingen stopper der visningen akkurat fyller tegneområdet, så det avhenger av vindusstørrelsen.
 
 ## Verktøylinje-zoom-ut vs rullehjul
 

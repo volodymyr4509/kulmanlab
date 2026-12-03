@@ -13,7 +13,8 @@ Kommandoen `FortrydHandling` reverserer den seneste ændring i tegningen — ét
 ## Sådan fortryder du
 
 - Skriv `FortrydHandling` i terminalen, eller
-- Klik på **Undo**-knappen i værktøjslinjen.
+- Klik på **Undo**-knappen i værktøjslinjen, eller
+- Tryk `Ctrl+Z` (`Cmd+Z` på macOS).
 
 Hver kaldelse reverserer én registreret handling. Kald den gentagne gange for at gå længere tilbage.
 

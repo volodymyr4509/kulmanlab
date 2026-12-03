@@ -1,6 +1,6 @@
 ---
 title: Distance — měření přímé vzdálenosti mezi dvěma body
-description: Příkaz Distance měří euklidovskou vzdálenost mezi dvěma kliknutými body a zobrazí výsledek na 4 desetinná místa. Kliknutím po výsledku zřetězíte nové měření od posledního bodu.
+description: Příkaz Distance měří euklidovskou vzdálenost mezi dvěma kliknutými body a zobrazí výsledek na 4 desetinná místa.
 keywords: [měření vzdálenosti CAD, příkaz distance, měření mezi dvěma body, přímá vzdálenost, měření kulmanlab CAD]
 group: measure
 order: 2
@@ -29,13 +29,13 @@ Příkaz `distance` měří přímou (euklidovskou) vzdálenost mezi dvěma klik
 1. Napište `distance` do terminálu nebo klikněte na tlačítko **Distance** v panelu nástrojů.
 2. **Klikněte na první bod**, nebo napište `X,Y` a stiskněte **Enter** pro přesnou souřadnici.
 3. **Klikněte na druhý bod** — naměřená vzdálenost se objeví v terminálu. Zadávání souřadnic funguje i zde.
-4. **Klikněte znovu** (volitelně) pro zahájení nového měření. Příkaz zůstává aktivní.
+4. **Klikněte kamkoli nebo stiskněte libovolnou klávesu** — výsledek se zavře a příkaz skončí.
 
-Stisknutím `Escape` se kdykoli vrátíte ke kroku 2.
+Stisknutím `Escape` příkaz kdykoli zrušíte.
 
-## Řetězení měření
+## Po výsledku
 
-Po zobrazení výsledku kliknutí okamžitě zahájí další měření — kliknutý bod se stane novým prvním bodem. Tak můžete změřit posloupnost vzdáleností bez opětovné aktivace příkazu.
+Výsledek zůstává ve výzvě do dalšího kliknutí nebo stisku klávesy, kterým příkaz skončí. Chcete-li měřit znovu, spusťte `distance` znovu (**Enter** nebo **Space** bez zadaného textu zopakuje poslední příkaz).
 
 ## Distance vs Angle
 
@@ -64,7 +64,7 @@ Místo klikání můžete napsat přesnou polohu kteréhokoli bodu:
 | `,` | Zamkne X a přejde na zadávání Y |
 | `Backspace` | Smaže poslední zadaný znak |
 | `Enter` | Potvrdí zadanou souřadnici |
-| `Escape` | Zruší a vrátí se ke kroku 2 |
+| `Escape` | Zruší a ukončí příkaz |
 
 ## Poznámky
 

@@ -1,6 +1,6 @@
 ---
 title: Copy-kommando — Dupliser Entiteter på en Ny Posisjon
-description: Copy-kommandoen oppretter flyttede duplikater av markerte entiteter mens originalene forblir på plass. Støtter forhåndsmarkering, vinkellås og eksakt avstandsinntasting. Kopiene plasseres og kommandoen avsluttes; originalene forblir uendret.
+description: Copy-kommandoen oppretter flyttede duplikater av markerte entiteter mens originalene forblir på plass. Støtter forhåndsmarkering, vinkellås og eksakt avstandsinntasting. Kommandoen fortsetter å plassere kopier til du avslutter den; originalene forblir uendret.
 keywords: [CAD copy-kommando, dupliser entiteter CAD, kopier objekter CAD, klon geometri CAD, vinkellås kopi, eksakt avstand kopi, kulmanlab]
 group: edit
 order: 2
@@ -47,7 +47,7 @@ Ved basispunkt- eller målsteget kan du skrive inn en eksakt posisjon i stedet f
 
 ## Vinkellås og eksakt avstand
 
-Etter at basispunktet er satt, festes kommandoen til 45°-akser (0°, 45°, 90°, 135° …) når markøren er langt nok unna og nær aksen. Mens låst, skriv en avstand og trykk **Enter** for å plassere kopiene på nøyaktig den forskyvningen.
+Etter at basispunktet er satt, festes kommandoen til vinkelsporingssteget (45° som standard, settes med **ANGL**) når markøren er langt nok unna og nær aksen. Mens låst, skriv en avstand og trykk **Enter** for å plassere kopiene på nøyaktig den forskyvningen.
 
 | Tast | Handling |
 |-----|--------|
@@ -65,6 +65,7 @@ Etter at basispunktet er satt, festes kommandoen til 45°-akser (0°, 45°, 90°
 | `,` | Lås X og gå til Y-inntasting |
 | `Backspace` | Slett sist skrevne tegn |
 | `Enter` | Bekreft koordinat eller bruk kopi på inntastet avstand |
+| `Enter` / `Space` (ingenting skrevet) | Avslutt etter å ha plassert kopier |
 | `Escape` | Avbryt og tilbakestill |
 
 ## Markering under kommandoen
@@ -76,9 +77,9 @@ Etter at basispunktet er satt, festes kommandoen til 45°-akser (0°, 45°, 90°
 | **Dra til venstre** (krysning) | Legger til entiteter som krysser boksens kant |
 | **Enter** / **Space** | Bekrefter markeringen |
 
-## Etter kopieringen
+## Plassere flere kopier
 
-**Originalene forblir markert** — de nye kopiene legges til i tegningen, men markeringen fjernes og kommandoen avsluttes. For å jobbe med kopiene umiddelbart, kjør Copy igjen på markeringen, eller start en ny kommando.
+Kommandoen forblir aktiv etter en kopi: hvert nye mål plasserer enda et sett, målt fra samme basispunkt. Trykk **Enter** eller **Space** for å avslutte (når ingenting skrives), noe som også fjerner markeringen, eller trykk **Escape**.
 
 ## Copy vs Move
 
@@ -86,7 +87,7 @@ Etter at basispunktet er satt, festes kommandoen til 45°-akser (0°, 45°, 90°
 |---|------|------|
 | Originaler | Blir på plass | Fjernes fra opprinnelig posisjon |
 | Antall resultater | Øker med antall kopierte entiteter | Uendret |
-| Etter operasjonen | Originaler fortsatt markert | Flyttede entiteter markert på ny posisjon |
+| Etter operasjonen | Kommandoen plasserer kopier til den avsluttes | Kommandoen avsluttes, flyttede entiteter markert |
 | Best til | Gjenta geometri, symmetriske oppsett | Omplassere geometri |
 
 ## Støttede entiteter

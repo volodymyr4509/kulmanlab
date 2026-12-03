@@ -1,6 +1,6 @@
 ---
 title: "Copy-kommandot — Duplicera entiteter till en ny position"
-description: "Copy-kommandot skapar flyttade dubbletter av valda entiteter samtidigt som originalen lämnas kvar. Stöder förval, vinkellås och exakt avståndsinmatning. Kopiorna placeras och kommandot avslutas; originalen förblir oförändrade."
+description: "Copy-kommandot skapar flyttade dubbletter av valda entiteter samtidigt som originalen lämnas kvar. Stöder förval, vinkellås och exakt avståndsinmatning. Kommandot fortsätter att placera kopior tills du avslutar det; originalen förblir oförändrade."
 keywords: [CAD copy-kommando, duplicera entiteter CAD, kopiera objekt CAD, klona geometri CAD, vinkellås kopiering, exakt avstånd kopiering, kulmanlab]
 group: edit
 order: 2
@@ -47,7 +47,7 @@ I steget för basspunkt eller destination kan du skriva en exakt position istäl
 
 ## Vinkellås och exakt avstånd
 
-När basspunkten är satt fångas kommandot till 45°-axlar (0°, 45°, 90°, 135°, …) när markören är tillräckligt långt bort och nära axeln. När den är låst, skriv ett avstånd och tryck **Enter** för att placera kopiorna vid exakt den förskjutningen.
+När basspunkten är satt fångas kommandot till vinkelspårningssteget (45° som standard, ställs in med **ANGL**) när markören är tillräckligt långt bort och nära axeln. När den är låst, skriv ett avstånd och tryck **Enter** för att placera kopiorna vid exakt den förskjutningen.
 
 | Tangent | Åtgärd |
 |-----|--------|
@@ -65,6 +65,7 @@ När basspunkten är satt fångas kommandot till 45°-axlar (0°, 45°, 90°, 13
 | `,` | Låser X och går vidare till Y-inmatning |
 | `Backspace` | Tar bort senast skrivna tecken |
 | `Enter` | Bekräftar koordinat eller utför kopiering med det inskrivna avståndet |
+| `Enter` / `Space` (inget skrivet) | Avslutar efter att kopior placerats |
 | `Escape` | Avbryter och återställer |
 
 ## Val under kommandot
@@ -76,9 +77,9 @@ När basspunkten är satt fångas kommandot till 45°-axlar (0°, 45°, 90°, 13
 | **Dra vänster** (korsande) | Lägger till entiteter som skär rutans gräns |
 | **Enter** / **Space** | Bekräftar valet |
 
-## Efter kopieringen
+## Placera flera kopior
 
-**Originalen förblir valda** — de nya kopiorna läggs till i ritningen men valet rensas och kommandot avslutas. För att arbeta med kopiorna direkt, kör Copy igen på valet, eller starta ett nytt kommando.
+Kommandot förblir aktivt efter en kopia: varje ytterligare destination placerar en ny uppsättning, mätt från samma basspunkt. Tryck **Enter** eller **Space** för att avsluta (när inget håller på att skrivas), vilket också rensar valet, eller tryck **Escape**.
 
 ## Copy jämfört med Move
 
@@ -86,7 +87,7 @@ När basspunkten är satt fångas kommandot till 45°-axlar (0°, 45°, 90°, 13
 |---|------|------|
 | Original | Ligger kvar | Tas bort från ursprunglig position |
 | Antal resultat | Ökar med antalet kopierade entiteter | Oförändrat |
-| Efter operationen | Originalen fortfarande valda | Flyttade entiteter valda på ny position |
+| Efter operationen | Kommandot fortsätter att placera kopior tills det avslutas | Kommandot avslutas, flyttade entiteter valda |
 | Bäst för | Upprepa geometri, symmetriska layouter | Omplacera geometri |
 
 ## Entiteter som stöds

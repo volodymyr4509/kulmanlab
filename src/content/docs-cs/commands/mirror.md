@@ -1,6 +1,6 @@
 ---
 title: Příkaz Mirror — zrcadlení objektů podle osy zadané dvěma body
-description: Příkaz Mirror zrcadlí vybrané objekty podle osy zrcadlení zadané dvěma kliknutími. Originály se vždy zachovají — Mirror vytváří nové zrcadlené kopie. Osa zrcadlení může mít libovolný úhel a přichytává se k násobkům 45°.
+description: Příkaz Mirror zrcadlí vybrané objekty podle osy zadané dvěma kliknutími. Ve výchozím stavu originály zůstanou a přidají se zrcadlené kopie. Osa může mít libovolný úhel a zamyká se na krok sledování úhlu.
 keywords: [CAD příkaz mirror, zrcadlení objektů CAD, souměrnost CAD, převrácení objektů CAD, osa zrcadlení CAD, kulmanlab]
 group: edit
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Mirror
 
-Příkaz `mirror` vytvoří zrcadlené kopie vybraných objektů podle osy zadané dvěma body. Originály se **vždy zachovají** — na rozdíl od [Move](../move/) nebo [Rotate](../rotate/) Mirror nikdy neupravuje existující objekty; pouze přidává nové.
+Příkaz `mirror` zrcadlí vybrané objekty podle osy zadané dvěma body. Ve výchozím stavu originály ponechá a přidá zrcadlené kopie; s vypnutou volbou **Kopie** vybrané objekty převrátí na místě.
 
 ## Dva způsoby spuštění
 
@@ -35,11 +35,15 @@ Příkaz `mirror` vytvoří zrcadlené kopie vybraných objektů podle osy zadan
 
 Živý náhled zrcadlených kopií sleduje kurzor, zatímco umísťujete druhý bod osy.
 
+## Volba Kopie
+
+Obě výzvy k bodům osy zobrazují `[Kopie=zapnuto]`. Napsáním `K` volbu přepnete: při `false` se originály nahradí svými zrcadlovými obrazy, místo aby zůstaly. Mirror pokaždé začíná se zapnutou kopií. Písmeno se řídí jazykem rozhraní.
+
 ## Osa zrcadlení
 
 Osa je nekonečná přímka procházející dvěma kliknutými body. Může mít libovolný úhel:
 
-- Přesuňte kurzor blízko **osy přichycení po 45°** (0°, 45°, 90°, 135°, …) a osa se na tento úhel zamkne — užitečné pro čistá vodorovná, svislá nebo diagonální zrcadlení.
+- Přesuňte kurzor blízko **směru sledování úhlu** (výchozí krok 45°) a osa se na tento úhel zamkne — užitečné pro čistá vodorovná, svislá nebo diagonální zrcadlení.
 - Kliknutím mimo zónu přichycení získáte osu s libovolným úhlem.
 
 ## Zadávání souřadnic
@@ -60,6 +64,7 @@ V kterémkoli kroku zadání bodu osy můžete místo klikání napsat přesnou 
 | `,` | Zamkne X a přejde na zadávání Y |
 | `Backspace` | Smaže poslední zadaný znak |
 | `Enter` | Potvrdí napsanou souřadnici |
+| `K` | Zapne nebo vypne kopii (výzvy k ose) |
 | `Escape` | Zruší a resetuje |
 
 ## Výběr během příkazu
@@ -89,6 +94,6 @@ Podporován je každý typ objektu. Geometrie se zrcadlí podle osy matematicky:
 
 | | Mirror | Copy |
 |---|--------|------|
-| Originály | Vždy zachovány | Vždy zachovány |
+| Originály | Zachovány, pokud není kopie vypnutá | Vždy zachovány |
 | Poloha nového objektu | Zrcadlená podle osy | Posunutá o vektor posunutí |
 | Nejvhodnější pro | Souměrné návrhy, oboustranné prvky | Opakování geometrie v libovolném směru |

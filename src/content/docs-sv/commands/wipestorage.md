@@ -1,6 +1,6 @@
 ---
 title: Wipe Storage-kommandot — Rensa all webbläsardata i KulmanLab CAD
-description: wipestorage-kommandot raderar permanent alla filer, lager, linjetyper och ångrahistorik som sparats i webbläsaren. Kräver att du skriver YES för att bekräfta. Använd när du återställer en skadad eller överfull lokal databas.
+description: wipestorage-kommandot raderar permanent alla filer, lager, linjetyper och ångrahistorik som sparats i webbläsaren. Kräver att du skriver JA för att bekräfta. Använd när du återställer en skadad eller överfull lokal databas.
 keywords: [CAD rensa lagring, rensa webbläsardata CAD, återställ CAD-app, radera lokala filer CAD, kulmanlab wipestorage]
 group: file
 order: 7
@@ -23,10 +23,10 @@ Denna åtgärd kan inte ångras. Alla filer som lagras i webbläsaren raderas. E
 ## Så här kör du det
 
 1. Skriv `RensaLagring` i terminalen och tryck på **Enter**.
-2. Terminalen frågar: *Wipe all browser local storage? Type YES to confirm*
-3. Skriv `YES` (valfri versalisering) och tryck på **Enter**.
+2. Terminalen frågar: *Rensa all lokal lagring i webbläsaren? Skriv JA för att bekräfta:*
+3. Skriv `JA` (valfri versalisering) och tryck på **Enter**.
 
-Appen raderar databasen och laddar om sidan. Om du skriver något annat än `YES` och trycker på **Enter**, eller trycker på **Escape**, avbryts kommandot och ingenting raderas.
+Appen raderar databasen och laddar om sidan. Om du skriver något annat än `JA` och trycker på **Enter**, eller trycker på **Escape**, avbryts kommandot och ingenting raderas.
 
 ## Vad som raderas
 

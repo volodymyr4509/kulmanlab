@@ -1,6 +1,6 @@
 ---
 title: Polyline-kommando — Tegn Fleresegment-baner som Én Enkelt Entitet
-description: Polyline-kommandoen tegner et hvilket som helst antall tilkoblede segmenter lagret som én LWPOLYLINE-entitet. Hjørne- og segmentmidtpunktgrep lar deg omforme en hvilken som helst del av banen etter opprettelse. Støtter offset; støtter ikke trim eller extend.
+description: Polyline-kommandoen tegner et hvilket som helst antall tilkoblede rette segmenter eller buesegmenter lagret som én LWPOLYLINE-entitet. Veksle buemodus med B for tangentielle buesegmenter. Grep på hjørner og segmentmidtpunkter lar deg omforme en hvilken som helst del av banen etter opprettelse.
 keywords: [CAD polyline-kommando, tegn polylinje CAD, fleresegment-bane CAD, LWPOLYLINE DXF, omform polylinje, hjørnegrep CAD, offset polylinje, kulmanlab]
 group: shapes
 order: 2
@@ -29,9 +29,16 @@ Polylinjer kan også være **lukket**: [Rectangle](../rectangle/)-kommandoen bru
 
 Å trykke **Escape** når som helst forkaster alle plasserte punkter og avslutter kommandoen.
 
+## Lukk og angre
+
+- **Angre** (`A`), fra og med det første segmentet, tar tilbake det siste segmentet og fortsetter fra hjørnet foran det.
+- **Lukk** (`L`), fra og med det andre segmentet, tegner ett segment til tilbake til det første hjørnet og avslutter en lukket polylinje. I buemodus er lukkesegmentet en bue tangentielt til den siste.
+
+Bokstavene følger grensesnittets språk.
+
 ## Tegne et buesegment
 
-Trykk **A** når som helst etter det første hjørnet for å veksle Arc-modus — det samme inline-alternativmønsteret som Copy-alternativet til Rotate bruker. Spørringen viser gjeldende tilstand som `[Arc=true]` / `[Arc=false]`; å trykke **A** igjen bytter den tilbake, slik at rette og buesegmenter fritt kan blandes i én polylinje.
+Trykk **B** når som helst etter det første hjørnet for å veksle buemodus — det samme inline-alternativmønsteret som Kopi-alternativet til Rotate bruker. Ledeteksten viser gjeldende tilstand som `[Bue=på]` / `[Bue=av]`; trykker du **B** igjen, bytter den tilbake, slik at rette segmenter og buesegmenter fritt kan blandes i én polylinje.
 
 Når Arc-modus er på, er hvert nytt segment en tangentiell fortsettelsesbue — den starter tangentielt til det som kom rett før den (retningen til det forrige rette segmentet, eller sluttangensen til den forrige buen); det aller første segmentet peker som standard mot øst, siden det ikke har noe å være tangentiell til.
 
@@ -46,7 +53,7 @@ I stedet for å klikke kan du skrive inn en eksakt posisjon for et hvilket som h
 
 ## Vinkellås og eksakt segmentlengde
 
-Den samme 45°-festelogikken som [Line](../line/#angle-locking-and-exact-length-input)-kommandoen gjelder mellom to påfølgende punkter. Når låst til en akse:
+Den samme vinkellåslogikken som [Line](../line/#vinkellås-og-eksakt-lengdeinntasting)-kommandoen gjelder mellom to påfølgende punkter. Når låst til en akse:
 
 | Tast | Handling |
 |-----|--------|
@@ -63,7 +70,9 @@ Den gjeldende akkumulerte lengden vises i terminalledeteksten i sanntid. Å klik
 |-----|--------|
 | `0`–`9`, `.`, `-` | Start X-koordinatinntasting, eller segmentlengde mens vinkellåst |
 | `,` | Lås X og gå til Y-inntasting |
-| `A` | Veksle Arc-modus for neste segment (etter det første hjørnet, uten pågående inntasting) |
+| `B` | Veksle buemodus for neste segment (etter det første hjørnet, uten pågående inntasting) |
+| `A` | Angre det siste segmentet (fra og med det første segmentet, uten pågående inntasting) |
+| `L` | Lukk polylinjen og avslutt (fra og med det andre segmentet, uten pågående inntasting) |
 | `Backspace` | Slett sist skrevne tegn |
 | `Enter` | Bekreft inntastet koordinat eller lengde, eller avslutt polylinjen hvis ingenting er skrevet og ≥ 2 punkter finnes |
 | `Space` | Avslutt polylinjen (samme som Enter når ingen inntasting pågår) |
@@ -80,6 +89,8 @@ En markert polylinje viser to typer grep:
 
 Segmentmidtpunkt-grepet er unikt for polylinjer — det lar deg gli et enkelt segment sidelengs uten å endre lengden. På en [Line](../line/) aktiverer midtpunktgrepet i stedet Move-kommandoen for hele entiteten.
 
+Et **buesegment** har grep på samme måte som et rett — å dra et av endehjørnene eller segmentmidtpunktgrepet omformer buen, holder bulgen (den innesluttede vinkelen) konstant og tilpasser den på nytt gjennom den nye posisjonen, slik grepene til en [Arc](../arc/)-entitet gjør.
+
 Det finnes ikke noe enkelt "flytt hele polylinjen"-grep. For å flytte hele banen, bruk [Move](../move/)-kommandoen.
 
 ## Markere polylinjer
@@ -94,7 +105,7 @@ Fordi en polylinje er én entitet, markerer en krysningsmarkering som berører e
 
 ## Støttede redigeringskommandoer
 
-Polylinjer støtter enhver generell transformasjon, i tillegg til offset, trim, extend, fillet og chamfer (ved chamfer telles kun rette segmenter):
+Polylinjer støtter enhver generell transformasjon, i tillegg til offset, trim, extend, fillet og chamfer — buesegmenter støttes fullt ut av alle unntatt Chamfer, som bare velger et **rett** segment (et buesegment kan ikke fases — bruk [Fillet](../fillet/) i stedet, eller trim det tilbake først):
 
 | Kommando | Hva som skjer med polylinjen |
 |---------|------------------------------|
@@ -141,7 +152,7 @@ Når en polylinje er markert, viser egenskapspanelet:
 |---|---------|------|
 | Antall entiteter | Én `LWPOLYLINE` for hele banen | Én `LINE` per segment |
 | Lukket form | Ja (close-flagg) | Nei |
-| Buesegmenter | Ja, per segment via `Arc`-bryteren | Nei — et buet segment trenger en separat [Arc](../arc/)-entitet |
+| Buesegmenter | Ja, per segment via `Bue`-bryteren | Nei — et buet segment trenger en separat [Arc](../arc/)-entitet |
 | Trim / Extend | Ja | Ja — segment for segment |
 | Segmentmidtpunkt-grep | Forskyver hele segmentet | Aktiverer Move for entiteten |
 | Best til | Omriss, konturer, former du beholder hele | Hjelpelinjer, geometri du skal trimme |
@@ -149,5 +160,7 @@ Når en polylinje er markert, viser egenskapspanelet:
 ## DXF — LWPOLYLINE-entitet
 
 Polylinjer lagres som `LWPOLYLINE`-entiteter i DXF-filen. Alle egenskaper — hjørnekoordinater, close-flagg, farge, lag, linetype, linetype-skala og tykkelse — overlever en rundtur uten tap. Rektangler tegnet med [Rectangle](../rectangle/)-kommandoen lagres også som `LWPOLYLINE` (lukket, fire hjørner) og er umulige å skille fra på DXF-nivå.
+
+Hvert hjørne har også en **bulge** (DXF-gruppekode 42) — 0 for et rett segment til neste hjørne, eller bulgeverdien med fortegn (tangens til en fjerdedel av vinkelen) for et buet (positiv går mot klokken, negativ med klokken). Bulger overlever en rundtur uten tap, så en polylinje med buesegmenter importert fra DXF fra et annet CAD-program vises, markeres, grep-redigeres, trimmes, forlenges og skraveres akkurat som en tegnet her.
 
 `LWPOLYLINE`-entiteter fra enhver DXF-kompatibel applikasjon (LibreCAD, FreeCAD osv.) leses tilbake som fullt redigerbare polylinjer i editoren.

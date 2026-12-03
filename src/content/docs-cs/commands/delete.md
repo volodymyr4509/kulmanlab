@@ -15,7 +15,7 @@ Příkaz `delete` odstraní vybrané objekty z výkresu. Smazání se zaznamenaj
 **Nejdřív vybrat, pak smazat** — nejrychlejší cesta:
 
 1. Vyberte na plátně jeden nebo více objektů.
-2. Napište `delete` do terminálu, klikněte na tlačítko **Delete** v panelu nástrojů, **nebo přímo stiskněte klávesu `Delete`**.
+2. Napište `delete` do terminálu, klikněte na tlačítko **Delete** v panelu nástrojů, **nebo přímo stiskněte klávesu `Delete` či `Backspace`**.
 
 Objekty se odstraní okamžitě — bez dalšího kroku potvrzení.
 
@@ -27,7 +27,7 @@ Objekty se odstraní okamžitě — bez dalšího kroku potvrzení.
 
 ## Zkratka klávesy Delete
 
-Klávesa `Delete` na klávesnici funguje jako **globální zkratka** — pokud jsou aktuálně vybrány nějaké objekty, její stisknutí je okamžitě smaže, i když jste příkaz Delete v terminálu vůbec neotevřeli. Je to nejrychlejší postup mazání na jeden krok:
+Klávesa `Delete` nebo `Backspace` funguje jako **globální zkratka** — pokud jsou aktuálně vybrány nějaké objekty, stisknutí kterékoli z nich je okamžitě smaže (`Backspace` místo toho upravuje příkazový řádek, pokud do něj právě píšete), i když jste příkaz Delete v terminálu vůbec neotevřeli. Je to nejrychlejší postup mazání na jeden krok:
 
 ```
 Klik na objekt → stisk klávesy Delete → hotovo

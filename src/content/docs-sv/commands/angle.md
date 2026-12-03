@@ -34,7 +34,7 @@ order: 3
 2. **Klicka på den första punkten** — ena armänden av vinkeln. Eller skriv `X,Y` och tryck på **Enter** för en exakt koordinat.
 3. **Klicka på vertexen** — hörnet där de två armarna möts. Koordinatinmatning fungerar även här.
 4. **Klicka på den tredje punkten** — den andra armänden. Koordinatinmatning fungerar även här. Att placera denna punkt skriver ut resultatet.
-5. **Klicka igen** (valfritt) för att starta en ny mätning från det klicket som den nya första punkten.
+5. **Klicka var som helst eller tryck på valfri tangent** för att avfärda resultatet och avsluta kommandot.
 
 ## Konvention för inre vinkel
 
@@ -44,9 +44,9 @@ Kommandot beräknar vinkeln med hjälp av skalärprodukten (dot product) av de t
 - Ordningen du klickar ändpunkterna i påverkar inte resultatet — endast vertexens position spelar roll.
 - Kollinjära punkter (alla tre på en linje) ger 0° eller 180°.
 
-## Kedja mätningar
+## Efter resultatet
 
-Efter att resultatet visas startar ett klick omedelbart nästa mätning — den klickade punkten blir den nya första punkten. Kommandot avslutas aldrig automatiskt förrän du trycker på `Escape`.
+Resultatet står kvar i uppmaningen tills du klickar eller trycker på en tangent, vilket avslutar kommandot. Kör `Vinkel` igen för att mäta på nytt (**Enter** eller **Space** utan inmatning upprepar senaste kommandot).
 
 ## Angle jämfört med Distance
 
@@ -75,7 +75,7 @@ Istället för att klicka kan du skriva en exakt position för någon av de tre 
 | `,` | Lås X och gå vidare till Y-inmatning |
 | `Backspace` | Ta bort senast skrivna tecken |
 | `Enter` | Bekräfta den inskrivna koordinaten |
-| `Escape` | Avbryt och återställ till steg 2 |
+| `Escape` | Avbryt och avsluta |
 
 ## Anteckningar
 

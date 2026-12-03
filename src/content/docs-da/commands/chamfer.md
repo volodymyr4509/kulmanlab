@@ -31,6 +31,8 @@ Chamfer fungerer på **Line- og Polyline**-entiteter.
                 │
 ```
 
+Begge afstande huskes: næste gang er hver prompt udfyldt med den sidste værdi — tryk **Enter** for at bruge den, eller skriv en ny.
+
 ## Sidevalg
 
 Når to linjer krydser hinanden, anvendes chamferen på hjørnet defineret af klikpositionerne — den del af hver entitet på **samme side som markøren** bevares.
@@ -77,4 +79,4 @@ Den indsatte linje arver de aktuelle lineweight-, farve-, lag- og linetype-indst
 | Hjørnetype | Lige snit | Afrundet bue |
 | Input | To afstande (d1, d2) | Én radius |
 | Indsat entitet | Line | Arc |
-| Understøttede entiteter | Lines og Polylines (kun lige segmenter) | Lines, Arcs og Polylines (lige eller buesegmenter) |
+| Understøttede entiteter | Lines og Polylines (kun lige segmenter) | Lines, Arcs, Circles og Polylines (lige eller buesegmenter) |

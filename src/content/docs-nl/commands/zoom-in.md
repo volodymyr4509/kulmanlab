@@ -1,6 +1,6 @@
 ---
 title: "Zoom In-commando — Vergroot de viewport met 1,5× per stap"
-description: "Het Zoom In-commando vermenigvuldigt het huidige zoomniveau met 1,5× en sluit direct af. Gecentreerd op het middelpunt van de viewport. Zoombereik 0,01–10.000. Gebruik het scrollwiel om naar de cursor toe te zoomen."
+description: "Het Zoom In-commando vermenigvuldigt het huidige zoomniveau met 1,5× en sluit direct af. Gecentreerd op het middelpunt van de viewport. Zoomt in tot 10.000×. Gebruik het scrollwiel om naar de cursor toe te zoomen."
 keywords: [CAD zoom in, viewport vergroten, zoom-commando CAD, "1,5x-zoomstap", kulmanlab]
 group: navigate
 order: 2

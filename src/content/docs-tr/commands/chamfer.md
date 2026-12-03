@@ -31,6 +31,8 @@ Chamfer, **Çizgi ve Çoklu Çizgi** nesneleri üzerinde çalışır.
                 │
 ```
 
+Her iki mesafe de hatırlanır: bir sonraki sefer her istem son değerle doldurulmuş gelir — onu almak için **Enter** tuşuna basın ya da yeni bir değer yazın.
+
 ## Taraf Seçimi
 
 İki çizgi birbirini kestiğinde, pah tıklama konumlarıyla tanımlanan köşeye uygulanır — her nesnenin **imleçle aynı taraftaki** kısmı korunur.

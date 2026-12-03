@@ -1,6 +1,6 @@
 ---
-title: Circle-kommando — Tegn Sirkler med Senter og Radius
-description: Circle-kommandoen plasserer en sirkel ved å klikke et senterpunkt og deretter klikke eller skrive inn radiusen. Fire kardinalgrep lar deg endre radiusen ved å dra uten å kjøre kommandoen på nytt. Full DXF-rundtur som CIRCLE-entiteter.
+title: Circle-kommando — Senter, Diameter, 2-punkts og 3-punkts Sirkler
+description: Circle-kommandoen tegner en sirkel fra senter og radius eller diameter, fra to ender av en diameter eller gjennom tre punkter. Grep endrer størrelsen ved å dra, og den rundturer gjennom DXF som en CIRCLE-entitet.
 keywords: [CAD circle-kommando, tegn sirkel CAD, sirkelradius-inntasting, endre størrelse sirkel-grep, CIRCLE DXF-entitet, dimradius sirkel, kulmanlab]
 group: shapes
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Circle
 
-Kommandoen `Sirkel` tegner en sirkel definert av et senterpunkt og en radius. Etter at senteret er klikket kan du sette radiusen enten ved å klikke et andre punkt på lerretet eller ved å skrive inn et eksakt tall — begge alternativene er aktive samtidig.
+Kommandoen `Sirkel` tegner en sirkel på én av fire måter; senter og radius er utgangspunktet. Etter at senteret er klikket kan du sette radiusen enten ved å klikke et andre punkt på lerretet eller ved å skrive inn et eksakt tall — begge alternativene er aktive samtidig.
 
 ## Tegne en sirkel
 
@@ -50,12 +50,25 @@ Etter at senteret er plassert, bygger inntasting umiddelbart opp en radiusverdi:
 
 Den akkumulerte verdien vises i terminalledeteksten (f.eks. `enter radius of circle: 25`). Forhåndsvisningen oppdateres for å vise den inntastede radiusen mens markøren styrer retningen til radiuslinjemarkøren.
 
+## Andre måter å tegne en sirkel på
+
+| Måte | Slik | Velg deretter |
+|---|---|---|
+| Sentrum, radius | standard | sentrum, så radius |
+| Sentrum, diameter | trykk `D` ved radiusforespørselen | sentrum, så diameter |
+| 2 punkter | skriv `2P` ved første forespørsel | de to endene av en diameter |
+| 3 punkter | skriv `3P` ved første forespørsel | tre punkter på sirkelen |
+
+Du kan også velge måten fra pilen på **Circle**-knappen, eller ved å holde knappen nede. Kommandoen starter slik den siste sirkelen ble tegnet, til siden lastes inn på nytt. Tre punkter på én linje gir ingen sirkel, så du kan velge det tredje på nytt. Valgenes bokstaver følger grensesnittets språk.
+
 ## Tastaturreferanse
 
 | Tast | Handling |
 |-----|--------|
 | `0`–`9`, `.`, `-` | Start X-koordinatinntasting (senterfase), eller radius-siffer (radiusfase) |
 | `,` | Lås X og gå til Y-inntasting (senterfase) |
+| `2P`, `3P` | Bytt til 2- eller 3-punktsmåten (første forespørsel) |
+| `D` | Oppgi en diameter i stedet for en radius (radiusforespørselen) |
 | `Backspace` | Slett sist skrevne tegn |
 | `Enter` | Bekreft inntastet koordinat eller radius |
 | `Escape` | Avbryt og tilbakestill |
@@ -118,8 +131,8 @@ Alle fire kardinalgrep oppfører seg likt — den nye radiusen tilsvarer avstand
 | | Circle | Arc |
 |---|--------|-----|
 | Spenn | Full 360° | Delvis — definert av start- og sluttvinkel |
-| Hvordan tegne | Senter + radius | Tre punkter på kurven |
-| Inntastet verdi | Radiusverdi | Ingen — kun klikk |
+| Hvordan tegne | Senter + radius | Tre punkter på kurven, eller [andre måter](../arc/) |
+| Inntastet verdi | Radius eller diameter | Vinkel, kordelengde, radius eller retning, avhengig av måten |
 | Endre størrelse-grep | 4 kardinalpunkter | Start- og sluttpunkter (vinkel + radius) |
 | Dimensjonering | Radius: [Dim Radius](../dim-radius/) · Diameter: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
 | Best til | Fullstendige hull, boltsirkler, runde elementer | Avrundinger, delvise kurver, buede baner |

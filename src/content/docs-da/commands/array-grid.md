@@ -57,7 +57,7 @@ Med 1 række og 1 kolonne oprettes ingen kopier — kommandoen afsluttes uden at
 | `0`–`9`, `.`, `-` | Indtast cifre for række-/kolonneafstand (`-` kun som første tegn) |
 | `Backspace` | Slet sidst skrevne tegn i den aktuelle prompt |
 | `Enter` | Bekræft den aktuelle prompt og gå videre til den næste |
-| `Escape` | Ryd de indtastede værdier for rækker/kolonner/afstand og vend tilbage til markeringsfasen |
+| `Escape` | Annullér kommandoen |
 
 ## Markering under kommandoen
 

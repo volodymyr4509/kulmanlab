@@ -19,7 +19,7 @@ Kommandoen `Juster` omplacerer markerede entiteter ved hjælp af ét eller to pa
 3. **Klik det første kildepunkt (S1)**, klik derefter **det første målpunkt (D1)**.
 4. **Klik det andet kildepunkt (S2)**, eller tryk **Enter** eller **Space** for kun at anvende flytning nu.
 5. **Klik det andet målpunkt (D2)**.
-6. Besvar skaleringsspørgsmålet: tryk **Y** for at skalere, eller **N** / **Enter** for at bevare den originale størrelse.
+6. Besvar skaleringsspørgsmålet: tryk **J** for at skalere, eller **N** / **Enter** for at bevare den originale størrelse.
 
 **Aktivér, markér derefter** — start kommandoen uden noget markeret:
 
@@ -55,11 +55,11 @@ Efter at D1 er placeret, tryk **Enter** eller **Space** i stedet for at klikke e
 Når både S2 og D2 er placeret:
 
 - **Rotationsvinkel** — forskellen mellem målretningen (`D1 → D2`) og kilderetningen (`S1 → S2`).
-- **Skaleringsspørgsmål** — `scale objects to alignment points? [Yes/No] <N>` vises, med **No** som standard:
-  - Tryk **Y** for også at skalere markeringen ensartet omkring D1, så afstanden `S1–S2` bliver afstanden `D1–D2`.
+- **Skaleringsspørgsmål** — `Skaler objekter til justeringspunkterne? [Ja/Nej] <N>` vises, med **Nej** som standard:
+  - Tryk **J** for også at skalere markeringen ensartet omkring D1, så afstanden `S1–S2` bliver afstanden `D1–D2`.
   - Tryk **N** eller **Enter** for at bevare den originale størrelse — kun flytning og rotation anvendes.
 
-At trykke en tast ved skaleringsspørgsmålet anvender justeringen med det samme — der er ikke et separat bekræftelsestrin efter at have valgt Yes eller No.
+At trykke en tast ved skaleringsspørgsmålet anvender justeringen med det samme — der er ikke et separat bekræftelsestrin efter at have valgt Ja eller Nej.
 
 ## Tastaturreference
 
@@ -67,9 +67,9 @@ At trykke en tast ved skaleringsspørgsmålet anvender justeringen med det samme
 |-----|--------|
 | `Enter` / `Space` | Bekræft markering og gå videre til S1-fasen |
 | `Enter` / `Space` (ved S2-trinnet) | Spring rotation over — anvend kun flytning med S1 og D1 |
-| `Y` | Anvend justeringen med skalering |
+| `J` | Anvend justeringen med skalering |
 | `N` / `Enter` (ved skaleringsspørgsmålet) | Anvend justeringen uden skalering |
-| `Escape` | Mens du vælger punkter: kassér dem og vend tilbage til markeringsfasen; med intet markeret: annullér kommandoen |
+| `Escape` | Annullér kommandoen |
 
 ## Markering under kommandoen
 
@@ -97,4 +97,4 @@ De justerede entiteter forbliver markeret på deres nye position, og kommandoen 
 
 ## Understøttede entiteter
 
-Align fungerer på alle entitetstyper der understøttes af Move, Rotate og Scale — de samme operationer `translate`, `Roter` og `Skaler`, som disse kommandoer bruger, anvendes i rækkefølge, så intet udelukkes.
+Align fungerer på alle entitetstyper der understøttes af Move, Rotate og Scale — de samme operationer `translate`, `rotate` og `scale`, som disse kommandoer bruger, anvendes i rækkefølge, så intet udelukkes.

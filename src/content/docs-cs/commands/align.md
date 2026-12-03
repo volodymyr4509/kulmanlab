@@ -19,7 +19,7 @@ Příkaz `align` přemístí vybrané objekty pomocí jedné nebo dvou dvojic zd
 3. **Klikněte na první zdrojový bod (S1)**, poté **na první cílový bod (D1)**.
 4. **Klikněte na druhý zdrojový bod (S2)**, nebo stisknutím **Enter** či **Space** ihned použijte zarovnání pouze s přesunem.
 5. **Klikněte na druhý cílový bod (D2)**.
-6. Odpovězte na dotaz o měřítku: stisknutím **Y** změníte měřítko, stisknutím **N** / **Enter** ponecháte původní velikost.
+6. Odpovězte na dotaz o měřítku: stisknutím **A** změníte měřítko, stisknutím **N** / **Enter** ponecháte původní velikost.
 
 **Nejdřív spustit, pak vybrat** — příkaz spusťte bez výběru:
 
@@ -55,11 +55,11 @@ Po umístění D1 stiskněte **Enter** nebo **Space** místo kliknutí na druhý
 Po umístění S2 i D2:
 
 - **Úhel otočení** — rozdíl mezi cílovým směrem (`D1 → D2`) a zdrojovým směrem (`S1 → S2`).
-- **Dotaz na měřítko** — zobrazí se `scale objects to alignment points? [Yes/No] <N>`, s výchozí volbou **No**:
-  - Stisknutím **Y** se výběr navíc rovnoměrně zvětší/zmenší kolem D1 tak, aby vzdálenost `S1–S2` odpovídala vzdálenosti `D1–D2`.
+- **Dotaz na měřítko** — zobrazí se `Změnit měřítko objektů podle bodů zarovnání? [Ano/Ne] <N>`, s výchozí volbou **Ne**:
+  - Stisknutím **A** se výběr navíc rovnoměrně zvětší/zmenší kolem D1 tak, aby vzdálenost `S1–S2` odpovídala vzdálenosti `D1–D2`.
   - Stisknutím **N** nebo **Enter** ponecháte původní velikost — použije se jen přesun a otočení.
 
-Stisknutí klávesy u dotazu na měřítko použije zarovnání okamžitě — po zvolení Yes nebo No už žádné další potvrzení nenásleduje.
+Stisknutí klávesy u dotazu na měřítko použije zarovnání okamžitě — po zvolení Ano nebo Ne už žádné další potvrzení nenásleduje.
 
 ## Přehled kláves
 
@@ -67,9 +67,9 @@ Stisknutí klávesy u dotazu na měřítko použije zarovnání okamžitě — p
 |---------|------|
 | `Enter` / `Space` | Potvrdí výběr a přejde do fáze S1 |
 | `Enter` / `Space` (v kroku S2) | Přeskočí otočení — použije zarovnání pouze s přesunem pomocí S1 a D1 |
-| `Y` | Použije zarovnání se změnou měřítka |
+| `A` | Použije zarovnání se změnou měřítka |
 | `N` / `Enter` (u dotazu na měřítko) | Použije zarovnání bez změny měřítka |
-| `Escape` | Při výběru bodů: zahodí je a vrátí se do fáze výběru; bez výběru: zruší příkaz |
+| `Escape` | Zruší příkaz |
 
 ## Výběr během příkazu
 

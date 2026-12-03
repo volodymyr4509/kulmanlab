@@ -1,6 +1,6 @@
 ---
 title: Příkaz Rotate — otočení objektů kolem základního bodu
-description: Příkaz Rotate otočí vybrané objekty kolem zvoleného základního bodu. Úhel lze napsat přesně nebo nastavit kliknutím. Přepínač Copy (klávesa C) otočí místo originálů duplikáty. Kladné úhly jsou v souřadnicích DXF proti směru hodinových ručiček.
+description: Příkaz Rotate otočí vybrané objekty kolem zvoleného základního bodu. Úhel lze napsat přesně nebo nastavit kliknutím. Přepínač Kopie (klávesa K) otočí místo originálů duplikáty. Kladné úhly jsou v souřadnicích DXF proti směru hodinových ručiček.
 keywords: [CAD příkaz rotate, otočení objektů CAD, otočení objektů o úhel, otočení a kopie CAD, otočení proti směru hodinových ručiček CAD, otočení napsaným úhlem, kulmanlab]
 group: edit
 order: 3
@@ -45,22 +45,22 @@ Příkaz `rotate` otočí vybrané objekty kolem základního bodu. Úhel otoče
 |---------|------|
 | `0`–`9`, `.` | Připojí číslici k hodnotě úhlu |
 | `-` | Záporný úhel (pouze jako první znak) |
-| `C` | Přepne režim Copy (před psaním jakýchkoli číslic) |
+| `K` | Přepne režim kopírování (před psaním jakýchkoli číslic) |
 | `Backspace` | Smaže poslední zadaný znak |
 | `Enter` | Použije otočení o napsaný úhel |
 
 ## Otočení kopie
 
-Stiskněte **C** ve výzvě k zadání úhlu — před psaním jakýchkoli číslic — čímž přepnete režim **Copy**, stejný princip vložené volby, jaký používá přepínač `Arc` příkazu [Polyline](../polyline/). Výzva ukazuje aktuální stav jako `[Copy=true]` / `[Copy=false]` a dalším stisknutím **C** jej vrátíte zpět.
+Stiskněte **K** ve výzvě k zadání úhlu — před psaním jakýchkoli číslic — čímž přepnete režim **Kopie**, stejný princip vložené volby, jaký používá přepínač `Oblouk` příkazu [Polyline](../polyline/). Výzva ukazuje aktuální stav jako `[Kopie=zapnuto]` / `[Kopie=vypnuto]` a dalším stisknutím **K** jej vrátíte zpět.
 
-Při zapnutém Copy použití otočení ponechá původní výběr nedotčený na místě a místo toho přidá **nové, otočené kopie** každého vybraného objektu. Při vypnutém Copy (výchozí) se výběr otočí na místě jako obvykle.
+Při zapnuté kopii použití otočení ponechá původní výběr nedotčený na místě a místo toho přidá **nové, otočené kopie** každého vybraného objektu. Při vypnuté kopii (výchozí) se výběr otočí na místě jako obvykle.
 
 ## Směr úhlu
 
 Úhly se řídí **konvencí DXF**:
 
 - **Kladné** hodnoty otáčejí **proti směru hodinových ručiček** v souřadnicích výkresu (Y nahoru).
-- Na obrazovce, kde je osa Y invertována (Y dolů), se kladné úhly zobrazují **po směru hodinových ručiček**.
+- Obrazovka ukazuje stejný směr: kladný úhel otáčí proti směru hodinových ručiček.
 
 Běžné hodnoty: `90` = čtvrtotáčka, `180` = půlotáčka, `-90` = opačná čtvrtotáčka.
 
@@ -71,7 +71,7 @@ Běžné hodnoty: `90` = čtvrtotáčka, `180` = půlotáčka, `-90` = opačná 
 | `Enter` / `Space` | Potvrdí výběr |
 | `0`–`9`, `.`, `-` | Zahájí zadávání souřadnice X (fáze základního bodu), nebo hodnoty úhlu (fáze úhlu) |
 | `,` | Zamkne X a přejde na zadávání Y (fáze základního bodu) |
-| `C` | Přepne režim Copy (fáze úhlu, před psaním jakýchkoli číslic) |
+| `K` | Přepne režim kopírování (fáze úhlu, před psaním jakýchkoli číslic) |
 | `Backspace` | Smaže poslední zadaný znak |
 | `Enter` | Potvrdí souřadnici nebo použije otočení |
 | `Escape` | Zruší a resetuje |

@@ -1,6 +1,6 @@
 ---
 title: Scale-commando — Schaal entiteiten uniform rond een basispunt
-description: Het Scale-commando schaalt geselecteerde entiteiten uniform met een getypte factor rond een vast basispunt. De factor wordt altijd via het toetsenbord ingevoerd — er is geen klik-om-te-schalen. Een factor groter dan 1 vergroot; kleiner dan 1 verkleint. Elk entiteitstype wordt ondersteund.
+description: Het Scale-commando schaalt geselecteerde entiteiten uniform met een getypte factor rond een vast basispunt. Typ de factor of stel hem in door de cursor te bewegen, met een live preview. Een factor groter dan 1 vergroot; kleiner dan 1 verkleint. Elk entiteitstype wordt ondersteund.
 keywords: [CAD scale commando, entiteiten schalen CAD, objecten schalen CAD, uniforme schaal CAD, schaalfactor CAD, vergroten verkleinen CAD, kulmanlab]
 group: edit
 order: 5
@@ -8,7 +8,7 @@ order: 5
 
 # Scale
 
-Het `Schalen`-commando schaalt geselecteerde entiteiten uniform rond een basispunt. Alle afstanden vanaf het basispunt worden vermenigvuldigd met de schaalfactor — een factor van `2` verdubbelt alle afmetingen, `0.5` halveert ze. De factor wordt altijd getypt; er is geen klik-om-te-schalen.
+Het `Schalen`-commando schaalt geselecteerde entiteiten uniform rond een basispunt. Alle afstanden vanaf het basispunt worden vermenigvuldigd met de schaalfactor — een factor van `2` verdubbelt alle afmetingen, `0.5` halveert ze. U kunt de factor typen of met de cursor instellen.
 
 ## Twee manieren om te starten
 
@@ -17,14 +17,14 @@ Het `Schalen`-commando schaalt geselecteerde entiteiten uniform rond een basispu
 1. Selecteer een of meer entiteiten op het canvas.
 2. Typ `Schalen` in de terminal of klik op de **Scale**-werkbalkknop.
 3. **Klik het basispunt** aan — het vaste punt dat niet beweegt tijdens het schalen. Of typ `X,Y` en druk op **Enter** voor een exacte coördinaat.
-4. **Typ de schaalfactor** en druk op **Enter**.
+4. **Beweeg de cursor en klik** om de factor in te stellen, of **typ hem** en druk op **Enter**.
 
 **Eerst activeren, dan selecteren** — start het commando zonder selectie:
 
 1. Typ `Schalen` of klik op de werkbalkknop.
 2. **Selecteer objecten** — klik om te schakelen, of sleep om per gebied te selecteren.
 3. Druk op **Enter** of **Space** om de selectie te bevestigen.
-4. **Klik het basispunt** aan (coördinaatinvoer beschikbaar) en typ vervolgens de factor.
+4. **Klik het basispunt** aan (coördinaatinvoer beschikbaar) en sleep of typ vervolgens de factor.
 
 ```
   Basis ●                Basis ●
@@ -34,33 +34,38 @@ Het `Schalen`-commando schaalt geselecteerde entiteiten uniform rond een basispu
 
 ## De schaalfactor typen
 
-Nadat het basispunt is geplaatst, toont de terminal `enter scale factor:` en wacht op toetsenbordinvoer:
+Nadat het basispunt is geplaatst, toont de terminal `Voer schaalfactor in of [Kopie=uit]:` en wacht op toetsenbordinvoer:
 
 | Toets | Actie |
 |-----|--------|
 | `0`–`9`, `.` | Voeg cijfer toe aan de factor |
-| `-` | Negatieve factor (alleen als eerste teken — inverteert en schaalt dan) |
 | `Backspace` | Verwijder het laatst getypte teken |
-| `Enter` | Pas de schaal toe met de getypte factor |
+| `K` | Kopie aan- of uitzetten |
+| `Enter` / `Spatie` | Pas de schaal toe met de getypte factor |
 
-De factor moet ongelijk aan nul zijn. Veelgebruikte waarden:
+De factor moet een positief getal zijn; een minteken wordt genegeerd. Veelgebruikte waarden:
 
 | Factor | Effect |
 |--------|--------|
 | `2` | Verdubbelt alle afmetingen |
 | `0.5` | Halveert alle afmetingen |
 | `1.5` | Vergroot met 50% |
-| `-1` | Spiegelt over het basispunt (gelijk aan een rotatie van 180°) |
 
-Er is geen live preview tijdens het typen — het geschaalde resultaat verschijnt pas na het indrukken van **Enter**.
+De selectie wordt op haar nieuwe grootte als preview getoond terwijl u de cursor beweegt of typt. Tijdens het slepen is de factor 1 wanneer de cursor de helft van de langste zijde van de selectie van het basispunt verwijderd is, en 2 op tweemaal die afstand; de prompt toont de waarde.
+
+## Kopieeroptie
+
+Typ `K` bij de factorprompt om `[Kopie=uit]` naar `[Kopie=aan]` te schakelen: de geschaalde objecten worden als kopieën toegevoegd en de originelen blijven zoals ze zijn. Elke keer start Schalen met Kopie uit.
 
 ## Toetsenbordreferentie
 
 | Toets | Actie |
 |-----|--------|
 | `Enter` / `Space` | Bevestig selectie |
-| `0`–`9`, `.`, `-` | Start X-coördinaatinvoer (basispuntfase), of schaalfactor (factorfase) |
+| `0`–`9`, `.`, `-` | Start X-coördinaatinvoer (basispuntfase) |
+| `0`–`9`, `.` | Typ de schaalfactor (factorfase) |
 | `,` | Vergrendel X en ga naar Y-invoer (basispuntfase) |
+| `K` | Kopie aan- of uitzetten (factorfase) |
 | `Backspace` | Verwijder laatst getypte teken |
 | `Enter` | Bevestig coördinaat of pas schaal toe |
 | `Escape` | Annuleren en resetten |

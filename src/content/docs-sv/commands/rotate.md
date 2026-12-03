@@ -1,6 +1,6 @@
 ---
 title: "Rotate-kommandot — Rotera entiteter kring en basspunkt"
-description: "Rotate-kommandot roterar valda entiteter kring en vald basspunkt. Vinkeln kan skrivas in exakt eller ställas in genom att klicka — markörens riktning från basspunkten till klicket avgör vinkeln. Positiva vinklar är moturs i DXF-koordinater."
+description: "Rotate-kommandot roterar valda entiteter kring en vald basspunkt. Vinkeln kan skrivas in exakt eller ställas in genom att klicka — markörens riktning från basspunkten till klicket avgör vinkeln. Ett Kopia-alternativ (tryck K) roterar dubbletter i stället för originalen. Positiva vinklar är moturs i DXF-koordinater."
 keywords: [CAD rotate-kommando, rotera entiteter CAD, rotera objekt vinkel, moturs rotation CAD, inskriven vinkel rotation, kulmanlab]
 group: edit
 order: 3
@@ -45,22 +45,22 @@ En levande ghost-förhandsvisning av de roterade entiteterna följer markörens 
 |-----|--------|
 | `0`–`9`, `.` | Lägger till en siffra i vinkelvärdet |
 | `-` | Negativ vinkel (endast första tecknet) |
-| `C` | Växla Copy-läge (innan du skriver några siffror) |
+| `K` | Växla Kopia-läge (innan du skriver några siffror) |
 | `Backspace` | Tar bort senast skrivna tecken |
 | `Enter` | Utför rotationen med den inskrivna vinkeln |
 
 ## Rotera en kopia
 
-Tryck på **C** vid vinkelfrågan — innan du skriver några siffror — för att växla läget **Copy**, samma inline-alternativmönster som [Polyline](../polyline/)s Arc-alternativ använder. Frågan visar det aktuella läget som `[Copy=true]` / `[Copy=false]`, och att trycka på **C** igen växlar tillbaka det.
+Tryck på **K** vid vinkelfrågan — innan du skriver några siffror — för att växla läget **Kopia**, samma inline-alternativmönster som [Polyline](../polyline/)s Båge-alternativ använder. Frågan visar det aktuella läget som `[Kopia=på]` / `[Kopia=av]`, och att trycka på **K** igen växlar tillbaka det.
 
-Med Copy på lämnar tillämpning av rotationen den ursprungliga markeringen orörd på plats och lägger istället till nya, roterade kopior av varje markerad entitet. Med Copy av (standard) roterar markeringen på plats som vanligt.
+Med Kopia på lämnar tillämpning av rotationen den ursprungliga markeringen orörd på plats och lägger istället till nya, roterade kopior av varje markerad entitet. Med Kopia av (standard) roterar markeringen på plats som vanligt.
 
 ## Vinkelriktning
 
 Vinklar följer **DXF-konventionen**:
 
 - **Positiva** värden roterar **moturs** i ritningskoordinater (Y-upp).
-- På skärmen, där Y-axeln är omvänd (Y-ner), ser positiva vinklar ut att gå **medurs**.
+- Skärmen visar samma riktning: en positiv vinkel vrider moturs.
 
 Vanliga värden: `90` = kvartsvarv, `180` = halvvarv, `-90` = motsatt kvartsvarv.
 
@@ -71,7 +71,7 @@ Vanliga värden: `90` = kvartsvarv, `180` = halvvarv, `-90` = motsatt kvartsvarv
 | `Enter` / `Space` | Bekräftar valet |
 | `0`–`9`, `.`, `-` | Startar X-koordinatinmatning (basspunktsfasen), eller vinkelvärde (vinkelfasen) |
 | `,` | Låser X och går vidare till Y-inmatning (basspunktsfasen) |
-| `C` | Växla Copy-läge (vinkelfasen, innan du skriver några siffror) |
+| `K` | Växla Kopia-läge (vinkelfasen, innan du skriver några siffror) |
 | `Backspace` | Tar bort senast skrivna tecken |
 | `Enter` | Bekräftar koordinat eller utför rotationen |
 | `Escape` | Avbryter och återställer |

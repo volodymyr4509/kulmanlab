@@ -31,7 +31,7 @@ Ellipsen placeras efter steg 4 och kommandot avslutas.
 
 **Centrum (steg 2):** klicka eller skriv `X,Y` för en exakt position.
 
-**Första axelns ändpunkt (steg 3):** klicka, eller skriv `X,Y` för en exakt koordinat. Vinkellåsning snäpper också till 45°-steg — medan låst kan du skriva en längd och trycka **Enter** för att placera ändpunkten på exakt det avståndet.
+**Första axelns ändpunkt (steg 3):** klicka, eller skriv `X,Y` för en exakt koordinat. Vinkellåsning snäpper också till vinkelspårningssteget (45° som standard) — medan låst kan du skriva en längd och trycka **Enter** för att placera ändpunkten på exakt det avståndet.
 
 **Andra axeln (steg 4):** skriven längd är alltid tillgänglig — ingen vinkellåsning krävs. Riktningen är redan fixerad vinkelrätt mot den första axeln; inmatning anger endast längden.
 

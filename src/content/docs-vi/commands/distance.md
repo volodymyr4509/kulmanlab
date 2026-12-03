@@ -1,6 +1,6 @@
 ---
 title: Lệnh Distance — Đo Khoảng Cách Đường Thẳng Giữa Hai Điểm
-description: Lệnh Distance đo khoảng cách Euclid giữa hai điểm nhấp và hiển thị kết quả đến 4 chữ số thập phân. Nhấp lại sau kết quả để đo chuỗi từ điểm cuối.
+description: Lệnh Distance đo khoảng cách Euclid giữa hai điểm nhấp và hiển thị kết quả đến 4 chữ số thập phân.
 group: measure
 order: 2
 ---
@@ -9,18 +9,32 @@ order: 2
 
 Lệnh `KhoảngCách` đo khoảng cách đường thẳng (Euclid) giữa hai điểm nhấp và in kết quả trong terminal đến 4 chữ số thập phân. Đây là một trong ba lệnh đo lường — [Angle](../angle/) đo góc mở tại một đỉnh, và [Area](../area/) đo diện tích và chu vi của một đa giác.
 
+## Cấu trúc phép đo khoảng cách
+
+```
+  ● điểm đầu tiên
+   \
+    \  đường xem trước (trực tiếp)
+     \
+      ● điểm thứ hai    →  terminal: "Distance: 12.3456"
+```
+
+- **Điểm đầu tiên** — gốc của phép đo.
+- **Điểm thứ hai** — điểm cuối; đặt nó sẽ in kết quả ngay.
+- **Kết quả** — hiển thị trong terminal, không đặt lên canvas.
+
 ## Đo khoảng cách
 
 1. Gõ `KhoảngCách` trong terminal hoặc nhấp nút **Distance** trên thanh công cụ.
 2. **Nhấp điểm đầu tiên**, hoặc gõ `X,Y` rồi nhấn **Enter** để nhập tọa độ chính xác.
 3. **Nhấp điểm thứ hai** — khoảng cách đo được xuất hiện trong terminal. Có thể nhập tọa độ tương tự.
-4. **Nhấp lại** (tùy chọn) để bắt đầu đo mới. Lệnh vẫn hoạt động.
+4. **Nhấp vào bất kỳ đâu hoặc nhấn phím bất kỳ** để ẩn kết quả và kết thúc lệnh.
 
-Nhấn `Escape` bất kỳ lúc nào để đặt lại về bước 2.
+Nhấn `Escape` bất kỳ lúc nào để hủy lệnh.
 
-## Nối tiếp đo lường
+## Sau kết quả
 
-Sau khi hiển thị kết quả, nhấp ngay lập tức bắt đầu đo tiếp theo — điểm nhấp trở thành điểm đầu tiên mới. Điều này cho phép đo một chuỗi khoảng cách mà không cần kích hoạt lại lệnh.
+Kết quả nằm trên dòng nhắc cho đến lần nhấp hoặc nhấn phím tiếp theo của bạn, và thao tác đó kết thúc lệnh. Để đo lại, chạy lại `KhoảngCách` (**Enter** hoặc **Space** khi chưa gõ gì sẽ lặp lại lệnh cuối).
 
 ## Distance vs Angle
 
@@ -30,6 +44,16 @@ Sau khi hiển thị kết quả, nhấp ngay lập tức bắt đầu đo tiế
 | Số lần nhấp | 2 | 3 |
 | Định dạng kết quả | `12.3456` (đơn vị) | `45.0000°` |
 | Bản xem trước trên canvas | Đường từ điểm đầu đến con trỏ | Hai đường từ đỉnh đến con trỏ |
+| Tốt nhất cho | Chiều dài khoảng hở hoặc đoạn | Góc mở giữa hai đặc điểm |
+
+## Nhập tọa độ
+
+Thay vì nhấp, bạn có thể gõ vị trí chính xác cho một trong hai điểm:
+
+1. Gõ giá trị X.
+2. Nhấn `,` — terminal hiển thị `[X], [Y{cursor}]`.
+3. Gõ giá trị Y.
+4. Nhấn **Enter** để xác nhận.
 
 ## Tham khảo phím tắt
 
@@ -39,7 +63,7 @@ Sau khi hiển thị kết quả, nhấp ngay lập tức bắt đầu đo tiế
 | `,` | Khóa X và chuyển sang nhập Y |
 | `Backspace` | Xóa ký tự cuối |
 | `Enter` | Xác nhận tọa độ đã gõ |
-| `Escape` | Hủy và đặt lại về bước 2 |
+| `Escape` | Hủy và thoát |
 
 ## Ghi chú
 

@@ -1,6 +1,6 @@
 ---
 title: ViewportCopy Komutu — Görünüm Penceresini Kopyala
-description: ViewportCopy komutu, mevcut kağıt yerleşim görünüm penceresini yeni bir konuma kopyalar. Orijinalin ölçeğini, model merkezini, kilidini ve boyutlarını devralır.
+description: ViewportCopy komutu seçili görünüm penceresini aynı yerleşimde yeni bir konuma kopyalar; ölçek ve model görünümü ayarlarını korur. Kesin koordinat girişi, açı kilidi ve yazılan mesafeyi destekler.
 keywords: [CAD viewport copy komutu, görünüm penceresini kopyala CAD, yerleşim viewport kopyala, kulmanlab]
 group: layouts
 order: 2
@@ -8,54 +8,54 @@ order: 2
 
 # ViewportCopy
 
-`viewport copy` komutu, mevcut kağıt yerleşim görünüm penceresini yeni bir konuma kopyalar. Yeni görünüm penceresi orijinalin tam ayarlarını devralır.
+`GörünümPenceresiKopyala` komutu, bir görünüm penceresini ölçeğini ve model merkezini koruyarak yeni bir konuma kopyalar. Yalnızca yerleşim uzayında kullanılabilir.
 
-> **Not:** ViewportCopy yalnızca **sayfa uzayında (Layout)** kullanılabilir. Model uzayında komut hata mesajı gösterir.
+## Görünüm penceresi kopyalama
 
-## Ön Seçim veya Komut Sırasında Seçim
+1. Bir kâğıt yerleşimi sekmesine geçin.
+2. İsterseniz önceden seçmek için bir görünüm penceresine tıklayın.
+3. Terminale `GörünümPenceresiKopyala` yazın veya araç çubuğundaki **Görünüm penceresini kopyala** düğmesine tıklayın.
+4. Önceden seçilen yoksa kopyalanacak **görünüm penceresine tıklayın**.
+5. **Temel noktaya tıklayın** — yer değiştirmenin referansı. Ya da kesin koordinat için `X,Y` yazıp **Enter** tuşuna basın.
+6. **Hedefe tıklayın** — görünüm penceresi temel→hedef kaymasına yerleştirilir. Koordinat girişi veya açı kilidi de kullanılabilir.
 
-**Önce seç**:
-1. Kopyalanacak görünüm penceresini seçin.
-2. `viewport copy` yazın veya **ViewportCopy** düğmesine basın.
-3. **Temel noktayı tıklayın**.
-4. **Hedef noktayı tıklayın** — kopya yerleştirilir ve komut tamamlanır.
-
-**Etkinleştir, sonra seç**:
-1. `viewport copy` yazın veya düğmeye basın.
-2. Seçmek için **görünüm penceresine tıklayın**.
-3. **Temel noktayı tıklayın**, ardından **hedef noktayı tıklayın**.
+Yerleştirdikten sonra komut etkin kalır — aynı görünüm penceresinin bir kopyasını daha yerleştirmek için başka bir hedefe tıklayın. Bitirmek için **Enter**, **Boşluk** veya **Escape** tuşuna basın.
 
 ## Koordinat Girişi
 
-Temel veya hedef nokta adımında tıklamak yerine kesin konum girin:
-1. X yazın, `,` tuşuna basın, Y yazın, **Enter** tuşuna basın.
+Temel nokta ve hedef adımlarında tıklamak yerine kesin koordinat yazabilirsiniz:
+
+1. X değerini yazın.
+2. `,` tuşuna basın — terminal `[X], [Y{imleç}]` gösterir.
+3. Y değerini yazın.
+4. Onaylamak için **Enter** tuşuna basın.
 
 ## Açı Kilidi ve Kesin Mesafe
 
-Temel noktayı ayarladıktan sonra 45°'lik eksenlere kilitlenir. Kesin kaymaya kopyalamak için mesafeyi girin ve **Enter** tuşuna basın.
+Temel nokta ayarlandıktan sonra imleç hizalandığında komut açı izleme adımına (varsayılan 45°) yapışır. Kilitliyken:
+
+- Önizleme eksene yapışır.
+- Kopyayı kilitli yön boyunca tam o kaymaya yerleştirmek için bir mesafe yazıp **Enter** tuşuna basın.
 
 | Tuş | İşlem |
 |-----|-------|
-| `0`–`9`, `.` | Mesafeye rakam ekler |
-| `-` | Negatif mesafe (yalnızca ilk karakter) |
-| `Backspace` | Son karakteri siler |
-| `Enter` | Kopyayı girilen mesafeye yerleştirir |
+| `0`–`9`, `.` | Mesafe değerine rakam ekler |
+| `-` | Negatif mesafe (yönü tersine çevirir; yalnızca ilk karakter) |
+| `Backspace` | Son yazılan karakteri siler |
+| `Enter` | Kopyayı yazılan mesafeye yerleştirir |
 
 ## Klavye Referansı
 
 | Tuş | İşlem |
 |-----|-------|
-| `0`–`9`, `.`, `-` | X koordinatı veya mesafe girişini başlatır |
+| `0`–`9`, `.`, `-` | X koordinatı girişini veya açı kilitliyken mesafeyi başlatır |
 | `,` | X'i kilitler ve Y girişine geçer |
-| `Backspace` | Son girilen karakteri siler |
-| `Enter` | Koordinatı veya mesafeyi onaylar |
+| `Enter` | Yazılan koordinatı veya mesafeyi onaylar |
+| `Enter` / `Boşluk` | Bitirir (devam eden giriş yokken) |
 | `Escape` | İptal eder ve sıfırlar |
 
-## Kopyanın Devraldıkları
+## Notlar
 
-| Öznitelik | Devralır mı? |
-|-----------|-------------|
-| Ölçek (Scale) | Evet |
-| Model merkezi (model uzayındaki konum) | Evet |
-| Kilit (Lock) | Evet |
-| Boyutlar (Genişlik × Yükseklik) | Evet |
+- ViewportCopy yalnızca bir kâğıt yerleşimi sekmesi etkinken kullanılabilir.
+- Kopyalanan görünüm penceresi orijinalle aynı ölçeği, model merkezini, kilit durumunu ve boyutları devralır.
+- Sıfırdan yeni bir görünüm penceresi oluşturmak için [ViewportRectangle](../viewport-rectangle/) kullanın.

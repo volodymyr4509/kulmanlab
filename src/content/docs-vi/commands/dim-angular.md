@@ -40,7 +40,7 @@ Các đường song song không thể tạo kích thước góc.
 
 | Phím | Hành động |
 |------|-----------|
-| `Escape` | Hủy và quay lại bước chọn đầu tiên |
+| `Escape` | Hủy lệnh |
 
 ## Chi tiết hành vi
 
@@ -60,7 +60,7 @@ Các đường song song không thể tạo kích thước góc.
 | `Enter` | Xác nhận giá trị và đóng trình soạn thảo |
 | Nhiều dòng | Không được hỗ trợ |
 
-Xem [Trình Soạn Thảo Văn Bản — chế độ đơn giản](../../interface/text-editor/#simple-mode) để tham khảo đầy đủ.
+Xem [Trình Soạn Thảo Văn Bản — chế độ đơn giản](../../interface/text-editor/#chế-độ-đơn-giản) để tham khảo đầy đủ.
 
 ## Các lệnh liên quan
 

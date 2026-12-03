@@ -14,7 +14,7 @@ Perintah **Import** memuat gambar yang ada dari sistem file lokal Anda ke dalam 
 
 1. Klik tombol toolbar **Import** (ikon folder) di panel File di bagian atas layar.
 2. Pemilih file browser Anda terbuka. Navigasikan ke file gambar Anda dan pilih.
-3. Gambar langsung dimuat ke kanvas. Viewport menyesuaikan semua entitas secara otomatis.
+3. Gambar dimuat ke kanvas dan viewport menyesuaikan semua entitas secara otomatis. Untuk file besar, sebuah bilah bergerak di bawah toolbar sampai gambar muncul.
 
 Sebagai alternatif, Anda dapat menyeret dan menjatuhkan file langsung ke kanvas.
 
@@ -70,7 +70,7 @@ KulmanLab secara otomatis membuka kembali file yang terakhir diedit ketika halam
 
 | Masalah | Kemungkinan penyebab | Perbaikan |
 |---------|-------------|-----|
-| Kanvas kosong setelah impor | Entitas DXF menggunakan tipe yang tidak didukung (mis. INSERT) | Entitas dilewati — terminal mencantumkan setiap tipe yang dilewati beserta jumlahnya, misalnya `Could not read INSERT: 12`. File yang sama sekali bukan gambar valid melaporkan `Could not read <file>: not a valid drawing file` |
+| Kanvas kosong setelah impor | File hanya berisi tipe entitas yang tidak dibaca | Entitas itu dilewati — terminal mencantumkan setiap tipe yang dilewati beserta jumlahnya, misalnya `Could not read 3DFACE: 12`. File yang sama sekali bukan gambar valid melaporkan `Could not read <file>: not a valid drawing file` |
 | Tombol Import tidak melakukan apa-apa | Browser memblokir pemilih file | Klik tombol sekali lagi; beberapa browser memerlukan gerakan pengguna baru |
 | Dimensi terlihat salah | DXF dari alat yang menulis geometri dimensi non-standar | Ekspor ulang dari aplikasi sumber menggunakan versi DXF terkini |
 

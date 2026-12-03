@@ -1,13 +1,13 @@
 ---
 title: Lệnh PageManager — Chỉnh Sửa Kích Thước Giấy và Tỉ Lệ Bố Cục
-description: Lệnh PageManager mở bảng cài đặt trang cho bố cục đang hoạt động, nơi bạn có thể thay đổi định dạng giấy, hướng và tỉ lệ đơn vị bản vẽ.
+description: Lệnh PageManager mở bảng cài đặt trang cho một bố cục, nơi bạn có thể thay đổi định dạng giấy, hướng và tỉ lệ đơn vị bản vẽ.
 group: layouts
 order: 3
 ---
 
 # PageManager
 
-Lệnh `QuảnLýTrang` mở hộp thoại cài đặt trang cho bố cục đang hoạt động, cho phép bạn thay đổi định dạng giấy, hướng và tỉ lệ giữa đơn vị bản vẽ và milimét.
+Lệnh `QuảnLýTrang` mở hộp thoại cài đặt trang cho một bố cục, cho phép bạn thay đổi định dạng giấy, hướng và tỉ lệ giữa đơn vị bản vẽ và giấy.
 
 ## Mở Page Manager
 
@@ -18,9 +18,10 @@ Lệnh `QuảnLýTrang` mở hộp thoại cài đặt trang cho bố cục đan
 
 | Cài đặt | Mô tả |
 |---------|-------|
+| **Bố trí** | Bố cục mà cài đặt áp dụng cho |
 | **Định dạng giấy** | Kích thước tờ tiêu chuẩn (A4, A3, A2, Letter, v.v.) |
 | **Hướng** | Dọc hoặc Ngang |
-| **Tỉ lệ** | Đơn vị bản vẽ trên mm — kiểm soát cách tọa độ mô hình ánh xạ lên giấy |
+| **Tỉ lệ** | Cách đơn vị bản vẽ ánh xạ lên giấy: chọn từ danh sách, hoặc tự nhập dạng bấy nhiêu mm hoặc inch = bấy nhiêu đơn vị |
 
 Thay đổi kích thước giấy hoặc tỉ lệ sẽ chia tỉ lệ lại tất cả khung nhìn hiện có trong bố cục theo tỉ lệ để vị trí của chúng vẫn đúng.
 

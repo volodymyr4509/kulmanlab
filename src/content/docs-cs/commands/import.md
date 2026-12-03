@@ -14,7 +14,7 @@ Příkaz **Import** načte existující výkres z vašeho místního souborovéh
 
 1. Klikněte na tlačítko **Import** (ikona složky) v panelu souborů v horní části obrazovky.
 2. Otevře se dialog pro výběr souboru ve vašem prohlížeči. Přejděte k souboru s výkresem a vyberte jej.
-3. Výkres se okamžitě načte na plátno. Zobrazení se automaticky přizpůsobí všem objektům.
+3. Výkres se načte na plátno a zobrazení se automaticky přizpůsobí všem objektům. U velkých souborů pod panelem nástrojů běží pruh, dokud se výkres neobjeví.
 
 Případně můžete soubor přetáhnout přímo na plátno.
 
@@ -70,7 +70,7 @@ KulmanLab při načtení stránky automaticky znovu otevře naposledy upravený 
 
 | Problém | Pravděpodobná příčina | Řešení |
 |---------|----------------------|--------|
-| Plátno je po importu prázdné | Objekty DXF používají nepodporované typy (např. INSERT) | Objekty byly přeskočeny — terminál vypíše každý přeskočený typ s počtem, například `Could not read INSERT: 12`. Soubor, který vůbec není platný výkres, ohlásí `Could not read <file>: not a valid drawing file` |
+| Plátno je po importu prázdné | Soubor obsahuje jen typy objektů, které se nečtou | Ty se přeskočí — terminál vypíše každý přeskočený typ s počtem, například `Nepodařilo se načíst 3DFACE: 12`. Soubor, který vůbec není platný výkres, ohlásí `Nepodařilo se načíst <soubor>: není to platný soubor výkresu` |
 | Tlačítko Import nic nedělá | Prohlížeč zablokoval dialog výběru souboru | Klikněte na tlačítko ještě jednou; některé prohlížeče vyžadují novou akci uživatele |
 | Kóty vypadají špatně | DXF z nástroje, který zapisuje nestandardní geometrii kót | Znovu exportujte ze zdrojové aplikace v aktuální verzi DXF |
 

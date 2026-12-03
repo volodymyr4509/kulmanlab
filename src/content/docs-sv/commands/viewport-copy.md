@@ -32,7 +32,7 @@ I stegen för baspunkt och destination kan du skriva en exakt koordinat iställe
 
 ## Vinkellås och exakt avstånd
 
-När baspunkten är satt fångar kommandot 45°-axlar (0°, 45°, 90°, 135°, …) när markören riktas in mot dem. När låst:
+När baspunkten är satt fångar kommandot vinkelspårningssteget (45° som standard) när markören riktas in mot dem. När låst:
 
 - Förhandsvisningen fångas till axeln.
 - Skriv ett avstånd och tryck **Enter** för att placera kopian exakt på det avståndet längs den låsta riktningen.

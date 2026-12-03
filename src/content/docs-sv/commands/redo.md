@@ -13,7 +13,8 @@ order: 14
 ## Så gör du redo
 
 - Skriv `GörOm` i terminalen, eller
-- Klicka på **Redo**-knappen i verktygsfältet.
+- Klicka på **Redo**-knappen i verktygsfältet, eller
+- Tryck `Ctrl+Shift+Z` (`Cmd+Shift+Z` på macOS).
 
 Varje anrop återställer en tidigare ångrad åtgärd. Anropa det upprepade gånger för att stega framåt genom alla tillgängliga redo-poster.
 

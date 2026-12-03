@@ -24,7 +24,7 @@ De opdracht `PuntenOpAfstand` plaatst [punten](../point/) op vaste afstand langs
 - Op een gesloten object — cirkel, gesloten polylijn, volledige ellips of gesloten spline — wordt gemeten vanaf het eigen begin van het object, waar u ook klikt: een cirkel vanaf hoek 0 tegen de klok in, een gesloten polylijn vanaf het eerste hoekpunt. De punten stoppen vóór het begin.
 - Een lengte van 0 of minder, langer dan het object of een die meer dan 32767 punten zou geven, wordt geweigerd: de terminal zegt waarom en wist hem, zodat u opnieuw kunt typen.
 
-Backspace wist het laatste teken. Escape begint opnieuw, zodat u een ander object kunt kiezen. Enter of Space voordat een object is gekozen, beëindigt de opdracht.
+Backspace wist het laatste teken. Escape annuleert de opdracht. Enter of Space voordat een object is gekozen, beëindigt de opdracht.
 
 ---
 

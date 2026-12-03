@@ -35,7 +35,7 @@ Het commando `RechthoekigeReeks` maakt een rechthoekig raster van kopieën van g
   [A] [A] [A]   <- rij 0: oorspronkelijke selectie, kopieën naar rechts
 ```
 
-> De terminal suggereert overeenkomende opdrachten tijdens het typen, dus een paar letters volstaan — maar `arr` komt nu overeen met zowel Array Grid als Array Polar, dus typ verder of kies er een uit de lijst.
+> De terminal suggereert overeenkomende opdrachten tijdens het typen, dus een paar letters volstaan — maar `reeks` komt nu overeen met zowel Array Grid als Array Polar, dus typ verder of kies er een uit de lijst.
 
 ## Rijen, kolommen en tussenruimte
 
@@ -57,7 +57,7 @@ Met 1 rij en 1 kolom worden er geen kopieën gemaakt — het commando sluit af z
 | `0`–`9`, `.`, `-` | Voer cijfers in voor rij-/kolomafstand (`-` alleen als eerste teken) |
 | `Backspace` | Verwijdert het laatst getypte teken van de huidige prompt |
 | `Enter` | Bevestigt de huidige prompt en gaat verder naar de volgende |
-| `Escape` | Wist de getypte rijen-/kolommen-/afstandswaarden en keert terug naar de selectiefase |
+| `Escape` | Annuleert het commando |
 
 ## Selectie tijdens het commando
 

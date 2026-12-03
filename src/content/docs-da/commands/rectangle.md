@@ -14,7 +14,7 @@ Kommandoen `Rektangel` tegner et akse-justeret rektangel defineret af to modsatt
 
 1. Skriv `Rektangel` i terminalen eller klik på **Rectangle**-knappen i værktøjslinjen.
 2. **Klik det første hjørne**, eller skriv `X,Y` og tryk **Enter** for en eksakt koordinat.
-3. **Klik det modsatte hjørne** — rektanglet placeres øjeblikkeligt, og kommandoen afsluttes. Koordinatindtastning fungerer også her. Eller tryk `D` i stedet for at indtaste en eksakt bredde og højde — se [Målindtastning](#målindtastning) nedenfor.
+3. **Klik det modsatte hjørne** — rektanglet placeres øjeblikkeligt, og kommandoen afsluttes. Koordinatindtastning fungerer også her. Eller tryk `M` i stedet for at indtaste en eksakt bredde og højde — se [Målindtastning](#målindtastning) nedenfor.
 
 ```
   ● (første klik)────────────┐
@@ -37,14 +37,14 @@ Ved hvert hjørnetrin kan du indtaste en eksakt position:
 
 ## Målindtastning
 
-I stedet for at klikke et andet hjørne, tryk `D` lige efter det første hjørne for at skifte til indtastet bredde-×-højde:
+I stedet for at klikke et andet hjørne, tryk `M` lige efter det første hjørne for at skifte til indtastet bredde-×-højde:
 
 1. **Indtast bredden** og tryk **Enter**.
 2. **Indtast højden** og tryk **Enter** — prompten beder dig nu vælge en retning for rektanglet.
 3. **Flyt markøren** rundt om det første hjørne — rektanglet vises live i den kvadrant (øverst til venstre, øverst til højre, nederst til venstre, nederst til højre), som markøren aktuelt er over.
 4. **Klik** for at placere det i den retning.
 
-Tryk `D` igen ved retningsvalgstrinnet for at genindtaste bredde og højde, forudfyldt med det, du lige har skrevet.
+Tryk `M` igen ved retningsvalgstrinnet for at genindtaste bredde og højde, forudfyldt med det, du lige har skrevet.
 
 Bredden og højden huskes fra det seneste rektangel, du målsatte: ved begge prompter vises den forrige værdi forudfyldt og klar til at bekræftes med **Enter**, eller du kan bare begynde at skrive for at erstatte den med et nyt tal.
 
@@ -54,7 +54,7 @@ Bredden og højden huskes fra det seneste rektangel, du målsatte: ved begge pro
 |-----|--------|
 | `0`–`9`, `.`, `-` | Start X-koordinatindtastning, eller (i Målindtastning-tilstand) bredde-/højdefeltet |
 | `,` | Lås X og gå til Y-indtastning |
-| `D` | Efter det første hjørne: skift til Målindtastning; ved retningstrinnet: genindtast bredde/højde |
+| `M` | Efter det første hjørne: skift til Målindtastning; ved retningstrinnet: genindtast bredde/højde |
 | `Enter` | Bekræft indtastet koordinat, bredde eller højde |
 | `Escape` | Annullér |
 
@@ -83,7 +83,7 @@ Fordi rektanglet er en polylinje, fungerer markering på samme måde:
 
 ## Understøttede redigeringskommandoer
 
-Alle polylinje-redigeringskommandoer gælder. Trim og Extend er kun for [Line](../line/) og fungerer ikke på rektangler:
+Alle polylinje-redigeringskommandoer gælder. Et rektangel er en lukket polylinje, så [Trim](../trim/) kan klippe i det, men [Extend](../extend/) har ingen ende at forlænge:
 
 | Kommando | Hvad der sker med rektanglet |
 |---------|-------------------------------|
@@ -93,6 +93,7 @@ Alle polylinje-redigeringskommandoer gælder. Trim og Extend er kun for [Line](.
 | [Mirror](../mirror/) | Spejler alle fire hjørner over spejlaksen |
 | [Scale](../scale/) | Skalerer alle fire hjørner ensartet fra basispunktet |
 | [Offset](../offset/) | Opretter et parallelt (indad- eller udadgående) rektangel i en fast afstand |
+| [Trim](../trim/) | Fjerner et stykke mellem to skæringspunkter og efterlader en åben polylinje |
 | [Delete](../delete/) | Fjerner rektanglet fra tegningen |
 
 ## Egenskaber
@@ -124,7 +125,7 @@ Når et rektangel er markeret, viser egenskabspanelet de samme felter som en hvi
 | Sådan tegner du | 2 klik (hjørner) | Klik hvert hjørne | Klik hvert endepunkt |
 | Entitetstype | Lukket `LWPOLYLINE` | Åben eller lukket `LWPOLYLINE` | `LINE` pr. segment |
 | Sider altid ortogonale | Ja (ved oprettelse) | Nej | Nej |
-| Trim / Extend | Nej | Nej | Ja |
+| Trim / Extend | Kun Trim | Trim; Extend når åben | Ja |
 | Bedst til | Kasser, rammer, rektangulære områder | Vilkårlige omrids og baner | Individuelle segmenter, hjælpelinjer |
 
 ## DXF — LWPOLYLINE-entitet

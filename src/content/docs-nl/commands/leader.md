@@ -8,7 +8,7 @@ order: 1
 
 # Leader
 
-Het `Verwijslijn`-commando tekent een multileader-annotatie in vier stappen: een pijlpunt die een kenmerk raakt, een leaderlijn die knikt bij een dogleg, een tekstanker en een getypt label. Van alle annotatiecommando's is Leader de enige met een interactieve tekstinvoerfase met een knipperende cursorpreview.
+Het `Verwijslijn`-commando tekent een multileader-annotatie in vier stappen: een pijlpunt die een kenmerk raakt, een leaderlijn die knikt bij een dogleg, een tekstanker en een getypt label. Het label wordt in de teksteditor getypt.
 
 ## Anatomie van een multileader
 
@@ -29,9 +29,9 @@ Het `Verwijslijn`-commando tekent een multileader-annotatie in vier stappen: een
 
 1. Typ `Verwijslijn` in de terminal of klik op de werkbalkknop **Leader**.
 2. **Klik de pijlpunt-tip**, of typ `X,Y` en druk op **Enter** voor een exacte coördinaat.
-3. **Klik de dogleg** — de knik in de leader. De hoek vergrendelt op stappen van 45°; typ een lengte en druk op **Enter** voor precieze plaatsing. Of typ `X,Y` om een absolute coördinaat in te voeren.
+3. **Klik de dogleg** — de knik in de leader. Hoekvergrendeling geldt (de stap ingesteld met **ANGL**, standaard 45°); typ een lengte en druk op **Enter** voor precieze plaatsing. Of typ `X,Y` om een absolute coördinaat in te voeren.
 4. **Klik de tekstpositie** — waar het label verankert. Dezelfde opties gelden: klikken, hoekvergrendeling + lengte, of `X,Y`.
-5. **Typ de labeltekst** — de canvaspreview werkt live bij met een knipperende cursor. Druk op **Enter** om te plaatsen.
+5. **Typ het label** in de teksteditor, die op de tekstpositie opent. Druk op **Escape** om het te bevestigen en de editor te sluiten.
 
 ## Coördinaatinvoer (alle puntfasen)
 
@@ -44,7 +44,7 @@ Bij elke puntkeuzestap (tip, dogleg, tekstpositie) kunt u in plaats van klikken 
 
 ## Hoekvergrendeling (stappen 3 en 4)
 
-Na elk geplaatst punt snapt het commando naar assen van 45° zodra de cursor ver genoeg weg is. Terwijl vergrendeld:
+Na elk geplaatst punt snapt het commando naar de hoekvolgstap (standaard 45°) zodra de cursor ver genoeg weg is. Terwijl vergrendeld:
 - De preview snapt naar de as.
 - Typ een lengte en druk op **Enter** om het volgende punt op die exacte afstand te plaatsen.
 
@@ -52,15 +52,7 @@ Hoekvergrendeling en coördinaatinvoer sluiten elkaar uit — zodra u een cijfer
 
 ## Tekstlabel bewerken
 
-Terwijl u het label in stap 5 typt, kunt u door de tekst navigeren en deze bewerken voordat u plaatst:
-
-| Toets | Actie |
-|-----|--------|
-| Elk afdrukbaar teken | Invoegen op de cursorpositie |
-| `←` / `→` | Cursor naar links of rechts verplaatsen |
-| `Backspace` | Verwijder het teken links van de cursor |
-| `Delete` | Verwijder het teken rechts van de cursor |
-| `Enter` | Plaats de leader |
+Het label wordt getypt in dezelfde [teksteditor](../../interface/text-editor/) die [Text](../text/) gebruikt, in **rijke** modus: **Enter** voegt een regeleinde in en **Escape** bevestigt het label en sluit de editor.
 
 ## Automatische tekstrichting
 
@@ -85,23 +77,15 @@ Geen handmatige aanpassing nodig — beweeg de cursor naar de kant waar u het la
 | `Backspace` | Laatst getypte teken verwijderen |
 | `Enter` | Getypte coördinaat of afstand bevestigen |
 
-**Tekstinvoerfase**
+Terwijl de teksteditor open is, gelden de eigen toetsen ervan — zie [Teksteditor](../../interface/text-editor/).
 
 | Toets | Actie |
 |-----|--------|
-| Afdrukbaar teken | Invoegen op cursor |
-| `←` / `→` | Cursor verplaatsen |
-| `Backspace` | Links verwijderen |
-| `Delete` | Rechts verwijderen |
-| `Enter` | Plaats de leader |
-
-| Toets | Actie |
-|-----|--------|
-| `Escape` | Annuleren en terugzetten naar stap 2 |
+| `Escape` | Het commando annuleren (puntfasen), of het label bevestigen (teksteditor) |
 
 ## Een bestaande leader bewerken
 
-**Dubbelklik** op een geplaatste multileader om de teksteditor opnieuw te openen in **rijke** modus. In rijke modus kunt u vet, cursief en per-teken lettertype- of hoogte-overschrijvingen toepassen, en regeleinden invoegen met `Enter`. Druk op **Escape** om te bevestigen en te sluiten.
+**Dubbelklik** op een geplaatste multileader om de teksteditor opnieuw te openen in **rijke** modus. In rijke modus kunt u vet, cursief, onderstrepen en doorhalen toepassen, met per-teken lettertype- of hoogte-overschrijvingen, en regeleinden invoegen met `Enter`. Druk op **Escape** om te bevestigen en te sluiten.
 
 Zie [Teksteditor — rijke modus](../../interface/text-editor/#rich-mode) voor de volledige referentie.
 
@@ -109,7 +93,8 @@ Zie [Teksteditor — rijke modus](../../interface/text-editor/#rich-mode) voor d
 
 - Om een extra pijlpuntarm toe te voegen aan een bestaande leader: [LeaderAdd](../leader-add/)
 - Om een arm te verwijderen van een leader met twee of meer: [LeaderRemove](../leader-remove/)
+- Om pijlpunt-, aanlandings-, bevestigings- en tekststandaarden voor nieuwe leaders te kiezen: [LeaderStyle](../leader-style/)
 
 ## DXF-compatibiliteit
 
-KulmanLab leest en schrijft `MLEADER`-entiteiten en hun benoemde `MLEADERSTYLE`-records. Pijlpunten, armen, aanlandingsgeometrie, tekst, bevestiging, rotatie, kader en gekoppelde stijl blijven behouden waar DXF ze ondersteunt. Beheer de standaardwaarden voor nieuwe verwijslijnen met [LeaderStyle](../leader-style/).
+KulmanLab leest en schrijft `MLEADER`-entiteiten en hun benoemde `MLEADERSTYLE`-records. Pijlpunten, armen, aanlandingsgeometrie, tekst, bevestiging, rotatie, kader en gekoppelde stijl blijven behouden waar DXF ze ondersteunt.

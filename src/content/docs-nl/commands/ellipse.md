@@ -31,7 +31,7 @@ De ellips wordt na stap 4 geplaatst en het commando sluit af.
 
 **Middelpunt (stap 2):** klik of typ `X,Y` voor een exacte positie.
 
-**Eindpunt eerste as (stap 3):** klik, of typ `X,Y` voor een exacte coördinaat. Hoekvergrendeling klikt ook vast op stappen van 45° — terwijl vergrendeld, typt u een lengte en drukt u op **Enter** om het eindpunt op precies die afstand te plaatsen.
+**Eindpunt eerste as (stap 3):** klik, of typ `X,Y` voor een exacte coördinaat. Hoekvergrendeling klikt ook vast op de hoekvolgstap (standaard 45°) — terwijl vergrendeld, typt u een lengte en drukt u op **Enter** om het eindpunt op precies die afstand te plaatsen.
 
 **Tweede as (stap 4):** getypte lengte is altijd beschikbaar — geen hoekvergrendeling vereist. De richting staat al vast loodrecht op de eerste as; typen stelt alleen de lengte in.
 

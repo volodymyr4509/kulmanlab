@@ -25,8 +25,8 @@ Setiap persegi panjang adalah entitas `DIMENSION` terpisah. Mereka berbagi posis
 ## Memulai rantai
 
 1. Ketik `dimcontinue` di terminal atau klik tombol toolbar **Dimension Continue**.
-2. **Jika dimensi baru saja ditempatkan** — perintah mengambilnya secara otomatis sebagai basis (tidak perlu klik).
-3. **Jika tidak ada dimensi terbaru** — klik dimensi yang ada untuk menggunakannya sebagai basis.
+2. **Basis dipilihkan untuk Anda** — dimensi linear atau sejajar terakhir dalam gambar, tanpa perlu klik.
+3. **Hanya jika gambar tidak punya satu pun**, Anda diminta mengklik dimensi basis.
 4. **Klik asal garis ekstensi berikutnya** — pratinjau menampilkan dimensi baru saat Anda menggerakkan kursor. Atau ketik `X,Y` dan tekan **Enter** untuk koordinat tepat.
 5. Terus klik (atau ketik) untuk memperpanjang rantai. Setiap dimensi yang ditempatkan secara otomatis menjadi basis baru.
 6. Tekan **Enter**, **Space**, atau **Escape** untuk menyelesaikan rantai.
@@ -42,7 +42,8 @@ Setiap persegi panjang adalah entitas `DIMENSION` terpisah. Mereka berbagi posis
 | Offset dan ekstensi garis ekstensi | Ya |
 | Penyelarasan teks | Ya |
 | Nama gaya | Ya |
-| Color, Layer | Tidak diwarisi — menggunakan layer saat ini |
+| Warna, tipe garis, ketebalan garis | Ya |
+| Layer | Tidak — menggunakan layer saat ini |
 
 ## Penguncian arah pengukuran
 
@@ -85,7 +86,7 @@ Anda tidak dapat mengubah arah di tengah rantai. Mulai [Dimension Linear](../dim
 | `Enter` | Mengonfirmasi nilai dan menutup editor |
 | Multi-baris | Tidak didukung |
 
-Lihat [Text Editor — mode sederhana](../../interface/text-editor/#simple-mode) untuk referensi lengkap.
+Lihat [Text Editor — mode sederhana](../../interface/text-editor/#mode-sederhana) untuk referensi lengkap.
 
 ## DXF — entitas DIMENSION
 

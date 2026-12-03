@@ -41,7 +41,7 @@ Yhdensuuntaiset viivat eivät voi muodostaa kulmamittaa; komento ohittaa toisen 
 
 | Näppäin | Toiminto |
 |-----|--------|
-| `Escape` | Peruuta ja palaa ensimmäiseen valintaan |
+| `Escape` | Peruuta komento |
 
 ## Käyttäytymisen yksityiskohdat
 
@@ -61,7 +61,7 @@ Yhdensuuntaiset viivat eivät voi muodostaa kulmamittaa; komento ohittaa toisen 
 | `Enter` | Vahvistaa arvon ja sulkee editorin |
 | Monirivinen | Ei tuettu |
 
-Katso [Tekstieditori — yksinkertainen tila](../../interface/text-editor/#simple-mode) täydellistä referenssiä varten.
+Katso [Tekstieditori — yksinkertainen tila](../../interface/text-editor/#yksinkertainen-tila) täydellistä referenssiä varten.
 
 ## Liittyvät komennot
 

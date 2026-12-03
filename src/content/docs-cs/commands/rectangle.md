@@ -14,7 +14,7 @@ Příkaz `rectangle` nakreslí obdélník zarovnaný s osami, zadaný dvěma kli
 
 1. Napište `rectangle` do terminálu nebo klikněte na tlačítko **Rectangle** v panelu nástrojů.
 2. **Klikněte na první roh**, nebo napište `X,Y` a stiskněte **Enter** pro přesnou souřadnici.
-3. **Klikněte na protilehlý roh** — obdélník se okamžitě umístí a příkaz skončí. Zadávání souřadnic funguje i zde. Nebo místo toho stiskněte `D` a napište přesnou šířku a výšku — viz [Zadání rozměrů](#zadání-rozměrů) níže.
+3. **Klikněte na protilehlý roh** — obdélník se okamžitě umístí a příkaz skončí. Zadávání souřadnic funguje i zde. Nebo místo toho stiskněte `R` a napište přesnou šířku a výšku — viz [Zadání rozměrů](#zadání-rozměrů) níže.
 
 ```
   ● (první kliknutí)─────────┐
@@ -37,14 +37,14 @@ V kterémkoli kroku rohu můžete napsat přesnou polohu:
 
 ## Zadání rozměrů
 
-Místo kliknutí na druhý roh stiskněte `D` hned po prvním rohu, čímž přepnete na zadání šířky × výšky psaním:
+Místo kliknutí na druhý roh stiskněte `R` hned po prvním rohu, čímž přepnete na zadání šířky × výšky psaním:
 
 1. **Napište šířku** a stiskněte **Enter**.
 2. **Napište výšku** a stiskněte **Enter** — výzva nyní žádá o výběr směru obdélníku.
 3. **Přesouvejte kurzor** kolem prvního rohu — obdélník se živě zobrazuje v tom ze čtyř kvadrantů (vlevo nahoru, vpravo nahoru, vlevo dolů, vpravo dolů), nad kterým je kurzor.
 4. **Kliknutím** jej v tomto směru umístíte.
 
-Dalším stisknutím `D` v kroku výběru směru znovu zadáte šířku a výšku, předvyplněné tím, co jste právě napsali.
+Dalším stisknutím `R` v kroku výběru směru znovu zadáte šířku a výšku, předvyplněné tím, co jste právě napsali.
 
 Šířka a výška se pamatují z posledního obdélníku, který jste zadali rozměry: v obou výzvách se předchozí hodnota objeví předvyplněná a připravená k potvrzení klávesou **Enter**, nebo můžete začít psát a nahradit ji novým číslem.
 
@@ -52,9 +52,9 @@ Dalším stisknutím `D` v kroku výběru směru znovu zadáte šířku a výšk
 
 | Klávesa | Akce |
 |---------|------|
-| `0`–`9`, `.`, `-` | Zahájí zadávání souřadnice X, nebo (v režimu Dimension) pole šířky/výšky |
+| `0`–`9`, `.`, `-` | Zahájí zadávání souřadnice X, nebo (v režimu Rozměry) pole šířky/výšky |
 | `,` | Zamkne X a přejde na zadávání Y |
-| `D` | Po prvním rohu přepne na zadání rozměrů; v kroku výběru směru znovu zadá šířku/výšku |
+| `R` | Po prvním rohu přepne na zadání rozměrů; v kroku výběru směru znovu zadá šířku/výšku |
 | `Enter` | Potvrdí napsanou souřadnici, šířku nebo výšku |
 | `Escape` | Zruší |
 
@@ -83,7 +83,7 @@ Protože je obdélník polyline, výběr funguje stejně:
 
 ## Podporované editační příkazy
 
-Platí všechny editační příkazy polyline. Trim a Extend jsou určeny pouze pro [Line](../line/) a na obdélnících nefungují:
+Platí všechny editační příkazy polyline. Obdélník je uzavřená polyline, takže ho [Trim](../trim/) může oříznout, ale [Extend](../extend/) nemá žádný konec k natažení:
 
 | Příkaz | Co se s obdélníkem stane |
 |--------|--------------------------|
@@ -93,6 +93,7 @@ Platí všechny editační příkazy polyline. Trim a Extend jsou určeny pouze 
 | [Mirror](../mirror/) | Zrcadlí všechny čtyři vrcholy podle osy zrcadlení |
 | [Scale](../scale/) | Rovnoměrně změní měřítko všech čtyř vrcholů od základního bodu |
 | [Offset](../offset/) | Vytvoří rovnoběžný (zmenšený nebo zvětšený) obdélník v pevné vzdálenosti |
+| [Trim](../trim/) | Odstraní úsek mezi dvěma průsečíky a zanechá otevřenou polyline |
 | [Delete](../delete/) | Odstraní obdélník z výkresu |
 
 ## Vlastnosti
@@ -124,7 +125,7 @@ Když je obdélník vybrán, panel vlastností zobrazí stejná pole jako u jak�
 | Jak kreslit | 2 kliknutí (rohy) | Kliknutí na každý vrchol | Kliknutí na každý koncový bod |
 | Typ objektu | Uzavřená `LWPOLYLINE` | Otevřená nebo uzavřená `LWPOLYLINE` | `LINE` na segment |
 | Strany vždy ortogonální | Ano (při vytvoření) | Ne | Ne |
-| Trim / Extend | Ne | Ne | Ano |
+| Trim / Extend | Jen Trim | Trim; Extend u otevřené | Ano |
 | Nejvhodnější pro | Rámečky, rámy, obdélníkové oblasti | Libovolné obrysy a cesty | Jednotlivé segmenty, konstrukční čáry |
 
 ## DXF — objekt LWPOLYLINE

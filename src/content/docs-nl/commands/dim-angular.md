@@ -41,7 +41,7 @@ Parallelle lijnen kunnen geen hoekmaatvoering vormen; het commando negeert de tw
 
 | Toets | Actie |
 |-----|--------|
-| `Escape` | Annuleren en terug naar de eerste keuze |
+| `Escape` | Het commando annuleren |
 
 ## Gedragsdetails
 

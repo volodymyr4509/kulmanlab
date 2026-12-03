@@ -21,9 +21,9 @@ Klik på **Zoom Out**-knappen i værktøjslinjen eller skriv `ZoomUd` i terminal
 | 1,50× | 1,00× |
 | 2,25× | 1,50× |
 | 10,00× | 6,67× |
-| 0,015× | 0,01× (gulv) |
+| Allerede så langt ude, som det går | Ingen ændring |
 
-Zoomniveauet vises altid i **nederste højre hjørne** af lærredet. Den nedre grænse er **0,01×**; yderligere trin gør ingenting.
+Zoomniveauet vises altid i **nederste højre hjørne** af lærredet. Der er ikke noget fast nedre tal: udzoomning stopper, hvor visningen netop fylder tegneområdet, så det afhænger af vinduets størrelse.
 
 ## Værktøjslinje-zoom-ud vs rullehjul
 

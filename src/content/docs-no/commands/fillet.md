@@ -1,6 +1,6 @@
 ---
 title: Fillet-kommando — Avrund et Hjørne med en Tangentbue
-description: Fillet-kommandoen avrunder et hjørne mellom to Line-, Arc- eller Polyline-segmenter med en tangentbue med angitt radius. Å avrunde en polylinjes eget hjørne setter buen rett inn i den; å avrunde over en åpen polylinje slår sammen begge sidene til en ny polylinje.
+description: Fillet-kommandoen avrunder et hjørne mellom to Line-, Arc-, Circle- eller Polyline-segmenter med en tangentbue med angitt radius. Å avrunde en polylinjes eget hjørne setter buen rett inn i den; å avrunde over en åpen polylinje slår sammen begge sidene til en ny polylinje.
 keywords: [CAD fillet-kommando, avrund hjørne CAD, fillet-bue, tangentbue, polylinje fillet, bue fillet, kulmanlab]
 group: edit
 order: 11
@@ -8,15 +8,15 @@ order: 11
 
 # Fillet
 
-Kommandoen `Avrund` avrunder et hjørne mellom to [Line](../line/)-, [Arc](../arc/)- eller [Polyline](../polyline/)-segmenter ved å sette inn en tangentbue med en gitt radius, og trimmer (eller slår sammen) de valgte entitetene til det punktet.
+Kommandoen `Avrund` avrunder et hjørne mellom to [Line](../line/)-, [Arc](../arc/)-, [Circle](../circle/)- eller [Polyline](../polyline/)-segmenter ved å sette inn en tangentbue med en gitt radius, og trimmer (eller slår sammen) de valgte entitetene til det punktet.
 
-Fillet fungerer på **Line-, Arc- og Polyline**-entiteter — inkludert en polylinjes egne rette eller buesegmenter.
+Fillet fungerer på **Line-, Arc-, Circle- og Polyline**-entiteter — inkludert en polylinjes egne rette eller buesegmenter.
 
 ## Bruke fillet
 
 1. Skriv `Avrund` i terminalen eller klikk på **Fillet**-knappen i verktøylinjen.
 2. **Skriv inn fillet-radiusen** og trykk **Enter**.
-3. **Klikk den første linjen, buen eller polylinjesegmentet** — delen du klikker avgjør hvilken side av et eventuelt skjæringspunkt som beholdes.
+3. **Klikk den første linjen, buen, sirkelen eller polylinjesegmentet** — delen du klikker avgjør hvilken side av et eventuelt skjæringspunkt som beholdes.
 4. **Hold markøren over den andre entiteten** — en stiplet bue-forhåndsvisning viser den resulterende fileten. Flytt markøren til siden du vil beholde.
 5. **Klikk** for å bruke.
 
@@ -34,6 +34,12 @@ Når to entiteter krysser hverandre, brukes fileten på hjørnet definert av kli
 
 - Klikk nær den ene enden av den første entiteten for å velge den halvdelen.
 - Flytt markøren til ønsket halvdel av den andre entiteten — den stiplede forhåndsvisningen oppdateres live.
+
+## Sirkler og radius 0
+
+- En **sirkel** trimmes aldri: den forblir hel, den andre delen trimmes mot den, og fileten blir en egen bue. Mellom to sirkler settes bare buen inn.
+- Radius **0** legger ikke til noen bue: de to delene trimmes eller forlenges til de møtes i et skarpt hjørne. To sirkler har ingenting å trimme, så de avvises.
+- Mellom en linje og en bue, eller to buer, beholdes den siden av hjørnet du klikket på.
 
 ## Hva kommandoen oppretter
 
@@ -65,7 +71,8 @@ Hvis de to valgte segmentene allerede møtes tangentielt i et delt hjørnepunkt 
 | Line | Ja |
 | Arc | Ja |
 | Polyline (rett eller buesegment) | Ja |
-| Circle, Ellipse | Nei |
+| Circle | Ja — forblir hel |
+| Ellipse | Nei |
 | Text, Spline, Dimension, Leader | Nei |
 
 ## Fillet vs Chamfer
@@ -75,4 +82,4 @@ Hvis de to valgte segmentene allerede møtes tangentielt i et delt hjørnepunkt 
 | Hjørnetype | Avrundet bue | Rett kutt |
 | Inndata | Én radius | To avstander (d1, d2) |
 | Innsatt entitet | Arc | Line |
-| Støttede entiteter | Lines, Arcs og Polylines (rette eller buesegmenter) | Lines og Polylines (kun rette segmenter) |
+| Støttede entiteter | Lines, Arcs, Circles og Polylines (rette eller buesegmenter) | Lines og Polylines (kun rette segmenter) |

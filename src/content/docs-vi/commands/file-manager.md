@@ -68,7 +68,7 @@ Không có giới hạn cố định về số lượng bản vẽ bạn có th�
 
 ## Tên tệp
 
-Tệp mới và tệp được nhập vào nhận một tên đơn giản — không có dấu thời gian được gắn kèm. Nếu tên đó đã được dùng, một hậu tố kiểu Finder/Explorer sẽ được tự động thêm vào (`plan (2)`, `plan (3)`, …) để không có gì bị ghi đè. Bạn luôn có thể đặt cho tệp một tên rõ ràng hơn sau đó bằng cách [đổi tên](#doi-ten-mot-tep).
+Tệp mới và tệp được nhập vào nhận một tên đơn giản — không có dấu thời gian được gắn kèm. Nếu tên đó đã được dùng, một hậu tố kiểu Finder/Explorer sẽ được tự động thêm vào (`plan (2)`, `plan (3)`, …) để không có gì bị ghi đè. Bạn luôn có thể đặt cho tệp một tên rõ ràng hơn sau đó bằng cách [đổi tên](#đổi-tên-một-tệp).
 
 ## Các lệnh liên quan
 

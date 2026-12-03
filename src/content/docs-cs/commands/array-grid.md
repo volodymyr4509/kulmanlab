@@ -57,7 +57,7 @@ S 1 řádkem a 1 sloupcem se nevytvoří žádné kopie — příkaz skončí, a
 | `0`–`9`, `.`, `-` | Zadání číslic pro rozteč řádků/sloupců (`-` pouze jako první znak) |
 | `Backspace` | Smaže poslední zadaný znak aktuální výzvy |
 | `Enter` | Potvrdí aktuální výzvu a přejde na další |
-| `Escape` | Vymaže zadané hodnoty řádků/sloupců/rozteče a vrátí se do fáze výběru |
+| `Escape` | Zruší příkaz |
 
 ## Výběr během příkazu
 

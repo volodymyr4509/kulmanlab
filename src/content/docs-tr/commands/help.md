@@ -1,55 +1,53 @@
 ---
-title: Help Komutu — KulmanLab CAD Belgelerini Aç
-description: Help komutu çevrimiçi belgeleri açar. Yardım sayfası ayrıca klavye kısayol referans tablolarını, güncel sürümü ve iletişim e-postasını gösterir.
-keywords: [CAD help komutu, KulmanLab belgeleri, CAD klavye kısayolları, kulmanlab]
+title: Help Komutu
+description: KulmanLab CAD'de uygulama içi yardım panelini açın. Klavye kısayollarını, gezinme ipuçlarını ve iletişim bilgilerini gösterir.
+keywords: [CAD, yardım, klavye kısayolları, iletişim, kulmanlab]
 group: overview
 order: 2
 ---
 
 # Help
 
-`Yardım` komutu, yerleşik klavye kısayolları referansını ve belge bağlantılarını görüntüler. Araç çubuğundaki **Help** düğmesine basın veya terminale `Yardım` yazın.
+Tüm klavye kısayollarının, gezinme ipuçlarının ve genel kullanımın özetini içeren uygulama içi yardım panelini açar.
 
-## Klavye Kısayolları — Gezinme
+## Nasıl kullanılır
 
-| Tuş / İşlem | Sonuç |
-|------------|-------|
-| Fare tekerleği kaydırma | İmleç etrafında Yakınlaştır / Uzaklaştır |
-| Orta düğmeyle sürükle | Görünümü kaydır (Pan) |
-| Orta düğmeye çift tıkla | Tüm çizimi sığdır (Fit) |
+Araç çubuğundaki **Help** düğmesine tıklayın veya terminale `Yardım` yazın. Yardım paneli hemen açılır ve komut sona erer.
 
-## Klavye Kısayolları — Komutlar
+## Yardım panelinde neler var
 
-| Tuş | Sonuç |
-|-----|-------|
-| Komut adını yaz | Komutu etkinleştirir |
-| `Delete` | Seçili nesneleri siler |
-| `Enter` / `Boşluk` | Seçimi onaylar veya adımı tamamlar |
-| `Escape` | Geçerli komutu iptal eder / seçimi sıfırlar |
+**Gezinme**
 
-## Klavye Kısayolları — Seçim
+- Fare tekerleği imleçte yakınlaştırır; görünümü kaydırmak için orta tuşla sürükleyin.
+- Tüm çizimi ekrana sığdırmak için orta tuşa çift tıklayın.
 
-| İşlem | Sonuç |
-|-------|-------|
-| Nesneye sol tıkla | Nesneyi seçer |
-| Sola sürükle (çapraz çerçeve) | Çerçeveyle kesişen nesneleri seçer |
-| Sağa sürükle (katı çerçeve) | Tamamen çerçeve içindeki nesneleri seçer |
-| Tutamaca sol tıkla | Tutamaç düzenlemeyi etkinleştirir |
+**Komutlar**
 
-## Çizim İpuçları
+- Bir komut adı yazmaya başlamanız yeterli: **Tab** öneriler arasında gezinir, **Enter** veya **Boşluk** çalıştırır.
+- Hiçbir şey yazmadan **Enter** veya **Boşluk** son komutu tekrarlar; **↑** / **↓** öncekileri getirir.
+- Alt çubuk, etkin komutun ne beklediğini her zaman gösterir.
+- **Escape** komutu iptal eder veya seçimi temizler.
 
-- Noktalara tıklamak yerine kesin nokta girişi için `X,Y` koordinatları yazın.
-- 45° eksen yönünü kilitleyin — kilitleme göründüğünde imleci yaklaştırın.
-- Kesin hareket için açıyı kilitledikten sonra mesafeyi yazın ve Enter tuşuna basın.
+**Seçim** — yalnızca tamamen kutunun içinde kalanları seçmek için sağa, kutunun değdiği her şey için sola sürükleyin.
 
-## Sürüm ve İletişim
+**Çizim**
 
-Help sayfası KulmanLab CAD'in **güncel sürümünü** gösterir. Ekiple iletişim için: **kulmanlab@gmail.com**.
+- İmleç yakındaki uç noktalara ve kesişimlere yapışır.
+- Açıyı kilitlemek için imleci bir yönde yeterince ilerletin (varsayılan 45° adımlar), sonra bir uzunluk yazıp **Enter** tuşuna basın.
+- Çoğu istem yazılan değerleri kabul eder: X,Y biçiminde nokta, yarıçap, açı veya ölçek çarpanı.
 
-## Diğer Kaynaklar
+**Dosyalar** — her değişiklik tarayıcıya otomatik kaydedilir; önceki çizimleri [File Manager](../file-manager/)'dan yeniden açın. Çizimi başka CAD uygulamaları için `.dxf`, her şeyi olduğu gibi korumak için `.json` olarak dışa aktarın.
 
-| Kaynak | Nerede bulunur |
-|--------|---------------|
-| Komut referansı | `kulmanlab.com/tr/docs` |
-| Sürüm değişiklikleri | [Changelog](https://kulmanlab.com/tr/changelog/) |
-| Sık sorulan sorular | [FAQ](https://kulmanlab.com/tr/faq/) |
+**Yerleşimler** — yeniden adlandırmak, silmek veya sayfasını ayarlamak için yerleşim sekmesine sağ tıklayın. [ViewportRectangle](../viewport-rectangle/) ve [ViewportCopy](../viewport-copy/) yalnızca yerleşim sekmesinde çalışır.
+
+Panel ayrıca derleme sürümünü, kopyalama düğmesiyle birlikte gösterir.
+
+---
+
+## İletişim
+
+Sorularınız, hata bildirimleriniz veya özellik istekleriniz mi var?
+
+📧 **kulmanlab@gmail.com**
+
+Her mesajı okuyoruz.

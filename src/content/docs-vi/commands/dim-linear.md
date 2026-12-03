@@ -11,6 +11,13 @@ Lệnh `dimlinear` đặt kích thước ngang hoặc dọc giữa hai điểm g
 
 ## Cấu trúc kích thước tuyến tính
 
+```
+  |←————— 5.00 —————→|
+  |                   |
+  ●  (đường gióng 1)     ●  (đường gióng 2)
+  p1                  p2
+```
+
 - **Đường gióng** — thả từ mỗi điểm đo vuông góc với đường kích thước.
 - **Đường kích thước** — ngang (đo khoảng cách X) hoặc dọc (đo khoảng cách Y).
 - **Giá trị** — khoảng cách chiếu dọc theo trục đã chọn, không phải khoảng cách thực giữa hai điểm.
@@ -30,7 +37,19 @@ Lệnh `dimlinear` đặt kích thước ngang hoặc dọc giữa hai điểm g
 | Trên hoặc dưới các điểm | Ngang | Δ X giữa p1 và p2 |
 | Trái hoặc phải các điểm | Dọc | Δ Y giữa p1 và p2 |
 
-Nhấn **H** để khóa ngang hoặc **V** để khóa dọc bất kỳ lúc nào trong giai đoạn đặt.
+Nhấn **H** để khóa ngang hoặc **V** để khóa dọc bất kỳ lúc nào trong giai đoạn đặt. Khi đã khóa, hướng không đổi khi bạn di chuyển con trỏ.
+
+## Khoảng cách lệch gõ vào
+
+Gõ một số trong khi đặt để cố định đường kích thước ở khoảng cách chính xác so với các điểm đo:
+
+| Phím | Hành động |
+|------|-----------|
+| `0`–`9`, `.` | Thêm chữ số vào khoảng cách lệch |
+| `Backspace` | Xóa ký tự đã gõ cuối cùng |
+| `Enter` / `Space` | Đặt theo khoảng cách đã gõ |
+
+Phía của con trỏ (trên/dưới với kích thước ngang, trái/phải với kích thước dọc) quyết định dấu — đường kích thước xuất hiện ở phía con trỏ đang đứng.
 
 ## Tham khảo phím tắt
 
@@ -64,7 +83,7 @@ Nhấn **H** để khóa ngang hoặc **V** để khóa dọc bất kỳ lúc n�
 | `Enter` | Xác nhận giá trị và đóng trình soạn thảo |
 | Nhiều dòng | Không được hỗ trợ |
 
-Xem [Trình Soạn Thảo Văn Bản — chế độ đơn giản](../../interface/text-editor/#simple-mode) để tham khảo đầy đủ.
+Xem [Trình Soạn Thảo Văn Bản — chế độ đơn giản](../../interface/text-editor/#chế-độ-đơn-giản) để tham khảo đầy đủ.
 
 ## Nối tiếp kích thước
 

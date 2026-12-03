@@ -1,6 +1,6 @@
 ---
 title: Mirror Komutu — KulmanLab CAD'de Nesneleri Eksen Boyunca Aynala
-description: Mirror komutu, seçili nesnelerin iki nokta tarafından tanımlanan bir eksen boyunca ayna görüntülerini oluşturur. Orijinaller her zaman korunur — Mirror yalnızca yeni yansıtılmış kopyalar ekler. Ayna ekseni herhangi bir açıda olabilir ve 45° katlarına yapışır.
+description: Mirror komutu seçili nesneleri iki tıklamayla tanımlanan bir ayna çizgisine göre yansıtır. Varsayılan olarak orijinaller korunur ve yansıtılmış kopyalar eklenir. Eksen herhangi bir açıda olabilir ve açı izleme adımına kilitlenir.
 keywords: [CAD mirror komutu, ayna yansıması CAD, nesne simetrisi CAD, nesneleri yansıt, ayna ekseni CAD, kulmanlab]
 group: edit
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Mirror
 
-`Aynala` komutu, seçili nesnelerin iki nokta tarafından tanımlanan eksen boyunca ayna görüntülerini oluşturur. Orijinaller **her zaman korunur** — [Move](../move/) veya [Rotate](../rotate/) komutlarının aksine, Mirror mevcut nesneleri değiştirmez; yalnızca yenilerini ekler.
+`Aynala` komutu, seçili nesneleri iki noktalı bir eksene göre yansıtır. Varsayılan olarak orijinalleri korur ve yansıtılmış kopyalar ekler; **Kopya** kapatıldığında seçili nesneleri yerinde çevirir.
 
 ## İki Başlatma Yöntemi
 
@@ -35,11 +35,15 @@ order: 4
 
 Ayna kopyalarının canlı önizlemesi, eksenin ikinci noktasını konumlandırırken imleci takip eder.
 
+## Kopya seçeneği
+
+İki eksen istemi de `[Kopya=açık]` gösterir. Değiştirmek için `K` yazın: kapalıyken orijinaller korunmak yerine ayna görüntüleriyle değiştirilir. Mirror her seferinde Kopya açık olarak başlar. Harf arayüz diline uyar.
+
 ## Ayna Ekseni
 
 Eksen, iki tıklanan noktadan geçen sonsuz düz çizgidir. Herhangi bir açıda olabilir:
 
-- İmleci **45°'lik yakalama eksenine** (0°, 45°, 90°, 135°, …) yaklaştırın — eksen o açıya kilitlenir, temiz yatay, dikey veya köşegen yansımalar için kullanışlıdır.
+- İmleci bir **açı izleme yönüne** (varsayılan 45° adımlar) yaklaştırın — eksen o açıya kilitlenir, temiz yatay, dikey veya köşegen yansımalar için kullanışlıdır.
 - Yakalama alanının dışına tıklayarak isteğe bağlı açıda eksen oluşturun.
 
 ## Koordinat Girişi
@@ -60,6 +64,7 @@ Herhangi bir eksen nokta girişi adımında tıklamak yerine kesin konum girin:
 | `,` | X'i kilitler ve Y girişine geçer |
 | `Backspace` | Son girilen karakteri siler |
 | `Enter` | Girilen koordinatı onaylar |
+| `K` | Kopya seçeneğini açar veya kapatır (eksen istemleri) |
 | `Escape` | İptal eder ve sıfırlar |
 
 ## Komut Sırasında Nesne Seçimi
@@ -89,6 +94,6 @@ Tüm nesne türleri desteklenir. Geometri eksene göre matematiksel olarak yans�
 
 | | Mirror | Copy |
 |---|--------|------|
-| Orijinaller | Her zaman korunur | Her zaman korunur |
+| Orijinaller | Kopya kapalı değilse korunur | Her zaman korunur |
 | Yeni nesnelerin konumu | Eksene göre yansıtılmış | Taşıma vektörüne göre kaydırılmış |
 | En iyi | Simetrik parçalar, çift taraflı özellikler | Herhangi bir yönde geometriyi çoğaltma |

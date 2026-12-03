@@ -55,10 +55,10 @@ Hvis punktet, du klikkede på, ikke er omsluttet, eller grænsen har et hul, for
 
 | Besked | Betydning |
 |--------|-----------|
-| "no boundary found" | Der blev ikke ramt noget i nogen retning fra det klikkede punkt — der er slet ingen grænse i nærheden |
-| "point is not enclosed" | Der findes en grænse i nærheden, men den form, den danner, indeholder ikke det punkt, du klikkede på |
-| "boundary is open" | Den nærmeste grænse har et hul et sted — spor den, og tjek at hver sammenføjning er præcis |
-| "boundary too complex" | Grænsesløjfen kunne ikke lukkes inden for gennemløbsgrænsen — som regel et virvar af overlappende entiteter |
+| "Ingen grænse fundet" | Der blev ikke ramt noget i nogen retning fra det klikkede punkt — der er slet ingen grænse i nærheden |
+| "Punktet er ikke omsluttet" | Der findes en grænse i nærheden, men den form, den danner, indeholder ikke det punkt, du klikkede på |
+| "Grænsen er åben" | Den nærmeste grænse har et hul et sted — spor den, og tjek at hver sammenføjning er præcis |
+| "Grænsen er for kompleks" | Grænsesløjfen kunne ikke lukkes inden for gennemløbsgrænsen — som regel et virvar af overlappende entiteter |
 
 Kommandoen forbliver aktiv efter et mislykket klik — læs beskeden, ret tegningen eller klik et andet sted, og prøv igen.
 
@@ -103,7 +103,7 @@ En trækvisning viser grænsen som en stiplet kontur i stedet for en solid udfyl
 
 Hatches **importeres** fra `HATCH`-entiteter: KulmanLab læser grænsegeometrien sammen med mønsterets navn, skalering og vinkel (DXF-gruppekoder 70/41/52) — den læser **ikke** mønsterets egne linjedefinitioner, der er indlejret i filen. I stedet slås mønsterets navn op i KulmanLabs eget mønsterbibliotek (indbyggede standarder plus alt, du har uploadet i [Hatch Manager](../hatch-manager/)). Et navn, der ikke findes i dit bibliotek, falder tilbage til ANSI31, så tegningen stadig fremstår hatchet, og en note logges én gang.
 
-Spline-afgrænsede løkker skrevet af andre applikationer (DXF-grænsekant-type 4) læses endnu ikke.
+Spline-afgrænsede løkker (DXF-grænsekant-type 4) læses også.
 
 Skraveringer **eksporteres** til DXF som `HATCH`-elementer. Grænseløkkerne følger med mønsternavnet (gruppekode 2), fyldfladeflaget (70) og denne skraverings egen vinkel og skala (52/41) — og modsat importvejen skrives mønstrets opløste linjedefinitioner også inline (78, med 53/43/44/45/46/79/49). Asymmetrien er tilsigtet: KulmanLab kan slå et navn op i sit eget bibliotek, men den modtagende applikation har måske ikke det mønster, så linjerne rejser med.
 

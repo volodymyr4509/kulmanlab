@@ -15,6 +15,8 @@ Lệnh `ĐặtLớpHiệnHành` đặt **lớp vẽ hiện tại** thành lớp 
 2. **Nhấp bất kỳ thực thể nào** trên canvas.
 3. Lớp hiện tại được cập nhật để khớp với lớp của thực thể đó. Lệnh kết thúc ngay lập tức.
 
+Nếu bạn đã chọn sẵn các đối tượng và tất cả đều thuộc một lớp, chạy lệnh sẽ đặt lớp đó làm lớp hiện hành ngay, không cần nhấp.
+
 ## Chi tiết hành vi
 
 - Nếu bạn nhấp vào canvas trống (không có thực thể nào), terminal hiển thị `no object found` và lệnh vẫn hoạt động để bạn có thể thử lại.

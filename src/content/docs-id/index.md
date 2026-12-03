@@ -18,8 +18,8 @@ Selamat datang di referensi perintah **KulmanLab CAD**. [KulmanLab CAD](https://
 | [Polyline](./commands/polyline/) | Menggambar jalur terbuka multi-segmen |
 | [Rectangle](./commands/rectangle/) | Menggambar persegi panjang sejajar sumbu |
 | [Polygon](./commands/polygon/) | Gambar poligon beraturan dari pusat atau sisi |
-| [Circle](./commands/circle/) | Menggambar lingkaran berdasarkan pusat dan radius |
-| [Arc](./commands/arc/) | Menggambar busur melalui tiga titik |
+| [Circle](./commands/circle/) | Menggambar lingkaran dari pusat dan radius atau diameter, atau melalui dua atau tiga titik |
+| [Arc](./commands/arc/) | Menggambar busur melalui tiga titik, atau dari awal, pusat, akhir, sudut, panjang, arah, atau radiusnya |
 | [Ellipse](./commands/ellipse/) | Menggambar elips berdasarkan pusat dan dua sumbu |
 | [Hatch](./commands/hatch/) | Mengisi wilayah yang mengelilingi titik yang diklik dengan pola |
 | [Text](./commands/text/) | Menempatkan label teks pada kanvas |
@@ -41,9 +41,11 @@ Selamat datang di referensi perintah **KulmanLab CAD**. [KulmanLab CAD](https://
 | [Trim](./commands/trim/) | Memotong segmen garis pada perpotongannya |
 | [Extend](./commands/extend/) | Memperpanjang garis ke perpotongan batas terdekat |
 | [Offset](./commands/offset/) | Membuat salinan paralel dari entitas pada jarak tertentu |
-| [Fillet](./commands/fillet/) | Membulatkan sudut antara dua garis, busur, atau segmen polyline dengan busur tangen |
+| [Fillet](./commands/fillet/) | Membulatkan sudut antara dua garis, busur, lingkaran, atau segmen polyline dengan busur tangen |
 | [Chamfer](./commands/chamfer/) | Memotong sudut diagonal lurus antara dua garis atau polyline |
 | [Explode](./commands/explode/) | Pecah polyline menjadi garis dan busur, atau blok menjadi apa yang digambarnya |
+| [Clipboard Copy](./commands/clipboard-copy/) | Salin pilihan ke papan klip sistem |
+| [Clipboard Paste](./commands/clipboard-paste/) | Tempel entitas dari papan klip sistem |
 | [Undo](./commands/undo/) | Membatalkan aksi terakhir |
 | [Redo](./commands/redo/) | Mengulangi aksi yang dibatalkan |
 | [Array Grid](./commands/array-grid/) | Mengulang entitas dalam kisi persegi panjang berisi baris dan kolom |
@@ -81,7 +83,7 @@ Selamat datang di referensi perintah **KulmanLab CAD**. [KulmanLab CAD](https://
 |---------|-------------|
 | [ViewportRectangle](./commands/viewport-rectangle/) | Membuat viewport di layout kertas dengan memilih dua sudut |
 | [ViewportCopy](./commands/viewport-copy/) | Menduplikasi viewport ke posisi baru |
-| [PageManager](./commands/page-manager/) | Mengedit ukuran kertas dan skala untuk layout aktif |
+| [PageManager](./commands/page-manager/) | Mengedit ukuran kertas dan skala untuk sebuah layout |
 
 ## Blok
 
@@ -98,6 +100,7 @@ Selamat datang di referensi perintah **KulmanLab CAD**. [KulmanLab CAD](https://
 | [Zoom In](./commands/zoom-in/) | Memperbesar tampilan viewport |
 | [Zoom Out](./commands/zoom-out/) | Memperkecil tampilan viewport |
 | [Fit](./commands/fit/) | Menampilkan semua entitas dalam viewport |
+| [Object Snap Settings](./commands/object-snap-settings/) | Semua pengaturan bilah kontrol dalam satu jendela |
 
 ## Ukur
 
@@ -116,6 +119,7 @@ Selamat datang di referensi perintah **KulmanLab CAD**. [KulmanLab CAD](https://
 | [Font Manager](./commands/font-manager/) | Jelajahi, pilih, dan unggah font TTF khusus |
 | [FontAdd](./commands/font-add/) | Unggah font TTF kustom langsung dari terminal |
 | [Hatch Manager](./commands/hatch-manager/) | Jelajahi pustaka pola hatch dan unggah file .pat |
+| [HatchAdd](./commands/hatch-add/) | Unggah file pola .pat dari terminal |
 | [GayaTeks](./commands/text-style/) | Buat dan kelola gaya teks bernama untuk teks baru |
 | [GayaPetunjuk](./commands/leader-style/) | Buat dan kelola gaya multileader bernama |
 | [GayaDimensi](./commands/dimension-style/) | Membuat dan mengelola gaya bernama untuk dimensi baru |
@@ -133,13 +137,13 @@ Selamat datang di referensi perintah **KulmanLab CAD**. [KulmanLab CAD](https://
 
 ## Pemulihan
 
-Jika aplikasi mengalami crash setiap kali dijalankan (misalnya, setelah bekerja dengan koordinat yang sangat besar), Anda dapat menghapus semua data yang tersimpan secara lokal dengan menambahkan `?reset` ke URL:
+Jika aplikasi mengalami crash setiap kali dijalankan (misalnya, setelah bekerja dengan koordinat yang sangat besar), Anda dapat menghapus semua data yang tersimpan secara lokal dengan menambahkan `?resetKulmanLocalStorage` ke URL:
 
 ```
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Ini menghapus semua data dari database lokal browser dan memulai gambar kosong yang baru. Parameter `?reset` akan menghapus dirinya sendiri dari URL secara otomatis. Gunakan ini sebagai upaya terakhir ketika [WipeStorage](./commands/wipestorage/) tidak dapat dijangkau karena aplikasi tidak dapat dimuat sama sekali.
+Ini menghapus semua data dari database lokal browser dan memulai gambar kosong yang baru. Parameter `?resetKulmanLocalStorage` akan menghapus dirinya sendiri dari URL secara otomatis. Gunakan ini sebagai upaya terakhir ketika [WipeStorage](./commands/wipestorage/) tidak dapat dijangkau karena aplikasi tidak dapat dimuat sama sekali.
 
 ## Cara kerja perintah
 

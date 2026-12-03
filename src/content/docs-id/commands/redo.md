@@ -13,7 +13,8 @@ Perintah `UlangiAksi` maju melalui riwayat undo, menerapkan ulang aksi yang diba
 ## Cara menerapkan ulang
 
 - Ketik `UlangiAksi` di terminal, atau
-- Klik tombol toolbar **Redo**.
+- Klik tombol toolbar **Redo**, atau
+- Tekan `Ctrl+Shift+Z` (`Cmd+Shift+Z` di macOS).
 
 Setiap pemanggilan menerapkan ulang satu aksi yang sebelumnya dibatalkan. Panggil berulang kali untuk maju melalui semua entri redo yang tersedia.
 

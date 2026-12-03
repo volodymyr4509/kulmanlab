@@ -1,6 +1,6 @@
 ---
 title: Perintah PageManager — Mengedit Ukuran Kertas dan Skala Layout
-description: Perintah PageManager membuka panel pengaturan halaman untuk layout aktif, di mana Anda dapat mengubah format kertas, orientasi, dan skala satuan gambar.
+description: Perintah PageManager membuka panel pengaturan halaman untuk sebuah layout, di mana Anda dapat mengubah format kertas, orientasi, dan skala satuan gambar.
 keywords: [page manager, pengaturan layout, ukuran kertas, skala gambar, layout space, kulmanlab]
 group: layouts
 order: 3
@@ -8,20 +8,21 @@ order: 3
 
 # PageManager
 
-Perintah `ManajerHalaman` membuka dialog pengaturan halaman untuk layout aktif, memungkinkan Anda mengubah format kertas, orientasi, dan skala antara satuan gambar dan milimeter.
+Perintah `ManajerHalaman` membuka dialog pengaturan halaman untuk sebuah layout, memungkinkan Anda mengubah format kertas, orientasi, dan skala antara satuan gambar dan kertas.
 
 ## Membuka Page Manager
 
 - Ketik `ManajerHalaman` di terminal, **atau**
-- Klik kanan tab layout di bagian bawah dan pilih **Page Manager**.
+- Klik kanan tab layout di bagian bawah dan pilih **Pengaturan Halaman**.
 
 ## Pengaturan
 
 | Pengaturan | Deskripsi |
 |---------|-------------|
+| **Tata Letak** | Layout mana yang dikenai pengaturan |
 | **Format kertas** | Ukuran lembar standar (A4, A3, A2, Letter, dll.) |
 | **Orientasi** | Potret atau Lanskap |
-| **Skala** | Satuan gambar per mm — mengontrol cara koordinat model dipetakan ke kertas |
+| **Skala** | Cara satuan gambar dipetakan ke kertas: pilih dari daftar, atau ketik sendiri sebagai sekian mm atau inci = sekian satuan |
 
 Mengubah ukuran kertas atau skala menskalakan ulang semua viewport yang ada di layout secara proporsional sehingga posisinya tetap benar.
 

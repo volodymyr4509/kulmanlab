@@ -8,7 +8,7 @@ order: 1
 
 # Leader
 
-`Hänvisning`-kommandot ritar en multileader-annotation i fyra steg: en pilspets som berör en detalj, en leader-linje som böjer vid en dogleg, ett textankare och en inskriven etikett. Av alla annotationskommandon är Leader det enda som inkluderar en interaktiv textinmatningsfas med en blinkande markörförhandsvisning.
+`Hänvisning`-kommandot ritar en multileader-annotation i fyra steg: en pilspets som berör en detalj, en leader-linje som böjer vid en dogleg, ett textankare och en inskriven etikett. Etiketten skrivs i textredigeraren.
 
 ## Anatomin hos en multileader
 
@@ -29,9 +29,9 @@ order: 1
 
 1. Skriv `Hänvisning` i terminalen eller klicka på **Leader**-knappen i verktygsfältet.
 2. **Klicka på pilspetsen**, eller skriv `X,Y` och tryck **Enter** för en exakt koordinat.
-3. **Klicka på dogleg-punkten** — böjen i leadern. Vinkeln låses i 45°-steg; skriv en längd och tryck **Enter** för exakt placering. Eller skriv `X,Y` för att ange en absolut koordinat.
+3. **Klicka på dogleg-punkten** — böjen i leadern. Vinkellåsning gäller (steget som ställs in med **ANGL**, 45° som standard); skriv en längd och tryck **Enter** för exakt placering. Eller skriv `X,Y` för att ange en absolut koordinat.
 4. **Klicka på textpositionen** — där etiketten ankras. Samma alternativ gäller: klicka, vinkellås + längd, eller `X,Y`.
-5. **Skriv etikettexten** — förhandsvisningen på arbetsytan uppdateras live med en blinkande markör. Tryck **Enter** för att placera.
+5. **Skriv etiketten** i textredigeraren, som öppnas vid textpositionen. Tryck **Escape** för att bekräfta den och stänga redigeraren.
 
 ## Koordinatinmatning (alla punktfaser)
 
@@ -44,7 +44,7 @@ I vilket punktvalssteg som helst (spets, dogleg, textposition) kan du skriva en 
 
 ## Vinkellåsning (steg 3 och 4)
 
-Efter varje placerad punkt fäster kommandot mot 45°-axlar när markören är tillräckligt långt bort. Medan låst:
+Efter varje placerad punkt fäster kommandot mot vinkelspårningssteget (45° som standard) när markören är tillräckligt långt bort. Medan låst:
 - Förhandsvisningen fäster mot axeln.
 - Skriv en längd och tryck **Enter** för att placera nästa punkt på exakt det avståndet.
 
@@ -52,15 +52,7 @@ Vinkellåsning och koordinatinmatning utesluter varandra — så snart du skrive
 
 ## Redigering av textetikett
 
-Medan du skriver etiketten i steg 5 kan du navigera och redigera texten innan du placerar den:
-
-| Tangent | Åtgärd |
-|-----|--------|
-| Valfritt skrivbart tecken | Infoga vid markörpositionen |
-| `←` / `→` | Flytta markören åt vänster eller höger |
-| `Backspace` | Ta bort tecknet till vänster om markören |
-| `Delete` | Ta bort tecknet till höger om markören |
-| `Enter` | Placera leadern |
+Etiketten skrivs i samma [textredigerare](../../interface/text-editor/) som [Text](../text/) använder, i **rikt** läge: **Enter** infogar en radbrytning och **Escape** bekräftar etiketten och stänger redigeraren.
 
 ## Automatisk textriktning
 
@@ -85,19 +77,11 @@ Ingen manuell justering behövs — flytta markören till den sida där du vill 
 | `Backspace` | Ta bort senast skrivna tecken |
 | `Enter` | Bekräfta inskriven koordinat eller avstånd |
 
-**Textinmatningsfas**
+När textredigeraren är öppen gäller dess egna tangenter — se [Textredigerare](../../interface/text-editor/).
 
 | Tangent | Åtgärd |
 |-----|--------|
-| Skrivbart tecken | Infoga vid markören |
-| `←` / `→` | Flytta markören |
-| `Backspace` | Ta bort till vänster |
-| `Delete` | Ta bort till höger |
-| `Enter` | Placera leadern |
-
-| Tangent | Åtgärd |
-|-----|--------|
-| `Escape` | Avbryt och återställ till steg 2 |
+| `Escape` | Avbryt kommandot (punktfaser), eller bekräfta etiketten (textredigeraren) |
 
 ## Redigera en befintlig leader
 
@@ -109,7 +93,8 @@ Se [Textredigerare — rikt läge](../../interface/text-editor/#rich-mode) för 
 
 - För att lägga till en extra pilspetsarm på en befintlig leader: [LeaderAdd](../leader-add/)
 - För att ta bort en arm från en leader som har två eller fler: [LeaderRemove](../leader-remove/)
+- För att välja standardvärden för pilspets, ansats, fäste och text för nya hänvisningar: [LeaderStyle](../leader-style/)
 
 ## DXF-kompatibilitet
 
-KulmanLab läser och skriver `MLEADER`-entiteter och deras namngivna `MLEADERSTYLE`-poster. Pilspetsar, armar, ansatsgeometri, text, fäste, rotation, ram och tillhörande stil bevaras där DXF stöder dem. Hantera standardvärden för nya hänvisningar med [LeaderStyle](../leader-style/).
+KulmanLab läser och skriver `MLEADER`-entiteter och deras namngivna `MLEADERSTYLE`-poster. Pilspetsar, armar, ansatsgeometri, text, fäste, rotation, ram och tillhörande stil bevaras där DXF stöder dem.

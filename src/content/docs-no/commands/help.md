@@ -16,40 +16,31 @@ Klikk på **Help**-knappen i verktøylinjen eller skriv `Hjelp` i terminalen. Hj
 
 ## Hva som er i hjelpepanelet
 
-### Navigasjon
-| Snarvei | Handling |
-|----------|--------|
-| `Rullehjul` | Zoom inn / ut |
-| `Midtklikk + dra` | Panorer visningen |
-| `Dobbelt midtklikk` | Tilpass alle entiteter til skjermen |
+**Navigasjon**
 
-### Kommandoer
-| Snarvei | Handling |
-|----------|--------|
-| Skriv | Begynn å skrive et kommandonavn — forslag vises på lerretet |
-| `Delete` | Slett alle markerte entiteter |
-| `Enter` / `Space` | Bekreft kommando eller inntasting |
-| `Enter` / `Space` (i ro) | Gjenta sist brukte kommando |
-| `Escape` | Avbryt gjeldende kommando eller fjern markering |
+- Rull for å zoome ved markøren; dra med midtknappen for å panorere.
+- Dobbeltklikk med midtknappen for å tilpasse hele tegningen til skjermen.
 
-### Markering
-| Snarvei | Handling |
-|----------|--------|
-| `Venstreklikk` | Marker en entitet |
-| `Dra →` | Marker kun entiteter **helt inni** dra-området |
-| `Dra ←` | Marker enhver entitet som **berører** dra-området |
-| `Venstreklikk grep` | Rediger et hjørne eller endepunkt direkte |
+**Kommandoer**
 
-### Tegnetips
-- **Snap-punkter** — markøren fester seg automatisk til nærliggende entitetsendepunkter.
-- **Klebrig vinkel** — flytt markøren langt nok i én retning for å låse til 45°-inkrementer.
-- **Eksakt lengde** — mens vinkelen er låst, skriv et tall og trykk `Enter` for å sette en eksakt avstand.
+- Bare begynn å skrive et kommandonavn: **Tab** blar gjennom forslagene, **Enter** eller **Space** kjører det.
+- **Enter** eller **Space** uten noe skrevet gjentar siste kommando; **↑** / **↓** henter tidligere.
+- Den nederste linjen viser alltid hva den aktive kommandoen venter på.
+- **Escape** avbryter kommandoen eller fjerner markeringen.
 
----
+**Markering** — dra mot høyre for å velge bare det som ligger helt inni, mot venstre for å velge alt boksen berører.
 
-## Versjon
+**Tegning**
 
-Gjeldende app-versjon vises i det øvre venstre hjørnet av hjelpepanelet (f.eks. `KULMAN 2026.04.15`).
+- Markøren fester seg til nærliggende endepunkter og skjæringspunkter.
+- Flytt langt nok i én retning for å låse vinkelen (45°-steg som standard), skriv så en lengde og trykk **Enter**.
+- De fleste ledetekster godtar skrevne verdier: et punkt som X,Y, en radius, en vinkel eller en skaleringsfaktor.
+
+**Filer** — hver endring lagres automatisk i nettleseren; åpne tidligere tegninger fra [File Manager](../file-manager/). Eksporter til `.dxf` for andre CAD-programmer, eller til `.json` for å beholde alt som det er.
+
+**Layouter** — høyreklikk en layout-fane for å gi den nytt navn, slette den eller sette opp siden. [ViewportRectangle](../viewport-rectangle/) og [ViewportCopy](../viewport-copy/) virker bare på en layout-fane.
+
+Panelet viser også byggversjonen, med en knapp for å kopiere den.
 
 ---
 

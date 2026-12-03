@@ -34,7 +34,7 @@ Příkaz `angle` měří vnitřní úhel ve vrcholu vytvořeném dvěma úsečka
 2. **Klikněte na první bod** — konec jednoho ramene úhlu. Nebo napište `X,Y` a stiskněte **Enter** pro přesnou souřadnici.
 3. **Klikněte na vrchol** — roh, kde se obě ramena setkávají. Zadávání souřadnic funguje i zde.
 4. **Klikněte na třetí bod** — konec druhého ramene. Zadávání souřadnic funguje i zde. Umístěním tohoto bodu se vypíše výsledek.
-5. **Klikněte znovu** (volitelně) pro zahájení nového měření, kde se toto kliknutí stane novým prvním bodem.
+5. **Klikněte kamkoli nebo stiskněte libovolnou klávesu** — výsledek se zavře a příkaz skončí.
 
 ## Konvence vnitřního úhlu
 
@@ -44,9 +44,9 @@ Příkaz počítá úhel pomocí skalárního součinu dvou paprsků vycházejí
 - Pořadí, v jakém klikáte na koncové body, výsledek neovlivňuje — záleží jen na poloze vrcholu.
 - Kolineární body (všechny tři na jedné přímce) vrátí 0° nebo 180°.
 
-## Řetězení měření
+## Po výsledku
 
-Po zobrazení výsledku kliknutí okamžitě zahájí další měření — kliknutý bod se stane novým prvním bodem. Příkaz se nikdy sám neukončí, dokud nestisknete `Escape`.
+Výsledek zůstává ve výzvě do dalšího kliknutí nebo stisku klávesy, kterým příkaz skončí. Chcete-li měřit znovu, spusťte `angle` znovu (**Enter** nebo **Space** bez zadaného textu zopakuje poslední příkaz).
 
 ## Angle vs Distance
 
@@ -75,7 +75,7 @@ Místo klikání můžete napsat přesnou polohu kteréhokoli ze tří bodů:
 | `,` | Zamkne X a přejde na zadávání Y |
 | `Backspace` | Smaže poslední zadaný znak |
 | `Enter` | Potvrdí zadanou souřadnici |
-| `Escape` | Zruší a vrátí se ke kroku 2 |
+| `Escape` | Zruší a ukončí příkaz |
 
 ## Poznámky
 

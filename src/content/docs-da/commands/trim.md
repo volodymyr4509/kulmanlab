@@ -67,7 +67,7 @@ Kommandoen projicerer markørpositionen på entiteten, den holder over, og finde
 
 De objekter, der bruges som **skæregrænser**, kan være Line, Arc, Circle, Ellipse, Polyline eller Spline. Text-, Dimension- og Leader-objekter registrerer aldrig skæringer, så de kan heller ikke fungere som grænser.
 
-En Polylines **buesegmenter** (tegnet med Arc-kontakten, eller importeret) beskæres nøjagtig som dens lige segmenter — hold musen over buedelen mellem to skæringer og klik. Den beskårne kant bevarer sin krumning; kun længden ændres.
+En Polylines **buesegmenter** (tegnet med Bue-valget, eller importeret) beskæres nøjagtig som dens lige segmenter — hold musen over buedelen mellem to skæringer og klik. Den beskårne kant bevarer sin krumning; kun længden ændres.
 
 ## Trim vs Extend
 

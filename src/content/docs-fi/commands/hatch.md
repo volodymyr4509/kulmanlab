@@ -103,7 +103,7 @@ Vetoesikatselu näyttää rajan katkoviivakonttuurina täytön sijaan kun vedät
 
 Hatchit **tuodaan** `HATCH`-entiteeteistä: KulmanLab lukee rajageometrian sekä kuvion nimen, skaalan ja kulman (DXF-ryhmäkoodit 70/41/52) — se **ei** lue kuvion omia viivamäärityksiä, jotka on upotettu tiedostoon. Sen sijaan kuvion nimi haetaan KulmanLabin omasta kuviokirjastosta (sisäänrakennetut oletukset plus mitä tahansa, mitä olet ladannut [Hatch Manager](../hatch-manager/)issa). Nimi, jota ei ole kirjastossasi, palautuu ANSI31:een, jotta piirustus näyttää edelleen hatchatulta, ja huomautus kirjataan kerran.
 
-Muiden sovellusten kirjoittamia spline-rajattuja silmukoita (DXF-rajareunatyyppi 4) ei vielä lueta.
+Myös spline-rajatut silmukat (DXF-rajareunatyyppi 4) luetaan.
 
 Rasteroinnit **viedään** DXF:ään `HATCH`-objekteina. Reunasilmukat lähtevät mukanaan kuvion nimi (ryhmäkoodi 2), täytelippu (70) sekä tämän rasteroinnin oma kulma ja mittakaava (52/41) — ja toisin kuin tuonnissa, myös kuvion ratkaistut viivamääritykset kirjoitetaan tiedostoon (78, mukana 53/43/44/45/46/79/49). Epäsymmetria on tarkoituksellinen: KulmanLab osaa etsiä nimen omasta kirjastostaan, mutta tiedoston vastaanottavalla sovelluksella ei ehkä ole kyseistä kuviota, joten viivat matkaavat mukana.
 

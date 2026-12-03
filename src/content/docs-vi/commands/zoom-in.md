@@ -1,6 +1,6 @@
 ---
 title: Lệnh Zoom In — Phóng To Khung Nhìn 1.5× Mỗi Bước
-description: Lệnh Zoom In nhân mức phóng to hiện tại lên 1.5× và thoát ngay lập tức. Được căn giữa theo giữa khung nhìn. Phạm vi phóng to 0.01–10.000. Dùng bánh xe cuộn để phóng to hướng con trỏ thay thế.
+description: Lệnh Zoom In nhân mức phóng to hiện tại lên 1.5× và thoát ngay lập tức. Được căn giữa theo giữa khung nhìn. Phóng to tối đa 10.000×. Dùng bánh xe cuộn để phóng to hướng con trỏ thay thế.
 group: navigate
 order: 2
 ---
@@ -32,6 +32,10 @@ Mức phóng to luôn hiển thị ở **góc dưới bên phải** của canvas
 | Bước | 1.5× mỗi lần nhấp | ~1.1× mỗi nhấp |
 | Yêu cầu kích hoạt | Không | Không — hoạt động luôn |
 | Tốt nhất cho | Điều hướng thô | Phóng to chính xác hướng con trỏ |
+
+## Tham khảo phím tắt
+
+Lệnh này không có phím tắt. Hãy dùng bánh xe cuộn — nó hoạt động bất cứ lúc nào mà không cần kích hoạt lệnh.
 
 ## Các lệnh khung nhìn liên quan
 

@@ -16,40 +16,31 @@ Klikněte na tlačítko **Help** v panelu nástrojů nebo napište `help` do ter
 
 ## Co je v panelu nápovědy
 
-### Navigace
-| Zkratka | Akce |
-|---------|------|
-| `Kolečko myši` | Přiblížení / oddálení |
-| `Prostřední tlačítko + tažení` | Posun pohledu |
-| `Dvojité kliknutí prostředním tlačítkem` | Zobrazit všechny objekty na obrazovce |
+**Navigace**
 
-### Příkazy
-| Zkratka | Akce |
-|---------|------|
-| Psaní | Začněte psát název příkazu — návrhy se zobrazí na plátně |
-| `Delete` | Smaže všechny vybrané objekty |
-| `Enter` / `Space` | Potvrdí příkaz nebo vstup |
-| `Enter` / `Space` (nečinný stav) | Zopakuje naposledy použitý příkaz |
-| `Escape` | Zruší aktuální příkaz nebo výběr |
+- Kolečkem myši přiblížíte k místu kurzoru; tažením prostředním tlačítkem posunete pohled.
+- Dvojitým kliknutím prostředním tlačítkem zobrazíte celý výkres.
 
-### Výběr
-| Zkratka | Akce |
-|---------|------|
-| `Levé tlačítko` | Vybere objekt |
-| `Tažení →` | Vybere pouze objekty **zcela uvnitř** oblasti tažení |
-| `Tažení ←` | Vybere jakýkoli objekt, který se oblasti tažení **dotýká** |
-| `Levé tlačítko na úchytu` | Přímo upraví vrchol nebo koncový bod |
+**Příkazy**
 
-### Tipy ke kreslení
-- **Body přichycení** — kurzor se automaticky přichytává ke koncovým bodům blízkých objektů.
-- **Přilnavý úhel** — přesuňte kurzor dostatečně daleko jedním směrem a zamkne se na násobky 45°.
-- **Přesná délka** — při zamknutém úhlu napište číslo a stiskněte `Enter` pro nastavení přesné vzdálenosti.
+- Stačí začít psát název příkazu: **Tab** přepíná návrhy, **Enter** nebo **Space** příkaz spustí.
+- **Enter** nebo **Space** bez zadaného textu zopakuje poslední příkaz; **↑** / **↓** vyvolá dřívější.
+- Spodní lišta vždy ukazuje, co aktivní příkaz očekává.
+- **Escape** zruší příkaz nebo výběr.
 
----
+**Výběr** — tažením doprava vyberete jen to, co leží celé uvnitř, tažením doleva vše, čeho se rámeček dotkne.
 
-## Verze
+**Kreslení**
 
-Aktuální verze aplikace se zobrazuje v levém horním rohu panelu nápovědy (např. `KULMAN 2026.04.15`).
+- Kurzor se přichytává k blízkým koncovým bodům a průsečíkům.
+- Posuňte kurzor dostatečně daleko jedním směrem, aby se zamkl úhel (výchozí krok 45°), pak napište délku a stiskněte **Enter**.
+- Většina výzev přijímá zadané hodnoty: bod jako X,Y, poloměr, úhel nebo měřítko.
+
+**Soubory** — každá změna se automaticky ukládá v prohlížeči; dřívější výkresy otevřete ve [File Manageru](../file-manager/). Exportujte do `.dxf` pro jiné CAD aplikace, nebo do `.json` pro zachování všeho beze změny.
+
+**Rozvržení** — pravým kliknutím na kartu rozvržení ji přejmenujete, smažete nebo nastavíte její stránku. [ViewportRectangle](../viewport-rectangle/) a [ViewportCopy](../viewport-copy/) fungují jen na kartě rozvržení.
+
+Panel také ukazuje verzi sestavení s tlačítkem pro její zkopírování.
 
 ---
 

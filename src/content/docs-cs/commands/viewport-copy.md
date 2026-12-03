@@ -32,7 +32,7 @@ V krocích základního bodu a cíle můžete místo klikání napsat přesnou s
 
 ## Zamykání úhlu a přesná vzdálenost
 
-Po nastavení základního bodu příkaz přichytává k osám po 45° (0°, 45°, 90°, 135°, …), když se kurzor zarovná. Při zamknutí:
+Po nastavení základního bodu příkaz přichytává ke kroku sledování úhlu (výchozí 45°), když se kurzor zarovná. Při zamknutí:
 
 - Náhled přiskočí k ose.
 - Napište vzdálenost a stiskněte **Enter**, čímž kopii umístíte přesně o toto posunutí podél zamčeného směru.

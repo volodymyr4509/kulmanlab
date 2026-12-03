@@ -1,6 +1,6 @@
 ---
 title: Wipe Storage-kommando — Ryd Alle Browserdata i KulmanLab CAD
-description: wipestorage-kommandoen sletter permanent alle filer, lag, linetyper og fortryd-historik gemt i browseren. Kræver at du skriver YES for at bekræfte. Brug når du vil nulstille en korrupt eller overfyldt lokal database.
+description: wipestorage-kommandoen sletter permanent alle filer, lag, linetyper og fortryd-historik gemt i browseren. Kræver at du skriver JA for at bekræfte. Brug når du vil nulstille en korrupt eller overfyldt lokal database.
 keywords: [CAD ryd lagring, ryd browserdata CAD, nulstil CAD-app, slet lokale filer CAD, kulmanlab wipestorage]
 group: file
 order: 7
@@ -23,10 +23,10 @@ Denne handling kan ikke fortrydes. Alle filer gemt i browseren slettes. Eksport�
 ## Sådan kører du den
 
 1. Skriv `RydLager` i terminalen og tryk **Enter**.
-2. Terminalen spørger: *Wipe all browser local storage? Type YES to confirm*
-3. Skriv `YES` (uanset bogstavstørrelse) og tryk **Enter**.
+2. Terminalen spørger: *Ryd hele browserens lokale lager? Skriv JA for at bekræfte:*
+3. Skriv `JA` (uanset bogstavstørrelse) og tryk **Enter**.
 
-Appen sletter databasen og genindlæser siden. Hvis du skriver noget andet end `YES` og trykker **Enter**, eller trykker **Escape**, annulleres kommandoen, og intet slettes.
+Appen sletter databasen og genindlæser siden. Hvis du skriver noget andet end `JA` og trykker **Enter**, eller trykker **Escape**, annulleres kommandoen, og intet slettes.
 
 ## Hvad der slettes
 

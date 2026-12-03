@@ -1,38 +1,41 @@
 ---
 title: LayerMatch Komutu — Nesneleri Başka Bir Nesnenin Katmanına Taşı
-description: LayerMatch komutu, seçili nesneleri kaynak nesnenin katmanına taşır. Önce komutu etkinleştirin — hedefleri seçmek için tıklayın veya sürükleyin — ardından kaynağı tıklayın. Komut otomatik olarak tamamlanır.
-keywords: [CAD layer match komutu, nesneleri katmana taşı CAD, nesne katmanını yeniden ata, kulmanlab]
+description: LayerMatch komutu, bir veya daha fazla hedef nesnenin katmanını tıkladığınız kaynak nesnenin katmanıyla eşleştirir.
+keywords: [CAD layer match komutu, katman eşleştir CAD, nesne katmanını yeniden ata, kulmanlab katman yönetimi]
 group: layer
 order: 3
 ---
 
 # LayerMatch
 
-`layer match` komutu, bir veya daha fazla nesneyi başka bir (kaynak) nesnenin katmanına taşır. Bu, [Match Properties](../match-properties/) komutunun yalnızca katmanlar için olan karşılığıdır.
+`KatmanıEşleştir` komutu, seçili nesnelerin katmanını tıkladığınız kaynak nesnenin katmanıyla eşleştirir. [Layer Manager](../layer-manager/)'ı açmadan bir grup nesneyi doğru katmana taşımanın en hızlı yoludur.
 
-## Nasıl Kullanılır
+## İş akışı
 
-1. `layer match` yazın veya araç çubuğundaki **LayerMatch** düğmesine basın.
-2. **Hedef nesneleri seçin** — katmanını değiştirmek istediğiniz nesneleri tıklayın veya sürükleyerek seçin.
-3. Hedef seçimini onaylamak için **Enter** veya **Boşluk** tuşuna basın.
-4. **Kaynak nesneyi tıklayın** — katmanını kullanmak istediğiniz nesne. Tüm hedef nesneler bu katmana taşınır ve komut tamamlanır.
+**Önce seç, sonra eşleştir**:
+
+1. Katmanını değiştirmek istediğiniz nesneleri seçin.
+2. `KatmanıEşleştir` yazın veya araç çubuğundaki **Katmanı eşleştir** düğmesine (boya simgesi) tıklayın.
+3. **Kaynak nesneye tıklayın** — katmanını kopyalamak istediğiniz nesne.
+4. Tüm seçili nesneler hemen kaynak nesnenin katmanına taşınır.
+
+**Etkinleştir, sonra seç**:
+
+1. Hiçbir şey seçili değilken `KatmanıEşleştir` yazın veya araç çubuğu düğmesine tıklayın.
+2. **Hedef nesneleri seçin** — tek tek nesneleri tıklayarak değiştirin veya alan seçimi için sürükleyin.
+3. Seçimi onaylamak için **Enter** veya **Boşluk** tuşuna basın.
+4. **Kaynak nesneye tıklayın** — katmanı tüm hedeflere uygulanır.
 
 ## Klavye Referansı
 
 | Tuş | İşlem |
 |-----|-------|
-| `Enter` / `Boşluk` | Hedef seçimini onaylar |
-| `Escape` | İptal eder ve sıfırlar |
+| `Enter` / `Boşluk` | Hedef seçimini onaylar ve kaynak seçme aşamasına geçer |
+| `Escape` | Komutu iptal eder |
 
 ## Davranış Ayrıntıları
 
-| Konu | Davranış |
-|------|---------|
-| Ne değişir | Yalnızca **katman** özniteliği — renk, çizgi türü ve geometri değişmez |
-| Kaynak nesne | Değişmez |
-| Komut tamamlanır | Kaynağa tıklandıktan sonra otomatik |
-
-## İlgili Komutlar
-
-- [Match Properties](../match-properties/) — tüm özellikleri kopyalar (yalnızca katman değil)
-- [Layer Make Current](../layer-make-current/) — geçerli katmanı ayarlar
+- Yalnızca `layer` özelliği değişir — renk, çizgi türü, çizgi kalınlığı ve geometri olduğu gibi kalır.
+- Kaynak nesnenin kendisi değiştirilmez.
+- Komut, kaynağa tıklandıktan sonra sona erer.
+- Kaynak seçme aşamasında tuvalin boş bir yerine tıklamak hiçbir şey yapmaz.

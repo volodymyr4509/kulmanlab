@@ -1,6 +1,6 @@
 ---
 title: Line-kommando — Tegn, Kjed, Trim og Forleng Linjer
-description: Line-kommandoen tegner enkeltstående rette linjesegmenter som kan kjedes ende-til-ende. Linjer er den eneste entitetstypen som Trim og Extend fungerer på. Full DXF-rundtur som LINE-entiteter.
+description: Line-kommandoen tegner enkeltstående rette linjesegmenter som kan kjedes ende-til-ende. Kjeder kan lukkes eller angres mens du tegner. Full DXF-rundtur som LINE-entiteter.
 keywords: [CAD line-kommando, tegn rett linje CAD, kjed linjesegmenter, trim linje CAD, forleng linje CAD, vinkellås CAD, DXF LINE-entitet, kulmanlab]
 group: shapes
 order: 1
@@ -26,6 +26,15 @@ Kommandoen `Linje` tegner enkeltstående rette linjesegmenter lagret som separat
 
 Trenger du bare ett enkelt segment? Trykk **Enter**, **Space** eller **Escape** rett etter steg 3.
 
+## Lukk og angre
+
+Mens du kjeder, viser ledeteksten valg i hakeparenteser; skriv bokstaven for valget:
+
+- **Angre** (`A`), fra og med det første segmentet, fjerner den siste linjen og fortsetter fra der den startet. Det er en ekte angring, så `Ctrl+Z` henter ikke linjen tilbake.
+- **Lukk** (`L`), fra og med det andre segmentet, tegner en linje tilbake til der kjeden begynte, og avslutter kommandoen.
+
+Bokstavene følger grensesnittets språk.
+
 ## Koordinatinntasting
 
 I stedet for å klikke kan du skrive inn en eksakt posisjon for starten eller et hvilket som helst påfølgende punkt:
@@ -37,10 +46,10 @@ I stedet for å klikke kan du skrive inn en eksakt posisjon for starten eller et
 
 ## Vinkellås og eksakt lengdeinntasting
 
-Mens du flytter markøren etter å ha plassert et punkt, ser kommandoen etter en 45°-festeakse (0°, 45°, 90°, 135° …). Vinkelen **låses** når:
+Mens du flytter markøren etter å ha plassert et punkt, ser kommandoen etter vinkelsporingssteget som settes med **ANGL** i kontrollinjen (45° som standard: 0°, 45°, 90° …; det kan også være 10°, 20°, 30°, 90°, en egendefinert vinkel eller av). Vinkelen **låses** når:
 
-- markøren er minst **5 × grepstørrelsen** fra ankeret, **og**
-- den er innenfor **1 grepstørrelse** vinkelrett avstand fra den nærmeste aksen.
+- markøren er minst **2 × grepstørrelsen** fra ankeret, **og**
+- den er innenfor **1 grepstørrelse** vinkelrett avstand fra den nærmeste retningen.
 
 Når den er låst festes forhåndsvisningen til aksen, og du kan skrive inn en eksakt lengde:
 
@@ -61,6 +70,8 @@ Den akkumulerte verdien vises live i terminalen (f.eks. `click end point or ente
 |-----|--------|
 | `0`–`9`, `.`, `-` | Start X-koordinatinntasting, eller avstand mens vinkellåst |
 | `,` | Lås X og gå til Y-inntasting |
+| `A` | Angre det siste segmentet (fra og med det første segmentet, uten pågående inntasting) |
+| `L` | Lukk kjeden og avslutt (fra og med det andre segmentet, uten pågående inntasting) |
 | `Backspace` | Slett sist skrevne tegn |
 | `Enter` | Bekreft inntastet koordinat eller lengde, eller avslutt kjeden hvis ingenting er skrevet |
 | `Space` | Samme som `Enter` — avslutter kjeden, med mindre en lengde er under inntasting, i så fall bekrefter den lengden i stedet |
@@ -88,7 +99,7 @@ En markert linje viser tre grep:
 
 ## Støttede redigeringskommandoer
 
-Linjer er den **eneste** entiteten [Trim](../trim/) og [Extend](../extend/) fungerer på. Alle standard transformasjonskommandoer gjelder også:
+Linjer fungerer med [Trim](../trim/), [Extend](../extend/) og alle standard transformasjonskommandoer:
 
 | Kommando | Hva som skjer med en linje |
 |---------|------------------------|
@@ -98,8 +109,8 @@ Linjer er den **eneste** entiteten [Trim](../trim/) og [Extend](../extend/) fung
 | [Mirror](../mirror/) | Speilvender begge endepunktene over speilaksen |
 | [Scale](../scale/) | Skalerer begge endepunktene jevnt fra basispunktet |
 | [Offset](../offset/) | Oppretter en parallell linje i en fast vinkelrett avstand |
-| [Trim](../trim/) | Kutter linjen ved skjæringspunkter — **kun linjer** |
-| [Extend](../extend/) | Strekker det nærmeste endepunktet til å nå en grense — **kun linjer** |
+| [Trim](../trim/) | Kutter linjen ved skjæringspunkter |
+| [Extend](../extend/) | Strekker det nærmeste endepunktet til å nå en grense |
 | [Delete](../delete/) | Fjerner linjen fra tegningen |
 
 ## Egenskaper
@@ -130,7 +141,7 @@ Alle felt kan redigeres direkte i panelet uten å kjøre kommandoen på nytt.
 | | Line | Polyline |
 |---|------|---------|
 | Antall entiteter | Én `LINE` per segment | Én `LWPOLYLINE` for hele banen |
-| Trim / Extend | Ja — segment for segment | Nei |
+| Trim / Extend | Ja | Ja |
 | Lukket form | Nei | Ja (close-flagg) |
 | Grep-redigering | Strekk individuelle endepunkter | Flytt et hvilket som helst hjørne langs banen |
 | Best til | Hjelpelinjer, enkeltsegmenter, geometri du skal trimme | Konturer, omriss, former du beholder hele |

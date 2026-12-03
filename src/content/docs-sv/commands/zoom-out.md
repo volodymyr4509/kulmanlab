@@ -21,9 +21,9 @@ Klicka på **Zoom Out**-knappen i verktygsfältet eller skriv `ZoomaUt` i termin
 | 1,50× | 1,00× |
 | 2,25× | 1,50× |
 | 10,00× | 6,67× |
-| 0,015× | 0,01× (minimigräns) |
+| Redan så långt ut det går | Ingen ändring |
 
-Zoomnivån visas alltid i ritytans **nedre högra hörn**. Den nedre gränsen är **0,01×**; ytterligare steg gör ingenting.
+Zoomnivån visas alltid i ritytans **nedre högra hörn**. Det finns inget fast lägsta tal: utzoomningen stannar där vyn precis fyller ritutrymmet, så det beror på fönstrets storlek.
 
 ## Zoom out i verktygsfältet jämfört med scrollhjulet
 
