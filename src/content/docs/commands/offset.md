@@ -8,9 +8,13 @@ order: 10
 
 # Offset
 
-The `offset` command creates a parallel copy of an entity at a fixed perpendicular distance. You type the distance once, then click entities and pick a side — the command stays ready at the same distance so you can offset multiple objects in one session.
+The `offset` command creates a parallel copy of an entity at a fixed perpendicular distance, or moves the entity there. You type the distance once, then click entities and pick a side — the command stays ready at the same distance so you can offset multiple objects in one session.
 
-Supported entity types: **Line, Circle, Arc, Ellipse, Polyline** (including Rectangles).
+Supported entity types: **Line, Circle, Arc, Ellipse, Polyline** (including Rectangles) and **Spline**.
+
+The distance prompt shows `[Copy=true]`. Type `C` to switch it off, and each offset takes the place of the object you pick instead of being added beside it; it is on again the next time you start Offset. The last distance you used is filled in: press **Enter** to take it, or just type a new one.
+
+A spline's offset is drawn as a new smooth spline through points at the set distance from the original. Where the curve bends too tightly for that distance, loops are cut away, so the result can come out in several pieces.
 
 ## Using offset
 
@@ -46,6 +50,7 @@ For **Circle**, **Arc**, and **Ellipse**: if the inward offset would reduce any 
 | Key | Action |
 |-----|--------|
 | `0`–`9`, `.` | Append digit to the distance value |
+| `C` | Switch Copy on or off (distance prompt) |
 | `Backspace` | Delete last typed character |
 | `Enter` / `Space` (while typing a distance) | Confirm the typed distance and advance to entity selection |
 | `Enter` / `Space` (while idle, waiting to pick the next entity) | Finish the Offset command |

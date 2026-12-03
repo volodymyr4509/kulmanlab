@@ -60,7 +60,7 @@ With Copy on, applying the rotation leaves the original selection untouched in p
 Angles follow the **DXF convention**:
 
 - **Positive** values rotate **counter-clockwise** in drawing coordinates (Y-up).
-- On screen, where the Y-axis is inverted (Y-down), positive angles appear **clockwise**.
+- The screen shows the same direction: a positive angle turns counter-clockwise.
 
 Common values: `90` = quarter turn, `180` = half turn, `-90` = opposite quarter turn.
 

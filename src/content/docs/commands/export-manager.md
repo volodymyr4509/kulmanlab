@@ -1,6 +1,6 @@
 ---
 title: Export Manager — Download Drawings as DXF or JSON in KulmanLab CAD
-description: "Download the current drawing as DXF or JSON, ticking per entity type what goes in. Both carry geometry, text, dimensions, leaders, hatches, solids and block references, plus layers and linetypes."
+description: "Download the current drawing as DXF or JSON, ticking which entity types and styles go in. Both carry geometry, text, dimensions, leaders, hatches, solids and block references, plus layers and linetypes."
 keywords: [export DXF, export CAD file, download DXF browser, save DXF online, export JSON CAD, KulmanLab export, CAD file download, DXF export, save drawing to file, DXF download]
 group: file
 order: 6
@@ -8,12 +8,12 @@ order: 6
 
 # Export Manager
 
-The `exportmanager` command downloads the current drawing to your file system. Two formats sit side by side — **DXF** for compatibility with other CAD tools and **JSON** for full-fidelity saves within KulmanLab CAD — and each has its own checklist of what to put in the file.
+The `exportmanager` command downloads the current drawing to your file system, as **DXF** for compatibility with other CAD tools or as **JSON** for full-fidelity saves within KulmanLab CAD. One checklist decides what goes into the file.
 
 ## How to export
 
 1. Click the **Export** toolbar button (download icon) in the File panel, or type `exportmanager` in the terminal.
-2. The **Export Manager** popup opens with two columns, **JSON** and **DXF**, each listing the drawing's entity types with a checkbox and a count.
+2. The **Export Manager** popup opens with a list of the drawing's entity types and a list of its styles, each row with a checkbox and a count.
 3. Untick anything you want left out. Everything starts ticked.
 4. Click **Export JSON** or **Export DXF**. The file downloads to your default downloads folder and the popup closes.
 
@@ -21,22 +21,20 @@ Press `Escape` to close the popup without exporting.
 
 ## Choosing what to export
 
-Both columns list the same entity types, each with a count of how many are in the drawing:
+The **Entity** list has a row for each type the drawing actually holds, out of:
 
-Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text · Radius Dimensions · Diameter Dimensions · Angular Dimensions · Linear Dimensions · Leaders · Hatches
+Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text · Radius Dimensions · Diameter Dimensions · Angular Dimensions · Linear Dimensions · Leaders · Hatches · Solids · Block References
 
-Everything is ticked when the popup opens, so exporting straight away gives you the whole drawing. Untick a type to leave it out of that one file.
+The **Style** list has three rows: text styles, leader styles and dimension styles. Unticking one leaves only its built-in styles, such as `Standard`, in the file.
 
-Four things worth knowing:
-
-- **The two columns are independent.** Unticking Hatches under DXF has no effect on what **Export JSON** produces. Each format keeps its own selection.
-- **A type you don't have is greyed out.** A row whose count is `0` can't be ticked, so the list doubles as a quick inventory of what the drawing actually contains.
-- **The counts are a snapshot.** They are taken when the popup opens and don't update if the drawing changes behind it. Close and reopen to refresh them.
+- **One selection serves both formats.** What you untick is left out whether you click **Export JSON** or **Export DXF**.
+- **The checkbox in a list's header** ticks or unticks the whole list.
+- **The counts are a snapshot.** They are taken when the popup opens. Close and reopen to refresh them.
 - **Nothing is deleted.** Unticking shapes the exported file only — the drawing itself is untouched.
 
 **Linear Dimensions** covers linear, aligned, and continued dimensions: they are one entity type created by three different commands. Radius, diameter, and angular dimensions each get their own row.
 
-This is what makes a cut file straightforward. Untick Text, the four dimension rows, Leaders, and Hatches, and **Export DXF** gives you cut geometry and nothing else — see [preparing a DXF for laser cutting](/blog/prepare-dxf-for-laser-cutting/).
+This is what makes a cut file straightforward. Untick Text, the dimension rows, Leaders, and Hatches, and **Export DXF** gives you cut geometry and nothing else — see [preparing a DXF for laser cutting](/blog/prepare-dxf-for-laser-cutting/).
 
 ## Choosing a format
 
@@ -79,6 +77,10 @@ Every entity type is included:
 The file is written as AC1032 DXF, so a drawing exported from KulmanLab opens with its annotation intact in other DXF-capable tools rather than arriving as bare geometry.
 
 What each receiving application then does with it still varies — DXF support differs between tools, and an older one may ignore entities a newer one reads. If a drawing has to look identical everywhere, [Print Manager](../print-manager/) captures it as a PDF or image instead.
+
+## DXF units
+
+The **DXF units** list under the lists says which unit the file declares: millimeters (the default), centimeters, meters, inches, feet or unitless. The numbers are written exactly as drawn; only the declared unit changes, which is what a laser cutter or another CAD tool reads to size the part. Your last choice is offered again until the page is reloaded.
 
 ## Exported file name
 

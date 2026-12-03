@@ -103,7 +103,7 @@ A drag preview shows the boundary as a dashed outline rather than a solid fill w
 
 Hatches **import** from `HATCH` entities: KulmanLab reads the boundary geometry along with the pattern name, scale, and angle (DXF group codes 70/41/52) — it does **not** read the pattern's own line definitions written inline into the file. Instead, the pattern name is looked up in KulmanLab's own pattern library (built-in defaults plus anything you've uploaded in [Hatch Manager](../hatch-manager/)). A name that isn't in your library falls back to ANSI31 so the drawing still reads as hatched, and a note is logged once.
 
-Spline-bounded loops written by other applications (DXF boundary edge type 4) are not yet read.
+Spline-bounded loops (DXF boundary edge type 4) are read too.
 
 Hatches **export** to DXF as `HATCH` entities. The boundary loops go out with the pattern name (group code 2), the solid-fill flag (70), and this hatch's own angle and scale (52/41) — and, unlike the import path, the pattern's resolved line definitions are written inline as well (78, with 53/43/44/45/46/79/49). The asymmetry is deliberate: KulmanLab can resolve a name against its own library, but the application receiving the file may not have that pattern, so the lines travel with it.
 

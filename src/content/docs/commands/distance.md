@@ -1,6 +1,6 @@
 ---
 title: Distance — Measure Straight-Line Distance Between Two Points
-description: The Distance command measures the Euclidean distance between two clicked points and displays the result to 4 decimal places. Click again after the result to chain a new measurement from the last point.
+description: The Distance command measures the Euclidean distance between two clicked points and displays the result to 4 decimal places.
 keywords: [CAD measure distance, distance command, point-to-point measurement, straight line distance, kulmanlab CAD measurement]
 group: measure
 order: 2
@@ -29,13 +29,13 @@ The `distance` command measures the straight-line (Euclidean) distance between t
 1. Type `distance` in the terminal or click the **Distance** toolbar button.
 2. **Click the first point**, or type `X,Y` and press **Enter** for an exact coordinate.
 3. **Click the second point** — the measured distance appears in the terminal. Coordinate entry works here too.
-4. **Click again** (optional) to start a new measurement. The command stays active.
+4. **Click anywhere or press any key** to dismiss the result and end the command.
 
-Press `Escape` at any time to reset to step 2.
+Press `Escape` at any time to cancel the command.
 
-## Chaining measurements
+## After the result
 
-After the result is shown, clicking immediately starts the next measurement — the clicked point becomes the new first point. This lets you measure a sequence of distances without reactivating the command.
+The result stays in the prompt until your next click or key press, which ends the command. To measure again, run `distance` again (**Enter** or **Space** with nothing typed repeats the last command).
 
 ## Distance vs Angle
 
@@ -64,7 +64,7 @@ Instead of clicking, type an exact position for either point:
 | `,` | Lock X and move to Y entry |
 | `Backspace` | Delete last typed character |
 | `Enter` | Confirm typed coordinate |
-| `Escape` | Cancel and reset to step 2 |
+| `Escape` | Cancel and exit |
 
 ## Notes
 

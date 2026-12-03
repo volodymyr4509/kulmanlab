@@ -47,7 +47,7 @@ You need something that measures and something that scales. Any CAD tool does th
 
 The base point stays fixed while everything else moves, so put it somewhere you can reason about — a corner of the part, or the origin. For a drawing you are about to send for cutting, the origin is usually the sensible choice.
 
-It helps that KulmanLab has no units setting of its own. Coordinates are just numbers, which is exactly the state you want a drawing in while you are working out what its numbers mean. There is no unit conversion happening behind you and nothing to fight.
+It helps that KulmanLab never converts units while you draw. Coordinates are just numbers, which is exactly the state you want a drawing in while you are working out what its numbers mean. When you export, the **DXF units** list in [Export Manager](/docs/commands/export-manager/) says which unit the file declares — millimeters unless you change it — and the numbers are written as drawn.
 
 ## Check the fix before you trust it
 

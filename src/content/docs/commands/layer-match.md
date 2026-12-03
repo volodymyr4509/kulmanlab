@@ -31,7 +31,7 @@ The `LayerMatch` command reassigns the layer of selected entities to match the l
 | Key | Action |
 |-----|--------|
 | `Enter` / `Space` | Confirm target selection and advance to source-pick phase |
-| `Escape` | Reset — return to target selection or cancel entirely |
+| `Escape` | Cancel the command |
 
 ## Behaviour details
 

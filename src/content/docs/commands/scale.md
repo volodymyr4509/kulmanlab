@@ -17,14 +17,14 @@ The `scale` command resizes selected entities uniformly around a base point. All
 1. Select one or more entities on the canvas.
 2. Type `scale` in the terminal or click the **Scale** toolbar button.
 3. **Click the base point** — the fixed point that does not move during scaling. Or type `X,Y` and press **Enter** for an exact coordinate.
-4. **Type the scale factor** and press **Enter**.
+4. **Move the cursor and click** to set the factor, or **type it** and press **Enter**.
 
 **Activate, then select** — start the command with nothing selected:
 
 1. Type `scale` or click the toolbar button.
 2. **Select objects** — click to toggle, or drag to select by area.
 3. Press **Enter** or **Space** to confirm the selection.
-4. **Click the base point** (coordinate entry available), then type the factor.
+4. **Click the base point** (coordinate entry available), then drag or type the factor.
 
 ```
   Base ●                Base ●
@@ -39,28 +39,33 @@ After the base point is placed the terminal shows `enter scale factor:` and wait
 | Key | Action |
 |-----|--------|
 | `0`–`9`, `.` | Append digit to the factor |
-| `-` | Negative factor (first character only — inverts then scales) |
 | `Backspace` | Delete the last typed character |
-| `Enter` | Apply the scale at the typed factor |
+| `C` | Switch Copy on or off |
+| `Enter` / `Space` | Apply the scale at the typed factor |
 
-The factor must be non-zero. Common values:
+The factor must be a positive number; a minus sign is ignored. Common values:
 
 | Factor | Effect |
 |--------|--------|
 | `2` | Doubles all dimensions |
 | `0.5` | Halves all dimensions |
 | `1.5` | Increases by 50% |
-| `-1` | Mirrors across the base point (equal to a 180° rotation) |
 
-There is no live preview while typing — the scaled result appears only after pressing **Enter**.
+The selection is previewed at its new size as you move the cursor or type. While dragging, the factor is 1 when the cursor is half the selection's longer side away from the base point and 2 at twice that distance, and the prompt shows it.
+
+## Copy option
+
+At the factor prompt, type `C` to switch `[Copy=false]` to `[Copy=true]`: the scaled objects are added as copies and the originals stay as they are. Each Scale starts with Copy off.
 
 ## Keyboard reference
 
 | Key | Action |
 |-----|--------|
 | `Enter` / `Space` | Confirm selection |
-| `0`–`9`, `.`, `-` | Start X coordinate entry (base-point phase), or scale factor (factor phase) |
+| `0`–`9`, `.`, `-` | Start X coordinate entry (base-point phase) |
+| `0`–`9`, `.` | Type the scale factor (factor phase) |
 | `,` | Lock X and move to Y entry (base-point phase) |
+| `C` | Switch Copy on or off (factor phase) |
 | `Backspace` | Delete last typed character |
 | `Enter` | Confirm coordinate or apply scale |
 | `Escape` | Cancel and reset |

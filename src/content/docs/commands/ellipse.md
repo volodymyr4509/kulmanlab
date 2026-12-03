@@ -31,7 +31,7 @@ The ellipse is placed after step 4 and the command exits.
 
 **Center (step 2):** click or type `X,Y` for an exact position.
 
-**First axis endpoint (step 3):** click, or type `X,Y` for an exact coordinate. Angle locking also snaps to 45° increments — while locked, type a length and press **Enter** to place the endpoint at that exact distance.
+**First axis endpoint (step 3):** click, or type `X,Y` for an exact coordinate. Angle locking also snaps to the angle-tracking step (45° by default) — while locked, type a length and press **Enter** to place the endpoint at that exact distance.
 
 **Second axis (step 4):** typed length is always available — no angle lock required. The direction is already fixed perpendicular to the first axis; typing sets only the length.
 

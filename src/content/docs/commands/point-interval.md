@@ -24,7 +24,7 @@ The `pointinterval` command places [points](../point/) a set length apart along 
 - On a closed object — a circle, closed polyline, full ellipse or closed spline — measuring starts from the object's own start, wherever you click: a circle at angle 0, going counter-clockwise, a closed polyline at its first vertex. The points stop short of the start.
 - A length of 0 or less, one longer than the object, or one that would give more than 32767 points is refused: the terminal says why and clears it, so you can type again.
 
-Backspace deletes the last character. Escape starts over, so you can pick another object. Enter or Space before an object is picked ends the command.
+Backspace deletes the last character. Escape cancels the command. Enter or Space before an object is picked ends the command.
 
 ---
 

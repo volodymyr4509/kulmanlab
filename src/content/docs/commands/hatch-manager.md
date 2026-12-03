@@ -18,24 +18,24 @@ Type `HatchManager` in the terminal. This is separate from the pattern picker th
 
 | Group | Contents |
 |-------|----------|
-| **User** | Patterns from your own uploaded `.pat` files, sub-grouped by which file each came from (only shown once you've uploaded one) |
+| **User** | Patterns you added from `.pat` files, listed by name (only shown once you have added one) |
 | **Standard** | `SOLID` plus this drawing's own pattern table — every new drawing starts with the same built-in library, the way its layers and linetypes do |
 
 Click any pattern in the list (or use `↑`/`↓`) to preview it on the right — a swatch drawn by the same code the canvas fills with, so it's exactly what the drawing will show, plus the pattern's name, description, and line count.
 
 ## Uploading a custom pattern file
 
-1. Click **Add .pat File** in the dialog footer.
-2. Choose a `.pat` file — the standard hatch pattern format. A single file commonly defines many named patterns at once; all of them appear as separate entries grouped under that file's name.
-3. Uploaded files are saved permanently in the browser (IndexedDB), sorted most-recently-added first, and reload automatically the next time you open KulmanLab CAD.
+1. Click **Add .pat Hatch File** in the dialog footer.
+2. Choose a `.pat` file — the standard hatch pattern format. A single file commonly defines many named patterns at once; all of them appear as separate entries in the **User** group, listed by name. The file itself is not kept.
+3. The patterns are saved permanently in the browser (IndexedDB) and reload automatically the next time you open KulmanLab CAD.
 
 Uploading a file that defines a pattern with the same name as a built-in one **shadows** the default — this is the supported way to get Autodesk's authoritative pattern definitions: upload a real `acad.pat` and its versions of ANSI31 and the other standard names take over from KulmanLab's own approximations.
 
 If a drawing references a pattern name that isn't in your library — imported from a DXF that used a pattern from an `acad.pat` you haven't uploaded — the hatch still renders, using `ANSI31` as a stand-in, rather than falling back to a flat, patternless fill.
 
-## Removing a pattern file
+## Removing a pattern
 
-Click the **×** next to a file name in the **User** group to remove it and every pattern it defined. Any hatch already using one of those patterns falls back to `ANSI31` immediately. Built-in **Standard** patterns can't be removed.
+Click the **×** next to a pattern in the **User** group to remove it. Each pattern is removed on its own. Any hatch using it falls back to `ANSI31`, unless the drawing has a built-in pattern of the same name. Built-in **Standard** patterns can't be removed.
 
 ## Keyboard reference
 

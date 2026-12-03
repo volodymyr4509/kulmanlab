@@ -31,7 +31,7 @@ Your file never leaves your computer. KulmanLab runs entirely in the browser, so
 
 From there you can pan and zoom, toggle layers, measure distances and angles, edit the geometry, and export to PDF, PNG, JPEG, or WebP if you just need something printable to send on.
 
-**What it reads from a DXF:** lines, circles, arcs, ellipses, polylines, splines, text, dimensions, multileaders, and hatches, plus the file's layer and linetype tables.
+**What it reads from a DXF:** lines, circles, arcs, ellipses, polylines, splines, points, text, dimensions, multileaders, hatches, solids and block references, plus the file's layer and linetype tables.
 
 **What it writes back:** the same list. Edit a drawing and export it, and the geometry, text with its formatting, dimensions, leaders and hatches all go back into the DXF, with the layer and linetype tables intact — so a file makes the round trip without losing its annotation.
 

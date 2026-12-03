@@ -69,7 +69,7 @@ Pressing a key at the scale prompt applies the alignment immediately — there's
 | `Enter` / `Space` (at the S2 step) | Skip rotation — apply a translate-only alignment using S1 and D1 |
 | `Y` | Apply the alignment with scaling |
 | `N` / `Enter` (at the scale prompt) | Apply the alignment without scaling |
-| `Escape` | While picking points: discard them and return to the selection phase; with nothing selected: cancel the command |
+| `Escape` | Cancel the command |
 
 ## Selection during the command
 

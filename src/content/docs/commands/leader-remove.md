@@ -17,7 +17,7 @@ The `LeaderRemove` command removes one arrowhead arm from an existing multileade
 3. **Move the cursor near the arm** you want to remove — the closest arm is highlighted with a marker.
 4. **Click** to remove that arm.
 
-The arm is removed and the command stays active — you can immediately click another leader (or the same one) to remove more arms. Press **Enter**, **Space**, or **Escape** to finish.
+The arm is removed and the command stays on the same leader, so you can remove more of its arms. It ends by itself when one arm is left; press **Enter**, **Space** or **Escape** to finish sooner. To work on a different leader, run the command again.
 
 ```
   Before:                   After:

@@ -73,9 +73,10 @@ There is no "move whole spline" grip. To translate the entire spline, use the [M
 | [Mirror](../mirror/) | Reflects all CVs across the mirror axis |
 | [Scale](../scale/) | Scales all CVs uniformly from the base point |
 | [Trim](../trim/) | Cuts the spline at its intersections — each piece is the same curve over less of itself |
+| [Offset](../offset/) | Creates a spline at a set distance from this one |
 | [Delete](../delete/) | Removes the spline |
 
-Splines support **Trim**, but not **Offset** or **Extend**.
+Splines support **Trim** and **Offset**, but not **Extend**.
 
 ## Properties
 

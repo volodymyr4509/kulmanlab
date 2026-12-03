@@ -26,6 +26,15 @@ The `line` command draws individual straight-line segments stored as separate `L
 
 Only need a single segment? Press **Enter**, **Space**, or **Escape** right after step 3.
 
+## Close and Undo
+
+While chaining, the prompt offers options in square brackets; type the letter shown:
+
+- **Undo** (`U`), from the first segment on, removes the last line and continues from where it started. It is a real undo, so `Ctrl+Z` won't bring the line back.
+- **Close** (`C`), from the second segment on, draws a line back to where the chain began and ends the command.
+
+The letters follow the language of the interface.
+
 ## Coordinate entry
 
 Instead of clicking, type an exact position for the start or any subsequent point:
@@ -37,10 +46,10 @@ Instead of clicking, type an exact position for the start or any subsequent poin
 
 ## Angle locking and exact length input
 
-As you move the cursor after placing a point, the command watches for a 45° snap axis (0°, 45°, 90°, 135°, …). The angle **locks** when:
+As you move the cursor after placing a point, the command watches for the angle-tracking step set with **ANGL** in the control bar (45° by default: 0°, 45°, 90°, …; it can also be 10°, 20°, 30°, 90°, a custom angle or off). The angle **locks** when:
 
-- the cursor is at least **5 × grip size** from the anchor, **and**
-- it is within **1 grip size** of perpendicular distance from the nearest axis.
+- the cursor is at least **2 × grip size** from the anchor, **and**
+- it is within **1 grip size** of perpendicular distance from the nearest direction.
 
 When locked the preview snaps to the axis and you can enter an exact length:
 
@@ -61,6 +70,8 @@ Moving back close to the anchor point disengages the lock.
 |-----|--------|
 | `0`–`9`, `.`, `-` | Start X coordinate entry, or distance when angle-locked |
 | `,` | Lock X and move to Y entry |
+| `U` | Undo the last segment (from the first segment on, with no input in progress) |
+| `C` | Close the chain and exit (from the second segment on, with no input in progress) |
 | `Backspace` | Delete last typed character |
 | `Enter` | Confirm typed coordinate or length, or finish the chain if nothing is typed |
 | `Space` | Same as `Enter` — finishes the chain, unless a length is being typed, in which case it commits that length instead |
@@ -88,7 +99,7 @@ Stretching one endpoint never affects the other. This differs from [Polyline](..
 
 ## Supported edit commands
 
-Lines are the **only** entity that [Trim](../trim/) and [Extend](../extend/) operate on. All standard transformation commands also apply:
+Lines work with [Trim](../trim/), [Extend](../extend/) and all standard transformation commands:
 
 | Command | What happens to a line |
 |---------|------------------------|
@@ -98,8 +109,8 @@ Lines are the **only** entity that [Trim](../trim/) and [Extend](../extend/) ope
 | [Mirror](../mirror/) | Reflects both endpoints across the mirror axis |
 | [Scale](../scale/) | Scales both endpoints uniformly from the base point |
 | [Offset](../offset/) | Creates a parallel line at a fixed perpendicular distance |
-| [Trim](../trim/) | Cuts the line at intersections — **lines only** |
-| [Extend](../extend/) | Stretches the nearest endpoint to reach a boundary — **lines only** |
+| [Trim](../trim/) | Cuts the line at intersections |
+| [Extend](../extend/) | Stretches the nearest endpoint to reach a boundary |
 | [Delete](../delete/) | Removes the line from the drawing |
 
 ## Properties
@@ -130,7 +141,7 @@ All fields are editable directly in the panel without re-running the command.
 | | Line | Polyline |
 |---|------|---------|
 | Entity count | One `LINE` per segment | One `LWPOLYLINE` for the whole path |
-| Trim / Extend | Yes — segment by segment | No |
+| Trim / Extend | Yes | Yes |
 | Closed shape | No | Yes (close flag) |
 | Grip editing | Stretch individual endpoints | Move any vertex along the path |
 | Best for | Construction lines, single segments, geometry you'll trim | Contours, outlines, shapes you keep whole |

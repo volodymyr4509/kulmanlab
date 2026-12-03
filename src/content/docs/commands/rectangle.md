@@ -83,7 +83,7 @@ Because the rectangle is a polyline, selection works the same way:
 
 ## Supported edit commands
 
-All polyline edit commands apply. Trim and Extend are [Line](../line/)-only and do not work on rectangles:
+All polyline edit commands apply. A rectangle is a closed polyline, so [Trim](../trim/) can cut it but [Extend](../extend/) has no end to stretch:
 
 | Command | What happens to the rectangle |
 |---------|-------------------------------|
@@ -93,6 +93,7 @@ All polyline edit commands apply. Trim and Extend are [Line](../line/)-only and 
 | [Mirror](../mirror/) | Reflects all four vertices across the mirror axis |
 | [Scale](../scale/) | Scales all four vertices uniformly from the base point |
 | [Offset](../offset/) | Creates a parallel (inset or outset) rectangle at a fixed distance |
+| [Trim](../trim/) | Removes a stretch between two intersections, leaving an open polyline |
 | [Delete](../delete/) | Removes the rectangle from the drawing |
 
 ## Properties
@@ -124,7 +125,7 @@ When a rectangle is selected the properties panel shows the same fields as any p
 | How to draw | 2 clicks (corners) | Click each vertex | Click each endpoint |
 | Entity type | Closed `LWPOLYLINE` | Open or closed `LWPOLYLINE` | `LINE` per segment |
 | Sides always orthogonal | Yes (at creation) | No | No |
-| Trim / Extend | No | No | Yes |
+| Trim / Extend | Trim only | Trim; Extend when open | Yes |
 | Best for | Boxes, frames, rectangular areas | Arbitrary outlines and paths | Individual segments, construction lines |
 
 ## DXF — LWPOLYLINE entity

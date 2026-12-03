@@ -1,6 +1,6 @@
 ---
 title: Mirror Command — Reflect Entities Across a Two-Point Axis
-description: The Mirror command reflects selected entities across a mirror line defined by two clicks. The originals are always kept — Mirror creates new mirrored copies. The mirror axis can be at any angle and snaps to 45° increments.
+description: The Mirror command reflects selected entities across a mirror line defined by two clicks. By default the originals are kept and mirrored copies are added. The axis can be at any angle and locks to the angle-tracking step.
 keywords: [CAD mirror command, reflect entities CAD, mirror symmetry CAD, flip objects CAD, mirror axis CAD, kulmanlab]
 group: edit
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Mirror
 
-The `mirror` command creates mirrored copies of selected entities reflected across a two-point axis. The originals are **always kept** — unlike [Move](../move/) or [Rotate](../rotate/), Mirror never modifies existing entities; it only adds new ones.
+The `mirror` command reflects selected entities across a two-point axis. By default it keeps the originals and adds mirrored copies; with **Copy** switched off it flips the selected objects in place.
 
 ## Two ways to start
 
@@ -35,11 +35,15 @@ The `mirror` command creates mirrored copies of selected entities reflected acro
 
 A live preview of the mirrored copies follows the cursor while you position the second axis point.
 
+## Copy option
+
+Both axis prompts show `[Copy=true]`. Type `C` to switch it: with `false`, the originals are replaced by their mirror images instead of being kept. Mirror starts with Copy on every time. The letter follows the language of the interface.
+
 ## Mirror axis
 
 The axis is an infinite line through the two clicked points. It can be at any angle:
 
-- Move the cursor close to a **45° snap axis** (0°, 45°, 90°, 135°, …) and the axis locks to that angle — useful for clean horizontal, vertical, or diagonal reflections.
+- Move the cursor close to an **angle-tracking direction** (45° steps by default) and the axis locks to that angle — useful for clean horizontal, vertical, or diagonal reflections.
 - Click away from the snap zone for a free-angle axis.
 
 ## Coordinate entry
@@ -60,6 +64,7 @@ At either axis-point step, type an exact position instead of clicking:
 | `,` | Lock X and move to Y entry |
 | `Backspace` | Delete last typed character |
 | `Enter` | Confirm typed coordinate |
+| `C` | Switch Copy on or off (axis prompts) |
 | `Escape` | Cancel and reset |
 
 ## Selection during the command
@@ -89,6 +94,6 @@ Every entity type is supported. Geometry is reflected across the axis mathematic
 
 | | Mirror | Copy |
 |---|--------|------|
-| Originals | Always kept | Always kept |
+| Originals | Kept, unless Copy is off | Always kept |
 | New entity position | Reflected across an axis | Offset by a displacement vector |
 | Best for | Symmetric designs, bilateral features | Repeating geometry in any direction |

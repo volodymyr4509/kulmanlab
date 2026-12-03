@@ -46,7 +46,7 @@ At the base-point or destination step, type an exact position instead of clickin
 
 ## Angle locking and exact distance
 
-After the base point is set the command watches for a 45° snap axis (0°, 45°, 90°, 135°, …). The direction **locks** when the cursor is far enough from the base and within one grip width of the axis. While locked:
+After the base point is set the command watches for the angle-tracking step set with **ANGL** (45° by default). The direction **locks** when the cursor is far enough from the base and within one grip width of the axis. While locked:
 
 - The ghost preview snaps to the axis.
 - Type a distance and press **Enter** to move exactly that far along the locked direction.

@@ -14,7 +14,7 @@ The **Import** command loads an existing drawing from your local file system int
 
 1. Click the **Import** toolbar button (folder icon) in the File panel at the top of the screen.
 2. Your browser's file picker opens. Navigate to your drawing file and select it.
-3. The drawing loads onto the canvas immediately. The viewport fits all entities automatically.
+3. The drawing loads onto the canvas and the viewport fits all entities automatically. For large files a bar sweeps under the toolbar until the drawing appears.
 
 Alternatively, you can drag and drop a file directly onto the canvas.
 
@@ -70,7 +70,7 @@ KulmanLab automatically reopens the most recently edited file when the page load
 
 | Problem | Likely cause | Fix |
 |---------|-------------|-----|
-| Canvas is empty after import | DXF entities use unsupported types (e.g. INSERT) | The entities were skipped — the terminal lists each skipped type with a count, for example `Could not read INSERT: 12`. A file that is not a valid drawing at all reports `Could not read <file>: not a valid drawing file` |
+| Canvas is empty after import | The file holds only entity types that are not read | Those are skipped — the terminal lists each skipped type with a count, for example `Could not read 3DFACE: 12`. A file that is not a valid drawing at all reports `Could not read <file>: not a valid drawing file` |
 | Import button does nothing | Browser blocked the file picker | Click the button once more; some browsers require a fresh user gesture |
 | Dimensions look wrong | DXF from a tool that writes non-standard dimension geometry | Re-export from the source app using a current DXF version |
 

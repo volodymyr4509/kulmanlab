@@ -34,7 +34,7 @@ The `angle` command measures the interior angle at a vertex formed by two line s
 2. **Click the first point** — one arm end of the angle. Or type `X,Y` and press **Enter** for an exact coordinate.
 3. **Click the vertex** — the corner where the two arms meet. Coordinate entry works here too.
 4. **Click the third point** — the second arm end. Coordinate entry works here too. Placing this point prints the result.
-5. **Click again** (optional) to start a new measurement from that click as the new first point.
+5. **Click anywhere or press any key** to dismiss the result and end the command.
 
 ## Interior angle convention
 
@@ -44,9 +44,9 @@ The command computes the angle using the dot product of the two rays from the ve
 - The order you click the end points does not affect the result — only the vertex position matters.
 - Collinear points (all three on one line) return 0° or 180°.
 
-## Chaining measurements
+## After the result
 
-After the result appears, clicking immediately starts the next measurement — the clicked point becomes the new first point. The command never auto-exits until you press `Escape`.
+The result stays in the prompt until your next click or key press, which ends the command. To measure again, run `angle` again (**Enter** or **Space** with nothing typed repeats the last command).
 
 ## Angle vs Distance
 
@@ -75,7 +75,7 @@ Instead of clicking, type an exact position for any of the three points:
 | `,` | Lock X and move to Y entry |
 | `Backspace` | Delete last typed character |
 | `Enter` | Confirm typed coordinate |
-| `Escape` | Cancel and reset to step 2 |
+| `Escape` | Cancel and exit |
 
 ## Notes
 

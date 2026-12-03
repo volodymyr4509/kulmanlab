@@ -8,7 +8,7 @@ order: 1
 
 # Leader
 
-The `leader` command draws a multileader annotation in four steps: an arrowhead that touches a feature, a leader line that bends at a dogleg, a text anchor, and a typed label. Of all annotation commands, Leader is the only one that includes an interactive text-input phase with a blinking cursor preview.
+The `leader` command draws a multileader annotation in four steps: an arrowhead that touches a feature, a leader line that bends at a dogleg, a text anchor, and a typed label. The label is typed in the text editor.
 
 ## Anatomy of a multileader
 
@@ -29,9 +29,9 @@ The `leader` command draws a multileader annotation in four steps: an arrowhead 
 
 1. Type `leader` in the terminal or click the **Leader** toolbar button.
 2. **Click the arrowhead tip**, or type `X,Y` and press **Enter** for an exact coordinate.
-3. **Click the dogleg** — the bend in the leader. Angle locks to 45° increments; type a length and press **Enter** for precise placement. Or type `X,Y` to enter an absolute coordinate.
+3. **Click the dogleg** — the bend in the leader. Angle locking applies (the step set with **ANGL**, 45° by default); type a length and press **Enter** for precise placement. Or type `X,Y` to enter an absolute coordinate.
 4. **Click the text position** — where the label anchors. Same options apply: click, angle-lock + length, or `X,Y`.
-5. **Type the label text** — the canvas preview updates live with a blinking cursor. Press **Enter** to place.
+5. **Type the label** in the text editor, which opens at the text position. Press **Escape** to commit it and close the editor.
 
 ## Coordinate entry (all point phases)
 
@@ -44,7 +44,7 @@ At any point-picking step (tip, dogleg, text position) you can type an exact coo
 
 ## Angle locking (steps 3 and 4)
 
-After each placed point, the command snaps to 45° axes when the cursor is far enough away. While locked:
+After each placed point, the command snaps to the angle-tracking step (45° by default) when the cursor is far enough away. While locked:
 - The preview snaps to the axis.
 - Type a length and press **Enter** to place the next point at that exact distance.
 
@@ -52,15 +52,7 @@ Angle locking and coordinate entry are mutually exclusive — once you type a di
 
 ## Text label editing
 
-While typing the label in step 5, you can navigate and edit the text before placing:
-
-| Key | Action |
-|-----|--------|
-| Any printable character | Insert at the cursor position |
-| `←` / `→` | Move the cursor left or right |
-| `Backspace` | Delete the character to the left of the cursor |
-| `Delete` | Delete the character to the right of the cursor |
-| `Enter` | Place the leader |
+The label is typed in the same [text editor](../../interface/text-editor/) that [Text](../text/) uses, in **rich** mode: **Enter** inserts a line break and **Escape** commits the label and closes the editor.
 
 ## Automatic text direction
 
@@ -85,19 +77,11 @@ No manual adjustment needed — move the cursor to the side where you want the l
 | `Backspace` | Delete last typed character |
 | `Enter` | Confirm typed coordinate or distance |
 
-**Text input phase**
+While the text editor is open, its own keys apply — see [Text Editor](../../interface/text-editor/).
 
 | Key | Action |
 |-----|--------|
-| Printable character | Insert at cursor |
-| `←` / `→` | Move cursor |
-| `Backspace` | Delete left |
-| `Delete` | Delete right |
-| `Enter` | Place the leader |
-
-| Key | Action |
-|-----|--------|
-| `Escape` | Cancel and reset to step 2 |
+| `Escape` | Cancel the command (point phases), or commit the label (text editor) |
 
 ## Editing an existing leader
 

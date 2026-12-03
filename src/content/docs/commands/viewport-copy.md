@@ -32,7 +32,7 @@ At the base-point and destination steps you can type an exact coordinate instead
 
 ## Angle locking and exact distance
 
-After the base point is set, the command snaps to 45° axes (0°, 45°, 90°, 135°, …) when the cursor aligns. While locked:
+After the base point is set, the command snaps to the angle-tracking step (45° by default) when the cursor aligns. While locked:
 
 - The preview snaps to the axis.
 - Type a distance and press **Enter** to place the copy at exactly that offset along the locked direction.

@@ -44,6 +44,8 @@ Welcome to the **KulmanLab CAD** command reference. [KulmanLab CAD](https://kulm
 | [Fillet](./commands/fillet/) | Round a corner between two lines, arcs, or polyline segments with a tangent arc |
 | [Chamfer](./commands/chamfer/) | Cut a straight diagonal corner between two lines or polylines |
 | [Explode](./commands/explode/) | Break a polyline into lines and arcs, or a block into what it draws |
+| [Clipboard Copy](./commands/clipboard-copy/) | Copy the selection to the system clipboard |
+| [Clipboard Paste](./commands/clipboard-paste/) | Paste entities from the system clipboard |
 | [Undo](./commands/undo/) | Undo the last action |
 | [Redo](./commands/redo/) | Redo the last undone action |
 | [Array Grid](./commands/array-grid/) | Repeat entities in a rectangular grid of rows and columns |
@@ -98,6 +100,7 @@ Welcome to the **KulmanLab CAD** command reference. [KulmanLab CAD](https://kulm
 | [Zoom In](./commands/zoom-in/) | Zoom the viewport in |
 | [Zoom Out](./commands/zoom-out/) | Zoom the viewport out |
 | [Fit](./commands/fit/) | Fit all entities into the viewport |
+| [Object Snap Settings](./commands/object-snap-settings/) | Every control bar setting in one window |
 
 ## Measure
 
@@ -116,6 +119,7 @@ Welcome to the **KulmanLab CAD** command reference. [KulmanLab CAD](https://kulm
 | [Font Manager](./commands/font-manager/) | Browse, select, and upload custom TTF fonts |
 | [FontAdd](./commands/font-add/) | Upload a custom TTF font directly from the terminal |
 | [Hatch Manager](./commands/hatch-manager/) | Browse the hatch pattern library and upload .pat files |
+| [HatchAdd](./commands/hatch-add/) | Upload a .pat pattern file from the terminal |
 | [TextStyle](./commands/text-style/) | Create and manage named text styles for new Text |
 | [LeaderStyle](./commands/leader-style/) | Create and manage named multileader styles |
 | [DimensionStyle](./commands/dimension-style/) | Create and manage named styles for new dimensions |

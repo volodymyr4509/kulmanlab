@@ -25,8 +25,8 @@ Each rectangle is a separate `DIMENSION` entity. They share the same dimension-l
 ## Starting a chain
 
 1. Type `dimcontinue` in the terminal or click the **Dimension Continue** toolbar button.
-2. **If a dimension was just placed** — the command picks it up automatically as the base (no click needed).
-3. **If no recent dimension exists** — click any existing dimension to use it as the base.
+2. **The base is picked for you** — the last linear or aligned dimension in the drawing, with no click needed.
+3. **Only if the drawing has none** are you asked to click a base dimension.
 4. **Click the next extension line origin** — a preview shows the new dimension as you move the cursor. Or type `X,Y` and press **Enter** for an exact coordinate.
 5. Keep clicking (or typing) to extend the chain. Each placed dimension becomes the new base automatically.
 6. Press **Enter**, **Space**, or **Escape** to finish the chain.
@@ -42,7 +42,8 @@ Each rectangle is a separate `DIMENSION` entity. They share the same dimension-l
 | Extension line offset and extension | Yes |
 | Text alignment | Yes |
 | Style name | Yes |
-| Color, Layer | Not inherited — uses current layer |
+| Color, linetype, lineweight | Yes |
+| Layer | No — uses the current layer |
 
 ## Measurement direction locking
 

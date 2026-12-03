@@ -8,7 +8,7 @@ order: 3
 
 # PageManager
 
-The `PageManager` command opens the page settings dialog for the active layout, letting you change the paper format, orientation, and the scale between drawing units and millimetres.
+The `PageManager` command opens the page settings dialog for a layout, letting you change the paper format, orientation, and the scale between drawing units and paper.
 
 ## Opening the Page Manager
 
@@ -19,9 +19,10 @@ The `PageManager` command opens the page settings dialog for the active layout, 
 
 | Setting | Description |
 |---------|-------------|
+| **Layout** | Which layout the settings apply to |
 | **Paper format** | Standard sheet size (A4, A3, A2, Letter, etc.) |
 | **Orientation** | Portrait or Landscape |
-| **Scale** | Drawing units per mm — controls how model coordinates map to paper |
+| **Scale** | How drawing units map to paper: pick from the list, or type your own as so many mm or inches = so many units |
 
 Changing the paper size or scale rescales all existing viewports in the layout proportionally so their positions remain correct.
 

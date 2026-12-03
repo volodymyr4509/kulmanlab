@@ -16,40 +16,31 @@ Click the **Help** toolbar button or type `help` in the terminal. The help panel
 
 ## What's in the help panel
 
-### Navigation
-| Shortcut | Action |
-|----------|--------|
-| `Scroll wheel` | Zoom in / out |
-| `Middle click + drag` | Pan the view |
-| `Double middle click` | Fit all entities to screen |
+**Navigation**
 
-### Commands
-| Shortcut | Action |
-|----------|--------|
-| Type | Start typing a command name — suggestions appear on the canvas |
-| `Delete` | Delete all selected entities |
-| `Enter` / `Space` | Confirm command or input |
-| `Enter` / `Space` (idle) | Repeat the last used command |
-| `Escape` | Cancel the current command or clear selection |
+- Scroll to zoom at the cursor; drag with the middle button to pan.
+- Double-click the middle button to fit the whole drawing on screen.
 
-### Selection
-| Shortcut | Action |
-|----------|--------|
-| `Left click` | Select an entity |
-| `Drag →` | Select only entities **fully inside** the drag area |
-| `Drag ←` | Select any entity that **touches** the drag area |
-| `Left click grip` | Edit a vertex or endpoint directly |
+**Commands**
 
-### Drawing tips
-- **Snap points** — the cursor snaps to nearby entity endpoints automatically.
-- **Sticky angle** — move the cursor far enough in one direction to lock to 45° increments.
-- **Exact length** — while the angle is locked, type a number and press `Enter` to set an exact distance.
+- Just start typing a command name: **Tab** cycles the suggestions, **Enter** or **Space** runs it.
+- **Enter** or **Space** with nothing typed repeats the last command; **↑** / **↓** recall earlier ones.
+- The bottom bar always shows what the active command expects next.
+- **Escape** cancels the command or clears the selection.
 
----
+**Selection** — drag to the right to select only what is fully inside, to the left to select anything the box touches.
 
-## Version
+**Drawing**
 
-The current app version is shown in the top-left corner of the help panel (e.g. `KULMAN 2026.04.15`).
+- The cursor snaps to nearby endpoints and intersections.
+- Move far enough in one direction to lock the angle (45° steps by default), then type a length and press **Enter**.
+- Most prompts accept typed values: a point as X,Y, a radius, an angle or a scale factor.
+
+**Files** — every change is saved in the browser automatically; reopen earlier drawings from the [File Manager](../file-manager/). Export to `.dxf` for other CAD apps, or to `.json` to keep everything as it is.
+
+**Layouts** — right-click a layout tab to rename or delete it, or to set up its page. [ViewportRectangle](../viewport-rectangle/) and [ViewportCopy](../viewport-copy/) only work on a layout tab.
+
+The panel also shows the build version, with a button to copy it.
 
 ---
 

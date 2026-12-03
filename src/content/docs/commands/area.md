@@ -39,7 +39,7 @@ The `area` command measures the enclosed area and perimeter of a polygon defined
 
 ## Angle locking and exact distance
 
-After the first vertex is placed, moving toward one of the configured angle-tracking increments (10°, 15°, 20°, 30°, 45°, or 90°, set via the toolbar dropdown) locks the next edge to that direction:
+After the first vertex is placed, moving toward one of the configured angle-tracking increments (the **ANGL** step: 10°, 20°, 30°, 45°, 90° or a custom angle; it can also be off) locks the next edge to that direction:
 
 - The edge preview snaps to the locked direction, and an angle-tracking indicator is drawn at the anchor vertex.
 - Type a length and press **Enter** to place the next vertex at exactly that distance along the locked direction.
@@ -66,7 +66,7 @@ After the first vertex is placed, moving toward one of the configured angle-trac
 | Number of clicks | 3 or more, closed with Enter | 2 | 3 |
 | Result format | `12.3456  Perimeter: 45.6789` | `12.3456` (units) | `45.0000°` |
 | Canvas preview | Filled polygon with dashed closing edge | Line from first point to cursor | Two lines from vertex to both ends |
-| After result | Dismiss with any input, then command exits | Click to chain a new measurement | Click to chain a new measurement |
+| After result | Any input ends the command | Any input ends the command | Any input ends the command |
 | Best for | Enclosed regions, room or panel area | Length of a gap or segment | Opening angle between two features |
 
 ## Coordinate entry
@@ -86,12 +86,12 @@ Instead of clicking, type an exact position for any vertex:
 | `,` | Lock X and move to Y entry |
 | `Backspace` | Delete last typed character |
 | `Enter` / `Space` | Confirm a typed coordinate or length (Enter only); with 3+ vertices and no pending entry, closes the polygon |
-| `Escape` | While picking vertices, discard them and restart at the first point; once the result is shown, dismiss it and exit |
+| `Escape` | End the command; vertices placed so far are discarded |
 
 ## Notes
 
 - The area is computed with the [shoelace formula](https://en.wikipedia.org/wiki/Shoelace_formula) and is always reported as a positive value, regardless of click order.
 - Self-intersecting polygons (edges that cross) still produce a numeric result, but the value may not match the visually enclosed region — keep click order non-crossing for a meaningful area.
 - Results are shown in the **terminal and as a temporary canvas highlight only** — nothing is added to the drawing as a permanent entity.
-- Unlike Distance and Angle, Area does **not** chain into a new measurement automatically — after you dismiss the result, run `area` again to measure another polygon.
+- Like Distance and Angle, Area does not start a new measurement by itself — run `area` again to measure another polygon.
 - Precision is always 4 decimal places for both area and perimeter, in the same units as the drawing coordinates (no unit conversion).

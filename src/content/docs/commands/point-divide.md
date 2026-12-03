@@ -24,7 +24,7 @@ The `pointdivide` command places [points](../point/) that split an object into s
 - On a closed object — a circle, closed polyline, full ellipse or closed spline — the points go all the way round from its start, which gets a point too: a circle starts at angle 0, a closed polyline at its first vertex. 5 segments give 5 points.
 - A number outside 2–32767 is refused: the terminal says why and clears it, so you can type again.
 
-Backspace deletes the last digit. Escape starts over, so you can pick another object. Enter or Space before an object is picked ends the command.
+Backspace deletes the last digit. Escape cancels the command. Enter or Space before an object is picked ends the command.
 
 ---
 

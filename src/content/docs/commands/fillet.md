@@ -8,15 +8,15 @@ order: 11
 
 # Fillet
 
-The `fillet` command rounds a corner between two [Line](../line/), [Arc](../arc/), or [Polyline](../polyline/) segments by inserting a tangent arc of a given radius, trimming (or merging) the picked entities back to where the arc begins.
+The `fillet` command rounds a corner between two [Line](../line/), [Arc](../arc/), [Circle](../circle/) or [Polyline](../polyline/) segments by inserting a tangent arc of a given radius, trimming (or merging) the picked entities back to where the arc begins.
 
-Fillet works on **Line, Arc, and Polyline** entities — including a polyline's own straight or arc segments.
+Fillet works on **Line, Arc, Circle and Polyline** entities — including a polyline's own straight or arc segments.
 
 ## Using fillet
 
 1. Type `fillet` in the terminal or click the **Fillet** toolbar button.
 2. **Type the fillet radius** and press **Enter**.
-3. **Click the first line, arc, or polyline segment** — the portion you click determines which side of any intersection is kept.
+3. **Click the first line, arc, circle, or polyline segment** — the portion you click determines which side of any intersection is kept.
 4. **Hover over the second entity** — a dashed arc preview shows the resulting fillet. Move the cursor to the side you want to keep.
 5. **Click** to apply.
 
@@ -34,6 +34,12 @@ When two entities cross each other, the fillet is applied on the corner defined 
 
 - Click near one end of the first entity to select that half.
 - Move the cursor to the desired half of the second entity — the dashed preview updates live.
+
+## Circles and radius 0
+
+- A **circle** is never trimmed: it stays whole, the other piece is trimmed to it, and the fillet is a separate arc. Two circles just get the arc between them.
+- A radius of **0** adds no arc: the two pieces are trimmed or extended to meet in a sharp corner. Two circles have nothing to trim, so they are refused.
+- Between a line and an arc, or two arcs, the side of the corner you clicked is the side that is kept.
 
 ## What the command creates
 
@@ -65,7 +71,8 @@ If the two picked segments already meet tangentially at a shared vertex — a st
 | Line | Yes |
 | Arc | Yes |
 | Polyline (straight or arc segment) | Yes |
-| Circle, Ellipse | No |
+| Circle | Yes — left whole |
+| Ellipse | No |
 | Text, Spline, Dimension, Leader | No |
 
 ## Fillet vs Chamfer

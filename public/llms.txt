@@ -268,7 +268,7 @@ It is designed for engineers, architects, and technical illustrators who need a 
 ## Key features
 
 - Full command terminal with history, keyboard navigation, and fuzzy autocomplete (matches letters anywhere in a command's name, ranked by match quality then by actual usage frequency); standard short aliases such as L, C, TR and X work as in other CAD programs
-- 50+ drawing commands: Line, Polyline, Circle, Arc (seven ways to define one), Ellipse, Rectangle, Polygon (3–1024 sides, from a center or an edge), Spline, Hatch, Text (MTEXT), Dimensions, Leaders, and more
+- 50+ drawing commands: Line, Polyline, Circle, Arc (picked from a drop-down of ten ways), Circle (center and radius or diameter, 2-point, 3-point), Ellipse, Rectangle, Polygon (3–1024 sides, from a center or an edge), Spline, Hatch, Text (MTEXT), Dimensions, Leaders, and more
 - Named TextStyle, LeaderStyle, and DimensionStyle managers set reusable defaults for new annotations, with STYLE, MLEADERSTYLE, and DIMSTYLE DXF round-tripping
 - Polyline arc segments — toggle Arc mode (A) mid-polyline for AutoCAD-style tangent arc segments, fully supported by render, selection, grip editing, trim/extend, DXF, and hatch boundaries
 - Rotate has a Copy toggle (C) — rotate duplicates instead of the original selection, AutoCAD ROTATE-style
@@ -278,6 +278,8 @@ It is designed for engineers, architects, and technical illustrators who need a 
 - Array Grid repeats a selection in rows and columns with typed spacing — no point-picking
 - Array Polar repeats a selection round a center with a chosen number of items, angle and fill, with copies that turn as they go round or keep their own orientation
 - Trim, Extend and Hatch work with splines, including a spline that crosses itself
+- Offset works on splines too and can move instead of copy; Fillet works with circles and at radius 0 for a sharp corner; Line and Polyline offer Close and Undo; Mirror and Scale have a Copy option
+- DXF export declares its unit (millimeters by default, or centimeters, meters, inches, feet, unitless)
 - Point places POINT entities at clicked or typed positions, read from and written to DXF; Point Divide places points that split an object into equal lengths, Point Interval places them a set length apart
 - Blocks: block references (INSERT) are read from DXF and drawn as the file saved them — attribute values shown, a dynamic block's hidden states left out — and written back with their blocks; Block Create makes a block from objects and Block Insert places one from a palette of previews; Explode takes them apart, a double-click edits an attribute value, and snapping, Trim, Extend and Hatch work with what they draw. Filled SOLIDs are read, drawn and written too
 - Measure reads distances, lengths, angles, and the area and perimeter of a closed area around the cursor, with nothing to pick
@@ -285,7 +287,7 @@ It is designed for engineers, architects, and technical illustrators who need a 
 - Layer management with color, linetype, and lineweight per layer; LayerManager deletes unused layers, refusing any layer still assigned to an entity in model space or on a layout
 - Grip editing on all entity types (lines, arcs, polylines, dimensions, text, viewports)
 - Snapping: endpoint, midpoint, center, intersection, perpendicular, tangent, nearest, grid
-- Angle tracking with configurable increments (10°, 15°, 20°, 30°, 45°, 90°)
+- Angle tracking with configurable increments (10°, 20°, 30°, 45°, 90° or custom)
 - Layout / paper space with multiple layouts and viewport editing; layout tabs reorder by dragging, and layouts — their paper, entities and viewports — survive a DXF export and re-import
 - ISO 5455 scale selector for viewports
 - Print manager: PDF and PNG/WebP export with a Draft/Normal/Presentation/Max Quality (DPI) setting; preview renders through the exact same path as the export, so what you see is what downloads
@@ -331,7 +333,7 @@ Your saved drawings will be lost. Always export a JSON copy of anything importan
 KulmanLab supports DXF (Drawing Exchange Format), not the proprietary DWG format. Most desktop CAD applications can export DXF, so export from your source app first.
 
 **Which export formats are available?**
-DXF and JSON via Export Manager. Both carry every entity type — geometry, text with its formatting, dimensions, leaders and hatches, plus layers and linetypes — so DXF is for round-tripping with other CAD tools and JSON for saves that reopen exactly in KulmanLab. Each format has its own checklist of entity types with counts, all ticked by default, so you can leave types out of one export without affecting the other — unticking Text, dimensions, Leaders and Hatches turns a drawing into a cut file. Print Manager separately exports PNG, JPEG, WebP, or PDF images, with an optional area crop and monochrome toggle.
+DXF and JSON via Export Manager. Both carry every entity type — geometry, text with its formatting, dimensions, leaders and hatches, plus layers and linetypes — so DXF is for round-tripping with other CAD tools and JSON for saves that reopen exactly in KulmanLab. One checklist of entity types and styles with counts, all ticked by default, serves both formats, so you can leave types out of an export — unticking Text, dimensions, Leaders and Hatches turns a drawing into a cut file. Print Manager separately exports PNG, JPEG, WebP, or PDF images, with an optional area crop and monochrome toggle.
 
 **Does it have a command terminal?**
 Yes. Type commands directly — LINE, CIRCLE, MOVE, TRIM, and 50+ others. The terminal supports history (arrow keys), autocomplete (Tab), and exact numeric input.

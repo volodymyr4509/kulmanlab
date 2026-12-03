@@ -15,7 +15,7 @@ The `delete` command removes selected entities from the drawing. Deletions are r
 **Pre-select, then delete** — the fastest path:
 
 1. Select one or more entities on the canvas.
-2. Type `delete` in the terminal, click the **Delete** toolbar button, **or press the `Delete` key** directly.
+2. Type `delete` in the terminal, click the **Delete** toolbar button, **or press the `Delete` or `Backspace` key** directly.
 
 Entities are removed instantly — no additional confirmation step.
 
@@ -27,7 +27,7 @@ Entities are removed instantly — no additional confirmation step.
 
 ## Delete key shortcut
 
-The `Delete` key on the keyboard acts as a **global shortcut** — if any entities are currently selected, pressing it deletes them immediately, even without opening the Delete command in the terminal. This is the fastest single-step deletion workflow:
+The `Delete` or `Backspace` key acts as a **global shortcut** — if any entities are currently selected, pressing either deletes them immediately (`Backspace` edits the command line instead while you are typing there), even without opening the Delete command in the terminal. This is the fastest single-step deletion workflow:
 
 ```
 Click entity → press Delete key → done

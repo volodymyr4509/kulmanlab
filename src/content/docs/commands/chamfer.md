@@ -31,6 +31,8 @@ Chamfer works on **Line and Polyline** entities.
                 │
 ```
 
+Both distances are remembered: next time each prompt is filled in with the last value — press **Enter** to take it, or type a new one.
+
 ## Side selection
 
 When two lines cross each other, the chamfer is applied on the corner defined by the click positions — the portion of each entity on the **same side as the cursor** is kept.

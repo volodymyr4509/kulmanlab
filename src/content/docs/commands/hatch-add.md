@@ -8,11 +8,11 @@ order: 5
 
 # HatchAdd
 
-The `HatchAdd` command opens your system's file picker to upload a `.pat` hatch pattern file, without opening the [Hatch Manager](../hatch-manager/) dialog first. It's the same upload the Hatch Manager's **Add .pat File** button triggers — HatchAdd is just a direct way to reach it from the terminal.
+The `HatchAdd` command opens your system's file picker to upload a `.pat` hatch pattern file, without opening the [Hatch Manager](../hatch-manager/) dialog first. It's the same upload the Hatch Manager's **Add .pat Hatch File** button triggers — HatchAdd is just a direct way to reach it from the terminal.
 
 ## Uploading a pattern file
 
-1. Type `HatchAdd` in the terminal, or click **Add .pat File** in the [Hatch Manager](../hatch-manager/) dialog footer.
+1. Type `HatchAdd` in the terminal, or click **Add .pat Hatch File** in the [Hatch Manager](../hatch-manager/) dialog footer.
 2. Choose a `.pat` file in the system picker. Only the standard hatch pattern format is accepted.
 
 The command finishes as soon as the file picker opens — there's no further prompt, click, or terminal input. The patterns are registered and appear in the **User** group as soon as the file is selected.

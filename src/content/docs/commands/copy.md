@@ -47,7 +47,7 @@ At the base-point or destination step, type an exact position instead of clickin
 
 ## Angle locking and exact distance
 
-After the base point is set the command snaps to 45° axes (0°, 45°, 90°, 135°, …) when the cursor is far enough and near the axis. While locked, type a distance and press **Enter** to place the copies at exactly that offset.
+After the base point is set the command snaps to the angle-tracking step (45° by default, set with **ANGL**) when the cursor is far enough and near the axis. While locked, type a distance and press **Enter** to place the copies at exactly that offset.
 
 | Key | Action |
 |-----|--------|
@@ -65,6 +65,7 @@ After the base point is set the command snaps to 45° axes (0°, 45°, 90°, 135
 | `,` | Lock X and move to Y entry |
 | `Backspace` | Delete last typed character |
 | `Enter` | Confirm coordinate or apply copy at typed distance |
+| `Enter` / `Space` (nothing typed) | Finish after placing copies |
 | `Escape` | Cancel and reset |
 
 ## Selection during the command
@@ -76,9 +77,9 @@ After the base point is set the command snaps to 45° axes (0°, 45°, 90°, 135
 | **Drag left** (crossing) | Adds entities that intersect the box boundary |
 | **Enter** / **Space** | Confirms the selection |
 
-## After the copy
+## Placing several copies
 
-The **originals remain selected** — the new copies are added to the drawing but the selection is cleared and the command exits. To work with the copies immediately, run Copy again on the selection, or start a new command.
+The command stays active after a copy: each further destination places another set, measured from the same base point. Press **Enter** or **Space** to finish (when nothing is being typed), which also clears the selection, or press **Escape**.
 
 ## Copy vs Move
 
@@ -86,7 +87,7 @@ The **originals remain selected** — the new copies are added to the drawing bu
 |---|------|------|
 | Originals | Stay in place | Removed from original position |
 | Result count | Increases by the number of copied entities | Unchanged |
-| After operation | Originals still selected | Moved entities selected at new position |
+| After operation | Command keeps placing copies until finished | Command ends, moved entities selected |
 | Best for | Repeating geometry, symmetric layouts | Repositioning geometry |
 
 ## Supported entities

@@ -29,6 +29,13 @@ Polylines can also be **closed**: the [Rectangle](../rectangle/) command uses th
 
 Pressing **Escape** at any time discards all placed points and exits the command.
 
+## Close and Undo
+
+- **Undo** (`U`), from the first segment on, takes back the last segment and continues from the vertex before it.
+- **Close** (`C`), from the second segment on, runs one more segment back to the first vertex and finishes a closed polyline. In Arc mode the closing segment is an arc tangent to the last one.
+
+The letters follow the language of the interface.
+
 ## Drawing an arc segment
 
 Press **A** at any point after the first vertex to toggle Arc mode — the same inline-option pattern [Rotate](../rotate/)'s `Copy` option uses. The prompt shows the current state as `[Arc=true]` / `[Arc=false]`, and pressing **A** again flips it back, so you can freely mix straight and arc segments in one polyline.
@@ -56,7 +63,7 @@ Instead of clicking, type an exact position for any vertex:
 
 ## Angle locking and exact segment length
 
-The same 45° snap logic as the [Line](../line/#angle-locking-and-exact-length-input) command applies between any two consecutive points. When locked to an axis:
+The same angle-locking logic as the [Line](../line/#angle-locking-and-exact-length-input) command applies between any two consecutive points. When locked to an axis:
 
 | Key | Action |
 |-----|--------|
@@ -74,6 +81,8 @@ The current accumulated length appears in the terminal prompt in real time. Clic
 | `0`–`9`, `.`, `-` | Start X coordinate entry, or segment length when angle-locked |
 | `,` | Lock X and move to Y entry |
 | `A` | Toggle Arc mode for the next segment (after the first vertex, with no input in progress) |
+| `U` | Undo the last segment (from the first segment on, with no input in progress) |
+| `C` | Close the polyline and finish (from the second segment on, with no input in progress) |
 | `Backspace` | Delete last typed character |
 | `Enter` | Confirm typed coordinate or length, or finish the polyline if nothing is typed and ≥ 2 points exist |
 | `Space` | Finish the polyline (same as Enter when no input is in progress) |

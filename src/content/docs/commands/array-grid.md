@@ -57,7 +57,7 @@ With 1 row and 1 column, no copies are created — the command exits without cha
 | `0`–`9`, `.`, `-` | Enter digits for row/column spacing (`-` only as the first character) |
 | `Backspace` | Delete the last typed character of the current prompt |
 | `Enter` | Confirm the current prompt and advance to the next |
-| `Escape` | Clear the typed rows/columns/spacing values and return to the selection phase |
+| `Escape` | Cancel the command |
 
 ## Selection during the command
 

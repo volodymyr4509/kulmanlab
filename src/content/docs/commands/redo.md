@@ -13,7 +13,8 @@ The `redo` command moves forward through the undo history, reapplying actions th
 ## How to redo
 
 - Type `redo` in the terminal, or
-- Click the **Redo** toolbar button.
+- Click the **Redo** toolbar button, or
+- Press `Ctrl+Shift+Z` (`Cmd+Shift+Z` on macOS).
 
 Each invocation reapplies one previously undone action. Invoke it repeatedly to step forward through all available redo entries.
 

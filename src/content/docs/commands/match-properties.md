@@ -32,14 +32,14 @@ Click the **Match Properties** toolbar button (paint roller icon) in the Stroke 
 
 ## What properties are copied
 
-MatchProperties copies properties that belong to a shared base class between the source and target. At minimum, **all entity types** share these properties:
+What is copied depends on what the source and target have in common:
 
-| Property | Description |
-|----------|-------------|
-| **Color** | The entity's color index (includes "By Layer" / "By Block") |
-| **Layer** | The layer the entity belongs to |
+| Property | Copied between |
+|----------|----------------|
+| **Color**, **Layer** | Any two entities |
+| **Lineweight**, **Linetype**, **Linetype Scale** | Any two of: lines, polylines, circles, arcs, ellipses, splines, dimensions, leaders — they need not be the same type |
 
-When the source and target are the same entity type (e.g. both are dimensions), additional type-specific properties are also copied — for example text height, arrow size, extension line settings.
+When the source and target are of the same kind (both dimensions, for example), their type-specific properties are copied too — text height, arrow size, extension line settings and the like.
 
 Geometry (coordinates, radius, length, etc.) is never affected.
 

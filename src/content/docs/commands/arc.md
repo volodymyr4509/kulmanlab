@@ -31,6 +31,8 @@ A line preview connects the first two clicks while you position the third. From 
 
 ## Other ways to draw an arc
 
+The arrow on the **Arc** button (or holding the button down) lists every way, with an icon for each: 3-Point; Start, Center, End / Angle / Length; Start, End, Angle / Direction / Radius; and Center, Start, End / Angle / Length. Picking one starts an arc that way, and the button then shows it. The command starts the way the last arc was drawn, until the page is reloaded.
+
 Three points is the default. At some prompts the terminal shows options in square brackets, such as `[Center=false]` — type the option's letter to switch it on (`[Center=true]`) and again to switch it off. Combined, they draw the arc in six more ways:
 
 | Method | Turn on | Last step |
@@ -128,7 +130,7 @@ Dragging a start or end grip repositions it to the drag location and recalculate
 |---|-----|--------|
 | Span | Partial — first to third click | Full 360° |
 | Input method | Three points on the curve | Center + radius (click or type) |
-| Typed input | X,Y coordinate for each point | Radius value (center also accepts X,Y) |
+| Typed input | X,Y for points; angle, chord length, radius or direction in some ways | Radius or diameter |
 | Resize after placement | Drag start/end grips | Drag any cardinal grip |
 | Best for | Fillets, rounded corners, arched paths | Full holes, round features |
 

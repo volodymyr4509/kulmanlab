@@ -13,7 +13,8 @@ The `undo` command reverses the last change to the drawing — one step per invo
 ## How to undo
 
 - Type `undo` in the terminal, or
-- Click the **Undo** toolbar button.
+- Click the **Undo** toolbar button, or
+- Press `Ctrl+Z` (`Cmd+Z` on macOS).
 
 Each invocation reverses one recorded action. Invoke it repeatedly to step further back.
 

@@ -16,7 +16,7 @@ The `LeaderAdd` command adds a new arrowhead arm to an existing multileader. The
 2. **Click an existing multileader** to select it.
 3. **Click the new arrowhead tip**, or type `X,Y` and press **Enter** for an exact coordinate. A preview line shows from the cursor to the leader's dogleg.
 
-The arm is placed and the command stays active — you can immediately click another leader to add more arms. Press **Enter**, **Space**, or **Escape** to finish.
+The arm is placed and the command stays on the same leader, so each further pick adds another arm to it. Press **Enter** or **Space** to finish once at least one arm is added, or **Escape** at any time. To work on a different leader, run the command again.
 
 ```
   Before:                        After:

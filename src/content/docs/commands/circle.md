@@ -1,6 +1,6 @@
 ---
-title: Circle Command — Draw Circles by Center and Radius
-description: The Circle command places a circle by clicking a center point and then clicking or typing the radius. Four cardinal grips let you resize the radius by dragging without re-running the command. Full DXF round-trip as CIRCLE entities.
+title: Circle Command — Center, Diameter, 2-Point and 3-Point Circles
+description: The Circle command draws a circle from its center and radius or diameter, from two ends of a diameter, or through three points. Grips resize it by dragging, and it round-trips through DXF as a CIRCLE entity.
 keywords: [CAD circle command, draw circle CAD, circle radius input, resize circle grip, CIRCLE DXF entity, dimradius circle, kulmanlab]
 group: shapes
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Circle
 
-The `circle` command draws a circle defined by a center point and a radius. After the center is clicked you can set the radius either by clicking a second point on the canvas or by typing an exact number — both options are live at the same time.
+The `circle` command draws a circle in one of four ways; center and radius is the starting one. After the center is clicked you can set the radius either by clicking a second point on the canvas or by typing an exact number — both options are live at the same time.
 
 ## Drawing a circle
 
@@ -50,12 +50,25 @@ After the center is placed, typing immediately builds up a radius value:
 
 The accumulated value is shown in the terminal prompt (e.g. `enter radius of circle: 25`). The preview updates to show the typed radius while the cursor controls the direction of the radius line marker.
 
+## Other ways to draw a circle
+
+| Way | How | Then pick |
+|---|---|---|
+| Center, Radius | the default | center, then radius |
+| Center, Diameter | press `D` at the radius prompt | center, then diameter |
+| 2-Point | type `2P` at the first prompt | the two ends of a diameter |
+| 3-Point | type `3P` at the first prompt | three points on the circle |
+
+You can also pick the way from the arrow on the **Circle** button, or by holding the button down. The command starts the way the last circle was drawn, until the page is reloaded. Three points on one line make no circle, so you can pick the third again. The option letters follow the language of the interface.
+
 ## Keyboard reference
 
 | Key | Action |
 |-----|--------|
 | `0`–`9`, `.`, `-` | Start X coordinate entry (center phase), or radius digit (radius phase) |
 | `,` | Lock X and move to Y entry (center phase) |
+| `2P`, `3P` | Switch to the 2-Point or 3-Point way of drawing (first prompt) |
+| `D` | Give a diameter instead of a radius (radius prompt) |
 | `Backspace` | Delete last typed character |
 | `Enter` | Confirm typed coordinate or radius |
 | `Escape` | Cancel and reset |
@@ -118,8 +131,8 @@ All four cardinal grips behave identically — the new radius equals the distanc
 | | Circle | Arc |
 |---|--------|-----|
 | Span | Full 360° | Partial — defined by start and end angle |
-| How to draw | Center + radius | Three points on the curve |
-| Typed input | Radius value | None — click-only |
+| How to draw | Center + radius | Three points on the curve, or [other ways](../arc/) |
+| Typed input | Radius or diameter | Angle, chord length, radius or direction, depending on the way |
 | Resize grip | 4 cardinal points | Start and end points (angle + radius) |
 | Dimensioning | Radius: [Dim Radius](../dim-radius/) · Diameter: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
 | Best for | Full holes, bolt circles, round features | Fillets, partial curves, arched paths |
