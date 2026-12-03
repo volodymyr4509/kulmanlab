@@ -14,7 +14,7 @@ The `splinefit` command draws a cubic spline that passes through every point you
 
 1. Type `splinefit` in the terminal or click the **Spline Fit** toolbar button.
 2. **Click to place fit points** — the curve will pass through each one. Or type `X,Y` and press **Enter** for an exact coordinate.
-3. Press **Enter** to finish (at least 2 points required).
+3. Press **Enter** or **Space** to finish (at least 2 points required).
 
 ```
   ●──────●──────●──────●  ← curve passes exactly through each click

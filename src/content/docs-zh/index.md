@@ -41,7 +41,7 @@ order: 1
 | [Trim](./commands/trim/) | 在交点处修剪线段 |
 | [Extend](./commands/extend/) | 将直线延伸到最近的边界交点 |
 | [Offset](./commands/offset/) | 以指定距离创建图元的平行副本 |
-| [Fillet](./commands/fillet/) | 用切弧将两条直线、圆弧或多段线线段之间的角连接为圆角 |
+| [Fillet](./commands/fillet/) | 用切弧将两条直线、圆弧、圆或多段线线段之间的角连接为圆角 |
 | [Chamfer](./commands/chamfer/) | 在两条直线或多段线之间切出直线斜角 |
 | [Explode](./commands/explode/) | 将多段线分解为直线和圆弧，或将块分解为其绘制的内容 |
 | [Clipboard Copy](./commands/clipboard-copy/) | 将选区复制到系统剪贴板 |
@@ -83,7 +83,7 @@ order: 1
 |---------|-------------|
 | [ViewportRectangle](./commands/viewport-rectangle/) | 通过拾取两个角点在图纸布局中创建视口 |
 | [ViewportCopy](./commands/viewport-copy/) | 将视口复制到新位置 |
-| [PageManager](./commands/page-manager/) | 编辑当前布局的图纸大小和比例 |
+| [PageManager](./commands/page-manager/) | 编辑布局的图纸大小和比例 |
 
 ## 块
 

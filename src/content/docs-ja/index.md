@@ -41,7 +41,7 @@ order: 1
 | [Trim](./commands/trim/) | 交点で直線セグメントをトリムする |
 | [Extend](./commands/extend/) | 直線を最近傍の境界交点まで延長する |
 | [Offset](./commands/offset/) | 指定距離で平行コピーを作成する |
-| [Fillet](./commands/fillet/) | 2 直線・円弧・ポリラインセグメントの角を接線円弧で丸める |
+| [Fillet](./commands/fillet/) | 2 直線・円弧・円・ポリラインセグメントの角を接線円弧で丸める |
 | [Chamfer](./commands/chamfer/) | 2 直線またはポリラインの角を斜め直線で切り取る |
 | [Explode](./commands/explode/) | ポリラインを線と円弧に、ブロックを描かれている図形に分解 |
 | [Clipboard Copy](./commands/clipboard-copy/) | 選択範囲をシステムのクリップボードにコピーする |
@@ -83,7 +83,7 @@ order: 1
 |---------|------|
 | [ViewportRectangle](./commands/viewport-rectangle/) | 2 点を指定してペーパーレイアウトにビューポートを作成する |
 | [ViewportCopy](./commands/viewport-copy/) | ビューポートを新しい位置に複製する |
-| [PageManager](./commands/page-manager/) | アクティブなレイアウトの用紙サイズと尺度を編集する |
+| [PageManager](./commands/page-manager/) | レイアウトの用紙サイズと尺度を編集する |
 
 ## ブロック
 

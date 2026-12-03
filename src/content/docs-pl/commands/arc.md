@@ -33,23 +33,22 @@ Podgląd linii łączy dwa pierwsze kliknięcia podczas pozycjonowania trzeciego
 
 Strzałka przy przycisku **Łuk** (lub przytrzymanie przycisku) wyświetla wszystkie sposoby, każdy z ikoną: 3 punkty; Początek, środek, koniec / kąt / długość; Początek, koniec, kąt / kierunek / promień; oraz Środek, początek, koniec / kąt / długość. Wybranie jednego rozpoczyna łuk w ten sposób, a przycisk zaczyna go pokazywać. Polecenie startuje w sposób, w jaki narysowano ostatni łuk, do czasu przeładowania strony.
 
-Domyślnie podaje się trzy punkty. Przy niektórych monitach terminal pokazuje opcje w nawiasach kwadratowych, np. `[Center=false]` — wpisz literę opcji, aby ją włączyć (`[Center=true]`), i ponownie, aby wyłączyć. W połączeniu pozwalają narysować łuk na sześć dalszych sposobów:
+Domyślnie podaje się trzy punkty. Przy niektórych monitach terminal pokazuje opcje w nawiasach kwadratowych, np. `[Środek (S)=wyłączony]` — wpisz literę opcji, aby ją włączyć (`[Środek (S)=włączony]`), i ponownie, aby wyłączyć. W połączeniu pozwalają narysować łuk na sześć dalszych sposobów:
 
 | Metoda | Włącz | Ostatni krok |
 |---|---|---|
-| Start, Center, End | `C` | punkt końcowy |
-| Start, Center, Angle | `C`, `A` | kąt |
-| Start, Center, Length | `C`, `L` | długość cięciwy |
-| Start, End, Angle | `E` | kąt |
-| Start, End, Direction | `E`, `D` | kierunek stycznej |
-| Start, End, Radius | `E`, `R` | promień |
+| Start, Center, End | `S` | punkt końcowy |
+| Start, Center, Angle | `S`, `K` | kąt |
+| Start, Center, Length | `S`, `D` | długość cięciwy |
+| Start, End, Angle | `K` | kąt |
+| Start, End, Direction | `K`, `K` | kierunek stycznej |
+| Start, End, Radius | `K`, `P` | promień |
 
 - W ostatnim kroku każdej metody poza Start, Center, End wpisz liczbę i naciśnij **Enter** lub **Space**, albo przesuń kursor i kliknij — kursor jest odczytywany jako ta liczba (kierunek dla kąta lub kierunku stycznej, odległość dla długości cięciwy lub promienia).
 - Kąt dodatni biegnie od początku przeciwnie do ruchu wskazówek zegara, ujemny zgodnie z nim. Kąt 0° lub pełne obroty nie tworzą łuku, a terminal o tym informuje.
 - Dodatnia długość cięciwy lub promień wybiera krótszą drogę, ujemna dłuższą. Cięciwa dłuższa niż średnica lub promień mniejszy niż połowa cięciwy jest odrzucany, a terminal podaje granicę.
 - Start, Center, End używa tylko kierunku punktu końcowego od środka: łuk biegnie od początku przeciwnie do ruchu wskazówek zegara do miejsca, w którym ten kierunek przecina okrąg. Kierunek stycznej to kierunek w stopniach od osi X, w którym łuk opuszcza swój początek.
-- Aby wybrać środek przed punktem początkowym, wpisz `C` przy samym pierwszym monicie.
-- Litery opcji zależą od języka interfejsu; tutaj podano angielskie.
+- Aby wybrać środek przed punktem początkowym, wpisz `S` przy samym pierwszym monicie.
 
 ## Wprowadzanie współrzędnych
 
@@ -68,7 +67,7 @@ Na każdym z trzech kroków możesz wpisać dokładną pozycję zamiast klikać:
 | `,` | Zablokuj X i przejdź do wprowadzania Y |
 | `Backspace` | Usuń ostatnio wpisany znak |
 | `Enter` | Potwierdź wpisaną współrzędną |
-| `C` `E` `A` `L` `D` `R` | Włączanie lub wyłączanie opcji: `C` Center, `E` End, `A` Angle, `L` Length, `D` Direction, `R` Radius |
+| `S` `K` `K` `D` `K` `P` | Włączanie lub wyłączanie opcji: `S` Center, `K` End, `K` Angle, `D` Length, `K` Direction, `P` Radius |
 | `Escape` | Odrzuć wszystkie umieszczone punkty i wyjdź |
 
 ## Edycja uchwytów — dostosowywanie punktów końcowych i promienia

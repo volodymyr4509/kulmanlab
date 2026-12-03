@@ -82,4 +82,4 @@ Jeśli dwa wybrane segmenty spotykają się już stycznie we wspólnym wierzcho�
 | Typ narożnika | Zaokrąglony łuk | Proste cięcie |
 | Wejście | Jeden promień | Dwie odległości (d1, d2) |
 | Wstawiony element | Łuk | Linia |
-| Obsługiwane elementy | Linie, Łuki i Polilinie (segmenty proste lub łukowe) | Linie i Polilinie (tylko segmenty proste) |
+| Obsługiwane elementy | Linie, Łuki, Okręgi i Polilinie (segmenty proste lub łukowe) | Linie i Polilinie (tylko segmenty proste) |

@@ -1,6 +1,6 @@
 ---
 title: Wipe Storage — Czyszczenie wszystkich danych przeglądarki
-description: Polecenie wipestorage trwale usuwa wszystkie pliki, warstwy, typy linii i historię cofnij zapisane w przeglądarce. Wymaga wpisania YES w celu potwierdzenia. Używane przy resetowaniu uszkodzonej lub przepełnionej lokalnej bazy danych.
+description: Polecenie wipestorage trwale usuwa wszystkie pliki, warstwy, typy linii i historię cofnij zapisane w przeglądarce. Wymaga wpisania TAK w celu potwierdzenia. Używane przy resetowaniu uszkodzonej lub przepełnionej lokalnej bazy danych.
 keywords: [CAD wyczyść pamięć, czyszczenie danych przeglądarki CAD, resetowanie aplikacji CAD, usuwanie lokalnych plików CAD, kulmanlab wipestorage]
 group: file
 order: 7
@@ -23,10 +23,10 @@ Ta akcja nie może zostać cofnięta. Wszystkie pliki przechowywane w przegląda
 ## Jak uruchomić
 
 1. Wpisz `WyczyśćPamięć` w terminalu i naciśnij **Enter**.
-2. Terminal pyta: *Wyczyścić całą lokalną pamięć przeglądarki? Wpisz YES, aby potwierdzić*
-3. Wpisz `YES` (dowolna wielkość liter) i naciśnij **Enter**.
+2. Terminal pyta: *Wyczyścić całą lokalną pamięć przeglądarki? Wpisz TAK, aby potwierdzić*
+3. Wpisz `TAK` (dowolna wielkość liter) i naciśnij **Enter**.
 
-Aplikacja usuwa bazę danych i przeładowuje stronę. Jeśli wpiszesz cokolwiek innego niż `YES` i naciśniesz **Enter**, lub naciśniesz **Escape**, polecenie zostaje anulowane i nic nie jest usuwane.
+Aplikacja usuwa bazę danych i przeładowuje stronę. Jeśli wpiszesz cokolwiek innego niż `TAK` i naciśniesz **Enter**, lub naciśniesz **Escape**, polecenie zostaje anulowane i nic nie jest usuwane.
 
 ## Co zostaje usunięte
 

@@ -26,14 +26,14 @@ Polecenie `Pole` mierzy pole powierzchni i obwód wielokąta wyznaczonego przez 
 
 - **Wierzchołki** — każdy kliknięty (lub wpisany) punkt staje się wierzchołkiem wielokąta; potwierdzone krawędzie są rysowane linią ciągłą, a wnętrze wypełnione jest półprzezroczystym podświetleniem.
 - **Krawędzie podglądu** — przerywane linie pokazują oczekującą krawędź od ostatniego wierzchołka do kursora oraz krawędź zamykającą od kursora z powrotem do pierwszego wierzchołka.
-- **Krawędź zamykająca** — nigdy nie klikasz ponownie pierwszego punktu; naciśnięcie Enter automatycznie zamyka wielokąt.
+- **Krawędź zamykająca** — nigdy nie klikasz ponownie pierwszego punktu; naciśnięcie Enter lub Spacji automatycznie zamyka wielokąt.
 
 ## Mierzenie pola powierzchni
 
 1. Wpisz `Pole` w terminalu lub kliknij przycisk **Area** na pasku narzędzi (dolny rząd panelu Measure).
 2. **Kliknij pierwszy punkt** lub wpisz `X,Y` i naciśnij **Enter** dla dokładnej współrzędnej.
 3. **Kliknij każdy dodatkowy wierzchołek** kolejno wokół kształtu. Wprowadzanie współrzędnych działa na każdym kroku.
-4. Po umieszczeniu co najmniej **3 punktów** naciśnij **Enter** (bez oczekującego wprowadzania współrzędnej lub odległości), aby zamknąć wielokąt i obliczyć wynik.
+4. Po umieszczeniu co najmniej **3 punktów** naciśnij **Enter** lub **Spację** (bez oczekującego wprowadzania współrzędnej lub odległości), aby zamknąć wielokąt i obliczyć wynik.
 5. Terminal drukuje `Area: <wartość>  Perimeter: <wartość>`, a zamknięty wielokąt — wypełnienie, kontur i uchwyty wierzchołków — pozostaje podświetlony na płótnie.
 6. **Kliknij gdziekolwiek, naciśnij dowolny klawisz lub naciśnij `Escape`**, aby ukryć wynik i zakończyć polecenie.
 
@@ -54,7 +54,7 @@ Po umieszczeniu pierwszego wierzchołka, ruch w kierunku jednego z przyrostów �
 
 ## Zamykanie wielokąta
 
-- Enter zamyka kształt dopiero po umieszczeniu **3 lub więcej** wierzchołków — przy mniejszej liczbie nie ma to żadnego efektu.
+- Enter lub Spacja zamyka kształt dopiero po umieszczeniu **3 lub więcej** wierzchołków — przy mniejszej liczbie nie ma to żadnego efektu.
 - Krawędź od ostatniego wierzchołka z powrotem do pierwszego jest dodawana automatycznie i liczona zarówno w polu powierzchni, jak i w obwodzie.
 - Punkty można umieszczać w dowolnej kolejności (zgodnie lub przeciwnie do ruchu wskazówek zegara) — wynik jest identyczny.
 
@@ -63,7 +63,7 @@ Po umieszczeniu pierwszego wierzchołka, ruch w kierunku jednego z przyrostów �
 | | Area | Distance | Angle |
 |---|------|---------|-------|
 | Co mierzy | Pole powierzchni i obwód wielokąta | Długość prostoliniowa | Kąt wewnętrzny w wierzchołku |
-| Liczba kliknięć | 3 lub więcej, zamknięcie Enterem | 2 | 3 |
+| Liczba kliknięć | 3 lub więcej, zamknięcie Enterem lub Spacją | 2 | 3 |
 | Format wyniku | `12.3456  Perimeter: 45.6789` | `12.3456` (jednostki) | `45.0000°` |
 | Podgląd na płótnie | Wypełniony wielokąt z przerywaną krawędzią zamykającą | Linia od pierwszego punktu do kursora | Dwie linie od wierzchołka do obu końców |
 | Po wyniku | Dowolne wejście kończy polecenie | Dowolne wejście kończy polecenie | Dowolne wejście kończy polecenie |

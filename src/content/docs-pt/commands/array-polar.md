@@ -14,7 +14,7 @@ O comando `ArrayPolar` cria cópias dos objetos selecionados em torno de um pont
 
 1. Selecione os objetos e digite `MatrizPolar` no terminal ou escolha **Array Polar** no menu suspenso do painel Edit. Iniciado sem nada selecionado, ele pede primeiro que você os selecione — pressione **Enter** ou **Space** para confirmar.
 2. **Clique no centro** em torno do qual as cópias giram, ou digite `X,Y` e pressione **Enter** para uma coordenada exata.
-3. Revise a matriz. Todas as cópias são pré-visualizadas ao vivo e o terminal mostra `Change [Items=6] [Angle=60°] [Fill=360°] [Rotate=true]` — pressione a letra de uma opção para alterá-la.
+3. Revise a matriz. Todas as cópias são pré-visualizadas ao vivo e o terminal mostra `Altere [Itens=6] [Ângulo (A)=60°] [Preenchimento=360°] [Rotacionar=ativado]` — pressione a letra de uma opção para alterá-la.
 4. Pressione **Enter** ou **Space** para criar as cópias. Os originais permanecem onde estão e a seleção é limpa.
 
 ## Opções
@@ -23,7 +23,7 @@ O comando `ArrayPolar` cria cópias dos objetos selecionados em torno de um pont
 |---|---|---|
 | Items | `I` | Quantos itens existem, incluindo o original — um inteiro de 2 a 1024. Começa em 6. |
 | Angle | `A` | Graus de um item ao seguinte, no sentido anti-horário; um ângulo negativo segue o sentido horário. Até 180°. |
-| Fill | `F` | Graus do primeiro item ao último. 360 (padrão) é uma volta completa; um número menor distribui os itens por parte dela. Negativo segue o sentido horário. Até 360°. |
+| Fill | `P` | Graus do primeiro item ao último. 360 (padrão) é uma volta completa; um número menor distribui os itens por parte dela. Negativo segue o sentido horário. Até 360°. |
 | Rotate | `R` | Ativada (padrão): cada cópia gira ao dar a volta. Desativada: cada cópia é deslocada para o seu lugar e fica voltada como o original. Alterna na hora — não há número a digitar. |
 
 - Angle e Fill são duas formas de dizer a mesma coisa, então alterar uma reformula a outra. Numa volta completa o último item para um passo antes do primeiro; numa parte da volta ele cai exatamente no ângulo de preenchimento.
@@ -37,7 +37,7 @@ O comando `ArrayPolar` cria cópias dos objetos selecionados em torno de um pont
 | Tecla | Ação |
 |---|---|
 | `Enter` / `Space` | Confirmar a seleção, a matriz ou um número digitado |
-| `I` `A` `F` `R` | Alterar Items, Angle ou Fill digitando um número; alternar Rotate |
+| `I` `A` `P` `R` | Alterar Items, Angle ou Fill digitando um número; alternar Rotate |
 | `0`–`9`, `.`, `-` | Digitar o número (`.` e `-` apenas para Angle e Fill, com `-` primeiro) |
 | `Backspace` | Apagar o último caractere digitado |
 | `Escape` | Cancelar |

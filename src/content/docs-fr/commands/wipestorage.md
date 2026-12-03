@@ -1,6 +1,6 @@
 ---
 title: Commande Wipe Storage — Effacer Toutes les Données du Navigateur
-description: La commande wipestorage supprime définitivement tous les fichiers, calques, types de ligne et historiques d'annulation sauvegardés dans le navigateur. Nécessite de taper YES pour confirmer. Utilisez-la pour réinitialiser une base de données locale corrompue ou saturée.
+description: La commande wipestorage supprime définitivement tous les fichiers, calques, types de ligne et historiques d'annulation sauvegardés dans le navigateur. Nécessite de taper OUI pour confirmer. Utilisez-la pour réinitialiser une base de données locale corrompue ou saturée.
 keywords: [CAO wipe storage, effacer données navigateur CAO, réinitialiser application CAO, supprimer fichiers locaux CAO, kulmanlab wipestorage]
 group: file
 order: 7
@@ -23,10 +23,10 @@ Cette action ne peut pas être annulée. Tous les fichiers stockés dans le navi
 ## Comment l'exécuter
 
 1. Tapez `ViderStockage` dans le terminal et appuyez sur **Entrée**.
-2. Le terminal demande : *Effacer tout le stockage local du navigateur ? Tapez YES pour confirmer*
-3. Tapez `YES` (quelle que soit la casse) et appuyez sur **Entrée**.
+2. Le terminal demande : *Effacer tout le stockage local du navigateur ? Tapez OUI pour confirmer*
+3. Tapez `OUI` (quelle que soit la casse) et appuyez sur **Entrée**.
 
-L'application supprime la base de données et recharge la page. Si vous tapez autre chose que `YES` et appuyez sur **Entrée**, ou appuyez sur **Échap**, la commande est annulée et rien n'est supprimé.
+L'application supprime la base de données et recharge la page. Si vous tapez autre chose que `OUI` et appuyez sur **Entrée**, ou appuyez sur **Échap**, la commande est annulée et rien n'est supprimé.
 
 ## Ce qui est supprimé
 

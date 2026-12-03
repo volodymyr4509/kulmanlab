@@ -1,6 +1,6 @@
 ---
 title: Fillet 명령어 — 접선 호로 모서리 라운딩
-description: Fillet 명령어는 지정된 반지름의 접선 호로 두 Line, Arc, Polyline 세그먼트 사이의 모서리를 라운딩합니다. 폴리선 자체의 모서리를 라운딩하면 호가 그 안에 직접 삽입되고, 열린 폴리선을 가로질러 라운딩하면 양쪽이 새 폴리선으로 병합됩니다.
+description: Fillet 명령어는 지정된 반지름의 접선 호로 두 Line, Arc, Circle, Polyline 세그먼트 사이의 모서리를 라운딩합니다. 폴리선 자체의 모서리를 라운딩하면 호가 그 안에 직접 삽입되고, 열린 폴리선을 가로질러 라운딩하면 양쪽이 새 폴리선으로 병합됩니다.
 keywords: [CAD Fillet 명령어, 모서리 라운딩 CAD, 모깎기 호, 접선 호, 폴리선 모깎기, 호 모깎기, kulmanlab]
 group: edit
 order: 11
@@ -82,4 +82,4 @@ order: 11
 | 모서리 유형 | 라운딩 호 | 직선 절단 |
 | 입력 | 반지름 하나 | 두 거리(d1, d2) |
 | 삽입되는 객체 | 호 | 선 |
-| 지원 객체 | Line, Arc, Polyline(직선 또는 호 세그먼트) | Line 및 Polyline(직선 세그먼트만 해당) |
+| 지원 객체 | Line, Arc, Circle, Polyline(직선 또는 호 세그먼트) | Line 및 Polyline(직선 세그먼트만 해당) |

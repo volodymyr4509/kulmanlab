@@ -14,17 +14,17 @@ La commande `ArrayPolar` crée des copies des objets sélectionnés autour d’u
 
 1. Sélectionnez les objets, puis tapez `RéseauPolaire` dans le terminal ou choisissez **Array Polar** dans le menu déroulant du panneau Edit. Lancée sans sélection, la commande vous demande d’abord de sélectionner — appuyez sur **Entrée** ou **Espace** pour confirmer.
 2. **Cliquez sur le centre** autour duquel tournent les copies, ou tapez `X,Y` puis **Entrée** pour une coordonnée exacte.
-3. Vérifiez le réseau. Toutes les copies s’affichent en aperçu et le terminal indique `Change [Items=6] [Angle=60°] [Fill=360°] [Rotate=true]` — appuyez sur la lettre d’une option pour la modifier.
+3. Vérifiez le réseau. Toutes les copies s’affichent en aperçu et le terminal indique `Modifiez [Nombre=6] [Angle=60°] [Remplissage=360°] [Pivoter=activé]` — appuyez sur la lettre d’une option pour la modifier.
 4. Appuyez sur **Entrée** ou **Espace** pour créer les copies. Les originaux restent en place et la sélection est effacée.
 
 ## Options
 
 | Option | Touche | Effet |
 |---|---|---|
-| Items | `I` | Combien d’éléments, original compris — un entier de 2 à 1024. Démarre à 6. |
+| Items | `N` | Combien d’éléments, original compris — un entier de 2 à 1024. Démarre à 6. |
 | Angle | `A` | Degrés d’un élément au suivant, dans le sens antihoraire ; un angle négatif va dans le sens horaire. Jusqu’à 180°. |
-| Fill | `F` | Degrés du premier élément au dernier. 360 (par défaut) est un tour complet ; un nombre plus petit répartit les éléments sur une partie de tour. Négatif va dans le sens horaire. Jusqu’à 360°. |
-| Rotate | `R` | Activée (par défaut) : chaque copie tourne en faisant le tour. Désactivée : chaque copie est déplacée à sa place et regarde dans la même direction que l’original. Bascule sur place — il n’y a pas de nombre à saisir. |
+| Fill | `R` | Degrés du premier élément au dernier. 360 (par défaut) est un tour complet ; un nombre plus petit répartit les éléments sur une partie de tour. Négatif va dans le sens horaire. Jusqu’à 360°. |
+| Rotate | `P` | Activée (par défaut) : chaque copie tourne en faisant le tour. Désactivée : chaque copie est déplacée à sa place et regarde dans la même direction que l’original. Bascule sur place — il n’y a pas de nombre à saisir. |
 
 - Angle et Fill sont deux façons d’énoncer la même chose : modifier l’un reformule l’autre. Sur un tour complet, le dernier élément s’arrête un pas avant le premier ; sur une partie de tour, il tombe exactement à l’angle de remplissage.
 - Pour modifier un nombre, appuyez sur la lettre de son option. L’invite est préremplie avec la valeur actuelle — tapez pour la remplacer, puis **Entrée** ou **Espace** ; la confirmer inchangée laisse le réseau tel quel.
@@ -37,7 +37,7 @@ La commande `ArrayPolar` crée des copies des objets sélectionnés autour d’u
 | Touche | Action |
 |---|---|
 | `Enter` / `Space` | Confirmer la sélection, le réseau ou un nombre saisi |
-| `I` `A` `F` `R` | Modifier Items, Angle ou Fill en saisissant un nombre ; basculer Rotate |
+| `N` `A` `R` `P` | Modifier Items, Angle ou Fill en saisissant un nombre ; basculer Rotate |
 | `0`–`9`, `.`, `-` | Saisir le nombre (`.` et `-` seulement pour Angle et Fill, `-` en premier) |
 | `Backspace` | Supprimer le dernier caractère saisi |
 | `Escape` | Annuler |

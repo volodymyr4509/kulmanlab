@@ -26,7 +26,7 @@ Der `Fläche`-Befehl misst die eingeschlossene Fläche und den Umfang eines Poly
 
 - **Eckpunkte** — jeder geklickte (oder eingegebene) Punkt wird ein Eckpunkt des Polygons; abgeschlossene Kanten werden durchgezogen dargestellt und das Innere mit einer transparenten Hervorhebung gefüllt.
 - **Vorschaukanten** — gestrichelte Linien zeigen die ausstehende Kante vom letzten Eckpunkt zum Mauszeiger sowie die Schließkante vom Mauszeiger zurück zum ersten Eckpunkt.
-- **Schließkante** — der erste Punkt wird nie erneut geklickt; Enter schließt das Polygon automatisch.
+- **Schließkante** — der erste Punkt wird nie erneut geklickt; Enter oder Space schließt das Polygon automatisch.
 
 ## Eine Fläche messen
 
@@ -54,7 +54,7 @@ Nachdem der erste Eckpunkt platziert wurde, rastet die Bewegung in Richtung eine
 
 ## Das Polygon schließen
 
-- Enter schließt die Form erst, sobald **3 oder mehr** Eckpunkte platziert sind — mit weniger hat es keine Wirkung.
+- Enter oder Space schließt die Form erst, sobald **3 oder mehr** Eckpunkte platziert sind — mit weniger hat es keine Wirkung.
 - Die Kante vom letzten Eckpunkt zurück zum ersten wird automatisch hinzugefügt und in Fläche und Umfang mitgezählt.
 - Die Punkte können in beliebiger Reihenfolge platziert werden (im oder gegen den Uhrzeigersinn) — das Ergebnis ist identisch.
 
@@ -63,7 +63,7 @@ Nachdem der erste Eckpunkt platziert wurde, rastet die Bewegung in Richtung eine
 | | Area | Distance | Angle |
 |---|------|---------|-------|
 | Was gemessen wird | Eingeschlossene Fläche & Umfang eines Polygons | Geradlinige Länge | Innenwinkel an einem Scheitelpunkt |
-| Anzahl der Klicks | 3 oder mehr, mit Enter geschlossen | 2 | 3 |
+| Anzahl der Klicks | 3 oder mehr, mit Enter oder Space geschlossen | 2 | 3 |
 | Ergebnisformat | `12.3456  Perimeter: 45.6789` | `12.3456` (Einheiten) | `45.0000°` |
 | Zeichenflächenvorschau | Gefülltes Polygon mit gestrichelter Schließkante | Linie vom ersten Punkt zum Mauszeiger | Zwei Linien vom Scheitelpunkt zum Mauszeiger |
 | Nach dem Ergebnis | Beliebige Eingabe beendet den Befehl | Beliebige Eingabe beendet den Befehl | Beliebige Eingabe beendet den Befehl |

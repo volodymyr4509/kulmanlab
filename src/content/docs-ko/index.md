@@ -41,7 +41,7 @@ order: 1
 | [Trim](./commands/trim/) | 교차점에서 선 세그먼트 자르기 |
 | [Extend](./commands/extend/) | 선을 가장 가까운 경계 교차점까지 연장 |
 | [Offset](./commands/offset/) | 지정한 거리만큼 객체의 평행 복사본 생성 |
-| [Fillet](./commands/fillet/) | 두 선, 호, 또는 폴리선 세그먼트 사이의 모서리를 접선 호로 라운딩 |
+| [Fillet](./commands/fillet/) | 두 선, 호, 원, 또는 폴리선 세그먼트 사이의 모서리를 접선 호로 라운딩 |
 | [Chamfer](./commands/chamfer/) | 두 선 또는 폴리선 사이의 모서리를 직선으로 경사지게 자르기 |
 | [Explode](./commands/explode/) | 폴리라인을 선과 호로, 블록을 그 블록이 그리는 도형으로 분해 |
 | [Clipboard Copy](./commands/clipboard-copy/) | 선택 항목을 시스템 클립보드에 복사 |
@@ -83,7 +83,7 @@ order: 1
 |--------|------|
 | [ViewportRectangle](./commands/viewport-rectangle/) | 두 모서리를 선택하여 용지 레이아웃에 뷰포트 생성 |
 | [ViewportCopy](./commands/viewport-copy/) | 뷰포트를 새 위치에 복제 |
-| [PageManager](./commands/page-manager/) | 활성 레이아웃의 용지 크기와 축척 편집 |
+| [PageManager](./commands/page-manager/) | 레이아웃의 용지 크기와 축척 편집 |
 
 ## 블록
 

@@ -37,7 +37,7 @@ Uma prévia ao vivo das cópias espelhadas segue o cursor enquanto você posicio
 
 ## Opção Cópia
 
-Os dois prompts do eixo mostram `[Cópia=true]`. Digite `C` para alternar: com `false`, os originais são substituídos por suas imagens espelhadas em vez de mantidos. O Mirror começa sempre com Cópia ativada. A letra segue o idioma da interface.
+Os dois prompts do eixo mostram `[Cópia=ativado]`. Digite `C` para alternar: com `false`, os originais são substituídos por suas imagens espelhadas em vez de mantidos. O Mirror começa sempre com Cópia ativada. A letra segue o idioma da interface.
 
 ## Eixo de espelhamento
 

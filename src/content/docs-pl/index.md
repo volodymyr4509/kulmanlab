@@ -41,7 +41,7 @@ Witaj w dokumentacji poleceń **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 | [Trim](./commands/trim/) | Przycina segment linii na jej przecięciach |
 | [Extend](./commands/extend/) | Przedłuża linię do najbliższego przecięcia z granicą |
 | [Offset](./commands/offset/) | Tworzy równoległą kopię elementu w podanej odległości |
-| [Fillet](./commands/fillet/) | Zaokrągla narożnik między dwiema liniami, łukami lub segmentami polilinii łukiem stycznym |
+| [Fillet](./commands/fillet/) | Zaokrągla narożnik między dwiema liniami, łukami, okręgami lub segmentami polilinii łukiem stycznym |
 | [Chamfer](./commands/chamfer/) | Ścina prosty ukośny narożnik między dwiema liniami lub poliliniami |
 | [Explode](./commands/explode/) | Rozbij polilinię na linie i łuki, a blok na to, co rysuje |
 | [Clipboard Copy](./commands/clipboard-copy/) | Kopiuje zaznaczenie do schowka systemowego |
@@ -83,7 +83,7 @@ Witaj w dokumentacji poleceń **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 |-----------|---------|
 | [ViewportRectangle](./commands/viewport-rectangle/) | Tworzy okno widoku w układzie papieru przez wyznaczenie dwóch rogów |
 | [ViewportCopy](./commands/viewport-copy/) | Duplikuje okno widoku na nową pozycję |
-| [PageManager](./commands/page-manager/) | Edytuje rozmiar papieru i skalę dla aktywnego układu |
+| [PageManager](./commands/page-manager/) | Edytuje rozmiar papieru i skalę dla układu |
 
 ## Bloki
 

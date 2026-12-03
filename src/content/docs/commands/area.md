@@ -26,14 +26,14 @@ The `area` command measures the enclosed area and perimeter of a polygon defined
 
 - **Vertices** — every clicked (or typed) point becomes a polygon vertex; committed edges are drawn solid and the interior is filled with a translucent highlight.
 - **Preview edges** — dashed lines show the pending edge from the last vertex to the cursor, and the closing edge from the cursor back to the first vertex, so you can see the shape before committing it.
-- **Closing edge** — you never click the first point again; pressing Enter closes the polygon automatically.
+- **Closing edge** — you never click the first point again; pressing Enter or Space closes the polygon automatically.
 
 ## Measuring an area
 
 1. Type `area` in the terminal or click the **Area** toolbar button (bottom row of the Measure panel).
 2. **Click the first point**, or type `X,Y` and press **Enter** for an exact coordinate.
 3. **Click each additional vertex** in order around the shape. Coordinate entry works at every step.
-4. Once at least **3 points** are placed, press **Enter** (with no coordinate or distance entry pending) to close the polygon and compute the result.
+4. Once at least **3 points** are placed, press **Enter** or **Space** (with no coordinate or distance entry pending) to close the polygon and compute the result.
 5. The terminal prints `Area: <value>  Perimeter: <value>`, and the closed polygon — fill, outline, and vertex grips — stays highlighted on the canvas.
 6. **Click anywhere, press any key, or press `Escape`** to dismiss the result and end the command.
 
@@ -54,7 +54,7 @@ After the first vertex is placed, moving toward one of the configured angle-trac
 
 ## Closing the polygon
 
-- Enter only closes the shape once **3 or more** vertices are placed — with fewer, it has no effect.
+- Enter or Space only closes the shape once **3 or more** vertices are placed — with fewer, it has no effect.
 - The edge from the last vertex back to the first is added automatically and counted in both the area and the perimeter.
 - Points may be placed in any order (clockwise or counterclockwise) — the result is identical either way.
 
@@ -63,7 +63,7 @@ After the first vertex is placed, moving toward one of the configured angle-trac
 | | Area | Distance | Angle |
 |---|------|---------|-------|
 | What it measures | Enclosed area & perimeter of a polygon | Straight-line length | Interior angle at a vertex |
-| Number of clicks | 3 or more, closed with Enter | 2 | 3 |
+| Number of clicks | 3 or more, closed with Enter or Space | 2 | 3 |
 | Result format | `12.3456  Perimeter: 45.6789` | `12.3456` (units) | `45.0000°` |
 | Canvas preview | Filled polygon with dashed closing edge | Line from first point to cursor | Two lines from vertex to both ends |
 | After result | Any input ends the command | Any input ends the command | Any input ends the command |

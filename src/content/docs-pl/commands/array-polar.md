@@ -14,17 +14,17 @@ Polecenie `ArrayPolar` tworzy kopie wybranych obiektów wokół punktu środkowe
 
 1. Zaznacz obiekty, a następnie wpisz `SzykKołowy` w terminalu albo wybierz **Array Polar** z rozwijanego menu panelu Edit. Uruchomione bez zaznaczenia najpierw prosi o zaznaczenie — potwierdź **Enter** lub **Space**.
 2. **Kliknij środek**, wokół którego biegną kopie, albo wpisz `X,Y` i naciśnij **Enter**, aby podać dokładną współrzędną.
-3. Sprawdź szyk. Wszystkie kopie są podglądane na żywo, a terminal pokazuje `Change [Items=6] [Angle=60°] [Fill=360°] [Rotate=true]` — naciśnij literę opcji, aby ją zmienić.
+3. Sprawdź szyk. Wszystkie kopie są podglądane na żywo, a terminal pokazuje `Zmień [Liczba=6] [Kąt=60°] [Wypełnienie=360°] [Obróć=włączony]` — naciśnij literę opcji, aby ją zmienić.
 4. Naciśnij **Enter** lub **Space**, aby utworzyć kopie. Oryginały zostają na miejscu, a zaznaczenie jest czyszczone.
 
 ## Opcje
 
 | Opcja | Klawisz | Skutek |
 |---|---|---|
-| Items | `I` | Ile jest elementów, wliczając oryginał — liczba całkowita od 2 do 1024. Zaczyna od 6. |
-| Angle | `A` | Stopnie od jednego elementu do następnego, przeciwnie do ruchu wskazówek zegara; kąt ujemny biegnie zgodnie z nimi. Do 180°. |
-| Fill | `F` | Stopnie od pierwszego elementu do ostatniego. 360 (domyślnie) to pełny obrót; mniejsza liczba rozmieszcza elementy na jego części. Ujemna biegnie zgodnie ze wskazówkami zegara. Do 360°. |
-| Rotate | `R` | Włączona (domyślnie): każda kopia obraca się podczas obiegu. Wyłączona: każda kopia jest przesuwana na swoje miejsce i patrzy tak jak oryginał. Przełącza się od razu — nie ma liczby do wpisania. |
+| Items | `L` | Ile jest elementów, wliczając oryginał — liczba całkowita od 2 do 1024. Zaczyna od 6. |
+| Angle | `K` | Stopnie od jednego elementu do następnego, przeciwnie do ruchu wskazówek zegara; kąt ujemny biegnie zgodnie z nimi. Do 180°. |
+| Fill | `W` | Stopnie od pierwszego elementu do ostatniego. 360 (domyślnie) to pełny obrót; mniejsza liczba rozmieszcza elementy na jego części. Ujemna biegnie zgodnie ze wskazówkami zegara. Do 360°. |
+| Rotate | `O` | Włączona (domyślnie): każda kopia obraca się podczas obiegu. Wyłączona: każda kopia jest przesuwana na swoje miejsce i patrzy tak jak oryginał. Przełącza się od razu — nie ma liczby do wpisania. |
 
 - Angle i Fill to dwa sposoby powiedzenia tego samego, więc zmiana jednego przelicza drugie. Przy pełnym obrocie ostatni element zatrzymuje się o krok przed pierwszym; przy części obrotu ląduje dokładnie na kącie wypełnienia.
 - Aby zmienić liczbę, naciśnij literę jej opcji. Monit jest wstępnie wypełniony bieżącą wartością — wpisz, aby ją zastąpić, i naciśnij **Enter** lub **Space**; zatwierdzenie bez zmian zostawia szyk bez zmian.
@@ -37,7 +37,7 @@ Polecenie `ArrayPolar` tworzy kopie wybranych obiektów wokół punktu środkowe
 | Klawisz | Działanie |
 |---|---|
 | `Enter` / `Space` | Zatwierdzenie zaznaczenia, szyku lub wpisanej liczby |
-| `I` `A` `F` `R` | Zmiana Items, Angle lub Fill przez wpisanie liczby; przełączenie Rotate |
+| `L` `K` `W` `O` | Zmiana Items, Angle lub Fill przez wpisanie liczby; przełączenie Rotate |
 | `0`–`9`, `.`, `-` | Wpisanie liczby (`.` i `-` tylko dla Angle i Fill, `-` na początku) |
 | `Backspace` | Usunięcie ostatnio wpisanego znaku |
 | `Escape` | Anulowanie |

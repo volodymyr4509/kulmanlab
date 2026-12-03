@@ -1,6 +1,6 @@
 ---
 title: PageManager — Taille du papier et échelle de mise en page
-description: La commande PageManager ouvre le panneau de configuration de page pour la mise en page active, où vous pouvez changer le format du papier, l'orientation et l'échelle des unités de dessin.
+description: La commande PageManager ouvre le panneau de configuration de page pour une mise en page, où vous pouvez changer le format du papier, l'orientation et l'échelle des unités de dessin.
 keywords: [gestionnaire de pages, configuration mise en page, taille papier, échelle dessin, espace mise en page, kulmanlab]
 group: layouts
 order: 3

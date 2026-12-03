@@ -13,7 +13,7 @@ Il comando `Poligono` disegna un poligono regolare — tutti i lati e gli angoli
 ## Disegnare un poligono
 
 1. Digita `Poligono` nel terminale e inserisci il **numero di lati** — un intero da 3 a 1024 — poi premi **Enter** o **Space**. Il prompt è precompilato con l’ultimo numero usato (4 la prima volta); inizia a digitare per sostituirlo. Qualsiasi altro valore viene rifiutato e resta nel prompt per essere corretto.
-2. **Fai clic sul centro**, oppure digita `X,Y` e premi **Enter** per una coordinata esatta. Premi prima `E` per partire invece da un lato (vedi sotto).
+2. **Fai clic sul centro**, oppure digita `X,Y` e premi **Enter** per una coordinata esatta. Premi prima `L` per partire invece da un lato (vedi sotto).
 3. **Fai clic sul raggio** — il poligono è mostrato in anteprima dal vivo — oppure digita il raggio e premi **Enter** o **Space**.
 4. Il poligono viene posizionato e il comando termina.
 
@@ -21,7 +21,7 @@ Il comando `Poligono` disegna un poligono regolare — tutti i lati e gli angoli
 
 | Opzione | Tasto | Effetto |
 |---|---|---|
-| Edge | `E` | Il primo punto diventa un’estremità di un lato invece del centro. Scegli la seconda estremità; gli altri vertici sono costruiti in senso antiorario, a sinistra del lato dalla prima alla seconda estremità. Premi di nuovo `E` per tornare al centro. |
+| Edge | `L` | Il primo punto diventa un’estremità di un lato invece del centro. Scegli la seconda estremità; gli altri vertici sono costruiti in senso antiorario, a sinistra del lato dalla prima alla seconda estremità. Premi di nuovo `L` per tornare al centro. |
 | Inside | `I` | Attiva per impostazione predefinita e mantenuta da un poligono al successivo. Attiva: i vertici stanno sulla circonferenza del raggio dato. Disattiva: il poligono sta fuori da quella circonferenza, con il punto medio di ogni lato su di essa. |
 
 - Un clic mette un vertice (Inside attiva) o il punto medio di un lato (Inside disattiva) esattamente dove si trova il cursore, quindi il cursore stabilisce anche l’orientamento.
@@ -33,7 +33,7 @@ Il comando `Poligono` disegna un poligono regolare — tutti i lati e gli angoli
 | Tasto | Azione |
 |---|---|
 | `0`–`9`, `.` | Digitare il numero di lati, il raggio, una coordinata o una lunghezza |
-| `E` | Attivare o disattivare Edge (passo del primo punto) |
+| `L` | Attivare o disattivare Edge (passo del primo punto) |
 | `I` | Attivare o disattivare Inside (passo del raggio) |
 | `Enter` / `Space` | Confermare il numero di lati o il raggio |
 | `Escape` | Annullare |

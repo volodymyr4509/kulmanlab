@@ -19,7 +19,7 @@ El comando `Alinear` reposiciona las entidades seleccionadas usando uno o dos pa
 3. **Haz clic en el primer punto origen (S1)**, luego **en el primer punto destino (D1)**.
 4. **Haz clic en el segundo punto origen (S2)**, o presiona **Enter** o **Space** para aplicar ya una alineación de solo traslación.
 5. **Haz clic en el segundo punto destino (D2)**.
-6. Responde a la pregunta de escala: presiona **Y** para escalar, o **N** / **Enter** para mantener el tamaño original.
+6. Responde a la pregunta de escala: presiona **S** para escalar, o **N** / **Enter** para mantener el tamaño original.
 
 **Activar y luego seleccionar** — inicia el comando sin nada seleccionado:
 
@@ -55,8 +55,8 @@ Después de colocar D1, presiona **Enter** o **Space** en lugar de hacer clic en
 Una vez colocados S2 y D2:
 
 - **Ángulo de rotación** — la diferencia entre la dirección destino (`D1 → D2`) y la dirección origen (`S1 → S2`).
-- **Pregunta de escala** — aparece `scale objects to alignment points? [Yes/No] <N>`, con **No** como opción predeterminada:
-  - Presiona **Y** para además escalar la selección uniformemente alrededor de D1 de modo que la distancia `S1–S2` se convierta en la distancia `D1–D2`.
+- **Pregunta de escala** — aparece `scale objects to alignment points? [Sí/No] <N>`, con **No** como opción predeterminada:
+  - Presiona **S** para además escalar la selección uniformemente alrededor de D1 de modo que la distancia `S1–S2` se convierta en la distancia `D1–D2`.
   - Presiona **N** o **Enter** para mantener el tamaño original — solo se aplican traslación y rotación.
 
 Presionar una tecla en la pregunta de escala aplica la alineación de inmediato — no hay un paso de confirmación adicional después de elegir Sí o No.
@@ -67,7 +67,7 @@ Presionar una tecla en la pregunta de escala aplica la alineación de inmediato 
 |-----|--------|
 | `Enter` / `Space` | Confirmar selección y avanzar a la fase S1 |
 | `Enter` / `Space` (en el paso S2) | Omitir la rotación — aplicar una alineación de solo traslación usando S1 y D1 |
-| `Y` | Aplicar la alineación con escala |
+| `S` | Aplicar la alineación con escala |
 | `N` / `Enter` (en la pregunta de escala) | Aplicar la alineación sin escala |
 | `Escape` | Cancelar el comando |
 

@@ -41,7 +41,7 @@ Bem-vindo à referência de comandos do **KulmanLab CAD**. O [KulmanLab CAD](htt
 | [Trim](./commands/trim/) | Apara um segmento de linha nas suas interseções |
 | [Extend](./commands/extend/) | Estende uma linha até a interseção de limite mais próxima |
 | [Offset](./commands/offset/) | Cria uma cópia paralela de uma entidade a uma distância definida |
-| [Fillet](./commands/fillet/) | Arredonda um canto entre duas linhas, arcos ou segmentos de polilinha com um arco tangente |
+| [Fillet](./commands/fillet/) | Arredonda um canto entre duas linhas, arcos, círculos ou segmentos de polilinha com um arco tangente |
 | [Chamfer](./commands/chamfer/) | Cria um chanfro diagonal entre duas linhas ou polilinhas |
 | [Explode](./commands/explode/) | Separar uma polilinha em linhas e arcos, ou um bloco no que ele desenha |
 | [Clipboard Copy](./commands/clipboard-copy/) | Copia a seleção para a área de transferência do sistema |
@@ -83,7 +83,7 @@ Bem-vindo à referência de comandos do **KulmanLab CAD**. O [KulmanLab CAD](htt
 |---------|-----------|
 | [ViewportRectangle](./commands/viewport-rectangle/) | Cria uma viewport em um layout papel selecionando dois cantos |
 | [ViewportCopy](./commands/viewport-copy/) | Duplica uma viewport para uma nova posição |
-| [PageManager](./commands/page-manager/) | Edita o formato de papel e a escala do layout ativo |
+| [PageManager](./commands/page-manager/) | Edita o formato de papel e a escala de um layout |
 
 ## Blocos
 

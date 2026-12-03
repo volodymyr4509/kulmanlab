@@ -19,7 +19,7 @@ Der Befehl `Ausrichten` positioniert ausgewählte Entitäten mit ein oder zwei Q
 3. **Klicken Sie auf den ersten Quellpunkt (S1)**, dann **auf den ersten Zielpunkt (D1)**.
 4. **Klicken Sie auf den zweiten Quellpunkt (S2)**, oder drücken Sie **Enter** oder **Space**, um jetzt eine reine Verschiebung anzuwenden.
 5. **Klicken Sie auf den zweiten Zielpunkt (D2)**.
-6. Beantworten Sie die Skalierungsabfrage: **Y** für Skalierung, oder **N** / **Enter**, um die Originalgröße beizubehalten.
+6. Beantworten Sie die Skalierungsabfrage: **J** für Skalierung, oder **N** / **Enter**, um die Originalgröße beizubehalten.
 
 **Aktivieren, dann auswählen** — Befehl ohne Auswahl starten:
 
@@ -55,8 +55,8 @@ Nachdem D1 gesetzt wurde, drücken Sie **Enter** oder **Space** anstelle eines K
 Sobald S2 und D2 beide gesetzt sind:
 
 - **Drehwinkel** — die Differenz zwischen der Zielrichtung (`D1 → D2`) und der Quellrichtung (`S1 → S2`).
-- **Skalierungsabfrage** — `scale objects to alignment points? [Yes/No] <N>` erscheint, mit **No** als Standard:
-  - Drücken Sie **Y**, um die Auswahl zusätzlich gleichmäßig um D1 zu skalieren, sodass der Abstand `S1–S2` zum Abstand `D1–D2` wird.
+- **Skalierungsabfrage** — `scale objects to alignment points? [Ja/Nein] <N>` erscheint, mit **No** als Standard:
+  - Drücken Sie **J**, um die Auswahl zusätzlich gleichmäßig um D1 zu skalieren, sodass der Abstand `S1–S2` zum Abstand `D1–D2` wird.
   - Drücken Sie **N** oder **Enter**, um die Originalgröße beizubehalten — es werden nur Verschiebung und Drehung angewendet.
 
 Das Drücken einer Taste bei der Skalierungsabfrage wendet die Ausrichtung sofort an — es gibt keinen separaten Bestätigungsschritt nach der Wahl von Ja oder Nein.
@@ -67,7 +67,7 @@ Das Drücken einer Taste bei der Skalierungsabfrage wendet die Ausrichtung sofor
 |-------|--------|
 | `Enter` / `Space` | Auswahl bestätigen und zur S1-Phase wechseln |
 | `Enter` / `Space` (im S2-Schritt) | Drehung überspringen — reine Verschiebung mit S1 und D1 anwenden |
-| `Y` | Ausrichtung mit Skalierung anwenden |
+| `J` | Ausrichtung mit Skalierung anwenden |
 | `N` / `Enter` (bei der Skalierungsabfrage) | Ausrichtung ohne Skalierung anwenden |
 | `Escape` | Den Befehl abbrechen |
 

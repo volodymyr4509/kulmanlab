@@ -1,6 +1,6 @@
 ---
 title: Comando Wipe Storage — Cancellare Tutti i Dati del Browser
-description: Il comando wipestorage elimina permanentemente tutti i file, livelli, tipi di linea e la cronologia di undo salvati nel browser. Richiede di digitare YES per confermare. Da usare quando si reimposta un database locale corrotto o pieno.
+description: Il comando wipestorage elimina permanentemente tutti i file, livelli, tipi di linea e la cronologia di undo salvati nel browser. Richiede di digitare ELIMINA per confermare. Da usare quando si reimposta un database locale corrotto o pieno.
 keywords: [CAD wipe storage, cancella dati browser CAD, reset applicazione CAD, elimina file locali CAD, kulmanlab wipestorage]
 group: file
 order: 7
@@ -23,10 +23,10 @@ Questa azione non può essere annullata. Tutti i file salvati nel browser vengon
 ## Come eseguirlo
 
 1. Digita `SvuotaArchivio` nel terminale e premi **Invio**.
-2. Il terminale mostra: *Vuoi cancellare tutto il local storage del browser? Digita YES per confermare*
-3. Digita `YES` (qualsiasi capitalizzazione) e premi **Invio**.
+2. Il terminale mostra: *Vuoi cancellare tutto il local storage del browser? Digita ELIMINA per confermare*
+3. Digita `ELIMINA` (qualsiasi capitalizzazione) e premi **Invio**.
 
-L'applicazione elimina il database e ricarica la pagina. Se digiti qualcosa di diverso da `YES` e premi **Invio**, o premi **Esc**, il comando viene annullato e nulla viene eliminato.
+L'applicazione elimina il database e ricarica la pagina. Se digiti qualcosa di diverso da `ELIMINA` e premi **Invio**, o premi **Esc**, il comando viene annullato e nulla viene eliminato.
 
 ## Cosa viene eliminato
 

@@ -26,7 +26,7 @@ El comando `Área` mide el área encerrada y el perímetro de un polígono defin
 
 - **Vértices** — cada punto seleccionado (o escrito) se convierte en un vértice del polígono; las aristas confirmadas se dibujan sólidas y el interior se rellena con un resaltado translúcido.
 - **Aristas de vista previa** — líneas discontinuas muestran la arista pendiente desde el último vértice hasta el cursor, y la arista de cierre desde el cursor de vuelta al primer vértice.
-- **Arista de cierre** — nunca vuelves a hacer clic en el primer punto; presionar Enter cierra el polígono automáticamente.
+- **Arista de cierre** — nunca vuelves a hacer clic en el primer punto; presionar Enter o Space cierra el polígono automáticamente.
 
 ## Medir un área
 
@@ -54,7 +54,7 @@ Después de colocar el primer vértice, moverse hacia uno de los incrementos de 
 
 ## Cerrar el polígono
 
-- Enter solo cierra la forma una vez que se colocan **3 o más** vértices — con menos, no tiene efecto.
+- Enter o Space solo cierra la forma una vez que se colocan **3 o más** vértices — con menos, no tiene efecto.
 - La arista desde el último vértice de vuelta al primero se añade automáticamente y se cuenta tanto en el área como en el perímetro.
 - Los puntos pueden colocarse en cualquier orden (en sentido horario o antihorario) — el resultado es idéntico.
 
@@ -63,7 +63,7 @@ Después de colocar el primer vértice, moverse hacia uno de los incrementos de 
 | | Area | Distance | Angle |
 |---|------|---------|-------|
 | Qué mide | Área encerrada y perímetro de un polígono | Longitud en línea recta | Ángulo interior en un vértice |
-| Número de clics | 3 o más, cerrado con Enter | 2 | 3 |
+| Número de clics | 3 o más, cerrado con Enter o Space | 2 | 3 |
 | Formato del resultado | `12.3456  Perimeter: 45.6789` | `12.3456` (unidades) | `45.0000°` |
 | Vista previa en el lienzo | Polígono relleno con arista de cierre discontinua | Línea desde el primer punto al cursor | Dos líneas desde el vértice al cursor |
 | Después del resultado | Cualquier entrada finaliza el comando | Cualquier entrada finaliza el comando | Cualquier entrada finaliza el comando |

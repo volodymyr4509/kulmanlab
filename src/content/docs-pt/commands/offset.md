@@ -12,7 +12,7 @@ O comando `Deslocar` cria uma cópia paralela de uma entidade a uma distância p
 
 Tipos de entidade suportados: **Linha, Círculo, Arco, Elipse, Polilinha** (incluindo Retângulos) e **Spline**.
 
-O prompt da distância mostra `[Cópia=true]`. Digite `C` para desativar, e cada offset passa a tomar o lugar do objeto escolhido em vez de ser adicionado ao lado; a opção volta a ficar ativada na próxima vez que você iniciar o Offset. A última distância usada já vem preenchida: pressione **Enter** para aceitá-la, ou apenas digite uma nova.
+O prompt da distância mostra `[Cópia=ativado]`. Digite `C` para desativar, e cada offset passa a tomar o lugar do objeto escolhido em vez de ser adicionado ao lado; a opção volta a ficar ativada na próxima vez que você iniciar o Offset. A última distância usada já vem preenchida: pressione **Enter** para aceitá-la, ou apenas digite uma nova.
 
 O offset de uma spline é desenhado como uma nova spline suave que passa por pontos à distância definida do original. Onde a curva dobra demais para essa distância, os laços são cortados, e o resultado pode sair em várias partes.
 

@@ -41,7 +41,7 @@ Willkommen bei der **KulmanLab CAD** Befehlsreferenz. [KulmanLab CAD](https://ku
 | [Trim](./commands/trim/) | Liniensegment an seinen Schnittpunkten kürzen |
 | [Extend](./commands/extend/) | Linie bis zur nächsten Begrenzungsschnittlinie verlängern |
 | [Offset](./commands/offset/) | Parallele Kopie eines Elements in einem bestimmten Abstand erstellen |
-| [Fillet](./commands/fillet/) | Ecke zwischen zwei Linien, Bögen oder Polylinien-Segmenten mit einem Tangentenbogen abrunden |
+| [Fillet](./commands/fillet/) | Ecke zwischen zwei Linien, Bögen, Kreisen oder Polylinien-Segmenten mit einem Tangentenbogen abrunden |
 | [Chamfer](./commands/chamfer/) | Gerade diagonale Ecke zwischen zwei Linien oder Polylinien schneiden |
 | [Explode](./commands/explode/) | Eine Polylinie in Linien und Bögen zerlegen, oder einen Block in das, was er zeichnet |
 | [Clipboard Copy](./commands/clipboard-copy/) | Auswahl in die Zwischenablage des Systems kopieren |
@@ -83,7 +83,7 @@ Willkommen bei der **KulmanLab CAD** Befehlsreferenz. [KulmanLab CAD](https://ku
 |--------|----------|
 | [ViewportRectangle](./commands/viewport-rectangle/) | Ansichtsfenster in einem Papier-Layout durch Auswahl zweier Ecken erstellen |
 | [ViewportCopy](./commands/viewport-copy/) | Ansichtsfenster an eine neue Position duplizieren |
-| [PageManager](./commands/page-manager/) | Papiergröße und Maßstab für das aktive Layout bearbeiten |
+| [PageManager](./commands/page-manager/) | Papiergröße und Maßstab für ein Layout bearbeiten |
 
 ## Blöcke
 

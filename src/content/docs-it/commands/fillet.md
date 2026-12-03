@@ -82,4 +82,4 @@ Se i due segmenti scelti si incontrano già tangenzialmente in un vertice condiv
 | Tipo angolo | Arco arrotondato | Taglio retto |
 | Input | Un raggio | Due distanze (d1, d2) |
 | Entità inserita | Arc | Line |
-| Entità supportate | Line, Arc e Polyline (segmenti dritti o ad arco) | Line e Polyline (solo segmenti dritti) |
+| Entità supportate | Line, Arc, Circle e Polyline (segmenti dritti o ad arco) | Line e Polyline (solo segmenti dritti) |

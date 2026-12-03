@@ -26,7 +26,7 @@ O comando `Área` mede a área delimitada e o perímetro de um polígono definid
 
 - **Vértices** — cada ponto clicado (ou digitado) torna-se um vértice do polígono; as arestas confirmadas são desenhadas a traço contínuo e o interior é preenchido com um destaque translúcido.
 - **Arestas de pré-visualização** — linhas tracejadas mostram a aresta pendente do último vértice até o cursor, e a aresta de fecho do cursor de volta ao primeiro vértice.
-- **Aresta de fecho** — nunca se clica de novo no primeiro ponto; pressionar Enter fecha o polígono automaticamente.
+- **Aresta de fecho** — nunca se clica de novo no primeiro ponto; pressionar Enter ou Espaço fecha o polígono automaticamente.
 
 ## Medir uma área
 
@@ -54,7 +54,7 @@ Depois de o primeiro vértice ser colocado, mover-se em direção a um dos incre
 
 ## Fechar o polígono
 
-- Enter só fecha a forma depois de colocados **3 ou mais** vértices — com menos, não tem efeito.
+- Enter ou Espaço só fecha a forma depois de colocados **3 ou mais** vértices — com menos, não tem efeito.
 - A aresta do último vértice de volta ao primeiro é adicionada automaticamente e contada tanto na área como no perímetro.
 - Os pontos podem ser colocados em qualquer ordem (horário ou anti-horário) — o resultado é idêntico.
 
@@ -63,7 +63,7 @@ Depois de o primeiro vértice ser colocado, mover-se em direção a um dos incre
 | | Area | Distance | Angle |
 |---|------|---------|-------|
 | O que mede | Área delimitada e perímetro de um polígono | Comprimento em linha reta | Ângulo interior num vértice |
-| Número de cliques | 3 ou mais, fechado com Enter | 2 | 3 |
+| Número de cliques | 3 ou mais, fechado com Enter ou Espaço | 2 | 3 |
 | Formato do resultado | `12.3456  Perimeter: 45.6789` | `12.3456` (unidades) | `45.0000°` |
 | Pré-visualização no canvas | Polígono preenchido com aresta de fecho tracejada | Linha do primeiro ponto ao cursor | Duas linhas do vértice ao cursor |
 | Após o resultado | Qualquer entrada termina o comando | Qualquer entrada termina o comando | Qualquer entrada termina o comando |

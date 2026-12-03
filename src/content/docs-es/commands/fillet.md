@@ -82,4 +82,4 @@ Si los dos segmentos elegidos ya se encuentran tangencialmente en un vértice co
 | Tipo de esquina | Arco redondeado | Corte recto |
 | Entrada | Un radio | Dos distancias (d1, d2) |
 | Entidad insertada | Arc | Line |
-| Entidades compatibles | Lines, Arcs y Polylines (segmentos rectos o de arco) | Lines y Polylines (solo segmentos rectos) |
+| Entidades compatibles | Lines, Arcs, Circles y Polylines (segmentos rectos o de arco) | Lines y Polylines (solo segmentos rectos) |

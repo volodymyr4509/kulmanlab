@@ -1,6 +1,6 @@
 ---
 title: Fillet-Befehl — Ecke mit einem Tangentenbogen abrunden
-description: Der Fillet-Befehl rundet eine Ecke zwischen zwei Line-, Arc- oder Polyline-Segmenten mit einem Tangentenbogen des angegebenen Radius ab. Das Abrunden der eigenen Ecke einer Polylinie fügt den Bogen direkt ein; das Abrunden über eine offene Polylinie hinweg verschmilzt beide Seiten zu einer neuen Polylinie.
+description: Der Fillet-Befehl rundet eine Ecke zwischen zwei Line-, Arc-, Circle- oder Polyline-Segmenten mit einem Tangentenbogen des angegebenen Radius ab. Das Abrunden der eigenen Ecke einer Polylinie fügt den Bogen direkt ein; das Abrunden über eine offene Polylinie hinweg verschmilzt beide Seiten zu einer neuen Polylinie.
 keywords: [CAD-Fillet-Befehl, Ecke abrunden CAD, Fillet-Bogen, Tangentenbogen, Polylinie Fillet, Bogen Fillet, kulmanlab]
 group: edit
 order: 11
@@ -82,4 +82,4 @@ Wenn sich die beiden gewählten Segmente an einem gemeinsamen Eckpunkt bereits t
 | Eckentyp | Abgerundeter Bogen | Gerader Schnitt |
 | Eingabe | Ein Radius | Zwei Abstände (d1, d2) |
 | Eingefügtes Element | Arc | Line |
-| Unterstützte Elemente | Lines, Arcs und Polylines (gerade oder Bogensegmente) | Lines und Polylines (nur gerade Segmente) |
+| Unterstützte Elemente | Lines, Arcs, Circles und Polylines (gerade oder Bogensegmente) | Lines und Polylines (nur gerade Segmente) |

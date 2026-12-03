@@ -1,6 +1,6 @@
 ---
 title: Fillet Command — Round a Corner With a Tangent Arc
-description: The Fillet command rounds a corner between two Line, Arc, or Polyline segments with a tangent arc of a specified radius. Filleting a polyline's own corner folds the arc in place; filleting across an open polyline merges both sides into one new polyline.
+description: The Fillet command rounds a corner between two Line, Arc, Circle, or Polyline segments with a tangent arc of a specified radius. Filleting a polyline's own corner folds the arc in place; filleting across an open polyline merges both sides into one new polyline.
 keywords: [CAD fillet command, round corner CAD, fillet arc, tangent arc, polyline fillet, arc fillet, kulmanlab]
 group: edit
 order: 11
@@ -82,4 +82,4 @@ If the two picked segments already meet tangentially at a shared vertex — a st
 | Corner type | Rounded arc | Straight cut |
 | Input | One radius | Two distances (d1, d2) |
 | Inserted entity | Arc | Line |
-| Supported entities | Lines, Arcs, and Polylines (straight or arc segments) | Lines and Polylines (straight segments only) |
+| Supported entities | Lines, Arcs, Circles, and Polylines (straight or arc segments) | Lines and Polylines (straight segments only) |

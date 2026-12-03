@@ -34,7 +34,7 @@ O comando `Escalar` redimensiona as entidades selecionadas uniformemente em torn
 
 ## Digitando o fator de escala
 
-Após o ponto base ser posicionado o terminal mostra `Digite o fator de escala ou [Cópia=false]:` e aguarda entrada do teclado:
+Após o ponto base ser posicionado o terminal mostra `Digite o fator de escala ou [Cópia=desativado]:` e aguarda entrada do teclado:
 
 | Tecla | Ação |
 |-------|------|
@@ -55,7 +55,7 @@ A seleção é mostrada em prévia no novo tamanho enquanto você move o cursor 
 
 ## Opção Cópia
 
-No prompt do fator, digite `C` para mudar `[Cópia=false]` para `[Cópia=true]`: os objetos escalados são adicionados como cópias e os originais ficam como estão. Cada Scale começa com Cópia desativada.
+No prompt do fator, digite `C` para mudar `[Cópia=desativado]` para `[Cópia=ativado]`: os objetos escalados são adicionados como cópias e os originais ficam como estão. Cada Scale começa com Cópia desativada.
 
 ## Referência de teclado
 

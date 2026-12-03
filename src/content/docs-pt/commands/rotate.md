@@ -51,7 +51,7 @@ Uma prévia fantasma ao vivo das entidades giradas segue o ângulo do cursor ap�
 
 ## Girando uma cópia
 
-Pressione **C** no prompt de ângulo — antes de digitar qualquer dígito — para alternar o modo **Copy**, o mesmo padrão de opção inline que a opção `Arc` do [Polyline](../polyline/) usa. O prompt mostra o estado atual como `[Copy=true]` / `[Copy=false]`, e pressionar **C** novamente o reverte.
+Pressione **C** no prompt de ângulo — antes de digitar qualquer dígito — para alternar o modo **Copy**, o mesmo padrão de opção inline que a opção `Arc` do [Polyline](../polyline/) usa. O prompt mostra o estado atual como `[Cópia=ativado]` / `[Cópia=desativado]`, e pressionar **C** novamente o reverte.
 
 Com Copy ativado, aplicar a rotação deixa a seleção original intacta no lugar e adiciona novas cópias giradas de cada entidade selecionada. Com Copy desativado (padrão), a seleção gira no lugar como de costume.
 

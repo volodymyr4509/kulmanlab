@@ -1,6 +1,6 @@
 ---
 title: Comando Wipe Storage — Limpar Todos os Dados do Navegador
-description: O comando wipestorage exclui permanentemente todos os arquivos, camadas, tipos de linha e o histórico de undo salvos no navegador. Requer digitar YES para confirmar. Use ao redefinir um banco de dados local corrompido ou sobrecarregado.
+description: O comando wipestorage exclui permanentemente todos os arquivos, camadas, tipos de linha e o histórico de undo salvos no navegador. Requer digitar APAGAR para confirmar. Use ao redefinir um banco de dados local corrompido ou sobrecarregado.
 keywords: [CAD wipe storage, limpar dados navegador CAD, redefinir aplicativo CAD, excluir arquivos locais CAD, kulmanlab wipestorage]
 group: file
 order: 7
@@ -23,10 +23,10 @@ Esta ação não pode ser desfeita. Todos os arquivos armazenados no navegador s
 ## Como executar
 
 1. Digite `LimparArmazenamento` no terminal e pressione **Enter**.
-2. O terminal exibe: *Apagar todo o armazenamento local do navegador? Digite YES para confirmar*
-3. Digite `YES` (qualquer capitalização) e pressione **Enter**.
+2. O terminal exibe: *Apagar todo o armazenamento local do navegador? Digite APAGAR para confirmar*
+3. Digite `APAGAR` (qualquer capitalização) e pressione **Enter**.
 
-O aplicativo exclui o banco de dados e recarrega a página. Se você digitar qualquer coisa diferente de `YES` e pressionar **Enter**, ou pressionar **Escape**, o comando é cancelado e nada é excluído.
+O aplicativo exclui o banco de dados e recarrega a página. Se você digitar qualquer coisa diferente de `APAGAR` e pressionar **Enter**, ou pressionar **Escape**, o comando é cancelado e nada é excluído.
 
 ## O que é excluído
 

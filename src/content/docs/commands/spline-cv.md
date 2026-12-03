@@ -14,7 +14,7 @@ The `splinecv` command draws a **cubic B-spline** by placing control vertices (C
 
 1. Type `splinecv` in the terminal or click the **Spline CV** toolbar button.
 2. **Click to place control vertices** — each click adds a vertex. Or type `X,Y` and press **Enter** for an exact coordinate.
-3. Press **Enter** to finish (at least 2 vertices required).
+3. Press **Enter** or **Space** to finish (at least 2 vertices required).
 
 ```
   CV ●         ● CV

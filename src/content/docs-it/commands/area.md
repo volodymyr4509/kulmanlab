@@ -26,7 +26,7 @@ Il comando `Area` misura l'area racchiusa e il perimetro di un poligono definito
 
 - **Vertici** — ogni punto cliccato (o digitato) diventa un vertice del poligono; i lati confermati vengono disegnati con linea continua e l'interno viene riempito con un'evidenziazione traslucida.
 - **Lati di anteprima** — linee tratteggiate mostrano il lato in sospeso dall'ultimo vertice al cursore, e il lato di chiusura dal cursore al primo vertice.
-- **Lato di chiusura** — non si clicca mai di nuovo sul primo punto; premere Invio chiude automaticamente il poligono.
+- **Lato di chiusura** — non si clicca mai di nuovo sul primo punto; premere Invio o Spazio chiude automaticamente il poligono.
 
 ## Misurare un'area
 
@@ -54,7 +54,7 @@ Dopo aver posizionato il primo vertice, spostandosi verso uno degli incrementi d
 
 ## Chiudere il poligono
 
-- Invio chiude la forma solo una volta posizionati **3 o più** vertici — con meno, non ha alcun effetto.
+- Invio o Spazio chiude la forma solo una volta posizionati **3 o più** vertici — con meno, non ha alcun effetto.
 - Il lato dall'ultimo vertice al primo viene aggiunto automaticamente e conteggiato sia nell'area che nel perimetro.
 - I punti possono essere posizionati in qualsiasi ordine (orario o antiorario) — il risultato è identico.
 
@@ -63,7 +63,7 @@ Dopo aver posizionato il primo vertice, spostandosi verso uno degli incrementi d
 | | Area | Distance | Angle |
 |---|------|---------|-------|
 | Cosa misura | Area racchiusa e perimetro di un poligono | Lunghezza in linea retta | Angolo interno in un vertice |
-| Numero di clic | 3 o più, chiuso con Invio | 2 | 3 |
+| Numero di clic | 3 o più, chiuso con Invio o Spazio | 2 | 3 |
 | Formato risultato | `12.3456  Perimeter: 45.6789` | `12.3456` (unità) | `45.0000°` |
 | Anteprima canvas | Poligono riempito con lato di chiusura tratteggiato | Linea dal primo punto al cursore | Due linee dal vertice al cursore |
 | Dopo il risultato | Qualsiasi input termina il comando | Qualsiasi input termina il comando | Qualsiasi input termina il comando |

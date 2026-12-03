@@ -13,7 +13,7 @@ La commande `Polygone` trace un polygone régulier — tous les côtés et angle
 ## Tracer un polygone
 
 1. Tapez `Polygone` dans le terminal et saisissez le **nombre de côtés** — un entier de 3 à 1024 — puis appuyez sur **Entrée** ou **Espace**. L’invite est préremplie avec le dernier nombre utilisé (4 la première fois) ; commencez à taper pour le remplacer. Toute autre valeur est refusée et reste dans l’invite pour être corrigée.
-2. **Cliquez sur le centre**, ou tapez `X,Y` puis **Entrée** pour une coordonnée exacte. Appuyez d’abord sur `E` pour partir plutôt d’un côté (voir ci-dessous).
+2. **Cliquez sur le centre**, ou tapez `X,Y` puis **Entrée** pour une coordonnée exacte. Appuyez d’abord sur `C` pour partir plutôt d’un côté (voir ci-dessous).
 3. **Cliquez sur le rayon** — le polygone s’affiche en aperçu — ou tapez le rayon puis **Entrée** ou **Espace**.
 4. Le polygone est placé et la commande se termine.
 
@@ -21,7 +21,7 @@ La commande `Polygone` trace un polygone régulier — tous les côtés et angle
 
 | Option | Touche | Effet |
 |---|---|---|
-| Edge | `E` | Le premier point devient l’une des extrémités d’un côté au lieu du centre. Choisissez la seconde extrémité ; les autres sommets sont construits dans le sens antihoraire, à gauche du côté allant de la première à la seconde extrémité. Appuyez de nouveau sur `E` pour revenir au centre. |
+| Edge | `C` | Le premier point devient l’une des extrémités d’un côté au lieu du centre. Choisissez la seconde extrémité ; les autres sommets sont construits dans le sens antihoraire, à gauche du côté allant de la première à la seconde extrémité. Appuyez de nouveau sur `C` pour revenir au centre. |
 | Inside | `I` | Activée par défaut et conservée d’un polygone au suivant. Activée : les sommets sont sur le cercle du rayon donné. Désactivée : le polygone est à l’extérieur de ce cercle, le milieu de chaque côté étant dessus. |
 
 - Un clic place un sommet (Inside activée) ou le milieu d’un côté (Inside désactivée) exactement là où se trouve le curseur ; le curseur fixe donc aussi l’orientation.
@@ -33,7 +33,7 @@ La commande `Polygone` trace un polygone régulier — tous les côtés et angle
 | Touche | Action |
 |---|---|
 | `0`–`9`, `.` | Saisir le nombre de côtés, le rayon, une coordonnée ou une longueur |
-| `E` | Activer ou désactiver Edge (étape du premier point) |
+| `C` | Activer ou désactiver Edge (étape du premier point) |
 | `I` | Activer ou désactiver Inside (étape du rayon) |
 | `Enter` / `Space` | Confirmer le nombre de côtés ou le rayon |
 | `Escape` | Annuler |

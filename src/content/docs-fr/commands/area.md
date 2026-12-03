@@ -26,7 +26,7 @@ La commande `Aire` mesure l'aire délimitée et le périmètre d'un polygone dé
 
 - **Sommets** — chaque point cliqué (ou saisi) devient un sommet du polygone ; les arêtes validées sont tracées en trait plein et l'intérieur est rempli d'un surlignage translucide.
 - **Arêtes d'aperçu** — des lignes pointillées montrent l'arête en attente du dernier sommet vers le curseur, ainsi que l'arête de fermeture du curseur vers le premier sommet.
-- **Arête de fermeture** — vous ne recliquez jamais sur le premier point ; appuyer sur Entrée ferme le polygone automatiquement.
+- **Arête de fermeture** — vous ne recliquez jamais sur le premier point ; appuyer sur Entrée ou Espace ferme le polygone automatiquement.
 
 ## Mesurer une aire
 
@@ -54,7 +54,7 @@ Une fois le premier sommet placé, se déplacer vers l'un des pas de repérage a
 
 ## Fermer le polygone
 
-- Entrée ne ferme la forme qu'une fois **3 sommets ou plus** placés — en dessous, cela n'a aucun effet.
+- Entrée ou Espace ne ferme la forme qu'une fois **3 sommets ou plus** placés — en dessous, cela n'a aucun effet.
 - L'arête du dernier sommet vers le premier est ajoutée automatiquement et comptée à la fois dans l'aire et le périmètre.
 - Les points peuvent être placés dans n'importe quel ordre (horaire ou antihoraire) — le résultat est identique.
 
@@ -63,7 +63,7 @@ Une fois le premier sommet placé, se déplacer vers l'un des pas de repérage a
 | | Area | Distance | Angle |
 |---|------|---------|-------|
 | Ce qui est mesuré | Aire délimitée et périmètre d'un polygone | Longueur en ligne droite | Angle intérieur à un sommet |
-| Nombre de clics | 3 ou plus, fermé avec Entrée | 2 | 3 |
+| Nombre de clics | 3 ou plus, fermé avec Entrée ou Espace | 2 | 3 |
 | Format du résultat | `12.3456  Perimeter: 45.6789` | `12.3456` (unités) | `45.0000°` |
 | Aperçu sur le canevas | Polygone rempli avec arête de fermeture pointillée | Ligne du premier point au curseur | Deux lignes du sommet au curseur |
 | Après le résultat | Toute saisie termine la commande | Toute saisie termine la commande | Toute saisie termine la commande |

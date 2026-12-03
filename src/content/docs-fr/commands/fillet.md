@@ -1,6 +1,6 @@
 ---
 title: Commande Fillet — Arrondir un angle avec un arc tangent
-description: La commande Fillet arrondit un angle entre deux segments Line, Arc ou Polyline avec un arc tangent de rayon spécifié. Arrondir le propre coin d'une polyligne insère l'arc directement dedans ; arrondir à travers une polyligne ouverte fusionne les deux côtés en une nouvelle polyligne.
+description: La commande Fillet arrondit un angle entre deux segments Line, Arc, Circle ou Polyline avec un arc tangent de rayon spécifié. Arrondir le propre coin d'une polyligne insère l'arc directement dedans ; arrondir à travers une polyligne ouverte fusionne les deux côtés en une nouvelle polyligne.
 keywords: [commande fillet CAO, arrondir angle CAO, arc de congé, arc tangent, congé polyligne, congé arc, kulmanlab]
 group: edit
 order: 11
@@ -82,4 +82,4 @@ Si les deux segments sélectionnés se rejoignent déjà tangentiellement en un 
 | Type d'angle | Arc arrondi | Coupe droite |
 | Entrée | Un rayon | Deux distances (d1, d2) |
 | Entité insérée | Arc | Line |
-| Entités supportées | Lines, Arcs et Polylines (segments droits ou d'arc) | Lines et Polylines (segments droits uniquement) |
+| Entités supportées | Lines, Arcs, Circles et Polylines (segments droits ou d'arc) | Lines et Polylines (segments droits uniquement) |

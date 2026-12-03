@@ -41,7 +41,7 @@ Welcome to the **KulmanLab CAD** command reference. [KulmanLab CAD](https://kulm
 | [Trim](./commands/trim/) | Trim a line segment at its intersections |
 | [Extend](./commands/extend/) | Extend a line to the nearest boundary intersection |
 | [Offset](./commands/offset/) | Create a parallel copy of an entity at a given distance |
-| [Fillet](./commands/fillet/) | Round a corner between two lines, arcs, or polyline segments with a tangent arc |
+| [Fillet](./commands/fillet/) | Round a corner between two lines, arcs, circles, or polyline segments with a tangent arc |
 | [Chamfer](./commands/chamfer/) | Cut a straight diagonal corner between two lines or polylines |
 | [Explode](./commands/explode/) | Break a polyline into lines and arcs, or a block into what it draws |
 | [Clipboard Copy](./commands/clipboard-copy/) | Copy the selection to the system clipboard |
@@ -83,7 +83,7 @@ Welcome to the **KulmanLab CAD** command reference. [KulmanLab CAD](https://kulm
 |---------|-------------|
 | [ViewportRectangle](./commands/viewport-rectangle/) | Create a viewport in a paper layout by picking two corners |
 | [ViewportCopy](./commands/viewport-copy/) | Duplicate a viewport to a new position |
-| [PageManager](./commands/page-manager/) | Edit paper size and scale for the active layout |
+| [PageManager](./commands/page-manager/) | Edit paper size and scale for a layout |
 
 ## Blocks
 

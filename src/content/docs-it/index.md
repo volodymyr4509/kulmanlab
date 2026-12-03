@@ -41,7 +41,7 @@ Benvenuto nel riferimento comandi di **KulmanLab CAD**. [KulmanLab CAD](https://
 | [Trim](./commands/trim/) | Accorcia un segmento di linea alle sue intersezioni |
 | [Extend](./commands/extend/) | Prolunga una linea fino all'intersezione limite più vicina |
 | [Offset](./commands/offset/) | Crea una copia parallela di un'entità a una distanza data |
-| [Fillet](./commands/fillet/) | Raccorda un angolo tra due linee, archi o segmenti di polilinea con un arco tangente |
+| [Fillet](./commands/fillet/) | Raccorda un angolo tra due linee, archi, cerchi o segmenti di polilinea con un arco tangente |
 | [Chamfer](./commands/chamfer/) | Taglia un angolo diagonale tra due linee o polilinee |
 | [Explode](./commands/explode/) | Scomporre una polilinea in linee e archi, o un blocco in ciò che disegna |
 | [Clipboard Copy](./commands/clipboard-copy/) | Copia la selezione negli appunti di sistema |
@@ -83,7 +83,7 @@ Benvenuto nel riferimento comandi di **KulmanLab CAD**. [KulmanLab CAD](https://
 |---------|---------|
 | [ViewportRectangle](./commands/viewport-rectangle/) | Crea una finestra di visualizzazione in un layout carta selezionando due angoli |
 | [ViewportCopy](./commands/viewport-copy/) | Duplica una finestra di visualizzazione in una nuova posizione |
-| [PageManager](./commands/page-manager/) | Modifica il formato carta e la scala del layout attivo |
+| [PageManager](./commands/page-manager/) | Modifica il formato carta e la scala di un layout |
 
 ## Blocchi
 

@@ -1,6 +1,6 @@
 ---
 title: Wipe Storage-Befehl — Alle Browserdaten in KulmanLab CAD löschen
-description: Der wipestorage-Befehl löscht dauerhaft alle im Browser gespeicherten Dateien, Layer, Linientypen und den Undo-Verlauf. Erfordert die Eingabe von YES zur Bestätigung. Verwenden Sie ihn beim Zurücksetzen einer beschädigten oder überfüllten lokalen Datenbank.
+description: Der wipestorage-Befehl löscht dauerhaft alle im Browser gespeicherten Dateien, Layer, Linientypen und den Undo-Verlauf. Erfordert die Eingabe von JA zur Bestätigung. Verwenden Sie ihn beim Zurücksetzen einer beschädigten oder überfüllten lokalen Datenbank.
 keywords: [CAD Speicher löschen, Browserdaten löschen CAD, CAD-App zurücksetzen, lokale Dateien löschen CAD, kulmanlab wipestorage]
 group: file
 order: 7
@@ -23,10 +23,10 @@ Diese Aktion kann nicht rückgängig gemacht werden. Alle im Browser gespeichert
 ## So führen Sie es aus
 
 1. Geben Sie `SpeicherLeeren` im Terminal ein und drücken Sie **Enter**.
-2. Das Terminal fordert auf: *Gesamten lokalen Browser-Speicher löschen? Geben Sie YES zur Bestätigung ein*
-3. Geben Sie `YES` (beliebige Groß-/Kleinschreibung) ein und drücken Sie **Enter**.
+2. Das Terminal fordert auf: *Gesamten lokalen Browser-Speicher löschen? Geben Sie JA zur Bestätigung ein*
+3. Geben Sie `JA` (beliebige Groß-/Kleinschreibung) ein und drücken Sie **Enter**.
 
-Die App löscht die Datenbank und lädt die Seite neu. Wenn Sie etwas anderes als `YES` eingeben und **Enter** drücken oder **Escape** drücken, wird der Befehl abgebrochen und nichts wird gelöscht.
+Die App löscht die Datenbank und lädt die Seite neu. Wenn Sie etwas anderes als `JA` eingeben und **Enter** drücken oder **Escape** drücken, wird der Befehl abgebrochen und nichts wird gelöscht.
 
 ## Was gelöscht wird
 

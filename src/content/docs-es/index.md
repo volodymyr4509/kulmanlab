@@ -41,7 +41,7 @@ Bienvenido a la referencia de comandos de **KulmanLab CAD**. [KulmanLab CAD](htt
 | [Trim](./commands/trim/) | Recorta un segmento de línea en sus intersecciones |
 | [Extend](./commands/extend/) | Extiende una línea hasta la intersección de límite más cercana |
 | [Offset](./commands/offset/) | Crea una copia paralela de una entidad a una distancia determinada |
-| [Fillet](./commands/fillet/) | Redondea una esquina entre dos líneas, arcos o segmentos de polilínea con un arco tangente |
+| [Fillet](./commands/fillet/) | Redondea una esquina entre dos líneas, arcos, círculos o segmentos de polilínea con un arco tangente |
 | [Chamfer](./commands/chamfer/) | Corta una esquina diagonal recta entre dos líneas o polilíneas |
 | [Explode](./commands/explode/) | Descomponer una polilínea en líneas y arcos, o un bloque en lo que dibuja |
 | [Clipboard Copy](./commands/clipboard-copy/) | Copia la selección al portapapeles del sistema |
@@ -83,7 +83,7 @@ Bienvenido a la referencia de comandos de **KulmanLab CAD**. [KulmanLab CAD](htt
 |---------|----------|
 | [ViewportRectangle](./commands/viewport-rectangle/) | Crea una ventana gráfica en una composición de papel seleccionando dos esquinas |
 | [ViewportCopy](./commands/viewport-copy/) | Duplica una ventana gráfica a una nueva posición |
-| [PageManager](./commands/page-manager/) | Edita el tamaño de papel y la escala de la composición activa |
+| [PageManager](./commands/page-manager/) | Edita el tamaño de papel y la escala de una composición |
 
 ## Bloques
 

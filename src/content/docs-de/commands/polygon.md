@@ -13,7 +13,7 @@ Der Befehl `polygon` zeichnet ein regelmäßiges Vieleck — alle Seiten und Win
 ## Ein Polygon zeichnen
 
 1. Geben Sie `polygon` im Terminal ein und tragen Sie die **Anzahl der Seiten** ein — eine ganze Zahl von 3 bis 1024 — und drücken Sie **Enter** oder **Space**. Die Abfrage ist mit der zuletzt verwendeten Anzahl vorbelegt (beim ersten Mal 4); beginnen Sie zu tippen, um sie zu ersetzen. Alles andere wird abgelehnt und bleibt zur Korrektur in der Abfrage.
-2. **Klicken Sie auf den Mittelpunkt**, oder geben Sie `X,Y` ein und drücken Sie **Enter** für eine exakte Koordinate. Drücken Sie zuerst `E`, um stattdessen von einer Kante auszugehen (siehe unten).
+2. **Klicken Sie auf den Mittelpunkt**, oder geben Sie `X,Y` ein und drücken Sie **Enter** für eine exakte Koordinate. Drücken Sie zuerst `S`, um stattdessen von einer Kante auszugehen (siehe unten).
 3. **Klicken Sie auf den Radius** — das Polygon wird live vorgeschaut — oder geben Sie den Radius ein und drücken Sie **Enter** oder **Space**.
 4. Das Polygon wird platziert und der Befehl beendet.
 
@@ -21,7 +21,7 @@ Der Befehl `polygon` zeichnet ein regelmäßiges Vieleck — alle Seiten und Win
 
 | Option | Taste | Wirkung |
 |---|---|---|
-| Edge | `E` | Der erste Punkt wird statt des Mittelpunkts zum einen Ende einer Kante. Wählen Sie das zweite Ende; die übrigen Ecken entstehen gegen den Uhrzeigersinn, links der Kante vom ersten zum zweiten Ende. Drücken Sie erneut `E`, um zum Mittelpunkt zurückzukehren. |
+| Edge | `S` | Der erste Punkt wird statt des Mittelpunkts zum einen Ende einer Kante. Wählen Sie das zweite Ende; die übrigen Ecken entstehen gegen den Uhrzeigersinn, links der Kante vom ersten zum zweiten Ende. Drücken Sie erneut `S`, um zum Mittelpunkt zurückzukehren. |
 | Inside | `I` | Standardmäßig an und von einem Polygon zum nächsten beibehalten. An: Die Ecken liegen auf dem Kreis mit dem angegebenen Radius. Aus: Das Polygon liegt außerhalb dieses Kreises, die Mitte jeder Kante auf ihm. |
 
 - Ein Klick setzt eine Ecke (Inside an) oder die Kantenmitte (Inside aus) genau dorthin, wo der Cursor steht — der Cursor bestimmt also auch die Ausrichtung.
@@ -33,7 +33,7 @@ Der Befehl `polygon` zeichnet ein regelmäßiges Vieleck — alle Seiten und Win
 | Taste | Aktion |
 |---|---|
 | `0`–`9`, `.` | Anzahl der Seiten, Radius, Koordinate oder Länge eingeben |
-| `E` | Edge ein- oder ausschalten (Schritt des ersten Punkts) |
+| `S` | Edge ein- oder ausschalten (Schritt des ersten Punkts) |
 | `I` | Inside ein- oder ausschalten (Radius-Schritt) |
 | `Enter` / `Space` | Anzahl der Seiten oder Radius bestätigen |
 | `Escape` | Abbrechen |

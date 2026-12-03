@@ -1,6 +1,6 @@
 ---
 title: Comando Wipe Storage — Borrar Todos los Datos del Navegador
-description: El comando wipestorage elimina permanentemente todos los archivos, capas, tipos de línea e historial de deshacer guardados en el navegador. Requiere escribir YES para confirmar. Úsalo al restablecer una base de datos local corrupta o desbordada.
+description: El comando wipestorage elimina permanentemente todos los archivos, capas, tipos de línea e historial de deshacer guardados en el navegador. Requiere escribir BORRAR para confirmar. Úsalo al restablecer una base de datos local corrupta o desbordada.
 keywords: [CAD wipe storage, borrar datos del navegador CAD, restablecer aplicación CAD, eliminar archivos locales CAD, kulmanlab wipestorage]
 group: file
 order: 7
@@ -23,10 +23,10 @@ Esta acción no se puede deshacer. Todos los archivos almacenados en el navegado
 ## Cómo ejecutarlo
 
 1. Escribe `BorrarAlmacenamiento` en el terminal y pulsa **Enter**.
-2. El terminal pregunta: *¿Borrar todo el almacenamiento local del navegador? Escribe YES para confirmar*
-3. Escribe `YES` (cualquier capitalización) y pulsa **Enter**.
+2. El terminal pregunta: *¿Borrar todo el almacenamiento local del navegador? Escribe BORRAR para confirmar*
+3. Escribe `BORRAR` (cualquier capitalización) y pulsa **Enter**.
 
-La aplicación elimina la base de datos y recarga la página. Si escribes cualquier otra cosa que no sea `YES` y pulsas **Enter**, o pulsas **Escape**, el comando se cancela y no se elimina nada.
+La aplicación elimina la base de datos y recarga la página. Si escribes cualquier otra cosa que no sea `BORRAR` y pulsas **Enter**, o pulsas **Escape**, el comando se cancela y no se elimina nada.
 
 ## Qué se elimina
 

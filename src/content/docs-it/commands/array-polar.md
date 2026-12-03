@@ -14,17 +14,17 @@ Il comando `ArrayPolar` crea copie degli oggetti selezionati attorno a un punto 
 
 1. Seleziona gli oggetti, poi digita `SeriePolare` nel terminale o scegli **Array Polar** dal menu a discesa del pannello Edit. Avviato senza selezione, chiede prima di selezionarli — premi **Enter** o **Space** per confermare.
 2. **Fai clic sul centro** attorno a cui girano le copie, oppure digita `X,Y` e premi **Enter** per una coordinata esatta.
-3. Controlla la matrice. Tutte le copie sono mostrate in anteprima dal vivo e il terminale mostra `Change [Items=6] [Angle=60°] [Fill=360°] [Rotate=true]` — premi la lettera di un’opzione per modificarla.
+3. Controlla la matrice. Tutte le copie sono mostrate in anteprima dal vivo e il terminale mostra `Modificare [Elementi=6] [Angolo=60°] [Riempimento=360°] [Gira=attivato]` — premi la lettera di un’opzione per modificarla.
 4. Premi **Enter** o **Space** per creare le copie. Gli originali restano dove sono e la selezione viene cancellata.
 
 ## Opzioni
 
 | Opzione | Tasto | Effetto |
 |---|---|---|
-| Items | `I` | Quanti elementi ci sono, originale compreso — un intero da 2 a 1024. Parte da 6. |
+| Items | `E` | Quanti elementi ci sono, originale compreso — un intero da 2 a 1024. Parte da 6. |
 | Angle | `A` | Gradi da un elemento al successivo, in senso antiorario; un angolo negativo va in senso orario. Fino a 180°. |
-| Fill | `F` | Gradi dal primo all’ultimo elemento. 360 (predefinito) è un giro completo; un numero minore distribuisce gli elementi su una parte. Negativo va in senso orario. Fino a 360°. |
-| Rotate | `R` | Attiva (predefinito): ogni copia ruota mentre gira. Disattiva: ogni copia viene spostata al suo posto e guarda nella stessa direzione dell’originale. Si commuta subito — non c’è alcun numero da digitare. |
+| Fill | `R` | Gradi dal primo all’ultimo elemento. 360 (predefinito) è un giro completo; un numero minore distribuisce gli elementi su una parte. Negativo va in senso orario. Fino a 360°. |
+| Rotate | `G` | Attiva (predefinito): ogni copia ruota mentre gira. Disattiva: ogni copia viene spostata al suo posto e guarda nella stessa direzione dell’originale. Si commuta subito — non c’è alcun numero da digitare. |
 
 - Angle e Fill sono due modi di dire la stessa cosa, quindi cambiarne uno riformula l’altro. Su un giro completo l’ultimo elemento si ferma un passo prima del primo; su una parte di giro cade esattamente sull’angolo di riempimento.
 - Per cambiare un numero, premi la lettera della sua opzione. Il prompt è precompilato con il valore attuale — digita per sostituirlo e premi **Enter** o **Space**; confermarlo invariato lascia la matrice com’era.
@@ -37,7 +37,7 @@ Il comando `ArrayPolar` crea copie degli oggetti selezionati attorno a un punto 
 | Tasto | Azione |
 |---|---|
 | `Enter` / `Space` | Confermare la selezione, la matrice o un numero digitato |
-| `I` `A` `F` `R` | Cambiare Items, Angle o Fill digitando un numero; commutare Rotate |
+| `E` `A` `R` `G` | Cambiare Items, Angle o Fill digitando un numero; commutare Rotate |
 | `0`–`9`, `.`, `-` | Digitare il numero (`.` e `-` solo per Angle e Fill, con `-` per primo) |
 | `Backspace` | Cancellare l’ultimo carattere digitato |
 | `Escape` | Annullare |

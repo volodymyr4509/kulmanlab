@@ -13,7 +13,7 @@ El comando `Polígono` dibuja un polígono regular — todos los lados y ángulo
 ## Dibujar un polígono
 
 1. Escribe `Polígono` en el terminal e introduce el **número de lados** — un entero de 3 a 1024 — y pulsa **Enter** o **Space**. La solicitud viene rellenada con la última cantidad usada (4 la primera vez); empieza a escribir para reemplazarla. Cualquier otra cosa se rechaza y permanece en la solicitud para corregirla.
-2. **Haz clic en el centro**, o escribe `X,Y` y pulsa **Enter** para una coordenada exacta. Pulsa `E` antes para partir de un lado (ver abajo).
+2. **Haz clic en el centro**, o escribe `X,Y` y pulsa **Enter** para una coordenada exacta. Pulsa `L` antes para partir de un lado (ver abajo).
 3. **Haz clic en el radio** — el polígono se previsualiza en vivo — o escribe el radio y pulsa **Enter** o **Space**.
 4. El polígono se coloca y el comando termina.
 
@@ -21,7 +21,7 @@ El comando `Polígono` dibuja un polígono regular — todos los lados y ángulo
 
 | Opción | Tecla | Efecto |
 |---|---|---|
-| Edge | `E` | El primer punto pasa a ser un extremo de un lado en vez del centro. Elige el segundo extremo; los demás vértices se construyen en sentido antihorario, a la izquierda del lado del primer extremo al segundo. Pulsa `E` otra vez para volver al centro. |
+| Edge | `L` | El primer punto pasa a ser un extremo de un lado en vez del centro. Elige el segundo extremo; los demás vértices se construyen en sentido antihorario, a la izquierda del lado del primer extremo al segundo. Pulsa `L` otra vez para volver al centro. |
 | Inside | `I` | Activada por defecto y conservada de un polígono al siguiente. Activada: los vértices están sobre la circunferencia del radio dado. Desactivada: el polígono queda fuera de esa circunferencia, con el punto medio de cada lado sobre ella. |
 
 - Un clic coloca un vértice (Inside activada) o el punto medio de un lado (Inside desactivada) justo donde está el cursor, así que el cursor también fija la orientación.
@@ -33,7 +33,7 @@ El comando `Polígono` dibuja un polígono regular — todos los lados y ángulo
 | Tecla | Acción |
 |---|---|
 | `0`–`9`, `.` | Escribir el número de lados, el radio, una coordenada o una longitud |
-| `E` | Activar o desactivar Edge (paso del primer punto) |
+| `L` | Activar o desactivar Edge (paso del primer punto) |
 | `I` | Activar o desactivar Inside (paso del radio) |
 | `Enter` / `Space` | Confirmar el número de lados o el radio |
 | `Escape` | Cancelar |
