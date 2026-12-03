@@ -41,7 +41,7 @@ Parallel lines cannot form an angular dimension; the command ignores the second 
 
 | Key | Action |
 |-----|--------|
-| `Escape` | Cancel and return to the first pick |
+| `Escape` | Cancel the command |
 
 ## Behaviour details
 

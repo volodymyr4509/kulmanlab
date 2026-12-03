@@ -1,6 +1,6 @@
 ---
 title: Offset Command — Create Parallel Copies at a Fixed Distance
-description: The Offset command creates a parallel copy of a Line, Circle, Arc, Ellipse, or Polyline at a typed distance. Distance is entered once and reused for multiple offsets. A side-click determines which direction the copy appears. Five entity types supported.
+description: The Offset command creates a parallel copy of a Line, Circle, Arc, Ellipse, Polyline or Spline at a typed distance. Distance is entered once and reused for multiple offsets. A side-click determines which direction the copy appears.
 keywords: [CAD offset command, parallel copy CAD, offset line CAD, offset circle CAD, offset polyline CAD, concentric offset, kulmanlab]
 group: edit
 order: 10
@@ -54,7 +54,7 @@ For **Circle**, **Arc**, and **Ellipse**: if the inward offset would reduce any 
 | `Backspace` | Delete last typed character |
 | `Enter` / `Space` (while typing a distance) | Confirm the typed distance and advance to entity selection |
 | `Enter` / `Space` (while idle, waiting to pick the next entity) | Finish the Offset command |
-| `Escape` | Reset to distance-entry step |
+| `Escape` | Cancel the command |
 
 ## Workflow note
 

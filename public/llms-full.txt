@@ -250,7 +250,7 @@ KulmanLab is a free, browser-based 2D CAD editor. No installation, no account, n
 ## What it can do
 
 - 50+ drawing commands via toolbar or command terminal (LINE, CIRCLE, ARC, POLYGON, MOVE, TRIM, OFFSET, ARRAYPOLAR, and more)
-- Arc can be drawn seven ways; Polygon draws regular polygons of 3–1024 sides from a center or an edge; Array Grid and Array Polar repeat a selection in rows and columns or round a center
+- Arc can be drawn ten ways; Circle from its center and radius or diameter, 2 points or 3 points; Offset works on splines; Mirror, Scale and Offset have a Copy option; Polygon draws regular polygons of 3–1024 sides from a center or an edge; Array Grid and Array Polar repeat a selection in rows and columns or round a center
 - Trim, Extend and Hatch work with splines, including a spline that crosses itself
 - Point places POINT entities at clicked or typed positions, read from and written to DXF; Point Divide places points that split an object into equal lengths, Point Interval places them a set length apart
 - Blocks: block references (INSERT) are read from DXF and drawn as the file saved them — attribute values shown, a dynamic block's hidden states left out — and written back with their blocks; Block Create makes a block from objects and Block Insert places one from a palette of previews; Explode takes them apart, a double-click edits an attribute value, and snapping, Trim, Extend and Hatch work with what they draw. Filled SOLIDs are read, drawn and written too
@@ -262,7 +262,7 @@ KulmanLab is a free, browser-based 2D CAD editor. No installation, no account, n
 - Named TextStyle, LeaderStyle, and DimensionStyle managers with STYLE, MLEADERSTYLE, and DIMSTYLE DXF round-tripping
 - Grip editing on all entity types — drag endpoints, midpoints, arc ends, dimension text
 - Snapping: endpoint, midpoint, center, intersection, perpendicular, tangent, nearest, grid
-- Angle tracking with configurable increments (10°, 15°, 20°, 30°, 45°, 90°)
+- Angle tracking with configurable increments (10°, 20°, 30°, 45°, 90° or custom)
 - Coordinate entry wherever a point is asked: X,Y, @X,Y relative to the last point, and distance<angle polar points such as @100<90; a Rel toggle in the control bar makes typed points relative by default
 - Object Snap Settings: one window, opened by a gear in the control bar, with every control bar setting explained beside the list with a drawing; includes tangent snap (off by default) and a custom angle-tracking step from 1° to 180°
 - Vector pins with distance tracking: pin a snap point, lock a direction, then type an exact length — places a point at a precise distance with no dragging, rolled out to nearly every command that asks for a point
@@ -270,7 +270,7 @@ KulmanLab is a free, browser-based 2D CAD editor. No installation, no account, n
 - Print manager: PDF and PNG/WebP export with DPI control
 - On-canvas text editing (MTEXT) with Bold, Italic, per-character font and size
 - Font Manager: browse built-in and Google Fonts, or upload custom .ttf files
-- DXF export carries geometry, text (MTEXT), dimensions, leaders, hatches, block references and solids, each with its own per-entity-type checklist
+- DXF export carries geometry, text (MTEXT), dimensions, leaders, hatches, block references and solids, with one checklist of entity types and styles to leave things out
 - Installable from the browser as a PWA
 - Undo/redo history
 - Adaptive CAD grid with snap-to-grid
@@ -295,7 +295,7 @@ In your browser's IndexedDB on your own device. Nothing is uploaded to a server.
 Saved drawings are lost. Export a DXF copy of anything important before clearing browser storage.
 
 **Which export formats are available?**
-DXF and JSON via Export Manager — both carry every entity type (geometry, text with formatting, dimensions, leaders, hatches, layers, linetypes), each with its own checklist of entity types so either export can leave types out without affecting the other. DXF is for round-tripping with other CAD tools, JSON for full-fidelity saves within KulmanLab. Print separately exports PDF and PNG/WebP for print-ready output.
+DXF and JSON via Export Manager — both carry every entity type (geometry, text with formatting, dimensions, leaders, hatches, layers, linetypes). One checklist of entity types and styles serves both formats, so you can leave things out of an export. DXF is for round-tripping with other CAD tools, JSON for full-fidelity saves within KulmanLab. Print separately exports PDF and PNG/WebP for print-ready output.
 
 **Are KulmanLab DXF files compatible with other software?**
 Yes. AC1032 DXF opens correctly in LibreCAD, QCAD, BricsCAD, FreeCAD, and any DXF-capable tool.
@@ -504,7 +504,7 @@ Instead of clicking, type an exact position for any of the three points:
 <!-- Source: /docs/commands/arc/ -->
 # Arc
 
-The `arc` command draws a circular arc through three points you click. The arc is computed as the unique circumcircle passing through all three points — no need to specify a center or radius directly. The arc runs from the first click to the third click, passing through the second.
+By default the `arc` command draws a circular arc through three points you click. That arc is computed as the unique circumcircle passing through all three points — no need to specify a center or radius directly. The arc runs from the first click to the third click, passing through the second.
 
 ## Drawing an arc
 
@@ -1533,7 +1533,7 @@ Parallel lines cannot form an angular dimension; the command ignores the second 
 
 | Key | Action |
 |-----|--------|
-| `Escape` | Cancel and return to the first pick |
+| `Escape` | Cancel the command |
 
 ## Behaviour details
 
@@ -4064,7 +4064,7 @@ For **Circle**, **Arc**, and **Ellipse**: if the inward offset would reduce any 
 | `Backspace` | Delete last typed character |
 | `Enter` / `Space` (while typing a distance) | Confirm the typed distance and advance to entity selection |
 | `Enter` / `Space` (while idle, waiting to pick the next entity) | Finish the Offset command |
-| `Escape` | Reset to distance-entry step |
+| `Escape` | Cancel the command |
 
 ## Workflow note
 
@@ -4804,7 +4804,7 @@ Rotate works on every entity type. Each entity's geometry is rotated around the 
 <!-- Source: /docs/commands/scale/ -->
 # Scale
 
-The `scale` command resizes selected entities uniformly around a base point. All distances from the base point are multiplied by the scale factor — a factor of `2` doubles all dimensions, `0.5` halves them. The factor is always entered by typing; there is no click-to-set-scale.
+The `scale` command resizes selected entities uniformly around a base point. All distances from the base point are multiplied by the scale factor — a factor of `2` doubles all dimensions, `0.5` halves them. You can type the factor or set it with the cursor.
 
 ## Two ways to start
 

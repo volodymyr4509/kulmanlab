@@ -1,6 +1,6 @@
 ---
 title: Scale Command — Resize Entities Uniformly Around a Base Point
-description: The Scale command resizes selected entities uniformly by a typed factor around a fixed base point. The factor is always keyboard-entered — there is no click-to-set-scale. A factor greater than 1 enlarges; less than 1 shrinks. Every entity type is supported.
+description: The Scale command resizes selected entities uniformly by a typed factor around a fixed base point. Type the factor or set it by moving the cursor, with a live preview. A factor greater than 1 enlarges; less than 1 shrinks. Every entity type is supported.
 keywords: [CAD scale command, resize entities CAD, scale objects CAD, uniform scale CAD, scale factor CAD, enlarge shrink CAD, kulmanlab]
 group: edit
 order: 5
@@ -8,7 +8,7 @@ order: 5
 
 # Scale
 
-The `scale` command resizes selected entities uniformly around a base point. All distances from the base point are multiplied by the scale factor — a factor of `2` doubles all dimensions, `0.5` halves them. The factor is always entered by typing; there is no click-to-set-scale.
+The `scale` command resizes selected entities uniformly around a base point. All distances from the base point are multiplied by the scale factor — a factor of `2` doubles all dimensions, `0.5` halves them. You can type the factor or set it with the cursor.
 
 ## Two ways to start
 
