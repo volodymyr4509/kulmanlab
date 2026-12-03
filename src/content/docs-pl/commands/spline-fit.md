@@ -72,9 +72,10 @@ Nie ma uchwytu "przesuń cały splajn". Aby translować cały splajn, użyj pole
 | [Mirror](../mirror/) | Odbija wszystkie punkty dopasowania przez oś odbicia |
 | [Scale](../scale/) | Skaluje wszystkie punkty dopasowania równomiernie od punktu bazowego |
 | [Trim](../trim/) | Przycina splajn w jego przecięciach — każdy kawałek to ta sama krzywa na mniejszym odcinku |
+| [Offset](../offset/) | Tworzy splajn w zadanej odległości od tego |
 | [Delete](../delete/) | Usuwa splajn |
 
-Splajny obsługują **Trim**, ale nie **Offset** ani **Extend**.
+Splajny obsługują **Trim** i **Offset**, ale nie **Extend**.
 
 ## Właściwości
 

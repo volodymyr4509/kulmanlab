@@ -14,7 +14,7 @@ Polecenie `Prostokąt` rysuje prostokąt wyrównany do osi, zdefiniowany przez d
 
 1. Wpisz `Prostokąt` w terminalu lub kliknij przycisk **Prostokąt** na pasku narzędzi.
 2. **Kliknij pierwszy narożnik** lub wpisz `X,Y` i naciśnij **Enter** dla dokładnej współrzędnej.
-3. **Kliknij przeciwny narożnik** — prostokąt jest natychmiast umieszczany i polecenie kończy się. Tutaj również działa wprowadzanie współrzędnych. Możesz też nacisnąć `D`, aby wpisać dokładną szerokość i wysokość — zobacz [Wprowadzanie wymiarów](#wprowadzanie-wymiarów) poniżej.
+3. **Kliknij przeciwny narożnik** — prostokąt jest natychmiast umieszczany i polecenie kończy się. Tutaj również działa wprowadzanie współrzędnych. Możesz też nacisnąć `W`, aby wpisać dokładną szerokość i wysokość — zobacz [Wprowadzanie wymiarów](#wprowadzanie-wymiarów) poniżej.
 
 ```
   ● (pierwsze kliknięcie)────────────┐
@@ -37,14 +37,14 @@ Na każdym kroku narożnika możesz wpisać dokładną pozycję:
 
 ## Wprowadzanie wymiarów
 
-Zamiast klikać drugi narożnik, naciśnij `D` zaraz po pierwszym narożniku, aby przełączyć się na wpisywanie szerokości × wysokości:
+Zamiast klikać drugi narożnik, naciśnij `W` zaraz po pierwszym narożniku, aby przełączyć się na wpisywanie szerokości × wysokości:
 
 1. **Wpisz szerokość** i naciśnij **Enter**.
 2. **Wpisz wysokość** i naciśnij **Enter** — monit teraz prosi o wybranie kierunku dla prostokąta.
 3. **Przesuń kursor** wokół pierwszego narożnika — prostokąt jest podglądany na żywo w tej ćwiartce (lewy górny, prawy górny, lewy dolny, prawy dolny), nad którą aktualnie znajduje się kursor.
 4. **Kliknij**, aby umieścić go w tym kierunku.
 
-Naciśnij ponownie `D` w kroku wyboru kierunku, aby ponownie wprowadzić szerokość i wysokość, wstępnie wypełnione tym, co właśnie wpisano.
+Naciśnij ponownie `W` w kroku wyboru kierunku, aby ponownie wprowadzić szerokość i wysokość, wstępnie wypełnione tym, co właśnie wpisano.
 
 Szerokość i wysokość są zapamiętywane z ostatniego wymiarowanego prostokąta: przy obu monitach poprzednia wartość pojawia się wstępnie wypełniona i gotowa do potwierdzenia klawiszem **Enter**, albo możesz po prostu zacząć pisać, aby zastąpić ją nową liczbą.
 
@@ -54,7 +54,7 @@ Szerokość i wysokość są zapamiętywane z ostatniego wymiarowanego prostoką
 |---------|-------|
 | `0`–`9`, `.`, `-` | Rozpocznij wprowadzanie współrzędnej X, lub (w trybie Wprowadzania wymiarów) pole szerokości/wysokości |
 | `,` | Zablokuj X i przejdź do wprowadzania Y |
-| `D` | Po pierwszym narożniku: przełącz na Wprowadzanie wymiarów; w kroku kierunku: wprowadź ponownie szerokość/wysokość |
+| `W` | Po pierwszym narożniku: przełącz na Wprowadzanie wymiarów; w kroku kierunku: wprowadź ponownie szerokość/wysokość |
 | `Enter` | Potwierdź wpisaną współrzędną, szerokość lub wysokość |
 | `Escape` | Anuluj |
 
@@ -83,7 +83,7 @@ Ponieważ prostokąt jest polilinią, zaznaczanie działa w ten sam sposób:
 
 ## Obsługiwane polecenia edycji
 
-Wszystkie polecenia edycji polilinii mają zastosowanie. Trim i Extend dotyczą tylko [Line](../line/) i nie działają na prostokątach:
+Wszystkie polecenia edycji polilinii mają zastosowanie. Prostokąt jest zamkniętą polilinią, więc [Trim](../trim/) może go przyciąć, ale [Extend](../extend/) nie ma końca, który mógłby wydłużyć:
 
 | Polecenie | Co dzieje się z prostokątem |
 |-----------|-----------------------------|
@@ -93,6 +93,7 @@ Wszystkie polecenia edycji polilinii mają zastosowanie. Trim i Extend dotyczą 
 | [Mirror](../mirror/) | Odbija wszystkie cztery wierzchołki przez oś odbicia |
 | [Scale](../scale/) | Skaluje wszystkie cztery wierzchołki równomiernie od punktu bazowego |
 | [Offset](../offset/) | Tworzy równoległy (wewnętrzny lub zewnętrzny) prostokąt w stałej odległości |
+| [Trim](../trim/) | Usuwa fragment między dwoma przecięciami, pozostawiając otwartą polilinię |
 | [Delete](../delete/) | Usuwa prostokąt z rysunku |
 
 ## Właściwości
@@ -124,7 +125,7 @@ Gdy prostokąt jest zaznaczony, panel właściwości pokazuje te same pola co ka
 | Jak rysować | 2 kliknięcia (narożniki) | Kliknij każdy wierzchołek | Kliknij każdy punkt końcowy |
 | Typ elementu | Zamknięty `LWPOLYLINE` | Otwarty lub zamknięty `LWPOLYLINE` | `LINE` na segment |
 | Boki zawsze ortogonalne | Tak (przy tworzeniu) | Nie | Nie |
-| Przytnij / Przedłuż | Nie | Nie | Tak |
+| Przytnij / Przedłuż | Tylko przytnij | Przytnij; Przedłuż, gdy otwarta | Tak |
 | Najlepsze do | Pola, ramki, prostokątne obszary | Dowolne kontury i ścieżki | Pojedyncze segmenty, linie pomocnicze |
 
 ## DXF — element LWPOLYLINE

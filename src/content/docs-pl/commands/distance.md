@@ -1,6 +1,6 @@
 ---
 title: Distance — Odległość prostoliniowa między dwoma punktami
-description: Polecenie Distance mierzy odległość euklidesową między dwoma klikniętymi punktami i wyświetla wynik z dokładnością do 4 miejsc po przecinku. Kliknij ponownie po wyniku, aby połączyć nowy pomiar od ostatniego punktu.
+description: Polecenie Distance mierzy odległość euklidesową między dwoma klikniętymi punktami i wyświetla wynik z dokładnością do 4 miejsc po przecinku.
 keywords: [mierzenie odległości CAD, polecenie distance, pomiar punkt-punkt, odległość prostoliniowa, kulmanlab CAD pomiar]
 group: measure
 order: 2
@@ -29,13 +29,13 @@ Polecenie `Odległość` mierzy odległość prostoliniową (euklidesową) międ
 1. Wpisz `Odległość` w terminalu lub kliknij przycisk **Odległość** na pasku narzędzi.
 2. **Kliknij pierwszy punkt** lub wpisz `X,Y` i naciśnij **Enter** dla dokładnej współrzędnej.
 3. **Kliknij drugi punkt** — zmierzona odległość pojawia się w terminalu. Tutaj również działa wprowadzanie współrzędnych.
-4. **Kliknij ponownie** (opcjonalnie), aby rozpocząć nowy pomiar. Polecenie pozostaje aktywne.
+4. **Kliknij gdziekolwiek lub naciśnij dowolny klawisz**, aby ukryć wynik i zakończyć polecenie.
 
-Naciśnij `Escape` w dowolnym momencie, aby zresetować do kroku 2.
+Naciśnij `Escape` w dowolnym momencie, aby anulować polecenie.
 
-## Łączenie pomiarów
+## Po wyniku
 
-Po wyświetleniu wyniku kliknięcie natychmiast rozpoczyna następny pomiar — kliknięty punkt staje się nowym pierwszym punktem. Pozwala to mierzyć sekwencję odległości bez ponownego aktywowania polecenia.
+Wynik pozostaje w wierszu zachęty do następnego kliknięcia lub naciśnięcia klawisza, które kończy polecenie. Aby zmierzyć ponownie, uruchom `Odległość` jeszcze raz (**Enter** lub **Spacja** bez wpisanego tekstu powtarza ostatnie polecenie).
 
 ## Odległość a Kąt
 
@@ -64,7 +64,7 @@ Zamiast klikać, wpisz dokładną pozycję dla dowolnego punktu:
 | `,` | Zablokuj X i przejdź do wprowadzania Y |
 | `Backspace` | Usuń ostatnio wpisany znak |
 | `Enter` | Potwierdź wpisaną współrzędną |
-| `Escape` | Anuluj i zresetuj do kroku 2 |
+| `Escape` | Anuluj i wyjdź |
 
 ## Uwagi
 

@@ -17,7 +17,7 @@ Polecenie `OdnośnikUsuń` usuwa jedno ramię z grotem z istniejącej linii wiel
 3. **Przesuń kursor blisko ramienia**, które chcesz usunąć — najbliższe ramię jest podświetlane znacznikiem.
 4. **Kliknij**, aby usunąć to ramię.
 
-Ramię zostaje usunięte i polecenie pozostaje aktywne — możesz od razu kliknąć inną linię prowadzącą (lub tę samą), aby usunąć więcej ramion. Naciśnij **Enter**, **Spację** lub **Escape**, aby zakończyć.
+Ramię zostaje usunięte, a polecenie pozostaje przy tym samym odnośniku, więc można usuwać kolejne jego ramiona. Kończy się samo, gdy zostanie jedno ramię; naciśnij **Enter**, **Spację** lub **Escape**, aby zakończyć wcześniej. Aby pracować z innym odnośnikiem, uruchom polecenie ponownie.
 
 ```
   Przed:                    Po:

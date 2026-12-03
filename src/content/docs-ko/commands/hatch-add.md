@@ -8,11 +8,11 @@ order: 5
 
 # HatchAdd
 
-`HatchAdd` 명령은 [Hatch Manager](../hatch-manager/) 대화 상자를 먼저 열지 않고 `.pat` 해치 패턴 파일을 업로드하기 위해 시스템 파일 선택 창을 엽니다. Hatch Manager의 **Add .pat File** 버튼이 실행하는 것과 같은 업로드이며, HatchAdd는 터미널에서 그곳으로 곧장 가는 길일 뿐입니다.
+`HatchAdd` 명령은 [Hatch Manager](../hatch-manager/) 대화 상자를 먼저 열지 않고 `.pat` 해치 패턴 파일을 업로드하기 위해 시스템 파일 선택 창을 엽니다. Hatch Manager의 **.pat 해치 파일 추가** 버튼이 실행하는 것과 같은 업로드이며, HatchAdd는 터미널에서 그곳으로 곧장 가는 길일 뿐입니다.
 
 ## 패턴 파일 업로드하기
 
-1. 터미널에 `HatchAdd`를 입력하거나, [Hatch Manager](../hatch-manager/) 대화 상자 아래쪽의 **Add .pat File**을 클릭하십시오.
+1. 터미널에 `HatchAdd`를 입력하거나, [Hatch Manager](../hatch-manager/) 대화 상자 아래쪽의 **.pat 해치 파일 추가**을 클릭하십시오.
 2. 시스템 선택 창에서 `.pat` 파일을 고르십시오. 표준 해치 패턴 형식만 받습니다.
 
 파일 선택 창이 열리는 즉시 명령이 끝납니다 — 이후의 프롬프트나 클릭, 터미널 입력은 없습니다. 파일을 고르는 즉시 패턴이 등록되어 **User** 그룹에 나타납니다.

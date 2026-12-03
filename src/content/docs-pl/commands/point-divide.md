@@ -24,7 +24,7 @@ Polecenie `PodzielPunktami` umieszcza [punkty](../point/), które dzielą obiekt
 - Na obiekcie zamkniętym — okręgu, zamkniętej polilinii, pełnej elipsie lub zamkniętym splajnie — punkty biegną dookoła od jego początku, który też dostaje punkt: okrąg zaczyna się pod kątem 0, zamknięta polilinia w pierwszym wierzchołku. 5 odcinków daje 5 punktów.
 - Liczba spoza 2–32767 jest odrzucana: terminal podaje powód i ją czyści, aby można było wpisać ponownie.
 
-Backspace usuwa ostatnią cyfrę. Escape zaczyna od nowa, by wybrać inny obiekt. Enter lub Space przed wybraniem obiektu kończy polecenie.
+Backspace usuwa ostatnią cyfrę. Escape anuluje polecenie. Enter lub Space przed wybraniem obiektu kończy polecenie.
 
 ---
 

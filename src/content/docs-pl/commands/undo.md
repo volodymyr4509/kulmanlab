@@ -13,7 +13,8 @@ Polecenie `CofnijAkcję` odwraca ostatnią zmianę w rysunku — jeden krok na w
 ## Jak cofnąć
 
 - Wpisz `CofnijAkcję` w terminalu, lub
-- Kliknij przycisk **Cofnij** na pasku narzędzi.
+- Kliknij przycisk **Cofnij** na pasku narzędzi, lub
+- Naciśnij `Ctrl+Z` (`Cmd+Z` w macOS).
 
 Każde wywołanie odwraca jedną zarejestrowaną akcję. Wywołuj wielokrotnie, aby cofnąć się dalej.
 

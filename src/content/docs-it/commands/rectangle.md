@@ -71,9 +71,19 @@ Un rettangolo selezionato mostra grip in ogni vertice e al punto medio di ogni l
 
 Trascinare un grip d'angolo trasforma il rettangolo in un quadrilatero non rettangolare. Se hai bisogno solo di un rettangolo di dimensioni diverse, trascina un angolo mantenendo i lati approssimativamente ortogonali, o cancellalo e disegnane uno nuovo.
 
+## Selezione dei rettangoli
+
+Poiché il rettangolo è una polilinea, la selezione funziona allo stesso modo:
+
+| Metodo | Comportamento |
+|--------|--------------|
+| **Clic** | Seleziona se il clic cade su uno dei quattro lati |
+| **Trascina a destra** (rigoroso) | Tutti e quattro i vertici devono essere all'interno del riquadro di selezione |
+| **Trascina a sinistra** (incrocio) | Qualsiasi lato che attraversa il bordo del riquadro seleziona l'intero rettangolo |
+
 ## Comandi di modifica supportati
 
-Si applicano tutti i comandi di modifica delle polilinee. Trim e Extend sono solo per [Linea](../line/) e non funzionano sui rettangoli:
+Si applicano tutti i comandi di modifica delle polilinee. Un rettangolo è una polilinea chiusa, quindi [Trim](../trim/) può tagliarlo ma [Extend](../extend/) non ha estremità da allungare:
 
 | Comando | Effetto sul rettangolo |
 |---------|----------------------|
@@ -83,7 +93,30 @@ Si applicano tutti i comandi di modifica delle polilinee. Trim e Extend sono sol
 | [Mirror](../mirror/) | Riflette tutti e quattro i vertici rispetto all'asse speculare |
 | [Scale](../scale/) | Scala tutti e quattro i vertici uniformemente dal punto base |
 | [Offset](../offset/) | Crea un rettangolo parallelo (interno o esterno) a una distanza fissa |
+| [Trim](../trim/) | Rimuove un tratto tra due intersezioni, lasciando una polilinea aperta |
 | [Delete](../delete/) | Rimuove il rettangolo dal disegno |
+
+## Proprietà
+
+Quando un rettangolo è selezionato il pannello proprietà mostra gli stessi campi di qualsiasi polilinea:
+
+**Generali**
+
+| Proprietà | Predefinito | Significato |
+|-----------|-------------|-------------|
+| Colore | 256 (ByLayer) | Indice colore ACI |
+| Layer | `0` | Assegnazione layer |
+| Tipo di linea | ByLayer | Pattern tipo linea con nome |
+| Scala tipo di linea | 1 | Fattore di scala sul pattern tipo linea |
+| Spessore | 0 | Spessore di estrusione |
+
+**Geometria**
+
+| Proprietà | Significato |
+|-----------|-------------|
+| Chiusa | Sempre `true` per un rettangolo |
+| Numero vertici | Sempre `4` per un rettangolo non modificato |
+| Vertici | Coordinate dei quattro angoli |
 
 ## Rectangle vs Polyline vs Linea
 
@@ -92,7 +125,7 @@ Si applicano tutti i comandi di modifica delle polilinee. Trim e Extend sono sol
 | Come disegnarlo | 2 clic (angoli) | Clic su ogni vertice | Clic su ogni endpoint |
 | Tipo di entità | `LWPOLYLINE` chiusa | `LWPOLYLINE` aperta o chiusa | `LINE` per segmento |
 | Lati sempre ortogonali | Sì (alla creazione) | No | No |
-| Trim / Extend | No | No | Sì |
+| Trim / Extend | Solo Trim | Trim; Extend se aperta | Sì |
 | Ideale per | Riquadri, cornici, aree rettangolari | Contorni e percorsi arbitrari | Segmenti singoli, linee di costruzione |
 
 ## DXF — entità LWPOLYLINE

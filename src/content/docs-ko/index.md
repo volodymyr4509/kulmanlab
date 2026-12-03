@@ -18,8 +18,8 @@ order: 1
 | [Polyline](./commands/polyline/) | 여러 선분으로 이루어진 열린 경로 그리기 |
 | [Rectangle](./commands/rectangle/) | 축 정렬 직사각형 그리기 |
 | [Polygon](./commands/polygon/) | 중심 또는 변으로 정다각형 그리기 |
-| [Circle](./commands/circle/) | 중심점과 반지름으로 원 그리기 |
-| [Arc](./commands/arc/) | 세 점을 통과하는 호 그리기 |
+| [Circle](./commands/circle/) | 중심과 반지름 또는 지름, 혹은 두 점이나 세 점으로 원 그리기 |
+| [Arc](./commands/arc/) | 세 점을 통과하거나 시작점, 중심, 끝점, 각도, 길이, 방향, 반지름으로 호 그리기 |
 | [Ellipse](./commands/ellipse/) | 중심점과 두 축으로 타원 그리기 |
 | [Hatch](./commands/hatch/) | 클릭한 점을 둘러싼 영역을 패턴으로 채우기 |
 | [Text](./commands/text/) | 캔버스에 텍스트 레이블 배치 |
@@ -44,6 +44,8 @@ order: 1
 | [Fillet](./commands/fillet/) | 두 선, 호, 또는 폴리선 세그먼트 사이의 모서리를 접선 호로 라운딩 |
 | [Chamfer](./commands/chamfer/) | 두 선 또는 폴리선 사이의 모서리를 직선으로 경사지게 자르기 |
 | [Explode](./commands/explode/) | 폴리라인을 선과 호로, 블록을 그 블록이 그리는 도형으로 분해 |
+| [Clipboard Copy](./commands/clipboard-copy/) | 선택 항목을 시스템 클립보드에 복사 |
+| [Clipboard Paste](./commands/clipboard-paste/) | 시스템 클립보드에서 객체 붙여넣기 |
 | [Undo](./commands/undo/) | 마지막 작업 취소 |
 | [Redo](./commands/redo/) | 마지막으로 취소한 작업 다시 실행 |
 | [Array Grid](./commands/array-grid/) | 객체를 행과 열로 이루어진 직사각형 그리드로 반복 |
@@ -98,6 +100,7 @@ order: 1
 | [Zoom In](./commands/zoom-in/) | 뷰포트 확대 |
 | [Zoom Out](./commands/zoom-out/) | 뷰포트 축소 |
 | [Fit](./commands/fit/) | 모든 객체가 뷰포트에 맞게 조정 |
+| [Object Snap Settings](./commands/object-snap-settings/) | 컨트롤 바의 모든 설정을 한 창에서 |
 
 ## 측정
 
@@ -116,6 +119,7 @@ order: 1
 | [Font Manager](./commands/font-manager/) | 글꼴 찾아보기, 선택 및 사용자 지정 TTF 글꼴 업로드 |
 | [FontAdd](./commands/font-add/) | 터미널에서 바로 사용자 지정 TTF 글꼴 업로드 |
 | [Hatch Manager](./commands/hatch-manager/) | hatch 패턴 라이브러리 찾아보기 및 .pat 파일 업로드 |
+| [HatchAdd](./commands/hatch-add/) | 터미널에서 .pat 패턴 파일 업로드 |
 | [TextStyle 텍스트 스타일](./commands/text-style/) | 새 텍스트용 명명된 텍스트 스타일 만들기 및 관리 |
 | [LeaderStyle 지시선 스타일](./commands/leader-style/) | 명명된 다중 지시선 스타일 만들기 및 관리 |
 | [DimensionStyle 치수 스타일](./commands/dimension-style/) | 새 치수를 위한 명명된 스타일 만들기 및 관리 |
@@ -133,13 +137,13 @@ order: 1
 
 ## 복구
 
-앱이 시작할 때마다 충돌하는 경우(예: 매우 큰 좌표로 작업한 후), URL에 `?reset`을 추가하여 로컬에 저장된 모든 데이터를 지울 수 있습니다:
+앱이 시작할 때마다 충돌하는 경우(예: 매우 큰 좌표로 작업한 후), URL에 `?resetKulmanLocalStorage`를 추가하여 로컬에 저장된 모든 데이터를 지울 수 있습니다:
 
 ```
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-이 명령은 브라우저의 로컬 데이터베이스에서 모든 것을 삭제하고 새 빈 도면으로 시작합니다. `?reset` 매개변수는 URL에서 자동으로 제거됩니다. 앱이 전혀 로드되지 않아 [Wipe Storage](./commands/wipestorage/)에 접근할 수 없을 때 최후의 수단으로 사용하세요.
+이 명령은 브라우저의 로컬 데이터베이스에서 모든 것을 삭제하고 새 빈 도면으로 시작합니다. `?resetKulmanLocalStorage` 매개변수는 URL에서 자동으로 제거됩니다. 앱이 전혀 로드되지 않아 [Wipe Storage](./commands/wipestorage/)에 접근할 수 없을 때 최후의 수단으로 사용하세요.
 
 ## 명령어 작동 방식
 

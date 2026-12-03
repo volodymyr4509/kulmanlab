@@ -32,14 +32,14 @@ Clicca il pulsante **Match Properties** nella barra degli strumenti (icona rullo
 
 ## Quali proprietà vengono copiate
 
-MatchProperties copia le proprietà che appartengono a una classe base condivisa tra sorgente e destinazione. Come minimo, **tutti i tipi di entità** condividono queste proprietà:
+Cosa viene copiato dipende da ciò che sorgente e destinazione hanno in comune:
 
-| Proprietà | Descrizione |
+| Proprietà | Copiate tra |
 |-----------|-------------|
-| **Colore** | L'indice di colore dell'entità (incluso "Per Livello" / "Per Blocco") |
-| **Livello** | Il livello a cui appartiene l'entità |
+| **Colore**, **Livello** | Due entità qualsiasi |
+| **Spessore linea**, **Tipo di linea**, **Scala tipo di linea** | Due qualsiasi tra: linee, polilinee, cerchi, archi, ellissi, spline, quote, direttrici — non devono essere dello stesso tipo |
 
-Quando sorgente e destinazione sono dello stesso tipo di entità (es. entrambe sono quote), vengono copiate anche proprietà aggiuntive specifiche del tipo — ad esempio altezza del testo, dimensione della freccia, impostazioni delle linee di estensione.
+Quando sorgente e destinazione sono dello stesso genere (per esempio due quote), vengono copiate anche le proprietà specifiche del tipo: altezza del testo, dimensione della freccia, impostazioni delle linee di estensione e simili.
 
 La geometria (coordinate, raggio, lunghezza, ecc.) non viene mai influenzata.
 

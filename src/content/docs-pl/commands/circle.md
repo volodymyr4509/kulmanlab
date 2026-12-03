@@ -1,6 +1,6 @@
 ---
-title: Polecenie Circle — Rysowanie okręgów przez środek i promień
-description: Polecenie Circle umieszcza okrąg przez kliknięcie punktu środkowego, a następnie kliknięcie lub wpisanie promienia. Cztery uchwyty kardynalne pozwalają zmieniać rozmiar promienia przez przeciąganie bez ponownego uruchamiania polecenia. Pełna obsługa zapisu i odczytu DXF jako elementy CIRCLE.
+title: Polecenie Circle — okręgi ze środka, średnicy, 2 i 3 punktów
+description: Polecenie Circle rysuje okrąg ze środka i promienia lub średnicy, z dwóch końców średnicy albo przez trzy punkty. Uchwyty zmieniają jego rozmiar przez przeciąganie, a w DXF jest zapisywany jako element CIRCLE.
 keywords: [polecenie okręgu CAD, rysowanie okręgu CAD, wprowadzanie promienia okręgu, zmiana rozmiaru okręgu uchwytem, element CIRCLE DXF, wymiar promienia okręgu, kulmanlab]
 group: shapes
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Circle
 
-Polecenie `Okrąg` rysuje okrąg zdefiniowany przez punkt środkowy i promień. Po kliknięciu środka możesz ustawić promień przez kliknięcie drugiego punktu na płótnie lub przez wpisanie dokładnej liczby — obie opcje są dostępne jednocześnie.
+Polecenie `Okrąg` rysuje okrąg na jeden z czterech sposobów; początkowym jest środek i promień. Po kliknięciu środka możesz ustawić promień przez kliknięcie drugiego punktu na płótnie lub przez wpisanie dokładnej liczby — obie opcje są dostępne jednocześnie.
 
 ## Rysowanie okręgu
 
@@ -50,12 +50,25 @@ Po umieszczeniu środka wpisywanie natychmiast buduje wartość promienia:
 
 Skumulowana wartość wyświetlana jest w wierszu zachęty terminala (np. `podaj promień okręgu: 25`). Podgląd aktualizuje się, pokazując wpisany promień, podczas gdy kursor kontroluje kierunek znacznika linii promienia.
 
+## Inne sposoby rysowania okręgu
+
+| Sposób | Jak | Następnie wskaż |
+|---|---|---|
+| Środek, promień | domyślny | środek, potem promień |
+| Środek, średnica | naciśnij `D` przy monicie o promień | środek, potem średnicę |
+| 2 punkty | wpisz `2P` przy pierwszym monicie | dwa końce średnicy |
+| 3 punkty | wpisz `3P` przy pierwszym monicie | trzy punkty na okręgu |
+
+Sposób można też wybrać strzałką przy przycisku **Okrąg** albo przytrzymując przycisk. Polecenie startuje w sposób, w jaki narysowano ostatni okrąg, do czasu przeładowania strony. Trzy punkty na jednej linii nie tworzą okręgu, więc trzeci można wskazać ponownie. Litery opcji zależą od języka interfejsu.
+
 ## Skróty klawiaturowe
 
 | Klawisz | Akcja |
 |---------|-------|
 | `0`–`9`, `.`, `-` | Rozpocznij wprowadzanie współrzędnej X (faza środka) lub cyfra promienia (faza promienia) |
 | `,` | Zablokuj X i przejdź do wprowadzania Y (faza środka) |
+| `2P`, `3P` | Przełącz na rysowanie przez 2 lub 3 punkty (pierwszy monit) |
+| `D` | Podaj średnicę zamiast promienia (monit o promień) |
 | `Backspace` | Usuń ostatnio wpisany znak |
 | `Enter` | Potwierdź wpisaną współrzędną lub promień |
 | `Escape` | Anuluj i zresetuj |
@@ -118,8 +131,8 @@ Wszystkie cztery uchwyty kardynalne zachowują się identycznie — nowy promie�
 | | Okrąg | Łuk |
 |---|--------|-----|
 | Zakres | Pełne 360° | Częściowy — zdefiniowany przez kąt początku i końca |
-| Jak rysować | Środek + promień | Trzy punkty na krzywej |
-| Wpisane wejście | Wartość promienia | Brak — tylko kliknięcie |
+| Jak rysować | Środek + promień | Trzy punkty na krzywej lub [inne sposoby](../arc/) |
+| Wpisane wejście | Promień lub średnica | Kąt, długość cięciwy, promień lub kierunek, zależnie od sposobu |
 | Uchwyt zmiany rozmiaru | 4 punkty kardynalne | Punkty początku i końca (kąt + promień) |
 | Wymiarowanie | Promień: [Dimension Radius](../dim-radius/) · Średnica: [Dimension Diameter](../dim-diameter/) | [Dimension Radius](../dim-radius/) |
 | Najlepsze do | Pełne otwory, okrągłe rozmieszczenie otworów, okrągłe cechy | Zaokrąglenia, częściowe krzywe, łukowe ścieżki |

@@ -14,7 +14,7 @@ Polecenie **Import** ładuje istniejący rysunek z lokalnego systemu plików do 
 
 1. Kliknij przycisk **Import** na pasku narzędzi (ikona folderu) w panelu Plik u góry ekranu.
 2. Otwiera się selektor plików przeglądarki. Przejdź do pliku rysunku i go zaznacz.
-3. Rysunek ładuje się natychmiast na płótno. Widok automatycznie dopasowuje się do wszystkich elementów.
+3. Rysunek ładuje się na płótno, a widok automatycznie dopasowuje się do wszystkich elementów. Przy dużych plikach pod paskiem narzędzi przesuwa się pasek postępu, dopóki rysunek się nie pojawi.
 
 Alternatywnie możesz przeciągnąć i upuścić plik bezpośrednio na płótno.
 
@@ -70,7 +70,7 @@ KulmanLab automatycznie ponownie otwiera ostatnio edytowany plik przy ładowaniu
 
 | Problem | Prawdopodobna przyczyna | Rozwiązanie |
 |---------|-------------|-----|
-| Płótno jest puste po imporcie | Elementy DXF używają nieobsługiwanych typów (np. INSERT) | Elementy zostały pominięte — terminal wypisuje każdy pominięty typ z liczbą, na przykład `Could not read INSERT: 12`. Plik, który w ogóle nie jest prawidłowym rysunkiem, zgłasza `Could not read <file>: not a valid drawing file` |
+| Płótno jest puste po imporcie | Plik zawiera tylko typy elementów, które nie są odczytywane | Są one pomijane — terminal wypisuje każdy pominięty typ z liczbą, na przykład `Nie udało się odczytać 3DFACE: 12`. Plik, który w ogóle nie jest prawidłowym rysunkiem, zgłasza `Nie udało się odczytać <file>: to nie jest prawidłowy plik rysunku` |
 | Przycisk importu nic nie robi | Przeglądarka zablokowała selektor plików | Kliknij przycisk jeszcze raz; niektóre przeglądarki wymagają nowego gestu użytkownika |
 | Wymiary wyglądają nieprawidłowo | DXF z narzędzia zapisującego niestandardową geometrię wymiarów | Ponownie wyeksportuj z aplikacji źródłowej używając aktualnej wersji DXF |
 

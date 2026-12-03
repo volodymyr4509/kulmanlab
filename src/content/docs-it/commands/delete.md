@@ -15,7 +15,7 @@ Il comando `Cancella` rimuove le entità selezionate dal disegno. Le eliminazion
 **Pre-seleziona, poi elimina** — il percorso più veloce:
 
 1. Seleziona una o più entità sul canvas.
-2. Digita `Cancella` nel terminale, clicca il pulsante **Delete** nella barra degli strumenti, **oppure premi il tasto `Canc`** direttamente.
+2. Digita `Cancella` nel terminale, clicca il pulsante **Delete** nella barra degli strumenti, **oppure premi il tasto `Canc` o `Backspace`** direttamente.
 
 Le entità vengono rimosse immediatamente — nessun passaggio di conferma aggiuntivo.
 
@@ -27,7 +27,7 @@ Le entità vengono rimosse immediatamente — nessun passaggio di conferma aggiu
 
 ## Scorciatoia tasto Delete
 
-Il tasto `Canc` (Delete) sulla tastiera funziona come **scorciatoia globale** — se sono presenti entità selezionate, premendolo le elimina immediatamente, anche senza aprire il comando Delete nel terminale. Questo è il flusso di lavoro di eliminazione più veloce in un solo passaggio:
+Il tasto `Canc` (Delete) o `Backspace` funziona come **scorciatoia globale** — se sono presenti entità selezionate, premendo uno dei due le elimina immediatamente (mentre stai digitando nella riga di comando, `Backspace` modifica invece la riga), anche senza aprire il comando Delete nel terminale. Questo è il flusso di lavoro di eliminazione più veloce in un solo passaggio:
 
 ```
 Clicca entità → premi Canc → fatto

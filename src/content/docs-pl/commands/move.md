@@ -46,7 +46,7 @@ Na kroku punktu bazowego lub celu wpisz dokładną pozycję zamiast klikać:
 
 ## Blokowanie kąta i dokładna odległość
 
-Po ustawieniu punktu bazowego polecenie obserwuje oś przyciągania 45° (0°, 45°, 90°, 135°, ...). Kierunek **blokuje** gdy kursor jest wystarczająco daleko od bazy i w odległości jednej szerokości uchwytu od osi. Podczas blokowania:
+Po ustawieniu punktu bazowego polecenie obserwuje krok śledzenia kąta ustawiony przez **ANGL** (domyślnie 45°). Kierunek **blokuje** gdy kursor jest wystarczająco daleko od bazy i w odległości jednej szerokości uchwytu od osi. Podczas blokowania:
 
 - Podgląd widma przyciąga do osi.
 - Wpisz odległość i naciśnij **Enter**, aby przesunąć dokładnie o tyle wzdłuż zablokowanego kierunku.
@@ -98,7 +98,7 @@ Przeniesione elementy pozostają zaznaczone w nowej pozycji. Oznacza to, że mo�
 |---|------|------|
 | Oryginalna pozycja | Opuszczona — elementy już tam nie są | Zachowana — oryginały pozostają na miejscu |
 | Liczba wyników | Taka sama liczba elementów | Jeden dodatkowy zestaw na operację |
-| Zaznaczenie po | Przeniesione elementy zaznaczone w nowej pozycji | Skopiowane elementy zaznaczone w nowej pozycji |
+| Zaznaczenie po | Przeniesione elementy zaznaczone w nowej pozycji | Nic nie jest zaznaczone po zakończeniu polecenia |
 | Najlepsze do | Repozycjonowanie geometrii | Duplikowanie geometrii |
 
 ## Obsługiwane elementy

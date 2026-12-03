@@ -13,7 +13,8 @@ Il comando `Annulla` inverte l'ultima modifica al disegno — uno step per invoc
 ## Come eseguire l'undo
 
 - Digita `Annulla` nel terminale, oppure
-- Clicca il pulsante **Undo** nella barra degli strumenti.
+- Clicca il pulsante **Undo** nella barra degli strumenti, oppure
+- Premi `Ctrl+Z` (`Cmd+Z` su macOS).
 
 Ogni invocazione inverte un'azione registrata. Invocalo ripetutamente per tornare ulteriormente indietro.
 

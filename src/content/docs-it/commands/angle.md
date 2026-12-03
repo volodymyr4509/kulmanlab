@@ -34,7 +34,7 @@ Il comando `Angolo` misura l'angolo interno in un vertice formato da due segment
 2. **Clicca il primo punto** — un'estremità del braccio dell'angolo. Oppure digita `X,Y` e premi **Invio** per una coordinata esatta.
 3. **Clicca il vertice** — il punto in cui si incontrano i due bracci. L'inserimento di coordinate funziona anche qui.
 4. **Clicca il terzo punto** — la seconda estremità del braccio. L'inserimento di coordinate funziona anche qui. Il posizionamento di questo punto stampa il risultato.
-5. **Clicca di nuovo** (opzionale) per iniziare una nuova misurazione da quel clic come nuovo primo punto.
+5. **Clicca ovunque o premi un tasto qualsiasi** per nascondere il risultato e terminare il comando.
 
 ## Convenzione dell'angolo interno
 
@@ -44,9 +44,9 @@ Il comando calcola l'angolo usando il prodotto scalare dei due raggi dal vertice
 - L'ordine in cui si cliccano i punti finali non influisce sul risultato — conta solo la posizione del vertice.
 - I punti collineari (tutti e tre sulla stessa linea) restituiscono 0° o 180°.
 
-## Concatenamento delle misurazioni
+## Dopo il risultato
 
-Dopo che il risultato appare, cliccando si avvia subito la misurazione successiva — il punto cliccato diventa il nuovo primo punto. Il comando non si chiude automaticamente finché non si preme `Escape`.
+Il risultato rimane nel prompt fino al clic o alla pressione di un tasto successivi, che terminano il comando. Per misurare di nuovo, esegui ancora `Angolo` (**Invio** o **Spazio** senza nulla digitato ripete l'ultimo comando).
 
 ## Angle vs Distance
 
@@ -75,7 +75,7 @@ Invece di cliccare, digita una posizione esatta per uno qualsiasi dei tre punti:
 | `,` | Blocca X e passa all'inserimento Y |
 | `Backspace` | Elimina l'ultimo carattere digitato |
 | `Invio` | Conferma la coordinata digitata |
-| `Escape` | Annulla e torna al passo 2 |
+| `Escape` | Annulla ed esce |
 
 ## Note
 

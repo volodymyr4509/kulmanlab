@@ -1,6 +1,6 @@
 ---
 title: Polyline — Wielosegmentowa ścieżka jako pojedynczy element
-description: Polecenie Polyline rysuje dowolną liczbę połączonych segmentów przechowywanych jako jeden element LWPOLYLINE. Uchwyty wierzchołków i punktów środkowych segmentów pozwalają przekształcać dowolną część ścieżki po utworzeniu. Obsługuje odsunięcie; nie obsługuje przycinania ani przedłużania.
+description: Polecenie Polyline rysuje dowolną liczbę połączonych segmentów prostych lub łukowych przechowywanych jako jeden element LWPOLYLINE. Tryb łuku przełącza się klawiszem K. Uchwyty wierzchołków i punktów środkowych segmentów pozwalają przekształcać dowolną część ścieżki po utworzeniu.
 keywords: [polecenie polilinii CAD, rysowanie polilinii CAD, wielosegmentowa ścieżka CAD, LWPOLYLINE DXF, przekształcanie polilinii, uchwyt wierzchołka CAD, odsunięcie polilinii, kulmanlab]
 group: shapes
 order: 2
@@ -29,11 +29,18 @@ Polilinie mogą być również **zamknięte**: polecenie [Rectangle](../rectangl
 
 Naciśnięcie **Escape** w dowolnym momencie odrzuca wszystkie umieszczone punkty i opuszcza polecenie.
 
+## Zamykanie i cofanie
+
+- **Cofnij** (`C`), od pierwszego segmentu, usuwa ostatni segment i kontynuuje od poprzedniego wierzchołka.
+- **Zamknij** (`Z`), od drugiego segmentu, prowadzi jeszcze jeden segment do pierwszego wierzchołka i kończy zamkniętą polilinię. W trybie łuku segment zamykający jest łukiem stycznym do ostatniego.
+
+Litery zależą od języka interfejsu.
+
 ## Rysowanie segmentu łukowego
 
-Naciśnij **A** w dowolnym momencie po pierwszym wierzchołku, aby przełączyć tryb Arc — ten sam wzorzec opcji wbudowanej, którego używa opcja Copy polecenia Rotate. Monit pokazuje bieżący stan jako `[Arc=true]` / `[Arc=false]`; ponowne naciśnięcie **A** przełącza go z powrotem, dzięki czemu proste i łukowe segmenty można swobodnie mieszać w jednej polilinii.
+Naciśnij **K** w dowolnym momencie po pierwszym wierzchołku, aby przełączyć tryb łuku — ten sam wzorzec opcji wbudowanej, którego używa opcja Kopia polecenia [Rotate](../rotate/). Monit pokazuje bieżący stan jako `[Krzywa=włączona]` / `[Krzywa=wyłączona]`; ponowne naciśnięcie **K** przełącza go z powrotem, dzięki czemu proste i łukowe segmenty można swobodnie mieszać w jednej polilinii.
 
-Gdy tryb Arc jest włączony, każdy nowy segment jest łukiem stycznej kontynuacji — zaczyna się stycznie do tego, co było bezpośrednio przed nim (kierunek poprzedniego segmentu prostego lub styczna końcowa poprzedniego łuku); sam pierwszy segment domyślnie kieruje się na wschód, ponieważ nie ma niczego, do czego mógłby być styczny.
+Gdy tryb łuku jest włączony, każdy nowy segment jest łukiem stycznej kontynuacji — zaczyna się stycznie do tego, co było bezpośrednio przed nim (kierunek poprzedniego segmentu prostego lub styczna końcowa poprzedniego łuku); sam pierwszy segment domyślnie kieruje się na wschód, ponieważ nie ma niczego, do czego mógłby być styczny.
 
 ## Wprowadzanie współrzędnych
 
@@ -46,7 +53,7 @@ Zamiast klikać, wpisz dokładną pozycję dla dowolnego wierzchołka:
 
 ## Blokowanie kąta i dokładna długość segmentu
 
-Ta sama logika przyciągania 45° co w poleceniu [Line](../line/#angle-locking-and-exact-length-input) stosuje się między dowolnymi dwoma kolejnymi punktami. Przy zablokowaniu do osi:
+Ta sama logika blokowania kąta co w poleceniu [Line](../line/#blokowanie-kąta-i-dokładne-wprowadzanie-długości) stosuje się między dowolnymi dwoma kolejnymi punktami. Przy zablokowaniu do osi:
 
 | Klawisz | Akcja |
 |---------|-------|
@@ -63,7 +70,9 @@ Bieżąca skumulowana długość pojawia się w wierszu zachęty terminala w cza
 |---------|-------|
 | `0`–`9`, `.`, `-` | Rozpocznij wprowadzanie współrzędnej X lub długość segmentu przy zablokowanym kącie |
 | `,` | Zablokuj X i przejdź do wprowadzania Y |
-| `A` | Przełącz tryb Arc dla następnego segmentu (po pierwszym wierzchołku, bez trwającego wprowadzania) |
+| `K` | Przełącz tryb łuku dla następnego segmentu (po pierwszym wierzchołku, bez trwającego wprowadzania) |
+| `C` | Cofnij ostatni segment (od pierwszego segmentu, bez trwającego wprowadzania) |
+| `Z` | Zamknij polilinię i zakończ (od drugiego segmentu, bez trwającego wprowadzania) |
 | `Backspace` | Usuń ostatnio wpisany znak |
 | `Enter` | Potwierdź wpisaną współrzędną lub długość, lub zakończ polilinię jeśli nic nie jest wpisane i istnieje ≥ 2 punkty |
 | `Spacja` | Zakończ polilinię (tak samo jak Enter gdy nie ma aktywnego wejścia) |
@@ -141,7 +150,7 @@ Gdy polilinia jest zaznaczona, panel właściwości pokazuje:
 |---|---------|------|
 | Liczba elementów | Jeden `LWPOLYLINE` dla całej ścieżki | Jeden `LINE` na segment |
 | Kształt zamknięty | Tak (flaga zamknięcia) | Nie |
-| Segmenty łukowe | Tak, na segment za pomocą przełącznika `Arc` | Nie — zakrzywiony segment wymaga osobnego elementu [Arc](../arc/) |
+| Segmenty łukowe | Tak, na segment za pomocą przełącznika `Krzywa` | Nie — zakrzywiony segment wymaga osobnego elementu [Arc](../arc/) |
 | Przytnij / Przedłuż | Tak | Tak — segment po segmencie |
 | Uchwyt punktu środkowego segmentu | Translacja całego segmentu | Aktywuje Przesuń dla elementu |
 | Najlepsze do | Kontury, zarysy, kształty zachowywane w całości | Linie pomocnicze, geometria do przycięcia |

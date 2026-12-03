@@ -1,6 +1,6 @@
 ---
 title: Distance — Misura la Distanza in Linea Retta tra Due Punti
-description: Il comando Distance misura la distanza euclidea (in linea retta) tra due punti cliccati e mostra il risultato nel terminale con 4 decimali. Clicca di nuovo dopo il risultato per concatenare una nuova misurazione dall'ultimo punto.
+description: Il comando Distance misura la distanza euclidea (in linea retta) tra due punti cliccati e mostra il risultato nel terminale con 4 decimali.
 keywords: [CAD misura distanza, comando distance, misurazione punto a punto, distanza in linea retta, kulmanlab]
 group: measure
 order: 2
@@ -29,13 +29,13 @@ Il comando `Distanza` misura la distanza in linea retta (euclidea) tra due punti
 1. Digita `Distanza` nel terminale o clicca il pulsante **Distance** nella barra degli strumenti.
 2. **Clicca il primo punto**, oppure digita `X,Y` e premi **Invio** per una coordinata esatta.
 3. **Clicca il secondo punto** — la distanza misurata appare nel terminale. L'inserimento di coordinate funziona anche qui.
-4. **Clicca di nuovo** (opzionale) per avviare una nuova misurazione. Il comando rimane attivo.
+4. **Clicca ovunque o premi un tasto qualsiasi** per nascondere il risultato e terminare il comando.
 
-Premi `Escape` in qualsiasi momento per tornare al passo 2.
+Premi `Escape` in qualsiasi momento per annullare il comando.
 
-## Concatenamento delle misurazioni
+## Dopo il risultato
 
-Dopo che il risultato viene mostrato, cliccando si avvia subito la misurazione successiva — il punto cliccato diventa il nuovo primo punto. Questo permette di misurare una sequenza di distanze senza riattivare il comando.
+Il risultato rimane nel prompt fino al clic o alla pressione di un tasto successivi, che terminano il comando. Per misurare di nuovo, esegui ancora `Distanza` (**Invio** o **Spazio** senza nulla digitato ripete l'ultimo comando).
 
 ## Distance vs Angle
 
@@ -64,7 +64,7 @@ Invece di cliccare, digita una posizione esatta per uno dei due punti:
 | `,` | Blocca X e passa all'inserimento Y |
 | `Backspace` | Elimina l'ultimo carattere digitato |
 | `Invio` | Conferma la coordinata digitata |
-| `Escape` | Annulla e torna al passo 2 |
+| `Escape` | Annulla ed esce |
 
 ## Note
 

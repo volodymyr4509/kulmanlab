@@ -33,13 +33,13 @@ Polecenie `Pole` mierzy pole powierzchni i obwód wielokąta wyznaczonego przez 
 1. Wpisz `Pole` w terminalu lub kliknij przycisk **Area** na pasku narzędzi (dolny rząd panelu Measure).
 2. **Kliknij pierwszy punkt** lub wpisz `X,Y` i naciśnij **Enter** dla dokładnej współrzędnej.
 3. **Kliknij każdy dodatkowy wierzchołek** kolejno wokół kształtu. Wprowadzanie współrzędnych działa na każdym kroku.
-4. Po umieszczeniu co najmniej **3 punktów** naciśnij **Enter** lub **Spację** (bez oczekującego wprowadzania współrzędnej lub odległości), aby zamknąć wielokąt i obliczyć wynik.
+4. Po umieszczeniu co najmniej **3 punktów** naciśnij **Enter** (bez oczekującego wprowadzania współrzędnej lub odległości), aby zamknąć wielokąt i obliczyć wynik.
 5. Terminal drukuje `Area: <wartość>  Perimeter: <wartość>`, a zamknięty wielokąt — wypełnienie, kontur i uchwyty wierzchołków — pozostaje podświetlony na płótnie.
 6. **Kliknij gdziekolwiek, naciśnij dowolny klawisz lub naciśnij `Escape`**, aby ukryć wynik i zakończyć polecenie.
 
 ## Blokada kąta i dokładna odległość
 
-Po umieszczeniu pierwszego wierzchołka, ruch w kierunku jednego ze skonfigurowanych przyrostów śledzenia kąta (10°, 15°, 20°, 30°, 45° lub 90°, ustawianych z listy rozwijanej na pasku narzędzi) blokuje kolejną krawędź w tym kierunku:
+Po umieszczeniu pierwszego wierzchołka, ruch w kierunku jednego z przyrostów śledzenia kąta (krok **ANGL**: 10°, 20°, 30°, 45°, 90° lub własny kąt; śledzenie można też wyłączyć) blokuje kolejną krawędź w tym kierunku:
 
 - Podgląd krawędzi przyciąga się do zablokowanego kierunku, a przy wierzchołku kotwiczącym rysowany jest wskaźnik śledzenia kąta.
 - Wpisz długość i naciśnij **Enter**, aby umieścić kolejny wierzchołek dokładnie w tej odległości wzdłuż zablokowanego kierunku.
@@ -65,8 +65,8 @@ Po umieszczeniu pierwszego wierzchołka, ruch w kierunku jednego ze skonfigurowa
 | Co mierzy | Pole powierzchni i obwód wielokąta | Długość prostoliniowa | Kąt wewnętrzny w wierzchołku |
 | Liczba kliknięć | 3 lub więcej, zamknięcie Enterem | 2 | 3 |
 | Format wyniku | `12.3456  Perimeter: 45.6789` | `12.3456` (jednostki) | `45.0000°` |
-| Podgląd na płótnie | Wypełniony wielokąt z przerywaną krawędzią zamykającą | Linia od pierwszego punktu do kursora | Dwie linie od wierzchołka do kursora |
-| Po wyniku | Ukrywa się po dowolnym wejściu, a polecenie się kończy | Kliknięcie łączy nowy pomiar | Kliknięcie łączy nowy pomiar |
+| Podgląd na płótnie | Wypełniony wielokąt z przerywaną krawędzią zamykającą | Linia od pierwszego punktu do kursora | Dwie linie od wierzchołka do obu końców |
+| Po wyniku | Dowolne wejście kończy polecenie | Dowolne wejście kończy polecenie | Dowolne wejście kończy polecenie |
 | Najlepsze do | Zamknięte obszary, powierzchnia pomieszczenia lub panelu | Długość szczeliny lub segmentu | Kąt otwarcia między dwiema cechami |
 
 ## Wprowadzanie współrzędnych
@@ -86,12 +86,12 @@ Zamiast klikać, wpisz dokładną pozycję dla dowolnego wierzchołka:
 | `,` | Zablokuj X i przejdź do wprowadzania Y |
 | `Backspace` | Usuń ostatnio wpisany znak |
 | `Enter` / `Spacja` | Potwierdź wpisaną współrzędną lub długość (tylko Enter); przy 3+ wierzchołkach i braku oczekującego wejścia zamyka wielokąt |
-| `Escape` | Podczas wybierania wierzchołków: odrzuca punkty i zaczyna od nowa od pierwszego punktu; po wyświetleniu wyniku: ukrywa go i kończy polecenie |
+| `Escape` | Kończy polecenie; umieszczone dotąd wierzchołki są odrzucane |
 
 ## Uwagi
 
-- Pole powierzchni obliczane jest wzorem Gaussa (shoelace formula) i zawsze podawane jako wartość dodatnia, niezależnie od kolejności kliknięć.
+- Pole powierzchni obliczane jest [wzorem Gaussa (shoelace formula)](https://en.wikipedia.org/wiki/Shoelace_formula) i zawsze podawane jako wartość dodatnia, niezależnie od kolejności kliknięć.
 - Wielokąty samoprzecinające się (krawędzie, które się krzyżują) nadal dają wynik liczbowy, ale wartość może nie odpowiadać wizualnie zamkniętemu obszarowi — zachowaj nieprzecinającą się kolejność kliknięć, aby uzyskać sensowne pole powierzchni.
 - Wyniki wyświetlane są wyłącznie w **terminalu i jako tymczasowe podświetlenie na płótnie** — nic nie jest dodawane na stałe do rysunku.
-- W przeciwieństwie do Distance i Angle, Area **nie** łączy automatycznie nowego pomiaru — po ukryciu wyniku uruchom `Pole` ponownie, aby zmierzyć kolejny wielokąt.
+- Tak jak Distance i Angle, Area nie rozpoczyna sam nowego pomiaru — uruchom `Pole` ponownie, aby zmierzyć kolejny wielokąt.
 - Dokładność wynosi zawsze 4 miejsca po przecinku zarówno dla pola powierzchni, jak i obwodu, w tych samych jednostkach co współrzędne rysunku (bez konwersji jednostek).

@@ -57,7 +57,7 @@ Con 1 riga e 1 colonna, non vengono create copie — il comando termina senza mo
 | `0`–`9`, `.`, `-` | Inserisce cifre per la spaziatura righe/colonne (`-` solo come primo carattere) |
 | `Backspace` | Elimina l'ultimo carattere digitato del prompt corrente |
 | `Invio` | Conferma il prompt corrente e avanza al successivo |
-| `Escape` | Cancella i valori di righe/colonne/spaziatura digitati e torna alla fase di selezione |
+| `Escape` | Annulla il comando |
 
 ## Selezione durante il comando
 

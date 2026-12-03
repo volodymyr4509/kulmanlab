@@ -54,6 +54,14 @@ Trascinare un grip ri-adatta l'intera curva, non solo i segmenti adiacenti. Ques
 
 Non esiste un grip "sposta tutta la spline". Per traslare l'intera spline, usa il comando [Move](../move/).
 
+## Selezione delle spline fit
+
+| Metodo | Comportamento |
+|--------|--------------|
+| **Clic** | Seleziona se il clic è vicino a un punto qualsiasi della curva |
+| **Trascina a destra** (rigoroso) | Tutti i punti campione lungo la curva devono essere all'interno del riquadro di selezione |
+| **Trascina a sinistra** (incrocio) | Qualsiasi parte della curva che attraversa il bordo del riquadro di selezione la seleziona |
+
 ## Comandi di modifica supportati
 
 | Comando | Effetto sulla spline |
@@ -64,9 +72,30 @@ Non esiste un grip "sposta tutta la spline". Per traslare l'intera spline, usa i
 | [Mirror](../mirror/) | Riflette tutti i punti di adattamento rispetto all'asse speculare |
 | [Scale](../scale/) | Scala tutti i punti di adattamento uniformemente dal punto base |
 | [Trim](../trim/) | Taglia la spline alle sue intersezioni — ogni parte è la stessa curva su un tratto più breve |
+| [Offset](../offset/) | Crea una spline a una distanza impostata da questa |
 | [Delete](../delete/) | Rimuove la spline |
 
-Le spline supportano **Trim**, ma non **Offset** né **Extend**.
+Le spline supportano **Trim** e **Offset**, ma non **Extend**.
+
+## Proprietà
+
+**Generali**
+
+| Proprietà | Predefinito | Significato |
+|-----------|-------------|-------------|
+| Colore | 256 (ByLayer) | Indice colore ACI |
+| Layer | `0` | Assegnazione layer |
+| Tipo di linea | ByLayer | Pattern tipo linea con nome |
+| Scala tipo di linea | 1 | Fattore di scala sul pattern tipo linea |
+| Spessore | 0 | Spessore di estrusione |
+
+**Geometria**
+
+| Proprietà | Significato |
+|-----------|-------------|
+| Grado | Grado polinomiale — sempre 3 (cubica) |
+| Punti di adattamento | Coordinate di tutti i punti di passaggio cliccati |
+| Vertici di controllo | CV calcolati internamente usati per disegnare la curva |
 
 ## Spline Fit vs Spline CV — quale usare
 
@@ -79,4 +108,4 @@ Le spline supportano **Trim**, ma non **Offset** né **Extend**.
 
 ## DXF — entità SPLINE (forma a punti di adattamento)
 
-Le spline fit vengono salvate come entità `SPLINE` nel file DXF, memorizzando sia le coordinate dei punti di adattamento che i vertici di controllo calcolati. Il `splineFlag` è impostato a `8` (spline a punti di adattamento) in modo che un'applicazione di ricaricamento sappia quale set di punti visualizzare come grip modificabili. Tutte le proprietà — colore, livello, tipo di linea, scala del tipo di linea e spessore — vengono salvate e ripristinate senza perdita.
+Le spline fit vengono salvate come entità `SPLINE` nel file DXF, memorizzando sia le coordinate dei punti di adattamento che i vertici di controllo calcolati. Il `splineFlag` è impostato a `8` (spline a punti di adattamento) in modo che un'applicazione di ricaricamento sappia quale set di punti visualizzare come grip modificabili. Tutte le proprietà — colore, livello, tipo di linea, scala del tipo di linea e spessore — vengono salvate e ripristinate senza perdita. Le applicazioni DXF che supportano le spline per punti (LibreCAD, FreeCAD) mostrano i punti di adattamento come dati modificabili principali.

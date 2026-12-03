@@ -31,7 +31,7 @@ Elipsa jest umieszczana po kroku 4 i polecenie kończy się.
 
 **Środek (krok 2):** kliknij lub wpisz `X,Y` dla dokładnej pozycji.
 
-**Punkt końcowy pierwszej osi (krok 3):** kliknij lub wpisz `X,Y` dla dokładnej współrzędnej. Blokowanie kąta również przyciąga do przyrostów 45° — podczas blokowania wpisz długość i naciśnij **Enter**, aby umieścić punkt końcowy w tej dokładnej odległości.
+**Punkt końcowy pierwszej osi (krok 3):** kliknij lub wpisz `X,Y` dla dokładnej współrzędnej. Blokowanie kąta również przyciąga do kroku śledzenia kąta (domyślnie 45°) — podczas blokowania wpisz długość i naciśnij **Enter**, aby umieścić punkt końcowy w tej dokładnej odległości.
 
 **Druga oś (krok 4):** wpisana długość jest zawsze dostępna — bez wymaganego blokowania kąta. Kierunek jest już ustalony prostopadle do pierwszej osi; wpisanie ustawia tylko długość.
 

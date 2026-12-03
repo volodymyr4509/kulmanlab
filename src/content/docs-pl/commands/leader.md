@@ -8,7 +8,7 @@ order: 1
 
 # Leader
 
-Polecenie `Odnośnik` rysuje adnotację linii wielokierunkowej w czterech krokach: grot dotykający cechy, linia prowadząca zginająca się w doglegs, kotwica tekstu i wpisana etykieta. Ze wszystkich poleceń adnotacji, Linia prowadząca jest jedynym, które zawiera interaktywną fazę wprowadzania tekstu z podglądem migającego kursora.
+Polecenie `Odnośnik` rysuje adnotację linii wielokierunkowej w czterech krokach: grot dotykający cechy, linia prowadząca zginająca się w doglegs, kotwica tekstu i wpisana etykieta. Etykietę wpisuje się w edytorze tekstu.
 
 ## Anatomia linii wielokierunkowej
 
@@ -29,9 +29,9 @@ Polecenie `Odnośnik` rysuje adnotację linii wielokierunkowej w czterech krokac
 
 1. Wpisz `Odnośnik` w terminalu lub kliknij przycisk **Linia prowadząca** na pasku narzędzi.
 2. **Kliknij grot strzałki** lub wpisz `X,Y` i naciśnij **Enter** dla dokładnej współrzędnej.
-3. **Kliknij dogleg** — zgięcie w linii prowadzącej. Kąt blokuje do przyrostów 45°; wpisz długość i naciśnij **Enter** dla precyzyjnego umieszczenia. Lub wpisz `X,Y`, aby wprowadzić absolutną współrzędną.
+3. **Kliknij dogleg** — zgięcie w linii prowadzącej. Działa blokowanie kąta (krok ustawiany przez **ANGL**, domyślnie 45°); wpisz długość i naciśnij **Enter** dla precyzyjnego umieszczenia. Lub wpisz `X,Y`, aby wprowadzić absolutną współrzędną.
 4. **Kliknij pozycję tekstu** — gdzie etykieta jest zakotwiczona. Te same opcje mają zastosowanie: kliknięcie, blokowanie kąta + długość lub `X,Y`.
-5. **Wpisz tekst etykiety** — podgląd na płótnie aktualizuje się na żywo z migającym kursorem. Naciśnij **Enter**, aby umieścić.
+5. **Wpisz etykietę** w edytorze tekstu, który otwiera się w pozycji tekstu. Naciśnij **Escape**, aby ją zatwierdzić i zamknąć edytor.
 
 ## Wprowadzanie współrzędnych (wszystkie fazy punktów)
 
@@ -44,7 +44,7 @@ Na każdym kroku wybierania punktu (grot, dogleg, pozycja tekstu) możesz wpisa�
 
 ## Blokowanie kąta (kroki 3 i 4)
 
-Po każdym umieszczonym punkcie polecenie przyciąga do osi 45°, gdy kursor jest wystarczająco daleko. Podczas blokowania:
+Po każdym umieszczonym punkcie polecenie przyciąga do kroku śledzenia kąta (domyślnie 45°), gdy kursor jest wystarczająco daleko. Podczas blokowania:
 - Podgląd przyciąga do osi.
 - Wpisz długość i naciśnij **Enter**, aby umieścić następny punkt w tej dokładnej odległości.
 
@@ -52,15 +52,7 @@ Blokowanie kąta i wprowadzanie współrzędnych wykluczają się wzajemnie — 
 
 ## Edycja etykiety tekstowej
 
-Podczas wpisywania etykiety w kroku 5 możesz nawigować i edytować tekst przed umieszczeniem:
-
-| Klawisz | Akcja |
-|---------|-------|
-| Dowolny znak drukowalny | Wstaw w pozycji kursora |
-| `←` / `→` | Przesuń kursor w lewo lub prawo |
-| `Backspace` | Usuń znak po lewej stronie kursora |
-| `Delete` | Usuń znak po prawej stronie kursora |
-| `Enter` | Umieść linię prowadzącą |
+Etykietę wpisuje się w tym samym [edytorze tekstu](../../interface/text-editor/), którego używa [Text](../text/), w trybie **rich**: **Enter** wstawia podział wiersza, a **Escape** zatwierdza etykietę i zamyka edytor.
 
 ## Automatyczny kierunek tekstu
 
@@ -85,25 +77,17 @@ Wyrównanie tekstu dostosowuje się do pozycji kursora względem doglegs:
 | `Backspace` | Usuń ostatnio wpisany znak |
 | `Enter` | Potwierdź wpisaną współrzędną lub odległość |
 
-**Faza wprowadzania tekstu**
+Gdy edytor tekstu jest otwarty, obowiązują jego własne klawisze — zobacz [Edytor tekstu](../../interface/text-editor/).
 
 | Klawisz | Akcja |
 |---------|-------|
-| Znak drukowalny | Wstaw przy kursorze |
-| `←` / `→` | Przesuń kursor |
-| `Backspace` | Usuń po lewej |
-| `Delete` | Usuń po prawej |
-| `Enter` | Umieść linię prowadzącą |
-
-| Klawisz | Akcja |
-|---------|-------|
-| `Escape` | Anuluj i zresetuj do kroku 2 |
+| `Escape` | Anuluj polecenie (fazy punktów) lub zatwierdź etykietę (edytor tekstu) |
 
 ## Edytowanie istniejącej linii prowadzącej
 
 **Dwukrotnie kliknij** umieszczoną linię wielokierunkową, aby ponownie otworzyć edytor tekstu w trybie **rich**. W trybie rich możesz stosować pogrubienie, kursywę oraz nadpisania czcionki lub wysokości dla poszczególnych znaków, a także wstawiać podziały wierszy za pomocą `Enter`. Naciśnij **Escape**, aby zatwierdzić i zamknąć.
 
-Zobacz [Edytor tekstu — tryb rich](../../interface/text-editor/#rich-mode) w celu uzyskania pełnej dokumentacji.
+Zobacz [Edytor tekstu — tryb rich](../../interface/text-editor/#tryb-rich) w celu uzyskania pełnej dokumentacji.
 
 ## Dodawanie i usuwanie ramion
 

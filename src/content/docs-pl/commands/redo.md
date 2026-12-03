@@ -13,7 +13,8 @@ Polecenie `PonówAkcję` przesuwa się do przodu przez historię cofnięć, pono
 ## Jak ponowić
 
 - Wpisz `PonówAkcję` w terminalu, lub
-- Kliknij przycisk **Ponów** na pasku narzędzi.
+- Kliknij przycisk **Ponów** na pasku narzędzi, lub
+- Naciśnij `Ctrl+Shift+Z` (`Cmd+Shift+Z` w macOS).
 
 Każde wywołanie ponownie stosuje jedną wcześniej cofniętą akcję. Wywołuj wielokrotnie, aby przejść do przodu przez wszystkie dostępne wpisy ponów.
 

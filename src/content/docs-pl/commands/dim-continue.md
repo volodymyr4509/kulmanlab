@@ -8,7 +8,7 @@ order: 6
 
 # Dimension Continue
 
-Polecenie `dimcontinue` łączy nowe wymiary od **drugiej linii przedłużenia** istniejącego wymiaru. Każdy nowy segment jest umieszczany wzdłuż tej samej osi pomiarowej i przy tym samym odsunięciu linii wymiarowej co baza. Wszystkie właściwości stylu — rozmiar strzałki, wysokość tekstu, długości linii przedłużenia — są automatycznie kopiowane z bazy.
+Polecenie `WymiarCiągły` łączy nowe wymiary od **drugiej linii przedłużenia** istniejącego wymiaru. Każdy nowy segment jest umieszczany wzdłuż tej samej osi pomiarowej i przy tym samym odsunięciu linii wymiarowej co baza. Wszystkie właściwości stylu — rozmiar strzałki, wysokość tekstu, długości linii przedłużenia — są automatycznie kopiowane z bazy.
 
 ## Jak wyglądają łańcuchowe wymiary
 
@@ -24,9 +24,9 @@ Każdy prostokąt to oddzielny element `DIMENSION`. Dzielą tę samą pozycję l
 
 ## Rozpoczynanie łańcucha
 
-1. Wpisz `dimcontinue` w terminalu lub kliknij przycisk **Wymiar kontynuowany** na pasku narzędzi.
-2. **Jeśli wymiar właśnie został umieszczony** — polecenie automatycznie go pobiera jako bazę (nie potrzeba kliknięcia).
-3. **Jeśli nie istnieje ostatni wymiar** — kliknij dowolny istniejący wymiar, aby użyć go jako bazy.
+1. Wpisz `WymiarCiągły` w terminalu lub kliknij przycisk **Wymiar kontynuowany** na pasku narzędzi.
+2. **Baza jest wybierana za Ciebie** — to ostatni wymiar liniowy lub wyrównany na rysunku, bez klikania.
+3. **Tylko gdy rysunek nie ma żadnego** pojawia się prośba o kliknięcie wymiaru bazowego.
 4. **Kliknij następny punkt linii przedłużenia** — podgląd pokazuje nowy wymiar podczas przesuwania kursora. Lub wpisz `X,Y` i naciśnij **Enter** dla dokładnej współrzędnej.
 5. Kontynuuj klikanie (lub wpisywanie), aby przedłużyć łańcuch. Każdy umieszczony wymiar automatycznie staje się nową bazą.
 6. Naciśnij **Enter**, **Spację** lub **Escape**, aby zakończyć łańcuch.
@@ -42,7 +42,8 @@ Każdy prostokąt to oddzielny element `DIMENSION`. Dzielą tę samą pozycję l
 | Odsunięcie i przedłużenie linii przedłużenia | Tak |
 | Wyrównanie tekstu | Tak |
 | Nazwa stylu | Tak |
-| Kolor, Warstwa | Nie dziedziczone — używa bieżącej warstwy |
+| Kolor, typ linii, grubość linii | Tak |
+| Warstwa | Nie — używana jest bieżąca warstwa |
 
 ## Blokowanie kierunku pomiaru
 
@@ -85,7 +86,7 @@ Nie możesz zmienić kierunku w środku łańcucha. Uruchom nowy [Dimension Line
 | `Enter` | Zatwierdza wartość i zamyka edytor |
 | Wieloliniowość | Nieobsługiwana |
 
-Zobacz [Edytor tekstu — tryb simple](../../interface/text-editor/#simple-mode) w celu uzyskania pełnej dokumentacji.
+Zobacz [Edytor tekstu — tryb simple](../../interface/text-editor/#tryb-simple) w celu uzyskania pełnej dokumentacji.
 
 ## DXF — elementy DIMENSION
 

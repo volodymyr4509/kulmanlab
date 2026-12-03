@@ -1,6 +1,6 @@
 ---
-title: Comando Circle — Disegna Cerchi per Centro e Raggio
-description: Il comando Circle posiziona un cerchio cliccando un centro e poi cliccando o digitando il raggio. Quattro grip cardinali permettono di ridimensionare il raggio trascinando senza rieseguire il comando. Compatibilità DXF completa come entità CIRCLE.
+title: Comando Circle — Centro, Diametro, 2 e 3 Punti
+description: Il comando Circle disegna un cerchio da centro e raggio o diametro, dai due estremi di un diametro o per tre punti. I grip lo ridimensionano trascinando, e viene mantenuto nel DXF come entità CIRCLE.
 keywords: [comando circle CAD, disegna cerchio CAD, input raggio cerchio, ridimensiona cerchio grip, entità CIRCLE DXF, kulmanlab]
 group: shapes
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Circle
 
-Il comando `Cerchio` disegna un cerchio definito da un punto centrale e un raggio. Dopo aver cliccato il centro puoi impostare il raggio cliccando un secondo punto sul canvas o digitando un numero esatto — entrambe le opzioni sono attive contemporaneamente.
+Il comando `Cerchio` disegna un cerchio in uno di quattro modi; centro e raggio è quello iniziale. Dopo aver cliccato il centro puoi impostare il raggio cliccando un secondo punto sul canvas o digitando un numero esatto — entrambe le opzioni sono attive contemporaneamente.
 
 ## Disegnare un cerchio
 
@@ -50,12 +50,25 @@ Dopo aver posizionato il centro, digitare costruisce immediatamente un valore di
 
 Il valore accumulato viene mostrato nel prompt del terminale (es. `enter radius of circle: 25`). L'anteprima si aggiorna per mostrare il raggio digitato mentre il cursore controlla la direzione del marcatore della linea di raggio.
 
+## Altri modi per disegnare un cerchio
+
+| Modo | Come | Poi scegli |
+|---|---|---|
+| Centro, raggio | quello predefinito | il centro, poi il raggio |
+| Centro, diametro | premi `D` al prompt del raggio | il centro, poi il diametro |
+| 2 punti | digita `2P` al primo prompt | i due estremi di un diametro |
+| 3 punti | digita `3P` al primo prompt | tre punti sul cerchio |
+
+Puoi scegliere il modo anche dalla freccia sul pulsante **Cerchio**, o tenendo premuto il pulsante. Il comando parte nel modo in cui è stato disegnato l'ultimo cerchio, finché la pagina non viene ricaricata. Tre punti allineati non formano un cerchio, quindi puoi scegliere di nuovo il terzo. Le lettere delle opzioni seguono la lingua dell'interfaccia.
+
 ## Riferimento tastiera
 
 | Tasto | Azione |
 |-------|--------|
 | `0`–`9`, `.`, `-` | Avvia inserimento coordinata X (fase centro), o cifra raggio (fase raggio) |
 | `,` | Blocca X e passa all'inserimento Y (fase centro) |
+| `2P`, `3P` | Passa al modo a 2 o a 3 punti (primo prompt) |
+| `D` | Indica un diametro invece di un raggio (prompt del raggio) |
 | `Backspace` | Elimina l'ultimo carattere digitato |
 | `Invio` | Conferma coordinata o raggio digitato |
 | `Escape` | Annulla e reimposta |
@@ -118,8 +131,8 @@ Tutti e quattro i grip cardinali si comportano in modo identico — il nuovo rag
 | | Circle | Arc |
 |---|--------|-----|
 | Estensione | 360° completo | Parziale — definito da angolo iniziale e finale |
-| Come disegnare | Centro + raggio | Tre punti sulla curva |
-| Input digitato | Valore raggio | Nessuno — solo clic |
+| Come disegnare | Centro + raggio | Tre punti sulla curva, o [altri modi](../arc/) |
+| Input digitato | Raggio o diametro | Angolo, lunghezza della corda, raggio o direzione, secondo il modo |
 | Grip ridimensionamento | 4 punti cardinali | Punti di inizio e fine (angolo + raggio) |
 | Quotatura | Raggio: [Dim Radius](../dim-radius/) · Diametro: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
 | Ideale per | Fori completi, cerchi di bulloni, elementi rotondi | Raccordi, curve parziali, percorsi curvilinei |

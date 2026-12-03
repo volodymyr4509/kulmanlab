@@ -24,7 +24,7 @@ Il comando `DividiConPunti` posiziona [punti](../point/) che dividono un oggetto
 - Su un oggetto chiuso — cerchio, polilinea chiusa, ellisse intera o spline chiusa — i punti fanno tutto il giro dal suo inizio, che riceve anch’esso un punto: un cerchio inizia all’angolo 0, una polilinea chiusa al suo primo vertice. 5 tratti danno 5 punti.
 - Un numero fuori da 2–32767 viene rifiutato: il terminale dice perché e lo cancella, così puoi digitare di nuovo.
 
-Backspace cancella l’ultima cifra. Esc ricomincia, così puoi scegliere un altro oggetto. Enter o Space prima di scegliere un oggetto termina il comando.
+Backspace cancella l’ultima cifra. Esc annulla il comando. Enter o Space prima di scegliere un oggetto termina il comando.
 
 ---
 

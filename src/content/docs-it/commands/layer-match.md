@@ -31,7 +31,7 @@ Il comando `UguagliaLayer` riassegna il layer delle entità selezionate per corr
 | Tasto | Azione |
 |-------|--------|
 | `Invio` / `Spazio` | Conferma la selezione target e avanza alla fase di pick sorgente |
-| `Escape` | Reimposta — torna alla selezione target o annulla completamente |
+| `Escape` | Annulla il comando |
 
 ## Dettagli di comportamento
 

@@ -34,7 +34,7 @@ Polecenie `Kąt` mierzy kąt wewnętrzny w wierzchołku utworzonym przez dwa odc
 2. **Kliknij pierwszy punkt** — jeden koniec kąta. Lub wpisz `X,Y` i naciśnij **Enter** dla dokładnej współrzędnej.
 3. **Kliknij wierzchołek** — narożnik, w którym spotykają się oba ramiona. Tutaj również działa wprowadzanie współrzędnych.
 4. **Kliknij trzeci punkt** — drugi koniec kąta. Umieszczenie tego punktu wyświetla wynik.
-5. **Kliknij ponownie** (opcjonalnie), aby rozpocząć nowy pomiar z tego kliknięcia jako nowego pierwszego punktu.
+5. **Kliknij gdziekolwiek lub naciśnij dowolny klawisz**, aby ukryć wynik i zakończyć polecenie.
 
 ## Konwencja kąta wewnętrznego
 
@@ -44,9 +44,9 @@ Polecenie oblicza kąt, używając iloczynu skalarnego dwóch promieni z wierzch
 - Kolejność klikania punktów końcowych nie wpływa na wynik — liczy się tylko pozycja wierzchołka.
 - Punkty współliniowe (wszystkie trzy na jednej linii) zwracają 0° lub 180°.
 
-## Łączenie pomiarów
+## Po wyniku
 
-Po pojawieniu się wyniku kliknięcie natychmiast rozpoczyna następny pomiar — kliknięty punkt staje się nowym pierwszym punktem. Polecenie nigdy nie kończy się automatycznie, dopóki nie naciśniesz klawisza `Escape`.
+Wynik pozostaje w wierszu zachęty do następnego kliknięcia lub naciśnięcia klawisza, które kończy polecenie. Aby zmierzyć ponownie, uruchom `Kąt` jeszcze raz (**Enter** lub **Spacja** bez wpisanego tekstu powtarza ostatnie polecenie).
 
 ## Kąt a Odległość
 
@@ -75,7 +75,7 @@ Zamiast klikania, wpisz dokładną pozycję dla dowolnego z trzech punktów:
 | `,` | Zablokuj X i przejdź do wprowadzania Y |
 | `Backspace` | Usuń ostatnio wpisany znak |
 | `Enter` | Potwierdź wpisaną współrzędną |
-| `Escape` | Anuluj i zresetuj do kroku 2 |
+| `Escape` | Anuluj i wyjdź |
 
 ## Uwagi
 

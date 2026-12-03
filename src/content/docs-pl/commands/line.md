@@ -1,6 +1,6 @@
 ---
 title: Line — Rysowanie, łączenie, przycinanie i przedłużanie linii
-description: Polecenie Line rysuje pojedyncze prostoliniowe odcinki, które można łączyć koniec-do-końca. Linie są jedynym typem elementu, na którym działają Trim i Extend. Pełna obsługa zapisu i odczytu DXF jako elementy LINE.
+description: Polecenie Line rysuje pojedyncze prostoliniowe odcinki, które można łączyć koniec-do-końca. Łańcuch można w trakcie rysowania zamknąć lub cofać. Pełna obsługa zapisu i odczytu DXF jako elementy LINE.
 keywords: [polecenie linii CAD, rysowanie prostej linii CAD, łączenie segmentów linii, przycinanie linii CAD, przedłużanie linii CAD, blokowanie kąta CAD, element LINE DXF, kulmanlab]
 group: shapes
 order: 1
@@ -26,6 +26,15 @@ Polecenie `Linia` rysuje pojedyncze prostoliniowe odcinki przechowywane jako odd
 
 Potrzebujesz tylko jednego segmentu? Naciśnij **Enter**, **Space** lub **Escape** zaraz po kroku 3.
 
+## Zamykanie i cofanie
+
+Podczas łączenia segmentów monit podaje opcje w nawiasach kwadratowych; wpisz odpowiednią literę:
+
+- **Cofnij** (`C`), od pierwszego segmentu, usuwa ostatnią linię i kontynuuje od miejsca, w którym się zaczynała. To prawdziwe cofnięcie, więc `Ctrl+Z` nie przywróci tej linii.
+- **Zamknij** (`Z`), od drugiego segmentu, rysuje linię z powrotem do początku łańcucha i kończy polecenie.
+
+Litery zależą od języka interfejsu.
+
 ## Wprowadzanie współrzędnych
 
 Zamiast klikać, wpisz dokładną pozycję dla punktu startowego lub dowolnego kolejnego punktu:
@@ -37,10 +46,10 @@ Zamiast klikać, wpisz dokładną pozycję dla punktu startowego lub dowolnego k
 
 ## Blokowanie kąta i dokładne wprowadzanie długości
 
-Podczas przesuwania kursora po umieszczeniu punktu, polecenie obserwuje oś przyciągania 45° (0°, 45°, 90°, 135°, ...). Kąt **blokuje** gdy:
+Podczas przesuwania kursora po umieszczeniu punktu, polecenie obserwuje krok śledzenia kąta ustawiony przez **ANGL** na pasku sterowania (domyślnie 45°: 0°, 45°, 90°, …; może to być też 10°, 20°, 30°, 90°, własny kąt lub wyłączone). Kąt **blokuje** gdy:
 
-- kursor jest co najmniej **5 × rozmiar uchwytu** od kotwicy, **i**
-- jest w odległości **1 rozmiar uchwytu** prostopadle od najbliższej osi.
+- kursor jest co najmniej **2 × rozmiar uchwytu** od kotwicy, **i**
+- jest w odległości **1 rozmiar uchwytu** prostopadle od najbliższego kierunku.
 
 Podczas blokowania podgląd przyciąga do osi i możesz wprowadzić dokładną długość:
 
@@ -61,6 +70,8 @@ Powrót blisko punktu kotwicy rozłącza blokadę.
 |---------|-------|
 | `0`–`9`, `.`, `-` | Rozpocznij wprowadzanie współrzędnej X lub odległość przy zablokowanym kącie |
 | `,` | Zablokuj X i przejdź do wprowadzania Y |
+| `C` | Cofnij ostatni segment (od pierwszego segmentu, bez trwającego wprowadzania) |
+| `Z` | Zamknij łańcuch i wyjdź (od drugiego segmentu, bez trwającego wprowadzania) |
 | `Backspace` | Usuń ostatnio wpisany znak |
 | `Enter` | Potwierdź wpisaną współrzędną lub długość, lub zakończ łańcuch jeśli nic nie jest wpisane |
 | `Space` | To samo co `Enter` — kończy łańcuch, chyba że wpisywana jest długość, w takim przypadku zatwierdza tę długość |
@@ -88,7 +99,7 @@ Rozciąganie jednego punktu końcowego nigdy nie wpływa na drugi. Różni się 
 
 ## Obsługiwane polecenia edycji
 
-Linie są **jedynym** elementem, na którym działają [Trim](../trim/) i [Extend](../extend/). Wszystkie standardowe polecenia transformacji również mają zastosowanie:
+Linie działają z [Trim](../trim/), [Extend](../extend/) i wszystkimi standardowymi poleceniami transformacji:
 
 | Polecenie | Co dzieje się z linią |
 |-----------|-----------------------|
@@ -98,8 +109,8 @@ Linie są **jedynym** elementem, na którym działają [Trim](../trim/) i [Exten
 | [Mirror](../mirror/) | Odbija oba punkty końcowe przez oś odbicia |
 | [Scale](../scale/) | Skaluje oba punkty końcowe równomiernie od punktu bazowego |
 | [Offset](../offset/) | Tworzy równoległą linię w stałej prostopadłej odległości |
-| [Trim](../trim/) | Tnie linię na przecięciach — **tylko linie** |
-| [Extend](../extend/) | Rozciąga najbliższy punkt końcowy, aby dotrzeć do granicy — **tylko linie** |
+| [Trim](../trim/) | Tnie linię na przecięciach |
+| [Extend](../extend/) | Rozciąga najbliższy punkt końcowy, aby dotrzeć do granicy |
 | [Delete](../delete/) | Usuwa linię z rysunku |
 
 ## Właściwości
@@ -130,7 +141,7 @@ Wszystkie pola są edytowalne bezpośrednio w panelu bez ponownego uruchamiania 
 | | Linia | Polilinia |
 |---|------|---------|
 | Liczba elementów | Jeden `LINE` na segment | Jeden `LWPOLYLINE` dla całej ścieżki |
-| Przytnij / Przedłuż | Tak — segment po segmencie | Nie |
+| Przytnij / Przedłuż | Tak | Tak |
 | Kształt zamknięty | Nie | Tak (flaga zamknięcia) |
 | Edycja uchwytu | Rozciągnij poszczególne punkty końcowe | Przesuń dowolny wierzchołek wzdłuż ścieżki |
 | Najlepsze do | Linie pomocnicze, pojedyncze segmenty, geometria do przycięcia | Kontury, zarysy, kształty zachowywane w całości |

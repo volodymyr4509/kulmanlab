@@ -16,40 +16,31 @@ Kliknij przycisk **Help** na pasku narzędzi lub wpisz `Pomoc` w terminalu. Pane
 
 ## Co zawiera panel pomocy
 
-### Nawigacja
-| Skrót | Akcja |
-|-------|-------|
-| `Kółko myszy` | Powiększ / Pomniejsz |
-| `Środkowy przycisk + przeciągnij` | Panoramuj widok |
-| `Dwukrotne kliknięcie środkowym przyciskiem` | Dopasuj wszystkie elementy do ekranu |
+**Nawigacja**
 
-### Polecenia
-| Skrót | Akcja |
-|-------|-------|
-| Pisanie | Zacznij wpisywać nazwę polecenia — podpowiedzi pojawiają się na płótnie |
-| `Delete` | Usuń wszystkie zaznaczone elementy |
-| `Enter` / `Spacja` | Potwierdź polecenie lub wejście |
-| `Enter` / `Spacja` (w trybie bezczynności) | Powtórz ostatnio używane polecenie |
-| `Escape` | Anuluj bieżące polecenie lub wyczyść zaznaczenie |
+- Kółkiem powiększasz w miejscu kursora; środkowym przyciskiem przesuwasz widok.
+- Dwukrotne kliknięcie środkowym przyciskiem mieści cały rysunek na ekranie.
 
-### Zaznaczanie
-| Skrót | Akcja |
-|-------|-------|
-| `Lewy przycisk myszy` | Zaznacz element |
-| `Przeciągnij →` | Zaznacz tylko elementy **w całości wewnątrz** obszaru przeciągania |
-| `Przeciągnij ←` | Zaznacz dowolny element **dotykający** obszaru przeciągania |
-| `Lewy przycisk myszy na uchwycie` | Edytuj wierzchołek lub punkt końcowy bezpośrednio |
+**Polecenia**
 
-### Wskazówki rysunkowe
-- **Punkty przyciągania** — kursor automatycznie przyciąga się do pobliskich punktów końcowych elementów.
-- **Sticky kąt** — przesuń kursor wystarczająco daleko w jednym kierunku, aby zablokować do przyrostów 45°.
-- **Dokładna długość** — podczas zablokowania kąta wpisz liczbę i naciśnij `Enter`, aby ustawić dokładną odległość.
+- Po prostu zacznij pisać nazwę polecenia: **Tab** przełącza podpowiedzi, **Enter** lub **Spacja** uruchamia.
+- **Enter** lub **Spacja** bez wpisanego tekstu powtarza ostatnie polecenie; **↑** / **↓** przywracają wcześniejsze.
+- Dolny pasek zawsze pokazuje, czego oczekuje aktywne polecenie.
+- **Escape** anuluje polecenie lub czyści zaznaczenie.
 
----
+**Zaznaczanie** — przeciągnij w prawo, aby zaznaczyć tylko to, co w całości mieści się w ramce; w lewo — wszystko, czego ramka dotyka.
 
-## Wersja
+**Rysowanie**
 
-Aktualna wersja aplikacji jest wyświetlana w lewym górnym rogu panelu pomocy (np. `KULMAN 2026.04.15`).
+- Kursor przyciąga się do pobliskich końców i przecięć.
+- Odsuń kursor dostatecznie daleko w jednym kierunku, aby zablokować kąt (domyślnie co 45°), potem wpisz długość i naciśnij **Enter**.
+- Większość zapytań przyjmuje wpisane wartości: punkt jako X,Y, promień, kąt lub współczynnik skali.
+
+**Pliki** — każda zmiana zapisuje się w przeglądarce automatycznie; wcześniejsze rysunki otworzysz z [Menedżera plików](../file-manager/). Eksportuj do `.dxf`, aby otworzyć rysunek w innych programach CAD, albo do `.json`, aby zachować wszystko bez zmian.
+
+**Arkusze** — kliknij zakładkę arkusza prawym przyciskiem, aby zmienić nazwę, usunąć go lub ustawić stronę. [ViewportRectangle](../viewport-rectangle/) i [ViewportCopy](../viewport-copy/) działają tylko na zakładce arkusza.
+
+Panel pokazuje też wersję kompilacji wraz z przyciskiem do jej skopiowania.
 
 ---
 

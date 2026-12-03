@@ -8,7 +8,7 @@ order: 1
 
 # Leader
 
-Il comando `Direttrice` disegna un'annotazione multileader in quattro passaggi: una freccia che tocca un elemento, una linea guida che si piega al dogleg, un'ancora del testo e un'etichetta digitata. Di tutti i comandi di annotazione, Leader è l'unico che include una fase interattiva di inserimento testo con anteprima del cursore lampeggiante.
+Il comando `Direttrice` disegna un'annotazione multileader in quattro passaggi: una freccia che tocca un elemento, una linea guida che si piega al dogleg, un'ancora del testo e un'etichetta digitata. L'etichetta si digita nell'editor di testo.
 
 ## Anatomia di un multileader
 
@@ -29,9 +29,9 @@ Il comando `Direttrice` disegna un'annotazione multileader in quattro passaggi: 
 
 1. Digita `Direttrice` nel terminale o clicca il pulsante **Leader** nella barra degli strumenti.
 2. **Clicca la punta della freccia**, oppure digita `X,Y` e premi **Invio** per una coordinata esatta.
-3. **Clicca il dogleg** — la piega nel leader. L'angolo si blocca a incrementi di 45°; digita una lunghezza e premi **Invio** per il posizionamento preciso. Oppure digita `X,Y` per una coordinata assoluta.
+3. **Clicca il dogleg** — la piega nel leader. Si applica il blocco angolare (con il passo impostato con **ANGL**, 45° per impostazione predefinita); digita una lunghezza e premi **Invio** per il posizionamento preciso. Oppure digita `X,Y` per una coordinata assoluta.
 4. **Clicca la posizione del testo** — dove si ancora l'etichetta. Valgono le stesse opzioni: clic, blocco angolo + lunghezza, o `X,Y`.
-5. **Digita il testo dell'etichetta** — l'anteprima sul canvas si aggiorna in tempo reale con un cursore lampeggiante. Premi **Invio** per posizionare.
+5. **Digita l'etichetta** nell'editor di testo, che si apre nella posizione del testo. Premi **Escape** per confermarla e chiudere l'editor.
 
 ## Inserimento coordinate (tutte le fasi di posizionamento punto)
 
@@ -44,7 +44,7 @@ In qualsiasi fase di selezione punto (punta, dogleg, posizione testo) puoi digit
 
 ## Blocco angolo (passi 3 e 4)
 
-Dopo ogni punto posizionato, il comando si aggancia agli assi a 45° quando il cursore è sufficientemente lontano. Mentre è bloccato:
+Dopo ogni punto posizionato, il comando si aggancia al passo di puntamento angolare (45° per impostazione predefinita) quando il cursore è sufficientemente lontano. Mentre è bloccato:
 - L'anteprima si aggancia all'asse.
 - Digita una lunghezza e premi **Invio** per posizionare il punto successivo a quella distanza esatta.
 
@@ -52,15 +52,7 @@ Il blocco angolo e l'inserimento coordinate si escludono a vicenda — una volta
 
 ## Modifica dell'etichetta di testo
 
-Mentre digiti l'etichetta al passo 5, puoi navigare e modificare il testo prima di posizionarlo:
-
-| Tasto | Azione |
-|-------|--------|
-| Qualsiasi carattere stampabile | Inserisce nella posizione del cursore |
-| `←` / `→` | Sposta il cursore a sinistra o destra |
-| `Canc ←` | Elimina il carattere a sinistra del cursore |
-| `Canc` | Elimina il carattere a destra del cursore |
-| `Invio` | Posiziona il leader |
+L'etichetta si digita nello stesso [editor di testo](../../interface/text-editor/) usato da [Text](../text/), in **rich** mode: **Invio** inserisce un'interruzione di riga ed **Escape** conferma l'etichetta e chiude l'editor.
 
 ## Direzione automatica del testo
 
@@ -85,23 +77,15 @@ Nessuna regolazione manuale necessaria — sposta il cursore nel lato dove vuoi 
 | `Canc ←` | Elimina l'ultimo carattere digitato |
 | `Invio` | Conferma la coordinata o la distanza digitata |
 
-**Fase di inserimento testo**
+Mentre l'editor di testo è aperto valgono i suoi tasti — vedi [Editor di Testo](../../interface/text-editor/).
 
 | Tasto | Azione |
 |-------|--------|
-| Carattere stampabile | Inserisce al cursore |
-| `←` / `→` | Sposta il cursore |
-| `Canc ←` | Elimina a sinistra |
-| `Canc` | Elimina a destra |
-| `Invio` | Posiziona il leader |
-
-| Tasto | Azione |
-|-------|--------|
-| `Esc` | Annulla e ripristina al passo 2 |
+| `Esc` | Annulla il comando (fasi dei punti), oppure conferma l'etichetta (editor di testo) |
 
 ## Modifica di un leader esistente
 
-**Doppio clic** su un multileader posizionato per riaprire l'editor di testo in **rich** mode. In rich mode puoi applicare grassetto, corsivo e sostituzioni di font o altezza per carattere, e inserire interruzioni di riga con `Enter`. Premi **Esc** per confermare e chiudere.
+**Doppio clic** su un multileader posizionato per riaprire l'editor di testo in **rich** mode. In rich mode puoi applicare grassetto, corsivo, sottolineato e barrato, insieme a sostituzioni di font o altezza per carattere, e inserire interruzioni di riga con `Enter`. Premi **Esc** per confermare e chiudere.
 
 Vedi [Editor di Testo — rich mode](../../interface/text-editor/#rich-mode) per il riferimento completo.
 
@@ -109,7 +93,8 @@ Vedi [Editor di Testo — rich mode](../../interface/text-editor/#rich-mode) per
 
 - Per aggiungere un braccio con freccia extra a un leader esistente: [LeaderAdd](../leader-add/)
 - Per rimuovere un braccio da un leader con due o più: [LeaderRemove](../leader-remove/)
+- Per scegliere punta, approdo, aggancio e testo predefiniti delle nuove direttrici: [LeaderStyle](../leader-style/)
 
 ## Compatibilità DXF
 
-KulmanLab legge e scrive entità `MLEADER` e i relativi record `MLEADERSTYLE` con nome. Punta, bracci, geometria dell’approdo, testo, aggancio, rotazione, cornice e stile associato sono conservati dove DXF li supporta. Gestisci i valori predefiniti delle nuove direttrici con [LeaderStyle](../leader-style/).
+KulmanLab legge e scrive entità `MLEADER` e i relativi record `MLEADERSTYLE` con nome. Punta, bracci, geometria dell’approdo, testo, aggancio, rotazione, cornice e stile associato sono conservati dove DXF li supporta.

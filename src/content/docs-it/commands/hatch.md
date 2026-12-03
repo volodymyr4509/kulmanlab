@@ -103,7 +103,7 @@ Un'anteprima di trascinamento mostra il contorno come una linea tratteggiata inv
 
 Gli hatch vengono **importati** da entità `HATCH`: KulmanLab legge la geometria del contorno insieme al nome, alla scala e all'angolo del motivo (codici gruppo DXF 70/41/52) — **non** legge le definizioni di linee proprie del motivo incorporate nel file. Invece, il nome del motivo viene cercato nella libreria di motivi propria di KulmanLab (predefiniti integrati più tutto ciò che hai caricato in [Hatch Manager](../hatch-manager/)). Un nome non presente nella tua libreria ricade su ANSI31 affinché il disegno continui a leggersi come hatched, e una nota viene registrata una volta.
 
-Gli anelli delimitati da spline scritti da altre applicazioni (tipo di bordo contorno DXF 4) non vengono ancora letti.
+Vengono letti anche gli anelli delimitati da spline (tipo di bordo contorno DXF 4).
 
 Le campiture si **esportano** in DXF come entità `HATCH`. I contorni escono insieme al nome del motivo (codice di gruppo 2), al flag di riempimento pieno (70) e all'angolo e alla scala di quella campitura (52/41) — e, a differenza del percorso di importazione, vengono scritte inline anche le definizioni di linea risolte del motivo (78, con 53/43/44/45/46/79/49). L'asimmetria è voluta: KulmanLab sa risolvere un nome nella propria libreria, ma l'applicazione che riceve il file potrebbe non avere quel motivo, quindi le linee viaggiano con esso.
 

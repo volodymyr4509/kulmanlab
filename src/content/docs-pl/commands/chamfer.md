@@ -31,6 +31,8 @@ Fazowanie działa na elementach **Linia i Polilinia**.
                 │
 ```
 
+Obie odległości są zapamiętywane: następnym razem każdy monit jest wypełniony ostatnią wartością — naciśnij **Enter**, aby ją przyjąć, albo wpisz nową.
+
 ## Wybór strony
 
 Gdy dwie linie przecinają się, fazowanie jest stosowane na narożniku zdefiniowanym przez pozycje kliknięć — zachowywana jest część każdego elementu **po tej samej stronie co kursor**.

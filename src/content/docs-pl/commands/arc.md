@@ -1,6 +1,6 @@
 ---
 title: Arc — Rysowanie łuków trójpunktowych metodą okręgu opisanego
-description: Polecenie Arc rysuje łuk kołowy przez dokładnie trzy kliknięte punkty, używając geometrii okręgu opisanego. Uchwyty początku i końca pozwalają przeciągać punkty końcowe łuku do nowego kąta i promienia po umieszczeniu. Pełna obsługa zapisu i odczytu DXF jako elementy ARC.
+description: Polecenie Arc rysuje łuk kołowy przez trzy punkty albo na dziewięć innych sposobów — z początku, środka, końca, kąta, długości, kierunku lub promienia. Uchwyty początku i końca pozwalają przeciągać punkty końcowe łuku do nowego kąta i promienia po umieszczeniu. Pełna obsługa zapisu i odczytu DXF jako elementy ARC.
 keywords: [polecenie łuku CAD, łuk trójpunktowy CAD, łuk przez okrąg opisany, rysowanie łuku CAD, element ARC DXF, edycja uchwytu łuku, kulmanlab]
 group: shapes
 order: 5
@@ -8,7 +8,7 @@ order: 5
 
 # Arc
 
-Polecenie `Łuk` rysuje łuk kołowy przez trzy kliknięte punkty. Łuk obliczany jest jako jedyny okrąg opisany przechodzący przez wszystkie trzy punkty — nie trzeba bezpośrednio podawać środka ani promienia. Łuk biegnie od pierwszego kliknięcia do trzeciego, przechodząc przez drugie.
+Domyślnie polecenie `Łuk` rysuje łuk kołowy przez trzy kliknięte punkty. Taki łuk obliczany jest jako jedyny okrąg opisany przechodzący przez wszystkie trzy punkty — nie trzeba bezpośrednio podawać środka ani promienia. Łuk biegnie od pierwszego kliknięcia do trzeciego, przechodząc przez drugie.
 
 ## Rysowanie łuku
 
@@ -30,6 +30,8 @@ Podgląd linii łączy dwa pierwsze kliknięcia podczas pozycjonowania trzeciego
 > **Punkty współliniowe**: jeśli wszystkie trzy punkty leżą na prostej, łuku nie można obliczyć i żaden element nie zostaje umieszczony. Przesuń drugi punkt poza prostą i spróbuj ponownie.
 
 ## Inne sposoby rysowania łuku
+
+Strzałka przy przycisku **Łuk** (lub przytrzymanie przycisku) wyświetla wszystkie sposoby, każdy z ikoną: 3 punkty; Początek, środek, koniec / kąt / długość; Początek, koniec, kąt / kierunek / promień; oraz Środek, początek, koniec / kąt / długość. Wybranie jednego rozpoczyna łuk w ten sposób, a przycisk zaczyna go pokazywać. Polecenie startuje w sposób, w jaki narysowano ostatni łuk, do czasu przeładowania strony.
 
 Domyślnie podaje się trzy punkty. Przy niektórych monitach terminal pokazuje opcje w nawiasach kwadratowych, np. `[Center=false]` — wpisz literę opcji, aby ją włączyć (`[Center=true]`), i ponownie, aby wyłączyć. W połączeniu pozwalają narysować łuk na sześć dalszych sposobów:
 
@@ -126,7 +128,7 @@ Zaznaczony łuk eksponuje trzy uchwyty:
 |---|-----|--------|
 | Zakres | Częściowy — od pierwszego do trzeciego kliknięcia | Pełne 360° |
 | Metoda wprowadzania | Trzy punkty na krzywej | Środek + promień (kliknięcie lub wpisanie) |
-| Wprowadzanie tekstu | Współrzędna X,Y dla każdego punktu | Wartość promienia (środek też przyjmuje X,Y) |
+| Wpisywane wartości | X,Y dla punktów; w niektórych sposobach kąt, długość cięciwy, promień lub kierunek | Promień lub średnica |
 | Zmiana rozmiaru po umieszczeniu | Przeciągnij uchwyty początku/końca | Przeciągnij dowolny uchwyt kardynalny |
 | Najlepsze do | Zaokrąglenia, zaokrąglone narożniki, łukowe ścieżki | Pełne otwory, okrągłe cechy |
 

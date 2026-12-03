@@ -21,9 +21,9 @@ Kliknij przycisk **Pomniejsz** na pasku narzędzi lub wpisz `Pomniejsz` w termin
 | 1,50× | 1,00× |
 | 2,25× | 1,50× |
 | 10,00× | 6,67× |
-| 0,015× | 0,01× (dolny limit) |
+| Widok oddalony już maksymalnie | Bez zmian |
 
-Poziom powiększenia jest zawsze wyświetlany w **prawym dolnym rogu** płótna. Dolny limit to **0,01×**; dalsze kroki nic nie robią.
+Poziom powiększenia jest zawsze wyświetlany w **prawym dolnym rogu** płótna. Nie ma stałej dolnej wartości: pomniejszanie zatrzymuje się tam, gdzie widok akurat wypełnia przestrzeń rysunku, więc zależy to od rozmiaru okna.
 
 ## Pomniejszenie przez pasek narzędzi a kółko myszy
 

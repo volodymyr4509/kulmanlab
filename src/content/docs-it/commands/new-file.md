@@ -22,7 +22,7 @@ Un file appena creato inizia con:
 - **Un livello predefinito** chiamato `0` con colore bianco e tipo di linea `Continuous`.
 - Un **nome file generato**, `kulman.dxf` — oppure `kulman (2).dxf`, `kulman (3).dxf`, … se quel nome è già in uso.
 
-Il file viene salvato automaticamente nell'archivio del browser e appare nel [File Manager](../file-manager/), e può essere [rinominato](../file-manager/#renaming-a-file) in qualsiasi momento.
+Il file viene salvato automaticamente nell'archivio del browser e appare nel [File Manager](../file-manager/), e può essere [rinominato](../file-manager/#rinominare-un-file) in qualsiasi momento.
 
 ## Attenzione — il lavoro non salvato viene eliminato
 

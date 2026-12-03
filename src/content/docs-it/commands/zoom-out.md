@@ -21,9 +21,9 @@ Clicca il pulsante **Zoom Out** nella barra degli strumenti o digita `Riduci` ne
 | 1,50× | 1,00× |
 | 2,25× | 1,50× |
 | 10,00× | 6,67× |
-| 0,015× | 0,01× (limite minimo) |
+| Già alla massima distanza possibile | Nessuna modifica |
 
-Il livello di zoom è sempre mostrato nell'**angolo in basso a destra** del canvas. Il limite inferiore è **0,01×**; ulteriori passi non hanno effetto.
+Il livello di zoom è sempre mostrato nell'**angolo in basso a destra** del canvas. Non esiste un limite inferiore fisso: lo zoom indietro si ferma quando la vista riempie esattamente lo spazio di disegno, quindi dipende dalle dimensioni della finestra.
 
 ## Zoom Out dalla barra strumenti vs rotella del mouse
 

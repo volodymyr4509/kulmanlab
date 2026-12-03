@@ -1,6 +1,6 @@
 ---
 title: Export Manager — Pobierz Rysunki jako DXF lub JSON
-description: "Pobierz bieżący rysunek jako DXF lub JSON, zaznaczając dla każdego typu obiektu, co ma trafić do pliku. Oba zawierają geometrię, tekst, wymiary, odnośniki, kreskowania, bryły i odniesienia do bloków, a także warstwy i rodzaje linii."
+description: "Pobierz bieżący rysunek jako DXF lub JSON, zaznaczając, które typy obiektów i style mają trafić do pliku. Oba zawierają geometrię, tekst, wymiary, odnośniki, kreskowania, bryły i odniesienia do bloków, a także warstwy i rodzaje linii."
 keywords: [eksport DXF, eksport pliku CAD, pobierz DXF przeglądarka, zapisz DXF online, eksport JSON CAD, eksport KulmanLab, pobierz plik CAD, eksport DXF, zapisz rysunek do pliku, pobieranie DXF]
 group: file
 order: 6
@@ -8,33 +8,33 @@ order: 6
 
 # Export Manager
 
-Polecenie `MenedżerEksportu` pobiera bieżący rysunek do twojego systemu plików. Dwa formaty stoją obok siebie — **DXF** dla zgodności z innymi narzędziami CAD i **JSON** dla wiernych zapisów wewnątrz KulmanLab CAD — a każdy ma własną listę tego, co trafia do pliku.
+Polecenie `MenedżerEksportu` pobiera bieżący rysunek do twojego systemu plików jako **DXF** dla zgodności z innymi narzędziami CAD albo jako **JSON** dla wiernych zapisów wewnątrz KulmanLab CAD. Jedna lista wyboru decyduje, co trafia do pliku.
 
 ## Jak eksportować
 
 1. Kliknij przycisk **Export** na pasku narzędzi (ikona pobierania) w panelu plików lub wpisz `MenedżerEksportu` w terminalu.
-2. Okno **Export Manager** otwiera się w dwóch kolumnach, **JSON** i **DXF**, z których każda wymienia typy obiektów rysunku wraz z polem wyboru i liczbą.
+2. Otwiera się okno **Menedżer eksportu** z listą typów obiektów rysunku i listą jego stylów; każdy wiersz ma pole wyboru i liczbę.
 3. Odznacz to, co chcesz pominąć. Na starcie zaznaczone jest wszystko.
-4. Kliknij **Export JSON** lub **Export DXF**. Plik trafia do domyślnego folderu pobierania, a okno się zamyka.
+4. Kliknij **Eksportuj JSON** lub **Eksportuj DXF**. Plik trafia do domyślnego folderu pobierania, a okno się zamyka.
 
 Naciśnij `Escape`, aby zamknąć okno bez eksportowania.
 
 ## Wybór tego, co zostanie wyeksportowane
 
-Obie kolumny wymieniają te same typy obiektów, każdy z liczbą wystąpień na rysunku:
+Lista **Obiekt** ma wiersz dla każdego typu, który rysunek rzeczywiście zawiera, spośród:
 
-Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text · Radius Dimensions · Diameter Dimensions · Angular Dimensions · Linear Dimensions · Leaders · Hatches
+Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text · Radius Dimensions · Diameter Dimensions · Angular Dimensions · Linear Dimensions · Leaders · Hatches · Solids · Block References
 
-Przy otwarciu wszystko jest zaznaczone, więc natychmiastowy eksport daje cały rysunek. Odznacz typ, aby pominąć go w tym jednym pliku.
+Lista **Styl** ma trzy wiersze: style tekstu, style odnośników i style wymiarów. Odznaczenie któregoś zostawia w pliku tylko jego style wbudowane, takie jak `Standard`.
 
-- **Kolumny są niezależne.** Odznaczenie Hatches po stronie DXF nie zmienia tego, co tworzy **Export JSON** — każdy format trzyma własny wybór.
-- **Czego nie masz, jest wyszarzone.** Wiersza z liczbą `0` nie da się zaznaczyć, więc lista działa też jako szybka inwentaryzacja rysunku.
-- **Liczby to migawka.** Powstają przy otwarciu okna i nie aktualizują się, gdy rysunek zmienia się w tle. Zamknij i otwórz ponownie, aby je odświeżyć.
+- **Jeden wybór służy obu formatom.** To, co odznaczysz, zostaje pominięte zarówno po kliknięciu **Eksportuj JSON**, jak i **Eksportuj DXF**.
+- **Pole wyboru w nagłówku listy** zaznacza lub odznacza całą listę.
+- **Liczby to migawka.** Powstają przy otwarciu okna. Zamknij i otwórz ponownie, aby je odświeżyć.
 - **Nic nie jest usuwane.** Odznaczanie kształtuje wyłącznie plik wynikowy; sam rysunek pozostaje nietknięty.
 
 **Linear Dimensions** obejmuje wymiary liniowe, wyrównane i ciągłe: jeden typ obiektu tworzony przez trzy różne polecenia. Promień, średnica i kąt mają własne wiersze.
 
-Aby zrobić plik do cięcia, odznacz Text, cztery wiersze wymiarów, Leaders i Hatches, po czym kliknij **Export DXF** — zobacz [przygotowanie DXF do cięcia laserem](/pl/blog/prepare-dxf-for-laser-cutting/).
+Dzięki temu łatwo przygotować plik do cięcia. Odznacz Text, wiersze wymiarów, Leaders i Hatches, a **Eksportuj DXF** da geometrię cięcia i nic więcej — zobacz [przygotowanie DXF do cięcia laserem](/pl/blog/prepare-dxf-for-laser-cutting/).
 
 ## Wybór formatu
 
@@ -77,6 +77,10 @@ Uwzględniony jest każdy typ elementu:
 Plik jest zapisywany jako DXF AC1032, więc rysunek wyeksportowany z KulmanLab otwiera się w innych narzędziach obsługujących DXF z nienaruszonymi opisami, a nie dociera jako naga geometria.
 
 To, co następnie zrobi z nim każdy program odbierający, wciąż bywa różne — obsługa DXF różni się między narzędziami, a starsze może pominąć obiekty, które nowsze odczytuje. Jeśli rysunek musi wyglądać identycznie wszędzie, [Menedżera druku](../print-manager/) uchwyci go zamiast tego jako PDF lub obraz.
+
+## Jednostki DXF
+
+Lista **Jednostki DXF** pod listami określa, jaką jednostkę deklaruje plik: Milimetry (domyślnie), Centymetry, Metry, Cale, Stopy lub Bez jednostek. Liczby są zapisywane dokładnie tak, jak narysowano; zmienia się tylko zadeklarowana jednostka, którą wycinarka laserowa lub inne narzędzie CAD odczytuje, by ustalić wymiary części. Ostatni wybór jest proponowany ponownie do czasu przeładowania strony.
 
 ## Nazwa eksportowanego pliku
 

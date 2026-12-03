@@ -16,6 +16,8 @@ Il comando `RendiLayerCorrente` imposta il **layer di disegno corrente** sul lay
 2. **Clicca qualsiasi entità** sul canvas.
 3. Il layer corrente viene aggiornato in modo che corrisponda al layer di quella entità. Il comando termina immediatamente.
 
+Se hai già oggetti selezionati e sono tutti sullo stesso layer, eseguendo il comando quel layer diventa subito corrente, senza alcun clic.
+
 ## Dettagli di comportamento
 
 - Se clicchi sul canvas vuoto (nessuna entità trovata), il terminale mostra `nessun oggetto trovato` e il comando rimane attivo così puoi riprovare.

@@ -57,7 +57,7 @@ Przy 1 wierszu i 1 kolumnie nie są tworzone żadne kopie — polecenie kończy 
 | `0`–`9`, `.`, `-` | Wprowadza cyfry dla odstępu wierszy/kolumn (`-` tylko jako pierwszy znak) |
 | `Backspace` | Usuwa ostatnio wpisany znak bieżącego promptu |
 | `Enter` | Potwierdza bieżący prompt i przechodzi do następnego |
-| `Escape` | Czyści wpisane wartości wierszy/kolumn/odstępu i wraca do fazy zaznaczania |
+| `Escape` | Anuluje polecenie |
 
 ## Zaznaczanie podczas polecenia
 

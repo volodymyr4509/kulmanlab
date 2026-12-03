@@ -39,7 +39,7 @@ Il comando `Area` misura l'area racchiusa e il perimetro di un poligono definito
 
 ## Blocco angolare e distanza esatta
 
-Dopo aver posizionato il primo vertice, spostandosi verso uno degli incrementi di tracciamento angolare configurati (10°, 15°, 20°, 30°, 45° o 90°, impostabili dal menu a tendina della barra degli strumenti) il lato successivo si blocca su quella direzione:
+Dopo aver posizionato il primo vertice, spostandosi verso uno degli incrementi di tracciamento angolare configurati (il passo **ANGL**: 10°, 20°, 30°, 45°, 90° o un angolo personalizzato; può anche essere disattivato) il lato successivo si blocca su quella direzione:
 
 - L'anteprima del lato si allinea alla direzione bloccata, e un indicatore di tracciamento angolare viene disegnato sul vertice di ancoraggio.
 - Digita una lunghezza e premi **Invio** per posizionare il vertice successivo esattamente a quella distanza lungo la direzione bloccata.
@@ -66,7 +66,7 @@ Dopo aver posizionato il primo vertice, spostandosi verso uno degli incrementi d
 | Numero di clic | 3 o più, chiuso con Invio | 2 | 3 |
 | Formato risultato | `12.3456  Perimeter: 45.6789` | `12.3456` (unità) | `45.0000°` |
 | Anteprima canvas | Poligono riempito con lato di chiusura tratteggiato | Linea dal primo punto al cursore | Due linee dal vertice al cursore |
-| Dopo il risultato | Si nasconde con qualsiasi input, poi il comando termina | Un clic concatena una nuova misurazione | Un clic concatena una nuova misurazione |
+| Dopo il risultato | Qualsiasi input termina il comando | Qualsiasi input termina il comando | Qualsiasi input termina il comando |
 | Ideale per | Regioni racchiuse, area di una stanza o pannello | Lunghezza di un segmento o intervallo | Apertura angolare tra due elementi |
 
 ## Inserimento coordinate
@@ -86,12 +86,12 @@ Invece di cliccare, digita una posizione esatta per qualsiasi vertice:
 | `,` | Blocca X e passa all'inserimento Y |
 | `Backspace` | Elimina l'ultimo carattere digitato |
 | `Invio` / `Spazio` | Conferma una coordinata o lunghezza digitata (solo Invio); con 3 o più vertici e nessun inserimento in sospeso, chiude il poligono |
-| `Escape` | Durante la selezione dei vertici: scarta i punti e ricomincia dal primo punto; una volta mostrato il risultato: lo nasconde e termina il comando |
+| `Escape` | Termina il comando; i vertici posizionati finora vengono scartati |
 
 ## Note
 
 - L'area viene calcolata con la formula di Gauss (shoelace) ed è sempre riportata come valore positivo, indipendentemente dall'ordine dei clic.
 - I poligoni auto-intersecanti (lati che si incrociano) producono comunque un risultato numerico, ma il valore potrebbe non corrispondere alla regione visivamente racchiusa — mantieni un ordine di clic senza incroci per un'area significativa.
 - I risultati vengono mostrati solo nel **terminale e come evidenziazione temporanea sul canvas** — nulla viene aggiunto permanentemente al disegno.
-- A differenza di Distance e Angle, Area **non** concatena automaticamente una nuova misurazione — dopo aver nascosto il risultato, esegui di nuovo `Area` per misurare un altro poligono.
+- Come Distance e Angle, Area non avvia da sola una nuova misurazione — esegui di nuovo `Area` per misurare un altro poligono.
 - La precisione è sempre di 4 decimali sia per l'area che per il perimetro, nelle stesse unità delle coordinate del disegno (nessuna conversione di unità).

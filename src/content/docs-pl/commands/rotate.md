@@ -1,6 +1,6 @@
 ---
 title: Polecenie Rotate — Obracanie elementów wokół punktu bazowego
-description: Polecenie Rotate obraca zaznaczone elementy wokół wybranego punktu bazowego. Kąt można wpisać precyzyjnie lub ustawić przez kliknięcie — kierunek kursora od punktu bazowego do kliknięcia określa kąt. Dodatnie kąty są przeciwnie do ruchu wskazówek zegara w układzie współrzędnych DXF.
+description: Polecenie Rotate obraca zaznaczone elementy wokół wybranego punktu bazowego. Kąt można wpisać precyzyjnie lub ustawić przez kliknięcie. Przełącznik Kopia (klawisz K) obraca duplikaty zamiast oryginałów. Dodatnie kąty są przeciwnie do ruchu wskazówek zegara w układzie współrzędnych DXF.
 keywords: [polecenie obrotu CAD, obracanie elementów CAD, obracanie obiektów kątem, obrót przeciwnie do ruchu wskazówek zegara CAD, wpisany kąt obrotu, kulmanlab]
 group: edit
 order: 3
@@ -45,22 +45,22 @@ Podgląd widma obróconychElementów podąża za kątem kursora po ustawieniu pu
 |---------|-------|
 | `0`–`9`, `.` | Dodaj cyfrę do wartości kąta |
 | `-` | Ujemny kąt (tylko jako pierwszy znak) |
-| `C` | Przełącz tryb Copy (przed wpisaniem jakiejkolwiek cyfry) |
+| `K` | Przełącz tryb Kopia (przed wpisaniem jakiejkolwiek cyfry) |
 | `Backspace` | Usuń ostatnio wpisany znak |
 | `Enter` | Zastosuj obrót przy wpisanym kącie |
 
 ## Obracanie kopii
 
-Naciśnij **C** przy monicie o kąt — przed wpisaniem jakiejkolwiek cyfry — aby przełączyć tryb **Copy**, ten sam wzorzec opcji wbudowanej, którego używa opcja `Arc` w [Polyline](../polyline/). Monit pokazuje bieżący stan jako `[Copy=true]` / `[Copy=false]`, a ponowne naciśnięcie **C** przełącza go z powrotem.
+Naciśnij **K** przy monicie o kąt — przed wpisaniem jakiejkolwiek cyfry — aby przełączyć tryb **Kopia**, ten sam wzorzec opcji wbudowanej, którego używa opcja łuku w [Polyline](../polyline/). Monit pokazuje bieżący stan jako `[Kopia=włączony]` / `[Kopia=wyłączony]`, a ponowne naciśnięcie **K** przełącza go z powrotem.
 
-Gdy Copy jest włączone, zastosowanie obrotu pozostawia oryginalne zaznaczenie niezmienione na miejscu i zamiast tego dodaje nowe, obrócone kopie każdego zaznaczonego elementu. Gdy Copy jest wyłączone (domyślnie), zaznaczenie obraca się w miejscu jak zwykle.
+Gdy Kopia jest włączona, zastosowanie obrotu pozostawia oryginalne zaznaczenie niezmienione na miejscu i zamiast tego dodaje nowe, obrócone kopie każdego zaznaczonego elementu. Gdy Kopia jest wyłączona (domyślnie), zaznaczenie obraca się w miejscu jak zwykle.
 
 ## Kierunek kąta
 
 Kąty są zgodne z **konwencją DXF**:
 
 - **Dodatnie** wartości obracają **przeciwnie do ruchu wskazówek zegara** w układzie współrzędnych rysunku (Y-w górę).
-- Na ekranie, gdzie oś Y jest odwrócona (Y-w dół), dodatnie kąty wyglądają **zgodnie z ruchem wskazówek zegara**.
+- Ekran pokazuje ten sam kierunek: dodatni kąt obraca przeciwnie do ruchu wskazówek zegara.
 
 Typowe wartości: `90` = ćwierć obrotu, `180` = pół obrotu, `-90` = przeciwny ćwierć obrotu.
 
@@ -71,7 +71,7 @@ Typowe wartości: `90` = ćwierć obrotu, `180` = pół obrotu, `-90` = przeciwn
 | `Enter` / `Spacja` | Potwierdź zaznaczenie |
 | `0`–`9`, `.`, `-` | Rozpocznij wprowadzanie współrzędnej X (faza punktu bazowego) lub wartość kąta (faza kąta) |
 | `,` | Zablokuj X i przejdź do wprowadzania Y (faza punktu bazowego) |
-| `C` | Przełącz tryb Copy (faza kąta, przed wpisaniem jakiejkolwiek cyfry) |
+| `K` | Przełącz tryb Kopia (faza kąta, przed wpisaniem jakiejkolwiek cyfry) |
 | `Backspace` | Usuń ostatnio wpisany znak |
 | `Enter` | Potwierdź współrzędną lub zastosuj obrót |
 | `Escape` | Anuluj i zresetuj |

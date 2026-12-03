@@ -31,7 +31,7 @@ Polecenie `WarstwaJakWeWzorcu` przypisuje warstwę zaznaczonych elementów tak, 
 | Klawisz | Akcja |
 |---------|-------|
 | `Enter` / `Spacja` | Potwierdź zaznaczenie docelowe i przejdź do fazy wyboru źródła |
-| `Escape` | Resetuj — powróć do zaznaczenia docelowego lub anuluj całkowicie |
+| `Escape` | Anuluj polecenie |
 
 ## Szczegóły zachowania
 

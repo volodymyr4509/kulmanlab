@@ -16,40 +16,31 @@ Clicca il pulsante **Help** nella barra degli strumenti o digita `Aiuto` nel ter
 
 ## Cosa c'è nel pannello di aiuto
 
-### Navigazione
-| Scorciatoia | Azione |
-|-------------|--------|
-| `Rotella scroll` | Zoom in / out |
-| `Clic centrale + trascina` | Pan della vista |
-| `Doppio clic centrale` | Adatta tutte le entità allo schermo |
+**Navigazione**
 
-### Comandi
-| Scorciatoia | Azione |
-|-------------|--------|
-| Digita | Inizia a digitare il nome di un comando — i suggerimenti appaiono sul canvas |
-| `Canc` | Elimina tutte le entità selezionate |
-| `Invio` / `Spazio` | Conferma comando o input |
-| `Invio` / `Spazio` (inattivo) | Ripete l'ultimo comando usato |
-| `Escape` | Annulla il comando corrente o deseleziona |
+- La rotellina esegue lo zoom sul cursore; trascina con il tasto centrale per spostare la vista.
+- Doppio clic con il tasto centrale per adattare tutto il disegno allo schermo.
 
-### Selezione
-| Scorciatoia | Azione |
-|-------------|--------|
-| `Clic sinistro` | Seleziona un'entità |
-| `Trascina →` | Seleziona solo le entità **completamente all'interno** dell'area di trascinamento |
-| `Trascina ←` | Seleziona qualsiasi entità che **tocca** l'area di trascinamento |
-| `Clic sinistro grip` | Modifica direttamente un vertice o punto finale |
+**Comandi**
 
-### Suggerimenti per il disegno
-- **Punti di ancoraggio** — il cursore si aggancia automaticamente ai punti finali delle entità vicine.
-- **Angolo fisso** — sposta il cursore abbastanza lontano in una direzione per bloccarti agli incrementi di 45°.
-- **Lunghezza esatta** — mentre l'angolo è bloccato, digita un numero e premi `Invio` per impostare una distanza esatta.
+- Inizia a digitare il nome di un comando: **Tab** scorre i suggerimenti, **Invio** o **Spazio** lo esegue.
+- **Invio** o **Spazio** senza digitare nulla ripete l'ultimo comando; **↑** / **↓** richiamano i precedenti.
+- La barra in basso mostra sempre cosa si aspetta il comando attivo.
+- **Escape** annulla il comando o cancella la selezione.
 
----
+**Selezione** — trascina verso destra per selezionare solo ciò che è interamente nel riquadro, verso sinistra per selezionare tutto ciò che il riquadro tocca.
 
-## Versione
+**Disegno**
 
-La versione corrente dell'app è mostrata nell'angolo in alto a sinistra del pannello di aiuto (es. `KULMAN 2026.04.15`).
+- Il cursore si aggancia a estremità e intersezioni vicine.
+- Sposta il cursore abbastanza in una direzione per bloccare l'angolo (passi di 45° per impostazione predefinita), poi digita una lunghezza e premi **Invio**.
+- La maggior parte dei prompt accetta valori digitati: un punto come X,Y, un raggio, un angolo o un fattore di scala.
+
+**File** — ogni modifica viene salvata automaticamente nel browser; riapri i disegni precedenti dal [Gestore file](../file-manager/). Esporta in `.dxf` per altri programmi CAD, o in `.json` per conservare tutto così com'è.
+
+**Layout** — clic destro su una scheda di layout per rinominarla, eliminarla o impostarne la pagina. [FinestraRettangolare](../viewport-rectangle/) e [CopiaFinestra](../viewport-copy/) funzionano solo in una scheda di layout.
+
+Il pannello mostra anche la versione build, con un pulsante per copiarla.
 
 ---
 

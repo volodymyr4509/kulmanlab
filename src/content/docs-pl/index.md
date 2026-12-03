@@ -18,8 +18,8 @@ Witaj w dokumentacji poleceń **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 | [Polyline](./commands/polyline/) | Rysuje wielosegmentową otwartą ścieżkę |
 | [Rectangle](./commands/rectangle/) | Rysuje prostokąt wyrównany do osi |
 | [Polygon](./commands/polygon/) | Rysuje wielokąt foremny ze środka lub z boku |
-| [Circle](./commands/circle/) | Rysuje okrąg przez środek i promień |
-| [Arc](./commands/arc/) | Rysuje łuk przez trzy punkty |
+| [Circle](./commands/circle/) | Rysuje okrąg ze środka i promienia lub średnicy albo przez dwa lub trzy punkty |
+| [Arc](./commands/arc/) | Rysuje łuk przez trzy punkty albo z początku, środka, końca, kąta, długości, kierunku lub promienia |
 | [Ellipse](./commands/ellipse/) | Rysuje elipsę przez środek i dwie osie |
 | [Hatch](./commands/hatch/) | Wypełnia obszar otaczający kliknięty punkt wzorem |
 | [Text](./commands/text/) | Umieszcza etykietę tekstową na płótnie |
@@ -44,6 +44,8 @@ Witaj w dokumentacji poleceń **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 | [Fillet](./commands/fillet/) | Zaokrągla narożnik między dwiema liniami, łukami lub segmentami polilinii łukiem stycznym |
 | [Chamfer](./commands/chamfer/) | Ścina prosty ukośny narożnik między dwiema liniami lub poliliniami |
 | [Explode](./commands/explode/) | Rozbij polilinię na linie i łuki, a blok na to, co rysuje |
+| [Clipboard Copy](./commands/clipboard-copy/) | Kopiuje zaznaczenie do schowka systemowego |
+| [Clipboard Paste](./commands/clipboard-paste/) | Wkleja elementy ze schowka systemowego |
 | [Undo](./commands/undo/) | Cofa ostatnią akcję |
 | [Redo](./commands/redo/) | Ponawia ostatnio cofniętą akcję |
 | [Array Grid](./commands/array-grid/) | Powiela elementy w prostokątnej siatce wierszy i kolumn |
@@ -98,6 +100,7 @@ Witaj w dokumentacji poleceń **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 | [Zoom In](./commands/zoom-in/) | Powiększa widok |
 | [Zoom Out](./commands/zoom-out/) | Pomniejsza widok |
 | [Fit](./commands/fit/) | Dopasowuje wszystkie elementy do widoku |
+| [Object Snap Settings](./commands/object-snap-settings/) | Wszystkie ustawienia paska sterowania w jednym oknie |
 
 ## Pomiary
 
@@ -116,6 +119,7 @@ Witaj w dokumentacji poleceń **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 | [Font Manager](./commands/font-manager/) | Przeglądaj, wybieraj i przesyłaj własne czcionki TTF |
 | [FontAdd](./commands/font-add/) | Prześlij własną czcionkę TTF bezpośrednio z terminala |
 | [Hatch Manager](./commands/hatch-manager/) | Przeglądaj bibliotekę wzorów hatch i przesyłaj pliki .pat |
+| [HatchAdd](./commands/hatch-add/) | Prześlij plik wzorów .pat z terminala |
 | [StylTekstu](./commands/text-style/) | Tworzenie i zarządzanie nazwanymi stylami nowego tekstu |
 | [StylOdniesienia](./commands/leader-style/) | Tworzenie i zarządzanie nazwanymi stylami wielolinii odniesienia |
 | [StylWymiaru](./commands/dimension-style/) | Tworzenie i zarządzanie nazwanymi stylami nowych wymiarów |
@@ -133,13 +137,13 @@ Witaj w dokumentacji poleceń **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 
 ## Odzyskiwanie
 
-Jeśli aplikacja zawiesza się przy każdym uruchomieniu (na przykład po pracy z bardzo dużymi współrzędnymi), możesz wyczyścić wszystkie lokalnie zapisane dane, dodając `?reset` do adresu URL:
+Jeśli aplikacja zawiesza się przy każdym uruchomieniu (na przykład po pracy z bardzo dużymi współrzędnymi), możesz wyczyścić wszystkie lokalnie zapisane dane, dodając `?resetKulmanLocalStorage` do adresu URL:
 
 ```
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Spowoduje to usunięcie wszystkiego z lokalnej bazy danych przeglądarki i otwarcie nowego pustego rysunku. Parametr `?reset` usuwa się automatycznie z adresu URL. Użyj tej opcji jako ostateczności, gdy [Wipe Storage](./commands/wipestorage/) jest niedostępne, ponieważ aplikacja w ogóle się nie ładuje.
+Spowoduje to usunięcie wszystkiego z lokalnej bazy danych przeglądarki i otwarcie nowego pustego rysunku. Parametr `?resetKulmanLocalStorage` usuwa się automatycznie z adresu URL. Użyj tej opcji jako ostateczności, gdy [Wipe Storage](./commands/wipestorage/) jest niedostępne, ponieważ aplikacja w ogóle się nie ładuje.
 
 ## Jak działają polecenia
 

@@ -60,7 +60,7 @@ order: 7
 | `Enter` | 値を確定してエディターを閉じる |
 | 複数行 | サポートされていません |
 
-詳細は [テキストエディター — シンプルモード](../../interface/text-editor/#simple-mode) を参照してください。
+詳細は [テキストエディター — シンプルモード](../../interface/text-editor/#シンプルモード) を参照してください。
 
 ## DXF — DIMENSION 半径エンティティ
 

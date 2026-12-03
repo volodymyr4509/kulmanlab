@@ -16,7 +16,7 @@ Polecenie `OdnośnikDodaj` dodaje nowe ramię z grotem do istniejącej linii wie
 2. **Kliknij istniejącą linię wielokierunkową**, aby ją zaznaczyć.
 3. **Kliknij nowy grot strzałki** lub wpisz `X,Y` i naciśnij **Enter** dla dokładnej współrzędnej. Linia podglądu pokazuje od kursora do doglegs linii prowadzącej.
 
-Ramię jest umieszczane i polecenie pozostaje aktywne — możesz od razu kliknąć inną linię prowadzącą, aby dodać więcej ramion. Naciśnij **Enter**, **Spację** lub **Escape**, aby zakończyć.
+Ramię jest umieszczane, a polecenie pozostaje przy tym samym odnośniku, więc każde kolejne wskazanie dodaje mu następne ramię. Naciśnij **Enter** lub **Spację**, aby zakończyć po dodaniu co najmniej jednego ramienia, albo **Escape** w dowolnym momencie. Aby pracować z innym odnośnikiem, uruchom polecenie ponownie.
 
 ```
   Przed:                        Po:

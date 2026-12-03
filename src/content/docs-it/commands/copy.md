@@ -1,6 +1,6 @@
 ---
 title: Comando Copy — Duplica Entità in una Nuova Posizione
-description: Il comando Copy crea duplicati traslati delle entità selezionate lasciando gli originali al loro posto. Supporta pre-selezione, blocco angolare e input distanza esatta. Le copie vengono posizionate e il comando termina; gli originali rimangono invariati.
+description: Il comando Copy crea duplicati traslati delle entità selezionate lasciando gli originali al loro posto. Supporta pre-selezione, blocco angolare e input distanza esatta. Il comando continua a posizionare copie finché non lo concludi; gli originali rimangono invariati.
 keywords: [comando copy CAD, duplica entità CAD, copia oggetti CAD, clona geometria CAD, blocco angolo copia, distanza esatta copia, kulmanlab]
 group: edit
 order: 2
@@ -47,7 +47,7 @@ Al passo del punto base o della destinazione, digita una posizione esatta invece
 
 ## Blocco angolare e distanza esatta
 
-Dopo aver impostato il punto base il comando si aggancia agli assi a 45° (0°, 45°, 90°, 135°, …) quando il cursore è abbastanza lontano e vicino all'asse. Mentre è bloccato, digita una distanza e premi **Invio** per posizionare le copie esattamente a quello sfasamento.
+Dopo aver impostato il punto base il comando si aggancia al passo di puntamento angolare (45° per impostazione predefinita, impostabile con **ANGL**) quando il cursore è abbastanza lontano e vicino all'asse. Mentre è bloccato, digita una distanza e premi **Invio** per posizionare le copie esattamente a quello sfasamento.
 
 | Tasto | Azione |
 |-------|--------|
@@ -65,6 +65,7 @@ Dopo aver impostato il punto base il comando si aggancia agli assi a 45° (0°, 
 | `,` | Blocca X e passa all'inserimento Y |
 | `Backspace` | Elimina l'ultimo carattere digitato |
 | `Invio` | Conferma coordinata o applica copia alla distanza digitata |
+| `Invio` / `Spazio` (nulla digitato) | Concludi dopo aver posizionato le copie |
 | `Escape` | Annulla e reimposta |
 
 ## Selezione durante il comando
@@ -76,9 +77,9 @@ Dopo aver impostato il punto base il comando si aggancia agli assi a 45° (0°, 
 | **Trascina a sinistra** (incrocio) | Aggiunge entità che intersecano il bordo del riquadro |
 | **Invio** / **Spazio** | Conferma la selezione |
 
-## Dopo la copia
+## Posizionare più copie
 
-Gli **originali rimangono selezionati** — le nuove copie vengono aggiunte al disegno ma la selezione viene azzerata e il comando termina. Per lavorare subito con le copie, esegui di nuovo Copy sulla selezione, o avvia un nuovo comando.
+Il comando resta attivo dopo una copia: ogni ulteriore destinazione posiziona un'altra serie, misurata dallo stesso punto base. Premi **Invio** o **Spazio** per concludere (quando non stai digitando nulla), il che azzera anche la selezione, oppure premi **Escape**.
 
 ## Copy vs Move
 
@@ -86,7 +87,7 @@ Gli **originali rimangono selezionati** — le nuove copie vengono aggiunte al d
 |---|------|------|
 | Originali | Restano al loro posto | Rimossi dalla posizione originale |
 | Conteggio risultante | Aumenta del numero di entità copiate | Invariato |
-| Dopo l'operazione | Originali ancora selezionati | Entità spostate selezionate nella nuova posizione |
+| Dopo l'operazione | Il comando continua a posizionare copie finché non viene concluso | Il comando termina, entità spostate selezionate |
 | Ideale per | Geometria ripetuta, layout simmetrici | Riposizionamento della geometria |
 
 ## Entità supportate

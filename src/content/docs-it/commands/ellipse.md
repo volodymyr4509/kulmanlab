@@ -31,7 +31,7 @@ L'ellisse viene posizionata dopo il passo 4 e il comando termina.
 
 **Centro (passo 2):** clicca o digita `X,Y` per una posizione esatta.
 
-**Punto finale primo asse (passo 3):** clicca, o digita `X,Y` per una coordinata esatta. Il blocco angolare si aggancia anche agli incrementi di 45° — mentre bloccato, digita una lunghezza e premi **Invio** per posizionare il punto finale a quella distanza esatta.
+**Punto finale primo asse (passo 3):** clicca, o digita `X,Y` per una coordinata esatta. Il blocco angolare si aggancia anche al passo di puntamento angolare (45° per impostazione predefinita) — mentre bloccato, digita una lunghezza e premi **Invio** per posizionare il punto finale a quella distanza esatta.
 
 **Secondo asse (passo 4):** la lunghezza digitata è sempre disponibile — nessun blocco angolare richiesto. La direzione è già fissata perpendicolare al primo asse; la digitazione imposta solo la lunghezza.
 

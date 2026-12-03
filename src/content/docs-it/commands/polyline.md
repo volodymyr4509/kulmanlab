@@ -1,6 +1,6 @@
 ---
 title: Polyline — Disegnare Percorsi Multi-Segmento come Entità Singola
-description: Il comando Polyline disegna un numero qualsiasi di segmenti connessi memorizzati come una singola entità LWPOLYLINE. I grip di vertice e punto medio del segmento permettono di ridisegnare qualsiasi parte del percorso dopo la creazione. Supporta offset; non supporta trim o extend.
+description: Il comando Polyline disegna un numero qualsiasi di segmenti retti o ad arco connessi, memorizzati come una singola entità LWPOLYLINE. Attiva la modalità Arc con A per archi a continuazione tangente. I grip di vertice e di punto medio del segmento permettono di ridisegnare qualsiasi parte del percorso, dritta o curva, dopo la creazione.
 keywords: [CAD comando polyline, disegna polilinea CAD, percorso multi-segmento CAD, LWPOLYLINE DXF, ridisegna polilinea, grip vertice CAD, offset polilinea, kulmanlab]
 group: shapes
 order: 2
@@ -29,11 +29,28 @@ Le polilinee possono anche essere **chiuse**: il comando [Rettangolo](../rectang
 
 Premendo **Esc** in qualsiasi momento si scartano tutti i punti posizionati e si esce dal comando.
 
+## Chiudi e Annulla
+
+- **Indietro** (`I`), dal primo segmento in poi, annulla l'ultimo segmento e riprende dal vertice precedente.
+- **Chiudi** (`C`), dal secondo segmento in poi, traccia un altro segmento fino al primo vertice e termina una polilinea chiusa. In modalità Arc il segmento di chiusura è un arco tangente all'ultimo.
+
+Le lettere seguono la lingua dell'interfaccia.
+
 ## Disegnare un segmento ad arco
 
-Premi **A** in qualsiasi momento dopo il primo vertice per attivare/disattivare la modalità Arc — lo stesso modello di opzione inline usato dall'opzione Copy di Rotate. Il prompt mostra lo stato attuale come `[Arc=true]` / `[Arc=false]`; premere di nuovo **A** lo inverte, così i segmenti dritti e ad arco possono essere liberamente mescolati in una polilinea.
+Premi **A** in qualsiasi momento dopo il primo vertice per attivare/disattivare la modalità Arc — lo stesso modello di opzione inline usato dall'opzione Copia di [Rotate](../rotate/). Il prompt mostra lo stato attuale come `[Arco=attivato]` / `[Arco=disattivato]`; premere di nuovo **A** lo inverte, così i segmenti dritti e ad arco possono essere liberamente mescolati in una polilinea.
 
-Con la modalità Arc attiva, ogni nuovo segmento è un arco a continuazione tangente — inizia tangente a ciò che è venuto subito prima (la direzione del segmento di linea precedente, o la tangente finale dell'arco precedente); il primissimo segmento punta per impostazione predefinita verso est, non avendo nulla a cui essere tangente.
+```
+  ●──────●
+  1°     2°  ← premi A: [Arco=attivato]
+          ╲
+           ╲   segmento ad arco (in corso)
+            ●  ← clic per aggiungere
+```
+
+Con la modalità Arc attiva, ogni nuovo segmento è un **arco a continuazione tangente** — il comportamento predefinito, senza sotto-opzioni per centro, raggio o direzione. Inizia tangente a ciò che è venuto subito prima (la direzione del segmento di linea precedente, o la tangente finale dell'arco precedente); il primissimo segmento punta per impostazione predefinita verso est, non avendo nulla a cui essere tangente.
+
+Tornando a `[Arco=disattivato]` riprendono i segmenti dritti dall'ultimo vertice, e puoi attivare di nuovo l'opzione per un altro arco — non c'è limite al numero di cambi in una polilinea.
 
 ## Inserimento coordinate
 
@@ -46,7 +63,7 @@ Invece di cliccare, digita una posizione esatta per qualsiasi vertice:
 
 ## Blocco angolo e lunghezza segmento esatta
 
-La stessa logica di aggancio a 45° del comando [Linea](../line/) si applica tra due punti consecutivi. Quando è bloccato su un asse:
+La stessa logica di blocco angolare del comando [Linea](../line/#blocco-angolo-e-inserimento-lunghezza-esatta) si applica tra due punti consecutivi. Quando è bloccato su un asse:
 
 | Tasto | Azione |
 |-------|--------|
@@ -64,6 +81,8 @@ La lunghezza accumulata attuale appare nel prompt del terminale in tempo reale. 
 | `0`–`9`, `.`, `-` | Inizia l'inserimento coordinata X, o la lunghezza del segmento con angolo bloccato |
 | `,` | Blocca X e passa all'inserimento Y |
 | `A` | Attiva/disattiva la modalità Arc per il segmento successivo (dopo il primo vertice, senza inserimento in corso) |
+| `I` | Annulla l'ultimo segmento (dal primo segmento in poi, senza input in corso) |
+| `C` | Chiude la polilinea e termina (dal secondo segmento in poi, senza input in corso) |
 | `Canc ←` | Elimina l'ultimo carattere digitato |
 | `Invio` | Conferma la coordinata o la lunghezza digitata, o termina la polilinea se nulla è digitato e ≥ 2 punti esistono |
 | `Spazio` | Termina la polilinea (come Invio quando nessun input è in corso) |
@@ -80,6 +99,8 @@ Una polilinea selezionata mostra due tipi di grip:
 
 Il grip del punto medio del segmento è esclusivo delle polilinee — permette di far scorrere un singolo segmento lateralmente senza modificarne la lunghezza. Su una [Linea](../line/), il grip del punto medio attiva invece il comando Move per l'intera entità.
 
+Un **segmento ad arco** ha i grip come uno dritto: trascinando un vertice estremo o il grip del punto medio l'arco viene ridisegnato mantenendo costante il bulge (angolo incluso) e riadattandolo alla nuova posizione, come fanno i grip di un'entità [Arc](../arc/).
+
 Non esiste un grip "sposta tutta la polilinea". Per spostare l'intero percorso usa il comando [Move](../move/).
 
 ## Selezione delle polilinee
@@ -94,7 +115,7 @@ Poiché una polilinea è un'unica entità, una selezione incrociante che tocca q
 
 ## Comandi di modifica supportati
 
-Le polilinee supportano ogni trasformazione generale, oltre a offset, trim, extend, fillet e chamfer (per il chamfer contano solo i segmenti dritti):
+Le polilinee supportano ogni trasformazione generale, oltre a offset, trim, extend, fillet e chamfer — i segmenti ad arco sono pienamente supportati da tutti tranne Chamfer, che sceglie solo segmenti **dritti** (un segmento ad arco non si può smussare: usa [Fillet](../fillet/), oppure taglialo prima):
 
 | Comando | Effetto sulla polilinea |
 |---------|------------------------|
@@ -113,6 +134,28 @@ Le polilinee supportano ogni trasformazione generale, oltre a offset, trim, exte
 
 Raccordare un segmento di una polilinea contro qualcosa di diverso dal proprio segmento vicino non resta una semplice modifica sul posto — vedi [Fillet](../fillet/) per il risultato (fusione in un'unica nuova polilinea, collegata dall'arco di raccordo).
 
+## Proprietà
+
+Quando una polilinea è selezionata il pannello proprietà mostra:
+
+**Generali**
+
+| Proprietà | Predefinito | Significato |
+|-----------|-------------|-------------|
+| Colore | 256 (ByLayer) | Indice colore ACI |
+| Layer | `0` | Assegnazione layer |
+| Tipo di linea | ByLayer | Pattern tipo linea con nome |
+| Scala tipo di linea | 1 | Fattore di scala sul pattern tipo linea |
+| Spessore | 0 | Spessore di estrusione |
+
+**Geometria**
+
+| Proprietà | Significato |
+|-----------|-------------|
+| Chiusa | Se l'ultimo vertice si ricollega al primo |
+| Numero vertici | Numero totale di vertici |
+| Vertici | Elenco delle coordinate di tutti i vertici |
+
 ## Polyline vs Linea — quando usare quale
 
 | | Polilinea | Linea |
@@ -127,5 +170,7 @@ Raccordare un segmento di una polilinea contro qualcosa di diverso dal proprio s
 ## DXF — entità LWPOLYLINE
 
 Le polilinee vengono salvate come entità `LWPOLYLINE` nel file DXF. Tutte le proprietà — coordinate dei vertici, flag di chiusura, colore, livello, tipo di linea, scala del tipo di linea e spessore — vengono salvate e ripristinate senza perdita. I rettangoli disegnati con il comando [Rettangolo](../rectangle/) vengono anche salvati come `LWPOLYLINE` (chiusa, quattro vertici) e sono indistinguibili a livello DXF.
+
+Ogni vertice porta anche un **bulge** (codice di gruppo DXF 42): 0 per un segmento dritto verso il vertice successivo, oppure il valore con segno della tangente di un quarto dell'angolo per un segmento curvo (positivo in senso antiorario, negativo in senso orario). I bulge viaggiano senza perdita, quindi una polilinea con segmenti ad arco importata dal DXF di un'altra applicazione CAD si visualizza, si seleziona, si modifica con i grip, si taglia, si estende e si campisce esattamente come una disegnata qui con l'opzione Arc.
 
 Le entità `LWPOLYLINE` da qualsiasi applicazione compatibile DXF (LibreCAD, FreeCAD, ecc.) vengono lette nell'editor come polilinee completamente modificabili.

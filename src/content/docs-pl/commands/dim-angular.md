@@ -1,7 +1,7 @@
 ---
 title: Dimension Angular — Kąty między liniami, łukami i okręgami
-description: Polecenie WymiarKąta umieszcza adnotację kąta na liniach, łukach lub okręgach. Obsługuje tryb kąta dwóch linii, zakresu łuku i sektora okręgu.
-keywords: [wymiar kąta CAD, wymiar kąta, mierzenie kąta między liniami, WymiarKąta, wymiar łuku, adnotacja kąta, opis kąta CAD, kulmanlab wymiar kąta]
+description: Polecenie WymiarKątowy umieszcza adnotację kąta na liniach, łukach lub okręgach. Obsługuje tryb kąta dwóch linii, zakresu łuku i sektora okręgu.
+keywords: [wymiar kąta CAD, wymiar kąta, mierzenie kąta między liniami, WymiarKątowy, wymiar łuku, adnotacja kąta, opis kąta CAD, kulmanlab wymiar kąta]
 group: markup
 order: 9
 ---
@@ -41,13 +41,13 @@ Linie równoległe nie mogą tworzyć wymiaru kąta; polecenie ignoruje drugie k
 
 | Klawisz | Akcja |
 |---------|-------|
-| `Escape` | Anuluj i powróć do pierwszego wyboru |
+| `Escape` | Anuluj polecenie |
 
 ## Szczegóły zachowania
 
 - Łuk wymiaru zawsze rysowany jest po tej stronie wierzchołka, gdzie go umieszczasz — przesuń kursor przez wierzchołek, aby przełączyć na kąt uzupełniający.
 - Zmierzony kąt wyświetlany jest w stopniach i aktualizuje się na żywo podczas przesuwania kursora w fazie umieszczania.
-- Wynikowa adnotacja jest pełnym elementem `WymiarKątowy` przechowywana na bieżącej warstwie. Właściwości wyglądu (rozmiar strzałki, wysokość tekstu, długość linii przedłużenia) można dostosować w panelu Właściwości.
+- Wynikowa adnotacja jest pełnym elementem `DimensionAngular` przechowywana na bieżącej warstwie. Właściwości wyglądu (rozmiar strzałki, wysokość tekstu, długość linii przedłużenia) można dostosować w panelu Właściwości.
 - Wymiary kątowe eksportują się zarówno do JSON, jak i do DXF, a w DXF zapisywane są jako standardowe obiekty `DIMENSION`.
 
 ## Edytowanie etykiety — tryb simple
@@ -61,7 +61,7 @@ Linie równoległe nie mogą tworzyć wymiaru kąta; polecenie ignoruje drugie k
 | `Enter` | Zatwierdza wartość i zamyka edytor |
 | Wieloliniowość | Nieobsługiwana |
 
-Zobacz [Edytor tekstu — tryb simple](../../interface/text-editor/#simple-mode) w celu uzyskania pełnej dokumentacji.
+Zobacz [Edytor tekstu — tryb simple](../../interface/text-editor/#tryb-simple) w celu uzyskania pełnej dokumentacji.
 
 ## Powiązane polecenia
 

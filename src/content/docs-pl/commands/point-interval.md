@@ -24,7 +24,7 @@ Polecenie `PunktyCoOdstęp` umieszcza [punkty](../point/) w stałym odstępie wz
 - Na obiekcie zamkniętym — okręgu, zamkniętej polilinii, pełnej elipsie lub zamkniętym splajnie — mierzy się od własnego początku obiektu, gdziekolwiek klikniesz: okrąg od kąta 0 przeciwnie do ruchu wskazówek zegara, zamknięta polilinia od pierwszego wierzchołka. Punkty kończą się przed początkiem.
 - Długość 0 lub mniejsza, dłuższa niż obiekt albo dająca ponad 32767 punktów jest odrzucana: terminal podaje powód i ją czyści, aby można było wpisać ponownie.
 
-Backspace usuwa ostatni znak. Escape zaczyna od nowa, by wybrać inny obiekt. Enter lub Space przed wybraniem obiektu kończy polecenie.
+Backspace usuwa ostatni znak. Escape anuluje polecenie. Enter lub Space przed wybraniem obiektu kończy polecenie.
 
 ---
 

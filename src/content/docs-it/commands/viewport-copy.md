@@ -32,7 +32,7 @@ Nei passi del punto base e della destinazione puoi digitare una coordinata esatt
 
 ## Blocco angolo e distanza esatta
 
-Dopo che il punto base è impostato, il comando si aggancia agli assi a 45° (0°, 45°, 90°, 135°, …) quando il cursore si allinea. Mentre è bloccato:
+Dopo che il punto base è impostato, il comando si aggancia al passo di puntamento angolare (45° per impostazione predefinita) quando il cursore si allinea. Mentre è bloccato:
 
 - L'anteprima si aggancia all'asse.
 - Digita una distanza e premi **Invio** per posizionare la copia esattamente a quell'offset nella direzione bloccata.

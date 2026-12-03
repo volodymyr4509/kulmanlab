@@ -19,7 +19,7 @@ Polecenie `Wyrównaj` zmienia położenie zaznaczonych elementów za pomocą jed
 3. **Kliknij pierwszy punkt źródłowy (S1)**, następnie **pierwszy punkt docelowy (D1)**.
 4. **Kliknij drugi punkt źródłowy (S2)** lub naciśnij **Enter** lub **Spację**, aby od razu zastosować wyrównanie z samym przesunięciem.
 5. **Kliknij drugi punkt docelowy (D2)**.
-6. Odpowiedz na pytanie o skalowanie: naciśnij **Y**, aby skalować, lub **N** / **Enter**, aby zachować pierwotny rozmiar.
+6. Odpowiedz na pytanie o skalowanie: naciśnij **T**, aby skalować, lub **N** / **Enter**, aby zachować pierwotny rozmiar.
 
 **Aktywuj, a następnie zaznacz** — uruchom polecenie bez zaznaczonego niczego:
 
@@ -55,8 +55,8 @@ Po umieszczeniu D1 naciśnij **Enter** lub **Spację** zamiast klikać drugi pun
 Gdy S2 i D2 są już umieszczone:
 
 - **Kąt obrotu** — różnica między kierunkiem docelowym (`D1 → D2`) a kierunkiem źródłowym (`S1 → S2`).
-- **Pytanie o skalowanie** — pojawia się `scale objects to alignment points? [Yes/No] <N>`, z **No** jako domyślną wartością:
-  - Naciśnij **Y**, aby dodatkowo przeskalować zaznaczenie równomiernie wokół D1, tak aby odległość `S1–S2` stała się odległością `D1–D2`.
+- **Pytanie o skalowanie** — pojawia się `Przeskalować obiekty do punktów wyrównania? [Tak/Nie] <N>`, z **Nie** jako domyślną wartością:
+  - Naciśnij **T**, aby dodatkowo przeskalować zaznaczenie równomiernie wokół D1, tak aby odległość `S1–S2` stała się odległością `D1–D2`.
   - Naciśnij **N** lub **Enter**, aby zachować pierwotny rozmiar — stosowane są tylko przesunięcie i obrót.
 
 Naciśnięcie klawisza przy pytaniu o skalowanie natychmiast stosuje wyrównanie — nie ma osobnego kroku potwierdzenia po wybraniu Tak lub Nie.
@@ -67,9 +67,9 @@ Naciśnięcie klawisza przy pytaniu o skalowanie natychmiast stosuje wyrównanie
 |---------|-------|
 | `Enter` / `Spacja` | Potwierdź zaznaczenie i przejdź do fazy S1 |
 | `Enter` / `Spacja` (w kroku S2) | Pomiń obrót — zastosuj wyrównanie z samym przesunięciem, używając S1 i D1 |
-| `Y` | Zastosuj wyrównanie ze skalowaniem |
+| `T` | Zastosuj wyrównanie ze skalowaniem |
 | `N` / `Enter` (przy pytaniu o skalowanie) | Zastosuj wyrównanie bez skalowania |
-| `Escape` | Podczas umieszczania punktów: odrzuca punkty i wraca do fazy zaznaczania; bez zaznaczonego niczego: anuluje polecenie |
+| `Escape` | Anuluj polecenie |
 
 ## Zaznaczanie podczas polecenia
 
@@ -97,4 +97,4 @@ Wyrównane elementy pozostają zaznaczone w nowej pozycji, a polecenie kończy s
 
 ## Obsługiwane elementy
 
-Align działa na każdym typie elementu obsługiwanym przez Move, Rotate i Scale — te same operacje `translate`, `Obróć` i `Skaluj`, których używają te polecenia, są stosowane po kolei, więc żaden nie jest wykluczony.
+Align działa na każdym typie elementu obsługiwanym przez Move, Rotate i Scale — te same operacje `translate`, `rotate` i `scale`, których używają te polecenia, są stosowane po kolei, więc żaden nie jest wykluczony.

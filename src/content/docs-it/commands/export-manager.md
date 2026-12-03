@@ -1,6 +1,6 @@
 ---
 title: Export Manager — Scaricare Disegni come DXF o JSON
-description: "Scarica il disegno corrente come DXF o JSON, spuntando per tipo di entità cosa includere. Entrambi contengono geometria, testo, quote, guide, tratteggi, solidi e riferimenti a blocco, oltre a layer e tipi di linea."
+description: "Scarica il disegno corrente come DXF o JSON, spuntando quali tipi di entità e stili includere. Entrambi contengono geometria, testo, quote, guide, tratteggi, solidi e riferimenti a blocco, oltre a layer e tipi di linea."
 keywords: [esporta DXF, esporta file CAD, scarica DXF browser, salva DXF online, esporta JSON CAD, esportazione KulmanLab, scarica file CAD, esportazione DXF, salva disegno su file, download DXF]
 group: file
 order: 6
@@ -8,33 +8,33 @@ order: 6
 
 # Export Manager
 
-Il comando `GestoreEsportazione` scarica il disegno corrente sul tuo file system. Due formati affiancati — **DXF** per la compatibilità con altri strumenti CAD e **JSON** per salvataggi a fedeltà piena dentro KulmanLab CAD — e ciascuno ha la propria lista di che cosa mettere nel file.
+Il comando `GestoreEsportazione` scarica il disegno corrente sul tuo file system, come **DXF** per la compatibilità con altri strumenti CAD o come **JSON** per salvataggi a fedeltà piena dentro KulmanLab CAD. Un'unica lista di caselle decide che cosa finisce nel file.
 
 ## Come esportare
 
 1. Clicca sul pulsante **Export** della barra degli strumenti (icona di download) nel pannello file, oppure digita `GestoreEsportazione` nel terminale.
-2. La finestra **Export Manager** si apre su due colonne, **JSON** e **DXF**, ognuna con i tipi di entità del disegno, una casella e un conteggio.
+2. La finestra **Gestore esportazione** si apre con un elenco dei tipi di entità del disegno e un elenco dei suoi stili, ogni riga con una casella e un conteggio.
 3. Deseleziona ciò che vuoi lasciare fuori. All'inizio è tutto selezionato.
-4. Clicca **Export JSON** o **Export DXF**. Il file scende nella cartella dei download e la finestra si chiude.
+4. Clicca **Esporta JSON** o **Esporta DXF**. Il file scende nella cartella dei download e la finestra si chiude.
 
 Premi `Esc` per chiudere il popup senza esportare.
 
 ## Scegliere che cosa esportare
 
-Entrambe le colonne elencano gli stessi tipi di entità, ciascuno con quanti ce ne sono nel disegno:
+L'elenco **Oggetto** ha una riga per ogni tipo effettivamente presente nel disegno, tra:
 
-Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text · Radius Dimensions · Diameter Dimensions · Angular Dimensions · Linear Dimensions · Leaders · Hatches
+Linea · Cerchio · Arco · Ellisse · Polilinea · Spline · Punto · Testo · QuotaRaggio · QuotaDiametro · QuotaAngolare · QuotaLineare · Direttrice · Tratteggio · Solido 2D · Riferimento a blocco
 
-All'apertura è tutto spuntato, quindi esportare subito ti dà il disegno intero. Togli la spunta a un tipo per lasciarlo fuori da quel singolo file.
+L'elenco **Stile** ha tre righe: stili di testo, stili di linea di richiamo e stili di quota. Togliendo la spunta a una riga, nel file restano solo i suoi stili integrati, come `Standard`.
 
-- **Le due colonne sono indipendenti.** Togliere la spunta a Hatches sotto DXF non cambia ciò che produce **Export JSON**: ogni formato conserva la propria selezione.
-- **Ciò che non hai è in grigio.** Una riga con conteggio `0` non è spuntabile, così l'elenco funge anche da inventario rapido del disegno.
-- **I conteggi sono un'istantanea.** Sono presi all'apertura e non si aggiornano se il disegno cambia dietro. Chiudi e riapri per rinfrescarli.
+- **Una sola selezione vale per entrambi i formati.** Ciò che deselezioni resta fuori sia che tu clicchi **Esporta JSON** sia **Esporta DXF**.
+- **La casella nell'intestazione di un elenco** spunta o toglie la spunta a tutto l'elenco.
+- **I conteggi sono un'istantanea.** Sono presi all'apertura. Chiudi e riapri per rinfrescarli.
 - **Non viene cancellato nulla.** Togliere la spunta modella solo il file esportato; il disegno resta intatto.
 
-**Linear Dimensions** copre quote lineari, allineate e continue: un unico tipo di entità creato da tre comandi diversi. Raggio, diametro e angolo hanno ciascuno la propria riga.
+**QuotaLineare** copre quote lineari, allineate e continue: un unico tipo di entità creato da tre comandi diversi. Raggio, diametro e angolo hanno ciascuno la propria riga.
 
-Per un file di taglio, togli la spunta a Text, alle quattro righe delle quote, a Leaders e a Hatches e clicca **Export DXF** — vedi [preparare un DXF per il taglio laser](/it/blog/prepare-dxf-for-laser-cutting/).
+Per un file di taglio, togli la spunta a Testo, alle righe delle quote, a Direttrice e a Tratteggio, e **Esporta DXF** ti dà la sola geometria di taglio — vedi [preparare un DXF per il taglio laser](/it/blog/prepare-dxf-for-laser-cutting/).
 
 ## Scegliere un formato
 
@@ -77,6 +77,10 @@ Ogni tipo di entità è incluso:
 Il file viene scritto come DXF AC1032, così un disegno esportato da KulmanLab si apre negli altri strumenti compatibili DXF con la sua annotazione intatta, invece di arrivare come geometria nuda.
 
 Che cosa ne faccia poi ciascuna applicazione ricevente continua a variare: il supporto DXF cambia da strumento a strumento, e uno più vecchio può ignorare entità che uno più recente legge. Se un disegno deve apparire identico ovunque, [Print Manager](../print-manager/) lo cattura invece come PDF o immagine.
+
+## Unità DXF
+
+L'elenco **Unità DXF** sotto le liste indica quale unità dichiara il file: millimetri (predefinito), centimetri, metri, pollici, piedi o senza unità. I numeri vengono scritti esattamente come disegnati; cambia solo l'unità dichiarata, che è ciò che una macchina di taglio laser o un altro programma CAD legge per dimensionare il pezzo. La tua ultima scelta viene riproposta finché la pagina non viene ricaricata.
 
 ## Nome del file esportato
 

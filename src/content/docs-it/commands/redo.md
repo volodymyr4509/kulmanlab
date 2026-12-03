@@ -13,7 +13,8 @@ Il comando `Ripeti` avanza nella cronologia degli annullamenti, riapplicando le 
 ## Come eseguire il redo
 
 - Digita `Ripeti` nel terminale, oppure
-- Clicca il pulsante **Redo** nella barra degli strumenti.
+- Clicca il pulsante **Redo** nella barra degli strumenti, oppure
+- Premi `Ctrl+Shift+Z` (`Cmd+Shift+Z` su macOS).
 
 Ogni invocazione riapplica un'azione precedentemente annullata. Invocalo ripetutamente per avanzare attraverso tutte le voci di redo disponibili.
 

@@ -17,7 +17,7 @@ Il comando `RimuoviBraccioDirettrice` rimuove un braccio con freccia da un multi
 3. **Sposta il cursore vicino al braccio** che vuoi rimuovere — il braccio più vicino viene evidenziato con un indicatore.
 4. **Clicca** per rimuovere quel braccio.
 
-Il braccio viene rimosso e il comando rimane attivo — puoi immediatamente cliccare un altro leader (o lo stesso) per rimuovere altri bracci. Premi **Invio**, **Spazio** o **Esc** per terminare.
+Il braccio viene rimosso e il comando resta sulla stessa linea di richiamo, quindi puoi rimuovere altri suoi bracci. Termina da solo quando resta un solo braccio; premi **Invio**, **Spazio** o **Esc** per terminare prima. Per lavorare su un'altra linea di richiamo, esegui di nuovo il comando.
 
 ```
   Prima:                    Dopo:

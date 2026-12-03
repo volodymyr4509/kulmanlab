@@ -19,7 +19,7 @@ Il comando `Allinea` riposiziona le entità selezionate usando una o due coppie 
 3. **Clicca il primo punto origine (S1)**, poi **il primo punto destinazione (D1)**.
 4. **Clicca il secondo punto origine (S2)**, oppure premi **Invio** o **Spazio** per applicare subito un allineamento di sola traslazione.
 5. **Clicca il secondo punto destinazione (D2)**.
-6. Rispondi alla richiesta di scala: premi **Y** per scalare, oppure **N** / **Invio** per mantenere la dimensione originale.
+6. Rispondi alla richiesta di scala: premi **S** per scalare, oppure **N** / **Invio** per mantenere la dimensione originale.
 
 **Attiva, poi seleziona** — avvia il comando senza nulla selezionato:
 
@@ -55,8 +55,8 @@ Dopo aver posizionato D1, premi **Invio** o **Spazio** invece di cliccare un sec
 Una volta posizionati sia S2 che D2:
 
 - **Angolo di rotazione** — la differenza tra la direzione destinazione (`D1 → D2`) e la direzione origine (`S1 → S2`).
-- **Richiesta di scala** — appare `scale objects to alignment points? [Yes/No] <N>`, con **No** come impostazione predefinita:
-  - Premi **Y** per scalare anche la selezione uniformemente attorno a D1, in modo che la distanza `S1–S2` diventi la distanza `D1–D2`.
+- **Richiesta di scala** — appare `Scalare gli oggetti sui punti di allineamento? [Sì/No] <N>`, con **No** come impostazione predefinita:
+  - Premi **S** per scalare anche la selezione uniformemente attorno a D1, in modo che la distanza `S1–S2` diventi la distanza `D1–D2`.
   - Premi **N** o **Invio** per mantenere la dimensione originale — vengono applicate solo traslazione e rotazione.
 
 Premere un tasto alla richiesta di scala applica l'allineamento immediatamente — non c'è un passaggio di conferma separato dopo aver scelto Sì o No.
@@ -67,9 +67,9 @@ Premere un tasto alla richiesta di scala applica l'allineamento immediatamente �
 |-------|--------|
 | `Invio` / `Spazio` | Conferma la selezione e avanza alla fase S1 |
 | `Invio` / `Spazio` (al passo S2) | Salta la rotazione — applica un allineamento di sola traslazione usando S1 e D1 |
-| `Y` | Applica l'allineamento con scala |
+| `S` | Applica l'allineamento con scala |
 | `N` / `Invio` (alla richiesta di scala) | Applica l'allineamento senza scala |
-| `Esc` | Durante il posizionamento dei punti: scarta i punti e torna alla fase di selezione; senza nulla selezionato: annulla il comando |
+| `Esc` | Annulla il comando |
 
 ## Selezione durante il comando
 

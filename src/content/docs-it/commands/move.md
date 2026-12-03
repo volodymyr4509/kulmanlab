@@ -46,7 +46,7 @@ Al passo del punto base o della destinazione, digita una posizione esatta invece
 
 ## Blocco angolo e distanza esatta
 
-Dopo che il punto base è impostato, il comando cerca un asse di aggancio a 45° (0°, 45°, 90°, 135°, …). La direzione **si blocca** quando il cursore è abbastanza lontano dalla base e entro una larghezza di grip dall'asse. Mentre è bloccato:
+Dopo che il punto base è impostato, il comando cerca il passo di puntamento angolare impostato con **ANGL** (45° per impostazione predefinita). La direzione **si blocca** quando il cursore è abbastanza lontano dalla base e entro una larghezza di grip dall'asse. Mentre è bloccato:
 
 - L'anteprima fantasma si aggancia all'asse.
 - Digita una distanza e premi **Invio** per spostarti esattamente di quella distanza nella direzione bloccata.
@@ -98,7 +98,7 @@ Le entità spostate rimangono selezionate nella nuova posizione. Questo signific
 |---|------|-------|
 | Posizione originale | Liberata — le entità non sono più lì | Mantenuta — gli originali rimangono al loro posto |
 | Conteggio risultato | Stesso numero di entità | Un set aggiuntivo per operazione |
-| Selezione dopo | Entità spostate selezionate nella nuova posizione | Entità copiate selezionate nella nuova posizione |
+| Selezione dopo | Entità spostate selezionate nella nuova posizione | Nessuna selezione al termine del comando |
 | Ideale per | Riposizionare la geometria | Duplicare la geometria |
 
 ## Entità supportate

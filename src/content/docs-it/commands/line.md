@@ -1,6 +1,6 @@
 ---
 title: Line — Disegnare, Concatenare, Tagliare ed Estendere Linee
-description: Il comando Line disegna singoli segmenti di linea retta che possono essere concatenati testa a coda. Le linee sono l'unico tipo di entità su cui Trim ed Extend funzionano. Round-trip DXF completo come entità LINE.
+description: Il comando Line disegna singoli segmenti di linea retta che possono essere concatenati testa a coda. Le catene si possono chiudere o annullare mentre si disegna. Round-trip DXF completo come entità LINE.
 keywords: [CAD comando line, disegna linea retta CAD, concatena segmenti linea, trim linea CAD, estendi linea CAD, blocco angolo CAD, entità DXF LINE, kulmanlab]
 group: shapes
 order: 1
@@ -26,6 +26,15 @@ Il comando `Linea` disegna singoli segmenti di linea retta memorizzati come enti
 
 Hai bisogno di un solo segmento? Premi **Invio**, **Spazio** o **Esc** subito dopo il passo 3.
 
+## Chiudi e Annulla
+
+Mentre concateni, il prompt offre opzioni tra parentesi quadre; digita la lettera indicata:
+
+- **Annulla** (`A`), dal primo segmento in poi, rimuove l'ultima linea e riprende da dove era iniziata. È un vero annullamento, quindi `Ctrl+Z` non riporterà indietro la linea.
+- **Chiudi** (`C`), dal secondo segmento in poi, disegna una linea di ritorno al punto di inizio della catena e termina il comando.
+
+Le lettere seguono la lingua dell'interfaccia.
+
 ## Inserimento coordinate
 
 Invece di cliccare, digita una posizione esatta per il punto iniziale o qualsiasi punto successivo:
@@ -37,10 +46,10 @@ Invece di cliccare, digita una posizione esatta per il punto iniziale o qualsias
 
 ## Blocco angolo e inserimento lunghezza esatta
 
-Mentre sposti il cursore dopo aver posizionato un punto, il comando rileva un asse di aggancio a 45° (0°, 45°, 90°, 135°, …). L'angolo si **blocca** quando:
+Mentre sposti il cursore dopo aver posizionato un punto, il comando rileva il passo di puntamento angolare impostato con **ANGL** nella barra di controllo (45° per impostazione predefinita: 0°, 45°, 90°, …; può anche essere di 10°, 20°, 30°, 90°, un angolo personalizzato o disattivato). L'angolo si **blocca** quando:
 
-- il cursore è almeno **5 × dimensione grip** dall'ancora, **e**
-- è entro **1 dimensione grip** di distanza perpendicolare dall'asse più vicino.
+- il cursore è almeno **2 × dimensione grip** dall'ancora, **e**
+- è entro **1 dimensione grip** di distanza perpendicolare dalla direzione più vicina.
 
 Quando bloccato, l'anteprima si aggancia all'asse e puoi inserire una lunghezza esatta:
 
@@ -61,6 +70,8 @@ Avvicinarsi di nuovo al punto ancora disinserisce il blocco.
 |-------|--------|
 | `0`–`9`, `.`, `-` | Inizia l'inserimento coordinata X, o distanza con angolo bloccato |
 | `,` | Blocca X e passa all'inserimento Y |
+| `A` | Annulla l'ultimo segmento (dal primo segmento in poi, senza input in corso) |
+| `C` | Chiude la catena ed esce (dal secondo segmento in poi, senza input in corso) |
 | `Canc ←` | Elimina l'ultimo carattere digitato |
 | `Invio` | Conferma la coordinata o la lunghezza digitata, o termina la catena se nulla è digitato |
 | `Spazio` | Come `Invio` — termina la catena, a meno che sia in corso la digitazione di una lunghezza, nel qual caso la conferma invece |
@@ -88,7 +99,7 @@ Stirare un endpoint non influenza mai l'altro. Questo è diverso dalla modifica 
 
 ## Comandi di modifica supportati
 
-Le linee sono la **sola** entità su cui [Trim](../trim/) ed [Extend](../extend/) operano. Si applicano anche tutti i comandi di trasformazione standard:
+Le linee funzionano con [Trim](../trim/), [Extend](../extend/) e tutti i comandi di trasformazione standard:
 
 | Comando | Cosa succede alla linea |
 |---------|------------------------|
@@ -98,8 +109,8 @@ Le linee sono la **sola** entità su cui [Trim](../trim/) ed [Extend](../extend/
 | [Mirror](../mirror/) | Riflette entrambi gli endpoint rispetto all'asse speculare |
 | [Scale](../scale/) | Scala entrambi gli endpoint uniformemente dal punto base |
 | [Offset](../offset/) | Crea una linea parallela a distanza perpendicolare fissa |
-| [Trim](../trim/) | Taglia la linea alle intersezioni — **solo linee** |
-| [Extend](../extend/) | Allunga l'endpoint più vicino fino a raggiungere un bordo — **solo linee** |
+| [Trim](../trim/) | Taglia la linea alle intersezioni |
+| [Extend](../extend/) | Allunga l'endpoint più vicino fino a raggiungere un bordo |
 | [Delete](../delete/) | Rimuove la linea dal disegno |
 
 ## Proprietà
@@ -130,7 +141,7 @@ Tutti i campi sono modificabili direttamente nel pannello senza rieseguire il co
 | | Linea | Polilinea |
 |---|-------|-----------|
 | Numero entità | Una `LINE` per segmento | Una `LWPOLYLINE` per l'intero percorso |
-| Trim / Extend | Sì — segmento per segmento | No |
+| Trim / Extend | Sì | Sì |
 | Forma chiusa | No | Sì (flag di chiusura) |
 | Modifica grip | Estende endpoint individuali | Sposta qualsiasi vertice lungo il percorso |
 | Ideale per | Linee di costruzione, segmenti singoli, geometria da tagliare | Contorni, profili, forme da mantenere intere |
@@ -138,3 +149,5 @@ Tutti i campi sono modificabili direttamente nel pannello senza rieseguire il co
 ## DXF — entità LINE
 
 Le linee sono salvate come entità `LINE` nel file DXF. Ogni proprietà — coordinate inizio/fine, colore, livello, tipo di linea, scala del tipo di linea e spessore — sopravvive al round-trip senza perdita. Quando apri un DXF che contiene entità `LINE` diventano oggetti `Line` completamente modificabili nell'editor.
+
+Le linee disegnate nell'editor vengono scritte come entità `LINE` anche al salvataggio, quindi sono leggibili da LibreCAD, FreeCAD e da qualsiasi altra applicazione compatibile con DXF.

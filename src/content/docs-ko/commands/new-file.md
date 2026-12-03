@@ -22,7 +22,7 @@ order: 2
 - 색상 흰색과 선종류 `연속`으로 설정된 **`0`이라는 이름의 기본 레이어** 하나.
 - **생성된 파일 이름** `kulman.dxf` — 그 이름이 이미 사용 중이면 `kulman (2).dxf`, `kulman (3).dxf`, … 등.
 
-파일은 자동으로 브라우저 저장소에 저장되며 [File Manager](../file-manager/)에 나타나고, 언제든 [이름을 변경](../file-manager/#renaming-a-file)할 수 있습니다.
+파일은 자동으로 브라우저 저장소에 저장되며 [File Manager](../file-manager/)에 나타나고, 언제든 [이름을 변경](../file-manager/#파일-이름-변경)할 수 있습니다.
 
 ## 경고 — 저장되지 않은 작업이 삭제됨
 

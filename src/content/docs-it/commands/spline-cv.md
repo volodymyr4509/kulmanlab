@@ -55,6 +55,14 @@ Una spline CV selezionata espone un grip per ogni vertice di controllo:
 
 Non esiste un grip "sposta tutta la spline". Per traslare l'intera spline, usa il comando [Move](../move/).
 
+## Selezione delle spline CV
+
+| Metodo | Comportamento |
+|--------|--------------|
+| **Clic** | Seleziona se il clic è vicino a un punto qualsiasi della curva |
+| **Trascina a destra** (rigoroso) | Tutti i punti campione lungo la curva devono essere all'interno del riquadro di selezione |
+| **Trascina a sinistra** (incrocio) | Qualsiasi parte della curva che attraversa il bordo del riquadro di selezione la seleziona |
+
 ## Comandi di modifica supportati
 
 | Comando | Effetto sulla spline |
@@ -65,9 +73,30 @@ Non esiste un grip "sposta tutta la spline". Per traslare l'intera spline, usa i
 | [Mirror](../mirror/) | Riflette tutti i CV rispetto all'asse speculare |
 | [Scale](../scale/) | Scala tutti i CV uniformemente dal punto base |
 | [Trim](../trim/) | Taglia la spline alle sue intersezioni — ogni parte è la stessa curva su un tratto più breve |
+| [Offset](../offset/) | Crea una spline a una distanza impostata da questa |
 | [Delete](../delete/) | Rimuove la spline |
 
-Le spline supportano **Trim**, ma non **Offset** né **Extend**.
+Le spline supportano **Trim** e **Offset**, ma non **Extend**.
+
+## Proprietà
+
+**Generali**
+
+| Proprietà | Predefinito | Significato |
+|-----------|-------------|-------------|
+| Colore | 256 (ByLayer) | Indice colore ACI |
+| Layer | `0` | Assegnazione layer |
+| Tipo di linea | ByLayer | Pattern tipo linea con nome |
+| Scala tipo di linea | 1 | Fattore di scala sul pattern tipo linea |
+| Spessore | 0 | Spessore di estrusione |
+
+**Geometria**
+
+| Proprietà | Significato |
+|-----------|-------------|
+| Grado | Grado polinomiale — sempre 3 (cubica) |
+| Vertici di controllo | Coordinate di tutti i CV |
+| Punti di adattamento | Vuoto per le spline CV; compilato solo per le spline per punti |
 
 ## Spline CV vs Spline Fit — quale usare
 

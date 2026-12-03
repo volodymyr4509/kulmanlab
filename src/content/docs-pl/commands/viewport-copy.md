@@ -32,7 +32,7 @@ Na krokach punktu bazowego i celu możesz wpisać dokładną współrzędną zam
 
 ## Blokowanie kąta i dokładna odległość
 
-Po ustawieniu punktu bazowego polecenie przyciąga do osi 45° (0°, 45°, 90°, 135°, ...) gdy kursor się wyrównuje. Podczas blokowania:
+Po ustawieniu punktu bazowego polecenie przyciąga do kroku śledzenia kąta (domyślnie 45°), gdy kursor się wyrównuje. Podczas blokowania:
 
 - Podgląd przyciąga do osi.
 - Wpisz odległość i naciśnij **Enter**, aby umieścić kopię dokładnie w tym przesunięciu wzdłuż zablokowanego kierunku.
@@ -56,6 +56,6 @@ Po ustawieniu punktu bazowego polecenie przyciąga do osi 45° (0°, 45°, 90°,
 
 ## Uwagi
 
-- KopiujWidok jest dostępny tylko gdy aktywna jest zakładka układu papieru.
+- ViewportCopy jest dostępny tylko gdy aktywna jest zakładka układu papieru.
 - Skopiowane okno widoku dziedziczy tę samą skalę, środek modelu, stan zablokowania i wymiary co oryginał.
 - Aby utworzyć nowe okno widoku od zera, użyj [ViewportRectangle](../viewport-rectangle/).

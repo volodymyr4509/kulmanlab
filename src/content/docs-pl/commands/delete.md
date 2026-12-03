@@ -15,7 +15,7 @@ Polecenie `Usuń` usuwa zaznaczone elementy z rysunku. Usunięcia są zapisywane
 **Wstępne zaznaczenie, a następnie usunięcie** — najszybsza ścieżka:
 
 1. Zaznacz jeden lub więcej elementów na płótnie.
-2. Wpisz `Usuń` w terminalu, kliknij przycisk **Usuń** na pasku narzędzi **lub naciśnij klawisz `Delete`** bezpośrednio.
+2. Wpisz `Usuń` w terminalu, kliknij przycisk **Usuń** na pasku narzędzi **lub naciśnij klawisz `Delete` albo `Backspace`** bezpośrednio.
 
 Elementy są usuwane natychmiast — bez dodatkowego kroku potwierdzenia.
 
@@ -27,7 +27,7 @@ Elementy są usuwane natychmiast — bez dodatkowego kroku potwierdzenia.
 
 ## Skrót klawiszem Delete
 
-Klawisz `Delete` na klawiaturze działa jako **globalny skrót** — jeśli jakiekolwiek elementy są aktualnie zaznaczone, naciśnięcie go usuwa je natychmiast, nawet bez otwierania polecenia Usuń w terminalu. To najszybszy jednoetapowy przepływ pracy usuwania:
+Klawisz `Delete` lub `Backspace` działa jako **globalny skrót** — jeśli jakiekolwiek elementy są aktualnie zaznaczone, naciśnięcie któregoś z nich usuwa je natychmiast (podczas pisania w wierszu poleceń `Backspace` edytuje zamiast tego ten wiersz), nawet bez otwierania polecenia Usuń w terminalu. To najszybszy jednoetapowy przepływ pracy usuwania:
 
 ```
 Kliknij element → naciśnij Delete → gotowe

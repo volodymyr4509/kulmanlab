@@ -1,6 +1,6 @@
 ---
 title: Match Properties — Kopiowanie właściwości elementów
-description: Polecenie FitWłaściwości kopiuje kolor, warstwę i inne współdzielone właściwości z elementu źródłowego na jeden lub więcej elementów docelowych. Dopasowuje właściwości w taki sam sposób, jak narzędzia CAD na komputerze stacjonarnym.
+description: Polecenie KopiujWłaściwości kopiuje kolor, warstwę i inne współdzielone właściwości z elementu źródłowego na jeden lub więcej elementów docelowych. Dopasowuje właściwości w taki sam sposób, jak narzędzia CAD na komputerze stacjonarnym.
 keywords: [dopasuj właściwości CAD, kopiowanie właściwości elementu, MATCHPROP, dopasowanie warstwy koloru, przenoszenie właściwości, kulmanlab dopasuj właściwości, malowanie właściwościami, kopiowanie warstwy CAD]
 group: style
 order: 1
@@ -32,14 +32,14 @@ Kliknij przycisk **Match Properties** na pasku narzędzi (ikona wałka malarskie
 
 ## Jakie właściwości są kopiowane
 
-DopasujWłaściwości kopiuje właściwości należące do wspólnej klasy bazowej między źródłem i celem. Co najmniej **wszystkie typy elementów** dzielą te właściwości:
+To, co zostanie skopiowane, zależy od tego, co łączy źródło i cel:
 
-| Właściwość | Opis |
-|------------|------|
-| **Kolor** | Indeks koloru elementu (w tym "Wg warstwy" / "Wg bloku") |
-| **Warstwa** | Warstwa, do której należy element |
+| Właściwość | Kopiowana między |
+|------------|------------------|
+| **Kolor**, **Warstwa** | Dowolnymi dwoma elementami |
+| **Grubość linii**, **Typ linii**, **Skala typu linii** | Dowolnymi dwoma spośród: linii, polilinii, okręgów, łuków, elips, splajnów, wymiarów, odnośników — nie muszą być tego samego typu |
 
-Gdy źródło i cel są tym samym typem elementu (np. oba są wymiarami), kopiowane są również dodatkowe właściwości specyficzne dla typu — na przykład wysokość tekstu, rozmiar strzałki, ustawienia linii przedłużenia.
+Gdy źródło i cel są tego samego rodzaju (np. oba to wymiary), kopiowane są też właściwości specyficzne dla typu — wysokość tekstu, rozmiar strzałki, ustawienia linii przedłużenia i podobne.
 
 Geometria (współrzędne, promień, długość itp.) nigdy nie jest dotknięta.
 

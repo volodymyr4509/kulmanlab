@@ -24,7 +24,7 @@ Il comando `PuntiAIntervalli` posiziona [punti](../point/) a distanza fissa lung
 - Su un oggetto chiuso — cerchio, polilinea chiusa, ellisse intera o spline chiusa — la misura parte dall’inizio proprio dell’oggetto, ovunque tu faccia clic: un cerchio dall’angolo 0 in senso antiorario, una polilinea chiusa dal suo primo vertice. I punti si fermano prima dell’inizio.
 - Una lunghezza di 0 o meno, maggiore dell’oggetto o che darebbe più di 32767 punti viene rifiutata: il terminale dice perché e la cancella, così puoi digitare di nuovo.
 
-Backspace cancella l’ultimo carattere. Esc ricomincia, così puoi scegliere un altro oggetto. Enter o Space prima di scegliere un oggetto termina il comando.
+Backspace cancella l’ultimo carattere. Esc annulla il comando. Enter o Space prima di scegliere un oggetto termina il comando.
 
 ---
 

@@ -18,8 +18,8 @@ order: 1
 | [Polyline](./commands/polyline/) | 複数セグメントの開いたパスを描く |
 | [Rectangle](./commands/rectangle/) | 軸平行な長方形を描く |
 | [Polygon](./commands/polygon/) | 中心または辺から正多角形を描く |
-| [Circle](./commands/circle/) | 中心と半径で円を描く |
-| [Arc](./commands/arc/) | 3 点を通る円弧を描く |
+| [Circle](./commands/circle/) | 中心と半径または直径、あるいは 2 点または 3 点から円を描く |
+| [Arc](./commands/arc/) | 3 点を通る円弧、または始点・中心・終点・角度・長さ・方向・半径から円弧を描く |
 | [Ellipse](./commands/ellipse/) | 中心と 2 軸で楕円を描く |
 | [Hatch](./commands/hatch/) | クリックした点を囲む領域をパターンで塗りつぶす |
 | [Text](./commands/text/) | キャンバスにテキストラベルを配置する |
@@ -44,6 +44,8 @@ order: 1
 | [Fillet](./commands/fillet/) | 2 直線・円弧・ポリラインセグメントの角を接線円弧で丸める |
 | [Chamfer](./commands/chamfer/) | 2 直線またはポリラインの角を斜め直線で切り取る |
 | [Explode](./commands/explode/) | ポリラインを線と円弧に、ブロックを描かれている図形に分解 |
+| [Clipboard Copy](./commands/clipboard-copy/) | 選択範囲をシステムのクリップボードにコピーする |
+| [Clipboard Paste](./commands/clipboard-paste/) | システムのクリップボードからエンティティを貼り付ける |
 | [Undo](./commands/undo/) | 直前の操作を取り消す |
 | [Redo](./commands/redo/) | 取り消した操作をやり直す |
 | [Array Grid](./commands/array-grid/) | 選択エンティティを行と列の長方形グリッドに複製する |
@@ -98,6 +100,7 @@ order: 1
 | [Zoom In](./commands/zoom-in/) | ビューポートを拡大する |
 | [Zoom Out](./commands/zoom-out/) | ビューポートを縮小する |
 | [Fit](./commands/fit/) | すべてのエンティティをビューポートに収める |
+| [Object Snap Settings](./commands/object-snap-settings/) | コントロールバーのすべての設定を 1 つのウィンドウで |
 
 ## 計測
 
@@ -116,6 +119,7 @@ order: 1
 | [Font Manager](./commands/font-manager/) | フォントを閲覧・選択し、カスタム TTF フォントをアップロードする |
 | [FontAdd](./commands/font-add/) | カスタム TTF フォントをターミナルから直接アップロードする |
 | [Hatch Manager](./commands/hatch-manager/) | hatch パターンライブラリを閲覧し、.pat ファイルをアップロードする |
+| [HatchAdd](./commands/hatch-add/) | .pat パターンファイルをターミナルからアップロードする |
 | [TextStyle 文字スタイル](./commands/text-style/) | 新しい文字用の名前付き文字スタイルを作成・管理 |
 | [LeaderStyle 引き出し線スタイル](./commands/leader-style/) | 名前付きマルチ引出線スタイルを作成・管理 |
 | [DimensionStyle 寸法スタイル](./commands/dimension-style/) | 新しい寸法用の名前付きスタイルを作成・管理 |
@@ -133,13 +137,13 @@ order: 1
 
 ## 復旧
 
-非常に大きな座標で作業した後など、起動のたびにアプリがクラッシュする場合は、URL に `?reset` を追加してすべてのローカルデータを消去できます:
+非常に大きな座標で作業した後など、起動のたびにアプリがクラッシュする場合は、URL に `?resetKulmanLocalStorage` を追加してすべてのローカルデータを消去できます:
 
 ```
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-このコマンドはブラウザのローカルデータベースからすべてのデータを削除し、空白の新しい図面を開始します。`?reset` パラメータは自動的に URL から削除されます。アプリが全く起動しないために [WipeStorage](./commands/wipestorage/) に到達できない場合の最終手段として使用してください。
+このコマンドはブラウザのローカルデータベースからすべてのデータを削除し、空白の新しい図面を開始します。`?resetKulmanLocalStorage` パラメータは自動的に URL から削除されます。アプリが全く起動しないために [WipeStorage](./commands/wipestorage/) に到達できない場合の最終手段として使用してください。
 
 ## コマンドの仕組み
 

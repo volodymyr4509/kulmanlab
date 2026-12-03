@@ -8,7 +8,7 @@ order: 3
 
 # PageManager
 
-Il comando `GestorePagine` apre la finestra di dialogo delle impostazioni di pagina per il layout attivo, permettendoti di modificare il formato carta, l'orientamento e la scala tra le unità di disegno e i millimetri.
+Il comando `GestorePagine` apre la finestra di dialogo delle impostazioni di pagina per un layout, permettendoti di modificare il formato carta, l'orientamento e la scala tra le unità di disegno e la carta.
 
 ## Aprire il Page Manager
 
@@ -19,9 +19,10 @@ Il comando `GestorePagine` apre la finestra di dialogo delle impostazioni di pag
 
 | Impostazione | Descrizione |
 |-------------|-------------|
+| **Layout** | A quale layout si applicano le impostazioni |
 | **Formato carta** | Dimensione foglio standard (A4, A3, A2, Lettera, ecc.) |
 | **Orientamento** | Verticale o Orizzontale |
-| **Scala** | Unità di disegno per mm — controlla come le coordinate del modello si mappano sulla carta |
+| **Scala** | Come le unità di disegno si mappano sulla carta: scegli dall'elenco, oppure digita la tua come tanti mm o pollici = tante unità |
 
 Modificare il formato carta o la scala ridimensiona proporzionalmente tutti i viewport esistenti nel layout in modo che le loro posizioni rimangano corrette.
 

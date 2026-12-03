@@ -1,6 +1,6 @@
 ---
 title: Comando Mirror — Riflettere Entità rispetto a un Asse
-description: Il comando Mirror riflette le entità selezionate rispetto a una linea asse definita da due clic. Gli originali vengono sempre conservati — Mirror crea nuove copie riflesse. L'asse speculare può avere qualsiasi angolo e si aggancia agli incrementi di 45°.
+description: Il comando Mirror riflette le entità selezionate rispetto a una linea asse definita da due clic. Per impostazione predefinita gli originali vengono conservati e vengono aggiunte copie riflesse. L'asse può avere qualsiasi angolo e si blocca al passo di puntamento angolare.
 keywords: [CAD comando mirror, rifletti entità CAD, simmetria mirror CAD, capovolgi oggetti CAD, asse speculare CAD, kulmanlab]
 group: edit
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Mirror
 
-Il comando `Specchio` crea copie riflesse delle entità selezionate rispetto a un asse in due punti. Gli originali vengono **sempre conservati** — a differenza di [Move](../move/) o [Rotate](../rotate/), Mirror non modifica mai le entità esistenti; aggiunge solo nuove entità.
+Il comando `Specchio` riflette le entità selezionate rispetto a un asse in due punti. Per impostazione predefinita conserva gli originali e aggiunge copie riflesse; con **Copia** disattivata capovolge sul posto gli oggetti selezionati.
 
 ## Due modi per iniziare
 
@@ -35,11 +35,15 @@ Il comando `Specchio` crea copie riflesse delle entità selezionate rispetto a u
 
 Un'anteprima live delle copie riflesse segue il cursore mentre posizioni il secondo punto dell'asse.
 
+## Opzione Copia
+
+Entrambi i prompt dell'asse mostrano `[Copia=attivato]`. Digita `C` per cambiarla: se disattivata, gli originali vengono sostituiti dalle loro immagini speculari anziché essere conservati. Mirror parte ogni volta con Copia attivata. La lettera segue la lingua dell'interfaccia.
+
 ## Asse speculare
 
 L'asse è una linea infinita attraverso i due punti cliccati. Può avere qualsiasi angolo:
 
-- Sposta il cursore vicino a un **asse di aggancio a 45°** (0°, 45°, 90°, 135°, …) e l'asse si blocca a quell'angolo — utile per riflessioni orizzontali, verticali o diagonali nette.
+- Sposta il cursore vicino a una **direzione di puntamento angolare** (passi di 45° per impostazione predefinita) e l'asse si blocca a quell'angolo — utile per riflessioni orizzontali, verticali o diagonali nette.
 - Clicca lontano dalla zona di aggancio per un asse ad angolo libero.
 
 ## Inserimento coordinate
@@ -60,6 +64,7 @@ In entrambi i passi del punto asse, digita una posizione esatta invece di clicca
 | `,` | Blocca X e passa all'inserimento Y |
 | `Canc ←` | Elimina l'ultimo carattere digitato |
 | `Invio` | Conferma la coordinata digitata |
+| `C` | Attiva o disattiva Copia (prompt dell'asse) |
 | `Esc` | Annulla e ripristina |
 
 ## Selezione durante il comando
@@ -89,6 +94,6 @@ Tutti i tipi di entità sono supportati. La geometria viene riflessa rispetto al
 
 | | Mirror | Copia |
 |---|--------|-------|
-| Originali | Sempre conservati | Sempre conservati |
+| Originali | Conservati, salvo con Copia disattivata | Sempre conservati |
 | Posizione nuova entità | Riflessa rispetto a un asse | Spostata da un vettore di traslazione |
 | Ideale per | Design simmetrici, elementi bilaterali | Geometria ripetuta in qualsiasi direzione |

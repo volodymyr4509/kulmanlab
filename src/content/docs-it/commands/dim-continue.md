@@ -25,8 +25,8 @@ Ogni rettangolo è un'entità `DIMENSION` separata. Condividono la stessa posizi
 ## Avviare una catena
 
 1. Digita `dimcontinue` nel terminale o clicca il pulsante **Dimension Continue** nella barra degli strumenti.
-2. **Se è stata appena posizionata una quota** — il comando la raccoglie automaticamente come base (nessun clic necessario).
-3. **Se non esiste una quota recente** — clicca qualsiasi quota esistente per usarla come base.
+2. **La base viene scelta per te** — l'ultima quota lineare o allineata del disegno, senza alcun clic.
+3. **Solo se il disegno non ne ha nessuna** ti viene chiesto di cliccare una quota base.
 4. **Clicca il prossimo punto di estensione** — un'anteprima mostra la nuova quota mentre sposti il cursore. Oppure digita `X,Y` e premi **Invio** per una coordinata esatta.
 5. Continua a cliccare (o digitare) per estendere la catena. Ogni quota posizionata diventa automaticamente la nuova base.
 6. Premi **Invio**, **Spazio**, o **Escape** per terminare la catena.
@@ -42,7 +42,8 @@ Ogni rettangolo è un'entità `DIMENSION` separata. Condividono la stessa posizi
 | Scostamento ed estensione linee di estensione | Sì |
 | Allineamento testo | Sì |
 | Nome stile | Sì |
-| Colore, Layer | Non ereditati — usa il layer corrente |
+| Colore, tipo di linea, spessore linea | Sì |
+| Layer | No — usa il layer corrente |
 
 ## Blocco direzione di misurazione
 

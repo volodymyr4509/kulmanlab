@@ -41,7 +41,7 @@ Le linee parallele non possono formare una quota angolare; il comando ignora il 
 
 | Tasto | Azione |
 |-------|--------|
-| `Escape` | Annulla e torna al primo pick |
+| `Escape` | Annulla il comando |
 
 ## Dettagli di comportamento
 

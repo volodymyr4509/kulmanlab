@@ -1,6 +1,6 @@
 ---
 title: Polecenie Mirror — Odbijanie elementów przez dwupunktową oś
-description: Polecenie Mirror odbija zaznaczone elementy przez oś lustrzaną zdefiniowaną przez dwa kliknięcia. Oryginały są zawsze zachowywane — Odbij tworzy nowe odbite kopie. Oś odbicia może być pod dowolnym kątem i przyciąga do przyrostów 45°.
+description: Polecenie Mirror odbija zaznaczone elementy przez oś zdefiniowaną dwoma kliknięciami. Domyślnie oryginały zostają, a dodawane są odbite kopie. Oś może być pod dowolnym kątem i blokuje się na kroku śledzenia kąta.
 keywords: [polecenie odbijania CAD, odbijanie elementów CAD, symetria lustrzana CAD, odwracanie obiektów CAD, oś odbicia CAD, kulmanlab]
 group: edit
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Mirror
 
-Polecenie `Odbij` tworzy odbite kopie zaznaczonych elementów odbitych przez dwupunktową oś. Oryginały są **zawsze zachowywane** — w odróżnieniu od [Move](../move/) lub [Rotate](../rotate/), Odbij nigdy nie modyfikuje istniejących elementów; dodaje tylko nowe.
+Polecenie `Odbij` odbija zaznaczone elementy przez dwupunktową oś. Domyślnie zachowuje oryginały i dodaje odbite kopie; z wyłączoną opcją **Kopia** odwraca zaznaczone obiekty w miejscu.
 
 ## Dwa sposoby uruchamiania
 
@@ -35,11 +35,15 @@ Polecenie `Odbij` tworzy odbite kopie zaznaczonych elementów odbitych przez dwu
 
 Podgląd na żywo odbitych kopii podąża za kursorem podczas pozycjonowania drugiego punktu osi.
 
+## Opcja Kopia
+
+Oba monity o punkty osi pokazują `[Kopia=włączony]`. Wpisz `K`, aby ją przełączyć: przy `wyłączony` oryginały są zastępowane swoimi odbiciami zamiast pozostać. Mirror za każdym razem startuje z włączoną opcją Kopia. Litera zależy od języka interfejsu.
+
 ## Oś odbicia
 
 Oś jest nieskończoną linią przez dwa kliknięte punkty. Może być pod dowolnym kątem:
 
-- Przesuń kursor blisko **osi przyciągania 45°** (0°, 45°, 90°, 135°, ...) i oś blokuje do tego kąta — przydatne do czystych odbić poziomych, pionowych lub ukośnych.
+- Przesuń kursor blisko **kierunku śledzenia kąta** (domyślnie co 45°), a oś blokuje do tego kąta — przydatne do czystych odbić poziomych, pionowych lub ukośnych.
 - Kliknij poza strefą przyciągania dla osi o swobodnym kącie.
 
 ## Wprowadzanie współrzędnych
@@ -60,6 +64,7 @@ Na każdym kroku osi wpisz dokładną pozycję zamiast klikać:
 | `,` | Zablokuj X i przejdź do wprowadzania Y |
 | `Backspace` | Usuń ostatnio wpisany znak |
 | `Enter` | Potwierdź wpisaną współrzędną |
+| `K` | Włącz lub wyłącz opcję Kopia (monity o punkty osi) |
 | `Escape` | Anuluj i zresetuj |
 
 ## Zaznaczanie podczas polecenia
@@ -89,6 +94,6 @@ Każdy typ elementu jest obsługiwany. Geometria jest matematycznie odbijana prz
 
 | | Odbij | Kopiuj |
 |---|--------|------|
-| Oryginały | Zawsze zachowane | Zawsze zachowane |
+| Oryginały | Zachowane, chyba że Kopia jest wyłączona | Zawsze zachowane |
 | Pozycja nowego elementu | Odbita przez oś | Przesunięta wektorem przemieszczenia |
 | Najlepsze do | Symetryczne projekty, dwustronne cechy | Powtarzanie geometrii w dowolnym kierunku |

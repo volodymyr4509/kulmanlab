@@ -31,6 +31,8 @@ Chamfer funziona su entità **Line e Polyline**.
                 │
 ```
 
+Entrambe le distanze vengono ricordate: la volta successiva ogni prompt è precompilato con l'ultimo valore — premi **Invio** per accettarlo, oppure digitane uno nuovo.
+
 ## Selezione del lato
 
 Quando due linee si incrociano, lo smusso viene applicato nell'angolo definito dalle posizioni di clic — la porzione di ciascuna entità **sullo stesso lato del cursore** viene mantenuta.

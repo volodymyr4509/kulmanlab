@@ -1,6 +1,6 @@
 ---
 title: Comando Rotate — Ruotare Entità Attorno a un Punto Base
-description: Il comando Rotate ruota le entità selezionate attorno a un punto base scelto. L'angolo può essere digitato con precisione o impostato cliccando — la direzione del cursore dal punto base al clic determina l'angolo. Gli angoli positivi sono in senso antiorario nelle coordinate DXF.
+description: Il comando Rotate ruota le entità selezionate attorno a un punto base scelto. L'angolo può essere digitato con precisione o impostato cliccando — la direzione del cursore dal punto base al clic determina l'angolo. Un'opzione Copy (tasto C) ruota dei duplicati invece degli originali. Gli angoli positivi sono in senso antiorario nelle coordinate DXF.
 keywords: [CAD comando rotate, ruota entità CAD, ruota oggetti angolo, rotazione antioraria CAD, angolo digitato rotate, kulmanlab]
 group: edit
 order: 3
@@ -51,7 +51,7 @@ Un'anteprima fantasma live delle entità ruotate segue l'angolo del cursore dopo
 
 ## Ruotare una copia
 
-Premi **C** al prompt dell'angolo — prima di digitare qualsiasi cifra — per attivare/disattivare la modalità **Copy**, lo stesso modello di opzione inline usato dall'opzione `Arc` di [Polyline](../polyline/). Il prompt mostra lo stato attuale come `[Copy=true]` / `[Copy=false]`, e premere di nuovo **C** lo inverte.
+Premi **C** al prompt dell'angolo — prima di digitare qualsiasi cifra — per attivare/disattivare la modalità **Copy**, lo stesso modello di opzione inline usato dall'opzione `Arc` di [Polyline](../polyline/). Il prompt mostra lo stato attuale come `[Copia=attivato]` / `[Copia=disattivato]`, e premere di nuovo **C** lo inverte.
 
 Con Copy attivo, applicare la rotazione lascia la selezione originale intatta al suo posto e aggiunge invece nuove copie ruotate di ogni entità selezionata. Con Copy disattivo (predefinito), la selezione ruota sul posto come al solito.
 
@@ -60,7 +60,7 @@ Con Copy attivo, applicare la rotazione lascia la selezione originale intatta al
 Gli angoli seguono la **convenzione DXF**:
 
 - I valori **positivi** ruotano **in senso antiorario** nelle coordinate del disegno (Y verso l'alto).
-- Sullo schermo, dove l'asse Y è invertito (Y verso il basso), gli angoli positivi appaiono **in senso orario**.
+- Lo schermo mostra la stessa direzione: un angolo positivo ruota in senso antiorario.
 
 Valori comuni: `90` = quarto di giro, `180` = mezzo giro, `-90` = quarto di giro opposto.
 

@@ -14,7 +14,7 @@ Il comando **Import** carica un disegno esistente dal tuo file system locale in 
 
 1. Clicca il pulsante **Import** nella barra degli strumenti (icona cartella) nel pannello File in cima allo schermo.
 2. Si apre il selettore file del browser. Naviga al tuo file di disegno e selezionalo.
-3. Il disegno viene caricato immediatamente sul canvas. La viewport si adatta automaticamente a tutte le entità.
+3. Il disegno viene caricato sul canvas e la viewport si adatta automaticamente a tutte le entità. Per i file grandi una barra scorre sotto la barra degli strumenti finché il disegno non appare.
 
 In alternativa, puoi trascinare e rilasciare un file direttamente sul canvas.
 
@@ -54,7 +54,7 @@ Le entità che usano tipi DXF non supportati vengono ignorate silenziosamente �
 
 ## Nomi file e archiviazione
 
-Il file importato mantiene il suo nome originale. Se quel nome è già usato da un altro disegno salvato, viene aggiunto automaticamente un suffisso in stile Finder/Explorer (`miopiano (2)`, `miopiano (3)`, …), così la voce esistente non viene mai sovrascritta. Puoi rinominare il file in seguito dal [File Manager](../file-manager/#renaming-a-file).
+Il file importato mantiene il suo nome originale. Se quel nome è già usato da un altro disegno salvato, viene aggiunto automaticamente un suffisso in stile Finder/Explorer (`miopiano (2)`, `miopiano (3)`, …), così la voce esistente non viene mai sovrascritta. Puoi rinominare il file in seguito dal [File Manager](../file-manager/#rinominare-un-file).
 
 Il disegno viene automaticamente salvato nell'archivio del browser (IndexedDB) dopo l'importazione, quindi appare nel pannello [File Manager](../file-manager/) e sopravvive ai ricaricamenti della pagina.
 
@@ -70,7 +70,7 @@ KulmanLab riapre automaticamente il file più recentemente modificato quando la 
 
 | Problema | Causa probabile | Soluzione |
 |----------|----------------|-----------|
-| Il canvas è vuoto dopo l'importazione | Le entità DXF usano tipi non supportati (es. INSERT) | Le entità sono state ignorate — il terminale elenca ogni tipo ignorato con un conteggio, ad esempio `Could not read INSERT: 12`. Un file che non è affatto un disegno valido segnala `Could not read <file>: not a valid drawing file` |
+| Il canvas è vuoto dopo l'importazione | Il file contiene solo tipi di entità che non vengono letti | Vengono ignorati — il terminale elenca ogni tipo ignorato con un conteggio, ad esempio `Could not read 3DFACE: 12`. Un file che non è affatto un disegno valido segnala `Could not read <file>: not a valid drawing file` |
 | Il pulsante Import non fa nulla | Il browser ha bloccato il selettore file | Clicca il pulsante ancora; alcuni browser richiedono un nuovo gesto utente |
 | Le quote sembrano sbagliate | DXF da uno strumento che scrive geometria di quota non standard | Riesporta dall'applicazione sorgente usando una versione DXF attuale |
 

@@ -1,6 +1,6 @@
 ---
 title: Arc — Disegna Archi a Tre Punti con il Metodo della Circonferenza
-description: Il comando Arc disegna un arco circolare attraverso tre punti cliccati usando la geometria della circonferenza. I grip di inizio e fine permettono di trascinare i punti finali a un nuovo angolo e raggio dopo il posizionamento. Compatibilità DXF completa come entità ARC.
+description: Il comando Arc disegna un arco circolare attraverso tre punti, o in altri nove modi a partire da inizio, centro, fine, angolo, lunghezza, direzione o raggio. I grip di inizio e fine permettono di trascinare i punti finali a un nuovo angolo e raggio dopo il posizionamento. Compatibilità DXF completa come entità ARC.
 keywords: [comando arc CAD, arco a tre punti CAD, arco circonferenza, disegna arco CAD, entità ARC DXF, modifica grip arco, kulmanlab]
 group: shapes
 order: 5
@@ -8,7 +8,7 @@ order: 5
 
 # Arc
 
-Il comando `Arco` disegna un arco circolare attraverso tre punti cliccati. L'arco viene calcolato come la circonferenza unica che passa per tutti e tre i punti — non è necessario specificare direttamente centro o raggio. L'arco va dal primo clic al terzo clic, passando per il secondo.
+Per impostazione predefinita il comando `Arco` disegna un arco circolare attraverso tre punti cliccati. Quell'arco viene calcolato come la circonferenza unica che passa per tutti e tre i punti — non è necessario specificare direttamente centro o raggio. L'arco va dal primo clic al terzo clic, passando per il secondo.
 
 ## Disegnare un arco
 
@@ -31,23 +31,25 @@ Un'anteprima a linea collega i primi due clic mentre si posiziona il terzo. Dal 
 
 ## Altri modi per disegnare un arco
 
-Tre punti è il metodo predefinito. A certi prompt il terminale mostra opzioni tra parentesi quadre, come `[Center=false]` — digita la lettera dell’opzione per attivarla (`[Center=true]`) e di nuovo per disattivarla. Combinate, disegnano l’arco in altri sei modi:
+La freccia sul pulsante **Arco** (o la pressione prolungata sul pulsante) elenca tutti i modi, ciascuno con un'icona: 3 punti; Inizio, centro, fine / angolo / lunghezza; Inizio, fine, angolo / direzione / raggio; e Centro, inizio, fine / angolo / lunghezza. Scegliendone uno si inizia un arco in quel modo, e il pulsante lo mostra. Il comando parte nel modo in cui è stato disegnato l'ultimo arco, finché la pagina non viene ricaricata.
+
+Tre punti è il metodo predefinito. A certi prompt il terminale mostra opzioni tra parentesi quadre, come `[Centro=disattivato]` — digita la lettera dell’opzione per attivarla (`[Centro=attivato]`) e di nuovo per disattivarla. Combinate, disegnano l’arco in altri sei modi:
 
 | Metodo | Attiva | Ultimo passo |
 |---|---|---|
-| Start, Center, End | `C` | punto finale |
-| Start, Center, Angle | `C`, `A` | angolo |
-| Start, Center, Length | `C`, `L` | lunghezza della corda |
-| Start, End, Angle | `E` | angolo |
-| Start, End, Direction | `E`, `D` | direzione della tangente |
-| Start, End, Radius | `E`, `R` | raggio |
+| Inizio, centro, fine | `C` | punto finale |
+| Inizio, centro, angolo | `C`, `A` | angolo |
+| Inizio, centro, lunghezza | `C`, `L` | lunghezza della corda |
+| Inizio, fine, angolo | `F` | angolo |
+| Inizio, fine, direzione | `F`, `D` | direzione della tangente |
+| Inizio, fine, raggio | `F`, `R` | raggio |
 
-- Nell’ultimo passo di ogni metodo tranne Start, Center, End, digita un numero e premi **Enter** o **Space**, oppure muovi il cursore e fai clic — il cursore viene letto come quel numero (una direzione per un angolo o una direzione della tangente, una distanza per una lunghezza della corda o un raggio).
+- Nell’ultimo passo di ogni metodo tranne Inizio, centro, fine, digita un numero e premi **Invio** o **Spazio**, oppure muovi il cursore e fai clic — il cursore viene letto come quel numero (una direzione per un angolo o una direzione della tangente, una distanza per una lunghezza della corda o un raggio).
 - Un angolo positivo procede in senso antiorario dall’inizio, uno negativo in senso orario. Un angolo di 0° o giri completi non genera alcun arco e il terminale lo segnala.
 - Una lunghezza della corda o un raggio positivo prende la via breve, uno negativo quella lunga. Una corda più lunga del diametro o un raggio inferiore alla metà della corda viene rifiutato e il terminale indica il limite.
-- Start, Center, End usa solo la direzione del punto finale dal centro: l’arco va in senso antiorario dall’inizio fino a dove quella direzione incontra la circonferenza. La direzione della tangente è la direzione, in gradi dall’asse X, con cui l’arco lascia il suo inizio.
+- Inizio, centro, fine usa solo la direzione del punto finale dal centro: l’arco va in senso antiorario dall’inizio fino a dove quella direzione incontra la circonferenza. La direzione della tangente è la direzione, in gradi dall’asse X, con cui l’arco lascia il suo inizio.
 - Per scegliere il centro prima del punto iniziale, digita `C` al primissimo prompt.
-- Le lettere delle opzioni seguono la lingua dell’interfaccia; qui sono mostrate quelle inglesi.
+- Le lettere delle opzioni seguono la lingua dell’interfaccia; qui sono mostrate quelle italiane.
 
 ## Inserimento coordinate
 
@@ -66,7 +68,7 @@ In ognuno dei tre passi puoi digitare una posizione esatta invece di cliccare:
 | `,` | Blocca X e passa all'inserimento Y |
 | `Backspace` | Elimina l'ultimo carattere digitato |
 | `Invio` | Conferma la coordinata digitata |
-| `C` `E` `A` `L` `D` `R` | Attivare o disattivare un’opzione: `C` Center, `E` End, `A` Angle, `L` Length, `D` Direction, `R` Radius |
+| `C` `F` `A` `L` `D` `R` | Attivare o disattivare un’opzione: `C` Centro, `F` Fine, `A` Angolo, `L` Lunghezza, `D` Direzione, `R` Raggio |
 | `Escape` | Scarta tutti i punti posizionati ed esce |
 
 ## Modifica con i grip — regolazione dei punti finali e del raggio
@@ -128,7 +130,7 @@ Trascinare un grip di inizio o fine lo riposiziona nella posizione di trasciname
 |---|-----|--------|
 | Estensione | Parziale — dal primo al terzo clic | 360° completo |
 | Metodo di input | Tre punti sulla curva | Centro + raggio (clic o digitazione) |
-| Input digitato | Coordinata X,Y per ciascun punto | Valore raggio (il centro accetta anche X,Y) |
+| Input digitato | X,Y per i punti; in alcuni modi angolo, lunghezza della corda, raggio o direzione | Raggio o diametro |
 | Ridimensionamento dopo posizionamento | Trascina i grip di inizio/fine | Trascina qualsiasi grip cardinale |
 | Ideale per | Raccordi, angoli arrotondati, percorsi curvilinei | Fori completi, elementi rotondi |
 

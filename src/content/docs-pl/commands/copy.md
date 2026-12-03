@@ -1,6 +1,6 @@
 ---
 title: Polecenie Copy — Duplikowanie elementów w nowej pozycji
-description: Polecenie Copy tworzy przetłumaczone duplikaty zaznaczonych elementów, pozostawiając oryginały na miejscu. Obsługuje wstępne zaznaczanie, blokowanie kąta i dokładne wprowadzanie odległości. Kopie są umieszczane i polecenie kończy się; oryginały pozostają bez zmian.
+description: Polecenie Copy tworzy przetłumaczone duplikaty zaznaczonych elementów, pozostawiając oryginały na miejscu. Obsługuje wstępne zaznaczanie, blokowanie kąta i dokładne wprowadzanie odległości. Polecenie umieszcza kolejne kopie, dopóki go nie zakończysz; oryginały pozostają bez zmian.
 keywords: [polecenie kopiowania CAD, duplikowanie elementów CAD, kopiowanie obiektów CAD, klonowanie geometrii CAD, blokowanie kąta kopiowania, dokładna odległość kopiowania, kulmanlab]
 group: edit
 order: 2
@@ -47,7 +47,7 @@ Na kroku punktu bazowego lub celu wpisz dokładną pozycję zamiast klikać:
 
 ## Blokowanie kąta i dokładna odległość
 
-Po ustawieniu punktu bazowego polecenie blokuje do osi 45° (0°, 45°, 90°, 135°, ...) gdy kursor jest wystarczająco daleko i blisko osi. Podczas blokowania wpisz odległość i naciśnij **Enter**, aby umieścić kopie dokładnie w tym przesunięciu.
+Po ustawieniu punktu bazowego polecenie blokuje do kroku śledzenia kąta (domyślnie 45°, ustawiany przez **ANGL**), gdy kursor jest wystarczająco daleko i blisko osi. Podczas blokowania wpisz odległość i naciśnij **Enter**, aby umieścić kopie dokładnie w tym przesunięciu.
 
 | Klawisz | Akcja |
 |---------|-------|
@@ -65,6 +65,7 @@ Po ustawieniu punktu bazowego polecenie blokuje do osi 45° (0°, 45°, 90°, 13
 | `,` | Zablokuj X i przejdź do wprowadzania Y |
 | `Backspace` | Usuń ostatnio wpisany znak |
 | `Enter` | Potwierdź współrzędną lub zastosuj kopiowanie przy wpisanej odległości |
+| `Enter` / `Spacja` (nic nie wpisano) | Zakończ po umieszczeniu kopii |
 | `Escape` | Anuluj i zresetuj |
 
 ## Zaznaczanie podczas polecenia
@@ -76,9 +77,9 @@ Po ustawieniu punktu bazowego polecenie blokuje do osi 45° (0°, 45°, 90°, 13
 | **Przeciągnij w lewo** (przecinające) | Dodaje elementy przecinające granicę ramki |
 | **Enter** / **Spacja** | Potwierdza zaznaczenie |
 
-## Po kopiowaniu
+## Umieszczanie kilku kopii
 
-**Oryginały pozostają zaznaczone** — nowe kopie są dodawane do rysunku, ale zaznaczenie jest czyszczone i polecenie kończy się. Aby od razu pracować z kopiami, uruchom Kopiuj ponownie na zaznaczeniu lub uruchom nowe polecenie.
+Po skopiowaniu polecenie pozostaje aktywne: każdy kolejny cel umieszcza następny zestaw, mierzony od tego samego punktu bazowego. Naciśnij **Enter** lub **Spację**, aby zakończyć (gdy nic nie jest wpisywane), co czyści też zaznaczenie, albo naciśnij **Escape**.
 
 ## Kopiuj a Przesuń
 
@@ -86,7 +87,7 @@ Po ustawieniu punktu bazowego polecenie blokuje do osi 45° (0°, 45°, 90°, 13
 |---|------|------|
 | Oryginały | Pozostają na miejscu | Usunięte z oryginalnej pozycji |
 | Liczba wyników | Zwiększa się o liczbę skopiowanych elementów | Bez zmian |
-| Po operacji | Oryginały nadal zaznaczone | Przeniesione elementy zaznaczone w nowej pozycji |
+| Po operacji | Polecenie umieszcza kolejne kopie do zakończenia | Polecenie się kończy, przeniesione elementy zaznaczone |
 | Najlepsze do | Powtarzanie geometrii, symetryczne układy | Repozycjonowanie geometrii |
 
 ## Obsługiwane elementy

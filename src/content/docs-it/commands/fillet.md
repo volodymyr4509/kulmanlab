@@ -1,6 +1,6 @@
 ---
 title: Comando Fillet — Arrotonda un Angolo con un Arco Tangente
-description: Il comando Fillet arrotonda un angolo tra due segmenti Line, Arc o Polyline con un arco tangente di un raggio specificato. Raccordare l'angolo di una polilinea lo inserisce direttamente in essa; raccordare attraverso una polilinea aperta fonde entrambi i lati in una nuova polilinea.
+description: Il comando Fillet arrotonda un angolo tra due segmenti Line, Arc, Circle o Polyline con un arco tangente di un raggio specificato. Raccordare l'angolo di una polilinea lo inserisce direttamente in essa; raccordare attraverso una polilinea aperta fonde entrambi i lati in una nuova polilinea.
 keywords: [comando fillet CAD, arrotonda angolo CAD, raccordo arco, arco tangente, raccordo polilinea, raccordo arco, kulmanlab]
 group: edit
 order: 11
@@ -8,15 +8,15 @@ order: 11
 
 # Fillet
 
-Il comando `Raccorda` arrotonda un angolo tra due segmenti [Line](../line/), [Arc](../arc/) o [Polyline](../polyline/) inserendo un arco tangente di un dato raggio, tagliando (o unendo) le entità scelte fino a quel punto.
+Il comando `Raccorda` arrotonda un angolo tra due segmenti [Line](../line/), [Arc](../arc/), [Circle](../circle/) o [Polyline](../polyline/) inserendo un arco tangente di un dato raggio, tagliando (o unendo) le entità scelte fino a quel punto.
 
-Fillet funziona con entità **Line, Arc e Polyline** — inclusi i segmenti dritti o ad arco di una polilinea.
+Fillet funziona con entità **Line, Arc, Circle e Polyline** — inclusi i segmenti dritti o ad arco di una polilinea.
 
 ## Usare fillet
 
 1. Digita `Raccorda` nel terminale o clicca il pulsante **Fillet** nella barra degli strumenti.
 2. **Digita il raggio di raccordo** e premi **Invio**.
-3. **Clicca la prima linea, arco o segmento di polilinea** — la porzione che clicchi determina quale lato dell'intersezione viene mantenuto.
+3. **Clicca la prima linea, arco, cerchio o segmento di polilinea** — la porzione che clicchi determina quale lato dell'intersezione viene mantenuto.
 4. **Passa il cursore sulla seconda entità** — un'anteprima ad arco tratteggiata mostra il raccordo risultante. Sposta il cursore sul lato che vuoi mantenere.
 5. **Clicca** per applicare.
 
@@ -34,6 +34,12 @@ Quando due entità si incrociano, il raccordo viene applicato nell'angolo defini
 
 - Clicca vicino a un'estremità della prima entità per selezionare quella metà.
 - Sposta il cursore sulla metà desiderata della seconda entità — l'anteprima tratteggiata si aggiorna in tempo reale.
+
+## Cerchi e raggio 0
+
+- Un **cerchio** non viene mai tagliato: resta intero, l'altro elemento viene tagliato su di esso e il raccordo è un arco separato. Tra due cerchi viene aggiunto solo l'arco.
+- Un raggio pari a **0** non aggiunge alcun arco: i due elementi vengono tagliati o estesi fino a incontrarsi in uno spigolo vivo. Due cerchi non hanno nulla da tagliare, quindi vengono rifiutati.
+- Tra una linea e un arco, o tra due archi, viene mantenuto il lato dell'angolo che hai cliccato.
 
 ## Cosa crea il comando
 
@@ -65,7 +71,8 @@ Se i due segmenti scelti si incontrano già tangenzialmente in un vertice condiv
 | Line | Sì |
 | Arc | Sì |
 | Polyline (segmento dritto o ad arco) | Sì |
-| Circle, Ellipse | No |
+| Circle | Sì — resta intero |
+| Ellipse | No |
 | Text, Spline, Dimension, Leader | No |
 
 ## Fillet vs Chamfer
