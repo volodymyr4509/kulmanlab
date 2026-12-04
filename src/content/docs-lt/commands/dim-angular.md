@@ -41,7 +41,7 @@ Lygiagrečios linijos negali sudaryti kampinio matmens; jei linijos nesikerta, k
 
 | Klavišas | Veiksmas |
 |----------|----------|
-| `Escape` | Atšaukia ir grįžta prie pirmo pasirinkimo |
+| `Escape` | Atšaukia komandą |
 
 ## Elgsenos detalės
 

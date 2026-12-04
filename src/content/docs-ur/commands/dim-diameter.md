@@ -58,7 +58,7 @@ order: 8
 | `Enter` | قدر محفوظ کرتا ہے اور ایڈیٹر بند کرتا ہے |
 | ملٹی لائن | حمایت یافتہ نہیں |
 
-مکمل حوالہ کے لیے [Text Editor — simple mode](../../interface/text-editor/#simple-mode) دیکھیں۔
+مکمل حوالہ کے لیے [Text Editor — simple mode](../../interface/text-editor/#simple-موڈ) دیکھیں۔
 
 ## DXF — DIMENSION قطر شے
 

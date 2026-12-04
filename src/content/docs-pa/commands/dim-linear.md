@@ -86,7 +86,7 @@ order: 4
 | `Enter` | ਮੁੱਲ ਕਮਿੱਟ ਕਰਦਾ ਹੈ ਅਤੇ ਐਡੀਟਰ ਬੰਦ ਕਰਦਾ ਹੈ |
 | ਮਲਟੀ-ਲਾਈਨ | ਸਮਰਥਿਤ ਨਹੀਂ |
 
-ਪੂਰੇ ਰੈਫਰੈਂਸ ਲਈ [Text Editor — simple mode](../../interface/text-editor/#simple-mode) ਵੇਖੋ।
+ਪੂਰੇ ਰੈਫਰੈਂਸ ਲਈ [Text Editor — simple mode](../../interface/text-editor/#ਸਿੰਪਲ-ਮੋਡ) ਵੇਖੋ।
 
 ## ਡਾਇਮੈਂਸ਼ਨਾਂ ਦੀ ਚੇਨਿੰਗ
 

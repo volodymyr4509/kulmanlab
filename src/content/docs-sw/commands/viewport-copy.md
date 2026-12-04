@@ -32,7 +32,7 @@ Katika hatua za nukta ya msingi na mahali pa marudio unaweza kuandika kuratibu s
 
 ## Kufunga pembe na umbali sahihi
 
-Baada ya nukta ya msingi kuwekwa, amri inakuwa kwenye mihimili ya 45° (0°, 45°, 90°, 135°, …) kishale kinapopanganishwa. Ukiwa umefungwa:
+Baada ya nukta ya msingi kuwekwa, amri inashikamana na hatua ya ufuatiliaji wa pembe (45° kwa chaguo-msingi) kishale kinapopanganishwa. Ukiwa umefungwa:
 
 - Hakiki inakuwa kwenye mhimili.
 - Andika umbali na ubonyeze **Enter** kuweka nakala hasa kwa umbali huo kwenye mwelekeo uliofungwa.

@@ -1,6 +1,6 @@
 ---
 title: Mirror komanda — objektų atspindėjimas per dviejų taškų ašį
-description: Mirror komanda atspindi pasirinktus objektus per atspindžio liniją, apibrėžtą dviem spustelėjimais. Originalai visada išlaikomi — Mirror sukuria naujas atspindėtas kopijas. Atspindžio ašis gali būti bet kokiu kampu ir prisitraukia prie 45° žingsnių.
+description: Mirror komanda atspindi pasirinktus objektus per atspindžio liniją, apibrėžtą dviem spustelėjimais. Pagal numatytuosius nustatymus originalai išlaikomi ir pridedamos atspindėtos kopijos. Ašis gali būti bet kokiu kampu ir užsirakina ties kampo sekimo žingsniu.
 keywords: [CAD mirror komanda, objektų atspindėjimas CAD, simetrija CAD, objektų apvertimas CAD, atspindžio ašis CAD, kulmanlab]
 group: edit
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Mirror
 
-Komanda `mirror` sukuria atspindėtas pasirinktų objektų kopijas per dviejų taškų ašį. Originalai **visada išlaikomi** — skirtingai nei [Move](../move/) ar [Rotate](../rotate/), Mirror niekada nekeičia esamų objektų; ji tik prideda naujus.
+Komanda `mirror` atspindi pasirinktus objektus per dviejų taškų ašį. Pagal numatytuosius nustatymus ji išlaiko originalus ir prideda atspindėtas kopijas; išjungus **Kopija**, pasirinkti objektai apverčiami vietoje.
 
 ## Du būdai pradėti
 
@@ -35,11 +35,15 @@ Komanda `mirror` sukuria atspindėtas pasirinktų objektų kopijas per dviejų t
 
 Gyva atspindėtų kopijų peržiūra seka žymeklį, kol išdėstote antrą ašies tašką.
 
+## Parinktis Kopija
+
+Abiejuose ašies raginimuose rodoma `[Kopija=įjungta]`. Įveskite `K`, kad ją perjungtumėte: kai `išjungta`, originalai pakeičiami jų veidrodiniais atvaizdais, o ne išlaikomi. Mirror kiekvieną kartą prasideda su įjungta Kopija. Raidė priklauso nuo sąsajos kalbos.
+
 ## Atspindžio ašis
 
 Ašis yra begalinė tiesė, einanti per du spustelėtus taškus. Ji gali būti bet kokiu kampu:
 
-- Perkelkite žymeklį arti **45° prisitraukimo ašies** (0°, 45°, 90°, 135°, …) ir ašis užsirakina ties tuo kampu — naudinga švariems horizontaliems, vertikaliems ar įstrižiems atspindžiams.
+- Perkelkite žymeklį arti **kampo sekimo krypties** (pagal numatytuosius nustatymus kas 45°) ir ašis užsirakina ties tuo kampu — naudinga švariems horizontaliems, vertikaliems ar įstrižiems atspindžiams.
 - Spustelėkite už prisitraukimo zonos, kad gautumėte laisvo kampo ašį.
 
 ## Koordinačių įvedimas
@@ -60,6 +64,7 @@ Bet kuriame ašies taško žingsnyje vietoj spustelėjimo galite įvesti tiksli�
 | `,` | Užrakina X ir pereina prie Y įvedimo |
 | `Backspace` | Ištrina paskutinį įvestą simbolį |
 | `Enter` | Patvirtina įvestą koordinatę |
+| `K` | Įjungia arba išjungia Kopiją (ašies raginimai) |
 | `Escape` | Atšaukia ir atstato |
 
 ## Pasirinkimas komandos metu
@@ -89,6 +94,6 @@ Palaikomas kiekvienas objekto tipas. Geometrija atspindima per ašį matematišk
 
 | | Mirror | Copy |
 |---|--------|------|
-| Originalai | Visada išlaikomi | Visada išlaikomi |
+| Originalai | Išlaikomi, nebent Kopija išjungta | Visada išlaikomi |
 | Naujo objekto padėtis | Atspindėta per ašį | Nustumta poslinkio vektoriumi |
 | Geriausiai tinka | Simetriškiems dizainams, dvipusiams elementams | Geometrijos kartojimui bet kuria kryptimi |

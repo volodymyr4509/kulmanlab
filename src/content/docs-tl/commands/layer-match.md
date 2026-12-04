@@ -31,7 +31,7 @@ Nire-reassign ng `ItugmaLayer` command ang layer ng mga napiling entities para t
 | Key | Aksyon |
 |-----|--------|
 | `Enter` / `Space` | Kumpirmahin ang target selection at magpatuloy sa source-pick phase |
-| `Escape` | I-reset — bumalik sa target selection o kanselahin nang buo |
+| `Escape` | Kanselahin ang command |
 
 ## Detalye ng Pag-uugali
 

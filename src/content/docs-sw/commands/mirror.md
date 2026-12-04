@@ -1,6 +1,6 @@
 ---
 title: Mirror Command — Reflect Entities Across a Two-Point Axis
-description: "Amri ya Mirror huakisi vipengele vilivyochaguliwa kwenye mstari wa kioo uliofafanuliwa na mibonyezo miwili. Asili daima huhifadhiwa — Mirror huunda nakala mpya zilizoakisiwa. Mhimili wa kioo unaweza kuwa katika pembe yoyote na hufunga kwa nyongeza za 45°."
+description: "Amri ya Mirror huakisi vipengele vilivyochaguliwa kwenye mstari wa kioo uliofafanuliwa na mibonyezo miwili. Kwa chaguo-msingi asili huhifadhiwa na nakala zilizoakisiwa huongezwa. Mhimili unaweza kuwa pembe yoyote na hufunga kwa hatua ya ufuatiliaji wa pembe."
 keywords: [CAD mirror command, reflect entities CAD, mirror symmetry CAD, flip objects CAD, mirror axis CAD, kulmanlab]
 group: edit
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Mirror
 
-Amri ya `Akisi` huunda nakala zilizoakisiwa za vipengele vilivyochaguliwa zilizoonekana kwenye mhimili wa nukta mbili. Asili **daima huhifadhiwa** — tofauti na [Move](../move/) au [Rotate](../rotate/), Mirror haibadilishi vipengele vilivyopo kamwe; inaongeza tu vipya.
+Amri ya `Akisi` huakisi vipengele vilivyochaguliwa kwenye mhimili wa nukta mbili. Kwa chaguo-msingi huhifadhi asili na kuongeza nakala zilizoakisiwa; **Nakala** ikizimwa, hugeuza vitu vilivyochaguliwa mahali pake.
 
 ## Njia mbili za kuanza
 
@@ -35,11 +35,15 @@ Amri ya `Akisi` huunda nakala zilizoakisiwa za vipengele vilivyochaguliwa zilizo
 
 Hakiki ya moja kwa moja ya nakala zilizoakisiwa hufuata kishale unapoweka nafasi ya nukta ya pili ya mhimili.
 
+## Chaguo la Nakala
+
+Viashiria vyote viwili vya mhimili huonyesha `[Nakala=imewashwa]`. Andika `N` kukibadilisha: ikiwa `imezimwa`, asili hubadilishwa na picha zake za kioo badala ya kuhifadhiwa. Mirror huanza Nakala ikiwa imewashwa kila mara. Herufi hufuata lugha ya kiolesura.
+
 ## Mhimili wa kioo
 
 Mhimili ni mstari usio na kikomo kupitia nukta mbili zilizobonyezwa. Unaweza kuwa katika pembe yoyote:
 
-- Sogeza kishale karibu na **mhimili wa kufunga 45°** (0°, 45°, 90°, 135°, …) na mhimili hufunga kwa pembe hiyo — muhimu kwa uakisi safi wa usawa, wima, au msalaba.
+- Sogeza kishale karibu na **mwelekeo wa ufuatiliaji wa pembe** (hatua za 45° kwa chaguo-msingi) na mhimili hufunga kwa pembe hiyo — muhimu kwa uakisi safi wa usawa, wima, au msalaba.
 - Bonyeza mbali na eneo la kufunga kwa mhimili wa pembe huru.
 
 ## Uingizaji wa kuratibu
@@ -60,6 +64,7 @@ Katika hatua yoyote ya nukta ya mhimili, andika nafasi sahihi badala ya kubonyez
 | `,` | Funga X na nenda kwa uingizaji wa Y |
 | `Backspace` | Futa herufi ya mwisho iliyoandikwa |
 | `Enter` | Thibitisha kuratibu iliyoandikwa |
+| `N` | Washa au zima Nakala (viashiria vya mhimili) |
 | `Escape` | Ghairi na upya |
 
 ## Uchaguzi wakati wa amri
@@ -89,6 +94,6 @@ Kila aina ya kipengele inasaidiwa. Jiometri huakisiwa kwenye mhimili kihisabati:
 
 | | Mirror | Copy |
 |---|--------|------|
-| Asili | Daima huhifadhiwa | Daima huhifadhiwa |
+| Asili | Huhifadhiwa, isipokuwa Nakala imezimwa | Daima huhifadhiwa |
 | Nafasi ya kipengele kipya | Huakisiwa kwenye mhimili | Inahamishwa kwa vekta ya msogeo |
 | Bora kwa | Miundo ya ulinganifu, vipengele vya pande mbili | Kurudia jiometri katika mwelekeo wowote |

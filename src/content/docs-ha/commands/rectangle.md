@@ -37,14 +37,14 @@ A kowace kusurwa za ka iya rubuta matsayi madaidaici:
 
 ## Dimension entry
 
-Bayan sanya kusurwa ta farko, danna **D** a kowane lokaci don rubuta faɗi da tsayin murabbaʼi madaidaici maimakon neman kusurwa mai adawa ta dannawa mai zaman kanta:
+Bayan sanya kusurwa ta farko, danna **G** a kowane lokaci don rubuta faɗi da tsayin murabbaʼi madaidaici maimakon neman kusurwa mai adawa ta dannawa mai zaman kanta:
 
 1. **Rubuta faɗi** ka danna **Enter**.
 2. **Rubuta tsayi** ka danna **Enter**.
 3. Motsa mai nuni — murabbaʼi yanzu an daure shi zuwa kusurwa ta farko a girman da aka rubuta, sai dai shugabancin da yake miƙewa zuwa ga kwatar mai nuni ne kaɗai yake canzawa.
 4. **Danna** don sanya murabbaʼi a wannan shugabanci.
 
-Sake danna **D** a mataki na zaɓen shugabanci yana mayar da faɗi/tsayin da aka rubuta a matsayin ƙima da aka riga aka sanya kuma za a iya gyarawa, don haka za a iya gyara ƙimomin kafin zaɓen shugabanci.
+Sake danna **G** a mataki na zaɓen shugabanci yana mayar da faɗi/tsayin da aka rubuta a matsayin ƙima da aka riga aka sanya kuma za a iya gyarawa, don haka za a iya gyara ƙimomin kafin zaɓen shugabanci.
 
 Ana **tunawa da** faɗi da tsayin da aka rubuta kuma suna bayyana a matsayin ƙima da aka riga aka sanya a karo na gaba da za a yi amfani da Dimension entry.
 
@@ -54,7 +54,7 @@ Ana **tunawa da** faɗi da tsayin da aka rubuta kuma suna bayyana a matsayin ƙi
 |-----|--------|
 | `0`–`9`, `.`, `-` | Fara shigar da daidaitawar X |
 | `,` | Kulle X ka koma shigar da Y |
-| `D` | Shiga yanayin Dimension entry (bayan sanya kusurwa ta farko), ko sake gyara ƙimomin da aka rubuta a mataki na zaɓen shugabanci |
+| `G` | Shiga yanayin Dimension entry (bayan sanya kusurwa ta farko), ko sake gyara ƙimomin da aka rubuta a mataki na zaɓen shugabanci |
 | `Enter` | Tabbatar da daidaitawar da aka rubuta |
 | `Escape` | Soke |
 
@@ -83,7 +83,7 @@ Domin murabbaʼi polyline ne, zaɓi yana aiki iri ɗaya:
 
 ## Umarnin gyara da ake goyon baya
 
-Dukkan umarnin gyara na polyline suna aiki. Trim da Extend ga [Line](../line/) kaɗai ne kuma ba sa aiki akan murabbaʼai:
+Dukkan umarnin gyara na polyline suna aiki. Murabbaʼi polyline ne rufe, don haka [Trim](../trim/) zai iya yanke shi amma [Extend](../extend/) ba shi da ƙarshen da zai miƙe:
 
 | Umarni | Abin da ke faruwa da murabbaʼi |
 |---------|-------------------------------|
@@ -93,6 +93,7 @@ Dukkan umarnin gyara na polyline suna aiki. Trim da Extend ga [Line](../line/) k
 | [Mirror](../mirror/) | Yana yin madubi na dukkan vertices huɗu a kan axis na madubi |
 | [Scale](../scale/) | Yana canza girman dukkan vertices huɗu iri ɗaya daga tabon tushe |
 | [Offset](../offset/) | Yana ƙirƙirar murabbaʼi mai daidaici (ciki ko waje) a nisa kwaɓe |
+| [Trim](../trim/) | Yana cire sashe tsakanin mahaɗai biyu, ya bar polyline buɗaɗɗiya |
 | [Delete](../delete/) | Yana cire murabbaʼi daga zanen |
 
 ## Abubuwan
@@ -124,7 +125,7 @@ Idan murabbaʼi ya zaɓa, panel na abubuwa yana nuna filayen iri ɗaya kamar kow
 | Yadda ake zanawa | Dannawa 2 (kusurwoyi) | Danna kowace vertex | Danna kowace ƙarshe |
 | Nauʼin abu | `LWPOLYLINE` rufe | `LWPOLYLINE` buɗe ko rufe | `LINE` ga kowane sashi |
 | Gefuna koyaushe orthogonal | Eh (a ƙirƙira) | Aʼa | Aʼa |
-| Trim / Extend | Aʼa | Aʼa | Eh |
+| Trim / Extend | Trim kaɗai | Trim; Extend idan buɗe | Eh |
 | Mafi kyau don | Akwatuna, frames, yankunan mai kusurwa huɗu | Wajaje da hanyoyi masu sabani | Sassa daban-daban, layukan gini |
 
 ## DXF — Abin LWPOLYLINE

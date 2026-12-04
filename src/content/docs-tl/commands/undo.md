@@ -13,7 +13,8 @@ Binabaligtad ng `Bawiin` command ang huling pagbabago sa drawing — isang hakba
 ## Paano Mag-undo
 
 - I-type ang `Bawiin` sa terminal, o
-- I-click ang **Undo** button sa toolbar.
+- I-click ang **Undo** button sa toolbar, o
+- Pindutin ang `Ctrl+Z` (`Cmd+Z` sa macOS).
 
 Bawat invocation ay bumabaligtad ng isang itinalang aksyon. Ulitin ito para umatras pa nang mas malayo.
 

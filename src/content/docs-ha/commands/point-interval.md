@@ -24,7 +24,7 @@ Umarnin `ƊigoDaTazara` yana sanya [maki](../point/) a tazara ta dindindin tare 
 - A kan abu a rufe — da'ira, polyline a rufe, cikakken ellipse ko spline a rufe — auna yana farawa daga farkon abin kansa, duk inda ka danna: da'ira daga kusurwa 0 a saɓanin agogo, polyline a rufe daga vertex ɗinta na farko. Makin suna tsayawa kafin farkon.
 - Ana ƙin tsawon 0 ko ƙasa da haka, wanda ya fi abin tsawo, ko wanda zai ba da maki fiye da 32767: tashar umarni tana faɗa dalili kuma tana share shi don ka sake rubutawa.
 
-Backspace yana share harafi na ƙarshe. Escape yana sake farawa, don ka zaɓi wani abu. Enter ko Space kafin a zaɓi abu yana gama umarnin.
+Backspace yana share harafi na ƙarshe. Escape yana soke umarnin. Enter ko Space kafin a zaɓi abu yana gama umarnin.
 
 ---
 

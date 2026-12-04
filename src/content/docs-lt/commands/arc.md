@@ -1,6 +1,6 @@
 ---
 title: Arc komanda — trijų taškų lankų braižymas apibrėžtinio apskritimo metodu
-description: Arc komanda nubrėžia apskritimo lanką per tiksliai tris spustelėtus taškus naudodama apibrėžtinio apskritimo geometriją. Pradžios ir galo rankenėlės leidžia po padėjimo nutempti lanko galus į naują kampą ir spindulį. Pilnas DXF keitimasis kaip ARC objektai.
+description: Arc komanda nubrėžia apskritimo lanką per tris taškus arba dar devyniais būdais pagal pradžią, centrą, pabaigą, kampą, ilgį, kryptį ar spindulį. Pradžios ir galo rankenėlės leidžia po padėjimo nutempti lanko galus. Pilnas DXF keitimasis kaip ARC objektai.
 keywords: [CAD arc komanda, trijų taškų lankas CAD, apibrėžtinio apskritimo lankas, lanko braižymas CAD, ARC DXF objektas, lanko redagavimas rankenėlėmis, kulmanlab]
 group: shapes
 order: 5
@@ -8,7 +8,7 @@ order: 5
 
 # Arc
 
-Komanda `arc` nubrėžia apskritimo lanką per tris jūsų spustelėtus taškus. Lankas apskaičiuojamas kaip vienintelis apibrėžtinis apskritimas, einantis per visus tris taškus — nereikia tiesiogiai nurodyti centro ar spindulio. Lankas eina nuo pirmo spustelėjimo iki trečio, praeidamas per antrą.
+Pagal numatytuosius nustatymus komanda `arc` nubrėžia apskritimo lanką per tris jūsų spustelėtus taškus. Toks lankas apskaičiuojamas kaip vienintelis apibrėžtinis apskritimas, einantis per visus tris taškus — nereikia tiesiogiai nurodyti centro ar spindulio. Lankas eina nuo pirmo spustelėjimo iki trečio, praeidamas per antrą.
 
 ## Lanko braižymas
 
@@ -31,23 +31,25 @@ Linijos peržiūra jungia pirmus du spustelėjimus, kol dedate trečią. Nuo ant
 
 ## Kiti būdai nubraižyti lanką
 
-Numatytasis būdas – trys taškai. Kai kuriuose raginimuose terminalas rodo parinktis laužtiniuose skliaustuose, pavyzdžiui, `[Center=false]` — įveskite parinkties raidę, kad ją įjungtumėte (`[Center=true]`), ir dar kartą, kad išjungtumėte. Jas derinant lanką galima nubraižyti dar šešiais būdais:
+Rodyklė ant mygtuko **Arc** (arba nuspaustas ir laikomas mygtukas) išvardija visus būdus su piktograma kiekvienam: 3 taškai; Pradžia, centras, pabaiga / kampas / ilgis; Pradžia, pabaiga, kampas / kryptis / spindulys; ir Centras, pradžia, pabaiga / kampas / ilgis. Pasirinkus būdą, lankas pradedamas tuo būdu, o mygtukas tada jį rodo. Komanda prasideda tuo būdu, kuriuo buvo nubraižytas paskutinis lankas, kol puslapis neįkeliamas iš naujo.
+
+Numatytasis būdas – trys taškai. Kai kuriuose raginimuose terminalas rodo parinktis laužtiniuose skliaustuose, pavyzdžiui, `[Centras=išjungta]` — įveskite parinkties raidę, kad ją įjungtumėte (`[Centras=įjungta]`), ir dar kartą, kad išjungtumėte. Jas derinant lanką galima nubraižyti dar šešiais būdais:
 
 | Būdas | Įjungti | Paskutinis žingsnis |
 |---|---|---|
-| Start, Center, End | `C` | galinis taškas |
-| Start, Center, Angle | `C`, `A` | kampas |
-| Start, Center, Length | `C`, `L` | stygos ilgis |
-| Start, End, Angle | `E` | kampas |
-| Start, End, Direction | `E`, `D` | liestinės kryptis |
-| Start, End, Radius | `E`, `R` | spindulys |
+| Pradžia, centras, pabaiga | `C` | galinis taškas |
+| Pradžia, centras, kampas | `C`, `K` | kampas |
+| Pradžia, centras, ilgis | `C`, `I` | stygos ilgis |
+| Pradžia, pabaiga, kampas | `P` | kampas |
+| Pradžia, pabaiga, kryptis | `P`, `K` | liestinės kryptis |
+| Pradžia, pabaiga, spindulys | `P`, `S` | spindulys |
 
-- Paskutiniame kiekvieno būdo žingsnyje, išskyrus Start, Center, End, įveskite skaičių ir paspauskite **Enter** arba **Space**, arba pajudinkite žymeklį ir spustelėkite — žymeklis nuskaitomas kaip tas skaičius (kryptis kampui ar liestinės krypčiai, atstumas stygos ilgiui ar spinduliui).
+- Paskutiniame kiekvieno būdo žingsnyje, išskyrus „Pradžia, centras, pabaiga“, įveskite skaičių ir paspauskite **Enter** arba **Space**, arba pajudinkite žymeklį ir spustelėkite — žymeklis nuskaitomas kaip tas skaičius (kryptis kampui ar liestinės krypčiai, atstumas stygos ilgiui ar spinduliui).
 - Teigiamas kampas eina nuo pradžios prieš laikrodžio rodyklę, neigiamas – pagal. 0° kampas ar pilni apsisukimai lanko nesukuria, ir terminalas tai pasako.
 - Teigiamas stygos ilgis ar spindulys renkasi trumpesnį kelią, neigiamas – ilgesnį. Už skersmenį ilgesnė styga ar už pusę stygos mažesnis spindulys atmetamas, o terminalas nurodo ribą.
-- Start, Center, End naudoja tik galinio taško kryptį nuo centro: lankas eina nuo pradžios prieš laikrodžio rodyklę ten, kur ta kryptis kerta apskritimą. Liestinės kryptis – kryptis laipsniais nuo X ašies, kuria lankas palieka savo pradžią.
+- „Pradžia, centras, pabaiga“ naudoja tik galinio taško kryptį nuo centro: lankas eina nuo pradžios prieš laikrodžio rodyklę ten, kur ta kryptis kerta apskritimą. Liestinės kryptis – kryptis laipsniais nuo X ašies, kuria lankas palieka savo pradžią.
 - Norėdami pasirinkti centrą prieš pradžios tašką, pačiame pirmame raginime įveskite `C`.
-- Parinkčių raidės priklauso nuo sąsajos kalbos; čia rodomos angliškos.
+- Parinkčių raidės priklauso nuo sąsajos kalbos.
 
 ## Koordinačių įvedimas
 
@@ -66,7 +68,7 @@ Bet kuriame iš trijų žingsnių vietoj spustelėjimo galite įvesti tikslią p
 | `,` | Užrakina X ir pereina prie Y įvedimo |
 | `Backspace` | Ištrina paskutinį įvestą simbolį |
 | `Enter` | Patvirtina įvestą koordinatę |
-| `C` `E` `A` `L` `D` `R` | Parinkties įjungimas ar išjungimas: `C` Center, `E` End, `A` Angle, `L` Length, `D` Direction, `R` Radius |
+| `C` `P` `K` `I` `S` | Parinkties įjungimas ar išjungimas: `C` Centras, `P` Pabaiga, `K` Kampas arba Kryptis, `I` Ilgis, `S` Spindulys |
 | `Escape` | Atmeta visus padėtus taškus ir išeina |
 
 ## Redagavimas rankenėlėmis — galų ir spindulio koregavimas
@@ -128,7 +130,7 @@ Tempiant pradžios ar galo rankenėlę, ji perkeliama į tempimo vietą ir iš n
 |---|-----|--------|
 | Apimtis | Dalinė — nuo pirmo iki trečio spustelėjimo | Pilni 360° |
 | Įvedimo būdas | Trys taškai ant kreivės | Centras + spindulys (spustelėjimas ar įvedimas) |
-| Įvedimas klaviatūra | X,Y koordinatė kiekvienam taškui | Spindulio reikšmė (centras taip pat priima X,Y) |
+| Įvedimas klaviatūra | X,Y taškams; kai kuriais būdais – kampas, stygos ilgis, spindulys ar kryptis | Spindulys arba skersmuo |
 | Dydžio keitimas po padėjimo | Tempkite pradžios/galo rankenėles | Tempkite bet kurią pagrindinę rankenėlę |
 | Geriausiai tinka | Suapvalinimams, užapvalintiems kampams, lenktiems keliams | Pilnoms skylėms, apvaliems elementams |
 

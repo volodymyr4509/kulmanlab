@@ -31,7 +31,7 @@ Duaradufu huwekwa baada ya hatua ya 4 na amri inatoka.
 
 **Kituo (hatua ya 2):** bonyeza au andika `X,Y` kwa nafasi sahihi.
 
-**Mwisho wa mhimili wa kwanza (hatua ya 3):** bonyeza, au andika `X,Y` kwa uratibu sahihi. Kulinda pembe pia kunashikamana na vipande vya digrii 45 — ukiwa umelindwa, andika urefu na ubonyeze **Enter** kuweka mwisho kwa umbali huo sahihi.
+**Mwisho wa mhimili wa kwanza (hatua ya 3):** bonyeza, au andika `X,Y` kwa uratibu sahihi. Kulinda pembe pia kunashikamana na hatua ya ufuatiliaji wa pembe (45° kwa chaguo-msingi) — ukiwa umelindwa, andika urefu na ubonyeze **Enter** kuweka mwisho kwa umbali huo sahihi.
 
 **Mhimili wa pili (hatua ya 4):** urefu uliochapishwa daima unapatikana — hakuna haja ya kulinda pembe. Mwelekeo tayari umewekwa perpendicular kwa mhimili wa kwanza; kuandika kunaweka urefu pekee.
 

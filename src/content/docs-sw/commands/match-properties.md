@@ -32,14 +32,14 @@ Bonyeza kitufe cha upau wa zana cha **Match Properties** (aikoni ya rolari ya ra
 
 ## Sifa zinazonakiliwa
 
-MatchProperties hunakili sifa zinazomilikiwa na darasa la msingi linaloshirikiwa kati ya chanzo na lengwa. Kwa kiwango cha chini, **aina zote za vipengele** zinashiriki sifa hizi:
+Kinachonakiliwa kinategemea kile ambacho chanzo na lengwa vinashiriki:
 
-| Sifa | Maelezo |
-|------|---------|
-| **Rangi** | Faharasa ya rangi ya kipengele (inajumuisha "By Layer" / "By Block") |
-| **Safu** | Safu ambayo kipengele kinahusiana nacho |
+| Sifa | Hunakiliwa kati ya |
+|------|--------------------|
+| **Rangi**, **Safu** | Vipengele viwili vyovyote |
+| **Uzito wa mstari**, **Aina ya mstari**, **Kiwango cha aina ya mstari** | Viwili vyovyote kati ya: mistari, polylines, duara, tao, duaradufu, spline, vipimo, leader — si lazima viwe aina moja |
 
-Chanzo na lengwa vinapokuwa aina ile ile ya kipengele (mfano, zote mbili ni vipimo), sifa za ziada za aina mahususi pia hunakiliwa — kwa mfano urefu wa maandishi, ukubwa wa mshale, mipangilio ya mstari wa upanuzi.
+Chanzo na lengwa vinapokuwa vya aina moja (kwa mfano vyote viwili ni vipimo), sifa zao za aina mahususi pia hunakiliwa — urefu wa maandishi, ukubwa wa mshale, mipangilio ya mstari wa upanuzi na kadhalika.
 
 Jiometri (kuratibu, radius, urefu, n.k.) haiathiriwi kamwe.
 

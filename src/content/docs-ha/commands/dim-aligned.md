@@ -77,7 +77,7 @@ Gefen mai nuni yana bayyana wace gefe layin girma-girma zai bayyana a kai.
 | `Enter` | Yana tabbatar da ƙima ya rufe naʼurar |
 | Layi da yawa | Ba a goyon baya |
 
-Duba [Naʼurar Gyaran Rubutu — simple mode](../../interface/text-editor/#simple-mode) don cikakken bayani.
+Duba [Naʼurar Gyaran Rubutu — simple mode](../../interface/text-editor/#yanayin-simple) don cikakken bayani.
 
 ## Sarƙar girma-girma
 

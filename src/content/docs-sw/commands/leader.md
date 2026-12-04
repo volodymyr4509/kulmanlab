@@ -8,7 +8,7 @@ order: 1
 
 # Leader
 
-Amri ya `Kiashiria` inachora maelezo ya multileader katika hatua nne: mshale unaogusa kipengele, mstari wa kiongozi unaopinda kwenye dogleg, nanga ya maandishi, na lebo iliyoandikwa. Kati ya amri zote za maelezo, Leader ndiyo pekee inayojumuisha awamu ya kuingiza maandishi ya mwingiliano yenye mwanga wa mshale unaokimbia.
+Amri ya `Kiashiria` inachora maelezo ya multileader katika hatua nne: mshale unaogusa kipengele, mstari wa kiongozi unaopinda kwenye dogleg, nanga ya maandishi, na lebo iliyoandikwa. Lebo huandikwa katika kihariri cha maandishi.
 
 ## Muundo wa multileader
 
@@ -29,9 +29,9 @@ Amri ya `Kiashiria` inachora maelezo ya multileader katika hatua nne: mshale una
 
 1. Andika `Kiashiria` kwenye terminal au bonyeza kitufe cha **Leader** kwenye upau wa zana.
 2. **Bonyeza ncha ya mshale**, au andika `X,Y` na bonyeza **Enter** kwa kuratibu sahihi.
-3. **Bonyeza dogleg** — mpindo katika kiongozi. Pembe inafungwa kwa vipande vya 45°; andika urefu na bonyeza **Enter** kwa uwekaji sahihi. Au andika `X,Y` kuingiza kuratibu kamili.
+3. **Bonyeza dogleg** — mpindo katika kiongozi. Kufunga pembe kunatumika (hatua iliyowekwa kwa **ANGL**, 45° kwa chaguo-msingi); andika urefu na bonyeza **Enter** kwa uwekaji sahihi. Au andika `X,Y` kuingiza kuratibu kamili.
 4. **Bonyeza nafasi ya maandishi** — mahali ambapo lebo inashikamana. Chaguzi sawa zinatumika: bonyeza, kufunga pembe + urefu, au `X,Y`.
-5. **Andika maandishi ya lebo** — mwanga wa turubai unasasishwa moja kwa moja na mshale unaokimbia. Bonyeza **Enter** kuweka.
+5. **Andika lebo** katika kihariri cha maandishi, kinachofunguka kwenye nafasi ya maandishi. Bonyeza **Escape** kuithibitisha na kufunga kihariri.
 
 ## Uingizaji wa kuratibu (awamu zote za pointi)
 
@@ -44,7 +44,7 @@ Katika hatua yoyote ya kuchagua pointi (ncha, dogleg, nafasi ya maandishi) unawe
 
 ## Kufunga pembe (hatua za 3 na 4)
 
-Baada ya kila pointi iliyowekwa, amri inashikamana na miehele ya 45° wakati mshale uko mbali ya kutosha. Wakati umefungwa:
+Baada ya kila pointi iliyowekwa, amri inashikamana na hatua ya ufuatiliaji wa pembe (45° kwa chaguo-msingi) wakati mshale uko mbali ya kutosha. Wakati umefungwa:
 - Mwanga unashikamana na mhimili.
 - Andika urefu na bonyeza **Enter** kuweka pointi inayofuata kwa umbali huo sahihi.
 
@@ -52,15 +52,7 @@ Kufunga pembe na uingizaji wa kuratibu vinashindana — mara tu ukiandika taraki
 
 ## Kuhariri lebo ya maandishi
 
-Ukiandika lebo katika hatua ya 5, unaweza kusogea na kuhariri maandishi kabla ya kuweka:
-
-| Kitufe | Kitendo |
-|--------|---------|
-| Herufi yoyote inayoweza kuchapishwa | Weka kwenye nafasi ya mshale |
-| `←` / `→` | Sogeza mshale kushoto au kulia |
-| `Backspace` | Futa herufi iliyo upande wa kushoto wa mshale |
-| `Delete` | Futa herufi iliyo upande wa kulia wa mshale |
-| `Enter` | Weka kiongozi |
+Lebo huandikwa katika [kihariri cha maandishi](../../interface/text-editor/) kile kile ambacho [Text](../text/) hutumia, katika hali **tajiri**: **Enter** huingiza mapumziko ya mstari na **Escape** huthibitisha lebo na kufunga kihariri.
 
 ## Mwelekeo wa maandishi wa moja kwa moja
 
@@ -85,30 +77,23 @@ Hakuna marekebisho ya mkono yanayohitajika — sogeza mshale upande unaotaka leb
 | `Backspace` | Futa herufi ya mwisho iliyoandikwa |
 | `Enter` | Thibitisha kuratibu au umbali ulioandikwa |
 
-**Awamu ya uingizaji wa maandishi**
+Kihariri cha maandishi kikiwa wazi, vitufe vyake vyenyewe vinatumika — angalia [Text Editor](../../interface/text-editor/).
 
 | Kitufe | Kitendo |
 |--------|---------|
-| Herufi inayoweza kuchapishwa | Weka kwenye mshale |
-| `←` / `→` | Sogeza mshale |
-| `Backspace` | Futa kushoto |
-| `Delete` | Futa kulia |
-| `Enter` | Weka kiongozi |
-
-| Kitufe | Kitendo |
-|--------|---------|
-| `Escape` | Ghairi na anza upya hadi hatua ya 2 |
+| `Escape` | Ghairi amri (awamu za pointi), au thibitisha lebo (kihariri cha maandishi) |
 
 ## Kuhariri kiongozi kilichopo
 
-**Bonyeza mara mbili** multileader iliyowekwa kufungua tena kihariri cha maandishi katika hali **tajiri**. Katika hali tajiri unaweza kutumia herufi nzito, italiki, na ubatilishaji wa fonti au urefu kwa kila herufi, na kuingiza mapumziko ya mstari kwa `Enter`. Bonyeza **Escape** kuthibitisha na kufunga.
+**Bonyeza mara mbili** multileader iliyowekwa kufungua tena kihariri cha maandishi katika hali **tajiri**. Katika hali tajiri unaweza kutumia herufi nzito, italiki, mstari chini na mstari katikati, pamoja na ubatilishaji wa fonti au urefu kwa kila herufi, na kuingiza mapumziko ya mstari kwa `Enter`. Bonyeza **Escape** kuthibitisha na kufunga.
 
-Angalia [Text Editor — hali tajiri](../../interface/text-editor/#rich-mode) kwa marejeo kamili.
+Angalia [Text Editor — hali tajiri](../../interface/text-editor/#hali-tajiri) kwa marejeo kamili.
 
 ## Kuongeza na kuondoa mikono
 
 - Ili kuongeza mkono wa mshale wa ziada kwenye kiongozi kilichopo: [LeaderAdd](../leader-add/)
 - Ili kuondoa mkono kutoka kwa kiongozi chenye mikono miwili au zaidi: [LeaderRemove](../leader-remove/)
+- Ili kuchagua chaguo-msingi za mshale, kiwiko, kiambatisho na maandishi kwa viashiria vipya: [LeaderStyle](../leader-style/)
 
 ## Uoanifu wa DXF
 

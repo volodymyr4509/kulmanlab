@@ -19,7 +19,7 @@ Komanda `align` perkelia pasirinktus objektus naudodama vieną ar dvi šaltinio/
 3. **Spustelėkite pirmąjį šaltinio tašką (S1)**, tada **pirmąjį paskirties tašką (D1)**.
 4. **Spustelėkite antrąjį šaltinio tašką (S2)** arba paspauskite **Enter** ar **Space**, kad iškart pritaikytumėte tik perkėlimo lygiavimą.
 5. **Spustelėkite antrąjį paskirties tašką (D2)**.
-6. Atsakykite į mastelio raginimą: paspauskite **Y**, kad keistumėte mastelį, arba **N** / **Enter**, kad išlaikytumėte pradinį dydį.
+6. Atsakykite į mastelio raginimą: paspauskite **T**, kad keistumėte mastelį, arba **N** / **Enter**, kad išlaikytumėte pradinį dydį.
 
 **Pirmiausia aktyvuoti, tada pasirinkti** — pradėkite komandą nieko nepasirinkę:
 
@@ -55,11 +55,11 @@ Padėjus D1, užuot spustelėję antrąjį šaltinio tašką, paspauskite **Ente
 Kai padedami ir S2, ir D2:
 
 - **Pasukimo kampas** — skirtumas tarp paskirties krypties (`D1 → D2`) ir šaltinio krypties (`S1 → S2`).
-- **Mastelio raginimas** — pasirodo `scale objects to alignment points? [Yes/No] <N>`, kur numatytoji reikšmė yra **No**:
-  - Paspauskite **Y**, kad pasirinkimo mastelis taip pat būtų vienodai pakeistas aplink D1 ir `S1–S2` atstumas taptų `D1–D2` atstumu.
+- **Mastelio raginimas** — pasirodo `Keisti objektų mastelį pagal lygiavimo taškus? [Taip/Ne] <N>`, kur numatytoji reikšmė yra **Ne**:
+  - Paspauskite **T**, kad pasirinkimo mastelis taip pat būtų vienodai pakeistas aplink D1 ir `S1–S2` atstumas taptų `D1–D2` atstumu.
   - Paspauskite **N** arba **Enter**, kad išlaikytumėte pradinį dydį — taikomas tik perkėlimas ir pasukimas.
 
-Paspaudus klavišą mastelio raginime, lygiavimas pritaikomas iškart — po Yes ar No pasirinkimo nėra atskiro patvirtinimo žingsnio.
+Paspaudus klavišą mastelio raginime, lygiavimas pritaikomas iškart — po Taip ar Ne pasirinkimo nėra atskiro patvirtinimo žingsnio.
 
 ## Klavišų nuoroda
 
@@ -67,9 +67,9 @@ Paspaudus klavišą mastelio raginime, lygiavimas pritaikomas iškart — po Yes
 |----------|----------|
 | `Enter` / `Space` | Patvirtina pasirinkimą ir pereina į S1 fazę |
 | `Enter` / `Space` (S2 žingsnyje) | Praleidžia pasukimą — pritaiko tik perkėlimo lygiavimą naudojant S1 ir D1 |
-| `Y` | Pritaiko lygiavimą su mastelio keitimu |
+| `T` | Pritaiko lygiavimą su mastelio keitimu |
 | `N` / `Enter` (mastelio raginime) | Pritaiko lygiavimą be mastelio keitimo |
-| `Escape` | Renkant taškus: atmeta juos ir grįžta į pasirinkimo fazę; nieko nepasirinkus: atšaukia komandą |
+| `Escape` | Atšaukia komandą |
 
 ## Pasirinkimas komandos metu
 

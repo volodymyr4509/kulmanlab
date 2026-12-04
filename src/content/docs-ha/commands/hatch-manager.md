@@ -18,24 +18,24 @@ Rubuta `SarrafaSalo` a cikin terminal. Wannan ya bambanta da mai zaben pattern d
 
 | Rukuni | Abin ciki |
 |--------|-----------|
-| **User** | Pattern daga fayilolin `.pat` da kake loda kanka, an rarraba su bisa fayil din da kowane pattern ya fito (ana nunawa ne kawai bayan ka loda daya) |
+| **User** | Pattern da ka ƙara daga fayilolin `.pat`, an jera su da suna (ana nunawa ne kawai bayan ka ƙara ɗaya) |
 | **Standard** | `SOLID` tare da tebur na pattern na wannan zanen — kowane sabon zane yana farawa da laburare daya da aka gina, daidai da yadda layers dinsa da linetypes suke |
 
 Danna kowane pattern a cikin jerin (ko yi amfani da `↑`/`↓`) don yi masa preview a dama — swatch da aka zana da lambar coding daya da ake cika canvas da ita, don haka shi ne ainihin abin da zanen zai nuna, tare da suna, bayani, da adadin layukan pattern.
 
 ## Loda Fayil na Pattern na Musamman
 
-1. Danna **Add .pat File** a kasan akwatin tattaunawa.
-2. Zabi fayil na `.pat` — tsarin yau da kullum na pattern na hatch. Fayil daya sau da yawa yana bayyana pattern masu suna da yawa a lokaci daya; duka suna bayyana a matsayin shigarwar daban-daban da aka rarraba a karkashin sunan wannan fayil.
-3. Ana ajiye fayilolin da aka loda a kai a cikin browser (IndexedDB), an tsara su daga na baya-bayan nan da aka kara, kuma ana sake lodawa su ta atomatik lokacin da ka sake bude KulmanLab CAD.
+1. Danna **Ƙara fayil .pat** a kasan akwatin tattaunawa.
+2. Zabi fayil na `.pat` — tsarin yau da kullum na pattern na hatch. Fayil daya sau da yawa yana bayyana pattern masu suna da yawa a lokaci daya; duka suna bayyana a matsayin shigarwar daban-daban a rukunin **User**, an jera su da suna. Ba a ajiye fayil din kansa.
+3. Ana ajiye pattern din na dindindin a cikin browser (IndexedDB) kuma ana sake lodawa su ta atomatik lokacin da ka sake bude KulmanLab CAD.
 
 Lodawa fayil da ke bayyana pattern da ke da suna daya da wanda aka gina **yana rufe** tsohon — wannan shine hanyar da ake goyon baya don samun ma'anonin pattern na hukuma na Autodesk: loda ainihin `acad.pat`, kuma sigoginsa na ANSI31 da sauran sunayen daidai suna daukar wurin kimantawar KulmanLab kansa.
 
 Idan wani zane ya yi ishara da sunan pattern da ba ya cikin laburarenka — an shigo da shi daga DXF wanda ya yi amfani da pattern daga `acad.pat` da ba ka loda ba — hatch din yana ci gaba da bayyana, yana amfani da `ANSI31` a matsayin madadi, maimakon komawa zuwa cikawa mara pattern.
 
-## Cire Fayil na Pattern
+## Cire Pattern
 
-Danna **×** kusa da sunan fayil a cikin rukunin **User** don cire shi tare da kowane pattern da ya bayyana. Kowane hatch da ke amfani da daya daga cikin wadancan pattern nan take yana komawa zuwa `ANSI31`. Ba za a iya cire pattern na **Standard** da aka gina ba.
+Danna **×** kusa da pattern a rukunin **User** don cire shi. Ana cire kowane pattern shi kadai. Duk hatch da ke amfani da shi yana komawa zuwa `ANSI31`, sai idan zanen yana da pattern da aka gina mai suna iri daya. Ba za a iya cire pattern na **Standard** da aka gina ba.
 
 ## Bayanin Keyboard
 

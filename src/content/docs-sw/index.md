@@ -18,8 +18,8 @@ Karibu kwenye marejeo ya amri za **KulmanLab CAD**. [KulmanLab CAD](https://kulm
 | [Polyline](./commands/polyline/) | Chora njia wazi yenye sehemu nyingi |
 | [Rectangle](./commands/rectangle/) | Chora mstatili uliolingana na mhimili |
 | [Polygon](./commands/polygon/) | Chora poligoni ya kawaida kutoka katikati au ukingo |
-| [Circle](./commands/circle/) | Chora duara kwa kituo na radi |
-| [Arc](./commands/arc/) | Chora upinde kupitia pointi tatu |
+| [Circle](./commands/circle/) | Chora duara kutoka kitovu na nusu kipenyo au kipenyo, au kupitia pointi mbili au tatu |
+| [Arc](./commands/arc/) | Chora tao kupitia pointi tatu, au kutoka mwanzo, kitovu, mwisho, pembe, urefu, mwelekeo au nusu kipenyo |
 | [Ellipse](./commands/ellipse/) | Chora duaradufu kwa kituo na mihimili miwili |
 | [Hatch](./commands/hatch/) | Jaza eneo linalozunguka nukta iliyobofya kwa muundo |
 | [Text](./commands/text/) | Weka lebo ya maandishi kwenye turubai |
@@ -41,9 +41,11 @@ Karibu kwenye marejeo ya amri za **KulmanLab CAD**. [KulmanLab CAD](https://kulm
 | [Trim](./commands/trim/) | Kata sehemu ya mstari katika makutano yake |
 | [Extend](./commands/extend/) | Ongeza mstari hadi makutano ya mpaka wa karibu |
 | [Offset](./commands/offset/) | Unda nakili sambamba ya kipengele kwa umbali fulani |
-| [Fillet](./commands/fillet/) | Pinda kona kati ya sehemu mbili za Line, Arc, au Polyline kwa upinde unaogusa |
+| [Fillet](./commands/fillet/) | Pinda kona kati ya sehemu mbili za Line, Arc, Circle, au Polyline kwa upinde unaogusa |
 | [Chamfer](./commands/chamfer/) | Kata kona ya mstari wa diagonal kati ya mistari miwili au polylines |
 | [Explode](./commands/explode/) | Vunja polyline kuwa mistari na tao, au kizuizi kuwa kile kinachochora |
+| [Clipboard Copy](./commands/clipboard-copy/) | Nakili uteuzi kwenye ubao wa kunakili wa mfumo |
+| [Clipboard Paste](./commands/clipboard-paste/) | Bandika vipengele kutoka ubao wa kunakili wa mfumo |
 | [Undo](./commands/undo/) | Tendua hatua ya mwisho |
 | [Redo](./commands/redo/) | Rudia hatua ya mwisho iliyotendulewa |
 | [Array Grid](./commands/array-grid/) | Rudia vipengele katika gridi ya mstatili ya safu mlalo na safu wima |
@@ -80,7 +82,7 @@ Karibu kwenye marejeo ya amri za **KulmanLab CAD**. [KulmanLab CAD](https://kulm
 |------|------------|
 | [ViewportRectangle](./commands/viewport-rectangle/) | Unda dirisha la kuangalia katika mpangilio wa karatasi kwa kuchagua pembe mbili |
 | [ViewportCopy](./commands/viewport-copy/) | Nakili dirisha la kuangalia hadi nafasi mpya |
-| [PageManager](./commands/page-manager/) | Hariri ukubwa wa karatasi na kiwango cha ukubwa kwa mpangilio unaotumika |
+| [PageManager](./commands/page-manager/) | Hariri ukubwa wa karatasi na kiwango cha ukubwa kwa mpangilio |
 
 ## Bloku
 
@@ -97,6 +99,7 @@ Karibu kwenye marejeo ya amri za **KulmanLab CAD**. [KulmanLab CAD](https://kulm
 | [Zoom In](./commands/zoom-in/) | Karibishe dirisha la kuangalia |
 | [Zoom Out](./commands/zoom-out/) | Rejesha nyuma dirisha la kuangalia |
 | [Fit](./commands/fit/) | Ingiza vipengele vyote kwenye dirisha la kuangalia |
+| [Object Snap Settings](./commands/object-snap-settings/) | Mipangilio yote ya upau wa udhibiti katika dirisha moja |
 
 ## Pima
 
@@ -115,6 +118,7 @@ Karibu kwenye marejeo ya amri za **KulmanLab CAD**. [KulmanLab CAD](https://kulm
 | [Font Manager](./commands/font-manager/) | Vinjari, chagua, na pakia fonti maalum za TTF |
 | [FontAdd](./commands/font-add/) | Pakia fonti maalum ya TTF moja kwa moja kutoka terminal |
 | [Hatch Manager](./commands/hatch-manager/) | Vinjari maktaba ya muundo wa hatch na pakia faili za .pat |
+| [HatchAdd](./commands/hatch-add/) | Pakia faili ya muundo .pat kutoka terminal |
 | [MtindoWaMaandishi](./commands/text-style/) | Unda na udhibiti mitindo ya maandishi yenye majina kwa maandishi mapya |
 | [MtindoWaKiongozi](./commands/leader-style/) | Unda na udhibiti mitindo ya multileader yenye majina |
 | [MtindoWaKipimo](./commands/dimension-style/) | Unda na udhibiti mitindo yenye majina kwa vipimo vipya |
@@ -132,13 +136,13 @@ Karibu kwenye marejeo ya amri za **KulmanLab CAD**. [KulmanLab CAD](https://kulm
 
 ## Uokoaji
 
-Ikiwa programu inaanguka kila inapowasha (kwa mfano, baada ya kufanya kazi na kuratibu kubwa sana), unaweza kufuta data yote iliyohifadhiwa ndani kwa kuongeza `?reset` kwenye URL:
+Ikiwa programu inaanguka kila inapowasha (kwa mfano, baada ya kufanya kazi na kuratibu kubwa sana), unaweza kufuta data yote iliyohifadhiwa ndani kwa kuongeza `?resetKulmanLocalStorage` kwenye URL:
 
 ```
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Hii inafuta kila kitu kutoka kwenye hifadhidata ya ndani ya kivinjari na kuanza mchoro mpya tupu. Kigezo cha `?reset` kinajiondoa kutoka kwenye URL kiotomatiki. Tumia hii kama suluhisho la mwisho wakati [WipeStorage](./commands/wipestorage/) haiwezekani kwa sababu programu haifunguki kabisa.
+Hii inafuta kila kitu kutoka kwenye hifadhidata ya ndani ya kivinjari na kuanza mchoro mpya tupu. Kigezo cha `?resetKulmanLocalStorage` kinajiondoa kutoka kwenye URL kiotomatiki. Tumia hii kama suluhisho la mwisho wakati [WipeStorage](./commands/wipestorage/) haiwezekani kwa sababu programu haifunguki kabisa.
 
 ## Jinsi amri zinavyofanya kazi
 

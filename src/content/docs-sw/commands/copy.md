@@ -1,6 +1,6 @@
 ---
 title: "Amri ya Copy — Nakili Vipengele hadi Nafasi Mpya"
-description: "Amri ya Copy huunda nakala zilizotafsiriwa za vipengele vilivyochaguliwa huku vikiacha vya asili mahali pake. Inasaidia uchaguzi wa awali, kufunga pembe, na uingizaji wa umbali halisi. Nakala zinawekwa na amri inamaliza; asili zinabaki bila kubadilika."
+description: "Amri ya Copy huunda nakala zilizotafsiriwa za vipengele vilivyochaguliwa huku vikiacha vya asili mahali pake. Inasaidia uchaguzi wa awali, kufunga pembe, na uingizaji wa umbali halisi. Amri huendelea kuweka nakala hadi uimalize; asili zinabaki bila kubadilika."
 keywords: [amri ya copy ya CAD, nakili vipengele CAD, nakili vitu CAD, nakili jiometri CAD, kufunga pembe kwa copy, umbali halisi wa copy, kulmanlab]
 group: edit
 order: 2
@@ -12,19 +12,19 @@ Amri ya `Nakili` huunda nakala za vipengele vilivyochaguliwa katika nafasi mpya 
 
 ## Njia mbili za kuanza
 
-### Chagua kwanza, kisha nakili
+**Chagua kwanza, kisha nakili**
 
 1. **Chagua vipengele** kwenye skrini kwa kubonyeza au kuburuta sanduku la uchaguzi.
 2. **Andika `Nakili`** kwenye terminal au bonyeza kitufe cha **Copy** — uchaguzi unabaki.
 3. **Bonyeza pointi ya msingi** — sehemu ya kumbukumbu unayoshika.
-4. **Bonyeza pointi ya lengwa** — mahali ambapo pointi ya msingi itahamia. Nakala zinawekwa na amri inamaliza.
+4. **Bonyeza pointi ya lengwa** — mahali ambapo pointi ya msingi itahamia. Nakala zinawekwa.
 
-### Amilisha, kisha chagua
+**Amilisha, kisha chagua**
 
 1. **Andika `Nakili`** au bonyeza kitufe cha **Copy**.
 2. **Chagua vipengele** na ubonyeze **Enter** au **Space** kuthibitisha uchaguzi.
 3. **Bonyeza pointi ya msingi**.
-4. **Bonyeza pointi ya lengwa**. Nakala zinawekwa na amri inamaliza.
+4. **Bonyeza pointi ya lengwa**. Nakala zinawekwa.
 
 ## Uingizaji wa kuratibu
 
@@ -37,25 +37,26 @@ Badala ya kubonyeza pointi yoyote, andika kuratibu halisi:
 
 ## Kufunga pembe na umbali halisi
 
-Baada ya kuweka pointi ya msingi, unaweza kufunga mwelekeo au kubainisha umbali halisi:
+Baada ya pointi ya msingi kuwekwa, amri hushikamana na hatua ya ufuatiliaji wa pembe (45° kwa chaguo-msingi, inayowekwa kwa **ANGL**) kishale kikiwa mbali vya kutosha na karibu na mhimili. Ukiwa umefungwa, andika umbali na ubonyeze **Enter** kuweka nakala hasa kwa umbali huo.
 
-| Hali | Jinsi ya kuingiza |
-|------|-------------------|
-| Bonyeza pointi ya lengwa | Bonyeza mahali popote — umbali na pembe zinakokotolewa kiotomatiki |
-| Umbali halisi kando ya mwelekeo wa sasa wa kishale | Andika nambari (kwa mfano `100`) na ubonyeze **Enter** |
-| Kufunga pembe | Shikilia `Shift` — nakili hufungwa kwa pembe nyingi za 45° |
-| Kuratibu halisi ya lengwa | Andika `X,Y` na ubonyeze **Enter** |
+| Kitufe | Kitendo |
+|--------|---------|
+| `0`–`9`, `.` | Ongeza kwenye thamani ya umbali |
+| `-` | Umbali hasi — hubadilisha mwelekeo kwenye mhimili (herufi ya kwanza tu) |
+| `Backspace` | Futa herufi ya mwisho iliyoandikwa |
+| `Enter` | Weka nakala kwa umbali ulioandikwa |
 
 ## Marejeo ya kibodi
 
 | Kitufe | Kitendo |
 |--------|---------|
-| `0`–`9`, `.`, `-` | Anza uingizaji wa umbali au kuratibu ya X |
+| `Enter` / `Space` | Thibitisha uchaguzi na uendelee kwenye pointi ya msingi |
+| `0`–`9`, `.`, `-` | Anza uingizaji wa kuratibu ya X, au umbali wakati pembe imefungwa |
 | `,` | Funga X na uhamie uingizaji wa Y |
 | `Backspace` | Futa herufi ya mwisho iliyoandikwa |
-| `Enter` | Thibitisha ingizo |
-| `Shift` | Funga pembe hadi nyingi za 45° |
-| `Escape` | Ghairi na uondoke |
+| `Enter` | Thibitisha kuratibu au nakili kwa umbali ulioandikwa |
+| `Enter` / `Space` (bila kilichoandikwa) | Maliza baada ya kuweka nakala |
+| `Escape` | Ghairi na uweke upya |
 
 ## Uchaguzi wakati wa amri
 
@@ -68,9 +69,9 @@ Ikiwa hujakuwa na uchaguzi ukitumia amri, unaombwa kuchagua:
 | **Buruta kushoto** (makutano) | Chagua vipengele vyovyote vinavyoingiliana na sanduku |
 | **Enter** au **Space** | Thibitisha uchaguzi na uendelee |
 
-## Baada ya kunakili
+## Kuweka nakala kadhaa
 
-Nakala zinawekwa kwenye safu ile ile, rangi, aina ya mstari, na mali zote za kipengele cha asili. Amri inamaliza mara tu pointi ya lengwa inapowekwa — haiweki nakala nyingi kwa klik moja.
+Amri inabaki hai baada ya nakala: kila lengwa linalofuata huweka seti nyingine, ikipimwa kutoka pointi ile ile ya msingi. Bonyeza **Enter** au **Space** kumaliza (wakati hakuna kinachoandikwa), jambo linaloondoa pia uchaguzi, au bonyeza **Escape**. Nakala huwekwa kwenye safu, rangi, aina ya mstari na sifa zote za asili.
 
 ## Copy dhidi ya Move
 
@@ -78,6 +79,7 @@ Nakala zinawekwa kwenye safu ile ile, rangi, aina ya mstari, na mali zote za kip
 |---|------|------|
 | Asili | Zinabaki mahali pake | Zinahamishiwa nafasi mpya |
 | Matokeo | Nakala mpya + asili zisizobadilika | Vipengele vile vile mahali mpya |
+| Baada ya operesheni | Amri huendelea kuweka nakala hadi imalizwe | Amri huisha, vipengele vilivyohamishwa vikichaguliwa |
 | Matumizi ya Undo | Huondoa nakala | Hurejesha vipengele mahali pa asili |
 
 ## Vipengele vinavyosaidiwa

@@ -45,13 +45,13 @@ Preview mai fatalwa mai rai na abubuwan da aka juya yana bin kusurwar mai nuni b
 |-----|--------|
 | `0`–`9`, `.` | Ƙara lamba zuwa ƙimar kusurwar |
 | `-` | Kusurwa mara kyau (haruf na farko kaɗai) |
-| `C` | Sauya yanayin Copy (kafin rubuta wani lamba) |
+| `K` | Sauya yanayin Copy (kafin rubuta wani lamba) |
 | `Backspace` | Share tsohon harafi na ƙarshe da aka rubuta |
 | `Enter` | Yi amfani da juyawa a kusurwar da aka rubuta |
 
 ## Juya kwafi
 
-Danna **C** a tambayar kusurwa — kafin rubuta wani lamba — don sauya yanayin **Copy**, irin salon zaɓi na cikin layi ɗaya wanda zaɓin Arc na [Polyline](../polyline/) ke amfani da shi. Tambayar tana nuna yanayin yanzu a matsayin `[Copy=true]` / `[Copy=false]`, kuma sake danna **C** yana mayar da shi.
+Danna **K** a tambayar kusurwa — kafin rubuta wani lamba — don sauya yanayin **Kwafi**, irin salon zaɓi na cikin layi ɗaya wanda zaɓin Baka na [Polyline](../polyline/) ke amfani da shi. Tambayar tana nuna yanayin yanzu a matsayin `[Kwafi=kunne]` / `[Kwafi=kashe]`, kuma sake danna **K** yana mayar da shi.
 
 Idan an kunna Copy, yin amfani da juyawa yana barin zaɓin asali ba tare da canzawa a wurinsa ba kuma a maimako yana ƙara sabbin kwafi, waɗanda aka juya na kowane abu da aka zaɓa. Idan an kashe Copy (tsohuwar), zaɓin yana juyawa a wurinsa kamar yadda aka saba.
 
@@ -60,7 +60,7 @@ Idan an kunna Copy, yin amfani da juyawa yana barin zaɓin asali ba tare da canz
 Kusurwoyi suna bin **ka'idar DXF**:
 
 - Ƙimar **kyau** suna juyawa **nagaba-da-kusurwar-agogo** a daidaitawar zane (Y-sama).
-- A fuskar allo, inda axis na Y an juya shi (Y-ƙasa), kusurwoyi masu kyau suna bayyana **cikin-kusurwar-agogo**.
+- Fuskar allo tana nuna shugabanci iri ɗaya: kusurwa mai kyau tana juyawa nagaba-da-kusurwar-agogo.
 
 Ƙima gama gari: `90` = kwata juyawa, `180` = rabin juyawa, `-90` = kwata juyawa mai adawa.
 
@@ -71,7 +71,7 @@ Kusurwoyi suna bin **ka'idar DXF**:
 | `Enter` / `Space` | Tabbatar da zaɓi |
 | `0`–`9`, `.`, `-` | Fara shigar da daidaitawar X (mataki na tabon tushe), ko ƙimar kusurwa (mataki na kusurwa) |
 | `,` | Kulle X ka koma shigar da Y (mataki na tabon tushe) |
-| `C` | Sauya yanayin Copy (mataki na kusurwa, kafin rubuta wani lamba) |
+| `K` | Sauya yanayin Copy (mataki na kusurwa, kafin rubuta wani lamba) |
 | `Backspace` | Share tsohon harafi na ƙarshe da aka rubuta |
 | `Enter` | Tabbatar da daidaitawa ko yin amfani da juyawa |
 | `Escape` | Soke ka sake saita |

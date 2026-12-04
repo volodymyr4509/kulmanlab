@@ -58,7 +58,7 @@ order: 8
 | `Enter` | মান কমিট করে এবং এডিটর বন্ধ করে |
 | বহু-লাইন | সমর্থিত নয় |
 
-সম্পূর্ণ রেফারেন্সের জন্য [Text Editor — simple mode](../../interface/text-editor/#simple-mode) দেখুন।
+সম্পূর্ণ রেফারেন্সের জন্য [Text Editor — simple mode](../../interface/text-editor/#simple-মোড) দেখুন।
 
 ## DXF — DIMENSION ব্যাস সত্তা
 

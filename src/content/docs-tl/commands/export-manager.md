@@ -1,6 +1,6 @@
 ---
 title: Export Manager — I-download ang mga Drawing bilang DXF o JSON
-description: "I-download ang kasalukuyang drawing bilang DXF o JSON, pinipili kada uri ng entity kung ano ang isasama. Parehong dala ang geometry, text, dimension, leader, hatch, solid at block reference, pati mga layer at linetype."
+description: "I-download ang kasalukuyang drawing bilang DXF o JSON, pinipili kung aling uri ng entity at estilo ang isasama. Parehong dala ang geometry, text, dimension, leader, hatch, solid at block reference, pati mga layer at linetype."
 keywords: [export DXF, export CAD file, i-download ang DXF sa browser, i-save ang DXF online, export JSON CAD, KulmanLab export, i-download ang CAD file, DXF export, i-save ang drawing sa file, DXF download]
 group: file
 order: 6
@@ -8,33 +8,33 @@ order: 6
 
 # Export Manager
 
-Dina-download ng utos na `TagapamahalaNgExport` ang kasalukuyang guhit sa iyong file system. Magkatabi ang dalawang pormat — **DXF** para sa pagkakatugma sa ibang kasangkapang CAD at **JSON** para sa buong-katapatang pag-save sa loob ng KulmanLab CAD — at may sariling checklist ang bawat isa kung ano ang ilalagay sa file.
+Dina-download ng utos na `TagapamahalaNgExport` ang kasalukuyang guhit sa iyong file system, bilang **DXF** para sa pagkakatugma sa ibang kasangkapang CAD o bilang **JSON** para sa buong-katapatang pag-save sa loob ng KulmanLab CAD. Iisang checklist ang nagpapasya kung ano ang mapupunta sa file.
 
 ## Paano mag-export
 
 1. I-click ang **Export** toolbar button (download icon) sa File panel, o i-type ang `TagapamahalaNgExport` sa terminal.
-2. Bumubukas ang popup na **Export Manager** nang may dalawang hanay, **JSON** at **DXF**, bawat isa'y nakalista ang mga uri ng entity sa guhit kasama ang checkbox at bilang.
+2. Bumubukas ang popup na **Export Manager** nang may listahan ng mga uri ng entity sa guhit at listahan ng mga estilo nito, na may checkbox at bilang ang bawat hanay.
 3. Alisin ang tsek sa gusto mong iwanan. Nakatsek ang lahat sa simula.
-4. I-click ang **Export JSON** o **Export DXF**. Bumababa ang file sa iyong default na downloads folder at nagsasara ang popup.
+4. I-click ang **I-export ang JSON** o **I-export ang DXF**. Bumababa ang file sa iyong default na downloads folder at nagsasara ang popup.
 
 Pindutin ang `Escape` para isara ang popup nang hindi nag-export.
 
 ## Pagpili kung ano ang ie-export
 
-Pareho ang mga uri ng entity na nakalista sa dalawang hanay, bawat isa'y may bilang kung ilan ang nasa guhit:
+May hanay ang listahang **Object** para sa bawat uri na talagang nasa guhit, mula sa:
 
-Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text · Radius Dimensions · Diameter Dimensions · Angular Dimensions · Linear Dimensions · Leaders · Hatches
+Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text · Radius Dimensions · Diameter Dimensions · Angular Dimensions · Linear Dimensions · Leaders · Hatches · Solids · Block References
 
-Nakatsek ang lahat pagbukas ng popup, kaya ang agad na pag-export ay nagbibigay ng buong guhit. Alisan ng tsek ang isang uri para maiwan ito sa file na iyon lamang.
+May tatlong hanay ang listahang **Estilo**: mga text style, leader style at dimension style. Kapag inalisan ng tsek ang isa, ang mga built-in na estilo lang nito, gaya ng `Standard`, ang maiiwan sa file.
 
-- **Magkahiwalay ang dalawang hanay.** Ang pag-alis ng tsek sa Hatches sa ilalim ng DXF ay walang epekto sa nilalabas ng **Export JSON** — may sariling pili ang bawat pormat.
-- **Kulay-abo ang uring wala ka.** Hindi matsekan ang hanay na `0` ang bilang, kaya nagsisilbi ring mabilisang talaan ng laman ng guhit ang listahan.
-- **Snapshot ang mga bilang.** Kinukuha ang mga ito pagbukas ng popup at hindi nag-a-update kung nagbago ang guhit sa likod. Isara at buksang muli para mag-refresh.
+- **Iisang pagpili para sa parehong pormat.** Ang inalisan mo ng tsek ay iiwan, **I-export ang JSON** man o **I-export ang DXF** ang i-click mo.
+- **Ang checkbox sa header ng listahan** ay nagtsetsek o nag-aalis ng tsek sa buong listahan.
+- **Snapshot ang mga bilang.** Kinukuha ang mga ito pagbukas ng popup. Isara at buksang muli para mag-refresh.
 - **Walang binubura.** Ang pag-alis ng tsek ay humuhubog lamang sa na-export na file; hindi nagagalaw ang guhit mismo.
 
 Saklaw ng **Linear Dimensions** ang linear, aligned at continued na sukat: iisang uri ng entity na likha ng tatlong magkaibang utos. May sariling hanay ang radius, diameter at anggulo.
 
-Para sa cut file, alisan ng tsek ang Text, ang apat na hanay ng sukat, Leaders at Hatches at i-click ang **Export DXF** — tingnan ang [paghahanda ng DXF para sa laser cutting](/tl/blog/prepare-dxf-for-laser-cutting/).
+Dahil dito, madali ang paggawa ng cut file. Alisan ng tsek ang Text, ang mga hanay ng sukat, Leaders at Hatches, at heometriyang pamputol lang ang ibibigay ng **I-export ang DXF** — tingnan ang [paghahanda ng DXF para sa laser cutting](/tl/blog/prepare-dxf-for-laser-cutting/).
 
 ## Pagpili ng format
 
@@ -66,9 +66,9 @@ Kasama ang bawat entity type:
 Kasama ang bawat entity type:
 
 - Lines, Circles, Arcs, Ellipses, Polylines (ine-export bilang `LWPOLYLINE`), Splines, Points
-- Text
-- Dimensions (linear, aligned, continued, radius, diameter, anggulo)
-- Leaders (multileaders)
+- Text, isinusulat bilang `MTEXT` kasama ang formatting ng bawat bahagi — font, taas, bold, italic, underline, strikethrough
+- Dimensions (linear, aligned, continued, radius, diameter, anggulo), bilang karaniwang `DIMENSION` entity
+- Leaders, bilang `MULTILEADER`
 - Hatches, kasama ang pattern, scale, angle, at origin nito
 - Layers at Linetypes
 - Mga layout, kasama ang kanilang pangalan, laki ng papel at pagkakasunod ng tab, lahat ng iginuhit sa bawat isa, at ang kanilang mga viewport na may scale at lock — kaya buo ang pagbabalik ng layout kapag binuksan muli ang file
@@ -77,6 +77,10 @@ Kasama ang bawat entity type:
 Isinusulat ang file bilang AC1032 na DXF, kaya ang guhit na ini-export mula sa KulmanLab ay bumubukas nang buo ang anotasyon sa ibang kasangkapang marunong ng DXF, hindi dumarating bilang hubad na heometriya.
 
 Kung ano naman ang gagawin dito ng bawat tumatanggap na aplikasyon ay nag-iiba pa rin — magkakaiba ang suporta sa DXF sa bawat kasangkapan, at maaaring balewalain ng mas luma ang mga entity na nababasa ng mas bago. Kung kailangang magmukhang eksaktong pareho ang guhit saanman, ang [Print Manager](../print-manager/) ang kumukuha nito bilang PDF o larawan.
+
+## Mga yunit ng DXF
+
+Sinasabi ng listahang **Mga yunit ng DXF** sa ilalim ng mga listahan kung anong yunit ang idinedeklara ng file: Milimetro (default), Sentimetro, Metro, Pulgada, Talampakan o Walang yunit. Isinusulat ang mga numero nang eksakto gaya ng pagkakaguhit; ang idinedeklarang yunit lang ang nagbabago, na siyang binabasa ng laser cutter o ibang CAD tool para sukatin ang piyesa. Iniaalok muli ang huli mong pinili hanggang i-reload ang page.
 
 ## Pangalan ng na-export na file
 

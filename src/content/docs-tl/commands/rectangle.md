@@ -14,7 +14,7 @@ Ginuguhit ng `Parihaba` command ang axis-aligned na rectangle na naitatakda ng d
 
 1. I-type ang `Parihaba` sa terminal o i-click ang **Rectangle** button sa toolbar.
 2. **I-click ang unang sulok**, o i-type ang `X,Y` at pindutin ang **Enter** para sa eksaktong coordinate.
-3. **I-click ang kasalungat na sulok** — mailalagay agad ang rectangle at magsasara ang command. Gumagana rin dito ang coordinate entry. O pindutin ang `D` sa halip para mag-type ng eksaktong width at height — tingnan ang [Dimension Entry](#dimension-entry) sa ibaba.
+3. **I-click ang kasalungat na sulok** — mailalagay agad ang rectangle at magsasara ang command. Gumagana rin dito ang coordinate entry. O pindutin ang `S` sa halip para mag-type ng eksaktong width at height — tingnan ang [Dimension Entry](#dimension-entry) sa ibaba.
 
 ```
   ● (first click)────────────┐
@@ -37,14 +37,14 @@ Sa alinman sa dalawang sulok, puwede kang mag-type ng eksaktong posisyon:
 
 ## Dimension Entry
 
-Sa halip na i-click ang ikalawang sulok, pindutin ang `D` kaagad pagkatapos ng unang sulok para lumipat sa pag-type ng width × height:
+Sa halip na i-click ang ikalawang sulok, pindutin ang `S` kaagad pagkatapos ng unang sulok para lumipat sa pag-type ng width × height:
 
 1. **I-type ang width** at pindutin ang **Enter**.
 2. **I-type ang height** at pindutin ang **Enter** — hihilingin na ngayon ng prompt na pumili ka ng direksyon para sa rectangle.
 3. **Igalaw ang cursor** sa paligid ng unang sulok — na-p-preview nang live ang rectangle sa quadrant (upper-left, upper-right, lower-left, lower-right) kung saan naroon ang cursor.
 4. **I-click** para ilagay ito sa direksyong iyon.
 
-Pindutin ulit ang `D` sa hakbang ng pagpili ng direksyon para muling i-type ang width at height, na paunang puno na ng kaka-type mo lang.
+Pindutin ulit ang `S` sa hakbang ng pagpili ng direksyon para muling i-type ang width at height, na paunang puno na ng kaka-type mo lang.
 
 Naaalala ang width at height mula sa huling rectangle na binigyan mo ng dimension: sa parehong prompt, makikitang paunang puno na ang naunang value at handang kumpirmahin gamit ang **Enter**, o puwede ka nang mag-type para palitan ito ng bagong numero.
 
@@ -54,7 +54,7 @@ Naaalala ang width at height mula sa huling rectangle na binigyan mo ng dimensio
 |-----|--------|
 | `0`–`9`, `.`, `-` | Simulan ang X coordinate entry, o (sa Dimension Entry mode) ang width/height field |
 | `,` | I-lock ang X at lumipat sa Y entry |
-| `D` | Pagkatapos ng unang sulok: lumipat sa Dimension Entry; sa hakbang ng direksyon: muling i-type ang width/height |
+| `S` | Pagkatapos ng unang sulok: lumipat sa Dimension Entry; sa hakbang ng direksyon: muling i-type ang width/height |
 | `Enter` | Kumpirmahin ang na-type na coordinate, width, o height |
 | `Escape` | Kanselahin |
 
@@ -83,7 +83,7 @@ Dahil polyline ang rectangle, pareho ang paraan ng pagpili:
 
 ## Suportadong Edit Command
 
-Applicable dito ang lahat ng polyline edit command. Ang Trim at Extend ay para sa [Line](../line/) lamang at hindi gumagana sa mga rectangle:
+Applicable dito ang lahat ng polyline edit command. Saradong polyline ang rectangle, kaya kaya itong putulin ng [Trim](../trim/) pero walang dulong mapahahaba ang [Extend](../extend/):
 
 | Command | Ano ang mangyayari sa rectangle |
 |---------|-------------------------------|
@@ -93,6 +93,7 @@ Applicable dito ang lahat ng polyline edit command. Ang Trim at Extend ay para s
 | [Mirror](../mirror/) | Sinasalamin ang lahat ng apat na vertex sa kabilang panig ng mirror axis |
 | [Scale](../scale/) | Pantay na sinu-scale ang lahat ng apat na vertex mula sa base point |
 | [Offset](../offset/) | Gumagawa ng parallel na rectangle (inset o outset) sa fixed na distansya |
+| [Trim](../trim/) | Inaalis ang bahagi sa pagitan ng dalawang intersection, na nag-iiwan ng bukas na polyline |
 | [Delete](../delete/) | Tinatanggal ang rectangle sa drawing |
 
 ## Properties
@@ -124,7 +125,7 @@ Kapag napili ang rectangle, ipinapakita ng properties panel ang parehong mga fie
 | Paraan ng pagguhit | 2 click (mga sulok) | I-click ang bawat vertex | I-click ang bawat endpoint |
 | Entity type | Closed `LWPOLYLINE` | Open o closed `LWPOLYLINE` | `LINE` bawat segment |
 | Palaging orthogonal ang mga gilid | Oo (sa paggawa) | Hindi | Hindi |
-| Trim / Extend | Hindi | Hindi | Oo |
+| Trim / Extend | Trim lang | Trim; Extend kapag bukas | Oo |
 | Pinakamainam para sa | Mga kahon, frame, rectangular na lugar | Arbitrary na outline at path | Indibidwal na segment, construction line |
 
 ## DXF — LWPOLYLINE Entity

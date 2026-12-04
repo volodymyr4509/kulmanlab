@@ -25,8 +25,8 @@ Kila mstatili ni kipengele tofauti cha `DIMENSION`. Zinashiriki nafasi sawa ya m
 ## Kuanza mnyororo
 
 1. Andika `dimcontinue` kwenye terminal au bonyeza kitufe cha **Dimension Continue** kwenye upau wa zana.
-2. **Ikiwa kipimo kiliwekwa tu hivi karibuni** — amri inakichukua kiotomatiki kama msingi (haihitaji kubonyeza).
-3. **Ikiwa hakuna kipimo cha hivi karibuni** — bonyeza kipimo chochote kilichopo ili kutumia kama msingi.
+2. **Msingi huchaguliwa kwa ajili yako** — kipimo cha mwisho cha mstari au kilichopangwa kwenye mchoro, bila kubonyeza.
+3. **Ikiwa tu mchoro hauna kipimo kama hicho** ndipo unaombwa kubonyeza kipimo cha msingi.
 4. **Bonyeza asili ya mstari wa upanuzi unaofuata** — muhtasari unaonyesha kipimo kipya unapasogeza mshale. Au andika `X,Y` na bonyeza **Enter** kwa kuratibu sahihi.
 5. Endelea kubonyeza (au kuandika) ili kupanua mnyororo. Kila kipimo kilichowekwa kinakuwa msingi mpya kiotomatiki.
 6. Bonyeza **Enter**, **Space**, au **Escape** ili kumaliza mnyororo.
@@ -42,7 +42,8 @@ Kila mstatili ni kipengele tofauti cha `DIMENSION`. Zinashiriki nafasi sawa ya m
 | Mwelekeo na upanuzi wa mstari wa upanuzi | Ndiyo |
 | Upangaji wa maandishi | Ndiyo |
 | Jina la mtindo | Ndiyo |
-| Rangi, Safu | Hainarithiwi — inatumia safu ya sasa |
+| Rangi, aina ya mstari, uzito wa mstari | Ndiyo |
+| Safu | Hapana — inatumia safu ya sasa |
 
 ## Kufunga mwelekeo wa kipimo
 
@@ -85,7 +86,7 @@ Huwezi kubadilisha mwelekeo katikati ya mnyororo. Anza [Dimension Linear](../dim
 | `Enter` | Inathibitisha thamani na kufunga kihariri |
 | Mistari mingi | Haisaidiwi |
 
-Angalia [Text Editor — hali rahisi](../../interface/text-editor/#simple-mode) kwa marejeo kamili.
+Angalia [Text Editor — hali rahisi](../../interface/text-editor/#hali-rahisi) kwa marejeo kamili.
 
 ## DXF — vipengele vya DIMENSION
 

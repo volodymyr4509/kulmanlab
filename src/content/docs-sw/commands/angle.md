@@ -34,7 +34,7 @@ Amri ya `Pembe` inapima pembe ya ndani kwenye kilele inayoundwa na sehemu mbili 
 2. **Bonyeza pointi ya kwanza** — mwisho wa mkono mmoja wa pembe. Au andika `X,Y` na ubonyeze **Enter** kwa kuratibu halisi.
 3. **Bonyeza kilele** — kona ambapo mikono miwili inakutana. Uingizaji wa kuratibu unafanya kazi hapa pia.
 4. **Bonyeza pointi ya tatu** — mwisho wa mkono wa pili. Uingizaji wa kuratibu unafanya kazi hapa pia. Kuweka pointi hii kunachapisha matokeo.
-5. **Bonyeza tena** (hiari) ili kuanza kipimo kipya kutoka kwa klik hiyo kama pointi mpya ya kwanza.
+5. **Bonyeza mahali popote au bonyeza kitufe chochote** ili kuondoa matokeo na kumaliza amri.
 
 ## Mkataba wa pembe ya ndani
 
@@ -44,9 +44,9 @@ Amri inakokotoa pembe kwa kutumia bidhaa ya nukta ya mwale miwili kutoka kwa kil
 - Mpangilio unaobonyeza pointi za mwisho hauathiri matokeo — nafasi ya kilele peke yake ndiyo inayohusika.
 - Pointi zilizo mstari (zote tatu kwenye mstari mmoja) zinarudisha 0° au 180°.
 
-## Kuunganisha vipimo
+## Baada ya matokeo
 
-Baada ya matokeo kuonekana, kubonyeza mara moja huanza kipimo kipya — pointi iliyopigiwa klik inakuwa pointi mpya ya kwanza. Amri haiondoki kiotomatiki hadi ubonyeze `Escape`.
+Matokeo yanabaki kwenye kiashiria hadi ubonyeze tena au ubonyeze kitufe, jambo linalomaliza amri. Ili kupima tena, endesha `Pembe` tena (**Enter** au **Space** bila kuandika chochote hurudia amri ya mwisho).
 
 ## Angle dhidi ya Distance
 
@@ -75,7 +75,7 @@ Badala ya kubonyeza, andika nafasi halisi kwa pointi yoyote ya tatu:
 | `,` | Funga X na uhamie uingizaji wa Y |
 | `Backspace` | Futa herufi ya mwisho iliyoandikwa |
 | `Enter` | Thibitisha kuratibu iliyoandikwa |
-| `Escape` | Ghairi na urudi hatua ya 2 |
+| `Escape` | Ghairi na uondoke |
 
 ## Maelezo
 

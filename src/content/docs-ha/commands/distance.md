@@ -1,6 +1,6 @@
 ---
 title: Distance — Auna Nisan Layi Madaidaici Tsakanin Tabo Biyu
-description: Umarnin Distance yana auna nisan Euclidean tsakanin tabo biyu da aka danna kuma yana nuna sakamako har zuwa lambobi 4 bayan digit. Danna sake bayan sakamakon don sarƙar sabon awo daga tabon ƙarshe.
+description: Umarnin Distance yana auna nisan Euclidean tsakanin tabo biyu da aka danna kuma yana nuna sakamako har zuwa lambobi 4 bayan digit.
 keywords: [auna nisa CAD, umarnin distance, awo na tabo-zuwa-tabo, nisan layi madaidaici, awo na CAD kulmanlab]
 group: measure
 order: 2
@@ -29,13 +29,13 @@ Umarnin `Nisa` yana auna nisan layi madaidaici (Euclidean) tsakanin tabo biyu da
 1. Rubuta `Nisa` a tashar umarni ko danna maɓallin kayan aiki na **Distance**.
 2. **Danna tabo na farko**, ko rubuta `X,Y` ka danna **Enter** don daidaitawa madaidaiciya.
 3. **Danna tabo na biyu** — nisan da aka aunata yana bayyana a tashar umarni. Shigar da daidaitawa yana aiki a nan ma.
-4. **Danna sake** (na zaɓi) don fara sabon awo. Umarnin yana ci gaba da zama a aiki.
+4. **Danna a ko'ina ko danna kowane maɓalli** don kawar da sakamakon ka kammala umarnin.
 
-Danna `Escape` a kowane lokaci don sake saita zuwa mataki na 2.
+Danna `Escape` a kowane lokaci don soke umarnin.
 
-## Sarƙar awo
+## Bayan sakamako
 
-Bayan sakamako ya bayyana, dannawa nan take yana farawa awo na gaba — tabon da aka danna ya zama sabon tabo na farko. Wannan yana barka ka auna jerin nisa ba tare da sake kunna umarnin ba.
+Sakamakon yana zama a tashar umarni har sai dannawarka ta gaba ko danna maɓalli, wanda ke kammala umarnin. Don sake aunawa, sake gudanar da `Nisa` (**Enter** ko **Space** ba tare da an rubuta komai ba yana maimaita umarnin ƙarshe).
 
 ## Distance da Angle
 
@@ -64,7 +64,7 @@ Maimakon dannawa, rubuta madaidaicin matsayi ga kowace tabo:
 | `,` | Kulle X ka koma shigar da Y |
 | `Backspace` | Share tsohon harafi na ƙarshe da aka rubuta |
 | `Enter` | Tabbatar da daidaitawar da aka rubuta |
-| `Escape` | Soke ka koma mataki na 2 |
+| `Escape` | Soke ka fita |
 
 ## Bayanan ƙari
 

@@ -19,7 +19,7 @@ Umarnin `Daidaita` yana sake matsayin abubuwan da aka zaɓa ta amfani da nauʼi 
 3. **Danna tabon tushe na farko (S1)**, sannan **danna tabon manufa na farko (D1)**.
 4. **Danna tabon tushe na biyu (S2)**, ko danna **Enter** ko **Space** don yin daidaitawa ta motsawa-kaɗai yanzu.
 5. **Danna tabon manufa na biyu (D2)**.
-6. Amsa tambayar canza girma: danna **Y** don canza girma, ko **N** / **Enter** don kiyaye girman asali.
+6. Amsa tambayar canza girma: danna **E** don canza girma, ko **A** / **Enter** don kiyaye girman asali.
 
 **Kunna, sannan zaɓi** — fara umarnin ba tare da zaɓi ba:
 
@@ -55,9 +55,9 @@ Bayan an sanya D1, danna **Enter** ko **Space** maimakon danna tabon tushe na bi
 Da zarar S2 da D2 duka an sanya su:
 
 - **Kusurwar juyawa** — bambancin da ke tsakanin shugabancin manufa (`D1 → D2`) da shugabancin tushe (`S1 → S2`).
-- **Tambayar canza girma** — `scale objects to alignment points? [Yes/No] <N>` tana bayyana, tare da **No** a matsayin tsoho:
-  - Danna **Y** don kuma canza girman zaɓin iri ɗaya a kewayen D1 don nisan `S1–S2` ya zama nisan `D1–D2`.
-  - Danna **N** ko **Enter** don kiyaye girman asali — motsawa da juyawa kaɗai ake amfani da su.
+- **Tambayar canza girma** — `Canja sikelin abubuwa zuwa wuraren daidaitawa? [Ee/A'a] <A>` tana bayyana, tare da **A'a** a matsayin tsoho:
+  - Danna **E** don kuma canza girman zaɓin iri ɗaya a kewayen D1 don nisan `S1–S2` ya zama nisan `D1–D2`.
+  - Danna **A** ko **Enter** don kiyaye girman asali — motsawa da juyawa kaɗai ake amfani da su.
 
 Dannawa maɓalli a tambayar canza girma yana amfani da daidaitawar nan take — babu wani mataki na tabbatarwa daban bayan zaɓen Ee ko Aʼa.
 
@@ -67,9 +67,9 @@ Dannawa maɓalli a tambayar canza girma yana amfani da daidaitawar nan take — 
 |-----|--------|
 | `Enter` / `Space` | Tabbatar da zaɓi ka ci gaba zuwa mataki na S1 |
 | `Enter` / `Space` (a mataki na S2) | Tsallake juyawa — yi daidaitawa ta motsawa-kaɗai ta amfani da S1 da D1 |
-| `Y` | Yi daidaitawar tare da canza girma |
-| `N` / `Enter` (a tambayar canza girma) | Yi daidaitawar ba tare da canza girma ba |
-| `Escape` | Yayin zaɓen tabo: kawar da su ka koma mataki na zaɓi; ba tare da zaɓi ba: soke umarnin |
+| `E` | Yi daidaitawar tare da canza girma |
+| `A` / `Enter` (a tambayar canza girma) | Yi daidaitawar ba tare da canza girma ba |
+| `Escape` | Soke umarnin |
 
 ## Zaɓi a lokacin umarnin
 
@@ -97,4 +97,4 @@ Abubuwan da aka daidaita suna ci gaba da zama zaɓaɓɓu a sabon matsayinsu, kum
 
 ## Abubuwan da ake goyon baya
 
-Align yana aiki akan kowane nauʼin abu da Move, Rotate, da Scale ke goyon baya — ana amfani da ayyukan `translate`, `Juya`, da `Sikeli` iri ɗaya waɗanda waɗannan umarni ke amfani da su, an aiwatar dasu a jere, don haka babu wanda aka bar shi.
+Align yana aiki akan kowane nauʼin abu da Move, Rotate, da Scale ke goyon baya — ana amfani da ayyukan `translate`, `rotate`, da `scale` iri ɗaya waɗanda waɗannan umarni ke amfani da su, an aiwatar dasu a jere, don haka babu wanda aka bar shi.

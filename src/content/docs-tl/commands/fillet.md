@@ -1,6 +1,6 @@
 ---
 title: Fillet Command — I-round ang Sulok gamit ang Tangent Arc
-description: Ini-round ng Fillet command ang sulok sa pagitan ng dalawang Line, Arc, o Polyline segment gamit ang tangent arc na may nakatakdang radius. Ang pag-round sa sariling sulok ng isang polyline ay direktang isinisingit ang arc sa loob nito; ang pag-round sa kabuuan ng isang open polyline ay pinagsasama ang dalawang panig sa isang bagong polyline.
+description: Ini-round ng Fillet command ang sulok sa pagitan ng dalawang Line, Arc, Circle, o Polyline segment gamit ang tangent arc na may nakatakdang radius. Ang pag-round sa sariling sulok ng isang polyline ay direktang isinisingit ang arc sa loob nito; ang pag-round sa kabuuan ng isang open polyline ay pinagsasama ang dalawang panig sa isang bagong polyline.
 keywords: [CAD fillet command, i-round ang sulok CAD, fillet arc, tangent arc, fillet polyline, fillet arc, kulmanlab]
 group: edit
 order: 11
@@ -8,15 +8,15 @@ order: 11
 
 # Fillet
 
-Ini-round ng `Bilugin` command ang sulok sa pagitan ng dalawang [Line](../line/), [Arc](../arc/), o [Polyline](../polyline/) segment sa pamamagitan ng pagsingit ng tangent arc na may nakatakdang radius, na tinitrim (o pinagsasama) ang mga napiling entity pabalik hanggang sa puntong iyon.
+Ini-round ng `Bilugin` command ang sulok sa pagitan ng dalawang [Line](../line/), [Arc](../arc/), [Circle](../circle/) o [Polyline](../polyline/) segment sa pamamagitan ng pagsingit ng tangent arc na may nakatakdang radius, na tinitrim (o pinagsasama) ang mga napiling entity pabalik hanggang sa puntong iyon.
 
-Gumagana ang Fillet sa **Line, Arc, at Polyline** entities — kasama na ang mga straight o arc segment ng polyline mismo.
+Gumagana ang Fillet sa **Line, Arc, Circle at Polyline** entities — kasama na ang mga straight o arc segment ng polyline mismo.
 
 ## Paggamit ng Fillet
 
 1. I-type ang `Bilugin` sa terminal o i-click ang **Fillet** button sa toolbar.
 2. **I-type ang fillet radius** at pindutin ang **Enter**.
-3. **I-click ang unang linya, arc, o polyline segment** — ang bahaging kinlik-an mo ang nagtatakda kung aling side ng intersection ang mapapanatili.
+3. **I-click ang unang linya, arc, circle, o polyline segment** — ang bahaging kinlik-an mo ang nagtatakda kung aling side ng intersection ang mapapanatili.
 4. **I-hover sa ikalawang entity** — may dashed arc preview na nagpapakita ng resultang fillet. Igalaw ang cursor papunta sa side na gusto mong panatilihin.
 5. **I-click** para i-apply.
 
@@ -35,6 +35,12 @@ Kapag nagtatawid ang dalawang entity, ia-apply ang fillet sa sulok na tinutukoy 
 - Mag-click malapit sa isang dulo ng unang entity para piliin ang half na iyon.
 - Igalaw ang cursor papunta sa gustong half ng ikalawang entity — nag-a-update nang live ang dashed preview.
 
+## Mga circle at radius 0
+
+- Hindi kailanman tinitrim ang **circle**: nananatili itong buo, tinitrim dito ang kabilang piraso, at hiwalay na arc ang fillet. Sa dalawang circle, arc lang sa pagitan nila ang idinaragdag.
+- Walang idinaragdag na arc ang radius na **0**: tinitrim o pinahahaba ang dalawang piraso para magtagpo sa matalas na sulok. Walang matitrim sa dalawang circle, kaya tinatanggihan ang mga ito.
+- Sa pagitan ng linya at arc, o dalawang arc, ang panig ng sulok na kinlik mo ang napapanatili.
+
 ## Ano ang Ginagawa ng Command
 
 Nakadepende ang resulta sa napili mo:
@@ -47,7 +53,7 @@ Minamana ng isinisingit o pinahabang arc ang kasalukuyang lineweight, color, lay
 
 ## Mga Sulok na Walang Totoong Angle na Puwedeng I-round
 
-Kung ang dalawang napiling segment ay nagtatagpo na nang tangent sa isang shared vertex — isang straight na polyline corner, o isang linya na maayos na dumadaloy papunta sa isang tangent-continuation arc segment — walang totoong sulok na puwedeng i-round ng anumang circle. Nadidetect ito ng Fillet at tumatanggi gamit ang mensaheng `cannot fillet: no tangent circle fits there` sa halip na gumuhit ng hindi ninanais na loop.
+Kung ang dalawang napiling segment ay nagtatagpo na nang tangent sa isang shared vertex — isang straight na polyline corner, o isang linya na maayos na dumadaloy papunta sa isang tangent-continuation arc segment — walang totoong sulok na puwedeng i-round ng anumang circle. Nadidetect ito ng Fillet at tumatanggi gamit ang mensaheng `Hindi mabilog, walang tangent na bilog na umaangkop dito` sa halip na gumuhit ng hindi ninanais na loop.
 
 ## Keyboard Reference
 
@@ -65,7 +71,8 @@ Kung ang dalawang napiling segment ay nagtatagpo na nang tangent sa isang shared
 | Line | Oo |
 | Arc | Oo |
 | Polyline (straight o arc segment) | Oo |
-| Circle, Ellipse | Hindi |
+| Circle | Oo — nananatiling buo |
+| Ellipse | Hindi |
 | Text, Spline, Dimension, Leader | Hindi |
 
 ## Fillet kumpara sa Chamfer
@@ -75,4 +82,4 @@ Kung ang dalawang napiling segment ay nagtatagpo na nang tangent sa isang shared
 | Uri ng Sulok | Rounded arc | Straight cut |
 | Input | Isang radius | Dalawang distansya (d1, d2) |
 | Isinisingit na Entity | Arc | Line |
-| Supported na entities | Lines, Arcs, at Polylines (straight o arc segment) | Lines at Polylines (straight segment lamang) |
+| Supported na entities | Lines, Arcs, Circles, at Polylines (straight o arc segment) | Lines at Polylines (straight segment lamang) |

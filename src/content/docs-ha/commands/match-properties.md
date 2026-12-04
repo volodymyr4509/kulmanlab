@@ -32,14 +32,14 @@ Danna maɓallin kayan aiki na **Match Properties** (alamar rolar fenti) a panel 
 
 ## Wace abubuwa ake kwafi
 
-MatchProperties yana kwafi abubuwan da suke na aji na tushe da ake raba tsakanin tushe da manufa. A mafi ƙaranci, **dukkan nauʼukan abu** suna raba waɗannan abubuwan:
+Abin da ake kwafi ya dogara da abin da tushe da manufa suka yi tarayya a kai:
 
-| Abu | Bayani |
-|----------|-------------|
-| **Launi** | Alamar launi na abu (ciki har da "By Layer" / "By Block") |
-| **Layer** | Layer da abin ke ciki |
+| Abu | Ana kwafi tsakanin |
+|----------|----------------|
+| **Launi**, **Layer** | Kowane abu biyu |
+| **Kaurin layi**, **Nauʼin layi**, **Girman nauʼin layi** | Kowane biyu daga: layuka, polylines, da'irori, baka, ellipses, splines, girma-girma, leaders — ba sai nauʼinsu ya zama ɗaya ba |
 
-Idan tushe da manufa nauʼin abu ɗaya ne (misali dukkansu girma-girma ne), ana kuma kwafin ƙarin abubuwan na musamman ga nauʼin — misali tsayin rubutu, girman kibiya, saitunan layin extension.
+Idan tushe da manufa iri ɗaya ne (misali dukkansu girma-girma ne), ana kuma kwafin abubuwan na musamman ga nauʼinsu — tsayin rubutu, girman kibiya, saitunan layin extension da makamantansu.
 
 Geometry (daidaitawa, radius, tsawo, da sauransu) ba ta taɓa shafarwa ba.
 

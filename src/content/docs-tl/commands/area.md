@@ -26,7 +26,7 @@ Sinusukat ng `Lawak` command ang saklaw na area at perimeter ng isang polygon na
 
 - **Vertex** — bawat na-click (o na-type) na punto ay nagiging vertex ng polygon; iginuguhit nang solid ang mga na-confirm na edge at pinupuno ang loob ng translucent na highlight.
 - **Preview edges** — ipinapakita ng mga dashed na linya ang nakabinbing edge mula sa huling vertex papunta sa cursor, at ang closing edge mula sa cursor pabalik sa unang vertex.
-- **Closing edge** — hindi mo na kailangang i-click ulit ang unang punto; awtomatikong nagsasara ang polygon kapag pinindot ang Enter.
+- **Closing edge** — hindi mo na kailangang i-click ulit ang unang punto; awtomatikong nagsasara ang polygon kapag pinindot ang Enter o Space.
 
 ## Pagsukat ng Area
 
@@ -39,7 +39,7 @@ Sinusukat ng `Lawak` command ang saklaw na area at perimeter ng isang polygon na
 
 ## Angle Lock at Eksaktong Distansya
 
-Pagkatapos mailagay ang unang vertex, ang paggalaw patungo sa isa sa mga naka-configure na angle-tracking increment (10°, 15°, 20°, 30°, 45°, o 90°, na maaaring i-set sa pamamagitan ng toolbar dropdown) ay nagla-lock sa susunod na edge sa direksyong iyon:
+Pagkatapos mailagay ang unang vertex, ang paggalaw patungo sa isa sa mga naka-configure na angle-tracking increment (ang hakbang ng **ANGL**: 10°, 20°, 30°, 45°, 90° o custom na anggulo; maaari rin itong naka-off) ay nagla-lock sa susunod na edge sa direksyong iyon:
 
 - Nagsa-snap ang preview ng edge sa naka-lock na direksyon, at may nakaguhit na angle-tracking indicator sa anchor vertex.
 - Mag-type ng haba at pindutin ang **Enter** para ilagay ang susunod na vertex nang eksakto sa distansyang iyon sa gilid ng naka-lock na direksyon.
@@ -54,7 +54,7 @@ Pagkatapos mailagay ang unang vertex, ang paggalaw patungo sa isa sa mga naka-co
 
 ## Pagsasara ng Polygon
 
-- Sinasara lamang ng Enter ang hugis kapag nailagay na ang **3 o higit pang** vertex — sa mas kaunti dito, walang epekto ito.
+- Sinasara lamang ng Enter o Space ang hugis kapag nailagay na ang **3 o higit pang** vertex — sa mas kaunti dito, walang epekto ito.
 - Awtomatikong idinadagdag ang edge mula sa huling vertex pabalik sa una at binibilang ito sa parehong area at perimeter.
 - Puwedeng ilagay ang mga punto sa anumang pagkakasunod-sunod (clockwise o counterclockwise) — magkapareho ang resulta.
 
@@ -63,10 +63,10 @@ Pagkatapos mailagay ang unang vertex, ang paggalaw patungo sa isa sa mga naka-co
 | | Area | Distance | Angle |
 |---|------|---------|-------|
 | Ano ang sinusukat | Saklaw na area & perimeter ng isang polygon | Straight-line na haba | Interior angle sa isang vertex |
-| Bilang ng click | 3 o higit pa, sarado sa Enter | 2 | 3 |
+| Bilang ng click | 3 o higit pa, isinasara ng Enter o Space | 2 | 3 |
 | Format ng resulta | `12.3456  Perimeter: 45.6789` | `12.3456` (units) | `45.0000°` |
-| Canvas preview | Napunong polygon na may dashed na closing edge | Linya mula sa unang punto papunta sa cursor | Dalawang linya mula sa vertex papunta sa cursor |
-| Pagkatapos ng resulta | Natatanggal sa anumang input, pagkatapos ay natatapos ang command | Nagkakadena ang click ng bagong sukatan | Nagkakadena ang click ng bagong sukatan |
+| Canvas preview | Napunong polygon na may dashed na closing edge | Linya mula sa unang punto papunta sa cursor | Dalawang linya mula sa vertex papunta sa dalawang dulo |
+| Pagkatapos ng resulta | Tinatapos ng anumang input ang command | Tinatapos ng anumang input ang command | Tinatapos ng anumang input ang command |
 | Pinakamainam para sa | Mga saklaw na lugar, area ng silid o panel | Haba ng gap o segment | Opening angle sa pagitan ng dalawang feature |
 
 ## Coordinate Entry
@@ -86,12 +86,12 @@ Sa halip na mag-click, i-type ang eksaktong posisyon para sa anumang vertex:
 | `,` | I-lock ang X at lumipat sa Y entry |
 | `Backspace` | Tanggalin ang huling na-type na character |
 | `Enter` / `Space` | Kumpirmahin ang na-type na coordinate o haba (Enter lang); kapag 3+ na vertex at walang nakabinbing entry, isinasara ang polygon |
-| `Escape` | Habang pumipili ng vertex: itinatapon ang mga nailagay na punto at nagsisimula ulit sa unang punto; pagkatapos ipakita ang resulta: itinatago ito at tinatapos ang command |
+| `Escape` | Tapusin ang command; itinatapon ang mga nailagay nang vertex |
 
 ## Mga Tala
 
-- Kinakalkula ang area gamit ang shoelace formula at palaging iniuulat bilang positibong value, anuman ang pagkakasunod-sunod ng click.
+- Kinakalkula ang area gamit ang [shoelace formula](https://en.wikipedia.org/wiki/Shoelace_formula) at palaging iniuulat bilang positibong value, anuman ang pagkakasunod-sunod ng click.
 - Ang mga self-intersecting na polygon (mga edge na nagkakrus-krus) ay nagbibigay pa rin ng numerical na resulta, ngunit maaaring hindi tumugma ang value sa visually enclosed na lugar — panatilihin ang non-crossing na pagkakasunod-sunod ng click para sa makabuluhang area.
 - Ipinapakita lamang ang mga resulta sa **terminal at bilang pansamantalang highlight sa canvas** — walang permanenteng idinadagdag sa drawing.
-- Hindi tulad ng Distance at Angle, hindi **kumakadena** ang Area nang awtomatiko sa bagong sukatan — pagkatapos itago ang resulta, patakbuhin ulit ang `Lawak` para sumukat ng ibang polygon.
+- Gaya ng Distance at Angle, hindi kusang nagsisimula ng bagong sukatan ang Area — patakbuhin ulit ang `Lawak` para sumukat ng ibang polygon.
 - Palaging 4 decimal places ang precision para sa parehong area at perimeter, sa parehong units gaya ng drawing coordinates (walang unit conversion).

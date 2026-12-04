@@ -14,7 +14,7 @@ Amri ya `Mstatili` inachora mstatili ulioratibiwa na mhimili uliofafanuliwa na m
 
 1. Andika `Mstatili` kwenye terminal au bonyeza kitufe cha **Rectangle** kwenye upau wa zana.
 2. **Bonyeza kona ya kwanza**, au andika `X,Y` na ubonyeze **Enter** kwa kuratibu sahihi.
-3. **Bonyeza kona iliyo kinyume** — mstatili huwekwa mara moja na amri hutoka. Uingizaji wa kuratibu unafanya kazi hapa pia. Kwa upana/urefu sahihi, angalia [Dimension entry](#dimension-entry) hapa chini.
+3. **Bonyeza kona iliyo kinyume** — mstatili huwekwa mara moja na amri hutoka. Uingizaji wa kuratibu unafanya kazi hapa pia. Au bonyeza `V` badala yake ili kuandika upana na urefu sahihi — angalia [Dimension entry](#dimension-entry) hapa chini.
 
 ```
   ● (bonyeza ya kwanza)────────────┐
@@ -38,14 +38,14 @@ Katika hatua yoyote ya kona unaweza kuandika nafasi sahihi:
 
 ## Dimension entry
 
-Baada ya kuweka kona ya kwanza, bonyeza **D** wakati wowote ili kuandika upana na urefu sahihi wa mstatili badala ya kutafuta kona iliyo kinyume kwa bonyeza huru:
+Baada ya kuweka kona ya kwanza, bonyeza **V** wakati wowote ili kuandika upana na urefu sahihi wa mstatili badala ya kutafuta kona iliyo kinyume kwa bonyeza huru:
 
 1. **Andika upana** na ubonyeze **Enter**.
 2. **Andika urefu** na ubonyeze **Enter**.
 3. Sogeza kishale — mstatili sasa umebandikwa kwenye kona ya kwanza na ukubwa uliouandika, ni mwelekeo tu unaobadilika kufuata robo ya kishale.
 4. **Bonyeza** kuweka mstatili katika mwelekeo huo.
 
-Kubonyeza **D** tena katika hatua ya kuchagua mwelekeo kunarudisha upana/urefu uliyoandika ukiwa umejazwa mapema na unaoweza kuhaririwa, ili uweze kurekebisha thamani kabla ya kuchagua mwelekeo.
+Kubonyeza **V** tena katika hatua ya kuchagua mwelekeo kunarudisha upana/urefu uliyoandika ukiwa umejazwa mapema na unaoweza kuhaririwa, ili uweze kurekebisha thamani kabla ya kuchagua mwelekeo.
 
 Upana na urefu ulioandika **hukumbukwa** na huonekana ukiwa umejazwa mapema wakati ujao unapotumia Dimension entry.
 
@@ -55,7 +55,7 @@ Upana na urefu ulioandika **hukumbukwa** na huonekana ukiwa umejazwa mapema waka
 |--------|---------|
 | `0`–`9`, `.`, `-` | Anza uingizaji wa kuratibu ya X |
 | `,` | Funga X na nenda kwa uingizaji wa Y |
-| `D` | Ingia kwenye hali ya Dimension entry (baada ya kona ya kwanza), au hariri tena thamani ulizoandika katika hatua ya kuchagua mwelekeo |
+| `V` | Ingia kwenye hali ya Dimension entry (baada ya kona ya kwanza), au hariri tena thamani ulizoandika katika hatua ya kuchagua mwelekeo |
 | `Enter` | Thibitisha kuratibu iliyoandikwa |
 | `Escape` | Futa |
 
@@ -84,7 +84,7 @@ Kwa sababu mstatili ni polyline, uchaguzi hufanya kazi kwa njia ile ile:
 
 ## Amri za uhariri zinazosaidiwa
 
-Amri zote za uhariri wa polyline zinatumika. Trim na Extend ni za [Line](../line/) pekee na hazifanyi kazi kwenye mstatili:
+Amri zote za uhariri wa polyline zinatumika. Mstatili ni polyline iliyofungwa, hivyo [Trim](../trim/) inaweza kuukata lakini [Extend](../extend/) haina ncha ya kunyoosha:
 
 | Amri | Kinachotokea kwa mstatili |
 |------|--------------------------|
@@ -94,6 +94,7 @@ Amri zote za uhariri wa polyline zinatumika. Trim na Extend ni za [Line](../line
 | [Mirror](../mirror/) | Huakisi ncha zote nne kwenye mhimili wa kioo |
 | [Scale](../scale/) | Hupima ncha zote nne kwa usawa kutoka kwa nukta ya msingi |
 | [Offset](../offset/) | Huunda mstatili sambamba (ndani au nje) kwa umbali uliowekwa |
+| [Trim](../trim/) | Huondoa sehemu kati ya makutano mawili, ikiacha polyline wazi |
 | [Delete](../delete/) | Huondoa mstatili kutoka kwa mchoro |
 
 ## Sifa
@@ -125,7 +126,7 @@ Mstatili unapochaguliwa paneli ya sifa inaonyesha uga zile zile kama polyline yo
 | Jinsi ya kuchora | Mibonyezo 2 (kona) | Bonyeza kila ncha | Bonyeza kila nukta ya mwisho |
 | Aina ya kipande | `LWPOLYLINE` iliyofungwa | `LWPOLYLINE` wazi au iliyofungwa | `LINE` kwa kila sehemu |
 | Pande daima za kulia | Ndiyo (wakati wa kuunda) | Hapana | Hapana |
-| Trim / Extend | Hapana | Hapana | Ndiyo |
+| Trim / Extend | Trim pekee | Trim; Extend ikiwa wazi | Ndiyo |
 | Bora kwa | Visanduku, fremu, maeneo ya mstatili | Mihtasari na njia za kiholela | Sehemu za mtu binafsi, mistari ya ujenzi |
 
 ## DXF — kipande cha LWPOLYLINE

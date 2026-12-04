@@ -8,7 +8,7 @@ order: 1
 
 # Leader
 
-Umarnin `LayinNuni` yana zana bayanin multileader a matakai huɗu: kibiya wanda ke taɓa fasali, layin leader wanda ke lanƙwasawa a dogleg, tabon rubutu, da alamar rubutu da aka rubuta. Daga dukkan umarnin bayani, Leader shine kaɗai wanda ke ƙunshe da mataki na shigar da rubutu mai hulɗa tare da preview na mai nuni mai walƙiya.
+Umarnin `LayinNuni` yana zana bayanin multileader a matakai huɗu: kibiya wanda ke taɓa fasali, layin leader wanda ke lanƙwasawa a dogleg, tabon rubutu, da alamar rubutu da aka rubuta. Ana rubuta alamar a cikin naʼurar gyaran rubutu.
 
 ## Yanayin multileader
 
@@ -29,9 +29,9 @@ Umarnin `LayinNuni` yana zana bayanin multileader a matakai huɗu: kibiya wanda 
 
 1. Rubuta `LayinNuni` a tashar umarni ko danna maɓallin kayan aiki na **Leader**.
 2. **Danna ƙarshen kibiya**, ko rubuta `X,Y` ka danna **Enter** don daidaitawa madaidaiciya.
-3. **Danna dogleg** — lanƙwasar a leader. Kusurwa tana kulle zuwa matakan 45°; rubuta tsawo ka danna **Enter** don sanya wuri madaidaici. Ko rubuta `X,Y` don shigar da daidaitawa cikakke.
+3. **Danna dogleg** — lanƙwasar a leader. Kulle-kusurwa yana aiki (matakin da aka saita da **ANGL**, 45° a tsoho); rubuta tsawo ka danna **Enter** don sanya wuri madaidaici. Ko rubuta `X,Y` don shigar da daidaitawa cikakke.
 4. **Danna matsayin rubutu** — inda alamar take kwaɓewa. Zaɓuɓɓuka iri ɗaya suna aiki: danna, kulle-kusurwa + tsawo, ko `X,Y`.
-5. **Rubuta rubutun alama** — preview na canvas yana sabuntawa a lokaci na rai tare da mai nuni mai walƙiya. Danna **Enter** don sanyawa.
+5. **Rubuta alamar** a cikin naʼurar gyaran rubutu, wadda ke buɗewa a matsayin rubutu. Danna **Escape** don tabbatar da ita ka rufe naʼurar.
 
 ## Shigar da daidaitawa (dukkan matakan tabo)
 
@@ -44,7 +44,7 @@ A kowane mataki na zaɓen tabo (ƙarshe, dogleg, matsayin rubutu) za ka iya rubu
 
 ## Kulle-kusurwa (matakai 3 da 4)
 
-Bayan kowace tabo da aka sanya, umarnin yana snap zuwa axes na 45° idan mai nuni ya kai nisa da ya isa. Yayin an kulle:
+Bayan kowace tabo da aka sanya, umarnin yana snap zuwa matakin bin kusurwa (45° a tsoho) idan mai nuni ya kai nisa da ya isa. Yayin an kulle:
 - Preview yana snap zuwa axis.
 - Rubuta tsawo ka danna **Enter** don sanya tabon na gaba a wannan nisan daidai.
 
@@ -52,15 +52,7 @@ Kulle-kusurwa da shigar da daidaitawa ba za su iya kasancewa tare ba — da zara
 
 ## Gyara alamar rubutu
 
-Yayin rubuta alamar a mataki na 5, za ka iya kewaya da gyara rubutun kafin sanyawa:
-
-| Maɓalli | Aiki |
-|-----|--------|
-| Kowane haruf mai buga | Sanya a matsayin mai nuni |
-| `←` / `→` | Motsa mai nuni hagu ko dama |
-| `Backspace` | Share haruf zuwa hagu na mai nuni |
-| `Delete` | Share haruf zuwa dama na mai nuni |
-| `Enter` | Sanya leader |
+Ana rubuta alamar a cikin [naʼurar gyaran rubutu](../../interface/text-editor/) ɗin nan da [Text](../text/) ke amfani da ita, a **rich** mode: **Enter** yana sanya karyewar layi, **Escape** kuma yana tabbatar da alamar ya rufe naʼurar.
 
 ## Shugabancin rubutu kai tsaye
 
@@ -85,30 +77,23 @@ Babu bukatar daidaitawa da hannu — motsa mai nuni zuwa gefen da kake son alama
 | `Backspace` | Share tsohon harafi na ƙarshe da aka rubuta |
 | `Enter` | Tabbatar da daidaitawa ko nisa da aka rubuta |
 
-**Mataki na shigar da rubutu**
+Yayin da naʼurar gyaran rubutu take buɗe, maɓallanta ne ke aiki — duba [Naʼurar Gyaran Rubutu](../../interface/text-editor/).
 
 | Maɓalli | Aiki |
 |-----|--------|
-| Haruf mai buga | Sanya a mai nuni |
-| `←` / `→` | Motsa mai nuni |
-| `Backspace` | Share hagu |
-| `Delete` | Share dama |
-| `Enter` | Sanya leader |
-
-| Maɓalli | Aiki |
-|-----|--------|
-| `Escape` | Soke ka koma mataki na 2 |
+| `Escape` | Soke umarnin (matakan tabo), ko tabbatar da alamar (naʼurar gyaran rubutu) |
 
 ## Gyara leader da ke akwai
 
-**Danna sau biyu** multileader da aka sanya don sake buɗe naʼurar gyaran rubutu a **rich** mode. A rich mode za ka iya amfani da bold, italic, da abubuwan da aka canza na font ko tsayi ga kowane harafi, da sanya karyewar layi da `Enter`. Danna **Escape** don tabbatarwa ka rufe.
+**Danna sau biyu** multileader da aka sanya don sake buɗe naʼurar gyaran rubutu a **rich** mode. A rich mode za ka iya amfani da bold, italic, layin ƙasa, layin gogewa, da abubuwan da aka canza na font ko tsayi ga kowane harafi, da sanya karyewar layi da `Enter`. Danna **Escape** don tabbatarwa ka rufe.
 
-Duba [Naʼurar Gyaran Rubutu — rich mode](../../interface/text-editor/#rich-mode) don cikakken bayani.
+Duba [Naʼurar Gyaran Rubutu — rich mode](../../interface/text-editor/#yanayin-rich) don cikakken bayani.
 
 ## Ƙarawa da cirewa na hannaye
 
 - Don ƙara ƙarin hannu na kibiya zuwa leader da ke akwai: [LeaderAdd](../leader-add/)
 - Don cire hannu daga leader wanda yake da biyu ko fiye: [LeaderRemove](../leader-remove/)
+- Don zaɓar tsoffin kan kibiya, sauka, maƙalawa da rubutu ga sabbin leader: [LeaderStyle](../leader-style/)
 
 ## Dacewar DXF
 

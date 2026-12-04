@@ -17,7 +17,7 @@ Umarnin `CireHannuNuni` yana cire hannu na kibiya ɗaya daga multileader da ke a
 3. **Motsa mai nuni kusa da hannun** da kake son cirewa — hannu mafi kusa an haskaka shi da alama.
 4. **Danna** don cire wannan hannun.
 
-Ana cire hannun kuma umarnin yana ci gaba da zama a aiki — za ka iya nan take danna wani leader (ko wanda iri ɗaya) don cire ƙarin hannaye. Danna **Enter**, **Space**, ko **Escape** don kammalawa.
+Ana cire hannun kuma umarnin yana ci gaba da zama a kan leader ɗin nan, don haka za ka iya cire ƙarin hannayensa. Yana ƙarewa da kansa idan hannu ɗaya ya rage; danna **Enter**, **Space** ko **Escape** don gamawa da wuri. Don aiki a kan wani leader daban, sake gudanar da umarnin.
 
 ```
   Kafin:                     Bayan:

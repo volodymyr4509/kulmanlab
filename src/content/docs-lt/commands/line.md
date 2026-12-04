@@ -1,6 +1,6 @@
 ---
 title: Line komanda — linijų braižymas, grandinimas, apkirpimas ir pratęsimas
-description: Line komanda nubrėžia atskiras tiesių linijų atkarpas, kurias galima grandinti galas į galą. Linijos yra vienintelis objekto tipas, su kuriuo veikia Trim ir Extend. Pilnas DXF keitimasis kaip LINE objektai.
+description: Line komanda nubrėžia atskiras tiesių linijų atkarpas, kurias galima grandinti galas į galą. Braižant grandinę galima uždaryti ar atšaukti atkarpas. Pilnas DXF keitimasis kaip LINE objektai.
 keywords: [CAD line komanda, tiesios linijos braižymas CAD, linijų atkarpų grandinimas, linijos apkirpimas CAD, linijos pratęsimas CAD, kampo užraktas CAD, DXF LINE objektas, kulmanlab]
 group: shapes
 order: 1
@@ -26,6 +26,15 @@ Komanda `line` nubrėžia atskiras tiesių linijų atkarpas, saugomas kaip atski
 
 Reikia tik vienos atkarpos? Paspauskite **Enter**, **Space** arba **Escape** iškart po 3 žingsnio.
 
+## Uždarymas ir atšaukimas
+
+Grandinant raginimas siūlo parinktis laužtiniuose skliaustuose; įveskite parinkties raidę:
+
+- **Atšaukti** (`A`), nuo pirmos atkarpos, pašalina paskutinę liniją ir tęsia nuo ten, kur ji prasidėjo. Tai tikras atšaukimas, todėl `Ctrl+Z` linijos negrąžins.
+- **Uždaryti** (`U`), nuo antros atkarpos, nubrėžia liniją atgal į grandinės pradžią ir užbaigia komandą.
+
+Raidės priklauso nuo sąsajos kalbos.
+
 ## Koordinačių įvedimas
 
 Užuot spustelėję, galite įvesti tikslią padėtį pradžios ar bet kuriam vėlesniam taškui:
@@ -37,10 +46,10 @@ Užuot spustelėję, galite įvesti tikslią padėtį pradžios ar bet kuriam v�
 
 ## Kampo užraktas ir tikslaus ilgio įvedimas
 
-Judindami žymeklį po taško padėjimo, komanda stebi 45° prisitraukimo ašį (0°, 45°, 90°, 135°, …). Kampas **užsirakina**, kai:
+Judindami žymeklį po taško padėjimo, komanda stebi kampo sekimo žingsnį, nustatomą su **ANGL** valdymo juostoje (pagal numatytuosius nustatymus 45°: 0°, 45°, 90°, …; taip pat gali būti 10°, 20°, 30°, 90°, pasirinktinis kampas arba išjungta). Kampas **užsirakina**, kai:
 
-- žymeklis yra bent **5 × rankenėlės dydžio** atstumu nuo inkaro, **ir**
-- yra per **1 rankenėlės dydį** statmenu atstumu nuo artimiausios ašies.
+- žymeklis yra bent **2 × rankenėlės dydžio** atstumu nuo inkaro, **ir**
+- yra per **1 rankenėlės dydį** statmenu atstumu nuo artimiausios krypties.
 
 Kai užrakinta, peržiūra prisitraukia prie ašies ir galite įvesti tikslų ilgį:
 
@@ -61,6 +70,8 @@ Grįžus arti inkaro taško, užraktas atsileidžia.
 |----------|----------|
 | `0`–`9`, `.`, `-` | Pradeda X koordinatės įvedimą arba atstumą, kai kampas užrakintas |
 | `,` | Užrakina X ir pereina prie Y įvedimo |
+| `A` | Atšaukia paskutinę atkarpą (nuo pirmos atkarpos, kai nevyksta joks įvedimas) |
+| `U` | Uždaro grandinę ir išeina (nuo antros atkarpos, kai nevyksta joks įvedimas) |
 | `Backspace` | Ištrina paskutinį įvestą simbolį |
 | `Enter` | Patvirtina įvestą koordinatę ar ilgį arba užbaigia grandinę, jei nieko neįvesta |
 | `Space` | Tas pats kaip `Enter` — užbaigia grandinę, nebent renkamas ilgis, tuomet patvirtina tą ilgį |
@@ -88,7 +99,7 @@ Vieno galo ištempimas niekada neveikia kito. Tai skiriasi nuo [Polyline](../pol
 
 ## Palaikomos redagavimo komandos
 
-Linijos yra **vienintelis** objektas, su kuriuo veikia [Trim](../trim/) ir [Extend](../extend/). Taip pat taikomos visos standartinės transformavimo komandos:
+Linijos veikia su [Trim](../trim/), [Extend](../extend/) ir visomis standartinėmis transformavimo komandomis:
 
 | Komanda | Kas nutinka linijai |
 |---------|---------------------|
@@ -98,8 +109,8 @@ Linijos yra **vienintelis** objektas, su kuriuo veikia [Trim](../trim/) ir [Exte
 | [Mirror](../mirror/) | Atspindi abu galus per atspindžio ašį |
 | [Scale](../scale/) | Vienodai keičia abiejų galų mastelį nuo bazinio taško |
 | [Offset](../offset/) | Sukuria lygiagrečią liniją fiksuotu statmenu atstumu |
-| [Trim](../trim/) | Perpjauna liniją sankirtose — **tik linijoms** |
-| [Extend](../extend/) | Ištempia artimiausią galą iki ribos — **tik linijoms** |
+| [Trim](../trim/) | Perpjauna liniją sankirtose |
+| [Extend](../extend/) | Ištempia artimiausią galą iki ribos |
 | [Delete](../delete/) | Pašalina liniją iš brėžinio |
 
 ## Savybės
@@ -130,7 +141,7 @@ Visi laukai redaguojami tiesiogiai skydelyje neperleidžiant komandos iš naujo.
 | | Line | Polyline |
 |---|------|----------|
 | Objektų skaičius | Vienas `LINE` kiekvienai atkarpai | Vienas `LWPOLYLINE` visam keliui |
-| Trim / Extend | Taip — atkarpa po atkarpos | Ne |
+| Trim / Extend | Taip | Taip |
 | Uždara figūra | Ne | Taip (uždarymo vėliavėlė) |
 | Redagavimas rankenėlėmis | Atskirų galų tempimas | Bet kurios viršūnės perkėlimas keliu |
 | Geriausiai tinka | Konstrukcinėms linijoms, pavienėms atkarpoms, geometrijai, kurią apkirpsite | Kontūrams, apybraižoms, figūroms, kurias laikote vientisas |

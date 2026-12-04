@@ -1,6 +1,6 @@
 ---
 title: "PageManager Command — Edit Layout Paper Size and Scale"
-description: "Amri ya PageManager hufungua paneli ya mipangilio ya ukurasa kwa mpangilio unaotumika, ambapo unaweza kubadilisha muundo wa karatasi, mwelekeo, na kiwango cha vitengo vya mchoro."
+description: "Amri ya PageManager hufungua paneli ya mipangilio ya ukurasa kwa mpangilio, ambapo unaweza kubadilisha muundo wa karatasi, mwelekeo, na kiwango cha vitengo vya mchoro."
 keywords: [page manager, layout settings, paper size, drawing scale, layout space, kulmanlab]
 group: layouts
 order: 3
@@ -8,7 +8,7 @@ order: 3
 
 # PageManager
 
-Amri ya `KidhibitiKurasa` hufungua mazungumzo ya mipangilio ya ukurasa kwa mpangilio unaotumika, ikikuruhusu kubadilisha muundo wa karatasi, mwelekeo, na kiwango kati ya vitengo vya mchoro na milimita.
+Amri ya `KidhibitiKurasa` hufungua mazungumzo ya mipangilio ya ukurasa kwa mpangilio, ikikuruhusu kubadilisha muundo wa karatasi, mwelekeo, na kiwango kati ya vitengo vya mchoro na karatasi.
 
 ## Kufungua Kidhibiti cha Ukurasa
 
@@ -19,9 +19,10 @@ Amri ya `KidhibitiKurasa` hufungua mazungumzo ya mipangilio ya ukurasa kwa mpang
 
 | Mipangilio | Maelezo |
 |-----------|---------|
+| **Mpangilio** | Mpangilio ambao mipangilio inatumika kwake |
 | **Muundo wa karatasi** | Ukubwa wa karatasi ya kawaida (A4, A3, A2, Letter, n.k.) |
 | **Mwelekeo** | Wima au Mlalo |
-| **Kiwango** | Vitengo vya mchoro kwa mm — hudhibiti jinsi kuratibu za mfano zinavyooanishwa na karatasi |
+| **Kipimo** | Jinsi vitengo vya mchoro vinavyooanishwa na karatasi: chagua kutoka kwenye orodha, au andika yako mwenyewe kama mm au inchi kadhaa = vitengo kadhaa |
 
 Kubadilisha ukubwa wa karatasi au kiwango hupima tena miradi yote iliyopo katika mpangilio kwa usawa ili nafasi zao zibaki sahihi.
 

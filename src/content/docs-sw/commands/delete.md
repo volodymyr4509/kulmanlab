@@ -12,27 +12,24 @@ Amri ya `Futa` huondoa vipengele vilivyochaguliwa kutoka kwenye mchoro. Ufutaji 
 
 ## Njia mbili za kufuta
 
-### Chagua kwanza, kisha futa
+**Chagua kwanza, kisha futa** — njia ya haraka zaidi:
 
-1. **Chagua vipengele** kwenye skrini kwa kubonyeza au kuburuta sanduku la uchaguzi.
-2. **Andika `Futa`** kwenye terminal, bonyeza kitufe cha **Delete** kwenye upau wa zana, au bonyeza kitufe cha **Delete** kwenye kibodi. Vipengele vilivyochaguliwa vinafutwa mara moja.
+1. **Chagua vipengele** kwenye turubai.
+2. **Andika `Futa`** kwenye terminal, bonyeza kitufe cha **Delete** kwenye upau wa zana, **au bonyeza moja kwa moja kitufe cha `Delete` au `Backspace`**. Vipengele vinaondolewa mara moja, bila uthibitisho wa ziada.
 
-### Amilisha, kisha chagua
+**Amilisha, kisha chagua**:
 
-1. **Andika `Futa`** au bonyeza kitufe cha **Delete** kwenye upau wa zana (bila uchaguzi wowote wa awali).
-2. **Chagua vipengele** unavyotaka kufuta.
-3. **Bonyeza Enter** au **Space** kuthibitisha — vipengele vilivyochaguliwa vinafutwa.
+1. **Andika `Futa`** au bonyeza kitufe cha upau wa zana (bila uchaguzi wowote).
+2. **Chagua vitu** — bonyeza kubadilisha, au buruta kuchagua kwa eneo.
+3. Bonyeza **Enter**, **Space**, au **Delete** kuthibitisha na kuondoa vipengele vilivyochaguliwa.
 
 ## Mkato wa kitufe cha Delete
 
-Kitufe cha **Delete** kwenye kibodi hufanya kazi kama mkato wa ulimwengu wakati wowote:
+Kitufe cha `Delete` au `Backspace` hufanya kazi kama **mkato wa ulimwengu** — ikiwa kuna vipengele vilichaguliwa, kubonyeza chochote kati ya hivyo huvifuta mara moja (`Backspace` badala yake huhariri mstari wa amri unapoandika humo), hata bila kufungua amri ya Delete kwenye terminal.
 
 ```
-Vipengele vilivyochaguliwa + Delete  →  hufutwa mara moja
-Hakuna uchaguzi + Delete             →  huamilisha amri ya delete
+Bonyeza kipengele → bonyeza Delete → imekamilika
 ```
-
-Huhitaji kufungua amri kupitia terminal au upau wa zana kwanza.
 
 ## Uchaguzi wakati wa amri
 
@@ -41,17 +38,12 @@ Huhitaji kufungua amri kupitia terminal au upau wa zana kwanza.
 | **Bonyeza** | Chagua au aachia kipengele kimoja |
 | **Buruta kulia** (mkali) | Chagua vipengele vilivyo ndani ya sanduku kikamilifu |
 | **Buruta kushoto** (makutano) | Chagua vipengele vyovyote vinavyoingiliana na sanduku |
-| **Enter** au **Space** | Thibitisha uchaguzi na ufute |
+| **Enter** / **Space** / **Delete** | Thibitisha uchaguzi na ufute |
 | **Escape** | Ghairi bila kufuta chochote |
 
 ## Kurejesha vipengele vilivyofutwa
 
-Ufutaji hauna wa kudumu katika kikao cha sasa. Tumia [Undo](../undo/) kurejesha vipengele vilivyofutwa:
-
-- Andika `Tendua` kwenye terminal, au
-- Bonyeza mkato wa kibodi wa Undo (`Ctrl+Z` kwenye Windows/Linux, `Cmd+Z` kwenye macOS).
-
-[Redo](../redo/) inaweza kutumika kufuta tena baada ya kutendua iwapo umeamua kubadilisha mawazo yako.
+Ufutaji unaweza kutenduliwa kwa [Undo](../undo/) (andika `Tendua` au tumia kitufe cha upau wa zana). Hadi **hatua 20** zinaweza kutenduliwa kwa kila faili, na historia hudumu baada ya kupakia upya ukurasa. Ufutaji wa zamani kuliko hizo hauwezi kurejeshwa.
 
 ## Vipengele vinavyosaidiwa
 

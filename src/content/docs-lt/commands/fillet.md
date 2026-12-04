@@ -1,6 +1,6 @@
 ---
 title: Fillet komanda — kampo suapvalinimas liestiniu lanku
-description: Fillet komanda suapvalina kampą tarp dviejų Line, Arc ar Polyline atkarpų nurodyto spindulio liestiniu lanku. Suapvalinus paties polilinijos kampą, lankas įterpiamas vietoje; suapvalinus tarp atvirų polilinijų, abi pusės sujungiamos į vieną naują poliliniją.
+description: Fillet komanda suapvalina kampą tarp dviejų Line, Arc, Circle ar Polyline atkarpų nurodyto spindulio liestiniu lanku. Suapvalinus paties polilinijos kampą, lankas įterpiamas vietoje; suapvalinus tarp atvirų polilinijų, abi pusės sujungiamos į vieną naują poliliniją.
 keywords: [CAD fillet komanda, kampo suapvalinimas CAD, suapvalinimo lankas, liestinis lankas, polilinijos suapvalinimas, lanko suapvalinimas, kulmanlab]
 group: edit
 order: 11
@@ -8,15 +8,15 @@ order: 11
 
 # Fillet
 
-Komanda `fillet` suapvalina kampą tarp dviejų [Line](../line/), [Arc](../arc/) ar [Polyline](../polyline/) atkarpų įterpdama nurodyto spindulio liestinį lanką ir apkirpdama (ar sujungdama) pasirinktus objektus iki vietos, kur prasideda lankas.
+Komanda `fillet` suapvalina kampą tarp dviejų [Line](../line/), [Arc](../arc/), [Circle](../circle/) ar [Polyline](../polyline/) atkarpų įterpdama nurodyto spindulio liestinį lanką ir apkirpdama (ar sujungdama) pasirinktus objektus iki vietos, kur prasideda lankas.
 
-Fillet veikia su **Line, Arc ir Polyline** objektais — įskaitant paties polilinijos tiesias ar lanko atkarpas.
+Fillet veikia su **Line, Arc, Circle ir Polyline** objektais — įskaitant paties polilinijos tiesias ar lanko atkarpas.
 
 ## Fillet naudojimas
 
 1. Terminale įveskite `fillet` arba spustelėkite įrankių juostos mygtuką **Fillet**.
 2. **Įveskite suapvalinimo spindulį** ir paspauskite **Enter**.
-3. **Spustelėkite pirmą liniją, lanką ar polilinijos atkarpą** — dalis, ant kurios spustelėjate, nustato, kuri bet kokios sankirtos pusė paliekama.
+3. **Spustelėkite pirmą liniją, lanką, apskritimą ar polilinijos atkarpą** — dalis, ant kurios spustelėjate, nustato, kuri bet kokios sankirtos pusė paliekama.
 4. **Užveskite žymeklį ant antro objekto** — brūkšninė lanko peržiūra rodo gautą suapvalinimą. Perkelkite žymeklį į pusę, kurią norite palikti.
 5. **Spustelėkite**, kad pritaikytumėte.
 
@@ -34,6 +34,12 @@ Kai du objektai kertasi, suapvalinimas taikomas kampui, nustatytam pagal spustel
 
 - Spustelėkite arti vieno pirmo objekto galo, kad pasirinktumėte tą pusę.
 - Perkelkite žymeklį į norimą antro objekto pusę — brūkšninė peržiūra atnaujinama gyvai.
+
+## Apskritimai ir spindulys 0
+
+- **Apskritimas** niekada neapkerpamas: jis lieka visas, kita dalis apkerpama iki jo, o suapvalinimas yra atskiras lankas. Tarp dviejų apskritimų tiesiog atsiranda lankas.
+- Spindulys **0** lanko neprideda: dvi dalys apkerpamos ar pratęsiamos, kad susitiktų aštriu kampu. Dviejuose apskritimuose nėra ko apkirpti, todėl jie atmetami.
+- Tarp linijos ir lanko ar dviejų lankų paliekama ta kampo pusė, kurią spustelėjote.
 
 ## Ką komanda sukuria
 
@@ -65,7 +71,8 @@ Jei dvi pasirinktos atkarpos jau susitinka liestiniu būdu bendroje viršūnėje
 | Line | Taip |
 | Arc | Taip |
 | Polyline (tiesi ar lanko atkarpa) | Taip |
-| Circle, Ellipse | Ne |
+| Circle | Taip — lieka visas |
+| Ellipse | Ne |
 | Text, Spline, Dimension, Leader | Ne |
 
 ## Fillet ir Chamfer
@@ -75,4 +82,4 @@ Jei dvi pasirinktos atkarpos jau susitinka liestiniu būdu bendroje viršūnėje
 | Kampo tipas | Suapvalintas lankas | Tiesus nuskėlimas |
 | Įvestis | Vienas spindulys | Du atstumai (d1, d2) |
 | Įterpiamas objektas | Arc | Line |
-| Palaikomi objektai | Lines, Arcs ir Polylines (tiesios ar lanko atkarpos) | Lines ir Polylines (tik tiesios atkarpos) |
+| Palaikomi objektai | Lines, Arcs, Circles ir Polylines (tiesios ar lanko atkarpos) | Lines ir Polylines (tik tiesios atkarpos) |

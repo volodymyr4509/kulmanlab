@@ -14,7 +14,7 @@ Amri ya **Import** hupakia mchoro uliopo kutoka kwa mfumo wa faili wako wa ndani
 
 1. Bonyeza kitufe cha **Import** kwenye upau wa zana (ikoni ya folda) katika jopo la Faili juu ya skrini.
 2. Kichaguzi cha faili cha kivinjari chako kinafunguka. Nenda kwenye faili yako ya mchoro na uichague.
-3. Mchoro unapakiwa kwenye turubai mara moja. Dirisha linarekabishwa kwa viumbe vyote kiotomatiki.
+3. Mchoro unapakiwa kwenye turubai na dirisha linarekebishwa kwa viumbe vyote kiotomatiki. Kwa faili kubwa, upau hupita chini ya upau wa zana hadi mchoro uonekane.
 
 Njia mbadala, unaweza kukokota na kudondosha faili moja kwa moja kwenye turubai.
 
@@ -70,7 +70,7 @@ KulmanLab hufungua upya kiotomatiki faili iliyohaririwa hivi karibuni zaidi ukur
 
 | Tatizo | Sababu inayowezekana | Suluhisho |
 |--------|----------------------|-----------|
-| Turubai ni tupu baada ya kuingiza | Viumbe vya DXF vinatumia aina zisizooungwa mkono (mfano INSERT) | Viumbe vilipitwa — terminal huorodhesha kila aina iliyorukwa pamoja na idadi, kwa mfano `Could not read INSERT: 12`. Faili ambayo si mchoro halali kabisa huripoti `Could not read <file>: not a valid drawing file` |
+| Turubai ni tupu baada ya kuingiza | Faili ina aina za viumbe zisizosomwa pekee | Hizo hurukwa — terminal huorodhesha kila aina iliyorukwa pamoja na idadi, kwa mfano `Could not read 3DFACE: 12`. Faili ambayo si mchoro halali kabisa huripoti `Could not read <file>: not a valid drawing file` |
 | Kitufe cha Import hakifanyi chochote | Kivinjari kilizuia kichaguzi cha faili | Bonyeza kitufe mara moja zaidi; vivinjari vingine vinahitaji ishara mpya ya mtumiaji |
 | Vipimo vinaonekana vibaya | DXF kutoka kwa zana inayoandika jiometri ya kipimo isiyo ya kawaida | Hamisha tena kutoka kwa programu ya chanzo ukitumia toleo la sasa la DXF |
 

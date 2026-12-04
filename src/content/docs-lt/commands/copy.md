@@ -1,6 +1,6 @@
 ---
 title: Copy komanda — objektų dubliavimas naujoje vietoje
-description: Copy komanda sukuria perkeltus pasirinktų objektų dublikatus palikdama originalus vietoje. Palaiko išankstinį pasirinkimą, kampo užraktą ir tikslų atstumo įvedimą. Kopijos padedamos ir komanda išeina; originalai lieka nepakeisti.
+description: Copy komanda sukuria perkeltus pasirinktų objektų dublikatus palikdama originalus vietoje. Palaiko išankstinį pasirinkimą, kampo užraktą ir tikslų atstumo įvedimą. Komanda deda kopijas tol, kol ją užbaigiate; originalai lieka nepakeisti.
 keywords: [CAD copy komanda, objektų dubliavimas CAD, CAD objektų kopijavimas, geometrijos klonavimas CAD, kampo užraktas kopijuojant, tikslus atstumas kopijuojant, kulmanlab]
 group: edit
 order: 2
@@ -47,7 +47,7 @@ Bazinio taško ar paskirties žingsnyje vietoj spustelėjimo galite įvesti tiks
 
 ## Kampo užraktas ir tikslus atstumas
 
-Nustačius bazinį tašką, komanda prisitraukia prie 45° ašių (0°, 45°, 90°, 135°, …), kai žymeklis pakankamai toli ir šalia ašies. Užrakinus įveskite atstumą ir paspauskite **Enter**, kad kopijos būtų padėtos tiksliai tokiu poslinkiu.
+Nustačius bazinį tašką, komanda prisitraukia prie kampo sekimo žingsnio (pagal numatytuosius nustatymus 45°, nustatoma su **ANGL**), kai žymeklis pakankamai toli ir šalia ašies. Užrakinus įveskite atstumą ir paspauskite **Enter**, kad kopijos būtų padėtos tiksliai tokiu poslinkiu.
 
 | Klavišas | Veiksmas |
 |----------|----------|
@@ -65,6 +65,7 @@ Nustačius bazinį tašką, komanda prisitraukia prie 45° ašių (0°, 45°, 90
 | `,` | Užrakina X ir pereina prie Y įvedimo |
 | `Backspace` | Ištrina paskutinį įvestą simbolį |
 | `Enter` | Patvirtina koordinatę arba pritaiko kopiją įvestu atstumu |
+| `Enter` / `Space` (nieko neįvesta) | Užbaigia padėjus kopijas |
 | `Escape` | Atšaukia ir atstato |
 
 ## Pasirinkimas komandos metu
@@ -76,9 +77,9 @@ Nustačius bazinį tašką, komanda prisitraukia prie 45° ašių (0°, 45°, 90
 | **Tempimas į kairę** (kertantis) | Prideda objektus, kertančius rėmelio ribą |
 | **Enter** / **Space** | Patvirtina pasirinkimą |
 
-## Po kopijavimo
+## Kelių kopijų padėjimas
 
-**Originalai lieka pasirinkti** — naujos kopijos pridedamos į brėžinį, tačiau pasirinkimas išvalomas ir komanda išeina. Norėdami iškart dirbti su kopijomis, dar kartą paleiskite Copy su pasirinkimu arba pradėkite naują komandą.
+Padėjus kopiją komanda lieka aktyvi: kiekviena kita paskirtis padeda dar vieną rinkinį, matuojamą nuo to paties bazinio taško. Norėdami užbaigti (kai niekas nerenkama), paspauskite **Enter** arba **Space** – taip išvalomas ir pasirinkimas – arba paspauskite **Escape**.
 
 ## Copy ir Move
 
@@ -86,7 +87,7 @@ Nustačius bazinį tašką, komanda prisitraukia prie 45° ašių (0°, 45°, 90
 |---|------|------|
 | Originalai | Lieka vietoje | Pašalinami iš pradinės padėties |
 | Rezultatų skaičius | Padidėja nukopijuotų objektų skaičiumi | Nekinta |
-| Po operacijos | Originalai vis dar pasirinkti | Perkelti objektai pasirinkti naujoje vietoje |
+| Po operacijos | Komanda deda kopijas, kol ją užbaigiate | Komanda baigiasi, perkelti objektai pasirinkti |
 | Geriausiai tinka | Geometrijos kartojimui, simetriškiems išdėstymams | Geometrijos perkėlimui |
 
 ## Palaikomi objektai

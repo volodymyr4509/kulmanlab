@@ -18,24 +18,24 @@ Andika `KidhibitiMiundo` kwenye terminal. Hii ni tofauti na kichaguzi cha muundo
 
 | Kikundi | Yaliyomo |
 |---------|----------|
-| **User** | Muundo kutoka faili zako mwenyewe za `.pat` zilizopakiwa, zikigawanywa zaidi kulingana na faili ambayo kila muundo ulitoka (huonyeshwa tu baada ya kupakia moja) |
+| **User** | Muundo ulioongeza kutoka faili za `.pat`, ulioorodheshwa kwa jina (huonyeshwa tu baada ya kuongeza mmoja) |
 | **Standard** | `SOLID` pamoja na jedwali la muundo la mchoro huu lenyewe — kila mchoro mpya huanza na maktaba ile ile iliyojengwa ndani, sawa na tabaka na aina za mstari zake |
 
 Bofya muundo wowote kwenye orodha (au tumia `↑`/`↓`) kuiona kwenye muhtasari upande wa kulia — sampuli iliyochorwa kwa msimbo ule ule ambao turubai hujazwa nao, hivyo ni hasa kile mchoro utakachoonyesha, pamoja na jina, maelezo, na idadi ya mistari ya muundo.
 
 ## Kupakia Faili ya Muundo Maalum
 
-1. Bofya **Add .pat File** kwenye sehemu ya chini ya kisanduku cha mazungumzo.
-2. Chagua faili ya `.pat` — muundo wa kawaida wa muundo wa hatch. Faili moja mara nyingi hufafanua muundo mingi yenye majina kwa wakati mmoja; zote huonekana kama viingilio tofauti vilivyopangwa chini ya jina la faili hiyo.
-3. Faili zilizopakiwa huhifadhiwa kudumu kwenye kivinjari (IndexedDB), zikipangwa kwa zilizoongezwa hivi karibuni kwanza, na hupakiwa upya kiotomatiki wakati ujao utakapofungua KulmanLab CAD.
+1. Bofya **Ongeza faili .pat** kwenye sehemu ya chini ya kisanduku cha mazungumzo.
+2. Chagua faili ya `.pat` — muundo wa kawaida wa muundo wa hatch. Faili moja mara nyingi hufafanua muundo mingi yenye majina kwa wakati mmoja; zote huonekana kama viingilio tofauti katika kundi la **User**, vilivyoorodheshwa kwa jina. Faili yenyewe haihifadhiwi.
+3. Muundo huhifadhiwa kudumu kwenye kivinjari (IndexedDB) na hupakiwa upya kiotomatiki wakati ujao utakapofungua KulmanLab CAD.
 
 Kupakia faili inayofafanua muundo wenye jina lile lile na ule uliojengwa ndani **hufunika** chaguo-msingi — hii ndiyo njia inayoungwa mkono ya kupata ufafanuzi rasmi wa muundo wa Autodesk: pakia `acad.pat` halisi, na matoleo yake ya ANSI31 na majina mengine ya kawaida huchukua nafasi ya makadirio ya KulmanLab yenyewe.
 
 Ikiwa mchoro unarejelea jina la muundo lisilo kwenye maktaba yako — lililoingizwa kutoka DXF iliyotumia muundo kutoka `acad.pat` ambayo hujapakia — hatch bado huonyeshwa, ikitumia `ANSI31` kama mbadala, badala ya kurudi kwenye ujazaji tambarare, usio na muundo.
 
-## Kuondoa Faili ya Muundo
+## Kuondoa Muundo
 
-Bofya **×** karibu na jina la faili kwenye kikundi cha **User** kuiondoa pamoja na kila muundo ilioufafanua. Hatch yoyote inayotumia tayari mojawapo ya muundo hizo hurudi mara moja kwa `ANSI31`. Muundo za **Standard** zilizojengwa ndani haziwezi kuondolewa.
+Bofya **×** karibu na muundo kwenye kikundi cha **User** kuuondoa. Kila muundo huondolewa peke yake. Hatch yoyote inayoutumia hurudi kwa `ANSI31`, isipokuwa mchoro una muundo uliojengwa ndani wenye jina lile lile. Muundo za **Standard** zilizojengwa ndani haziwezi kuondolewa.
 
 ## Rejea ya Kibodi
 

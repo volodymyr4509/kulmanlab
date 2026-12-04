@@ -3,7 +3,7 @@ title: LayerMakeCurrent — Saita Layer na Abu a matsayin Na Yanzu
 description: Umarnin LayerMakeCurrent yana saita layer na zane na yanzu don ya dace da layer na abin da aka danna.
 keywords: [layer make current, saita layer na yanzu CAD, sarrafa layer na kulmanlab]
 group: layer
-order: 1
+order: 2
 ---
 
 # LayerMakeCurrent
@@ -15,6 +15,8 @@ Umarnin `MaidaMatakinYanzu` yana saita **layer na zane na yanzu** zuwa duk wace 
 1. Rubuta `MaidaMatakinYanzu` a tashar umarni ko danna maɓallin kayan aiki na **Make Current** (alamar eyedropper).
 2. **Danna kowane abu** a kan canvas.
 3. Ana sabunta layer na yanzu don ya dace da layer na wannan abu. Umarnin yana ƙarewa nan take.
+
+Idan ka riga ka zaɓi abubuwa kuma duk suna kan layer ɗaya, gudanar da umarnin yana maida wannan layer na yanzu nan take, ba tare da dannawa ba.
 
 ## Bayanan hali
 

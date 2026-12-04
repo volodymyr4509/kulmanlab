@@ -13,7 +13,8 @@ Umarnin `Maimaita` yana motsawa gaba ta cikin tarihin undo, yana sake yin ayyuka
 ## Yadda za a yi redo
 
 - Rubuta `Maimaita` a tashar umarni, ko
-- Danna maɓallin kayan aiki na **Redo**.
+- Danna maɓallin kayan aiki na **Redo**, ko
+- Danna `Ctrl+Shift+Z` (`Cmd+Shift+Z` a macOS).
 
 Kowace kunnawa yana sake yin aiki ɗaya da aka soke a baya. Kunna shi sau da yawa don matsawa gaba ta cikin dukkan shigarwar redo da ke akwai.
 

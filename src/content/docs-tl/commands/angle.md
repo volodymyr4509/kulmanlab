@@ -34,7 +34,7 @@ Sinusukat ng `Anggulo` command ang interior angle sa isang vertex na nabuo ng da
 2. **I-click ang first point** — isang dulo ng bisig ng angle. O i-type ang `X,Y` at pindutin ang **Enter** para sa eksaktong coordinate.
 3. **I-click ang vertex** — ang sulok kung saan nagtatagpo ang dalawang bisig. Gumagana rin dito ang coordinate entry.
 4. **I-click ang third point** — ang ikalawang dulo ng bisig. Gumagana rin dito ang coordinate entry. Ang paglalagay ng puntong ito ang naglilimbag ng resulta.
-5. **Mag-click ulit** (opsyonal) para magsimula ng bagong measurement mula sa click na iyon bilang bagong first point.
+5. **Mag-click kahit saan o pumindot ng anumang key** para isara ang resulta at tapusin ang command.
 
 ## Convention ng Interior Angle
 
@@ -44,9 +44,9 @@ Kinakalkula ng command ang angle gamit ang dot product ng dalawang ray mula sa v
 - Ang order ng pag-click sa mga endpoint ay hindi nakakaapekto sa resulta — ang posisyon ng vertex lang ang mahalaga.
 - Ang mga collinear na punto (lahat ng tatlo ay nasa isang linya) ay nagbabalik ng 0° o 180°.
 
-## Pagkakadena ng mga Measurement
+## Pagkatapos ng resulta
 
-Pagkatapos lumabas ng resulta, ang pag-click kaagad ay nagsisimula ng susunod na measurement — ang na-click na punto ang magiging bagong first point. Hindi awtomatikong lumalabas ang command hanggang pindutin mo ang `Escape`.
+Nananatili ang resulta sa prompt hanggang sa susunod mong click o pagpindot ng key, na tumatapos sa command. Para sumukat muli, patakbuhin ulit ang `Anggulo` (inuulit ng **Enter** o **Space** nang walang tina-type ang huling command).
 
 ## Angle kumpara sa Distance
 
@@ -75,7 +75,7 @@ Sa halip na mag-click, i-type ang eksaktong posisyon para sa alinman sa tatlong 
 | `,` | I-lock ang X at lumipat sa Y entry |
 | `Backspace` | Tanggalin ang huling na-type na character |
 | `Enter` | Kumpirmahin ang na-type na coordinate |
-| `Escape` | Kanselahin at mag-reset pabalik sa step 2 |
+| `Escape` | Kanselahin at lumabas |
 
 ## Mga Tala
 

@@ -1,6 +1,6 @@
 ---
 title: Export Manager — brėžinių atsisiuntimas kaip DXF ar JSON KulmanLab CAD
-description: "Atsisiųskite dabartinį brėžinį kaip DXF arba JSON, pažymėdami kiekvienam objektų tipui, kas pateks į failą. Abu formatai turi geometriją, tekstą, matmenis, išnašas, užbrūkšniavimus, užpildus ir blokų nuorodas, taip pat sluoksnius ir linijų tipus."
+description: "Atsisiųskite dabartinį brėžinį kaip DXF arba JSON, pažymėdami, kurie objektų tipai ir stiliai pateks į failą. Abu formatai turi geometriją, tekstą, matmenis, išnašas, užbrūkšniavimus, užpildus ir blokų nuorodas, taip pat sluoksnius ir linijų tipus."
 keywords: [eksportuoti DXF, CAD failo eksportas, atsisiųsti DXF naršyklėje, išsaugoti DXF internete, eksportuoti JSON CAD, KulmanLab eksportas, CAD failo atsisiuntimas, DXF eksportas, brėžinio išsaugojimas į failą, DXF atsisiuntimas]
 group: file
 order: 6
@@ -8,35 +8,33 @@ order: 6
 
 # Export Manager
 
-Komanda `exportmanager` atsisiunčia dabartinį brėžinį į jūsų failų sistemą. Greta yra du formatai — **DXF** suderinamumui su kitais CAD įrankiais ir **JSON** išsaugojimui be praradimų KulmanLab CAD viduje — ir kiekvienas turi savo sąrašą, ką dėti į failą.
+Komanda `exportmanager` atsisiunčia dabartinį brėžinį į jūsų failų sistemą kaip **DXF** suderinamumui su kitais CAD įrankiais arba kaip **JSON** išsaugojimui be praradimų KulmanLab CAD viduje. Vienas žymimasis sąrašas nusprendžia, kas pateks į failą.
 
 ## Kaip eksportuoti
 
 1. Spustelėkite mygtuką **Export** (atsisiuntimo piktograma) failų skydelyje arba terminale įveskite `exportmanager`.
-2. Atsidaro **Export Manager** langas su dviem stulpeliais, **JSON** ir **DXF**, kiekvienas išvardija brėžinio objektų tipus su žymimuoju langeliu ir kiekiu.
+2. Atsidaro langas **Eksporto tvarkytuvė** su brėžinio objektų tipų sąrašu ir stilių sąrašu; kiekvienoje eilutėje yra žymimasis langelis ir kiekis.
 3. Nuimkite žymėjimą nuo visko, ką norite praleisti. Pradžioje viskas pažymėta.
-4. Spustelėkite **Export JSON** arba **Export DXF**. Failas atsisiunčiamas į numatytąjį atsisiuntimų aplanką ir langas užsidaro.
+4. Spustelėkite **Eksportuoti JSON** arba **Eksportuoti DXF**. Failas atsisiunčiamas į numatytąjį atsisiuntimų aplanką ir langas užsidaro.
 
 Paspauskite `Escape`, kad uždarytumėte langą neeksportavę.
 
 ## Ką eksportuoti pasirinkimas
 
-Abu stulpeliai išvardija tuos pačius objektų tipus, kiekvieną su kiekiu, kiek jų yra brėžinyje:
+Sąraše **Objektas** yra po eilutę kiekvienam tipui, kurio brėžinyje tikrai yra, iš šių:
 
-Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text · Radius Dimensions · Diameter Dimensions · Angular Dimensions · Linear Dimensions · Leaders · Hatches
+Linija · Apskritimas · Lankas · Elipsė · Polilinija · Splainas · Taškas · Tekstas · Spindulio matmuo · Skersmens matmuo · Kampinis matmuo · Matmuo · Išnaša · Brūkšniuotė · 2D užpildas · Bloko nuoroda
 
-Atidarius langą viskas pažymėta, todėl eksportavus iškart gaunamas visas brėžinys. Nuimkite tipo žymėjimą, kad jį praleistumėte tame vienoje faile.
+Sąraše **Stilius** yra trys eilutės: teksto stiliai, išnašų stiliai ir matmenų stiliai. Nuėmus vieno žymėjimą, faile lieka tik jo įtaisytieji stiliai, pavyzdžiui, `Standard`.
 
-Keturi dalykai, kuriuos verta žinoti:
-
-- **Du stulpeliai nepriklausomi.** Hatches žymėjimo nuėmimas prie DXF neturi įtakos tam, ką sukuria **Export JSON**. Kiekvienas formatas išlaiko savo pasirinkimą.
-- **Neturimas tipas pilkas.** Eilutės, kurios kiekis yra `0`, pažymėti negalima, todėl sąrašas kartu yra greita brėžinio turinio apžvalga.
-- **Kiekiai yra momentinė nuotrauka.** Jie paimami atidarius langą ir neatsinaujina, jei brėžinys už jo pasikeičia. Uždarykite ir vėl atverkite, kad juos atnaujintumėte.
+- **Vienas pasirinkimas galioja abiem formatams.** Tai, nuo ko nuėmėte žymėjimą, praleidžiama ir spustelėjus **Eksportuoti JSON**, ir **Eksportuoti DXF**.
+- **Žymimasis langelis sąrašo antraštėje** pažymi arba atžymi visą sąrašą.
+- **Kiekiai yra momentinė nuotrauka.** Jie paimami atidarius langą. Uždarykite ir vėl atverkite, kad juos atnaujintumėte.
 - **Nieko neištrinama.** Žymėjimo nuėmimas formuoja tik eksportuojamą failą — pats brėžinys lieka nepaliestas.
 
-**Linear Dimensions** apima linijinius, lygiagrečius ir grandininius matmenis: tai vienas objekto tipas, sukuriamas trijų skirtingų komandų. Spindulio, skersmens ir kampiniai matmenys turi savo eilutes.
+Eilutė **Matmuo** apima linijinius, lygiagrečius ir grandininius matmenis: tai vienas objekto tipas, sukuriamas trijų skirtingų komandų. Spindulio, skersmens ir kampiniai matmenys turi savo eilutes.
 
-Būtent tai padaro pjovimo failo paruošimą paprastą. Nuimkite Text, keturių matmenų eilučių, Leaders ir Hatches žymėjimą, ir **Export DXF** duoda pjovimo geometriją ir nieko daugiau — žr. [DXF paruošimas lazeriniam pjovimui](/lt/blog/prepare-dxf-for-laser-cutting/).
+Būtent tai padaro pjovimo failo paruošimą paprastą. Nuimkite žymėjimą nuo teksto, matmenų eilučių, išnašų ir brūkšniuočių, ir **Eksportuoti DXF** duoda pjovimo geometriją ir nieko daugiau — žr. [DXF paruošimas lazeriniam pjovimui](/lt/blog/prepare-dxf-for-laser-cutting/).
 
 ## Formato pasirinkimas
 
@@ -79,6 +77,10 @@ Būtent tai padaro pjovimo failo paruošimą paprastą. Nuimkite Text, keturių 
 Failas rašomas kaip AC1032 DXF, todėl iš KulmanLab eksportuotas brėžinys kituose DXF gebančiuose įrankiuose atsiveria su nepažeistomis anotacijomis, o ne kaip nuoga geometrija.
 
 Ką su juo daro kiekviena priimanti programa, vis tiek skiriasi — DXF palaikymas įrankiuose nevienodas, o senesnis gali ignoruoti objektus, kuriuos naujesnis skaito. Jei brėžinys visur turi atrodyti vienodai, [Print Manager](../print-manager/) jį užfiksuoja kaip PDF ar vaizdą.
+
+## DXF vienetai
+
+Po sąrašais esantis sąrašas **DXF vienetai** nurodo, kokį vienetą failas deklaruoja: Milimetrai (numatytasis), Centimetrai, Metrai, Coliai, Pėdos arba Be vienetų. Skaičiai įrašomi tiksliai taip, kaip nubraižyta; keičiasi tik deklaruojamas vienetas, kurį lazerinė pjovimo staklė ar kitas CAD įrankis skaito detalės dydžiui nustatyti. Paskutinis jūsų pasirinkimas siūlomas vėl, kol puslapis neįkeliamas iš naujo.
 
 ## Eksportuoto failo pavadinimas
 

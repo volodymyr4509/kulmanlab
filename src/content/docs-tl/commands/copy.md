@@ -1,6 +1,6 @@
 ---
 title: "Copy Command — Duplicate ang mga Entity sa Bagong Posisyon"
-description: "Gumagawa ang Copy command ng mga na-translate na duplicate ng napiling entity habang nananatili ang mga orihinal sa lugar. Sinusuportahan ang pre-selection, angle locking, at exact distance input. Inilalagay ang mga kopya at lumalabas ang command; hindi nagbabago ang mga orihinal."
+description: "Gumagawa ang Copy command ng mga na-translate na duplicate ng napiling entity habang nananatili ang mga orihinal sa lugar. Sinusuportahan ang pre-selection, angle locking, at exact distance input. Patuloy na naglalagay ng kopya ang command hanggang tapusin mo ito; hindi nagbabago ang mga orihinal."
 keywords: [CAD copy command, duplicate entity CAD, kopyahin ang objects CAD, i-clone ang geometry CAD, angle lock copy, exact distance copy, kulmanlab]
 group: edit
 order: 2
@@ -47,7 +47,7 @@ Sa base-point o destination na hakbang, mag-type ng eksaktong posisyon sa halip 
 
 ## Angle locking at exact distance
 
-Kapag naitakda na ang base point, nag-s-snap ang command sa 45° axes (0°, 45°, 90°, 135°, …) kapag malayo na ang cursor at malapit sa axis. Habang naka-lock, mag-type ng distance at pindutin ang **Enter** para ilagay ang mga kopya sa eksaktong offset na iyon.
+Kapag naitakda na ang base point, nag-s-snap ang command sa hakbang ng angle tracking (45° bilang default, itinatakda sa **ANGL**) kapag malayo na ang cursor at malapit sa axis. Habang naka-lock, mag-type ng distance at pindutin ang **Enter** para ilagay ang mga kopya sa eksaktong offset na iyon.
 
 | Key | Aksyon |
 |-----|--------|
@@ -65,6 +65,7 @@ Kapag naitakda na ang base point, nag-s-snap ang command sa 45° axes (0°, 45°
 | `,` | I-lock ang X at lumipat sa Y entry |
 | `Backspace` | Burahin ang huling na-type na character |
 | `Enter` | Kumpirmahin ang coordinate o ilapat ang copy sa na-type na distance |
+| `Enter` / `Space` (walang tina-type) | Tapusin pagkatapos maglagay ng mga kopya |
 | `Escape` | Kanselahin at i-reset |
 
 ## Seleksyon habang tumatakbo ang command
@@ -76,9 +77,9 @@ Kapag naitakda na ang base point, nag-s-snap ang command sa 45° axes (0°, 45°
 | **Drag left** (crossing) | Idinaragdag ang mga entity na tumatawid sa boundary ng box |
 | **Enter** / **Space** | Kinukumpirma ang seleksyon |
 
-## Pagkatapos ng copy
+## Paglalagay ng ilang kopya
 
-**Ang mga orihinal ang nananatiling naka-select** — idinaragdag sa drawing ang mga bagong kopya ngunit nili-clear ang seleksyon at lumalabas ang command. Para agad na magamit ang mga kopya, patakbuhin muli ang Copy sa seleksyon, o magsimula ng bagong command.
+Nananatiling aktibo ang command pagkatapos ng isang kopya: bawat kasunod na destination ay naglalagay ng isa pang set, sinusukat mula sa parehong base point. Pindutin ang **Enter** o **Space** para tapusin (kapag walang tina-type), na nag-aalis din ng seleksyon, o pindutin ang **Escape**.
 
 ## Copy vs Move
 
@@ -86,7 +87,7 @@ Kapag naitakda na ang base point, nag-s-snap ang command sa 45° axes (0°, 45°
 |---|------|------|
 | Mga orihinal | Nananatili sa lugar | Tinatanggal mula sa orihinal na posisyon |
 | Bilang ng resulta | Dumadami ayon sa bilang ng kinopyang entity | Hindi nagbabago |
-| Pagkatapos ng operation | Naka-select pa rin ang mga orihinal | Naka-select ang mga ginalaw na entity sa bagong posisyon |
+| Pagkatapos ng operation | Patuloy na naglalagay ng kopya hanggang tapusin | Natatapos ang command, naka-select ang mga ginalaw na entity |
 | Pinakaangkop para sa | Pag-uulit ng geometry, symmetric na layout | Muling pag-position ng geometry |
 
 ## Mga suportadong entity

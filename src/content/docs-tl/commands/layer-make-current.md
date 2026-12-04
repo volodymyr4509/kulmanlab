@@ -16,8 +16,10 @@ Ise-set ng `GawingKasalukuyangLayer` command ang **current drawing layer** sa ku
 2. **I-click ang kahit anong entity** sa canvas.
 3. Napapdate ang current layer para tumugma sa layer ng entity na iyon. Agad na natatapos ang command.
 
+Kung may naka-select ka nang mga bagay at nasa iisang layer silang lahat, agad na ginagawang kasalukuyan ng pagpapatakbo ng command ang layer na iyon, nang walang click.
+
 ## Detalye ng Pag-uugali
 
-- Kapag nag-click ka sa walang laman na canvas (walang na-hit na entity), ipapakita ng terminal ang `no object found` at mananatiling aktibo ang command para makasubok ka ulit.
+- Kapag nag-click ka sa walang laman na canvas (walang na-hit na entity), ipapakita ng terminal ang `Walang nakitang object` at mananatiling aktibo ang command para makasubok ka ulit.
 - Ang current layer setting lang ang nagbabago — walang na-modify na entities.
 - Makikita ang na-update na layer sa layer selector sa toolbar.

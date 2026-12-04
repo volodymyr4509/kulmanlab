@@ -25,8 +25,8 @@ Kowace murabbaʼi abin `DIMENSION` daban ne. Suna raba matsayin layin girma-girm
 ## Fara sarƙa
 
 1. Rubuta `dimcontinue` a tashar umarni ko danna maɓallin kayan aiki na **Dimension Continue**.
-2. **Idan girma-girma an sanya shi yanzu-yanzu** — umarnin yana ɗauke shi kai tsaye a matsayin tushe (babu bukatar dannawa).
-3. **Idan babu girma-girma na kwanan nan** — danna kowace girma-girma da ke akwai don yin amfani da ita a matsayin tushe.
+2. **Ana zaɓar maka tushen** — girma-girma na layi ko daidaitacce na ƙarshe a zanen, ba tare da bukatar dannawa ba.
+3. **Sai idan zanen ba shi da ko ɗaya** ake tambayarka ka danna girma-girma tushe.
 4. **Danna asalin layin extension na gaba** — preview yana nuna sabon girma-girma yayin da kake motsa mai nuni. Ko rubuta `X,Y` ka danna **Enter** don daidaitawa madaidaiciya.
 5. Ci gaba da dannawa (ko rubutu) don tsawaita sarƙa. Kowace girma-girma da aka sanya ta zama sabon tushe kai tsaye.
 6. Danna **Enter**, **Space**, ko **Escape** don kammala sarƙa.
@@ -42,7 +42,8 @@ Kowace murabbaʼi abin `DIMENSION` daban ne. Suna raba matsayin layin girma-girm
 | Motsi da tsawon layin extension | Eh |
 | Daidaiton rubutu | Eh |
 | Sunan salo | Eh |
-| Launi, Layer | Ba a gada ba — yana amfani da layer na yanzu |
+| Launi, nauʼin layi, kaurin layi | Eh |
+| Layer | Aʼa — yana amfani da layer na yanzu |
 
 ## Kulle-shugabanci na awo
 
@@ -85,7 +86,7 @@ Ba za ka iya canza shugabanci a tsakiyar sarƙa ba. Fara sabon [Dimension Linear
 | `Enter` | Yana tabbatar da ƙima ya rufe naʼurar |
 | Layi da yawa | Ba a goyon baya |
 
-Duba [Naʼurar Gyaran Rubutu — simple mode](../../interface/text-editor/#simple-mode) don cikakken bayani.
+Duba [Naʼurar Gyaran Rubutu — simple mode](../../interface/text-editor/#yanayin-simple) don cikakken bayani.
 
 ## DXF — Abubuwan DIMENSION
 

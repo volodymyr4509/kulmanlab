@@ -24,7 +24,7 @@ Umarnin `RabaDaƊigo` yana sanya [maki](../point/) da ke raba abu zuwa ɓangaror
 - A kan abu a rufe — da'ira, polyline a rufe, cikakken ellipse ko spline a rufe — makin suna zagaye gaba ɗaya daga farkonsa, wanda shi ma yake samun maki: da'ira tana farawa a kusurwa 0, polyline a rufe a vertex ɗinta na farko. ɓangarori 5 suna ba da maki 5.
 - Ana ƙin lamba a wajen 2–32767: tashar umarni tana faɗa dalili kuma tana share ta don ka sake rubutawa.
 
-Backspace yana share lamba ta ƙarshe. Escape yana sake farawa, don ka zaɓi wani abu. Enter ko Space kafin a zaɓi abu yana gama umarnin.
+Backspace yana share lamba ta ƙarshe. Escape yana soke umarnin. Enter ko Space kafin a zaɓi abu yana gama umarnin.
 
 ---
 

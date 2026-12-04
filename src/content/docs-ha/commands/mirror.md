@@ -1,6 +1,6 @@
 ---
 title: Mirror — Yin Madubi na Abubuwa a Kan Axis mai Tabo Biyu
-description: Umarnin Mirror yana yin madubi na abubuwan da aka zaɓa a kan layin madubi wanda aka bayyana da dannawa biyu. Ana koyaushe riƙe na asali — Mirror yana ƙirƙirar sabbin kwafi masu madubi. Axis ɗin madubi na iya kasancewa a kowace kusurwa kuma yana snap zuwa matakan 45°.
+description: Umarnin Mirror yana yin madubi na abubuwan da aka zaɓa a kan layin madubi wanda aka bayyana da dannawa biyu. A tsoho ana riƙe na asali kuma ana ƙara kwafi masu madubi. Axis ɗin na iya kasancewa a kowace kusurwa kuma yana kulle zuwa matakin bin kusurwa.
 keywords: [umarnin mirror CAD, madubin abubuwa CAD, madubi na daidaici CAD, juyawa abubuwa CAD, axis na madubi CAD, kulmanlab]
 group: edit
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Mirror
 
-Umarnin `Madubi` yana ƙirƙirar kwafi masu madubi na abubuwan da aka zaɓa waɗanda aka madubantar a kan axis mai tabo biyu. Ana koyaushe **riƙe na asali** — ba kamar [Move](../move/) ko [Rotate](../rotate/) ba, Mirror ba ya taɓa gyara abubuwan da ke akwai; yana ƙara sababbi kaɗai.
+Umarnin `Madubi` yana yin madubi na abubuwan da aka zaɓa a kan axis mai tabo biyu. A tsoho yana riƙe na asali kuma yana ƙara kwafi masu madubi; idan an kashe **Kwafi** yana juya abubuwan da aka zaɓa a inda suke.
 
 ## Hanyoyi biyu na farawa
 
@@ -35,11 +35,15 @@ Umarnin `Madubi` yana ƙirƙirar kwafi masu madubi na abubuwan da aka zaɓa waɗ
 
 Preview mai rai na kwafin madubi yana bin mai nuni yayin da kake sanya tabon axis na biyu.
 
+## Zaɓin Kwafi
+
+Tambayoyin axis biyun suna nuna `[Kwafi=kunne]`. Rubuta `K` don sauya shi: idan yana `kashe`, ana maye gurbin na asali da hotunan madubinsu maimakon riƙe su. Mirror yana farawa da Kwafi a kunne a kowane lokaci. Harafin yana bin yaren mu'amala.
+
 ## Axis na madubi
 
 Axis layi ne mara ƙarshe ta tabo biyun da aka danna. Zai iya kasancewa a kowace kusurwa:
 
-- Motsa mai nuni kusa da **axis na snap na 45°** (0°, 45°, 90°, 135°, …) kuma axis yana kulle zuwa wannan kusurwar — mai amfani ga madubantar a kwance, a tsaye, ko a diagonal masu tsafta.
+- Motsa mai nuni kusa da **alkiblar bin kusurwa** (matakan 45° a tsoho) kuma axis yana kulle zuwa wannan kusurwar — mai amfani ga madubantar a kwance, a tsaye, ko a diagonal masu tsafta.
 - Danna nesa da yankin snap ga axis mai kusurwa kyauta.
 
 ## Shigar da daidaitawa
@@ -60,6 +64,7 @@ A kowane mataki na tabon axis, rubuta madaidaicin matsayi maimakon dannawa:
 | `,` | Kulle X ka koma shigar da Y |
 | `Backspace` | Share tsohon harafi na ƙarshe da aka rubuta |
 | `Enter` | Tabbatar da daidaitawar da aka rubuta |
+| `K` | Kunna ko kashe Kwafi (tambayoyin axis) |
 | `Escape` | Soke ka sake saita |
 
 ## Zaɓi a lokacin umarnin
@@ -89,6 +94,6 @@ Ana goyon bayan kowane nauʼin abu. Ana madubantar geometry ta hanyar lissafi a 
 
 | | Mirror | Copy |
 |---|--------|------|
-| Na asali | Koyaushe riƙe | Koyaushe riƙe |
+| Na asali | Ana riƙe su, sai idan an kashe Kwafi | Koyaushe riƙe |
 | Matsayin sabon abu | An madubantar a kan axis | An motsa da vector na motsi |
 | Mafi kyau don | Ƙira masu daidaici, fasaloli biyu-biyu | Maimaita geometry a kowace shugabanci |

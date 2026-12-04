@@ -13,7 +13,8 @@ Sumusulong ang `MulingGawin` command sa undo history, na inilalapat muli ang mga
 ## Paano Mag-redo
 
 - I-type ang `MulingGawin` sa terminal, o
-- I-click ang **Redo** button sa toolbar.
+- I-click ang **Redo** button sa toolbar, o
+- Pindutin ang `Ctrl+Shift+Z` (`Cmd+Shift+Z` sa macOS).
 
 Bawat invocation ay ina-apply muli ang isang dating na-undo na aksyon. Ulitin ito para sumulong sa lahat ng available na redo entries.
 

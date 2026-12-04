@@ -17,7 +17,7 @@ Amri ya `OndoaMkonoKiashiria` inaondoa mkono mmoja wa mshale kutoka kwa multilea
 3. **Sogeza mshale karibu na mkono** unaotaka kuondoa — mkono wa karibu zaidi unawakwa na alama.
 4. **Bonyeza** kuondoa mkono huo.
 
-Mkono unaondolewa na amri inabaki hai — unaweza mara moja kubonyeza kiongozi kingine (au kile kile) kuondoa mikono zaidi. Bonyeza **Enter**, **Space**, au **Escape** kumaliza.
+Mkono unaondolewa na amri inabaki kwenye kiongozi kile kile, hivyo unaweza kuondoa mikono yake mingine. Humalizika yenyewe unapobaki mkono mmoja; bonyeza **Enter**, **Space** au **Escape** kumaliza mapema. Ili kufanya kazi kwenye kiongozi kingine, endesha amri tena.
 
 ```
   Kabla:                    Baada:

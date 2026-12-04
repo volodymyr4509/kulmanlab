@@ -1,6 +1,6 @@
 ---
 title: Line — Zanawa, Sarƙawa, Yankewa da Tsawaita Layi
-description: Umarnin Line yana zana sassan layi madaidaici ɗaya-ɗaya waɗanda za a iya sarƙa su ƙarshe-zuwa-ƙarshe. Lines shine kaɗai nauʼin abu wanda Trim da Extend ke aiki a kansa. Cikakken juyawa a DXF a matsayin abubuwan LINE.
+description: Umarnin Line yana zana sassan layi madaidaici ɗaya-ɗaya waɗanda za a iya sarƙa su ƙarshe-zuwa-ƙarshe. Ana iya rufe sarƙa ko soke ta yayin zane. Cikakken juyawa a DXF a matsayin abubuwan LINE.
 keywords: [umarnin line CAD, zana layi madaidaici CAD, sarƙar sassan layi, yanke layi CAD, tsawaita layi CAD, kulle-kusurwa CAD, abin LINE na DXF, kulmanlab]
 group: shapes
 order: 1
@@ -26,6 +26,15 @@ Umarnin `Layi` yana zana sassan layi madaidaici ɗaya-ɗaya, waɗanda ake ajiye 
 
 Kana bukatar sashi guda ɗaya kawai? Danna **Enter**, **Space**, ko **Escape** nan take bayan mataki na 3.
 
+## Rufewa da Sokewa
+
+Yayin sarƙawa, tambayar tana ba da zaɓuɓɓuka a cikin ƙusoshi; rubuta harafin da aka nuna:
+
+- **Soke** (`S`), daga sashi na farko zuwa gaba, yana cire layin ƙarshe ya ci gaba daga inda ya fara. Sokewa ce ta gaske, don haka `Ctrl+Z` ba zai dawo da layin ba.
+- **Rufe** (`R`), daga sashi na biyu zuwa gaba, yana zana layi komawa inda sarƙar ta fara kuma yana kammala umarnin.
+
+Haruffan suna bin yaren mu'amala.
+
 ## Shigar da daidaitawa
 
 Maimakon dannawa, rubuta madaidaicin matsayi ga farawa ko kowace tabo mai biyowa:
@@ -37,10 +46,10 @@ Maimakon dannawa, rubuta madaidaicin matsayi ga farawa ko kowace tabo mai biyowa
 
 ## Kulle-kusurwa da shigar da tsawo madaidaici
 
-Yayin da kake motsa mai nuni bayan sanya tabo, umarnin yana kula da axis na snap na 45° (0°, 45°, 90°, 135°, …). Kusurwar tana **kulle** idan:
+Yayin da kake motsa mai nuni bayan sanya tabo, umarnin yana kula da matakin bin kusurwa da aka saita da **ANGL** a sandar sarrafawa (45° a tsoho: 0°, 45°, 90°, …; zai kuma iya zama 10°, 20°, 30°, 90°, kusurwa ta musamman ko a kashe). Kusurwar tana **kulle** idan:
 
-- mai nuni ya kai nisa na aƙalla **5 × girman grip** daga tsayayye, **kuma**
-- yana cikin **girman grip ɗaya** na nisa ta hankalta daga axis mafi kusa.
+- mai nuni ya kai nisa na aƙalla **2 × girman grip** daga tsayayye, **kuma**
+- yana cikin **girman grip ɗaya** na nisa ta hankalta daga alkibla mafi kusa.
 
 Idan an kulle preview yana snap zuwa axis kuma za ka iya shigar da tsawo madaidaici:
 
@@ -61,6 +70,8 @@ Motsawa baya kusa da tabon tsayayye yana wanke kulle.
 |-----|--------|
 | `0`–`9`, `.`, `-` | Fara shigar da daidaitawar X, ko nisa yayin kulle-kusurwa |
 | `,` | Kulle X ka koma shigar da Y |
+| `S` | Soke sashin ƙarshe (daga sashi na farko, idan babu shigarwa a tsari) |
+| `R` | Rufe sarƙa ka fita (daga sashi na biyu, idan babu shigarwa a tsari) |
 | `Backspace` | Share tsohon harafi na ƙarshe da aka rubuta |
 | `Enter` | Tabbatar da daidaitawa ko tsawo da aka rubuta, ko kammala sarƙa idan babu abin da aka rubuta |
 | `Space` | Kamar `Enter` — yana kammala sarƙa, sai dai idan ana rubuta tsawo a wancan lokacin, a wannan yanayin yana tabbatar da wannan tsawon a maimako |
@@ -88,7 +99,7 @@ Mikewar ƙarshe ɗaya ba ya taɓa shafar ɗayan. Wannan ya bambanta da gyaran gr
 
 ## Umarnin gyara da ake goyon baya
 
-Lines shine abu ɗaya **kaɗai** wanda [Trim](../trim/) da [Extend](../extend/) ke aiki a kansa. Dukkan umarnin canzawa na yau da kullum suma suna aiki:
+Layuka suna aiki da [Trim](../trim/), [Extend](../extend/) da dukkan umarnin canzawa na yau da kullum:
 
 | Umarni | Abin da ke faruwa da layi |
 |---------|------------------------|
@@ -98,8 +109,8 @@ Lines shine abu ɗaya **kaɗai** wanda [Trim](../trim/) da [Extend](../extend/) 
 | [Mirror](../mirror/) | Yana yin madubi na ƙarshe biyun a kan axis na madubi |
 | [Scale](../scale/) | Yana canza girman ƙarshe biyun iri ɗaya daga tabon tushe |
 | [Offset](../offset/) | Yana ƙirƙirar layi mai daidaici a nisa ta hankalta kwaɓe |
-| [Trim](../trim/) | Yana yanke layin a mahaɗa — **layuka kaɗai** |
-| [Extend](../extend/) | Yana tsawaita ƙarshen mafi kusa zuwa iyaka — **layuka kaɗai** |
+| [Trim](../trim/) | Yana yanke layin a mahaɗa |
+| [Extend](../extend/) | Yana tsawaita ƙarshen mafi kusa zuwa iyaka |
 | [Delete](../delete/) | Yana cire layin daga zanen |
 
 ## Abubuwan
@@ -130,7 +141,7 @@ Dukkan filayen ana iya gyara su kai tsaye a panel ba tare da sake gudanar da uma
 | | Line | Polyline |
 |---|------|---------|
 | Adadin abubuwa | `LINE` ɗaya ga kowane sashi | `LWPOLYLINE` ɗaya ga dukkan hanya |
-| Trim / Extend | Eh — sashi bayan sashi | Aʼa |
+| Trim / Extend | Eh | Eh |
 | Sifa rufe | Aʼa | Eh (tutar rufewa) |
 | Gyaran grip | Miƙe ƙarshe daban-daban | Motsa kowace vertex a hanyar |
 | Mafi kyau don | Layukan gini, sassa ɗaya-ɗaya, geometry da za ka yanke | Contours, wajaje, sifofi da za ka riƙe cikakke |

@@ -34,7 +34,7 @@ Umarnin `Kusurwa` yana auna kusurwar ciki a wata kusurwa da aka kafa daga sassa 
 2. **Danna tabo na farko** — ƙarshen radiyo ɗaya na kusurwar. Ko rubuta `X,Y` ka danna **Enter** don daidaitawa madaidaiciya.
 3. **Danna kusurwar** — kusurwar da radiyoyin biyu suke haɗuwa a kai. Shigar da daidaitawa yana aiki a nan ma.
 4. **Danna tabo na uku** — ƙarshen radiyo na biyu. Shigar da daidaitawa yana aiki a nan ma. Sanya wannan tabon yana buga sakamakon.
-5. **Danna sake** (na zaɓi) don fara sabon awo daga wannan dannawar a matsayin sabon tabo na farko.
+5. **Danna a ko'ina ko danna kowane maɓalli** don kawar da sakamakon ka kammala umarnin.
 
 ## Ka'idar kusurwar ciki
 
@@ -44,9 +44,9 @@ Umarnin yana lissafa kusurwar ta amfani da dot product na radiyoyin biyu daga ku
 - Tsarin da ka danna tabon ƙarshe ba ya shafar sakamako — matsayin kusurwar kaɗai yake da mahimmanci.
 - Tabo masu haɗuwa a layi ɗaya (dukkan uku a layi ɗaya) suna dawo da 0° ko 180°.
 
-## Sarƙar awo
+## Bayan sakamako
 
-Bayan sakamako ya bayyana, dannawa nan take yana farawa awo na gaba — tabon da aka danna ya zama sabon tabo na farko. Umarnin ba ya taɓa fita kai tsaye har sai ka danna `Escape`.
+Sakamakon yana zama a tashar umarni har sai dannawarka ta gaba ko danna maɓalli, wanda ke kammala umarnin. Don sake aunawa, sake gudanar da `Kusurwa` (**Enter** ko **Space** ba tare da an rubuta komai ba yana maimaita umarnin ƙarshe).
 
 ## Angle da Distance
 
@@ -75,7 +75,7 @@ Maimakon dannawa, rubuta madaidaicin matsayi ga kowane ɗaya daga cikin tabo uku
 | `,` | Kulle X ka koma shigar da Y |
 | `Backspace` | Share tsohon harafi na ƙarshe da aka rubuta |
 | `Enter` | Tabbatar da daidaitawar da aka rubuta |
-| `Escape` | Soke ka koma mataki na 2 |
+| `Escape` | Soke ka fita |
 
 ## Bayanan ƙari
 

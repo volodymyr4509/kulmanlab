@@ -31,7 +31,7 @@ Komanda `LayerMatch` priskiria pasirinktų objektų sluoksnį pagal šaltinio ob
 | Klavišas | Veiksmas |
 |----------|----------|
 | `Enter` / `Space` | Patvirtina tikslų pasirinkimą ir pereina į šaltinio pasirinkimo fazę |
-| `Escape` | Atstato — grįžta prie tikslų pasirinkimo arba visiškai atšaukia |
+| `Escape` | Atšaukia komandą |
 
 ## Elgsenos detalės
 

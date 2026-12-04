@@ -14,7 +14,7 @@ Ino-load ng **Import** command ang isang umiiral na drawing mula sa iyong local 
 
 1. I-click ang **Import** toolbar button (folder icon) sa File panel sa tuktok ng screen.
 2. Magbubukas ang file picker ng iyong browser. Mag-navigate patungo sa iyong drawing file at piliin ito.
-3. Agad na mag-lo-load ang drawing sa canvas. Awtomatikong nag-a-adjust ang viewport para makasya ang lahat ng entities.
+3. Nag-lo-load ang drawing sa canvas at awtomatikong nag-a-adjust ang viewport para makasya ang lahat ng entities. Sa malalaking file, may bar na gumagalaw sa ilalim ng toolbar hanggang lumitaw ang guhit.
 
 Bilang alternatibo, puwede mo ring i-drag at i-drop ang isang file nang direkta sa canvas.
 
@@ -70,7 +70,7 @@ Awtomatikong binubuksan muli ng KulmanLab ang huling na-edit na file kapag nag-l
 
 | Problema | Malamang na sanhi | Ayos |
 |---------|-------------|-----|
-| Walang laman ang canvas pagkatapos mag-import | Gumagamit ang DXF entities ng unsupported types (hal. INSERT) | Nili-skip ang mga entity — inililista ng terminal ang bawat nilaktawang type kasama ang bilang, halimbawa `Could not read INSERT: 12`. Ang file na hindi talaga valid na guhit ay nag-uulat ng `Could not read <file>: not a valid drawing file` |
+| Walang laman ang canvas pagkatapos mag-import | Mga uri lang ng entity na hindi binabasa ang laman ng file | Nilalaktawan ang mga iyon — inililista ng terminal ang bawat nilaktawang type kasama ang bilang, halimbawa `Hindi mabasa ang 3DFACE: 12`. Ang file na hindi talaga valid na guhit ay nag-uulat ng `Hindi mabasa ang <file>: hindi wastong drawing file` |
 | Walang ginagawa ang Import button | Na-block ng browser ang file picker | I-click muli ang button; kailangan ng ilang browser ng bagong user gesture |
 | Mali ang itsura ng Dimensions | DXF mula sa tool na sumusulat ng non-standard dimension geometry | I-export muli mula sa source app gamit ang kasalukuyang bersyon ng DXF |
 

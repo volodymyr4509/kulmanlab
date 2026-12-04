@@ -1,6 +1,6 @@
 ---
 title: Wipe Storage komanda — visų naršyklės duomenų išvalymas KulmanLab CAD
-description: wipestorage komanda visam laikui ištrina visus naršyklėje išsaugotus failus, sluoksnius, linijų tipus ir undo istoriją. Patvirtinimui reikia įvesti YES. Naudokite, kai reikia atstatyti sugadintą ar perpildytą vietinę duomenų bazę.
+description: wipestorage komanda visam laikui ištrina visus naršyklėje išsaugotus failus, sluoksnius, linijų tipus ir undo istoriją. Patvirtinimui reikia įvesti TAIP. Naudokite, kai reikia atstatyti sugadintą ar perpildytą vietinę duomenų bazę.
 keywords: [CAD wipe storage, naršyklės duomenų išvalymas CAD, CAD programos atstatymas, vietinių failų ištrynimas CAD, kulmanlab wipestorage]
 group: file
 order: 7
@@ -23,10 +23,10 @@ Komanda `wipestorage` visam laikui ištrina **visus naršyklėje saugomus duomen
 ## Kaip paleisti
 
 1. Terminale įveskite `wipestorage` ir paspauskite **Enter**.
-2. Terminalas klausia: *Wipe all browser local storage? Type YES to confirm*
-3. Įveskite `YES` (bet kokia raidžių didžiąja/mažąja) ir paspauskite **Enter**.
+2. Terminalas klausia: *Ištrinti visą naršyklės vietinę saugyklą? Norėdami patvirtinti, įveskite TAIP:*
+3. Įveskite `TAIP` (bet kokia raidžių didžiąja/mažąja) ir paspauskite **Enter**.
 
-Programa ištrina duomenų bazę ir perkrauna puslapį. Jei įvedate ką nors kita nei `YES` ir paspaudžiate **Enter**, arba paspaudžiate **Escape**, komanda atšaukiama ir nieko neištrinama.
+Programa ištrina duomenų bazę ir perkrauna puslapį. Jei įvedate ką nors kita nei `TAIP` ir paspaudžiate **Enter**, arba paspaudžiate **Escape**, komanda atšaukiama ir nieko neištrinama.
 
 ## Kas ištrinama
 

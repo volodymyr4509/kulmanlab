@@ -1,6 +1,6 @@
 ---
 title: Polyline komanda — daugiaatkarpių kelių braižymas kaip vieno objekto
-description: Polyline komanda nubrėžia bet kokį skaičių sujungtų tiesių ar lankų atkarpų, saugomų kaip vienas LWPOLYLINE objektas. Klavišu A perjunkite Arc režimą liestinės tąsos lankų atkarpoms. Viršūnių ir atkarpų vidurio rankenėlės leidžia po sukūrimo pakeisti bet kurios kelio dalies, tiesios ar lenktos, formą.
+description: Polyline komanda nubrėžia bet kokį skaičių sujungtų tiesių ar lankų atkarpų, saugomų kaip vienas LWPOLYLINE objektas. Klavišu L perjunkite Arc režimą liestinės tąsos lankų atkarpoms. Viršūnių ir atkarpų vidurio rankenėlės leidžia po sukūrimo pakeisti bet kurios kelio dalies, tiesios ar lenktos, formą.
 keywords: [CAD polyline komanda, polilinijos braižymas CAD, daugiaatkarpis kelias CAD, polilinijos lanko atkarpa, LWPOLYLINE bulge, LWPOLYLINE DXF, polilinijos formos keitimas, viršūnės rankenėlė CAD, polilinijos poslinkis, kulmanlab]
 group: shapes
 order: 2
@@ -29,13 +29,20 @@ Polilinijos gali būti ir **uždaros**: [Rectangle](../rectangle/) komanda naudo
 
 Paspaudus **Escape** bet kada, atmetami visi padėti taškai ir komanda išeina.
 
+## Uždarymas ir atšaukimas
+
+- **Atšaukti** (`A`), nuo pirmos atkarpos, pašalina paskutinę atkarpą ir tęsia nuo prieš ją buvusios viršūnės.
+- **Uždaryti** (`U`), nuo antros atkarpos, nubrėžia dar vieną atkarpą atgal į pirmą viršūnę ir užbaigia uždarą poliliniją. Arc režimu uždarančioji atkarpa yra paskutinės liestinės lankas.
+
+Raidės priklauso nuo sąsajos kalbos.
+
 ## Lanko atkarpos braižymas
 
-Paspauskite **A** bet kuriuo metu po pirmos viršūnės, kad perjungtumėte Arc režimą — tas pats įterptosios parinkties principas, kurį naudoja [Rotate](../rotate/) parinktis `Copy`. Raginimas rodo dabartinę būseną kaip `[Arc=true]` / `[Arc=false]`, o dar kartą paspaudus **A** ji grąžinama atgal, todėl vienoje polilinijoje galite laisvai maišyti tieses ir lankų atkarpas.
+Paspauskite **L** bet kuriuo metu po pirmos viršūnės, kad perjungtumėte Arc režimą — tas pats įterptosios parinkties principas, kurį naudoja [Rotate](../rotate/) parinktis `Kopija`. Raginimas rodo dabartinę būseną kaip `[Lankas=įjungta]` / `[Lankas=išjungta]`, o dar kartą paspaudus **L** ji grąžinama atgal, todėl vienoje polilinijoje galite laisvai maišyti tieses ir lankų atkarpas.
 
 ```
   ●──────●
-  1-as   2-as  ← paspauskite A: [Arc=true]
+  1-as   2-as  ← paspauskite L: [Lankas=įjungta]
           ╲
            ╲   lanko atkarpa (rengiama)
             ●  ← spustelėkite, kad pridėtumėte
@@ -43,7 +50,7 @@ Paspauskite **A** bet kuriuo metu po pirmos viršūnės, kad perjungtumėte Arc 
 
 Kai įjungtas Arc režimas, kiekviena nauja atkarpa yra **liestinės tąsos lankas** — numatytoji lanko elgsena, be papildomų parinkčių centrui, spinduliui ar krypčiai. Lankas prasideda liestinai tam, kas buvo iškart prieš jį: liestinai ankstesnės atkarpos krypčiai, jei ji buvo linija, arba liestinai ankstesnio lanko galui, jei tai buvo lankas. Pati pirmoji polilinijos atkarpa (be ankstesnės atkarpos, kuriai galėtų būti liestinė) pagal numatytuosius nustatymus eina tiksliai į rytus.
 
-Perjungus atgal į `[Arc=false]`, tęsiamos tiesios atkarpos nuo ten, kur nusileido paskutinė viršūnė, ir galite vėl perjungti kitam lankui — perjungimų skaičius vienoje polilinijoje neribojamas.
+Perjungus atgal į `[Lankas=išjungta]`, tęsiamos tiesios atkarpos nuo ten, kur nusileido paskutinė viršūnė, ir galite vėl perjungti kitam lankui — perjungimų skaičius vienoje polilinijoje neribojamas.
 
 ## Koordinačių įvedimas
 
@@ -56,7 +63,7 @@ Užuot spustelėję, įveskite tikslią bet kurios viršūnės padėtį:
 
 ## Kampo užraktas ir tikslus atkarpos ilgis
 
-Tarp bet kurių dviejų nuosekliai einančių taškų galioja ta pati 45° prisitraukimo logika kaip [Line](../line/#kampo-užraktas-ir-tikslaus-ilgio-įvedimas) komandoje. Kai užrakinta ašiai:
+Tarp bet kurių dviejų nuosekliai einančių taškų galioja ta pati kampo užrakto logika kaip [Line](../line/#kampo-užraktas-ir-tikslaus-ilgio-įvedimas) komandoje. Kai užrakinta ašiai:
 
 | Klavišas | Veiksmas |
 |----------|----------|
@@ -73,7 +80,9 @@ Dabartinis sukauptas ilgis rodomas terminalo raginime realiuoju laiku. Spustelė
 |----------|----------|
 | `0`–`9`, `.`, `-` | Pradeda X koordinatės įvedimą arba atkarpos ilgį, kai kampas užrakintas |
 | `,` | Užrakina X ir pereina prie Y įvedimo |
-| `A` | Perjungia Arc režimą kitai atkarpai (po pirmos viršūnės, kai nevyksta joks įvedimas) |
+| `L` | Perjungia Arc režimą kitai atkarpai (po pirmos viršūnės, kai nevyksta joks įvedimas) |
+| `A` | Atšaukia paskutinę atkarpą (nuo pirmos atkarpos, kai nevyksta joks įvedimas) |
+| `U` | Uždaro poliliniją ir užbaigia (nuo antros atkarpos, kai nevyksta joks įvedimas) |
 | `Backspace` | Ištrina paskutinį įvestą simbolį |
 | `Enter` | Patvirtina įvestą koordinatę ar ilgį arba užbaigia poliliniją, jei nieko neįvesta ir yra ≥ 2 taškai |
 | `Space` | Užbaigia poliliniją (kaip Enter, kai nevyksta joks įvedimas) |
@@ -153,7 +162,7 @@ Kai polilinija pasirinkta, savybių skydelis rodo:
 |---|---------|------|
 | Objektų skaičius | Vienas `LWPOLYLINE` visam keliui | Vienas `LINE` kiekvienai atkarpai |
 | Uždara figūra | Taip (uždarymo vėliavėlė) | Ne |
-| Lankų atkarpos | Taip, kiekvienai atkarpai per `Arc` jungiklį | Ne — lenkta atkarpa reikalauja atskiro [Arc](../arc/) objekto |
+| Lankų atkarpos | Taip, kiekvienai atkarpai per `Lankas` jungiklį | Ne — lenkta atkarpa reikalauja atskiro [Arc](../arc/) objekto |
 | Trim / Extend | Taip | Taip — atkarpa po atkarpos |
 | Atkarpos vidurio rankenėlė | Perkelia visą atkarpą | Aktyvuoja Move objektui |
 | Geriausiai tinka | Kontūrams, apybraižoms, figūroms, kurias laikote vientisas | Konstrukcinėms linijoms, geometrijai, kurią apkirpsite |
@@ -162,6 +171,6 @@ Kai polilinija pasirinkta, savybių skydelis rodo:
 
 Polilinijos DXF faile saugomos kaip `LWPOLYLINE` objektai. Visos savybės — viršūnių koordinatės, uždarymo vėliavėlė, spalva, sluoksnis, linijos tipas, linijos tipo mastelis ir storis — keliauja be praradimų. Stačiakampiai, nubraižyti [Rectangle](../rectangle/) komanda, taip pat saugomi kaip `LWPOLYLINE` (uždara, keturios viršūnės) ir DXF lygyje nuo jų neatskiriami.
 
-Kiekviena viršūnė taip pat neša **išlinkį (bulge)** (DXF grupės kodas 42) — 0 tiesiai atkarpai iki kitos viršūnės arba ženklinė ketvirčio kampo tangento išlinkio reikšmė lenktai (teigiamas išlinkis sukasi prieš laikrodžio rodyklę, neigiamas — pagal). Išlinkiai keliauja be praradimų, todėl polilinija su lankų atkarpomis, importuota iš kitos CAD programos DXF, atvaizduojama, pasirenkama, redaguojama rankenėlėmis, apkarpoma, pratęsiama ir brūkšniuojama lygiai kaip nubraižyta čia su Arc parinktimi.
+Kiekviena viršūnė taip pat neša **išlinkį (bulge)** (DXF grupės kodas 42) — 0 tiesiai atkarpai iki kitos viršūnės arba ženklinė ketvirčio kampo tangento išlinkio reikšmė lenktai (teigiamas išlinkis sukasi prieš laikrodžio rodyklę, neigiamas — pagal). Išlinkiai keliauja be praradimų, todėl polilinija su lankų atkarpomis, importuota iš kitos CAD programos DXF, atvaizduojama, pasirenkama, redaguojama rankenėlėmis, apkarpoma, pratęsiama ir brūkšniuojama lygiai kaip nubraižyta čia su parinktimi Lankas.
 
 `LWPOLYLINE` objektai iš bet kurios su DXF suderinamos programos (LibreCAD, FreeCAD ir kt.) redaktoriuje skaitomi atgal kaip visiškai redaguojamos polilinijos.

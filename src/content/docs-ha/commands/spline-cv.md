@@ -73,9 +73,10 @@ Babu grip na "motsa dukkan spline". Don matsar da dukkan spline, yi amfani da um
 | [Mirror](../mirror/) | Yana yin madubi na dukkan CVs a kan axis na madubi |
 | [Scale](../scale/) | Yana canza girman dukkan CVs iri ɗaya daga tabon tushe |
 | [Trim](../trim/) | Yana yanke spline a wuraren gicciyensa — kowane yanki shi ne lanƙwasa ɗaya a ƙaramin ɓangare |
+| [Offset](../offset/) | Yana ƙirƙirar spline a nisan da aka saita daga wannan |
 | [Delete](../delete/) | Yana cire spline |
 
-Spline suna goyon bayan **Trim**, amma ba **Offset** ko **Extend** ba.
+Spline suna goyon bayan **Trim** da **Offset**, amma ba **Extend** ba.
 
 ## Abubuwan
 

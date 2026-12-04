@@ -32,7 +32,7 @@ Sa hakbang ng base-point at destination, puwede kang mag-type ng eksaktong coord
 
 ## Angle Locking at Eksaktong Distansya
 
-Pagkatapos ma-set ang base point, ang command ay nag-snap sa 45° axes (0°, 45°, 90°, 135°, …) kapag naka-align ang cursor. Habang naka-lock:
+Pagkatapos ma-set ang base point, ang command ay nag-snap sa hakbang ng angle tracking (45° bilang default) kapag naka-align ang cursor. Habang naka-lock:
 
 - Nag-snap ang preview sa axis.
 - Mag-type ng distansya at pindutin ang **Enter** para ilagay ang kopya sa eksaktong offset na iyon sa direksyon ng lock.

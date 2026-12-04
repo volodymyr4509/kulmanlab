@@ -24,7 +24,7 @@ Bonyezo la kwanza linaathiri hali inayotumiwa:
 2. **Bonyeza mstari wa pili.** Mistari miwili lazima ikatane (makutano yanakokotolewa kiotomatiki; hayahitajiki kuonekana kwenye skrini).
 3. **Bonyeza kuweka** mviringo wa kipimo. Sogeza mshale kuchagua radi na sekta ya pembe inayoandikwa — maelezo yanafuata mshale kwa upande wowote wa kilele uliopo.
 
-Mistari inayofanana haiwezi kuunda kipimo cha pembe; amri inazaliwa bonyezo la pili ikiwa mistari haifuniki.
+Mistari inayofanana haiwezi kuunda kipimo cha pembe; amri inapuuza bonyezo la pili ikiwa mistari haikatani.
 
 ### Mviringo
 
@@ -41,7 +41,7 @@ Mistari inayofanana haiwezi kuunda kipimo cha pembe; amri inazaliwa bonyezo la p
 
 | Kitufe | Kitendo |
 |--------|---------|
-| `Escape` | Ghairi na urudi kwenye uchaguzi wa kwanza |
+| `Escape` | Ghairi amri |
 
 ## Maelezo ya mwenendo
 
@@ -61,7 +61,7 @@ Mistari inayofanana haiwezi kuunda kipimo cha pembe; amri inazaliwa bonyezo la p
 | `Enter` | Inathibitisha thamani na kufunga kihariri |
 | Mistari mingi | Haisaidiwi |
 
-Angalia [Text Editor — hali rahisi](../../interface/text-editor/#simple-mode) kwa marejeo kamili.
+Angalia [Text Editor — hali rahisi](../../interface/text-editor/#hali-rahisi) kwa marejeo kamili.
 
 ## Amri zinazohusiana
 

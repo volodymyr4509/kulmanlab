@@ -73,9 +73,10 @@ Walang grip para sa "ilipat ang buong spline." Para ilipat ang kabuuang spline, 
 | [Mirror](../mirror/) | Sinasalamin ang lahat ng CV sa kabilang panig ng mirror axis |
 | [Scale](../scale/) | Pantay na sinu-scale ang lahat ng CV mula sa base point |
 | [Trim](../trim/) | Pinuputol ang spline sa mga intersection nito — bawat piraso ay ang parehong kurba sa mas maliit na bahagi nito |
+| [Offset](../offset/) | Gumagawa ng spline sa takdang distansya mula rito |
 | [Delete](../delete/) | Tinatanggal ang spline |
 
-Sinusuportahan ng mga spline ang **Trim**, ngunit hindi ang **Offset** o **Extend**.
+Sinusuportahan ng mga spline ang **Trim** at **Offset**, ngunit hindi ang **Extend**.
 
 ## Properties
 

@@ -37,7 +37,7 @@ Příkaz `mirror` zrcadlí vybrané objekty podle osy zadané dvěma body. Ve v�
 
 ## Volba Kopie
 
-Obě výzvy k bodům osy zobrazují `[Kopie=zapnuto]`. Napsáním `K` volbu přepnete: při `false` se originály nahradí svými zrcadlovými obrazy, místo aby zůstaly. Mirror pokaždé začíná se zapnutou kopií. Písmeno se řídí jazykem rozhraní.
+Obě výzvy k bodům osy zobrazují `[Kopie=zapnuto]`. Napsáním `K` volbu přepnete: při `vypnuto` se originály nahradí svými zrcadlovými obrazy, místo aby zůstaly. Mirror pokaždé začíná se zapnutou kopií. Písmeno se řídí jazykem rozhraní.
 
 ## Osa zrcadlení
 

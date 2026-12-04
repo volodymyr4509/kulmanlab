@@ -18,8 +18,8 @@ Sveiki atvykę į **KulmanLab CAD** komandų žinyną. [KulmanLab CAD](https://k
 | [Polyline](./commands/polyline/) | Nubrėžia daugiaatkarpį atvirą kelią |
 | [Rectangle](./commands/rectangle/) | Nubrėžia ašims lygiagretų stačiakampį |
 | [Polygon](./commands/polygon/) | Nubraižykite taisyklingą daugiakampį iš centro ar kraštinės |
-| [Circle](./commands/circle/) | Nubrėžia apskritimą pagal centrą ir spindulį |
-| [Arc](./commands/arc/) | Nubrėžia lanką per tris taškus |
+| [Circle](./commands/circle/) | Nubrėžia apskritimą pagal centrą ir spindulį ar skersmenį arba per du ar tris taškus |
+| [Arc](./commands/arc/) | Nubrėžia lanką per tris taškus arba pagal pradžią, centrą, pabaigą, kampą, ilgį, kryptį ar spindulį |
 | [Ellipse](./commands/ellipse/) | Nubrėžia elipsę pagal centrą ir dvi ašis |
 | [Hatch](./commands/hatch/) | Užpildo sritį, supančią pasirinktą tašką, raštu |
 | [Text](./commands/text/) | Padeda teksto užrašą drobėje |
@@ -41,9 +41,11 @@ Sveiki atvykę į **KulmanLab CAD** komandų žinyną. [KulmanLab CAD](https://k
 | [Trim](./commands/trim/) | Apkerpa linijos atkarpą jos sankirtose |
 | [Extend](./commands/extend/) | Pratęsia liniją iki artimiausios ribos sankirtos |
 | [Offset](./commands/offset/) | Sukuria lygiagrečią objekto kopiją nurodytu atstumu |
-| [Fillet](./commands/fillet/) | Suapvalina kampą tarp dviejų linijų, lankų ar polilinijos atkarpų liestiniu lanku |
+| [Fillet](./commands/fillet/) | Suapvalina kampą tarp dviejų linijų, lankų, apskritimų ar polilinijos atkarpų liestiniu lanku |
 | [Chamfer](./commands/chamfer/) | Nuskelia tiesų įstrižą kampą tarp dviejų linijų ar polilinijų |
 | [Explode](./commands/explode/) | Išskaidykite poliliniją į linijas ir lankus, o bloką — į tai, ką jis braižo |
+| [Clipboard Copy](./commands/clipboard-copy/) | Nukopijuoja pasirinkimą į sistemos iškarpinę |
+| [Clipboard Paste](./commands/clipboard-paste/) | Įklijuoja objektus iš sistemos iškarpinės |
 | [Undo](./commands/undo/) | Atšaukia paskutinį veiksmą |
 | [Redo](./commands/redo/) | Pakartotinai atlieka paskutinį atšauktą veiksmą |
 | [Array Grid](./commands/array-grid/) | Kartoja objektus stačiakampiame eilučių ir stulpelių tinklelyje |
@@ -81,7 +83,7 @@ Sveiki atvykę į **KulmanLab CAD** komandų žinyną. [KulmanLab CAD](https://k
 |---------|---------|
 | [ViewportRectangle](./commands/viewport-rectangle/) | Sukuria vaizdo langą popieriaus makete pasirinkus du kampus |
 | [ViewportCopy](./commands/viewport-copy/) | Dubliuoja vaizdo langą į naują padėtį |
-| [PageManager](./commands/page-manager/) | Redaguoja aktyvaus maketo popieriaus dydį ir mastelį |
+| [PageManager](./commands/page-manager/) | Redaguoja maketo popieriaus dydį ir mastelį |
 
 ## Blokai
 
@@ -98,6 +100,7 @@ Sveiki atvykę į **KulmanLab CAD** komandų žinyną. [KulmanLab CAD](https://k
 | [Zoom In](./commands/zoom-in/) | Priartina vaizdą |
 | [Zoom Out](./commands/zoom-out/) | Nutolina vaizdą |
 | [Fit](./commands/fit/) | Pritaiko visus objektus lange |
+| [Object Snap Settings](./commands/object-snap-settings/) | Visi valdymo juostos nustatymai viename lange |
 
 ## Measure
 
@@ -116,6 +119,7 @@ Sveiki atvykę į **KulmanLab CAD** komandų žinyną. [KulmanLab CAD](https://k
 | [Font Manager](./commands/font-manager/) | Naršo, pasirenka ir įkelia nuosavus TTF šriftus |
 | [FontAdd](./commands/font-add/) | Įkelia nuosavą TTF šriftą tiesiai iš terminalo |
 | [Hatch Manager](./commands/hatch-manager/) | Naršo brūkšniuotės raštų biblioteką ir įkelia .pat failus |
+| [HatchAdd](./commands/hatch-add/) | Įkelia .pat raštų failą iš terminalo |
 | [TextStyle](./commands/text-style/) | Kuria ir valdo įvardytus teksto stilius naujam Text |
 | [LeaderStyle](./commands/leader-style/) | Kuria ir valdo įvardytus daugiašakių išnašų stilius |
 | [MatmenųStilius](./commands/dimension-style/) | Kurti ir valdyti įvardytus stilius naujiems matmenims |
@@ -133,13 +137,13 @@ Sveiki atvykę į **KulmanLab CAD** komandų žinyną. [KulmanLab CAD](https://k
 
 ## Atkūrimas
 
-Jei programa strigsta kiekvieną kartą paleidžiant (pavyzdžiui, dirbant su itin didelėmis koordinatėmis), galite išvalyti visus vietoje saugomus duomenis pridėję `?reset` prie URL:
+Jei programa strigsta kiekvieną kartą paleidžiant (pavyzdžiui, dirbant su itin didelėmis koordinatėmis), galite išvalyti visus vietoje saugomus duomenis pridėję `?resetKulmanLocalStorage` prie URL:
 
 ```
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Tai ištrina viską iš naršyklės vietinės duomenų bazės ir pradeda naują tuščią brėžinį. Parametras `?reset` pats automatiškai pašalinamas iš URL. Naudokite tai kaip paskutinę priemonę, kai [WipeStorage](./commands/wipestorage/) nepasiekiamas, nes programa visiškai neįsikelia.
+Tai ištrina viską iš naršyklės vietinės duomenų bazės ir pradeda naują tuščią brėžinį. Parametras `?resetKulmanLocalStorage` pats automatiškai pašalinamas iš URL. Naudokite tai kaip paskutinę priemonę, kai [WipeStorage](./commands/wipestorage/) nepasiekiamas, nes programa visiškai neįsikelia.
 
 ## Kaip veikia komandos
 

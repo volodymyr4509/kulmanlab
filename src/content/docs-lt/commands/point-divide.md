@@ -24,7 +24,7 @@ Komanda `DalytiTaškais` padeda [taškus](../point/), kurie padalija objektą į
 - Uždarame objekte — apskritime, uždaroje polilinijoje, pilnoje elipsėje ar uždarame splaine — taškai eina visu ratu nuo jo pradžios, kurioje irgi atsiranda taškas: apskritimas prasideda ties 0 kampu, uždara polilinija — ties pirmąja viršūne. 5 atkarpos duoda 5 taškus.
 - Skaičius už 2–32767 ribų atmetamas: terminalas pasako kodėl ir jį išvalo, kad galėtumėte rašyti iš naujo.
 
-Backspace ištrina paskutinį skaitmenį. Escape pradeda iš naujo, kad galėtumėte pasirinkti kitą objektą. Enter ar Space prieš pasirenkant objektą baigia komandą.
+Backspace ištrina paskutinį skaitmenį. Escape atšaukia komandą. Enter ar Space prieš pasirenkant objektą baigia komandą.
 
 ---
 

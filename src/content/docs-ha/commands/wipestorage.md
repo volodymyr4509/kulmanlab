@@ -1,6 +1,6 @@
 ---
 title: Wipe Storage — Share Dukkan Bayanan Burauza a KulmanLab CAD
-description: Umarnin wipestorage yana share dukkan fayiloli, layers, nauʼukan layi, da tarihin undo da aka ajiye a burauza na dindindin. Yana bukatar rubuta YES don tabbatarwa. Yi amfani idan kana sake saita bayanan gida da suka lalace ko cika.
+description: Umarnin wipestorage yana share dukkan fayiloli, layers, nauʼukan layi, da tarihin undo da aka ajiye a burauza na dindindin. Yana bukatar rubuta GOGE don tabbatarwa. Yi amfani idan kana sake saita bayanan gida da suka lalace ko cika.
 keywords: [wanke ajiya CAD, share bayanan burauza CAD, sake saita manhajar CAD, share fayiloli na gida CAD, kulmanlab wipestorage]
 group: file
 order: 7
@@ -23,10 +23,10 @@ Ba za a iya soke wannan aikin ba. Ana share dukkan fayilolin da aka ajiye a bura
 ## Yadda za a gudanar da ita
 
 1. Rubuta `GogeAjiya` a tashar umarni ka danna **Enter**.
-2. Tashar umarni tana tambaya: *Wipe all browser local storage? Type YES to confirm*
-3. Rubuta `YES` (kowace nauʼin haruffa) ka danna **Enter**.
+2. Tashar umarni tana tambaya: *Goge duk ajiyar gida ta burauza? Rubuta GOGE don tabbatarwa:*
+3. Rubuta `GOGE` (kowace nauʼin haruffa) ka danna **Enter**.
 
-Manhajar tana share bayanan gida ta sake loda shafin. Idan ka rubuta wani abu daban da `YES` ka danna **Enter**, ko ka danna **Escape**, ana soke umarnin kuma babu abin da ake share.
+Manhajar tana share bayanan gida ta sake loda shafin. Idan ka rubuta wani abu daban da `GOGE` ka danna **Enter**, ko ka danna **Escape**, ana soke umarnin kuma babu abin da ake share.
 
 ## Abin da ake share
 

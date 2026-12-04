@@ -1,6 +1,6 @@
 ---
 title: "Export Manager — Sauke Zane a matsayin DXF ko JSON"
-description: "Sauke zanen yanzu a matsayin DXF ko JSON, kana zaɓar abin da zai shiga ga kowane nau'in abu. Dukansu suna ɗauke da geometry, rubutu, girma-girma, leader, hatch, solid da block references, tare da layers da linetypes."
+description: "Sauke zanen yanzu a matsayin DXF ko JSON, kana zaɓar nau'ikan abubuwa da salon da za su shiga. Dukansu suna ɗauke da geometry, rubutu, girma-girma, leader, hatch, solid da block references, tare da layers da linetypes."
 keywords: [fitar da DXF, fitar da fayil na CAD, sauke DXF ta burauza, adana DXF ta kan layi, fitar da JSON CAD, fitarwar KulmanLab, sauke fayil na CAD, fitar da DXF, adana zane a fayil, sauke DXF]
 group: file
 order: 6
@@ -8,33 +8,33 @@ order: 6
 
 # Export Manager
 
-Umarnin `SarrafaFitarwa` yana sauke zanen yanzu zuwa tsarin fayilolinka. Tsari biyu suna gefe da gefe — **DXF** don daidaituwa da sauran kayan aikin CAD da **JSON** don ajiya cikakke a cikin KulmanLab CAD — kuma kowanne yana da nasa jerin abin da za a sa cikin fayil.
+Umarnin `SarrafaFitarwa` yana sauke zanen yanzu zuwa tsarin fayilolinka, a matsayin **DXF** don daidaituwa da sauran kayan aikin CAD ko **JSON** don ajiya cikakke a cikin KulmanLab CAD. Jerin zaɓi guda ɗaya ne ke yanke shawarar abin da zai shiga fayil ɗin.
 
 ## Yadda ake fitarwa
 
 1. Danna maɓallin **Export** na kayan aiki (aikon sauke) a cikin panel na fayil, ko rubuta `SarrafaFitarwa` a tashar umarni.
-2. Taga **Export Manager** tana buɗewa da ginshiƙai biyu, **JSON** da **DXF**, kowanne yana lissafa nau'ikan abubuwan zanen tare da akwatin zaɓi da adadi.
+2. Taga **Sarrafa fitarwa** tana buɗewa da jerin nau'ikan abubuwan zanen da jerin salonsa, kowane layi da akwatin zaɓi da adadi.
 3. Cire alamar daga abin da ba ka so. Tun farko duk suna da alama.
-4. Danna **Export JSON** ko **Export DXF**. Fayil ɗin yana saukowa cikin babban fayil ɗin saukewa kuma taga tana rufewa.
+4. Danna **Fitar da JSON** ko **Fitar da DXF**. Fayil ɗin yana saukowa cikin babban fayil ɗin saukewa kuma taga tana rufewa.
 
 Danna `Escape` don rufe popup ɗin ba tare da fitarwa ba.
 
 ## Zaɓar abin da za a fitar
 
-Ginshiƙai biyu suna lissafa nau'ikan abubuwa iri ɗaya, kowanne da adadin da ke cikin zanen:
+Jerin **Abu** yana da layi ga kowane nau'in da zanen yake ɗauke da shi a zahiri, daga cikin:
 
-Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text · Radius Dimensions · Diameter Dimensions · Angular Dimensions · Linear Dimensions · Leaders · Hatches
+Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text · Radius Dimensions · Diameter Dimensions · Angular Dimensions · Linear Dimensions · Leaders · Hatches · Solids · Block References
 
-Duk suna da alama lokacin buɗe taga, don haka fitarwa nan take tana ba ka zanen gaba ɗaya. Cire alamar wani nau'i domin a bar shi daga wannan fayil ɗin kaɗai.
+Jerin **Salo** yana da layuka uku: salon rubutu, salon leader da salon aunawa. Cire alamar ɗaya yana barin salonsa na asali kawai, kamar `Standard`, a fayil ɗin.
 
-- **Ginshiƙan biyu masu zaman kansu ne.** Cire alamar Hatches a ƙarƙashin DXF ba ya canza abin da **Export JSON** ke samarwa — kowane tsari yana riƙe nasa zaɓin.
-- **Nau'in da ba ka da shi yana bayyana a hade.** Layin da adadinsa yake `0` ba za a iya sa masa alama ba, don haka jerin yana zama takaitaccen ƙidayar zanen.
-- **Adadin hoto ne na lokaci ɗaya.** Ana ɗauka lokacin buɗe taga kuma ba ya sabuntawa idan zanen ya canza a baya. Rufe ka sake buɗewa domin sabuntawa.
+- **Zaɓi ɗaya yana yi wa tsari biyun aiki.** Abin da ka cire wa alama ana barinsa ko ka danna **Fitar da JSON** ko **Fitar da DXF**.
+- **Akwatin zaɓi a kan taken jerin** yana sa ko cire alama ga dukkan jerin.
+- **Adadin hoto ne na lokaci ɗaya.** Ana ɗauka lokacin buɗe taga. Rufe ka sake buɗewa domin sabuntawa.
 - **Ba a share komai ba.** Cire alama tana tsara fayil ɗin da aka fitar kawai; zanen kansa bai canza ba.
 
 **Linear Dimensions** ya haɗa da ma'aunin madaidaici, na jeri da na ci gaba: nau'i ɗaya da umarni uku daban-daban ke ƙirƙira. Radius, diamita da kusurwa kowanne yana da layinsa.
 
-Domin fayil ɗin yankewa, cire alamar Text, layukan ma'auni huɗu, Leaders da Hatches sannan ka danna **Export DXF** — duba [shirya DXF domin yankewa da laser](/ha/blog/prepare-dxf-for-laser-cutting/).
+Domin fayil ɗin yankewa, cire alamar Text, layukan ma'auni, Leaders da Hatches sannan ka danna **Fitar da DXF** — duba [shirya DXF domin yankewa da laser](/ha/blog/prepare-dxf-for-laser-cutting/).
 
 ## Zaɓen tsari
 
@@ -66,9 +66,9 @@ Kowane nau'in entity yana ciki:
 Kowane nau'in entity yana ciki:
 
 - Lines, Circles, Arcs, Ellipses, Polylines (ana fitar dasu a matsayin `LWPOLYLINE`), Splines, Points
-- Text
-- Dimensions (madaidaici, daidaitacce, ci gaba, radius, diameter, kusurwa)
-- Leaders (multileaders)
+- Text, ana rubuta shi a matsayin `MTEXT` tare da tsarin kowane sashe — font, tsayi, bold, italic, layin ƙasa, layin gogewa
+- Dimensions (madaidaici, daidaitacce, ci gaba, radius, diameter, kusurwa), a matsayin abubuwan `DIMENSION` na yau da kullum
+- Leaders, a matsayin `MULTILEADER`
 - Hatches, ciki har da pattern, scale, angle, da origin nasu
 - Layers da Linetypes
 - Layouts, tare da sunayensu, girman takarda da tsarin shafuka, duk abin da aka zana a kan kowanne, da viewports ɗinsu tare da sikeli da kulle — don haka layout yana dawowa cikakke idan aka sake buɗe fayil ɗin
@@ -77,6 +77,10 @@ Kowane nau'in entity yana ciki:
 Ana rubuta fayil ɗin a matsayin DXF na AC1032, don haka zanen da aka fitar daga KulmanLab yana buɗewa a wasu kayan aikin da ke goyon bayan DXF tare da bayanansa cikakke, ba a matsayin siffofi kawai ba.
 
 Abin da kowace manhajar da ta karɓa za ta yi da shi kuma ya bambanta — goyon bayan DXF ya sha bamban tsakanin kayan aiki, kuma tsohuwar na iya ƙyale abubuwan da sabuwar take karantawa. Idan dole zane ya zama iri ɗaya a ko'ina, [Print Manager](../print-manager/) yana ɗaukarsa a matsayin PDF ko hoto maimakon haka.
+
+## Ma'aunin DXF
+
+Jerin **Ma'aunin DXF** da ke ƙarƙashin jerukan yana faɗin raka'ar da fayil ɗin ke ayyanawa: **Milimita** (tsoho), **Santimita**, **Mita**, **Inci**, **Ƙafa** ko **Babu ma'auni**. Ana rubuta lambobin daidai kamar yadda aka zana; raka'ar da aka ayyana kaɗai ke canzawa, ita ce abin da na'urar yankan laser ko wani kayan aikin CAD ke karantawa don auna girman sashin. Ana sake ba ka zaɓinka na ƙarshe har sai an sake loda shafin.
 
 ## Sunan fayil ɗin da aka fitar
 

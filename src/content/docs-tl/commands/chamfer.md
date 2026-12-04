@@ -31,6 +31,8 @@ Gumagana ang Chamfer sa **Line at Polyline** entities.
                 │
 ```
 
+Naaalala ang parehong distansya: sa susunod, naka-fill na sa bawat prompt ang huling halaga — pindutin ang **Enter** para gamitin ito, o mag-type ng bago.
+
 ## Pagpili ng Side
 
 Kapag nagtatawid ang dalawang linya, ia-apply ang chamfer sa sulok na tinutukoy ng mga posisyon ng click — ang bahagi ng bawat entity na nasa **parehong side ng cursor** ang mapapanatili.
@@ -77,4 +79,4 @@ Minamana ng isinisingit na linya ang kasalukuyang lineweight, color, layer, at l
 | Uri ng Sulok | Straight cut | Rounded arc |
 | Input | Dalawang distansya (d1, d2) | Isang radius |
 | Isinisingit na Entity | Line | Arc |
-| Supported na entities | Lines at Polylines (straight segment lamang) | Lines, Arcs, at Polylines (straight o arc segment) |
+| Supported na entities | Lines at Polylines (straight segment lamang) | Lines, Arcs, Circles, at Polylines (straight o arc segment) |

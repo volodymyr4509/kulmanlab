@@ -16,40 +16,31 @@ Bonyeza kitufe cha **Help** kwenye upau wa zana au andika `Msaada` kwenye termin
 
 ## Yaliyomo kwenye jopo la msaada
 
-### Uabiri
-| Njia ya mkato | Hatua |
-|---------------|-------|
-| `Scroll wheel` | Kuza ndani / nje |
-| `Middle click + drag` | Sogeza mtazamo |
-| `Double middle click` | Rekebisha viumbe vyote kwenye skrini |
+**Uabiri**
 
-### Amri
-| Njia ya mkato | Hatua |
-|---------------|-------|
-| Andika | Anza kuandika jina la amri — mapendekezo yanaonekana kwenye turubai |
-| `Delete` | Futa viumbe vyote vilivyochaguliwa |
-| `Enter` / `Space` | Thibitisha amri au ingizo |
-| `Enter` / `Space` (bila kazi) | Rudia amri ya mwisho iliyotumika |
-| `Escape` | Ghairi amri ya sasa au futa uteuzi |
+- Sogeza gurudumu ili kukuza kwenye kishale; buruta kwa kitufe cha kati ili kusogeza mtazamo.
+- Bonyeza mara mbili kitufe cha kati ili kuonyesha mchoro wote kwenye skrini.
 
-### Uteuzi
-| Njia ya mkato | Hatua |
-|---------------|-------|
-| `Left click` | Chagua kiumbe |
-| `Drag →` | Chagua viumbe **vilivyomo kabisa** ndani ya eneo la kukokota |
-| `Drag ←` | Chagua kiumbe chochote kinachogusa eneo la kukokota |
-| `Left click grip` | Hariri ncha au sehemu ya mwisho moja kwa moja |
+**Amri**
 
-### Vidokezo vya kuchora
-- **Sehemu za kuvutia** — kishale huvutwa kiotomatiki kwenye sehemu za mwisho za viumbe vilivyo karibu.
-- **Pembe ya kunata** — sogeza kishale mbali vya kutosha katika mwelekeo mmoja ili kufunga kwa vipimo vya digrii 45.
-- **Urefu halisi** — wakati pembe imefungwa, andika nambari na ubonyeze `Enter` kuweka umbali halisi.
+- Anza tu kuandika jina la amri: **Tab** huzunguka mapendekezo, **Enter** au **Space** huiendesha.
+- **Enter** au **Space** bila kuandika chochote hurudia amri ya mwisho; **↑** / **↓** hurejesha za awali.
+- Upau wa chini daima huonyesha kile ambacho amri hai inatarajia baadaye.
+- **Escape** hughairi amri au huondoa uteuzi.
 
----
+**Uteuzi** — buruta kulia kuchagua tu vilivyomo kabisa ndani, buruta kushoto kuchagua chochote sanduku linachogusa.
 
-## Toleo
+**Kuchora**
 
-Toleo la sasa la programu linaonyeshwa kona ya juu kushoto ya jopo la msaada (mfano `KULMAN 2026.04.15`).
+- Kishale huvutwa kwenye ncha na makutano yaliyo karibu.
+- Sogea mbali vya kutosha katika mwelekeo mmoja ili kufunga pembe (hatua za 45° kwa chaguo-msingi), kisha andika urefu na ubonyeze **Enter**.
+- Viashiria vingi hukubali thamani zilizoandikwa: pointi kama X,Y, nusu kipenyo, pembe au kigezo cha ukubwa.
+
+**Faili** — kila badiliko huhifadhiwa kwenye kivinjari kiotomatiki; fungua tena michoro ya awali kutoka [File Manager](../file-manager/). Hamisha kwenda `.dxf` kwa programu nyingine za CAD, au `.json` kuhifadhi kila kitu kama kilivyo.
+
+**Mipangilio** — bonyeza kulia kichupo cha mpangilio ili kukipa jina jipya, kukifuta, au kuweka ukurasa wake. [ViewportRectangle](../viewport-rectangle/) na [ViewportCopy](../viewport-copy/) hufanya kazi kwenye kichupo cha mpangilio pekee.
+
+Jopo pia huonyesha toleo la ujenzi, pamoja na kitufe cha kulinakili.
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: PageManager — Gyara Girman Takarda da Girma na Layout
-description: Umarnin PageManager yana buɗe panel na saitunan shafi ga layout mai aiki, inda za ka iya canza tsarin takarda, shugabanci, da girman unit na zane.
+description: Umarnin PageManager yana buɗe panel na saitunan shafi na layout, inda za ka iya canza tsarin takarda, shugabanci, da girman unit na zane.
 keywords: [page manager, saitunan layout, girman takarda, girman zane, layout space, kulmanlab]
 group: layouts
 order: 3
@@ -8,7 +8,7 @@ order: 3
 
 # PageManager
 
-Umarnin `SarrafaShafuka` yana buɗe akwatin tattaunawa na saitunan shafi ga layout mai aiki, yana barka ka canza tsarin takarda, shugabanci, da girma tsakanin unit na zane da millimita.
+Umarnin `SarrafaShafuka` yana buɗe akwatin tattaunawa na saitunan shafi na layout, yana barka ka canza tsarin takarda, shugabanci, da girma tsakanin unit na zane da takarda.
 
 ## Buɗe Page Manager
 
@@ -19,9 +19,10 @@ Umarnin `SarrafaShafuka` yana buɗe akwatin tattaunawa na saitunan shafi ga layo
 
 | Saitin | Bayani |
 |---------|-------------|
+| **Layout** | Layout ɗin da saitunan suka shafa |
 | **Tsarin takarda** | Girman takarda na yau da kullum (A4, A3, A2, Letter, da sauransu) |
 | **Shugabanci** | Portrait ko Landscape |
-| **Girma** | Unit na zane ga kowace mm — yana sarrafa yadda daidaitawar model ke shiga takarda |
+| **Girma** | Yadda unit na zane ke shiga takarda: zaɓa daga jerin, ko rubuta naka a matsayin mm ko inci kaza = unit kaza |
 
 Canza girman takarda ko girma yana sake canza girman dukkan viewports da ke akwai a layout daidai gwargwado don matsayinsu ya ci gaba da zama daidai.
 

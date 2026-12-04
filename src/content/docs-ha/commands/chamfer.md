@@ -31,6 +31,8 @@ Chamfer yana aiki akan abubuwan **Line da Polyline**.
                 │
 ```
 
+Ana tunawa da nisan biyu: lokaci na gaba kowane tambaya tana cike da ƙimar ƙarshe — danna **Enter** don karɓa, ko rubuta sabuwa.
+
 ## Zaɓen gefe
 
 Idan layi biyu suka haɗu da juna, ana amfani da chamfer a kan kusurwar da matsayin dannawa ya bayyana — sashen kowace abu a **gefen iri ɗaya da mai nuni** ana ci gaba da shi.
@@ -77,4 +79,4 @@ Layin da aka sanya yana gado nauyin layi, launi, layer, da saitunan nauʼin layi
 | Nauʼin kusurwa | Yankewa madaidaiciya | Baka mai zagaye |
 | Shigarwa | Nisa biyu (d1, d2) | Radius ɗaya |
 | Abu da aka sanya | Line | Arc |
-| Abubuwan da ake goyon baya | Line da Polyline (sassa madaidaita kaɗai) | Line, Arc, da Polyline (sashi madaidaici ko na baka) |
+| Abubuwan da ake goyon baya | Line da Polyline (sassa madaidaita kaɗai) | Line, Arc, Circle, da Polyline (sashi madaidaici ko na baka) |

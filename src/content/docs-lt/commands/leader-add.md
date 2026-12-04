@@ -16,7 +16,7 @@ Komanda `LeaderAdd` prideda naują rodyklės šaką prie esamos daugiašakės i�
 2. **Spustelėkite esamą daugiašakę išnašą**, kad ją pasirinktumėte.
 3. **Spustelėkite naują rodyklės smaigalį** arba įveskite `X,Y` ir paspauskite **Enter**, kad gautumėte tikslią koordinatę. Peržiūros linija rodoma nuo žymeklio iki išnašos lūžio.
 
-Šaka padedama ir komanda lieka aktyvi — galite iškart spustelėti kitą išnašą, kad pridėtumėte daugiau šakų. Paspauskite **Enter**, **Space** arba **Escape**, kad užbaigtumėte.
+Šaka padedama ir komanda lieka ties ta pačia išnaša, todėl kiekvienas kitas nurodymas prideda jai dar vieną šaką. Pridėję bent vieną šaką, paspauskite **Enter** arba **Space**, kad užbaigtumėte, arba bet kada paspauskite **Escape**. Norėdami dirbti su kita išnaša, paleiskite komandą iš naujo.
 
 ```
   Prieš:                         Po:

@@ -1,6 +1,6 @@
 ---
 title: Scale komanda — objektų dydžio keitimas vienodai aplink bazinį tašką
-description: Scale komanda vienodai keičia pasirinktų objektų dydį įvestu koeficientu aplink fiksuotą bazinį tašką. Koeficientas visada įvedamas klaviatūra — mastelio nustatymo spustelėjimu nėra. Koeficientas didesnis nei 1 didina; mažesnis nei 1 mažina. Palaikomas kiekvienas objekto tipas.
+description: Scale komanda vienodai keičia pasirinktų objektų dydį koeficientu aplink fiksuotą bazinį tašką. Koeficientą įveskite arba nustatykite judindami žymeklį su gyva peržiūra. Koeficientas didesnis nei 1 didina; mažesnis nei 1 mažina. Palaikomas kiekvienas objekto tipas.
 keywords: [CAD scale komanda, objektų dydžio keitimas CAD, objektų mastelis CAD, vienodas mastelis CAD, mastelio koeficientas CAD, didinimas mažinimas CAD, kulmanlab]
 group: edit
 order: 5
@@ -8,7 +8,7 @@ order: 5
 
 # Scale
 
-Komanda `scale` vienodai keičia pasirinktų objektų dydį aplink bazinį tašką. Visi atstumai nuo bazinio taško dauginami iš mastelio koeficiento — koeficientas `2` padvigubina visus matmenis, `0.5` juos perpus sumažina. Koeficientas visada įvedamas rinkimu; mastelio nustatymo spustelėjimu nėra.
+Komanda `scale` vienodai keičia pasirinktų objektų dydį aplink bazinį tašką. Visi atstumai nuo bazinio taško dauginami iš mastelio koeficiento — koeficientas `2` padvigubina visus matmenis, `0.5` juos perpus sumažina. Koeficientą galite įvesti arba nustatyti žymekliu.
 
 ## Du būdai pradėti
 
@@ -17,14 +17,14 @@ Komanda `scale` vienodai keičia pasirinktų objektų dydį aplink bazinį tašk
 1. Drobėje pasirinkite vieną ar kelis objektus.
 2. Terminale įveskite `scale` arba spustelėkite įrankių juostos mygtuką **Scale**.
 3. **Spustelėkite bazinį tašką** — fiksuotą tašką, kuris keičiant mastelį nejuda. Arba įveskite `X,Y` ir paspauskite **Enter**, kad gautumėte tikslią koordinatę.
-4. **Įveskite mastelio koeficientą** ir paspauskite **Enter**.
+4. **Perkelkite žymeklį ir spustelėkite**, kad nustatytumėte koeficientą, arba **įveskite jį** ir paspauskite **Enter**.
 
 **Pirmiausia aktyvuoti, tada pasirinkti** — pradėkite komandą nieko nepasirinkę:
 
 1. Įveskite `scale` arba spustelėkite įrankių juostos mygtuką.
 2. **Pasirinkite objektus** — spustelėkite, kad perjungtumėte, arba tempkite, kad pasirinktumėte sritimi.
 3. Paspauskite **Enter** arba **Space**, kad patvirtintumėte pasirinkimą.
-4. **Spustelėkite bazinį tašką** (galimas koordinačių įvedimas), tada įveskite koeficientą.
+4. **Spustelėkite bazinį tašką** (galimas koordinačių įvedimas), tada vilkite arba įveskite koeficientą.
 
 ```
   Bazė ●                Bazė ●
@@ -39,28 +39,33 @@ Padėjus bazinį tašką, terminalas rodo `enter scale factor:` ir laukia įvedi
 | Klavišas | Veiksmas |
 |----------|----------|
 | `0`–`9`, `.` | Prideda skaitmenį prie koeficiento |
-| `-` | Neigiamas koeficientas (tik pirmas simbolis — pirmiausia apverčia, tada keičia mastelį) |
 | `Backspace` | Ištrina paskutinį įvestą simbolį |
-| `Enter` | Pritaiko mastelį įvestu koeficientu |
+| `K` | Įjungia arba išjungia Kopiją |
+| `Enter` / `Space` | Pritaiko mastelį įvestu koeficientu |
 
-Koeficientas turi būti nelygus nuliui. Įprastos reikšmės:
+Koeficientas turi būti teigiamas skaičius; minuso ženklas ignoruojamas. Įprastos reikšmės:
 
 | Koeficientas | Poveikis |
 |--------------|----------|
 | `2` | Padvigubina visus matmenis |
 | `0.5` | Perpus sumažina visus matmenis |
 | `1.5` | Padidina 50 % |
-| `-1` | Atspindi per bazinį tašką (lygu 180° pasukimui) |
 
-Renkant gyvos peržiūros nėra — pakeistas rezultatas pasirodo tik paspaudus **Enter**.
+Judinant žymeklį ar renkant skaičių, pasirinkimas rodomas naujo dydžio. Velkant koeficientas yra 1, kai žymeklis nuo bazinio taško nutolęs per pusę ilgesniosios pasirinkimo kraštinės, ir 2 – dvigubai toliau; raginimas jį rodo.
+
+## Parinktis Kopija
+
+Koeficiento raginime įveskite `K`, kad `[Kopija=išjungta]` perjungtumėte į `[Kopija=įjungta]`: pakeisto mastelio objektai pridedami kaip kopijos, o originalai lieka, kokie buvo. Kiekvienas Scale prasideda su išjungta Kopija.
 
 ## Klavišų nuoroda
 
 | Klavišas | Veiksmas |
 |----------|----------|
 | `Enter` / `Space` | Patvirtina pasirinkimą |
-| `0`–`9`, `.`, `-` | Pradeda X koordinatės įvedimą (bazinio taško fazė) arba mastelio koeficientą (koeficiento fazė) |
+| `0`–`9`, `.`, `-` | Pradeda X koordinatės įvedimą (bazinio taško fazė) |
+| `0`–`9`, `.` | Įveda mastelio koeficientą (koeficiento fazė) |
 | `,` | Užrakina X ir pereina prie Y įvedimo (bazinio taško fazė) |
+| `K` | Įjungia arba išjungia Kopiją (koeficiento fazė) |
 | `Backspace` | Ištrina paskutinį įvestą simbolį |
 | `Enter` | Patvirtina koordinatę arba pritaiko mastelį |
 | `Escape` | Atšaukia ir atstato |

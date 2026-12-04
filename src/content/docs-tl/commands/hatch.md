@@ -55,10 +55,10 @@ Kung ang punto na na-click mo ay hindi nakapaloob, o may puwang ang boundary, ip
 
 | Mensahe | Kahulugan |
 |---------|-----------|
-| "no boundary found" | Walang natamaan sa anumang direksyon mula sa na-click na punto — walang boundary sa malapit |
-| "point is not enclosed" | May boundary na malapit, pero ang hugis na binubuo nito ay hindi kasama ang punto na na-click mo |
-| "boundary is open" | May puwang sa isang lugar ang pinakamalapit na boundary — subaybayan ito at tingnan kung eksakto ang bawat pagkakadugtong |
-| "boundary too complex" | Hindi naisara ang boundary loop sa loob ng traversal limit — karaniwang isang gusot ng magkakapatong na entities |
+| "Walang nakitang hangganan" | Walang natamaan sa anumang direksyon mula sa na-click na punto — walang boundary sa malapit |
+| "Hindi nakapaloob ang punto" | May boundary na malapit, pero ang hugis na binubuo nito ay hindi kasama ang punto na na-click mo |
+| "Bukas ang hangganan" | May puwang sa isang lugar ang pinakamalapit na boundary — subaybayan ito at tingnan kung eksakto ang bawat pagkakadugtong |
+| "Labis na masalimuot ang hangganan" | Hindi naisara ang boundary loop sa loob ng traversal limit — karaniwang isang gusot ng magkakapatong na entities |
 
 Nananatiling aktibo ang command pagkatapos ng nabigong click — basahin ang mensahe, ayusin ang drawing o mag-click sa ibang lugar, at subukan muli.
 
@@ -103,7 +103,7 @@ Ipinapakita ng drag preview ang boundary bilang isang dashed outline sa halip na
 
 Ang mga hatch ay **na-i-import** mula sa `HATCH` entities: binabasa ng KulmanLab ang boundary geometry kasama ang pangalan, scale, at angle ng pattern (DXF group codes 70/41/52) — **hindi** nito binabasa ang sariling line definitions ng pattern na naka-inline sa file. Sa halip, hinahanap ang pangalan ng pattern sa sariling pattern library ng KulmanLab (built-in defaults kasama ang anumang in-upload mo sa [Hatch Manager](../hatch-manager/)). Ang pangalan na wala sa library mo ay babalik sa ANSI31 para mababasa pa rin ang drawing bilang hatched, at ang isang note ay naitatala nang minsan.
 
-Ang mga loop na naka-bound ng spline na isinulat ng ibang applications (DXF boundary edge type 4) ay hindi pa nababasa.
+Binabasa rin ang mga loop na naka-bound ng spline (DXF boundary edge type 4).
 
 Ang hatch ay **nae-export** sa DXF bilang mga entity na `HATCH`. Lumalabas ang mga loop ng hangganan kasama ang pangalan ng pattern (group code 2), ang solid-fill flag (70), at ang sariling anggulo at eskala ng hatch na iyon (52/41) — at hindi tulad ng landas ng pag-import, isinusulat din sa loob ang nalutas nang mga depinisyon ng linya ng pattern (78, kasama ang 53/43/44/45/46/79/49). Sinadya ang di-pagkakatugmang ito: kayang hanapin ng KulmanLab ang pangalan sa sarili nitong aklatan, ngunit maaaring wala sa tumatanggap na aplikasyon ang pattern na iyon, kaya sumasama ang mga linya.
 

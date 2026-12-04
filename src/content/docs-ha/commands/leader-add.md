@@ -16,7 +16,7 @@ Umarnin `ƘaraHannuNuni` yana ƙara sabon hannu na kibiya zuwa multileader da ke
 2. **Danna multileader da ke akwai** don zaɓe ta.
 3. **Danna sabon ƙarshen kibiya**, ko rubuta `X,Y` ka danna **Enter** don daidaitawa madaidaiciya. Preview na layi yana nunawa daga mai nuni zuwa dogleg na leader.
 
-Ana sanya hannun kuma umarnin yana ci gaba da zama a aiki — za ka iya nan take danna wani leader don ƙara ƙarin hannaye. Danna **Enter**, **Space**, ko **Escape** don kammalawa.
+Ana sanya hannun kuma umarnin yana ci gaba da zama a kan leader ɗin nan, don haka kowace ƙarin zaɓa tana ƙara masa wani hannu. Danna **Enter** ko **Space** don gamawa bayan an ƙara aƙalla hannu ɗaya, ko **Escape** a kowane lokaci. Don aiki a kan wani leader daban, sake gudanar da umarnin.
 
 ```
   Kafin:                          Bayan:

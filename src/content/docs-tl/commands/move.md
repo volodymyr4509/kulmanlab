@@ -46,7 +46,7 @@ Sa base-point o destination na hakbang, mag-type ng eksaktong posisyon sa halip 
 
 ## Angle locking at exact distance
 
-Kapag naitakda na ang base point, sinusubaybayan ng command ang 45° snap axis (0°, 45°, 90°, 135°, …). Nag-**lo-lock** ang direksyon kapag malayo na ang cursor mula sa base at nasa loob ng isang grip width mula sa axis. Habang naka-lock:
+Kapag naitakda na ang base point, sinusubaybayan ng command ang hakbang ng angle tracking na itinakda sa **ANGL** (45° bilang default). Nag-**lo-lock** ang direksyon kapag malayo na ang cursor mula sa base at nasa loob ng isang grip width mula sa axis. Habang naka-lock:
 
 - Nag-i-snap ang ghost preview sa axis.
 - Mag-type ng distance at pindutin ang **Enter** para gumalaw nang eksakto sa distance na iyon kasunod ng naka-lock na direksyon.
@@ -98,7 +98,7 @@ Nananatiling naka-select ang mga ginalaw na entity sa bago nilang posisyon. Ibig
 |---|------|------|
 | Orihinal na posisyon | Nabakante — wala na ang mga entity roon | Napapanatili — nananatili sa lugar ang mga orihinal |
 | Bilang ng resulta | Parehong bilang ng entity | Isang karagdagang set kada operation |
-| Seleksyon pagkatapos | Naka-select ang mga ginalaw na entity sa bagong posisyon | Naka-select ang mga kinopyang entity sa bagong posisyon |
+| Seleksyon pagkatapos | Naka-select ang mga ginalaw na entity sa bagong posisyon | Walang naka-select kapag natapos ang command |
 | Pinakaangkop para sa | Muling pag-position ng geometry | Pagdo-duplicate ng geometry |
 
 ## Mga suportadong entity

@@ -41,7 +41,7 @@ Hindi puwedeng bumuo ng angular dimension ang parallel na mga linya; hindi pinap
 
 | Key | Aksyon |
 |-----|--------|
-| `Escape` | Kanselahin at bumalik sa unang pagpili |
+| `Escape` | Kanselahin ang command |
 
 ## Detalye ng Kilos
 

@@ -13,7 +13,8 @@ Komanda `undo` atšaukia paskutinį brėžinio pakeitimą — po vieną žingsn�
 ## Kaip atšaukti
 
 - Terminale įveskite `undo`, arba
-- spustelėkite įrankių juostos mygtuką **Undo**.
+- spustelėkite įrankių juostos mygtuką **Undo**, arba
+- paspauskite `Ctrl+Z` (macOS – `Cmd+Z`).
 
 Kiekvienas iškvietimas atšaukia vieną užfiksuotą veiksmą. Iškvieskite kelis kartus, kad grįžtumėte toliau.
 

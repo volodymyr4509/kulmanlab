@@ -1,6 +1,6 @@
 ---
-title: Circle Command — Gumuhit ng mga Circle gamit ang Center at Radius
-description: Inilalagay ng Circle command ang circle sa pamamagitan ng pag-click sa center point at pagkatapos ay pag-click o pag-type ng radius. Apat na cardinal grip ang nagpapahintulot sa iyo na i-resize ang radius sa pag-drag nang hindi na kailangang ulitin ang command. Full DXF round-trip bilang CIRCLE entities.
+title: Circle — Center, Diameter, 2-Point at 3-Point na Circle
+description: Ginuguhit ng Circle command ang circle mula sa center at radius o diameter, mula sa dalawang dulo ng diameter, o sa tatlong punto. Nare-resize ito sa pag-drag ng grip at nagra-round-trip sa DXF bilang CIRCLE entity.
 keywords: [CAD circle command, gumuhit ng circle CAD, circle radius input, i-resize ang circle grip, CIRCLE DXF entity, dimradius circle, kulmanlab]
 group: shapes
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Circle
 
-Ginuguhit ng `Bilog` command ang circle na naitatakda ng center point at radius. Pagkatapos i-click ang center, puwede mong itakda ang radius sa pamamagitan ng pag-click ng pangalawang punto sa canvas o pag-type ng eksaktong numero — parehong option ay live nang sabay.
+Ginuguhit ng `Bilog` command ang circle sa isa sa apat na paraan; center at radius ang panimula. Pagkatapos i-click ang center, puwede mong itakda ang radius sa pamamagitan ng pag-click ng pangalawang punto sa canvas o pag-type ng eksaktong numero — parehong option ay live nang sabay.
 
 ## Pagguhit ng Circle
 
@@ -48,7 +48,18 @@ Pagkatapos mailagay ang center, agad na gumagawa ng radius value ang pag-type:
 | `Backspace` | Burahin ang huling na-type na character |
 | `Enter` | Ilagay ang circle sa na-type na radius |
 
-Ipinapakita ang naipong value sa terminal prompt (hal. `enter radius of circle: 25`). Nag-a-update ang preview para ipakita ang na-type na radius habang kinokontrol ng cursor ang direksyon ng radius line marker.
+Ipinapakita ang naipong value sa terminal prompt (hal. `Ilagay ang radyus o [Diyametro=sarado]: 25`). Nag-a-update ang preview para ipakita ang na-type na radius habang kinokontrol ng cursor ang direksyon ng radius line marker.
+
+## Iba pang paraan ng pagguhit ng circle
+
+| Paraan | Paano | Pagkatapos ay piliin |
+|---|---|---|
+| Center, Radius | ang default | center, tapos radius |
+| Center, Diameter | pindutin ang `D` sa radius prompt | center, tapos diameter |
+| 2-Point | i-type ang `2P` sa unang prompt | ang dalawang dulo ng diameter |
+| 3-Point | i-type ang `3P` sa unang prompt | tatlong punto sa circle |
+
+Mapipili rin ang paraan mula sa arrow sa **Circle** button, o sa pagpindot nang matagal sa button. Nagsisimula ang command sa paraan ng huling iginuhit na circle, hanggang i-reload ang page. Walang circle na mabubuo mula sa tatlong puntong nasa iisang linya, kaya maaari mong piliing muli ang ikatlo. Sumusunod ang mga letra ng opsyon sa wika ng interface.
 
 ## Keyboard Reference
 
@@ -56,6 +67,8 @@ Ipinapakita ang naipong value sa terminal prompt (hal. `enter radius of circle: 
 |-----|--------|
 | `0`–`9`, `.`, `-` | Simulan ang X coordinate entry (center phase), o radius digit (radius phase) |
 | `,` | I-lock ang X at lumipat sa Y entry (center phase) |
+| `2P`, `3P` | Lumipat sa 2-Point o 3-Point na paraan (unang prompt) |
+| `D` | Magbigay ng diameter sa halip na radius (radius prompt) |
 | `Backspace` | Burahin ang huling na-type na character |
 | `Enter` | Kumpirmahin ang na-type na coordinate o radius |
 | `Escape` | Kanselahin at i-reset |
@@ -118,8 +131,8 @@ Magkatulad ang kilos ng lahat ng apat na cardinal grip — ang bagong radius ay 
 | | Circle | Arc |
 |---|--------|-----|
 | Saklaw | Buong 360° | Partial — naitatakda ng start at end angle |
-| Paraan ng pagguhit | Center + radius | Tatlong punto sa curve |
-| Typed input | Radius value | Wala — click-only |
+| Paraan ng pagguhit | Center + radius | Tatlong punto sa curve, o [iba pang paraan](../arc/) |
+| Typed input | Radius o diameter | Anggulo, haba ng chord, radius o direksyon, depende sa paraan |
 | Resize grip | 4 cardinal na punto | Start at end point (angle + radius) |
 | Dimensioning | Radius: [Dim Radius](../dim-radius/) · Diameter: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
 | Pinakamainam para sa | Buong butas, bolt circle, round na feature | Fillet, partial na curve, arched na path |

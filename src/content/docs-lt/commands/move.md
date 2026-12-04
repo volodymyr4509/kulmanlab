@@ -46,7 +46,7 @@ Bazinio taško ar paskirties žingsnyje vietoj spustelėjimo galite įvesti tiks
 
 ## Kampo užraktas ir tikslus atstumas
 
-Nustačius bazinį tašką, komanda stebi 45° prisitraukimo ašį (0°, 45°, 90°, 135°, …). Kryptis **užsirakina**, kai žymeklis pakankamai toli nuo bazės ir per vieną rankenėlės plotį nuo ašies. Kai užrakinta:
+Nustačius bazinį tašką, komanda stebi kampo sekimo žingsnį, nustatomą su **ANGL** (pagal numatytuosius nustatymus 45°). Kryptis **užsirakina**, kai žymeklis pakankamai toli nuo bazės ir per vieną rankenėlės plotį nuo ašies. Kai užrakinta:
 
 - Šešėlinė peržiūra prisitraukia prie ašies.
 - Įveskite atstumą ir paspauskite **Enter**, kad perkeltumėte tiksliai tiek užrakinta kryptimi.
@@ -98,7 +98,7 @@ Perkelti objektai lieka pasirinkti naujoje vietoje. Tai reiškia, kad galite iš
 |---|------|------|
 | Pradinė padėtis | Atlaisvinama — objektų ten nebėra | Išlieka — originalai lieka vietoje |
 | Rezultatų skaičius | Tiek pat objektų | Vienas papildomas rinkinys kiekvienai operacijai |
-| Pasirinkimas po to | Perkelti objektai pasirinkti naujoje vietoje | Nukopijuoti objektai pasirinkti naujoje vietoje |
+| Pasirinkimas po to | Perkelti objektai pasirinkti naujoje vietoje | Komandai pasibaigus niekas nepasirinkta |
 | Geriausiai tinka | Geometrijos perkėlimui | Geometrijos dubliavimui |
 
 ## Palaikomi objektai

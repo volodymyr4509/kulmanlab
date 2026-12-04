@@ -1,6 +1,6 @@
 ---
 title: "Mirror — I-reflect ang mga Entity sa Kabila ng Two-Point Axis"
-description: "Nire-reflect ng Mirror command ang napiling entity sa kabila ng mirror line na tinutukoy ng dalawang click. Palaging napapanatili ang mga orihinal — gumagawa ang Mirror ng mga bagong na-mirror na kopya. Puwedeng nasa anumang angle ang mirror axis at nag-s-snap ito sa 45° increments."
+description: "Nire-reflect ng Mirror command ang napiling entity sa kabila ng mirror line na tinutukoy ng dalawang click. Bilang default, napapanatili ang mga orihinal at idinaragdag ang mga na-mirror na kopya. Puwedeng nasa anumang angle ang axis at nagla-lock ito sa hakbang ng angle tracking."
 keywords: [CAD mirror command, i-reflect ang entity CAD, mirror symmetry CAD, i-flip ang objects CAD, mirror axis CAD, kulmanlab]
 group: edit
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Mirror
 
-Gumagawa ang `Isalamin` command ng mga na-mirror na kopya ng napiling entity, na na-reflect sa kabila ng isang two-point axis. **Palaging napapanatili** ang mga orihinal — hindi tulad ng [Move](../move/) o [Rotate](../rotate/), hindi kailanman binabago ng Mirror ang mga umiiral na entity; nagdaragdag lang ito ng mga bago.
+Nire-reflect ng `Isalamin` command ang napiling entity sa kabila ng isang two-point axis. Bilang default, pinananatili nito ang mga orihinal at nagdaragdag ng mga na-mirror na kopya; kapag naka-off ang **Kopya**, binabaligtad nito ang mga napiling bagay sa kinalalagyan nila.
 
 ## Dalawang paraan para magsimula
 
@@ -35,11 +35,15 @@ Gumagawa ang `Isalamin` command ng mga na-mirror na kopya ng napiling entity, na
 
 Sinusundan ng live preview ng mga na-mirror na kopya ang cursor habang inaayos mo ang ikalawang punto ng axis.
 
+## Opsyong Kopya
+
+Ipinapakita ng parehong axis prompt ang `[Kopya=bukas]`. I-type ang `K` para palitan ito: kapag `sarado`, pinapalitan ng mga mirror image ang mga orihinal sa halip na panatilihin. Naka-on ang Kopya sa tuwing sisimulan ang Mirror. Sumusunod ang letra sa wika ng interface.
+
 ## Mirror axis
 
 Ang axis ay isang walang-hanggang linya na dumadaan sa dalawang na-click na punto. Puwede itong nasa anumang angle:
 
-- Ilapit ang cursor sa isang **45° snap axis** (0°, 45°, 90°, 135°, …) at mag-l-lock ang axis sa angle na iyon — kapaki-pakinabang para sa malinis na horizontal, vertical, o diagonal na reflection.
+- Ilapit ang cursor sa isang **direksyon ng angle tracking** (hakbang na 45° bilang default) at magla-lock ang axis sa angle na iyon — kapaki-pakinabang para sa malinis na horizontal, vertical, o diagonal na reflection.
 - Mag-click nang malayo sa snap zone para sa isang free-angle axis.
 
 ## Coordinate entry
@@ -60,6 +64,7 @@ Sa alinman sa axis-point na hakbang, mag-type ng eksaktong posisyon sa halip na 
 | `,` | I-lock ang X at lumipat sa Y entry |
 | `Backspace` | Burahin ang huling na-type na character |
 | `Enter` | Kumpirmahin ang na-type na coordinate |
+| `K` | I-on o i-off ang Kopya (mga axis prompt) |
 | `Escape` | Kanselahin at i-reset |
 
 ## Seleksyon habang tumatakbo ang command
@@ -89,6 +94,6 @@ Sinusuportahan ang bawat entity type. Mathematically na-reflect ang geometry sa 
 
 | | Mirror | Copy |
 |---|--------|------|
-| Mga orihinal | Laging napapanatili | Laging napapanatili |
+| Mga orihinal | Napapanatili, maliban kung naka-off ang Kopya | Laging napapanatili |
 | Posisyon ng bagong entity | Na-reflect sa kabila ng isang axis | Naka-offset ng isang displacement vector |
 | Pinakaangkop para sa | Symmetric na disenyo, bilateral na feature | Pag-uulit ng geometry sa anumang direksyon |

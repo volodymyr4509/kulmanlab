@@ -86,7 +86,7 @@ Gefen mai nuni (sama/ƙasa ga a kwance, hagu/dama ga a tsaye) yana bayyana alama
 | `Enter` | Yana tabbatar da ƙima ya rufe naʼurar |
 | Layi da yawa | Ba a goyon baya |
 
-Duba [Naʼurar Gyaran Rubutu — simple mode](../../interface/text-editor/#simple-mode) don cikakken bayani.
+Duba [Naʼurar Gyaran Rubutu — simple mode](../../interface/text-editor/#yanayin-simple) don cikakken bayani.
 
 ## Sarƙar girma-girma
 

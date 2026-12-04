@@ -1,6 +1,6 @@
 ---
 title: Copy — Kwafi Abubuwa zuwa Sabon Matsayi
-description: Umarnin Copy yana ƙirƙirar kwafi masu motsawa na abubuwan da aka zaɓa yayin barin na asali a wurinsu. Yana goyon bayan zaɓi tukuna, kulle-kusurwa, da shigar da nisa madaidaici. Ana sanya kwafi kuma umarnin yana fita; na asali basu canzawa.
+description: Umarnin Copy yana ƙirƙirar kwafi masu motsawa na abubuwan da aka zaɓa yayin barin na asali a wurinsu. Yana goyon bayan zaɓi tukuna, kulle-kusurwa, da shigar da nisa madaidaici. Umarnin yana ci gaba da sanya kwafi har sai ka gama shi; na asali ba su canzawa.
 keywords: [umarnin copy CAD, kwafin abubuwa CAD, kwafin abubuwa CAD, kwafin geometry CAD, kulle-kusurwa copy, nisa madaidaici copy, kulmanlab]
 group: edit
 order: 2
@@ -47,7 +47,7 @@ A mataki na tabon tushe ko manufa, rubuta madaidaicin matsayi maimakon dannawa:
 
 ## Kulle-kusurwa da nisa madaidaici
 
-Bayan an saita tabon tushe, umarnin yana snap zuwa axes na 45° (0°, 45°, 90°, 135°, …) idan mai nuni ya kai nisa da ya isa kuma kusa da axis. Yayin an kulle, rubuta nisa ka danna **Enter** don sanya kwafi a wannan nisa daidai.
+Bayan an saita tabon tushe, umarnin yana snap zuwa matakin bin kusurwa (45° a tsoho, ana saitawa da **ANGL**) idan mai nuni ya kai nisa da ya isa kuma kusa da axis. Yayin an kulle, rubuta nisa ka danna **Enter** don sanya kwafi a wannan nisa daidai.
 
 | Maɓalli | Aiki |
 |-----|--------|
@@ -65,6 +65,7 @@ Bayan an saita tabon tushe, umarnin yana snap zuwa axes na 45° (0°, 45°, 90°
 | `,` | Kulle X ka koma shigar da Y |
 | `Backspace` | Share tsohon harafi na ƙarshe da aka rubuta |
 | `Enter` | Tabbatar da daidaitawa ko yin kwafi a nisan da aka rubuta |
+| `Enter` / `Space` (ba a rubuta komai ba) | Gama bayan sanya kwafi |
 | `Escape` | Soke ka sake saita |
 
 ## Zaɓi a lokacin umarnin
@@ -76,9 +77,9 @@ Bayan an saita tabon tushe, umarnin yana snap zuwa axes na 45° (0°, 45°, 90°
 | **Ja hagu** (mai haɗuwa) | Yana ƙara abubuwan da suke taɓa gefen akwatin |
 | **Enter** / **Space** | Yana tabbatar da zaɓi |
 
-## Bayan kwafin
+## Sanya kwafi da yawa
 
-**Na asali suna ci gaba da zama zaɓaɓɓu** — ana ƙara sabbin kwafin zuwa zanen amma zaɓin ya wanke kuma umarnin yana fita. Don aiki da kwafin nan take, sake gudanar da Copy a kan zaɓin, ko fara sabon umarni.
+Umarnin yana ci gaba da aiki bayan kwafi: kowace ƙarin manufa tana sanya wani saiti, an auna daga tabon tushe ɗaya. Danna **Enter** ko **Space** don gamawa (idan ba a rubuta komai ba), wanda kuma ke wanke zaɓin, ko danna **Escape**.
 
 ## Copy da Move
 
@@ -86,7 +87,7 @@ Bayan an saita tabon tushe, umarnin yana snap zuwa axes na 45° (0°, 45°, 90°
 |---|------|------|
 | Na asali | Suna zama a wurinsu | An cire su daga matsayin asali |
 | Adadin sakamako | Yana ƙaruwa da adadin abubuwan da aka kwafi | Ba ya canzawa |
-| Bayan aiki | Na asali har yanzu zaɓaɓɓu | Abubuwan da aka motsa zaɓaɓɓu a sabon matsayi |
+| Bayan aiki | Umarnin yana ci gaba da sanya kwafi har sai an gama | Umarnin yana ƙarewa, abubuwan da aka motsa zaɓaɓɓu |
 | Mafi kyau don | Maimaita geometry, layouts masu daidaici | Sake matsayin geometry |
 
 ## Abubuwan da ake goyon baya

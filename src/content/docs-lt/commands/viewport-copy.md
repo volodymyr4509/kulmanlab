@@ -32,7 +32,7 @@ Bazinio taško ir paskirties žingsniuose vietoj spustelėjimo galite įvesti ti
 
 ## Kampo užraktas ir tikslus atstumas
 
-Nustačius bazinį tašką, komanda prisitraukia prie 45° ašių (0°, 45°, 90°, 135°, …), kai žymeklis susilygiuoja. Kai užrakinta:
+Nustačius bazinį tašką, komanda prisitraukia prie kampo sekimo žingsnio (pagal numatytuosius nustatymus 45°), kai žymeklis susilygiuoja. Kai užrakinta:
 
 - Peržiūra prisitraukia prie ašies.
 - Įveskite atstumą ir paspauskite **Enter**, kad padėtumėte kopiją tiksliai tokiu poslinkiu užrakinta kryptimi.

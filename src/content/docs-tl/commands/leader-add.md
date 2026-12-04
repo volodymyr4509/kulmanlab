@@ -16,7 +16,7 @@ Nagdaragdag ang `MagdagdagBrasoPanuro` command ng bagong arrowhead arm sa umiira
 2. **I-click ang umiiral na multileader** para piliin ito.
 3. **I-click ang bagong arrowhead tip**, o i-type ang `X,Y` at pindutin ang **Enter** para sa eksaktong coordinate. May preview line na nagpapakita mula sa cursor papunta sa dogleg ng leader.
 
-Nailalagay ang arm at nananatiling aktibo ang command — puwede mo agad i-click ang ibang leader para magdagdag pa ng mga arm. Pindutin ang **Enter**, **Space**, o **Escape** para tapusin.
+Nailalagay ang arm at nananatili ang command sa parehong leader, kaya bawat kasunod na pagpili ay nagdaragdag dito ng isa pang arm. Pindutin ang **Enter** o **Space** para tapusin kapag may kahit isang arm nang naidagdag, o **Escape** anumang oras. Para sa ibang leader, patakbuhin muli ang command.
 
 ```
   Before:                        After:

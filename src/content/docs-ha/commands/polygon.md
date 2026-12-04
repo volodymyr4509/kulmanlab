@@ -13,7 +13,7 @@ Umarnin `Poligon` yana zana polygon na yau da kullum — duk gefuna da kusurwoyi
 ## Zana polygon
 
 1. Rubuta `Poligon` a tashar umarni ka shigar da **adadin gefuna** — cikakkiyar lamba daga 3 zuwa 1024 — sannan ka danna **Enter** ko **Space**. Umarnin yana zuwa da adadin da ka yi amfani da shi na ƙarshe (4 a karon farko); fara rubutu don maye gurbinsa. Duk wani abu daban ana ƙin shi kuma yana tsayawa a umarnin don a gyara.
-2. **Danna tsakiya**, ko ka rubuta `X,Y` ka danna **Enter** don ainihin haɗin kai. Danna `E` da farko don farawa daga gefe maimakon haka (duba ƙasa).
+2. **Danna tsakiya**, ko ka rubuta `X,Y` ka danna **Enter** don ainihin haɗin kai. Danna `G` da farko don farawa daga gefe maimakon haka (duba ƙasa).
 3. **Danna radius** — ana ganin polygon kai tsaye — ko ka rubuta radius ka danna **Enter** ko **Space**.
 4. Ana sanya polygon kuma umarnin ya ƙare.
 
@@ -21,10 +21,10 @@ Umarnin `Poligon` yana zana polygon na yau da kullum — duk gefuna da kusurwoyi
 
 | Zaɓi | Maɓalli | Tasiri |
 |---|---|---|
-| Edge | `E` | Wuri na farko ya zama ƙarshen gefe maimakon tsakiya. Zaɓi ƙarshe na biyu; sauran kusurwoyin ana gina su gaba da agogo, a hagu na gefen daga ƙarshe na farko zuwa na biyu. Danna `E` kuma don komawa tsakiya. |
-| Inside | `I` | A kunne ne ta tsoho kuma ana riƙe shi daga polygon zuwa na gaba. A kunne: kusurwoyi suna kan da'irar radius da aka bayar. A kashe: polygon yana wajen wannan da'ira, tare da tsakiyar kowane gefe a kanta. |
+| Gefe | `G` | Wuri na farko ya zama ƙarshen gefe maimakon tsakiya. Zaɓi ƙarshe na biyu; sauran kusurwoyin ana gina su gaba da agogo, a hagu na gefen daga ƙarshe na farko zuwa na biyu. Danna `G` kuma don komawa tsakiya. |
+| Ciki | `C` | A kunne ne ta tsoho kuma ana riƙe shi daga polygon zuwa na gaba. A kunne: kusurwoyi suna kan da'irar radius da aka bayar. A kashe: polygon yana wajen wannan da'ira, tare da tsakiyar kowane gefe a kanta. |
 
-- Danna yana sanya kusurwa (Inside a kunne) ko tsakiyar gefe (Inside a kashe) daidai inda siginar take, don haka siginar tana tantance alkibla kuma.
+- Danna yana sanya kusurwa (Ciki a kunne) ko tsakiyar gefe (Ciki a kashe) daidai inda siginar take, don haka siginar tana tantance alkibla kuma.
 - Radius da aka rubuta ba shi da inda zai nufa, don haka polygon yana zama da gefensa na ƙasa a kwance — sai dai idan kulle kusurwa yana kunne, to yana bin kusurwar da aka kulle.
 - Ana ba da kowane zaɓi a matakinsa kuma ana iya sauya shi ko da ana rubuta lamba.
 
@@ -33,8 +33,8 @@ Umarnin `Poligon` yana zana polygon na yau da kullum — duk gefuna da kusurwoyi
 | Maɓalli | Aiki |
 |---|---|
 | `0`–`9`, `.` | Rubuta adadin gefuna, radius, haɗin kai ko tsawo |
-| `E` | Kunna ko kashe Edge (matakin wuri na farko) |
-| `I` | Kunna ko kashe Inside (matakin radius) |
+| `G` | Kunna ko kashe Gefe (matakin wuri na farko) |
+| `C` | Kunna ko kashe Ciki (matakin radius) |
 | `Enter` / `Space` | Tabbatar da adadin gefuna ko radius |
 | `Escape` | Soke |
 

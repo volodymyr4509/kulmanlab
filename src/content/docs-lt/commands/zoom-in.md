@@ -1,6 +1,6 @@
 ---
 title: "Zoom In komanda — vaizdo didinimas 1,5× kiekvienam žingsniui"
-description: "Zoom In komanda padaugina dabartinį mastelį iš 1,5× ir iškart išeina. Centruojama pagal lango vidurio tašką. Mastelio diapazonas 0,01–10 000. Norėdami artinti link žymeklio, naudokite pelės ratuką."
+description: "Zoom In komanda padaugina dabartinį mastelį iš 1,5× ir iškart išeina. Centruojama pagal lango vidurio tašką. Artina iki 10 000×. Norėdami artinti link žymeklio, naudokite pelės ratuką."
 keywords: [CAD priartinimas, vaizdo didinimas, zoom komanda CAD, "1,5x mastelio žingsnis", kulmanlab]
 group: navigate
 order: 2

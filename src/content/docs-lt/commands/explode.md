@@ -36,7 +36,7 @@ Pasirinktos polilinijos suskaidomos iškart — be atskiro patvirtinimo žingsni
 Kiekviena polilinijos atkarpa tampa atskiru objektu:
 
 - **Tiesi atkarpa** tampa **Line**.
-- **Lanko atkarpa** (iš Polyline [Arc parinkties](../polyline/)) tampa **Arc**, tiksliai atitinkančiu pradinės kreivės centrą, spindulį ir apimtį.
+- **Lanko atkarpa** (iš Polyline [parinkties Lankas](../polyline/)) tampa **Arc**, tiksliai atitinkančiu pradinės kreivės centrą, spindulį ir apimtį.
 
 Kiekvienas gautas Line ir Arc paveldi pradinės polilinijos **linijos storį, spalvą, sluoksnį, linijos tipą ir linijos tipo mastelį** — geometrijos išvaizda nekinta, tik vietoj vieno sujungto Polyline dabar yra keli nepriklausomi objektai.
 

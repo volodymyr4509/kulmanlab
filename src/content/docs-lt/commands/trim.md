@@ -67,7 +67,7 @@ Komanda projektuoja žymeklio padėtį ant užvesto objekto ir randa visus jo sa
 
 Objektai, naudojami kaip **pjovimo ribos**, gali būti Line, Arc, Circle, Ellipse, Polyline arba Spline. Text, Dimension ir Leader objektai niekada neužregistruoja sankirtų, todėl jie taip pat negali būti ribomis.
 
-[Polyline](../polyline/) **lankų atkarpos** (nubraižytos su Arc jungikliu arba importuotos iš kito CAD įrankio) apkarpomos lygiai kaip jos tiesios atkarpos — užveskite ant lankinės dalies tarp dviejų sankirtų ir spustelėkite. Apkirpta briauna išlaiko pradinį kreivumą; keičiasi tik jos ilgis.
+[Polyline](../polyline/) **lankų atkarpos** (nubraižytos su Lankas jungikliu arba importuotos iš kito CAD įrankio) apkarpomos lygiai kaip jos tiesios atkarpos — užveskite ant lankinės dalies tarp dviejų sankirtų ir spustelėkite. Apkirpta briauna išlaiko pradinį kreivumą; keičiasi tik jos ilgis.
 
 ## Trim ir Extend
 

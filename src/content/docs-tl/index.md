@@ -18,8 +18,8 @@ Maligayang pagdating sa command reference ng **KulmanLab CAD**. Ang [KulmanLab C
 | [Polyline](./commands/polyline/) | Gumuhit ng multi-segment na open path |
 | [Rectangle](./commands/rectangle/) | Gumuhit ng axis-aligned na rectangle |
 | [Polygon](./commands/polygon/) | Gumuhit ng regular na polygon mula sa gitna o gilid |
-| [Circle](./commands/circle/) | Gumuhit ng circle gamit ang center at radius |
-| [Arc](./commands/arc/) | Gumuhit ng arc sa tatlong punto |
+| [Circle](./commands/circle/) | Gumuhit ng circle mula sa center at radius o diameter, o sa dalawa o tatlong punto |
+| [Arc](./commands/arc/) | Gumuhit ng arc sa tatlong punto, o mula sa simula, gitna, dulo, anggulo, haba, direksyon o radius nito |
 | [Ellipse](./commands/ellipse/) | Gumuhit ng ellipse gamit ang center at dalawang axis |
 | [Hatch](./commands/hatch/) | Punan ang region na nakapaligid sa isang na-click na punto ng pattern |
 | [Text](./commands/text/) | Maglagay ng text label sa canvas |
@@ -41,9 +41,11 @@ Maligayang pagdating sa command reference ng **KulmanLab CAD**. Ang [KulmanLab C
 | [Trim](./commands/trim/) | Putulin ang line segment sa mga intersection nito |
 | [Extend](./commands/extend/) | Palawigin ang linya hanggang sa pinakamalapit na boundary intersection |
 | [Offset](./commands/offset/) | Gumawa ng parallel na kopya ng entity sa tiyak na distansya |
-| [Fillet](./commands/fillet/) | I-round ang sulok sa pagitan ng dalawang linya, arc, o polyline segment gamit ang tangent arc |
+| [Fillet](./commands/fillet/) | I-round ang sulok sa pagitan ng dalawang linya, arc, circle, o polyline segment gamit ang tangent arc |
 | [Chamfer](./commands/chamfer/) | Gumawa ng straight diagonal na sulok sa pagitan ng dalawang linya o polyline |
 | [Explode](./commands/explode/) | Hatiin ang polyline sa mga linya at arko, o ang block sa iginuguhit nito |
+| [Clipboard Copy](./commands/clipboard-copy/) | Kopyahin ang seleksyon sa clipboard ng system |
+| [Clipboard Paste](./commands/clipboard-paste/) | I-paste ang mga entity mula sa clipboard ng system |
 | [Undo](./commands/undo/) | I-undo ang huling aksyon |
 | [Redo](./commands/redo/) | I-redo ang huling na-undo na aksyon |
 | [Array Grid](./commands/array-grid/) | Ulitin ang mga entity sa isang rectangular grid ng row at column |
@@ -81,7 +83,7 @@ Maligayang pagdating sa command reference ng **KulmanLab CAD**. Ang [KulmanLab C
 |---------|-------------|
 | [ViewportRectangle](./commands/viewport-rectangle/) | Gumawa ng viewport sa paper layout sa pamamagitan ng pagpili ng dalawang sulok |
 | [ViewportCopy](./commands/viewport-copy/) | I-duplicate ang viewport sa bagong posisyon |
-| [PageManager](./commands/page-manager/) | I-edit ang paper size at scale para sa aktibong layout |
+| [PageManager](./commands/page-manager/) | I-edit ang paper size at scale para sa isang layout |
 
 ## Mga Block
 
@@ -98,6 +100,7 @@ Maligayang pagdating sa command reference ng **KulmanLab CAD**. Ang [KulmanLab C
 | [Zoom In](./commands/zoom-in/) | I-zoom in ang viewport |
 | [Zoom Out](./commands/zoom-out/) | I-zoom out ang viewport |
 | [Fit](./commands/fit/) | I-fit ang lahat ng entity sa viewport |
+| [Object Snap Settings](./commands/object-snap-settings/) | Lahat ng setting ng control bar sa iisang window |
 
 ## Pagsukat
 
@@ -116,6 +119,7 @@ Maligayang pagdating sa command reference ng **KulmanLab CAD**. Ang [KulmanLab C
 | [Font Manager](./commands/font-manager/) | I-browse, piliin, at mag-upload ng custom na TTF font |
 | [FontAdd](./commands/font-add/) | Mag-upload ng custom na TTF font direkta mula sa terminal |
 | [Hatch Manager](./commands/hatch-manager/) | I-browse ang hatch pattern library at mag-upload ng .pat files |
+| [HatchAdd](./commands/hatch-add/) | Mag-upload ng .pat pattern file mula sa terminal |
 | [EstiloNgTeksto](./commands/text-style/) | Gumawa at mamahala ng pinangalanang estilo para sa bagong teksto |
 | [EstiloNgLeader](./commands/leader-style/) | Gumawa at mamahala ng pinangalanang multileader style |
 | [EstiloNgSukat](./commands/dimension-style/) | Gumawa at mamahala ng pinangalanang istilo para sa bagong sukat |
@@ -133,13 +137,13 @@ Maligayang pagdating sa command reference ng **KulmanLab CAD**. Ang [KulmanLab C
 
 ## Pagbawi
 
-Kung nag-crash ang app sa bawat startup (halimbawa, pagkatapos gumamit ng napakalaking coordinate), puwede mong burahin ang lahat ng locally stored na data sa pamamagitan ng pagdagdag ng `?reset` sa URL:
+Kung nag-crash ang app sa bawat startup (halimbawa, pagkatapos gumamit ng napakalaking coordinate), puwede mong burahin ang lahat ng locally stored na data sa pamamagitan ng pagdagdag ng `?resetKulmanLocalStorage` sa URL:
 
 ```
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Binubura nito ang lahat mula sa local database ng browser at nagsisimula ng bagong blangkong drawing. Awtomatikong tinatanggal ng `?reset` parameter ang sarili nito sa URL. Gamitin ito bilang huling opsyon kapag hindi ma-access ang [WipeStorage](./commands/wipestorage/) dahil hindi na talaga nag-lo-load ang app.
+Binubura nito ang lahat mula sa local database ng browser at nagsisimula ng bagong blangkong drawing. Awtomatikong tinatanggal ng `?resetKulmanLocalStorage` parameter ang sarili nito sa URL. Gamitin ito bilang huling opsyon kapag hindi ma-access ang [WipeStorage](./commands/wipestorage/) dahil hindi na talaga nag-lo-load ang app.
 
 ## Paano Gumagana ang mga Command
 

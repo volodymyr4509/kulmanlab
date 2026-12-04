@@ -25,8 +25,8 @@ Kiekvienas stačiakampis yra atskiras `DIMENSION` objektas. Jie dalijasi ta pač
 ## Grandinės pradžia
 
 1. Terminale įveskite `dimcontinue` arba spustelėkite įrankių juostos mygtuką **Dimension Continue**.
-2. **Jei ką tik buvo padėtas matmuo** — komanda jį automatiškai perima kaip bazinį (spustelėti nereikia).
-3. **Jei neseniai padėto matmens nėra** — spustelėkite bet kurį esamą matmenį, kad jį naudotumėte kaip bazinį.
+2. **Bazinis matmuo parenkamas už jus** — paskutinis linijinis ar lygiagretus brėžinio matmuo, spustelėti nereikia.
+3. **Tik jei brėžinyje tokio nėra**, prašoma spustelėti bazinį matmenį.
 4. **Spustelėkite kitos pratęsimo linijos pradžią** — judinant žymeklį peržiūra rodo naują matmenį. Arba įveskite `X,Y` ir paspauskite **Enter**, kad gautumėte tikslią koordinatę.
 5. Toliau spustelėdami (ar rinkdami) pratęsiate grandinę. Kiekvienas padėtas matmuo automatiškai tampa nauju baziniu.
 6. Grandinę užbaigiate paspaudę **Enter**, **Space** arba **Escape**.
@@ -42,7 +42,8 @@ Kiekvienas stačiakampis yra atskiras `DIMENSION` objektas. Jie dalijasi ta pač
 | Pratęsimo linijų poslinkis ir išsikišimas | Taip |
 | Teksto lygiavimas | Taip |
 | Stiliaus pavadinimas | Taip |
-| Spalva, sluoksnis | Nepaveldima — naudojamas dabartinis sluoksnis |
+| Spalva, linijos tipas, linijos storis | Taip |
+| Sluoksnis | Ne — naudojamas dabartinis sluoksnis |
 
 ## Matavimo krypties užrakinimas
 

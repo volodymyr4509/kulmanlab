@@ -8,11 +8,11 @@ order: 5
 
 # HatchAdd
 
-Komanda `HatchAdd` atveria jūsų sistemos failų pasirinkiklį, kad įkeltumėte `.pat` brūkšniuotės raštų failą, iš pradžių neatvėrus [Hatch Manager](../hatch-manager/) dialogo. Tai tas pats įkėlimas, kurį paleidžia Hatch Manager mygtukas **Add .pat File** — HatchAdd yra tiesiog tiesioginis kelias į jį iš terminalo.
+Komanda `HatchAdd` atveria jūsų sistemos failų pasirinkiklį, kad įkeltumėte `.pat` brūkšniuotės raštų failą, iš pradžių neatvėrus [Hatch Manager](../hatch-manager/) dialogo. Tai tas pats įkėlimas, kurį paleidžia Hatch Manager mygtukas **Pridėti .pat brūkšniuotės failą** — HatchAdd yra tiesiog tiesioginis kelias į jį iš terminalo.
 
 ## Raštų failo įkėlimas
 
-1. Terminale įveskite `HatchAdd` arba spustelėkite **Add .pat File** [Hatch Manager](../hatch-manager/) dialogo apačioje.
+1. Terminale įveskite `HatchAdd` arba spustelėkite **Pridėti .pat brūkšniuotės failą** [Hatch Manager](../hatch-manager/) dialogo apačioje.
 2. Sistemos pasirinkiklyje pasirinkite `.pat` failą. Priimamas tik standartinis brūkšniuotės raštų formatas.
 
 Komanda baigiasi, kai tik atsidaro failų pasirinkiklis — jokio tolesnio raginimo, spustelėjimo ar terminalo įvedimo. Raštai užregistruojami ir pasirodo grupėje **User**, kai tik failas pasirenkamas.

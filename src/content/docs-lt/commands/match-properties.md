@@ -32,14 +32,14 @@ Spustelėkite įrankių juostos mygtuką **Match Properties** (dažų volelio pi
 
 ## Kokios savybės kopijuojamos
 
-MatchProperties kopijuoja savybes, priklausančias bendrai šaltinio ir tikslo bazinei klasei. Bent šias savybes bendrai turi **visi objektų tipai**:
+Kas kopijuojama, priklauso nuo to, ką bendro turi šaltinis ir tikslas:
 
-| Savybė | Aprašymas |
-|--------|-----------|
-| **Color** | Objekto spalvos indeksas (įskaitant „By Layer" / „By Block") |
-| **Layer** | Sluoksnis, kuriam objektas priklauso |
+| Savybė | Kopijuojama tarp |
+|--------|------------------|
+| **Color**, **Layer** | Bet kurių dviejų objektų |
+| **Lineweight**, **Linetype**, **Linetype Scale** | Bet kurių dviejų iš: linijų, polilinijų, apskritimų, lankų, elipsių, splainų, matmenų, išnašų — jie nebūtinai to paties tipo |
 
-Kai šaltinis ir tikslas yra to paties objekto tipo (pvz., abu yra matmenys), taip pat nukopijuojamos papildomos tipui būdingos savybės — pavyzdžiui, teksto aukštis, rodyklės dydis, pratęsimo linijų nustatymai.
+Kai šaltinis ir tikslas yra tos pačios rūšies (pavyzdžiui, abu matmenys), nukopijuojamos ir jų tipui būdingos savybės — teksto aukštis, rodyklės dydis, pratęsimo linijų nustatymai ir panašiai.
 
 Geometrija (koordinatės, spindulys, ilgis ir t. t.) niekada neveikiama.
 

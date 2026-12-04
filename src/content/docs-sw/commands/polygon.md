@@ -13,7 +13,7 @@ Amri ya `Poligoni` huchora poligoni ya kawaida — pande na pembe zote sawa — 
 ## Kuchora poligoni
 
 1. Andika `Poligoni` kwenye terminal na weka **idadi ya pande** — nambari kamili kutoka 3 hadi 1024 — kisha bonyeza **Enter** au **Space**. Kiashiria hujazwa awali na idadi uliyotumia mara ya mwisho (4 mara ya kwanza); anza kuandika ili kuibadilisha. Kitu kingine chochote hukataliwa na hubaki kwenye kiashiria ili kisahihishwe.
-2. **Bofya katikati**, au andika `X,Y` na ubonyeze **Enter** kwa kuratibu halisi. Bonyeza `E` kwanza ili kuanza kutoka ukingo badala yake (tazama chini).
+2. **Bofya katikati**, au andika `X,Y` na ubonyeze **Enter** kwa kuratibu halisi. Bonyeza `U` kwanza ili kuanza kutoka ukingo badala yake (tazama chini).
 3. **Bofya kipenyo-nusu** — poligoni huonyeshwa moja kwa moja — au andika kipenyo-nusu na ubonyeze **Enter** au **Space**.
 4. Poligoni huwekwa na amri huisha.
 
@@ -21,10 +21,10 @@ Amri ya `Poligoni` huchora poligoni ya kawaida — pande na pembe zote sawa — 
 
 | Chaguo | Kitufe | Athari |
 |---|---|---|
-| Edge | `E` | Nukta ya kwanza huwa ncha moja ya ukingo badala ya katikati. Chagua ncha ya pili; pembe nyingine hujengwa kinyume cha saa, upande wa kushoto wa ukingo kutoka ncha ya kwanza hadi ya pili. Bonyeza `E` tena kurudi katikati. |
-| Inside | `I` | Imewashwa kwa chaguo-msingi na hudumishwa kutoka poligoni moja hadi nyingine. Imewashwa: pembe ziko kwenye duara la kipenyo-nusu kilichotolewa. Imezimwa: poligoni iko nje ya duara hilo, na katikati ya kila ukingo juu yake. |
+| Upande | `U` | Nukta ya kwanza huwa ncha moja ya ukingo badala ya katikati. Chagua ncha ya pili; pembe nyingine hujengwa kinyume cha saa, upande wa kushoto wa ukingo kutoka ncha ya kwanza hadi ya pili. Bonyeza `U` tena kurudi katikati. |
+| Ndani | `N` | Imewashwa kwa chaguo-msingi na hudumishwa kutoka poligoni moja hadi nyingine. Imewashwa: pembe ziko kwenye duara la kipenyo-nusu kilichotolewa. Imezimwa: poligoni iko nje ya duara hilo, na katikati ya kila ukingo juu yake. |
 
-- Kubofya huweka pembe (Inside imewashwa) au katikati ya ukingo (Inside imezimwa) hasa mahali kielekezi kilipo, kwa hivyo kielekezi pia huamua mwelekeo.
+- Kubofya huweka pembe (Ndani imewashwa) au katikati ya ukingo (Ndani imezimwa) hasa mahali kielekezi kilipo, kwa hivyo kielekezi pia huamua mwelekeo.
 - Kipenyo-nusu kilichoandikwa hakina mwelekeo wa kulenga, kwa hivyo poligoni hukaa na ukingo wake wa chini ukiwa mlalo — isipokuwa kufunga pembe kumewashwa, ambapo hufuata pembe iliyofungwa.
 - Kila chaguo hutolewa katika hatua yake na linaweza kubadilishwa hata nambari inapoandikwa.
 
@@ -33,8 +33,8 @@ Amri ya `Poligoni` huchora poligoni ya kawaida — pande na pembe zote sawa — 
 | Kitufe | Kitendo |
 |---|---|
 | `0`–`9`, `.` | Andika idadi ya pande, kipenyo-nusu, kuratibu au urefu |
-| `E` | Washa au zima Edge (hatua ya nukta ya kwanza) |
-| `I` | Washa au zima Inside (hatua ya kipenyo-nusu) |
+| `U` | Washa au zima Upande (hatua ya nukta ya kwanza) |
+| `N` | Washa au zima Ndani (hatua ya kipenyo-nusu) |
 | `Enter` / `Space` | Thibitisha idadi ya pande au kipenyo-nusu |
 | `Escape` | Ghairi |
 

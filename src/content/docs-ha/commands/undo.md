@@ -13,7 +13,8 @@ Umarnin `Soke` yana juya canjin ƙarshe zuwa zanen — mataki ɗaya ga kowace ku
 ## Yadda za a yi undo
 
 - Rubuta `Soke` a tashar umarni, ko
-- Danna maɓallin kayan aiki na **Undo**.
+- Danna maɓallin kayan aiki na **Undo**, ko
+- Danna `Ctrl+Z` (`Cmd+Z` a macOS).
 
 Kowace kunnawa yana juya aiki ɗaya da aka rikoda. Kunna shi sau da yawa don matsawa baya ƙari.
 

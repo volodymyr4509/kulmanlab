@@ -77,7 +77,7 @@ p1→p2 রেখা থেকে সঠিক লম্ব দূরত্ব�
 | `Enter` | মান কমিট করে এবং এডিটর বন্ধ করে |
 | বহু-লাইন | সমর্থিত নয় |
 
-সম্পূর্ণ রেফারেন্সের জন্য [Text Editor — simple mode](../../interface/text-editor/#simple-mode) দেখুন।
+সম্পূর্ণ রেফারেন্সের জন্য [Text Editor — simple mode](../../interface/text-editor/#simple-মোড) দেখুন।
 
 ## মাত্রা শৃঙ্খলিত করা
 

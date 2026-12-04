@@ -1,6 +1,6 @@
 ---
 title: "Polyline Command — Draw Multi-Segment Paths as a Single Entity"
-description: "Amri ya Polyline inachora idadi yoyote ya sehemu zilizounganishwa zilizohifadhiwa kama kipande kimoja cha LWPOLYLINE. Vishiko vya ncha na katikati ya sehemu hukuruhusu kubadilisha sehemu yoyote ya njia baada ya kuunda. Inasaidia offset; haisaidii trim au extend."
+description: "Amri ya Polyline inachora sehemu zozote zilizounganishwa, za moja kwa moja au tao, zilizohifadhiwa kama kipande kimoja cha LWPOLYLINE. Washa hali ya tao kwa T. Vishiko vya ncha na katikati ya sehemu hubadilisha sehemu yoyote ya njia baada ya kuunda."
 keywords: [CAD polyline command, draw polyline CAD, multi-segment path CAD, LWPOLYLINE DXF, reshape polyline, vertex grip CAD, offset polyline, kulmanlab]
 group: shapes
 order: 2
@@ -29,11 +29,20 @@ Polylines pia zinaweza **kufungwa**: amri ya [Rectangle](../rectangle/) inatumia
 
 Kubonyeza **Escape** wakati wowote kunafuta nukta zote zilizowekwa na kutoka kwa amri.
 
+## Funga na Rudisha
+
+- **Rudisha** (`R`), kuanzia sehemu ya kwanza, huondoa sehemu ya mwisho na kuendelea kutoka kipeo kilicho kabla yake.
+- **Funga** (`F`), kuanzia sehemu ya pili, huongeza sehemu moja zaidi kurudi kipeo cha kwanza na kukamilisha polyline iliyofungwa. Katika hali ya tao, sehemu ya kufunga ni tao linalogusa lile la mwisho.
+
+Herufi hufuata lugha ya kiolesura.
+
 ## Kuchora sehemu ya mviringo
 
-Bonyeza **A** wakati wowote baada ya ncha ya kwanza kubadilisha hali ya Arc — mtindo uleule wa chaguo la ndani ya mstari ambao chaguo la Copy la Rotate hutumia. Ombi linaonyesha hali ya sasa kama `[Arc=true]` / `[Arc=false]`; kubonyeza **A** tena hubadilisha kurudi, hivyo sehemu za mstari na mviringo zinaweza kuchanganywa kwa uhuru katika polyline moja.
+Bonyeza **T** wakati wowote baada ya ncha ya kwanza kubadilisha hali ya Tao — mtindo uleule wa chaguo la ndani ya mstari ambao chaguo la Nakala la Rotate hutumia. Ombi linaonyesha hali ya sasa kama `[Tao=imewashwa]` / `[Tao=imezimwa]`; kubonyeza **T** tena hubadilisha kurudi, hivyo sehemu za mstari na mviringo zinaweza kuchanganywa kwa uhuru katika polyline moja.
 
-Hali ya Arc ikiwa imewashwa, kila sehemu mpya ni mviringo wa mwendelezo wa tanjenti — huanza tanjenti kwa kile kilichokuja kabla yake moja kwa moja (mwelekeo wa sehemu ya mstari iliyotangulia, au tanjenti ya mwisho ya mviringo uliotangulia); sehemu ya kwanza kabisa huelekea mashariki kwa chaguo-msingi, kwa kuwa haina chochote cha kuwa tanjenti nayo.
+Hali ya Tao ikiwa imewashwa, kila sehemu mpya ni mviringo wa mwendelezo wa tanjenti — huanza tanjenti kwa kile kilichokuja kabla yake moja kwa moja (mwelekeo wa sehemu ya mstari iliyotangulia, au tanjenti ya mwisho ya mviringo uliotangulia); sehemu ya kwanza kabisa huelekea mashariki kwa chaguo-msingi, kwa kuwa haina chochote cha kuwa tanjenti nayo.
+
+Kurudi kwenye `[Tao=imezimwa]` huendeleza sehemu za moja kwa moja kutoka kipeo cha mwisho, na unaweza kubadilisha mara nyingi upendavyo ndani ya polyline moja.
 
 ## Uingizaji wa kuratibu
 
@@ -46,7 +55,7 @@ Badala ya kubonyeza, andika nafasi sahihi kwa ncha yoyote:
 
 ## Kufunga pembe na urefu sahihi wa sehemu
 
-Mantiki ile ile ya kufunga 45° kama amri ya [Line](../line/#angle-locking-and-exact-length-input) inatumika kati ya nukta mbili zinazofuatana. Ukifungwa kwenye mhimili:
+Mantiki ile ile ya kufunga pembe kama amri ya [Line](../line/#kufunga-pembe-na-uingizaji-wa-urefu-sahihi) inatumika kati ya nukta mbili zinazofuatana. Ukifungwa kwenye mhimili:
 
 | Kitufe | Kitendo |
 |--------|---------|
@@ -63,7 +72,9 @@ Urefu uliyokusanywa wa sasa unaonekana kwenye kidokezo cha terminal moja kwa moj
 |--------|---------|
 | `0`–`9`, `.`, `-` | Anza uingizaji wa kuratibu ya X, au urefu wa sehemu ukiwa pembe imefungwa |
 | `,` | Funga X na nenda kwa uingizaji wa Y |
-| `A` | Badilisha hali ya Arc kwa sehemu inayofuata (baada ya ncha ya kwanza, bila uingizaji unaoendelea) |
+| `T` | Badilisha hali ya Tao kwa sehemu inayofuata (baada ya ncha ya kwanza, bila uingizaji unaoendelea) |
+| `R` | Rudisha sehemu ya mwisho (kuanzia sehemu ya kwanza, bila uingizaji unaoendelea) |
+| `F` | Funga polyline na umalize (kuanzia sehemu ya pili, bila uingizaji unaoendelea) |
 | `Backspace` | Futa herufi ya mwisho iliyoandikwa |
 | `Enter` | Thibitisha kuratibu au urefu ulioandikwa, au maliza polyline kama hakuna kilichoandikwa na nukta ≥ 2 zipo |
 | `Space` | Maliza polyline (sawa na Enter wakati hakuna uingizaji unaoendelea) |
@@ -139,7 +150,7 @@ Polyline inapochaguliwa paneli ya sifa inaonyesha:
 |---|---------|------|
 | Hesabu ya vipande | Moja `LWPOLYLINE` kwa njia nzima | Moja `LINE` kwa kila sehemu |
 | Umbo lililofungwa | Ndiyo (alama ya kufunga) | Hapana |
-| Sehemu za mviringo | Ndiyo, kwa kila sehemu kupitia kigeuza `Arc` | Hapana — sehemu iliyopinda inahitaji kipande cha [Arc](../arc/) tofauti |
+| Sehemu za mviringo | Ndiyo, kwa kila sehemu kupitia kigeuza `Tao` | Hapana — sehemu iliyopinda inahitaji kipande cha [Arc](../arc/) tofauti |
 | Trim / Extend | Ndiyo | Ndiyo — sehemu kwa sehemu |
 | Kishiko cha katikati ya sehemu | Hutafsiri sehemu nzima | Inawasha Move kwa kipande |
 | Bora kwa | Mihtasari, mipaka, maumbo unayotunza kamili | Mistari ya ujenzi, jiometri utakayokata |

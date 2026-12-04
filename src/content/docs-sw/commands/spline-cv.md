@@ -73,9 +73,10 @@ Hakuna kishiko cha "hamisha spline nzima". Kutafsiri spline nzima, tumia amri ya
 | [Mirror](../mirror/) | Huakisi CVs zote kwenye mhimili wa kioo |
 | [Scale](../scale/) | Hupima CVs zote kwa usawa kutoka kwa nukta ya msingi |
 | [Trim](../trim/) | Hukata spline kwenye makutano yake — kila kipande ni mkunjo huo huo kwenye sehemu ndogo zaidi |
+| [Offset](../offset/) | Huunda spline kwa umbali uliowekwa kutoka kwa hii |
 | [Delete](../delete/) | Huondoa spline |
 
-Spline zinaunga mkono **Trim**, lakini si **Offset** wala **Extend**.
+Spline zinaunga mkono **Trim** na **Offset**, lakini si **Extend**.
 
 ## Sifa
 

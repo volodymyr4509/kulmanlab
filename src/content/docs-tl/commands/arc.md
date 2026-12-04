@@ -1,6 +1,6 @@
 ---
 title: Arc — Gumuhit ng Three-Point Arc gamit ang Circumcircle Method
-description: Ginuguhit ng Arc command ang circular arc sa pamamagitan ng eksaktong tatlong na-click na punto gamit ang circumcircle geometry. Ang start at end grip ay nagpapahintulot sa iyo na i-drag ang mga endpoint ng arc papunta sa bagong angle at radius pagkatapos mailagay. Full DXF round-trip bilang ARC entities.
+description: Ginuguhit ng Arc command ang circular arc sa tatlong punto, o sa siyam pang paraan mula sa simula, gitna, dulo, anggulo, haba, direksyon o radius nito. Ang start at end grip ay nagpapahintulot sa iyo na i-drag ang mga endpoint ng arc papunta sa bagong angle at radius pagkatapos mailagay. Full DXF round-trip bilang ARC entities.
 keywords: [CAD arc command, three point arc CAD, circumcircle arc, gumuhit ng arc CAD, ARC DXF entity, arc grip editing, kulmanlab]
 group: shapes
 order: 5
@@ -8,7 +8,7 @@ order: 5
 
 # Arc
 
-Ginuguhit ng `Arko` command ang circular arc sa pamamagitan ng tatlong punto na iyong ni-click. Kinakalkula ang arc bilang natatanging circumcircle na dumadaan sa lahat ng tatlong punto — hindi na kailangang direktang magtakda ng center o radius. Ang arc ay tumatakbo mula sa unang click papunta sa ikatlong click, dumadaan sa ikalawa.
+Bilang default, ginuguhit ng `Arko` command ang circular arc sa pamamagitan ng tatlong punto na iyong ni-click. Kinakalkula ang arc na iyon bilang natatanging circumcircle na dumadaan sa lahat ng tatlong punto — hindi na kailangang direktang magtakda ng center o radius. Ang arc ay tumatakbo mula sa unang click papunta sa ikatlong click, dumadaan sa ikalawa.
 
 ## Pagguhit ng Arc
 
@@ -31,23 +31,25 @@ May line preview na kumokonekta sa unang dalawang click habang inaayos mo ang ik
 
 ## Iba pang paraan ng pagguhit ng arc
 
-Ang tatlong punto ang default. Sa ilang prompt, nagpapakita ang terminal ng mga opsyon sa loob ng square bracket, tulad ng `[Center=false]` — i-type ang letra ng opsyon para i-on ito (`[Center=true]`) at i-type ulit para i-off. Kapag pinagsama, makaguguhit ng arc sa anim pang paraan:
+Inililista ng arrow sa **Arc** button (o ng pagpindot nang matagal sa button) ang bawat paraan, na may icon ang bawat isa: 3-Point; Start, Center, End / Angle / Length; Start, End, Angle / Direction / Radius; at Center, Start, End / Angle / Length. Ang pagpili ng isa ay nagsisimula ng arc sa paraang iyon, at ipinapakita na iyon ng button. Nagsisimula ang command sa paraan ng huling iginuhit na arc, hanggang i-reload ang page.
+
+Ang tatlong punto ang default. Sa ilang prompt, nagpapakita ang terminal ng mga opsyon sa loob ng square bracket, tulad ng `[Sentro=sarado]` — i-type ang letra ng opsyon para i-on ito (`[Sentro=bukas]`) at i-type ulit para i-off. Kapag pinagsama, makaguguhit ng arc sa anim pang paraan:
 
 | Paraan | I-on | Huling hakbang |
 |---|---|---|
-| Start, Center, End | `C` | end point |
-| Start, Center, Angle | `C`, `A` | anggulo |
-| Start, Center, Length | `C`, `L` | haba ng chord |
-| Start, End, Angle | `E` | anggulo |
-| Start, End, Direction | `E`, `D` | direksyon ng tangent |
-| Start, End, Radius | `E`, `R` | radius |
+| Start, Center, End | `S` | end point |
+| Start, Center, Angle | `S`, `A` | anggulo |
+| Start, Center, Length | `S`, `H` | haba ng chord |
+| Start, End, Angle | `D` | anggulo |
+| Start, End, Direction | `D`, `D` | direksyon ng tangent |
+| Start, End, Radius | `D`, `R` | radius |
 
 - Sa huling hakbang ng bawat paraan maliban sa Start, Center, End, mag-type ng numero at pindutin ang **Enter** o **Space**, o igalaw ang cursor at mag-click — binabasa ang cursor bilang numerong iyon (direksyon para sa anggulo o direksyon ng tangent, distansya para sa haba ng chord o radius).
 - Ang positibong anggulo ay pakaliwa mula sa simula, ang negatibo ay pakanan. Ang anggulong 0° o buong ikot ay hindi gumagawa ng arc at sinasabi iyon ng terminal.
 - Ang positibong haba ng chord o radius ay kumukuha ng maikling daan, ang negatibo ay ang mahaba. Tinatanggihan ang chord na mas mahaba kaysa diameter o radius na wala pa sa kalahati ng chord, at sinasabi ng terminal ang limitasyon.
 - Ang Start, Center, End ay gumagamit lang ng direksyon ng end point mula sa gitna: ang arc ay pakaliwa mula sa simula hanggang saan tumatama ang direksyong iyon sa bilog. Ang direksyon ng tangent ay ang direksyon, sa digri mula sa X axis, kung saan umaalis ang arc sa simula nito.
-- Para piliin ang gitna bago ang start point, i-type ang `C` sa pinakaunang prompt.
-- Sumusunod ang mga letra ng opsyon sa wika ng interface; ang ipinapakita rito ay ang mga Ingles.
+- Para piliin ang gitna bago ang start point, i-type ang `S` sa pinakaunang prompt.
+- Sumusunod ang mga letra ng opsyon sa wika ng interface.
 
 ## Coordinate Entry
 
@@ -66,7 +68,7 @@ Sa alinman sa tatlong hakbang, puwede kang mag-type ng eksaktong posisyon sa hal
 | `,` | I-lock ang X at lumipat sa Y entry |
 | `Backspace` | Burahin ang huling na-type na character |
 | `Enter` | Kumpirmahin ang na-type na coordinate |
-| `C` `E` `A` `L` `D` `R` | I-on o i-off ang opsyon: `C` Center, `E` End, `A` Angle, `L` Length, `D` Direction, `R` Radius |
+| `S` `D` `A` `H` `R` | I-on o i-off ang opsyon: `S` Sentro, `D` Dulo (sa gitnang punto) o Direksyon (pagkatapos ng Dulo), `A` Anggulo, `H` Haba, `R` Radyus |
 | `Escape` | Itapon ang lahat ng nailagay na punto at magsara |
 
 ## Grip Editing — Pag-aayos ng mga Endpoint at Radius
@@ -128,7 +130,7 @@ Kapag ni-drag ang start o end grip, inilalagay ito sa posisyon ng drag at muling
 |---|-----|--------|
 | Saklaw | Partial — unang hanggang ikatlong click | Buong 360° |
 | Paraan ng input | Tatlong punto sa curve | Center + radius (click o type) |
-| Typed input | X,Y coordinate para sa bawat punto | Radius value (tumatanggap din ng X,Y ang center) |
+| Typed input | X,Y para sa mga punto; anggulo, haba ng chord, radius o direksyon sa ilang paraan | Radius o diameter |
 | Pag-resize pagkatapos malagay | I-drag ang start/end grip | I-drag ang anumang cardinal grip |
 | Pinakamainam para sa | Fillet, rounded na sulok, arched na path | Buong butas, round na feature |
 

@@ -25,8 +25,8 @@ Ang bawat rectangle ay hiwalay na `DIMENSION` entity. Pareho ang dimension-line 
 ## Pagsisimula ng Kadena
 
 1. I-type ang `dimcontinue` sa terminal o i-click ang **Dimension Continue** button sa toolbar.
-2. **Kung kararaan lang maglagay ng dimension** — awtomatiko itong kinukuha ng command bilang base (walang kailangang i-click).
-3. **Kung walang kamakailang dimension** — i-click ang anumang umiiral na dimension para gamitin bilang base.
+2. **Pinipili na para sa iyo ang base** — ang huling linear o aligned na dimension sa drawing, nang walang kailangang i-click.
+3. **Kapag wala nito sa drawing, saka ka lang** hihilinging mag-click ng base dimension.
 4. **I-click ang origin ng susunod na extension line** — may preview na nagpapakita ng bagong dimension habang gumagalaw ang cursor. O i-type ang `X,Y` at pindutin ang **Enter** para sa eksaktong coordinate.
 5. Magpatuloy sa pag-click (o pag-type) para palawigin ang kadena. Ang bawat nailagay na dimension ay awtomatikong nagiging bagong base.
 6. Pindutin ang **Enter**, **Space**, o **Escape** para tapusin ang kadena.
@@ -42,7 +42,8 @@ Ang bawat rectangle ay hiwalay na `DIMENSION` entity. Pareho ang dimension-line 
 | Extension line offset at extension | Oo |
 | Text alignment | Oo |
 | Style name | Oo |
-| Color, Layer | Hindi minamana — ginagamit ang kasalukuyang layer |
+| Color, linetype, lineweight | Oo |
+| Layer | Hindi — ginagamit ang kasalukuyang layer |
 
 ## Pag-lock sa Measurement Direction
 

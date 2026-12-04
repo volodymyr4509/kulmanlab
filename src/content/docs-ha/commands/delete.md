@@ -15,7 +15,7 @@ Umarnin `Goge` yana cire abubuwan da aka zaɓa daga zanen. Ana rikodin sharewa a
 **Zaɓi tukuna, sannan share** — hanya mafi sauri:
 
 1. Zaɓi wani abu ɗaya ko fiye a kan canvas.
-2. Rubuta `Goge` a tashar umarni, danna maɓallin kayan aiki na **Delete**, **ko danna maɓallin `Delete`** kai tsaye.
+2. Rubuta `Goge` a tashar umarni, danna maɓallin kayan aiki na **Delete**, **ko danna maɓallin `Delete` ko `Backspace`** kai tsaye.
 
 Ana cire abubuwan nan take — babu wani mataki na tabbatarwa ƙari.
 
@@ -27,7 +27,7 @@ Ana cire abubuwan nan take — babu wani mataki na tabbatarwa ƙari.
 
 ## Gajeriyar hanya ta maɓallin Delete
 
-Maɓallin `Delete` a madannai yana aiki a matsayin **gajeriyar hanya ta duniya** — idan wasu abubuwa suna zaɓaɓɓu a yanzu, danna shi yana share su nan take, ko da ba tare da buɗe umarnin Delete a tashar umarni ba. Wannan shine hanyar sharewa mafi sauri a mataki ɗaya:
+Maɓallin `Delete` ko `Backspace` yana aiki a matsayin **gajeriyar hanya ta duniya** — idan wasu abubuwa suna zaɓaɓɓu a yanzu, danna ɗayansu yana share su nan take (`Backspace` yana gyara layin umarni maimakon haka yayin da kake rubutu a can), ko da ba tare da buɗe umarnin Delete a tashar umarni ba. Wannan shine hanyar sharewa mafi sauri a mataki ɗaya:
 
 ```
 Danna abu → danna maɓallin Delete → an gama

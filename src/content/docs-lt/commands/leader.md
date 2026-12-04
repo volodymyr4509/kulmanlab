@@ -8,7 +8,7 @@ order: 1
 
 # Leader
 
-Komanda `leader` nubrėžia daugiašakės išnašos anotaciją keturiais žingsniais: rodyklė, liečianti elementą, išnašos linija, lūžtanti lūžyje, teksto inkaras ir įvestas užrašas. Iš visų anotacijų komandų Leader yra vienintelė, apimanti interaktyvią teksto įvedimo fazę su mirksinčio žymeklio peržiūra.
+Komanda `leader` nubrėžia daugiašakės išnašos anotaciją keturiais žingsniais: rodyklė, liečianti elementą, išnašos linija, lūžtanti lūžyje, teksto inkaras ir įvestas užrašas. Užrašas renkamas teksto redaktoriuje.
 
 ## Daugiašakės išnašos anatomija
 
@@ -29,9 +29,9 @@ Komanda `leader` nubrėžia daugiašakės išnašos anotaciją keturiais žingsn
 
 1. Terminale įveskite `leader` arba spustelėkite įrankių juostos mygtuką **Leader**.
 2. **Spustelėkite rodyklės smaigalį** arba įveskite `X,Y` ir paspauskite **Enter**, kad gautumėte tikslią koordinatę.
-3. **Spustelėkite lūžį** — išnašos alkūnę. Kampas užsirakina ties 45° žingsniais; įveskite ilgį ir paspauskite **Enter**, kad išdėstytumėte tiksliai. Arba įveskite `X,Y`, kad įvestumėte absoliučią koordinatę.
+3. **Spustelėkite lūžį** — išnašos alkūnę. Galioja kampo užraktas (žingsnis nustatomas su **ANGL**, pagal numatytuosius nustatymus 45°); įveskite ilgį ir paspauskite **Enter**, kad išdėstytumėte tiksliai. Arba įveskite `X,Y`, kad įvestumėte absoliučią koordinatę.
 4. **Spustelėkite teksto padėtį** — kur ankeruojamas užrašas. Galioja tos pačios parinktys: spustelėjimas, kampo užraktas + ilgis arba `X,Y`.
-5. **Įveskite užrašo tekstą** — peržiūra drobėje atsinaujina gyvai su mirksinčiu žymekliu. Paspauskite **Enter**, kad padėtumėte.
+5. **Įveskite užrašą** teksto redaktoriuje, kuris atsidaro teksto padėtyje. Paspauskite **Escape**, kad jį patvirtintumėte ir uždarytumėte redaktorių.
 
 ## Koordinačių įvedimas (visose taškų fazėse)
 
@@ -44,7 +44,7 @@ Bet kuriame taško pasirinkimo žingsnyje (smaigalys, lūžis, teksto padėtis) 
 
 ## Kampo užrakinimas (3 ir 4 žingsniai)
 
-Po kiekvieno padėto taško komanda prisitraukia prie 45° ašių, kai žymeklis pakankamai toli. Kai užrakinta:
+Po kiekvieno padėto taško komanda prisitraukia prie kampo sekimo žingsnio (pagal numatytuosius nustatymus 45°), kai žymeklis pakankamai toli. Kai užrakinta:
 - Peržiūra prisitraukia prie ašies.
 - Įveskite ilgį ir paspauskite **Enter**, kad kitas taškas būtų padėtas tiksliai tokiu atstumu.
 
@@ -52,15 +52,7 @@ Kampo užrakinimas ir koordinačių įvedimas vienas kitą paneigia — kai įve
 
 ## Užrašo teksto redagavimas
 
-Renkant užrašą 5 žingsnyje, prieš padedant galite tekstą naršyti ir redaguoti:
-
-| Klavišas | Veiksmas |
-|----------|----------|
-| Bet kuris spausdinamas simbolis | Įterpia žymeklio vietoje |
-| `←` / `→` | Perkelia žymeklį kairėn ar dešinėn |
-| `Backspace` | Ištrina simbolį kairėje nuo žymeklio |
-| `Delete` | Ištrina simbolį dešinėje nuo žymeklio |
-| `Enter` | Padeda išnašą |
+Užrašas renkamas tame pačiame [teksto redaktoriuje](../../interface/text-editor/), kurį naudoja [Text](../text/), **išplėstiniu** režimu: **Enter** įterpia eilutės lūžį, o **Escape** patvirtina užrašą ir uždaro redaktorių.
 
 ## Automatinė teksto kryptis
 
@@ -85,7 +77,7 @@ Rankinio koregavimo nereikia — perkelkite žymeklį į pusę, kurioje norite u
 | `Backspace` | Ištrina paskutinį įvestą simbolį |
 | `Enter` | Patvirtina įvestą koordinatę ar atstumą |
 
-**Teksto įvedimo fazė**
+Kol atidarytas teksto redaktorius, galioja jo klavišai — žr. [Teksto redaktorius](../../interface/text-editor/).
 
 | Klavišas | Veiksmas |
 |----------|----------|
@@ -97,7 +89,7 @@ Rankinio koregavimo nereikia — perkelkite žymeklį į pusę, kurioje norite u
 
 | Klavišas | Veiksmas |
 |----------|----------|
-| `Escape` | Atšaukia ir grįžta į 2 žingsnį |
+| `Escape` | Atšaukia komandą (taškų fazėse) arba patvirtina užrašą (teksto redaktoriuje) |
 
 ## Esamos išnašos redagavimas
 

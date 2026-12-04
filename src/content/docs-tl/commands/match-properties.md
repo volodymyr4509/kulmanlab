@@ -32,14 +32,14 @@ I-click ang **Match Properties** toolbar button (paint roller icon) sa Guhit pan
 
 ## Anong mga properties ang kinokopya
 
-Kinokopya ng MatchProperties ang mga properties na kabilang sa isang shared base class sa pagitan ng source at target. Sa pinakamababa, ang mga sumusunod na properties ay shared ng **lahat ng entity types**:
+Nakadepende ang kinokopya sa kung ano ang pagkakapareho ng source at target:
 
-| Property | Paglalarawan |
-|----------|-------------|
-| **Color** | Ang color index ng entity (kasama ang "By Layer" / "By Block") |
-| **Layer** | Ang layer kung saan kabilang ang entity |
+| Property | Kinokopya sa pagitan ng |
+|----------|-------------------------|
+| **Color**, **Layer** | Alinmang dalawang entity |
+| **Lineweight**, **Linetype**, **Linetype Scale** | Alinmang dalawa sa: line, polyline, circle, arc, ellipse, spline, dimension, leader — hindi kailangang magkapareho ang uri |
 
-Kapag pareho ang entity type ng source at target (halimbawa, parehong dimensions), kinokopya rin ang mga karagdagang type-specific properties — halimbawa, text height, arrow size, extension line settings.
+Kapag magkauri ang source at target (halimbawa, parehong dimension), kinokopya rin ang mga property na partikular sa uri nila — text height, arrow size, extension line settings at iba pa.
 
 Hindi kailanman naaapektuhan ang geometry (coordinates, radius, length, atbp.).
 

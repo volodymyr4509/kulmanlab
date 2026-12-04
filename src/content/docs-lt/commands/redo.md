@@ -13,7 +13,8 @@ Komanda `redo` juda pirmyn atšaukimo istorija, pakartotinai pritaikydama veiksm
 ## Kaip grąžinti
 
 - Terminale įveskite `redo`, arba
-- spustelėkite įrankių juostos mygtuką **Redo**.
+- spustelėkite įrankių juostos mygtuką **Redo**, arba
+- paspauskite `Ctrl+Shift+Z` (macOS – `Cmd+Shift+Z`).
 
 Kiekvienas iškvietimas pakartotinai pritaiko vieną anksčiau atšauktą veiksmą. Iškvieskite kelis kartus, kad judėtumėte pirmyn per visus prieinamus redo įrašus.
 

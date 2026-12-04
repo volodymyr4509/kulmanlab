@@ -46,7 +46,7 @@ A mataki na tabon tushe ko manufa, rubuta madaidaicin matsayi maimakon dannawa:
 
 ## Kulle-kusurwa da nisa madaidaici
 
-Bayan an saita tabon tushe, umarnin yana kula da axis na snap na 45° (0°, 45°, 90°, 135°, …). Shugabancin yana **kulle** idan mai nuni ya kai nisa mai isa daga tushe kuma yana cikin fadi na grip ɗaya na axis. Yayin an kulle:
+Bayan an saita tabon tushe, umarnin yana kula da matakin bin kusurwa da aka saita da **ANGL** (45° a tsoho). Shugabancin yana **kulle** idan mai nuni ya kai nisa mai isa daga tushe kuma yana cikin fadi na grip ɗaya na axis. Yayin an kulle:
 
 - Preview mai fatalwa yana snap zuwa axis.
 - Rubuta nisa ka danna **Enter** don motsawa daidai wannan nisan a kan shugabancin da aka kulle.
@@ -98,7 +98,7 @@ Abubuwan da aka motsa suna ci gaba da zama zaɓaɓɓu a sabon matsayinsu. Wannan
 |---|------|------|
 | Matsayin asali | An bar shi — abubuwa ba su can ba | An riƙe — na asali suna ci gaba da zama a wurinsu |
 | Adadin sakamako | Adadi iri ɗaya na abubuwa | Wani saiti ƙari a kowace fasaha |
-| Zaɓi bayan | Abubuwan da aka motsa zaɓaɓɓu a sabon matsayi | Abubuwan da aka kwafi zaɓaɓɓu a sabon matsayi |
+| Zaɓi bayan | Abubuwan da aka motsa zaɓaɓɓu a sabon matsayi | Babu abin da aka zaɓa da zarar umarnin ya ƙare |
 | Mafi kyau don | Sake matsayin geometry | Kwafin geometry |
 
 ## Abubuwan da ake goyon baya

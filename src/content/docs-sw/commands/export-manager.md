@@ -1,6 +1,6 @@
 ---
 title: Export Manager — Pakua Michoro kama DXF au JSON
-description: "Pakua mchoro wa sasa kama DXF au JSON, ukichagua kwa kila aina ya kitu kinachoingia. Zote mbili hubeba jiometri, maandishi, vipimo, leader, hatch, solidi na marejeleo ya vizuizi, pamoja na safu na aina za mistari."
+description: "Pakua mchoro wa sasa kama DXF au JSON, ukitia alama aina za vitu na mitindo inayoingia. Zote mbili hubeba jiometri, maandishi, vipimo, leader, hatch, solidi na marejeleo ya vizuizi, pamoja na safu na aina za mistari."
 keywords: [hamisha DXF, hamisha faili ya CAD, pakua DXF kivinjari, hifadhi DXF mtandaoni, hamisha JSON CAD, uhamishaji wa KulmanLab, pakua faili ya CAD, uhamishaji wa DXF, hifadhi mchoro kwenye faili, upakuaji wa DXF]
 group: file
 order: 6
@@ -8,33 +8,33 @@ order: 6
 
 # Export Manager
 
-Amri `KidhibitiUhamishaji` hupakua mchoro wa sasa kwenye mfumo wako wa faili. Miundo miwili iko kando kwa kando — **DXF** kwa uoanifu na zana nyingine za CAD na **JSON** kwa kuhifadhi kamili ndani ya KulmanLab CAD — na kila mmoja una orodha yake ya kitakachowekwa kwenye faili.
+Amri `KidhibitiUhamishaji` hupakua mchoro wa sasa kwenye mfumo wako wa faili, kama **DXF** kwa uoanifu na zana nyingine za CAD au kama **JSON** kwa kuhifadhi kamili ndani ya KulmanLab CAD. Orodha moja ya alama huamua kinachoingia kwenye faili.
 
 ## Jinsi ya kuhamisha
 
 1. Bonyeza kitufe cha **Export** kwenye upau wa zana (aikoni ya kupakua) katika paneli ya faili, au andika `KidhibitiUhamishaji` kwenye terminal.
-2. Dirisha la **Export Manager** hufunguka likiwa na safu mbili, **JSON** na **DXF**, kila moja ikiorodhesha aina za vitu vya mchoro pamoja na kisanduku cha kutia alama na idadi.
+2. Dirisha la **Export Manager** hufunguka likiwa na orodha ya aina za vitu vya mchoro na orodha ya mitindo yake, kila safu ikiwa na kisanduku cha kutia alama na idadi.
 3. Ondoa alama kwa kile unachotaka kuacha. Mwanzoni vyote vina alama.
-4. Bofya **Export JSON** au **Export DXF**. Faili hupakuliwa kwenye folda yako ya kawaida na dirisha hufungwa.
+4. Bofya **Hamisha nje JSON** au **Hamisha nje DXF**. Faili hupakuliwa kwenye folda yako ya kawaida na dirisha hufungwa.
 
 Bonyeza `Escape` kufunga popup bila kuhamisha.
 
 ## Kuchagua kitakachohamishwa
 
-Safu zote mbili huorodhesha aina zilezile za vitu, kila moja ikiwa na idadi yake katika mchoro:
+Orodha ya **Kitu** ina safu kwa kila aina ambayo mchoro unayo kweli, kati ya:
 
-Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text · Radius Dimensions · Diameter Dimensions · Angular Dimensions · Linear Dimensions · Leaders · Hatches
+Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text · Radius Dimensions · Diameter Dimensions · Angular Dimensions · Linear Dimensions · Leaders · Hatches · Solids · Block References
 
-Vyote vina alama dirisha linapofunguka, hivyo kuhamisha mara moja hukupa mchoro mzima. Ondoa alama kwenye aina ili iachwe nje ya faili hiyo pekee.
+Orodha ya **Mtindo** ina safu tatu: mitindo ya maandishi, mitindo ya leader na mitindo ya vipimo. Kuondoa alama kwenye mmoja huacha tu mitindo yake iliyojengwa ndani, kama `Standard`, kwenye faili.
 
-- **Safu hizo mbili hujitegemea.** Kuondoa alama ya Hatches upande wa DXF hakubadili kile **Export JSON** hutoa — kila muundo hushikilia chaguo lake.
-- **Aina usiyo nayo huonekana hafifu.** Safu yenye idadi `0` haiwezi kutiwa alama, hivyo orodha hii pia ni hesabu ya haraka ya mchoro.
-- **Idadi ni picha ya wakati mmoja.** Huchukuliwa dirisha linapofunguka na hazibadiliki mchoro ukibadilika nyuma. Funga na ufungue tena ili kuzihuisha.
-- **Hakuna kinachofutwa.** Kuondoa alama hutengeneza faili inayohamishwa tu; mchoro wenyewe haubadiliki.
+- **Chaguo moja linahudumia miundo yote miwili.** Unachoondoa alama huachwa iwe unabofya **Hamisha nje JSON** au **Hamisha nje DXF**.
+- **Kisanduku kwenye kichwa cha orodha** hutia au kuondoa alama kwenye orodha nzima.
+- **Idadi ni picha ya wakati mmoja.** Huchukuliwa dirisha linapofunguka. Funga na ufungue tena ili kuzihuisha.
+- **Hakuna kinachofutwa.** Kuondoa alama huathiri faili inayohamishwa tu; mchoro wenyewe haubadiliki.
 
 **Linear Dimensions** hujumuisha vipimo vya mstari, vilivyopangwa na vinavyoendelea: aina moja ya kitu inayoundwa na amri tatu tofauti. Nusukipenyo, kipenyo na pembe kila kimoja kina safu yake.
 
-Kwa faili ya kukata, ondoa alama za Text, safu nne za vipimo, Leaders na Hatches kisha bofya **Export DXF** — ona [kuandaa DXF kwa ukataji wa leza](/sw/blog/prepare-dxf-for-laser-cutting/).
+Hivi ndivyo faili ya kukata inavyokuwa rahisi. Ondoa alama za Text, safu za vipimo, Leaders na Hatches, kisha **Hamisha nje DXF** hukupa jiometri ya kukata pekee — ona [kuandaa DXF kwa ukataji wa leza](/sw/blog/prepare-dxf-for-laser-cutting/).
 
 ## Kuchagua muundo
 
@@ -66,9 +66,9 @@ Kila aina ya entiti imejumuishwa:
 Kila aina ya entiti imejumuishwa:
 
 - Lines, Circles, Arcs, Ellipses, Polylines (zinahamishwa kama `LWPOLYLINE`), Splines, Points
-- Text
-- Dimensions (linear, aligned, continued, radius, diameter, pembe)
-- Leaders (multileaders)
+- Text, inayoandikwa kama `MTEXT` pamoja na uumbizaji wa kila kipande — fonti, urefu, nzito, italiki, mstari chini, mstari katikati
+- Dimensions (linear, aligned, continued, radius, diameter, pembe), kama vitu vya kawaida vya `DIMENSION`
+- Leaders, kama `MULTILEADER`
 - Hatches, ikiwa ni pamoja na pattern, scale, angle, na origin yake
 - Layers na Linetypes
 - Mipangilio, pamoja na majina, ukubwa wa karatasi na mpangilio wa vichupo, kila kitu kilichochorwa kwenye kila mmoja, na viewports zake pamoja na kipimo na kufuli — hivyo mpangilio hurudi kamili faili linapofunguliwa tena
@@ -77,6 +77,10 @@ Kila aina ya entiti imejumuishwa:
 Faili huandikwa kama DXF ya AC1032, hivyo mchoro uliohamishwa kutoka KulmanLab hufunguka katika zana nyingine zinazoweza DXF ukiwa na maelezo yake salama, badala ya kufika kama jiometri tupu.
 
 Kile ambacho kila programu inayopokea hufanya nacho baadaye bado hutofautiana — uwezo wa DXF hutofautiana kati ya zana, na ya zamani inaweza kupuuza vitu ambavyo mpya huvisoma. Kama mchoro lazima uonekane vilevile kila mahali, [Print Manager](../print-manager/) huunasa kama PDF au picha badala yake.
+
+## Vipimo vya DXF
+
+Orodha ya **Vipimo vya DXF** chini ya orodha hizo inasema faili linatangaza kipimo gani: Milimita (chaguo-msingi), Sentimita, Mita, Inchi, Futi au Bila kipimo. Nambari huandikwa hasa kama zilivyochorwa; kipimo kinachotangazwa pekee ndicho hubadilika, na ndicho mashine ya kukata kwa leza au zana nyingine ya CAD husoma kupima kipande. Chaguo lako la mwisho hutolewa tena hadi ukurasa upakiwe upya.
 
 ## Jina la faili iliyohamishwa
 

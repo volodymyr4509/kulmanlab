@@ -1,6 +1,6 @@
 ---
-title: Circle — Zana Da'ira ta Tsakiya da Radius
-description: Umarnin Circle yana sanya da'ira ta danna tabon tsakiya sannan ta danna ko rubuta radius. Grips huɗu na cardinal suna barka ka sake girman radius ta ja ba tare da sake gudanar da umarnin ba. Cikakken juyawa a DXF a matsayin abubuwan CIRCLE.
+title: Circle — Da'ira ta Tsakiya, Diamita, Tabo 2 da Tabo 3
+description: Umarnin Circle yana zana da'ira daga tsakiyarta da radius ko diamita, daga ƙarshe biyu na diamita, ko ta tabo uku. Grips suna sake girmanta ta ja, kuma tana juyawa a DXF a matsayin abin CIRCLE.
 keywords: [umarnin circle CAD, zana da'ira CAD, shigar da radius na da'ira, sake girman grip na da'ira, abin CIRCLE na DXF, dimradius circle, kulmanlab]
 group: shapes
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Circle
 
-Umarnin `Dawafi` yana zana da'ira wanda aka bayyana ta tabon tsakiya da radius. Bayan an danna tsakiya za ka iya saita radius ko dai ta danna tabo na biyu a kan canvas ko ta rubuta lamba madaidaiciya — dukkan zaɓuɓɓukan biyu suna aiki a lokaci guda.
+Umarnin `Dawafi` yana zana da'ira ta ɗaya daga cikin hanyoyi huɗu; tsakiya da radius ita ce ta farawa. Bayan an danna tsakiya za ka iya saita radius ko dai ta danna tabo na biyu a kan canvas ko ta rubuta lamba madaidaiciya — dukkan zaɓuɓɓukan biyu suna aiki a lokaci guda.
 
 ## Zana da'ira
 
@@ -50,12 +50,25 @@ Bayan an sanya tsakiya, rubuta yana nan take gina ƙimar radius:
 
 Ana nuna ƙimar da aka tara a tambayar tashar umarni (misali `enter radius of circle: 25`). Preview yana sabuntawa don nuna radius da aka rubuta yayin da mai nuni ke sarrafa shugabancin alamar layin radius.
 
+## Wasu hanyoyin zana da'ira
+
+| Hanya | Yadda | Sannan zaɓi |
+|---|---|---|
+| Tsakiya, rabin diamita | tsoho | tsakiya, sannan radius |
+| Tsakiya, diamita | danna `D` a tambayar radius | tsakiya, sannan diamita |
+| Ɗigo 2 | rubuta `2P` a tambaya ta farko | ƙarshe biyu na diamita |
+| Ɗigo 3 | rubuta `3P` a tambaya ta farko | tabo uku a kan da'irar |
+
+Za ka kuma iya zaɓar hanyar daga kibiyar da ke kan maɓallin **Circle**, ko ta riƙe maɓallin a danne. Umarnin yana farawa da hanyar da aka zana da'ira ta ƙarshe, har sai an sake loda shafin. Tabo uku a layi ɗaya ba sa yin da'ira, don haka za ka iya sake zaɓar na uku. Haruffan zaɓuɓɓuka suna bin yaren mu'amala.
+
 ## Marfe na maɓallan madannai
 
 | Maɓalli | Aiki |
 |-----|--------|
 | `0`–`9`, `.`, `-` | Fara shigar da daidaitawar X (mataki na tsakiya), ko lamba na radius (mataki na radius) |
 | `,` | Kulle X ka koma shigar da Y (mataki na tsakiya) |
+| `2P`, `3P` | Sauya zuwa hanyar Ɗigo 2 ko Ɗigo 3 (tambaya ta farko) |
+| `D` | Bayar da diamita maimakon radius (tambayar radius) |
 | `Backspace` | Share tsohon harafi na ƙarshe da aka rubuta |
 | `Enter` | Tabbatar da daidaitawa ko radius da aka rubuta |
 | `Escape` | Soke ka sake saita |
@@ -118,8 +131,8 @@ Dukkan grips na cardinal huɗu suna aiki iri ɗaya — sabon radius yana daidai 
 | | Circle | Arc |
 |---|--------|-----|
 | Zango | 360° cikakke | Sashi — an bayyana ta kusurwar farko da ƙarshe |
-| Yadda ake zanawa | Tsakiya + radius | Tabo uku a kan curve |
-| Shigarwar rubutu | Ƙimar radius | Babu — danna kaɗai |
+| Yadda ake zanawa | Tsakiya + radius | Tabo uku a kan curve, ko [wasu hanyoyi](../arc/) |
+| Shigarwar rubutu | Radius ko diamita | Kusurwa, tsawon chord, radius ko alkibla, bisa ga hanyar |
 | Grip na sake girma | Tabo 4 na cardinal | Tabo na farko da ƙarshe (kusurwa + radius) |
 | Girma-girma | Radius: [Dim Radius](../dim-radius/) · Diameter: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
 | Mafi kyau don | Ramuka cikakke, da'irar bolt, fasaloli masu zagaye | Fillets, curves na sashi, hanyoyi masu lanƙwasa |

@@ -24,7 +24,7 @@ Naglalagay ang `BahagiinSaPunto` command ng mga [punto](../point/) na humahati s
 - Sa saradong bagay — bilog, saradong polyline, buong ellipse o saradong spline — umiikot ang mga punto mula sa simula nito, na may punto rin: nagsisimula ang bilog sa anggulong 0, ang saradong polyline sa unang vertex nito. 5 bahagi ay nagbibigay ng 5 punto.
 - Tinatanggihan ang numerong labas sa 2–32767: sinasabi ng terminal kung bakit at binubura ito para makapag-type ka ulit.
 
-Binubura ng Backspace ang huling digit. Nagsisimula ulit ang Escape, para makapili ng ibang bagay. Tinatapos ng Enter o Space ang command bago pumili ng bagay.
+Binubura ng Backspace ang huling digit. Kinakansela ng Escape ang command. Tinatapos ng Enter o Space ang command bago pumili ng bagay.
 
 ---
 

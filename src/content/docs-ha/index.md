@@ -18,8 +18,8 @@ Barka da zuwa jerin umarni na **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 | [Polyline](./commands/polyline/) | Zana hanya buɗaɗɗiya mai sassa da yawa |
 | [Rectangle](./commands/rectangle/) | Zana murabbaʼi mai kusurwa huɗu mai daidaiton axis |
 | [Polygon](./commands/polygon/) | Zana polygon na yau da kullum daga tsakiya ko gefe |
-| [Circle](./commands/circle/) | Zana daʼira ta tsakiya da radius |
-| [Arc](./commands/arc/) | Zana baka ta tabo uku |
+| [Circle](./commands/circle/) | Zana daʼira daga tsakiyarta da radius ko diamita, ko ta tabo biyu ko uku |
+| [Arc](./commands/arc/) | Zana baka ta tabo uku, ko daga farkonsa, tsakiya, ƙarshe, kusurwa, tsawo, alkibla ko radius |
 | [Ellipse](./commands/ellipse/) | Zana ellipse ta tsakiya da axes biyu |
 | [Hatch](./commands/hatch/) | Cika yankin da ke kewaye da wurin da aka danna da pattern |
 | [Text](./commands/text/) | Sanya alamar rubutu a kan canvas |
@@ -41,9 +41,11 @@ Barka da zuwa jerin umarni na **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 | [Trim](./commands/trim/) | Yanke sashen layi a mahaɗarsa |
 | [Extend](./commands/extend/) | Tsawaita layi zuwa mahaɗar iyaka mafi kusa |
 | [Offset](./commands/offset/) | Ƙirƙiri kwafi mai daidaici na wani abu a nisan da aka bayar |
-| [Fillet](./commands/fillet/) | Zagaye kusurwa tsakanin sassa biyu na Line, Arc, ko Polyline da baka mai taɓawa |
+| [Fillet](./commands/fillet/) | Zagaye kusurwa tsakanin sassa biyu na layi, baka, da'ira, ko polyline da baka mai taɓawa |
 | [Chamfer](./commands/chamfer/) | Yanke kusurwar diagonal madaidaiciya tsakanin layi biyu ko polylines |
 | [Explode](./commands/explode/) | Raba polyline zuwa layuka da baka, ko block zuwa abin da yake zanawa |
+| [Clipboard Copy](./commands/clipboard-copy/) | Kwafi zaɓin zuwa allon tsarin |
+| [Clipboard Paste](./commands/clipboard-paste/) | Liƙa abubuwa daga allon tsarin |
 | [Undo](./commands/undo/) | Soke aikin ƙarshe |
 | [Redo](./commands/redo/) | Sake yin aikin ƙarshe da aka soke |
 | [Array Grid](./commands/array-grid/) | Maimaita abubuwa a cikin grid mai kusurwa huɗu na layuka da ginshiƙai |
@@ -69,6 +71,7 @@ Barka da zuwa jerin umarni na **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 
 | Umarni | Abin da yake yi |
 |---------|-------------|
+| [LayerManager](./commands/layer-manager/) | Ƙara layers kuma gyara daskarewa, kullewa, bugawa, launi, kaurin layi, da nauʼin layi na kowanne |
 | [LayerMakeCurrent](./commands/layer-make-current/) | Saita layer na yanzu don ya dace da layer na abin da aka danna |
 | [LayerMatch](./commands/layer-match/) | Sake sanya abubuwan da aka zaɓa don su dace da layer na wani abu na tushe |
 | [LayerIsolate](./commands/layer-isolate/) | Daskare dukkan layers sai waɗanda na abubuwan da aka zaɓa |
@@ -80,7 +83,7 @@ Barka da zuwa jerin umarni na **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 |---------|-------------|
 | [ViewportRectangle](./commands/viewport-rectangle/) | Ƙirƙiri viewport a cikin layout na takarda ta zaɓen kusurwoyi biyu |
 | [ViewportCopy](./commands/viewport-copy/) | Kwafi viewport zuwa sabon matsayi |
-| [PageManager](./commands/page-manager/) | Gyara girman takarda da girma don layout mai aiki |
+| [PageManager](./commands/page-manager/) | Gyara girman takarda da girma don wani layout |
 
 ## Bulo
 
@@ -97,6 +100,7 @@ Barka da zuwa jerin umarni na **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 | [Zoom In](./commands/zoom-in/) | Kara zom na viewport |
 | [Zoom Out](./commands/zoom-out/) | Rage zom na viewport |
 | [Fit](./commands/fit/) | Daidaita dukkan abubuwa cikin viewport |
+| [Object Snap Settings](./commands/object-snap-settings/) | Kowane saitin sandar sarrafawa a taga ɗaya |
 
 ## Awo
 
@@ -115,6 +119,7 @@ Barka da zuwa jerin umarni na **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 | [Font Manager](./commands/font-manager/) | Bincika, zaɓi, da loda fonts na TTF na musamman |
 | [FontAdd](./commands/font-add/) | Loda font na TTF na musamman kai tsaye daga tashar umarni |
 | [Hatch Manager](./commands/hatch-manager/) | Bincika laburaren pattern na hatch kuma loda fayilolin .pat |
+| [HatchAdd](./commands/hatch-add/) | Loda fayil ɗin pattern na .pat daga tashar umarni |
 | [SalonRubutu](./commands/text-style/) | Ƙirƙira da sarrafa salailan rubutu masu suna don sabon rubutu |
 | [SalonJagora](./commands/leader-style/) | Ƙirƙira da sarrafa salailan multileader masu suna |
 | [SalonAunawa](./commands/dimension-style/) | Ƙirƙira da sarrafa salon masu suna ga sabbin ma’auni |
@@ -132,13 +137,13 @@ Barka da zuwa jerin umarni na **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 
 ## Farfaɗowa
 
-Idan manhajar take durkushewa a kowace farawa (misali, bayan aiki da matsayi mai girma sosai), za ka iya share dukkan bayanan da aka ajiye a gida ta ƙara `?reset` zuwa URL:
+Idan manhajar take durkushewa a kowace farawa (misali, bayan aiki da matsayi mai girma sosai), za ka iya share dukkan bayanan da aka ajiye a gida ta ƙara `?resetKulmanLocalStorage` zuwa URL:
 
 ```
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Wannan yana share komai daga bayanan gida na burauza kuma yana farawa sabon zane mai tsabta. Sigar `?reset` tana cire kanta daga URL kai tsaye. Yi amfani da wannan a matsayin makoma ta ƙarshe idan [WipeStorage](./commands/wipestorage/) ba a iya samu ba domin manhajar ba za ta loda ko kaɗan ba.
+Wannan yana share komai daga bayanan gida na burauza kuma yana farawa sabon zane mai tsabta. Sigar `?resetKulmanLocalStorage` tana cire kanta daga URL kai tsaye. Yi amfani da wannan a matsayin makoma ta ƙarshe idan [WipeStorage](./commands/wipestorage/) ba a iya samu ba domin manhajar ba za ta loda ko kaɗan ba.
 
 ## Yadda umarni ke aiki
 

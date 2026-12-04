@@ -1,6 +1,6 @@
 ---
 title: Wipe Storage Command — Burahin ang Lahat ng Browser Data
-description: Permanenteng binubura ng wipestorage command ang lahat ng file, layer, linetype, at undo history na naka-save sa browser. Kailangang i-type ang YES para kumpirmahin. Gamitin kapag nire-reset ang isang sirang o overfilled na local database.
+description: Permanenteng binubura ng wipestorage command ang lahat ng file, layer, linetype, at undo history na naka-save sa browser. Kailangang i-type ang BURAHIN para kumpirmahin. Gamitin kapag nire-reset ang isang sirang o overfilled na local database.
 keywords: [CAD wipe storage, burahin ang browser data CAD, i-reset ang CAD app, tanggalin ang local files CAD, kulmanlab wipestorage]
 group: file
 order: 7
@@ -23,10 +23,10 @@ Hindi na maaaring bawiin ang aksyong ito. Tinatanggal ang lahat ng file na naka-
 ## Paano ito patakbuhin
 
 1. I-type ang `BurahinImbakan` sa terminal at pindutin ang **Enter**.
-2. Ipoprompt ng terminal: *Wipe all browser local storage? Type YES to confirm*
-3. I-type ang `YES` (anumang capitalisation) at pindutin ang **Enter**.
+2. Ipoprompt ng terminal: *Burahin ang buong lokal na imbakan ng browser? I-type ang BURAHIN para kumpirmahin:*
+3. I-type ang `BURAHIN` (anumang capitalisation) at pindutin ang **Enter**.
 
-Tinatanggal ng app ang database at nire-reload ang page. Kung mag-type ka ng iba maliban sa `YES` at pindutin ang **Enter**, o pindutin ang **Escape**, kinakansela ang command at walang tatanggalin.
+Tinatanggal ng app ang database at nire-reload ang page. Kung mag-type ka ng iba maliban sa `BURAHIN` at pindutin ang **Enter**, o pindutin ang **Escape**, kinakansela ang command at walang tatanggalin.
 
 ## Ano ang tatanggalin
 

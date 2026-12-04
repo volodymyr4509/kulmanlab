@@ -1,6 +1,6 @@
 ---
 title: Distance — Pima Umbali wa Mstari Mnyoofu Kati ya Pointi Mbili
-description: "Amri ya Distance hupima umbali wa Euclidean kati ya pointi mbili zilizobonyezwa na kuonyesha matokeo hadi tarakimu 4 za desimali. Bonyeza tena baada ya matokeo kuanza kipimo kipya kutoka pointi ya mwisho."
+description: "Amri ya Distance hupima umbali wa Euclidean kati ya pointi mbili zilizobonyezwa na kuonyesha matokeo hadi tarakimu 4 za desimali."
 keywords: [CAD measure distance, distance command, point-to-point measurement, straight line distance, kulmanlab CAD measurement]
 group: measure
 order: 2
@@ -28,14 +28,14 @@ Amri ya `Umbali` hupima umbali wa mstari mnyoofu (Euclidean) kati ya pointi mbil
 
 1. Andika `Umbali` kwenye terminal au bonyeza kitufe cha **Distance** kwenye upau wa zana.
 2. **Bonyeza pointi ya kwanza**, au andika `X,Y` na ubonyeze **Enter** kwa uratibu sahihi.
-3. **Bonyeza pointi ya pili** — umbali uliопimwa unaonekana kwenye terminal. Uingizaji wa uratibu unafanya kazi hapa pia.
-4. **Bonyeza tena** (hiari) kuanza kipimo kipya. Amri inabaki hai.
+3. **Bonyeza pointi ya pili** — umbali uliopimwa unaonekana kwenye terminal. Uingizaji wa uratibu unafanya kazi hapa pia.
+4. **Bonyeza mahali popote au bonyeza kitufe chochote** ili kuondoa matokeo na kumaliza amri.
 
-Bonyeza `Escape` wakati wowote kurudi hatua ya 2.
+Bonyeza `Escape` wakati wowote ili kughairi amri.
 
-## Kuunganisha vipimo
+## Baada ya matokeo
 
-Baada ya matokeo kuonyeshwa, kubonyeza mara moja kunaanza kipimo kinachofuata — pointi iliyobonyezwa inakuwa pointi mpya ya kwanza. Hii inakuruhusu kupima mfululizo wa umbali bila kuanzisha amri tena.
+Matokeo yanabaki kwenye kiashiria hadi ubonyeze tena au ubonyeze kitufe, jambo linalomaliza amri. Ili kupima tena, endesha `Umbali` tena (**Enter** au **Space** bila kuandika chochote hurudia amri ya mwisho).
 
 ## Distance dhidi ya Angle
 
@@ -64,10 +64,10 @@ Badala ya kubonyeza, andika nafasi sahihi kwa pointi yoyote:
 | `,` | Linda X na endelea na uingizaji wa Y |
 | `Backspace` | Futa herufi ya mwisho iliyochapishwa |
 | `Enter` | Thibitisha uratibu uliochapishwa |
-| `Escape` | Ghairi na urudi hatua ya 2 |
+| `Escape` | Ghairi na uondoke |
 
 ## Maelezo
 
-- Matokeo yanaonyeshwa kwenye **terminal pekee** — hakuna kinachоongezwa kwenye mchoro.
+- Matokeo yanaonyeshwa kwenye **terminal pekee** — hakuna kinachoongezwa kwenye mchoro.
 - Matokeo yanatolewa kwa vitengo sawa na uratibu wa mchoro (hakuna ubadilishaji wa vitengo).
 - Usahihi daima ni tarakimu 4 za desimali.

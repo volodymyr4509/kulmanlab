@@ -1,6 +1,6 @@
 ---
 title: Fillet — Zagaye Kusurwa da Baka Mai Taɓawa
-description: Umarnin Fillet yana zagaya kusurwa tsakanin sassa biyu na Line, Arc ko Polyline da baka mai taɓawa na radius da aka bayyana. Zagaya kusurwar polyline da kanta yana sanya bakan kai tsaye a cikinta; zagayawa a ratsa polyline buɗaɗɗiya yana haɗa gefuna biyu zuwa sabuwar polyline.
+description: Umarnin Fillet yana zagaya kusurwa tsakanin sassa biyu na Line, Arc, Circle ko Polyline da baka mai taɓawa na radius da aka bayyana. Zagaya kusurwar polyline da kanta yana sanya bakan kai tsaye a cikinta; zagayawa a ratsa polyline buɗaɗɗiya yana haɗa gefuna biyu zuwa sabuwar polyline.
 keywords: [umarnin fillet CAD, zagaye kusurwa CAD, baka na fillet, baka mai taɓawa, fillet na polyline, fillet na baka, kulmanlab]
 group: edit
 order: 11
@@ -8,15 +8,15 @@ order: 11
 
 # Fillet
 
-Umarnin `Zagaye` yana zagaya kusurwa tsakanin sassa biyu na [Line](../line/), [Arc](../arc/) ko [Polyline](../polyline/) ta sanya baka mai taɓawa na radius da aka bayar, sannan yana yanke (ko haɗa) abubuwan da aka zaɓa zuwa wannan tabo.
+Umarnin `Zagaye` yana zagaya kusurwa tsakanin sassa biyu na [Line](../line/), [Arc](../arc/), [Circle](../circle/) ko [Polyline](../polyline/) ta sanya baka mai taɓawa na radius da aka bayar, sannan yana yanke (ko haɗa) abubuwan da aka zaɓa zuwa wannan tabo.
 
-Fillet yana aiki akan abubuwan **Line, Arc, da Polyline** — har da sassa madaidaita ko na baka na polyline da kanta.
+Fillet yana aiki akan abubuwan **Line, Arc, Circle da Polyline** — har da sassa madaidaita ko na baka na polyline da kanta.
 
 ## Amfani da fillet
 
 1. Rubuta `Zagaye` a tashar umarni ko danna maɓallin kayan aiki na **Fillet**.
 2. **Rubuta radius ɗin fillet** ka danna **Enter**.
-3. **Danna layi na farko, baka, ko sashin polyline** — sashen da ka danna yana bayyana wace gefen kowace mahaɗa ake ci gaba da shi.
+3. **Danna layi na farko, baka, da'ira, ko sashin polyline** — sashen da ka danna yana bayyana wace gefen kowace mahaɗa ake ci gaba da shi.
 4. **Riƙe mai nuni a kan abu na biyu** — preview na baka mai ɗigo-ɗigo yana nuna fillet ɗin da za a samu. Motsa mai nuni zuwa gefen da kake son ci gaba da shi.
 5. **Danna** don aiwatarwa.
 
@@ -34,6 +34,12 @@ Idan abubuwa biyu suka haɗu da juna, ana amfani da fillet a kan kusurwar da mat
 
 - Danna kusa da wani ƙarshe na abu na farko don zaɓen wannan rabin.
 - Motsa mai nuni zuwa rabin da ake so na abu na biyu — preview mai ɗigo-ɗigo yana sabuntawa nan take.
+
+## Da'irori da radius 0
+
+- Ba a taɓa yanke **da'ira**: tana nan cikakkiya, ɗayan ɓangaren ake yanke zuwa gare ta, kuma fillet ɗin baka ne daban. Da'irori biyu suna samun bakan da ke tsakaninsu kawai.
+- Radius **0** ba ya ƙara baka: ana yanke ko tsawaita ɓangarorin biyu don su haɗu a kusurwa mai kaifi. Da'irori biyu ba su da abin yankewa, don haka ana ƙin su.
+- Tsakanin layi da baka, ko baka biyu, gefen kusurwar da ka danna shi ake riƙewa.
 
 ## Abin da umarnin ke ƙirƙira
 
@@ -65,7 +71,8 @@ Idan sassa biyu da aka zaɓa sun riga sun haɗu ta hanyar taɓawa a tudu guda ɗ
 | Line | Eh |
 | Arc | Eh |
 | Polyline (sashi madaidaici ko na baka) | Eh |
-| Circle, Ellipse | Aʼa |
+| Circle | Eh — ana barinta cikakkiya |
+| Ellipse | Aʼa |
 | Text, Spline, Dimension, Leader | Aʼa |
 
 ## Fillet da Chamfer
@@ -75,4 +82,4 @@ Idan sassa biyu da aka zaɓa sun riga sun haɗu ta hanyar taɓawa a tudu guda ɗ
 | Nauʼin kusurwa | Baka mai zagaye | Yankewa madaidaiciya |
 | Shigarwa | Radius ɗaya | Nisa biyu (d1, d2) |
 | Abu da aka sanya | Arc | Line |
-| Abubuwan da ake goyon baya | Line, Arc, da Polyline (sashi madaidaici ko na baka) | Line da Polyline (sassa madaidaita kaɗai) |
+| Abubuwan da ake goyon baya | Line, Arc, Circle, da Polyline (sashi madaidaici ko na baka) | Line da Polyline (sassa madaidaita kaɗai) |

@@ -16,7 +16,7 @@ Amri ya `OngezaMkonoKiashiria` inaongeza mkono mpya wa mshale kwenye multileader
 2. **Bonyeza multileader iliyopo** kuichagua.
 3. **Bonyeza ncha mpya ya mshale**, au andika `X,Y` na bonyeza **Enter** kwa kuratibu sahihi. Mstari wa mwanga unaonyeshwa kutoka kwa mshale hadi kwenye dogleg ya kiongozi.
 
-Mkono unawekwa na amri inabaki hai — unaweza mara moja kubonyeza kiongozi kingine kuongeza mikono zaidi. Bonyeza **Enter**, **Space**, au **Escape** kumaliza.
+Mkono unawekwa na amri inabaki kwenye kiongozi kile kile, hivyo kila chaguo linalofuata huongeza mkono mwingine kwake. Bonyeza **Enter** au **Space** kumaliza baada ya mkono mmoja angalau kuongezwa, au **Escape** wakati wowote. Ili kufanya kazi kwenye kiongozi kingine, endesha amri tena.
 
 ```
   Kabla:                         Baada:

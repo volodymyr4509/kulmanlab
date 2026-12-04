@@ -31,6 +31,8 @@ Chamfer inafanya kazi kwenye vipengele vya **Line na Polyline**.
                 │
 ```
 
+Umbali wote mbili hukumbukwa: wakati ujao kila kiashiria hujazwa na thamani ya mwisho — bonyeza **Enter** kuikubali, au andika mpya.
+
 ## Uchaguzi wa upande
 
 Wakati mistari miwili inakutana, chamfer inatumika kwenye kona inayofafanuliwa na nafasi za klik — sehemu ya kila kipengele kwenye **upande sawa na kishale** inabaki.
@@ -77,4 +79,4 @@ Mstari uliowekwa unaurithi mzigo wa sasa wa mstari, rangi, safu, na mipangilio y
 | Aina ya kona | Mkato wa moja kwa moja | Upinde wa mviringo |
 | Uingizaji | Umbali mbili (d1, d2) | Radi moja |
 | Kipengele kilichowekwa | Line | Arc |
-| Vipengele vinavyosaidiwa | Line na Polyline (sehemu za moja kwa moja pekee) | Line, Arc, na Polyline (sehemu ya moja kwa moja au ya mviringo) |
+| Vipengele vinavyosaidiwa | Line na Polyline (sehemu za moja kwa moja pekee) | Line, Arc, Circle, na Polyline (sehemu ya moja kwa moja au ya mviringo) |

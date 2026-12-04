@@ -24,7 +24,7 @@ Naglalagay ang `PuntoBawatPagitan` command ng mga [punto](../point/) sa takdang 
 - Sa saradong bagay — bilog, saradong polyline, buong ellipse o saradong spline — nagsisimula ang pagsukat sa sariling simula ng bagay, saan ka man mag-click: ang bilog mula sa anggulong 0 pakaliwa, ang saradong polyline mula sa unang vertex nito. Humihinto ang mga punto bago ang simula.
 - Tinatanggihan ang habang 0 o mas mababa, mas mahaba sa bagay, o magbibigay ng higit sa 32767 punto: sinasabi ng terminal kung bakit at binubura ito para makapag-type ka ulit.
 
-Binubura ng Backspace ang huling karakter. Nagsisimula ulit ang Escape, para makapili ng ibang bagay. Tinatapos ng Enter o Space ang command bago pumili ng bagay.
+Binubura ng Backspace ang huling karakter. Kinakansela ng Escape ang command. Tinatapos ng Enter o Space ang command bago pumili ng bagay.
 
 ---
 

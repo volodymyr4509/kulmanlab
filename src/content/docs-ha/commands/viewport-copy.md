@@ -32,7 +32,7 @@ A matakan tabon tushe da manufa za ka iya rubuta daidaitawa madaidaiciya maimako
 
 ## Kulle-kusurwa da nisa madaidaici
 
-Bayan an saita tabon tushe, umarnin yana snap zuwa axes na 45° (0°, 45°, 90°, 135°, …) idan mai nuni ya daidaita. Yayin an kulle:
+Bayan an saita tabon tushe, umarnin yana snap zuwa matakin bin kusurwa (45° a tsoho) idan mai nuni ya daidaita. Yayin an kulle:
 
 - Preview yana snap zuwa axis.
 - Rubuta nisa ka danna **Enter** don sanya kwafi a wannan nisan daidai a kan shugabancin da aka kulle.

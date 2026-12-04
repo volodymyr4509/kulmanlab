@@ -1,6 +1,6 @@
 ---
 title: "Zoom In — Ƙara Girman Viewport da 1.5× ga Kowane Mataki"
-description: "Umarnin Zoom In yana ninka matakin zoom na yanzu da 1.5× kuma yana fita nan take. An ma tsakiya a tsakiyar viewport. Zangon zoom 0.01–10,000. Yi amfani da gilashin gilma don zoom zuwa mai nuni maimakon."
+description: "Umarnin Zoom In yana ninka matakin zoom na yanzu da 1.5× kuma yana fita nan take. An ma tsakiya a tsakiyar viewport. Yana kusantowa har 10,000×. Yi amfani da gilashin gilma don zoom zuwa mai nuni maimakon."
 keywords: [zoom in CAD, ƙara girman viewport, umarnin zoom CAD, mataki na zoom 1.5x, kulmanlab]
 group: navigate
 order: 2

@@ -60,7 +60,7 @@ Ana iya zaɓen abubuwan **Arc** da **Circle** kawai. Dannawa kowace irin abu dab
 | `Enter` | Yana tabbatar da ƙima ya rufe naʼurar |
 | Layi da yawa | Ba a goyon baya |
 
-Duba [Naʼurar Gyaran Rubutu — simple mode](../../interface/text-editor/#simple-mode) don cikakken bayani.
+Duba [Naʼurar Gyaran Rubutu — simple mode](../../interface/text-editor/#yanayin-simple) don cikakken bayani.
 
 ## DXF — Abin radius na DIMENSION
 

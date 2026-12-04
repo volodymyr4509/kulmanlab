@@ -1,6 +1,6 @@
 ---
 title: "Arc — Chora Upinde wa Pointi Tatu kwa Njia ya Circumcircle"
-description: "Amri ya Arc inachora upinde wa mduara kupitia pointi tatu zilizopigiwa klik kwa kutumia jiometri ya circumcircle. Vipeo vya mwanzo na mwisho hukuruhusu kuburuta ncha za upinde hadi pembe na radi mpya baada ya kuweka. Mzunguko kamili wa DXF kama vipengele vya ARC."
+description: "Amri ya Arc inachora upinde wa mduara kupitia pointi tatu, au kwa njia nyingine tisa kutoka mwanzo, kitovu, mwisho, pembe, urefu, mwelekeo au nusu kipenyo. Vipeo vya mwanzo na mwisho hukuruhusu kuburuta ncha za upinde baada ya kuweka. Mzunguko kamili wa DXF kama vipengele vya ARC."
 keywords: [amri ya arc ya CAD, upinde wa pointi tatu CAD, upinde wa circumcircle, chora arc CAD, kipengele cha ARC DXF, uhariri wa kipeo cha arc, kulmanlab]
 group: shapes
 order: 5
@@ -8,7 +8,7 @@ order: 5
 
 # Arc
 
-Amri ya `Tao` inachora upinde wa mduara kupitia pointi tatu unazobonyeza. Upinde unakokotolewa kama circumcircle ya kipekee inayopita pointi zote tatu — hakuna haja ya kubainisha kituo au radi moja kwa moja. Upinde unaendesha kutoka klik ya kwanza hadi klik ya tatu, ukipita kwenye ya pili.
+Kwa chaguo-msingi, amri ya `Tao` inachora upinde wa mduara kupitia pointi tatu unazobonyeza. Upinde huo unakokotolewa kama circumcircle ya kipekee inayopita pointi zote tatu — hakuna haja ya kubainisha kituo au radi moja kwa moja. Upinde unaendesha kutoka klik ya kwanza hadi klik ya tatu, ukipita kwenye ya pili.
 
 ## Kuchora upinde
 
@@ -31,23 +31,25 @@ Hakikisho la mstari linaunganisha klik mbili za kwanza unaposimamisha ya tatu. K
 
 ## Njia nyingine za kuchora tao
 
-Nukta tatu ndiyo chaguo-msingi. Kwenye baadhi ya viashiria terminal huonyesha chaguo ndani ya mabano ya mraba, kama `[Center=false]` — andika herufi ya chaguo ili kuliwasha (`[Center=true]`) na uiandike tena kuzima. Zikichanganywa, huchora tao kwa njia sita zaidi:
+Mshale kwenye kitufe cha **Arc** (au kushikilia kitufe chini) huorodhesha kila njia, kila moja na aikoni yake: Nukta 3; Mwanzo, kitovu, mwisho / pembe / urefu; Mwanzo, mwisho, pembe / mwelekeo / nusu kipenyo; na Kitovu, mwanzo, mwisho / pembe / urefu. Kuchagua moja huanzisha tao kwa njia hiyo, na kitufe kisha huionyesha. Amri huanza kwa njia ambayo tao la mwisho lilichorwa, hadi ukurasa upakiwe upya.
+
+Nukta tatu ndiyo chaguo-msingi. Kwenye baadhi ya viashiria terminal huonyesha chaguo ndani ya mabano ya mraba, kama `[Kitovu=imezimwa]` — andika herufi ya chaguo ili kuliwasha (`[Kitovu=imewashwa]`) na uiandike tena kuzima. Zikichanganywa, huchora tao kwa njia sita zaidi:
 
 | Njia | Washa | Hatua ya mwisho |
 |---|---|---|
-| Start, Center, End | `C` | nukta ya mwisho |
-| Start, Center, Angle | `C`, `A` | pembe |
-| Start, Center, Length | `C`, `L` | urefu wa chodi |
-| Start, End, Angle | `E` | pembe |
-| Start, End, Direction | `E`, `D` | mwelekeo wa tanjiti |
-| Start, End, Radius | `E`, `R` | kipenyo-nusu |
+| Mwanzo, kitovu, mwisho | `K` | nukta ya mwisho |
+| Mwanzo, kitovu, pembe | `K`, `P` | pembe |
+| Mwanzo, kitovu, urefu | `K`, `U` | urefu wa chodi |
+| Mwanzo, mwisho, pembe | `M` | pembe |
+| Mwanzo, mwisho, mwelekeo | `M`, `M` | mwelekeo wa tanjiti |
+| Mwanzo, mwisho, nusu kipenyo | `M`, `N` | kipenyo-nusu |
 
-- Katika hatua ya mwisho ya kila njia isipokuwa Start, Center, End, andika nambari na ubonyeze **Enter** au **Space**, au sogeza kielekezi na ubofye — kielekezi husomwa kama nambari hiyo (mwelekeo kwa pembe au mwelekeo wa tanjiti, umbali kwa urefu wa chodi au kipenyo-nusu).
+- Katika hatua ya mwisho ya kila njia isipokuwa Mwanzo, kitovu, mwisho, andika nambari na ubonyeze **Enter** au **Space**, au sogeza kielekezi na ubofye — kielekezi husomwa kama nambari hiyo (mwelekeo kwa pembe au mwelekeo wa tanjiti, umbali kwa urefu wa chodi au kipenyo-nusu).
 - Pembe chanya hutembea kinyume cha saa kutoka mwanzo, hasi kwa mwelekeo wa saa. Pembe ya 0° au mizunguko kamili haifanyi tao na terminal inasema hivyo.
 - Urefu wa chodi au kipenyo-nusu chanya huchukua njia fupi, hasi njia ndefu. Chodi ndefu kuliko kipenyo au kipenyo-nusu chini ya nusu ya chodi hukataliwa na terminal hutaja kikomo.
-- Start, Center, End hutumia mwelekeo wa nukta ya mwisho kutoka katikati tu: tao hutembea kinyume cha saa kutoka mwanzo hadi mwelekeo huo unapokutana na duara. Mwelekeo wa tanjiti ni mwelekeo, kwa digrii kutoka mhimili X, ambao tao huondoka nao mwanzoni.
-- Ili kuchagua katikati kabla ya nukta ya kuanza, andika `C` kwenye kiashiria cha kwanza kabisa.
-- Herufi za chaguo hufuata lugha ya kiolesura; zinazoonyeshwa hapa ni za Kiingereza.
+- Mwanzo, kitovu, mwisho hutumia mwelekeo wa nukta ya mwisho kutoka katikati tu: tao hutembea kinyume cha saa kutoka mwanzo hadi mwelekeo huo unapokutana na duara. Mwelekeo wa tanjiti ni mwelekeo, kwa digrii kutoka mhimili X, ambao tao huondoka nao mwanzoni.
+- Ili kuchagua katikati kabla ya nukta ya kuanza, andika `K` kwenye kiashiria cha kwanza kabisa.
+- Herufi za chaguo hufuata lugha ya kiolesura.
 
 ## Uingizaji wa kuratibu
 
@@ -66,7 +68,7 @@ Katika hatua yoyote ya tatu unaweza kuandika nafasi halisi badala ya kubonyeza:
 | `,` | Funga X na uhamie uingizaji wa Y |
 | `Backspace` | Futa herufi ya mwisho iliyoandikwa |
 | `Enter` | Thibitisha kuratibu iliyoandikwa |
-| `C` `E` `A` `L` `D` `R` | Washa au zima chaguo: `C` Center, `E` End, `A` Angle, `L` Length, `D` Direction, `R` Radius |
+| `K` `M` `P` `U` `N` | Washa au zima chaguo: `K` Kitovu, `M` Mwisho au Mwelekeo (kulingana na kiashiria), `P` Pembe, `U` Urefu, `N` Nusukipenyo |
 | `Escape` | Tupa pointi zote zilizowekwa na uondoke |
 
 ## Uhariri wa kipeo — kurekebisha ncha na radi
@@ -128,7 +130,7 @@ Kuburuta kipeo cha mwanzo au mwisho kukihamisha hadi mahali pa kuburuta na kukok
 |---|-----|--------|
 | Upeo | Sehemu — kutoka klik ya kwanza hadi ya tatu | 360° kamili |
 | Njia ya uingizaji | Pointi tatu kwenye mkondo | Kituo + radi (bonyeza au andika) |
-| Uingizaji wa maandishi | Kuratibu ya X,Y kwa kila pointi | Thamani ya radi (kituo pia kinakubali X,Y) |
+| Uingizaji wa maandishi | X,Y kwa pointi; pembe, urefu wa chodi, nusu kipenyo au mwelekeo katika baadhi ya njia | Nusu kipenyo au kipenyo |
 | Badilisha ukubwa baada ya kuweka | Buruta vipeo vya mwanzo/mwisho | Buruta kipeo chochote cha kardinali |
 | Bora zaidi kwa | Vipande vya pembe, kona za mviringo, njia zenye upinde | Mashimo kamili, vipengele vya mviringo |
 

@@ -57,7 +57,7 @@ Da layi 1 da ginshiƙi 1, ba a ƙirƙirar kwafi ba — umarnin yana fita ba tare
 | `0`–`9`, `.`, `-` | Shigar da lambobi don tazarar layi/ginshiƙi (`-` kawai a matsayin harafi na farko) |
 | `Backspace` | Share harafin ƙarshe da aka rubuta na tambayar yanzu |
 | `Enter` | Tabbatar da tambayar yanzu ka ci gaba zuwa ta gaba |
-| `Escape` | Share ƙimomin layuka/ginshiƙai/tazara da aka rubuta ka koma zuwa mataki na zaɓi |
+| `Escape` | Soke umarnin |
 
 ## Zaɓi a lokacin umarnin
 

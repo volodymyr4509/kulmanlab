@@ -15,7 +15,7 @@ Komanda `delete` pašalina pasirinktus objektus iš brėžinio. Ištrynimai įra
 **Pirmiausia pasirinkti, tada ištrinti** — greičiausias kelias:
 
 1. Drobėje pasirinkite vieną ar kelis objektus.
-2. Terminale įveskite `delete`, spustelėkite įrankių juostos mygtuką **Delete** **arba tiesiog paspauskite klavišą `Delete`**.
+2. Terminale įveskite `delete`, spustelėkite įrankių juostos mygtuką **Delete** **arba tiesiog paspauskite klavišą `Delete` ar `Backspace`**.
 
 Objektai pašalinami iškart — be papildomo patvirtinimo žingsnio.
 
@@ -27,7 +27,7 @@ Objektai pašalinami iškart — be papildomo patvirtinimo žingsnio.
 
 ## Delete klavišo spartusis klavišas
 
-Klaviatūros klavišas `Delete` veikia kaip **globalus spartusis klavišas** — jei šiuo metu pasirinkti kokie nors objektai, jį paspaudus jie iškart ištrinami, net neatvėrus Delete komandos terminale. Tai greičiausias vieno žingsnio ištrynimo procesas:
+Klaviatūros klavišas `Delete` arba `Backspace` veikia kaip **globalus spartusis klavišas** — jei šiuo metu pasirinkti kokie nors objektai, paspaudus bet kurį jie iškart ištrinami (kai renkate komandų eilutėje, `Backspace` redaguoja ją), net neatvėrus Delete komandos terminale. Tai greičiausias vieno žingsnio ištrynimo procesas:
 
 ```
 Spustelėti objektą → paspausti Delete → baigta

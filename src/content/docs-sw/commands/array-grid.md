@@ -57,7 +57,7 @@ Ukiwa na safu mlalo 1 na safu wima 1, hakuna nakala inayoundwa — amri inamaliz
 | `0`–`9`, `.`, `-` | Ingiza tarakimu za nafasi ya safu mlalo/wima (`-` kama herufi ya kwanza pekee) |
 | `Backspace` | Futa herufi ya mwisho iliyoandikwa ya ombi la sasa |
 | `Enter` | Thibitisha ombi la sasa na uendelee kwenye linalofuata |
-| `Escape` | Futa thamani za safu mlalo/wima/nafasi zilizoandikwa na urudi kwenye awamu ya uchaguzi |
+| `Escape` | Ghairi amri |
 
 ## Uchaguzi wakati wa amri
 

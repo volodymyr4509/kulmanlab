@@ -3,7 +3,7 @@ title: LayerMatch — Sake Sanya Layers na Abubuwa don Su Dace da Tushe
 description: Umarnin LayerMatch yana sake sanya layer na abu ɗaya ko fiye na manufa don ya dace da layer na abin tushe da ka danna.
 keywords: [layer match, daidaita layer CAD, sake sanya layer kulmanlab, sarrafa layer na CAD]
 group: layer
-order: 2
+order: 3
 ---
 
 # LayerMatch
@@ -31,7 +31,7 @@ Umarnin `DaidaitaMataki` yana sake sanya layer na abubuwan da aka zaɓa don su d
 | Maɓalli | Aiki |
 |-----|--------|
 | `Enter` / `Space` | Tabbatar da zaɓen manufa ka ci gaba zuwa mataki na zaɓen tushe |
-| `Escape` | Sake saita — koma zaɓen manufa ko soke gaba ɗaya |
+| `Escape` | Soke umarnin |
 
 ## Bayanan hali
 

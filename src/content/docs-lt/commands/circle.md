@@ -1,6 +1,6 @@
 ---
-title: Circle komanda — apskritimų braižymas pagal centrą ir spindulį
-description: Circle komanda padeda apskritimą spustelėjus centro tašką, o tada spustelėjus arba įvedus spindulį. Keturios pagrindinės rankenėlės leidžia keisti spindulį temptuku neperleidžiant komandos iš naujo. Pilnas DXF keitimasis kaip CIRCLE objektai.
+title: Circle komanda — apskritimai pagal centrą, 2 ar 3 taškus
+description: Circle komanda nubrėžia apskritimą pagal centrą ir spindulį ar skersmenį, pagal du skersmens galus arba per tris taškus. Rankenėlėmis keičiamas dydis, o DXF faile jis saugomas kaip CIRCLE objektas.
 keywords: [CAD circle komanda, apskritimo braižymas CAD, apskritimo spindulio įvedimas, apskritimo dydžio keitimas rankenėle, CIRCLE DXF objektas, dimradius apskritimas, kulmanlab]
 group: shapes
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Circle
 
-Komanda `circle` nubrėžia apskritimą, apibrėžtą centro tašku ir spinduliu. Spustelėjus centrą, spindulį galite nustatyti arba spustelėję antrą tašką drobėje, arba įvesdami tikslų skaičių — abi parinktys veikia tuo pačiu metu.
+Komanda `circle` nubrėžia apskritimą vienu iš keturių būdų; pradinis – centras ir spindulys. Spustelėjus centrą, spindulį galite nustatyti arba spustelėję antrą tašką drobėje, arba įvesdami tikslų skaičių — abi parinktys veikia tuo pačiu metu.
 
 ## Apskritimo braižymas
 
@@ -50,12 +50,25 @@ Padėjus centrą, iškart renkant kaupiama spindulio reikšmė:
 
 Sukaupta reikšmė rodoma terminalo raginime (pvz., `enter radius of circle: 25`). Peržiūra atsinaujina rodydama įvestą spindulį, o žymeklis valdo spindulio linijos žymeklio kryptį.
 
+## Kiti būdai nubraižyti apskritimą
+
+| Būdas | Kaip | Tada nurodykite |
+|---|---|---|
+| Centras, spindulys | numatytasis | centrą, tada spindulį |
+| Centras, skersmuo | spindulio raginime paspauskite `D` | centrą, tada skersmenį |
+| 2 taškai | pirmame raginime įveskite `2P` | du skersmens galus |
+| 3 taškai | pirmame raginime įveskite `3P` | tris apskritimo taškus |
+
+Būdą galima pasirinkti ir per rodyklę ant mygtuko **Circle** arba nuspaudus ir laikant mygtuką. Komanda prasideda tuo būdu, kuriuo buvo nubraižytas paskutinis apskritimas, kol puslapis neįkeliamas iš naujo. Trys vienoje tiesėje esantys taškai apskritimo nesudaro, todėl trečiąjį galite nurodyti iš naujo. Parinkčių raidės priklauso nuo sąsajos kalbos.
+
 ## Klavišų nuoroda
 
 | Klavišas | Veiksmas |
 |----------|----------|
 | `0`–`9`, `.`, `-` | Pradeda X koordinatės įvedimą (centro fazė) arba spindulio skaitmenį (spindulio fazė) |
 | `,` | Užrakina X ir pereina prie Y įvedimo (centro fazė) |
+| `2P`, `3P` | Perjungia į 2 ar 3 taškų braižymo būdą (pirmas raginimas) |
+| `D` | Leidžia nurodyti skersmenį vietoj spindulio (spindulio raginimas) |
 | `Backspace` | Ištrina paskutinį įvestą simbolį |
 | `Enter` | Patvirtina įvestą koordinatę ar spindulį |
 | `Escape` | Atšaukia ir atstato |
@@ -118,8 +131,8 @@ Visos keturios pagrindinės rankenėlės elgiasi vienodai — naujas spindulys l
 | | Circle | Arc |
 |---|--------|-----|
 | Apimtis | Pilni 360° | Dalinė — apibrėžta pradžios ir galo kampu |
-| Kaip braižyti | Centras + spindulys | Trys taškai ant kreivės |
-| Įvedimas klaviatūra | Spindulio reikšmė | Nėra — tik spustelėjimas |
+| Kaip braižyti | Centras + spindulys | Trys taškai ant kreivės arba [kiti būdai](../arc/) |
+| Įvedimas klaviatūra | Spindulys arba skersmuo | Kampas, stygos ilgis, spindulys ar kryptis, priklausomai nuo būdo |
 | Dydžio keitimo rankenėlė | 4 pagrindiniai taškai | Pradžios ir galo taškai (kampas + spindulys) |
 | Matmenų žymėjimas | Spindulys: [Dim Radius](../dim-radius/) · Skersmuo: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
 | Geriausiai tinka | Pilnoms skylėms, varžtų apskritimams, apvaliems elementams | Suapvalinimams, dalinėms kreivėms, lenktiems keliams |

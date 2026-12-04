@@ -57,7 +57,7 @@ Su 1 eilute ir 1 stulpeliu kopijos nesukuriamos — komanda išeina nepakeitusi 
 | `0`–`9`, `.`, `-` | Įveda skaitmenis eilučių/stulpelių atstumui (`-` tik kaip pirmas simbolis) |
 | `Backspace` | Ištrina paskutinį dabartinio raginimo simbolį |
 | `Enter` | Patvirtina dabartinį raginimą ir pereina prie kito |
-| `Escape` | Išvalo įvestas eilučių/stulpelių/atstumų reikšmes ir grįžta į pasirinkimo fazę |
+| `Escape` | Atšaukia komandą |
 
 ## Pasirinkimas komandos metu
 

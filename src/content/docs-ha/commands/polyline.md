@@ -1,6 +1,6 @@
 ---
 title: Polyline — Zana Hanyoyi masu Sassa da Yawa a matsayin Abu Ɗaya
-description: Umarnin Polyline yana zana kowace adadin sassa da aka haɗa waɗanda aka ajiye su a matsayin abin LWPOLYLINE ɗaya. Grips na vertex da tsakiyar-sashe suna barka ka sake tsara kowace sashi na hanyar bayan ƙirƙira. Yana goyon bayan offset; ba ya goyon bayan trim ko extend.
+description: Umarnin Polyline yana zana kowace adadin sassa da aka haɗa waɗanda aka ajiye su a matsayin abin LWPOLYLINE ɗaya. Grips na vertex da tsakiyar-sashe suna barka ka sake tsara kowace sashi na hanyar bayan ƙirƙira. Danna B don sauya yanayin Arc don sassan baka. Yana goyon bayan offset, trim da extend.
 keywords: [umarnin polyline CAD, zana polyline CAD, hanya mai sassa da yawa CAD, LWPOLYLINE DXF, sake tsara polyline, grip na vertex CAD, offset polyline, kulmanlab]
 group: shapes
 order: 2
@@ -29,11 +29,20 @@ Polylines suma za su iya kasancewa **an rufe**: umarnin [Rectangle](../rectangle
 
 Dannawa **Escape** a kowane lokaci yana kawar da dukkan tabon da aka sanya kuma yana fita daga umarnin.
 
+## Rufewa da Sokewa
+
+- **Soke** (`S`), daga sashi na farko zuwa gaba, yana janye sashin ƙarshe ya ci gaba daga vertex ɗin da ke gabansa.
+- **Rufe** (`R`), daga sashi na biyu zuwa gaba, yana gudanar da ƙarin sashi ɗaya komawa vertex na farko ya kammala polyline rufe. A yanayin Arc sashin rufewa baka ne mai taɓa na ƙarshe.
+
+Haruffan suna bin yaren mu'amala.
+
 ## Zana sashin baka
 
-Danna **A** a kowane lokaci bayan tudu na farko don sauya yanayin Arc — irin salon zaɓi na cikin layi ɗaya wanda zaɓin Copy na Rotate ke amfani da shi. Tambayar tana nuna yanayin yanzu a matsayin `[Arc=true]` / `[Arc=false]`; sake danna **A** yana mayar da shi, don haka sassa madaidaita da baka za su iya haɗuwa cikin walwala a cikin polyline ɗaya.
+Danna **B** a kowane lokaci bayan tudu na farko don sauya yanayin Arc — irin salon zaɓi na cikin layi ɗaya wanda zaɓin Kwafi na [Rotate](../rotate/) ke amfani da shi. Tambayar tana nuna yanayin yanzu a matsayin `[Baka=kunne]` / `[Baka=kashe]`; sake danna **B** yana mayar da shi, don haka sassa madaidaita da baka za su iya haɗuwa cikin walwala a cikin polyline ɗaya.
 
 Idan an kunna yanayin Arc, kowane sabon sashi baka ne mai ci gaba na taɓawa — yana farawa tare da taɓa abin da ya zo kai tsaye kafin shi (shugabancin sashin layin da ya gabata, ko taɓawar ƙarshe ta bakan da ya gabata); sashi na farko kaɗai yana fuskantar gabas ta tsohuwa, saboda babu abin da zai taɓa shi.
+
+Komawa `[Baka=kashe]` yana ci gaba da sassa madaidaita daga inda vertex na ƙarshe ya sauka, kuma za ka iya sake sauyawa don wani baka — babu iyaka ga adadin sauyawa a cikin polyline ɗaya.
 
 ## Shigar da daidaitawa
 
@@ -46,7 +55,7 @@ Maimakon dannawa, rubuta madaidaicin matsayi ga kowace vertex:
 
 ## Kulle-kusurwa da tsawon sashi madaidaici
 
-Irin dabarar snap na 45° kamar umarnin [Line](../line/#angle-locking-and-exact-length-input) yana aiki tsakanin kowace tabo biyu masu jerawa. Yayin an kulle zuwa axis:
+Irin dabarar kulle-kusurwa kamar umarnin [Line](../line/#kulle-kusurwa-da-shigar-da-tsawo-madaidaici) yana aiki tsakanin kowace tabo biyu masu jerawa. Yayin an kulle zuwa axis:
 
 | Maɓalli | Aiki |
 |-----|--------|
@@ -63,7 +72,9 @@ Tsawon da aka tara na yanzu yana bayyana a tambayar tashar umarni a lokaci na ra
 |-----|--------|
 | `0`–`9`, `.`, `-` | Fara shigar da daidaitawar X, ko tsawon sashi yayin kulle-kusurwa |
 | `,` | Kulle X ka koma shigar da Y |
-| `A` | Sauya yanayin Arc don sashi na gaba (bayan tudu na farko, ba tare da shigarwa mai gudana ba) |
+| `B` | Sauya yanayin Arc don sashi na gaba (bayan tudu na farko, ba tare da shigarwa mai gudana ba) |
+| `S` | Soke sashin ƙarshe (daga sashi na farko, ba tare da shigarwa mai gudana ba) |
+| `R` | Rufe polyline ka gama (daga sashi na biyu, ba tare da shigarwa mai gudana ba) |
 | `Backspace` | Share tsohon harafi na ƙarshe da aka rubuta |
 | `Enter` | Tabbatar da daidaitawa ko tsawo da aka rubuta, ko kammala polyline idan babu abin da aka rubuta kuma ≥ tabo 2 sun kasance |
 | `Space` | Kammala polyline (iri ɗaya da Enter idan babu shigarwa a tsari) |
@@ -79,6 +90,8 @@ Polyline da aka zaɓa yana nuna nauʼukan grip guda biyu:
 | **Tsakiyar sashi** | Tsakiyar kowace sashi | Ja don motsa **ƙarshe biyun** na wannan sashi tare, tare da kiyaye tsawo da kusurwar sashi |
 
 Grip na tsakiyar-sashi na musamman ne ga polylines — yana barka ka jawo sashi guda ɗaya a gefe ba tare da canza tsawonsa ba. A kan [Line](../line/), grip na tsakiya yana kunna umarnin Move ga dukkan abin maimakon.
+
+**Sashin baka** yana da grips kamar madaidaici — jan kowane vertex na ƙarshe ko grip na tsakiyar-sashi yana sake tsara bakan, yana riƙe bulge (kusurwar da ya ƙunsa) ya sake daidaita shi ta sabon matsayi, kamar yadda grips na abin [Arc](../arc/) ke yi.
 
 Babu grip guda ɗaya na "motsa dukkan polyline". Don motsa dukkan hanya, yi amfani da umarnin [Move](../move/).
 
@@ -111,6 +124,8 @@ Polylines suna goyon bayan kowane canji na gaba ɗaya, tare da offset, trim, ext
 | [Explode](../explode/) | Yana rarraba polyline zuwa entities masu zaman kansu na layi da baka, ɗaya ga kowane sashi |
 | [Delete](../delete/) | Yana cire polyline daga zanen |
 
+Zagaya ɗaya daga cikin sassan polyline da wani abu ban da sashin da ke maƙwabtaka da shi ba gyara ne mai sauƙi a wurin ba — duba [Fillet](../fillet/) don sakamakon (ana haɗa su zuwa sabuwar polyline ɗaya, ta bakan fillet).
+
 ## Abubuwan
 
 Idan polyline ya zaɓa, panel na abubuwa yana nuna:
@@ -139,7 +154,7 @@ Idan polyline ya zaɓa, panel na abubuwa yana nuna:
 |---|---------|------|
 | Adadin abubuwa | `LWPOLYLINE` ɗaya ga dukkan hanya | `LINE` ɗaya ga kowane sashi |
 | Sifa rufe | Eh (tutar rufewa) | Aʼa |
-| Sassan baka | Eh, kowane sashi ta hanyar sauyawa `Arc` | Aʼa — sashi mai lanƙwasa yana buƙatar abin [Arc](../arc/) daban |
+| Sassan baka | Eh, kowane sashi ta hanyar sauyawa `Baka` | Aʼa — sashi mai lanƙwasa yana buƙatar abin [Arc](../arc/) daban |
 | Trim / Extend | Eh | Eh — sashi bayan sashi |
 | Grip na tsakiyar-sashi | Yana motsa dukkan sashi | Yana kunna Move ga abin |
 | Mafi kyau don | Wajaje, contours, sifofi da za ka riƙe cikakke | Layukan gini, geometry da za ka yanke |
@@ -147,5 +162,7 @@ Idan polyline ya zaɓa, panel na abubuwa yana nuna:
 ## DXF — Abin LWPOLYLINE
 
 Ana ajiye polylines a matsayin abubuwan `LWPOLYLINE` a fayil ɗin DXF. Dukkan abubuwan — daidaitawar vertex, tutar rufewa, launi, layer, nauʼin layi, girman nauʼin layi, da kauri — suna juyawa ba tare da asara ba. Rectangles da aka zana da umarnin [Rectangle](../rectangle/) suma ana ajiye su a matsayin `LWPOLYLINE` (rufe, vertices huɗu) kuma ba za a iya banbanta su a matakin DXF ba.
+
+Kowace vertex kuma tana ɗauke da **bulge** (DXF group code 42) — 0 ga sashi madaidaici zuwa vertex na gaba, ko ƙimar bulge mai alama (tangent na kwata kusurwa) ga mai lanƙwasa (bulge mai kyau yana tafiya gaba da agogo, mara kyau yana bin agogo). Bulges suna juyawa ba tare da asara ba, don haka polyline mai sassan baka da aka shigo da shi daga DXF na wata manhajar CAD yana bayyana, ana zaɓarsa, gyara grip, yankewa, tsawaitawa da cikawa daidai kamar wanda aka zana a nan da zaɓin Arc.
 
 Abubuwan `LWPOLYLINE` daga kowace manhaja mai dacewa da DXF (LibreCAD, FreeCAD, da sauransu) ana karanta su a matsayin polylines da za a iya gyarawa cikakke a editan.

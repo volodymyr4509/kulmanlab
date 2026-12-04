@@ -1,6 +1,6 @@
 ---
 title: "Rotate Command — Rotate Entities Around a Base Point"
-description: "Amri ya Rotate huzungusha vipande vilivyochaguliwa karibu na nukta ya msingi iliyochaguliwa. Pembe inaweza kuandikwa kwa usahihi au kuwekwa kwa kubonyeza — mwelekeo wa kishale kutoka kwa nukta ya msingi hadi bonyeza huamua pembe. Pembe chanya ni kinyume cha saa katika kuratibu za DXF."
+description: "Amri ya Rotate huzungusha vipande vilivyochaguliwa karibu na nukta ya msingi iliyochaguliwa. Pembe inaweza kuandikwa kwa usahihi au kuwekwa kwa kubonyeza — mwelekeo wa kishale kutoka kwa nukta ya msingi hadi bonyeza huamua pembe. Kigeuza cha Nakala (bonyeza N) huzungusha nakala badala ya asili. Pembe chanya ni kinyume cha saa katika kuratibu za DXF."
 keywords: [CAD rotate command, rotate entities CAD, rotate objects angle, counter-clockwise rotation CAD, typed angle rotate, kulmanlab]
 group: edit
 order: 3
@@ -45,22 +45,22 @@ Hakiki ya kivuli ya vipande vilivyozungushwa inafuata pembe ya kishale baada ya 
 |--------|---------|
 | `0`–`9`, `.` | Ongeza tarakimu kwa thamani ya pembe |
 | `-` | Pembe hasi (herufi ya kwanza tu) |
-| `C` | Badilisha hali ya Copy (kabla ya kuandika tarakimu yoyote) |
+| `N` | Badilisha hali ya Nakala (kabla ya kuandika tarakimu yoyote) |
 | `Backspace` | Futa herufi ya mwisho iliyoandikwa |
 | `Enter` | Tekeleza kuzungushwa kwa pembe iliyoandikwa |
 
 ## Kuzungusha nakala
 
-Bonyeza **C** kwenye ombi la pembe — kabla ya kuandika tarakimu yoyote — kubadilisha hali ya **Copy**, mtindo uleule wa chaguo la ndani ya mstari ambao chaguo la Arc la [Polyline](../polyline/) hutumia. Ombi linaonyesha hali ya sasa kama `[Copy=true]` / `[Copy=false]`, na kubonyeza **C** tena hubadilisha kurudi.
+Bonyeza **N** kwenye ombi la pembe — kabla ya kuandika tarakimu yoyote — kubadilisha hali ya **Nakala**, mtindo uleule wa chaguo la ndani ya mstari ambao chaguo la Tao la [Polyline](../polyline/) hutumia. Ombi linaonyesha hali ya sasa kama `[Nakala=imewashwa]` / `[Nakala=imezimwa]`, na kubonyeza **N** tena hubadilisha kurudi.
 
-Copy ikiwa imewashwa, kutekeleza mzunguko huacha uteuzi wa awali bila kubadilika mahali pake na badala yake huongeza nakala mpya, zilizozungushwa za kila kipande kilichochaguliwa. Copy ikiwa imezimwa (chaguo-msingi), uteuzi huzunguka mahali pake kama kawaida.
+Nakala ikiwa imewashwa, kutekeleza mzunguko huacha uteuzi wa awali bila kubadilika mahali pake na badala yake huongeza nakala mpya, zilizozungushwa za kila kipande kilichochaguliwa. Nakala ikiwa imezimwa (chaguo-msingi), uteuzi huzunguka mahali pake kama kawaida.
 
 ## Mwelekeo wa pembe
 
 Pembe hufuata **mwenendo wa DXF**:
 
 - Thamani **chanya** huzungusha **kinyume cha saa** katika kuratibu za kuchora (Y-juu).
-- Kwenye skrini, ambapo mhimili wa Y umegerenzwa (Y-chini), pembe chanya zinaonekana **kwa saa**.
+- Skrini huonyesha mwelekeo ule ule: pembe chanya huzunguka kinyume cha saa.
 
 Thamani za kawaida: `90` = zamu ya robo, `180` = zamu ya nusu, `-90` = zamu ya robo iliyo kinyume.
 
@@ -71,7 +71,7 @@ Thamani za kawaida: `90` = zamu ya robo, `180` = zamu ya nusu, `-90` = zamu ya r
 | `Enter` / `Space` | Thibitisha uchaguzi |
 | `0`–`9`, `.`, `-` | Anza uingizaji wa kuratibu ya X (awamu ya nukta ya msingi), au thamani ya pembe (awamu ya pembe) |
 | `,` | Funga X na nenda kwa uingizaji wa Y (awamu ya nukta ya msingi) |
-| `C` | Badilisha hali ya Copy (awamu ya pembe, kabla ya kuandika tarakimu yoyote) |
+| `N` | Badilisha hali ya Nakala (awamu ya pembe, kabla ya kuandika tarakimu yoyote) |
 | `Backspace` | Futa herufi ya mwisho iliyoandikwa |
 | `Enter` | Thibitisha kuratibu au tekeleza kuzungushwa |
 | `Escape` | Futa na rejesha |

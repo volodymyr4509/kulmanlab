@@ -13,7 +13,8 @@ Amri ya `Tendua` hubatilisha mabadiliko ya mwisho kwenye mchoro — hatua moja k
 ## Jinsi ya kufuta
 
 - Andika `Tendua` kwenye terminal, au
-- Bonyeza kitufe cha **Undo** kwenye upau wa zana.
+- Bonyeza kitufe cha **Undo** kwenye upau wa zana, au
+- Bonyeza `Ctrl+Z` (`Cmd+Z` kwenye macOS).
 
 Kila mwito hubatilisha kitendo kimoja kilichorekodiwa. Iita mara kwa mara kusogea nyuma zaidi.
 

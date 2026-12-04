@@ -16,6 +16,8 @@ Komanda `LayerMakeCurrent` nustato **dabartinį braižymo sluoksnį** pagal sluo
 2. **Spustelėkite bet kurį objektą** drobėje.
 3. Dabartinis sluoksnis pakeičiamas pagal to objekto sluoksnį. Komanda iškart baigiasi.
 
+Jei jau esate pasirinkę objektus ir visi jie yra viename sluoksnyje, paleista komanda tą sluoksnį iškart padaro dabartiniu, spustelėti nereikia.
+
 ## Elgsenos detalės
 
 - Jei spustelėjate ant tuščios drobės (nepataikote į jokį objektą), terminalas parodo `no object found`, o komanda lieka aktyvi, kad galėtumėte bandyti dar kartą.

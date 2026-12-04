@@ -14,7 +14,7 @@ Komanda `splinefit` nubrėžia kubinį splainą, einantį per kiekvieną jūsų 
 
 1. Terminale įveskite `splinefit` arba spustelėkite įrankių juostos mygtuką **Spline Fit**.
 2. **Spustelėkite, kad padėtumėte apibrėžiančius taškus** — kreivė praeis per kiekvieną. Arba įveskite `X,Y` ir paspauskite **Enter**, kad gautumėte tikslią koordinatę.
-3. Paspauskite **Enter**, kad užbaigtumėte (reikia bent 2 taškų).
+3. Paspauskite **Enter** arba **Space**, kad užbaigtumėte (reikia bent 2 taškų).
 
 ```
   ●──────●──────●──────●  ← kreivė eina tiksliai per kiekvieną spustelėjimą
@@ -72,9 +72,10 @@ Rankenėlės „perkelti visą splainą" nėra. Visam splainui perkelti naudokit
 | [Mirror](../mirror/) | Atspindi visus apibrėžiančius taškus per atspindžio ašį |
 | [Scale](../scale/) | Vienodai keičia visų apibrėžiančių taškų mastelį nuo bazinio taško |
 | [Trim](../trim/) | Apkerpa splainą jo sankirtose — kiekvienas gabalas yra ta pati kreivė mažesniame ruože |
+| [Offset](../offset/) | Sukuria splainą nurodytu atstumu nuo šio |
 | [Delete](../delete/) | Pašalina splainą |
 
-Splainai palaiko **Trim**, bet nepalaiko **Offset** ar **Extend**.
+Splainai palaiko **Trim** ir **Offset**, bet nepalaiko **Extend**.
 
 ## Savybės
 

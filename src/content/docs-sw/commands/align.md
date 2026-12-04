@@ -19,7 +19,7 @@ Amri ya `Panga` huweka upya vipengele vilivyochaguliwa kwa kutumia jozi moja au 
 3. **Bonyeza pointi ya kwanza ya chanzo (S1)**, kisha **bonyeza pointi ya kwanza ya marudio (D1)**.
 4. **Bonyeza pointi ya pili ya chanzo (S2)**, au bonyeza **Enter** au **Space** kutumia upatanisho wa kuhamisha tu sasa hivi.
 5. **Bonyeza pointi ya pili ya marudio (D2)**.
-6. Jibu swali la kupima: bonyeza **Y** kupima, au **N** / **Enter** kudumisha ukubwa wa asili.
+6. Jibu swali la kupima: bonyeza **N** (Ndiyo) kupima, au **H** (Hapana) / **Enter** kudumisha ukubwa wa asili.
 
 **Anzisha, kisha chagua** — anza amri bila chochote kilichochaguliwa:
 
@@ -55,9 +55,9 @@ Baada ya D1 kuwekwa, bonyeza **Enter** au **Space** badala ya kubonyeza pointi y
 Mara S2 na D2 zote mbili zikiwekwa:
 
 - **Pembe ya mzunguko** — tofauti kati ya mwelekeo wa marudio (`D1 → D2`) na mwelekeo wa chanzo (`S1 → S2`).
-- **Swali la kupima** — `scale objects to alignment points? [Yes/No] <N>` linaonekana, likiwa na **No** kama chaguo-msingi:
-  - Bonyeza **Y** kupima uteuzi pia kwa usawa kuzunguka D1 ili umbali wa `S1–S2` uwe umbali wa `D1–D2`.
-  - Bonyeza **N** au **Enter** kudumisha ukubwa wa asili — kuhamisha na kuzungusha tu ndiko kunatumika.
+- **Swali la kupima** — `Badili ukubwa wa vitu kulingana na nukta za mpangilio? [Ndiyo/Hapana] <H>` linaonekana, likiwa na **Hapana** kama chaguo-msingi:
+  - Bonyeza **N** (Ndiyo) kupima uteuzi pia kwa usawa kuzunguka D1 ili umbali wa `S1–S2` uwe umbali wa `D1–D2`.
+  - Bonyeza **H** (Hapana) au **Enter** kudumisha ukubwa wa asili — kuhamisha na kuzungusha tu ndiko kunatumika.
 
 Kubonyeza kitufe chochote kwenye swali la kupima hutumia upatanisho papo hapo — hakuna hatua tofauti ya uthibitisho baada ya kuchagua Ndiyo au Hapana.
 
@@ -67,9 +67,9 @@ Kubonyeza kitufe chochote kwenye swali la kupima hutumia upatanisho papo hapo �
 |--------|---------|
 | `Enter` / `Space` | Thibitisha uchaguzi na uendelee kwenye hatua ya S1 |
 | `Enter` / `Space` (kwenye hatua ya S2) | Ruka mzunguko — tumia upatanisho wa kuhamisha tu ukitumia S1 na D1 |
-| `Y` | Tumia upatanisho pamoja na kupima |
-| `N` / `Enter` (kwenye swali la kupima) | Tumia upatanisho bila kupima |
-| `Escape` | Wakati wa kuweka pointi: huacha pointi zilizowekwa na kurudi kwenye hatua ya uchaguzi; bila chochote kilichochaguliwa: hughairi amri |
+| `N` | Tumia upatanisho pamoja na kupima |
+| `H` / `Enter` (kwenye swali la kupima) | Tumia upatanisho bila kupima |
+| `Escape` | Ghairi amri |
 
 ## Uchaguzi wakati wa amri
 

@@ -16,40 +16,31 @@ Danna maɓallin kayan aiki na **Help** ko rubuta `Taimako` a tashar umarni. Pane
 
 ## Abin da ke cikin panel na taimako
 
-### Kewayawa
-| Gajeriyar hanya | Aiki |
-|----------|--------|
-| `Scroll wheel` | Kara/rage zoom |
-| `Middle click + drag` | Motsa kallon |
-| `Double middle click` | Sanya dukkan abubuwa cikin allo |
+**Kewayawa**
 
-### Umarni
-| Gajeriyar hanya | Aiki |
-|----------|--------|
-| Rubutu | Fara rubuta sunan umarni — shawarwari suna bayyana a kan canvas |
-| `Delete` | Share dukkan abubuwan da aka zaɓa |
-| `Enter` / `Space` | Tabbatar da umarni ko shigarwa |
-| `Enter` / `Space` (ba a aiki) | Sake yin umarnin ƙarshe da aka yi amfani da shi |
-| `Escape` | Soke umarnin na yanzu ko wanke zaɓi |
+- Gungura don zuƙowa a wurin mai nuni; ja da maɓallin tsakiya don motsa kallo.
+- Danna maɓallin tsakiya sau biyu don sanya dukkan zanen a allo.
 
-### Zaɓi
-| Gajeriyar hanya | Aiki |
-|----------|--------|
-| `Left click` | Zaɓi abu |
-| `Drag →` | Zaɓi kawai abubuwan da suke **cikakke cikin** yankin ja |
-| `Drag ←` | Zaɓi kowane abu da ke **taɓawa** yankin ja |
-| `Left click grip` | Gyara vertex ko ƙarshe kai tsaye |
+**Umarni**
 
-### Shawarwarin zane
-- **Tabon snap** — mai nuni yana snap zuwa ƙarshen abubuwan da ke kusa kai tsaye.
-- **Kusurwa mai dorewa** — motsa mai nuni nesa isasshe a shugabanci ɗaya don kulle zuwa matakan 45°.
-- **Tsawo madaidaici** — yayin da kusurwar aka kulle, rubuta lamba ka danna `Enter` don saita nisa madaidaici.
+- Kawai fara rubuta sunan umarni: **Tab** yana juyawa tsakanin shawarwari, **Enter** ko **Space** yana gudanar da shi.
+- **Enter** ko **Space** ba tare da an rubuta komai ba yana maimaita umarnin ƙarshe; **↑** / **↓** suna kiran na baya.
+- Sandar ƙasa koyaushe tana nuna abin da umarnin da ke aiki ke jira na gaba.
+- **Escape** yana soke umarnin ko wanke zaɓi.
 
----
+**Zaɓi** — ja zuwa dama don zaɓar abin da ke cikakke a ciki kawai, zuwa hagu don zaɓar duk abin da akwatin ya taɓa.
 
-## Sigar
+**Zane**
 
-Sigar manhajar na yanzu ana nuna ta a kusurwa hagu-sama na panel na taimako (misali `KULMAN 2026.04.15`).
+- Mai nuni yana snap zuwa ƙarshe da mahaɗa na kusa.
+- Motsa nesa isasshe a shugabanci ɗaya don kulle kusurwa (matakan 45° a tsoho), sannan rubuta tsawo ka danna **Enter**.
+- Yawancin tambayoyi suna karɓar ƙimar da aka rubuta: tabo a matsayin X,Y, radius, kusurwa ko abin sikeli.
+
+**Fayiloli** — ana ajiye kowane canji a burauza kai tsaye; sake buɗe zanen baya daga [File Manager](../file-manager/). Fitar zuwa `.dxf` don sauran manhajojin CAD, ko zuwa `.json` don riƙe komai yadda yake.
+
+**Layouts** — danna dama a kan shafin layout don sake masa suna ko share shi, ko don saita shafinsa. [ViewportRectangle](../viewport-rectangle/) da [ViewportCopy](../viewport-copy/) suna aiki ne kawai a kan shafin layout.
+
+Panel ɗin kuma yana nuna sigar gini, tare da maɓallin kwafe ta.
 
 ---
 

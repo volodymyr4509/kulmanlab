@@ -14,7 +14,7 @@ Komanda `rectangle` nubrėžia ašims lygiagretų stačiakampį, apibrėžtą dv
 
 1. Terminale įveskite `rectangle` arba spustelėkite įrankių juostos mygtuką **Rectangle**.
 2. **Spustelėkite pirmą kampą** arba įveskite `X,Y` ir paspauskite **Enter**, kad gautumėte tikslią koordinatę.
-3. **Spustelėkite priešingą kampą** — stačiakampis padedamas iškart ir komanda išeina. Koordinačių įvedimas veikia ir čia. Arba vietoj to paspauskite `D`, kad įvestumėte tikslų plotį ir aukštį — žr. [Matmenų įvedimas](#matmenų-įvedimas) žemiau.
+3. **Spustelėkite priešingą kampą** — stačiakampis padedamas iškart ir komanda išeina. Koordinačių įvedimas veikia ir čia. Arba vietoj to paspauskite `M`, kad įvestumėte tikslų plotį ir aukštį — žr. [Matmenų įvedimas](#matmenų-įvedimas) žemiau.
 
 ```
   ● (pirmas spustelėjimas)───┐
@@ -37,14 +37,14 @@ Bet kuriame kampo žingsnyje galite įvesti tikslią padėtį:
 
 ## Matmenų įvedimas
 
-Užuot spustelėję antrą kampą, iškart po pirmo kampo paspauskite `D`, kad pereitumėte prie įvedamo pločio × aukščio:
+Užuot spustelėję antrą kampą, iškart po pirmo kampo paspauskite `M`, kad pereitumėte prie įvedamo pločio × aukščio:
 
 1. **Įveskite plotį** ir paspauskite **Enter**.
 2. **Įveskite aukštį** ir paspauskite **Enter** — raginimas dabar prašo pasirinkti stačiakampio kryptį.
 3. **Judinkite žymeklį** aplink pirmą kampą — stačiakampis gyvai rodomas tame iš keturių kvadrantų (aukštyn-kairėn, aukštyn-dešinėn, žemyn-kairėn, žemyn-dešinėn), virš kurio šiuo metu yra žymeklis.
 4. **Spustelėkite**, kad padėtumėte jį ta kryptimi.
 
-Dar kartą paspauskite `D` krypties pasirinkimo žingsnyje, kad iš naujo įvestumėte plotį ir aukštį, užpildytus tuo, ką ką tik įvedėte.
+Dar kartą paspauskite `M` krypties pasirinkimo žingsnyje, kad iš naujo įvestumėte plotį ir aukštį, užpildytus tuo, ką ką tik įvedėte.
 
 Plotis ir aukštis pamenami iš paskutinio jūsų nurodytų matmenų stačiakampio: abiejuose raginimuose ankstesnė reikšmė pasirodo iš anksto užpildyta ir paruošta patvirtinti **Enter**, arba galite tiesiog pradėti rinkti, kad ją pakeistumėte nauju skaičiumi.
 
@@ -52,9 +52,9 @@ Plotis ir aukštis pamenami iš paskutinio jūsų nurodytų matmenų stačiakamp
 
 | Klavišas | Veiksmas |
 |----------|----------|
-| `0`–`9`, `.`, `-` | Pradeda X koordinatės įvedimą arba (Dimension režime) pločio/aukščio lauką |
+| `0`–`9`, `.`, `-` | Pradeda X koordinatės įvedimą arba (matmenų režime) pločio/aukščio lauką |
 | `,` | Užrakina X ir pereina prie Y įvedimo |
-| `D` | Po pirmo kampo pereina prie matmenų įvedimo; krypties pasirinkimo žingsnyje iš naujo įveda plotį/aukštį |
+| `M` | Po pirmo kampo pereina prie matmenų įvedimo; krypties pasirinkimo žingsnyje iš naujo įveda plotį/aukštį |
 | `Enter` | Patvirtina įvestą koordinatę, plotį ar aukštį |
 | `Escape` | Atšaukia |
 
@@ -83,7 +83,7 @@ Kadangi stačiakampis yra polilinija, pasirinkimas veikia taip pat:
 
 ## Palaikomos redagavimo komandos
 
-Taikomos visos polilinijos redagavimo komandos. Trim ir Extend skirtos tik [Line](../line/) ir su stačiakampiais neveikia:
+Taikomos visos polilinijos redagavimo komandos. Stačiakampis yra uždara polilinija, todėl [Trim](../trim/) gali jį perpjauti, o [Extend](../extend/) neturi galo, kurį ištemptų:
 
 | Komanda | Kas nutinka stačiakampiui |
 |---------|---------------------------|
@@ -93,6 +93,7 @@ Taikomos visos polilinijos redagavimo komandos. Trim ir Extend skirtos tik [Line
 | [Mirror](../mirror/) | Atspindi visas keturias viršūnes per atspindžio ašį |
 | [Scale](../scale/) | Vienodai keičia visų keturių viršūnių mastelį nuo bazinio taško |
 | [Offset](../offset/) | Sukuria lygiagretų (sumažintą ar padidintą) stačiakampį fiksuotu atstumu |
+| [Trim](../trim/) | Pašalina ruožą tarp dviejų sankirtų, palikdama atvirą poliliniją |
 | [Delete](../delete/) | Pašalina stačiakampį iš brėžinio |
 
 ## Savybės
@@ -124,7 +125,7 @@ Kai stačiakampis pasirinktas, savybių skydelis rodo tuos pačius laukus kaip b
 | Kaip braižyti | 2 spustelėjimai (kampai) | Spustelėti kiekvieną viršūnę | Spustelėti kiekvieną galą |
 | Objekto tipas | Uždara `LWPOLYLINE` | Atvira ar uždara `LWPOLYLINE` | `LINE` kiekvienai atkarpai |
 | Kraštinės visada ortogonalios | Taip (sukūrimo metu) | Ne | Ne |
-| Trim / Extend | Ne | Ne | Taip |
+| Trim / Extend | Tik Trim | Trim; Extend, kai atvira | Taip |
 | Geriausiai tinka | Dėžėms, rėmams, stačiakampėms sritims | Savavališkiems kontūrams ir keliams | Pavienėms atkarpoms, konstrukcinėms linijoms |
 
 ## DXF — LWPOLYLINE objektas

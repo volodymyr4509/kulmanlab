@@ -17,7 +17,7 @@ Inaalis ng `AlisinBrasoPanuro` command ang isang arrowhead arm mula sa umiiral n
 3. **Igalaw ang cursor malapit sa arm** na gusto mong alisin — ma-highlight ang pinakamalapit na arm ng isang marker.
 4. **I-click** para alisin ang arm na iyon.
 
-Naaalis ang arm at nananatiling aktibo ang command — puwede mo agad i-click ang ibang leader (o ang parehong isa) para mag-alis pa ng mga arm. Pindutin ang **Enter**, **Space**, o **Escape** para tapusin.
+Naaalis ang arm at nananatili ang command sa parehong leader, kaya maaari mo pang alisin ang iba nitong arm. Kusa itong natatapos kapag isang arm na lang ang natira; pindutin ang **Enter**, **Space** o **Escape** para tapusin nang mas maaga. Para sa ibang leader, patakbuhin muli ang command.
 
 ```
   Before:                   After:

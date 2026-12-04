@@ -24,7 +24,7 @@ Komanda `TaškaiIntervalais` padeda [taškus](../point/) fiksuotu atstumu išilg
 - Uždarame objekte — apskritime, uždaroje polilinijoje, pilnoje elipsėje ar uždarame splaine — matuojama nuo paties objekto pradžios, kad ir kur spustelėtumėte: apskritimas nuo 0 kampo prieš laikrodžio rodyklę, uždara polilinija nuo pirmosios viršūnės. Taškai baigiasi prieš pradžią.
 - Ilgis 0 ar mažesnis, ilgesnis už objektą arba duodantis daugiau nei 32767 taškų atmetamas: terminalas pasako kodėl ir jį išvalo, kad galėtumėte rašyti iš naujo.
 
-Backspace ištrina paskutinį simbolį. Escape pradeda iš naujo, kad galėtumėte pasirinkti kitą objektą. Enter ar Space prieš pasirenkant objektą baigia komandą.
+Backspace ištrina paskutinį simbolį. Escape atšaukia komandą. Enter ar Space prieš pasirenkant objektą baigia komandą.
 
 ---
 

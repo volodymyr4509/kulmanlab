@@ -31,7 +31,7 @@ Elipsė padedama po 4 žingsnio ir komanda išeina.
 
 **Centras (2 žingsnis):** spustelėkite arba įveskite `X,Y`, kad gautumėte tikslią padėtį.
 
-**Pirmosios ašies galas (3 žingsnis):** spustelėkite arba įveskite `X,Y`, kad gautumėte tikslią koordinatę. Kampo užraktas taip pat prisitraukia prie 45° žingsnių — užrakinus įveskite ilgį ir paspauskite **Enter**, kad galas būtų padėtas tiksliai tokiu atstumu.
+**Pirmosios ašies galas (3 žingsnis):** spustelėkite arba įveskite `X,Y`, kad gautumėte tikslią koordinatę. Kampo užraktas taip pat prisitraukia prie kampo sekimo žingsnio (pagal numatytuosius nustatymus 45°) — užrakinus įveskite ilgį ir paspauskite **Enter**, kad galas būtų padėtas tiksliai tokiu atstumu.
 
 **Antroji ašis (4 žingsnis):** įvestas ilgis visada prieinamas — kampo užrakto nereikia. Kryptis jau nustatyta statmenai pirmajai ašiai; įvedimas nustato tik ilgį.
 

@@ -1,6 +1,6 @@
 ---
 title: PageManager komanda — maketo popieriaus dydžio ir mastelio redagavimas
-description: PageManager komanda atveria aktyvaus maketo puslapio nustatymų skydelį, kuriame galite keisti popieriaus formatą, orientaciją ir brėžinio vienetų mastelį.
+description: PageManager komanda atveria maketo puslapio nustatymų skydelį, kuriame galite keisti popieriaus formatą, orientaciją ir brėžinio vienetų mastelį.
 keywords: [puslapių tvarkytuvė, maketo nustatymai, popieriaus dydis, brėžinio mastelis, maketo erdvė, kulmanlab]
 group: layouts
 order: 3
@@ -8,7 +8,7 @@ order: 3
 
 # PageManager
 
-Komanda `PageManager` atveria aktyvaus maketo puslapio nustatymų dialogą, leidžiantį keisti popieriaus formatą, orientaciją ir mastelį tarp brėžinio vienetų ir milimetrų.
+Komanda `PageManager` atveria maketo puslapio nustatymų dialogą, leidžiantį keisti popieriaus formatą, orientaciją ir mastelį tarp brėžinio vienetų ir popieriaus.
 
 ## Page Manager atvėrimas
 
@@ -19,9 +19,10 @@ Komanda `PageManager` atveria aktyvaus maketo puslapio nustatymų dialogą, leid
 
 | Nustatymas | Aprašymas |
 |------------|-----------|
-| **Paper format** | Standartinis lapo dydis (A4, A3, A2, Letter ir kt.) |
-| **Orientation** | Stačias (Portrait) ar gulsčias (Landscape) |
-| **Scale** | Brėžinio vienetai vienam mm — valdo, kaip modelio koordinatės atvaizduojamos popieriuje |
+| **Maketas** | Kuriam maketui taikomi nustatymai |
+| **Puslapio dydis** | Standartinis lapo dydis (A4, A3, A2, Letter ir kt.) |
+| **Orientacija** | Stačias arba Gulsčias |
+| **Mastelis** | Kaip brėžinio vienetai atvaizduojami popieriuje: pasirinkite iš sąrašo arba įveskite savo – tiek mm ar colių = tiek vienetų |
 
 Pakeitus popieriaus dydį ar mastelį, visi esami maketo vaizdo langai proporcingai perskaičiuojami, kad jų padėtys išliktų teisingos.
 

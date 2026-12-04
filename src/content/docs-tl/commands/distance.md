@@ -1,6 +1,6 @@
 ---
 title: "Distance — Straight-Line Distance sa Pagitan ng Dalawang Punto"
-description: "Sinusukat ng Distance command ang Euclidean distance sa pagitan ng dalawang na-click na punto at ipinapakita ang resulta hanggang 4 decimal places. I-click ulit pagkatapos ng resulta para kumadena ng bagong sukatan mula sa huling punto."
+description: "Sinusukat ng Distance command ang Euclidean distance sa pagitan ng dalawang na-click na punto at ipinapakita ang resulta hanggang 4 decimal places."
 keywords: [CAD pagsukat ng distansya, distance command, point-to-point na pagsukat, straight line distance, kulmanlab CAD pagsukat]
 group: measure
 order: 2
@@ -29,13 +29,13 @@ Sinusukat ng `Distansya` command ang straight-line (Euclidean) distance sa pagit
 1. I-type ang `Distansya` sa terminal o i-click ang **Distance** button sa toolbar.
 2. **I-click ang unang punto**, o i-type ang `X,Y` at pindutin ang **Enter** para sa eksaktong coordinate.
 3. **I-click ang ikalawang punto** — lalabas sa terminal ang nasukat na distansya. Gumagana rin dito ang coordinate entry.
-4. **I-click ulit** (opsyonal) para simulan ang bagong sukatan. Nananatiling aktibo ang command.
+4. **Mag-click kahit saan o pumindot ng anumang key** para isara ang resulta at tapusin ang command.
 
-Pindutin ang `Escape` anumang oras para mag-reset sa step 2.
+Pindutin ang `Escape` anumang oras para kanselahin ang command.
 
-## Pagkadena ng mga Sukatan
+## Pagkatapos ng resulta
 
-Pagkatapos ipakita ang resulta, agad na sinisimulan ng pag-click ang susunod na sukatan — ang na-click na punto ang magiging bagong unang punto. Dahil dito, puwede kang sumukat ng magkakasunod na distansya nang hindi kailangang i-reactivate ang command.
+Nananatili ang resulta sa prompt hanggang sa susunod mong click o pagpindot ng key, na tumatapos sa command. Para sumukat muli, patakbuhin ulit ang `Distansya` (inuulit ng **Enter** o **Space** nang walang tina-type ang huling command).
 
 ## Distance kumpara sa Angle
 
@@ -64,7 +64,7 @@ Sa halip na mag-click, i-type ang eksaktong posisyon para sa alinman sa dalawang
 | `,` | I-lock ang X at lumipat sa Y entry |
 | `Backspace` | Tanggalin ang huling na-type na character |
 | `Enter` | Kumpirmahin ang na-type na coordinate |
-| `Escape` | Kanselahin at mag-reset sa step 2 |
+| `Escape` | Kanselahin at lumabas |
 
 ## Mga Tala
 

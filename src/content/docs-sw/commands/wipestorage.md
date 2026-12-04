@@ -1,6 +1,6 @@
 ---
 title: "Wipe Storage Command — Clear All Browser Data in KulmanLab CAD"
-description: "Amri ya wipestorage hufuta kwa kudumu faili zote, safu, aina za mstari, na historia ya kufuta iliyohifadhiwa kwenye kivinjari. Inahitaji kuandika YES kuthibitisha. Tumia wakati wa kurejesha hifadhidata iliyoharibika au iliyojaa."
+description: "Amri ya wipestorage hufuta kwa kudumu faili zote, safu, aina za mstari, na historia ya kufuta iliyohifadhiwa kwenye kivinjari. Inahitaji kuandika FUTA kuthibitisha. Tumia wakati wa kurejesha hifadhidata iliyoharibika au iliyojaa."
 keywords: [CAD wipe storage, clear browser data CAD, reset CAD app, delete local files CAD, kulmanlab wipestorage]
 group: file
 order: 7
@@ -23,10 +23,10 @@ Kitendo hiki hakiwezi kufutwa. Faili zote zilizohifadhiwa kwenye kivinjari zinaf
 ## Jinsi ya kuiendesha
 
 1. Andika `FutaHifadhi` kwenye terminal na ubonyeze **Enter**.
-2. Terminal inatoa kidokezo: *Futa uhifadhi wote wa ndani wa kivinjari? Andika YES kuthibitisha*
-3. Andika `YES` (herufi yoyote ya uandishi) na ubonyeze **Enter**.
+2. Terminal inatoa kidokezo: *Futa hifadhi yote ya ndani ya kivinjari? Andika FUTA kuthibitisha:*
+3. Andika `FUTA` (herufi yoyote ya uandishi) na ubonyeze **Enter**.
 
-Programu hufuta hifadhidata na kupakia upya ukurasa. Ukiandika kitu kingine chochote badala ya `YES` na kubonyeza **Enter**, au kubonyeza **Escape**, amri inafutwa na hakuna kinachofutwa.
+Programu hufuta hifadhidata na kupakia upya ukurasa. Ukiandika kitu kingine chochote badala ya `FUTA` na kubonyeza **Enter**, au kubonyeza **Escape**, amri inafutwa na hakuna kinachofutwa.
 
 ## Kinachofutwa
 

@@ -24,7 +24,7 @@ Amri ya `NuktaKwaVipindi` huweka [nukta](../point/) kwa umbali uliowekwa kando y
 - Kwenye kitu kilichofungwa — duara, polyline iliyofungwa, elipsi kamili au spline iliyofungwa — upimaji huanza kwenye mwanzo wa kitu chenyewe, popote unapobofya: duara kutoka pembe 0 kinyume na saa, polyline iliyofungwa kutoka kipeo chake cha kwanza. Nukta husimama kabla ya mwanzo.
 - Urefu wa 0 au chini, mrefu kuliko kitu, au unaotoa nukta zaidi ya 32767 hukataliwa: terminal hueleza sababu na kuufuta ili uandike tena.
 
-Backspace hufuta herufi ya mwisho. Escape huanza upya, ili uchague kitu kingine. Enter au Space kabla ya kuchagua kitu humaliza amri.
+Backspace hufuta herufi ya mwisho. Escape hughairi amri. Enter au Space kabla ya kuchagua kitu humaliza amri.
 
 ---
 

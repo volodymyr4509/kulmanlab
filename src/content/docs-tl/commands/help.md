@@ -16,40 +16,31 @@ I-click ang **Help** toolbar button o i-type ang `Tulong` sa terminal. Agad na m
 
 ## Ano ang laman ng help panel
 
-### Navigation
-| Shortcut | Aksyon |
-|----------|--------|
-| `Scroll wheel` | Mag-zoom in / out |
-| `Middle click + drag` | I-pan ang view |
-| `Double middle click` | Ikasya ang lahat ng entities sa screen |
+**Navigation**
 
-### Commands
-| Shortcut | Aksyon |
-|----------|--------|
-| Type | Simulan ang pag-type ng pangalan ng command — lilitaw ang mga suggestion sa canvas |
-| `Delete` | Tanggalin ang lahat ng napiling entities |
-| `Enter` / `Space` | Kumpirmahin ang command o input |
-| `Enter` / `Space` (idle) | Ulitin ang huling ginamit na command |
-| `Escape` | Kanselahin ang kasalukuyang command o i-clear ang selection |
+- Mag-scroll para mag-zoom sa kinaroroonan ng cursor; mag-drag gamit ang gitnang button para mag-pan.
+- I-double-click ang gitnang button para ikasya ang buong guhit sa screen.
 
-### Selection
-| Shortcut | Aksyon |
-|----------|--------|
-| `Left click` | Piliin ang isang entity |
-| `Drag →` | Piliin lang ang mga entity na **ganap na nasa loob** ng drag area |
-| `Drag ←` | Piliin ang anumang entity na **humihipo** sa drag area |
-| `Left click grip` | I-edit nang direkta ang isang vertex o endpoint |
+**Mga command**
 
-### Mga tip sa pagguhit
-- **Snap points** — awtomatikong nag-s-snap ang cursor sa mga kalapit na entity endpoints.
-- **Sticky angle** — igalaw ang cursor nang sapat na malayo sa isang direksyon para maka-lock sa 45° increments.
-- **Exact length** — habang naka-lock ang angle, mag-type ng numero at pindutin ang `Enter` para itakda ang eksaktong distansya.
+- Mag-type lang ng pangalan ng command: iniikot ng **Tab** ang mga mungkahi, pinatatakbo ito ng **Enter** o **Space**.
+- Inuulit ng **Enter** o **Space** nang walang tina-type ang huling command; binabalikan ng **↑** / **↓** ang mga nauna.
+- Laging ipinapakita ng bar sa ibaba kung ano ang susunod na inaasahan ng aktibong command.
+- Kinakansela ng **Escape** ang command o inaalis ang seleksyon.
 
----
+**Pagpili** — mag-drag pakanan para piliin lang ang buong nasa loob, pakaliwa para piliin ang anumang madaanan ng box.
 
-## Version
+**Pagguhit**
 
-Ipinapakita ang kasalukuyang bersyon ng app sa kaliwang-itaas na sulok ng help panel (hal. `KULMAN 2026.04.15`).
+- Kumakapit ang cursor sa mga kalapit na endpoint at intersection.
+- Gumalaw nang sapat sa isang direksyon para i-lock ang anggulo (hakbang na 45° bilang default), pagkatapos ay mag-type ng haba at pindutin ang **Enter**.
+- Karamihan ng prompt ay tumatanggap ng na-type na halaga: punto bilang X,Y, radius, anggulo o scale factor.
+
+**Mga file** — kusang naka-save sa browser ang bawat pagbabago; buksan muli ang mga naunang guhit mula sa [File Manager](../file-manager/). Mag-export sa `.dxf` para sa ibang CAD app, o sa `.json` para panatilihin ang lahat gaya ng dati.
+
+**Mga layout** — i-right-click ang tab ng layout para palitan ang pangalan o burahin ito, o ayusin ang pahina nito. Sa tab ng layout lang gumagana ang [ViewportRectangle](../viewport-rectangle/) at [ViewportCopy](../viewport-copy/).
+
+Ipinapakita rin ng panel ang bersyon ng build, na may button para kopyahin ito.
 
 ---
 

@@ -45,12 +45,11 @@ Badala ya kubonyeza, andika nafasi sahihi kwa nukta ya msingi au lengwa:
 
 ## Kufunga pembe na umbali sahihi
 
-Unapotembeza kishale baada ya kuweka nukta ya msingi, amri inangoja mhimili wa kufunga 45° (0°, 45°, 90°, 135°, …). Pembe **inafungwa** wakati:
+Baada ya nukta ya msingi kuwekwa, amri inafuatilia hatua ya ufuatiliaji wa pembe iliyowekwa kwa **ANGL** (45° kwa chaguo-msingi). Mwelekeo **unafungwa** kishale kikiwa mbali vya kutosha na nukta ya msingi na ndani ya upana mmoja wa kishiko kutoka kwa mhimili. Ukiwa umefungwa:
 
-- kishale kiko angalau **5 × ukubwa wa kushika** kutoka kwa nukta ya msingi, **na**
-- iko ndani ya **1 ukubwa wa kushika** wa umbali wa perpendicular kutoka kwa mhimili wa karibu zaidi.
-
-Inapofungwa, hakiki inakuwa kwenye mhimili na unaweza kuingiza umbali sahihi:
+- Hakiki inashikamana na mhimili.
+- Andika umbali na ubonyeze **Enter** kuhamisha hasa umbali huo kwenye mwelekeo uliofungwa.
+- Kubonyeza kunaelekezwa kwenye mhimili, hivyo nukta ya lengwa daima iko juu yake.
 
 | Kitufe | Kitendo |
 |--------|---------|
@@ -59,7 +58,7 @@ Inapofungwa, hakiki inakuwa kwenye mhimili na unaweza kuingiza umbali sahihi:
 | `Backspace` | Futa herufi ya mwisho iliyoandikwa |
 | `Enter` | Hamisha vipengele kwa umbali uliowekwa |
 
-Thamani iliyokusanywa inaonyeshwa moja kwa moja kwenye terminal. Bonyeza ukiwa umefungwa na bonyeza hiyo inayosukumwa kwenye mhimili, hivyo nukta ya lengwa daima iko juu yake.
+Thamani iliyokusanywa inaonyeshwa moja kwa moja kwenye terminal.
 
 Kurudi karibu na nukta ya msingi kunazima ufungaji.
 
@@ -104,7 +103,7 @@ Baada ya amri kukamilika:
 |---|------|------|
 | Asili | Huondolewa kutoka nafasi ya asili | Daima huhifadhiwa mahali pake |
 | Nakala mpya | Hapana | Ndiyo — kimoja au zaidi |
-| Uchaguzi baada ya amri | Vipengele vilivyohamishwa vikichaguliwa | Nakala mpya vikichaguliwa |
+| Uchaguzi baada ya amri | Vipengele vilivyohamishwa vikichaguliwa katika nafasi mpya | Hakuna kilichochaguliwa amri ikimaliza |
 | Bora kwa | Kupanga upya jiometri iliyopo | Kurudia jiometri katika nafasi nyingi |
 
 ## Vipengele vinavyosaidiwa

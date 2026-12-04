@@ -57,7 +57,7 @@ Sa 1 row at 1 column, walang kopyang nagagawa — ang command ay lumalabas nang 
 | `0`–`9`, `.`, `-` | Ilagay ang mga digit para sa espasyo ng row/column (`-` bilang unang character lang) |
 | `Backspace` | Burahin ang huling na-type na character ng kasalukuyang prompt |
 | `Enter` | Kumpirmahin ang kasalukuyang prompt at magpatuloy sa susunod |
-| `Escape` | Burahin ang mga na-type na row/column/espasyo na value at bumalik sa selection phase |
+| `Escape` | Kanselahin ang command |
 
 ## Seleksyon habang tumatakbo ang command
 

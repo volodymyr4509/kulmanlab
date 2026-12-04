@@ -31,7 +31,7 @@ Ana sanya ellipse bayan mataki na 4 kuma umarnin yana fita.
 
 **Tsakiya (mataki na 2):** danna ko rubuta `X,Y` don matsayi madaidaici.
 
-**Ƙarshen axis na farko (mataki na 3):** danna, ko rubuta `X,Y` don daidaitawa madaidaiciya. Kulle-kusurwa kuma yana snap zuwa matakan 45° — yayin an kulle, rubuta tsawo ka danna **Enter** don sanya ƙarshen a wannan nisan daidai.
+**Ƙarshen axis na farko (mataki na 3):** danna, ko rubuta `X,Y` don daidaitawa madaidaiciya. Kulle-kusurwa kuma yana snap zuwa matakin bin kusurwa (45° a tsoho) — yayin an kulle, rubuta tsawo ka danna **Enter** don sanya ƙarshen a wannan nisan daidai.
 
 **Axis na biyu (mataki na 4):** tsawon da aka rubuta koyaushe akwai — babu bukatar kulle-kusurwa. Shugabanci an riga an kwaɓe shi ta hankalta a kan axis na farko; rubutu yana saita tsawon kawai.
 

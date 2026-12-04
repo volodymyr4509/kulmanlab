@@ -34,7 +34,7 @@ Komanda `angle` matuoja vidinį kampą viršūnėje, kurią sudaro dvi linijų a
 2. **Spustelėkite pirmą tašką** — vieną kampo petį. Arba įveskite `X,Y` ir paspauskite **Enter**, kad gautumėte tikslią koordinatę.
 3. **Spustelėkite viršūnę** — kampą, kuriame susitinka du pečiai. Koordinačių įvedimas veikia ir čia.
 4. **Spustelėkite trečią tašką** — antrojo peties galą. Koordinačių įvedimas veikia ir čia. Padėjus šį tašką, išspausdinamas rezultatas.
-5. **Spustelėkite dar kartą** (pasirinktinai), kad pradėtumėte naują matavimą, kai spustelėtas taškas tampa nauju pirmu tašku.
+5. **Spustelėkite bet kur arba paspauskite bet kurį klavišą**, kad atmestumėte rezultatą ir užbaigtumėte komandą.
 
 ## Vidinio kampo konvencija
 
@@ -44,9 +44,9 @@ Komanda kampą apskaičiuoja naudodama dviejų spindulių iš viršūnės skalia
 - Galų spustelėjimo tvarka rezultato nekeičia — svarbi tik viršūnės padėtis.
 - Kolinearūs taškai (visi trys ant vienos linijos) grąžina 0° arba 180°.
 
-## Matavimų grandinimas
+## Po rezultato
 
-Kai pasirodo rezultatas, spustelėjimas iškart pradeda kitą matavimą — spustelėtas taškas tampa nauju pirmu tašku. Komanda niekada automatiškai neišeina, kol nepaspausite `Escape`.
+Rezultatas lieka raginime iki kito spustelėjimo ar klavišo paspaudimo, kuris užbaigia komandą. Norėdami matuoti dar kartą, vėl paleiskite `angle` (**Enter** arba **Space**, nieko neįvedus, pakartoja paskutinę komandą).
 
 ## Angle ir Distance
 
@@ -75,7 +75,7 @@ Užuot spustelėję, galite įvesti tikslią padėtį bet kuriam iš trijų taš
 | `,` | Užrakina X ir pereina prie Y įvedimo |
 | `Backspace` | Ištrina paskutinį įvestą simbolį |
 | `Enter` | Patvirtina įvestą koordinatę |
-| `Escape` | Atšaukia ir grįžta į 2 žingsnį |
+| `Escape` | Atšaukia ir išeina |
 
 ## Pastabos
 

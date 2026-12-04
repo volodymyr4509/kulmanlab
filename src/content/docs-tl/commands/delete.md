@@ -15,7 +15,7 @@ Tinatanggal ng `Burahin` command ang napiling entity sa drawing. Naitatala ang m
 **Pre-select, tapos delete** — ang pinakamabilis na paraan:
 
 1. Piliin ang isa o higit pang entity sa canvas.
-2. I-type ang `Burahin` sa terminal, i-click ang **Delete** button sa toolbar, **o pindutin nang direkta ang `Delete` key**.
+2. I-type ang `Burahin` sa terminal, i-click ang **Delete** button sa toolbar, **o pindutin nang direkta ang `Delete` o `Backspace` key**.
 
 Agad na natatanggal ang mga entity — walang karagdagang hakbang ng kumpirmasyon.
 
@@ -27,7 +27,7 @@ Agad na natatanggal ang mga entity — walang karagdagang hakbang ng kumpirmasyo
 
 ## Delete key shortcut
 
-Kumikilos ang `Delete` key sa keyboard bilang isang **global shortcut** — kung may kasalukuyang naka-select na entity, agad itong natatanggal sa pagpindot, kahit hindi mo binuksan ang Delete command sa terminal. Ito ang pinakamabilis na single-step na workflow ng pagtanggal:
+Kumikilos ang `Delete` o `Backspace` key bilang isang **global shortcut** — kung may kasalukuyang naka-select na entity, agad itong natatanggal sa pagpindot ng alinman (sa halip, ine-edit ng `Backspace` ang command line habang doon ka nagta-type), kahit hindi mo binuksan ang Delete command sa terminal. Ito ang pinakamabilis na single-step na workflow ng pagtanggal:
 
 ```
 Click entity → press Delete key → done

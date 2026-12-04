@@ -31,7 +31,7 @@ Mailalagay ang ellipse pagkatapos ng hakbang 4 at magsasara ang command.
 
 **Center (hakbang 2):** i-click o i-type ang `X,Y` para sa eksaktong posisyon.
 
-**Endpoint ng unang axis (hakbang 3):** i-click, o i-type ang `X,Y` para sa eksaktong coordinate. Nagsu-snap din ang angle locking sa 45° increments — habang naka-lock, mag-type ng haba at pindutin ang **Enter** para ilagay ang endpoint sa eksaktong distansyang iyon.
+**Endpoint ng unang axis (hakbang 3):** i-click, o i-type ang `X,Y` para sa eksaktong coordinate. Nagsu-snap din ang angle locking sa hakbang ng angle tracking (45° bilang default) — habang naka-lock, mag-type ng haba at pindutin ang **Enter** para ilagay ang endpoint sa eksaktong distansyang iyon.
 
 **Ikalawang axis (hakbang 4):** laging available ang typed na haba — hindi kailangan ng angle lock. Nakatakda na ang direksyon nang perpendicular sa unang axis; itinatakda lamang ng pag-type ang haba.
 

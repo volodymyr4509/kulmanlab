@@ -1,6 +1,6 @@
 ---
 title: Arc — Zana Baka na Tabo Uku ta Hanyar Circumcircle
-description: Umarnin Arc yana zana baka mai zagaye ta tabo uku da aka danna daidai, ta amfani da geometry na circumcircle. Grips na farko da ƙarshe suna barka ka ja ƙarshen bakan zuwa sabuwar kusurwa da radius bayan sanya shi. Cikakken juyawa a DXF a matsayin abubuwan ARC.
+description: Umarnin Arc yana zana baka mai zagaye ta tabo uku, ko ta wasu hanyoyi tara daga farkonsa, tsakiya, ƙarshe, kusurwa, tsawo, alkibla ko radius. Grips na farko da ƙarshe suna barka ka ja ƙarshen bakan zuwa sabuwar kusurwa da radius bayan sanya shi. Cikakken juyawa a DXF a matsayin abubuwan ARC.
 keywords: [umarnin arc CAD, baka tabo uku CAD, baka na circumcircle, zana baka CAD, abin ARC na DXF, gyaran grip na baka, kulmanlab]
 group: shapes
 order: 5
@@ -8,7 +8,7 @@ order: 5
 
 # Arc
 
-Umarnin `Baka` yana zana baka mai zagaye ta tabo uku da ka danna. Ana lissafa bakan a matsayin circumcircle na musamman wanda ya wuce ta dukkan tabo uku — babu bukatar bayyana tsakiya ko radius kai tsaye. Bakan yana gudana daga dannawa ta farko zuwa dannawa ta uku, yana wucewa ta ta biyu.
+A tsoho, umarnin `Baka` yana zana baka mai zagaye ta tabo uku da ka danna. Ana lissafa wannan bakan a matsayin circumcircle na musamman wanda ya wuce ta dukkan tabo uku — babu bukatar bayyana tsakiya ko radius kai tsaye. Bakan yana gudana daga dannawa ta farko zuwa dannawa ta uku, yana wucewa ta ta biyu.
 
 ## Zana baka
 
@@ -31,23 +31,25 @@ Preview na layi yana haɗa dannawa biyun farko yayin da kake matsar da ta uku. D
 
 ## Wasu hanyoyin zana arc
 
-Maki uku shi ne tsoho. A wasu umarni tashar umarni tana nuna zaɓuɓɓuka a cikin ƙusoshi, kamar `[Center=false]` — rubuta harafin zaɓin don kunna shi (`[Center=true]`) kuma sake rubutawa don kashe shi. Idan aka haɗa su, suna zana arc ta wasu hanyoyi shida:
+Kibiyar da ke kan maɓallin **Arc** (ko riƙe maɓallin a danne) tana jera kowace hanya, kowacce da aikon ta: **Ɗigo 3**; **Farko, tsakiya, ƙarshe** / **kusurwa** / **tsawo**; **Farko, ƙarshe, kusurwa** / **alkibla** / **rabin diamita**; da **Tsakiya, farko, ƙarshe** / **kusurwa** / **tsawo**. Zaɓar ɗaya yana fara baka ta wannan hanyar, kuma maɓallin yana nuna ta. Umarnin yana farawa da hanyar da aka zana baka ta ƙarshe, har sai an sake loda shafin.
+
+Maki uku shi ne tsoho. A wasu umarni tashar umarni tana nuna zaɓuɓɓuka a cikin ƙusoshi, kamar `[Tsakiya=kashe]` — rubuta harafin zaɓin don kunna shi (`[Tsakiya=kunne]`) kuma sake rubutawa don kashe shi. Idan aka haɗa su, suna zana arc ta wasu hanyoyi shida:
 
 | Hanya | Kunna | Mataki na ƙarshe |
 |---|---|---|
-| Start, Center, End | `C` | wurin ƙarshe |
-| Start, Center, Angle | `C`, `A` | kusurwa |
-| Start, Center, Length | `C`, `L` | tsawon chord |
-| Start, End, Angle | `E` | kusurwa |
-| Start, End, Direction | `E`, `D` | alkiblar tangent |
-| Start, End, Radius | `E`, `R` | radius |
+| Farko, tsakiya, ƙarshe | `T` | wurin ƙarshe |
+| Farko, tsakiya, kusurwa | `T`, `K` | kusurwa |
+| Farko, tsakiya, tsawo | `T`, `T` | tsawon chord |
+| Farko, ƙarshe, kusurwa | `K` | kusurwa |
+| Farko, ƙarshe, alkibla | `K`, `H` | alkiblar tangent |
+| Farko, ƙarshe, rabin diamita | `K`, `R` | radius |
 
-- A mataki na ƙarshe na kowace hanya sai Start, Center, End, ko dai ka rubuta lamba ka danna **Enter** ko **Space**, ko ka motsa siginar ka danna — ana karanta siginar a matsayin wannan lamba (alkibla ga kusurwa ko alkiblar tangent, nisa ga tsawon chord ko radius).
+- A mataki na ƙarshe na kowace hanya sai Farko, tsakiya, ƙarshe, ko dai ka rubuta lamba ka danna **Enter** ko **Space**, ko ka motsa siginar ka danna — ana karanta siginar a matsayin wannan lamba (alkibla ga kusurwa ko alkiblar tangent, nisa ga tsawon chord ko radius).
 - Kusurwa mai kyau tana tafiya gaba da agogo daga farko, mara kyau tana bin agogo. Kusurwar 0° ko cikakkun juyi ba sa yin arc kuma tashar umarni tana faɗa.
 - Tsawon chord ko radius mai kyau yana bin gajeriyar hanya, mara kyau yana bin doguwa. Ana ƙin chord da ya fi diamita tsawo ko radius da bai kai rabin chord ba, kuma tashar umarni tana faɗin iyaka.
-- Start, Center, End yana amfani da alkiblar wurin ƙarshe daga tsakiya kawai: arc yana tafiya gaba da agogo daga farko zuwa inda alkiblar ta haɗu da da'ira. Alkiblar tangent ita ce hanyar da arc ke barin farkonsa, a digiri daga axis X.
-- Don zaɓar tsakiya kafin wurin farawa, rubuta `C` a umarni na farko.
-- Haruffan zaɓuɓɓuka suna bin yaren mu'amala; waɗanda aka nuna a nan na Turanci ne.
+- Farko, tsakiya, ƙarshe yana amfani da alkiblar wurin ƙarshe daga tsakiya kawai: arc yana tafiya gaba da agogo daga farko zuwa inda alkiblar ta haɗu da da'ira. Alkiblar tangent ita ce hanyar da arc ke barin farkonsa, a digiri daga axis X.
+- Don zaɓar tsakiya kafin wurin farawa, rubuta `T` a umarni na farko.
+- Haruffan zaɓuɓɓuka suna bin yaren mu'amala.
 
 ## Shigar da daidaitawa
 
@@ -66,7 +68,7 @@ A kowane ɗaya daga cikin matakai uku za ka iya rubuta madaidaicin matsayi maima
 | `,` | Kulle X ka koma shigar da Y |
 | `Backspace` | Share tsohon harafi na ƙarshe da aka rubuta |
 | `Enter` | Tabbatar da daidaitawar da aka rubuta |
-| `C` `E` `A` `L` `D` `R` | Kunna ko kashe zaɓi: `C` Center, `E` End, `A` Angle, `L` Length, `D` Direction, `R` Radius |
+| `T` `K` `H` `R` | Kunna ko kashe zaɓi, bisa ga umarnin da ake nunawa: `T` Tsakiya ko Tsawo, `K` Ƙarshe ko Kusurwa, `H` Hanya, `R` Radiyas |
 | `Escape` | Kawar da dukkan tabon da aka sanya ka fita |
 
 ## Gyaran grip — daidaita ƙarshe da radius
@@ -128,7 +130,7 @@ Jan grip na farko ko ƙarshe yana sake matsayinsa zuwa wurin jan kuma yana sake 
 |---|-----|--------|
 | Zango | Sashi — daga dannawa ta farko zuwa ta uku | 360° cikakke |
 | Hanyar shigarwa | Tabo uku a kan curve | Tsakiya + radius (danna ko rubuta) |
-| Shigarwar rubutu | Daidaitawar X,Y ga kowane tabo | Ƙimar radius (tsakiya kuma yana karɓar X,Y) |
+| Shigarwar rubutu | X,Y ga tabo; kusurwa, tsawon chord, radius ko alkibla a wasu hanyoyi | Radius ko diamita |
 | Sake girma bayan sanyawa | Ja grips na farko/ƙarshe | Ja kowace grip na cardinal |
 | Mafi kyau don | Fillets, kusurwoyi masu zagaye, hanyoyi masu lanƙwasa | Ramuka cikakke, fasaloli masu zagaye |
 

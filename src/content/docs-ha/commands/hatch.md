@@ -103,7 +103,7 @@ Preview na ja yana nuna iyaka a matsayin layin da aka tsagaggi maimakon cikawa m
 
 Ana **shigo da** hatches daga abubuwan `HATCH`: KulmanLab yana karanta geometry na iyaka tare da sunan pattern, scale, da angle (DXF group codes 70/41/52) — **ba** ya karanta ma'anonin layukan pattern din kansa da aka rubuta a cikin fayil din. Maimakon haka, ana neman sunan pattern a cikin laburaren pattern na KulmanLab kansa (tsoffin da aka gina tare da duk abin da ka loda a cikin [Hatch Manager](../hatch-manager/)). Sunan da ba ya cikin laburarenka yana koma zuwa ANSI31 don zanen ya ci gaba da karantawa a matsayin hatched, kuma ana rubuta bayani sau daya.
 
-Har yanzu ba a karanta lups na spline da wasu applications suka rubuta ba (DXF boundary edge type 4).
+Ana kuma karanta zoben iyaka na spline (DXF boundary edge type 4).
 
 Ana **fitar da** lallausan zane zuwa DXF a matsayin abubuwan `HATCH`. Zoben iyaka suna fita tare da sunan tsari (lambar rukuni 2), alamar cikawa (70) da kusurwa da ma'aunin wannan lallausan zanen (52/41) — kuma sabanin hanyar shigarwa, ana kuma rubuta ma'anonin layukan tsarin da aka warware a ciki (78, tare da 53/43/44/45/46/79/49). An yi wannan bambanci da gangan: KulmanLab yana iya samun suna daga ɗakin karatunsa, amma aikace-aikacen da ke karɓar fayil ɗin ƙila ba shi da wannan tsarin, don haka layukan suna tafiya tare.
 

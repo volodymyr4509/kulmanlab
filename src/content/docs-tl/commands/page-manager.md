@@ -1,6 +1,6 @@
 ---
 title: PageManager Command — I-edit ang Paper Size at Scale ng Layout
-description: Binubuksan ng PageManager command ang page settings panel para sa aktibong layout, kung saan puwede mong baguhin ang paper format, orientation, at drawing units scale.
+description: Binubuksan ng PageManager command ang page settings panel para sa isang layout, kung saan puwede mong baguhin ang paper format, orientation, at drawing units scale.
 keywords: [page manager, layout settings, paper size, drawing scale, layout space, kulmanlab]
 group: layouts
 order: 3
@@ -8,7 +8,7 @@ order: 3
 
 # PageManager
 
-Binubuksan ng `TagapamahalaNgPahina` command ang page settings dialog para sa aktibong layout, na nagpapahintulot sa iyong baguhin ang paper format, orientation, at ang scale sa pagitan ng drawing units at millimetres.
+Binubuksan ng `TagapamahalaNgPahina` command ang page settings dialog para sa isang layout, na nagpapahintulot sa iyong baguhin ang paper format, orientation, at ang scale sa pagitan ng drawing units at ng papel.
 
 ## Pagbukas ng Page Manager
 
@@ -19,9 +19,10 @@ Binubuksan ng `TagapamahalaNgPahina` command ang page settings dialog para sa ak
 
 | Setting | Paglalarawan |
 |---------|-------------|
+| **Layout** | Kung sa aling layout ilalapat ang mga setting |
 | **Paper format** | Standard sheet size (A4, A3, A2, Letter, atbp.) |
 | **Orientation** | Portrait o Landscape |
-| **Scale** | Drawing units kada mm — kontrolado kung paano nagma-map ang model coordinates sa papel |
+| **Scale** | Paano nagma-map ang drawing units sa papel: pumili sa listahan, o mag-type ng sarili mo bilang ganito karaming mm o pulgada = ganito karaming yunit |
 
 Ang pagbabago ng paper size o scale ay proporsyonal na nagre-rescale sa lahat ng existing viewports sa layout para manatiling tama ang posisyon nila.
 

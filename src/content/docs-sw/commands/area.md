@@ -26,7 +26,7 @@ Amri ya `Eneo` hupima eneo lililofungwa na mzunguko wa poligoni inayofafanuliwa 
 
 - **Vipeo** — kila pointi iliyobonyezwa (au kuandikwa) inakuwa kipeo cha poligoni; kingo zilizothibitishwa huchorwa kwa mstari thabiti na sehemu ya ndani hujazwa kwa uangaziaji wa nusu-uwazi.
 - **Kingo za hakikisho** — mistari iliyokatika inaonyesha ukingo unaosubiri kutoka kipeo cha mwisho hadi kishale, na ukingo wa kufunga kutoka kishale kurudi kipeo cha kwanza.
-- **Ukingo wa kufunga** — hubonyezi tena pointi ya kwanza; kubonyeza Enter hufunga poligoni kiotomatiki.
+- **Ukingo wa kufunga** — hubonyezi tena pointi ya kwanza; kubonyeza Enter au Space hufunga poligoni kiotomatiki.
 
 ## Kupima eneo
 
@@ -39,7 +39,7 @@ Amri ya `Eneo` hupima eneo lililofungwa na mzunguko wa poligoni inayofafanuliwa 
 
 ## Kufunga pembe na umbali sahihi
 
-Baada ya kipeo cha kwanza kuwekwa, kusonga kuelekea moja ya viwango vilivyowekwa vya ufuatiliaji wa pembe (10°, 15°, 20°, 30°, 45°, au 90°, vinavyoweza kuwekwa kupitia menyu ya upau wa zana) hufunga ukingo unaofuata kwenye mwelekeo huo:
+Baada ya kipeo cha kwanza kuwekwa, kusonga kuelekea moja ya viwango vilivyowekwa vya ufuatiliaji wa pembe (hatua ya **ANGL**: 10°, 20°, 30°, 45°, 90° au pembe maalum; pia unaweza kuizima) hufunga ukingo unaofuata kwenye mwelekeo huo:
 
 - Hakikisho la ukingo hushikamana na mwelekeo uliofungwa, na kiashiria cha ufuatiliaji wa pembe huchorwa kwenye kipeo cha nanga.
 - Andika urefu na ubonyeze **Enter** ili kuweka kipeo kinachofuata kwa umbali huo sahihi kando ya mwelekeo uliofungwa.
@@ -54,7 +54,7 @@ Baada ya kipeo cha kwanza kuwekwa, kusonga kuelekea moja ya viwango vilivyowekwa
 
 ## Kufunga poligoni
 
-- Enter hufunga umbo tu baada ya **vipeo 3 au zaidi** kuwekwa — chini ya hapo, haina athari.
+- Enter au Space hufunga umbo tu baada ya **vipeo 3 au zaidi** kuwekwa — chini ya hapo, haina athari.
 - Ukingo kutoka kipeo cha mwisho kurudi cha kwanza huongezwa kiotomatiki na huhesabiwa katika eneo na mzunguko.
 - Pointi zinaweza kuwekwa kwa mfuatano wowote (saa au kinyume cha saa) — matokeo ni sawa.
 
@@ -63,10 +63,10 @@ Baada ya kipeo cha kwanza kuwekwa, kusonga kuelekea moja ya viwango vilivyowekwa
 | | Area | Distance | Angle |
 |---|------|---------|-------|
 | Kinachopimwa | Eneo na mzunguko wa poligoni iliyofungwa | Urefu wa mstari mnyoofu | Pembe ya ndani kwenye kilele |
-| Idadi ya mibonyezo | 3 au zaidi, kufungwa kwa Enter | 2 | 3 |
+| Idadi ya mibonyezo | 3 au zaidi, kufungwa kwa Enter au Space | 2 | 3 |
 | Muundo wa matokeo | `12.3456  Perimeter: 45.6789` | `12.3456` (vitengo) | `45.0000°` |
 | Hakikisho la turubai | Poligoni iliyojazwa na ukingo wa kufunga uliokatika | Mstari kutoka pointi ya kwanza hadi kishale | Mistari miwili kutoka kilele hadi kishale |
-| Baada ya matokeo | Huondolewa kwa uingizaji wowote, kisha amri inamaliza | Kubonyeza huunganisha kipimo kipya | Kubonyeza huunganisha kipimo kipya |
+| Baada ya matokeo | Uingizaji wowote humaliza amri | Uingizaji wowote humaliza amri | Uingizaji wowote humaliza amri |
 | Bora kwa | Maeneo yaliyofungwa, eneo la chumba au paneli | Urefu wa pengo au kipande | Pembe ya ufunguzi kati ya vipengele viwili |
 
 ## Uingizaji wa uratibu
@@ -86,12 +86,12 @@ Badala ya kubonyeza, andika nafasi sahihi kwa kipeo chochote:
 | `,` | Linda X na endelea na uingizaji wa Y |
 | `Backspace` | Futa herufi ya mwisho iliyochapishwa |
 | `Enter` / `Space` | Thibitisha uratibu au urefu ulioandikwa (Enter pekee); ikiwa kuna vipeo 3+ na hakuna uingizaji unaosubiri, hufunga poligoni |
-| `Escape` | Wakati wa kuchagua vipeo: huondoa pointi zilizowekwa na kuanza tena kwenye pointi ya kwanza; baada ya matokeo kuonyeshwa: huyaondoa na kumaliza amri |
+| `Escape` | Maliza amri; vipeo vilivyowekwa hadi sasa vinatupwa |
 
 ## Maelezo
 
 - Eneo huhesabiwa kwa fomula ya shoelace na daima huripotiwa kama thamani chanya, bila kujali mfuatano wa mibonyezo.
 - Poligoni zinazokatiza zenyewe (kingo zinazovuka) bado huzalisha matokeo ya nambari, lakini thamani huenda isilingane na eneo lililofungwa kwa macho — dumisha mfuatano wa mibonyezo usiokatiza kwa eneo lenye maana.
 - Matokeo yanaonyeshwa kwenye **terminal na kama uangaziaji wa muda kwenye turubai pekee** — hakuna kinachoongezwa kwa kudumu kwenye mchoro.
-- Tofauti na Distance na Angle, Area **haiunganishi** kiotomatiki kipimo kipya — baada ya kuondoa matokeo, endesha `Eneo` tena ili kupima poligoni nyingine.
+- Kama Distance na Angle, Area haianzishi kipimo kipya yenyewe — endesha `Eneo` tena ili kupima poligoni nyingine.
 - Usahihi daima ni tarakimu 4 za desimali kwa eneo na mzunguko, kwa vitengo sawa na uratibu wa mchoro (hakuna ubadilishaji wa vitengo).

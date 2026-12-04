@@ -14,7 +14,7 @@ Komanda `splinecv` nubrėžia **kubinį B-splainą** dedant valdymo viršūnes (
 
 1. Terminale įveskite `splinecv` arba spustelėkite įrankių juostos mygtuką **Spline CV**.
 2. **Spustelėkite, kad padėtumėte valdymo viršūnes** — kiekvienas spustelėjimas prideda viršūnę. Arba įveskite `X,Y` ir paspauskite **Enter**, kad gautumėte tikslią koordinatę.
-3. Paspauskite **Enter**, kad užbaigtumėte (reikia bent 2 viršūnių).
+3. Paspauskite **Enter** arba **Space**, kad užbaigtumėte (reikia bent 2 viršūnių).
 
 ```
   CV ●         ● CV
@@ -73,9 +73,10 @@ Rankenėlės „perkelti visą splainą" nėra. Visam splainui perkelti naudokit
 | [Mirror](../mirror/) | Atspindi visas CV per atspindžio ašį |
 | [Scale](../scale/) | Vienodai keičia visų CV mastelį nuo bazinio taško |
 | [Trim](../trim/) | Apkerpa splainą jo sankirtose — kiekvienas gabalas yra ta pati kreivė mažesniame ruože |
+| [Offset](../offset/) | Sukuria splainą nurodytu atstumu nuo šio |
 | [Delete](../delete/) | Pašalina splainą |
 
-Splainai palaiko **Trim**, bet nepalaiko **Offset** ar **Extend**.
+Splainai palaiko **Trim** ir **Offset**, bet nepalaiko **Extend**.
 
 ## Savybės
 

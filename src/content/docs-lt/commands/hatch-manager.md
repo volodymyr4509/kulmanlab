@@ -18,24 +18,24 @@ Terminale įveskite `HatchManager`. Tai atskira nuo raštų pasirinkiklio, kuris
 
 | Grupė | Turinys |
 |-------|---------|
-| **User** | Raštai iš jūsų pačių įkeltų `.pat` failų, suskirstyti į pogrupius pagal tai, iš kurio failo kiekvienas kilo (rodoma tik kai jau įkėlėte) |
+| **User** | Raštai, kuriuos pridėjote iš `.pat` failų, išvardyti pagal pavadinimą (rodoma tik kai bent vieną pridėjote) |
 | **Standard** | `SOLID` plius šio brėžinio paties raštų lentelė — kiekvienas naujas brėžinys prasideda su ta pačia įtaisytąja biblioteka, kaip ir jo sluoksniai bei linijų tipai |
 
 Spustelėkite bet kurį sąrašo raštą (arba naudokite `↑`/`↓`), kad peržiūrėtumėte jį dešinėje — pavyzdys nupieštas tuo pačiu kodu, kuriuo drobė užpildo, todėl tai tiksliai tai, ką rodys brėžinys, plius rašto pavadinimas, aprašymas ir linijų skaičius.
 
 ## Nuosavo raštų failo įkėlimas
 
-1. Spustelėkite **Add .pat File** dialogo apačioje.
-2. Pasirinkite `.pat` failą — standartinį brūkšniuotės raštų formatą. Vienas failas paprastai apibrėžia daug įvardytų raštų vienu metu; visi jie pasirodo kaip atskiri įrašai, sugrupuoti pagal to failo pavadinimą.
-3. Įkelti failai išsaugomi naršyklėje visam laikui (IndexedDB), rikiuojami nuo naujausiai pridėto ir automatiškai įkeliami kitą kartą atvėrus KulmanLab CAD.
+1. Spustelėkite **Pridėti .pat brūkšniuotės failą** dialogo apačioje.
+2. Pasirinkite `.pat` failą — standartinį brūkšniuotės raštų formatą. Vienas failas paprastai apibrėžia daug įvardytų raštų vienu metu; visi jie pasirodo kaip atskiri įrašai grupėje **User**, išvardyti pagal pavadinimą. Pats failas nesaugomas.
+3. Raštai išsaugomi naršyklėje visam laikui (IndexedDB) ir automatiškai įkeliami kitą kartą atvėrus KulmanLab CAD.
 
 Įkėlus failą, apibrėžiantį raštą tuo pačiu pavadinimu kaip įtaisytasis, numatytasis **uždengiamas** — tai palaikomas būdas gauti autoritetingus Autodesk raštų apibrėžimus: įkelkite tikrą `acad.pat` ir jo ANSI31 bei kitų standartinių pavadinimų versijos perima iš KulmanLab aproksimacijų.
 
 Jei brėžinys nurodo rašto pavadinimą, kurio nėra jūsų bibliotekoje — importuotą iš DXF, naudojusio raštą iš `acad.pat`, kurio neįkėlėte — brūkšniuotė vis tiek atvaizduojama, naudojant `ANSI31` kaip pakaitą, užuot grįžusi prie plokščio užpildo be rašto.
 
-## Raštų failo pašalinimas
+## Rašto pašalinimas
 
-Spustelėkite **×** šalia failo pavadinimo grupėje **User**, kad pašalintumėte jį ir kiekvieną jo apibrėžtą raštą. Bet kuri brūkšniuotė, jau naudojanti vieną iš tų raštų, iškart grįžta prie `ANSI31`. Įtaisytųjų **Standard** raštų pašalinti negalima.
+Spustelėkite **×** šalia rašto grupėje **User**, kad jį pašalintumėte. Kiekvienas raštas šalinamas atskirai. Jį naudojanti brūkšniuotė grįžta prie `ANSI31`, nebent brėžinys turi įtaisytąjį to paties pavadinimo raštą. Įtaisytųjų **Standard** raštų pašalinti negalima.
 
 ## Klavišų nuoroda
 

@@ -1,6 +1,6 @@
 ---
 title: Distance — tiesaus atstumo tarp dviejų taškų matavimas
-description: Distance komanda matuoja Euklido atstumą tarp dviejų spustelėtų taškų ir parodo rezultatą 4 skaitmenų po kablelio tikslumu. Spustelėjus po rezultato, sugrandinamas naujas matavimas nuo paskutinio taško.
+description: Distance komanda matuoja Euklido atstumą tarp dviejų spustelėtų taškų ir parodo rezultatą 4 skaitmenų po kablelio tikslumu.
 keywords: [atstumo matavimas CAD, distance komanda, matavimas tarp dviejų taškų, tiesus atstumas, kulmanlab CAD matavimas]
 group: measure
 order: 2
@@ -29,13 +29,13 @@ Komanda `distance` matuoja tiesų (Euklido) atstumą tarp dviejų spustelėtų t
 1. Terminale įveskite `distance` arba spustelėkite įrankių juostos mygtuką **Distance**.
 2. **Spustelėkite pirmą tašką** arba įveskite `X,Y` ir paspauskite **Enter**, kad gautumėte tikslią koordinatę.
 3. **Spustelėkite antrą tašką** — išmatuotas atstumas pasirodo terminale. Koordinačių įvedimas veikia ir čia.
-4. **Spustelėkite dar kartą** (pasirinktinai), kad pradėtumėte naują matavimą. Komanda lieka aktyvi.
+4. **Spustelėkite bet kur arba paspauskite bet kurį klavišą**, kad atmestumėte rezultatą ir užbaigtumėte komandą.
 
-Paspaudus `Escape` bet kuriuo metu grįžtama į 2 žingsnį.
+Paspaudus `Escape` bet kuriuo metu komanda atšaukiama.
 
-## Matavimų grandinimas
+## Po rezultato
 
-Kai rodomas rezultatas, spustelėjimas iškart pradeda kitą matavimą — spustelėtas taškas tampa nauju pirmu tašku. Taip galite išmatuoti atstumų seką neaktyvuodami komandos iš naujo.
+Rezultatas lieka raginime iki kito spustelėjimo ar klavišo paspaudimo, kuris užbaigia komandą. Norėdami matuoti dar kartą, vėl paleiskite `distance` (**Enter** arba **Space**, nieko neįvedus, pakartoja paskutinę komandą).
 
 ## Distance ir Angle
 
@@ -64,7 +64,7 @@ Užuot spustelėję, galite įvesti tikslią bet kurio taško padėtį:
 | `,` | Užrakina X ir pereina prie Y įvedimo |
 | `Backspace` | Ištrina paskutinį įvestą simbolį |
 | `Enter` | Patvirtina įvestą koordinatę |
-| `Escape` | Atšaukia ir grįžta į 2 žingsnį |
+| `Escape` | Atšaukia ir išeina |
 
 ## Pastabos
 

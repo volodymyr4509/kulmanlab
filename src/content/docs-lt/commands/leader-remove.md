@@ -17,7 +17,7 @@ Komanda `LeaderRemove` pašalina vieną rodyklės šaką iš esamos daugiašakė
 3. **Perkelkite žymeklį šalia šakos**, kurią norite pašalinti — artimiausia šaka paryškinama žymekliu.
 4. **Spustelėkite**, kad pašalintumėte tą šaką.
 
-Šaka pašalinama ir komanda lieka aktyvi — galite iškart spustelėti kitą išnašą (ar tą pačią), kad pašalintumėte daugiau šakų. Paspauskite **Enter**, **Space** arba **Escape**, kad užbaigtumėte.
+Šaka pašalinama ir komanda lieka ties ta pačia išnaša, todėl galite pašalinti daugiau jos šakų. Likus vienai šakai ji baigiasi pati; paspauskite **Enter**, **Space** arba **Escape**, kad užbaigtumėte anksčiau. Norėdami dirbti su kita išnaša, paleiskite komandą iš naujo.
 
 ```
   Prieš:                    Po:

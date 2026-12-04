@@ -21,9 +21,9 @@ Spustelėkite įrankių juostos mygtuką **Zoom Out** arba terminale įveskite `
 | 1,50× | 1,00× |
 | 2,25× | 1,50× |
 | 10,00× | 6,67× |
-| 0,015× | 0,01× (apribota) |
+| Jau nutolinta kiek įmanoma | Nesikeičia |
 
-Mastelis visada rodomas drobės **apatiniame dešiniajame kampe**. Apatinė riba yra **0,01×**; tolesni žingsniai nieko nedaro.
+Mastelis visada rodomas drobės **apatiniame dešiniajame kampe**. Fiksuotos apatinės ribos nėra: nutolinimas sustoja, kai vaizdas tik užpildo braižymo erdvę, todėl riba priklauso nuo lango dydžio.
 
 ## Įrankių juostos Zoom Out ir pelės ratukas
 

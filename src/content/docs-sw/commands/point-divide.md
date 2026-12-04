@@ -24,7 +24,7 @@ Amri ya `GawanyaKwaNukta` huweka [nukta](../point/) zinazogawanya kitu katika vi
 - Kwenye kitu kilichofungwa — duara, polyline iliyofungwa, elipsi kamili au spline iliyofungwa — nukta huzunguka kote kutoka mwanzo wake, ambao pia hupata nukta: duara huanza kwenye pembe 0, polyline iliyofungwa kwenye kipeo chake cha kwanza. Vipande 5 hutoa nukta 5.
 - Nambari nje ya 2–32767 hukataliwa: terminal hueleza sababu na kuifuta ili uandike tena.
 
-Backspace hufuta tarakimu ya mwisho. Escape huanza upya, ili uchague kitu kingine. Enter au Space kabla ya kuchagua kitu humaliza amri.
+Backspace hufuta tarakimu ya mwisho. Escape hughairi amri. Enter au Space kabla ya kuchagua kitu humaliza amri.
 
 ---
 

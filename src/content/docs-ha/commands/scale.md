@@ -1,6 +1,6 @@
 ---
 title: Scale — Canza Girman Abubuwa Iri Ɗaya a Kewayen Tabon Tushe
-description: Umarnin Scale yana canza girman abubuwan da aka zaɓa iri ɗaya da abin da aka rubuta a kewayen tabon tushe kwaɓe. Ana koyaushe shigar da abin ta madannai — babu danna-don-saita-girma. Abin fiye da 1 yana ƙaruwa; ƙasa da 1 yana raguwa. Ana goyon bayan kowane nauʼin abu.
+description: Umarnin Scale yana canza girman abubuwan da aka zaɓa iri ɗaya da abin sikeli a kewayen tabon tushe kwaɓe. Rubuta abin ko saita shi ta motsa mai nuni, tare da preview mai rai. Abin fiye da 1 yana ƙaruwa; ƙasa da 1 yana raguwa. Ana goyon bayan kowane nauʼin abu.
 keywords: [umarnin scale CAD, canza girman abubuwa CAD, canza girman abubuwa CAD, girma iri ɗaya CAD, abin girma CAD, ƙaruwa raguwa CAD, kulmanlab]
 group: edit
 order: 5
@@ -8,7 +8,7 @@ order: 5
 
 # Scale
 
-Umarnin `Sikeli` yana canza girman abubuwan da aka zaɓa iri ɗaya a kewayen tabon tushe. Ana ninka dukkan nisa daga tabon tushe da abin girma — abin `2` yana ninka dukkan girma-girma sau biyu, `0.5` yana rabe su. Ana koyaushe shigar da abin ta rubutu; babu danna-don-saita-girma.
+Umarnin `Sikeli` yana canza girman abubuwan da aka zaɓa iri ɗaya a kewayen tabon tushe. Ana ninka dukkan nisa daga tabon tushe da abin girma — abin `2` yana ninka dukkan girma-girma sau biyu, `0.5` yana rabe su. Za ka iya rubuta abin ko saita shi da mai nuni.
 
 ## Hanyoyi biyu na farawa
 
@@ -17,14 +17,14 @@ Umarnin `Sikeli` yana canza girman abubuwan da aka zaɓa iri ɗaya a kewayen tab
 1. Zaɓi wani abu ɗaya ko fiye a kan canvas.
 2. Rubuta `Sikeli` a tashar umarni ko danna maɓallin kayan aiki na **Scale**.
 3. **Danna tabon tushe** — tabon tsayayye da ba ya motsawa yayin canza girma. Ko rubuta `X,Y` ka danna **Enter** don daidaitawa madaidaiciya.
-4. **Rubuta abin girma** ka danna **Enter**.
+4. **Matsar da mai nuni ka danna** don saita abin, ko **rubuta shi** ka danna **Enter**.
 
 **Kunna, sannan zaɓi** — fara umarnin ba tare da zaɓi ba:
 
 1. Rubuta `Sikeli` ko danna maɓallin kayan aiki.
 2. **Zaɓi abubuwa** — danna don canza zaɓi, ko ja don zaɓi ta yanki.
 3. Danna **Enter** ko **Space** don tabbatar da zaɓi.
-4. **Danna tabon tushe** (shigar da daidaitawa ana samu), sannan rubuta abin.
+4. **Danna tabon tushe** (shigar da daidaitawa ana samu), sannan ja ko rubuta abin.
 
 ```
   Tushe ●                Tushe ●
@@ -39,28 +39,33 @@ Bayan an sanya tabon tushe tashar umarni tana nuna `enter scale factor:` kuma ta
 | Maɓalli | Aiki |
 |-----|--------|
 | `0`–`9`, `.` | Ƙara lamba zuwa abin |
-| `-` | Abin mara kyau (haruf na farko kaɗai — yana juyawa sannan yana canza girma) |
 | `Backspace` | Share tsohon harafi na ƙarshe da aka rubuta |
-| `Enter` | Yi amfani da girma a abin da aka rubuta |
+| `K` | Kunna ko kashe Kwafi |
+| `Enter` / `Space` | Yi amfani da girma a abin da aka rubuta |
 
-Abin dole ne ya kasance ba sifili ba. Ƙima gama gari:
+Abin dole ne ya kasance lamba mai kyau; ana yin banza da alamar ragi. Ƙima gama gari:
 
 | Abin | Sakamako |
 |--------|--------|
 | `2` | Yana ninka dukkan girma-girma sau biyu |
 | `0.5` | Yana rabe dukkan girma-girma |
 | `1.5` | Yana ƙaruwa da 50% |
-| `-1` | Yana yin madubi a kan tabon tushe (daidai da juyawa na 180°) |
 
-Babu preview mai rai yayin rubutu — sakamako na girma yana bayyana ne kawai bayan an danna **Enter**.
+Ana nuna preview na zaɓin a sabon girmansa yayin da kake motsa mai nuni ko rubutu. Yayin ja, abin yana 1 idan mai nuni yana nesa da tabon tushe da rabin gefen zaɓin mafi tsawo, kuma 2 a ninki biyu na wannan nisan, kuma tambayar tana nuna shi.
+
+## Zaɓin Kwafi
+
+A tambayar abin, rubuta `K` don sauya `[Kwafi=kashe]` zuwa `[Kwafi=kunne]`: ana ƙara abubuwan da aka canza girmansu a matsayin kwafi, na asali kuma suna nan yadda suke. Kowane Scale yana farawa da Kwafi a kashe.
 
 ## Marfe na maɓallan madannai
 
 | Maɓalli | Aiki |
 |-----|--------|
 | `Enter` / `Space` | Tabbatar da zaɓi |
-| `0`–`9`, `.`, `-` | Fara shigar da daidaitawar X (mataki na tabon tushe), ko abin girma (mataki na abin) |
+| `0`–`9`, `.`, `-` | Fara shigar da daidaitawar X (mataki na tabon tushe) |
+| `0`–`9`, `.` | Rubuta abin girma (mataki na abin) |
 | `,` | Kulle X ka koma shigar da Y (mataki na tabon tushe) |
+| `K` | Kunna ko kashe Kwafi (mataki na abin) |
 | `Backspace` | Share tsohon harafi na ƙarshe da aka rubuta |
 | `Enter` | Tabbatar da daidaitawa ko yin amfani da girma |
 | `Escape` | Soke ka sake saita |

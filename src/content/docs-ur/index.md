@@ -18,8 +18,8 @@ order: 1
 | [Polyline](./commands/polyline/) | ایک کثیر-حصہ کھلا راستہ کھینچیں |
 | [Rectangle](./commands/rectangle/) | ایک محور-سیدھ مستطیل کھینچیں |
 | [Polygon](./commands/polygon/) | مرکز یا کنارے سے باقاعدہ کثیر الاضلاع بنائیں |
-| [Circle](./commands/circle/) | مرکز اور نصف قطر سے ایک دائرہ کھینچیں |
-| [Arc](./commands/arc/) | تین نقاط سے گزرتا ہوا ایک قوس کھینچیں |
+| [Circle](./commands/circle/) | مرکز اور نصف قطر یا قطر سے، یا دو یا تین نقاط سے ایک دائرہ کھینچیں |
+| [Arc](./commands/arc/) | تین نقاط سے، یا ابتدا، مرکز، اختتام، زاویہ، لمبائی، سمت یا رداس سے ایک قوس کھینچیں |
 | [Ellipse](./commands/ellipse/) | مرکز اور دو محوروں سے ایک بیضوی کھینچیں |
 | [Hatch](./commands/hatch/) | کلک کیے گئے پوائنٹ کو گھیرنے والے علاقے کو پیٹرن سے بھریں |
 | [Text](./commands/text/) | کینوس پر ایک متن لیبل رکھیں |
@@ -41,9 +41,11 @@ order: 1
 | [Trim](./commands/trim/) | لائن سیگمنٹ کو اس کے تقاطع پر تراشیں |
 | [Extend](./commands/extend/) | قریب ترین سرحدی تقاطع تک لائن کو بڑھائیں |
 | [Offset](./commands/offset/) | ایک مخصوص فاصلے پر کسی شے کی متوازی نقل بنائیں |
-| [Fillet](./commands/fillet/) | ایک مماسی قوس سے دو Line، Arc، یا Polyline سیگمنٹس کے درمیان کونے کو گول کریں |
+| [Fillet](./commands/fillet/) | ایک مماسی قوس سے دو لائنوں، قوسوں، دائروں، یا پولی لائن سیگمنٹس کے درمیان کونے کو گول کریں |
 | [Chamfer](./commands/chamfer/) | دو لائنوں یا Polylines کے درمیان ایک سیدھا ترچھا کونہ کاٹیں |
 | [Explode](./commands/explode/) | پولی لائن کو لائنوں اور قوسوں میں، یا بلاک کو اس کے بنائے حصوں میں توڑیں |
+| [Clipboard Copy](./commands/clipboard-copy/) | انتخاب کو سسٹم کلپ بورڈ پر نقل کریں |
+| [Clipboard Paste](./commands/clipboard-paste/) | سسٹم کلپ بورڈ سے اشیاء چسپاں کریں |
 | [Undo](./commands/undo/) | آخری عمل واپس کریں |
 | [Redo](./commands/redo/) | آخری واپس کیے گئے عمل کو دوبارہ کریں |
 | [Array Grid](./commands/array-grid/) | منتخب اشیاء کو قطاروں اور کالموں کے مستطیل گرڈ میں دہرائیں |
@@ -69,6 +71,7 @@ order: 1
 
 | کمانڈ | یہ کیا کرتا ہے |
 |---------|-------------|
+| [LayerManager](./commands/layer-manager/) | تہیں شامل کریں اور ہر ایک کے لیے منجمد، مقفل، پلاٹ، رنگ، لکیر کی موٹائی اور لکیر کی قسم میں ترمیم کریں |
 | [LayerMakeCurrent](./commands/layer-make-current/) | کلک کی گئی شے کی پرت سے ملانے کے لیے موجودہ پرت سیٹ کریں |
 | [LayerMatch](./commands/layer-match/) | منتخب اشیاء کو ماخذ شے کی پرت سے ملانے کے لیے دوبارہ تفویض کریں |
 | [LayerIsolate](./commands/layer-isolate/) | منتخب اشیاء کی پرتوں کے علاوہ تمام پرتیں منجمد کریں |
@@ -80,7 +83,7 @@ order: 1
 |---------|-------------|
 | [ViewportRectangle](./commands/viewport-rectangle/) | دو کونے منتخب کر کے کاغذی لے آؤٹ میں ویوپورٹ بنائیں |
 | [ViewportCopy](./commands/viewport-copy/) | ویوپورٹ کو نئی پوزیشن پر نقل کریں |
-| [PageManager](./commands/page-manager/) | فعال لے آؤٹ کے لیے کاغذ کا سائز اور پیمانہ ترمیم کریں |
+| [PageManager](./commands/page-manager/) | کسی لے آؤٹ کے لیے کاغذ کا سائز اور پیمانہ ترمیم کریں |
 
 ## بلاک
 
@@ -97,6 +100,7 @@ order: 1
 | [Zoom In](./commands/zoom-in/) | ویوپورٹ زوم ان کریں |
 | [Zoom Out](./commands/zoom-out/) | ویوپورٹ زوم آؤٹ کریں |
 | [Fit](./commands/fit/) | ویوپورٹ میں تمام اشیاء فٹ کریں |
+| [Object Snap Settings](./commands/object-snap-settings/) | کنٹرول بار کی ہر ترتیب ایک ونڈو میں |
 
 ## پیمائش
 
@@ -115,6 +119,7 @@ order: 1
 | [Font Manager](./commands/font-manager/) | فونٹس براؤز کریں، منتخب کریں، اور کسٹم TTF فونٹس اپ لوڈ کریں |
 | [FontAdd](./commands/font-add/) | ٹرمینل سے براہ راست کسٹم TTF فونٹ اپ لوڈ کریں |
 | [Hatch Manager](./commands/hatch-manager/) | hatch پیٹرن لائبریری براؤز کریں اور .pat فائلیں اپ لوڈ کریں |
+| [HatchAdd](./commands/hatch-add/) | ٹرمینل سے .pat پیٹرن فائل اپ لوڈ کریں |
 | [متن کا انداز](./commands/text-style/) | نئے متن کے لیے نام والے متن انداز بنائیں اور منظم کریں |
 | [رہنما انداز](./commands/leader-style/) | نام والے ملٹی لیڈر انداز بنائیں اور منظم کریں |
 | [پیمائش کا انداز](./commands/dimension-style/) | نئی پیمائش کے لیے نام والے انداز بنائیں اور منظم کریں |
@@ -132,13 +137,13 @@ order: 1
 
 ## بازیابی
 
-اگر ایپ ہر اسٹارٹ اپ پر کریش ہو (مثلاً بہت بڑے کوآرڈینیٹس کے ساتھ کام کرنے کے بعد)، تو آپ URL میں `?reset` شامل کر کے تمام مقامی ڈیٹا صاف کر سکتے ہیں:
+اگر ایپ ہر اسٹارٹ اپ پر کریش ہو (مثلاً بہت بڑے کوآرڈینیٹس کے ساتھ کام کرنے کے بعد)، تو آپ URL میں `?resetKulmanLocalStorage` شامل کر کے تمام مقامی ڈیٹا صاف کر سکتے ہیں:
 
 ```
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-یہ براؤزر کے مقامی ڈیٹابیس سے سب کچھ حذف کرتا ہے اور ایک نئی خالی ڈرائنگ شروع کرتا ہے۔ `?reset` پیرامیٹر خود بخود URL سے ہٹ جاتا ہے۔ اسے آخری حل کے طور پر استعمال کریں جب [WipeStorage](./commands/wipestorage/) ناقابل رسائی ہو کیونکہ ایپ بالکل لوڈ نہیں ہوتی۔
+یہ براؤزر کے مقامی ڈیٹابیس سے سب کچھ حذف کرتا ہے اور ایک نئی خالی ڈرائنگ شروع کرتا ہے۔ `?resetKulmanLocalStorage` پیرامیٹر خود بخود URL سے ہٹ جاتا ہے۔ اسے آخری حل کے طور پر استعمال کریں جب [WipeStorage](./commands/wipestorage/) ناقابل رسائی ہو کیونکہ ایپ بالکل لوڈ نہیں ہوتی۔
 
 ## کمانڈز کیسے کام کرتی ہیں
 

@@ -1,6 +1,6 @@
 ---
 title: Rotate komanda — objektų pasukimas aplink bazinį tašką
-description: Rotate komanda pasuka pasirinktus objektus aplink pasirinktą bazinį tašką. Kampą galima įvesti tiksliai arba nustatyti spustelėjimu. Copy jungiklis (klavišas C) pasuka dublikatus vietoj originalų. Teigiami kampai DXF koordinatėse yra prieš laikrodžio rodyklę.
+description: Rotate komanda pasuka pasirinktus objektus aplink pasirinktą bazinį tašką. Kampą galima įvesti tiksliai arba nustatyti spustelėjimu. Kopijos jungiklis (klavišas K) pasuka dublikatus vietoj originalų. Teigiami kampai DXF koordinatėse yra prieš laikrodžio rodyklę.
 keywords: [CAD rotate komanda, objektų pasukimas CAD, objektų pasukimas kampu, pasukimas ir kopija CAD, pasukimas prieš laikrodžio rodyklę CAD, įvestas kampas rotate, kulmanlab]
 group: edit
 order: 3
@@ -45,22 +45,22 @@ Gyva pasuktų objektų šešėlinė peržiūra seka žymeklio kampą, kai nustat
 |----------|----------|
 | `0`–`9`, `.` | Prideda skaitmenį prie kampo reikšmės |
 | `-` | Neigiamas kampas (tik pirmas simbolis) |
-| `C` | Perjungia Copy režimą (prieš renkant bet kokius skaitmenis) |
+| `K` | Perjungia Kopijos režimą (prieš renkant bet kokius skaitmenis) |
 | `Backspace` | Ištrina paskutinį įvestą simbolį |
 | `Enter` | Pritaiko pasukimą įvestu kampu |
 
 ## Kopijos pasukimas
 
-Paspauskite **C** kampo raginime — prieš renkant bet kokius skaitmenis — kad perjungtumėte **Copy** režimą, tas pats įterptosios parinkties principas, kurį naudoja [Polyline](../polyline/) `Arc` jungiklis. Raginimas rodo dabartinę būseną kaip `[Copy=true]` / `[Copy=false]`, o dar kartą paspaudus **C** ji grąžinama atgal.
+Paspauskite **K** kampo raginime — prieš renkant bet kokius skaitmenis — kad perjungtumėte **Kopija** režimą, tas pats įterptosios parinkties principas, kurį naudoja [Polyline](../polyline/) `Lankas` jungiklis. Raginimas rodo dabartinę būseną kaip `[Kopija=įjungta]` / `[Kopija=išjungta]`, o dar kartą paspaudus **K** ji grąžinama atgal.
 
-Įjungus Copy, pritaikius pasukimą, pradinis pasirinkimas paliekamas nepaliestas vietoje, o vietoj to pridedamos **naujos, pasuktos kiekvieno pasirinkto objekto kopijos**. Išjungus Copy (numatytoji), pasirinkimas pasukamas vietoje kaip įprasta.
+Įjungus Kopiją, pritaikius pasukimą, pradinis pasirinkimas paliekamas nepaliestas vietoje, o vietoj to pridedamos **naujos, pasuktos kiekvieno pasirinkto objekto kopijos**. Išjungus Kopiją (numatytoji), pasirinkimas pasukamas vietoje kaip įprasta.
 
 ## Kampo kryptis
 
 Kampai laikosi **DXF konvencijos**:
 
 - **Teigiamos** reikšmės sukasi **prieš laikrodžio rodyklę** brėžinio koordinatėse (Y aukštyn).
-- Ekrane, kur Y ašis apversta (Y žemyn), teigiami kampai atrodo **pagal laikrodžio rodyklę**.
+- Ekrane matoma ta pati kryptis: teigiamas kampas sukasi prieš laikrodžio rodyklę.
 
 Įprastos reikšmės: `90` = ketvirtis apsisukimo, `180` = pusė apsisukimo, `-90` = priešingas ketvirtis apsisukimo.
 
@@ -71,7 +71,7 @@ Kampai laikosi **DXF konvencijos**:
 | `Enter` / `Space` | Patvirtina pasirinkimą |
 | `0`–`9`, `.`, `-` | Pradeda X koordinatės įvedimą (bazinio taško fazė) arba kampo reikšmę (kampo fazė) |
 | `,` | Užrakina X ir pereina prie Y įvedimo (bazinio taško fazė) |
-| `C` | Perjungia Copy režimą (kampo fazė, prieš renkant bet kokius skaitmenis) |
+| `K` | Perjungia Kopijos režimą (kampo fazė, prieš renkant bet kokius skaitmenis) |
 | `Backspace` | Ištrina paskutinį įvestą simbolį |
 | `Enter` | Patvirtina koordinatę arba pritaiko pasukimą |
 | `Escape` | Atšaukia ir atstato |

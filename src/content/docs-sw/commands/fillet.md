@@ -1,6 +1,6 @@
 ---
 title: Amri ya Fillet — Pinda Pembe kwa Upinde wa Tangent
-description: "Amri ya Fillet inapinda pembe kati ya sehemu mbili za Line, Arc au Polyline kwa upinde wa tangent wa radi iliyobainishwa. Kupinda kona ya polyline yenyewe huingiza upinde moja kwa moja ndani yake; kupinda kwenye polyline iliyo wazi huunganisha pande zote mbili kuwa polyline mpya."
+description: "Amri ya Fillet inapinda pembe kati ya sehemu mbili za Line, Arc, Circle au Polyline kwa upinde wa tangent wa radi iliyobainishwa. Kupinda kona ya polyline yenyewe huingiza upinde ndani yake; kupinda kwenye polyline iliyo wazi huunganisha pande zote mbili kuwa polyline mpya."
 keywords: [CAD fillet command, round corner CAD, fillet arc, tangent arc, polyline fillet, arc fillet, kulmanlab]
 group: edit
 order: 11
@@ -8,15 +8,15 @@ order: 11
 
 # Fillet
 
-Amri ya `Viringisha` inapinda pembe kati ya sehemu mbili za [Line](../line/), [Arc](../arc/) au [Polyline](../polyline/) kwa kuingiza upinde wa tangent wa radi fulani, na kupunguza (au kuunganisha) vipengele vilivyochaguliwa hadi sehemu hiyo.
+Amri ya `Viringisha` inapinda pembe kati ya sehemu mbili za [Line](../line/), [Arc](../arc/), [Circle](../circle/) au [Polyline](../polyline/) kwa kuingiza upinde wa tangent wa radi fulani, na kupunguza (au kuunganisha) vipengele vilivyochaguliwa hadi sehemu hiyo.
 
-Fillet inafanya kazi kwenye vipengele vya **Line, Arc, na Polyline** — ikiwa ni pamoja na sehemu za moja kwa moja au za mviringo za polyline yenyewe.
+Fillet inafanya kazi kwenye vipengele vya **Line, Arc, Circle na Polyline** — ikiwa ni pamoja na sehemu za moja kwa moja au za mviringo za polyline yenyewe.
 
 ## Kutumia fillet
 
 1. Andika `Viringisha` kwenye terminal au bonyeza kitufe cha **Fillet** kwenye upau wa zana.
 2. **Andika radi ya fillet** na ubonyeze **Enter**.
-3. **Bonyeza mstari wa kwanza, upinde, au sehemu ya polyline** — sehemu unayobonyeza inaamua upande gani wa makutano yoyote unaoachwa.
+3. **Bonyeza mstari wa kwanza, upinde, duara, au sehemu ya polyline** — sehemu unayobonyeza inaamua upande gani wa makutano yoyote unaoachwa.
 4. **Hover juu ya kipengele cha pili** — onyesho la upinde wa nukta linaonyesha fillet itakayotokea. Sogeza kishale upande unaotaka kuacha.
 5. **Bonyeza** kutumia.
 
@@ -34,6 +34,12 @@ Vipengele viwili vinapovuka, fillet hutumika kwenye pembe iliyobainishwa na nafa
 
 - Bonyeza karibu na ncha moja ya kipengele cha kwanza kuchagua nusu hiyo.
 - Sogeza kishale kwenye nusu inayotakiwa ya kipengele cha pili — onyesho la nukta husasishwa moja kwa moja.
+
+## Duara na nusu kipenyo 0
+
+- **Duara** halikatwi kamwe: linabaki zima, kipande kingine kinakatwa hadi kwake, na fillet ni upinde tofauti. Duara mbili hupata tu upinde kati yao.
+- Nusu kipenyo cha **0** hakiongezi upinde: vipande viwili vinakatwa au kurefushwa vikutane kwenye kona kali. Duara mbili hazina cha kukata, hivyo zinakataliwa.
+- Kati ya mstari na tao, au tao mbili, upande wa kona uliobonyeza ndio unaoachwa.
 
 ## Amri hii inaunda nini
 
@@ -65,7 +71,8 @@ Ikiwa sehemu mbili zilizochaguliwa tayari zinakutana kwa tangent kwenye kilele k
 | Line | Ndiyo |
 | Arc | Ndiyo |
 | Polyline (sehemu ya moja kwa moja au ya mviringo) | Ndiyo |
-| Circle, Ellipse | Hapana |
+| Circle | Ndiyo — linaachwa zima |
+| Ellipse | Hapana |
 | Text, Spline, Dimension, Leader | Hapana |
 
 ## Fillet dhidi ya Chamfer
@@ -75,4 +82,4 @@ Ikiwa sehemu mbili zilizochaguliwa tayari zinakutana kwa tangent kwenye kilele k
 | Aina ya pembe | Upinde laini | Kata ya moja kwa moja |
 | Ingizo | Radi moja | Umbali mbili (d1, d2) |
 | Kiumbe kilichoingizwa | Arc | Line |
-| Viumbe vinavyoungwa mkono | Line, Arc, na Polyline (sehemu ya moja kwa moja au ya mviringo) | Line na Polyline (sehemu za moja kwa moja pekee) |
+| Viumbe vinavyoungwa mkono | Line, Arc, Circle, na Polyline (sehemu ya moja kwa moja au ya mviringo) | Line na Polyline (sehemu za moja kwa moja pekee) |

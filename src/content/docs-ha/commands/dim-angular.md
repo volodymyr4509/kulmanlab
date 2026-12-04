@@ -41,7 +41,7 @@ Layi masu daidaici ba za su iya samar da girma-girma na angular ba; umarnin yana
 
 | Maɓalli | Aiki |
 |-----|--------|
-| `Escape` | Soke ka koma zaɓen farko |
+| `Escape` | Soke umarnin |
 
 ## Bayanan hali
 
@@ -61,7 +61,7 @@ Layi masu daidaici ba za su iya samar da girma-girma na angular ba; umarnin yana
 | `Enter` | Yana tabbatar da ƙima ya rufe naʼurar |
 | Layi da yawa | Ba a goyon baya |
 
-Duba [Naʼurar Gyaran Rubutu — simple mode](../../interface/text-editor/#simple-mode) don cikakken bayani.
+Duba [Naʼurar Gyaran Rubutu — simple mode](../../interface/text-editor/#yanayin-simple) don cikakken bayani.
 
 ## Umarni masu alaƙa
 

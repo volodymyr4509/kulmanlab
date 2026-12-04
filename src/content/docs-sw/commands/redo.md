@@ -13,7 +13,8 @@ Amri ya `Rudia` husogea mbele kupitia historia ya kufuta, ikirejesha vitendo vil
 ## Jinsi ya redo
 
 - Andika `Rudia` kwenye terminal, au
-- Bonyeza kitufe cha **Redo** kwenye upau wa zana.
+- Bonyeza kitufe cha **Redo** kwenye upau wa zana, au
+- Bonyeza `Ctrl+Shift+Z` (`Cmd+Shift+Z` kwenye macOS).
 
 Kila mwito unarejesha kitendo kimoja kilichofutwa hapo awali. Iita mara kwa mara kusogea mbele kupitia maingizo yote ya redo yanayopatikana.
 

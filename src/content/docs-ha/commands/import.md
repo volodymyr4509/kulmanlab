@@ -14,7 +14,7 @@ Umarnin **Import** yana loda zane da ke akwai daga tsarin fayil na gida naka zuw
 
 1. Danna maɓallin kayan aiki na **Import** (alamar folder) a panel na File a saman allo.
 2. Mai zaɓen fayil na burauzarka yana buɗewa. Bincika zuwa fayil ɗin zanenka ka zaɓe shi.
-3. Zanen yana loda a kan canvas nan take. Viewport yana daidaita dukkan abubuwa kai tsaye.
+3. Zanen yana loda a kan canvas kuma viewport yana daidaita dukkan abubuwa kai tsaye. Ga manyan fayiloli, sanda tana shawagi a ƙarƙashin kayan aiki har sai zanen ya bayyana.
 
 Ko kuma, za ka iya ja da jefa fayil kai tsaye a kan canvas.
 
@@ -70,7 +70,7 @@ KulmanLab yana sake buɗe fayil ɗin da aka gyara kwanan nan kai tsaye idan shaf
 
 | Matsala | Sanadi mai yiwuwa | Gyara |
 |---------|-------------|-----|
-| Canvas babu kome bayan shigarwa | Abubuwan DXF suna amfani da nauʼukan marasa goyon baya (misali INSERT) | An yi banza da abubuwan — tashar umarni tana lissafa kowane nau'in da aka tsallake tare da adadi, misali `Could not read INSERT: 12`. Fayil da ba zane mai inganci ba kwata-kwata yana nuna `Could not read <file>: not a valid drawing file` |
+| Canvas babu kome bayan shigarwa | Fayil ɗin yana ɗauke da nauʼukan abubuwa da ba a karantawa kawai | Ana tsallake waɗannan — tashar umarni tana lissafa kowane nau'in da aka tsallake tare da adadi, misali `Could not read 3DFACE: 12`. Fayil da ba zane mai inganci ba kwata-kwata yana nuna `Could not read <file>: not a valid drawing file` |
 | Maɓallin Import ba ya yin komai | Burauza ta toshe mai zaɓen fayil | Danna maɓallin sake; wasu burauza suna bukatar sabuwar motsi na mai amfani |
 | Girma-girma suna bayyana ba daidai ba | DXF daga kayan aiki wanda ke rubuta geometry na girma-girma mara ma'auni | Sake fitarwa daga manhajar tushe ta amfani da sigar DXF ta yanzu |
 

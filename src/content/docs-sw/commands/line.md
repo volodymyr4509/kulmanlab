@@ -1,6 +1,6 @@
 ---
 title: Line Command — Draw, Chain, Trim and Extend Lines
-description: "Amri ya Line inachora sehemu za mstari mzito zinazoweza kuunganishwa mwisho hadi mwisho. Mistari ndiyo aina pekee ya kipengele ambacho Trim na Extend zinafanya kazi nacho. Uhifadhi kamili wa DXF kama vipande vya LINE."
+description: "Amri ya Line inachora sehemu za mstari zinazoweza kuunganishwa mwisho hadi mwisho. Minyororo inaweza kufungwa au kutenduliwa unapochora. Uhifadhi kamili wa DXF kama vipande vya LINE."
 keywords: [CAD line command, draw straight line CAD, chain line segments, trim line CAD, extend line CAD, angle lock CAD, DXF LINE entity, kulmanlab]
 group: shapes
 order: 1
@@ -26,6 +26,15 @@ Amri ya `Mstari` inachora sehemu za mstari mzito zinazohifadhiwa kama vipande to
 
 Unahitaji sehemu moja tu? Bonyeza **Enter**, **Space**, au **Escape** mara tu baada ya hatua ya 3.
 
+## Funga na Tendua
+
+Unapounganisha, kiashiria hutoa chaguo ndani ya mabano ya mraba; andika herufi iliyoonyeshwa:
+
+- **Tendua** (`T`), kuanzia sehemu ya kwanza, huondoa mstari wa mwisho na kuendelea kutoka ulipoanzia. Ni kutendua halisi, hivyo `Ctrl+Z` haitaurudisha mstari.
+- **Funga** (`F`), kuanzia sehemu ya pili, huchora mstari kurudi mahali mnyororo ulipoanza na kumaliza amri.
+
+Herufi hufuata lugha ya kiolesura.
+
 ## Uingizaji wa kuratibu
 
 Badala ya kubonyeza, andika nafasi sahihi kwa mwanzo au nukta yoyote inayofuata:
@@ -37,10 +46,10 @@ Badala ya kubonyeza, andika nafasi sahihi kwa mwanzo au nukta yoyote inayofuata:
 
 ## Kufunga pembe na uingizaji wa urefu sahihi
 
-Unapotembeza kishale baada ya kuweka nukta, amri inangoja mhimili wa kufunga 45° (0°, 45°, 90°, 135°, …). Pembe **inafungwa** wakati:
+Unaposogeza kishale baada ya kuweka nukta, amri inafuatilia hatua ya ufuatiliaji wa pembe iliyowekwa kwa **ANGL** kwenye upau wa udhibiti (45° kwa chaguo-msingi: 0°, 45°, 90°, …; inaweza pia kuwa 10°, 20°, 30°, 90°, pembe maalum au imezimwa). Pembe **inafungwa** wakati:
 
-- kishale kiko angalau **5 × ukubwa wa kushika** kutoka kwa nanga, **na**
-- iko ndani ya **1 ukubwa wa kushika** wa umbali wa perpendicular kutoka kwa mhimili wa karibu zaidi.
+- kishale kiko angalau **2 × ukubwa wa kushika** kutoka kwa nanga, **na**
+- iko ndani ya **1 ukubwa wa kushika** wa umbali wa perpendicular kutoka kwa mwelekeo wa karibu zaidi.
 
 Inapofungwa, hakiki inakuwa kwenye mhimili na unaweza kuingiza urefu sahihi:
 
@@ -61,6 +70,8 @@ Kurudi karibu na nukta ya nanga kunazima ufungaji.
 |--------|---------|
 | `0`–`9`, `.`, `-` | Anza uingizaji wa kuratibu ya X, au umbali wakati pembe imefungwa |
 | `,` | Funga X na nenda kwa uingizaji wa Y |
+| `T` | Tendua sehemu ya mwisho (kuanzia sehemu ya kwanza, bila uingizaji unaoendelea) |
+| `F` | Funga mnyororo na toka (kuanzia sehemu ya pili, bila uingizaji unaoendelea) |
 | `Backspace` | Futa herufi ya mwisho iliyoandikwa |
 | `Enter` | Thibitisha kuratibu au urefu ulioandikwa, au maliza mnyororo kama hakuna kilichoandikwa |
 | `Space` | Sawa na `Enter` — humaliza mnyororo, isipokuwa urefu unapoandikwa, ambapo huthibitisha urefu huo badala yake |
@@ -88,7 +99,7 @@ Kunyoosha nukta moja ya mwisho haziathiri nyingine. Hii inatofautiana na uhariri
 
 ## Amri za uhariri zinazosaidiwa
 
-Mistari ndiyo kipengele **pekee** ambacho [Trim](../trim/) na [Extend](../extend/) zinafanya kazi nacho. Amri zote za kawaida za mabadiliko pia zinatumika:
+Mistari hufanya kazi na [Trim](../trim/), [Extend](../extend/) na amri zote za kawaida za mabadiliko:
 
 | Amri | Kinachotokea kwa mstari |
 |------|------------------------|
@@ -98,8 +109,8 @@ Mistari ndiyo kipengele **pekee** ambacho [Trim](../trim/) na [Extend](../extend
 | [Mirror](../mirror/) | Huakisi nukta zote mbili za mwisho kwenye mhimili wa kioo |
 | [Scale](../scale/) | Hupima nukta zote mbili kwa usawa kutoka kwa nukta ya msingi |
 | [Offset](../offset/) | Huunda mstari sambamba kwa umbali wa perpendicular uliowekwa |
-| [Trim](../trim/) | Hukata mstari katika makutano — **mistari tu** |
-| [Extend](../extend/) | Hunyoosha nukta ya karibu zaidi ya mwisho kufikia mpaka — **mistari tu** |
+| [Trim](../trim/) | Hukata mstari katika makutano |
+| [Extend](../extend/) | Hunyoosha nukta ya karibu zaidi ya mwisho kufikia mpaka |
 | [Delete](../delete/) | Huondoa mstari kutoka kwa mchoro |
 
 ## Sifa
@@ -130,7 +141,7 @@ Nyuga zote zinaweza kuhaririwa moja kwa moja kwenye paneli bila kuendesha tena a
 | | Line | Polyline |
 |---|------|---------|
 | Hesabu ya vipande | Moja `LINE` kwa kila sehemu | Moja `LWPOLYLINE` kwa njia nzima |
-| Trim / Extend | Ndiyo — sehemu kwa sehemu | Hapana |
+| Trim / Extend | Ndiyo | Ndiyo |
 | Umbo lililofungwa | Hapana | Ndiyo (alama ya kufunga) |
 | Uhariri wa kushika | Nyoosha nukta za mwisho za mtu binafsi | Hamisha ncha yoyote kwenye njia |
 | Bora kwa | Mistari ya ujenzi, sehemu moja, jiometri utakayokata | Mihtasari, mipaka, maumbo unayotunza kamili |

@@ -19,7 +19,7 @@ Muling pinopositio ng `Ihanay` command ang mga napiling entity gamit ang isa o d
 3. **I-click ang unang source point (S1)**, tapos **i-click ang unang destination point (D1)**.
 4. **I-click ang ikalawang source point (S2)**, o pindutin ang **Enter** o **Space** para agad na ilapat ang isang translate-only na alignment.
 5. **I-click ang ikalawang destination point (D2)**.
-6. Sagutin ang scale prompt: pindutin ang **Y** para mag-scale, o **N** / **Enter** para panatilihin ang orihinal na sukat.
+6. Sagutin ang scale prompt: pindutin ang **O** para mag-scale, o **H** / **Enter** para panatilihin ang orihinal na sukat.
 
 **Activate, tapos select** — simulan ang command nang walang naka-select:
 
@@ -55,11 +55,11 @@ Pagkatapos mailagay ang D1, pindutin ang **Enter** o **Space** sa halip na i-cli
 Kapag nailagay na ang parehong S2 at D2:
 
 - **Rotation angle** — ang pagkakaiba sa pagitan ng destination direction (`D1 → D2`) at source direction (`S1 → S2`).
-- **Scale prompt** — lalabas ang `scale objects to alignment points? [Yes/No] <N>`, na may **No** bilang default:
-  - Pindutin ang **Y** para i-scale din nang pantay-pantay ang seleksyon sa paligid ng D1 para maging distansya ng `D1–D2` ang distansya ng `S1–S2`.
-  - Pindutin ang **N** o **Enter** para panatilihin ang orihinal na sukat — translate at rotate lang ang ilalapat.
+- **Scale prompt** — lalabas ang `I-scale ang mga object sa mga punto ng paghahanay? [Oo/Hindi] <H>`, na may **Hindi** bilang default:
+  - Pindutin ang **O** para i-scale din nang pantay-pantay ang seleksyon sa paligid ng D1 para maging distansya ng `D1–D2` ang distansya ng `S1–S2`.
+  - Pindutin ang **H** o **Enter** para panatilihin ang orihinal na sukat — translate at rotate lang ang ilalapat.
 
-Ang pagpindot ng anumang key sa scale prompt ay agad na naglalapat ng alignment — walang hiwalay na hakbang ng kumpirmasyon pagkatapos pumili ng Yes o No.
+Ang pagpindot ng anumang key sa scale prompt ay agad na naglalapat ng alignment — walang hiwalay na hakbang ng kumpirmasyon pagkatapos pumili ng Oo o Hindi.
 
 ## Keyboard reference
 
@@ -67,9 +67,9 @@ Ang pagpindot ng anumang key sa scale prompt ay agad na naglalapat ng alignment 
 |-----|--------|
 | `Enter` / `Space` | Kumpirmahin ang seleksyon at magpatuloy sa S1 phase |
 | `Enter` / `Space` (sa hakbang ng S2) | Laktawan ang rotation — ilapat ang translate-only na alignment gamit ang S1 at D1 |
-| `Y` | Ilapat ang alignment na may scale |
-| `N` / `Enter` (sa scale prompt) | Ilapat ang alignment nang walang scale |
-| `Escape` | Habang naglalagay ng punto: itinatapon ang mga nailagay na punto at bumabalik sa selection phase; kapag walang naka-select: kinakansela ang command |
+| `O` | Ilapat ang alignment na may scale |
+| `H` / `Enter` (sa scale prompt) | Ilapat ang alignment nang walang scale |
+| `Escape` | Kanselahin ang command |
 
 ## Seleksyon habang tumatakbo ang command
 
@@ -97,4 +97,4 @@ Nananatiling naka-select ang mga na-align na entity sa bago nilang posisyon, at 
 
 ## Mga suportadong entity
 
-Gumagana ang Align sa bawat entity type na sinusuportahan ng Move, Rotate, at Scale — ang parehong `translate`, `Iikot`, at `Iskala` na operasyon na ginagamit ng mga command na iyon ay inilalapat nang sunud-sunod, kaya wala mang hindi kasama.
+Gumagana ang Align sa bawat entity type na sinusuportahan ng Move, Rotate, at Scale — ang parehong `translate`, `rotate`, at `scale` na operasyon na ginagamit ng mga command na iyon ay inilalapat nang sunud-sunod, kaya wala mang hindi kasama.

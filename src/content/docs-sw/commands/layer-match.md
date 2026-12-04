@@ -31,7 +31,7 @@ Amri ya `LinganishaTabaka` inagawanya upya safu ya vitu vilivyochaguliwa ili ili
 | Kitufe | Kitendo |
 |--------|---------|
 | `Enter` / `Space` | Thibitisha uteuzi wa lengo na endelea hadi awamu ya kuchagua chanzo |
-| `Escape` | Anza upya — rudi kwenye uteuzi wa lengo au ghairi kabisa |
+| `Escape` | Ghairi amri |
 
 ## Maelezo ya tabia
 

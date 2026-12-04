@@ -1,6 +1,6 @@
 ---
-title: "Amri ya Circle — Chora Duara kwa Kituo na Radi"
-description: "Amri ya Circle inaweka duara kwa kubonyeza pointi ya kituo kisha kubonyeza au kuandika radi. Vipeo vinne vya kardinali hukuruhusu kubadilisha ukubwa wa radi kwa kuburuta bila kuendesha tena amri. Mzunguko kamili wa DXF kama vipengele vya CIRCLE."
+title: "Amri ya Circle — Kitovu, Kipenyo, Nukta 2 na 3"
+description: "Amri ya Circle inachora duara kutoka kitovu na nusu kipenyo au kipenyo, kutoka ncha mbili za kipenyo, au kupitia pointi tatu. Vipeo hubadilisha ukubwa kwa kuburuta, na huhifadhiwa katika DXF kama CIRCLE."
 keywords: [amri ya circle ya CAD, chora duara CAD, uingizaji wa radi ya duara, kubadilisha ukubwa wa duara kwa kipeo, kipengele cha CIRCLE DXF, dimradius duara, kulmanlab]
 group: shapes
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Circle
 
-Amri ya `Duara` inachora duara kwa kubainisha kituo na radi. Kwanza unabonyeza au kuandika kituo, kisha unabonyeza au kuandika radi — baada ya hatua hiyo, duara linawekwa na amri inamaliza.
+Amri ya `Duara` inachora duara kwa mojawapo ya njia nne; kitovu na nusu kipenyo ndiyo ya kuanzia. Baada ya kubonyeza kituo unaweza kuweka radi kwa kubonyeza pointi ya pili kwenye turubai au kwa kuandika nambari kamili — chaguo zote mbili zinapatikana kwa wakati mmoja.
 
 ## Kuchora duara
 
@@ -43,12 +43,25 @@ Badala ya kubonyeza kituo, andika nafasi halisi:
 | Andika radi | Andika nambari (kwa mfano `50`) na ubonyeze **Enter** |
 | Radi hasi | Hairuhusiwi; ingiza tena thamani chanya |
 
+## Njia nyingine za kuchora duara
+
+| Njia | Jinsi | Kisha chagua |
+|---|---|---|
+| Kitovu, nusu kipenyo | chaguo-msingi | kitovu, kisha nusu kipenyo |
+| Kitovu, kipenyo | bonyeza `D` kwenye kiashiria cha nusu kipenyo | kitovu, kisha kipenyo |
+| Nukta 2 | andika `2P` kwenye kiashiria cha kwanza | ncha mbili za kipenyo |
+| Nukta 3 | andika `3P` kwenye kiashiria cha kwanza | pointi tatu kwenye duara |
+
+Unaweza pia kuchagua njia kutoka mshale kwenye kitufe cha **Circle**, au kwa kushikilia kitufe chini. Amri huanza kwa njia ambayo duara la mwisho lilichorwa, hadi ukurasa upakiwe upya. Pointi tatu kwenye mstari mmoja hazitengenezi duara, hivyo unaweza kuchagua ya tatu tena. Herufi za chaguo hufuata lugha ya kiolesura.
+
 ## Marejeo ya kibodi
 
 | Kitufe | Kitendo |
 |--------|---------|
 | `0`–`9`, `.`, `-` | Anza uingizaji wa kuratibu ya X au thamani ya radi |
 | `,` | Funga X na uhamie uingizaji wa Y (kwa kuratibu ya kituo) |
+| `2P`, `3P` | Badilisha kwenda njia ya Nukta 2 au Nukta 3 (kiashiria cha kwanza) |
+| `D` | Toa kipenyo badala ya nusu kipenyo (kiashiria cha nusu kipenyo) |
 | `Backspace` | Futa herufi ya mwisho iliyoandikwa |
 | `Enter` | Thibitisha kuratibu au radi iliyoandikwa |
 | `Escape` | Ghairi na uondoke |
@@ -111,7 +124,9 @@ Kuburuta kipeo chochote cha kardinali (Left, Right, Top, Bottom) hubadilisha rad
 | | Circle | Arc |
 |---|--------|-----|
 | Upeo | 360° kamili | Sehemu — kutoka pointi ya kwanza hadi ya tatu |
-| Uingizaji | Kituo + radi | Pointi tatu kwenye mkondo |
+| Uingizaji | Kituo + radi | Pointi tatu kwenye mkondo, au [njia nyingine](../arc/) |
+| Uingizaji wa maandishi | Nusu kipenyo au kipenyo | Pembe, urefu wa chodi, nusu kipenyo au mwelekeo, kulingana na njia |
+| Kipimo | Radius: [Dim Radius](../dim-radius/) · Diameter: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
 | Kubadilisha ukubwa baada ya kuweka | Buruta kipeo chochote cha kardinali | Buruta vipeo vya mwanzo/mwisho |
 | Bora zaidi kwa | Mashimo kamili, vipengele vya mviringo | Vipande vya pembe, kona za mviringo |
 

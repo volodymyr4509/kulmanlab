@@ -103,7 +103,7 @@ Tempimo peržiūra rodo ribą kaip brūkšninį kontūrą, o ne ištisinį užpi
 
 Brūkšniuotės **importuojamos** iš `HATCH` objektų: KulmanLab skaito ribos geometriją kartu su rašto pavadinimu, masteliu ir kampu (DXF grupių kodai 70/41/52) — jis **neskaito** rašto pačių linijų apibrėžimų, įrašytų tiesiai faile. Vietoj to rašto pavadinimas ieškomas paties KulmanLab raštų bibliotekoje (įtaisytieji numatytieji plius bet kas, ką įkėlėte [Hatch Manager](../hatch-manager/)). Pavadinimas, kurio jūsų bibliotekoje nėra, grįžta prie ANSI31, kad brėžinys vis tiek atrodytų išbrūkšniuotas, ir vieną kartą užfiksuojama pastaba.
 
-Splainu apribotos kilpos, įrašytos kitų programų (DXF ribos krašto tipas 4), kol kas neskaitomos.
+Splainu apribotos kilpos (DXF ribos krašto tipas 4) taip pat skaitomos.
 
 Brūkšniuotės į DXF **eksportuojamos** kaip `HATCH` objektai. Ribos kilpos išeina su rašto pavadinimu (grupės kodas 2), vientiso užpildo vėliavėle (70) ir šios brūkšniuotės pačios kampu bei masteliu (52/41) — ir, skirtingai nei importo kelyje, išspręsti rašto linijų apibrėžimai taip pat įrašomi tiesiai į failą (78, su 53/43/44/45/46/79/49). Asimetrija sąmoninga: KulmanLab gali išspręsti pavadinimą pagal savo biblioteką, tačiau failą priimanti programa gali neturėti to rašto, todėl linijos keliauja kartu.
 

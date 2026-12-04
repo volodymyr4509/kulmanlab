@@ -31,6 +31,8 @@ Chamfer veikia su **Line ir Polyline** objektais.
                 │
 ```
 
+Abu atstumai pamenami: kitą kartą kiekviename raginime iš anksto įrašyta paskutinė reikšmė — paspauskite **Enter**, kad ją priimtumėte, arba įveskite naują.
+
 ## Pusės pasirinkimas
 
 Kai dvi linijos kertasi, nusklembimas taikomas kampui, nustatytam pagal spustelėjimo vietas — paliekama kiekvieno objekto dalis **toje pačioje pusėje kaip žymeklis**.
@@ -75,4 +77,4 @@ Polilinijos **lanko atkarpa** niekada nepasirenkama nusklembimui — skaičiuoja
 | Kampo tipas | Tiesus pjūvis | Suapvalintas lankas |
 | Įvestis | Du atstumai (d1, d2) | Vienas spindulys |
 | Įterpiamas objektas | Line | Arc |
-| Palaikomi objektai | Lines ir Polylines (tik tiesios atkarpos) | Lines, Arcs ir Polylines (tiesios ar lanko atkarpos) |
+| Palaikomi objektai | Lines ir Polylines (tik tiesios atkarpos) | Lines, Arcs, Circles ir Polylines (tiesios ar lanko atkarpos) |
