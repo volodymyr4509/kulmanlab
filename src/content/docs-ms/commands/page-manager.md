@@ -1,6 +1,6 @@
 ---
 title: Arahan PageManager — Edit Saiz Kertas dan Skala Susun Atur
-description: Arahan PageManager membuka panel tetapan halaman untuk susun atur aktif, di mana anda boleh menukar format kertas, orientasi, dan skala unit lukisan.
+description: Arahan PageManager membuka panel tetapan halaman untuk susun atur, di mana anda boleh menukar format kertas, orientasi, dan skala unit lukisan.
 keywords: [pengurus halaman, tetapan susun atur, saiz kertas, skala lukisan, ruang susun atur, kulmanlab]
 group: layouts
 order: 3
@@ -8,7 +8,7 @@ order: 3
 
 # PageManager
 
-Arahan `PengurusHalaman` membuka dialog tetapan halaman untuk susun atur aktif, membolehkan anda menukar format kertas, orientasi, dan skala antara unit lukisan dan milimeter.
+Arahan `PengurusHalaman` membuka dialog tetapan halaman untuk susun atur, membolehkan anda menukar format kertas, orientasi, dan skala antara unit lukisan dan kertas.
 
 ## Membuka Pengurus Halaman
 
@@ -19,9 +19,10 @@ Arahan `PengurusHalaman` membuka dialog tetapan halaman untuk susun atur aktif, 
 
 | Tetapan | Penerangan |
 |---------|------------|
+| **Susun atur** | Susun atur yang dikenakan tetapan |
 | **Format kertas** | Saiz lembaran standard (A4, A3, A2, Letter, dll.) |
 | **Orientasi** | Potret atau Landskap |
-| **Skala** | Unit lukisan setiap mm — mengawal bagaimana koordinat model dipetakan ke kertas |
+| **Skala** | Bagaimana unit lukisan dipetakan ke kertas: pilih daripada senarai, atau taip sendiri sebagai sekian mm atau inci = sekian unit |
 
 Menukar saiz kertas atau skala mengskala semula semua viewport sedia ada dalam susun atur secara berkadar supaya kedudukan mereka kekal betul.
 

@@ -1,6 +1,6 @@
 ---
 title: Arahan Distance — Ukur Jarak Garis Lurus antara Dua Titik
-description: Arahan Distance mengukur jarak Euclidean antara dua titik yang diklik dan memaparkan hasilnya kepada 4 titik perpuluhan. Klik lagi selepas keputusan untuk merantai pengukuran baharu dari titik terakhir.
+description: Arahan Distance mengukur jarak Euclidean antara dua titik yang diklik dan memaparkan hasilnya kepada 4 titik perpuluhan.
 keywords: [CAD ukur jarak, arahan jarak, pengukuran titik ke titik, jarak garis lurus, kulmanlab CAD ukuran]
 group: measure
 order: 2
@@ -29,13 +29,13 @@ Arahan `Jarak` mengukur jarak garis lurus (Euclidean) antara dua titik yang dikl
 1. Taip `Jarak` dalam terminal atau klik butang bar alat **Distance**.
 2. **Klik titik pertama**, atau taip `X,Y` dan tekan **Enter** untuk koordinat tepat.
 3. **Klik titik kedua** — jarak yang diukur muncul dalam terminal. Kemasukan koordinat juga berfungsi di sini.
-4. **Klik lagi** (pilihan) untuk memulakan pengukuran baharu. Arahan kekal aktif.
+4. **Klik di mana-mana atau tekan mana-mana kekunci** untuk menyingkirkan hasil dan menamatkan arahan.
 
-Tekan `Escape` pada bila-bila masa untuk menetapkan semula ke langkah 2.
+Tekan `Escape` pada bila-bila masa untuk membatalkan arahan.
 
-## Merantai pengukuran
+## Selepas hasil
 
-Selepas keputusan ditunjukkan, mengklik serta-merta memulakan pengukuran seterusnya — titik yang diklik menjadi titik pertama baharu. Ini membolehkan anda mengukur urutan jarak tanpa mengaktifkan semula arahan.
+Hasil kekal dalam gesaan sehingga klik atau tekanan kekunci anda yang seterusnya, yang menamatkan arahan. Untuk mengukur lagi, jalankan `Jarak` sekali lagi (**Enter** atau **Space** tanpa apa-apa ditaip mengulang arahan terakhir).
 
 ## Distance berbanding Angle
 
@@ -64,7 +64,7 @@ Daripada mengklik, taip kedudukan tepat untuk mana-mana titik:
 | `,` | Kunci X dan beralih ke kemasukan Y |
 | `Backspace` | Padam aksara terakhir yang ditaip |
 | `Enter` | Sahkan koordinat yang ditaip |
-| `Escape` | Batal dan tetapkan semula ke langkah 2 |
+| `Escape` | Batal dan keluar |
 
 ## Nota
 

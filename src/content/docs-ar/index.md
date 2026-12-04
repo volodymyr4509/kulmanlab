@@ -18,8 +18,8 @@ order: 1
 | [Polyline](./commands/polyline/) | رسم مسار مفتوح متعدد المقاطع |
 | [Rectangle](./commands/rectangle/) | رسم مستطيل موازٍ للمحاور |
 | [Polygon](./commands/polygon/) | رسم مضلع منتظم من مركزه أو من حافة |
-| [Circle](./commands/circle/) | رسم دائرة بالمركز والنصف قطر |
-| [Arc](./commands/arc/) | رسم قوس يمر بثلاث نقاط |
+| [Circle](./commands/circle/) | رسم دائرة من مركزها ونصف قطرها أو قطرها، أو عبر نقطتين أو ثلاث |
+| [Arc](./commands/arc/) | رسم قوس عبر ثلاث نقاط، أو من بدايته ومركزه ونهايته وزاويته وطوله واتجاهه أو نصف قطره |
 | [Ellipse](./commands/ellipse/) | رسم قطع ناقص بالمركز ومحورين |
 | [Hatch](./commands/hatch/) | تعبئة المنطقة المحيطة بنقطة منقورة بنمط |
 | [Text](./commands/text/) | وضع تسمية نصية على اللوحة |
@@ -41,9 +41,11 @@ order: 1
 | [Trim](./commands/trim/) | قص مقطع خط عند تقاطعاته |
 | [Extend](./commands/extend/) | تمديد خط إلى أقرب تقاطع حدودي |
 | [Offset](./commands/offset/) | إنشاء نسخة متوازية لعنصر على مسافة محددة |
-| [Fillet](./commands/fillet/) | تقريب زاوية بين خطين أو قوسين أو مقطعَي خط متعدد بقوس مماسي |
+| [Fillet](./commands/fillet/) | تقريب زاوية بين خطين أو قوسين أو دائرتين أو مقطعَي خط متعدد بقوس مماسي |
 | [Chamfer](./commands/chamfer/) | شطب زاوية مائلة بين خطين أو خطوط متعددة |
 | [Explode](./commands/explode/) | فكّك polyline إلى خطوط وأقواس، أو كتلة إلى ما ترسمه |
+| [Clipboard Copy](./commands/clipboard-copy/) | نسخ التحديد إلى حافظة النظام |
+| [Clipboard Paste](./commands/clipboard-paste/) | لصق العناصر من حافظة النظام |
 | [Undo](./commands/undo/) | تراجع عن الإجراء الأخير |
 | [Redo](./commands/redo/) | إعادة الإجراء الأخير الذي تم التراجع عنه |
 | [Array Grid](./commands/array-grid/) | تكرار العناصر في شبكة مستطيلة من الصفوف والأعمدة |
@@ -81,7 +83,7 @@ order: 1
 |-------|----------|
 | [ViewportRectangle](./commands/viewport-rectangle/) | إنشاء إطار عرض في تخطيط ورقي باختيار زاويتين |
 | [ViewportCopy](./commands/viewport-copy/) | تكرار إطار عرض إلى موضع جديد |
-| [PageManager](./commands/page-manager/) | تحرير حجم الورقة والمقياس للتخطيط النشط |
+| [PageManager](./commands/page-manager/) | تحرير حجم الورقة والمقياس لتخطيط |
 
 ## الكتل
 
@@ -98,6 +100,7 @@ order: 1
 | [Zoom In](./commands/zoom-in/) | تكبير إطار العرض |
 | [Zoom Out](./commands/zoom-out/) | تصغير إطار العرض |
 | [Fit](./commands/fit/) | احتواء جميع العناصر في إطار العرض |
+| [Object Snap Settings](./commands/object-snap-settings/) | كل إعدادات شريط التحكم في نافذة واحدة |
 
 ## القياس
 
@@ -116,6 +119,7 @@ order: 1
 | [Font Manager](./commands/font-manager/) | تصفح واختر الخطوط، وارفع خطوط TTF مخصصة |
 | [FontAdd](./commands/font-add/) | ارفع خط TTF مخصص مباشرةً من المحطة |
 | [Hatch Manager](./commands/hatch-manager/) | تصفح مكتبة أنماط التظليل وارفع ملفات .pat |
+| [HatchAdd](./commands/hatch-add/) | ارفع ملف نمط .pat من المحطة |
 | [نمط النص](./commands/text-style/) | إنشاء أنماط نص مسماة للنص الجديد وإدارتها |
 | [نمط الخط الرصاصي](./commands/leader-style/) | إنشاء أنماط خطوط رائدة متعددة مسماة وإدارتها |
 | [نمط الأبعاد](./commands/dimension-style/) | إنشاء الأنماط المسماة للأبعاد الجديدة وإدارتها |
@@ -133,13 +137,13 @@ order: 1
 
 ## الاسترداد
 
-إذا تعطّل التطبيق عند كل بدء تشغيل (مثلاً بعد العمل مع إحداثيات كبيرة جداً)، يمكنك مسح جميع البيانات المحفوظة محلياً بإضافة `?reset` إلى عنوان URL:
+إذا تعطّل التطبيق عند كل بدء تشغيل (مثلاً بعد العمل مع إحداثيات كبيرة جداً)، يمكنك مسح جميع البيانات المحفوظة محلياً بإضافة `?resetKulmanLocalStorage` إلى عنوان URL:
 
 ```
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-يؤدي هذا إلى حذف كل شيء من قاعدة بيانات المتصفح المحلية وبدء رسم فارغ جديد. تُزيل معامل `?reset` نفسه من عنوان URL تلقائياً. استخدم هذا كملاذ أخير عندما يتعذّر الوصول إلى [Wipe Storage](./commands/wipestorage/) لأن التطبيق لا يُحمَّل أصلاً.
+يؤدي هذا إلى حذف كل شيء من قاعدة بيانات المتصفح المحلية وبدء رسم فارغ جديد. تُزيل معامل `?resetKulmanLocalStorage` نفسه من عنوان URL تلقائياً. استخدم هذا كملاذ أخير عندما يتعذّر الوصول إلى [Wipe Storage](./commands/wipestorage/) لأن التطبيق لا يُحمَّل أصلاً.
 
 ## كيف تعمل الأوامر
 

@@ -1,6 +1,6 @@
 ---
 title: Arahan Copy — Duplikasi Entiti ke Kedudukan Baru
-description: Arahan Copy mencipta duplikat entiti yang dipilih sambil mengekalkan asal di tempat. Menyokong pra-pemilihan, penguncian sudut, dan input jarak tepat. Salinan diletakkan dan arahan keluar; asal kekal tidak berubah.
+description: Arahan Copy mencipta duplikat entiti yang dipilih sambil mengekalkan asal di tempat. Menyokong pra-pemilihan, penguncian sudut, dan input jarak tepat. Arahan terus meletakkan salinan sehingga anda menamatkannya; asal kekal tidak berubah.
 keywords: [arahan salin CAD, duplikasi entiti CAD, salin objek CAD, klon geometri CAD, kunci sudut salin, jarak tepat salin, kulmanlab]
 group: edit
 order: 2
@@ -47,7 +47,7 @@ Pada langkah titik asas atau destinasi, taip kedudukan tepat dan bukannya mengkl
 
 ## Penguncian sudut dan jarak tepat
 
-Selepas titik asas ditetapkan, arahan snap ke paksi 45° (0°, 45°, 90°, 135°, …) apabila kursor cukup jauh dan berhampiran paksi. Semasa dikunci, taip jarak dan tekan **Enter** untuk meletakkan salinan tepat pada offset tersebut.
+Selepas titik asas ditetapkan, arahan snap ke langkah penjejakan sudut (45° secara lalai, ditetapkan dengan **ANGL**) apabila kursor cukup jauh dan berhampiran paksi. Semasa dikunci, taip jarak dan tekan **Enter** untuk meletakkan salinan tepat pada offset tersebut.
 
 | Kekunci | Tindakan |
 |---------|---------|
@@ -65,6 +65,7 @@ Selepas titik asas ditetapkan, arahan snap ke paksi 45° (0°, 45°, 90°, 135°
 | `,` | Kunci X dan beralih ke kemasukan Y |
 | `Backspace` | Padam aksara terakhir yang ditaip |
 | `Enter` | Sahkan koordinat atau gunakan salinan pada jarak yang ditaip |
+| `Enter` / `Space` (tanpa apa-apa ditaip) | Tamatkan selepas meletakkan salinan |
 | `Escape` | Batal dan tetapkan semula |
 
 ## Pemilihan semasa arahan
@@ -76,9 +77,9 @@ Selepas titik asas ditetapkan, arahan snap ke paksi 45° (0°, 45°, 90°, 135°
 | **Seret kiri** (silang) | Menambah entiti yang bersilang dengan sempadan kotak |
 | **Enter** / **Space** | Mengesahkan pemilihan |
 
-## Selepas salinan
+## Meletakkan beberapa salinan
 
-**Asal kekal dipilih** — salinan baharu ditambah ke lukisan tetapi pemilihan dikosongkan dan arahan keluar. Untuk bekerja dengan salinan serta-merta, jalankan Copy lagi pada pemilihan, atau mulakan arahan baru.
+Arahan kekal aktif selepas satu salinan: setiap destinasi seterusnya meletakkan satu set lagi, diukur dari titik asas yang sama. Tekan **Enter** atau **Space** untuk menamatkan (apabila tiada apa-apa sedang ditaip), yang turut mengosongkan pemilihan, atau tekan **Escape**.
 
 ## Copy berbanding Move
 
@@ -86,7 +87,7 @@ Selepas titik asas ditetapkan, arahan snap ke paksi 45° (0°, 45°, 90°, 135°
 |---|------|------|
 | Asal | Kekal di tempat | Dibuang dari kedudukan asal |
 | Bilangan hasil | Bertambah dengan bilangan entiti yang disalin | Tidak berubah |
-| Selepas operasi | Asal masih dipilih | Entiti yang dipindah dipilih di kedudukan baru |
+| Selepas operasi | Arahan terus meletakkan salinan sehingga ditamatkan | Arahan tamat, entiti yang dipindah dipilih |
 | Terbaik untuk | Mengulang geometri, susun atur simetri | Mengubah kedudukan geometri |
 
 ## Entiti yang disokong

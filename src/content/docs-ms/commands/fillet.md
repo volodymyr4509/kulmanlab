@@ -1,6 +1,6 @@
 ---
 title: Arahan Fillet — Bundarkan Sudut dengan Lengkok Tangen
-description: Arahan Fillet membundarkan sudut antara dua segmen Line, Arc atau Polyline dengan lengkok tangen berjejari tertentu. Membundarkan sudut milik poliline itu sendiri memasukkan lengkok terus ke dalamnya; membundarkan merentasi poliline terbuka menggabungkan kedua-dua belah menjadi poliline baharu.
+description: Arahan Fillet membundarkan sudut antara dua segmen Line, Arc, Circle atau Polyline dengan lengkok tangen berjejari tertentu. Membundarkan sudut milik poliline itu sendiri memasukkan lengkok terus ke dalamnya; membundarkan merentasi poliline terbuka menggabungkan kedua-dua belah menjadi poliline baharu.
 keywords: [arahan fillet CAD, bundarkan sudut CAD, lengkok fillet, lengkok tangen, fillet poliline, fillet lengkok, kulmanlab]
 group: edit
 order: 11
@@ -8,15 +8,15 @@ order: 11
 
 # Fillet
 
-Arahan `Fillet` membundarkan sudut antara dua segmen [Line](../line/), [Arc](../arc/) atau [Polyline](../polyline/) dengan memasukkan lengkok tangen berjejari tertentu, memotong (atau menggabungkan) entiti yang dipilih kembali ke titik tersebut.
+Arahan `Fillet` membundarkan sudut antara dua segmen [Line](../line/), [Arc](../arc/), [Circle](../circle/) atau [Polyline](../polyline/) dengan memasukkan lengkok tangen berjejari tertentu, memotong (atau menggabungkan) entiti yang dipilih kembali ke titik tersebut.
 
-Fillet berfungsi pada entiti **Line, Arc dan Polyline** — termasuk segmen lurus atau lengkok milik poliline itu sendiri.
+Fillet berfungsi pada entiti **Line, Arc, Circle dan Polyline** — termasuk segmen lurus atau lengkok milik poliline itu sendiri.
 
 ## Menggunakan fillet
 
 1. Taip `Fillet` dalam terminal atau klik butang bar alat **Fillet**.
 2. **Taip jejari fillet** dan tekan **Enter**.
-3. **Klik garis, lengkok atau segmen poliline pertama** — bahagian yang anda klik menentukan sisi mana persimpangan yang dikekalkan.
+3. **Klik garis, lengkok, bulatan atau segmen poliline pertama** — bahagian yang anda klik menentukan sisi mana persimpangan yang dikekalkan.
 4. **Tuding ke entiti kedua** — pratonton lengkok bertitik-titik menunjukkan fillet yang akan dihasilkan. Gerakkan kursor ke sisi yang ingin anda kekalkan.
 5. **Klik** untuk menggunakan.
 
@@ -35,6 +35,12 @@ Apabila dua entiti bersilang antara satu sama lain, fillet digunakan pada sudut 
 - Klik berhampiran satu hujung entiti pertama untuk memilih separuh itu.
 - Gerakkan kursor ke separuh yang dikehendaki dari entiti kedua — pratonton bertitik-titik dikemas kini secara langsung.
 
+## Bulatan dan jejari 0
+
+- **Bulatan** tidak pernah dipotong: ia kekal utuh, bahagian satu lagi dipotong kepadanya, dan fillet ialah lengkok berasingan. Dua bulatan hanya mendapat lengkok di antaranya.
+- Jejari **0** tidak menambah lengkok: kedua-dua bahagian dipotong atau dipanjangkan untuk bertemu pada sudut tajam. Dua bulatan tiada apa untuk dipotong, jadi ia ditolak.
+- Antara garis dan lengkok, atau dua lengkok, sisi sudut yang anda klik ialah sisi yang dikekalkan.
+
 ## Apa yang arahan cipta
 
 Hasilnya bergantung pada apa yang anda pilih:
@@ -47,7 +53,7 @@ Lengkok yang dimasukkan atau dipanjangkan mewarisi tetapan lineweight, warna, la
 
 ## Sudut tanpa sudut sebenar untuk dibundarkan
 
-Jika dua segmen yang dipilih sudah bertemu secara tangen pada bucu bersama — sudut poliline yang lurus, atau garis yang beralih dengan lancar ke segmen lengkok kesinambungan tangen — maka tiada sudut sebenar yang boleh dibundarkan oleh mana-mana bulatan. Fillet mengesan ini dan menolak dengan mesej `cannot fillet: no tangent circle fits there` dan bukannya melukis gelung yang tidak diingini.
+Jika dua segmen yang dipilih sudah bertemu secara tangen pada bucu bersama — sudut poliline yang lurus, atau garis yang beralih dengan lancar ke segmen lengkok kesinambungan tangen — maka tiada sudut sebenar yang boleh dibundarkan oleh mana-mana bulatan. Fillet mengesan ini dan menolak dengan mesej `Tidak boleh fillet, tiada bulatan tangen yang muat` dan bukannya melukis gelung yang tidak diingini.
 
 ## Rujukan papan kekunci
 
@@ -65,7 +71,8 @@ Jika dua segmen yang dipilih sudah bertemu secara tangen pada bucu bersama — s
 | Line | Ya |
 | Arc | Ya |
 | Polyline (segmen lurus atau lengkok) | Ya |
-| Circle, Ellipse | Tidak |
+| Circle | Ya — dibiarkan utuh |
+| Ellipse | Tidak |
 | Text, Spline, Dimension, Leader | Tidak |
 
 ## Fillet berbanding Chamfer
@@ -75,4 +82,4 @@ Jika dua segmen yang dipilih sudah bertemu secara tangen pada bucu bersama — s
 | Jenis sudut | Lengkok membulat | Potongan lurus |
 | Input | Satu jejari | Dua jarak (d1, d2) |
 | Entiti yang dimasukkan | Arc | Line |
-| Entiti yang disokong | Line, Arc dan Polyline (segmen lurus atau lengkok) | Line dan Polyline (segmen lurus sahaja) |
+| Entiti yang disokong | Line, Arc, Circle dan Polyline (segmen lurus atau lengkok) | Line dan Polyline (segmen lurus sahaja) |

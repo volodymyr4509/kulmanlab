@@ -13,7 +13,8 @@ Arahan `UlangTindakan` melangkah ke hadapan melalui sejarah batal, menggunakan s
 ## Cara buat semula
 
 - Taip `UlangTindakan` dalam terminal, atau
-- Klik butang bar alat **Redo**.
+- Klik butang bar alat **Redo**, atau
+- Tekan `Ctrl+Shift+Z` (`Cmd+Shift+Z` pada macOS).
 
 Setiap invokasi menggunakan semula satu tindakan yang sebelumnya dibatalkan. Invoke berulang kali untuk melangkah ke hadapan melalui semua entri redo yang tersedia.
 

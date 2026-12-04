@@ -77,7 +77,7 @@ p1
 | `Enter` | מאשר את הערך וסוגר את העורך |
 | מרובת שורות | לא נתמך |
 
-ראו [עורך טקסט — מצב simple](../../interface/text-editor/#simple-mode) להפניה המלאה.
+ראו [עורך טקסט — מצב simple](../../interface/text-editor/#מצב-simple) להפניה המלאה.
 
 ## שרשור מידות
 

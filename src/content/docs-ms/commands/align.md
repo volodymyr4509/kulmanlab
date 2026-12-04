@@ -19,7 +19,7 @@ Arahan `Jajarkan` meletakkan semula entiti yang dipilih menggunakan satu atau du
 3. **Klik titik sumber pertama (S1)**, kemudian **klik titik destinasi pertama (D1)**.
 4. **Klik titik sumber kedua (S2)**, atau tekan **Enter** atau **Space** untuk terus menggunakan penjajaran pergerakan sahaja.
 5. **Klik titik destinasi kedua (D2)**.
-6. Jawab gesaan skala: tekan **Y** untuk menskala, atau **N** / **Enter** untuk mengekalkan saiz asal.
+6. Jawab gesaan skala: tekan **Y** untuk menskala, atau **T** / **Enter** untuk mengekalkan saiz asal.
 
 **Aktifkan, kemudian pilih** — mulakan arahan tanpa apa-apa yang dipilih:
 
@@ -28,7 +28,7 @@ Arahan `Jajarkan` meletakkan semula entiti yang dipilih menggunakan satu atau du
 3. Tekan **Enter** atau **Space** untuk mengesahkan pemilihan.
 4. Teruskan dengan S1 → D1 → S2 → D2 → gesaan skala seperti di atas.
 
-> Terminal hanya memerlukan huruf yang cukup untuk tidak jelas — menaip `al` dan menekan **Enter** mengaktifkan Align secara terus, kerana tiada arahan lain bermula dengan dua huruf tersebut.
+> Terminal hanya memerlukan huruf yang cukup untuk tidak jelas — menaip `jaj` dan menekan **Enter** mengaktifkan Align secara terus, kerana tiada arahan lain bermula dengan huruf-huruf tersebut.
 
 ## Anatomi penjajaran
 
@@ -55,9 +55,9 @@ Selepas D1 diletakkan, tekan **Enter** atau **Space** dan bukannya mengklik titi
 Sebaik sahaja S2 dan D2 kedua-duanya diletakkan:
 
 - **Sudut putaran** — perbezaan antara arah destinasi (`D1 → D2`) dan arah sumber (`S1 → S2`).
-- **Gesaan skala** — `scale objects to alignment points? [Yes/No] <N>` muncul, dengan **No** sebagai lalai:
+- **Gesaan skala** — `Skalakan objek ke titik penjajaran? [Ya/Tidak] <T>` muncul, dengan **Tidak** sebagai lalai:
   - Tekan **Y** untuk turut menskala pemilihan secara seragam sekitar D1 supaya jarak `S1–S2` menjadi jarak `D1–D2`.
-  - Tekan **N** atau **Enter** untuk mengekalkan saiz asal — hanya pergerakan dan putaran digunakan.
+  - Tekan **T** atau **Enter** untuk mengekalkan saiz asal — hanya pergerakan dan putaran digunakan.
 
 Menekan sebarang kekunci pada gesaan skala menggunakan penjajaran serta-merta — tiada langkah pengesahan berasingan selepas memilih Ya atau Tidak.
 
@@ -68,8 +68,8 @@ Menekan sebarang kekunci pada gesaan skala menggunakan penjajaran serta-merta �
 | `Enter` / `Space` | Sahkan pemilihan dan maju ke fasa S1 |
 | `Enter` / `Space` (pada langkah S2) | Langkau putaran — gunakan penjajaran pergerakan sahaja menggunakan S1 dan D1 |
 | `Y` | Gunakan penjajaran dengan skala |
-| `N` / `Enter` (pada gesaan skala) | Gunakan penjajaran tanpa skala |
-| `Escape` | Semasa meletakkan titik: buang titik yang diletakkan dan kembali ke fasa pemilihan; tanpa apa-apa yang dipilih: batalkan arahan |
+| `T` / `Enter` (pada gesaan skala) | Gunakan penjajaran tanpa skala |
+| `Escape` | Batalkan arahan |
 
 ## Pemilihan semasa arahan
 
@@ -97,4 +97,4 @@ Entiti yang dijajarkan kekal dipilih di kedudukan baru, dan arahan berakhir seca
 
 ## Entiti yang disokong
 
-Align berfungsi pada setiap jenis entiti yang disokong oleh Move, Rotate, dan Scale — operasi `translate`, `Putar`, dan `Skala` yang sama yang digunakan arahan-arahan tersebut digunakan secara berurutan, jadi tiada yang dikecualikan.
+Align berfungsi pada setiap jenis entiti yang disokong oleh Move, Rotate, dan Scale — operasi `translate`, `rotate`, dan `scale` yang sama yang digunakan arahan-arahan tersebut digunakan secara berurutan, jadi tiada yang dikecualikan.

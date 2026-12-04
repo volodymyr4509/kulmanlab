@@ -1,6 +1,6 @@
 ---
 title: Arahan Mirror — Cerminkan Entiti Merentasi Paksi Dua Titik
-description: Arahan Mirror mencerminkan entiti yang dipilih merentasi garis cermin yang ditakrifkan oleh dua klik. Asal sentiasa disimpan — Mirror mencipta salinan yang dicerminkan baharu. Paksi cermin boleh berada pada mana-mana sudut dan snap ke gandaan 45°.
+description: Arahan Mirror mencerminkan entiti yang dipilih merentasi garis cermin yang ditakrifkan oleh dua klik. Secara lalai asal dikekalkan dan salinan tercermin ditambah. Paksi boleh berada pada mana-mana sudut dan terkunci pada langkah penjejakan sudut.
 keywords: [arahan cermin CAD, cermin entiti CAD, simetri cermin CAD, balik objek CAD, paksi cermin CAD, kulmanlab]
 group: edit
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Mirror
 
-Arahan `Cermin` mencipta salinan entiti yang dipilih yang dicerminkan merentasi paksi dua titik. Asal **sentiasa disimpan** — tidak seperti [Move](../move/) atau [Rotate](../rotate/), Mirror tidak pernah mengubah suai entiti sedia ada; ia hanya menambah yang baharu.
+Arahan `Cermin` mencerminkan entiti yang dipilih merentasi paksi dua titik. Secara lalai ia mengekalkan asal dan menambah salinan yang dicerminkan; dengan **Salin** dimatikan, ia membalikkan objek yang dipilih di tempatnya.
 
 ## Dua cara untuk memulakan
 
@@ -35,11 +35,15 @@ Arahan `Cermin` mencipta salinan entiti yang dipilih yang dicerminkan merentasi 
 
 Pratonton langsung salinan yang dicerminkan mengikuti kursor semasa anda meletakkan titik paksi kedua.
 
+## Pilihan Salin
+
+Kedua-dua gesaan paksi menunjukkan `[Salin=aktif]`. Taip `S` untuk menukarnya: dengan `tidak aktif`, asal digantikan oleh imej cerminnya dan bukannya dikekalkan. Mirror bermula dengan Salin aktif setiap kali. Huruf mengikut bahasa antara muka.
+
 ## Paksi cermin
 
 Paksi adalah garis tak terbatas melalui dua titik yang diklik. Ia boleh berada pada mana-mana sudut:
 
-- Gerakkan kursor hampir ke **paksi snap 45°** (0°, 45°, 90°, 135°, …) dan paksi dikunci ke sudut tersebut — berguna untuk pantulan mendatar, menegak, atau pepenjuru yang bersih.
+- Gerakkan kursor hampir ke **arah penjejakan sudut** (langkah 45° secara lalai) dan paksi dikunci ke sudut tersebut — berguna untuk pantulan mendatar, menegak, atau pepenjuru yang bersih.
 - Klik jauh dari zon snap untuk paksi sudut bebas.
 
 ## Kemasukan koordinat
@@ -60,6 +64,7 @@ Pada mana-mana langkah titik paksi, taip kedudukan tepat dan bukannya mengklik:
 | `,` | Kunci X dan beralih ke kemasukan Y |
 | `Backspace` | Padam aksara terakhir yang ditaip |
 | `Enter` | Sahkan koordinat yang ditaip |
+| `S` | Hidupkan atau matikan Salin (gesaan paksi) |
 | `Escape` | Batal dan tetapkan semula |
 
 ## Pemilihan semasa arahan
@@ -89,6 +94,6 @@ Setiap jenis entiti disokong. Geometri dicerminkan merentasi paksi secara matema
 
 | | Mirror | Copy |
 |---|--------|------|
-| Asal | Sentiasa disimpan | Sentiasa disimpan |
+| Asal | Dikekalkan, kecuali Salin dimatikan | Sentiasa dikekalkan |
 | Kedudukan entiti baharu | Dicerminkan merentasi paksi | Diimbangi oleh vektor anjakan |
 | Terbaik untuk | Reka bentuk simetri, ciri dwisisi | Mengulang geometri dalam mana-mana arah |

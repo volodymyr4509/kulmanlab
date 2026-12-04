@@ -14,7 +14,7 @@ Arahan **Import** memuatkan lukisan sedia ada dari sistem fail tempatan anda ke 
 
 1. Klik butang bar alat **Import** (ikon folder) dalam panel Fail di bahagian atas skrin.
 2. Pemilih fail pelayar anda terbuka. Navigasi ke fail lukisan anda dan pilihnya.
-3. Lukisan dimuatkan ke kanvas serta-merta. Viewport memuatkan semua entiti secara automatik.
+3. Lukisan dimuatkan ke kanvas dan viewport memuatkan semua entiti secara automatik. Untuk fail besar, satu bar menyapu di bawah bar alat sehingga lukisan muncul.
 
 Sebagai alternatif, anda boleh seret dan lepas fail terus ke kanvas.
 
@@ -54,7 +54,7 @@ Entiti yang menggunakan jenis DXF yang tidak disokong dilangkau secara senyap �
 
 ## Penamaan fail dan storan
 
-Fail yang diimport mengekalkan nama asalnya. Jika nama itu sudah digunakan oleh lukisan lain yang disimpan, akhiran gaya Finder/Explorer ditambah secara automatik (`myplan (2)`, `myplan (3)`, …) supaya entri sedia ada tidak pernah ditimpa. Anda boleh menamakan semula fail kemudian daripada [File Manager](../file-manager/#renaming-a-file).
+Fail yang diimport mengekalkan nama asalnya. Jika nama itu sudah digunakan oleh lukisan lain yang disimpan, akhiran gaya Finder/Explorer ditambah secara automatik (`myplan (2)`, `myplan (3)`, …) supaya entri sedia ada tidak pernah ditimpa. Anda boleh menamakan semula fail kemudian daripada [File Manager](../file-manager/#menamakan-semula-fail).
 
 Lukisan disimpan secara automatik ke storan pelayar (IndexedDB) selepas import, jadi ia muncul dalam panel [File Manager](../file-manager/) dan bertahan muat semula halaman.
 
@@ -70,7 +70,7 @@ KulmanLab membuka semula fail yang paling baru-baru ini diedit secara automatik 
 
 | Masalah | Kemungkinan punca | Pembetulan |
 |---------|-------------------|-----------|
-| Kanvas kosong selepas import | Entiti DXF menggunakan jenis yang tidak disokong (cth. INSERT) | Entiti dilangkau — terminal menyenaraikan setiap jenis yang dilangkau beserta bilangan, contohnya `Could not read INSERT: 12`. Fail yang langsung bukan lukisan sah melaporkan `Could not read <file>: not a valid drawing file` |
+| Kanvas kosong selepas import | Fail hanya mengandungi jenis entiti yang tidak dibaca | Entiti itu dilangkau — terminal menyenaraikan setiap jenis yang dilangkau beserta bilangan, contohnya `Tidak dapat membaca 3DFACE: 12`. Fail yang langsung bukan lukisan sah melaporkan `Tidak dapat membaca <file>: bukan fail lukisan yang sah` |
 | Butang import tidak membuat apa-apa | Pelayar menyekat pemilih fail | Klik butang sekali lagi; sesetengah pelayar memerlukan isyarat pengguna baharu |
 | Dimensi kelihatan salah | DXF dari alat yang menulis geometri dimensi bukan standard | Eksport semula dari aplikasi sumber menggunakan versi DXF semasa |
 

@@ -32,14 +32,14 @@ Klik butang bar alat **Match Properties** (ikon penggelek cat) dalam panel Garis
 
 ## Sifat yang disalin
 
-MatchProperties menyalin sifat yang dimiliki kelas asas kongsi antara sumber dan sasaran. Sekurang-kurangnya, **semua jenis entiti** berkongsi sifat-sifat ini:
+Apa yang disalin bergantung pada persamaan antara sumber dan sasaran:
 
-| Sifat | Penerangan |
-|-------|------------|
-| **Color** | Indeks warna entiti (termasuk "By Layer" / "By Block") |
-| **Layer** | Lapisan yang dimiliki entiti |
+| Sifat | Disalin antara |
+|-------|----------------|
+| **Color**, **Layer** | Mana-mana dua entiti |
+| **Lineweight**, **Linetype**, **Linetype Scale** | Mana-mana dua daripada: garis, poliline, bulatan, lengkok, elips, spline, dimensi, leader — tidak perlu daripada jenis yang sama |
 
-Apabila sumber dan sasaran adalah jenis entiti yang sama (cth. kedua-duanya adalah dimensi), sifat khusus jenis tambahan juga disalin — contohnya ketinggian teks, saiz anak panah, tetapan garis sambungan.
+Apabila sumber dan sasaran daripada jenis yang sama (cth. kedua-duanya dimensi), sifat khusus jenisnya turut disalin — ketinggian teks, saiz anak panah, tetapan garis sambungan dan seumpamanya.
 
 Geometri (koordinat, jejari, panjang, dll.) tidak pernah terjejas.
 

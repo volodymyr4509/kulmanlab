@@ -34,7 +34,7 @@ Arahan `Sudut` mengukur sudut dalam di bucu yang dibentuk oleh dua segmen garis 
 2. **Klik titik pertama** — satu hujung lengan sudut. Atau taip `X,Y` dan tekan **Enter** untuk koordinat tepat.
 3. **Klik bucu** — sudut di mana dua lengan bertemu. Kemasukan koordinat juga berfungsi di sini.
 4. **Klik titik ketiga** — hujung lengan kedua. Kemasukan koordinat juga berfungsi di sini. Meletakkan titik ini mencetak hasilnya.
-5. **Klik lagi** (pilihan) untuk memulakan pengukuran baharu dari klik tersebut sebagai titik pertama baharu.
+5. **Klik di mana-mana atau tekan mana-mana kekunci** untuk menyingkirkan hasil dan menamatkan arahan.
 
 ## Konvensyen sudut dalam
 
@@ -44,9 +44,9 @@ Arahan mengira sudut menggunakan hasil darab titik dua sinaran dari bucu:
 - Urutan anda mengklik titik akhir tidak menjejaskan hasilnya — hanya kedudukan bucu yang penting.
 - Titik sejajar (ketiga-tiganya pada satu garis) mengembalikan 0° atau 180°.
 
-## Merantai pengukuran
+## Selepas hasil
 
-Selepas keputusan muncul, mengklik serta-merta memulakan pengukuran seterusnya — titik yang diklik menjadi titik pertama baharu. Arahan tidak pernah keluar secara automatik sehingga anda menekan `Escape`.
+Hasil kekal dalam gesaan sehingga klik atau tekanan kekunci anda yang seterusnya, yang menamatkan arahan. Untuk mengukur lagi, jalankan `Sudut` sekali lagi (**Enter** atau **Space** tanpa apa-apa ditaip mengulang arahan terakhir).
 
 ## Angle berbanding Distance
 
@@ -75,7 +75,7 @@ Daripada mengklik, taip kedudukan tepat untuk mana-mana tiga titik:
 | `,` | Kunci X dan beralih ke kemasukan Y |
 | `Backspace` | Padam aksara terakhir yang ditaip |
 | `Enter` | Sahkan koordinat yang ditaip |
-| `Escape` | Batal dan tetapkan semula ke langkah 2 |
+| `Escape` | Batal dan keluar |
 
 ## Nota
 

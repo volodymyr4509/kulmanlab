@@ -13,7 +13,7 @@ Perintah `Poligon` melukis poligon sekata — semua sisi dan sudut sama — deng
 ## Melukis poligon
 
 1. Taip `Poligon` dalam terminal dan masukkan **bilangan sisi** — nombor bulat dari 3 hingga 1024 — kemudian tekan **Enter** atau **Space**. Gesaan diisi awal dengan bilangan yang terakhir digunakan (4 pada kali pertama); mula menaip untuk menggantikannya. Apa-apa yang lain ditolak dan kekal dalam gesaan untuk dibetulkan.
-2. **Klik pusat**, atau taip `X,Y` dan tekan **Enter** untuk koordinat tepat. Tekan `E` dahulu untuk bermula daripada sisi sebaliknya (lihat di bawah).
+2. **Klik pusat**, atau taip `X,Y` dan tekan **Enter** untuk koordinat tepat. Tekan `S` dahulu untuk bermula daripada sisi sebaliknya (lihat di bawah).
 3. **Klik jejari** — poligon dipratonton secara langsung — atau taip jejari dan tekan **Enter** atau **Space**.
 4. Poligon diletakkan dan perintah tamat.
 
@@ -21,10 +21,10 @@ Perintah `Poligon` melukis poligon sekata — semua sisi dan sudut sama — deng
 
 | Pilihan | Kekunci | Kesan |
 |---|---|---|
-| Edge | `E` | Titik pertama menjadi satu hujung sisi dan bukannya pusat. Pilih hujung kedua; bucu lain dibina melawan arah jam, di sebelah kiri sisi dari hujung pertama ke kedua. Tekan `E` sekali lagi untuk kembali ke pusat. |
-| Inside | `I` | Hidup secara lalai dan dikekalkan dari satu poligon ke yang seterusnya. Hidup: bucu berada pada bulatan berjejari yang diberi. Mati: poligon berada di luar bulatan itu, dengan titik tengah setiap sisi di atasnya. |
+| Sisi | `S` | Titik pertama menjadi satu hujung sisi dan bukannya pusat. Pilih hujung kedua; bucu lain dibina melawan arah jam, di sebelah kiri sisi dari hujung pertama ke kedua. Tekan `S` sekali lagi untuk kembali ke pusat. |
+| Dalam | `D` | Hidup secara lalai dan dikekalkan dari satu poligon ke yang seterusnya. Hidup: bucu berada pada bulatan berjejari yang diberi. Mati: poligon berada di luar bulatan itu, dengan titik tengah setiap sisi di atasnya. |
 
-- Klik meletakkan bucu (Inside hidup) atau titik tengah sisi (Inside mati) tepat di kedudukan kursor, jadi kursor juga menetapkan orientasi.
+- Klik meletakkan bucu (Dalam hidup) atau titik tengah sisi (Dalam mati) tepat di kedudukan kursor, jadi kursor juga menetapkan orientasi.
 - Jejari yang ditaip tidak mempunyai arah untuk disasarkan, jadi poligon diletakkan dengan sisi paling bawahnya mendatar — melainkan kunci sudut dihidupkan, maka ia mengikut sudut yang dikunci.
 - Setiap pilihan ditawarkan pada langkahnya sendiri dan boleh dialih walaupun semasa nombor sedang ditaip.
 
@@ -33,8 +33,8 @@ Perintah `Poligon` melukis poligon sekata — semua sisi dan sudut sama — deng
 | Kekunci | Tindakan |
 |---|---|
 | `0`–`9`, `.` | Taip bilangan sisi, jejari, koordinat atau panjang |
-| `E` | Hidupkan atau matikan Edge (langkah titik pertama) |
-| `I` | Hidupkan atau matikan Inside (langkah jejari) |
+| `S` | Hidupkan atau matikan Sisi (langkah titik pertama) |
+| `D` | Hidupkan atau matikan Dalam (langkah jejari) |
 | `Enter` / `Space` | Sahkan bilangan sisi atau jejari |
 | `Escape` | Batal |
 

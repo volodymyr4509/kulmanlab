@@ -24,7 +24,7 @@ Perintah `TitikBerselang` meletakkan [titik](../point/) pada jarak tetap di sepa
 - Pada objek tertutup — bulatan, polyline tertutup, elips penuh atau splin tertutup — pengukuran bermula dari permulaan objek itu sendiri, di mana-mana pun anda klik: bulatan dari sudut 0 lawan arah jam, polyline tertutup dari bucu pertamanya. Titik berhenti sebelum permulaan.
 - Panjang 0 atau kurang, lebih panjang daripada objek, atau yang memberi lebih daripada 32767 titik ditolak: terminal menyatakan sebabnya dan mengosongkannya supaya anda boleh menaip semula.
 
-Backspace memadam aksara terakhir. Escape bermula semula, supaya anda boleh memilih objek lain. Enter atau Space sebelum objek dipilih menamatkan perintah.
+Backspace memadam aksara terakhir. Escape membatalkan perintah. Enter atau Space sebelum objek dipilih menamatkan perintah.
 
 ---
 

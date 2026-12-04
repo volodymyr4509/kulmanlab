@@ -72,9 +72,10 @@ Tiada grip "gerakkan keseluruhan spline". Untuk menterjemahkan keseluruhan splin
 | [Mirror](../mirror/) | Mencerminkan semua titik fit merentasi paksi cermin |
 | [Scale](../scale/) | Mengskala semua titik fit secara seragam dari titik asas |
 | [Trim](../trim/) | Memotong spline pada persilangannya — setiap kepingan ialah lengkung yang sama pada bahagian yang lebih kecil |
+| [Offset](../offset/) | Mencipta spline pada jarak tetap dari yang ini |
 | [Delete](../delete/) | Membuang spline |
 
-Spline menyokong **Trim**, tetapi tidak menyokong **Offset** atau **Extend**.
+Spline menyokong **Trim** dan **Offset**, tetapi tidak menyokong **Extend**.
 
 ## Sifat
 

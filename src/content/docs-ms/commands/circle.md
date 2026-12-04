@@ -1,6 +1,6 @@
 ---
-title: Arahan Circle — Lukis Bulatan mengikut Pusat dan Jejari
-description: Arahan Circle meletakkan bulatan dengan mengklik titik pusat kemudian mengklik atau menaip jejari. Empat grip kardinal membolehkan anda mengubah saiz jejari dengan menyeret tanpa menjalankan semula arahan. Pusingan penuh DXF sebagai entiti CIRCLE.
+title: Arahan Circle — Pusat, Diameter, 2 Titik dan 3 Titik
+description: Arahan Circle melukis bulatan daripada pusat dan jejari atau diameter, daripada dua hujung diameter, atau melalui tiga titik. Grip mengubah saiznya dengan seretan, dan ia pusingan penuh DXF sebagai entiti CIRCLE.
 keywords: [arahan bulatan CAD, lukis bulatan CAD, input jejari bulatan, grip ubah saiz bulatan, entiti DXF CIRCLE, dimradius bulatan, kulmanlab]
 group: shapes
 order: 4
@@ -8,7 +8,7 @@ order: 4
 
 # Circle
 
-Arahan `Bulatan` melukis bulatan yang ditakrifkan oleh titik pusat dan jejari. Selepas pusat diklik, anda boleh menetapkan jejari sama ada dengan mengklik titik kedua pada kanvas atau dengan menaip nombor tepat — kedua-dua pilihan aktif pada masa yang sama.
+Arahan `Bulatan` melukis bulatan dengan salah satu daripada empat cara; pusat dan jejari ialah cara permulaan. Selepas pusat diklik, anda boleh menetapkan jejari sama ada dengan mengklik titik kedua pada kanvas atau dengan menaip nombor tepat — kedua-dua pilihan aktif pada masa yang sama.
 
 ## Melukis bulatan
 
@@ -48,7 +48,18 @@ Selepas pusat diletakkan, menaip serta-merta membina nilai jejari:
 | `Backspace` | Padam aksara terakhir yang ditaip |
 | `Enter` | Letakkan bulatan pada jejari yang ditaip |
 
-Nilai yang terkumpul ditunjukkan dalam gesaan terminal (cth. `enter radius of circle: 25`). Pratonton dikemas kini untuk menunjukkan jejari yang ditaip semasa kursor mengawal arah penanda garis jejari.
+Nilai yang terkumpul ditunjukkan dalam gesaan terminal (cth. `Taip jejari atau [Diameter=tidak aktif]: 25`). Pratonton dikemas kini untuk menunjukkan jejari yang ditaip semasa kursor mengawal arah penanda garis jejari.
+
+## Cara lain melukis bulatan
+
+| Cara | Bagaimana | Kemudian pilih |
+|---|---|---|
+| Pusat, jejari | lalai | pusat, kemudian jejari |
+| Pusat, diameter | tekan `D` pada gesaan jejari | pusat, kemudian diameter |
+| 2 titik | taip `2P` pada gesaan pertama | dua hujung satu diameter |
+| 3 titik | taip `3P` pada gesaan pertama | tiga titik pada bulatan |
+
+Anda juga boleh memilih cara daripada anak panah pada butang **Circle**, atau dengan menahan butang. Arahan bermula mengikut cara bulatan terakhir dilukis, sehingga halaman dimuat semula. Tiga titik pada satu garis tidak membentuk bulatan, jadi anda boleh memilih titik ketiga semula. Huruf pilihan mengikut bahasa antara muka.
 
 ## Rujukan papan kekunci
 
@@ -56,6 +67,8 @@ Nilai yang terkumpul ditunjukkan dalam gesaan terminal (cth. `enter radius of ci
 |---------|---------|
 | `0`–`9`, `.`, `-` | Mula kemasukan koordinat X (fasa pusat), atau digit jejari (fasa jejari) |
 | `,` | Kunci X dan beralih ke kemasukan Y (fasa pusat) |
+| `2P`, `3P` | Tukar ke cara 2 titik atau 3 titik (gesaan pertama) |
+| `D` | Berikan diameter dan bukannya jejari (gesaan jejari) |
 | `Backspace` | Padam aksara terakhir yang ditaip |
 | `Enter` | Sahkan koordinat atau jejari yang ditaip |
 | `Escape` | Batal dan tetapkan semula |
@@ -118,8 +131,8 @@ Keempat-empat grip kardinal berkelakuan sama — jejari baru bersamaan jarak dar
 | | Circle | Arc |
 |---|--------|-----|
 | Rentang | Penuh 360° | Separa — ditakrifkan oleh sudut mula dan akhir |
-| Cara melukis | Pusat + jejari | Tiga titik pada kelengkungan |
-| Input bertaip | Nilai jejari | Tiada — klik sahaja |
+| Cara melukis | Pusat + jejari | Tiga titik pada kelengkungan, atau [cara lain](../arc/) |
+| Input bertaip | Jejari atau diameter | Sudut, panjang perentas, jejari atau arah, bergantung pada cara |
 | Grip ubah saiz | 4 titik kardinal | Titik mula dan akhir (sudut + jejari) |
 | Pendimensian | Jejari: [Dim Radius](../dim-radius/) · Diameter: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
 | Terbaik untuk | Lubang penuh, bulatan bolt, ciri bulat | Fillet, lengkung separa, laluan melengkung |

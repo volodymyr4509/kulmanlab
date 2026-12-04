@@ -83,7 +83,7 @@ Kerana segi empat tepat adalah poliline, pemilihan berfungsi dengan cara yang sa
 
 ## Arahan edit yang disokong
 
-Semua arahan edit poliline terpakai. Trim dan Extend adalah untuk [Line](../line/) sahaja dan tidak berfungsi pada segi empat tepat:
+Semua arahan edit poliline terpakai. Segi empat tepat ialah poliline tertutup, jadi [Trim](../trim/) boleh memotongnya tetapi [Extend](../extend/) tiada hujung untuk dipanjangkan:
 
 | Arahan | Apa yang berlaku pada segi empat tepat |
 |--------|-----------------------------------------|
@@ -93,6 +93,7 @@ Semua arahan edit poliline terpakai. Trim dan Extend adalah untuk [Line](../line
 | [Mirror](../mirror/) | Mencerminkan keempat-empat bucu merentasi paksi cermin |
 | [Scale](../scale/) | Mengskala keempat-empat bucu secara seragam dari titik asas |
 | [Offset](../offset/) | Mencipta segi empat tepat selari (masuk atau keluar) pada jarak tetap |
+| [Trim](../trim/) | Membuang satu bahagian antara dua persilangan, meninggalkan poliline terbuka |
 | [Delete](../delete/) | Membuang segi empat tepat daripada lukisan |
 
 ## Sifat
@@ -124,7 +125,7 @@ Apabila segi empat tepat dipilih, panel sifat menunjukkan medan yang sama sepert
 | Cara melukis | 2 klik (sudut) | Klik setiap bucu | Klik setiap titik akhir |
 | Jenis entiti | `LWPOLYLINE` tertutup | `LWPOLYLINE` terbuka atau tertutup | `LINE` setiap segmen |
 | Sisi sentiasa ortogon | Ya (semasa penciptaan) | Tidak | Tidak |
-| Trim / Extend | Tidak | Tidak | Ya |
+| Trim / Extend | Trim sahaja | Trim; Extend apabila terbuka | Ya |
 | Terbaik untuk | Kotak, bingkai, kawasan segi empat tepat | Garis luar dan laluan sewenang-wenangnya | Segmen individu, garis pembinaan |
 
 ## DXF — entiti LWPOLYLINE

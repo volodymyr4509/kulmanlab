@@ -17,7 +17,7 @@ Arahan `PenunjukBuang` membuang satu lengan kepala anak panah daripada pelbagai 
 3. **Gerakkan kursor berhampiran lengan** yang ingin dibuang — lengan yang paling hampir diserlahkan dengan penanda.
 4. **Klik** untuk membuang lengan tersebut.
 
-Lengan dibuang dan arahan kekal aktif — anda boleh terus mengklik pemimpin lain (atau yang sama) untuk membuang lebih banyak lengan. Tekan **Enter**, **Space**, atau **Escape** untuk selesai.
+Lengan dibuang dan arahan kekal pada pemimpin yang sama, jadi anda boleh membuang lebih banyak lengannya. Ia tamat sendiri apabila tinggal satu lengan; tekan **Enter**, **Space** atau **Escape** untuk selesai lebih awal. Untuk bekerja pada pemimpin lain, jalankan arahan sekali lagi.
 
 ```
   Sebelum:                   Selepas:

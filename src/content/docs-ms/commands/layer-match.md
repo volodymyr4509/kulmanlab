@@ -31,7 +31,7 @@ Arahan `LapisanSamakan` menugaskan semula lapisan entiti yang dipilih agar sepad
 | Kekunci | Tindakan |
 |---------|---------|
 | `Enter` / `Space` | Sahkan pemilihan sasaran dan maju ke fasa pilihan sumber |
-| `Escape` | Tetapkan semula — kembali ke pemilihan sasaran atau batal sepenuhnya |
+| `Escape` | Batalkan arahan |
 
 ## Butiran tingkah laku
 

@@ -21,9 +21,9 @@ Klik butang bar alat **Zoom Out** atau taip `Kecilkan` dalam terminal. Zum digun
 | 1.50× | 1.00× |
 | 2.25× | 1.50× |
 | 10.00× | 6.67× |
-| 0.015× | 0.01× (dihadkan) |
+| Sudah sejauh yang boleh | Tiada perubahan |
 
-Paras zum sentiasa ditunjukkan di **penjuru kanan bawah** kanvas. Had bawah adalah **0.01×**; langkah selanjutnya tidak membuat apa-apa.
+Paras zum sentiasa ditunjukkan di **penjuru kanan bawah** kanvas. Tiada nombor bawah yang tetap: zum keluar berhenti apabila paparan betul-betul memenuhi ruang lukisan, jadi ia bergantung pada saiz tetingkap.
 
 ## Zum keluar bar alat berbanding roda tatal
 

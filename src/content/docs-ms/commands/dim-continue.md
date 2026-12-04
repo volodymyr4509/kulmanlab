@@ -8,7 +8,7 @@ order: 6
 
 # Dimension Continue
 
-Arahan `dimcontinue` merantai dimensi baharu dari **garis sambungan kedua** dimensi sedia ada. Setiap segmen baharu diletakkan sepanjang paksi pengukuran yang sama dan pada offset garis dimensi yang sama seperti asas. Semua sifat gaya — saiz anak panah, ketinggian teks, panjang garis sambungan — disalin dari asas secara automatik.
+Arahan `DimensiSambung` merantai dimensi baharu dari **garis sambungan kedua** dimensi sedia ada. Setiap segmen baharu diletakkan sepanjang paksi pengukuran yang sama dan pada offset garis dimensi yang sama seperti asas. Semua sifat gaya — saiz anak panah, ketinggian teks, panjang garis sambungan — disalin dari asas secara automatik.
 
 ## Bagaimana dimensi berantai kelihatan
 
@@ -24,9 +24,9 @@ Setiap segi empat tepat adalah entiti `DIMENSION` yang berasingan. Mereka berkon
 
 ## Memulakan rantai
 
-1. Taip `dimcontinue` dalam terminal atau klik butang bar alat **Dimension Continue**.
-2. **Jika dimensi baru sahaja diletakkan** — arahan mengambilnya secara automatik sebagai asas (tiada klik diperlukan).
-3. **Jika tiada dimensi terkini wujud** — klik mana-mana dimensi sedia ada untuk menggunakannya sebagai asas.
+1. Taip `DimensiSambung` dalam terminal atau klik butang bar alat **Dimension Continue**.
+2. **Asas dipilih untuk anda** — dimensi linear atau sejajar terakhir dalam lukisan, tanpa perlu klik.
+3. **Hanya jika lukisan tidak mempunyai satu pun** anda diminta mengklik dimensi asas.
 4. **Klik asal garis sambungan seterusnya** — pratonton menunjukkan dimensi baharu semasa anda menggerakkan kursor. Atau taip `X,Y` dan tekan **Enter** untuk koordinat tepat.
 5. Terus mengklik (atau menaip) untuk memanjangkan rantai. Setiap dimensi yang diletakkan menjadi asas baharu secara automatik.
 6. Tekan **Enter**, **Space**, atau **Escape** untuk mengakhiri rantai.
@@ -42,7 +42,8 @@ Setiap segi empat tepat adalah entiti `DIMENSION` yang berasingan. Mereka berkon
 | Offset dan sambungan garis sambungan | Ya |
 | Penjajaran teks | Ya |
 | Nama gaya | Ya |
-| Warna, Lapisan | Tidak diwarisi — menggunakan lapisan semasa |
+| Warna, linetype, lineweight | Ya |
+| Lapisan | Tidak — menggunakan lapisan semasa |
 
 ## Penguncian arah pengukuran
 
@@ -85,7 +86,7 @@ Anda tidak boleh menukar arah di tengah rantai. Mulakan [Dimension Linear](../di
 | `Enter` | Mengkomit nilai dan menutup editor |
 | Berbilang baris | Tidak disokong |
 
-Lihat [Text Editor — mod mudah](../../interface/text-editor/#simple-mode) untuk rujukan penuh.
+Lihat [Text Editor — mod mudah](../../interface/text-editor/#mod-mudah) untuk rujukan penuh.
 
 ## DXF — entiti DIMENSION
 

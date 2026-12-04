@@ -8,7 +8,7 @@ order: 1
 
 # Leader
 
-Arahan `Penunjuk` melukis anotasi pelbagai pemimpin dalam empat langkah: kepala anak panah yang menyentuh ciri, garis pemimpin yang membengkok pada dogleg, sauh teks, dan label bertaip. Daripada semua arahan anotasi, Leader adalah satu-satunya yang termasuk fasa input teks interaktif dengan pratonton kursor berkelip.
+Arahan `Penunjuk` melukis anotasi pelbagai pemimpin dalam empat langkah: kepala anak panah yang menyentuh ciri, garis pemimpin yang membengkok pada dogleg, sauh teks, dan label bertaip. Label ditaip dalam editor teks.
 
 ## Anatomi pelbagai pemimpin
 
@@ -29,9 +29,9 @@ Arahan `Penunjuk` melukis anotasi pelbagai pemimpin dalam empat langkah: kepala 
 
 1. Taip `Penunjuk` dalam terminal atau klik butang bar alat **Leader**.
 2. **Klik hujung kepala anak panah**, atau taip `X,Y` dan tekan **Enter** untuk koordinat tepat.
-3. **Klik dogleg** — bengkok dalam pemimpin. Sudut dikunci ke gandaan 45°; taip panjang dan tekan **Enter** untuk peletakan tepat. Atau taip `X,Y` untuk memasukkan koordinat mutlak.
+3. **Klik dogleg** — bengkok dalam pemimpin. Penguncian sudut terpakai (langkah yang ditetapkan dengan **ANGL**, 45° secara lalai); taip panjang dan tekan **Enter** untuk peletakan tepat. Atau taip `X,Y` untuk memasukkan koordinat mutlak.
 4. **Klik kedudukan teks** — di mana label berlabuh. Pilihan yang sama terpakai: klik, kunci sudut + panjang, atau `X,Y`.
-5. **Taip teks label** — pratonton kanvas dikemas kini secara langsung dengan kursor berkelip. Tekan **Enter** untuk meletakkan.
+5. **Taip label** dalam editor teks, yang terbuka pada kedudukan teks. Tekan **Escape** untuk komit dan menutup editor.
 
 ## Kemasukan koordinat (semua fasa titik)
 
@@ -44,7 +44,7 @@ Pada mana-mana langkah pemilihan titik (hujung, dogleg, kedudukan teks) anda bol
 
 ## Penguncian sudut (langkah 3 dan 4)
 
-Selepas setiap titik yang diletakkan, arahan snap ke paksi 45° apabila kursor cukup jauh. Semasa dikunci:
+Selepas setiap titik yang diletakkan, arahan snap ke langkah penjejakan sudut (45° secara lalai) apabila kursor cukup jauh. Semasa dikunci:
 - Pratonton snap ke paksi.
 - Taip panjang dan tekan **Enter** untuk meletakkan titik seterusnya pada jarak tepat itu.
 
@@ -52,15 +52,7 @@ Penguncian sudut dan kemasukan koordinat adalah saling eksklusif — setelah and
 
 ## Pengeditan label teks
 
-Semasa menaip label dalam langkah 5, anda boleh menavigasi dan mengedit teks sebelum meletakkan:
-
-| Kekunci | Tindakan |
-|---------|---------|
-| Mana-mana aksara boleh cetak | Masukkan pada kedudukan kursor |
-| `←` / `→` | Gerakkan kursor ke kiri atau kanan |
-| `Backspace` | Padam aksara di sebelah kiri kursor |
-| `Delete` | Padam aksara di sebelah kanan kursor |
-| `Enter` | Letakkan pemimpin |
+Label ditaip dalam [editor teks](../../interface/text-editor/) yang sama digunakan [Text](../text/), dalam mod **kaya**: **Enter** memasukkan pemecahan baris dan **Escape** mengkomit label serta menutup editor.
 
 ## Arah teks automatik
 
@@ -85,25 +77,17 @@ Tiada pelarasan manual diperlukan — gerakkan kursor ke sisi di mana anda mahu 
 | `Backspace` | Padam aksara terakhir yang ditaip |
 | `Enter` | Sahkan koordinat atau jarak yang ditaip |
 
-**Fasa input teks**
+Semasa editor teks terbuka, kekuncinya sendiri terpakai — lihat [Text Editor](../../interface/text-editor/).
 
 | Kekunci | Tindakan |
 |---------|---------|
-| Aksara boleh cetak | Masukkan pada kursor |
-| `←` / `→` | Gerakkan kursor |
-| `Backspace` | Padam kiri |
-| `Delete` | Padam kanan |
-| `Enter` | Letakkan pemimpin |
-
-| Kekunci | Tindakan |
-|---------|---------|
-| `Escape` | Batal dan tetapkan semula ke langkah 2 |
+| `Escape` | Batalkan arahan (fasa titik), atau komit label (editor teks) |
 
 ## Mengedit pemimpin sedia ada
 
-**Klik dua kali** pelbagai pemimpin yang diletakkan untuk membuka semula editor teks dalam mod **kaya**. Dalam mod kaya anda boleh menggunakan tebal, italik, dan pengatasan fon atau ketinggian setiap aksara, serta memasukkan pemecahan baris dengan `Enter`. Tekan **Escape** untuk komit dan tutup.
+**Klik dua kali** pelbagai pemimpin yang diletakkan untuk membuka semula editor teks dalam mod **kaya**. Dalam mod kaya anda boleh menggunakan tebal, italik, garis bawah dan garis lorek, serta pengatasan fon atau ketinggian setiap aksara, serta memasukkan pemecahan baris dengan `Enter`. Tekan **Escape** untuk komit dan tutup.
 
-Lihat [Text Editor — mod kaya](../../interface/text-editor/#rich-mode) untuk rujukan penuh.
+Lihat [Text Editor — mod kaya](../../interface/text-editor/#mod-kaya) untuk rujukan penuh.
 
 ## Menambah dan membuang lengan
 

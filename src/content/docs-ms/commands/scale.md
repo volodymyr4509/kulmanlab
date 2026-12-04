@@ -1,6 +1,6 @@
 ---
 title: Scale — Ubah Saiz Entiti Secara Seragam di Sekitar Titik Asas
-description: Arahan Scale mengubah saiz entiti yang dipilih secara seragam dengan faktor bertaip di sekitar titik asas tetap. Faktor sentiasa dimasukkan melalui papan kekunci — tiada klik-untuk-tetapkan-skala. Faktor lebih besar dari 1 membesarkan; kurang dari 1 mengecilkan. Setiap jenis entiti disokong.
+description: Arahan Scale mengubah saiz entiti yang dipilih secara seragam dengan faktor di sekitar titik asas tetap. Taip faktor atau tetapkannya dengan menggerakkan kursor, dengan pratonton langsung. Faktor lebih besar dari 1 membesarkan; kurang dari 1 mengecilkan. Setiap jenis entiti disokong.
 keywords: [arahan skala CAD, ubah saiz entiti CAD, skala objek CAD, skala seragam CAD, faktor skala CAD, besarkan kecilkan CAD, kulmanlab]
 group: edit
 order: 5
@@ -8,7 +8,7 @@ order: 5
 
 # Scale
 
-Arahan `Skala` mengubah saiz entiti yang dipilih secara seragam di sekitar titik asas. Semua jarak dari titik asas didarab dengan faktor skala — faktor `2` menggandakan semua dimensi, `0.5` mengecilakannya separuh. Faktor sentiasa dimasukkan dengan menaip; tiada klik-untuk-tetapkan-skala.
+Arahan `Skala` mengubah saiz entiti yang dipilih secara seragam di sekitar titik asas. Semua jarak dari titik asas didarab dengan faktor skala — faktor `2` menggandakan semua dimensi, `0.5` mengecilakannya separuh. Anda boleh menaip faktor atau menetapkannya dengan kursor.
 
 ## Dua cara untuk memulakan
 
@@ -17,14 +17,14 @@ Arahan `Skala` mengubah saiz entiti yang dipilih secara seragam di sekitar titik
 1. Pilih satu atau lebih entiti pada kanvas.
 2. Taip `Skala` dalam terminal atau klik butang bar alat **Scale**.
 3. **Klik titik asas** — titik tetap yang tidak bergerak semasa penskalaan. Atau taip `X,Y` dan tekan **Enter** untuk koordinat tepat.
-4. **Taip faktor skala** dan tekan **Enter**.
+4. **Gerakkan kursor dan klik** untuk menetapkan faktor, atau **taip** dan tekan **Enter**.
 
 **Aktifkan, kemudian pilih** — mulakan arahan tanpa apa-apa yang dipilih:
 
 1. Taip `Skala` atau klik butang bar alat.
 2. **Pilih objek** — klik untuk togel, atau seret untuk memilih mengikut kawasan.
 3. Tekan **Enter** atau **Space** untuk mengesahkan pemilihan.
-4. **Klik titik asas** (kemasukan koordinat tersedia), kemudian taip faktor.
+4. **Klik titik asas** (kemasukan koordinat tersedia), kemudian seret atau taip faktor.
 
 ```
   Asas ●                Asas ●
@@ -34,33 +34,38 @@ Arahan `Skala` mengubah saiz entiti yang dipilih secara seragam di sekitar titik
 
 ## Menaip faktor skala
 
-Selepas titik asas diletakkan, terminal menunjukkan `enter scale factor:` dan menunggu input papan kekunci:
+Selepas titik asas diletakkan, terminal menunjukkan `Taip faktor skala atau [Salin=tidak aktif]:` dan menunggu input papan kekunci:
 
 | Kekunci | Tindakan |
 |---------|---------|
 | `0`–`9`, `.` | Tambah digit pada faktor |
-| `-` | Faktor negatif (aksara pertama sahaja — membalikkan kemudian skala) |
 | `Backspace` | Padam aksara terakhir yang ditaip |
-| `Enter` | Gunakan skala pada faktor yang ditaip |
+| `S` | Hidupkan atau matikan Salin |
+| `Enter` / `Space` | Gunakan skala pada faktor yang ditaip |
 
-Faktor mestilah bukan sifar. Nilai biasa:
+Faktor mestilah nombor positif; tanda tolak diabaikan. Nilai biasa:
 
 | Faktor | Kesan |
 |--------|-------|
 | `2` | Menggandakan semua dimensi |
 | `0.5` | Mengecilakannya separuh |
 | `1.5` | Meningkat 50% |
-| `-1` | Mencerminkan merentasi titik asas (bersamaan putaran 180°) |
 
-Tiada pratonton langsung semasa menaip — hasil yang diskala hanya muncul selepas menekan **Enter**.
+Pemilihan dipratonton pada saiz barunya semasa anda menggerakkan kursor atau menaip. Semasa menyeret, faktor ialah 1 apabila kursor berada separuh sisi lebih panjang pemilihan dari titik asas dan 2 pada dua kali jarak itu, dan gesaan menunjukkannya.
+
+## Pilihan Salin
+
+Pada gesaan faktor, taip `S` untuk menukar `[Salin=tidak aktif]` kepada `[Salin=aktif]`: objek yang diskala ditambah sebagai salinan dan asal kekal seperti sedia ada. Setiap Scale bermula dengan Salin dimatikan.
 
 ## Rujukan papan kekunci
 
 | Kekunci | Tindakan |
 |---------|---------|
 | `Enter` / `Space` | Sahkan pemilihan |
-| `0`–`9`, `.`, `-` | Mula kemasukan koordinat X (fasa titik asas), atau faktor skala (fasa faktor) |
+| `0`–`9`, `.`, `-` | Mula kemasukan koordinat X (fasa titik asas) |
+| `0`–`9`, `.` | Taip faktor skala (fasa faktor) |
 | `,` | Kunci X dan beralih ke kemasukan Y (fasa titik asas) |
+| `S` | Hidupkan atau matikan Salin (fasa faktor) |
 | `Backspace` | Padam aksara terakhir yang ditaip |
 | `Enter` | Sahkan koordinat atau gunakan skala |
 | `Escape` | Batal dan tetapkan semula |

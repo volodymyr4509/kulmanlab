@@ -31,6 +31,8 @@ Chamfer berfungsi pada entiti **Line dan Polyline**.
                 │
 ```
 
+Kedua-dua jarak diingati: pada kali seterusnya setiap gesaan diisi dengan nilai terakhir — tekan **Enter** untuk menggunakannya, atau taip yang baharu.
+
 ## Pemilihan sisi
 
 Apabila dua garis bersilang antara satu sama lain, chamfer digunakan pada sudut yang ditakrifkan oleh kedudukan klik — bahagian setiap entiti pada **sisi yang sama dengan kursor** dikekalkan.

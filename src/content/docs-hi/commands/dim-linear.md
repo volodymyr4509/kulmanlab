@@ -86,7 +86,7 @@ order: 4
 | `Enter` | वैल्यू सहेजता है और एडिटर बंद करता है |
 | बहु-पंक्ति | समर्थित नहीं |
 
-पूर्ण संदर्भ के लिए [Text Editor — simple mode](../../interface/text-editor/#simple-mode) देखें।
+पूर्ण संदर्भ के लिए [Text Editor — simple mode](../../interface/text-editor/#सरल-मोड) देखें।
 
 ## माप चेन करना
 

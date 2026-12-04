@@ -57,7 +57,7 @@ Dengan 1 baris dan 1 lajur, tiada salinan dicipta — arahan keluar tanpa mengub
 | `0`–`9`, `.`, `-` | Masukkan digit untuk jarak baris/lajur (`-` hanya sebagai aksara pertama) |
 | `Backspace` | Padam aksara terakhir yang ditaip bagi gesaan semasa |
 | `Enter` | Sahkan gesaan semasa dan maju ke seterusnya |
-| `Escape` | Kosongkan nilai baris/lajur/jarak yang ditaip dan kembali ke fasa pemilihan |
+| `Escape` | Batalkan arahan |
 
 ## Pemilihan semasa arahan
 

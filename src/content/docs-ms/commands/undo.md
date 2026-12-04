@@ -13,7 +13,8 @@ Arahan `BatalTindakan` membalikkan perubahan terakhir pada lukisan — satu lang
 ## Cara membatalkan
 
 - Taip `BatalTindakan` dalam terminal, atau
-- Klik butang bar alat **Undo**.
+- Klik butang bar alat **Undo**, atau
+- Tekan `Ctrl+Z` (`Cmd+Z` pada macOS).
 
 Setiap invokasi membalikkan satu tindakan yang direkodkan. Invoke berulang kali untuk melangkah lebih jauh ke belakang.
 

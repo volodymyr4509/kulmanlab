@@ -1,7 +1,7 @@
 ---
 title: Polyline — Lukis Laluan Berbilang Segmen sebagai Entiti Tunggal
-description: Arahan Polyline melukis sebarang bilangan segmen yang disambungkan dan disimpan sebagai satu entiti LWPOLYLINE. Grip bucu dan titik tengah segmen membolehkan anda membentuk semula mana-mana bahagian laluan selepas penciptaan. Menyokong offset; tidak menyokong trim atau extend.
-keywords: [arahan poliline CAD, lukis poliline CAD, laluan berbilang segmen CAD, DXF LWPOLYLINE, bentuk semula poliline, grip bucu CAD, offset poliline, kulmanlab]
+description: Arahan Polyline melukis sebarang bilangan segmen lurus atau lengkok yang disambungkan dan disimpan sebagai satu entiti LWPOLYLINE. Hidupkan mod Arc dengan B untuk segmen lengkok kesinambungan tangen. Grip bucu dan titik tengah segmen membolehkan anda membentuk semula mana-mana bahagian laluan selepas penciptaan.
+keywords: [arahan poliline CAD, lukis poliline CAD, laluan berbilang segmen CAD, segmen lengkok poliline, bulge LWPOLYLINE, DXF LWPOLYLINE, bentuk semula poliline, grip bucu CAD, offset poliline, kulmanlab]
 group: shapes
 order: 2
 ---
@@ -29,11 +29,28 @@ Poliline juga boleh **ditutup**: arahan [Rectangle](../rectangle/) menggunakan e
 
 Menekan **Escape** pada bila-bila masa membuang semua titik yang diletakkan dan keluar dari arahan.
 
+## Tutup dan Buat asal
+
+- **Undur** (`U`), mulai segmen pertama, menarik balik segmen terakhir dan menyambung dari bucu sebelumnya.
+- **Tutup** (`T`), mulai segmen kedua, menarik satu lagi segmen kembali ke bucu pertama dan menamatkan poliline tertutup. Dalam mod Arc, segmen penutup ialah lengkok yang tangen kepada yang terakhir.
+
+Huruf mengikut bahasa antara muka.
+
 ## Melukis segmen lengkok
 
-Tekan **A** pada bila-bila masa selepas bucu pertama untuk togol mod Arc — corak pilihan sebaris yang sama yang digunakan oleh pilihan Copy Rotate. Gesaan menunjukkan keadaan semasa sebagai `[Arc=true]` / `[Arc=false]`; menekan **A** sekali lagi menukarnya semula, jadi segmen lurus dan lengkok boleh dicampur dengan bebas dalam satu poliline.
+Tekan **B** pada bila-bila masa selepas bucu pertama untuk togol mod Arc — corak pilihan sebaris yang sama yang digunakan oleh pilihan Copy [Rotate](../rotate/). Gesaan menunjukkan keadaan semasa sebagai `[Busur=aktif]` / `[Busur=tidak aktif]`; menekan **B** sekali lagi menukarnya semula, jadi segmen lurus dan lengkok boleh dicampur dengan bebas dalam satu poliline.
+
+```
+  ●──────●
+  ke-1   ke-2  ← tekan B: [Busur=aktif]
+          ╲
+           ╲   segmen lengkok (sedang berjalan)
+            ●  ← klik untuk tambah
+```
 
 Apabila mod Arc dihidupkan, setiap segmen baharu ialah lengkok kesinambungan tangen — ia bermula secara tangen kepada apa yang datang sejurus sebelumnya (arah segmen garis sebelumnya, atau tangen hujung lengkok sebelumnya); segmen pertama sekali secara lalai menghala ke timur, kerana tiada apa untuk ditangeninya.
+
+Togol kembali ke `[Busur=tidak aktif]` menyambung segmen lurus dari tempat bucu terakhir, dan anda boleh togol lagi untuk lengkok lain — tiada had berapa kali anda bertukar dalam satu poliline.
 
 ## Kemasukan koordinat
 
@@ -46,7 +63,7 @@ Daripada mengklik, taip kedudukan tepat untuk mana-mana bucu:
 
 ## Penguncian sudut dan panjang segmen tepat
 
-Logik snap 45° yang sama seperti arahan [Line](../line/#angle-locking-and-exact-length-input) terpakai antara mana-mana dua titik berturutan. Apabila dikunci ke paksi:
+Logik penguncian sudut yang sama seperti arahan [Line](../line/#penguncian-sudut-dan-kemasukan-panjang-tepat) terpakai antara mana-mana dua titik berturutan. Apabila dikunci ke paksi:
 
 | Kekunci | Tindakan |
 |---------|---------|
@@ -63,7 +80,9 @@ Panjang terkumpul semasa muncul dalam gesaan terminal secara masa nyata. Mengkli
 |---------|---------|
 | `0`–`9`, `.`, `-` | Mula kemasukan koordinat X, atau panjang segmen apabila sudut dikunci |
 | `,` | Kunci X dan beralih ke kemasukan Y |
-| `A` | Togol mod Arc untuk segmen seterusnya (selepas bucu pertama, tanpa kemasukan sedang berjalan) |
+| `B` | Togol mod Arc untuk segmen seterusnya (selepas bucu pertama, tanpa kemasukan sedang berjalan) |
+| `U` | Undur segmen terakhir (mulai segmen pertama, tanpa input sedang berjalan) |
+| `T` | Tutup poliline dan selesai (mulai segmen kedua, tanpa input sedang berjalan) |
 | `Backspace` | Padam aksara terakhir yang ditaip |
 | `Enter` | Sahkan koordinat atau panjang yang ditaip, atau selesaikan poliline jika tiada yang ditaip dan ≥ 2 titik wujud |
 | `Space` | Selesaikan poliline (sama seperti Enter apabila tiada input sedang berjalan) |
@@ -82,6 +101,8 @@ Grip titik tengah segmen adalah unik untuk poliline — ia membolehkan anda meng
 
 Tiada grip tunggal "gerakkan keseluruhan poliline". Untuk menggerakkan keseluruhan laluan gunakan arahan [Move](../move/).
 
+**Segmen lengkok** digrip dengan cara yang sama seperti yang lurus — menyeret salah satu bucu hujung atau grip titik tengah segmen membentuk semula lengkok, mengekalkan bulge (sudut yang dicakup) dan memuatkannya semula melalui kedudukan baharu, tingkah laku yang sama digunakan grip entiti [Arc](../arc/).
+
 ## Memilih poliline
 
 | Kaedah | Tingkah laku |
@@ -94,7 +115,7 @@ Kerana poliline adalah satu entiti, pemilihan silang yang menyentuh mana-mana se
 
 ## Arahan edit yang disokong
 
-Poliline menyokong setiap transformasi umum, ditambah offset, trim, extend, fillet, dan chamfer (untuk chamfer hanya segmen lurus dikira):
+Poliline menyokong setiap transformasi umum, ditambah offset, trim, extend, fillet, dan chamfer — segmen lengkok disokong sepenuhnya oleh semuanya kecuali Chamfer, yang hanya memilih segmen **lurus** (segmen lengkok tidak boleh di-chamfer — gunakan [Fillet](../fillet/) sebaliknya, atau potong dahulu):
 
 | Arahan | Apa yang berlaku pada poliline |
 |--------|---------------------------------|
@@ -103,11 +124,11 @@ Poliline menyokong setiap transformasi umum, ditambah offset, trim, extend, fill
 | [Rotate](../rotate/) | Memutar semua bucu di sekitar titik asas yang dipilih |
 | [Mirror](../mirror/) | Mencerminkan semua bucu merentasi paksi cermin |
 | [Scale](../scale/) | Mengskala semua bucu secara seragam dari titik asas |
-| [Offset](../offset/) | Mencipta poliline selari pada jarak tegak lurus tetap |
+| [Offset](../offset/) | Mencipta poliline selari pada jarak tegak lurus tetap — segmen lengkok di-offset ke jejari baharu, sama seperti [Arc](../arc/) berasingan |
 | [Trim](../trim/) | Membuang bahagian antara dua persilangan, sama ada segmen lurus atau lengkok |
-| [Extend](../extend/) | Memanjangkan segmen pertama atau terakhir ke sempadan seterusnya |
+| [Extend](../extend/) | Memanjangkan segmen pertama atau terakhir ke sempadan seterusnya — segmen hujung lengkok tumbuh di sepanjang bulatannya sendiri |
 | [Fillet](../fillet/) | Membundarkan sudut antara dua segmen **bersebelahan**, lurus atau lengkok, dengan lengkok tangen yang dimasukkan ke poliline sebagai segmen bulge baharu |
-| [Chamfer](../chamfer/) | Memberkas sudut antara dua segmen lurus bersebelahan |
+| [Chamfer](../chamfer/) | Memberkas sudut antara dua segmen **lurus bersebelahan** sahaja; segmen lengkok pada sudut itu dilangkau semasa memilih |
 | [Explode](../explode/) | Memecahkan poliline kepada entiti garis dan lengkok berasingan, satu bagi setiap segmen |
 | [Delete](../delete/) | Membuang poliline daripada lukisan |
 
@@ -149,5 +170,7 @@ Apabila poliline dipilih, panel sifat menunjukkan:
 ## DXF — entiti LWPOLYLINE
 
 Poliline disimpan sebagai entiti `LWPOLYLINE` dalam fail DXF. Semua sifat — koordinat bucu, bendera tutup, warna, lapisan, linetype, skala linetype, dan ketebalan — pusingan penuh tanpa kehilangan. Segi empat tepat yang dilukis dengan arahan [Rectangle](../rectangle/) juga disimpan sebagai `LWPOLYLINE` (tertutup, empat bucu) dan tidak dapat dibezakan pada peringkat DXF.
+
+Setiap bucu turut membawa **bulge** (kod kumpulan DXF 42) — 0 untuk segmen lurus ke bucu seterusnya, atau nilai bulge bertanda (tangen suku sudut) untuk yang melengkung (positif menyapu lawan arah jam, negatif ikut arah jam). Bulge pergi balik tanpa kehilangan, jadi poliline dengan segmen lengkok yang diimport dari DXF aplikasi CAD lain dipaparkan, dipilih, diedit grip, dipotong, dipanjangkan dan dilorek sama seperti yang dilukis di sini dengan pilihan Arc.
 
 Entiti `LWPOLYLINE` dari mana-mana aplikasi serasi DXF (LibreCAD, FreeCAD, dll.) dibaca semula sebagai poliline yang boleh diedit sepenuhnya dalam editor.

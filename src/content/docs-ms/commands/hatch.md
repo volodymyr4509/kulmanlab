@@ -55,10 +55,10 @@ Jika titik yang anda klik tidak dikelilingi, atau sempadan mempunyai jurang, ter
 
 | Mesej | Maksud |
 |-------|--------|
-| "no boundary found" | Tiada apa-apa dikesan dalam mana-mana arah dari titik yang diklik — tiada sempadan langsung berdekatan |
-| "point is not enclosed" | Terdapat sempadan berdekatan, tetapi bentuk yang dibentuknya tidak mengandungi titik yang anda klik |
-| "boundary is open" | Sempadan terdekat mempunyai jurang di suatu tempat — kesan ia dan periksa setiap sambungan tepat |
-| "boundary too complex" | Gelung sempadan tidak dapat ditutup dalam had lintasan — biasanya kekusutan entiti bertindih |
+| "Tiada sempadan" | Tiada apa-apa dikesan dalam mana-mana arah dari titik yang diklik — tiada sempadan langsung berdekatan |
+| "Titik tidak berada dalam kawasan tertutup" | Terdapat sempadan berdekatan, tetapi bentuk yang dibentuknya tidak mengandungi titik yang anda klik |
+| "Sempadan terbuka" | Sempadan terdekat mempunyai jurang di suatu tempat — kesan ia dan periksa setiap sambungan tepat |
+| "Sempadan terlalu kompleks" | Gelung sempadan tidak dapat ditutup dalam had lintasan — biasanya kekusutan entiti bertindih |
 
 Arahan kekal aktif selepas pilihan gagal — baca mesej, betulkan lukisan atau klik di tempat lain, dan cuba lagi.
 
@@ -103,7 +103,7 @@ Pratonton seret memaparkan sempadan sebagai garis putus-putus bukannya isian pej
 
 Hatch **diimport** daripada entiti `HATCH`: KulmanLab membaca geometri sempadan bersama nama, skala, dan sudut corak (kod kumpulan DXF 70/41/52) — ia **tidak** membaca definisi garis corak itu sendiri yang ditulis secara inline dalam fail. Sebaliknya, nama corak dicari dalam pustaka corak KulmanLab sendiri (lalai terbina dalam ditambah apa sahaja yang anda muat naik dalam [Hatch Manager](../hatch-manager/)). Nama yang tiada dalam pustaka anda kembali kepada ANSI31 supaya lukisan masih dibaca sebagai hatched, dan nota dicatat sekali.
 
-Gelung bersempadan spline yang ditulis oleh aplikasi lain (jenis tepi sempadan DXF 4) belum dibaca lagi.
+Gelung bersempadan spline (jenis tepi sempadan DXF 4) turut dibaca.
 
 Lorekan **dieksport** ke DXF sebagai entiti `HATCH`. Gelung sempadan keluar bersama nama corak (kod kumpulan 2), bendera isian padat (70), serta sudut dan skala lorekan itu sendiri (52/41) — dan berbeza daripada laluan import, takrif garis corak yang telah dileraikan turut ditulis di dalamnya (78, dengan 53/43/44/45/46/79/49). Ketaksamaan itu disengajakan: KulmanLab boleh mencari nama dalam pustakanya sendiri, tetapi aplikasi yang menerima fail itu mungkin tidak mempunyai corak tersebut, jadi garisnya ikut bersama.
 

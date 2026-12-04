@@ -32,7 +32,7 @@ Pada langkah titik asas dan destinasi anda boleh menaip koordinat tepat dan buka
 
 ## Penguncian sudut dan jarak tepat
 
-Selepas titik asas ditetapkan, arahan snap ke paksi 45° (0°, 45°, 90°, 135°, …) apabila kursor selaras. Semasa dikunci:
+Selepas titik asas ditetapkan, arahan snap ke langkah penjejakan sudut (45° secara lalai) apabila kursor selaras. Semasa dikunci:
 
 - Pratonton snap ke paksi.
 - Taip jarak dan tekan **Enter** untuk meletakkan salinan tepat pada offset tersebut sepanjang arah yang dikunci.

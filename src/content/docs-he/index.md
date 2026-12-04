@@ -18,8 +18,8 @@ order: 1
 | [Polyline](./commands/polyline/) | שרטוט נתיב פתוח מרובה-קטעים |
 | [Rectangle](./commands/rectangle/) | שרטוט מלבן מיושר-צירים |
 | [Polygon](./commands/polygon/) | ציור מצולע משוכלל ממרכז או מצלע |
-| [Circle](./commands/circle/) | שרטוט מעגל לפי מרכז ורדיוס |
-| [Arc](./commands/arc/) | שרטוט קשת דרך שלוש נקודות |
+| [Circle](./commands/circle/) | שרטוט מעגל ממרכז ורדיוס או קוטר, או דרך שתיים או שלוש נקודות |
+| [Arc](./commands/arc/) | שרטוט קשת דרך שלוש נקודות, או מנקודת ההתחלה, המרכז, הסיום, הזווית, האורך, הכיוון או הרדיוס שלה |
 | [Ellipse](./commands/ellipse/) | שרטוט אליפסה לפי מרכז ושני צירים |
 | [Hatch](./commands/hatch/) | מילוי האזור המקיף נקודה שנלחצה בדוגמה |
 | [Text](./commands/text/) | מיקום תווית טקסט על הקנבס |
@@ -41,9 +41,11 @@ order: 1
 | [Trim](./commands/trim/) | גיזום קטע קו בחיתוכים שלו |
 | [Extend](./commands/extend/) | הארכת קו לחיתוך הגבול הקרוב ביותר |
 | [Offset](./commands/offset/) | יצירת עותק מקביל של ישות במרחק נתון |
-| [Fillet](./commands/fillet/) | עיגול פינה בין שני קווים, קשתות או קטעי פוליליין בקשת משיקה |
+| [Fillet](./commands/fillet/) | עיגול פינה בין שני קווים, קשתות, מעגלים או קטעי פוליליין בקשת משיקה |
 | [Chamfer](./commands/chamfer/) | חיתוך פינה אלכסונית ישרה בין שני קווים או פוליליינים |
 | [Explode](./commands/explode/) | פירוק polyline לקווים וקשתות, או בלוק למה שהוא מצייר |
+| [Clipboard Copy](./commands/clipboard-copy/) | העתקת הבחירה ללוח המערכת |
+| [Clipboard Paste](./commands/clipboard-paste/) | הדבקת ישויות מלוח המערכת |
 | [Undo](./commands/undo/) | ביטול הפעולה האחרונה |
 | [Redo](./commands/redo/) | ביצוע חוזר של הפעולה האחרונה שבוטלה |
 | [Array Grid](./commands/array-grid/) | חזרה על ישויות ברשת מלבנית של שורות ועמודות |
@@ -81,7 +83,7 @@ order: 1
 |---------|-------------|
 | [ViewportRectangle](./commands/viewport-rectangle/) | יצירת חלון תצוגה בפריסת נייר על ידי בחירת שתי פינות |
 | [ViewportCopy](./commands/viewport-copy/) | שכפול חלון תצוגה למיקום חדש |
-| [PageManager](./commands/page-manager/) | עריכת גודל הנייר וקנה המידה עבור הפריסה הפעילה |
+| [PageManager](./commands/page-manager/) | עריכת גודל הנייר וקנה המידה עבור פריסה |
 
 ## בלוקים
 
@@ -98,6 +100,7 @@ order: 1
 | [Zoom In](./commands/zoom-in/) | הגדלת התצוגה של חלון התצוגה |
 | [Zoom Out](./commands/zoom-out/) | הקטנת התצוגה של חלון התצוגה |
 | [Fit](./commands/fit/) | התאמת כל הישויות לתוך חלון התצוגה |
+| [Object Snap Settings](./commands/object-snap-settings/) | כל הגדרות סרגל הבקרה בחלון אחד |
 
 ## מדידה
 
@@ -116,6 +119,7 @@ order: 1
 | [Font Manager](./commands/font-manager/) | עיון, בחירה והעלאה של גופני TTF מותאמים אישית |
 | [FontAdd](./commands/font-add/) | העלאת גופן TTF מותאם אישית ישירות מהמסוף |
 | [Hatch Manager](./commands/hatch-manager/) | עיון בספריית דוגמאות ה-hatch והעלאת קבצי .pat |
+| [HatchAdd](./commands/hatch-add/) | העלאת קובץ תבניות .pat מהמסוף |
 | [סגנון טקסט](./commands/text-style/) | יצירה וניהול של סגנונות טקסט בעלי שם לטקסט חדש |
 | [סגנון קו מוביל](./commands/leader-style/) | יצירה וניהול של סגנונות מוביל מרובה בעלי שם |
 | [סגנון מידה](./commands/dimension-style/) | יצירה וניהול של סגנונות בעלי שם למידות חדשות |
@@ -133,13 +137,13 @@ order: 1
 
 ## שחזור
 
-אם האפליקציה קורסת בכל הפעלה (לדוגמה, לאחר עבודה עם קואורדינטות גדולות במיוחד), תוכלו לנקות את כל הנתונים השמורים מקומית על ידי הוספת `?reset` לכתובת ה-URL:
+אם האפליקציה קורסת בכל הפעלה (לדוגמה, לאחר עבודה עם קואורדינטות גדולות במיוחד), תוכלו לנקות את כל הנתונים השמורים מקומית על ידי הוספת `?resetKulmanLocalStorage` לכתובת ה-URL:
 
 ```
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-פעולה זו מוחקת הכול ממסד הנתונים המקומי של הדפדפן ומתחילה שרטוט ריק חדש. הפרמטר `?reset` מוסר את עצמו מכתובת ה-URL אוטומטית. השתמשו בזה כמוצא אחרון כאשר [WipeStorage](./commands/wipestorage/) אינו נגיש כי האפליקציה לא נטענת כלל.
+פעולה זו מוחקת הכול ממסד הנתונים המקומי של הדפדפן ומתחילה שרטוט ריק חדש. הפרמטר `?resetKulmanLocalStorage` מוסר את עצמו מכתובת ה-URL אוטומטית. השתמשו בזה כמוצא אחרון כאשר [WipeStorage](./commands/wipestorage/) אינו נגיש כי האפליקציה לא נטענת כלל.
 
 ## איך פקודות עובדות
 

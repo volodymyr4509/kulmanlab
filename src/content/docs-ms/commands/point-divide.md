@@ -24,7 +24,7 @@ Perintah `BahagiDenganTitik` meletakkan [titik](../point/) yang membahagikan obj
 - Pada objek tertutup — bulatan, polyline tertutup, elips penuh atau splin tertutup — titik mengelilingi sepenuhnya dari permulaannya, yang juga mendapat titik: bulatan bermula pada sudut 0, polyline tertutup pada bucu pertamanya. 5 segmen memberi 5 titik.
 - Nombor di luar 2–32767 ditolak: terminal menyatakan sebabnya dan mengosongkannya supaya anda boleh menaip semula.
 
-Backspace memadam digit terakhir. Escape bermula semula, supaya anda boleh memilih objek lain. Enter atau Space sebelum objek dipilih menamatkan perintah.
+Backspace memadam digit terakhir. Escape membatalkan perintah. Enter atau Space sebelum objek dipilih menamatkan perintah.
 
 ---
 

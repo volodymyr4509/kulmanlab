@@ -68,7 +68,7 @@ Untuk membuang semua lukisan yang disimpan sekaligus, gunakan arahan [WipeStorag
 
 ## Nama fail
 
-Fail baharu dan fail yang diimport mendapat nama biasa — tiada cap masa dibenamkan. Jika nama itu sudah digunakan, akhiran gaya Finder/Explorer ditambah secara automatik (`plan (2)`, `plan (3)`, …) supaya tiada apa yang ditimpa. Anda sentiasa boleh memberikan fail nama yang lebih jelas kemudian menggunakan [namakan semula](#renaming-a-file).
+Fail baharu dan fail yang diimport mendapat nama biasa — tiada cap masa dibenamkan. Jika nama itu sudah digunakan, akhiran gaya Finder/Explorer ditambah secara automatik (`plan (2)`, `plan (3)`, …) supaya tiada apa yang ditimpa. Anda sentiasa boleh memberikan fail nama yang lebih jelas kemudian menggunakan [namakan semula](#menamakan-semula-fail).
 
 ## Arahan berkaitan
 

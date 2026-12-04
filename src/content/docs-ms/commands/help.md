@@ -16,40 +16,31 @@ Klik butang bar alat **Help** atau taip `Bantuan` dalam terminal. Panel bantuan 
 
 ## Apa yang ada dalam panel bantuan
 
-### Navigasi
-| Pintasan | Tindakan |
-|----------|---------|
-| `Scroll wheel` | Zum masuk / keluar |
-| `Middle click + drag` | Pan pandangan |
-| `Double middle click` | Muatkan semua entiti ke skrin |
+**Navigasi**
 
-### Arahan
-| Pintasan | Tindakan |
-|----------|---------|
-| Taip | Mula menaip nama arahan — cadangan muncul pada kanvas |
-| `Delete` | Padam semua entiti yang dipilih |
-| `Enter` / `Space` | Sahkan arahan atau input |
-| `Enter` / `Space` (melahu) | Ulangi arahan terakhir yang digunakan |
-| `Escape` | Batal arahan semasa atau kosongkan pemilihan |
+- Tatal untuk zum pada kursor; seret dengan butang tengah untuk menggeser.
+- Klik dua kali butang tengah untuk memuatkan keseluruhan lukisan pada skrin.
 
-### Pemilihan
-| Pintasan | Tindakan |
-|----------|---------|
-| `Left click` | Pilih entiti |
-| `Drag →` | Pilih hanya entiti yang **sepenuhnya di dalam** kawasan seret |
-| `Drag ←` | Pilih mana-mana entiti yang **menyentuh** kawasan seret |
-| `Left click grip` | Edit bucu atau titik akhir terus |
+**Arahan**
 
-### Petua lukisan
-- **Titik snap** — kursor snap ke titik akhir entiti terdekat secara automatik.
-- **Sudut melekit** — gerakkan kursor cukup jauh dalam satu arah untuk mengunci ke gandaan 45°.
-- **Panjang tepat** — semasa sudut dikunci, taip nombor dan tekan `Enter` untuk menetapkan jarak tepat.
+- Cuma mula menaip nama arahan: **Tab** mengitar cadangan, **Enter** atau **Space** menjalankannya.
+- **Enter** atau **Space** tanpa apa-apa ditaip mengulang arahan terakhir; **↑** / **↓** memanggil semula yang terdahulu.
+- Bar bawah sentiasa menunjukkan apa yang dijangka seterusnya oleh arahan aktif.
+- **Escape** membatalkan arahan atau mengosongkan pemilihan.
 
----
+**Pemilihan** — seret ke kanan untuk memilih hanya yang sepenuhnya di dalam, ke kiri untuk memilih apa sahaja yang disentuh kotak.
 
-## Versi
+**Melukis**
 
-Versi aplikasi semasa ditunjukkan di penjuru kiri atas panel bantuan (cth. `KULMAN 2026.04.15`).
+- Kursor snap ke titik akhir dan persilangan berdekatan.
+- Gerakkan cukup jauh dalam satu arah untuk mengunci sudut (langkah 45° secara lalai), kemudian taip panjang dan tekan **Enter**.
+- Kebanyakan gesaan menerima nilai yang ditaip: titik sebagai X,Y, jejari, sudut atau faktor skala.
+
+**Fail** — setiap perubahan disimpan dalam pelayar secara automatik; buka semula lukisan terdahulu daripada [File Manager](../file-manager/). Eksport ke `.dxf` untuk aplikasi CAD lain, atau ke `.json` untuk mengekalkan semuanya seadanya.
+
+**Susun atur** — klik kanan tab susun atur untuk menamakan semula atau memadamnya, atau untuk menyediakan halamannya. [ViewportRectangle](../viewport-rectangle/) dan [ViewportCopy](../viewport-copy/) hanya berfungsi pada tab susun atur.
+
+Panel ini juga menunjukkan versi binaan, dengan butang untuk menyalinnya.
 
 ---
 

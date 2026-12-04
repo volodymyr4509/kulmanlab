@@ -18,24 +18,24 @@ Taip `PengurusLorek` dalam terminal. Ini berasingan daripada pemilih corak yang 
 
 | Kumpulan | Kandungan |
 |----------|-----------|
-| **User** | Corak daripada fail `.pat` anda sendiri yang dimuat naik, dikumpulkan semula mengikut fail dari mana setiap corak datang (hanya dipaparkan selepas anda memuat naik satu) |
+| **User** | Corak yang anda tambah daripada fail `.pat`, disenaraikan mengikut nama (hanya dipaparkan selepas anda menambah satu) |
 | **Standard** | `SOLID` ditambah jadual corak lukisan ini sendiri — setiap lukisan baharu bermula dengan pustaka terbina dalam yang sama, sama seperti lapisan dan jenis garisnya |
 
 Klik mana-mana corak dalam senarai (atau gunakan `↑`/`↓`) untuk melihat pratontonnya di sebelah kanan — swatch yang dilukis dengan kod yang sama seperti kanvas diisi, jadi ia adalah tepat apa yang lukisan akan tunjukkan, ditambah nama, penerangan, dan bilangan garis corak.
 
 ## Memuat Naik Fail Corak Tersuai
 
-1. Klik **Add .pat File** di footer dialog.
-2. Pilih fail `.pat` — format corak hatch standard. Satu fail selalunya mentakrifkan banyak corak bernama sekali gus; semuanya muncul sebagai entri berasingan yang dikumpulkan di bawah nama fail itu.
-3. Fail yang dimuat naik disimpan secara kekal dalam pelayar (IndexedDB), diisih mengikut yang paling baru ditambah dahulu, dan dimuat semula secara automatik pada kali seterusnya anda membuka KulmanLab CAD.
+1. Klik **Add .pat Hatch File** di footer dialog.
+2. Pilih fail `.pat` — format corak hatch standard. Satu fail selalunya mentakrifkan banyak corak bernama sekali gus; semuanya muncul sebagai entri berasingan dalam kumpulan **User**, disenaraikan mengikut nama. Fail itu sendiri tidak disimpan.
+3. Corak disimpan secara kekal dalam pelayar (IndexedDB) dan dimuat semula secara automatik pada kali seterusnya anda membuka KulmanLab CAD.
 
 Memuat naik fail yang mentakrifkan corak dengan nama yang sama seperti yang terbina dalam **mengatasi** lalai — ini adalah cara yang disokong untuk mendapatkan definisi corak rasmi Autodesk: muat naik `acad.pat` sebenar, dan versi ANSI31 dan nama standard lainnya mengambil alih daripada anggaran KulmanLab sendiri.
 
 Jika lukisan merujuk kepada nama corak yang tiada dalam pustaka anda — diimport daripada DXF yang menggunakan corak daripada `acad.pat` yang belum anda muat naik — hatch masih dipaparkan, menggunakan `ANSI31` sebagai gantian, dan bukannya kembali kepada isian rata tanpa corak.
 
-## Membuang Fail Corak
+## Membuang Corak
 
-Klik **×** di sebelah nama fail dalam kumpulan **User** untuk membuangnya bersama setiap corak yang ditakrifkannya. Mana-mana hatch yang sudah menggunakan salah satu corak tersebut serta-merta kembali kepada `ANSI31`. Corak **Standard** terbina dalam tidak boleh dibuang.
+Klik **×** di sebelah corak dalam kumpulan **User** untuk membuangnya. Setiap corak dibuang secara berasingan. Mana-mana hatch yang menggunakannya kembali kepada `ANSI31`, kecuali jika lukisan mempunyai corak terbina dalam dengan nama yang sama. Corak **Standard** terbina dalam tidak boleh dibuang.
 
 ## Rujukan Papan Kekunci
 

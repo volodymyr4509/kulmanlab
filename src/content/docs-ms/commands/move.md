@@ -46,7 +46,7 @@ Pada langkah titik asas atau destinasi, taip kedudukan tepat dan bukannya mengkl
 
 ## Penguncian sudut dan jarak tepat
 
-Selepas titik asas ditetapkan, arahan memerhati paksi snap 45° (0°, 45°, 90°, 135°, …). Arah **dikunci** apabila kursor cukup jauh dari asas dan dalam satu lebar grip dari paksi. Semasa dikunci:
+Selepas titik asas ditetapkan, arahan memerhati langkah penjejakan sudut yang ditetapkan dengan **ANGL** (45° secara lalai). Arah **dikunci** apabila kursor cukup jauh dari asas dan dalam satu lebar grip dari paksi. Semasa dikunci:
 
 - Pratonton hantu snap ke paksi.
 - Taip jarak dan tekan **Enter** untuk pindah tepat sejauh itu sepanjang arah yang dikunci.
@@ -98,7 +98,7 @@ Entiti yang dipindah kekal dipilih di kedudukan baru. Ini bermakna anda boleh se
 |---|------|------|
 | Kedudukan asal | Dikosongkan — entiti tidak lagi berada di sana | Dikekalkan — asal kekal di tempat |
 | Bilangan hasil | Bilangan entiti yang sama | Satu set tambahan setiap operasi |
-| Pemilihan selepas | Entiti yang dipindah dipilih di kedudukan baru | Entiti yang disalin dipilih di kedudukan baru |
+| Pemilihan selepas | Entiti yang dipindah dipilih di kedudukan baru | Tiada apa dipilih sebaik arahan selesai |
 | Terbaik untuk | Mengubah kedudukan geometri | Menduplikasi geometri |
 
 ## Entiti yang disokong

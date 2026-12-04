@@ -41,7 +41,7 @@ order: 9
 
 | Key | Action |
 |-----|--------|
-| `Escape` | रद्द करें और पहले चुनाव पर वापस जाएं |
+| `Escape` | कमांड रद्द करें |
 
 ## व्यवहार विवरण
 
@@ -61,7 +61,7 @@ order: 9
 | `Enter` | वैल्यू सहेजता है और एडिटर बंद करता है |
 | बहु-पंक्ति | समर्थित नहीं |
 
-पूर्ण संदर्भ के लिए [Text Editor — simple mode](../../interface/text-editor/#simple-mode) देखें।
+पूर्ण संदर्भ के लिए [Text Editor — simple mode](../../interface/text-editor/#सरल-मोड) देखें।
 
 ## संबंधित कमांड
 

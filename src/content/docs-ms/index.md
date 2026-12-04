@@ -18,8 +18,8 @@ Selamat datang ke rujukan arahan **KulmanLab CAD**. [KulmanLab CAD](https://kulm
 | [Polyline](./commands/polyline/) | Lukis laluan terbuka berbilang segmen |
 | [Rectangle](./commands/rectangle/) | Lukis segi empat tepat sejajar paksi |
 | [Polygon](./commands/polygon/) | Lukis poligon sekata dari pusat atau sisi |
-| [Circle](./commands/circle/) | Lukis bulatan mengikut pusat dan jejari |
-| [Arc](./commands/arc/) | Lukis lengkok melalui tiga titik |
+| [Circle](./commands/circle/) | Lukis bulatan daripada pusat dan jejari atau diameter, atau melalui dua atau tiga titik |
+| [Arc](./commands/arc/) | Lukis lengkok melalui tiga titik, atau daripada mula, pusat, hujung, sudut, panjang, arah atau jejarinya |
 | [Ellipse](./commands/ellipse/) | Lukis elips mengikut pusat dan dua paksi |
 | [Hatch](./commands/hatch/) | Isi rantau yang mengelilingi titik yang diklik dengan corak |
 | [Text](./commands/text/) | Letak label teks pada kanvas |
@@ -41,9 +41,11 @@ Selamat datang ke rujukan arahan **KulmanLab CAD**. [KulmanLab CAD](https://kulm
 | [Trim](./commands/trim/) | Potong segmen garis pada persilangannya |
 | [Extend](./commands/extend/) | Panjangkan garis ke persimpangan sempadan terdekat |
 | [Offset](./commands/offset/) | Cipta salinan selari entiti pada jarak tertentu |
-| [Fillet](./commands/fillet/) | Bundarkan sudut antara dua garis, lengkok, atau segmen poliline dengan lengkok tangen |
+| [Fillet](./commands/fillet/) | Bundarkan sudut antara dua garis, lengkok, bulatan, atau segmen poliline dengan lengkok tangen |
 | [Chamfer](./commands/chamfer/) | Potong sudut pepenjuru lurus antara dua garis atau poliline |
 | [Explode](./commands/explode/) | Pecahkan polyline kepada garisan dan arka, atau blok kepada apa yang dilukisnya |
+| [Clipboard Copy](./commands/clipboard-copy/) | Salin pemilihan ke papan keratan sistem |
+| [Clipboard Paste](./commands/clipboard-paste/) | Tampal entiti dari papan keratan sistem |
 | [Undo](./commands/undo/) | Batal tindakan terakhir |
 | [Redo](./commands/redo/) | Buat semula tindakan yang dibatalkan |
 | [Array Grid](./commands/array-grid/) | Ulang entiti dalam grid segi empat tepat baris dan lajur |
@@ -81,7 +83,7 @@ Selamat datang ke rujukan arahan **KulmanLab CAD**. [KulmanLab CAD](https://kulm
 |--------|-----------|
 | [ViewportRectangle](./commands/viewport-rectangle/) | Cipta viewport dalam susun atur kertas dengan memilih dua sudut |
 | [ViewportCopy](./commands/viewport-copy/) | Duplikasi viewport ke kedudukan baru |
-| [PageManager](./commands/page-manager/) | Edit saiz kertas dan skala untuk susun atur aktif |
+| [PageManager](./commands/page-manager/) | Edit saiz kertas dan skala untuk susun atur |
 
 ## Blok
 
@@ -98,6 +100,7 @@ Selamat datang ke rujukan arahan **KulmanLab CAD**. [KulmanLab CAD](https://kulm
 | [Zoom In](./commands/zoom-in/) | Zum masuk viewport |
 | [Zoom Out](./commands/zoom-out/) | Zum keluar viewport |
 | [Fit](./commands/fit/) | Muatkan semua entiti ke dalam viewport |
+| [Object Snap Settings](./commands/object-snap-settings/) | Setiap kawalan bar kawalan dalam satu tetingkap |
 
 ## Ukur
 
@@ -133,13 +136,13 @@ Selamat datang ke rujukan arahan **KulmanLab CAD**. [KulmanLab CAD](https://kulm
 
 ## Pemulihan
 
-Jika aplikasi ranap setiap kali dimulakan (contohnya, selepas bekerja dengan koordinat yang sangat besar), anda boleh memadamkan semua data yang disimpan secara tempatan dengan menambahkan `?reset` pada URL:
+Jika aplikasi ranap setiap kali dimulakan (contohnya, selepas bekerja dengan koordinat yang sangat besar), anda boleh memadamkan semua data yang disimpan secara tempatan dengan menambahkan `?resetKulmanLocalStorage` pada URL:
 
 ```
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Ini memadamkan semua data daripada pangkalan data tempatan pelayar dan memulakan lukisan kosong baharu. Parameter `?reset` akan hilang dari URL secara automatik. Gunakan ini sebagai jalan terakhir apabila [WipeStorage](./commands/wipestorage/) tidak dapat diakses kerana aplikasi tidak dapat dimuatkan sama sekali.
+Ini memadamkan semua data daripada pangkalan data tempatan pelayar dan memulakan lukisan kosong baharu. Parameter `?resetKulmanLocalStorage` akan hilang dari URL secara automatik. Gunakan ini sebagai jalan terakhir apabila [WipeStorage](./commands/wipestorage/) tidak dapat diakses kerana aplikasi tidak dapat dimuatkan sama sekali.
 
 ## Cara arahan berfungsi
 

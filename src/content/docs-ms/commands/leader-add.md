@@ -16,7 +16,7 @@ Arahan `PenunjukTambah` menambah lengan kepala anak panah baharu pada pelbagai p
 2. **Klik pelbagai pemimpin sedia ada** untuk memilihnya.
 3. **Klik hujung kepala anak panah baharu**, atau taip `X,Y` dan tekan **Enter** untuk koordinat tepat. Garis pratonton menunjukkan dari kursor ke dogleg pemimpin.
 
-Lengan diletakkan dan arahan kekal aktif — anda boleh terus mengklik pemimpin lain untuk menambah lebih banyak lengan. Tekan **Enter**, **Space**, atau **Escape** untuk selesai.
+Lengan diletakkan dan arahan kekal pada pemimpin yang sama, jadi setiap klik seterusnya menambah satu lagi lengan padanya. Tekan **Enter** atau **Space** untuk selesai setelah sekurang-kurangnya satu lengan ditambah, atau **Escape** pada bila-bila masa. Untuk bekerja pada pemimpin lain, jalankan arahan sekali lagi.
 
 ```
   Sebelum:                        Selepas:

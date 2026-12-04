@@ -1,6 +1,6 @@
 ---
 title: Export Manager — Muat Turun Lukisan sebagai DXF atau JSON
-description: "Muat turun lukisan semasa sebagai DXF atau JSON, tandakan mengikut jenis entiti apa yang dimasukkan. Kedua-duanya membawa geometri, teks, dimensi, leader, lorekan, solid dan rujukan blok, serta lapisan dan jenis garisan."
+description: "Muat turun lukisan semasa sebagai DXF atau JSON, tandakan jenis entiti dan gaya yang dimasukkan. Kedua-duanya membawa geometri, teks, dimensi, leader, lorekan, solid dan rujukan blok, serta lapisan dan jenis garisan."
 keywords: [eksport DXF, eksport fail CAD, muat turun DXF pelayar, simpan DXF dalam talian, eksport JSON CAD, eksport KulmanLab, muat turun fail CAD, eksport DXF, simpan lukisan ke fail, muat turun DXF]
 group: file
 order: 6
@@ -8,12 +8,12 @@ order: 6
 
 # Export Manager
 
-Perintah `PengurusEksport` memuat turun lukisan semasa ke sistem fail anda. Dua format bersebelahan — **DXF** untuk keserasian dengan alat CAD lain dan **JSON** untuk simpanan penuh dalam KulmanLab CAD — dan setiap satu ada senarai semaknya sendiri tentang apa yang dimasukkan ke dalam fail.
+Perintah `PengurusEksport` memuat turun lukisan semasa ke sistem fail anda, sebagai **DXF** untuk keserasian dengan alat CAD lain atau sebagai **JSON** untuk simpanan penuh dalam KulmanLab CAD. Satu senarai semak menentukan apa yang dimasukkan ke dalam fail.
 
 ## Cara mengeksport
 
 1. Klik butang bar alat **Export** (ikon muat turun) dalam panel fail, atau taip `PengurusEksport` dalam terminal.
-2. Tetingkap **Export Manager** terbuka dengan dua lajur, **JSON** dan **DXF**, setiap satu menyenaraikan jenis entiti lukisan dengan kotak tanda dan kiraan.
+2. Tetingkap **Export Manager** terbuka dengan satu senarai jenis entiti lukisan dan satu senarai gayanya, setiap baris dengan kotak tanda dan kiraan.
 3. Nyahtanda apa yang anda mahu tinggalkan. Semuanya bertanda pada mulanya.
 4. Klik **Export JSON** atau **Export DXF**. Fail dimuat turun ke folder muat turun lalai anda dan tetingkap ditutup.
 
@@ -21,20 +21,20 @@ Tekan `Escape` untuk menutup popup tanpa mengeksport.
 
 ## Memilih apa yang dieksport
 
-Kedua-dua lajur menyenaraikan jenis entiti yang sama, setiap satu dengan bilangannya dalam lukisan:
+Senarai **Entity** mempunyai satu baris bagi setiap jenis yang benar-benar ada dalam lukisan, daripada:
 
-Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text · Radius Dimensions · Diameter Dimensions · Angular Dimensions · Linear Dimensions · Leaders · Hatches
+Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text · Radius Dimensions · Diameter Dimensions · Angular Dimensions · Linear Dimensions · Leaders · Hatches · Solids · Block References
 
-Semuanya bertanda ketika tetingkap dibuka, jadi mengeksport terus memberi anda keseluruhan lukisan. Nyahtanda satu jenis untuk meninggalkannya daripada fail itu sahaja.
+Senarai **Style** mempunyai tiga baris: gaya teks, gaya leader dan gaya dimensi. Menyahtanda satu baris hanya meninggalkan gaya terbina dalamnya, seperti `Standard`, di dalam fail.
 
-- **Dua lajur itu bebas.** Menyahtanda Hatches di bawah DXF tidak mengubah apa yang dihasilkan **Export JSON** — setiap format menyimpan pilihannya sendiri.
-- **Jenis yang anda tiada dipaparkan pudar.** Baris yang kiraannya `0` tidak boleh ditanda, jadi senarai itu sekali gus menjadi inventori pantas lukisan.
-- **Kiraan itu satu petikan waktu.** Ia diambil ketika tetingkap dibuka dan tidak dikemas kini jika lukisan berubah di belakangnya. Tutup dan buka semula untuk menyegarkannya.
+- **Satu pilihan untuk kedua-dua format.** Apa yang anda nyahtanda ditinggalkan sama ada anda klik **Export JSON** atau **Export DXF**.
+- **Kotak tanda pada pengepala senarai** menanda atau menyahtanda seluruh senarai.
+- **Kiraan itu satu petikan waktu.** Ia diambil ketika tetingkap dibuka. Tutup dan buka semula untuk menyegarkannya.
 - **Tiada apa dipadam.** Menyahtanda hanya membentuk fail yang dieksport; lukisan itu sendiri tidak disentuh.
 
 **Linear Dimensions** merangkumi dimensi linear, sejajar dan berterusan: satu jenis entiti yang dicipta oleh tiga perintah berbeza. Jejari, diameter dan sudut masing-masing ada barisnya.
 
-Untuk fail potong, nyahtanda Text, empat baris dimensi, Leaders dan Hatches lalu klik **Export DXF** — lihat [menyediakan DXF untuk pemotongan laser](/ms/blog/prepare-dxf-for-laser-cutting/).
+Ini memudahkan penyediaan fail potong. Nyahtanda Text, baris dimensi, Leaders dan Hatches, dan **Export DXF** memberi anda geometri potong sahaja — lihat [menyediakan DXF untuk pemotongan laser](/ms/blog/prepare-dxf-for-laser-cutting/).
 
 ## Memilih format
 
@@ -77,6 +77,10 @@ Setiap jenis entiti disertakan:
 Fail ditulis sebagai DXF AC1032, jadi lukisan yang dieksport dari KulmanLab dibuka dengan anotasinya utuh dalam alat lain yang menyokong DXF, bukannya tiba sebagai geometri kosong.
 
 Apa yang dilakukan setiap aplikasi penerima terhadapnya masih berbeza-beza — sokongan DXF tidak sama antara alat, dan yang lebih lama mungkin mengabaikan entiti yang dibaca oleh yang lebih baharu. Jika sesebuah lukisan mesti kelihatan serupa di mana-mana, [Print Manager](../print-manager/) merakamnya sebagai PDF atau imej sebaliknya.
+
+## Unit DXF
+
+Senarai **DXF units** di bawah senarai-senarai tersebut menyatakan unit yang diisytiharkan oleh fail: milimeter (lalai), sentimeter, meter, inci, kaki atau tanpa unit. Nombor ditulis tepat seperti yang dilukis; hanya unit yang diisytiharkan berubah, iaitu apa yang dibaca oleh pemotong laser atau alat CAD lain untuk menentukan saiz bahagian. Pilihan terakhir anda ditawarkan semula sehingga halaman dimuat semula.
 
 ## Nama fail yang dieksport
 

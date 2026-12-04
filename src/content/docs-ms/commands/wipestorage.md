@@ -1,6 +1,6 @@
 ---
 title: Arahan Wipe Storage — Kosongkan Semua Data Pelayar
-description: Arahan wipestorage memadamkan secara kekal semua fail, lapisan, linetype, dan sejarah batal yang disimpan dalam pelayar. Memerlukan menaip YES untuk mengesahkan. Gunakan apabila menetapkan semula pangkalan data tempatan yang rosak atau penuh.
+description: Arahan wipestorage memadamkan secara kekal semua fail, lapisan, linetype, dan sejarah batal yang disimpan dalam pelayar. Memerlukan menaip YA untuk mengesahkan. Gunakan apabila menetapkan semula pangkalan data tempatan yang rosak atau penuh.
 keywords: [CAD padam storan, kosongkan data pelayar CAD, tetapkan semula aplikasi CAD, padamkan fail tempatan CAD, kulmanlab wipestorage]
 group: file
 order: 7
@@ -23,10 +23,10 @@ Tindakan ini tidak boleh dibatalkan. Semua fail yang disimpan dalam pelayar dipa
 ## Cara menjalankannya
 
 1. Taip `PadamStoran` dalam terminal dan tekan **Enter**.
-2. Terminal memberi gesaan: *Wipe all browser local storage? Type YES to confirm*
-3. Taip `YES` (mana-mana huruf besar) dan tekan **Enter**.
+2. Terminal memberi gesaan: *Padam semua storan setempat pelayar? Taip YA untuk mengesahkan:*
+3. Taip `YA` (mana-mana huruf besar) dan tekan **Enter**.
 
-Aplikasi memadamkan pangkalan data dan memuat semula halaman. Jika anda menaip selain `YES` dan menekan **Enter**, atau menekan **Escape**, arahan dibatalkan dan tiada yang dipadam.
+Aplikasi memadamkan pangkalan data dan memuat semula halaman. Jika anda menaip selain `YA` dan menekan **Enter**, atau menekan **Escape**, arahan dibatalkan dan tiada yang dipadam.
 
 ## Apa yang dipadam
 

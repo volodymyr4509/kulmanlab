@@ -15,7 +15,7 @@ Arahan `Padam` membuang entiti yang dipilih daripada lukisan. Pemadaman direkodk
 **Pra-pilih, kemudian padam** — laluan terpantas:
 
 1. Pilih satu atau lebih entiti pada kanvas.
-2. Taip `Padam` dalam terminal, klik butang bar alat **Delete**, **atau terus tekan kekunci `Delete`**.
+2. Taip `Padam` dalam terminal, klik butang bar alat **Delete**, **atau terus tekan kekunci `Delete` atau `Backspace`**.
 
 Entiti dibuang serta-merta — tiada langkah pengesahan tambahan.
 
@@ -27,7 +27,7 @@ Entiti dibuang serta-merta — tiada langkah pengesahan tambahan.
 
 ## Pintasan kekunci Delete
 
-Kekunci `Delete` pada papan kekunci bertindak sebagai **pintasan global** — jika mana-mana entiti sedang dipilih, menekannya memadamnya serta-merta, walaupun tanpa membuka arahan Delete dalam terminal. Ini adalah aliran kerja pemadaman satu langkah terpantas:
+Kekunci `Delete` atau `Backspace` bertindak sebagai **pintasan global** — jika mana-mana entiti sedang dipilih, menekan salah satunya memadamnya serta-merta (`Backspace` sebaliknya menyunting baris arahan semasa anda menaip di situ), walaupun tanpa membuka arahan Delete dalam terminal. Ini adalah aliran kerja pemadaman satu langkah terpantas:
 
 ```
 Klik entiti → tekan kekunci Delete → selesai
