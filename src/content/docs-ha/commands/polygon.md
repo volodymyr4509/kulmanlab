@@ -1,5 +1,5 @@
 ---
-title: "Umarnin Polygon — zana polygon na yau da kullum daga tsakiya ko gefe a KulmanLab CAD"
+title: "Umarnin Polygon — zana polygon daga tsakiya ko gefe"
 description: "Umarnin Polygon yana zana polygon na yau da kullum mai gefuna 3 zuwa 1024 daga tsakiyarsa da radius, ko daga gefe ɗaya. Sakamakon LWPOLYLINE ce a rufe, don haka duk umarnin gyaran polyline suna aiki a kanta."
 keywords: ["umarnin polygon na CAD", "zana polygon na yau da kullum CAD", "hexagon octagon pentagon CAD", "LWPOLYLINE DXF", "kulmanlab"]
 group: shapes

@@ -1,5 +1,5 @@
 ---
-title: "PointInterval Command — Place Points a Set Length Apart Along an Object"
+title: "PointInterval Command — Points a Set Length Apart on an Object"
 description: "The PointInterval command places points a typed length apart along a line, polyline, arc, circle, ellipse or spline, starting from the end you pick nearer, and previews them while you type the length."
 keywords: ["place points at interval CAD", "points at fixed distance along line CAD", "CAD measure along object", "pointinterval", "kulmanlab"]
 group: shapes

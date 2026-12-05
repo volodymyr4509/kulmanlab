@@ -1,5 +1,5 @@
 ---
-title: File Manager — Miniaturenraster, Hernoemen & Verwijderen in KulmanLab CAD
+title: "File Manager — miniaturenraster, hernoemen en verwijderen"
 description: Het File Manager-commando opent een miniaturenraster van elke opgeslagen tekening — klik op een miniatuur om deze te openen, hernoem ter plekke, of verwijder met bevestiging.
 keywords: [file manager CAD, recente bestanden CAD, tekening hernoemen, tekening verwijderen, miniaturenraster CAD, tekening herstellen, DXF opnieuw openen, browseropslag CAD, KulmanLab bestanden, opgeslagen tekeningen, IndexedDB CAD, back-up CAD-tekening]
 group: file

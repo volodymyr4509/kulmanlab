@@ -1,5 +1,5 @@
 ---
-title: Vector Pins — přichytávání podél vztažných čar procházejících připnutými body
+title: "Vector Pins — přichytávání podél čar z připnutých bodů"
 description: Vector Pins umožňují připnout bod přichycení najetím na půl sekundy a poté sledovat kurzor podél přerušovaných vodorovných a svislých vztažných čar procházejících připnutým bodem — zarovnání nové geometrie s existujícími body bez konstrukčních čar.
 keywords: [vektorové špendlíky, sledování objektového přichycení, vztažné čáry, sledování zarovnání, sledování přichycení CAD, konstrukční čáry, kulmanlab]
 group: interface

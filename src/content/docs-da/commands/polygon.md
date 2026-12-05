@@ -1,5 +1,5 @@
 ---
-title: "Polygon-kommando — tegn regulære polygoner fra centrum eller kant i KulmanLab CAD"
+title: "Polygon-kommando — regulære polygoner fra centrum eller kant"
 description: "Polygon-kommandoen tegner en regulær polygon med 3 til 1024 sider ud fra dens centrum og en radius, eller ud fra én kant. Resultatet er en lukket LWPOLYLINE, så alle polylinje-redigeringskommandoer virker på den."
 keywords: ["CAD polygon-kommando", "tegn regulær polygon CAD", "sekskant ottekant femkant CAD", "LWPOLYLINE DXF", "kulmanlab"]
 group: shapes

@@ -1,5 +1,5 @@
 ---
-title: "Jak nakreslit šestiúhelník nebo kruh děr v CADu (Polygon a polární pole)"
+title: "Jak nakreslit šestiúhelník nebo kruh děr v CADu"
 description: "Nakreslete pravidelný mnohoúhelník ze středu a poloměru nebo z jedné hrany a pak rozmístěte otvory po roztečné kružnici polárním polem — zdarma v prohlížeči, s přesně zadanými hodnotami."
 keywords: [nakreslit šestiúhelník v CADu, pravidelný mnohoúhelník CAD, polární pole CAD, kruh děr výkres, rozmístění otvorů CAD, kruhový vzor CAD, výkres šestihranné matice, nakreslit osmiúhelník CAD, roztečná kružnice PCD, bezplatný nástroj mnohoúhelník CAD]
 date: 2026-10-11

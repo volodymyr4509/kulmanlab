@@ -1,5 +1,5 @@
 ---
-title: Utos na HatchAdd — mag-upload ng .pat hatch pattern file mula sa terminal
+title: "Utos na HatchAdd — mag-upload ng .pat hatch pattern file"
 description: Binubuksan ng HatchAdd ang file picker para mag-upload ng .pat pattern file nang hindi muna binubuksan ang Hatch Manager. Sabay-sabay na naidaragdag ang lahat.
 keywords: [utos na hatch add, utos na hatchadd, mag-upload ng pat file terminal, pasadyang hatch pattern CAD, acad.pat, aklatan ng hatch pattern, kulmanlab]
 group: style

@@ -1,5 +1,5 @@
 ---
-title: "Kwa Nini DXF Yako Ilifunguka kwa Ukubwa Usio Sahihi (na Jinsi ya Kurekebisha)"
+title: "Kwa Nini DXF Yako Ilifunguka kwa Ukubwa Usio Sahihi"
 description: "DXF inayofunguka ikiwa ndogo mara 25.4 au kubwa mara 1000 ni kutolingana kwa vipimo, si faili iliyoharibika. Jinsi ya kubaini uwiano, kubadili ukubwa na kuhakiki."
 keywords: [DXF kipimo kibaya, DXF ukubwa mbaya, vipimo vya DXF, DXF milimita au inchi, DXF imeingizwa ndogo mno, kizidishi cha kipimo DXF, DXF 25.4, kurekebisha kipimo cha DXF, vipimo vya DXF havilingani, kubadili ukubwa wa DXF]
 date: 2026-09-04

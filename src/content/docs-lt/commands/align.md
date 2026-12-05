@@ -1,5 +1,5 @@
 ---
-title: Align — objektų perkėlimas, pasukimas ir mastelio keitimas taškų poromis
+title: "Align — objektų perkėlimas, pasukimas ir mastelis taškų poromis"
 description: Align komanda perkelia pasirinktus objektus naudodama vieną ar dvi šaltinio/paskirties taškų poras, sujungdama perkėlimą, pasukimą ir pasirinktinį vienodą mastelio keitimą į vieną veiksmą. Veikia kaip sujungti Move + Rotate + Scale.
 keywords: [CAD align komanda, objektų lygiavimas CAD, perkėlimas pasukimas mastelis, lygiavimas taškų poromis, kulmanlab]
 group: edit

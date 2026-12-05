@@ -1,5 +1,5 @@
 ---
-title: "PointDivide Command — maglagay ng mga punto sa magkakapantay na haba sa kahabaan ng bagay"
+title: "PointDivide Command — mga puntong pantay ang haba sa bagay"
 description: "Hinahati ng PointDivide command ang isang linya, polyline, arko, bilog, ellipse o spline sa mga bahaging pantay ang haba at naglalagay ng punto sa bawat hatian, ipinapakita habang tina-type mo ang bilang ng bahagi."
 keywords: ["CAD divide command", "hatiin ang linya sa pantay na bahagi CAD", "mga punto sa kahabaan ng bagay CAD", "pointdivide", "kulmanlab"]
 group: shapes

@@ -1,5 +1,5 @@
 ---
-title: "Slik tegner du en sekskant eller en hullsirkel i CAD (Polygon og polar matrise)"
+title: "Slik tegner du en sekskant eller en hullsirkel i CAD"
 description: "Tegn en regulær mangekant ut fra et sentrum og en radius eller ut fra en kant, og gjenta deretter hull på en hullsirkel med en polar matrise — gratis i nettleseren, med nøyaktig innskrevne verdier."
 keywords: [tegne sekskant i CAD, regulær mangekant CAD, polar matrise CAD, hullsirkel tegning, hullmønster CAD, sirkulært mønster CAD, tegne sekskantmutter, tegne åttekant CAD, delesirkeldiameter PCD, gratis polygonverktøy CAD]
 date: 2026-10-11

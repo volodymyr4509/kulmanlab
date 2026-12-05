@@ -1,5 +1,5 @@
 ---
-title: Pagsubaybay sa distansya — Mag-type ng eksaktong haba mula sa isang naka-pin na punto
+title: "Pagsubaybay sa distansya — eksaktong haba mula sa naka-pin na punto"
 description: Hinahayaan ng toggle na Dist na ang pinakahuling vector pin ang maging angkla kung saan sumusukat ang pagsubaybay sa anggulo, kaya makapag-type ka ng eksaktong haba at makapaglagay ng punto sa tumpak na distansya at anggulo mula sa isang umiiral na punto — pati na ang unang punto ng isang hugis.
 keywords: [paglalagay ng distansya CAD, pag-type ng eksaktong haba CAD, toggle na Dist, pagsubaybay sa distansya mula sa mga pin, polar tracking CAD, direktang paglalagay ng distansya, kulmanlab]
 group: interface

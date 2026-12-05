@@ -1,5 +1,5 @@
 ---
-title: Rectangle komanda — ašims lygiagrečių stačiakampių braižymas KulmanLab CAD
+title: "Rectangle komanda — stačiakampių braižymas"
 description: Rectangle komanda sukuria ašims lygiagretų stačiakampį iš dviejų priešingų kampų. Rezultatas yra uždara LWPOLYLINE su keturiomis viršūnėmis — padėjus tapati bet kuriai kitai polilinijai, todėl taikomos visos polilinijos redagavimo komandos.
 keywords: [CAD rectangle komanda, stačiakampio braižymas CAD, ašims lygiagretus stačiakampis, uždara polilinija CAD, LWPOLYLINE DXF, stačiakampio redagavimas rankenėlėmis, kulmanlab]
 group: shapes

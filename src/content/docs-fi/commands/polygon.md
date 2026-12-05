@@ -1,5 +1,5 @@
 ---
-title: "Polygon-komento — piirrä säännöllinen monikulmio keskipisteestä tai sivusta KulmanLab CADissa"
+title: "Polygon-komento — piirrä säännöllinen monikulmio"
 description: "Polygon-komento piirtää säännöllisen monikulmion, jossa on 3–1024 sivua, keskipisteestä ja säteestä tai yhdestä sivusta. Tuloksena on suljettu LWPOLYLINE, joten kaikki murtoviivan muokkauskomennot toimivat siihen."
 keywords: ["CAD monikulmiokomento", "säännöllisen monikulmion piirtäminen CAD", "kuusikulmio kahdeksankulmio viisikulmio CAD", "LWPOLYLINE DXF", "kulmanlab"]
 group: shapes

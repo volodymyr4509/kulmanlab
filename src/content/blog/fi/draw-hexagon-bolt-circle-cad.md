@@ -1,5 +1,5 @@
 ---
-title: "Kuusikulmion tai reikäympyrän piirtäminen CADissa (Polygon ja polaarinen ruudukko)"
+title: "Näin piirrät kuusikulmion tai reikäympyrän CADissa"
 description: "Piirrä säännöllinen monikulmio keskipisteestä ja säteestä tai yhdestä sivusta ja toista sitten reiät jakoympyrälle polaarisella ruudukolla — ilmaiseksi selaimessa, tarkasti kirjoitetuin arvoin."
 keywords: [kuusikulmion piirtäminen CADissa, säännöllinen monikulmio CAD, polaarinen ruudukko CAD, reikäympyrä piirustus, reikäkuvio CAD, ympyräkuvio CAD, kuusiomutterin piirtäminen, kahdeksankulmion piirtäminen CAD, jakoympyrän halkaisija PCD, ilmainen monikulmiotyökalu CAD]
 date: 2026-10-11

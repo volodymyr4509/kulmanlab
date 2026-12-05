@@ -1,5 +1,5 @@
 ---
-title: "Arahan Stretch — Alihkan Sebahagian Bentuk dan Kekalkan Selebihnya di Tempat"
+title: "Arahan Stretch — alihkan sebahagian bentuk sahaja"
 description: "Arahan Stretch mengalihkan titik objek dipilih yang berada di dalam tetingkap pemilihan dan membiarkan yang lain di tempatnya, supaya garis, polyline, segi empat tepat, lengkok, spline atau lorekan berubah bentuk."
 keywords: ["arahan stretch CAD", "regang objek CAD", "regang tetingkap silang", "regang bucu polyline", "lebarkan segi empat CAD", "kulmanlab"]
 group: edit

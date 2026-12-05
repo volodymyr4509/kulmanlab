@@ -1,5 +1,5 @@
 ---
-title: "Measure-Befehl — Abstände, Längen, Winkel und Flächen um den Cursor ablesen"
+title: "Measure-Befehl — Abstände, Längen, Winkel und Flächen ablesen"
 description: "Der Befehl Measure liest die Zeichnung um den Cursor beim Bewegen ab — den Abstand zur nächsten Geometrie, Länge oder Radius des Getroffenen, den Winkel, wo Linien aufeinandertreffen — und liefert per Klick Fläche und Umfang eines geschlossenen Bereichs. In der Zeichnung ändert sich nichts."
 keywords: ["CAD Messbefehl", "Fläche und Umfang messen CAD", "Live-Abstandsmessung CAD", "measure", "kulmanlab"]
 group: measure

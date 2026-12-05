@@ -1,5 +1,5 @@
 ---
-title: Spline Fit — interpoliuojančių splainų braižymas per spustelėtus taškus
+title: "Spline Fit — splainų braižymas per spustelėtus taškus"
 description: Spline Fit komanda nubrėžia kubinį splainą, kuris eina tiksliai per kiekvieną spustelėtą tašką. Viduje kreivė saugoma ir su apibrėžiančiais taškais, ir su apskaičiuotomis valdymo viršūnėmis. Tempiant apibrėžiančio taško rankenėlę perinterpoliuojama visa kreivė. Pilnas DXF keitimasis kaip SPLINE objektai.
 keywords: [CAD splaino fit komanda, interpoliuojantis splainas CAD, splainas per taškus, sklandžios kreivės braižymas CAD, SPLINE DXF apibrėžiantys taškai, splaino redagavimas rankenėlėmis, kulmanlab]
 group: shapes

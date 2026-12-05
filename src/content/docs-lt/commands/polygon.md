@@ -1,5 +1,5 @@
 ---
-title: "Polygon komanda — taisyklingų daugiakampių braižymas iš centro ar kraštinės KulmanLab CAD"
+title: "Polygon komanda — taisyklingų daugiakampių braižymas"
 description: "Polygon komanda nubraižo taisyklingą daugiakampį su 3–1024 kraštinėmis iš centro ir spindulio arba iš vienos kraštinės. Rezultatas – uždara LWPOLYLINE, todėl galioja visos polilinijos redagavimo komandos."
 keywords: ["CAD daugiakampio komanda", "taisyklingo daugiakampio braižymas CAD", "šešiakampis aštuonkampis penkiakampis CAD", "LWPOLYLINE DXF", "kulmanlab"]
 group: shapes

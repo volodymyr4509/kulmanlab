@@ -1,5 +1,5 @@
 ---
-title: "Polygon-Befehl — regelmäßige Vielecke aus Mittelpunkt oder Kante zeichnen in KulmanLab CAD"
+title: "Polygon-Befehl — regelmäßige Vielecke zeichnen"
 description: "Der Polygon-Befehl zeichnet ein regelmäßiges Vieleck mit 3 bis 1024 Seiten aus Mittelpunkt und Radius oder aus einer Kante. Das Ergebnis ist eine geschlossene LWPOLYLINE, sodass alle Polylinien-Bearbeitungsbefehle darauf anwendbar sind."
 keywords: ["CAD Polygon-Befehl", "regelmäßiges Vieleck zeichnen CAD", "Sechseck Achteck Fünfeck CAD", "LWPOLYLINE DXF", "kulmanlab"]
 group: shapes

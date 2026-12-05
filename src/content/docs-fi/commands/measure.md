@@ -1,5 +1,5 @@
 ---
-title: "Measure-komento — lue etäisyydet, pituudet, kulmat ja alat kursorin ympäriltä"
+title: "Measure-komento — etäisyydet, pituudet, kulmat ja alat"
 description: "Measure-komento lukee piirustuksen kursorin ympäriltä sitä liikuttaessasi — etäisyyden lähimpään geometriaan, kohtaamansa pituuden tai säteen, kulman jossa viivat kohtaavat — ja antaa napsautuksella suljetun alueen pinta-alan ja piirin. Mikään piirustuksessa ei muutu."
 keywords: ["CAD mittauskomento", "pinta-alan ja piirin mittaus CAD", "reaaliaikainen etäisyysmittaus CAD", "measure", "kulmanlab"]
 group: measure

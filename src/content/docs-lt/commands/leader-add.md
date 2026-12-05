@@ -1,5 +1,5 @@
 ---
-title: LeaderAdd komanda — rodyklės šakos pridėjimas prie esamos daugiašakės išnašos
+title: "LeaderAdd komanda — rodyklės šakos pridėjimas prie išnašos"
 description: LeaderAdd komanda prideda naują rodyklės šaką prie esamos daugiašakės išnašos. Nauja šaka dalijasi lūžiu, tekstu ir visu pasirinktos išnašos stiliumi. Du spustelėjimai — pasirinkite išnašą, padėkite naują smaigalį.
 keywords: [CAD išnašos šakos pridėjimas, leaderadd komanda, rodyklės pridėjimas prie išnašos, multileader šaka, kulmanlab]
 group: markup

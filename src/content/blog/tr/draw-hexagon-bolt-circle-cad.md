@@ -1,5 +1,5 @@
 ---
-title: "CAD'de Altıgen veya Cıvata Dairesi Nasıl Çizilir (Polygon ve Polar Dizi)"
+title: "CAD'de Altıgen veya Cıvata Dairesi Nasıl Çizilir"
 description: "Merkezden ve yarıçaptan ya da tek bir kenardan düzgün çokgen çizin, ardından delikleri polar diziyle bir cıvata dairesi üzerinde tekrarlayın — tarayıcınızda ücretsiz, tam olarak yazdığınız değerlerle."
 keywords: [CAD'de altıgen çizme, düzgün çokgen CAD, polar dizi CAD, cıvata dairesi çizimi, delik deseni CAD, dairesel desen CAD, altıgen somun çizimi, CAD'de sekizgen çizme, hatve dairesi çapı PCD, ücretsiz çokgen aracı CAD]
 date: 2026-10-11

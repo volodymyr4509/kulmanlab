@@ -1,5 +1,5 @@
 ---
-title: "Perintah ArrayPolar — salin objek mengelilingi titik pusat di KulmanLab CAD"
+title: "Perintah ArrayPolar — salin objek mengelilingi titik pusat"
 description: "Perintah ArrayPolar menyalin objek terpilih mengelilingi sebuah titik pusat — sejumlah item tersebar pada satu putaran penuh atau sebagian darinya, dengan salinan yang berputar saat mengelilingi atau mempertahankan orientasinya sendiri."
 keywords: ["array polar CAD", "pola melingkar CAD", "salin objek mengelilingi titik CAD", "arraypolar", "kulmanlab"]
 group: edit

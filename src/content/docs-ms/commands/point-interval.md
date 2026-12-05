@@ -1,5 +1,5 @@
 ---
-title: "Perintah PointInterval — letak titik pada jarak tetap di sepanjang objek"
+title: "Perintah PointInterval — titik berjarak tetap pada objek"
 description: "Perintah PointInterval meletakkan titik pada jarak yang anda taip di sepanjang garisan, polyline, arka, bulatan, elips atau splin, bermula dari hujung yang anda klik paling hampir, dengan pratonton semasa anda menaip panjangnya."
 keywords: ["titik pada selang CAD", "titik pada jarak tetap di garisan CAD", "ukur di sepanjang objek CAD", "pointinterval", "kulmanlab"]
 group: shapes

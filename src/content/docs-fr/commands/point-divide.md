@@ -1,5 +1,5 @@
 ---
-title: "Commande PointDivide — placer des points à longueurs égales le long d’un objet"
+title: "Commande PointDivide — points à longueurs égales sur un objet"
 description: "La commande PointDivide divise une ligne, polyligne, un arc, cercle, une ellipse ou une spline en segments de même longueur et place un point à chaque division, en aperçu pendant que vous tapez le nombre de segments."
 keywords: ["commande diviser CAO", "diviser une ligne en parts égales CAO", "points le long d’un objet CAO", "pointdivide", "kulmanlab"]
 group: shapes

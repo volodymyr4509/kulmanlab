@@ -1,5 +1,5 @@
 ---
-title: "Warum Ihre DXF in der falschen Größe geöffnet wird (und wie Sie das beheben)"
+title: "Warum sich Ihre DXF in der falschen Größe öffnet"
 description: "Eine DXF, die 25,4-mal zu klein oder 1000-mal zu groß öffnet, ist keine defekte Datei, sondern eine Einheiten-Verwechslung. Verhältnis erkennen, umskalieren, prüfen."
 keywords: [DXF falscher Maßstab, DXF falsche Größe, DXF Einheiten, DXF mm oder Zoll, DXF zu klein importiert, DXF Skalierungsfaktor, DXF 25.4, DXF Maßstab korrigieren, DXF Einheiten stimmen nicht, DXF umskalieren]
 date: 2026-09-04

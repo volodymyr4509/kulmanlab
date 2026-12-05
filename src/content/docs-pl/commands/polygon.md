@@ -1,5 +1,5 @@
 ---
-title: "Polecenie Polygon — rysowanie wielokątów foremnych ze środka lub z boku w KulmanLab CAD"
+title: "Polecenie Polygon — rysowanie wielokątów foremnych"
 description: "Polecenie Polygon rysuje wielokąt foremny o 3–1024 bokach na podstawie środka i promienia albo jednego boku. Wynikiem jest zamknięta LWPOLYLINE, więc obowiązują wszystkie polecenia edycji polilinii."
 keywords: ["polecenie wielokąt CAD", "rysowanie wielokąta foremnego CAD", "sześciokąt ośmiokąt pięciokąt CAD", "LWPOLYLINE DXF", "kulmanlab"]
 group: shapes

@@ -1,5 +1,5 @@
 ---
-title: "Komanda Measure — atstumų, ilgių, kampų ir plotų skaitymas aplink žymeklį"
+title: "Komanda Measure — atstumai, ilgiai, kampai ir plotai"
 description: "Komanda Measure skaito brėžinį aplink žymeklį jį judinant — atstumą iki artimiausios geometrijos, sutikto objekto ilgį ar spindulį, kampą, kuriuo susitinka linijos — o spustelėjus pateikia uždaros srities plotą ir perimetrą. Brėžinyje niekas nesikeičia."
 keywords: ["CAD matavimo komanda", "ploto ir perimetro matavimas CAD", "atstumo matavimas realiu laiku CAD", "measure", "kulmanlab"]
 group: measure

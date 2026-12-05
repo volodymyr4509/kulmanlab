@@ -1,5 +1,5 @@
 ---
-title: "Measure Command — basahin ang mga distansya, haba, anggulo at lawak sa paligid ng cursor"
+title: "Measure Command — distansya, haba, anggulo at lawak"
 description: "Binabasa ng Measure command ang guhit sa paligid ng cursor habang ginagalaw mo ito — ang distansya sa pinakamalapit na geometry, ang haba o radius ng nakakasalubong nito, ang anggulo kung saan nagtatagpo ang mga linya — at sa isang click ay ibinibigay ang lawak at perimeter ng saradong lugar. Walang nababago sa guhit."
 keywords: ["CAD measure command", "sukatin ang lawak at perimeter CAD", "live na pagsukat ng distansya CAD", "measure", "kulmanlab"]
 group: measure

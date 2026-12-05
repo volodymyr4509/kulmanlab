@@ -1,5 +1,5 @@
 ---
-title: "Perintah Stretch — Pindahkan Sebagian Bentuk dan Biarkan Sisanya di Tempat"
+title: "Perintah Stretch — pindahkan sebagian bentuk saja"
 description: "Perintah Stretch memindahkan titik-titik objek terpilih yang berada di dalam jendela seleksi dan membiarkan yang lain di tempatnya, sehingga garis, polyline, persegi panjang, busur, spline, atau arsiran berubah bentuk."
 keywords: ["perintah stretch CAD", "meregangkan objek CAD", "regang jendela persilangan", "regang verteks polyline", "melebarkan persegi panjang CAD", "kulmanlab"]
 group: edit

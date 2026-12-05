@@ -1,5 +1,5 @@
 ---
-title: "Perintah Polygon — lukis poligon sekata dari pusat atau sisi dalam KulmanLab CAD"
+title: "Perintah Polygon — lukis poligon sekata dari pusat atau sisi"
 description: "Perintah Polygon melukis poligon sekata dengan 3 hingga 1024 sisi daripada pusat dan jejari, atau daripada satu sisi. Hasilnya ialah LWPOLYLINE tertutup, jadi semua perintah suntingan polyline terpakai."
 keywords: ["perintah poligon CAD", "lukis poligon sekata CAD", "heksagon oktagon pentagon CAD", "LWPOLYLINE DXF", "kulmanlab"]
 group: shapes

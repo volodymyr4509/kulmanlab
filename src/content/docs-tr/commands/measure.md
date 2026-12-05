@@ -1,5 +1,5 @@
 ---
-title: "Measure Komutu — imlecin çevresindeki mesafeleri, uzunlukları, açıları ve alanları okuyun"
+title: "Measure Komutu — mesafe, uzunluk, açı ve alan okuma"
 description: "Measure komutu, imleci hareket ettirirken çevresindeki çizimi okur — en yakın geometriye mesafe, karşılaştığı şeyin uzunluğu veya yarıçapı, çizgilerin buluştuğu açı — ve tıklamayla kapalı bir bölgenin alanını ve çevresini verir. Çizimde hiçbir şey değişmez."
 keywords: ["CAD ölçüm komutu", "alan ve çevre ölçme CAD", "canlı mesafe ölçümü CAD", "measure", "kulmanlab"]
 group: measure

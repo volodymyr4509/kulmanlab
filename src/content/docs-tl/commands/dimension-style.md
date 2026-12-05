@@ -1,5 +1,5 @@
 ---
-title: "Utos na EstiloNgSukat — gumawa at mamahala ng pinangalanang istilo ng sukat"
+title: "Utos na EstiloNgSukat — pamahalaan ang mga istilo ng sukat"
 description: "Gumawa ng CAD dimension styles para sa arrow, extension line, center mark, text, precision, alignment, at DXF DIMSTYLE."
 keywords: [DimensionStyle, DIMSTYLE, CAD, DXF, KulmanLab]
 group: style

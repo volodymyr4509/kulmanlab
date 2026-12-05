@@ -1,5 +1,5 @@
 ---
-title: "PointDivide-Befehl — Punkte in gleichen Längen entlang eines Objekts setzen"
+title: "PointDivide-Befehl — Punkte in gleichen Längen setzen"
 description: "Der Befehl PointDivide teilt eine Linie, Polylinie, einen Bogen, Kreis, eine Ellipse oder einen Spline in gleich lange Abschnitte und setzt an jeder Teilung einen Punkt; während Sie die Anzahl eingeben, erscheinen sie in der Vorschau."
 keywords: ["CAD Teilen-Befehl", "Linie in gleiche Teile teilen CAD", "Punkte entlang eines Objekts CAD", "pointdivide", "kulmanlab"]
 group: shapes

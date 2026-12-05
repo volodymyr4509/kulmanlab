@@ -1,5 +1,5 @@
 ---
-title: "Polygon-opdracht — regelmatige veelhoeken tekenen vanuit middelpunt of zijde in KulmanLab CAD"
+title: "Polygon-opdracht — regelmatige veelhoeken tekenen"
 description: "De opdracht Polygon tekent een regelmatige veelhoek met 3 tot 1024 zijden vanuit het middelpunt en een straal, of vanuit één zijde. Het resultaat is een gesloten LWPOLYLINE, dus alle polylijn-bewerkingsopdrachten zijn erop van toepassing."
 keywords: ["CAD polygon-opdracht", "regelmatige veelhoek tekenen CAD", "zeshoek achthoek vijfhoek CAD", "LWPOLYLINE DXF", "kulmanlab"]
 group: shapes

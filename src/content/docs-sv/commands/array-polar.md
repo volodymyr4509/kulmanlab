@@ -1,5 +1,5 @@
 ---
-title: "ArrayPolar-kommando — kopiera objekt runt en medelpunkt i KulmanLab CAD"
+title: "ArrayPolar-kommando — kopiera objekt runt en medelpunkt"
 description: "ArrayPolar-kommandot kopierar de valda objekten runt en medelpunkt — ett bestämt antal element fördelade över ett helt varv eller en del av det, med kopior som vrids med runt eller behåller sin egen riktning."
 keywords: ["CAD polär matris", "cirkulärt mönster CAD", "kopiera objekt runt en punkt CAD", "arraypolar", "kulmanlab"]
 group: edit

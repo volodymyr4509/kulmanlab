@@ -1,5 +1,5 @@
 ---
-title: "Polygon-kommando — tegn regulære mangekanter fra sentrum eller kant i KulmanLab CAD"
+title: "Polygon-kommando — regulære mangekanter fra sentrum eller kant"
 description: "Polygon-kommandoen tegner en regulær mangekant med 3 til 1024 sider ut fra sentrum og en radius, eller ut fra én kant. Resultatet er en lukket LWPOLYLINE, så alle polylinje-redigeringskommandoer gjelder for den."
 keywords: ["CAD polygon-kommando", "tegn regulær mangekant CAD", "sekskant åttekant femkant CAD", "LWPOLYLINE DXF", "kulmanlab"]
 group: shapes

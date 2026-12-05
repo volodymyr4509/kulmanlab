@@ -1,5 +1,5 @@
 ---
-title: "Příkaz KótovacíStyl — vytváření a správa pojmenovaných kótovacích stylů"
+title: "Příkaz KótovacíStyl — správa pojmenovaných kótovacích stylů"
 description: "Vytvářejte styly kót CAD pro šipky, vynášecí čáry, středové značky, text, přesnost, zarovnání a DXF DIMSTYLE."
 keywords: [DimensionStyle, DIMSTYLE, CAD, DXF, KulmanLab]
 group: style

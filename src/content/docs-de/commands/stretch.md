@@ -1,5 +1,5 @@
 ---
-title: "Stretch-Befehl — Einen Teil einer Form verschieben und den Rest festhalten"
+title: "Stretch-Befehl — Teil einer Form verschieben, Rest bleibt"
 description: "Der Befehl Stretch verschiebt die Punkte der ausgewählten Objekte, die im Auswahlfenster liegen, und lässt die übrigen an ihrem Platz, sodass eine Linie, Polylinie, ein Rechteck, Bogen, Spline oder eine Schraffur die Form ändert."
 keywords: ["CAD Stretch-Befehl", "Objekte strecken CAD", "Kreuzen-Auswahl strecken", "Polylinien-Stützpunkte strecken", "Rechteck verbreitern CAD", "kulmanlab"]
 group: edit

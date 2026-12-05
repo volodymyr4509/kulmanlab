@@ -1,5 +1,5 @@
 ---
-title: "PointDivide Komutu — bir nesne boyunca eşit uzunluklarda nokta yerleştirme"
+title: "PointDivide Komutu — nesne boyunca eşit aralıklı noktalar"
 description: "PointDivide komutu bir çizgiyi, polyline'ı, yayı, daireyi, elipsi veya spline'ı eşit uzunlukta parçalara böler ve her bölme yerine bir nokta koyar; parça sayısını yazarken önizleme gösterir."
 keywords: ["CAD bölme komutu", "çizgiyi eşit parçalara bölme CAD", "nesne boyunca nokta CAD", "pointdivide", "kulmanlab"]
 group: shapes

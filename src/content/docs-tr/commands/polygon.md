@@ -1,5 +1,5 @@
 ---
-title: "Polygon Komutu — KulmanLab CAD'de merkezden veya kenardan düzgün çokgen çizme"
+title: "Polygon Komutu — merkezden veya kenardan düzgün çokgen çizme"
 description: "Polygon komutu, merkezinden ve bir yarıçaptan ya da tek bir kenardan 3 ile 1024 kenarlı düzgün bir çokgen çizer. Sonuç kapalı bir LWPOLYLINE olduğundan tüm polyline düzenleme komutları uygulanır."
 keywords: ["CAD çokgen komutu", "düzgün çokgen çizme CAD", "altıgen sekizgen beşgen CAD", "LWPOLYLINE DXF", "kulmanlab"]
 group: shapes

@@ -1,5 +1,5 @@
 ---
-title: "PointInterval-kommando — placér punkter med fast afstand langs et objekt"
+title: "PointInterval — punkter med fast afstand langs et objekt"
 description: "PointInterval-kommandoen placerer punkter med en indtastet afstand langs en linje, polylinje, bue, cirkel, ellipse eller spline, fra den ende du klikker nærmest, med forhåndsvisning, mens du skriver længden."
 keywords: ["punkter med interval CAD", "punkter med fast afstand langs linje CAD", "CAD mål langs objekt", "pointinterval", "kulmanlab"]
 group: shapes

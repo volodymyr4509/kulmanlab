@@ -1,5 +1,5 @@
 ---
-title: "LeaderRemove komanda — rodyklės šakos pašalinimas iš daugiašakės išnašos"
+title: "LeaderRemove komanda — rodyklės šakos pašalinimas iš išnašos"
 description: "LeaderRemove komanda pašalina vieną rodyklės šaką iš daugiašakės išnašos, turinčios dvi ar daugiau šakų. Užveskite žymeklį šalia šakos, kurią norite pašalinti — artimiausia šaka paryškinama. Lūžis, tekstas ir likusios šakos išsaugomi."
 keywords: [CAD išnašos šakos pašalinimas, leaderremove komanda, rodyklės pašalinimas iš išnašos, multileader šakos ištrynimas, kulmanlab]
 group: markup

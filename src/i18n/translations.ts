@@ -4494,7 +4494,7 @@ export const translations: Record<Lang, T> = {
     'cta.sub': 'Jokio diegimo. Jokios paskyros. Atverkite programą ir braižykite.',
     'cta.app': 'Paleisti programą',
     'cta.docs': 'Skaityti dokumentaciją',
-    'page.title': 'Internetinis CAD redaktorius nemokamai — braižykite ir eksportuokite DXF naršyklėje',
+    'page.title': 'Nemokamas CAD redaktorius — braižykite DXF naršyklėje',
     'page.desc': 'Nemokamas internetinis CAD redaktorius 2D braižybai — atverkite DXF failus, braižykite geometriją, pridėkite matmenis ir eksportuokite PDF. Jokio diegimo, paskyra nereikalinga.',
     'page.keywords': 'nemokamas internetinis CAD redaktorius, naršyklinis CAD įrankis, DXF redaktorius internete, nemokama 2D CAD programa, internetinė braižymo priemonė, nemokama AutoCAD alternatyva, CAD be diegimo',
     'page.featureList': 'DXF importas ir eksportas, Komandų terminalas, Sluoksnių valdymas, Matmenys ir anotacijos, PDF ir PNG eksportas, Redagavimas rankenėlėmis, Veikia neprisijungus, Paskyra nereikalinga',

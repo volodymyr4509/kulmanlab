@@ -1,5 +1,5 @@
 ---
-title: Filtr zaznaczenia — zawężanie zaznaczenia wielokrotnego według właściwości
+title: "Filtr zaznaczenia — zawężanie wyboru według właściwości"
 description: Gdy zaznaczono wiele obiektów, ikona filtra w nagłówku panelu właściwości otwiera okienko z listami wyboru na żywo dla Typu, Warstwy, Koloru, Grubości linii i Rodzaju linii, zbudowanymi z tego, co faktycznie znajduje się w zaznaczeniu, dzięki czemu duży, mieszany wybór można zawęzić przed edycją zbiorczą.
 keywords: [filtr zaznaczenia, filtrowanie zaznaczenia CAD, filtr fasetowy, zawężanie zaznaczenia, edycja zbiorcza CAD, filtr panelu właściwości, kulmanlab]
 group: interface

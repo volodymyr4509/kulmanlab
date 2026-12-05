@@ -1,5 +1,5 @@
 ---
-title: "Cara Menggambar Segi Enam atau Lingkaran Baut di CAD (Polygon dan Array Polar)"
+title: "Cara Menggambar Segi Enam atau Lingkaran Baut di CAD"
 description: "Gambar poligon beraturan dari pusat dan radius atau dari satu sisi, lalu ulangi lubang pada lingkaran baut dengan array polar — gratis di browser, dengan nilai yang diketik secara tepat."
 keywords: [menggambar segi enam di CAD, poligon beraturan CAD, array polar CAD, gambar lingkaran baut, pola lubang CAD, pola melingkar CAD, gambar mur segi enam, menggambar segi delapan CAD, diameter lingkaran jarak bagi PCD, alat poligon CAD gratis]
 date: 2026-10-11

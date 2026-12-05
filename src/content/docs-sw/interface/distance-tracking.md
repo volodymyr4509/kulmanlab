@@ -1,5 +1,5 @@
 ---
-title: Ufuatiliaji wa umbali — Kuandika urefu kamili kutoka kwenye kitone kilichobandikwa
+title: "Ufuatiliaji wa umbali — urefu kamili kutoka kitone kilichobandikwa"
 description: Kitufe cha Dist huruhusu kitone cha vekta cha karibuni zaidi kuwa nanga ambayo ufuatiliaji wa pembe hupimia, ili uandike urefu kamili na kuweka kitone kwa umbali na pembe kamili kutoka kwenye kitone kilichopo — ikijumuisha kitone cha kwanza cha umbo.
 keywords: [uwekaji umbali CAD, kuandika umbali kamili CAD, kitufe cha Dist, ufuatiliaji wa umbali kutoka vitone, ufuatiliaji wa polar CAD, uwekaji umbali wa moja kwa moja, kulmanlab]
 group: interface

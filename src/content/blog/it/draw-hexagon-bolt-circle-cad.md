@@ -1,5 +1,5 @@
 ---
-title: "Come disegnare un esagono o una circonferenza di fori in CAD (Polygon e matrice polare)"
+title: "Come disegnare un esagono o un cerchio di fori in CAD"
 description: "Disegna un poligono regolare da un centro e un raggio o da un lato, poi ripeti i fori su una circonferenza con una matrice polare — gratis nel browser, con valori esatti digitati."
 keywords: [disegnare un esagono in CAD, poligono regolare CAD, matrice polare CAD, circonferenza di fori disegno, disposizione fori CAD, disposizione circolare CAD, disegno dado esagonale, disegnare un ottagono CAD, diametro primitivo PCD, strumento poligono CAD gratis]
 date: 2026-10-11

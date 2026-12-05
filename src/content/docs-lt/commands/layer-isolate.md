@@ -1,5 +1,5 @@
 ---
-title: LayerIsolate — visų sluoksnių, išskyrus pasirinktus, užšaldymas KulmanLab CAD
+title: "LayerIsolate — užšaldyti visus sluoksnius, išskyrus pasirinktus"
 description: LayerIsolate komanda užšaldo kiekvieną sluoksnį, išskyrus tuos, kuriuos naudoja pasirinkti objektai, leisdama susikoncentruoti į konkrečią geometriją nieko neištrinant.
 keywords: [sluoksnio izoliavimas, sluoksnių užšaldymas CAD, izoliuoti sluoksnį kulmanlab, CAD sluoksnių valdymas]
 group: layer

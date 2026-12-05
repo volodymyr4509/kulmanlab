@@ -1,5 +1,5 @@
 ---
-title: Abstandsverfolgung — Eine exakte Länge von einem gesetzten Pin aus eingeben
+title: "Abstandsverfolgung — exakte Länge ab einem Pin eingeben"
 description: Der Dist-Schalter lässt den zuletzt gesetzten Vektor-Pin als Anker dienen, von dem aus die Winkelverfolgung misst. So geben Sie eine exakte Länge ein und setzen einen Punkt in genauem Abstand und Winkel zu einem vorhandenen Punkt — auch den ersten Punkt einer Form.
 keywords: [Abstandseingabe CAD, exakte Länge eingeben CAD, Dist-Schalter, Abstandsverfolgung von Pins, Polarverfolgung CAD, direkte Abstandseingabe, kulmanlab]
 group: interface

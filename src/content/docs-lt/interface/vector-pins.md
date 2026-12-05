@@ -1,5 +1,5 @@
 ---
-title: Vector Pins — prisitraukimas išilgai atskaitos linijų per prisegtus taškus
+title: "Vector Pins — prisitraukimas prie linijų per prisegtus taškus"
 description: Vector Pins leidžia prisegti prisitraukimo tašką užvedus žymeklį pusei sekundės, tada sekti žymeklį brūkšninėmis horizontaliomis ir vertikaliomis atskaitos linijomis per prisegtą tašką — sulygiuokite naują geometriją su esamais taškais be konstrukcinių linijų.
 keywords: [vektoriniai smeigtukai, objektų prisitraukimo sekimas, atskaitos linijos, lygiavimo sekimas, prisitraukimo sekimas CAD, konstrukcinės linijos, kulmanlab]
 group: interface

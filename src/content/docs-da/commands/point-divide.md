@@ -1,5 +1,5 @@
 ---
-title: "PointDivide-kommando — placér punkter med lige store længder langs et objekt"
+title: "PointDivide — punkter med lige store længder langs et objekt"
 description: "PointDivide-kommandoen deler en linje, polylinje, bue, cirkel, ellipse eller spline i stykker af samme længde og placerer et punkt ved hver deling, med forhåndsvisning, mens du skriver antallet af stykker."
 keywords: ["CAD del-kommando", "del linje i lige store dele CAD", "punkter langs objekt CAD", "pointdivide", "kulmanlab"]
 group: shapes

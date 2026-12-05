@@ -1,5 +1,5 @@
 ---
-title: "ArrayPolar-komento — kopioi kohteita keskipisteen ympäri KulmanLab CADissa"
+title: "ArrayPolar-komento — kopioi kohteita keskipisteen ympäri"
 description: "ArrayPolar-komento kopioi valitut kohteet keskipisteen ympäri — kiinteä määrä kohteita jaettuna koko kierrokselle tai sen osalle, kopioilla jotka kääntyvät kiertäessään tai säilyttävät oman suuntansa."
 keywords: ["CAD polaarinen ruudukko", "ympyrämalli CAD", "kohteiden kopiointi pisteen ympäri CAD", "arraypolar", "kulmanlab"]
 group: edit

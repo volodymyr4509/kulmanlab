@@ -1,5 +1,5 @@
 ---
-title: Příkaz LeaderAdd — přidání ramene se šipkou k existující vícenásobné odkazové čáře
+title: "LeaderAdd — přidání ramene se šipkou k vícenásobné odkazové čáře"
 description: Příkaz LeaderAdd přidá nové rameno se šipkou k existující vícenásobné odkazové čáře (multileader). Nové rameno sdílí zalomení, text a veškeré stylování vybrané odkazové čáry. Dvě kliknutí — vyberte odkazovou čáru a umístěte novou špičku.
 keywords: [CAD přidání ramene odkazové čáry, příkaz leaderadd, přidání šipky k odkazové čáře, rameno multileaderu, kulmanlab]
 group: markup

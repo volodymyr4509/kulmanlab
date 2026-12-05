@@ -1,5 +1,5 @@
 ---
-title: "Measure Command — Read Distances, Lengths, Angles and Areas Around the Cursor"
+title: "Measure Command — Distances, Lengths, Angles and Areas"
 description: "The Measure command reads the drawing around the cursor as you move it — the distance across to the nearest geometry, the length or radius of what it meets, the angle where lines meet — and gives the area and perimeter of a closed area on a click. Nothing in the drawing changes."
 keywords: ["CAD measure command", "measure area and perimeter CAD", "live distance measurement CAD", "measure", "kulmanlab"]
 group: measure

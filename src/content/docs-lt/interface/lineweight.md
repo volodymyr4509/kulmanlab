@@ -1,5 +1,5 @@
 ---
-title: Linijos storio pasirinkiklis įrankių juostoje — brūkšnio pločio valdymas KulmanLab CAD
+title: "Linijos storio pasirinkiklis — brūkšnio pločio valdymas"
 description: Linijos storio pasirinkiklis KulmanLab CAD įrankių juostoje nustato brūkšnio plotį, taikomą visiems naujai nubraižytiems objektams. Palaiko standartines DXF linijos storio reikšmes nuo 0,00 mm iki 2,11 mm plius ByLayer ir Default režimus.
 keywords: [CAD linijos storis, brūkšnio plotis, linijos plotis, DXF linijos storis, ByLayer linijos storis, kulmanlab]
 group: interface

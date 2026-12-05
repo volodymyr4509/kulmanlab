@@ -1,5 +1,5 @@
 ---
-title: "Amri ya Polygon — chora poligoni za kawaida kutoka katikati au ukingo katika KulmanLab CAD"
+title: "Amri ya Polygon — chora poligoni za kawaida"
 description: "Amri ya Polygon huchora poligoni ya kawaida yenye pande 3 hadi 1024 kutoka katikati yake na kipenyo-nusu, au kutoka ukingo mmoja. Matokeo ni LWPOLYLINE iliyofungwa, kwa hivyo amri zote za kuhariri polyline zinatumika."
 keywords: ["amri ya poligoni CAD", "chora poligoni ya kawaida CAD", "hexagoni oktagoni pentagoni CAD", "LWPOLYLINE DXF", "kulmanlab"]
 group: shapes

@@ -1,5 +1,5 @@
 ---
-title: "PointDivide-opdracht — punten op gelijke lengtes langs een object plaatsen"
+title: "PointDivide-opdracht — punten op gelijke lengtes plaatsen"
 description: "De opdracht PointDivide deelt een lijn, polylijn, boog, cirkel, ellips of spline in stukken van gelijke lengte en plaatst een punt bij elke deling, met een voorbeeld terwijl u het aantal stukken typt."
 keywords: ["CAD verdeelopdracht", "lijn in gelijke delen verdelen CAD", "punten langs een object CAD", "pointdivide", "kulmanlab"]
 group: shapes

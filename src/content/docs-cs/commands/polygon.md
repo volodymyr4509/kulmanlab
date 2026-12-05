@@ -1,5 +1,5 @@
 ---
-title: "Příkaz Polygon — kreslení pravidelných mnohoúhelníků ze středu nebo hrany v KulmanLab CAD"
+title: "Příkaz Polygon — pravidelné mnohoúhelníky ze středu nebo hrany"
 description: "Příkaz Polygon nakreslí pravidelný mnohoúhelník o 3 až 1024 stranách ze středu a poloměru, nebo z jedné hrany. Výsledkem je uzavřená LWPOLYLINE, takže se na něj vztahují všechny příkazy úprav polylinie."
 keywords: ["CAD příkaz mnohoúhelník", "kreslení pravidelného mnohoúhelníku CAD", "šestiúhelník osmiúhelník pětiúhelník CAD", "LWPOLYLINE DXF", "kulmanlab"]
 group: shapes

@@ -1,5 +1,5 @@
 ---
-title: Administrador de Impresión — Exportar el dibujo como PNG, JPEG, WebP o PDF
+title: "Administrador de Impresión — exportar a PNG, JPEG, WebP o PDF"
 description: El comando PrintManager abre el Administrador de Impresión — una ventana de exportación dedicada con una vista previa en vivo que coincide exactamente con el archivo exportado, un ajuste de Calidad/DPI, selector de formato, un estilo de impresión Default/Monochrome/Blueprint y selección opcional de área. Admite PNG, JPEG, WebP y PDF.
 keywords: [exportar PNG CAD, exportar PDF CAD, imprimir dibujo CAD, administrador de impresión, calidad de impresión DPI, exportar en escala de grises, estilo de impresión blueprint, exportar kulmanlab]
 group: file

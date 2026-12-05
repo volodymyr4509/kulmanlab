@@ -1,5 +1,5 @@
 ---
-title: "Polygon-kommando — rita regelbundna månghörningar från centrum eller kant i KulmanLab CAD"
+title: "Polygon-kommando — rita regelbundna månghörningar"
 description: "Polygon-kommandot ritar en regelbunden månghörning med 3 till 1024 sidor utifrån centrum och en radie, eller utifrån en kant. Resultatet är en sluten LWPOLYLINE, så alla redigeringskommandon för polylinjer gäller."
 keywords: ["CAD polygon-kommando", "rita regelbunden månghörning CAD", "sexhörning åttahörning femhörning CAD", "LWPOLYLINE DXF", "kulmanlab"]
 group: shapes

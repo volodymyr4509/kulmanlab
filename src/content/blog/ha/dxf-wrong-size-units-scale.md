@@ -1,5 +1,5 @@
 ---
-title: "Me Ya Sa DXF Ɗinka Ya Buɗe da Girman Da Bai Dace Ba (da Yadda Ake Gyara)"
+title: "Me Ya Sa DXF Ɗinka Ya Buɗe da Girman Da Bai Dace Ba"
 description: "DXF da ke buɗewa ƙarami sau 25.4 ko babba sau 1000 rashin daidaita ma'auni ne, ba fayil ɗin da ya lalace ba. Yadda ake gane rabon, sake girmama da tabbatarwa."
 keywords: [DXF ma'aunin girma bai dace ba, DXF girman bai dace ba, ma'aunan DXF, DXF milimita ko inci, DXF ya shigo ƙarami sosai, ninkin girman DXF, DXF 25.4, gyara ma'aunin girman DXF, ma'aunan DXF ba sa daidaita, sake girmama DXF]
 date: 2026-09-04

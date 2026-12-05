@@ -1,5 +1,5 @@
 ---
-title: "PointInterval Command — maglagay ng mga punto sa takdang pagitan sa kahabaan ng bagay"
+title: "PointInterval Command — mga puntong may takdang pagitan"
 description: "Naglalagay ang PointInterval command ng mga punto sa pagitang tina-type mo sa kahabaan ng linya, polyline, arko, bilog, ellipse o spline, mula sa dulong pinakamalapit sa iyong click, at ipinapakita ang mga ito habang tina-type mo ang haba."
 keywords: ["mga punto sa pagitan CAD", "mga punto sa takdang layo sa linya CAD", "sukatin sa kahabaan ng bagay CAD", "pointinterval", "kulmanlab"]
 group: shapes

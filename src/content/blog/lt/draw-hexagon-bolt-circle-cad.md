@@ -1,5 +1,5 @@
 ---
-title: "Kaip nubraižyti šešiakampį ar varžtų apskritimą CAD programoje (Polygon ir polinis masyvas)"
+title: "Kaip nubraižyti šešiakampį ar varžtų apskritimą CAD"
 description: "Nubraižykite taisyklingą daugiakampį iš centro ir spindulio arba iš vienos kraštinės, tada pakartokite skyles varžtų apskritime poliniu masyvu — nemokamai naršyklėje, su tiksliai įvestomis reikšmėmis."
 keywords: [šešiakampio braižymas CAD, taisyklingas daugiakampis CAD, polinis masyvas CAD, varžtų apskritimo brėžinys, skylių išdėstymas CAD, apskritas raštas CAD, šešiabriaunės veržlės brėžinys, aštuonkampio braižymas CAD, dalijamojo apskritimo skersmuo PCD, nemokamas daugiakampio įrankis CAD]
 date: 2026-10-11

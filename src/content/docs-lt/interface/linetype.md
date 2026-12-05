@@ -1,5 +1,5 @@
 ---
-title: Linijos tipo pasirinkiklis įrankių juostoje — brūkšnių raštų valdymas KulmanLab CAD
+title: "Linijos tipo pasirinkiklis — brūkšnių raštų valdymas"
 description: Linijos tipo pasirinkiklis KulmanLab CAD įrankių juostoje nustato brūkšnių raštą, taikomą visiems naujai nubraižytiems objektams. Palaiko visus linijų tipus, įkeltus iš dabartinio DXF failo, plius įtaisytąsias ByLayer, ByBlock ir Continuous parinktis.
 keywords: [CAD linijos tipas, brūkšnių raštas, brūkšninė linija, DXF linijos tipas, ByLayer linijos tipas, kulmanlab]
 group: interface

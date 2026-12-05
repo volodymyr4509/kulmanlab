@@ -1,5 +1,5 @@
 ---
-title: "Comment dessiner un hexagone ou un cercle de perçage en CAO (Polygon et réseau polaire)"
+title: "Dessiner un hexagone ou un cercle de perçage en CAO"
 description: "Dessinez un polygone régulier à partir d’un centre et d’un rayon ou d’un côté, puis répétez des trous sur un cercle de perçage avec un réseau polaire — gratuit dans votre navigateur, avec des valeurs exactes saisies."
 keywords: [dessiner un hexagone en CAO, polygone régulier CAO, réseau polaire CAO, cercle de perçage plan, répartition de trous CAO, motif circulaire CAO, dessin écrou hexagonal, dessiner un octogone CAO, diamètre primitif PCD, outil polygone CAO gratuit]
 date: 2026-10-11

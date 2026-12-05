@@ -1,5 +1,5 @@
 ---
-title: "Příkaz LeaderRemove — odebrání ramene se šipkou z vícenásobné odkazové čáry"
+title: "LeaderRemove — odebrání ramene z vícenásobné odkazové čáry"
 description: "Příkaz LeaderRemove odebere jedno rameno se šipkou z vícenásobné odkazové čáry (multileader), která má dvě nebo více ramen. Najeďte kurzorem k ramenu, které chcete odebrat — nejbližší rameno se zvýrazní. Zalomení, text a zbývající ramena zůstanou zachovány."
 keywords: [CAD odebrání ramene odkazové čáry, příkaz leaderremove, odebrání šipky z odkazové čáry, smazání ramene multileaderu, kulmanlab]
 group: markup

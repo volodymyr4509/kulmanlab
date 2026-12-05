@@ -1,5 +1,5 @@
 ---
-title: "Cách vẽ hình lục giác hoặc vòng tròn bu lông trong CAD (Polygon và mảng cực)"
+title: "Cách vẽ lục giác hoặc vòng tròn bu lông trong CAD"
 description: "Vẽ đa giác đều từ tâm và bán kính hoặc từ một cạnh, rồi lặp lại các lỗ trên vòng tròn bu lông bằng mảng cực — miễn phí trong trình duyệt, với giá trị gõ chính xác."
 keywords: [vẽ hình lục giác trong CAD, đa giác đều CAD, mảng cực CAD, bản vẽ vòng tròn bu lông, mẫu lỗ CAD, mẫu hình tròn CAD, vẽ đai ốc lục giác, vẽ hình bát giác CAD, đường kính vòng chia PCD, công cụ đa giác CAD miễn phí]
 date: 2026-10-11

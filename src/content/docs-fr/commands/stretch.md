@@ -1,5 +1,5 @@
 ---
-title: "Commande Stretch — Déplacer une partie d’une forme et garder le reste en place"
+title: "Commande Stretch — déplacer une partie d’une forme"
 description: "La commande Stretch déplace les points des objets sélectionnés qui se trouvent dans la fenêtre de sélection et laisse les autres à leur place, de sorte qu’une ligne, une polyligne, un rectangle, un arc, une spline ou des hachures changent de forme."
 keywords: ["commande stretch CAO", "étirer des objets CAO", "fenêtre de capture étirer", "étirer sommets polyligne", "élargir un rectangle CAO", "kulmanlab"]
 group: edit

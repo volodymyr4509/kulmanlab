@@ -1,5 +1,5 @@
 ---
-title: "Cara Melukis Heksagon atau Bulatan Bolt dalam CAD (Polygon dan Tatasusunan Kutub)"
+title: "Cara Melukis Heksagon atau Bulatan Bolt dalam CAD"
 description: "Lukis poligon sekata daripada pusat dan jejari atau daripada satu sisi, kemudian ulang lubang pada bulatan bolt dengan tatasusunan kutub — percuma dalam pelayar anda, dengan nilai yang ditaip dengan tepat."
 keywords: [lukis heksagon dalam CAD, poligon sekata CAD, tatasusunan kutub CAD, lukisan bulatan bolt, corak lubang CAD, corak bulat CAD, lukisan nat heksagon, lukis oktagon CAD, diameter bulatan pic PCD, alat poligon CAD percuma]
 date: 2026-10-11

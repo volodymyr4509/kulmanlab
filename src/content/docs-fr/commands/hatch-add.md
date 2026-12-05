@@ -1,5 +1,5 @@
 ---
-title: Commande HatchAdd — téléverser un fichier de motifs .pat depuis le terminal
+title: "Commande HatchAdd — téléverser un fichier de motifs .pat"
 description: HatchAdd ouvre le sélecteur de fichiers pour téléverser un fichier .pat sans passer par le Hatch Manager. Tous les motifs qu'il définit sont ajoutés d'un coup.
 keywords: [commande hatch add, commande hatchadd, téléverser pat terminal, motif de hachure personnalisé CAO, acad.pat, bibliothèque de motifs, kulmanlab]
 group: style

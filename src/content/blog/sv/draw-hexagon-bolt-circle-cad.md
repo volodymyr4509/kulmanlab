@@ -1,5 +1,5 @@
 ---
-title: "Så ritar du en sexhörning eller en hålcirkel i CAD (Polygon och polär matris)"
+title: "Så ritar du en sexhörning eller en hålcirkel i CAD"
 description: "Rita en regelbunden månghörning från en medelpunkt och en radie eller från en kant, och upprepa sedan hål på en hålcirkel med en polär matris — gratis i webbläsaren, med exakt inskrivna värden."
 keywords: [rita sexhörning i CAD, regelbunden månghörning CAD, polär matris CAD, hålcirkel ritning, hålmönster CAD, cirkulärt mönster CAD, rita sexkantsmutter, rita åttahörning CAD, delningsdiameter PCD, gratis polygonverktyg CAD]
 date: 2026-10-11

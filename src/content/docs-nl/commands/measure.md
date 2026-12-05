@@ -1,5 +1,5 @@
 ---
-title: "Measure-opdracht — afstanden, lengtes, hoeken en oppervlakten rond de cursor aflezen"
+title: "Measure-opdracht — afstanden, lengtes, hoeken en oppervlakten"
 description: "De opdracht Measure leest de tekening rond de cursor af terwijl u die beweegt — de afstand tot de dichtstbijzijnde geometrie, de lengte of straal van wat hij tegenkomt, de hoek waar lijnen samenkomen — en geeft met een klik de oppervlakte en omtrek van een gesloten gebied. Er verandert niets in de tekening."
 keywords: ["CAD meetopdracht", "oppervlakte en omtrek meten CAD", "live afstandsmeting CAD", "measure", "kulmanlab"]
 group: measure

@@ -1,5 +1,5 @@
 ---
-title: "PointInterval-opdracht — punten op vaste afstand langs een object plaatsen"
+title: "PointInterval-opdracht — punten op vaste afstand plaatsen"
 description: "De opdracht PointInterval plaatst punten op een getypte afstand langs een lijn, polylijn, boog, cirkel, ellips of spline, vanaf het uiteinde waar u het dichtst bij klikt, met een voorbeeld terwijl u de lengte typt."
 keywords: ["punten op interval CAD", "punten op vaste afstand langs lijn CAD", "CAD meten langs object", "pointinterval", "kulmanlab"]
 group: shapes

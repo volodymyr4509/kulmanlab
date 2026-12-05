@@ -1,5 +1,5 @@
 ---
-title: "Stretch Command — Igalaw ang Bahagi ng Hugis at Panatilihin ang Iba sa Puwesto"
+title: "Stretch Command — igalaw ang bahagi ng hugis"
 description: "Ginagalaw ng Stretch command ang mga punto ng napiling object na nasa loob ng selection window at iniiwan ang iba sa kinalalagyan, kaya nagbabago ng hugis ang line, polyline, rectangle, arc, spline o hatch."
 keywords: ["CAD stretch command", "i-stretch ang objects CAD", "crossing window stretch", "i-stretch ang polyline vertices", "palaparin ang rectangle CAD", "kulmanlab"]
 group: edit

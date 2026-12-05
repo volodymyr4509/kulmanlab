@@ -1,5 +1,5 @@
 ---
-title: Perintah ClipboardPaste — Menampal entiti daripada papan keratan sistem
+title: "Perintah ClipboardPaste — tampal entiti daripada papan keratan"
 description: Perintah ClipboardPaste membaca entiti yang ditulis sebelum ini oleh ClipboardCopy daripada papan keratan sistem dan meletakkannya pada titik sisipan yang dipilih, sambil menambah lapisan dan jenis garisan yang tiada dalam lukisan destinasi.
 keywords: [tampal papan keratan CAD, menampal entiti antara lukisan, tampal objek CAD, Ctrl+V CAD, tampal antara tab, gabungan lapisan semasa menampal, kulmanlab]
 group: edit

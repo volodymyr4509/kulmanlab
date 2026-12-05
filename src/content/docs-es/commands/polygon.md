@@ -1,5 +1,5 @@
 ---
-title: "Comando Polygon — dibujar polígonos regulares desde el centro o un lado en KulmanLab CAD"
+title: "Comando Polygon — dibujar polígonos regulares"
 description: "El comando Polygon dibuja un polígono regular de 3 a 1024 lados a partir de su centro y un radio, o de un lado. El resultado es una LWPOLYLINE cerrada, por lo que se aplican todos los comandos de edición de polilíneas."
 keywords: ["comando polígono CAD", "dibujar polígono regular CAD", "hexágono octógono pentágono CAD", "LWPOLYLINE DXF", "kulmanlab"]
 group: shapes

@@ -1,5 +1,5 @@
 ---
-title: Seguimiento de distancia — Escribir una longitud exacta desde un punto fijado
+title: "Seguimiento de distancia — longitud exacta desde un punto fijado"
 description: El interruptor Dist permite que el último pin vectorial actúe como el ancla desde el que mide el seguimiento angular, de modo que puedas escribir una longitud exacta y situar un punto a una distancia y un ángulo precisos de un punto existente — incluido el primer punto de una forma.
 keywords: [entrada de distancia CAD, escribir distancia exacta CAD, interruptor Dist, seguimiento de distancia desde pines, seguimiento polar CAD, entrada directa de distancia, kulmanlab]
 group: interface

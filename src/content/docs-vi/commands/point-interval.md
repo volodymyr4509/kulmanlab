@@ -1,5 +1,5 @@
 ---
-title: "Lệnh PointInterval — đặt điểm cách nhau một khoảng cố định dọc một đối tượng"
+title: "Lệnh PointInterval — đặt điểm cách đều cố định trên đối tượng"
 description: "Lệnh PointInterval đặt các điểm cách nhau theo độ dài bạn gõ dọc một đường thẳng, polyline, cung, đường tròn, elip hoặc spline, bắt đầu từ đầu mút bạn nhấp gần hơn, và xem trước khi bạn gõ độ dài."
 keywords: ["đặt điểm theo khoảng CAD", "điểm cách đều trên đường thẳng CAD", "đo dọc đối tượng CAD", "pointinterval", "kulmanlab"]
 group: shapes

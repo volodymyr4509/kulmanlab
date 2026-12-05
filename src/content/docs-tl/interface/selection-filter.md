@@ -1,5 +1,5 @@
 ---
-title: Filter ng seleksyon — Paliitin ang maramihang seleksyon ayon sa katangian
+title: "Filter ng seleksyon — paliitin ang pinili ayon sa katangian"
 description: Kapag maraming entity ang napili, ang icon ng filter sa ulo ng property panel ay nagbubukas ng popup na may buhay na mga checklist para sa Uri, Layer, Kulay, Lineweight at Linetype, binuo mula sa kung ano talaga ang nasa seleksyon, upang mapaliit ang malaki at halo-halong pinili bago ang maramihang pag-edit.
 keywords: [filter ng seleksyon, pag-filter ng seleksyon CAD, faceted filter, pagpapaliit ng seleksyon, maramihang pag-edit CAD, filter ng property panel, kulmanlab]
 group: interface

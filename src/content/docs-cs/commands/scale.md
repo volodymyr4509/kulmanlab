@@ -1,5 +1,5 @@
 ---
-title: Příkaz Scale — rovnoměrná změna velikosti objektů kolem základního bodu
+title: "Příkaz Scale — změna velikosti objektů kolem základního bodu"
 description: Příkaz Scale rovnoměrně změní velikost vybraných objektů kolem pevného základního bodu. Činitel napište, nebo ho nastavte pohybem kurzoru s živým náhledem. Činitel větší než 1 zvětšuje, menší než 1 zmenšuje. Podporován je každý typ objektu.
 keywords: [CAD příkaz scale, změna velikosti objektů CAD, měřítko objektů CAD, rovnoměrné měřítko CAD, činitel měřítka CAD, zvětšení zmenšení CAD, kulmanlab]
 group: edit

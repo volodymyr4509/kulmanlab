@@ -1,5 +1,5 @@
 ---
-title: "Jak narysować sześciokąt lub okrąg podziałowy otworów w CAD (Polygon i szyk kołowy)"
+title: "Jak narysować sześciokąt lub okrąg otworów w CAD"
 description: "Narysuj wielokąt foremny ze środka i promienia lub z jednego boku, a potem powtórz otwory na okręgu podziałowym szykiem kołowym — za darmo w przeglądarce, z dokładnie wpisanymi wartościami."
 keywords: [narysować sześciokąt w CAD, wielokąt foremny CAD, szyk kołowy CAD, okrąg podziałowy otworów rysunek, rozmieszczenie otworów CAD, wzór kołowy CAD, rysunek nakrętki sześciokątnej, narysować ośmiokąt CAD, średnica podziałowa PCD, darmowe narzędzie wielokąt CAD]
 date: 2026-10-11

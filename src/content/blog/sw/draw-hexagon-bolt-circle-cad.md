@@ -1,5 +1,5 @@
 ---
-title: "Jinsi ya Kuchora Hexagoni au Duara la Boliti katika CAD (Polygon na Polar Array)"
+title: "Jinsi ya Kuchora Hexagoni au Duara la Boliti katika CAD"
 description: "Chora poligoni ya kawaida kutoka katikati na kipenyo-nusu au kutoka ukingo mmoja, kisha rudia mashimo kwenye duara la boliti kwa polar array — bure kwenye kivinjari chako, kwa thamani zilizoandikwa kwa usahihi."
 keywords: [kuchora hexagoni katika CAD, poligoni ya kawaida CAD, polar array CAD, mchoro wa duara la boliti, mpangilio wa mashimo CAD, muundo wa mviringo CAD, mchoro wa nati ya hexagoni, kuchora oktagoni CAD, kipenyo cha duara la mashimo PCD, zana ya bure ya poligoni CAD]
 date: 2026-10-11

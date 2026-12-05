@@ -1,5 +1,5 @@
 ---
-title: "Perintah Measure — baca jarak, panjang, sudut, dan luas di sekitar kursor"
+title: "Perintah Measure — baca jarak, panjang, sudut, dan luas"
 description: "Perintah Measure membaca gambar di sekitar kursor saat Anda menggerakkannya — jarak ke geometri terdekat, panjang atau radius yang ditemuinya, sudut tempat garis bertemu — dan dengan satu klik memberi luas dan keliling area tertutup. Tidak ada yang berubah pada gambar."
 keywords: ["perintah ukur CAD", "ukur luas dan keliling CAD", "pengukuran jarak langsung CAD", "measure", "kulmanlab"]
 group: measure

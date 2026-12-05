@@ -1,5 +1,5 @@
 ---
-title: "Comando Stretch — Spostare Parte di una Forma e Lasciare il Resto al suo Posto"
+title: "Comando Stretch — spostare parte di una forma"
 description: "Il comando Stretch sposta i punti degli oggetti selezionati che si trovano dentro la finestra di selezione e lascia gli altri dove sono, così che una linea, polilinea, rettangolo, arco, spline o tratteggio cambia forma."
 keywords: ["CAD comando stretch", "stirare oggetti CAD", "finestra intersecante stira", "stirare vertici polilinea", "allargare rettangolo CAD", "kulmanlab"]
 group: edit

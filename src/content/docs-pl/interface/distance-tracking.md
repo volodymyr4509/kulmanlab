@@ -1,5 +1,5 @@
 ---
-title: Śledzenie odległości — wpisanie dokładnej długości od przypiętego punktu
+title: "Śledzenie odległości — dokładna długość od przypiętego punktu"
 description: Przełącznik Dist pozwala, by najnowsza pinezka wektorowa pełniła rolę kotwicy, od której mierzy śledzenie kątowe, dzięki czemu wpiszesz dokładną długość i postawisz punkt w precyzyjnej odległości i pod precyzyjnym kątem od istniejącego punktu — łącznie z pierwszym punktem kształtu.
 keywords: [wprowadzanie odległości CAD, wpisanie dokładnej długości CAD, przełącznik Dist, śledzenie odległości od pinezek, śledzenie biegunowe CAD, bezpośrednie wprowadzanie odległości, kulmanlab]
 group: interface

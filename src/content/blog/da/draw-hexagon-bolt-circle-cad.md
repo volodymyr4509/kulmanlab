@@ -1,5 +1,5 @@
 ---
-title: "Sådan tegner du en sekskant eller en hulcirkel i CAD (Polygon og polært array)"
+title: "Sådan tegner du en sekskant eller en hulcirkel i CAD"
 description: "Tegn en regulær polygon ud fra et centrum og en radius eller ud fra en kant, og gentag derefter huller på en hulcirkel med et polært array — gratis i din browser, med nøjagtigt indtastede værdier."
 keywords: [tegn sekskant i CAD, regulær polygon CAD, polært array CAD, hulcirkel tegning, hulmønster CAD, cirkulært mønster CAD, tegn sekskantmøtrik, tegn ottekant CAD, delediameter PCD, gratis polygonværktøj CAD]
 date: 2026-10-11

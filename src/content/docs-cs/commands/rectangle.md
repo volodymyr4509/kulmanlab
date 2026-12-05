@@ -1,5 +1,5 @@
 ---
-title: Příkaz Rectangle — kreslení obdélníků zarovnaných s osami v KulmanLab CAD
+title: "Příkaz Rectangle — obdélníky zarovnané s osami"
 description: Příkaz Rectangle vytvoří obdélník zarovnaný s osami ze dvou protilehlých rohů. Výsledkem je uzavřená LWPOLYLINE se čtyřmi vrcholy — po umístění shodná s jakoukoli jinou polyline, takže se na ni vztahují všechny editační příkazy polyline.
 keywords: [CAD příkaz rectangle, kreslení obdélníku CAD, obdélník zarovnaný s osami, uzavřená polyline CAD, LWPOLYLINE DXF, úprava obdélníku úchyty, kulmanlab]
 group: shapes

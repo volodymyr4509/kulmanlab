@@ -1,5 +1,5 @@
 ---
-title: Grid & Snap — brėžinių sulygiavimas su reguliariu tinkleliu KulmanLab CAD
+title: "Grid & Snap — brėžinių lygiavimas su tinkleliu"
 description: KulmanLab CAD Grid ir Snap jungikliai uždeda drobei atskaitos tinklelį ir užrakina žymeklio judėjimą prie tinklelio taškų. Tinklelio žingsnis automatiškai prisitaiko prie dabartinio mastelio, todėl visada rodo apvalias modelio reikšmes.
 keywords: [CAD tinklelis, prisitraukimas prie tinklelio, tinklelio žingsnis, braižymo priemonės, kulmanlab, tinklelio taškai, ortogonalus prisitraukimas]
 group: interface

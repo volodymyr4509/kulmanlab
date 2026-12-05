@@ -1,5 +1,5 @@
 ---
-title: "Comando PointInterval — colocar pontos a uma distância fixa ao longo de um objeto"
+title: "Comando PointInterval — pontos a distância fixa num objeto"
 description: "O comando PointInterval coloca pontos à distância que você digita ao longo de uma linha, polilinha, arco, círculo, elipse ou spline, a partir da ponta perto da qual você clica, mostrando-os em pré-visualização enquanto você digita o comprimento."
 keywords: ["pontos em intervalos CAD", "pontos a distância fixa numa linha CAD", "medir ao longo de um objeto CAD", "pointinterval", "kulmanlab"]
 group: shapes

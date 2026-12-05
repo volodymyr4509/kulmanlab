@@ -1,5 +1,5 @@
 ---
-title: "Measure-kommando — läs av avstånd, längder, vinklar och areor runt markören"
+title: "Measure-kommando — avstånd, längder, vinklar och areor"
 description: "Measure-kommandot läser av ritningen runt markören medan du flyttar den — avståndet till närmaste geometri, längden eller radien på det den möter, vinkeln där linjer möts — och ger med ett klick arean och omkretsen för ett slutet område. Ingenting i ritningen ändras."
 keywords: ["CAD mätkommando", "mät area och omkrets CAD", "live avståndsmätning CAD", "measure", "kulmanlab"]
 group: measure

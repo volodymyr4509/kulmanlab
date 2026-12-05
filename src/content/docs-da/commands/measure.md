@@ -1,5 +1,5 @@
 ---
-title: "Measure-kommando — aflæs afstande, længder, vinkler og arealer omkring markøren"
+title: "Measure-kommando — afstande, længder, vinkler og arealer"
 description: "Measure-kommandoen aflæser tegningen omkring markøren, mens du flytter den — afstanden til nærmeste geometri, længden eller radius af det, den møder, vinklen hvor linjer mødes — og giver et lukket områdes areal og omkreds med et klik. Intet i tegningen ændres."
 keywords: ["CAD målekommando", "mål areal og omkreds CAD", "live afstandsmåling CAD", "measure", "kulmanlab"]
 group: measure

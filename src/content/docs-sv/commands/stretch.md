@@ -1,5 +1,5 @@
 ---
-title: "Stretch-kommandot — Flytta en del av en form och behåll resten på plats"
+title: "Stretch-kommandot — flytta en del av en form"
 description: "Stretch-kommandot flyttar de punkter hos de valda objekten som ligger inom valfönstret och lämnar de övriga där de är, så att en linje, polylinje, rektangel, båge, spline eller skraffering ändrar form."
 keywords: ["CAD stretch-kommando", "sträcka objekt CAD", "korsande fönster sträcka", "sträcka polylinjens hörn", "bredda rektangel CAD", "kulmanlab"]
 group: edit

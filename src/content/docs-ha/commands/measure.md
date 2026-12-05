@@ -1,5 +1,5 @@
 ---
-title: "Umarnin Measure — karanta nisa, tsawo, kusurwoyi da fili a kewayen siginar"
+title: "Umarnin Measure — karanta nisa, tsawo, kusurwoyi da fili"
 description: "Umarnin Measure yana karanta zane a kewayen siginar yayin da kake motsa ta — nisa zuwa mafi kusa, tsawon ko radius na abin da ya haɗu da shi, kusurwar da layuka ke haɗuwa — kuma da danna yana ba da fili da kewayen yankin da aka rufe. Babu abin da ke canjawa a zane."
 keywords: ["umarnin aunawa na CAD", "auna fili da kewaye CAD", "auna nisa kai tsaye CAD", "measure", "kulmanlab"]
 group: measure

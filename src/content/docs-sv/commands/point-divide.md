@@ -1,5 +1,5 @@
 ---
-title: "PointDivide-kommando — placera punkter med lika längder längs ett objekt"
+title: "PointDivide-kommando — punkter med lika längder längs ett objekt"
 description: "PointDivide-kommandot delar en linje, polylinje, båge, cirkel, ellips eller spline i lika långa delar och placerar en punkt vid varje delning, med förhandsvisning medan du skriver antalet delar."
 keywords: ["CAD dela-kommando", "dela linje i lika delar CAD", "punkter längs objekt CAD", "pointdivide", "kulmanlab"]
 group: shapes

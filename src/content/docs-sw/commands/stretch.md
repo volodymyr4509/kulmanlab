@@ -1,5 +1,5 @@
 ---
-title: "Amri ya Stretch — Hamisha Sehemu ya Umbo na Uache Iliyobaki Mahali Pake"
+title: "Amri ya Stretch — hamisha sehemu ya umbo"
 description: "Amri ya Stretch huhamisha nukta za vitu vilivyochaguliwa zilizo ndani ya dirisha la uteuzi na kuziacha nyingine mahali pake, hivyo mstari, polilaini, mstatili, tao, spline au hatch hubadilika umbo."
 keywords: ["amri ya stretch CAD", "kunyoosha vitu CAD", "dirisha la kukatiza la kunyoosha", "kunyoosha vipeo vya polilaini", "kupanua mstatili CAD", "kulmanlab"]
 group: edit

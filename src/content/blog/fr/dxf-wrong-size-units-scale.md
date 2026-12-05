@@ -1,5 +1,5 @@
 ---
-title: "Pourquoi votre DXF s'ouvre à la mauvaise taille (et comment y remédier)"
+title: "Pourquoi votre DXF s'ouvre à la mauvaise taille"
 description: "Un DXF qui s'ouvre 25,4 fois trop petit ou 1000 fois trop grand est une erreur d'unités, pas un fichier corrompu. Identifier le rapport, remettre à l'échelle, vérifier."
 keywords: [DXF mauvaise échelle, DXF mauvaise taille, unités DXF, DXF mm ou pouces, DXF importé trop petit, facteur d'échelle DXF, DXF 25.4, corriger échelle DXF, unités DXF incohérentes, redimensionner DXF]
 date: 2026-09-04

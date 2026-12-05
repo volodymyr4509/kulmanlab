@@ -1,5 +1,5 @@
 ---
-title: "Comando Polygon — disegnare poligoni regolari dal centro o da un lato in KulmanLab CAD"
+title: "Comando Polygon — disegnare poligoni regolari"
 description: "Il comando Polygon disegna un poligono regolare da 3 a 1024 lati a partire dal centro e da un raggio, oppure da un lato. Il risultato è una LWPOLYLINE chiusa, quindi si applicano tutti i comandi di modifica delle polilinee."
 keywords: ["comando poligono CAD", "disegnare poligono regolare CAD", "esagono ottagono pentagono CAD", "LWPOLYLINE DXF", "kulmanlab"]
 group: shapes

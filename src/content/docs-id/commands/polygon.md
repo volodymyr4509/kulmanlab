@@ -1,5 +1,5 @@
 ---
-title: "Perintah Polygon — gambar poligon beraturan dari pusat atau sisi di KulmanLab CAD"
+title: "Perintah Polygon — gambar poligon beraturan dari pusat atau sisi"
 description: "Perintah Polygon menggambar poligon beraturan dengan 3 hingga 1024 sisi dari pusat dan radius, atau dari satu sisi. Hasilnya LWPOLYLINE tertutup, sehingga semua perintah edit polyline berlaku."
 keywords: ["perintah poligon CAD", "gambar poligon beraturan CAD", "segi enam segi delapan segi lima CAD", "LWPOLYLINE DXF", "kulmanlab"]
 group: shapes

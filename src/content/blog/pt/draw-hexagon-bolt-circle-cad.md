@@ -1,5 +1,5 @@
 ---
-title: "Como desenhar um hexágono ou um círculo de furos em CAD (Polygon e matriz polar)"
+title: "Como desenhar um hexágono ou um círculo de furos em CAD"
 description: "Desenhe um polígono regular a partir de um centro e um raio ou de um lado e depois repita furos num círculo de furação com uma matriz polar — grátis no navegador, com valores exatos digitados."
 keywords: [desenhar hexágono em CAD, polígono regular CAD, matriz polar CAD, círculo de furos desenho, padrão de furos CAD, padrão circular CAD, desenho de porca sextavada, desenhar octógono CAD, diâmetro primitivo PCD, ferramenta polígono CAD grátis]
 date: 2026-10-11

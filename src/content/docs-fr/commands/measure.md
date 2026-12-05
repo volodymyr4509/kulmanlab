@@ -1,5 +1,5 @@
 ---
-title: "Commande Measure — lire distances, longueurs, angles et aires autour du curseur"
+title: "Commande Measure — lire distances, longueurs, angles et aires"
 description: "La commande Measure lit le dessin autour du curseur quand vous le déplacez — la distance jusqu’à la géométrie la plus proche, la longueur ou le rayon de ce qu’elle rencontre, l’angle où des lignes se rejoignent — et, d’un clic, donne l’aire et le périmètre d’une zone fermée. Rien ne change dans le dessin."
 keywords: ["commande mesure CAO", "mesurer aire et périmètre CAO", "mesure de distance en direct CAO", "measure", "kulmanlab"]
 group: measure

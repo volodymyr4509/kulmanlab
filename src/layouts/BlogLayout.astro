@@ -23,6 +23,9 @@ interface Props {
 const { lang, slug, title, description, keywords = [], date, updated, author, tag, minutes, translatedLangs } = Astro.props;
 const t = translations[lang] ?? translations['en'];
 const canonical = postCanonical(lang, slug);
+// The brand suffix is left off where it would push the title past what search results show.
+const branded = `${title} — KulmanLab`;
+const pageTitle = branded.length <= 70 ? branded : title;
 const homeUrl = lang === 'en' ? '/' : `/${lang}/`;
 // Carries the language the visitor is reading in, so the app opens in it too.
 const APP_URL = `https://app.kulmanlab.com/?lang=${lang}`;
@@ -58,7 +61,7 @@ const jsonLd = [
 ---
 
 <Layout
-  title={`${title} — KulmanLab`}
+  title={pageTitle}
   description={description}
   canonical={canonical}
   keywords={keywords.length ? keywords.join(', ') : undefined}

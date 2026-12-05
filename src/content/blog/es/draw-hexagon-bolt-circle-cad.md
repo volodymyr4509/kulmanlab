@@ -1,5 +1,5 @@
 ---
-title: "Cómo dibujar un hexágono o un círculo de pernos en CAD (Polygon y matriz polar)"
+title: "Cómo dibujar un hexágono o un círculo de pernos en CAD"
 description: "Dibuja un polígono regular desde un centro y un radio o desde un lado, y luego repite agujeros en un círculo de pernos con una matriz polar — gratis en tu navegador, con valores exactos escritos."
 keywords: [dibujar hexágono en CAD, polígono regular CAD, matriz polar CAD, círculo de pernos plano, patrón de agujeros CAD, patrón circular CAD, dibujo de tuerca hexagonal, dibujar octógono CAD, círculo primitivo PCD, herramienta polígono CAD gratis]
 date: 2026-10-11

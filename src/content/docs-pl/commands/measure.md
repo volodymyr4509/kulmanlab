@@ -1,5 +1,5 @@
 ---
-title: "Polecenie Measure — odczyt odległości, długości, kątów i pól wokół kursora"
+title: "Polecenie Measure — odległości, długości, kąty i pola"
 description: "Polecenie Measure odczytuje rysunek wokół kursora podczas jego ruchu — odległość do najbliższej geometrii, długość lub promień tego, co napotka, kąt, pod którym spotykają się linie — a kliknięciem podaje pole i obwód obszaru zamkniętego. Nic w rysunku się nie zmienia."
 keywords: ["polecenie pomiaru CAD", "pomiar pola i obwodu CAD", "pomiar odległości na żywo CAD", "measure", "kulmanlab"]
 group: measure

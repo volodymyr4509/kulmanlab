@@ -1,5 +1,5 @@
 ---
-title: Příkaz LeaderStyle — vytváření a správa pojmenovaných stylů odkazových čar
+title: "Příkaz LeaderStyle — správa pojmenovaných stylů odkazových čar"
 description: Vytvářejte a spravujte pojmenované styly odkazových čar CAD s výchozím nastavením šipky, velikosti šipky, mezery u zalomení, uchycení textu, otočení, písma, výšky, formátování a rámečku.
 keywords: [styl odkazové čáry CAD, styl multileaderu, MLEADERSTYLE, styl šipky CAD, uchycení textu odkazové čáry, mezera u zalomení odkazové čáry, styl odkazové čáry DXF, kulmanlab]
 group: style

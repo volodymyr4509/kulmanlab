@@ -1,5 +1,5 @@
 ---
-title: "Polecenie ArrayPolar — kopiowanie obiektów wokół środka w KulmanLab CAD"
+title: "Polecenie ArrayPolar — kopiowanie obiektów wokół środka"
 description: "Polecenie ArrayPolar kopiuje wybrane obiekty wokół punktu środkowego — określoną liczbę elementów rozmieszczonych na pełnym obrocie lub jego części, z kopiami, które obracają się podczas obiegu lub zachowują własną orientację."
 keywords: ["szyk kołowy CAD", "wzór kołowy CAD", "kopiowanie obiektów wokół punktu CAD", "arraypolar", "kulmanlab"]
 group: edit

@@ -1,5 +1,5 @@
 ---
-title: Gestionnaire d'impression — Exporter le dessin en PNG, JPEG, WebP ou PDF
+title: "Gestionnaire d'impression — exporter en PNG, JPEG, WebP ou PDF"
 description: La commande PrintManager ouvre le Gestionnaire d'impression — une fenêtre d'export dédiée avec un aperçu en temps réel qui correspond exactement au fichier exporté, un réglage Qualité/DPI, un sélecteur de format, un style d'impression Default/Monochrome/Blueprint et une sélection de zone optionnelle. Prend en charge PNG, JPEG, WebP et PDF.
 keywords: [exporter PNG CAO, exporter PDF CAO, imprimer dessin CAO, gestionnaire impression, qualité d'impression DPI, export niveaux de gris, style d'impression blueprint, export kulmanlab]
 group: file

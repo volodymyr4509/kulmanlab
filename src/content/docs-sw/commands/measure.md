@@ -1,5 +1,5 @@
 ---
-title: "Amri ya Measure — soma umbali, urefu, pembe na maeneo kuzunguka kielekezi"
+title: "Amri ya Measure — soma umbali, urefu, pembe na maeneo"
 description: "Amri ya Measure husoma mchoro kuzunguka kielekezi unapokisogeza — umbali hadi jiometri iliyo karibu zaidi, urefu au kipenyo-nusu cha inachokutana nacho, pembe ambapo mistari hukutana — na kwa kubofya hutoa eneo na mzingo wa eneo lililofungwa. Hakuna kinachobadilika kwenye mchoro."
 keywords: ["amri ya kupima CAD", "pima eneo na mzingo CAD", "kipimo cha umbali moja kwa moja CAD", "measure", "kulmanlab"]
 group: measure

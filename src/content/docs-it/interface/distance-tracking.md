@@ -1,5 +1,5 @@
 ---
-title: Tracciamento della distanza — Digitare una lunghezza esatta da un punto fissato
+title: "Tracciamento della distanza — lunghezza esatta da un punto"
 description: L'interruttore Dist consente all'ultimo pin vettoriale di fare da ancoraggio da cui il tracciamento angolare misura, così puoi digitare una lunghezza esatta e collocare un punto a distanza e angolo precisi da un punto esistente — compreso il primo punto di una forma.
 keywords: [immissione distanza CAD, digitare distanza esatta CAD, interruttore Dist, tracciamento distanza dai pin, tracciamento polare CAD, immissione diretta della distanza, kulmanlab]
 group: interface

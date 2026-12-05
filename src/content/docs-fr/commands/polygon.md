@@ -1,5 +1,5 @@
 ---
-title: "Commande Polygon — tracer des polygones réguliers depuis le centre ou un côté dans KulmanLab CAD"
+title: "Commande Polygon — tracer des polygones réguliers"
 description: "La commande Polygon trace un polygone régulier de 3 à 1024 côtés à partir de son centre et d’un rayon, ou d’un côté. Le résultat est une LWPOLYLINE fermée, donc toutes les commandes de modification de polyligne s’y appliquent."
 keywords: ["commande polygone CAD", "tracer un polygone régulier CAD", "hexagone octogone pentagone CAD", "LWPOLYLINE DXF", "kulmanlab"]
 group: shapes

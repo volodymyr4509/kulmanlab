@@ -1,5 +1,5 @@
 ---
-title: "Comando Measure — leer distancias, longitudes, ángulos y áreas alrededor del cursor"
+title: "Comando Measure — leer distancias, longitudes, ángulos y áreas"
 description: "El comando Measure lee el dibujo alrededor del cursor mientras lo mueves — la distancia hasta la geometría más cercana, la longitud o el radio de lo que encuentra, el ángulo donde se encuentran las líneas — y con un clic da el área y el perímetro de una zona cerrada. No cambia nada en el dibujo."
 keywords: ["comando medir CAD", "medir área y perímetro CAD", "medición de distancia en vivo CAD", "measure", "kulmanlab"]
 group: measure

@@ -1,5 +1,5 @@
 ---
-title: "Perché il tuo DXF si è aperto con la dimensione sbagliata (e come rimediare)"
+title: "Perché il tuo DXF si apre con la dimensione sbagliata"
 description: "Un DXF che si apre 25,4 volte più piccolo o 1000 volte più grande è un disallineamento di unità, non un file rotto. Identifica il rapporto, riscala e verifica."
 keywords: [DXF scala sbagliata, DXF dimensione sbagliata, unità DXF, DXF mm o pollici, DXF importato troppo piccolo, fattore di scala DXF, DXF 25.4, correggere scala DXF, unità DXF non corrispondono, riscalare DXF]
 date: 2026-09-04

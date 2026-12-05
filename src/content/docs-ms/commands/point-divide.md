@@ -1,5 +1,5 @@
 ---
-title: "Perintah PointDivide — letak titik pada panjang yang sama di sepanjang objek"
+title: "Perintah PointDivide — titik sama jarak di sepanjang objek"
 description: "Perintah PointDivide membahagikan garisan, polyline, arka, bulatan, elips atau splin kepada segmen yang sama panjang dan meletakkan titik pada setiap bahagian, dengan pratonton semasa anda menaip bilangan segmen."
 keywords: ["perintah bahagi CAD", "bahagi garisan kepada bahagian sama CAD", "titik di sepanjang objek CAD", "pointdivide", "kulmanlab"]
 group: shapes

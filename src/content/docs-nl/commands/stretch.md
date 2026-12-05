@@ -1,5 +1,5 @@
 ---
-title: "Stretch Commando — Een Deel van een Vorm Verplaatsen en de Rest op Zijn Plaats Houden"
+title: "Stretch-commando — een deel van een vorm verplaatsen"
 description: "Het Stretch-commando verplaatst de punten van de geselecteerde objecten die binnen het selectievenster liggen en laat de andere waar ze zijn, zodat een lijn, polylijn, rechthoek, boog, spline of arcering van vorm verandert."
 keywords: ["CAD stretch commando", "objecten rekken CAD", "kruisend venster rekken", "polylijn hoekpunten rekken", "rechthoek verbreden CAD", "kulmanlab"]
 group: edit

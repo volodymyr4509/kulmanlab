@@ -1,5 +1,5 @@
 ---
-title: Rastreamento de distância — Digitar um comprimento exato a partir de um ponto fixado
+title: "Rastreamento de distância — comprimento exato a partir de um ponto"
 description: A chave Dist permite que o pino vetorial mais recente sirva de âncora a partir da qual o rastreamento angular mede, para que você digite um comprimento exato e coloque um ponto a uma distância e ângulo precisos de um ponto existente — inclusive o primeiro ponto de uma forma.
 keywords: [entrada de distância CAD, digitar distância exata CAD, chave Dist, rastreamento de distância a partir de pinos, rastreamento polar CAD, entrada direta de distância, kulmanlab]
 group: interface

@@ -1,5 +1,5 @@
 ---
-title: Výběr tloušťky čáry v panelu nástrojů — ovládání šířky tahu v KulmanLab CAD
+title: "Výběr tloušťky čáry — ovládání šířky tahu v KulmanLab CAD"
 description: Výběr tloušťky čáry v panelu nástrojů KulmanLab CAD nastavuje šířku tahu použitou na všechny nově nakreslené objekty. Podporuje standardní hodnoty tloušťky čáry DXF od 0,00 mm do 2,11 mm plus režimy ByLayer a Default.
 keywords: [CAD tloušťka čáry, šířka tahu, šířka čáry, tloušťka čáry DXF, ByLayer tloušťka čáry, kulmanlab]
 group: interface

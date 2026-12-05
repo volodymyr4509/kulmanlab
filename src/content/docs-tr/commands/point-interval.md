@@ -1,5 +1,5 @@
 ---
-title: "PointInterval Komutu — bir nesne boyunca sabit aralıklarla nokta yerleştirme"
+title: "PointInterval Komutu — nesne boyunca sabit aralıklı noktalar"
 description: "PointInterval komutu bir çizgi, polyline, yay, daire, elips veya spline boyunca yazdığınız aralıkla noktalar yerleştirir; yakınına tıkladığınız uçtan başlar ve uzunluğu yazarken önizleme gösterir."
 keywords: ["aralıklı nokta CAD", "çizgi boyunca sabit mesafede nokta CAD", "CAD nesne boyunca ölçme", "pointinterval", "kulmanlab"]
 group: shapes

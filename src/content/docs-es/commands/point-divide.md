@@ -1,5 +1,5 @@
 ---
-title: "Comando PointDivide — colocar puntos a longitudes iguales a lo largo de un objeto"
+title: "Comando PointDivide — puntos a longitudes iguales en un objeto"
 description: "El comando PointDivide divide una línea, polilínea, arco, círculo, elipse o spline en tramos de igual longitud y coloca un punto en cada división, mostrándolos en vista previa mientras escribes el número de tramos."
 keywords: ["comando dividir CAD", "dividir línea en partes iguales CAD", "puntos a lo largo de un objeto CAD", "pointdivide", "kulmanlab"]
 group: shapes

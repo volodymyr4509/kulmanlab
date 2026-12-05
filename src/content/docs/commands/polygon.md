@@ -1,5 +1,5 @@
 ---
-title: "Polygon Command — Draw Regular Polygons by Center or Edge in KulmanLab CAD"
+title: "Polygon Command — Draw Regular Polygons by Center or Edge"
 description: "The Polygon command draws a regular polygon with 3 to 1024 sides from its center and a radius, or from one edge. The result is a closed LWPOLYLINE, so every polyline edit command applies to it."
 keywords: ["CAD polygon command", "draw regular polygon CAD", "hexagon octagon pentagon CAD", "LWPOLYLINE DXF", "kulmanlab"]
 group: shapes

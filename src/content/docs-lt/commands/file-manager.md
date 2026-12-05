@@ -1,5 +1,5 @@
 ---
-title: File Manager — miniatiūrų tinklelis, pervadinimas ir ištrynimas KulmanLab CAD
+title: "File Manager — miniatiūros, pervadinimas ir ištrynimas"
 description: File Manager komanda atveria kiekvieno išsaugoto brėžinio miniatiūrų tinklelį — spustelėkite miniatiūrą, kad atvertumėte, pervadinkite vietoje arba ištrinkite su patvirtinimu.
 keywords: [failų tvarkytuvė CAD, paskutiniai failai CAD, brėžinio pervadinimas, brėžinio ištrynimas, miniatiūrų tinklelis CAD, brėžinio atkūrimas, DXF atvėrimas iš naujo, naršyklės saugykla CAD, KulmanLab failai, išsaugoti brėžiniai, IndexedDB CAD, CAD brėžinio atsarginė kopija]
 group: file

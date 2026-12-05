@@ -1,5 +1,5 @@
 ---
-title: "Commande PointInterval — placer des points à distance fixe le long d’un objet"
+title: "Commande PointInterval — points à distance fixe sur un objet"
 description: "La commande PointInterval place des points à la distance que vous tapez le long d’une ligne, polyligne, d’un arc, cercle, d’une ellipse ou d’une spline, à partir de l’extrémité près de laquelle vous cliquez, en aperçu pendant que vous tapez la longueur."
 keywords: ["points à intervalle CAO", "points à distance fixe sur une ligne CAO", "mesurer le long d’un objet CAO", "pointinterval", "kulmanlab"]
 group: shapes

@@ -1,5 +1,5 @@
 ---
-title: Arc komanda — trijų taškų lankų braižymas apibrėžtinio apskritimo metodu
+title: "Arc komanda — lankų braižymas per tris taškus"
 description: Arc komanda nubrėžia apskritimo lanką per tris taškus arba dar devyniais būdais pagal pradžią, centrą, pabaigą, kampą, ilgį, kryptį ar spindulį. Pradžios ir galo rankenėlės leidžia po padėjimo nutempti lanko galus. Pilnas DXF keitimasis kaip ARC objektai.
 keywords: [CAD arc komanda, trijų taškų lankas CAD, apibrėžtinio apskritimo lankas, lanko braižymas CAD, ARC DXF objektas, lanko redagavimas rankenėlėmis, kulmanlab]
 group: shapes

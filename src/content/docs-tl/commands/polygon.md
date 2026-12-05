@@ -1,5 +1,5 @@
 ---
-title: "Polygon Command — Gumuhit ng regular na polygon mula sa gitna o gilid sa KulmanLab CAD"
+title: "Polygon Command — gumuhit ng regular na polygon"
 description: "Ang Polygon command ay gumuguhit ng regular na polygon na may 3 hanggang 1024 gilid mula sa gitna at radius, o mula sa isang gilid. Ang resulta ay saradong LWPOLYLINE, kaya lahat ng polyline edit command ay nalalapat."
 keywords: ["CAD polygon command", "gumuhit ng regular na polygon CAD", "hexagon octagon pentagon CAD", "LWPOLYLINE DXF", "kulmanlab"]
 group: shapes

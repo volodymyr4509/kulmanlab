@@ -1,5 +1,5 @@
 ---
-title: "PointInterval-Befehl — Punkte in festem Abstand entlang eines Objekts setzen"
+title: "PointInterval-Befehl — Punkte in festem Abstand setzen"
 description: "Der Befehl PointInterval setzt Punkte in einem eingegebenen Abstand entlang einer Linie, Polylinie, eines Bogens, Kreises, einer Ellipse oder eines Splines, ab dem Ende, nahe dem Sie klicken; während Sie die Länge eingeben, erscheinen sie in der Vorschau."
 keywords: ["Punkte im Abstand CAD", "Punkte in festem Abstand entlang Linie CAD", "CAD messen entlang Objekt", "pointinterval", "kulmanlab"]
 group: shapes

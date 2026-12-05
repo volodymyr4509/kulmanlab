@@ -1,5 +1,5 @@
 ---
-title: HatchAdd-commando — een .pat-arceringsbestand uploaden vanaf de terminal
+title: "HatchAdd-commando — een .pat-arceringsbestand uploaden"
 description: HatchAdd opent de bestandskiezer om een .pat-patroonbestand te uploaden zonder eerst de Hatch Manager te openen. Alle patronen erin worden in één keer toegevoegd.
 keywords: [hatch add commando, hatchadd commando, pat bestand uploaden terminal, eigen arceringspatroon CAD, acad.pat, patroonbibliotheek, kulmanlab]
 group: style

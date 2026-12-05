@@ -1,5 +1,5 @@
 ---
-title: "Amri ya MtindoWaKipimo — unda na udhibiti mitindo ya vipimo yenye majina"
+title: "Amri ya MtindoWaKipimo — dhibiti mitindo ya vipimo"
 description: "Unda mitindo ya vipimo vya CAD kwa mishale, mistari ya nyongeza, alama za kati, maandishi, usahihi na DXF DIMSTYLE."
 keywords: [DimensionStyle, DIMSTYLE, CAD, DXF, KulmanLab]
 group: style

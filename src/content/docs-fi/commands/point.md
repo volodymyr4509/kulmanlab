@@ -1,5 +1,5 @@
 ---
-title: "Point-komento — pisteiden sijoittaminen piirustukseen KulmanLab CADissa"
+title: "Point-komento — pisteiden sijoittaminen piirustukseen"
 description: "Point-komento sijoittaa pisteen jokaisella napsautuksella, kirjoitetulla X,Y:llä tai etäisyydellä lukitun suunnan suuntaan, kunnes painat Enter, Space tai Escape. Pisteet piirretään pienenä pisteenä, ne kantavat nykyisen tason ja värin ja kulkevat mukana DXF POINT -entiteetteinä."
 keywords: ["CAD pistekomento", "pisteen sijoittaminen CAD", "DXF POINT -entiteetti", "POINT DXF", "kulmanlab"]
 group: shapes
