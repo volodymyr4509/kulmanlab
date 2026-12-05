@@ -422,6 +422,64 @@ Align works on every entity type supported by Move, Rotate, and Scale — the sa
 
 ---
 
+<!-- Source: /docs/commands/stretch/ -->
+# Stretch
+
+The `stretch` command moves the points of the selected objects that lie **inside the window you selected them with**, and leaves the rest where they are. Use it to lengthen a part, widen a rectangle or shift one end of a drawing without redrawing it.
+
+## Stretching objects
+
+1. Type `stretch` (or just `s`) in the terminal, or choose **Stretch** from the dropdown in the Edit panel.
+2. **Select with a window dragged leftwards** (a crossing selection) around the points you want to move. You can add more windows; press **Enter** or **Space** to confirm.
+3. **Click the base point**, or type `X,Y` and press **Enter**.
+4. **Click the destination**. The points inside the windows move by the distance from the base point to the destination, and the preview shows the result before you click.
+
+An object that lies wholly inside a window moves as a whole (except the dimensions and leaders noted below), as with [Move](https://kulmanlab.com/docs/commands/move/). So does an object you select by clicking it. To change a shape, the window must take some of its points and leave others outside.
+
+## Selecting first
+
+If you select objects with a window or lasso and then run `stretch`, it uses those areas and goes straight to the base point. If the selection holds something no window or click accounts for — after Select All, or after an edit — the selection is cleared and you are asked to pick again.
+
+## What moves
+
+| Object | What Stretch does |
+|--------|-------------------|
+| [Line](https://kulmanlab.com/docs/commands/line/) | Moves each end that is inside |
+| [Polyline](https://kulmanlab.com/docs/commands/polyline/) and [Rectangle](https://kulmanlab.com/docs/commands/rectangle/) | Moves the vertices inside; arc segments keep their bulge, so one between a moved and an unmoved vertex changes shape |
+| [Arc](https://kulmanlab.com/docs/commands/arc/) | With one end inside, moves that end and keeps the angle the arc turns through; with both inside, moves the whole arc |
+| Splines | Moves the fit points inside, or the control points if the spline has no fit points |
+| Solid fills | Moves the corners inside |
+| [Hatch](https://kulmanlab.com/docs/commands/hatch/) | Moves the boundary corners inside; the pattern moves only when the whole boundary does |
+| [Circle](https://kulmanlab.com/docs/commands/circle/) and [Ellipse](https://kulmanlab.com/docs/commands/ellipse/) | Move whole when the center is inside |
+| [Text](https://kulmanlab.com/docs/commands/text/), [Point](https://kulmanlab.com/docs/commands/point/) and block references | Move whole when their insertion point is inside |
+| Angular dimensions | Move whole when the corner of the measured angle is inside |
+| Linear, aligned, radius and diameter dimensions, and leaders | Move only if you click them into the selection; a window does not move them |
+
+Objects on frozen or locked layers can't be selected, so they are not changed.
+
+## Direction and distance
+
+At the destination step the direction locks to the angle-tracking step set with **ANGL**, as in [Move](https://kulmanlab.com/docs/commands/move/). While it is locked, type a distance and press **Enter** to stretch exactly that far.
+
+## Keyboard reference
+
+| Key | Action |
+|-----|--------|
+| `Enter` / `Space` | Confirm the selection |
+| `0`–`9`, `.`, `-` | Type an X coordinate, or a distance when the direction is locked |
+| `,` | Lock X and move to Y entry |
+| `Backspace` | Delete the last typed character |
+| `Enter` | Confirm the typed coordinate or distance |
+| `Escape` | Cancel |
+
+The objects stay selected after the stretch. [Undo](https://kulmanlab.com/docs/commands/undo/) takes the whole stretch back.
+
+---
+
+*Related: [Move](https://kulmanlab.com/docs/commands/move/) to move whole objects, [Scale](https://kulmanlab.com/docs/commands/scale/) to resize them, and [Extend](https://kulmanlab.com/docs/commands/extend/) to lengthen a line up to a boundary.*
+
+---
+
 <!-- Source: /docs/commands/angle/ -->
 # Angle
 
@@ -4161,6 +4219,9 @@ The `point` command places a point at every pick and stays active until you pres
 ## Placing points
 
 1. Type `point` in the terminal or click **Point**, the last button in the Shapes panel.
+
+   The arrow on that button (or holding it down) also lists [Point Divide](https://kulmanlab.com/docs/commands/point-divide/) and [Point Interval](https://kulmanlab.com/docs/commands/point-interval/). The button then shows the one you picked and starts it on a click, until the page is reloaded.
+
 2. **Click** where the point goes, or type `X,Y` and press **Enter** for an exact position. Each pick places a point and the terminal logs its coordinates; the command stays active for the next.
 3. Or lock a direction from a [vector pin](https://kulmanlab.com/docs/interface/vector-pins/) and type a distance — the point lands exactly that far along it.
 4. Press **Enter**, **Space** or **Escape** to finish. Enter and Space finish only when nothing is being typed.
@@ -4192,7 +4253,7 @@ The `pointdivide` command places [points](https://kulmanlab.com/docs/commands/po
 
 ## Dividing an object
 
-1. Type `pointdivide` in the terminal or choose **Point Divide** from the dropdown in the Edit panel.
+1. Type `pointdivide` in the terminal or choose **Point Divide** from the arrow on the **Point** button in the Shapes panel (or hold the button down).
 2. **Click the object** — a line, polyline, arc, circle, ellipse or spline. Anything else is refused, and you can pick again.
 3. **Type the number of segments**, a whole number from 2 to 32767. The points preview on the object as you type.
 4. Press **Enter** or **Space** to place them. The command ends.
@@ -4219,7 +4280,7 @@ The `pointinterval` command places [points](https://kulmanlab.com/docs/commands/
 
 ## Placing points at an interval
 
-1. Type `pointinterval` in the terminal or choose **Point Interval** from the dropdown in the Edit panel.
+1. Type `pointinterval` in the terminal or choose **Point Interval** from the arrow on the **Point** button in the Shapes panel (or hold the button down).
 2. **Click the object near the end to start from** — a line, polyline, arc, circle, ellipse or spline. Anything else is refused, and you can pick again.
 3. **Type the interval length.** The points preview on the object as you type.
 4. Press **Enter** or **Space** to place them. The command ends.
@@ -6197,6 +6258,8 @@ Welcome to the **KulmanLab CAD** command reference. [KulmanLab CAD](https://kulm
 | [Spline CV](https://kulmanlab.com/docs/commands/spline-cv/) | Draw a spline by placing control vertices |
 | [Spline Fit](https://kulmanlab.com/docs/commands/spline-fit/) | Draw a spline that passes through clicked points |
 | [Point](https://kulmanlab.com/docs/commands/point/) | Place points at clicked or typed positions |
+| [Point Divide](https://kulmanlab.com/docs/commands/point-divide/) | Place points that divide an object into equal lengths |
+| [Point Interval](https://kulmanlab.com/docs/commands/point-interval/) | Place points a set length apart along an object |
 
 ## Edit
 
@@ -6208,6 +6271,7 @@ Welcome to the **KulmanLab CAD** command reference. [KulmanLab CAD](https://kulm
 | [Mirror](https://kulmanlab.com/docs/commands/mirror/) | Mirror selected entities across a line |
 | [Scale](https://kulmanlab.com/docs/commands/scale/) | Scale selected entities around a base point |
 | [Align](https://kulmanlab.com/docs/commands/align/) | Translate, rotate, and optionally scale entities using point pairs |
+| [Stretch](https://kulmanlab.com/docs/commands/stretch/) | Move the points inside the selection window and keep the rest in place |
 | [Delete](https://kulmanlab.com/docs/commands/delete/) | Remove selected entities from the drawing |
 | [Trim](https://kulmanlab.com/docs/commands/trim/) | Trim a line segment at its intersections |
 | [Extend](https://kulmanlab.com/docs/commands/extend/) | Extend a line to the nearest boundary intersection |
@@ -6221,8 +6285,6 @@ Welcome to the **KulmanLab CAD** command reference. [KulmanLab CAD](https://kulm
 | [Redo](https://kulmanlab.com/docs/commands/redo/) | Redo the last undone action |
 | [Array Grid](https://kulmanlab.com/docs/commands/array-grid/) | Repeat entities in a rectangular grid of rows and columns |
 | [Array Polar](https://kulmanlab.com/docs/commands/array-polar/) | Repeat entities round a center point |
-| [Point Divide](https://kulmanlab.com/docs/commands/point-divide/) | Place points that divide an object into equal lengths |
-| [Point Interval](https://kulmanlab.com/docs/commands/point-interval/) | Place points a set length apart along an object |
 
 ## Annotate
 

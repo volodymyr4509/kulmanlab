@@ -2,8 +2,8 @@
 title: "PointDivide Command — Place Points at Equal Lengths Along an Object"
 description: "The PointDivide command divides a line, polyline, arc, circle, ellipse or spline into segments of equal length and places a point at each division, previewing them while you type the number of segments."
 keywords: ["CAD divide command", "divide line into equal parts CAD", "place points along object CAD", "pointdivide", "kulmanlab"]
-group: edit
-order: 17
+group: shapes
+order: 12
 ---
 
 # Point Divide
@@ -12,7 +12,7 @@ The `pointdivide` command places [points](../point/) that split an object into s
 
 ## Dividing an object
 
-1. Type `pointdivide` in the terminal or choose **Point Divide** from the dropdown in the Edit panel.
+1. Type `pointdivide` in the terminal or choose **Point Divide** from the arrow on the **Point** button in the Shapes panel (or hold the button down).
 2. **Click the object** — a line, polyline, arc, circle, ellipse or spline. Anything else is refused, and you can pick again.
 3. **Type the number of segments**, a whole number from 2 to 32767. The points preview on the object as you type.
 4. Press **Enter** or **Space** to place them. The command ends.

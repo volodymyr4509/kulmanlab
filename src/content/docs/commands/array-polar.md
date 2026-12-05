@@ -3,7 +3,7 @@ title: "ArrayPolar Command — Copy Objects Round a Center Point in KulmanLab CA
 description: "The ArrayPolar command copies the selected objects round a center point — a set number of items spread over a full turn or part of one, with copies that turn as they go round or keep their own orientation."
 keywords: ["CAD polar array", "circular pattern CAD", "copy objects around a point CAD", "arraypolar", "kulmanlab"]
 group: edit
-order: 16
+order: 17
 ---
 
 # Array Polar

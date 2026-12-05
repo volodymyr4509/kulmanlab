@@ -26,6 +26,8 @@ Welcome to the **KulmanLab CAD** command reference. [KulmanLab CAD](https://kulm
 | [Spline CV](./commands/spline-cv/) | Draw a spline by placing control vertices |
 | [Spline Fit](./commands/spline-fit/) | Draw a spline that passes through clicked points |
 | [Point](./commands/point/) | Place points at clicked or typed positions |
+| [Point Divide](./commands/point-divide/) | Place points that divide an object into equal lengths |
+| [Point Interval](./commands/point-interval/) | Place points a set length apart along an object |
 
 ## Edit
 
@@ -37,6 +39,7 @@ Welcome to the **KulmanLab CAD** command reference. [KulmanLab CAD](https://kulm
 | [Mirror](./commands/mirror/) | Mirror selected entities across a line |
 | [Scale](./commands/scale/) | Scale selected entities around a base point |
 | [Align](./commands/align/) | Translate, rotate, and optionally scale entities using point pairs |
+| [Stretch](./commands/stretch/) | Move the points inside the selection window and keep the rest in place |
 | [Delete](./commands/delete/) | Remove selected entities from the drawing |
 | [Trim](./commands/trim/) | Trim a line segment at its intersections |
 | [Extend](./commands/extend/) | Extend a line to the nearest boundary intersection |
@@ -50,8 +53,6 @@ Welcome to the **KulmanLab CAD** command reference. [KulmanLab CAD](https://kulm
 | [Redo](./commands/redo/) | Redo the last undone action |
 | [Array Grid](./commands/array-grid/) | Repeat entities in a rectangular grid of rows and columns |
 | [Array Polar](./commands/array-polar/) | Repeat entities round a center point |
-| [Point Divide](./commands/point-divide/) | Place points that divide an object into equal lengths |
-| [Point Interval](./commands/point-interval/) | Place points a set length apart along an object |
 
 ## Annotate
 

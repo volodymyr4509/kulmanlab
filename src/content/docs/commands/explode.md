@@ -3,7 +3,7 @@ title: "Explode Command — Break a Polyline or Block into Its Parts"
 description: "The Explode command breaks a Polyline into its Line and Arc entities, or a block reference into the entities its block draws, in place. The pieces look exactly as the original did."
 keywords: [CAD explode command, explode polyline CAD, break polyline into lines, convert polyline to line and arc, kulmanlab]
 group: edit
-order: 19
+order: 20
 ---
 
 # Explode

@@ -3,7 +3,7 @@ title: Array Grid Command — Repeat Entities in Rows and Columns
 description: The Array Grid command creates a rectangular grid of copies from selected entities — type the number of rows, columns, and the spacing between them directly in the terminal, no point-picking required.
 keywords: [CAD array command, arraygrid, rectangular array CAD, grid pattern CAD, repeat entities CAD, copy array CAD, kulmanlab]
 group: edit
-order: 15
+order: 16
 ---
 
 # Array Grid

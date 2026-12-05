@@ -2,8 +2,8 @@
 title: "PointInterval Command — Place Points a Set Length Apart Along an Object"
 description: "The PointInterval command places points a typed length apart along a line, polyline, arc, circle, ellipse or spline, starting from the end you pick nearer, and previews them while you type the length."
 keywords: ["place points at interval CAD", "points at fixed distance along line CAD", "CAD measure along object", "pointinterval", "kulmanlab"]
-group: edit
-order: 18
+group: shapes
+order: 13
 ---
 
 # Point Interval
@@ -12,7 +12,7 @@ The `pointinterval` command places [points](../point/) a set length apart along 
 
 ## Placing points at an interval
 
-1. Type `pointinterval` in the terminal or choose **Point Interval** from the dropdown in the Edit panel.
+1. Type `pointinterval` in the terminal or choose **Point Interval** from the arrow on the **Point** button in the Shapes panel (or hold the button down).
 2. **Click the object near the end to start from** — a line, polyline, arc, circle, ellipse or spline. Anything else is refused, and you can pick again.
 3. **Type the interval length.** The points preview on the object as you type.
 4. Press **Enter** or **Space** to place them. The command ends.

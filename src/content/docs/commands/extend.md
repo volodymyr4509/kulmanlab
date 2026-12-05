@@ -3,7 +3,7 @@ title: Extend Command — Stretch an Entity to the Nearest Boundary
 description: The Extend command stretches the nearest endpoint of a hovered Line, Arc, Ellipse, or open Polyline to the closest intersection with another entity. A live preview shows the extended entity before you click.
 keywords: [CAD extend command, extend line CAD, extend arc CAD, extend ellipse CAD, extend polyline CAD, stretch entity to boundary, hover extend preview, kulmanlab]
 group: edit
-order: 9
+order: 10
 ---
 
 # Extend

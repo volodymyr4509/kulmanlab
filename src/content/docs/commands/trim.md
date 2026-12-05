@@ -3,7 +3,7 @@ title: Trim Command — Cut Entity Segments at Intersections
 description: The Trim command removes the portion of a Line, Arc, Circle, Ellipse, Polyline, or Spline between two adjacent intersection points nearest to the cursor. A preview shows exactly which segment will be cut before you click.
 keywords: [CAD trim command, trim spline CAD, trim line CAD, trim circle CAD, trim arc CAD, trim ellipse CAD, trim polyline CAD, cut line intersection, hover trim preview, kulmanlab]
 group: edit
-order: 8
+order: 9
 ---
 
 # Trim
