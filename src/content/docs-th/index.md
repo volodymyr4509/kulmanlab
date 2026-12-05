@@ -26,6 +26,8 @@ order: 1
 | [Spline CV](./commands/spline-cv/) | วาดสไปลน์โดยวางจุดควบคุม |
 | [Spline Fit](./commands/spline-fit/) | วาดสไปลน์ที่ผ่านจุดที่คลิก |
 | [Point](./commands/point/) | วางจุดในตำแหน่งที่คลิกหรือพิมพ์ |
+| [Point Divide](./commands/point-divide/) | วางจุดที่แบ่งวัตถุเป็นความยาวเท่ากัน |
+| [Point Interval](./commands/point-interval/) | วางจุดเป็นระยะคงที่ตามวัตถุ |
 
 ## แก้ไข
 
@@ -37,6 +39,7 @@ order: 1
 | [Mirror](./commands/mirror/) | สะท้อนวัตถุที่เลือกข้ามเส้น |
 | [Scale](./commands/scale/) | ปรับมาตราส่วนวัตถุที่เลือกรอบจุดฐาน |
 | [Align](./commands/align/) | ย้าย หมุน และปรับขนาด (ไม่บังคับ) วัตถุด้วยคู่จุด |
+| [Stretch](./commands/stretch/) | ย้ายจุดที่อยู่ในหน้าต่างการเลือกและคงส่วนที่เหลือไว้ที่เดิม |
 | [Delete](./commands/delete/) | ลบวัตถุที่เลือกออกจากภาพวาด |
 | [Trim](./commands/trim/) | ตัดส่วนของเส้นที่จุดตัด |
 | [Extend](./commands/extend/) | ยืดเส้นไปยังจุดตัดขอบเขตที่ใกล้ที่สุด |
@@ -50,8 +53,6 @@ order: 1
 | [Redo](./commands/redo/) | ทำซ้ำการกระทำที่เพิ่งเลิกทำ |
 | [Array Grid](./commands/array-grid/) | ทำซ้ำวัตถุเป็นกริดสี่เหลี่ยมของแถวและคอลัมน์ |
 | [Array Polar](./commands/array-polar/) | ทำซ้ำวัตถุรอบจุดศูนย์กลาง |
-| [Point Divide](./commands/point-divide/) | วางจุดที่แบ่งวัตถุเป็นความยาวเท่ากัน |
-| [Point Interval](./commands/point-interval/) | วางจุดเป็นระยะคงที่ตามวัตถุ |
 
 ## คำอธิบายประกอบ
 

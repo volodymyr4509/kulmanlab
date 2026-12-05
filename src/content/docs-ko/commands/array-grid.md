@@ -3,7 +3,7 @@ title: Array Grid 명령어 — 객체를 행과 열로 반복하기
 description: Array Grid 명령어는 선택한 객체로부터 직사각형 그리드 형태의 복사본을 만듭니다 — 행 수, 열 수, 그리고 그 사이의 간격을 터미널에 직접 입력하기만 하면 되며, 점을 클릭할 필요가 없습니다.
 keywords: [CAD array 명령어, arraygrid, 직사각형 배열 CAD, 그리드 패턴 CAD, 객체 반복 CAD, 배열 복사 CAD, kulmanlab]
 group: edit
-order: 15
+order: 16
 ---
 
 # Array Grid

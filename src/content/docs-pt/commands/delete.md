@@ -3,7 +3,7 @@ title: Comando Delete — Remover Entidades do Desenho no KulmanLab CAD
 description: O comando Delete remove as entidades selecionadas permanentemente (desfazível). Entidades pré-selecionadas são deletadas instantaneamente sem etapa de confirmação. As teclas Delete e Backspace funcionam como atalho global mesmo sem ativar o comando. Suporta seleção única e por área.
 keywords: [comando delete CAD, remover entidades CAD, apagar objetos CAD, tecla delete CAD, desfazer delete CAD, kulmanlab]
 group: edit
-order: 7
+order: 8
 ---
 
 # Delete

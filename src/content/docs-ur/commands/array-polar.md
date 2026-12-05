@@ -3,7 +3,7 @@ title: "ArrayPolar کمانڈ — KulmanLab CAD میں مرکز کے گرد اش
 description: "ArrayPolar کمانڈ منتخب اشیاء کو ایک مرکزی نقطے کے گرد کاپی کرتی ہے — مقررہ تعداد کے آئٹمز پورے چکر یا اس کے حصے میں پھیلے ہوئے، ایسی کاپیوں کے ساتھ جو گھومتے ہوئے مڑتی ہیں یا اپنا رخ برقرار رکھتی ہیں۔"
 keywords: ["CAD پولر ارے", "گول پیٹرن CAD", "نقطے کے گرد اشیاء کاپی CAD", "arraypolar", "kulmanlab"]
 group: edit
-order: 16
+order: 17
 ---
 
 # Array Polar

@@ -26,6 +26,8 @@ order: 1
 | [Spline CV](./commands/spline-cv/) | コントロール頂点を配置してスプラインを描く |
 | [Spline Fit](./commands/spline-fit/) | クリック点を通過するスプラインを描く |
 | [Point](./commands/point/) | クリックまたは入力した位置に点を置く |
+| [Point Divide](./commands/point-divide/) | オブジェクトを等しい長さに分ける点を置く |
+| [Point Interval](./commands/point-interval/) | オブジェクトに沿って一定間隔で点を置く |
 
 ## 編集
 
@@ -37,6 +39,7 @@ order: 1
 | [Mirror](./commands/mirror/) | 軸を基準に選択エンティティを鏡像複製する |
 | [Scale](./commands/scale/) | 基点を中心に選択エンティティを拡大縮小する |
 | [Align](./commands/align/) | 点のペアを使ってエンティティを移動・回転・任意で拡大縮小する |
+| [Stretch](./commands/stretch/) | 選択窓の内側の点を移動し、残りはそのままにする |
 | [Delete](./commands/delete/) | 選択エンティティを図面から削除する |
 | [Trim](./commands/trim/) | 交点で直線セグメントをトリムする |
 | [Extend](./commands/extend/) | 直線を最近傍の境界交点まで延長する |
@@ -50,8 +53,6 @@ order: 1
 | [Redo](./commands/redo/) | 取り消した操作をやり直す |
 | [Array Grid](./commands/array-grid/) | 選択エンティティを行と列の長方形グリッドに複製する |
 | [Array Polar](./commands/array-polar/) | 中心点の周りにオブジェクトを繰り返す |
-| [Point Divide](./commands/point-divide/) | オブジェクトを等しい長さに分ける点を置く |
-| [Point Interval](./commands/point-interval/) | オブジェクトに沿って一定間隔で点を置く |
 
 ## 注釈
 

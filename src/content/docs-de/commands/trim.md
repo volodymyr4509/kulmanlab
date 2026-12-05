@@ -3,7 +3,7 @@ title: Trim-Befehl — Segmente an Schnittpunkten kürzen
 description: Der Trim-Befehl entfernt den Abschnitt einer Line, eines Arc, Circle, einer Ellipse oder Polyline zwischen zwei benachbarten, dem Cursor nächstgelegenen Schnittpunkten. Eine Vorschau zeigt genau, welches Segment geschnitten wird, bevor Sie klicken.
 keywords: [CAD Trim-Befehl, Linie kürzen CAD, Kreis kürzen CAD, Bogen kürzen CAD, Ellipse kürzen CAD, Polylinie kürzen CAD, Linie am Schnittpunkt schneiden, Hover-Trim-Vorschau, kulmanlab]
 group: edit
-order: 8
+order: 9
 ---
 
 # Trim

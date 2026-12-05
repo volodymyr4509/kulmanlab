@@ -3,7 +3,7 @@ title: Fillet-kommandot — Runda ett hörn med en tangentiell båge
 description: Fillet-kommandot rundar ett hörn mellan två Line-, Arc-, Circle- eller Polyline-segment med en tangentiell båge av angiven radie. Att runda en polylinjes eget hörn infogar bågen direkt i den; att runda över en öppen polylinje slår ihop båda sidorna till en ny polylinje.
 keywords: [CAD fillet-kommando, runda hörn CAD, fillet-båge, tangentiell båge, polyline fillet, båge fillet, kulmanlab]
 group: edit
-order: 11
+order: 12
 ---
 
 # Fillet

@@ -13,6 +13,9 @@ Amri ya `Nukta` huweka nukta kwa kila uteuzi na hubaki hai hadi ubonyeze Enter, 
 ## Kuweka nukta
 
 1. Andika `Nukta` kwenye terminal au bofya **Point**, kitufe cha mwisho kwenye paneli ya Shapes.
+
+   Mshale kwenye kitufe hicho (au kukishikilia) pia huorodhesha [Point Divide](../point-divide/) na [Point Interval](../point-interval/). Kisha kitufe huonyesha uliyochagua na kuianzisha kwa kubofya, hadi ukurasa upakiwe upya.
+
 2. **Bofya** mahali nukta inapoenda, au andika `X,Y` na ubonyeze **Enter** kwa mahali halisi. Kila uteuzi huweka nukta na terminal huandika viwianishi vyake; amri hubaki hai kwa inayofuata.
 3. Au funga mwelekeo kutoka kwa [pini ya vekta](../../interface/vector-pins/) na uandike umbali — nukta hutua hasa umbali huo kando yake.
 4. Bonyeza **Enter**, **Space** au **Escape** kumaliza. Enter na Space humaliza tu wakati hakuna kinachoandikwa.

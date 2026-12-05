@@ -3,7 +3,7 @@ title: Trim-commando — Snijd segmenten bij snijpunten
 description: Het Trim-commando verwijdert het deel van een Line, Arc, Circle, Ellipse of Polyline tussen twee aangrenzende snijpunten dichtst bij de cursor. De preview toont precies welk segment wordt gesneden voordat u klikt.
 keywords: [CAD trim commando, lijn snijden CAD, cirkel snijden CAD, boog snijden CAD, ellips snijden CAD, polylijn snijden CAD, lijn snijpunt afsnijden, hover trim preview, kulmanlab]
 group: edit
-order: 8
+order: 9
 ---
 
 # Trim

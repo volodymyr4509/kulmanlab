@@ -3,7 +3,7 @@ title: Trim komanda — objekto atkarpų apkirpimas sankirtose
 description: Trim komanda pašalina Line, Arc, Circle, Ellipse ar Polyline dalį tarp dviejų gretimų sankirtos taškų, artimiausių žymekliui. Peržiūra parodo tiksliai, kuri atkarpa bus nupjauta, prieš spustelint.
 keywords: [CAD trim komanda, linijos apkirpimas CAD, apskritimo apkirpimas CAD, lanko apkirpimas CAD, elipsės apkirpimas CAD, polilinijos apkirpimas CAD, linijos perpjovimas sankirtoje, peržiūra užvedus žymeklį, kulmanlab]
 group: edit
-order: 8
+order: 9
 ---
 
 # Trim

@@ -3,7 +3,7 @@ title: Fillet-komento — Pyöristä Kulma Tangenttikaarella
 description: Fillet-komento pyöristää kulman kahden Line-, Arc-, Circle- tai Polyline-segmentin välillä tangenttikaarella, jolla on määritetty säde. Polylinen oman kulman pyöristäminen lisää kaaren suoraan siihen; pyöristäminen avoimen polylinen yli yhdistää molemmat puolet uudeksi polylineksi.
 keywords: [CAD fillet-komento, pyöristä kulma CAD, fillet-kaari, tangenttikaari, polylinen fillet, kaaren fillet, kulmanlab]
 group: edit
-order: 11
+order: 12
 ---
 
 # Fillet

@@ -13,6 +13,9 @@ Perintah `Titik` meletakkan titik pada setiap pilihan dan kekal aktif sehingga a
 ## Meletakkan titik
 
 1. Taip `Titik` dalam terminal atau klik **Point**, butang terakhir dalam panel Shapes.
+
+   Anak panah pada butang itu (atau menekannya lama) turut menyenaraikan [Point Divide](../point-divide/) dan [Point Interval](../point-interval/). Butang kemudian memaparkan pilihan anda dan memulakannya apabila diklik, sehingga halaman dimuat semula.
+
 2. **Klik** di tempat titik akan berada, atau taip `X,Y` dan tekan **Enter** untuk kedudukan tepat. Setiap pilihan meletakkan titik dan terminal merekodkan koordinatnya; perintah kekal aktif untuk yang seterusnya.
 3. Atau kunci arah daripada [pin vektor](../../interface/vector-pins/) dan taip jarak — titik jatuh tepat sejauh itu di sepanjangnya.
 4. Tekan **Enter**, **Space** atau **Escape** untuk tamat. Enter dan Space hanya menamatkan apabila tiada apa-apa sedang ditaip.

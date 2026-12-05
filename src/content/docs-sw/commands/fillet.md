@@ -3,7 +3,7 @@ title: Amri ya Fillet — Pinda Pembe kwa Upinde wa Tangent
 description: "Amri ya Fillet inapinda pembe kati ya sehemu mbili za Line, Arc, Circle au Polyline kwa upinde wa tangent wa radi iliyobainishwa. Kupinda kona ya polyline yenyewe huingiza upinde ndani yake; kupinda kwenye polyline iliyo wazi huunganisha pande zote mbili kuwa polyline mpya."
 keywords: [CAD fillet command, round corner CAD, fillet arc, tangent arc, polyline fillet, arc fillet, kulmanlab]
 group: edit
-order: 11
+order: 12
 ---
 
 # Fillet

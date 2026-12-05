@@ -3,7 +3,7 @@ title: "Lệnh ArrayPolar — sao chép đối tượng quanh một tâm trong K
 description: "Lệnh ArrayPolar sao chép các đối tượng đã chọn quanh một điểm tâm — một số mục nhất định trải trên một vòng đầy đủ hoặc một phần của nó, với các bản sao xoay theo khi đi quanh hoặc giữ hướng riêng."
 keywords: ["mảng cực CAD", "mẫu hình tròn CAD", "sao chép đối tượng quanh một điểm CAD", "arraypolar", "kulmanlab"]
 group: edit
-order: 16
+order: 17
 ---
 
 # Array Polar

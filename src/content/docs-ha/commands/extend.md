@@ -3,7 +3,7 @@ title: Extend — Tsawaita Abu zuwa Iyaka Mafi Kusa
 description: Umarnin Extend yana tsawaita ƙarshen da ya fi kusa na Line, Arc, Ellipse, ko Polyline mai buɗewa da aka riƙe mai nuni a kansa zuwa mahaɗar da ta fi kusa da wani abu. Preview mai rai yana nuna abin da aka tsawaita kafin ka danna.
 keywords: [umarnin extend CAD, tsawaita layi CAD, tsawaita baka CAD, tsawaita ellipse CAD, tsawaita polyline CAD, tsawaita abu zuwa iyaka, preview extend na riƙe mai nuni, kulmanlab]
 group: edit
-order: 9
+order: 10
 ---
 
 # Extend

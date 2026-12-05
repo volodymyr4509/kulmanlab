@@ -3,7 +3,7 @@ title: "פקודת Explode — פירוק polyline או בלוק לחלקיו"
 description: "פקודת Explode מפרקת polyline לישויות Line ו-Arc שלה, או הפניית בלוק לישויות שהבלוק שלה מצייר, במקומן. החלקים נראים בדיוק כמו המקור."
 keywords: [פקודת explode CAD, פירוק פוליליין CAD, פירוק פוליליין לקווים, המרת פוליליין ל-line ו-arc, kulmanlab]
 group: edit
-order: 19
+order: 20
 ---
 
 # Explode

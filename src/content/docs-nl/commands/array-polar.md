@@ -3,7 +3,7 @@ title: "ArrayPolar-opdracht — objecten kopiëren rond een middelpunt in Kulman
 description: "De opdracht ArrayPolar kopieert de geselecteerde objecten rond een middelpunt — een vast aantal items verdeeld over een volledige omwenteling of een deel ervan, met kopieën die meedraaien of hun eigen oriëntatie houden."
 keywords: ["CAD polaire array", "cirkelpatroon CAD", "objecten rond een punt kopiëren CAD", "arraypolar", "kulmanlab"]
 group: edit
-order: 16
+order: 17
 ---
 
 # Array Polar

@@ -26,6 +26,8 @@ Maligayang pagdating sa command reference ng **KulmanLab CAD**. Ang [KulmanLab C
 | [Spline CV](./commands/spline-cv/) | Gumuhit ng spline sa pamamagitan ng paglalagay ng control vertex |
 | [Spline Fit](./commands/spline-fit/) | Gumuhit ng spline na dumadaan sa mga na-click na punto |
 | [Point](./commands/point/) | Maglagay ng mga punto sa mga posisyong na-click o na-type |
+| [Point Divide](./commands/point-divide/) | Maglagay ng mga punto na humahati sa bagay sa pantay na haba |
+| [Point Interval](./commands/point-interval/) | Maglagay ng mga punto sa takdang pagitan sa kahabaan ng bagay |
 
 ## Edit
 
@@ -37,6 +39,7 @@ Maligayang pagdating sa command reference ng **KulmanLab CAD**. Ang [KulmanLab C
 | [Mirror](./commands/mirror/) | I-mirror ang mga napiling entity sa kabilang panig ng linya |
 | [Scale](./commands/scale/) | I-scale ang mga napiling entity mula sa base point |
 | [Align](./commands/align/) | I-translate, i-rotate, at i-scale nang opsyonal ang mga entity gamit ang point pairs |
+| [Stretch](./commands/stretch/) | Igalaw ang mga puntong nasa loob ng selection window at panatilihin ang iba sa puwesto |
 | [Delete](./commands/delete/) | Alisin ang mga napiling entity sa drawing |
 | [Trim](./commands/trim/) | Putulin ang line segment sa mga intersection nito |
 | [Extend](./commands/extend/) | Palawigin ang linya hanggang sa pinakamalapit na boundary intersection |
@@ -50,8 +53,6 @@ Maligayang pagdating sa command reference ng **KulmanLab CAD**. Ang [KulmanLab C
 | [Redo](./commands/redo/) | I-redo ang huling na-undo na aksyon |
 | [Array Grid](./commands/array-grid/) | Ulitin ang mga entity sa isang rectangular grid ng row at column |
 | [Array Polar](./commands/array-polar/) | Ulitin ang mga bagay sa paligid ng gitnang punto |
-| [Point Divide](./commands/point-divide/) | Maglagay ng mga punto na humahati sa bagay sa pantay na haba |
-| [Point Interval](./commands/point-interval/) | Maglagay ng mga punto sa takdang pagitan sa kahabaan ng bagay |
 
 ## Anotasyon
 

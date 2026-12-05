@@ -3,7 +3,7 @@ title: Delete komanda — objektų šalinimas iš brėžinio
 description: Delete komanda pašalina pasirinktus objektus (galima atšaukti). Iš anksto pasirinkti objektai ištrinami iškart be patvirtinimo žingsnio. Klavišas Delete veikia kaip globalus spartusis klavišas net neaktyvavus komandos. Palaiko pasirinkimą spustelėjimu ir sritimi.
 keywords: [CAD delete komanda, objektų šalinimas CAD, CAD objektų trynimas, Delete klavišas CAD, ištrynimo atšaukimas CAD, kulmanlab]
 group: edit
-order: 7
+order: 8
 ---
 
 # Delete

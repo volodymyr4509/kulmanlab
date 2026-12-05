@@ -13,6 +13,9 @@ order: 11
 ## Pisteiden sijoittaminen
 
 1. Kirjoita `Piste` terminaaliin tai napsauta **Point**, Shapes-paneelin viimeistä painiketta.
+
+   Painikkeen nuoli (tai painikkeen pitäminen painettuna) näyttää myös komennot [Point Divide](../point-divide/) ja [Point Interval](../point-interval/). Painike näyttää sen jälkeen valitsemasi komennon ja käynnistää sen napsautuksella, kunnes sivu ladataan uudelleen.
+
 2. **Napsauta** pisteen paikkaa tai kirjoita `X,Y` ja paina **Enter** tarkkaa sijaintia varten. Jokainen valinta sijoittaa pisteen ja terminaali kirjaa sen koordinaatit; komento pysyy aktiivisena seuraavaa varten.
 3. Tai lukitse suunta [vektorineulasta](../../interface/vector-pins/) ja kirjoita etäisyys — piste laskeutuu täsmälleen sen verran sitä pitkin.
 4. Lopeta painamalla **Enter**, **Space** tai **Escape**. Enter ja Space lopettavat vain, kun mitään ei kirjoiteta.

@@ -3,7 +3,7 @@ title: Εντολή Fillet — Στρογγυλοποίηση Γωνίας με 
 description: Η εντολή Fillet στρογγυλοποιεί μια γωνία μεταξύ δύο τμημάτων Line, Arc, Circle ή Polyline με εφαπτομενικό τόξο συγκεκριμένης ακτίνας. Η στρογγυλοποίηση της δικής της γωνίας ενός polyline εισάγει το τόξο απευθείας μέσα σε αυτό· η στρογγυλοποίηση πάνω από ένα ανοιχτό polyline συγχωνεύει και τις δύο πλευρές σε ένα νέο polyline.
 keywords: [εντολή fillet CAD, στρογγυλή γωνία CAD, fillet τόξο, εφαπτομενικό τόξο, fillet polyline, fillet τόξου, kulmanlab]
 group: edit
-order: 11
+order: 12
 ---
 
 # Fillet

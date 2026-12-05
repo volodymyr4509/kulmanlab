@@ -26,6 +26,8 @@ Välkommen till **KulmanLab CAD**-kommandoreferensen. [KulmanLab CAD](https://ku
 | [Spline CV](./commands/spline-cv/) | Rita en spline genom att placera kontrollpunkter |
 | [Spline Fit](./commands/spline-fit/) | Rita en spline som går genom klickade punkter |
 | [Point](./commands/point/) | Placera punkter på klickade eller inskrivna positioner |
+| [Point Divide](./commands/point-divide/) | Placera punkter som delar ett objekt i lika långa delar |
+| [Point Interval](./commands/point-interval/) | Placera punkter med fast avstånd längs ett objekt |
 
 ## Redigera
 
@@ -37,6 +39,7 @@ Välkommen till **KulmanLab CAD**-kommandoreferensen. [KulmanLab CAD](https://ku
 | [Mirror](./commands/mirror/) | Spegla markerade entiteter över en linje |
 | [Scale](./commands/scale/) | Skala markerade entiteter runt en baspunkt |
 | [Align](./commands/align/) | Flytta, rotera och skala valfritt entiteter med punktpar |
+| [Stretch](./commands/stretch/) | Flytta punkterna inom valfönstret och behåll resten på plats |
 | [Delete](./commands/delete/) | Ta bort markerade entiteter från ritningen |
 | [Trim](./commands/trim/) | Klipp ett linjesegment vid dess skärningspunkter |
 | [Extend](./commands/extend/) | Förläng en linje till närmaste gränsskärning |
@@ -50,8 +53,6 @@ Välkommen till **KulmanLab CAD**-kommandoreferensen. [KulmanLab CAD](https://ku
 | [Redo](./commands/redo/) | Gör om den senast ångrade åtgärden |
 | [Array Grid](./commands/array-grid/) | Upprepa entiteter i ett rektangulärt rutnät av rader och kolumner |
 | [Array Polar](./commands/array-polar/) | Upprepa objekt runt en medelpunkt |
-| [Point Divide](./commands/point-divide/) | Placera punkter som delar ett objekt i lika långa delar |
-| [Point Interval](./commands/point-interval/) | Placera punkter med fast avstånd längs ett objekt |
 
 ## Anteckningar
 

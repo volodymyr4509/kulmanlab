@@ -26,6 +26,8 @@ order: 1
 | [Spline CV](./commands/spline-cv/) | שרטוט ספליין על ידי מיקום נקודות בקרה |
 | [Spline Fit](./commands/spline-fit/) | שרטוט ספליין העובר דרך נקודות שנלחצו |
 | [Point](./commands/point/) | מציבה נקודות במיקומים שנלחצו או הוקלדו |
+| [Point Divide](./commands/point-divide/) | הצבת נקודות שמחלקות אובייקט לאורכים שווים |
+| [Point Interval](./commands/point-interval/) | הצבת נקודות במרווח קבוע לאורך אובייקט |
 
 ## עריכה
 
@@ -37,6 +39,7 @@ order: 1
 | [Mirror](./commands/mirror/) | שיקוף ישויות נבחרות על פני קו |
 | [Scale](./commands/scale/) | שינוי קנה מידה של ישויות נבחרות סביב נקודת בסיס |
 | [Align](./commands/align/) | הזזה, סיבוב ובאופן אופציונלי שינוי קנה מידה של ישויות באמצעות זוגות נקודות |
+| [Stretch](./commands/stretch/) | הזזת הנקודות שבתוך חלון הבחירה והשארת השאר במקומן |
 | [Delete](./commands/delete/) | הסרת ישויות נבחרות מהשרטוט |
 | [Trim](./commands/trim/) | גיזום קטע קו בחיתוכים שלו |
 | [Extend](./commands/extend/) | הארכת קו לחיתוך הגבול הקרוב ביותר |
@@ -50,8 +53,6 @@ order: 1
 | [Redo](./commands/redo/) | ביצוע חוזר של הפעולה האחרונה שבוטלה |
 | [Array Grid](./commands/array-grid/) | חזרה על ישויות ברשת מלבנית של שורות ועמודות |
 | [Array Polar](./commands/array-polar/) | חזרה על אובייקטים סביב נקודת מרכז |
-| [Point Divide](./commands/point-divide/) | הצבת נקודות שמחלקות אובייקט לאורכים שווים |
-| [Point Interval](./commands/point-interval/) | הצבת נקודות במרווח קבוע לאורך אובייקט |
 
 ## הערות
 

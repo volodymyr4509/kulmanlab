@@ -3,7 +3,7 @@ title: "Komanda Explode — polilinijos ar bloko išskaidymas į dalis"
 description: "Komanda Explode išskaido poliliniją į jos Line ir Arc objektus, o bloko nuorodą — į objektus, kuriuos braižo jos blokas, toje pačioje vietoje. Dalys atrodo lygiai kaip originalas."
 keywords: [CAD explode komanda, polilinijos skaidymas CAD, polilinijos skaidymas į linijas, polilinijos konvertavimas į line ir arc, kulmanlab]
 group: edit
-order: 19
+order: 20
 ---
 
 # Explode

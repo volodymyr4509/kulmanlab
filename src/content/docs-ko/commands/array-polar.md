@@ -3,7 +3,7 @@ title: "ArrayPolar 명령 — KulmanLab CAD에서 중심점 둘레로 객체 복
 description: "ArrayPolar 명령은 선택한 객체를 중심점 둘레에 복사합니다. 정해진 수의 항목을 한 바퀴 또는 그 일부에 배치하며, 복사본은 돌면서 회전하거나 원래 방향을 유지할 수 있습니다."
 keywords: ["CAD 원형 배열", "원형 패턴 CAD", "점 둘레로 객체 복사 CAD", "arraypolar", "kulmanlab"]
 group: edit
-order: 16
+order: 17
 ---
 
 # Array Polar

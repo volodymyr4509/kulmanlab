@@ -3,7 +3,7 @@ title: Perintah Trim — Memotong Segmen di Perpotongan
 description: Perintah Trim menghapus bagian dari Line, Arc, Circle, Ellipse, atau Polyline antara dua titik perpotongan yang berdekatan paling dekat dengan kursor. Pratinjau menampilkan dengan tepat segmen mana yang akan dipotong sebelum Anda klik.
 keywords: [perintah potong CAD, memotong garis CAD, potong lingkaran CAD, potong busur CAD, potong elips CAD, potong polyline CAD, potong perpotongan garis, pratinjau hover potong, kulmanlab]
 group: edit
-order: 8
+order: 9
 ---
 
 # Trim

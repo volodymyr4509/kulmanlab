@@ -2,8 +2,8 @@
 title: "Polecenie PointDivide — punkty w równych odstępach wzdłuż obiektu"
 description: "Polecenie PointDivide dzieli linię, polilinię, łuk, okrąg, elipsę lub splajn na odcinki równej długości i umieszcza punkt w każdym miejscu podziału, pokazując je w podglądzie podczas wpisywania liczby odcinków."
 keywords: ["polecenie podziel CAD", "podział linii na równe części CAD", "punkty wzdłuż obiektu CAD", "pointdivide", "kulmanlab"]
-group: edit
-order: 17
+group: shapes
+order: 12
 ---
 
 # Point Divide
@@ -12,7 +12,7 @@ Polecenie `PodzielPunktami` umieszcza [punkty](../point/), które dzielą obiekt
 
 ## Dzielenie obiektu
 
-1. Wpisz `PodzielPunktami` w terminalu albo wybierz **Point Divide** z rozwijanego menu panelu Edit.
+1. Wpisz `PodzielPunktami` w terminalu albo wybierz **Point Divide** spod strzałki na przycisku **Point** w panelu Shapes (lub przytrzymaj przycisk).
 2. **Kliknij obiekt** — linię, polilinię, łuk, okrąg, elipsę lub splajn. Wszystko inne jest odrzucane i można wybrać ponownie.
 3. **Wpisz liczbę odcinków**, liczbę całkowitą od 2 do 32767. Punkty pojawiają się na obiekcie w podglądzie podczas pisania.
 4. Naciśnij **Enter** lub **Space**, aby je umieścić. Polecenie się kończy.

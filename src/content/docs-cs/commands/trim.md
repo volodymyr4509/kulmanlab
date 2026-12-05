@@ -3,7 +3,7 @@ title: Příkaz Trim — oříznutí segmentů objektů v průsečících
 description: Příkaz Trim odstraní část objektu Line, Arc, Circle, Ellipse nebo Polyline mezi dvěma sousedními průsečíky nejblíže kurzoru. Náhled ukáže přesně, který segment se odřízne, ještě před kliknutím.
 keywords: [CAD příkaz trim, oříznutí úsečky CAD, oříznutí kružnice CAD, oříznutí oblouku CAD, oříznutí elipsy CAD, oříznutí polyline CAD, přeříznutí v průsečíku, náhled po najetí, kulmanlab]
 group: edit
-order: 8
+order: 9
 ---
 
 # Trim

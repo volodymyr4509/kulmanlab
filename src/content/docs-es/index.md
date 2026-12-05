@@ -26,6 +26,8 @@ Bienvenido a la referencia de comandos de **KulmanLab CAD**. [KulmanLab CAD](htt
 | [Spline CV](./commands/spline-cv/) | Dibuja una spline colocando vértices de control |
 | [Spline Fit](./commands/spline-fit/) | Dibuja una spline que pasa por los puntos donde se hace clic |
 | [Point](./commands/point/) | Coloca puntos en posiciones clicadas o escritas |
+| [Point Divide](./commands/point-divide/) | Coloca puntos que dividen un objeto en longitudes iguales |
+| [Point Interval](./commands/point-interval/) | Coloca puntos a una distancia fija a lo largo de un objeto |
 
 ## Editar
 
@@ -37,6 +39,7 @@ Bienvenido a la referencia de comandos de **KulmanLab CAD**. [KulmanLab CAD](htt
 | [Mirror](./commands/mirror/) | Refleja las entidades seleccionadas respecto a una línea |
 | [Scale](./commands/scale/) | Escala las entidades seleccionadas alrededor de un punto base |
 | [Align](./commands/align/) | Traslada, rota y escala opcionalmente entidades usando pares de puntos |
+| [Stretch](./commands/stretch/) | Mueve los puntos dentro de la ventana de selección y deja el resto en su sitio |
 | [Delete](./commands/delete/) | Elimina las entidades seleccionadas del dibujo |
 | [Trim](./commands/trim/) | Recorta un segmento de línea en sus intersecciones |
 | [Extend](./commands/extend/) | Extiende una línea hasta la intersección de límite más cercana |
@@ -50,8 +53,6 @@ Bienvenido a la referencia de comandos de **KulmanLab CAD**. [KulmanLab CAD](htt
 | [Redo](./commands/redo/) | Rehace la última acción deshecha |
 | [Array Grid](./commands/array-grid/) | Repite entidades en una cuadrícula rectangular de filas y columnas |
 | [Array Polar](./commands/array-polar/) | Repite objetos alrededor de un centro |
-| [Point Divide](./commands/point-divide/) | Coloca puntos que dividen un objeto en longitudes iguales |
-| [Point Interval](./commands/point-interval/) | Coloca puntos a una distancia fija a lo largo de un objeto |
 
 ## Anotación
 

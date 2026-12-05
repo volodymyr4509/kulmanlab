@@ -3,7 +3,7 @@ title: Extend — Rozciąganie elementu do granicy
 description: Polecenie Extend rozciąga najbliższy punkt końcowy wskazywanej Line, Arc, Ellipse lub otwartej Polyline do najbliższego przecięcia z innym elementem. Podgląd na żywo pokazuje przedłużony element przed kliknięciem.
 keywords: [polecenie przedłużania CAD, przedłużanie linii CAD, przedłużanie łuku CAD, przedłużanie elipsy CAD, przedłużanie polilinii CAD, rozciąganie elementu do granicy, podgląd przedłużania, kulmanlab]
 group: edit
-order: 9
+order: 10
 ---
 
 # Extend

@@ -3,7 +3,7 @@ title: "Explode-Befehl — Polylinie oder Block in seine Teile zerlegen"
 description: "Der Befehl Explode zerlegt eine Polylinie in ihre Line- und Arc-Entitäten oder eine Blockreferenz in die Entitäten, die ihr Block zeichnet — an Ort und Stelle. Die Teile sehen genau aus wie das Original."
 keywords: [CAD-Explode-Befehl, Polyline explodieren CAD, Polyline in Linien zerlegen, Polyline in Line und Arc umwandeln, kulmanlab]
 group: edit
-order: 19
+order: 20
 ---
 
 # Explode

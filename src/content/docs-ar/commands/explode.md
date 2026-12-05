@@ -3,7 +3,7 @@ title: "أمر Explode — تفكيك polyline أو كتلة إلى أجزائه
 description: "يفكك أمر Explode الـ polyline إلى عناصر Line وArc، أو مرجع الكتلة إلى العناصر التي ترسمها كتلته، في مكانها. تبدو الأجزاء تمامًا كما كان الأصل."
 keywords: [أمر explode CAD, تفكيك خط متعدد CAD, تحويل خط متعدد إلى خطوط, تحويل polyline إلى line وarc, kulmanlab]
 group: edit
-order: 19
+order: 20
 ---
 
 # Explode

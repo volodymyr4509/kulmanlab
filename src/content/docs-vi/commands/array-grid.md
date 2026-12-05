@@ -3,7 +3,7 @@ title: Lệnh Array Grid — Lặp Lại Đối Tượng Theo Hàng và Cột
 description: Lệnh Array Grid tạo một lưới hình chữ nhật gồm các bản sao từ đối tượng được chọn — nhập số hàng, số cột, và khoảng cách giữa chúng trực tiếp trong terminal, không cần bấm điểm.
 keywords: [lệnh array CAD, arraygrid, mảng hình chữ nhật CAD, mẫu lưới CAD, lặp lại đối tượng CAD, sao chép mảng CAD, kulmanlab]
 group: edit
-order: 15
+order: 16
 ---
 
 # Array Grid

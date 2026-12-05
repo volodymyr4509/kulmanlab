@@ -3,7 +3,7 @@ title: Trim-kommando — Skær Segmenter ved Skæringspunkter
 description: Trim-kommandoen fjerner den del af en Line, Arc, Circle, Ellipse eller Polyline der ligger mellem to tilstødende skæringspunkter nærmest markøren. Forhåndsvisningen viser nøjagtigt hvilket segment der vil blive skåret, før du klikker.
 keywords: [CAD trim-kommando, trim linje CAD, trim cirkel CAD, trim bue CAD, trim ellipse CAD, trim polylinje CAD, skær linjeskæring, hover trim-forhåndsvisning, kulmanlab]
 group: edit
-order: 8
+order: 9
 ---
 
 # Trim

@@ -3,7 +3,7 @@ title: "ArrayPolar Command — Kopyahin ang mga bagay sa paligid ng gitna sa Kul
 description: "Kinokopya ng ArrayPolar command ang mga napiling bagay sa paligid ng isang gitnang punto — takdang bilang ng item na nakakalat sa buong ikot o bahagi nito, na may mga kopyang umiikot habang nagpapaligid o nagpapanatili ng sarili nilang oryentasyon."
 keywords: ["CAD polar array", "pabilog na pattern CAD", "kopyahin ang mga bagay sa paligid ng punto CAD", "arraypolar", "kulmanlab"]
 group: edit
-order: 16
+order: 17
 ---
 
 # Array Polar

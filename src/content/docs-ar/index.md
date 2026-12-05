@@ -26,6 +26,8 @@ order: 1
 | [Spline CV](./commands/spline-cv/) | رسم منحنى بوضع نقاط التحكم |
 | [Spline Fit](./commands/spline-fit/) | رسم منحنى يمر بالنقاط المنقورة |
 | [Point](./commands/point/) | ضع نقاطًا في مواضع تنقر عليها أو تكتبها |
+| [Point Divide](./commands/point-divide/) | ضع نقاطًا تقسم كائنًا إلى أطوال متساوية |
+| [Point Interval](./commands/point-interval/) | ضع نقاطًا على مسافة محددة على طول كائن |
 
 ## التحرير
 
@@ -37,6 +39,7 @@ order: 1
 | [Mirror](./commands/mirror/) | قلب العناصر المحددة عبر خط |
 | [Scale](./commands/scale/) | تغيير مقياس العناصر المحددة حول نقطة أساس |
 | [Align](./commands/align/) | نقل وتدوير وتحجيم اختياري للعناصر باستخدام أزواج النقاط |
+| [Stretch](./commands/stretch/) | انقل النقاط الواقعة داخل نافذة التحديد وأبقِ الباقي في مكانه |
 | [Delete](./commands/delete/) | حذف العناصر المحددة من الرسم |
 | [Trim](./commands/trim/) | قص مقطع خط عند تقاطعاته |
 | [Extend](./commands/extend/) | تمديد خط إلى أقرب تقاطع حدودي |
@@ -50,8 +53,6 @@ order: 1
 | [Redo](./commands/redo/) | إعادة الإجراء الأخير الذي تم التراجع عنه |
 | [Array Grid](./commands/array-grid/) | تكرار العناصر في شبكة مستطيلة من الصفوف والأعمدة |
 | [Array Polar](./commands/array-polar/) | كرّر الكائنات حول نقطة مركز |
-| [Point Divide](./commands/point-divide/) | ضع نقاطًا تقسم كائنًا إلى أطوال متساوية |
-| [Point Interval](./commands/point-interval/) | ضع نقاطًا على مسافة محددة على طول كائن |
 
 ## التعليقات
 

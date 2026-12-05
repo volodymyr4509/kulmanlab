@@ -3,7 +3,7 @@ title: "Explode 명령 — 폴리라인이나 블록을 구성 요소로 분해"
 description: "Explode 명령은 폴리라인을 Line과 Arc 객체로, 블록 참조를 그 블록이 그리는 객체로 제자리에서 분해합니다. 분해된 조각은 원래와 똑같아 보입니다."
 keywords: [CAD explode 명령어, 폴리선 분해 CAD, 폴리선을 선으로 분해, 폴리선을 line과 arc로 변환, kulmanlab]
 group: edit
-order: 19
+order: 20
 ---
 
 # Explode

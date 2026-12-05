@@ -26,6 +26,8 @@ order: 1
 | [Spline CV](./commands/spline-cv/) | ਕੰਟਰੋਲ ਵਰਟੈਕਸ ਰੱਖ ਕੇ ਸਪਲਾਈਨ ਬਣਾਓ |
 | [Spline Fit](./commands/spline-fit/) | ਕਲਿੱਕ ਕੀਤੇ ਬਿੰਦੂਆਂ ਵਿੱਚੋਂ ਲੰਘਦੀ ਸਪਲਾਈਨ ਬਣਾਓ |
 | [Point](./commands/point/) | ਕਲਿੱਕ ਜਾਂ ਟਾਈਪ ਕੀਤੀਆਂ ਸਥਿਤੀਆਂ 'ਤੇ ਬਿੰਦੂ ਰੱਖੋ |
+| [Point Divide](./commands/point-divide/) | ਵਸਤੂ ਨੂੰ ਬਰਾਬਰ ਲੰਬਾਈਆਂ ਵਿੱਚ ਵੰਡਣ ਵਾਲੇ ਬਿੰਦੂ ਰੱਖੋ |
+| [Point Interval](./commands/point-interval/) | ਵਸਤੂ ਦੇ ਨਾਲ ਤੈਅ ਫ਼ਾਸਲੇ 'ਤੇ ਬਿੰਦੂ ਰੱਖੋ |
 
 ## ਸੰਪਾਦਨ
 
@@ -37,6 +39,7 @@ order: 1
 | [Mirror](./commands/mirror/) | ਚੁਣੀਆਂ ਇਕਾਈਆਂ ਨੂੰ ਇੱਕ ਰੇਖਾ ਦੇ ਪਾਰ ਮਿਰਰ ਕਰੋ |
 | [Scale](./commands/scale/) | ਚੁਣੀਆਂ ਇਕਾਈਆਂ ਨੂੰ ਇੱਕ ਬੇਸ ਬਿੰਦੂ ਦੁਆਲੇ ਸਕੇਲ ਕਰੋ |
 | [Align](./commands/align/) | ਪੁਆਇੰਟ ਜੋੜਿਆਂ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਇਕਾਈਆਂ ਨੂੰ ਟ੍ਰਾਂਸਲੇਟ, ਰੋਟੇਟ ਅਤੇ ਵਿਕਲਪਿਕ ਤੌਰ 'ਤੇ ਸਕੇਲ ਕਰੋ |
+| [Stretch](./commands/stretch/) | ਚੋਣ ਵਿੰਡੋ ਦੇ ਅੰਦਰਲੇ ਬਿੰਦੂ ਹਿਲਾਓ ਅਤੇ ਬਾਕੀਆਂ ਨੂੰ ਥਾਂ 'ਤੇ ਰੱਖੋ |
 | [Delete](./commands/delete/) | ਡਰਾਇੰਗ ਵਿੱਚੋਂ ਚੁਣੀਆਂ ਇਕਾਈਆਂ ਹਟਾਓ |
 | [Trim](./commands/trim/) | ਰੇਖਾ ਖੰਡ ਨੂੰ ਉਸ ਦੇ ਇੰਟਰਸੈਕਸ਼ਨਾਂ 'ਤੇ ਟ੍ਰਿਮ ਕਰੋ |
 | [Extend](./commands/extend/) | ਰੇਖਾ ਨੂੰ ਨੇੜਲੇ ਬਾਊਂਡਰੀ ਇੰਟਰਸੈਕਸ਼ਨ ਤੱਕ ਵਧਾਓ |
@@ -50,8 +53,6 @@ order: 1
 | [Redo](./commands/redo/) | ਆਖਰੀ ਅਣਕੀਤੀ ਕਾਰਵਾਈ ਦੁਬਾਰਾ ਕਰੋ |
 | [Array Grid](./commands/array-grid/) | ਚੁਣੀਆਂ ਇਕਾਈਆਂ ਨੂੰ ਕਤਾਰਾਂ ਅਤੇ ਕਾਲਮਾਂ ਦੇ ਆਇਤਾਕਾਰ ਗਰਿੱਡ ਵਿੱਚ ਦੁਹਰਾਓ |
 | [Array Polar](./commands/array-polar/) | ਕੇਂਦਰ ਬਿੰਦੂ ਦੁਆਲੇ ਵਸਤੂਆਂ ਦੁਹਰਾਓ |
-| [Point Divide](./commands/point-divide/) | ਵਸਤੂ ਨੂੰ ਬਰਾਬਰ ਲੰਬਾਈਆਂ ਵਿੱਚ ਵੰਡਣ ਵਾਲੇ ਬਿੰਦੂ ਰੱਖੋ |
-| [Point Interval](./commands/point-interval/) | ਵਸਤੂ ਦੇ ਨਾਲ ਤੈਅ ਫ਼ਾਸਲੇ 'ਤੇ ਬਿੰਦੂ ਰੱਖੋ |
 
 ## ਟਿੱਪਣੀਆਂ
 

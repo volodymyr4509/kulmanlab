@@ -3,7 +3,7 @@ title: Extend コマンド — エンティティを最近傍の境界まで延�
 description: Extend コマンドはホバーした Line、Arc、Ellipse、または開いた Polyline の最近傍端点を他のエンティティとの最も近い交点まで延長します。クリック前にライブプレビューで延長後のエンティティが表示されます。
 keywords: [CAD 延長コマンド, 直線延長 CAD, 円弧延長 CAD, 楕円延長 CAD, ポリライン延長 CAD, 境界までエンティティを伸ばす, ホバー延長プレビュー, kulmanlab]
 group: edit
-order: 9
+order: 10
 ---
 
 # Extend

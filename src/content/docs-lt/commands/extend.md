@@ -3,7 +3,7 @@ title: Extend komanda — objekto pratęsimas iki artimiausios ribos
 description: Extend komanda ištempia artimiausią žymekliu nurodyto Line, Arc, Ellipse ar atviros Polyline galą iki artimiausios sankirtos su kitu objektu. Gyva peržiūra parodo pratęstą objektą prieš spustelėjimą.
 keywords: [CAD extend komanda, linijos pratęsimas CAD, lanko pratęsimas CAD, elipsės pratęsimas CAD, polilinijos pratęsimas CAD, objekto ištempimas iki ribos, peržiūra užvedus žymeklį, kulmanlab]
 group: edit
-order: 9
+order: 10
 ---
 
 # Extend

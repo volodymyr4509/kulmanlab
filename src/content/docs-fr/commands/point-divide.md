@@ -2,8 +2,8 @@
 title: "Commande PointDivide — placer des points à longueurs égales le long d’un objet"
 description: "La commande PointDivide divise une ligne, polyligne, un arc, cercle, une ellipse ou une spline en segments de même longueur et place un point à chaque division, en aperçu pendant que vous tapez le nombre de segments."
 keywords: ["commande diviser CAO", "diviser une ligne en parts égales CAO", "points le long d’un objet CAO", "pointdivide", "kulmanlab"]
-group: edit
-order: 17
+group: shapes
+order: 12
 ---
 
 # Point Divide
@@ -12,7 +12,7 @@ La commande `DiviserParPoints` place des [points](../point/) qui divisent un obj
 
 ## Diviser un objet
 
-1. Tapez `DiviserParPoints` dans le terminal ou choisissez **Point Divide** dans le menu déroulant du panneau Edit.
+1. Tapez `DiviserParPoints` dans le terminal ou choisissez **Point Divide** à partir de la flèche du bouton **Point** dans le panneau Shapes (ou en maintenant le bouton enfoncé).
 2. **Cliquez sur l’objet** — une ligne, polyligne, un arc, cercle, une ellipse ou une spline. Tout autre objet est refusé, et vous pouvez choisir à nouveau.
 3. **Tapez le nombre de segments**, un entier de 2 à 32767. Les points s’affichent en aperçu sur l’objet pendant la saisie.
 4. Appuyez sur **Entrée** ou **Espace** pour les placer. La commande se termine.

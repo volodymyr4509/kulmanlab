@@ -3,7 +3,7 @@ title: Comando Array Grid — Ripeti Entità in Righe e Colonne
 description: Il comando Array Grid crea una griglia rettangolare di copie dalle entità selezionate — digita il numero di righe, colonne e la spaziatura tra loro direttamente nel terminale, senza dover cliccare punti.
 keywords: [comando array CAD, arraygrid, array rettangolare CAD, motivo a griglia CAD, ripeti entità CAD, copia array CAD, kulmanlab]
 group: edit
-order: 15
+order: 16
 ---
 
 # Array Grid

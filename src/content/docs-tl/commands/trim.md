@@ -3,7 +3,7 @@ title: "Trim — Putulin ang Segment sa mga Intersection"
 description: "Tinatanggal ng Trim command ang bahagi ng Line, Arc, Circle, Ellipse, o Polyline sa pagitan ng dalawang magkatabing intersection point na pinakamalapit sa cursor. Ipinapakita ng preview kung aling segment ang puputulin bago ka mag-click."
 keywords: [CAD trim command, putulin ang linya CAD, putulin ang bilog CAD, putulin ang arc CAD, putulin ang ellipse CAD, putulin ang polyline CAD, cut line intersection, hover trim preview, kulmanlab]
 group: edit
-order: 8
+order: 9
 ---
 
 # Trim

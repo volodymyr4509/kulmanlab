@@ -3,7 +3,7 @@ title: Trim-komento — Leikkaa segmenttejä leikkauspisteistä
 description: Trim-komento poistaa sen osan Line-, Arc-, Circle-, Ellipse- tai Polyline-entiteetistä, joka sijaitsee kahden vierekkäisen leikkauspisteen välillä lähinnä kohdistinta. Esikatselu näyttää tarkalleen, mikä segmentti leikataan ennen napsautusta.
 keywords: [CAD trim-komento, leikkaa viiva CAD, leikkaa ympyrä CAD, leikkaa kaari CAD, leikkaa ellipsi CAD, leikkaa polyline CAD, leikkaa viivan risteys, hover trim -esikatselu, kulmanlab]
 group: edit
-order: 8
+order: 9
 ---
 
 # Trim

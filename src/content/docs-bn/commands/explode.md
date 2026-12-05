@@ -3,7 +3,7 @@ title: "Explode কমান্ড — পলিলাইন বা ব্লক
 description: "Explode কমান্ড পলিলাইনকে তার Line ও Arc এন্টিটিতে, বা ব্লক রেফারেন্সকে তার ব্লকের আঁকা এন্টিটিতে, একই জায়গায় ভাঙে। টুকরোগুলো ঠিক মূলটির মতোই দেখায়।"
 keywords: [CAD explode কমান্ড, পলিলাইন এক্সপ্লোড CAD, পলিলাইনকে লাইনে ভাঙা, পলিলাইনকে line ও arc-এ রূপান্তর, kulmanlab]
 group: edit
-order: 19
+order: 20
 ---
 
 # Explode

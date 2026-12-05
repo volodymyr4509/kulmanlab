@@ -3,7 +3,7 @@ title: Commande Trim — Couper des segments aux intersections
 description: La commande Trim supprime la portion d'une Line, Arc, Circle, Ellipse ou Polyline entre deux points d'intersection adjacents les plus proches du curseur. Un aperçu montre exactement quel segment sera coupé avant de cliquer.
 keywords: [commande trim CAO, raccorder ligne CAO, raccorder cercle CAO, raccorder arc CAO, raccorder ellipse CAO, raccorder polyligne CAO, couper ligne intersection, aperçu trim survol, kulmanlab]
 group: edit
-order: 8
+order: 9
 ---
 
 # Trim

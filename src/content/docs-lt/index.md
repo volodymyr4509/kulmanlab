@@ -26,6 +26,8 @@ Sveiki atvykę į **KulmanLab CAD** komandų žinyną. [KulmanLab CAD](https://k
 | [Spline CV](./commands/spline-cv/) | Nubrėžia splainą dedant valdymo viršūnes |
 | [Spline Fit](./commands/spline-fit/) | Nubrėžia splainą, einantį per spustelėtus taškus |
 | [Point](./commands/point/) | Deda taškus spustelėtose ar įvestose vietose |
+| [Point Divide](./commands/point-divide/) | Padėti taškus, dalijančius objektą į vienodus ilgius |
+| [Point Interval](./commands/point-interval/) | Padėti taškus fiksuotu atstumu išilgai objekto |
 
 ## Edit
 
@@ -37,6 +39,7 @@ Sveiki atvykę į **KulmanLab CAD** komandų žinyną. [KulmanLab CAD](https://k
 | [Mirror](./commands/mirror/) | Atspindi pasirinktus objektus per liniją |
 | [Scale](./commands/scale/) | Keičia pasirinktų objektų mastelį aplink bazinį tašką |
 | [Align](./commands/align/) | Perkelia, pasuka ir pasirinktinai keičia objektų mastelį taškų poromis |
+| [Stretch](./commands/stretch/) | Perkelti pasirinkimo lango viduje esančius taškus, o likusius palikti vietoje |
 | [Delete](./commands/delete/) | Pašalina pasirinktus objektus iš brėžinio |
 | [Trim](./commands/trim/) | Apkerpa linijos atkarpą jos sankirtose |
 | [Extend](./commands/extend/) | Pratęsia liniją iki artimiausios ribos sankirtos |
@@ -50,8 +53,6 @@ Sveiki atvykę į **KulmanLab CAD** komandų žinyną. [KulmanLab CAD](https://k
 | [Redo](./commands/redo/) | Pakartotinai atlieka paskutinį atšauktą veiksmą |
 | [Array Grid](./commands/array-grid/) | Kartoja objektus stačiakampiame eilučių ir stulpelių tinklelyje |
 | [Array Polar](./commands/array-polar/) | Pakartoti objektus aplink centro tašką |
-| [Point Divide](./commands/point-divide/) | Padėti taškus, dalijančius objektą į vienodus ilgius |
-| [Point Interval](./commands/point-interval/) | Padėti taškus fiksuotu atstumu išilgai objekto |
 
 ## Annotate
 

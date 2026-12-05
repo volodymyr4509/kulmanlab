@@ -3,7 +3,7 @@ title: Fillet Komutu — Teğet Yayla Köşe Yuvarlama
 description: Fillet komutu, iki Çizgi, Yay, Daire veya Çoklu Çizgi segmenti arasındaki köşeyi belirtilen yarıçapta bir teğet yayla yuvarlar. Bir çoklu çizginin kendi köşesini yuvarlamak yayı doğrudan içine ekler; açık bir çoklu çizgi üzerinden yuvarlama ise her iki tarafı yeni bir çoklu çizgide birleştirir.
 keywords: [CAD fillet komutu, köşe yuvarlama CAD, fillet yayı, teğet yay, çoklu çizgi fillet, yay fillet, kulmanlab]
 group: edit
-order: 11
+order: 12
 ---
 
 # Fillet

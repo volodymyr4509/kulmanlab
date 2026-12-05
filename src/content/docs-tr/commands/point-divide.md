@@ -2,8 +2,8 @@
 title: "PointDivide Komutu — bir nesne boyunca eşit uzunluklarda nokta yerleştirme"
 description: "PointDivide komutu bir çizgiyi, polyline'ı, yayı, daireyi, elipsi veya spline'ı eşit uzunlukta parçalara böler ve her bölme yerine bir nokta koyar; parça sayısını yazarken önizleme gösterir."
 keywords: ["CAD bölme komutu", "çizgiyi eşit parçalara bölme CAD", "nesne boyunca nokta CAD", "pointdivide", "kulmanlab"]
-group: edit
-order: 17
+group: shapes
+order: 12
 ---
 
 # Point Divide
@@ -12,7 +12,7 @@ order: 17
 
 ## Bir nesneyi bölme
 
-1. Terminale `NoktaylaBöl` yazın veya Edit panelinin açılır menüsünden **Point Divide**'ı seçin.
+1. Terminale `NoktaylaBöl` yazın veya Shapes panelindeki **Point** düğmesinin okundan **Point Divide** seçin (ya da düğmeyi basılı tutun).
 2. **Nesneye tıklayın** — çizgi, polyline, yay, daire, elips veya spline. Başka her şey reddedilir ve yeniden seçebilirsiniz.
 3. **Parça sayısını yazın**, 2 ile 32767 arasında bir tam sayı. Yazarken noktalar nesne üzerinde önizlenir.
 4. Yerleştirmek için **Enter** veya **Space**'e basın. Komut sona erer.

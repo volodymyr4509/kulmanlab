@@ -26,6 +26,8 @@ Karibu kwenye marejeo ya amri za **KulmanLab CAD**. [KulmanLab CAD](https://kulm
 | [Spline CV](./commands/spline-cv/) | Chora spline kwa kuweka vipeo vya udhibiti |
 | [Spline Fit](./commands/spline-fit/) | Chora spline inayopita kupitia pointi zilizopigiwa klik |
 | [Point](./commands/point/) | Weka nukta kwenye mahali palipobofywa au palipoandikwa |
+| [Point Divide](./commands/point-divide/) | Weka nukta zinazogawanya kitu katika urefu sawa |
+| [Point Interval](./commands/point-interval/) | Weka nukta kwa umbali uliowekwa kando ya kitu |
 
 ## Hariri
 
@@ -37,6 +39,7 @@ Karibu kwenye marejeo ya amri za **KulmanLab CAD**. [KulmanLab CAD](https://kulm
 | [Mirror](./commands/mirror/) | Onyesha kioo vipengele vilivyochaguliwa kupitia mstari |
 | [Scale](./commands/scale/) | Pima ukubwa wa vipengele vilivyochaguliwa karibu na pointi ya msingi |
 | [Align](./commands/align/) | Hamisha, zungusha, na pima kwa hiari vipengele kwa kutumia jozi za pointi |
+| [Stretch](./commands/stretch/) | Hamisha nukta zilizo ndani ya dirisha la uteuzi na uache zilizobaki mahali pake |
 | [Delete](./commands/delete/) | Ondoa vipengele vilivyochaguliwa kutoka kwenye mchoro |
 | [Trim](./commands/trim/) | Kata sehemu ya mstari katika makutano yake |
 | [Extend](./commands/extend/) | Ongeza mstari hadi makutano ya mpaka wa karibu |
@@ -50,8 +53,6 @@ Karibu kwenye marejeo ya amri za **KulmanLab CAD**. [KulmanLab CAD](https://kulm
 | [Redo](./commands/redo/) | Rudia hatua ya mwisho iliyotendulewa |
 | [Array Grid](./commands/array-grid/) | Rudia vipengele katika gridi ya mstatili ya safu mlalo na safu wima |
 | [Array Polar](./commands/array-polar/) | Rudia vitu kuzunguka nukta ya kati |
-| [Point Divide](./commands/point-divide/) | Weka nukta zinazogawanya kitu katika urefu sawa |
-| [Point Interval](./commands/point-interval/) | Weka nukta kwa umbali uliowekwa kando ya kitu |
 
 ## Maelezo
 

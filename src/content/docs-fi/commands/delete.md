@@ -3,7 +3,7 @@ title: Delete-komento — Poista Entiteettejä Piirustuksesta
 description: Delete-komento poistaa valitut entiteetit pysyvästi (voidaan kumota). Esivalitut entiteetit poistetaan välittömästi ilman vahvistusvaihetta. Delete-näppäin toimii globaalina pikanäppäimenä ilman komennon aktivointiakin. Tukee yksittäistä napsautusta ja aluevalintaa.
 keywords: [CAD delete-komento, poista entiteettejä CAD, poista objekteja CAD, delete-näppäin CAD, kumoa poisto CAD, kulmanlab]
 group: edit
-order: 7
+order: 8
 ---
 
 # Delete

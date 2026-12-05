@@ -3,7 +3,7 @@ title: Trim命令 — 在交点处切割图元线段
 description: 修剪命令删除 Line、Arc、Circle、Ellipse 或 Polyline 在两个最近交点之间的部分。预览在单击前精确显示将被切割的段。
 keywords: [CAD Trim 命令, 修剪直线 CAD, 修剪圆 CAD, 修剪圆弧 CAD, 修剪椭圆 CAD, 修剪多段线 CAD, 切割线交点, 悬停修剪预览, kulmanlab]
 group: edit
-order: 8
+order: 9
 ---
 
 # Trim

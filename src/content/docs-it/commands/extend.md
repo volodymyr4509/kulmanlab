@@ -3,7 +3,7 @@ title: Extend — Allunga un'Entità al Limite più Vicino
 description: Il comando Extend allunga il punto finale più vicino di una Line, Arc, Ellipse o Polyline aperta sotto il cursore fino alla prima intersezione con un'altra entità. Un'anteprima in tempo reale mostra l'entità estesa prima del clic.
 keywords: [comando extend CAD, estendi linea CAD, estendi arco CAD, estendi ellisse CAD, estendi polilinea CAD, allunga entità al limite, anteprima hover extend, kulmanlab]
 group: edit
-order: 9
+order: 10
 ---
 
 # Extend

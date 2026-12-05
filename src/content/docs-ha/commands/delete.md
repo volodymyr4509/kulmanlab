@@ -3,7 +3,7 @@ title: Delete — Cire Abubuwa daga Zanen
 description: Umarnin Delete yana cire abubuwan da aka zaɓa na dindindin (ana iya soke). Ana share abubuwan da aka riga aka zaɓa nan take ba tare da wani mataki na tabbatarwa ba. Maɓallin Delete yana aiki a matsayin gajeriyar hanya ta duniya ko da ba tare da kunna umarnin ba. Yana goyon bayan zaɓi ta dannawa ɗaya da zaɓi ta yanki.
 keywords: [umarnin delete CAD, cire abubuwa CAD, share abubuwa CAD, maɓallin delete CAD, soke delete CAD, kulmanlab]
 group: edit
-order: 7
+order: 8
 ---
 
 # Delete

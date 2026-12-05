@@ -3,7 +3,7 @@ title: "ArrayPolar コマンド — KulmanLab CAD で中心点の周りにオブ
 description: "ArrayPolar コマンドは、選択したオブジェクトを中心点の周りにコピーします。指定した数のアイテムを一周または一部に配置し、コピーは回転しながら並べることも、元の向きのまま並べることもできます。"
 keywords: ["CAD 円形配列", "円形パターン CAD", "点の周りにオブジェクトをコピー CAD", "arraypolar", "kulmanlab"]
 group: edit
-order: 16
+order: 17
 ---
 
 # Array Polar

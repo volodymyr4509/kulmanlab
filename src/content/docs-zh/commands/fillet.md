@@ -3,7 +3,7 @@ title: Fillet命令 — 用切弧将角倒为圆角
 description: 圆角命令用指定半径的切弧,将两条 Line、Arc、Circle 或 Polyline 线段之间的角倒为圆角。对多段线自身的角倒圆角会将圆弧直接插入其中;跨越一条开放多段线倒圆角则会将两侧合并为一条新的多段线。
 keywords: [CAD Fillet 命令, 倒圆角 CAD, 圆角弧, 切弧, 多段线圆角, 圆弧圆角, kulmanlab]
 group: edit
-order: 11
+order: 12
 ---
 
 # Fillet

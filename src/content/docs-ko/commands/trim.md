@@ -3,7 +3,7 @@ title: Trim 명령어 — 교차점에서 세그먼트 자르기
 description: Trim 명령어는 커서에 가장 가까운 두 인접 교차점 사이에 있는 Line, Arc, Circle, Ellipse 또는 Polyline의 부분을 제거합니다. 미리보기가 클릭 전에 정확히 어떤 세그먼트가 잘릴지 보여줍니다.
 keywords: [CAD Trim 명령어, 선 자르기 CAD, 원 자르기 CAD, 호 자르기 CAD, 타원 자르기 CAD, 폴리선 자르기 CAD, 교차점에서 선 자르기, 호버 자르기 미리보기, kulmanlab]
 group: edit
-order: 8
+order: 9
 ---
 
 # Trim

@@ -3,7 +3,7 @@ title: Array Grid コマンド — エンティティを行と列で繰り返す
 description: Array Grid コマンドは、選択したエンティティから長方形のグリッド状のコピーを作成します — 行数、列数、およびその間隔をターミナルに直接入力するだけで、点をクリックする必要はありません。
 keywords: [CAD array コマンド, arraygrid, 長方形配列 CAD, グリッドパターン CAD, エンティティ繰り返し CAD, 配列コピー CAD, kulmanlab]
 group: edit
-order: 15
+order: 16
 ---
 
 # Array Grid

@@ -26,6 +26,8 @@ order: 1
 | [Spline CV](./commands/spline-cv/) | कंट्रोल वर्टेक्स रखकर स्प्लाइन बनाएं |
 | [Spline Fit](./commands/spline-fit/) | क्लिक किए गए बिंदुओं से होकर गुजरने वाली स्प्लाइन बनाएं |
 | [Point](./commands/point/) | क्लिक या टाइप की गई स्थितियों पर बिंदु रखें |
+| [Point Divide](./commands/point-divide/) | ऐसे बिंदु रखें जो ऑब्जेक्ट को समान लंबाइयों में बाँटें |
+| [Point Interval](./commands/point-interval/) | ऑब्जेक्ट के साथ तय दूरी पर बिंदु रखें |
 
 ## संपादन
 
@@ -37,6 +39,7 @@ order: 1
 | [Mirror](./commands/mirror/) | चयनित ऑब्जेक्ट को एक रेखा पर मिरर करें |
 | [Scale](./commands/scale/) | चयनित ऑब्जेक्ट को आधार बिंदु के चारों ओर स्केल करें |
 | [Align](./commands/align/) | पॉइंट जोड़ों का उपयोग करके ऑब्जेक्ट ट्रांसलेट, रोटेट और वैकल्पिक रूप से स्केल करें |
+| [Stretch](./commands/stretch/) | चयन विंडो के अंदर के बिंदु खिसकाएँ और बाकी को अपनी जगह रखें |
 | [Delete](./commands/delete/) | ड्राइंग से चयनित ऑब्जेक्ट हटाएं |
 | [Trim](./commands/trim/) | रेखा खंड को उसके प्रतिच्छेदन पर ट्रिम करें |
 | [Extend](./commands/extend/) | रेखा को निकटतम सीमा प्रतिच्छेदन तक एक्सटेंड करें |
@@ -50,8 +53,6 @@ order: 1
 | [Redo](./commands/redo/) | पिछली अनडू की गई क्रिया को रीडू करें |
 | [Array Grid](./commands/array-grid/) | ऑब्जेक्ट को पंक्तियों और स्तंभों के आयताकार ग्रिड में दोहराएं |
 | [Array Polar](./commands/array-polar/) | केंद्र बिंदु के चारों ओर ऑब्जेक्ट दोहराएँ |
-| [Point Divide](./commands/point-divide/) | ऐसे बिंदु रखें जो ऑब्जेक्ट को समान लंबाइयों में बाँटें |
-| [Point Interval](./commands/point-interval/) | ऑब्जेक्ट के साथ तय दूरी पर बिंदु रखें |
 
 ## एनोटेशन
 

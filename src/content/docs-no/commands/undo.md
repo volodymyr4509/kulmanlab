@@ -3,7 +3,7 @@ title: Undo-kommando — Gå Bakover gjennom Tegnehistorikken
 description: Undo-kommandoen reverserer den siste tegnehandlingen ett steg om gangen. Opptil 20 steg lagres per fil og bevares i nettleseren på tvers av sideinnlastinger. Å utføre en ny handling etter angring tømmer redo-stabelen.
 keywords: [CAD undo-kommando, angre-historikk CAD, reverser handling CAD, angre-steg CAD, nettleser vedvarende angring, kulmanlab]
 group: edit
-order: 13
+order: 14
 ---
 
 # Undo

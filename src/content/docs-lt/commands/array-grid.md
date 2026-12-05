@@ -3,7 +3,7 @@ title: Array Grid komanda — objektų kartojimas eilutėmis ir stulpeliais
 description: Array Grid komanda sukuria stačiakampį kopijų tinklelį iš pasirinktų objektų — eilučių, stulpelių skaičių ir atstumus tarp jų įveskite tiesiai terminale, taškų rinkti nereikia.
 keywords: [CAD masyvo komanda, arraygrid, stačiakampis masyvas CAD, tinklelio raštas CAD, objektų kartojimas CAD, kopijų masyvas CAD, kulmanlab]
 group: edit
-order: 15
+order: 16
 ---
 
 # Array Grid

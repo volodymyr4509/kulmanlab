@@ -3,7 +3,7 @@ title: أمر Offset — إنشاء نسخ متوازية على مسافة ثا
 description: يُنشئ أمر Offset نسخة متوازية من Line أو Circle أو Arc أو Ellipse أو Polyline أو Spline على مسافة مكتوبة. تُدخَل المسافة مرة واحدة وتُعاد استخدامها لإزاحات متعددة. نقرة على الجانب تحدد اتجاه ظهور النسخة.
 keywords: [أمر إزاحة CAD, نسخة متوازية CAD, إزاحة خط CAD, إزاحة دائرة CAD, إزاحة خط متعدد CAD, إزاحة متحدة المركز, kulmanlab]
 group: edit
-order: 10
+order: 11
 ---
 
 # Offset

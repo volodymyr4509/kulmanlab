@@ -3,7 +3,7 @@ title: Delete Command — Verwijder Entiteiten uit de Tekening
 description: Het commando Delete verwijdert geselecteerde entiteiten permanent (ongedaan te maken). Vooraf geselecteerde entiteiten worden direct verwijderd zonder bevestigingsstap. De Delete-toets werkt als globale sneltoets, zelfs zonder het commando te activeren. Ondersteunt selecteren met één klik en per gebied.
 keywords: [CAD delete commando, entiteiten verwijderen CAD, objecten wissen CAD, delete toets CAD, verwijderen ongedaan maken CAD, kulmanlab]
 group: edit
-order: 7
+order: 8
 ---
 
 # Delete

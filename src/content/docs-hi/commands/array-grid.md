@@ -3,7 +3,7 @@ title: Array Grid कमांड — पंक्तियों और स्�
 description: Array Grid कमांड चयनित ऑब्जेक्ट से एक आयताकार ग्रिड की कॉपी बनाती है — पंक्तियों, स्तंभों और उनके बीच की दूरी की संख्या सीधे टर्मिनल में टाइप करें, किसी पॉइंट पर क्लिक करने की आवश्यकता नहीं।
 keywords: [CAD array कमांड, arraygrid, आयताकार array CAD, ग्रिड पैटर्न CAD, ऑब्जेक्ट दोहराएं CAD, array कॉपी करें CAD, kulmanlab]
 group: edit
-order: 15
+order: 16
 ---
 
 # Array Grid

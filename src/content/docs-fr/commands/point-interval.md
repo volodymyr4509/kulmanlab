@@ -2,8 +2,8 @@
 title: "Commande PointInterval — placer des points à distance fixe le long d’un objet"
 description: "La commande PointInterval place des points à la distance que vous tapez le long d’une ligne, polyligne, d’un arc, cercle, d’une ellipse ou d’une spline, à partir de l’extrémité près de laquelle vous cliquez, en aperçu pendant que vous tapez la longueur."
 keywords: ["points à intervalle CAO", "points à distance fixe sur une ligne CAO", "mesurer le long d’un objet CAO", "pointinterval", "kulmanlab"]
-group: edit
-order: 18
+group: shapes
+order: 13
 ---
 
 # Point Interval
@@ -12,7 +12,7 @@ La commande `PointsParIntervalle` place des [points](../point/) à distance fixe
 
 ## Placer des points à intervalle
 
-1. Tapez `PointsParIntervalle` dans le terminal ou choisissez **Point Interval** dans le menu déroulant du panneau Edit.
+1. Tapez `PointsParIntervalle` dans le terminal ou choisissez **Point Interval** à partir de la flèche du bouton **Point** dans le panneau Shapes (ou en maintenant le bouton enfoncé).
 2. **Cliquez sur l’objet près de l’extrémité de départ** — une ligne, polyligne, un arc, cercle, une ellipse ou une spline. Tout autre objet est refusé, et vous pouvez choisir à nouveau.
 3. **Tapez la longueur de l’intervalle.** Les points s’affichent en aperçu sur l’objet pendant la saisie.
 4. Appuyez sur **Entrée** ou **Espace** pour les placer. La commande se termine.

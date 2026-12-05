@@ -13,6 +13,9 @@ Der Befehl `Punkt` setzt bei jeder Wahl einen Punkt und bleibt aktiv, bis Sie En
 ## Punkte setzen
 
 1. Geben Sie `Punkt` im Terminal ein oder klicken Sie auf **Point**, die letzte Schaltfläche im Panel Shapes.
+
+   Der Pfeil an dieser Schaltfläche (oder das Gedrückthalten) listet auch [Point Divide](../point-divide/) und [Point Interval](../point-interval/) auf. Die Schaltfläche zeigt dann den gewählten Befehl und startet ihn per Klick, bis die Seite neu geladen wird.
+
 2. **Klicken Sie**, wo der Punkt hin soll, oder geben Sie `X,Y` ein und drücken Sie **Enter** für eine exakte Position. Jede Wahl setzt einen Punkt, und das Terminal protokolliert seine Koordinaten; der Befehl bleibt für den nächsten aktiv.
 3. Oder fixieren Sie eine Richtung von einem [Vektor-Pin](../../interface/vector-pins/) aus und geben Sie einen Abstand ein — der Punkt landet genau so weit entlang davon.
 4. Drücken Sie **Enter**, **Space** oder **Escape** zum Beenden. Enter und Space beenden nur, wenn gerade nichts eingegeben wird.

@@ -3,7 +3,7 @@ title: Amri ya Array Grid — Kurudia Vipengele Mlalo na Wima
 description: Amri ya Array Grid huunda gridi ya mstatili ya nakala kutoka kwa vipengele vilivyochaguliwa — andika idadi ya safu mlalo, safu wima, na nafasi kati yao moja kwa moja kwenye terminal, bila kubonyeza pointi yoyote.
 keywords: [amri ya array CAD, arraygrid, array ya mstatili CAD, muundo wa gridi CAD, kurudia vipengele CAD, kunakili array CAD, kulmanlab]
 group: edit
-order: 15
+order: 16
 ---
 
 # Array Grid

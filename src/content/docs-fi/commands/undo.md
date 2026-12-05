@@ -3,7 +3,7 @@ title: Undo-komento — Askella Taaksepäin Piirustushistoriassa
 description: Undo-komento peruuttaa viimeisimmän piirtotoiminnon yksi askel kerrallaan. Enintään 20 askelta tallennetaan tiedostoa kohden ja säilyy selaimessa sivun uudelleenlatausten yli. Uuden toiminnon suorittaminen kumoamisen jälkeen tyhjentää redo-kasan.
 keywords: [CAD undo-komento, kumoushistoria CAD, peruuta toiminto CAD, kumoa-askeleet CAD, selain pysyvä kumoaminen, kulmanlab]
 group: edit
-order: 13
+order: 14
 ---
 
 # Undo

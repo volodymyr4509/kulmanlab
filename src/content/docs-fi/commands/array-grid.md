@@ -3,7 +3,7 @@ title: Array Grid — Toista Entiteettejä Riveissä ja Sarakkeissa
 description: Array Grid -komento luo suorakulmaisen ruudukon kopioita valituista entiteeteistä — kirjoita rivien, sarakkeiden ja niiden välisten etäisyyksien määrä suoraan terminaaliin, pisteiden napsauttamista ei tarvita.
 keywords: [CAD array-komento, arraygrid, suorakulmainen array CAD, ruudukkokuvio CAD, toista entiteettejä CAD, kopioarray CAD, kulmanlab]
 group: edit
-order: 15
+order: 16
 ---
 
 # Array Grid

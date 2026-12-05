@@ -3,7 +3,7 @@ title: Array Grid-commando — Entiteiten Herhalen in Rijen en Kolommen
 description: Het commando Array Grid maakt een rechthoekig raster van kopieën van geselecteerde entiteiten — typ het aantal rijen, kolommen en de tussenruimte rechtstreeks in de terminal, zonder op punten te hoeven klikken.
 keywords: [CAD array-commando, arraygrid, rechthoekig array CAD, rasterpatroon CAD, entiteiten herhalen CAD, array kopiëren CAD, kulmanlab]
 group: edit
-order: 15
+order: 16
 ---
 
 # Array Grid

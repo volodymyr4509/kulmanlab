@@ -3,7 +3,7 @@ title: "Trim کمانڈ — چوراہوں پر سیگمنٹس کاٹیں"
 description: "Trim کمانڈ کرسر کے قریب ترین دو ملحقہ چوراہا نقاط کے درمیان Line، Arc، Circle، Ellipse یا Polyline کا حصہ ہٹاتی ہے۔ پیش نظارہ کلک کرنے سے پہلے بالکل دکھاتا ہے کونسا سیگمنٹ کٹے گا۔"
 keywords: [CAD trim کمانڈ, لائن ٹرم CAD, دائرہ ٹرم CAD, قوس ٹرم CAD, بیضہ ٹرم CAD, پولی لائن ٹرم, لائن چوراہا کاٹیں, ہوور ٹرم پیش نظارہ, kulmanlab]
 group: edit
-order: 8
+order: 9
 ---
 
 # Trim

@@ -3,7 +3,7 @@ title: "Comando Explode — separar uma polilinha ou um bloco em suas partes"
 description: "O comando Explode separa uma polilinha em suas entidades Line e Arc, ou uma referência de bloco nas entidades que seu bloco desenha, no lugar. As partes ficam exatamente como o original."
 keywords: [comando explode CAD, explodir polilinha CAD, decompor polilinha em linhas, converter polilinha em linha e arco, kulmanlab]
 group: edit
-order: 19
+order: 20
 ---
 
 # Explode

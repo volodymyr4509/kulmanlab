@@ -3,7 +3,7 @@ title: "คำสั่ง Explode — แยก polyline หรือบล็�
 description: "คำสั่ง Explode แยก polyline ออกเป็นเอนทิตี Line และ Arc หรือแยกการอ้างอิงบล็อกออกเป็นเอนทิตีที่บล็อกวาด ณ ตำแหน่งเดิม ชิ้นส่วนที่ได้ดูเหมือนต้นฉบับทุกประการ"
 keywords: [คำสั่ง explode CAD, ระเบิด polyline CAD, แยก polyline เป็นเส้นตรง, แปลง polyline เป็น line และ arc, kulmanlab]
 group: edit
-order: 19
+order: 20
 ---
 
 # Explode

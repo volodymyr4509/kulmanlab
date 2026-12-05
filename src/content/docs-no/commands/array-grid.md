@@ -3,7 +3,7 @@ title: Array Grid — Gjenta Entiteter i Rader og Kolonner
 description: Array Grid-kommandoen lager et rutenett av kopier fra markerte entiteter — skriv antall rader, kolonner og avstanden mellom dem direkte i terminalen, ingen punktklikking nødvendig.
 keywords: [CAD array-kommando, arraygrid, rektangulært array CAD, rutenettmønster CAD, gjenta entiteter CAD, kopiarray CAD, kulmanlab]
 group: edit
-order: 15
+order: 16
 ---
 
 # Array Grid

@@ -26,6 +26,8 @@ order: 1
 | [Spline CV](./commands/spline-cv/) | Kontrol noktaları yerleştirerek spline çizer |
 | [Spline Fit](./commands/spline-fit/) | Tıklanan noktalardan geçen spline çizer |
 | [Point](./commands/point/) | Tıklanan veya yazılan konumlara nokta yerleştirir |
+| [Point Divide](./commands/point-divide/) | Bir nesneyi eşit uzunluklara bölen noktalar yerleştirin |
+| [Point Interval](./commands/point-interval/) | Bir nesne boyunca sabit aralıklarla noktalar yerleştirin |
 
 ## Düzenle
 
@@ -37,6 +39,7 @@ order: 1
 | [Mirror](./commands/mirror/) | Seçili nesneleri bir çizgi boyunca aynalar |
 | [Scale](./commands/scale/) | Seçili nesneleri temel nokta etrafında ölçekler |
 | [Align](./commands/align/) | Nokta çiftleri kullanarak nesneleri taşır, döndürür ve isteğe bağlı ölçekler |
+| [Stretch](./commands/stretch/) | Seçim penceresinin içindeki noktaları taşı, gerisini yerinde bırak |
 | [Delete](./commands/delete/) | Seçili nesneleri çizimden siler |
 | [Trim](./commands/trim/) | Kesişimlerde çizgi parçasını kırpar |
 | [Extend](./commands/extend/) | Çizgiyi en yakın sınır kesişimine kadar uzatır |
@@ -50,8 +53,6 @@ order: 1
 | [Redo](./commands/redo/) | Son geri alınan işlemi yineler |
 | [Array Grid](./commands/array-grid/) | Nesneleri satır ve sütunlardan oluşan dikdörtgen bir ızgarada tekrarlar |
 | [Array Polar](./commands/array-polar/) | Nesneleri bir merkez noktası etrafında tekrarlayın |
-| [Point Divide](./commands/point-divide/) | Bir nesneyi eşit uzunluklara bölen noktalar yerleştirin |
-| [Point Interval](./commands/point-interval/) | Bir nesne boyunca sabit aralıklarla noktalar yerleştirin |
 
 ## Açıklama
 

@@ -3,7 +3,7 @@ title: "Commande ArrayPolar — copier des objets autour d’un centre dans Kulm
 description: "La commande ArrayPolar copie les objets sélectionnés autour d’un point central — un nombre donné d’éléments répartis sur un tour complet ou une partie de tour, avec des copies qui tournent en faisant le tour ou gardent leur propre orientation."
 keywords: ["réseau polaire CAD", "motif circulaire CAD", "copier des objets autour d’un point CAD", "arraypolar", "kulmanlab"]
 group: edit
-order: 16
+order: 17
 ---
 
 # Array Polar

@@ -3,7 +3,7 @@ title: "Explode Komutu — bir polyline'ı veya bloğu parçalarına ayırma"
 description: "Explode komutu bir polyline'ı Line ve Arc nesnelerine, bir blok referansını ise bloğunun çizdiği nesnelere yerinde ayırır. Parçalar tam olarak orijinal gibi görünür."
 keywords: [CAD explode komutu, polyline patlatma CAD, polyline çizgilere ayırma, polyline'ı line ve arc'a dönüştürme, kulmanlab]
 group: edit
-order: 19
+order: 20
 ---
 
 # Explode

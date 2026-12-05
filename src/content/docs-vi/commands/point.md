@@ -13,6 +13,9 @@ Lệnh `Điểm` đặt một điểm ở mỗi lần chọn và vẫn hoạt đ
 ## Đặt điểm
 
 1. Gõ `Điểm` trong terminal hoặc nhấp **Point**, nút cuối cùng trong bảng Shapes.
+
+   Mũi tên trên nút đó (hoặc nhấn giữ nút) cũng liệt kê [Point Divide](../point-divide/) và [Point Interval](../point-interval/). Sau đó nút hiển thị mục bạn đã chọn và khởi chạy nó khi nhấp, cho đến khi tải lại trang.
+
 2. **Nhấp** vào nơi điểm sẽ nằm, hoặc gõ `X,Y` rồi nhấn **Enter** để có vị trí chính xác. Mỗi lần chọn đặt một điểm và terminal ghi lại tọa độ của nó; lệnh vẫn hoạt động cho điểm tiếp theo.
 3. Hoặc khóa một hướng từ [ghim vector](../../interface/vector-pins/) và gõ một khoảng cách — điểm rơi đúng khoảng cách đó dọc theo hướng.
 4. Nhấn **Enter**, **Space** hoặc **Escape** để kết thúc. Enter và Space chỉ kết thúc khi không có gì đang được gõ.

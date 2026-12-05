@@ -3,7 +3,7 @@ title: Lệnh Fillet — Bo Tròn Góc Bằng Cung Tiếp Tuyến
 description: Lệnh Fillet bo tròn góc giữa hai đoạn Line, Arc, Circle hoặc Polyline bằng một cung tiếp tuyến có bán kính xác định. Bo tròn góc của chính một polyline sẽ chèn cung trực tiếp vào trong nó; bo tròn qua một polyline hở sẽ hợp nhất cả hai phía thành một polyline mới.
 keywords: [lệnh fillet CAD, bo tròn góc CAD, cung fillet, cung tiếp tuyến, fillet polyline, fillet cung, kulmanlab]
 group: edit
-order: 11
+order: 12
 ---
 
 # Fillet

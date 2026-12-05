@@ -2,8 +2,8 @@
 title: "PointInterval Command — maglagay ng mga punto sa takdang pagitan sa kahabaan ng bagay"
 description: "Naglalagay ang PointInterval command ng mga punto sa pagitang tina-type mo sa kahabaan ng linya, polyline, arko, bilog, ellipse o spline, mula sa dulong pinakamalapit sa iyong click, at ipinapakita ang mga ito habang tina-type mo ang haba."
 keywords: ["mga punto sa pagitan CAD", "mga punto sa takdang layo sa linya CAD", "sukatin sa kahabaan ng bagay CAD", "pointinterval", "kulmanlab"]
-group: edit
-order: 18
+group: shapes
+order: 13
 ---
 
 # Point Interval
@@ -12,7 +12,7 @@ Naglalagay ang `PuntoBawatPagitan` command ng mga [punto](../point/) sa takdang 
 
 ## Paglalagay ng mga punto sa pagitan
 
-1. I-type ang `PuntoBawatPagitan` sa terminal o piliin ang **Point Interval** mula sa dropdown sa Edit panel.
+1. I-type ang `PuntoBawatPagitan` sa terminal o piliin ang **Point Interval** mula sa arrow sa **Point** button sa Shapes panel (o pindutin nang matagal ang button).
 2. **I-click ang bagay malapit sa dulong pagsisimulan** — linya, polyline, arko, bilog, ellipse o spline. Tinatanggihan ang iba pa, at maaari kang pumili ulit.
 3. **I-type ang haba ng pagitan.** Ipinapakita ang mga punto sa bagay habang nagta-type ka.
 4. Pindutin ang **Enter** o **Space** para ilagay ang mga ito. Natatapos ang command.

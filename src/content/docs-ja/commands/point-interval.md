@@ -2,8 +2,8 @@
 title: "PointInterval コマンド — オブジェクトに沿って一定間隔で点を置く"
 description: "PointInterval コマンドは、線、ポリライン、円弧、円、楕円、スプラインに沿って、入力した長さの間隔で点を置きます。クリックした位置に近い端から始まり、長さを入力している間はプレビューされます。"
 keywords: ["一定間隔で点 CAD", "線に沿って一定距離で点 CAD", "オブジェクトに沿って計測 CAD", "pointinterval", "kulmanlab"]
-group: edit
-order: 18
+group: shapes
+order: 13
 ---
 
 # Point Interval
@@ -12,7 +12,7 @@ order: 18
 
 ## 一定間隔で点を置く
 
-1. ターミナルに `pointinterval` と入力するか、Edit パネルのドロップダウンから **Point Interval** を選びます。
+1. ターミナルに `pointinterval` と入力するか、Shapes パネルの **Point** ボタンの矢印から **Point Interval** を選びます（ボタンを長押ししても開きます）。
 2. **開始したい端の近くでオブジェクトをクリック**します — 線、ポリライン、円弧、円、楕円、スプライン。それ以外は拒否され、選び直せます。
 3. **間隔の長さを入力**します。入力中、オブジェクト上に点がプレビューされます。
 4. **Enter** または **Space** を押すと点が置かれ、コマンドが終了します。

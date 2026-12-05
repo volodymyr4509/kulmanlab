@@ -3,7 +3,7 @@ title: Comando Fillet — Redondear una Esquina con un Arco Tangente
 description: El comando Fillet redondea una esquina entre dos segmentos Line, Arc, Circle o Polyline con un arco tangente de un radio especificado. Redondear la propia esquina de una polilínea inserta el arco directamente en ella; redondear a través de una polilínea abierta fusiona ambos lados en una nueva polilínea.
 keywords: [comando fillet CAD, redondear esquina CAD, arco de filete, arco tangente, filete de polilínea, filete de arco, kulmanlab]
 group: edit
-order: 11
+order: 12
 ---
 
 # Fillet

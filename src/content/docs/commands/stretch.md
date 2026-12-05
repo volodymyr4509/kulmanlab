@@ -17,7 +17,7 @@ The `stretch` command moves the points of the selected objects that lie **inside
 3. **Click the base point**, or type `X,Y` and press **Enter**.
 4. **Click the destination**. The points inside the windows move by the distance from the base point to the destination, and the preview shows the result before you click.
 
-An object that lies wholly inside a window moves as a whole (except the dimensions and leaders noted below), as with [Move](../move/). So does an object you select by clicking it. To change a shape, the window must take some of its points and leave others outside.
+An object that lies wholly inside a window moves as a whole, as with [Move](../move/). So does an object you select by clicking it. To change a shape, the window must take some of its points and leave others outside.
 
 ## Selecting first
 
@@ -29,14 +29,25 @@ If you select objects with a window or lasso and then run `stretch`, it uses tho
 |--------|-------------------|
 | [Line](../line/) | Moves each end that is inside |
 | [Polyline](../polyline/) and [Rectangle](../rectangle/) | Moves the vertices inside; arc segments keep their bulge, so one between a moved and an unmoved vertex changes shape |
-| [Arc](../arc/) | With one end inside, moves that end and keeps the angle the arc turns through; with both inside, moves the whole arc |
+| [Arc](../arc/) and elliptical arcs | With one end inside, moves that end and keeps the angle the arc turns through; with both inside, moves the whole arc. An elliptical arc also keeps the direction and ratio of its axes |
 | Splines | Moves the fit points inside, or the control points if the spline has no fit points |
 | Solid fills | Moves the corners inside |
-| [Hatch](../hatch/) | Moves the boundary corners inside; the pattern moves only when the whole boundary does |
-| [Circle](../circle/) and [Ellipse](../ellipse/) | Move whole when the center is inside |
+| [Hatch](../hatch/) | Moves the boundary corners inside, or follows the shapes stretched with it — see below |
+| [Circle](../circle/) and full [Ellipse](../ellipse/) | Move whole when the center is inside |
 | [Text](../text/), [Point](../point/) and block references | Move whole when their insertion point is inside |
-| Angular dimensions | Move whole when the corner of the measured angle is inside |
-| Linear, aligned, radius and diameter dimensions, and leaders | Move only if you click them into the selection; a window does not move them |
+| [Linear](../dim-linear/) and [aligned](../dim-aligned/) dimensions | Move the measured points inside and show the new value. The dimension line moves when one of its ends is inside. Text left outside the window keeps its place relative to the middle of the line |
+| [Radius](../dim-radius/), [diameter](../dim-diameter/) and [angular](../dim-angular/) dimensions | Move each of their defining points and the text that are inside, and measure again |
+| [Leaders](../leader/) | Move the arrow tips inside. The text and its landing move together when either is inside |
+
+## Stretching a hatch with its shapes
+
+Select a hatch together with the objects that form its boundary, and its edges follow them:
+
+- An edge lying on a stretched object follows that object. Two such edges meet where their objects now cross.
+- An edge whose object stayed put is not bent: the corner moves along it, so a side on a circle stays on the circle.
+- An edge lying on no stretched object moves by its own corners.
+
+The pattern moves only when the whole boundary is inside the windows.
 
 Objects on frozen or locked layers can't be selected, so they are not changed.
 

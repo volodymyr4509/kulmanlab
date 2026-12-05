@@ -3,7 +3,7 @@ title: "Εντολή Explode — διάσπαση πολυγραμμής ή μπ
 description: "Η εντολή Explode διασπά μια πολυγραμμή στις οντότητες Line και Arc της, ή μια αναφορά μπλοκ στις οντότητες που σχεδιάζει το μπλοκ της, επί τόπου. Τα κομμάτια φαίνονται ακριβώς όπως το αρχικό."
 keywords: [εντολή explode CAD, διάσπαση polyline CAD, διάσπαση polyline σε γραμμές, μετατροπή polyline σε line και arc, kulmanlab]
 group: edit
-order: 19
+order: 20
 ---
 
 # Explode

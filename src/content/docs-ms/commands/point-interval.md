@@ -2,8 +2,8 @@
 title: "Perintah PointInterval — letak titik pada jarak tetap di sepanjang objek"
 description: "Perintah PointInterval meletakkan titik pada jarak yang anda taip di sepanjang garisan, polyline, arka, bulatan, elips atau splin, bermula dari hujung yang anda klik paling hampir, dengan pratonton semasa anda menaip panjangnya."
 keywords: ["titik pada selang CAD", "titik pada jarak tetap di garisan CAD", "ukur di sepanjang objek CAD", "pointinterval", "kulmanlab"]
-group: edit
-order: 18
+group: shapes
+order: 13
 ---
 
 # Point Interval
@@ -12,7 +12,7 @@ Perintah `TitikBerselang` meletakkan [titik](../point/) pada jarak tetap di sepa
 
 ## Meletakkan titik pada selang
 
-1. Taip `TitikBerselang` dalam terminal atau pilih **Point Interval** daripada juntai bawah dalam panel Edit.
+1. Taip `TitikBerselang` dalam terminal atau pilih **Point Interval** daripada anak panah pada butang **Point** dalam panel Shapes (atau tekan lama butang itu).
 2. **Klik objek berhampiran hujung permulaan** — garisan, polyline, arka, bulatan, elips atau splin. Selain itu ditolak, dan anda boleh memilih semula.
 3. **Taip panjang selang.** Titik dipratonton pada objek semasa anda menaip.
 4. Tekan **Enter** atau **Space** untuk meletakkannya. Perintah tamat.

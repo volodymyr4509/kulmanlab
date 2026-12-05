@@ -2,8 +2,8 @@
 title: "PointDivide Command — maglagay ng mga punto sa magkakapantay na haba sa kahabaan ng bagay"
 description: "Hinahati ng PointDivide command ang isang linya, polyline, arko, bilog, ellipse o spline sa mga bahaging pantay ang haba at naglalagay ng punto sa bawat hatian, ipinapakita habang tina-type mo ang bilang ng bahagi."
 keywords: ["CAD divide command", "hatiin ang linya sa pantay na bahagi CAD", "mga punto sa kahabaan ng bagay CAD", "pointdivide", "kulmanlab"]
-group: edit
-order: 17
+group: shapes
+order: 12
 ---
 
 # Point Divide
@@ -12,7 +12,7 @@ Naglalagay ang `BahagiinSaPunto` command ng mga [punto](../point/) na humahati s
 
 ## Paghahati ng bagay
 
-1. I-type ang `BahagiinSaPunto` sa terminal o piliin ang **Point Divide** mula sa dropdown sa Edit panel.
+1. I-type ang `BahagiinSaPunto` sa terminal o piliin ang **Point Divide** mula sa arrow sa **Point** button sa Shapes panel (o pindutin nang matagal ang button).
 2. **I-click ang bagay** — linya, polyline, arko, bilog, ellipse o spline. Tinatanggihan ang iba pa, at maaari kang pumili ulit.
 3. **I-type ang bilang ng bahagi**, buong numero mula 2 hanggang 32767. Ipinapakita ang mga punto sa bagay habang nagta-type ka.
 4. Pindutin ang **Enter** o **Space** para ilagay ang mga ito. Natatapos ang command.

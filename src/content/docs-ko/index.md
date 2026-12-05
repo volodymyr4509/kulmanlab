@@ -26,6 +26,8 @@ order: 1
 | [Spline CV](./commands/spline-cv/) | 제어 꼭짓점을 배치하여 스플라인 그리기 |
 | [Spline Fit](./commands/spline-fit/) | 클릭한 점을 통과하는 스플라인 그리기 |
 | [Point](./commands/point/) | 클릭하거나 입력한 위치에 점을 배치 |
+| [Point Divide](./commands/point-divide/) | 객체를 같은 길이로 나누는 점 배치 |
+| [Point Interval](./commands/point-interval/) | 객체를 따라 일정 간격으로 점 배치 |
 
 ## 편집
 
@@ -37,6 +39,7 @@ order: 1
 | [Mirror](./commands/mirror/) | 선택한 객체를 선에 대해 대칭 복사 |
 | [Scale](./commands/scale/) | 선택한 객체를 기준점을 중심으로 축척 |
 | [Align](./commands/align/) | 점 쌍을 사용해 객체를 이동, 회전, 선택적으로 크기 조정 |
+| [Stretch](./commands/stretch/) | 선택 창 안의 점을 옮기고 나머지는 그대로 두기 |
 | [Delete](./commands/delete/) | 선택한 객체를 도면에서 제거 |
 | [Trim](./commands/trim/) | 교차점에서 선 세그먼트 자르기 |
 | [Extend](./commands/extend/) | 선을 가장 가까운 경계 교차점까지 연장 |
@@ -50,8 +53,6 @@ order: 1
 | [Redo](./commands/redo/) | 마지막으로 취소한 작업 다시 실행 |
 | [Array Grid](./commands/array-grid/) | 객체를 행과 열로 이루어진 직사각형 그리드로 반복 |
 | [Array Polar](./commands/array-polar/) | 중심점 둘레로 객체 반복 |
-| [Point Divide](./commands/point-divide/) | 객체를 같은 길이로 나누는 점 배치 |
-| [Point Interval](./commands/point-interval/) | 객체를 따라 일정 간격으로 점 배치 |
 
 ## 주석
 

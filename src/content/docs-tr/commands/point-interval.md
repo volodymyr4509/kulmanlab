@@ -2,8 +2,8 @@
 title: "PointInterval Komutu — bir nesne boyunca sabit aralıklarla nokta yerleştirme"
 description: "PointInterval komutu bir çizgi, polyline, yay, daire, elips veya spline boyunca yazdığınız aralıkla noktalar yerleştirir; yakınına tıkladığınız uçtan başlar ve uzunluğu yazarken önizleme gösterir."
 keywords: ["aralıklı nokta CAD", "çizgi boyunca sabit mesafede nokta CAD", "CAD nesne boyunca ölçme", "pointinterval", "kulmanlab"]
-group: edit
-order: 18
+group: shapes
+order: 13
 ---
 
 # Point Interval
@@ -12,7 +12,7 @@ order: 18
 
 ## Aralıklarla nokta yerleştirme
 
-1. Terminale `AralıklıNokta` yazın veya Edit panelinin açılır menüsünden **Point Interval**'ı seçin.
+1. Terminale `AralıklıNokta` yazın veya Shapes panelindeki **Point** düğmesinin okundan **Point Interval** seçin (ya da düğmeyi basılı tutun).
 2. **Nesneye başlanacak ucun yakınından tıklayın** — çizgi, polyline, yay, daire, elips veya spline. Başka her şey reddedilir ve yeniden seçebilirsiniz.
 3. **Aralık uzunluğunu yazın.** Yazarken noktalar nesne üzerinde önizlenir.
 4. Yerleştirmek için **Enter** veya **Space**'e basın. Komut sona erer.

@@ -3,7 +3,7 @@ title: Undo-kommando — Gå Tilbage gennem Tegnehistorik
 description: Undo-kommandoen reverserer den seneste tegnehandling ét trin ad gangen. Op til 20 trin gemmes pr. fil og bevares i browseren på tværs af sideindlæsninger. At udføre en ny handling efter fortrydelse rydder gør om-stakken.
 keywords: [CAD undo-kommando, fortryd-historik CAD, reverser handling CAD, fortryd-trin CAD, browser vedvarende fortrydelse, kulmanlab]
 group: edit
-order: 13
+order: 14
 ---
 
 # Undo

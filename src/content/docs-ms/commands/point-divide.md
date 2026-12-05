@@ -2,8 +2,8 @@
 title: "Perintah PointDivide — letak titik pada panjang yang sama di sepanjang objek"
 description: "Perintah PointDivide membahagikan garisan, polyline, arka, bulatan, elips atau splin kepada segmen yang sama panjang dan meletakkan titik pada setiap bahagian, dengan pratonton semasa anda menaip bilangan segmen."
 keywords: ["perintah bahagi CAD", "bahagi garisan kepada bahagian sama CAD", "titik di sepanjang objek CAD", "pointdivide", "kulmanlab"]
-group: edit
-order: 17
+group: shapes
+order: 12
 ---
 
 # Point Divide
@@ -12,7 +12,7 @@ Perintah `BahagiDenganTitik` meletakkan [titik](../point/) yang membahagikan obj
 
 ## Membahagikan objek
 
-1. Taip `BahagiDenganTitik` dalam terminal atau pilih **Point Divide** daripada juntai bawah dalam panel Edit.
+1. Taip `BahagiDenganTitik` dalam terminal atau pilih **Point Divide** daripada anak panah pada butang **Point** dalam panel Shapes (atau tekan lama butang itu).
 2. **Klik objek** — garisan, polyline, arka, bulatan, elips atau splin. Selain itu ditolak, dan anda boleh memilih semula.
 3. **Taip bilangan segmen**, nombor bulat dari 2 hingga 32767. Titik dipratonton pada objek semasa anda menaip.
 4. Tekan **Enter** atau **Space** untuk meletakkannya. Perintah tamat.

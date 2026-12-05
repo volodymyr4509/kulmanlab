@@ -13,6 +13,9 @@ Kommandoen `Punkt` placerer et punkt ved hvert valg og forbliver aktiv, til du t
 ## Placér punkter
 
 1. Skriv `Punkt` i terminalen eller klik på **Point**, den sidste knap i panelet Shapes.
+
+   Pilen på den knap (eller at holde den nede) viser også [Point Divide](../point-divide/) og [Point Interval](../point-interval/). Knappen viser derefter den, du valgte, og starter den med et klik, indtil siden genindlæses.
+
 2. **Klik**, hvor punktet skal være, eller skriv `X,Y` og tryk **Enter** for en nøjagtig position. Hvert valg placerer et punkt, og terminalen logger dets koordinater; kommandoen forbliver aktiv til det næste.
 3. Eller lås en retning fra en [vektorpin](../../interface/vector-pins/) og skriv en afstand — punktet lander præcis så langt ude ad den.
 4. Tryk **Enter**, **Space** eller **Escape** for at afslutte. Enter og Space afslutter kun, når intet er ved at blive skrevet.

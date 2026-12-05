@@ -3,7 +3,7 @@ title: Fillet komanda — kampo suapvalinimas liestiniu lanku
 description: Fillet komanda suapvalina kampą tarp dviejų Line, Arc, Circle ar Polyline atkarpų nurodyto spindulio liestiniu lanku. Suapvalinus paties polilinijos kampą, lankas įterpiamas vietoje; suapvalinus tarp atvirų polilinijų, abi pusės sujungiamos į vieną naują poliliniją.
 keywords: [CAD fillet komanda, kampo suapvalinimas CAD, suapvalinimo lankas, liestinis lankas, polilinijos suapvalinimas, lanko suapvalinimas, kulmanlab]
 group: edit
-order: 11
+order: 12
 ---
 
 # Fillet

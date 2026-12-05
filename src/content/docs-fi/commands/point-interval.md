@@ -2,8 +2,8 @@
 title: "PointInterval-komento — pisteet kiinteällä välillä objektia pitkin"
 description: "PointInterval-komento sijoittaa pisteitä kirjoittamasi välin päähän toisistaan janaa, murtoviivaa, kaarta, ympyrää, ellipsiä tai splineä pitkin alkaen siitä päästä, jonka läheltä napsautat, ja esikatselee ne pituutta kirjoittaessasi."
 keywords: ["pisteet välein CAD", "pisteet kiinteällä etäisyydellä janalla CAD", "CAD mittaus objektia pitkin", "pointinterval", "kulmanlab"]
-group: edit
-order: 18
+group: shapes
+order: 13
 ---
 
 # Point Interval
@@ -12,7 +12,7 @@ order: 18
 
 ## Pisteet välein
 
-1. Kirjoita `PisteetVälein` terminaaliin tai valitse **Point Interval** Edit-paneelin pudotusvalikosta.
+1. Kirjoita `PisteetVälein` terminaaliin tai valitse **Point Interval** Shapes-paneelin **Point**-painikkeen nuolesta (tai pidä painiketta painettuna).
 2. **Napsauta objektia sen pään läheltä, josta aloitetaan** — jana, murtoviiva, kaari, ympyrä, ellipsi tai spline. Muut hylätään, ja voit valita uudelleen.
 3. **Kirjoita välin pituus.** Pisteet näkyvät objektilla esikatseluna kirjoittaessasi.
 4. Sijoita ne painamalla **Enter** tai **Space**. Komento päättyy.

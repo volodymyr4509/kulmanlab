@@ -3,7 +3,7 @@ title: "Explode コマンド — ポリラインやブロックを構成要素�
 description: "Explode コマンドは、ポリラインを Line と Arc のエンティティに、ブロック参照をそのブロックが描くエンティティに、その場で分解します。分解後の見た目は元とまったく同じです。"
 keywords: [CAD explode コマンド, ポリライン分解 CAD, ポリラインをラインに分解, ポリラインをラインとアークに変換, kulmanlab]
 group: edit
-order: 19
+order: 20
 ---
 
 # Explode

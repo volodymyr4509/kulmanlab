@@ -3,7 +3,7 @@ title: Offset — Δημιουργία Παράλληλων Αντιγράφων
 description: Η εντολή Offset δημιουργεί παράλληλο αντίγραφο Line, Circle, Arc, Ellipse, Polyline ή Spline σε πληκτρολογημένη απόσταση. Η απόσταση εισάγεται μια φορά και επαναχρησιμοποιείται για πολλαπλά offset. Ένα κλικ πλευράς καθορίζει την κατεύθυνση.
 keywords: [CAD εντολή offset, παράλληλο αντίγραφο CAD, offset γραμμή CAD, offset κύκλος CAD, offset polyline CAD, ομόκεντρο offset, kulmanlab]
 group: edit
-order: 10
+order: 11
 ---
 
 # Offset

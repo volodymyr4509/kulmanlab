@@ -3,7 +3,7 @@ title: "Amri ya Trim — Kata Sehemu kwenye Makutano"
 description: "Amri ya Trim huondoa sehemu ya Line, Arc, Circle, Ellipse au Polyline kati ya nukta mbili za karibu za makutano zilizo karibu zaidi na kishale. Hakiki inaonyesha hasa sehemu gani itakatwa kabla ya kubonyeza."
 keywords: [CAD trim command, kata mstari CAD, kata duara CAD, kata arc CAD, kata elipse CAD, kata polyline CAD, cut line intersection, hover trim preview, kulmanlab]
 group: edit
-order: 8
+order: 9
 ---
 
 # Trim

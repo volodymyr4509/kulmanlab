@@ -3,7 +3,7 @@ title: "ArrayPolar-Befehl — Objekte um einen Mittelpunkt kopieren in KulmanLab
 description: "Der Befehl ArrayPolar kopiert die gewählten Objekte um einen Mittelpunkt — eine festgelegte Anzahl von Elementen über einen vollen Umlauf oder einen Teil davon, mit Kopien, die sich beim Umlauf mitdrehen oder ihre eigene Ausrichtung behalten."
 keywords: ["CAD polares Array", "Kreismuster CAD", "Objekte um einen Punkt kopieren CAD", "arraypolar", "kulmanlab"]
 group: edit
-order: 16
+order: 17
 ---
 
 # Array Polar

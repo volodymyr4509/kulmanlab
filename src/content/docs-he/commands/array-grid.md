@@ -3,7 +3,7 @@ title: פקודת Array Grid — חזרה על ישויות בשורות ועמ�
 description: פקודת Array Grid יוצרת רשת מלבנית של עותקים מהישויות הנבחרות — הקלידו את מספר השורות, העמודות והמרווח ביניהן ישירות במסוף, ללא צורך ללחוץ על נקודות כלשהן.
 keywords: [פקודת array CAD, arraygrid, array מלבני CAD, תבנית רשת CAD, חזרה על ישויות CAD, העתקת array CAD, kulmanlab]
 group: edit
-order: 15
+order: 16
 ---
 
 # Array Grid

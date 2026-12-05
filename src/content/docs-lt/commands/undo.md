@@ -3,7 +3,7 @@ title: Undo komanda — žingsnis atgal per braižymo istoriją KulmanLab CAD
 description: Undo komanda atšaukia paskutinį braižymo veiksmą po vieną žingsnį. Kiekvienam failui saugoma iki 20 žingsnių, kurie išlieka naršyklėje perkraunant puslapį. Atlikus naują veiksmą po atšaukimo, redo kaminas išvaloma.
 keywords: [CAD undo komanda, undo istorija CAD, veiksmo atšaukimas CAD, undo žingsniai CAD, naršyklėje išliekantis undo, kulmanlab]
 group: edit
-order: 13
+order: 14
 ---
 
 # Undo

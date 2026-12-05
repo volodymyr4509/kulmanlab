@@ -3,7 +3,7 @@ title: "Explode Command — hatiin ang polyline o block sa mga bahagi nito"
 description: "Hinahati ng Explode command ang isang polyline sa mga Line at Arc entity nito, o ang isang block reference sa mga entity na iginuguhit ng block nito, sa mismong lugar. Ang mga piraso ay mukhang eksakto gaya ng orihinal."
 keywords: [CAD explode command, i-explode ang polyline, hatiin ang polyline sa mga linya, i-convert ang polyline sa line at arc, kulmanlab]
 group: edit
-order: 19
+order: 20
 ---
 
 # Explode

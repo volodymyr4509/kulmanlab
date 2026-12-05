@@ -3,7 +3,7 @@ title: Fillet — עיגול פינה בקשת משיקה
 description: פקודת Fillet מעגלת פינה בין שני קטעי Line, Arc, Circle או Polyline בקשת משיקה ברדיוס מוגדר. עיגול הפינה של פוליליין עצמו מכניס את הקשת ישירות לתוכו; עיגול מעל פוליליין פתוח ממזג את שני הצדדים לפוליליין חדש.
 keywords: [פקודת fillet CAD, עיגול פינה CAD, קשת fillet, קשת משיקה, fillet פוליליין, fillet קשת, kulmanlab]
 group: edit
-order: 11
+order: 12
 ---
 
 # Fillet

@@ -3,7 +3,7 @@ title: Extend — Nyoosha Kipande Hadi Mpaka wa Karibu
 description: Amri ya Extend hunyoosha mwisho wa karibu wa Line, Arc, Ellipse au Polyline iliyo wazi iliyoegemewa hadi makutano ya karibu zaidi na kipande kingine. Hakikisho la moja kwa moja linaonyesha kipande kilichonyooshwa kabla ya kubonyeza.
 keywords: [CAD extend command, nyoosha mstari CAD, nyoosha arc CAD, nyoosha elipse CAD, nyoosha polyline CAD, nyoosha kipande hadi mpaka, hover extend preview, kulmanlab]
 group: edit
-order: 9
+order: 10
 ---
 
 # Extend

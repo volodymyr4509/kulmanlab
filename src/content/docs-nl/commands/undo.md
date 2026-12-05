@@ -3,7 +3,7 @@ title: Undo-commando — Stap terug door tekengeschiedenis
 description: Het Undo-commando draait de laatste tekenactie stap voor stap terug. Tot 20 stappen worden per bestand opgeslagen en bewaard in de browser na het herladen van de pagina. Een nieuwe actie na undo wist de redo-stack.
 keywords: [CAD undo commando, undo geschiedenis CAD, actie terugdraaien CAD, undo stappen CAD, browser persistente undo, kulmanlab]
 group: edit
-order: 13
+order: 14
 ---
 
 # Undo

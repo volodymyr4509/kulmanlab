@@ -13,6 +13,9 @@ Il comando `Punto` posiziona un punto a ogni scelta e resta attivo finché non p
 ## Posizionare punti
 
 1. Digita `Punto` nel terminale o fai clic su **Point**, l’ultimo pulsante del pannello Shapes.
+
+   La freccia su quel pulsante (o tenerlo premuto) elenca anche [Point Divide](../point-divide/) e [Point Interval](../point-interval/). Il pulsante mostra quindi il comando scelto e lo avvia con un clic, finché la pagina non viene ricaricata.
+
 2. **Fai clic** dove va il punto, oppure digita `X,Y` e premi **Enter** per una posizione esatta. Ogni scelta posiziona un punto e il terminale ne registra le coordinate; il comando resta attivo per il successivo.
 3. Oppure blocca una direzione da un [pin vettoriale](../../interface/vector-pins/) e digita una distanza: il punto cade esattamente a quella distanza lungo di essa.
 4. Premi **Enter**, **Space** o **Escape** per terminare. Enter e Space terminano solo quando non si sta digitando nulla.

@@ -3,7 +3,7 @@ title: Commande Offset — Créer des copies parallèles à une distance fixe
 description: La commande Offset crée une copie parallèle d'une Line, Circle, Arc, Ellipse, Polyline ou Spline à une distance saisie. La distance est saisie une fois et réutilisée pour plusieurs offsets. Un clic de côté détermine la direction de la copie.
 keywords: [commande offset CAO, copie parallèle CAO, offset ligne CAO, offset cercle CAO, offset polyligne CAO, offset concentrique, kulmanlab]
 group: edit
-order: 10
+order: 11
 ---
 
 # Offset

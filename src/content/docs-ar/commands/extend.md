@@ -3,7 +3,7 @@ title: أمر Extend — تمديد عنصر إلى أقرب حد
 description: يمدد أمر Extend نقطة النهاية الأقرب من Line أو Arc أو Ellipse أو Polyline مفتوحة مُمرَّر فوقها إلى أقرب تقاطع مع عنصر آخر. معاينة حية تُظهر العنصر المُمتد قبل النقر.
 keywords: [أمر تمديد CAD, تمديد خط CAD, تمديد قوس CAD, تمديد قطع ناقص CAD, تمديد خط متعدد CAD, تمديد عنصر إلى حد, معاينة التمديد, kulmanlab]
 group: edit
-order: 9
+order: 10
 ---
 
 # Extend

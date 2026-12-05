@@ -3,7 +3,7 @@ title: Extend-Befehl — Entität bis zur nächsten Begrenzung dehnen
 description: Der Extend-Befehl dehnt den nächsten Endpunkt einer gehoverten Line, Arc, Ellipse oder offenen Polyline bis zum nächsten Schnittpunkt mit einem anderen Element. Eine Live-Vorschau zeigt das verlängerte Element vor dem Klicken.
 keywords: [CAD-Extend-Befehl, Linie verlängern CAD, Bogen verlängern CAD, Ellipse verlängern CAD, Polylinie verlängern CAD, Element zur Begrenzung dehnen, Hover-Verlängerungs-Vorschau, kulmanlab]
 group: edit
-order: 9
+order: 10
 ---
 
 # Extend

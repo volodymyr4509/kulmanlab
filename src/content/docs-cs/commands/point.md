@@ -13,6 +13,9 @@ Příkaz `Bod` umístí bod při každém výběru a zůstává aktivní, dokud 
 ## Umístění bodů
 
 1. Napište `Bod` do terminálu nebo klikněte na **Point**, poslední tlačítko v panelu Shapes.
+
+   Šipka na tomto tlačítku (nebo jeho podržení) nabízí také [Point Divide](../point-divide/) a [Point Interval](../point-interval/). Tlačítko pak zobrazuje zvolený příkaz a kliknutím ho spustí, dokud stránku znovu nenačtete.
+
 2. **Klikněte** tam, kam bod patří, nebo napište `X,Y` a stiskněte **Enter** pro přesnou polohu. Každý výběr umístí bod a terminál zapíše jeho souřadnice; příkaz zůstane aktivní pro další.
 3. Nebo zamkněte směr z [vektorového špendlíku](../../interface/vector-pins/) a napište vzdálenost — bod dopadne přesně tak daleko po něm.
 4. Ukončíte stisknutím **Enter**, **Space** nebo **Escape**. Enter a Space ukončují jen tehdy, když se nic nepíše.

@@ -3,7 +3,7 @@ title: "คำสั่ง Redo — นำการกระทำที่ย�
 description: "คำสั่ง Redo นำการกระทำล่าสุดที่ถูก Undo ไปกลับมาใช้ โดยเดินหน้าในสแตกประวัติ Redo พร้อมใช้หลังจาก Undo เท่านั้น และถูกล้างทันทีที่มีการกระทำวาดใหม่"
 keywords: [คำสั่ง redo CAD, ประวัติ redo CAD, นำกลับมาใช้ CAD, undo redo CAD, redo เบราว์เซอร์, kulmanlab]
 group: edit
-order: 14
+order: 15
 ---
 
 # Redo

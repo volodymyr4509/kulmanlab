@@ -26,6 +26,8 @@ Tervetuloa **KulmanLab CAD**:in komentoreferenssiin. [KulmanLab CAD](https://kul
 | [Spline CV](./commands/spline-cv/) | Piirrä spline sijoittamalla ohjauspisteitä |
 | [Spline Fit](./commands/spline-fit/) | Piirrä spline joka kulkee napsautettujen pisteiden kautta |
 | [Point](./commands/point/) | Sijoita pisteitä napsautettuihin tai kirjoitettuihin paikkoihin |
+| [Point Divide](./commands/point-divide/) | Sijoita pisteet, jotka jakavat objektin yhtä pitkiin osiin |
+| [Point Interval](./commands/point-interval/) | Sijoita pisteet kiinteällä välillä objektia pitkin |
 
 ## Muokkaa
 
@@ -37,10 +39,9 @@ Tervetuloa **KulmanLab CAD**:in komentoreferenssiin. [KulmanLab CAD](https://kul
 | [Mirror](./commands/mirror/) | Peilaa valitut entiteetit linjan yli |
 | [Scale](./commands/scale/) | Skaalaa valittuja entiteettejä perustepisteen ympäri |
 | [Align](./commands/align/) | Siirrä, kierrä ja tarvittaessa skaalaa entiteettejä pistepareja käyttäen |
+| [Stretch](./commands/stretch/) | Siirrä valintaikkunan sisällä olevat pisteet ja pidä muu paikallaan |
 | [Array Grid](./commands/array-grid/) | Luo ruudukko kopioita valituista entiteeteistä |
 | [Array Polar](./commands/array-polar/) | Toista kohteita keskipisteen ympäri |
-| [Point Divide](./commands/point-divide/) | Sijoita pisteet, jotka jakavat objektin yhtä pitkiin osiin |
-| [Point Interval](./commands/point-interval/) | Sijoita pisteet kiinteällä välillä objektia pitkin |
 | [Delete](./commands/delete/) | Poista valitut entiteetit piirustuksesta |
 | [Trim](./commands/trim/) | Leikkaa viivasegmentti leikkauspisteistä |
 | [Extend](./commands/extend/) | Jatka viivaa lähimpään rajaleikkaukseen |

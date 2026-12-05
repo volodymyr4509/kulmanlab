@@ -3,7 +3,7 @@ title: Comando Trim — Cortar Segmentos en Intersecciones
 description: El comando Trim elimina la porción de una Line, Arc, Circle, Ellipse o Polyline entre dos puntos de intersección adyacentes más cercanos al cursor. Una vista previa muestra exactamente qué segmento se cortará antes de hacer clic.
 keywords: [comando trim CAD, recortar línea CAD, recortar círculo CAD, recortar arco CAD, recortar elipse CAD, recortar polilínea CAD, cortar línea intersección, vista previa hover trim, kulmanlab]
 group: edit
-order: 8
+order: 9
 ---
 
 # Trim

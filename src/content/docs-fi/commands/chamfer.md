@@ -3,7 +3,7 @@ title: Chamfer-komento — Leikkaa Suora Kulma Kahden Viivan Välille
 description: Chamfer-komento yhdistää kaksi Line- tai Polyline-entiteettiä suoralla diagonaalileikkauksella. Määrität kaksi etäisyyttä — yhden kutakin entiteettiä pitkin — ja komento leikkaa molemmat näihin pisteisiin ja lisää yhdistävän viivan.
 keywords: [CAD chamfer-komento, leikkaa viiva CAD, diagonaalinen kulmaleikkaus, viistä kulma CAD, kulmanlab]
 group: edit
-order: 12
+order: 13
 ---
 
 # Chamfer

@@ -3,7 +3,7 @@ title: Redo-kommando — Bruk Angrede Handlinger på Nytt i KulmanLab CAD
 description: Redo-kommandoen bruker på nytt den siste handlingen reversert av Undo, og beveger seg fremover gjennom historikkstabelen. Redo er kun tilgjengelig etter en Undo og tømmes i det øyeblikket en ny tegnehandling utføres.
 keywords: [CAD redo-kommando, redo-historikk CAD, bruk handling på nytt CAD, angre gjenta CAD, nettleser vedvarende redo, kulmanlab]
 group: edit
-order: 14
+order: 15
 ---
 
 # Redo

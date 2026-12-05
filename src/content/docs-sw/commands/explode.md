@@ -3,7 +3,7 @@ title: "Amri ya Explode — vunja polyline au kizuizi kuwa sehemu zake"
 description: "Amri ya Explode huvunja polyline kuwa vitu vya Line na Arc, au rejeleo la kizuizi kuwa vitu ambavyo kizuizi chake huchora, papo hapo. Vipande huonekana sawasawa na asili."
 keywords: [amri ya explode CAD, lipua polyline CAD, vunja polyline kuwa mistari, badilisha polyline kuwa line na arc, kulmanlab]
 group: edit
-order: 19
+order: 20
 ---
 
 # Explode

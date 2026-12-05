@@ -3,7 +3,7 @@ title: Delete-kommando — Fjern Entiteter fra Tegningen
 description: Delete-kommandoen fjerner markerte entiteter permanent (kan angres). Forhåndsmarkerte entiteter slettes øyeblikkelig uten bekreftelsessteg. Delete-tasten fungerer som en global snarvei selv uten å aktivere kommandoen. Støtter enkeltklikk og områdemarkering.
 keywords: [CAD delete-kommando, fjern entiteter CAD, slett objekter CAD, delete-tast CAD, angre sletting CAD, kulmanlab]
 group: edit
-order: 7
+order: 8
 ---
 
 # Delete

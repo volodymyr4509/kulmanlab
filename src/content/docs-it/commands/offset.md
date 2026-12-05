@@ -3,7 +3,7 @@ title: Comando Offset — Creare Copie Parallele a Distanza Fissa
 description: Il comando Offset crea una copia parallela di una Linea, Cerchio, Arco, Ellisse, Polilinea o Spline a una distanza digitata. La distanza viene inserita una volta e riutilizzata per più offset. Un clic sul lato determina in quale direzione appare la copia.
 keywords: [CAD comando offset, copia parallela CAD, offset linea CAD, offset cerchio CAD, offset polilinea CAD, offset concentrico, kulmanlab]
 group: edit
-order: 10
+order: 11
 ---
 
 # Offset

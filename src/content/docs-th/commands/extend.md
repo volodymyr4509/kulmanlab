@@ -3,7 +3,7 @@ title: คำสั่ง Extend — ยืดวัตถุไปยังข�
 description: คำสั่ง Extend ยืดจุดสิ้นสุดที่ใกล้ที่สุดของ Line, Arc, Ellipse หรือ Polyline แบบเปิดที่วางเมาส์ไปยังจุดตัดที่ใกล้ที่สุดกับวัตถุอื่น ตัวอย่างสดแสดงวัตถุที่ยืดแล้วก่อนคลิก
 keywords: [คำสั่ง extend CAD, ยืดเส้น CAD, ยืดส่วนโค้ง CAD, ยืดวงรี CAD, ยืดโพลีไลน์ CAD, ยืดวัตถุไปยังขอบเขต, ตัวอย่าง hover extend, kulmanlab]
 group: edit
-order: 9
+order: 10
 ---
 
 # Extend

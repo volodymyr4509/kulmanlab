@@ -3,7 +3,7 @@ title: Příkaz Extend — prodloužení objektu k nejbližší hranici
 description: Příkaz Extend prodlouží nejbližší koncový bod objektu Line, Arc, Ellipse nebo otevřené Polyline pod kurzorem k nejbližšímu průsečíku s jiným objektem. Živý náhled ukáže prodloužený objekt ještě před kliknutím.
 keywords: [CAD příkaz extend, prodloužení úsečky CAD, prodloužení oblouku CAD, prodloužení elipsy CAD, prodloužení polyline CAD, natažení objektu k hranici, náhled po najetí, kulmanlab]
 group: edit
-order: 9
+order: 10
 ---
 
 # Extend

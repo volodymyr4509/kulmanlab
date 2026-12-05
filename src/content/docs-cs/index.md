@@ -26,6 +26,8 @@ Vítejte v přehledu příkazů **KulmanLab CAD**. [KulmanLab CAD](https://kulma
 | [Spline CV](./commands/spline-cv/) | Nakreslí spline umístěním řídicích vrcholů |
 | [Spline Fit](./commands/spline-fit/) | Nakreslí spline procházející kliknutými body |
 | [Point](./commands/point/) | Umísťuje body na kliknuté nebo zadané polohy |
+| [Point Divide](./commands/point-divide/) | Umístí body, které dělí objekt na stejné délky |
+| [Point Interval](./commands/point-interval/) | Umístí body v pevném rozestupu podél objektu |
 
 ## Edit
 
@@ -37,6 +39,7 @@ Vítejte v přehledu příkazů **KulmanLab CAD**. [KulmanLab CAD](https://kulma
 | [Mirror](./commands/mirror/) | Zrcadlí vybrané objekty podle přímky |
 | [Scale](./commands/scale/) | Změní měřítko vybraných objektů kolem základního bodu |
 | [Align](./commands/align/) | Posune, otočí a volitelně změní měřítko objektů pomocí dvojic bodů |
+| [Stretch](./commands/stretch/) | Posune body uvnitř výběrového okna a zbytek ponechá na místě |
 | [Delete](./commands/delete/) | Odstraní vybrané objekty z výkresu |
 | [Trim](./commands/trim/) | Ořízne segment úsečky v jejích průsečících |
 | [Extend](./commands/extend/) | Prodlouží úsečku k nejbližšímu průsečíku s hranicí |
@@ -50,8 +53,6 @@ Vítejte v přehledu příkazů **KulmanLab CAD**. [KulmanLab CAD](https://kulma
 | [Redo](./commands/redo/) | Znovu provede poslední vrácenou akci |
 | [Array Grid](./commands/array-grid/) | Zopakuje objekty v pravoúhlé mřížce řádků a sloupců |
 | [Array Polar](./commands/array-polar/) | Opakuje objekty kolem středového bodu |
-| [Point Divide](./commands/point-divide/) | Umístí body, které dělí objekt na stejné délky |
-| [Point Interval](./commands/point-interval/) | Umístí body v pevném rozestupu podél objektu |
 
 ## Annotate
 

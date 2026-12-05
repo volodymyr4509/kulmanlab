@@ -2,8 +2,8 @@
 title: "PointDivide 명령 — 객체를 따라 같은 길이마다 점 배치"
 description: "PointDivide 명령은 선, 폴리라인, 호, 원, 타원, 스플라인을 같은 길이의 구간으로 나누고 각 분할 위치에 점을 배치합니다. 구간 수를 입력하는 동안 미리 보여 줍니다."
 keywords: ["CAD 등분 명령", "선 등분 CAD", "객체를 따라 점 CAD", "pointdivide", "kulmanlab"]
-group: edit
-order: 17
+group: shapes
+order: 12
 ---
 
 # Point Divide
@@ -12,7 +12,7 @@ order: 17
 
 ## 객체 나누기
 
-1. 터미널에 `pointdivide`를 입력하거나 Edit 패널의 드롭다운에서 **Point Divide**를 선택합니다.
+1. 터미널에 `pointdivide`를 입력하거나 Shapes 패널의 **Point** 버튼에 있는 화살표에서 **Point Divide**를 선택합니다(또는 버튼을 길게 누릅니다).
 2. **객체를 클릭**합니다 — 선, 폴리라인, 호, 원, 타원 또는 스플라인. 그 밖의 것은 거부되며 다시 고를 수 있습니다.
 3. **구간 수를 입력**합니다(2~32767의 정수). 입력하는 동안 객체 위에 점이 미리 보입니다.
 4. **Enter** 또는 **Space**를 눌러 배치합니다. 명령이 끝납니다.

@@ -2,8 +2,8 @@
 title: "Amri ya PointDivide — weka nukta kwa urefu sawa kando ya kitu"
 description: "Amri ya PointDivide hugawanya mstari, polyline, tao, duara, elipsi au spline katika vipande vya urefu sawa na kuweka nukta kwenye kila mgawanyo, ikionyesha awali unapoandika idadi ya vipande."
 keywords: ["amri ya kugawanya CAD", "gawanya mstari katika sehemu sawa CAD", "nukta kando ya kitu CAD", "pointdivide", "kulmanlab"]
-group: edit
-order: 17
+group: shapes
+order: 12
 ---
 
 # Point Divide
@@ -12,7 +12,7 @@ Amri ya `GawanyaKwaNukta` huweka [nukta](../point/) zinazogawanya kitu katika vi
 
 ## Kugawanya kitu
 
-1. Andika `GawanyaKwaNukta` kwenye terminal au chagua **Point Divide** kutoka menyu kunjuzi kwenye paneli ya Edit.
+1. Andika `GawanyaKwaNukta` kwenye terminal au chagua **Point Divide** kutoka mshale ulio kwenye kitufe cha **Point** kwenye paneli ya Shapes (au shikilia kitufe).
 2. **Bofya kitu** — mstari, polyline, tao, duara, elipsi au spline. Kingine chochote hukataliwa, na unaweza kuchagua tena.
 3. **Andika idadi ya vipande**, nambari kamili kutoka 2 hadi 32767. Nukta huonyeshwa kwenye kitu unapoandika.
 4. Bonyeza **Enter** au **Space** kuziweka. Amri huisha.

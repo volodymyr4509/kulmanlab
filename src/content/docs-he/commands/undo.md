@@ -3,7 +3,7 @@ title: Undo — צעד אחורה בהיסטוריית השרטוט ב-KulmanLab
 description: פקודת Undo מבטלת את פעולת השרטוט האחרונה צעד אחד בכל פעם. עד 20 צעדים נשמרים לכל קובץ ונשמרים בדפדפן לאורך רענוני עמוד. ביצוע פעולה חדשה לאחר ביטול מנקה את מחסנית ה-redo.
 keywords: [פקודת undo CAD, היסטוריית undo CAD, ביטול פעולה CAD, צעדי undo CAD, undo מתמיד בדפדפן, kulmanlab]
 group: edit
-order: 13
+order: 14
 ---
 
 # Undo

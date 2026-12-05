@@ -2,8 +2,8 @@
 title: "Lệnh PointDivide — đặt điểm cách đều theo chiều dài dọc một đối tượng"
 description: "Lệnh PointDivide chia một đường thẳng, polyline, cung, đường tròn, elip hoặc spline thành các đoạn dài bằng nhau và đặt một điểm tại mỗi vị trí chia, xem trước khi bạn gõ số đoạn."
 keywords: ["lệnh chia CAD", "chia đường thành các phần bằng nhau CAD", "điểm dọc đối tượng CAD", "pointdivide", "kulmanlab"]
-group: edit
-order: 17
+group: shapes
+order: 12
 ---
 
 # Point Divide
@@ -12,7 +12,7 @@ Lệnh `ChiaĐềuBằngĐiểm` đặt các [điểm](../point/) chia một đ�
 
 ## Chia một đối tượng
 
-1. Gõ `ChiaĐềuBằngĐiểm` trong terminal hoặc chọn **Point Divide** từ menu thả xuống trong bảng Edit.
+1. Gõ `ChiaĐềuBằngĐiểm` trong terminal hoặc chọn **Point Divide** từ mũi tên trên nút **Point** trong bảng Shapes (hoặc nhấn giữ nút).
 2. **Nhấp vào đối tượng** — đường thẳng, polyline, cung, đường tròn, elip hoặc spline. Thứ khác bị từ chối và bạn có thể chọn lại.
 3. **Gõ số đoạn**, một số nguyên từ 2 đến 32767. Các điểm được xem trước trên đối tượng khi bạn gõ.
 4. Nhấn **Enter** hoặc **Space** để đặt chúng. Lệnh kết thúc.

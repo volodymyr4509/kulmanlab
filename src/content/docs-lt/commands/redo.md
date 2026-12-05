@@ -3,7 +3,7 @@ title: Redo komanda — atšauktų veiksmų grąžinimas KulmanLab CAD
 description: Redo komanda pakartotinai pritaiko paskutinį veiksmą, atšauktą Undo, judėdama pirmyn istorijos kaminu. Redo prieinama tik po Undo ir išvaloma, kai tik atliekamas bet koks naujas braižymo veiksmas.
 keywords: [CAD redo komanda, redo istorija CAD, veiksmo grąžinimas CAD, undo redo CAD, naršyklėje išliekantis redo, kulmanlab]
 group: edit
-order: 14
+order: 15
 ---
 
 # Redo

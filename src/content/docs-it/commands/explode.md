@@ -3,7 +3,7 @@ title: "Comando Explode — scomporre una polilinea o un blocco nelle sue parti"
 description: "Il comando Explode scompone una polilinea nelle sue entità Line e Arc, o un riferimento a blocco nelle entità che il suo blocco disegna, sul posto. I pezzi appaiono esattamente come l’originale."
 keywords: [comando explode CAD, esplodere polilinea CAD, scomporre polilinea in linee, convertire polilinea in linea e arco, kulmanlab]
 group: edit
-order: 19
+order: 20
 ---
 
 # Explode

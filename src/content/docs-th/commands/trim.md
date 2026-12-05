@@ -3,7 +3,7 @@ title: "คำสั่ง Trim — ตัดส่วนที่จุดต�
 description: "คำสั่ง Trim ลบส่วนของ Line, Arc, Circle, Ellipse หรือ Polyline ระหว่างจุดตัดที่อยู่ติดกันสองจุดที่ใกล้เคอร์เซอร์ที่สุด ตัวอย่างแสดงส่วนที่จะถูกตัดอย่างแม่นยำก่อนคลิก"
 keywords: [คำสั่ง trim CAD, ตัดเส้น CAD, ตัดวงกลม CAD, ตัดส่วนโค้ง CAD, ตัดวงรี CAD, ตัดโพลีไลน์ CAD, ตัดที่จุดตัด, ตัวอย่าง hover trim, kulmanlab]
 group: edit
-order: 8
+order: 9
 ---
 
 # Trim

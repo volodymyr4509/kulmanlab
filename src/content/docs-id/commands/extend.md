@@ -3,7 +3,7 @@ title: Perintah Extend — Meregangkan Entitas ke Batas Terdekat
 description: Perintah Extend meregangkan titik akhir terdekat dari Line, Arc, Ellipse, atau Polyline terbuka yang di-hover ke perpotongan terdekat dengan entitas lain. Pratinjau langsung menampilkan entitas yang diperpanjang sebelum Anda klik.
 keywords: [perintah perpanjang CAD, memperpanjang garis CAD, memperpanjang busur CAD, memperpanjang elips CAD, memperpanjang polyline CAD, meregangkan entitas ke batas, pratinjau hover perpanjang, kulmanlab]
 group: edit
-order: 9
+order: 10
 ---
 
 # Extend

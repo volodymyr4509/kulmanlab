@@ -434,7 +434,7 @@ The `stretch` command moves the points of the selected objects that lie **inside
 3. **Click the base point**, or type `X,Y` and press **Enter**.
 4. **Click the destination**. The points inside the windows move by the distance from the base point to the destination, and the preview shows the result before you click.
 
-An object that lies wholly inside a window moves as a whole (except the dimensions and leaders noted below), as with [Move](https://kulmanlab.com/docs/commands/move/). So does an object you select by clicking it. To change a shape, the window must take some of its points and leave others outside.
+An object that lies wholly inside a window moves as a whole, as with [Move](https://kulmanlab.com/docs/commands/move/). So does an object you select by clicking it. To change a shape, the window must take some of its points and leave others outside.
 
 ## Selecting first
 
@@ -446,14 +446,25 @@ If you select objects with a window or lasso and then run `stretch`, it uses tho
 |--------|-------------------|
 | [Line](https://kulmanlab.com/docs/commands/line/) | Moves each end that is inside |
 | [Polyline](https://kulmanlab.com/docs/commands/polyline/) and [Rectangle](https://kulmanlab.com/docs/commands/rectangle/) | Moves the vertices inside; arc segments keep their bulge, so one between a moved and an unmoved vertex changes shape |
-| [Arc](https://kulmanlab.com/docs/commands/arc/) | With one end inside, moves that end and keeps the angle the arc turns through; with both inside, moves the whole arc |
+| [Arc](https://kulmanlab.com/docs/commands/arc/) and elliptical arcs | With one end inside, moves that end and keeps the angle the arc turns through; with both inside, moves the whole arc. An elliptical arc also keeps the direction and ratio of its axes |
 | Splines | Moves the fit points inside, or the control points if the spline has no fit points |
 | Solid fills | Moves the corners inside |
-| [Hatch](https://kulmanlab.com/docs/commands/hatch/) | Moves the boundary corners inside; the pattern moves only when the whole boundary does |
-| [Circle](https://kulmanlab.com/docs/commands/circle/) and [Ellipse](https://kulmanlab.com/docs/commands/ellipse/) | Move whole when the center is inside |
+| [Hatch](https://kulmanlab.com/docs/commands/hatch/) | Moves the boundary corners inside, or follows the shapes stretched with it — see below |
+| [Circle](https://kulmanlab.com/docs/commands/circle/) and full [Ellipse](https://kulmanlab.com/docs/commands/ellipse/) | Move whole when the center is inside |
 | [Text](https://kulmanlab.com/docs/commands/text/), [Point](https://kulmanlab.com/docs/commands/point/) and block references | Move whole when their insertion point is inside |
-| Angular dimensions | Move whole when the corner of the measured angle is inside |
-| Linear, aligned, radius and diameter dimensions, and leaders | Move only if you click them into the selection; a window does not move them |
+| [Linear](https://kulmanlab.com/docs/commands/dim-linear/) and [aligned](https://kulmanlab.com/docs/commands/dim-aligned/) dimensions | Move the measured points inside and show the new value. The dimension line moves when one of its ends is inside. Text left outside the window keeps its place relative to the middle of the line |
+| [Radius](https://kulmanlab.com/docs/commands/dim-radius/), [diameter](https://kulmanlab.com/docs/commands/dim-diameter/) and [angular](https://kulmanlab.com/docs/commands/dim-angular/) dimensions | Move each of their defining points and the text that are inside, and measure again |
+| [Leaders](https://kulmanlab.com/docs/commands/leader/) | Move the arrow tips inside. The text and its landing move together when either is inside |
+
+## Stretching a hatch with its shapes
+
+Select a hatch together with the objects that form its boundary, and its edges follow them:
+
+- An edge lying on a stretched object follows that object. Two such edges meet where their objects now cross.
+- An edge whose object stayed put is not bent: the corner moves along it, so a side on a circle stays on the circle.
+- An edge lying on no stretched object moves by its own corners.
+
+The pattern moves only when the whole boundary is inside the windows.
 
 Objects on frozen or locked layers can't be selected, so they are not changed.
 

@@ -3,7 +3,7 @@ title: Příkaz Redo — znovuprovedení vrácených akcí v KulmanLab CAD
 description: Příkaz Redo znovu provede poslední akci vrácenou příkazem Undo a postupuje vpřed historií. Redo je dostupné pouze po Undo a vymaže se v okamžiku, kdy provedete jakoukoli novou kreslicí akci.
 keywords: [CAD příkaz redo, historie redo CAD, znovuprovedení akce CAD, undo redo CAD, trvalé redo v prohlížeči, kulmanlab]
 group: edit
-order: 14
+order: 15
 ---
 
 # Redo

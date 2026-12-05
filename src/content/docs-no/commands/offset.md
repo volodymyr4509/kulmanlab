@@ -3,7 +3,7 @@ title: Offset-kommando — Opprett Parallelle Kopier i en Fast Avstand
 description: Offset-kommandoen oppretter en parallell kopi av en Line, Circle, Arc, Ellipse, Polyline eller Spline i en inntastet avstand. Avstanden angis én gang og gjenbrukes for flere offset-operasjoner. Et sideklikk avgjør hvilken retning kopien vises i.
 keywords: [CAD offset-kommando, parallell kopi CAD, offset linje CAD, offset sirkel CAD, offset polylinje CAD, konsentrisk offset, kulmanlab]
 group: edit
-order: 10
+order: 11
 ---
 
 # Offset

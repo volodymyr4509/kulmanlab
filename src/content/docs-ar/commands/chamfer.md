@@ -3,7 +3,7 @@ title: أمر Chamfer — شطب زاوية مستقيمة بين خطين في 
 description: يصل أمر Chamfer بين عنصرَي Line أو Polyline بقطع مائل مستقيم. تحدد مسافتين — واحدة على كل عنصر — ويقص الأمر كليهما إلى تلك النقاط ويُدرج خطاً واصلاً بينهما.
 keywords: [أمر شطب CAD, شطب خط CAD, قطع زاوية قطرية, زاوية مشطوبة CAD, kulmanlab]
 group: edit
-order: 12
+order: 13
 ---
 
 # Chamfer

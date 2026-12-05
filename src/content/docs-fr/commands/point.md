@@ -13,6 +13,9 @@ La commande `point` place un point à chaque choix et reste active jusqu’à ce
 ## Placer des points
 
 1. Tapez `point` dans le terminal ou cliquez sur **Point**, le dernier bouton du panneau Shapes.
+
+   La flèche de ce bouton (ou un appui maintenu) propose aussi [Point Divide](../point-divide/) et [Point Interval](../point-interval/). Le bouton affiche alors la commande choisie et la lance d’un clic, jusqu’au rechargement de la page.
+
 2. **Cliquez** là où va le point, ou tapez `X,Y` puis **Entrée** pour une position exacte. Chaque choix place un point et le terminal consigne ses coordonnées ; la commande reste active pour le suivant.
 3. Ou verrouillez une direction depuis une [épingle vectorielle](../../interface/vector-pins/) et tapez une distance — le point tombe exactement à cette distance le long de celle-ci.
 4. Appuyez sur **Entrée**, **Espace** ou **Échap** pour terminer. Entrée et Espace ne terminent que lorsque rien n’est en cours de saisie.

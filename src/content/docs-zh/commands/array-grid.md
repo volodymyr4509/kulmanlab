@@ -3,7 +3,7 @@ title: Array Grid 命令 — 按行列重复图元
 description: Array Grid 命令根据选中图元创建矩形阵列副本 — 直接在命令行中输入行数、列数以及它们之间的间距，无需点选任何点。
 keywords: [CAD 阵列命令, arraygrid, 矩形阵列 CAD, 网格图案 CAD, 重复图元 CAD, 复制阵列 CAD, kulmanlab]
 group: edit
-order: 15
+order: 16
 ---
 
 # Array Grid

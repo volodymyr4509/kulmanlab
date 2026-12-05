@@ -3,7 +3,7 @@ title: Arahan Array Grid — Mengulang Entiti dalam Baris dan Lajur
 description: Arahan Array Grid mencipta grid segi empat tepat salinan daripada entiti yang dipilih — taip bilangan baris, lajur, dan jarak antara keduanya terus dalam terminal, tanpa perlu klik sebarang titik.
 keywords: [arahan array CAD, arraygrid, array segi empat tepat CAD, corak grid CAD, mengulang entiti CAD, salin array CAD, kulmanlab]
 group: edit
-order: 15
+order: 16
 ---
 
 # Array Grid

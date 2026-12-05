@@ -3,7 +3,7 @@ title: Fillet-commando — Rond een Hoek Af met een Raakboog
 description: Het Fillet-commando rondt een hoek tussen twee Line-, Arc-, Circle- of Polyline-segmenten af met een raakboog van een opgegeven straal. Het afronden van de eigen hoek van een polylijn voegt de boog er direct in in; het afronden over een open polylijn heen voegt beide kanten samen tot één nieuwe polylijn.
 keywords: [CAD fillet commando, hoek afronden CAD, fillet boog, raakboog, polylijn fillet, boog fillet, kulmanlab]
 group: edit
-order: 11
+order: 12
 ---
 
 # Fillet

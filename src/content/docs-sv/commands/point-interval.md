@@ -2,8 +2,8 @@
 title: "PointInterval-kommando — placera punkter med fast avstånd längs ett objekt"
 description: "PointInterval-kommandot placerar punkter med ett inskrivet avstånd längs en linje, polylinje, båge, cirkel, ellips eller spline, från änden du klickar närmast, med förhandsvisning medan du skriver längden."
 keywords: ["punkter med intervall CAD", "punkter med fast avstånd längs linje CAD", "CAD mät längs objekt", "pointinterval", "kulmanlab"]
-group: edit
-order: 18
+group: shapes
+order: 13
 ---
 
 # Point Interval
@@ -12,7 +12,7 @@ Kommandot `PunkterMedIntervall` placerar [punkter](../point/) med fast avstånd 
 
 ## Punkter med ett intervall
 
-1. Skriv `PunkterMedIntervall` i terminalen eller välj **Point Interval** i rullgardinsmenyn i panelen Edit.
+1. Skriv `PunkterMedIntervall` i terminalen eller välj **Point Interval** via pilen på knappen **Point** i panelen Shapes (eller håll knappen nedtryckt).
 2. **Klicka på objektet nära änden att börja från** — en linje, polylinje, båge, cirkel, ellips eller spline. Allt annat avvisas, och du kan välja igen.
 3. **Skriv intervallets längd.** Punkterna förhandsvisas på objektet medan du skriver.
 4. Tryck **Enter** eller **Space** för att placera dem. Kommandot avslutas.

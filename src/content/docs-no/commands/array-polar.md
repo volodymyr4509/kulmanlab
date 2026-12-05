@@ -3,7 +3,7 @@ title: "ArrayPolar-kommando — kopier objekter rundt et sentrum i KulmanLab CAD
 description: "ArrayPolar-kommandoen kopierer de valgte objektene rundt et sentrum — et bestemt antall elementer fordelt over en hel omdreining eller en del av den, med kopier som dreier seg med rundt eller beholder sin egen retning."
 keywords: ["CAD polar matrise", "sirkulært mønster CAD", "kopier objekter rundt et punkt CAD", "arraypolar", "kulmanlab"]
 group: edit
-order: 16
+order: 17
 ---
 
 # Array Polar

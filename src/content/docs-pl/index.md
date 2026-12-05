@@ -26,6 +26,8 @@ Witaj w dokumentacji poleceń **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 | [Spline CV](./commands/spline-cv/) | Rysuje splajn przez umieszczanie wierzchołków kontrolnych |
 | [Spline Fit](./commands/spline-fit/) | Rysuje splajn przechodzący przez klikane punkty |
 | [Point](./commands/point/) | Umieszcza punkty w klikniętych lub wpisanych miejscach |
+| [Point Divide](./commands/point-divide/) | Umieszcza punkty dzielące obiekt na równe długości |
+| [Point Interval](./commands/point-interval/) | Umieszcza punkty w stałym odstępie wzdłuż obiektu |
 
 ## Edycja
 
@@ -37,6 +39,7 @@ Witaj w dokumentacji poleceń **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 | [Mirror](./commands/mirror/) | Odbija zaznaczone elementy przez oś |
 | [Scale](./commands/scale/) | Skaluje zaznaczone elementy wokół punktu bazowego |
 | [Align](./commands/align/) | Przesuwa, obraca i opcjonalnie skaluje elementy za pomocą par punktów |
+| [Stretch](./commands/stretch/) | Przesuwa punkty wewnątrz okna zaznaczenia, a resztę zostawia na miejscu |
 | [Delete](./commands/delete/) | Usuwa zaznaczone elementy z rysunku |
 | [Trim](./commands/trim/) | Przycina segment linii na jej przecięciach |
 | [Extend](./commands/extend/) | Przedłuża linię do najbliższego przecięcia z granicą |
@@ -50,8 +53,6 @@ Witaj w dokumentacji poleceń **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 | [Redo](./commands/redo/) | Ponawia ostatnio cofniętą akcję |
 | [Array Grid](./commands/array-grid/) | Powiela elementy w prostokątnej siatce wierszy i kolumn |
 | [Array Polar](./commands/array-polar/) | Powtarza obiekty wokół punktu środkowego |
-| [Point Divide](./commands/point-divide/) | Umieszcza punkty dzielące obiekt na równe długości |
-| [Point Interval](./commands/point-interval/) | Umieszcza punkty w stałym odstępie wzdłuż obiektu |
 
 ## Opisy
 

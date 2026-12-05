@@ -3,7 +3,7 @@ title: Umarnin Array Grid — Maimaita Abubuwa a Layuka da Ginshiƙai
 description: Umarnin Array Grid yana ƙirƙirar grid mai kusurwa huɗu na kwafi daga abubuwan da aka zaɓa — rubuta adadin layuka, ginshiƙai, da tazara tsakaninsu kai tsaye a tashar umarni, ba tare da bukatar danna kowane tabo ba.
 keywords: [umarnin array CAD, arraygrid, array mai kusurwa huɗu CAD, tsarin grid CAD, maimaita abubuwa CAD, kwafin array CAD, kulmanlab]
 group: edit
-order: 15
+order: 16
 ---
 
 # Array Grid

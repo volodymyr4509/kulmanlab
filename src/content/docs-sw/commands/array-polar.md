@@ -3,7 +3,7 @@ title: "Amri ya ArrayPolar — nakili vitu kuzunguka kituo katika KulmanLab CAD"
 description: "Amri ya ArrayPolar hunakili vitu vilivyochaguliwa kuzunguka nukta ya kati — idadi iliyowekwa ya vipengee vilivyotandazwa kwenye mzunguko kamili au sehemu yake, na nakala zinazogeuka zinapozunguka au kudumisha mwelekeo wake."
 keywords: ["polar array CAD", "muundo wa mviringo CAD", "nakili vitu kuzunguka nukta CAD", "arraypolar", "kulmanlab"]
 group: edit
-order: 16
+order: 17
 ---
 
 # Array Polar

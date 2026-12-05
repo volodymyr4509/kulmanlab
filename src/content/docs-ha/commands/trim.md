@@ -3,7 +3,7 @@ title: Trim — Yanke Sassa a Mahaɗai
 description: Umarnin Trim yana cire sashen Line, Arc, Circle, Ellipse ko Polyline tsakanin tabon mahaɗa biyu makwabta mafi kusa da mai nuni. Preview yana nuna daidai wace sashe za a yanke kafin ka danna.
 keywords: [umarnin trim CAD, yanke layi CAD, yanke da'ira CAD, yanke baka CAD, yanke ellipse CAD, yanke polyline CAD, yanke mahaɗar layi, preview trim na riƙe, kulmanlab]
 group: edit
-order: 8
+order: 9
 ---
 
 # Trim

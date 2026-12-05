@@ -3,7 +3,7 @@ title: Offset — יצירת עותקים מקבילים במרחק קבוע
 description: פקודת Offset יוצרת עותק מקביל של Line, Circle, Arc, Ellipse, Polyline או Spline במרחק מוקלד. המרחק מוזן פעם אחת ומשמש שוב עבור מספר offsets. לחיצה בצד קובעת באיזה כיוון העותק מופיע.
 keywords: [פקודת offset CAD, עותק מקביל CAD, offset קו CAD, offset מעגל CAD, offset polyline CAD, offset קונצנטרי, kulmanlab]
 group: edit
-order: 10
+order: 11
 ---
 
 # Offset

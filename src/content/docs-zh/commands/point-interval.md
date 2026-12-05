@@ -2,8 +2,8 @@
 title: "PointInterval 命令 — 沿对象按固定间距放置点"
 description: "PointInterval 命令沿直线、多段线、圆弧、圆、椭圆或样条曲线按输入的长度间隔放置点，从单击位置较近的一端开始；输入长度时会实时预览。"
 keywords: ["定距放置点 CAD", "沿直线按固定距离放置点 CAD", "沿对象测量 CAD", "pointinterval", "kulmanlab"]
-group: edit
-order: 18
+group: shapes
+order: 13
 ---
 
 # Point Interval
@@ -12,7 +12,7 @@ order: 18
 
 ## 按间距放置点
 
-1. 在命令行中输入 `pointinterval`，或在 Edit 面板的下拉菜单中选择 **Point Interval**。
+1. 在命令行中输入 `pointinterval`，或从 Shapes 面板中 **Point** 按钮的箭头选择 **Point Interval**（或按住该按钮）。
 2. **在要开始的一端附近单击对象**——直线、多段线、圆弧、圆、椭圆或样条曲线。其他对象会被拒绝，可以重新选择。
 3. **输入间距长度。** 输入时点会在对象上预览。
 4. 按 **Enter** 或 **Space** 放置这些点，命令随即结束。

@@ -13,6 +13,9 @@ order: 11
 ## Nokta yerleştirme
 
 1. Terminale `Nokta` yazın veya Shapes panelindeki son düğme olan **Point**'e tıklayın.
+
+   Bu düğmedeki ok (veya düğmeyi basılı tutmak) [Point Divide](../point-divide/) ve [Point Interval](../point-interval/) komutlarını da listeler. Düğme bundan sonra seçtiğinizi gösterir ve sayfa yeniden yüklenene kadar tıklayınca onu başlatır.
+
 2. Noktanın gideceği yere **tıklayın** ya da kesin konum için `X,Y` yazıp **Enter**'a basın. Her seçim bir nokta yerleştirir ve terminal koordinatlarını günlüğe yazar; komut bir sonraki için etkin kalır.
 3. Ya da bir [vektör iğnesinden](../../interface/vector-pins/) yön kilitleyin ve bir mesafe yazın — nokta, onun boyunca tam o kadar uzağa iner.
 4. Bitirmek için **Enter**, **Space** veya **Escape**'e basın. Enter ve Space yalnızca hiçbir şey yazılmıyorken bitirir.

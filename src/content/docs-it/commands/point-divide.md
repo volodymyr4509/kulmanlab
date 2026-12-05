@@ -2,8 +2,8 @@
 title: "Comando PointDivide — posizionare punti a lunghezze uguali lungo un oggetto"
 description: "Il comando PointDivide divide una linea, polilinea, arco, cerchio, ellisse o spline in tratti di uguale lunghezza e posiziona un punto a ogni divisione, mostrandoli in anteprima mentre digiti il numero di tratti."
 keywords: ["comando dividi CAD", "dividere una linea in parti uguali CAD", "punti lungo un oggetto CAD", "pointdivide", "kulmanlab"]
-group: edit
-order: 17
+group: shapes
+order: 12
 ---
 
 # Point Divide
@@ -12,7 +12,7 @@ Il comando `DividiConPunti` posiziona [punti](../point/) che dividono un oggetto
 
 ## Dividere un oggetto
 
-1. Digita `DividiConPunti` nel terminale o scegli **Point Divide** dal menu a discesa del pannello Edit.
+1. Digita `DividiConPunti` nel terminale o scegli **Point Divide** dalla freccia sul pulsante **Point** nel pannello Shapes (o tieni premuto il pulsante).
 2. **Fai clic sull’oggetto**: linea, polilinea, arco, cerchio, ellisse o spline. Qualsiasi altra cosa viene rifiutata e puoi scegliere di nuovo.
 3. **Digita il numero di tratti**, un intero da 2 a 32767. I punti compaiono in anteprima sull’oggetto mentre digiti.
 4. Premi **Enter** o **Space** per posizionarli. Il comando termina.

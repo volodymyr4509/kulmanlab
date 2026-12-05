@@ -3,7 +3,7 @@ title: คำสั่ง Array Grid — ทำซ้ำวัตถุเป็
 description: คำสั่ง Array Grid สร้างกริดสี่เหลี่ยมของสำเนาจากวัตถุที่เลือก — พิมพ์จำนวนแถว คอลัมน์ และระยะห่างระหว่างกันโดยตรงในเทอร์มินัล ไม่ต้องคลิกจุดใดๆ
 keywords: [คำสั่ง array CAD, arraygrid, array สี่เหลี่ยม CAD, รูปแบบกริด CAD, ทำซ้ำวัตถุ CAD, สำเนา array CAD, kulmanlab]
 group: edit
-order: 15
+order: 16
 ---
 
 # Array Grid

@@ -3,7 +3,7 @@ title: Arahan Trim — Potong Segmen di Persimpangan
 description: Arahan Trim membuang bahagian Line, Arc, Circle, Ellipse atau Polyline antara dua titik persimpangan bersebelahan yang paling hampir dengan kursor. Pratonton menunjukkan tepat segmen yang akan dipotong sebelum anda mengklik.
 keywords: [arahan potong CAD, potong garis CAD, potong bulatan CAD, potong lengkok CAD, potong elips CAD, potong polyline CAD, potong garis persimpangan, pratonton hover potong, kulmanlab]
 group: edit
-order: 8
+order: 9
 ---
 
 # Trim

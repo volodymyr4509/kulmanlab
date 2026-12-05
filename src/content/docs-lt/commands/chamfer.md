@@ -3,7 +3,7 @@ title: Chamfer komanda — tiesaus kampo nuskėlimas tarp dviejų linijų
 description: Chamfer komanda sujungia du Line ar Polyline objektus tiesiu įstrižu pjūviu. Nurodote du atstumus — po vieną išilgai kiekvieno objekto — ir komanda apkerpa abu iki tų taškų bei įterpia jungiančią liniją.
 keywords: [CAD chamfer komanda, linijos nusklembimas CAD, įstrižas kampo pjūvis, kampo nuožulnos CAD, kulmanlab]
 group: edit
-order: 12
+order: 13
 ---
 
 # Chamfer

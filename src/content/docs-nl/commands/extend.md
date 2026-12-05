@@ -3,7 +3,7 @@ title: Extend Command — Entiteit tot Dichtstbijzijnde Rand Verlengen
 description: Het commando Extend verlengt het dichtstbijzijnde eindpunt van een aangewezen Line, Arc, Ellipse of open Polyline tot het dichtstbijzijnde snijpunt met een andere entiteit. Een live preview toont de verlengde entiteit voordat u klikt.
 keywords: [CAD extend commando, lijn verlengen CAD, boog verlengen CAD, ellips verlengen CAD, polylijn verlengen CAD, entiteit verlengen tot rand, hover extend preview, kulmanlab]
 group: edit
-order: 9
+order: 10
 ---
 
 # Extend

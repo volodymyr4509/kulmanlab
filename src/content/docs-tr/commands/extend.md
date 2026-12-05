@@ -3,7 +3,7 @@ title: Extend Komutu — Nesneyi En Yakın Sınıra Uzatma
 description: Extend komutu, üzerine gelinen bir Line, Arc, Ellipse veya açık Polyline'ın en yakın ucunu başka bir nesneyle oluşturacağı en yakın kesişime kadar uzatır. Canlı önizleme, tıklamadan önce uzatılmış nesneyi gösterir.
 keywords: [CAD extend komutu, çizgiyi uzat CAD, yayı uzat CAD, elipsi uzat CAD, çoklu çizgiyi uzat CAD, nesneyi sınıra uzat, üzerine gelme uzatma önizlemesi, kulmanlab]
 group: edit
-order: 9
+order: 10
 ---
 
 # Extend

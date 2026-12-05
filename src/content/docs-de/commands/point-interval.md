@@ -2,8 +2,8 @@
 title: "PointInterval-Befehl — Punkte in festem Abstand entlang eines Objekts setzen"
 description: "Der Befehl PointInterval setzt Punkte in einem eingegebenen Abstand entlang einer Linie, Polylinie, eines Bogens, Kreises, einer Ellipse oder eines Splines, ab dem Ende, nahe dem Sie klicken; während Sie die Länge eingeben, erscheinen sie in der Vorschau."
 keywords: ["Punkte im Abstand CAD", "Punkte in festem Abstand entlang Linie CAD", "CAD messen entlang Objekt", "pointinterval", "kulmanlab"]
-group: edit
-order: 18
+group: shapes
+order: 13
 ---
 
 # Point Interval
@@ -12,7 +12,7 @@ Der Befehl `PunkteImAbstand` setzt [Punkte](../point/) in festem Abstand entlang
 
 ## Punkte im Abstand setzen
 
-1. Geben Sie `PunkteImAbstand` im Terminal ein oder wählen Sie **Point Interval** im Dropdown des Edit-Panels.
+1. Geben Sie `PunkteImAbstand` im Terminal ein oder wählen Sie **Point Interval** über den Pfeil an der Schaltfläche **Point** im Panel Shapes (oder halten Sie die Schaltfläche gedrückt).
 2. **Klicken Sie auf das Objekt nahe dem Ende, an dem begonnen wird** — eine Linie, Polylinie, einen Bogen, Kreis, eine Ellipse oder einen Spline. Alles andere wird abgelehnt, und Sie können erneut wählen.
 3. **Geben Sie die Abstandslänge ein.** Die Punkte erscheinen beim Tippen in der Vorschau auf dem Objekt.
 4. Drücken Sie **Enter** oder **Space**, um sie zu setzen. Der Befehl endet.

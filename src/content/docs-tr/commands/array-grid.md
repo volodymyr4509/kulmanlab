@@ -3,7 +3,7 @@ title: Array Grid Komutu — Nesneleri Satır ve Sütunlarda Tekrarlayın
 description: Array Grid komutu, seçili nesnelerden dikdörtgen bir kopya ızgarası oluşturur — satır sayısını, sütun sayısını ve aralarındaki boşluğu doğrudan terminale yazın, nokta tıklamaya gerek yok.
 keywords: [CAD array komutu, arraygrid, dikdörtgen array CAD, ızgara deseni CAD, nesneleri tekrarla CAD, array kopyala CAD, kulmanlab]
 group: edit
-order: 15
+order: 16
 ---
 
 # Array Grid

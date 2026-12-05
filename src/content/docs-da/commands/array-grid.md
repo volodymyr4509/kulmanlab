@@ -3,7 +3,7 @@ title: Array Grid — Gentag Entiteter i Rækker og Kolonner
 description: Array Grid-kommandoen laver et gitter af kopier fra markerede entiteter — skriv antallet af rækker, kolonner og afstanden mellem dem direkte i terminalen, ingen punktklikning nødvendig.
 keywords: [CAD array-kommando, arraygrid, rektangulært array CAD, gittermønster CAD, gentag entiteter CAD, kopiarray CAD, kulmanlab]
 group: edit
-order: 15
+order: 16
 ---
 
 # Array Grid

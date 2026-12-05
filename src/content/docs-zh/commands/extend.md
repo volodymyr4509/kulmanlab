@@ -3,7 +3,7 @@ title: Extend命令 — 将图元延伸到最近的边界
 description: Extend 命令将悬停的 Line、Arc、Ellipse 或开放 Polyline 的最近端点延伸到与另一个图元的最近交点。实时预览在单击前显示延伸后的图元。
 keywords: [CAD Extend 命令, 延伸直线 CAD, 延伸圆弧 CAD, 延伸椭圆 CAD, 延伸多段线 CAD, 延伸图元到边界, 悬停延伸预览, kulmanlab]
 group: edit
-order: 9
+order: 10
 ---
 
 # Extend

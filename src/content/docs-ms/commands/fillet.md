@@ -3,7 +3,7 @@ title: Arahan Fillet — Bundarkan Sudut dengan Lengkok Tangen
 description: Arahan Fillet membundarkan sudut antara dua segmen Line, Arc, Circle atau Polyline dengan lengkok tangen berjejari tertentu. Membundarkan sudut milik poliline itu sendiri memasukkan lengkok terus ke dalamnya; membundarkan merentasi poliline terbuka menggabungkan kedua-dua belah menjadi poliline baharu.
 keywords: [arahan fillet CAD, bundarkan sudut CAD, lengkok fillet, lengkok tangen, fillet poliline, fillet lengkok, kulmanlab]
 group: edit
-order: 11
+order: 12
 ---
 
 # Fillet

@@ -3,7 +3,7 @@ title: "Explode-kommando — dela upp en polylinje eller ett block i sina delar"
 description: "Explode-kommandot delar upp en polylinje i dess Line- och Arc-entiteter, eller en blockreferens i de entiteter dess block ritar, på plats. Delarna ser exakt ut som originalet."
 keywords: [CAD explode-kommando, explodera polylinje CAD, dela upp polylinje i linjer, konvertera polylinje till line och arc, kulmanlab]
 group: edit
-order: 19
+order: 20
 ---
 
 # Explode

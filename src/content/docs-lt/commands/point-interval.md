@@ -2,8 +2,8 @@
 title: "Komanda PointInterval — taškai fiksuotu atstumu išilgai objekto"
 description: "Komanda PointInterval padeda taškus įvestu atstumu išilgai linijos, polilinijos, lanko, apskritimo, elipsės ar splaino, pradedant nuo galo, prie kurio spustelite; rašant ilgį jie rodomi peržiūroje."
 keywords: ["taškai intervalu CAD", "taškai fiksuotu atstumu linijoje CAD", "CAD matavimas išilgai objekto", "pointinterval", "kulmanlab"]
-group: edit
-order: 18
+group: shapes
+order: 13
 ---
 
 # Point Interval
@@ -12,7 +12,7 @@ Komanda `TaškaiIntervalais` padeda [taškus](../point/) fiksuotu atstumu išilg
 
 ## Taškai intervalu
 
-1. Terminale įveskite `TaškaiIntervalais` arba skydelio Edit išskleidžiamajame meniu pasirinkite **Point Interval**.
+1. Terminale įveskite `TaškaiIntervalais` arba pasirinkite **Point Interval** iš skydelio Shapes mygtuko **Point** rodyklės (arba palaikykite mygtuką nuspaustą).
 2. **Spustelėkite objektą prie galo, nuo kurio pradėti** — liniją, poliliniją, lanką, apskritimą, elipsę ar splainą. Kita atmetama, ir galite rinktis iš naujo.
 3. **Įveskite intervalo ilgį.** Rašant taškai rodomi objekte peržiūroje.
 4. Paspauskite **Enter** arba **Space**, kad juos padėtumėte. Komanda baigiasi.

@@ -3,7 +3,7 @@ title: Offset — Ƙirƙiri Kwafi masu Daidaici a Nisa Kwaɓe
 description: Umarnin Offset yana ƙirƙirar kwafi mai daidaici na Line, Circle, Arc, Ellipse, Polyline ko Spline a nisan da aka rubuta. Ana shigar da nisan sau ɗaya kuma ana sake amfani da shi ga offsets masu yawa. Dannawa a gefe yana bayyana wace shugabanci kwafin ke bayyana.
 keywords: [umarnin offset CAD, kwafi mai daidaici CAD, offset layi CAD, offset da'ira CAD, offset polyline CAD, offset concentric, kulmanlab]
 group: edit
-order: 10
+order: 11
 ---
 
 # Offset

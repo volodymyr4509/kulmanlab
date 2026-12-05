@@ -3,7 +3,7 @@ title: Příkaz Undo — krok zpět v historii kreslení v KulmanLab CAD
 description: Příkaz Undo vrátí poslední kreslicí akci po jednom kroku. Pro každý soubor se uchovává až 20 kroků, které přežijí obnovení stránky v prohlížeči. Provedení nové akce po undo vymaže zásobník redo.
 keywords: [CAD příkaz undo, historie undo CAD, vrácení akce CAD, kroky undo CAD, trvalé undo v prohlížeči, kulmanlab]
 group: edit
-order: 13
+order: 14
 ---
 
 # Undo

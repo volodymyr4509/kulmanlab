@@ -3,7 +3,7 @@ title: Undo — Koma Baya ta Tarihin Zane a KulmanLab CAD
 description: Umarnin Undo yana juya aikin zane na ƙarshe mataki ɗaya a lokaci guda. Ana ajiye har zuwa matakai 20 ga kowace fayil kuma ana ajiye su a burauza bayan rananan-shafi. Yin sabon aiki bayan sokewa yana wanke tarin redo.
 keywords: [umarnin undo CAD, tarihin undo CAD, juya aiki CAD, matakan undo CAD, undo mai dorewa a burauza, kulmanlab]
 group: edit
-order: 13
+order: 14
 ---
 
 # Undo

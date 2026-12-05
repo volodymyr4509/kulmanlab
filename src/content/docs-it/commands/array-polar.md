@@ -3,7 +3,7 @@ title: "Comando ArrayPolar — copiare oggetti attorno a un centro in KulmanLab 
 description: "Il comando ArrayPolar copia gli oggetti selezionati attorno a un punto centrale — un numero stabilito di elementi distribuiti su un giro completo o su una parte, con copie che ruotano mentre girano o mantengono la propria orientazione."
 keywords: ["matrice polare CAD", "disposizione circolare CAD", "copiare oggetti attorno a un punto CAD", "arraypolar", "kulmanlab"]
 group: edit
-order: 16
+order: 17
 ---
 
 # Array Polar

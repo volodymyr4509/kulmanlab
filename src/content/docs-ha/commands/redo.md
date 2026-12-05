@@ -3,7 +3,7 @@ title: Redo — Sake Yin Ayyukan da Aka Soke a KulmanLab CAD
 description: Umarnin Redo yana sake yin aikin ƙarshe da aka juya da Undo, yana motsawa gaba ta cikin tarin tarihi. Redo yana samuwa ne kawai bayan Undo kuma an wanke shi da zarar an yi wani aikin zane sabo.
 keywords: [umarnin redo CAD, tarihin redo CAD, sake yin aiki CAD, undo redo CAD, redo mai dorewa a burauza, kulmanlab]
 group: edit
-order: 14
+order: 15
 ---
 
 # Redo

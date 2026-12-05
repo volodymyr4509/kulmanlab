@@ -3,7 +3,7 @@ title: Redo-kommando — Gentag Fortrudte Handlinger i KulmanLab CAD
 description: Redo-kommandoen genanvender den seneste handling reverseret af Undo, og bevæger sig fremad gennem historikstakken. Redo er kun tilgængelig efter en Undo og ryddes i det øjeblik en ny tegnehandling udføres.
 keywords: [CAD redo-kommando, redo-historik CAD, genanvend handling CAD, fortryd gentag CAD, browser vedvarende redo, kulmanlab]
 group: edit
-order: 14
+order: 15
 ---
 
 # Redo

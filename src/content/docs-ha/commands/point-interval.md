@@ -2,8 +2,8 @@
 title: "Umarnin PointInterval — sanya maki a tazara ta dindindin tare da abu"
 description: "Umarnin PointInterval yana sanya maki a tazarar da ka rubuta tare da layi, polyline, baka, da'ira, ellipse ko spline, yana farawa daga ƙarshen da ka danna kusa da shi, kuma yana nuna su yayin da kake rubuta tsawon."
 keywords: ["maki a tazara CAD", "maki a nisa ta dindindin a kan layi CAD", "auna tare da abu CAD", "pointinterval", "kulmanlab"]
-group: edit
-order: 18
+group: shapes
+order: 13
 ---
 
 # Point Interval
@@ -12,7 +12,7 @@ Umarnin `ƊigoDaTazara` yana sanya [maki](../point/) a tazara ta dindindin tare 
 
 ## Sanya maki a tazara
 
-1. Rubuta `ƊigoDaTazara` a tashar umarni ko zaɓi **Point Interval** daga jerin zaɓin kwamitin Edit.
+1. Rubuta `ƊigoDaTazara` a tashar umarni ko zaɓi **Point Interval** daga kibiyar da ke kan maɓallin **Point** a kwamitin Shapes (ko ka riƙe maɓallin a danne).
 2. **Danna abin kusa da ƙarshen da za a fara daga shi** — layi, polyline, baka, da'ira, ellipse ko spline. Ana ƙin duk wani abu daban, kuma za ka iya sake zaɓe.
 3. **Rubuta tsawon tazarar.** Ana ganin makin a kan abin yayin da kake rubutu.
 4. Danna **Enter** ko **Space** don sanya su. Umarnin ya ƙare.

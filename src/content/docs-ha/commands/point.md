@@ -13,6 +13,9 @@ Umarnin `Ɗigo` yana sanya maki a kowane zaɓi kuma yana ci gaba da aiki har sai
 ## Sanya maki
 
 1. Rubuta `Ɗigo` a tashar umarni ko ka danna **Point**, maɓalli na ƙarshe a kwamitin Shapes.
+
+   Kibiyar da ke kan wannan maɓalli (ko riƙe shi a danne) tana kuma nuna [Point Divide](../point-divide/) da [Point Interval](../point-interval/). Daga nan maɓallin yana nuna wanda ka zaɓa kuma yana fara shi idan an danna, har sai an sake loda shafin.
+
 2. **Danna** inda maki zai je, ko ka rubuta `X,Y` ka danna **Enter** don ainihin wuri. Kowane zaɓi yana sanya maki kuma tashar umarni tana rubuta haɗin kansa; umarnin yana ci gaba da aiki don na gaba.
 3. Ko kuma ka kulle alkibla daga [fil na vector](../../interface/vector-pins/) ka rubuta nisa — maki yana sauka daidai nisan nan tare da ita.
 4. Danna **Enter**, **Space** ko **Escape** don gamawa. Enter da Space suna gamawa ne kawai idan ba a rubuta komai ba.

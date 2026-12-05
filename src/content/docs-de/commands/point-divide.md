@@ -2,8 +2,8 @@
 title: "PointDivide-Befehl — Punkte in gleichen Längen entlang eines Objekts setzen"
 description: "Der Befehl PointDivide teilt eine Linie, Polylinie, einen Bogen, Kreis, eine Ellipse oder einen Spline in gleich lange Abschnitte und setzt an jeder Teilung einen Punkt; während Sie die Anzahl eingeben, erscheinen sie in der Vorschau."
 keywords: ["CAD Teilen-Befehl", "Linie in gleiche Teile teilen CAD", "Punkte entlang eines Objekts CAD", "pointdivide", "kulmanlab"]
-group: edit
-order: 17
+group: shapes
+order: 12
 ---
 
 # Point Divide
@@ -12,7 +12,7 @@ Der Befehl `MitPunktenTeilen` setzt [Punkte](../point/), die ein Objekt in gleic
 
 ## Ein Objekt teilen
 
-1. Geben Sie `MitPunktenTeilen` im Terminal ein oder wählen Sie **Point Divide** im Dropdown des Edit-Panels.
+1. Geben Sie `MitPunktenTeilen` im Terminal ein oder wählen Sie **Point Divide** über den Pfeil an der Schaltfläche **Point** im Panel Shapes (oder halten Sie die Schaltfläche gedrückt).
 2. **Klicken Sie auf das Objekt** — eine Linie, Polylinie, einen Bogen, Kreis, eine Ellipse oder einen Spline. Alles andere wird abgelehnt, und Sie können erneut wählen.
 3. **Geben Sie die Anzahl der Abschnitte ein**, eine ganze Zahl von 2 bis 32767. Die Punkte erscheinen beim Tippen in der Vorschau auf dem Objekt.
 4. Drücken Sie **Enter** oder **Space**, um sie zu setzen. Der Befehl endet.

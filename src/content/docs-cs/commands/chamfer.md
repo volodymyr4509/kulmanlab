@@ -3,7 +3,7 @@ title: Příkaz Chamfer — zkosení rohu mezi dvěma úsečkami
 description: Příkaz Chamfer spojí dva objekty Line nebo Polyline přímým šikmým řezem. Zadáte dvě vzdálenosti — jednu podél každého objektu — a příkaz oba ořízne k těmto bodům a vloží spojovací úsečku.
 keywords: [CAD příkaz chamfer, zkosení úsečky CAD, šikmé oříznutí rohu, zkosení hrany CAD, kulmanlab]
 group: edit
-order: 12
+order: 13
 ---
 
 # Chamfer

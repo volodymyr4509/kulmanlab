@@ -3,7 +3,7 @@ title: "ArrayPolar 命令 — 在 KulmanLab CAD 中围绕中心复制对象"
 description: "ArrayPolar 命令把所选对象围绕一个中心点复制——指定数量的项目分布在整圈或其一部分上，副本可以随绕行而旋转，也可以保持自身方向。"
 keywords: ["CAD 环形阵列", "圆形图案 CAD", "围绕点复制对象 CAD", "arraypolar", "kulmanlab"]
 group: edit
-order: 16
+order: 17
 ---
 
 # Array Polar

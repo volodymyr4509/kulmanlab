@@ -3,7 +3,7 @@ title: "Perintah Explode — pecahkan polyline atau blok kepada bahagiannya"
 description: "Perintah Explode memecahkan polyline kepada entiti Line dan Arc, atau rujukan blok kepada entiti yang dilukis bloknya, di tempatnya. Kepingannya kelihatan tepat seperti asal."
 keywords: [arahan explode CAD, letupkan polyline CAD, pecahkan polyline kepada garis, tukar polyline kepada line dan arc, kulmanlab]
 group: edit
-order: 19
+order: 20
 ---
 
 # Explode

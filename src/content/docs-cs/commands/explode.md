@@ -3,7 +3,7 @@ title: "Příkaz Explode — rozložení polylinie nebo bloku na části"
 description: "Příkaz Explode rozloží polylinii na entity Line a Arc, nebo referenci bloku na entity, které kreslí její blok, na místě. Části vypadají přesně jako originál."
 keywords: [CAD příkaz explode, rozložení polyline CAD, rozdělení polyline na úsečky, převod polyline na line a arc, kulmanlab]
 group: edit
-order: 19
+order: 20
 ---
 
 # Explode

@@ -3,7 +3,7 @@ title: "Explode-komento — murtoviivan tai lohkon purkaminen osiinsa"
 description: "Explode-komento purkaa murtoviivan sen Line- ja Arc-entiteeteiksi tai lohkoviittauksen entiteeteiksi, joita sen lohko piirtää, paikallaan. Osat näyttävät täsmälleen alkuperäiseltä."
 keywords: [CAD explode-komento, polylinen räjäytys CAD, polylinen pilkkominen viivoiksi, polylinen muuntaminen line- ja arc-muotoon, kulmanlab]
 group: edit
-order: 19
+order: 20
 ---
 
 # Explode

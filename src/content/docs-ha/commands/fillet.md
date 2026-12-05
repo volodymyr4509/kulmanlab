@@ -3,7 +3,7 @@ title: Fillet — Zagaye Kusurwa da Baka Mai Taɓawa
 description: Umarnin Fillet yana zagaya kusurwa tsakanin sassa biyu na Line, Arc, Circle ko Polyline da baka mai taɓawa na radius da aka bayyana. Zagaya kusurwar polyline da kanta yana sanya bakan kai tsaye a cikinta; zagayawa a ratsa polyline buɗaɗɗiya yana haɗa gefuna biyu zuwa sabuwar polyline.
 keywords: [umarnin fillet CAD, zagaye kusurwa CAD, baka na fillet, baka mai taɓawa, fillet na polyline, fillet na baka, kulmanlab]
 group: edit
-order: 11
+order: 12
 ---
 
 # Fillet

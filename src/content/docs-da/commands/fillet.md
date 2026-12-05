@@ -3,7 +3,7 @@ title: Fillet-kommando — Afrund et Hjørne med en Tangentbue
 description: Fillet-kommandoen afrunder et hjørne mellem to Line-, Arc-, Circle- eller Polyline-segmenter med en tangentbue med en angivet radius. At afrunde en polylinjes eget hjørne indsætter buen direkte i den; at afrunde over en åben polylinje sammenlægger begge sider til en ny polylinje.
 keywords: [CAD fillet-kommando, afrund hjørne CAD, fillet-bue, tangentbue, polylinje fillet, bue fillet, kulmanlab]
 group: edit
-order: 11
+order: 12
 ---
 
 # Fillet

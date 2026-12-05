@@ -3,7 +3,7 @@ title: "Chamfer ਕਮਾਂਡ — ਦੋ ਲਾਈਨਾਂ ਵਿਚਕਾਰ
 description: "Chamfer ਕਮਾਂਡ ਦੋ Line ਜਾਂ Polyline ਐਂਟਿਟੀਜ਼ ਨੂੰ ਸਿੱਧੇ ਵਿਕਰਣ ਕੱਟ ਨਾਲ ਜੋੜਦੀ ਹੈ। ਤੁਸੀਂ ਦੋ ਦੂਰੀਆਂ ਨਿਰਧਾਰਤ ਕਰਦੇ ਹੋ — ਹਰੇਕ ਐਂਟਿਟੀ ਦੇ ਨਾਲ ਇੱਕ — ਅਤੇ ਕਮਾਂਡ ਦੋਵਾਂ ਨੂੰ ਉਹਨਾਂ ਪੁਆਇੰਟਾਂ ਤੱਕ ਟ੍ਰਿਮ ਕਰਦੀ ਹੈ ਅਤੇ ਇੱਕ ਜੋੜਨ ਵਾਲੀ ਲਾਈਨ ਸ਼ਾਮਲ ਕਰਦੀ ਹੈ।"
 keywords: [CAD chamfer ਕਮਾਂਡ, chamfer ਲਾਈਨ CAD, ਵਿਕਰਣ ਕੋਨਾ ਕੱਟ, ਬੀਵਲ ਕੋਨਾ CAD, kulmanlab]
 group: edit
-order: 12
+order: 13
 ---
 
 # Chamfer

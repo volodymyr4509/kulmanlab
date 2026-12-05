@@ -26,6 +26,8 @@ Velkommen til **KulmanLab CAD**s kommandoreferanse. [KulmanLab CAD](https://kulm
 | [Spline CV](./commands/spline-cv/) | Tegn en spline ved å plassere kontrollpunkter |
 | [Spline Fit](./commands/spline-fit/) | Tegn en spline som går gjennom klikkede punkter |
 | [Point](./commands/point/) | Plasser punkter på klikkede eller innskrevne posisjoner |
+| [Point Divide](./commands/point-divide/) | Plasser punkter som deler et objekt i like lengder |
+| [Point Interval](./commands/point-interval/) | Plasser punkter med fast avstand langs et objekt |
 
 ## Rediger
 
@@ -37,10 +39,9 @@ Velkommen til **KulmanLab CAD**s kommandoreferanse. [KulmanLab CAD](https://kulm
 | [Mirror](./commands/mirror/) | Speilvend markerte entiteter over en linje |
 | [Scale](./commands/scale/) | Skaler markerte entiteter rundt et basispunkt |
 | [Align](./commands/align/) | Flytt, roter og eventuelt skaler entiteter ved hjelp av punktpar |
+| [Stretch](./commands/stretch/) | Flytt punktene innenfor markeringsvinduet og la resten stå |
 | [Array Grid](./commands/array-grid/) | Lag et rutenett av kopier fra markerte entiteter |
 | [Array Polar](./commands/array-polar/) | Gjenta objekter rundt et sentrum |
-| [Point Divide](./commands/point-divide/) | Plasser punkter som deler et objekt i like lengder |
-| [Point Interval](./commands/point-interval/) | Plasser punkter med fast avstand langs et objekt |
 | [Delete](./commands/delete/) | Fjern markerte entiteter fra tegningen |
 | [Trim](./commands/trim/) | Trim et linjesegment ved skjæringspunktene |
 | [Extend](./commands/extend/) | Forleng en linje til nærmeste grenseskjæring |

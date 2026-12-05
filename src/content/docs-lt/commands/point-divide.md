@@ -2,8 +2,8 @@
 title: "Komanda PointDivide — taškai vienodais ilgiais išilgai objekto"
 description: "Komanda PointDivide padalija liniją, poliliniją, lanką, apskritimą, elipsę ar splainą į vienodo ilgio atkarpas ir kiekvienoje dalybos vietoje padeda tašką; rašant atkarpų skaičių jie rodomi peržiūroje."
 keywords: ["CAD dalijimo komanda", "linijos dalijimas į lygias dalis CAD", "taškai išilgai objekto CAD", "pointdivide", "kulmanlab"]
-group: edit
-order: 17
+group: shapes
+order: 12
 ---
 
 # Point Divide
@@ -12,7 +12,7 @@ Komanda `DalytiTaškais` padeda [taškus](../point/), kurie padalija objektą į
 
 ## Objekto dalijimas
 
-1. Terminale įveskite `DalytiTaškais` arba skydelio Edit išskleidžiamajame meniu pasirinkite **Point Divide**.
+1. Terminale įveskite `DalytiTaškais` arba pasirinkite **Point Divide** iš skydelio Shapes mygtuko **Point** rodyklės (arba palaikykite mygtuką nuspaustą).
 2. **Spustelėkite objektą** — liniją, poliliniją, lanką, apskritimą, elipsę ar splainą. Kita atmetama, ir galite rinktis iš naujo.
 3. **Įveskite atkarpų skaičių** — sveikąjį skaičių nuo 2 iki 32767. Rašant taškai rodomi objekte peržiūroje.
 4. Paspauskite **Enter** arba **Space**, kad juos padėtumėte. Komanda baigiasi.

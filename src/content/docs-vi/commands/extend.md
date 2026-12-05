@@ -3,7 +3,7 @@ title: Extend — Kéo Dài Thực Thể Đến Ranh Giới Gần Nhất
 description: Lệnh Extend kéo dài điểm cuối gần nhất của một Line, Arc, Ellipse hoặc Polyline mở đang di chuyển qua đến giao điểm gần nhất với thực thể khác. Bản xem trước trực tiếp hiển thị thực thể được kéo dài trước khi nhấp.
 keywords: [lệnh extend CAD, kéo dài đường thẳng CAD, kéo dài cung CAD, kéo dài hình elip CAD, kéo dài đường đa đoạn CAD, kéo dài thực thể đến ranh giới, xem trước hover kéo dài, kulmanlab]
 group: edit
-order: 9
+order: 10
 ---
 
 # Extend

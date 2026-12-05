@@ -3,7 +3,7 @@ title: Trim — גזירת קטעים בחיתוכים
 description: פקודת Trim מסירה את החלק של Line, Arc, Circle, Ellipse או Polyline בין שתי נקודות חיתוך סמוכות הקרובות ביותר לסמן. התצוגה המקדימה מציגה בדיוק איזה קטע ייגזר לפני שאתם לוחצים.
 keywords: [פקודת trim CAD, גיזום קו CAD, גיזום מעגל CAD, גיזום קשת CAD, גיזום אליפסה CAD, גיזום פוליליין CAD, חיתוך צומת קו, תצוגה מקדימה גיזום בריחוף, kulmanlab]
 group: edit
-order: 8
+order: 9
 ---
 
 # Trim

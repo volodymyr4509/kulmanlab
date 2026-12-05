@@ -3,7 +3,7 @@ title: คำสั่ง Fillet — ทำมุมโค้งด้วยส�
 description: คำสั่ง Fillet ทำมุมโค้งระหว่างส่วน Line, Arc, Circle หรือ Polyline สองส่วนด้วยส่วนโค้งสัมผัสที่มีรัศมีที่ระบุ การทำมุมโค้งที่มุมของ polyline เองจะแทรกส่วนโค้งเข้าไปในนั้นโดยตรง การทำมุมโค้งข้าม polyline ที่เปิดจะรวมทั้งสองด้านเข้าเป็น polyline ใหม่
 keywords: [คำสั่ง fillet CAD, ทำมุมโค้ง CAD, ส่วนโค้ง fillet, ส่วนโค้งสัมผัส, fillet polyline, fillet ส่วนโค้ง, kulmanlab]
 group: edit
-order: 11
+order: 12
 ---
 
 # Fillet

@@ -3,7 +3,7 @@ title: Redo-commando — Ongedaan gemaakte acties opnieuw toepassen
 description: Het Redo-commando past de laatste door Undo teruggedraaide actie opnieuw toe en gaat zo voorwaarts door de geschiedenisstack. Redo is alleen beschikbaar na een Undo en wordt gewist zodra een nieuwe tekenactie wordt uitgevoerd.
 keywords: [CAD redo commando, redo geschiedenis CAD, actie opnieuw toepassen CAD, undo redo CAD, browser persistente redo, kulmanlab]
 group: edit
-order: 14
+order: 15
 ---
 
 # Redo

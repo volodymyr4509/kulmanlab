@@ -3,7 +3,7 @@ title: Arahan Extend — Regangkan Entiti ke Sempadan Terdekat
 description: Arahan Extend meregangkan titik akhir terdekat Line, Arc, Ellipse atau Polyline terbuka yang dituding ke persimpangan terdekat dengan entiti lain. Pratonton langsung menunjukkan entiti yang dipanjangkan sebelum anda mengklik.
 keywords: [arahan panjang CAD, panjangkan garis CAD, panjangkan lengkok CAD, panjangkan elips CAD, panjangkan polyline CAD, regangkan entiti ke sempadan, pratonton hover panjang, kulmanlab]
 group: edit
-order: 9
+order: 10
 ---
 
 # Extend

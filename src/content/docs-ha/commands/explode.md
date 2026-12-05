@@ -3,7 +3,7 @@ title: "Umarnin Explode — raba polyline ko block zuwa sassansa"
 description: "Umarnin Explode yana raba polyline zuwa abubuwan Line da Arc ɗinsa, ko block reference zuwa abubuwan da block ɗinsa ke zanawa, a wurin. Guntayen suna kama da asalin daidai."
 keywords: [umarnin explode CAD, fashe polyline CAD, rarraba polyline zuwa layuka, canza polyline zuwa line da arc, kulmanlab]
 group: edit
-order: 19
+order: 20
 ---
 
 # Explode

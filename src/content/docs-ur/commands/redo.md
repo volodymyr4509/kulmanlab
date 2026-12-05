@@ -3,7 +3,7 @@ title: "Redo کمانڈ — واپس لیے گئے اعمال دوبارہ لا�
 description: "Redo کمانڈ Undo کے ذریعے پلٹائے گئے آخری عمل کو دوبارہ لاگو کرتی ہے، تاریخ اسٹیک میں آگے بڑھتی ہے۔ Redo صرف Undo کے بعد دستیاب ہوتی ہے اور کوئی نئی ڈرائنگ عمل ہونے پر فوری طور پر صاف ہو جاتی ہے۔"
 keywords: [CAD redo کمانڈ, redo تاریخ CAD, عمل دوبارہ لاگو CAD, undo redo CAD, براؤزر مستقل redo, kulmanlab]
 group: edit
-order: 14
+order: 15
 ---
 
 # Redo

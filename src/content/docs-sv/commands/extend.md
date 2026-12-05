@@ -3,7 +3,7 @@ title: Extend — Förläng en Entitet till Närmaste Gräns
 description: Extend-kommandot förlänger den närmaste ändpunkten på en Line, Arc, Ellipse eller öppen Polyline du hovrar över till den närmaste skärningen med en annan entitet. En live-förhandsgranskning visar den förlängda entiteten innan du klickar.
 keywords: [CAD extend-kommando, förläng linje CAD, förläng båge CAD, förläng ellips CAD, förläng polylinje CAD, förläng entitet till gräns, hover-förhandsgranskning extend, kulmanlab]
 group: edit
-order: 9
+order: 10
 ---
 
 # Extend

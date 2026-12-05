@@ -3,7 +3,7 @@ title: "Commande Explode — décomposer une polyligne ou un bloc en ses parties
 description: "La commande Explode décompose une polyligne en ses entités Line et Arc, ou une référence de bloc en les entités que dessine son bloc, sur place. Les morceaux ont exactement l’aspect de l’original."
 keywords: [commande explode CAO, exploser polyligne CAO, décomposer polyligne en lignes, convertir polyligne en ligne et arc, kulmanlab]
 group: edit
-order: 19
+order: 20
 ---
 
 # Explode

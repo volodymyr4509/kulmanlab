@@ -2,8 +2,8 @@
 title: "PointDivide-kommando — placér punkter med lige store længder langs et objekt"
 description: "PointDivide-kommandoen deler en linje, polylinje, bue, cirkel, ellipse eller spline i stykker af samme længde og placerer et punkt ved hver deling, med forhåndsvisning, mens du skriver antallet af stykker."
 keywords: ["CAD del-kommando", "del linje i lige store dele CAD", "punkter langs objekt CAD", "pointdivide", "kulmanlab"]
-group: edit
-order: 17
+group: shapes
+order: 12
 ---
 
 # Point Divide
@@ -12,7 +12,7 @@ Kommandoen `InddelMedPunkter` placerer [punkter](../point/), der deler et objekt
 
 ## Del et objekt
 
-1. Skriv `InddelMedPunkter` i terminalen eller vælg **Point Divide** i rullemenuen i panelet Edit.
+1. Skriv `InddelMedPunkter` i terminalen eller vælg **Point Divide** fra pilen på knappen **Point** i panelet Shapes (eller hold knappen nede).
 2. **Klik på objektet** — en linje, polylinje, bue, cirkel, ellipse eller spline. Alt andet afvises, og du kan vælge igen.
 3. **Skriv antallet af stykker**, et helt tal fra 2 til 32767. Punkterne vises på objektet, mens du skriver.
 4. Tryk **Enter** eller **Space** for at placere dem. Kommandoen afsluttes.

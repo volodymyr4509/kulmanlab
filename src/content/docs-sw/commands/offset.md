@@ -3,7 +3,7 @@ title: "Offset Command — Create Parallel Copies at a Fixed Distance"
 description: "Amri ya Offset huunda nakala sambamba ya Line, Circle, Arc, Ellipse, Polyline au Spline kwa umbali ulioandikwa. Umbali huingizwa mara moja na kutumika tena. Bonyezo la upande huamua upande nakala inaonekana."
 keywords: [CAD offset command, parallel copy CAD, offset line CAD, offset circle CAD, offset polyline CAD, concentric offset, kulmanlab]
 group: edit
-order: 10
+order: 11
 ---
 
 # Offset

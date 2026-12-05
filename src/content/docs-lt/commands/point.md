@@ -13,6 +13,9 @@ Komanda `Taškas` deda tašką kiekvieno pasirinkimo metu ir lieka aktyvi, kol p
 ## Taškų dėjimas
 
 1. Terminale įveskite `Taškas` arba spustelėkite **Point** — paskutinį skydelio Shapes mygtuką.
+
+   Šio mygtuko rodyklė (arba nuspaustas mygtukas) taip pat rodo [Point Divide](../point-divide/) ir [Point Interval](../point-interval/). Tada mygtukas rodo pasirinktą komandą ir paleidžia ją spustelėjus, kol puslapis įkeliamas iš naujo.
+
 2. **Spustelėkite**, kur turi būti taškas, arba įveskite `X,Y` ir paspauskite **Enter** tiksliai padėčiai. Kiekvienas pasirinkimas deda tašką, o terminalas įrašo jo koordinates; komanda lieka aktyvi kitam taškui.
 3. Arba užrakinkite kryptį nuo [vektorinio smeigtuko](../../interface/vector-pins/) ir įveskite atstumą — taškas nusileidžia lygiai tokiu atstumu išilgai jos.
 4. Norėdami baigti, paspauskite **Enter**, **Space** arba **Escape**. Enter ir Space baigia tik tada, kai nieko neįvedama.

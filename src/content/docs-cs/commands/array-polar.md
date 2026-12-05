@@ -3,7 +3,7 @@ title: "Příkaz ArrayPolar — kopírování objektů kolem středu v KulmanLab
 description: "Příkaz ArrayPolar zkopíruje vybrané objekty kolem středového bodu — daný počet položek rozmístěných po celém kruhu nebo jeho části, s kopiemi, které se při obíhání otáčejí nebo si drží vlastní orientaci."
 keywords: ["CAD polární pole", "kruhový vzor CAD", "kopírování objektů kolem bodu CAD", "arraypolar", "kulmanlab"]
 group: edit
-order: 16
+order: 17
 ---
 
 # Array Polar

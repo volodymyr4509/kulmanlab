@@ -3,7 +3,7 @@ title: Commande Array Grid — Répéter des entités en lignes et colonnes
 description: La commande Array Grid crée une grille rectangulaire de copies à partir des entités sélectionnées — tapez le nombre de lignes, de colonnes et l'espacement entre elles directement dans le terminal, sans avoir à cliquer de points.
 keywords: [commande array CAO, arraygrid, array rectangulaire CAO, motif de grille CAO, répéter entités CAO, copier array CAO, kulmanlab]
 group: edit
-order: 15
+order: 16
 ---
 
 # Array Grid

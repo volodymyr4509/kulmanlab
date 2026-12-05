@@ -2,8 +2,8 @@
 title: "Příkaz PointInterval — body v pevném rozestupu podél objektu"
 description: "Příkaz PointInterval umístí body v zadaném rozestupu podél úsečky, polylinie, oblouku, kružnice, elipsy nebo spline, od konce, u kterého kliknete, a při psaní délky je zobrazuje v náhledu."
 keywords: ["body v intervalu CAD", "body v pevné vzdálenosti po úsečce CAD", "CAD měření podél objektu", "pointinterval", "kulmanlab"]
-group: edit
-order: 18
+group: shapes
+order: 13
 ---
 
 # Point Interval
@@ -12,7 +12,7 @@ Příkaz `BodyPoIntervalech` umístí [body](../point/) v pevném rozestupu pod�
 
 ## Body v intervalu
 
-1. Napište `BodyPoIntervalech` do terminálu nebo zvolte **Point Interval** v rozbalovací nabídce panelu Edit.
+1. Napište `BodyPoIntervalech` do terminálu nebo zvolte **Point Interval** pod šipkou na tlačítku **Point** v panelu Shapes (nebo tlačítko podržte).
 2. **Klikněte na objekt u konce, od kterého se má začít** — úsečku, polylinii, oblouk, kružnici, elipsu nebo spline. Cokoli jiného se odmítne a můžete vybrat znovu.
 3. **Napište délku intervalu.** Body se při psaní zobrazují na objektu.
 4. Stisknutím **Enter** nebo **Space** je umístíte. Příkaz skončí.

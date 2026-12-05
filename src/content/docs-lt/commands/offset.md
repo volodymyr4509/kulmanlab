@@ -3,7 +3,7 @@ title: Offset komanda — lygiagrečių kopijų kūrimas fiksuotu atstumu
 description: Offset komanda sukuria lygiagrečią Line, Circle, Arc, Ellipse, Polyline ar Spline kopiją įvestu atstumu. Atstumas įvedamas vieną kartą ir naudojamas keliems poslinkiams. Pusės spustelėjimas nustato, kuria kryptimi atsiranda kopija.
 keywords: [CAD offset komanda, lygiagreti kopija CAD, linijos poslinkis CAD, apskritimo poslinkis CAD, polilinijos poslinkis CAD, koncentrinis poslinkis, kulmanlab]
 group: edit
-order: 10
+order: 11
 ---
 
 # Offset

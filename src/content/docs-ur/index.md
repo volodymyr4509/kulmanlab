@@ -26,6 +26,8 @@ order: 1
 | [Spline CV](./commands/spline-cv/) | کنٹرول ورٹیسز رکھ کر ایک اسپلائن کھینچیں |
 | [Spline Fit](./commands/spline-fit/) | کلک کیے گئے نقاط سے گزرتا ہوا ایک اسپلائن کھینچیں |
 | [Point](./commands/point/) | کلک یا ٹائپ کی گئی پوزیشنوں پر نقطے رکھیں |
+| [Point Divide](./commands/point-divide/) | شے کو برابر لمبائیوں میں تقسیم کرنے والے نقطے رکھیں |
+| [Point Interval](./commands/point-interval/) | شے کے ساتھ مقررہ فاصلے پر نقطے رکھیں |
 
 ## ترمیم
 
@@ -37,6 +39,7 @@ order: 1
 | [Mirror](./commands/mirror/) | ایک لائن کے پار منتخب اشیاء کا آئینہ بنائیں |
 | [Scale](./commands/scale/) | ایک بنیادی نقطے کے گرد منتخب اشیاء کا پیمانہ تبدیل کریں |
 | [Align](./commands/align/) | پوائنٹ جوڑوں کا استعمال کرتے ہوئے اشیاء منتقل، گھمائیں اور اختیاری طور پر اسکیل کریں |
+| [Stretch](./commands/stretch/) | انتخاب کی ونڈو کے اندر کے نقطے منتقل کریں اور باقی کو اپنی جگہ رکھیں |
 | [Delete](./commands/delete/) | ڈرائنگ سے منتخب اشیاء حذف کریں |
 | [Trim](./commands/trim/) | لائن سیگمنٹ کو اس کے تقاطع پر تراشیں |
 | [Extend](./commands/extend/) | قریب ترین سرحدی تقاطع تک لائن کو بڑھائیں |
@@ -50,8 +53,6 @@ order: 1
 | [Redo](./commands/redo/) | آخری واپس کیے گئے عمل کو دوبارہ کریں |
 | [Array Grid](./commands/array-grid/) | منتخب اشیاء کو قطاروں اور کالموں کے مستطیل گرڈ میں دہرائیں |
 | [Array Polar](./commands/array-polar/) | مرکزی نقطے کے گرد اشیاء دہرائیں |
-| [Point Divide](./commands/point-divide/) | شے کو برابر لمبائیوں میں تقسیم کرنے والے نقطے رکھیں |
-| [Point Interval](./commands/point-interval/) | شے کے ساتھ مقررہ فاصلے پر نقطے رکھیں |
 
 ## تشریح
 

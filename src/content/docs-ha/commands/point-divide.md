@@ -2,8 +2,8 @@
 title: "Umarnin PointDivide — sanya maki a tsawon daidai tare da abu"
 description: "Umarnin PointDivide yana raba layi, polyline, baka, da'ira, ellipse ko spline zuwa ɓangarori masu tsawo daidai kuma yana sanya maki a kowane rabo, yana nuna su yayin da kake rubuta adadin ɓangarori."
 keywords: ["umarnin raba na CAD", "raba layi zuwa sassa daidai CAD", "maki tare da abu CAD", "pointdivide", "kulmanlab"]
-group: edit
-order: 17
+group: shapes
+order: 12
 ---
 
 # Point Divide
@@ -12,7 +12,7 @@ Umarnin `RabaDaƊigo` yana sanya [maki](../point/) da ke raba abu zuwa ɓangaror
 
 ## Raba abu
 
-1. Rubuta `RabaDaƊigo` a tashar umarni ko zaɓi **Point Divide** daga jerin zaɓin kwamitin Edit.
+1. Rubuta `RabaDaƊigo` a tashar umarni ko zaɓi **Point Divide** daga kibiyar da ke kan maɓallin **Point** a kwamitin Shapes (ko ka riƙe maɓallin a danne).
 2. **Danna abin** — layi, polyline, baka, da'ira, ellipse ko spline. Ana ƙin duk wani abu daban, kuma za ka iya sake zaɓe.
 3. **Rubuta adadin ɓangarori**, cikakkiyar lamba daga 2 zuwa 32767. Ana ganin makin a kan abin yayin da kake rubutu.
 4. Danna **Enter** ko **Space** don sanya su. Umarnin ya ƙare.

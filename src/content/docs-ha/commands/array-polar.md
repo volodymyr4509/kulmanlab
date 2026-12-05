@@ -3,7 +3,7 @@ title: "Umarnin ArrayPolar — kwafi abubuwa a kewayen tsakiya a KulmanLab CAD"
 description: "Umarnin ArrayPolar yana kwafar abubuwan da aka zaɓa a kewayen wurin tsakiya — adadin abubuwa da aka shimfiɗa a kan cikakken juyi ko ɓangare na shi, tare da kwafi da ke juyawa yayin zagayawa ko su riƙe alkiblarsu."
 keywords: ["polar array CAD", "tsarin zagaye CAD", "kwafi abubuwa a kewayen wuri CAD", "arraypolar", "kulmanlab"]
 group: edit
-order: 16
+order: 17
 ---
 
 # Array Polar

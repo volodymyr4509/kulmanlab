@@ -3,7 +3,7 @@ title: أمر Trim — قص المقاطع عند التقاطعات
 description: يحذف أمر Trim الجزء من Line أو Arc أو Circle أو Ellipse أو Polyline الواقع بين نقطتَي تقاطع متجاورتين أقرب إلى المؤشر. تُظهر المعاينة بالضبط المقطع الذي سيُقطع قبل النقر.
 keywords: [أمر قص CAD, قص خط CAD, قص دائرة CAD, قص قوس CAD, قص قطع ناقص CAD, قص خط متعدد CAD, قطع خط عند التقاطع, معاينة القص, kulmanlab]
 group: edit
-order: 8
+order: 9
 ---
 
 # Trim

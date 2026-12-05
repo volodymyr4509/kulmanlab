@@ -3,7 +3,7 @@ title: "Offset ਕਮਾਂਡ — ਇੱਕ ਸਥਿਰ ਦੂਰੀ 'ਤੇ �
 description: "Offset ਕਮਾਂਡ ਟਾਈਪ ਕੀਤੀ ਦੂਰੀ 'ਤੇ Line, Circle, Arc, Ellipse, Polyline ਜਾਂ Spline ਦੀ ਸਮਾਂਤਰ ਕਾਪੀ ਬਣਾਉਂਦੀ ਹੈ। ਦੂਰੀ ਇੱਕ ਵਾਰ ਦਾਖਲ ਕੀਤੀ ਜਾਂਦੀ ਹੈ ਅਤੇ ਕਈ ਆਫਸੈੱਟਾਂ ਲਈ ਵਰਤੀ ਜਾਂਦੀ ਹੈ। ਸਾਈਡ 'ਤੇ ਕਲਿੱਕ ਤੈਅ ਕਰਦਾ ਹੈ ਕਿ ਕਾਪੀ ਕਿਸ ਪਾਸੇ ਬਣੇਗੀ।"
 keywords: [CAD ਆਫਸੈੱਟ ਕਮਾਂਡ, ਸਮਾਂਤਰ ਕਾਪੀ CAD, ਆਫਸੈੱਟ ਲਾਈਨ CAD, ਆਫਸੈੱਟ ਸਰਕਲ CAD, ਆਫਸੈੱਟ ਪੌਲੀਲਾਈਨ CAD, ਸਮਕੇਂਦਰੀ ਆਫਸੈੱਟ, kulmanlab]
 group: edit
-order: 10
+order: 11
 ---
 
 # Offset

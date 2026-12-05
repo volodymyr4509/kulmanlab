@@ -3,7 +3,7 @@ title: Offset Command — Gumawa ng Parallel Copy sa Fixed na Distansya
 description: Gumagawa ang Offset command ng parallel copy ng isang Line, Circle, Arc, Ellipse, Polyline o Spline sa naka-type na distansya. Isang beses lang i-type ang distansya at magagamit muli ito para sa maraming offset. Ang side-click ang nagtatakda kung saang direksyon lalabas ang copy.
 keywords: [CAD offset command, parallel copy CAD, offset line CAD, offset circle CAD, offset polyline CAD, concentric offset, kulmanlab]
 group: edit
-order: 10
+order: 11
 ---
 
 # Offset

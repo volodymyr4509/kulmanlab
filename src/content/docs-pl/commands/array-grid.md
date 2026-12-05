@@ -3,7 +3,7 @@ title: Array Grid — Powielanie elementów w wierszach i kolumnach
 description: Polecenie Array Grid tworzy prostokątną siatkę kopii z zaznaczonych elementów — wpisz liczbę wierszy, kolumn i odstęp między nimi bezpośrednio w terminalu, bez konieczności klikania punktów.
 keywords: [polecenie array CAD, arraygrid, prostokątny array CAD, wzór siatki CAD, powielanie elementów CAD, kopiowanie array CAD, kulmanlab]
 group: edit
-order: 15
+order: 16
 ---
 
 # Array Grid

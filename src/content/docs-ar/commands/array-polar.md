@@ -3,7 +3,7 @@ title: "أمر ArrayPolar — نسخ الكائنات حول نقطة مركز �
 description: "ينسخ أمر ArrayPolar الكائنات المحددة حول نقطة مركز — عدد محدد من العناصر موزعة على دورة كاملة أو جزء منها، بنسخ تدور أثناء دورانها أو تحتفظ باتجاهها الأصلي."
 keywords: ["مصفوفة قطبية CAD", "نمط دائري CAD", "نسخ الكائنات حول نقطة CAD", "arraypolar", "kulmanlab"]
 group: edit
-order: 16
+order: 17
 ---
 
 # Array Polar

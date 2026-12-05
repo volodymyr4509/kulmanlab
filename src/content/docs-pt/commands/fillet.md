@@ -3,7 +3,7 @@ title: Comando Fillet — Arredondar um Canto com um Arco Tangente
 description: O comando Fillet arredonda um canto entre dois segmentos Line, Arc, Circle ou Polyline com um arco tangente de um raio especificado. Arredondar o próprio canto de uma polilinha insere o arco diretamente nela; arredondar através de uma polilinha aberta funde ambos os lados em uma nova polilinha.
 keywords: [comando fillet CAD, arredondar canto CAD, arco de filete, arco tangente, filete de polilinha, filete de arco, kulmanlab]
 group: edit
-order: 11
+order: 12
 ---
 
 # Fillet

@@ -3,7 +3,7 @@ title: Extend — Estender uma Entidade até o Limite Próximo
 description: O comando Extend estica o ponto final mais próximo de uma Line, Arc, Ellipse ou Polyline aberta sob hover até a primeira interseção com outra entidade. Uma pré-visualização ao vivo mostra a entidade estendida antes de clicar.
 keywords: [comando extend CAD, estender linha CAD, estender arco CAD, estender elipse CAD, estender polilinha CAD, esticar entidade até limite, pré-visualização hover extend, kulmanlab]
 group: edit
-order: 9
+order: 10
 ---
 
 # Extend

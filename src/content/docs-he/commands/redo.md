@@ -3,7 +3,7 @@ title: Redo — ביצוע חוזר של פעולות שבוטלו ב-KulmanLab 
 description: פקודת Redo מחילה מחדש את הפעולה האחרונה שבוטלה על ידי Undo, ומתקדמת קדימה במחסנית ההיסטוריה. Redo זמינה רק לאחר Undo ומתנקה ברגע שמתבצעת פעולת שרטוט חדשה כלשהי.
 keywords: [פקודת redo CAD, היסטוריית redo CAD, ביצוע חוזר של פעולה CAD, undo redo CAD, redo מתמיד בדפדפן, kulmanlab]
 group: edit
-order: 14
+order: 15
 ---
 
 # Redo

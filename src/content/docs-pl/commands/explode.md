@@ -3,7 +3,7 @@ title: "Polecenie Explode — rozbicie polilinii lub bloku na części"
 description: "Polecenie Explode rozbija polilinię na obiekty Line i Arc, a odniesienie do bloku na obiekty rysowane przez jego blok, w tym samym miejscu. Części wyglądają dokładnie jak oryginał."
 keywords: [polecenie explode CAD, eksplodowanie polilinii CAD, rozbijanie polilinii na linie, konwersja polilinii na line i arc, kulmanlab]
 group: edit
-order: 19
+order: 20
 ---
 
 # Explode

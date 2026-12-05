@@ -3,7 +3,7 @@ title: Perintah Offset — Membuat Salinan Paralel pada Jarak Tetap
 description: Perintah Offset membuat salinan paralel dari Line, Circle, Arc, Ellipse, Polyline, atau Spline pada jarak yang diketik. Jarak dimasukkan sekali dan digunakan ulang untuk beberapa offset. Klik sisi menentukan ke arah mana salinan muncul.
 keywords: [perintah offset CAD, salinan paralel CAD, offset garis CAD, offset lingkaran CAD, offset polyline CAD, offset konsentris, kulmanlab]
 group: edit
-order: 10
+order: 11
 ---
 
 # Offset

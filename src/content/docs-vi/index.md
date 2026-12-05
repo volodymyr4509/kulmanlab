@@ -26,6 +26,8 @@ Chào mừng bạn đến với tài liệu tham khảo lệnh **KulmanLab CAD**
 | [Spline CV](./commands/spline-cv/) | Vẽ spline bằng cách đặt các điểm kiểm soát |
 | [Spline Fit](./commands/spline-fit/) | Vẽ spline đi qua các điểm được bấm |
 | [Point](./commands/point/) | Đặt điểm tại vị trí đã nhấp hoặc đã gõ |
+| [Point Divide](./commands/point-divide/) | Đặt điểm chia một đối tượng thành các độ dài bằng nhau |
+| [Point Interval](./commands/point-interval/) | Đặt điểm cách nhau một khoảng cố định dọc đối tượng |
 
 ## Chỉnh Sửa
 
@@ -37,6 +39,7 @@ Chào mừng bạn đến với tài liệu tham khảo lệnh **KulmanLab CAD**
 | [Mirror](./commands/mirror/) | Đối xứng các đối tượng được chọn qua một đường |
 | [Scale](./commands/scale/) | Thay đổi tỉ lệ các đối tượng được chọn quanh điểm cơ sở |
 | [Align](./commands/align/) | Dịch chuyển, xoay và tùy chọn thu phóng đối tượng bằng cặp điểm |
+| [Stretch](./commands/stretch/) | Di chuyển các điểm trong khung chọn và giữ nguyên phần còn lại |
 | [Delete](./commands/delete/) | Xóa các đối tượng được chọn khỏi bản vẽ |
 | [Trim](./commands/trim/) | Cắt đoạn đường thẳng tại các giao điểm |
 | [Extend](./commands/extend/) | Kéo dài đường thẳng đến giao điểm ranh giới gần nhất |
@@ -50,8 +53,6 @@ Chào mừng bạn đến với tài liệu tham khảo lệnh **KulmanLab CAD**
 | [Redo](./commands/redo/) | Làm lại thao tác vừa hoàn tác |
 | [Array Grid](./commands/array-grid/) | Lặp lại đối tượng trong lưới hình chữ nhật gồm hàng và cột |
 | [Array Polar](./commands/array-polar/) | Lặp lại đối tượng quanh một điểm tâm |
-| [Point Divide](./commands/point-divide/) | Đặt điểm chia một đối tượng thành các độ dài bằng nhau |
-| [Point Interval](./commands/point-interval/) | Đặt điểm cách nhau một khoảng cố định dọc đối tượng |
 
 ## Chú Thích
 

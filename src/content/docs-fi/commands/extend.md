@@ -3,7 +3,7 @@ title: Extend-komento — Jatka Entiteettiä Lähimpään Rajaan
 description: Extend-komento jatkaa lähintä päätepistettä Line-, Arc-, Ellipse- tai avoimelle Polyline-entiteetille, jonka päällä pidät kohdistinta, lähimpään leikkauspisteeseen toisen entiteetin kanssa. Elävä esikatselu näyttää jatketun entiteetin ennen napsautusta.
 keywords: [CAD extend-komento, jatka viivaa CAD, jatka kaarta CAD, jatka ellipsiä CAD, jatka polylinea CAD, jatka entiteettiä rajaan, hover extend -esikatselu, kulmanlab]
 group: edit
-order: 9
+order: 10
 ---
 
 # Extend

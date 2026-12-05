@@ -2,8 +2,8 @@
 title: "Comando PointInterval — colocar puntos a una distancia fija a lo largo de un objeto"
 description: "El comando PointInterval coloca puntos a la distancia que escribes a lo largo de una línea, polilínea, arco, círculo, elipse o spline, empezando por el extremo junto al que haces clic, y los muestra en vista previa mientras escribes la longitud."
 keywords: ["puntos a intervalos CAD", "puntos a distancia fija sobre una línea CAD", "medir a lo largo de un objeto CAD", "pointinterval", "kulmanlab"]
-group: edit
-order: 18
+group: shapes
+order: 13
 ---
 
 # Point Interval
@@ -12,7 +12,7 @@ El comando `PuntosPorIntervalo` coloca [puntos](../point/) a una distancia fija 
 
 ## Colocar puntos a intervalos
 
-1. Escribe `PuntosPorIntervalo` en el terminal o elige **Point Interval** en el desplegable del panel Edit.
+1. Escribe `PuntosPorIntervalo` en el terminal o elige **Point Interval** en la flecha del botón **Point** del panel Shapes (o mantén pulsado el botón).
 2. **Haz clic en el objeto cerca del extremo desde el que empezar**: una línea, polilínea, arco, círculo, elipse o spline. Cualquier otra cosa se rechaza y puedes volver a elegir.
 3. **Escribe la longitud del intervalo.** Los puntos se previsualizan sobre el objeto mientras escribes.
 4. Pulsa **Enter** o **Space** para colocarlos. El comando termina.

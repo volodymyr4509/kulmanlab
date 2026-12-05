@@ -26,6 +26,8 @@ Welkom bij de **KulmanLab CAD**-opdrachtreferentie. [KulmanLab CAD](https://kulm
 | [Spline CV](./commands/spline-cv/) | Teken een spline door controlepunten te plaatsen |
 | [Spline Fit](./commands/spline-fit/) | Teken een spline die door aangeklikte punten loopt |
 | [Point](./commands/point/) | Plaats punten op geklikte of getypte posities |
+| [Point Divide](./commands/point-divide/) | Plaats punten die een object in gelijke lengtes verdelen |
+| [Point Interval](./commands/point-interval/) | Plaats punten op vaste afstand langs een object |
 
 ## Bewerken
 
@@ -37,6 +39,7 @@ Welkom bij de **KulmanLab CAD**-opdrachtreferentie. [KulmanLab CAD](https://kulm
 | [Mirror](./commands/mirror/) | Spiegel geselecteerde entiteiten over een lijn |
 | [Scale](./commands/scale/) | Schaal geselecteerde entiteiten rond een basispunt |
 | [Align](./commands/align/) | Verplaats, roteer en schaal optioneel entiteiten met puntparen |
+| [Stretch](./commands/stretch/) | Verplaats de punten binnen het selectievenster en houd de rest op zijn plaats |
 | [Delete](./commands/delete/) | Verwijder geselecteerde entiteiten uit de tekening |
 | [Trim](./commands/trim/) | Snijd een lijnsegment bij zijn snijpunten |
 | [Extend](./commands/extend/) | Verleng een lijn tot het dichtstbijzijnde snijpunt |
@@ -50,8 +53,6 @@ Welkom bij de **KulmanLab CAD**-opdrachtreferentie. [KulmanLab CAD](https://kulm
 | [Redo](./commands/redo/) | Herhaal de laatst ongedaan gemaakte actie |
 | [Array Grid](./commands/array-grid/) | Herhaal entiteiten in een rechthoekig raster van rijen en kolommen |
 | [Array Polar](./commands/array-polar/) | Herhaal objecten rond een middelpunt |
-| [Point Divide](./commands/point-divide/) | Plaats punten die een object in gelijke lengtes verdelen |
-| [Point Interval](./commands/point-interval/) | Plaats punten op vaste afstand langs een object |
 
 ## Annotatie
 

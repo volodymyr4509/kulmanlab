@@ -3,7 +3,7 @@ title: Polecenie Fillet — Zaokrąglanie narożnika łukiem stycznym
 description: Polecenie Fillet zaokrągla narożnik między dwoma segmentami Line, Arc, Circle lub Polyline łukiem stycznym o podanym promieniu. Zaokrąglenie własnego narożnika polilinii wstawia łuk bezpośrednio w nią; zaokrąglenie przez otwartą polilinię łączy obie strony w nową polilinię.
 keywords: [polecenie zaokrąglenia CAD, zaokrąglanie narożnika CAD, łuk zaokrąglenia, łuk styczny, zaokrąglenie polilinii, zaokrąglenie łuku, kulmanlab]
 group: edit
-order: 11
+order: 12
 ---
 
 # Fillet

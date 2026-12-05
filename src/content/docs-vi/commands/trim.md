@@ -3,7 +3,7 @@ title: Lệnh Trim — Cắt Đoạn Tại Giao Điểm
 description: Lệnh Trim xóa phần của Line, Arc, Circle, Ellipse hoặc Polyline giữa hai điểm giao nhau liền kề gần con trỏ nhất. Bản xem trước hiển thị chính xác đoạn nào sẽ bị cắt trước khi nhấp.
 keywords: [lệnh cắt CAD, cắt đường thẳng CAD, cắt hình tròn CAD, cắt cung CAD, cắt hình elip CAD, cắt đường đa đoạn CAD, cắt tại giao điểm, xem trước hover cắt, kulmanlab]
 group: edit
-order: 8
+order: 9
 ---
 
 # Trim

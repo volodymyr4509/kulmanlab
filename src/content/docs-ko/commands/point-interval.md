@@ -2,8 +2,8 @@
 title: "PointInterval 명령 — 객체를 따라 일정 간격으로 점 배치"
 description: "PointInterval 명령은 선, 폴리라인, 호, 원, 타원, 스플라인을 따라 입력한 길이 간격으로 점을 배치합니다. 클릭한 곳에 가까운 끝에서 시작하며, 길이를 입력하는 동안 미리 보여 줍니다."
 keywords: ["일정 간격 점 CAD", "선을 따라 일정 거리 점 CAD", "객체를 따라 측정 CAD", "pointinterval", "kulmanlab"]
-group: edit
-order: 18
+group: shapes
+order: 13
 ---
 
 # Point Interval
@@ -12,7 +12,7 @@ order: 18
 
 ## 일정 간격으로 점 배치
 
-1. 터미널에 `pointinterval`를 입력하거나 Edit 패널의 드롭다운에서 **Point Interval**을 선택합니다.
+1. 터미널에 `pointinterval`를 입력하거나 Shapes 패널의 **Point** 버튼에 있는 화살표에서 **Point Interval**을 선택합니다(또는 버튼을 길게 누릅니다).
 2. **시작할 끝 근처에서 객체를 클릭**합니다 — 선, 폴리라인, 호, 원, 타원 또는 스플라인. 그 밖의 것은 거부되며 다시 고를 수 있습니다.
 3. **간격 길이를 입력**합니다. 입력하는 동안 객체 위에 점이 미리 보입니다.
 4. **Enter** 또는 **Space**를 눌러 배치합니다. 명령이 끝납니다.

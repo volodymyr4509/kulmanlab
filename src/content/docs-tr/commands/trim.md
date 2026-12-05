@@ -3,7 +3,7 @@ title: Trim Komutu — Kesişimlerde Segment Kırpma
 description: Trim komutu, imlece en yakın iki komşu kesişim noktası arasındaki Line, Arc, Circle, Ellipse veya Polyline kısmını kaldırır. Önizleme, tıklamadan önce tam olarak hangi segmentin kesileceğini gösterir.
 keywords: [CAD trim komutu, çizgiyi kırp CAD, daireyi kırp CAD, yayı kırp CAD, elipsi kırp CAD, çoklu çizgiyi kırp CAD, kesişimde çizgi kes, imleç üzerine gelme kırp önizleme, kulmanlab]
 group: edit
-order: 8
+order: 9
 ---
 
 # Trim

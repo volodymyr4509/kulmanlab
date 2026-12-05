@@ -3,7 +3,7 @@ title: Offset コマンド — 固定距離で平行コピーを作成（KulmanL
 description: Offset コマンドは直線、円、円弧、楕円、ポリライン、スプラインの平行コピーを入力した距離で作成します。距離は一度入力すれば複数のオフセットで再利用されます。どちら側にコピーを作成するかはサイドクリックで決定します。
 keywords: [CAD オフセットコマンド, 平行コピー CAD, 直線オフセット CAD, 円オフセット CAD, ポリラインオフセット CAD, 同心オフセット, kulmanlab]
 group: edit
-order: 10
+order: 11
 ---
 
 # Offset（オフセット）

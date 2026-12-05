@@ -3,7 +3,7 @@ title: Offset-komento — Luo Rinnakkaisia Kopioita Etäisyydellä
 description: Offset-komento luo rinnakkaisen kopion Line-, Circle-, Arc-, Ellipse-, Polyline- tai Spline-entiteetistä kirjoitetulla etäisyydellä. Etäisyys syötetään kerran ja käytetään uudelleen useille siirtymille. Sivunapsautus määrää, mihin suuntaan kopio ilmestyy.
 keywords: [CAD offset-komento, rinnakkainen kopio CAD, offset viiva CAD, offset ympyrä CAD, offset polylinja CAD, samankeskinen offset, kulmanlab]
 group: edit
-order: 10
+order: 11
 ---
 
 # Offset

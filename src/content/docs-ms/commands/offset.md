@@ -3,7 +3,7 @@ title: Arahan Offset — Cipta Salinan Selari pada Jarak Tetap
 description: Arahan Offset mencipta salinan selari Line, Circle, Arc, Ellipse, Polyline atau Spline pada jarak bertaip. Jarak dimasukkan sekali dan digunakan semula untuk berbilang offset. Klik sisi menentukan arah salinan muncul.
 keywords: [arahan offset CAD, salinan selari CAD, offset garis CAD, offset bulatan CAD, offset poliline CAD, offset konsentrik, kulmanlab]
 group: edit
-order: 10
+order: 11
 ---
 
 # Offset

@@ -3,7 +3,7 @@ title: Příkaz Offset — vytvoření rovnoběžných kopií v pevné vzdáleno
 description: Příkaz Offset vytvoří rovnoběžnou kopii objektu Line, Circle, Arc, Ellipse, Polyline nebo Spline v napsané vzdálenosti. Vzdálenost se zadává jednou a používá se pro více odsazení. Kliknutí na stranu určuje, kam se kopie umístí.
 keywords: [CAD příkaz offset, rovnoběžná kopie CAD, odsazení úsečky CAD, odsazení kružnice CAD, odsazení polyline CAD, soustředné odsazení, kulmanlab]
 group: edit
-order: 10
+order: 11
 ---
 
 # Offset

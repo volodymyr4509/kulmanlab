@@ -3,7 +3,7 @@ title: Příkaz Delete — odstranění objektů z výkresu
 description: Příkaz Delete trvale odstraní vybrané objekty (lze vrátit zpět). Předem vybrané objekty se smažou okamžitě bez potvrzení. Klávesa Delete funguje jako globální zkratka i bez aktivace příkazu. Podporuje výběr jedním kliknutím i výběr oblastí.
 keywords: [CAD příkaz delete, odstranění objektů CAD, mazání objektů CAD, klávesa delete CAD, vrácení smazání CAD, kulmanlab]
 group: edit
-order: 7
+order: 8
 ---
 
 # Delete

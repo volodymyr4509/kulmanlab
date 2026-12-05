@@ -26,6 +26,8 @@ Barka da zuwa jerin umarni na **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 | [Spline CV](./commands/spline-cv/) | Zana spline ta sanya control vertices |
 | [Spline Fit](./commands/spline-fit/) | Zana spline wanda ke wucewa ta tabon da aka danna |
 | [Point](./commands/point/) | Sanya maki a wuraren da aka danna ko aka rubuta |
+| [Point Divide](./commands/point-divide/) | Sanya maki da ke raba abu zuwa tsawo daidai |
+| [Point Interval](./commands/point-interval/) | Sanya maki a tazara ta dindindin tare da abu |
 
 ## Gyara
 
@@ -37,6 +39,7 @@ Barka da zuwa jerin umarni na **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 | [Mirror](./commands/mirror/) | Yi madubi na abubuwan da aka zaɓa ta wani layi |
 | [Scale](./commands/scale/) | Canza girman abubuwan da aka zaɓa a kewayen tabon tushe |
 | [Align](./commands/align/) | Motsa, juya, da kuma zaɓi canza girman abubuwa ta amfani da nauʼin-nauʼin tabo |
+| [Stretch](./commands/stretch/) | Matsar da makin da ke cikin tagar zaɓi ka bar sauran a wurinsu |
 | [Delete](./commands/delete/) | Cire abubuwan da aka zaɓa daga zanen |
 | [Trim](./commands/trim/) | Yanke sashen layi a mahaɗarsa |
 | [Extend](./commands/extend/) | Tsawaita layi zuwa mahaɗar iyaka mafi kusa |
@@ -50,8 +53,6 @@ Barka da zuwa jerin umarni na **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 | [Redo](./commands/redo/) | Sake yin aikin ƙarshe da aka soke |
 | [Array Grid](./commands/array-grid/) | Maimaita abubuwa a cikin grid mai kusurwa huɗu na layuka da ginshiƙai |
 | [Array Polar](./commands/array-polar/) | Maimaita abubuwa a kewayen wurin tsakiya |
-| [Point Divide](./commands/point-divide/) | Sanya maki da ke raba abu zuwa tsawo daidai |
-| [Point Interval](./commands/point-interval/) | Sanya maki a tazara ta dindindin tare da abu |
 
 ## Bayani
 

@@ -3,7 +3,7 @@ title: "Lệnh Explode — tách polyline hoặc khối thành các phần"
 description: "Lệnh Explode tách một polyline thành các thực thể Line và Arc, hoặc một tham chiếu khối thành các thực thể mà khối của nó vẽ, ngay tại chỗ. Các phần trông y hệt bản gốc."
 keywords: [lệnh explode CAD, tách polyline CAD, tách polyline thành các đường thẳng, chuyển polyline thành line và arc, kulmanlab]
 group: edit
-order: 19
+order: 20
 ---
 
 # Explode

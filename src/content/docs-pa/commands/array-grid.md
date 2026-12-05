@@ -3,7 +3,7 @@ title: Array Grid ਕਮਾਂਡ — ਕਤਾਰਾਂ ਅਤੇ ਕਾਲਮ�
 description: Array Grid ਕਮਾਂਡ ਚੁਣੀਆਂ ਐਂਟਿਟੀਆਂ ਤੋਂ ਇੱਕ ਆਇਤਾਕਾਰ ਗਰਿੱਡ ਦੀਆਂ ਕਾਪੀਆਂ ਬਣਾਉਂਦੀ ਹੈ — ਕਤਾਰਾਂ, ਕਾਲਮਾਂ, ਅਤੇ ਉਹਨਾਂ ਦੇ ਵਿਚਕਾਰ ਦੀ ਦੂਰੀ ਦੀ ਗਿਣਤੀ ਸਿੱਧੇ ਟਰਮੀਨਲ ਵਿੱਚ ਟਾਈਪ ਕਰੋ, ਕਿਸੇ ਪੁਆਇੰਟ 'ਤੇ ਕਲਿੱਕ ਕਰਨ ਦੀ ਲੋੜ ਨਹੀਂ।
 keywords: [CAD array ਕਮਾਂਡ, arraygrid, ਆਇਤਾਕਾਰ array CAD, ਗਰਿੱਡ ਪੈਟਰਨ CAD, ਐਂਟਿਟੀਆਂ ਦੁਹਰਾਓ CAD, array ਕਾਪੀ ਕਰੋ CAD, kulmanlab]
 group: edit
-order: 15
+order: 16
 ---
 
 # Array Grid

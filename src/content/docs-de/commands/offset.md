@@ -3,7 +3,7 @@ title: offset — Parallele Kopien in einem festen Abstand erstellen
 description: Der Befehl offset erstellt eine parallele Kopie einer Linie, eines Kreises, eines Bogens, einer Ellipse, einer Polylinie oder eines Splines in einem eingegebenen Abstand. Der Abstand wird einmal eingegeben und für mehrere Versatze wiederverwendet. Ein Seitenklick bestimmt, in welche Richtung die Kopie erscheint.
 keywords: [CAD offset Befehl, parallele Kopie CAD, Linie versetzen CAD, Kreis versetzen CAD, Polylinie versetzen CAD, konzentrischer Versatz, kulmanlab]
 group: edit
-order: 10
+order: 11
 ---
 
 # Offset

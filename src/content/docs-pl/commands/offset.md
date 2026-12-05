@@ -3,7 +3,7 @@ title: Offset — Tworzenie równoległych kopii w stałej odległości
 description: Polecenie Offset tworzy równoległą kopię Linii, Okręgu, Łuku, Elipsy, Polilinii lub Splajnu przy wpisanej odległości. Odległość jest wprowadzana raz i ponownie używana przy wielu odsunięciach. Kliknięcie strony określa, w którym kierunku pojawi się kopia.
 keywords: [polecenie odsunięcia CAD, równoległa kopia CAD, odsunięcie linii CAD, odsunięcie okręgu CAD, odsunięcie polilinii CAD, odsunięcie współśrodkowe, kulmanlab]
 group: edit
-order: 10
+order: 11
 ---
 
 # Offset

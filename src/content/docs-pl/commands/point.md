@@ -13,6 +13,9 @@ Polecenie `Punkt` umieszcza punkt przy każdym wskazaniu i pozostaje aktywne, do
 ## Umieszczanie punktów
 
 1. Wpisz `Punkt` w terminalu albo kliknij **Point**, ostatni przycisk w panelu Shapes.
+
+   Strzałka na tym przycisku (lub jego przytrzymanie) pokazuje też [Point Divide](../point-divide/) i [Point Interval](../point-interval/). Przycisk pokazuje potem wybrane polecenie i uruchamia je kliknięciem, aż do przeładowania strony.
+
 2. **Kliknij** tam, gdzie ma być punkt, albo wpisz `X,Y` i naciśnij **Enter**, aby podać dokładne położenie. Każde wskazanie umieszcza punkt, a terminal zapisuje jego współrzędne; polecenie pozostaje aktywne dla następnego.
 3. Albo zablokuj kierunek od [szpilki wektora](../../interface/vector-pins/) i wpisz odległość — punkt ląduje dokładnie tak daleko wzdłuż niego.
 4. Naciśnij **Enter**, **Space** lub **Escape**, aby zakończyć. Enter i Space kończą tylko wtedy, gdy nic nie jest wpisywane.

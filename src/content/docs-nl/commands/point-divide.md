@@ -2,8 +2,8 @@
 title: "PointDivide-opdracht — punten op gelijke lengtes langs een object plaatsen"
 description: "De opdracht PointDivide deelt een lijn, polylijn, boog, cirkel, ellips of spline in stukken van gelijke lengte en plaatst een punt bij elke deling, met een voorbeeld terwijl u het aantal stukken typt."
 keywords: ["CAD verdeelopdracht", "lijn in gelijke delen verdelen CAD", "punten langs een object CAD", "pointdivide", "kulmanlab"]
-group: edit
-order: 17
+group: shapes
+order: 12
 ---
 
 # Point Divide
@@ -12,7 +12,7 @@ De opdracht `VerdeelMetPunten` plaatst [punten](../point/) die een object in stu
 
 ## Een object verdelen
 
-1. Typ `VerdeelMetPunten` in de terminal of kies **Point Divide** in het uitklapmenu van het Edit-paneel.
+1. Typ `VerdeelMetPunten` in de terminal of kies **Point Divide** via de pijl op de knop **Point** in het paneel Shapes (of houd de knop ingedrukt).
 2. **Klik op het object** — een lijn, polylijn, boog, cirkel, ellips of spline. Al het andere wordt geweigerd en u kunt opnieuw kiezen.
 3. **Typ het aantal stukken**, een geheel getal van 2 tot 32767. De punten verschijnen tijdens het typen als voorbeeld op het object.
 4. Druk op **Enter** of **Space** om ze te plaatsen. De opdracht eindigt.

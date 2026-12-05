@@ -3,7 +3,7 @@ title: "ArrayPolar Komutu — KulmanLab CAD'de nesneleri bir merkez etrafında k
 description: "ArrayPolar komutu seçili nesneleri bir merkez noktası etrafında kopyalar — tam bir tura veya bir kısmına yayılmış belirli sayıda öğe, dönerken dönen veya kendi yönelimini koruyan kopyalarla."
 keywords: ["CAD polar dizi", "dairesel desen CAD", "nesneleri bir nokta etrafında kopyalama CAD", "arraypolar", "kulmanlab"]
 group: edit
-order: 16
+order: 17
 ---
 
 # Array Polar

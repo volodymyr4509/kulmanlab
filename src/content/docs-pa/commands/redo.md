@@ -3,7 +3,7 @@ title: "Redo ਕਮਾਂਡ — ਅਨਡੂ ਕੀਤੀਆਂ ਕਾਰਵਾ
 description: "Redo ਕਮਾਂਡ Undo ਦੁਆਰਾ ਉਲਟਾਈ ਗਈ ਆਖਰੀ ਕਾਰਵਾਈ ਨੂੰ ਦੁਬਾਰਾ ਲਾਗੂ ਕਰਦੀ ਹੈ, ਹਿਸਟਰੀ ਸਟੈਕ ਰਾਹੀਂ ਅੱਗੇ ਵਧਦੀ ਹੈ। Redo ਸਿਰਫ਼ Undo ਤੋਂ ਬਾਅਦ ਉਪਲਬਧ ਹੈ ਅਤੇ ਜਿਵੇਂ ਹੀ ਕੋਈ ਨਵੀਂ ਡਰਾਇੰਗ ਕਾਰਵਾਈ ਕੀਤੀ ਜਾਂਦੀ ਹੈ ਸਾਫ਼ ਹੋ ਜਾਂਦੀ ਹੈ।"
 keywords: [CAD redo command, redo history CAD, reapply action CAD, undo redo CAD, browser persistent redo, kulmanlab]
 group: edit
-order: 14
+order: 15
 ---
 
 # Redo

@@ -3,7 +3,7 @@ title: Array Grid Command — Ulitin ang mga Entity sa mga Row at Column
 description: Gumagawa ang Array Grid command ng rectangular grid ng mga kopya mula sa mga napiling entity — i-type ang bilang ng row, column, at ang espasyo sa pagitan nila direkta sa terminal, hindi kailangang mag-click ng anumang point.
 keywords: [CAD array command, arraygrid, rectangular array CAD, grid pattern CAD, ulitin ang entity CAD, kopyahin ang array CAD, kulmanlab]
 group: edit
-order: 15
+order: 16
 ---
 
 # Array Grid

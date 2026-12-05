@@ -2,8 +2,8 @@
 title: "PointDivide 命令 — 沿对象按等长放置点"
 description: "PointDivide 命令将直线、多段线、圆弧、圆、椭圆或样条曲线分成长度相等的若干段，并在每个分段处放置一个点；输入段数时会实时预览。"
 keywords: ["CAD 定数等分命令", "将直线等分 CAD", "沿对象放置点 CAD", "pointdivide", "kulmanlab"]
-group: edit
-order: 17
+group: shapes
+order: 12
 ---
 
 # Point Divide
@@ -12,7 +12,7 @@ order: 17
 
 ## 等分对象
 
-1. 在命令行中输入 `pointdivide`，或在 Edit 面板的下拉菜单中选择 **Point Divide**。
+1. 在命令行中输入 `pointdivide`，或从 Shapes 面板中 **Point** 按钮的箭头选择 **Point Divide**（或按住该按钮）。
 2. **单击对象**——直线、多段线、圆弧、圆、椭圆或样条曲线。其他对象会被拒绝，可以重新选择。
 3. **输入段数**，即 2 到 32767 之间的整数。输入时点会在对象上预览。
 4. 按 **Enter** 或 **Space** 放置这些点，命令随即结束。

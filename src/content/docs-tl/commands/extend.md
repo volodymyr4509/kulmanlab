@@ -3,7 +3,7 @@ title: Extend — I-stretch ang Entity sa Pinakamalapit na Boundary
 description: Ini-stretch ng Extend command ang pinakamalapit na endpoint ng ho-hover na Line, Arc, Ellipse, o bukas na Polyline papunta sa pinakamalapit na intersection nito sa ibang entity. May live preview na nagpapakita ng extended entity bago ka mag-click.
 keywords: [CAD extend command, i-extend ang linya CAD, i-extend ang arc CAD, i-extend ang ellipse CAD, i-extend ang polyline CAD, i-stretch ang entity papunta sa boundary, hover extend preview, kulmanlab]
 group: edit
-order: 9
+order: 10
 ---
 
 # Extend

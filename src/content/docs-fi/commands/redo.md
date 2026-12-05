@@ -3,7 +3,7 @@ title: Redo-komento — Tee Kumotut Toiminnot Uudelleen KulmanLab CAD:issa
 description: Redo-komento soveltaa uudelleen viimeisimmän Undo-komennolla peruutetun toiminnon, liikkuen eteenpäin historiakasassa. Redo on käytettävissä vain Undo-komennon jälkeen ja tyhjennetään heti kun uusi piirtotoiminto suoritetaan.
 keywords: [CAD redo-komento, redo-historia CAD, sovella toiminto uudelleen CAD, kumoa tee uudelleen CAD, selain pysyvä redo, kulmanlab]
 group: edit
-order: 14
+order: 15
 ---
 
 # Redo

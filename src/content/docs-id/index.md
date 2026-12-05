@@ -26,6 +26,8 @@ Selamat datang di referensi perintah **KulmanLab CAD**. [KulmanLab CAD](https://
 | [Spline CV](./commands/spline-cv/) | Menggambar spline dengan menempatkan control vertex |
 | [Spline Fit](./commands/spline-fit/) | Menggambar spline yang melewati titik-titik yang diklik |
 | [Point](./commands/point/) | Letakkan titik pada posisi yang diklik atau diketik |
+| [Point Divide](./commands/point-divide/) | Letakkan titik yang membagi objek menjadi panjang yang sama |
+| [Point Interval](./commands/point-interval/) | Letakkan titik berjarak tetap di sepanjang objek |
 
 ## Edit
 
@@ -37,6 +39,7 @@ Selamat datang di referensi perintah **KulmanLab CAD**. [KulmanLab CAD](https://
 | [Mirror](./commands/mirror/) | Mencerminkan entitas yang dipilih melintasi garis |
 | [Scale](./commands/scale/) | Mengubah skala entitas yang dipilih di sekitar titik dasar |
 | [Align](./commands/align/) | Menerjemahkan, memutar, dan menskala opsional entitas menggunakan pasangan titik |
+| [Stretch](./commands/stretch/) | Memindahkan titik di dalam jendela seleksi dan membiarkan sisanya di tempat |
 | [Delete](./commands/delete/) | Menghapus entitas yang dipilih dari gambar |
 | [Trim](./commands/trim/) | Memotong segmen garis pada perpotongannya |
 | [Extend](./commands/extend/) | Memperpanjang garis ke perpotongan batas terdekat |
@@ -50,8 +53,6 @@ Selamat datang di referensi perintah **KulmanLab CAD**. [KulmanLab CAD](https://
 | [Redo](./commands/redo/) | Mengulangi aksi yang dibatalkan |
 | [Array Grid](./commands/array-grid/) | Mengulang entitas dalam kisi persegi panjang berisi baris dan kolom |
 | [Array Polar](./commands/array-polar/) | Ulangi objek mengelilingi titik pusat |
-| [Point Divide](./commands/point-divide/) | Letakkan titik yang membagi objek menjadi panjang yang sama |
-| [Point Interval](./commands/point-interval/) | Letakkan titik berjarak tetap di sepanjang objek |
 
 ## Anotasi
 

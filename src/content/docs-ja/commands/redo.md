@@ -3,7 +3,7 @@ title: Redo コマンド — 元に戻した操作をやり直し（KulmanLab CA
 description: Redo コマンドは Undo で元に戻した最後の操作を再適用し、履歴スタックを前進させます。Redo は Undo の後にのみ使用可能で、新しい作図操作を行った瞬間にクリアされます。
 keywords: [CAD やり直しコマンド, やり直し履歴 CAD, 操作の再適用 CAD, 元に戻す やり直し CAD, ブラウザー永続やり直し, kulmanlab]
 group: edit
-order: 14
+order: 15
 ---
 
 # Redo（やり直し）

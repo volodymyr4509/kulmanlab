@@ -3,7 +3,7 @@ title: Array Grid-kommandot — Upprepa entiteter i rader och kolumner
 description: Array Grid-kommandot skapar ett rektangulärt rutnät av kopior från valda entiteter — skriv antalet rader, kolumner och avståndet mellan dem direkt i terminalen, utan att behöva klicka på punkter.
 keywords: [CAD array-kommando, arraygrid, rektangulärt array CAD, rutnätsmönster CAD, upprepa entiteter CAD, kopiera array CAD, kulmanlab]
 group: edit
-order: 15
+order: 16
 ---
 
 # Array Grid

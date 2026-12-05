@@ -3,7 +3,7 @@ title: Příkaz Fillet — zaoblení rohu tečným obloukem
 description: Příkaz Fillet zaoblí roh mezi dvěma segmenty Line, Arc, Circle nebo Polyline tečným obloukem zadaného poloměru. Zaoblení vlastního rohu polyline vloží oblouk přímo do ní; zaoblení mezi otevřenými polyline sloučí obě strany do jedné nové polyline.
 keywords: [CAD příkaz fillet, zaoblení rohu CAD, oblouk zaoblení, tečný oblouk, zaoblení polyline, zaoblení oblouku, kulmanlab]
 group: edit
-order: 11
+order: 12
 ---
 
 # Fillet

@@ -3,7 +3,7 @@ title: "ArrayPolar komanda — objektų kopijavimas aplink centrą KulmanLab CAD
 description: "ArrayPolar komanda nukopijuoja pasirinktus objektus aplink centro tašką — nustatytą skaičių elementų, paskirstytų per visą apsisukimą ar jo dalį, su kopijomis, kurios sukasi apeidamos arba išlaiko savo orientaciją."
 keywords: ["CAD polinis masyvas", "apskritas raštas CAD", "objektų kopijavimas aplink tašką CAD", "arraypolar", "kulmanlab"]
 group: edit
-order: 16
+order: 17
 ---
 
 # Array Polar

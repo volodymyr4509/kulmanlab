@@ -3,7 +3,7 @@ title: Perintah Array Grid — Mengulang Entitas dalam Baris dan Kolom
 description: Perintah Array Grid membuat kisi persegi panjang berisi salinan dari entitas yang dipilih — ketik jumlah baris, kolom, dan jarak antara keduanya langsung di terminal, tanpa perlu mengklik titik.
 keywords: [perintah array CAD, arraygrid, array persegi panjang CAD, pola kisi CAD, mengulang entitas CAD, salin array CAD, kulmanlab]
 group: edit
-order: 15
+order: 16
 ---
 
 # Array Grid

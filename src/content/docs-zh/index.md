@@ -26,6 +26,8 @@ order: 1
 | [Spline CV](./commands/spline-cv/) | 通过放置控制顶点绘制样条线 |
 | [Spline Fit](./commands/spline-fit/) | 绘制穿过所有单击点的样条线 |
 | [Point](./commands/point/) | 在单击或输入的位置放置点 |
+| [Point Divide](./commands/point-divide/) | 放置把对象分成等长的点 |
+| [Point Interval](./commands/point-interval/) | 沿对象按固定间距放置点 |
 
 ## 编辑
 
@@ -37,6 +39,7 @@ order: 1
 | [Mirror](./commands/mirror/) | 将选中图元沿直线镜像 |
 | [Scale](./commands/scale/) | 将选中图元绕基点缩放 |
 | [Align](./commands/align/) | 使用点对平移、旋转并可选缩放图元 |
+| [Stretch](./commands/stretch/) | 移动选择窗口内的点，其余保持原位 |
 | [Delete](./commands/delete/) | 从图形中删除选中图元 |
 | [Trim](./commands/trim/) | 在交点处修剪线段 |
 | [Extend](./commands/extend/) | 将直线延伸到最近的边界交点 |
@@ -50,8 +53,6 @@ order: 1
 | [Redo](./commands/redo/) | 重做上一步撤销的操作 |
 | [Array Grid](./commands/array-grid/) | 按行列的矩形网格重复图元 |
 | [Array Polar](./commands/array-polar/) | 围绕中心点重复对象 |
-| [Point Divide](./commands/point-divide/) | 放置把对象分成等长的点 |
-| [Point Interval](./commands/point-interval/) | 沿对象按固定间距放置点 |
 
 ## 注释
 

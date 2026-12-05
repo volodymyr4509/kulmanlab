@@ -3,7 +3,7 @@ title: أمر Array Grid — تكرار العناصر في صفوف وأعمد�
 description: يُنشئ أمر Array Grid شبكة مستطيلة من النسخ من العناصر المحددة — اكتب عدد الصفوف والأعمدة والمسافة بينها مباشرة في المحطة، دون الحاجة للنقر على أي نقاط.
 keywords: [أمر array CAD, arraygrid, array مستطيل CAD, نمط شبكي CAD, تكرار عناصر CAD, نسخ array CAD, kulmanlab]
 group: edit
-order: 15
+order: 16
 ---
 
 # Array Grid

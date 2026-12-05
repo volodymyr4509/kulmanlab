@@ -3,7 +3,7 @@ title: Extend 명령어 — 객체를 가장 가까운 경계까지 늘리기
 description: Extend 명령어는 호버된 Line, Arc, Ellipse 또는 열린 Polyline의 가장 가까운 끝점을 다른 객체와의 가장 가까운 교차점까지 늘립니다. 실시간 미리보기가 클릭 전에 연장된 객체를 보여줍니다.
 keywords: [CAD Extend 명령어, 선 연장 CAD, 호 연장 CAD, 타원 연장 CAD, 폴리선 연장 CAD, 경계까지 객체 늘리기, 호버 연장 미리보기, kulmanlab]
 group: edit
-order: 9
+order: 10
 ---
 
 # Extend

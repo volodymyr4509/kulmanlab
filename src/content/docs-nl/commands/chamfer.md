@@ -3,7 +3,7 @@ title: Chamfer Command — Snijd een Rechte Hoek tussen Twee Lijnen
 description: Het commando Chamfer verbindt twee Line- of Polyline-entiteiten met een rechte diagonale snede. U geeft twee afstanden op — één langs elke entiteit — en het commando trimt beide terug tot die punten en voegt een verbindende lijn in.
 keywords: [CAD chamfer commando, lijn afschuinen CAD, diagonale hoeksnede, hoek afschuinen CAD, kulmanlab]
 group: edit
-order: 12
+order: 13
 ---
 
 # Chamfer

@@ -3,7 +3,7 @@ title: Fillet Command — I-round ang Sulok gamit ang Tangent Arc
 description: Ini-round ng Fillet command ang sulok sa pagitan ng dalawang Line, Arc, Circle, o Polyline segment gamit ang tangent arc na may nakatakdang radius. Ang pag-round sa sariling sulok ng isang polyline ay direktang isinisingit ang arc sa loob nito; ang pag-round sa kabuuan ng isang open polyline ay pinagsasama ang dalawang panig sa isang bagong polyline.
 keywords: [CAD fillet command, i-round ang sulok CAD, fillet arc, tangent arc, fillet polyline, fillet arc, kulmanlab]
 group: edit
-order: 11
+order: 12
 ---
 
 # Fillet

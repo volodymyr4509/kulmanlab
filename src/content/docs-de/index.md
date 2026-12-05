@@ -26,6 +26,8 @@ Willkommen bei der **KulmanLab CAD** Befehlsreferenz. [KulmanLab CAD](https://ku
 | [Spline CV](./commands/spline-cv/) | Spline durch Platzieren von Kontrollpunkten zeichnen |
 | [Spline Fit](./commands/spline-fit/) | Spline zeichnen, der durch geklickte Punkte verläuft |
 | [Point](./commands/point/) | Punkte an geklickten oder eingegebenen Positionen setzen |
+| [Point Divide](./commands/point-divide/) | Punkte setzen, die ein Objekt in gleiche Längen teilen |
+| [Point Interval](./commands/point-interval/) | Punkte in festem Abstand entlang eines Objekts setzen |
 
 ## Bearbeiten
 
@@ -37,6 +39,7 @@ Willkommen bei der **KulmanLab CAD** Befehlsreferenz. [KulmanLab CAD](https://ku
 | [Mirror](./commands/mirror/) | Ausgewählte Elemente an einer Linie spiegeln |
 | [Scale](./commands/scale/) | Ausgewählte Elemente um einen Basispunkt skalieren |
 | [Align](./commands/align/) | Elemente mit Punktpaaren verschieben, drehen und optional skalieren |
+| [Stretch](./commands/stretch/) | Die Punkte im Auswahlfenster verschieben und den Rest festhalten |
 | [Delete](./commands/delete/) | Ausgewählte Elemente aus der Zeichnung entfernen |
 | [Trim](./commands/trim/) | Liniensegment an seinen Schnittpunkten kürzen |
 | [Extend](./commands/extend/) | Linie bis zur nächsten Begrenzungsschnittlinie verlängern |
@@ -50,8 +53,6 @@ Willkommen bei der **KulmanLab CAD** Befehlsreferenz. [KulmanLab CAD](https://ku
 | [Redo](./commands/redo/) | Zuletzt rückgängig gemachte Aktion wiederherstellen |
 | [Array Grid](./commands/array-grid/) | Elemente in einem rechteckigen Raster aus Zeilen und Spalten wiederholen |
 | [Array Polar](./commands/array-polar/) | Objekte rund um einen Mittelpunkt wiederholen |
-| [Point Divide](./commands/point-divide/) | Punkte setzen, die ein Objekt in gleiche Längen teilen |
-| [Point Interval](./commands/point-interval/) | Punkte in festem Abstand entlang eines Objekts setzen |
 
 ## Beschriftung
 

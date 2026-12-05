@@ -3,7 +3,7 @@ title: Array Grid কমান্ড — সারি এবং কলামে 
 description: Array Grid কমান্ড নির্বাচিত সত্তা থেকে একটি আয়তাকার গ্রিডের কপি তৈরি করে — সারি, কলাম এবং তাদের মধ্যে দূরত্বের সংখ্যা সরাসরি টার্মিনালে টাইপ করুন, কোনো পয়েন্টে ক্লিক করার প্রয়োজন নেই।
 keywords: [CAD array কমান্ড, arraygrid, আয়তাকার array CAD, গ্রিড প্যাটার্ন CAD, সত্তা পুনরাবৃত্তি CAD, array কপি CAD, kulmanlab]
 group: edit
-order: 15
+order: 16
 ---
 
 # Array Grid

@@ -3,7 +3,7 @@ title: Chamfer — Yanke Kusurwa Madaidaiciya Tsakanin Layi Biyu
 description: Umarnin Chamfer yana haɗa abubuwan Line ko Polyline guda biyu da yankewar diagonal madaidaici. Ka bayyana nisa biyu — ɗaya a kan kowane abu — kuma umarnin yana yanke duka biyu zuwa waɗannan tabo kuma yana sanya layin haɗi.
 keywords: [umarnin chamfer CAD, chamfer layi CAD, yankewar kusurwa diagonal, bevel kusurwa CAD, kulmanlab]
 group: edit
-order: 12
+order: 13
 ---
 
 # Chamfer

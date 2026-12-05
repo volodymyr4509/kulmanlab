@@ -13,6 +13,9 @@ De opdracht `Punt` plaatst bij elke keuze een punt en blijft actief tot u op Ent
 ## Punten plaatsen
 
 1. Typ `Punt` in de terminal of klik op **Point**, de laatste knop in het paneel Shapes.
+
+   De pijl op die knop (of de knop ingedrukt houden) toont ook [Point Divide](../point-divide/) en [Point Interval](../point-interval/). De knop toont daarna het gekozen commando en start het met een klik, totdat de pagina opnieuw wordt geladen.
+
 2. **Klik** waar het punt komt, of typ `X,Y` en druk op **Enter** voor een exacte positie. Elke keuze plaatst een punt en de terminal logt zijn coördinaten; de opdracht blijft actief voor het volgende.
 3. Of vergrendel een richting vanaf een [vectorpin](../../interface/vector-pins/) en typ een afstand — het punt landt precies zo ver langs die richting.
 4. Druk op **Enter**, **Space** of **Escape** om te stoppen. Enter en Space stoppen alleen als er niets wordt getypt.

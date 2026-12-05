@@ -3,7 +3,7 @@ title: Fillet コマンド — 接線円弧で角を丸める（KulmanLab CAD）
 description: fillet コマンドは指定した半径の接線円弧で、2 つの Line、Arc、Circle、Polyline セグメント間の角を丸めます。ポリライン自身の角を丸めると円弧はそのまま内部に挿入され、開いたポリラインをまたいで丸めると両側が新しいポリラインに統合されます。
 keywords: [CAD フィレットコマンド, コーナーを丸める CAD, フィレット円弧, 接線円弧, ポリライン フィレット, 円弧 フィレット, kulmanlab, fillet]
 group: edit
-order: 11
+order: 12
 ---
 
 # Fillet

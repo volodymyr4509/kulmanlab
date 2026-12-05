@@ -3,7 +3,7 @@ title: Trim コマンド — 交差点でセグメントをカット
 description: Trim コマンドはカーソルに最も近い2つの隣接交差点の間にある Line、Arc、Circle、Ellipse、または Polyline の部分を削除します。クリック前にプレビューでカットされるセグメントが正確に表示されます。
 keywords: [CAD トリムコマンド, 直線トリム CAD, 円トリム CAD, 円弧トリム CAD, 楕円トリム CAD, ポリライントリム CAD, 直線交差点カット, ホバートリムプレビュー, kulmanlab]
 group: edit
-order: 8
+order: 9
 ---
 
 # Trim（トリム）

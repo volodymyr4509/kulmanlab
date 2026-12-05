@@ -3,7 +3,7 @@ title: Comando Array Grid — Repetir Entidades em Linhas e Colunas
 description: O comando Array Grid cria uma grade retangular de cópias a partir das entidades selecionadas — digite o número de linhas, colunas e o espaçamento entre elas diretamente no terminal, sem necessidade de clicar em pontos.
 keywords: [comando array CAD, arraygrid, array retangular CAD, padrão de grade CAD, repetir entidades CAD, copiar array CAD, kulmanlab]
 group: edit
-order: 15
+order: 16
 ---
 
 # Array Grid

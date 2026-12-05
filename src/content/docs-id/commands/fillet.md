@@ -3,7 +3,7 @@ title: Perintah Fillet — Membulatkan Sudut dengan Busur Tangen
 description: Perintah Fillet membulatkan sudut antara dua segmen Line, Arc, Circle, atau Polyline dengan busur tangen berradius tertentu. Membulatkan sudut milik polyline itu sendiri menyisipkan busur langsung ke dalamnya; membulatkan melintasi polyline terbuka menggabungkan kedua sisi menjadi polyline baru.
 keywords: [perintah fillet CAD, membulatkan sudut CAD, busur fillet, busur tangen, fillet polyline, fillet busur, kulmanlab]
 group: edit
-order: 11
+order: 12
 ---
 
 # Fillet

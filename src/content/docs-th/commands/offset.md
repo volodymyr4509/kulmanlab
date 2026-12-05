@@ -3,7 +3,7 @@ title: คำสั่ง Offset — สร้างสำเนาขนาน�
 description: คำสั่ง Offset สร้างสำเนาขนานของ Line, Circle, Arc, Ellipse, Polyline หรือ Spline ที่ระยะที่พิมพ์ ระยะถูกป้อนครั้งเดียวและใช้ซ้ำสำหรับ offset หลายครั้ง การคลิกด้านกำหนดทิศทางที่สำเนาปรากฏ
 keywords: [คำสั่ง offset CAD, สำเนาขนาน CAD, offset เส้น CAD, offset วงกลม CAD, offset โพลีไลน์ CAD, kulmanlab]
 group: edit
-order: 10
+order: 11
 ---
 
 # Offset

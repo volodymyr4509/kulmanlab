@@ -2,8 +2,8 @@
 title: "Lệnh PointInterval — đặt điểm cách nhau một khoảng cố định dọc một đối tượng"
 description: "Lệnh PointInterval đặt các điểm cách nhau theo độ dài bạn gõ dọc một đường thẳng, polyline, cung, đường tròn, elip hoặc spline, bắt đầu từ đầu mút bạn nhấp gần hơn, và xem trước khi bạn gõ độ dài."
 keywords: ["đặt điểm theo khoảng CAD", "điểm cách đều trên đường thẳng CAD", "đo dọc đối tượng CAD", "pointinterval", "kulmanlab"]
-group: edit
-order: 18
+group: shapes
+order: 13
 ---
 
 # Point Interval
@@ -12,7 +12,7 @@ Lệnh `ĐiểmTheoKhoảng` đặt các [điểm](../point/) cách nhau một k
 
 ## Đặt điểm theo khoảng
 
-1. Gõ `ĐiểmTheoKhoảng` trong terminal hoặc chọn **Point Interval** từ menu thả xuống trong bảng Edit.
+1. Gõ `ĐiểmTheoKhoảng` trong terminal hoặc chọn **Point Interval** từ mũi tên trên nút **Point** trong bảng Shapes (hoặc nhấn giữ nút).
 2. **Nhấp vào đối tượng gần đầu mút muốn bắt đầu** — đường thẳng, polyline, cung, đường tròn, elip hoặc spline. Thứ khác bị từ chối và bạn có thể chọn lại.
 3. **Gõ độ dài khoảng.** Các điểm được xem trước trên đối tượng khi bạn gõ.
 4. Nhấn **Enter** hoặc **Space** để đặt chúng. Lệnh kết thúc.

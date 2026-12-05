@@ -3,7 +3,7 @@ title: "Explode 命令 — 将多段线或块分解为组成部分"
 description: "Explode 命令将多段线就地分解为 Line 和 Arc 图元，或将块参照分解为其块所绘制的图元。分解后的部件与原来的外观完全一致。"
 keywords: [CAD explode 命令, 分解多段线 CAD, 将多段线拆分为直线, 多段线转换为直线和圆弧, kulmanlab]
 group: edit
-order: 19
+order: 20
 ---
 
 # Explode

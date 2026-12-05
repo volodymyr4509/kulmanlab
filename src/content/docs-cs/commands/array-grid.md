@@ -3,7 +3,7 @@ title: Příkaz Array Grid — opakování objektů v řádcích a sloupcích
 description: Příkaz Array Grid vytvoří obdélníkovou mřížku kopií z vybraných objektů — počet řádků, sloupců a rozteče mezi nimi napíšete přímo do terminálu, bez výběru bodů.
 keywords: [CAD příkaz pole, arraygrid, obdélníkové pole CAD, vzor mřížky CAD, opakování objektů CAD, pole kopií CAD, kulmanlab]
 group: edit
-order: 15
+order: 16
 ---
 
 # Array Grid

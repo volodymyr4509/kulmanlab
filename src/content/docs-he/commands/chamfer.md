@@ -3,7 +3,7 @@ title: Chamfer — חיתוך פינה ישרה בין שני קווים
 description: פקודת Chamfer מחברת שתי ישויות Line או Polyline בחיתוך אלכסוני ישר. אתם מציינים שני מרחקים — אחד לאורך כל ישות — והפקודה גוזרת את שתיהן בחזרה לנקודות אלה ומכניסה קו מחבר.
 keywords: [פקודת chamfer CAD, שיפוע קו CAD, חיתוך פינה אלכסוני, שיפוע פינה CAD, kulmanlab]
 group: edit
-order: 12
+order: 13
 ---
 
 # Chamfer

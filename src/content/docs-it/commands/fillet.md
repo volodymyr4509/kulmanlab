@@ -3,7 +3,7 @@ title: Comando Fillet — Arrotonda un Angolo con un Arco Tangente
 description: Il comando Fillet arrotonda un angolo tra due segmenti Line, Arc, Circle o Polyline con un arco tangente di un raggio specificato. Raccordare l'angolo di una polilinea lo inserisce direttamente in essa; raccordare attraverso una polilinea aperta fonde entrambi i lati in una nuova polilinea.
 keywords: [comando fillet CAD, arrotonda angolo CAD, raccordo arco, arco tangente, raccordo polilinea, raccordo arco, kulmanlab]
 group: edit
-order: 11
+order: 12
 ---
 
 # Fillet

@@ -2,8 +2,8 @@
 title: "Comando PointDivide — colocar pontos em comprimentos iguais ao longo de um objeto"
 description: "O comando PointDivide divide uma linha, polilinha, arco, círculo, elipse ou spline em segmentos de mesmo comprimento e coloca um ponto em cada divisão, mostrando-os em pré-visualização enquanto você digita o número de segmentos."
 keywords: ["comando dividir CAD", "dividir linha em partes iguais CAD", "pontos ao longo de um objeto CAD", "pointdivide", "kulmanlab"]
-group: edit
-order: 17
+group: shapes
+order: 12
 ---
 
 # Point Divide
@@ -12,7 +12,7 @@ O comando `DividirComPontos` coloca [pontos](../point/) que dividem um objeto em
 
 ## Dividir um objeto
 
-1. Digite `DividirComPontos` no terminal ou escolha **Point Divide** no menu suspenso do painel Edit.
+1. Digite `DividirComPontos` no terminal ou escolha **Point Divide** na seta do botão **Point** no painel Shapes (ou mantenha o botão pressionado).
 2. **Clique no objeto** — linha, polilinha, arco, círculo, elipse ou spline. Qualquer outra coisa é recusada, e você pode escolher de novo.
 3. **Digite o número de segmentos**, um inteiro de 2 a 32767. Os pontos aparecem em pré-visualização no objeto enquanto você digita.
 4. Pressione **Enter** ou **Space** para colocá-los. O comando termina.

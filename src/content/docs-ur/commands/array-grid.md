@@ -3,7 +3,7 @@ title: Array Grid کمانڈ — قطاروں اور کالموں میں اشی�
 description: Array Grid کمانڈ منتخب اشیاء سے ایک مستطیل گرڈ کی نقلیں بناتی ہے — قطاروں، کالموں اور ان کے درمیان فاصلے کی تعداد براہ راست ٹرمینل میں ٹائپ کریں، کسی پوائنٹ پر کلک کرنے کی ضرورت نہیں۔
 keywords: [CAD array کمانڈ, arraygrid, مستطیل array CAD, گرڈ پیٹرن CAD, اشیاء دہرائیں CAD, array نقل کریں CAD, kulmanlab]
 group: edit
-order: 15
+order: 16
 ---
 
 # Array Grid

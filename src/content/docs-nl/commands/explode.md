@@ -3,7 +3,7 @@ title: "Explode-opdracht — een polylijn of blok in zijn delen opsplitsen"
 description: "De opdracht Explode splitst een polylijn in haar Line- en Arc-entiteiten, of een blokverwijzing in de entiteiten die haar blok tekent, ter plekke. De delen zien er precies uit als het origineel."
 keywords: [CAD explode-commando, polylijn exploderen CAD, polylijn opsplitsen in lijnen, polylijn omzetten naar line en arc, kulmanlab]
 group: edit
-order: 19
+order: 20
 ---
 
 # Explode

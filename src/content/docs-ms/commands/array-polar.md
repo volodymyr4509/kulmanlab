@@ -3,7 +3,7 @@ title: "Perintah ArrayPolar — salin objek mengelilingi titik pusat dalam Kulma
 description: "Perintah ArrayPolar menyalin objek yang dipilih mengelilingi titik pusat — sejumlah item tersebar pada satu pusingan penuh atau sebahagian daripadanya, dengan salinan yang berputar semasa mengelilingi atau mengekalkan orientasi sendiri."
 keywords: ["tatasusunan kutub CAD", "corak bulat CAD", "salin objek mengelilingi titik CAD", "arraypolar", "kulmanlab"]
 group: edit
-order: 16
+order: 17
 ---
 
 # Array Polar

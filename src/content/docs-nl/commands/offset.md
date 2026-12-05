@@ -3,7 +3,7 @@ title: Offset Commando — Parallelle Kopieën op Vaste Afstand
 description: Het Offset-commando maakt een parallelle kopie van een Lijn, Cirkel, Boog, Ellips, Polylijn of Spline op een getypte afstand. De afstand wordt eenmaal ingevoerd en hergebruikt voor meerdere offsets. Een klik aan een zijde bepaalt in welke richting de kopie verschijnt.
 keywords: [CAD offset commando, parallelle kopie CAD, lijn offset CAD, cirkel offset CAD, polylijn offset CAD, concentrische offset, kulmanlab]
 group: edit
-order: 10
+order: 11
 ---
 
 # Offset

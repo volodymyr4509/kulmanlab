@@ -3,7 +3,7 @@ title: Extend — Prolonger une Entité jusqu'à la Limite Proche
 description: La commande Extend prolonge le point final le plus proche d'une Line, Arc, Ellipse ou Polyline ouverte survolée jusqu'à l'intersection la plus proche avec une autre entité. Un aperçu en direct montre l'entité prolongée avant de cliquer.
 keywords: [commande extend CAO, prolonger ligne CAO, prolonger arc CAO, prolonger ellipse CAO, prolonger polyligne CAO, étirer entité jusqu'à limite, aperçu extend survol, kulmanlab]
 group: edit
-order: 9
+order: 10
 ---
 
 # Extend

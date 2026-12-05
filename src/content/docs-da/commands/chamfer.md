@@ -3,7 +3,7 @@ title: Chamfer-kommando — Skær et Lige Hjørne mellem To Linjer
 description: Chamfer-kommandoen forbinder to Line- eller Polyline-entiteter med et lige diagonalt snit. Du angiver to afstande — én langs hver entitet — og kommandoen trimmer begge tilbage til disse punkter og indsætter en forbindelseslinje.
 keywords: [CAD chamfer-kommando, skær linje CAD, diagonalt hjørnesnit, affas hjørne CAD, kulmanlab]
 group: edit
-order: 12
+order: 13
 ---
 
 # Chamfer

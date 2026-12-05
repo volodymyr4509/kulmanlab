@@ -3,7 +3,7 @@ title: Polecenie Trim — Cięcie segmentów na przecięciach
 description: Polecenie Trim usuwa część Line, Arc, Circle, Ellipse lub Polyline między dwoma sąsiednimi punktami przecięcia najbliższymi kursorowi. Podgląd pokazuje dokładnie, który segment zostanie wycięty przed kliknięciem.
 keywords: [polecenie przytnij CAD, przycinanie linii CAD, przycinanie okręgu CAD, przycinanie łuku CAD, przycinanie elipsy CAD, przycinanie polilinii CAD, cięcie linii na przecięciu, podgląd przycinania po najechaniu, kulmanlab]
 group: edit
-order: 8
+order: 9
 ---
 
 # Trim

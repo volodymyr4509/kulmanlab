@@ -3,7 +3,7 @@ title: Array-Grid-Befehl — Elemente in Zeilen und Spalten wiederholen
 description: Der Array-Grid-Befehl erstellt ein rechteckiges Raster aus Kopien der ausgewählten Elemente — geben Sie die Anzahl der Zeilen, Spalten und den Abstand dazwischen direkt im Terminal ein, ohne Punkte anzuklicken.
 keywords: [CAD Array-Befehl, arraygrid, rechteckiges Array CAD, Rastermuster CAD, Elemente wiederholen CAD, Array kopieren CAD, kulmanlab]
 group: edit
-order: 15
+order: 16
 ---
 
 # Array Grid
