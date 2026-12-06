@@ -41,8 +41,8 @@ Sveiki atvykę į **KulmanLab CAD** komandų žinyną. [KulmanLab CAD](https://k
 | [Align](./commands/align/) | Perkelia, pasuka ir pasirinktinai keičia objektų mastelį taškų poromis |
 | [Stretch](./commands/stretch/) | Perkelti pasirinkimo lango viduje esančius taškus, o likusius palikti vietoje |
 | [Delete](./commands/delete/) | Pašalina pasirinktus objektus iš brėžinio |
-| [Trim](./commands/trim/) | Apkerpa linijos atkarpą jos sankirtose |
-| [Extend](./commands/extend/) | Pratęsia liniją iki artimiausios ribos sankirtos |
+| [Trim](./commands/trim/) | Apkerpa liniją, lanką, apskritimą, elipsę, laužtę ar splainą jų sankirtose |
+| [Extend](./commands/extend/) | Pratęsia liniją, lanką, elipsę ar atvirą laužtę iki artimiausios ribos |
 | [Offset](./commands/offset/) | Sukuria lygiagrečią objekto kopiją nurodytu atstumu |
 | [Fillet](./commands/fillet/) | Suapvalina kampą tarp dviejų linijų, lankų, apskritimų ar polilinijos atkarpų liestiniu lanku |
 | [Chamfer](./commands/chamfer/) | Nuskelia tiesų įstrižą kampą tarp dviejų linijų ar polilinijų |

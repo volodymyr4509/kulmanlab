@@ -41,8 +41,8 @@ Barka da zuwa jerin umarni na **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 | [Align](./commands/align/) | Motsa, juya, da kuma zaɓi canza girman abubuwa ta amfani da nauʼin-nauʼin tabo |
 | [Stretch](./commands/stretch/) | Matsar da makin da ke cikin tagar zaɓi ka bar sauran a wurinsu |
 | [Delete](./commands/delete/) | Cire abubuwan da aka zaɓa daga zanen |
-| [Trim](./commands/trim/) | Yanke sashen layi a mahaɗarsa |
-| [Extend](./commands/extend/) | Tsawaita layi zuwa mahaɗar iyaka mafi kusa |
+| [Trim](./commands/trim/) | Yanke layi, baka, da'ira, ellipse, polyline ko spline a mahaɗarsa |
+| [Extend](./commands/extend/) | Tsawaita layi, baka, ellipse ko buɗaɗɗen polyline zuwa iyaka mafi kusa |
 | [Offset](./commands/offset/) | Ƙirƙiri kwafi mai daidaici na wani abu a nisan da aka bayar |
 | [Fillet](./commands/fillet/) | Zagaye kusurwa tsakanin sassa biyu na layi, baka, da'ira, ko polyline da baka mai taɓawa |
 | [Chamfer](./commands/chamfer/) | Yanke kusurwar diagonal madaidaiciya tsakanin layi biyu ko polylines |

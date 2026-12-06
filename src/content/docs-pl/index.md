@@ -41,8 +41,8 @@ Witaj w dokumentacji poleceń **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 | [Align](./commands/align/) | Przesuwa, obraca i opcjonalnie skaluje elementy za pomocą par punktów |
 | [Stretch](./commands/stretch/) | Przesuwa punkty wewnątrz okna zaznaczenia, a resztę zostawia na miejscu |
 | [Delete](./commands/delete/) | Usuwa zaznaczone elementy z rysunku |
-| [Trim](./commands/trim/) | Przycina segment linii na jej przecięciach |
-| [Extend](./commands/extend/) | Przedłuża linię do najbliższego przecięcia z granicą |
+| [Trim](./commands/trim/) | Przycina linię, łuk, okrąg, elipsę, polilinię lub spline na przecięciach |
+| [Extend](./commands/extend/) | Przedłuża linię, łuk, elipsę lub otwartą polilinię do najbliższej granicy |
 | [Offset](./commands/offset/) | Tworzy równoległą kopię elementu w podanej odległości |
 | [Fillet](./commands/fillet/) | Zaokrągla narożnik między dwiema liniami, łukami, okręgami lub segmentami polilinii łukiem stycznym |
 | [Chamfer](./commands/chamfer/) | Ścina prosty ukośny narożnik między dwiema liniami lub poliliniami |

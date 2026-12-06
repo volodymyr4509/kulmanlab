@@ -41,8 +41,8 @@ Karibu kwenye marejeo ya amri za **KulmanLab CAD**. [KulmanLab CAD](https://kulm
 | [Align](./commands/align/) | Hamisha, zungusha, na pima kwa hiari vipengele kwa kutumia jozi za pointi |
 | [Stretch](./commands/stretch/) | Hamisha nukta zilizo ndani ya dirisha la uteuzi na uache zilizobaki mahali pake |
 | [Delete](./commands/delete/) | Ondoa vipengele vilivyochaguliwa kutoka kwenye mchoro |
-| [Trim](./commands/trim/) | Kata sehemu ya mstari katika makutano yake |
-| [Extend](./commands/extend/) | Ongeza mstari hadi makutano ya mpaka wa karibu |
+| [Trim](./commands/trim/) | Kata mstari, tao, duara, duaradufu, polyline au spline katika makutano yake |
+| [Extend](./commands/extend/) | Ongeza mstari, tao, duaradufu au polyline wazi hadi mpaka wa karibu |
 | [Offset](./commands/offset/) | Unda nakili sambamba ya kipengele kwa umbali fulani |
 | [Fillet](./commands/fillet/) | Pinda kona kati ya sehemu mbili za Line, Arc, Circle, au Polyline kwa upinde unaogusa |
 | [Chamfer](./commands/chamfer/) | Kata kona ya mstari wa diagonal kati ya mistari miwili au polylines |

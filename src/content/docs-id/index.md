@@ -41,8 +41,8 @@ Selamat datang di referensi perintah **KulmanLab CAD**. [KulmanLab CAD](https://
 | [Align](./commands/align/) | Menerjemahkan, memutar, dan menskala opsional entitas menggunakan pasangan titik |
 | [Stretch](./commands/stretch/) | Memindahkan titik di dalam jendela seleksi dan membiarkan sisanya di tempat |
 | [Delete](./commands/delete/) | Menghapus entitas yang dipilih dari gambar |
-| [Trim](./commands/trim/) | Memotong segmen garis pada perpotongannya |
-| [Extend](./commands/extend/) | Memperpanjang garis ke perpotongan batas terdekat |
+| [Trim](./commands/trim/) | Memotong garis, busur, lingkaran, elips, polyline, atau spline pada perpotongannya |
+| [Extend](./commands/extend/) | Memperpanjang garis, busur, elips, atau polyline terbuka ke batas terdekat |
 | [Offset](./commands/offset/) | Membuat salinan paralel dari entitas pada jarak tertentu |
 | [Fillet](./commands/fillet/) | Membulatkan sudut antara dua garis, busur, lingkaran, atau segmen polyline dengan busur tangen |
 | [Chamfer](./commands/chamfer/) | Memotong sudut diagonal lurus antara dua garis atau polyline |

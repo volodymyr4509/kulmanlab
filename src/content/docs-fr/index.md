@@ -41,8 +41,8 @@ Bienvenue dans la référence des commandes **KulmanLab CAD**. [KulmanLab CAD](h
 | [Align](./commands/align/) | Translate, fait pivoter et redimensionne des entités à l'aide de paires de points |
 | [Stretch](./commands/stretch/) | Déplacer les points situés dans la fenêtre de sélection et garder le reste en place |
 | [Delete](./commands/delete/) | Supprime les entités sélectionnées du dessin |
-| [Trim](./commands/trim/) | Raccorde un segment de ligne à ses intersections |
-| [Extend](./commands/extend/) | Prolonge une ligne jusqu'à l'intersection limite la plus proche |
+| [Trim](./commands/trim/) | Raccorde une ligne, un arc, un cercle, une ellipse, une polyligne ou une spline à ses intersections |
+| [Extend](./commands/extend/) | Prolonge une ligne, un arc, une ellipse ou une polyligne ouverte jusqu'à la limite la plus proche |
 | [Offset](./commands/offset/) | Crée une copie parallèle d'une entité à une distance donnée |
 | [Fillet](./commands/fillet/) | Arrondit un angle entre deux lignes, arcs, cercles ou segments de polyligne avec un arc tangent |
 | [Chamfer](./commands/chamfer/) | Coupe un angle diagonal droit entre deux lignes ou polylignes |

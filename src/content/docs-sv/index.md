@@ -41,8 +41,8 @@ Välkommen till **KulmanLab CAD**-kommandoreferensen. [KulmanLab CAD](https://ku
 | [Align](./commands/align/) | Flytta, rotera och skala valfritt entiteter med punktpar |
 | [Stretch](./commands/stretch/) | Flytta punkterna inom valfönstret och behåll resten på plats |
 | [Delete](./commands/delete/) | Ta bort markerade entiteter från ritningen |
-| [Trim](./commands/trim/) | Klipp ett linjesegment vid dess skärningspunkter |
-| [Extend](./commands/extend/) | Förläng en linje till närmaste gränsskärning |
+| [Trim](./commands/trim/) | Klipp en linje, båge, cirkel, ellips, polylinje eller spline vid skärningspunkterna |
+| [Extend](./commands/extend/) | Förläng en linje, båge, ellips eller öppen polylinje till närmaste gräns |
 | [Offset](./commands/offset/) | Skapa en parallell kopia av en entitet på ett givet avstånd |
 | [Fillet](./commands/fillet/) | Runda ett hörn mellan två linjer, bågar, cirklar eller polylinjesegment med en tangentiell båge |
 | [Chamfer](./commands/chamfer/) | Skär av ett rakt diagonalt hörn mellan två linjer eller polylinjer |

@@ -41,8 +41,8 @@ order: 1
 | [Align](./commands/align/) | 点のペアを使ってエンティティを移動・回転・任意で拡大縮小する |
 | [Stretch](./commands/stretch/) | 選択窓の内側の点を移動し、残りはそのままにする |
 | [Delete](./commands/delete/) | 選択エンティティを図面から削除する |
-| [Trim](./commands/trim/) | 交点で直線セグメントをトリムする |
-| [Extend](./commands/extend/) | 直線を最近傍の境界交点まで延長する |
+| [Trim](./commands/trim/) | 直線・円弧・円・楕円・ポリライン・スプラインを交点でトリムする |
+| [Extend](./commands/extend/) | 直線・円弧・楕円・開いたポリラインを最も近い境界まで延長する |
 | [Offset](./commands/offset/) | 指定距離で平行コピーを作成する |
 | [Fillet](./commands/fillet/) | 2 直線・円弧・円・ポリラインセグメントの角を接線円弧で丸める |
 | [Chamfer](./commands/chamfer/) | 2 直線またはポリラインの角を斜め直線で切り取る |

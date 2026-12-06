@@ -43,8 +43,8 @@ Velkommen til **KulmanLab CAD**s kommandoreference. [KulmanLab CAD](https://kulm
 | [Array Grid](./commands/array-grid/) | Lav et gitter af kopier fra markerede entiteter |
 | [Array Polar](./commands/array-polar/) | Gentag objekter rundt om et centrum |
 | [Delete](./commands/delete/) | Fjern markerede entiteter fra tegningen |
-| [Trim](./commands/trim/) | Trim et linjesegment ved skæringspunkterne |
-| [Extend](./commands/extend/) | Forlæng en linje til nærmeste grænseskæring |
+| [Trim](./commands/trim/) | Trim en linje, bue, cirkel, ellipse, polylinje eller spline ved skæringspunkterne |
+| [Extend](./commands/extend/) | Forlæng en linje, bue, ellipse eller åben polylinje til nærmeste grænse |
 | [Offset](./commands/offset/) | Lav en parallel kopi af en entitet i en given afstand |
 | [Fillet](./commands/fillet/) | Afrund et hjørne mellem to linjer, buer, cirkler eller polylinjesegmenter med en tangentbue |
 | [Chamfer](./commands/chamfer/) | Skær et lige diagonalt hjørne mellem to linjer eller polylinjer |

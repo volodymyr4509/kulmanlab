@@ -41,8 +41,8 @@ order: 1
 | [Align](./commands/align/) | Nokta çiftleri kullanarak nesneleri taşır, döndürür ve isteğe bağlı ölçekler |
 | [Stretch](./commands/stretch/) | Seçim penceresinin içindeki noktaları taşı, gerisini yerinde bırak |
 | [Delete](./commands/delete/) | Seçili nesneleri çizimden siler |
-| [Trim](./commands/trim/) | Kesişimlerde çizgi parçasını kırpar |
-| [Extend](./commands/extend/) | Çizgiyi en yakın sınır kesişimine kadar uzatır |
+| [Trim](./commands/trim/) | Çizgiyi, yayı, daireyi, elipsi, polyline'ı veya spline'ı kesişimlerde kırpar |
+| [Extend](./commands/extend/) | Çizgiyi, yayı, elipsi veya açık polyline'ı en yakın sınıra kadar uzatır |
 | [Offset](./commands/offset/) | Belirli bir mesafede nesnenin paralel kopyasını oluşturur |
 | [Fillet](./commands/fillet/) | İki çizgi, yay veya çoklu çizgi segmenti arasındaki köşeyi teğet yayla yuvarlar |
 | [Chamfer](./commands/chamfer/) | İki çizgi veya çoklu çizgi arasına düz köşegen pah kesar |

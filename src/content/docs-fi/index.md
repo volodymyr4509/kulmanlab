@@ -43,8 +43,8 @@ Tervetuloa **KulmanLab CAD**:in komentoreferenssiin. [KulmanLab CAD](https://kul
 | [Array Grid](./commands/array-grid/) | Luo ruudukko kopioita valituista entiteeteistä |
 | [Array Polar](./commands/array-polar/) | Toista kohteita keskipisteen ympäri |
 | [Delete](./commands/delete/) | Poista valitut entiteetit piirustuksesta |
-| [Trim](./commands/trim/) | Leikkaa viivasegmentti leikkauspisteistä |
-| [Extend](./commands/extend/) | Jatka viivaa lähimpään rajaleikkaukseen |
+| [Trim](./commands/trim/) | Leikkaa viivan, kaaren, ympyrän, ellipsin, murtoviivan tai splinin leikkauspisteistä |
+| [Extend](./commands/extend/) | Jatka viivaa, kaarta, ellipsiä tai avointa murtoviivaa lähimpään rajaan |
 | [Offset](./commands/offset/) | Luo rinnakkainen kopio entiteetistä annetulla etäisyydellä |
 | [Fillet](./commands/fillet/) | Pyöristä kulma kahden viivan, kaaren, ympyrän tai polylinjan segmentin välillä tangenttikaarella |
 | [Chamfer](./commands/chamfer/) | Leikkaa suora diagonaalikulma kahden viivan tai murtoviivan välille |

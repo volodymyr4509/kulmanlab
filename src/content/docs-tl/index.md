@@ -41,8 +41,8 @@ Maligayang pagdating sa command reference ng **KulmanLab CAD**. Ang [KulmanLab C
 | [Align](./commands/align/) | I-translate, i-rotate, at i-scale nang opsyonal ang mga entity gamit ang point pairs |
 | [Stretch](./commands/stretch/) | Igalaw ang mga puntong nasa loob ng selection window at panatilihin ang iba sa puwesto |
 | [Delete](./commands/delete/) | Alisin ang mga napiling entity sa drawing |
-| [Trim](./commands/trim/) | Putulin ang line segment sa mga intersection nito |
-| [Extend](./commands/extend/) | Palawigin ang linya hanggang sa pinakamalapit na boundary intersection |
+| [Trim](./commands/trim/) | Putulin ang linya, arko, bilog, ellipse, polyline o spline sa mga intersection nito |
+| [Extend](./commands/extend/) | Palawigin ang linya, arko, ellipse o bukas na polyline hanggang sa pinakamalapit na hangganan |
 | [Offset](./commands/offset/) | Gumawa ng parallel na kopya ng entity sa tiyak na distansya |
 | [Fillet](./commands/fillet/) | I-round ang sulok sa pagitan ng dalawang linya, arc, circle, o polyline segment gamit ang tangent arc |
 | [Chamfer](./commands/chamfer/) | Gumawa ng straight diagonal na sulok sa pagitan ng dalawang linya o polyline |

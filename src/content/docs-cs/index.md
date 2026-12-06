@@ -41,8 +41,8 @@ Vítejte v přehledu příkazů **KulmanLab CAD**. [KulmanLab CAD](https://kulma
 | [Align](./commands/align/) | Posune, otočí a volitelně změní měřítko objektů pomocí dvojic bodů |
 | [Stretch](./commands/stretch/) | Posune body uvnitř výběrového okna a zbytek ponechá na místě |
 | [Delete](./commands/delete/) | Odstraní vybrané objekty z výkresu |
-| [Trim](./commands/trim/) | Ořízne segment úsečky v jejích průsečících |
-| [Extend](./commands/extend/) | Prodlouží úsečku k nejbližšímu průsečíku s hranicí |
+| [Trim](./commands/trim/) | Ořízne úsečku, oblouk, kružnici, elipsu, polyčáru nebo splajn v jejich průsečících |
+| [Extend](./commands/extend/) | Prodlouží úsečku, oblouk, elipsu nebo otevřenou polyčáru k nejbližší hranici |
 | [Offset](./commands/offset/) | Vytvoří rovnoběžnou kopii objektu v zadané vzdálenosti |
 | [Fillet](./commands/fillet/) | Zaoblí roh mezi dvěma úsečkami, oblouky, kružnicemi nebo segmenty polyline tečným obloukem |
 | [Chamfer](./commands/chamfer/) | Seřízne přímý úhlopříčný roh mezi dvěma úsečkami nebo polyline |

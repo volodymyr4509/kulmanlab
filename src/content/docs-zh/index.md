@@ -41,8 +41,8 @@ order: 1
 | [Align](./commands/align/) | 使用点对平移、旋转并可选缩放图元 |
 | [Stretch](./commands/stretch/) | 移动选择窗口内的点，其余保持原位 |
 | [Delete](./commands/delete/) | 从图形中删除选中图元 |
-| [Trim](./commands/trim/) | 在交点处修剪线段 |
-| [Extend](./commands/extend/) | 将直线延伸到最近的边界交点 |
+| [Trim](./commands/trim/) | 在交点处修剪直线、圆弧、圆、椭圆、多段线或样条曲线 |
+| [Extend](./commands/extend/) | 将直线、圆弧、椭圆或开放多段线延伸到最近的边界 |
 | [Offset](./commands/offset/) | 以指定距离创建图元的平行副本 |
 | [Fillet](./commands/fillet/) | 用切弧将两条直线、圆弧、圆或多段线线段之间的角连接为圆角 |
 | [Chamfer](./commands/chamfer/) | 在两条直线或多段线之间切出直线斜角 |

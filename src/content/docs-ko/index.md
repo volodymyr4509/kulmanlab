@@ -41,8 +41,8 @@ order: 1
 | [Align](./commands/align/) | 점 쌍을 사용해 객체를 이동, 회전, 선택적으로 크기 조정 |
 | [Stretch](./commands/stretch/) | 선택 창 안의 점을 옮기고 나머지는 그대로 두기 |
 | [Delete](./commands/delete/) | 선택한 객체를 도면에서 제거 |
-| [Trim](./commands/trim/) | 교차점에서 선 세그먼트 자르기 |
-| [Extend](./commands/extend/) | 선을 가장 가까운 경계 교차점까지 연장 |
+| [Trim](./commands/trim/) | 선, 호, 원, 타원, 폴리라인 또는 스플라인을 교차점에서 자르기 |
+| [Extend](./commands/extend/) | 선, 호, 타원 또는 열린 폴리라인을 가장 가까운 경계까지 연장 |
 | [Offset](./commands/offset/) | 지정한 거리만큼 객체의 평행 복사본 생성 |
 | [Fillet](./commands/fillet/) | 두 선, 호, 원, 또는 폴리선 세그먼트 사이의 모서리를 접선 호로 라운딩 |
 | [Chamfer](./commands/chamfer/) | 두 선 또는 폴리선 사이의 모서리를 직선으로 경사지게 자르기 |

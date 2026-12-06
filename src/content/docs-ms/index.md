@@ -41,8 +41,8 @@ Selamat datang ke rujukan arahan **KulmanLab CAD**. [KulmanLab CAD](https://kulm
 | [Align](./commands/align/) | Pindah, putar, dan skala entiti secara pilihan menggunakan pasangan titik |
 | [Stretch](./commands/stretch/) | Alihkan titik di dalam tetingkap pemilihan dan kekalkan selebihnya di tempat |
 | [Delete](./commands/delete/) | Buang entiti yang dipilih daripada lukisan |
-| [Trim](./commands/trim/) | Potong segmen garis pada persilangannya |
-| [Extend](./commands/extend/) | Panjangkan garis ke persimpangan sempadan terdekat |
+| [Trim](./commands/trim/) | Potong garis, lengkok, bulatan, elips, poligaris atau splin pada persilangannya |
+| [Extend](./commands/extend/) | Panjangkan garis, lengkok, elips atau poligaris terbuka ke sempadan terdekat |
 | [Offset](./commands/offset/) | Cipta salinan selari entiti pada jarak tertentu |
 | [Fillet](./commands/fillet/) | Bundarkan sudut antara dua garis, lengkok, bulatan, atau segmen poliline dengan lengkok tangen |
 | [Chamfer](./commands/chamfer/) | Potong sudut pepenjuru lurus antara dua garis atau poliline |

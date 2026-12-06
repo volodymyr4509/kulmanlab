@@ -41,8 +41,8 @@ Willkommen bei der **KulmanLab CAD** Befehlsreferenz. [KulmanLab CAD](https://ku
 | [Align](./commands/align/) | Elemente mit Punktpaaren verschieben, drehen und optional skalieren |
 | [Stretch](./commands/stretch/) | Die Punkte im Auswahlfenster verschieben und den Rest festhalten |
 | [Delete](./commands/delete/) | Ausgewählte Elemente aus der Zeichnung entfernen |
-| [Trim](./commands/trim/) | Liniensegment an seinen Schnittpunkten kürzen |
-| [Extend](./commands/extend/) | Linie bis zur nächsten Begrenzungsschnittlinie verlängern |
+| [Trim](./commands/trim/) | Linie, Bogen, Kreis, Ellipse, Polylinie oder Spline an Schnittpunkten kürzen |
+| [Extend](./commands/extend/) | Linie, Bogen, Ellipse oder offene Polylinie bis zur nächsten Begrenzung verlängern |
 | [Offset](./commands/offset/) | Parallele Kopie eines Elements in einem bestimmten Abstand erstellen |
 | [Fillet](./commands/fillet/) | Ecke zwischen zwei Linien, Bögen, Kreisen oder Polylinien-Segmenten mit einem Tangentenbogen abrunden |
 | [Chamfer](./commands/chamfer/) | Gerade diagonale Ecke zwischen zwei Linien oder Polylinien schneiden |

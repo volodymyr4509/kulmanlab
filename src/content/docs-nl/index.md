@@ -41,8 +41,8 @@ Welkom bij de **KulmanLab CAD**-opdrachtreferentie. [KulmanLab CAD](https://kulm
 | [Align](./commands/align/) | Verplaats, roteer en schaal optioneel entiteiten met puntparen |
 | [Stretch](./commands/stretch/) | Verplaats de punten binnen het selectievenster en houd de rest op zijn plaats |
 | [Delete](./commands/delete/) | Verwijder geselecteerde entiteiten uit de tekening |
-| [Trim](./commands/trim/) | Snijd een lijnsegment bij zijn snijpunten |
-| [Extend](./commands/extend/) | Verleng een lijn tot het dichtstbijzijnde snijpunt |
+| [Trim](./commands/trim/) | Snijd een lijn, boog, cirkel, ellips, polylijn of spline bij zijn snijpunten |
+| [Extend](./commands/extend/) | Verleng een lijn, boog, ellips of open polylijn tot de dichtstbijzijnde grens |
 | [Offset](./commands/offset/) | Maak een parallelle kopie van een entiteit op een bepaalde afstand |
 | [Fillet](./commands/fillet/) | Rond een hoek tussen twee lijnen, bogen, cirkels of polylijnsegmenten af met een raakboog |
 | [Chamfer](./commands/chamfer/) | Snijd een rechte diagonale hoek tussen twee lijnen of polylijnen |

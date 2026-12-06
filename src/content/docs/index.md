@@ -41,8 +41,8 @@ Welcome to the **KulmanLab CAD** command reference. [KulmanLab CAD](https://kulm
 | [Align](./commands/align/) | Translate, rotate, and optionally scale entities using point pairs |
 | [Stretch](./commands/stretch/) | Move the points inside the selection window and keep the rest in place |
 | [Delete](./commands/delete/) | Remove selected entities from the drawing |
-| [Trim](./commands/trim/) | Trim a line segment at its intersections |
-| [Extend](./commands/extend/) | Extend a line to the nearest boundary intersection |
+| [Trim](./commands/trim/) | Cut a line, arc, circle, ellipse, polyline or spline at its intersections |
+| [Extend](./commands/extend/) | Extend a line, arc, ellipse or open polyline to the nearest boundary |
 | [Offset](./commands/offset/) | Create a parallel copy of an entity at a given distance |
 | [Fillet](./commands/fillet/) | Round a corner between two lines, arcs, circles, or polyline segments with a tangent arc |
 | [Chamfer](./commands/chamfer/) | Cut a straight diagonal corner between two lines or polylines |

@@ -41,8 +41,8 @@ Chào mừng bạn đến với tài liệu tham khảo lệnh **KulmanLab CAD**
 | [Align](./commands/align/) | Dịch chuyển, xoay và tùy chọn thu phóng đối tượng bằng cặp điểm |
 | [Stretch](./commands/stretch/) | Di chuyển các điểm trong khung chọn và giữ nguyên phần còn lại |
 | [Delete](./commands/delete/) | Xóa các đối tượng được chọn khỏi bản vẽ |
-| [Trim](./commands/trim/) | Cắt đoạn đường thẳng tại các giao điểm |
-| [Extend](./commands/extend/) | Kéo dài đường thẳng đến giao điểm ranh giới gần nhất |
+| [Trim](./commands/trim/) | Cắt đường thẳng, cung, đường tròn, elip, đa tuyến hoặc spline tại các giao điểm |
+| [Extend](./commands/extend/) | Kéo dài đường thẳng, cung, elip hoặc đa tuyến hở đến ranh giới gần nhất |
 | [Offset](./commands/offset/) | Tạo bản sao song song của đối tượng ở khoảng cách cho trước |
 | [Fillet](./commands/fillet/) | Bo góc giữa hai đường thẳng, cung, đường tròn hoặc đoạn polyline bằng cung tiếp tuyến |
 | [Chamfer](./commands/chamfer/) | Vát góc thẳng giữa hai đường thẳng hoặc đường đa đoạn |

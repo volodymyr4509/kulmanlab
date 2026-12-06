@@ -41,8 +41,8 @@ Bem-vindo à referência de comandos do **KulmanLab CAD**. O [KulmanLab CAD](htt
 | [Align](./commands/align/) | Translada, roda e escala opcionalmente entidades usando pares de pontos |
 | [Stretch](./commands/stretch/) | Move os pontos dentro da janela de seleção e mantém o resto no lugar |
 | [Delete](./commands/delete/) | Exclui as entidades selecionadas do desenho |
-| [Trim](./commands/trim/) | Apara um segmento de linha nas suas interseções |
-| [Extend](./commands/extend/) | Estende uma linha até a interseção de limite mais próxima |
+| [Trim](./commands/trim/) | Apara uma linha, arco, círculo, elipse, polilinha ou spline nas suas interseções |
+| [Extend](./commands/extend/) | Estende uma linha, arco, elipse ou polilinha aberta até o limite mais próximo |
 | [Offset](./commands/offset/) | Cria uma cópia paralela de uma entidade a uma distância definida |
 | [Fillet](./commands/fillet/) | Arredonda um canto entre duas linhas, arcos, círculos ou segmentos de polilinha com um arco tangente |
 | [Chamfer](./commands/chamfer/) | Cria um chanfro diagonal entre duas linhas ou polilinhas |
