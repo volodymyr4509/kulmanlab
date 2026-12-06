@@ -23,7 +23,7 @@ Haz clic en el botón de la barra de herramientas **Zoom In** o escribe `Acercar
 | 10,00× | 15,00× |
 | 6.667× | 10.000× (límite máximo) |
 
-El nivel de zoom siempre se muestra en la **esquina inferior derecha** del lienzo junto a la etiqueta `zoom`. El límite superior es **10.000×**; los pasos posteriores no hacen nada.
+El nivel de zoom siempre se muestra en la **esquina inferior derecha** del lienzo junto a la etiqueta `zoom`. El límite superior es **10.000×**; los pasos posteriores no hacen nada, y el valor del zoom se pone en rojo ahí hasta que el zoom se aleja del límite.
 
 ## Botón Zoom In vs rueda del ratón
 

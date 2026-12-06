@@ -23,7 +23,7 @@ Klik på **Zoom In**-knappen i værktøjslinjen eller skriv `ZoomInd` i terminal
 | 10,00× | 15,00× |
 | 6.667× | 10.000× (loft) |
 
-Zoomniveauet vises altid i **nederste højre hjørne** af lærredet ved siden af `zoom`-etiketten. Den øvre grænse er **10.000×**; yderligere trin gør ingenting.
+Zoomniveauet vises altid i **nederste højre hjørne** af lærredet ved siden af `zoom`-etiketten. Den øvre grænse er **10.000×**; yderligere trin gør ingenting, og zoomværdien bliver rød der, indtil zoomen bevæger sig væk fra grænsen.
 
 ## Værktøjslinje-zoom-ind vs rullehjul
 

@@ -21,6 +21,12 @@ Arahan `Geser` memasuki mod seret-untuk-tatal yang berterusan — klik dan seret
 
 Cara terpantas untuk pan: **tahan butang tetikus tengah dan seret** pada bila-bila masa, walaupun ketika arahan lain aktif. Tiada pengaktifan arahan diperlukan. Melepaskan butang tengah kembali ke keadaan anda sebelumnya.
 
+## Tepi ruang lukisan
+
+Paparan tidak boleh melepasi 10,000,000,000 (10¹⁰) unit lukisan dari asalan dalam mana-mana arah. Pan atau zum sehingga ke tepi ini menghentikan paparan dan menunjukkan garis merah di sepanjang sisi yang ditolak, yang pudar dua saat selepas tolakan terakhir.
+
+Pan tamat di mana-mana anda melepaskan butang tetikus, walaupun di atas terminal atau di luar tetingkap pelayar.
+
 ## Pan berbanding kawalan zum
 
 | Tindakan | Kesan | Memerlukan mod Pan? |

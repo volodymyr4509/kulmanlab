@@ -23,7 +23,7 @@ Klicka på **Zoom In**-knappen i verktygsfältet eller skriv `ZoomaIn` i termina
 | 10,00× | 15,00× |
 | 6 667× | 10 000× (maxgräns) |
 
-Zoomnivån visas alltid i ritytans **nedre högra hörn** bredvid `zoom`-etiketten. Den övre gränsen är **10 000×**; ytterligare steg gör ingenting.
+Zoomnivån visas alltid i ritytans **nedre högra hörn** bredvid `zoom`-etiketten. Den övre gränsen är **10 000×**; ytterligare steg gör ingenting, och zoomvärdet blir rött där tills zoomen rör sig bort från gränsen.
 
 ## Zoom in i verktygsfältet jämfört med scrollhjulet
 

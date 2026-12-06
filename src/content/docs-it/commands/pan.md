@@ -21,6 +21,12 @@ Il comando `Panoramica` entra in una modalità di trascinamento persistente — 
 
 Il modo più rapido di fare pan: **tieni premuto il tasto centrale del mouse e trascina** in qualsiasi momento, anche mentre un altro comando è attivo. Non è necessaria l'attivazione del comando. Rilasciare il tasto centrale ritorna allo stato precedente.
 
+## Il bordo dello spazio di disegno
+
+La vista non può andare oltre 10.000.000.000 (10¹⁰) unità di disegno dall'origine in nessuna direzione. Eseguire un pan o uno zoom contro quel bordo ferma la vista e mostra una linea rossa lungo il lato spinto, che svanisce due secondi dopo l'ultima spinta.
+
+Un pan termina dove rilasci il pulsante del mouse, anche sopra il terminale o fuori dalla finestra del browser.
+
 ## Controlli Pan vs Zoom
 
 | Azione | Effetto | Richiede modalità Pan? |

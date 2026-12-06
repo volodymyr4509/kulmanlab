@@ -23,7 +23,7 @@ Clique no botão **Zoom In** na barra de ferramentas ou digite `Ampliar` no term
 | 10,00× | 15,00× |
 | 6.667× | 10.000× (limite máximo) |
 
-O nível de zoom é sempre mostrado no **canto inferior direito** do canvas ao lado do rótulo `zoom`. O limite superior é **10.000×**; mais passos não fazem nada.
+O nível de zoom é sempre mostrado no **canto inferior direito** do canvas ao lado do rótulo `zoom`. O limite superior é **10.000×**; mais passos não fazem nada, e o valor do zoom fica vermelho ali até o zoom se afastar do limite.
 
 ## Zoom In pela barra de ferramentas vs roda do mouse
 

@@ -23,7 +23,7 @@ Napsauta **Zoom Out**-painiketta työkalurivillä tai kirjoita `Loitonna` termin
 | 10,00x | 6,67x |
 | Jo niin kaukana kuin mahdollista | Ei muutosta |
 
-Zoomtaso näkyy aina piirtoalueen **oikeassa alakulmassa**. Kiinteää alarajaa ei ole: loitonnus pysähtyy siihen, missä näkymä juuri täyttää piirustustilan, joten se riippuu ikkunan koosta.
+Zoomtaso näkyy aina piirtoalueen **oikeassa alakulmassa**. Kiinteää alarajaa ei ole: loitonnus pysähtyy siihen, missä näkymä juuri täyttää piirustustilan, joten se riippuu ikkunan koosta. Tällä rajalla zoomausarvo muuttuu punaiseksi, kunnes zoomaus siirtyy pois rajalta.
 
 ## Työkalurivin zoom-out vs rullan pyöritys
 

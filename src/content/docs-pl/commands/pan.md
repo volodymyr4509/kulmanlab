@@ -21,6 +21,12 @@ Polecenie `Przesuwanie` wchodzi w tryb stałego przeciągania-przewijania — kl
 
 Najszybszy sposób panoramowania: **przytrzymaj środkowy przycisk myszy i przeciągnij** w dowolnym momencie, nawet gdy inne polecenie jest aktywne. Nie potrzeba aktywować polecenia. Zwolnienie środkowego przycisku powraca do poprzedniego stanu.
 
+## Krawędź przestrzeni rysunku
+
+Widok nie może wyjść poza 10 000 000 000 (10¹⁰) jednostek rysunkowych od początku układu w żadnym kierunku. Panoramowanie lub powiększanie przy tej krawędzi zatrzymuje widok i pokazuje czerwoną linię wzdłuż strony, na którą naciskano; znika ona dwie sekundy po ostatnim nacisku.
+
+Panoramowanie kończy się tam, gdzie puścisz przycisk myszy, nawet nad terminalem lub poza oknem przeglądarki.
+
 ## Panoramuj a sterowanie powiększeniem
 
 | Akcja | Efekt | Wymaga trybu Panoramuj? |

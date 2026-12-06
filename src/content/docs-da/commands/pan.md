@@ -21,6 +21,12 @@ Kommandoen `Panorer` går ind i en vedvarende træk-for-at-panorere-tilstand —
 
 Den hurtigste måde at panorere på: **hold den midterste museknap nede og træk** når som helst, selv mens en anden kommando er aktiv. Ingen kommandoaktivering nødvendig. At slippe den midterste knap vender tilbage til uanset hvilken tilstand du var i.
 
+## Kanten af tegneområdet
+
+Visningen kan ikke komme længere end 10.000.000.000 (10¹⁰) tegneenheder fra origo i nogen retning. Panorering eller zoom mod den kant stopper visningen og viser en rød linje langs den side, der blev skubbet, som toner ud to sekunder efter det sidste skub.
+
+En panorering slutter, hvor du slipper museknappen, også over terminalen eller uden for browservinduet.
+
 ## Pan vs zoom-kontroller
 
 | Handling | Effekt | Kræver Pan-tilstand? |

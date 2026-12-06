@@ -23,7 +23,7 @@ Araç çubuğundaki **Zoom In** düğmesine tıklayın veya terminale `Yakınla�
 | 10,00× | 15,00× |
 | 6.667× | 10.000× (üst sınırda) |
 
-Yakınlaştırma seviyesi her zaman tuvaldeki **sağ alt köşede** `zoom` etiketinin yanında gösterilir. Üst sınır **10.000×**'dir; sonraki adımlar hiçbir şey yapmaz.
+Yakınlaştırma seviyesi her zaman tuvaldeki **sağ alt köşede** `zoom` etiketinin yanında gösterilir. Üst sınır **10.000×**'dir; sonraki adımlar hiçbir şey yapmaz ve yakınlaştırma değeri, yakınlaştırma sınırdan uzaklaşana kadar orada kırmızıya döner.
 
 ## Araç Çubuğu Yakınlaştırma - Kaydırma Tekerleği Karşılaştırması
 

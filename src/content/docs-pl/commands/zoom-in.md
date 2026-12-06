@@ -23,7 +23,7 @@ Kliknij przycisk **Powiększ** na pasku narzędzi lub wpisz `Powiększ` w termin
 | 10,00× | 15,00× |
 | 6 667× | 10 000× (ograniczone) |
 
-Poziom powiększenia jest zawsze wyświetlany w **prawym dolnym rogu** płótna obok etykiety `zoom`. Górny limit to **10 000×**; dalsze kroki nic nie robią.
+Poziom powiększenia jest zawsze wyświetlany w **prawym dolnym rogu** płótna obok etykiety `zoom`. Górny limit to **10 000×**; dalsze kroki nic nie robią, a wartość powiększenia zmienia kolor na czerwony, dopóki powiększenie nie oddali się od limitu.
 
 ## Powiększenie przez pasek narzędzi a kółko myszy
 

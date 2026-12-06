@@ -23,7 +23,7 @@ Klikněte na tlačítko **Zoom Out** v panelu nástrojů nebo napište `zoomout`
 | 10,00× | 6,67× |
 | Už je oddáleno na maximum | Beze změny |
 
-Úroveň zvětšení se vždy zobrazuje v **pravém dolním rohu** plátna. Pevná spodní hodnota neexistuje: oddalování se zastaví, když pohled právě vyplní kreslicí prostor, takže závisí na velikosti okna.
+Úroveň zvětšení se vždy zobrazuje v **pravém dolním rohu** plátna. Pevná spodní hodnota neexistuje: oddalování se zastaví, když pohled právě vyplní kreslicí prostor, takže závisí na velikosti okna. U tohoto limitu hodnota zvětšení zčervená, dokud se zvětšení od něj nevzdálí.
 
 ## Zoom Out v panelu nástrojů vs kolečko myši
 

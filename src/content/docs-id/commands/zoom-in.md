@@ -23,7 +23,7 @@ Klik tombol toolbar **Zoom In** atau ketik `Perbesar` di terminal. Zoom diterapk
 | 10.00× | 15.00× |
 | 6.667× | 10.000× (dibatasi) |
 
-Tingkat zoom selalu ditampilkan di **sudut kanan bawah** kanvas di sebelah label `zoom`. Batas atas adalah **10.000×**; langkah lebih lanjut tidak melakukan apa-apa.
+Tingkat zoom selalu ditampilkan di **sudut kanan bawah** kanvas di sebelah label `zoom`. Batas atas adalah **10.000×**; langkah lebih lanjut tidak melakukan apa-apa, dan nilai zoom menjadi merah di sana sampai zoom bergeser dari batas itu.
 
 ## Tombol zoom-in vs roda gulir
 

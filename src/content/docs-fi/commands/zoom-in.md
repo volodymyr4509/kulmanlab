@@ -23,7 +23,7 @@ Napsauta **Zoom In**-painiketta työkalurivillä tai kirjoita `Lähennä` termin
 | 10,00x | 15,00x |
 | 6667x | 10 000x (katto) |
 
-Zoomtaso näkyy aina piirtoalueen **oikeassa alakulmassa** `zoom`-merkinnän vieressä. Yläraja on **10 000x**; lisäaskeleet eivät tee mitään.
+Zoomtaso näkyy aina piirtoalueen **oikeassa alakulmassa** `zoom`-merkinnän vieressä. Yläraja on **10 000x**; lisäaskeleet eivät tee mitään, ja zoomausarvo muuttuu siinä punaiseksi, kunnes zoomaus siirtyy pois rajalta.
 
 ## Työkalurivin zoom-in vs rullan pyöritys
 

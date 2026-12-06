@@ -23,7 +23,7 @@ Klik op de werkbalkknop **Zoom In** of typ `Inzoomen` in de terminal. De zoom wo
 | 10,00× | 15,00× |
 | 6.667× | 10.000× (afgetopt) |
 
-Het zoomniveau wordt altijd weergegeven in de **rechterbenedenhoek** van het canvas, naast het label `zoom`. De bovengrens is **10.000×**; verdere stappen hebben geen effect.
+Het zoomniveau wordt altijd weergegeven in de **rechterbenedenhoek** van het canvas, naast het label `zoom`. De bovengrens is **10.000×**; verdere stappen hebben geen effect, en de zoomwaarde wordt daar rood totdat de zoom zich van de limiet af beweegt.
 
 ## Werkbalk zoom-in versus scrollwiel
 

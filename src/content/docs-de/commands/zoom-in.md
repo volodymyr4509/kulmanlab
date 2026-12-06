@@ -23,7 +23,7 @@ Klicken Sie auf die **Zoom In**-Schaltfläche in der Werkzeugleiste oder geben S
 | 10,00× | 15,00× |
 | 6.667× | 10.000× (begrenzt) |
 
-Die Zoomstufe wird immer in der **unteren rechten Ecke** der Zeichenfläche neben dem `zoom`-Label angezeigt. Die Obergrenze beträgt **10.000×**; weitere Schritte haben keine Wirkung.
+Die Zoomstufe wird immer in der **unteren rechten Ecke** der Zeichenfläche neben dem `zoom`-Label angezeigt. Die Obergrenze beträgt **10.000×**; weitere Schritte haben keine Wirkung, und der Zoomwert wird dort rot, bis sich der Zoom wieder vom Limit entfernt.
 
 ## Zoom In-Schaltfläche vs. Scrollrad
 

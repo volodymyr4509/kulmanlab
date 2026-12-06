@@ -23,7 +23,7 @@ Klik op de werkbalkknop **Zoom Out** of typ `Uitzoomen` in de terminal. De zoom 
 | 10,00× | 6,67× |
 | Al zo ver uitgezoomd als mogelijk | Geen wijziging |
 
-Het zoomniveau wordt altijd weergegeven in de **rechterbenedenhoek** van het canvas. Er is geen vaste ondergrens: uitzoomen stopt waar de weergave de tekenruimte net vult, dus het hangt af van de venstergrootte.
+Het zoomniveau wordt altijd weergegeven in de **rechterbenedenhoek** van het canvas. Er is geen vaste ondergrens: uitzoomen stopt waar de weergave de tekenruimte net vult, dus het hangt af van de venstergrootte. Bij die limiet wordt de zoomwaarde rood totdat de zoom zich ervan af beweegt.
 
 ## Werkbalk zoom-out versus scrollwiel
 

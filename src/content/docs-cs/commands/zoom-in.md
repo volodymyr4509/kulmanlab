@@ -23,7 +23,7 @@ Klikněte na tlačítko **Zoom In** v panelu nástrojů nebo napište `zoomin` d
 | 10,00× | 15,00× |
 | 6 667× | 10 000× (omezeno) |
 
-Úroveň zvětšení se vždy zobrazuje v **pravém dolním rohu** plátna vedle popisku `zoom`. Horní limit je **10 000×**; další kroky nic neudělají.
+Úroveň zvětšení se vždy zobrazuje v **pravém dolním rohu** plátna vedle popisku `zoom`. Horní limit je **10 000×**; další kroky nic neudělají a hodnota zvětšení zde zčervená, dokud se zvětšení od limitu nevzdálí.
 
 ## Zoom In v panelu nástrojů vs kolečko myši
 

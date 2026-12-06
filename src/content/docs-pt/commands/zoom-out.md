@@ -23,7 +23,7 @@ Clique no botão **Zoom Out** na barra de ferramentas ou digite `Reduzir` no ter
 | 10,00× | 6,67× |
 | Já no máximo de redução | Sem mudança |
 
-O nível de zoom é sempre mostrado no **canto inferior direito** do canvas. Não há um número mínimo fixo: a redução para quando a vista apenas preenche o espaço de desenho, por isso depende do tamanho da janela.
+O nível de zoom é sempre mostrado no **canto inferior direito** do canvas. Não há um número mínimo fixo: a redução para quando a vista apenas preenche o espaço de desenho, por isso depende do tamanho da janela. Nesse limite, o valor do zoom fica vermelho até o zoom se afastar dele.
 
 ## Zoom Out pela barra de ferramentas vs roda do mouse
 

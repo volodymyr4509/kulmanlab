@@ -23,7 +23,7 @@ Bonyeza kitufe cha **Zoom Out** kwenye upau wa zana au andika `Punguza` kwenye t
 | 10.00× | 6.67× |
 | Tayari mbali kadiri inavyowezekana | Hakuna mabadiliko |
 
-Kiwango cha zoom daima kinaonyeshwa katika **kona ya chini-kulia** ya kanvasi. Hakuna nambari ya chini isiyobadilika: kupunguza zoom hukoma pale mwonekano unapojaza tu nafasi ya mchoro, hivyo hutegemea ukubwa wa dirisha.
+Kiwango cha zoom daima kinaonyeshwa katika **kona ya chini-kulia** ya kanvasi. Hakuna nambari ya chini isiyobadilika: kupunguza zoom hukoma pale mwonekano unapojaza tu nafasi ya mchoro, hivyo hutegemea ukubwa wa dirisha. Kwenye kikomo hicho thamani ya zoom inakuwa nyekundu hadi zoom itoke humo.
 
 ## Kitufe cha Zoom Out dhidi ya gurudumu la skrolini
 

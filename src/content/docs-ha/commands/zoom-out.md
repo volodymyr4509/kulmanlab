@@ -23,7 +23,7 @@ Danna maɓallin kayan aiki na **Zoom Out** ko rubuta `Nisanta` a tashar umarni. 
 | 10.00× | 6.67× |
 | Ya riga ya kai nisan ƙarshe | Babu canji |
 
-Matakin zoom koyaushe ana nuna shi a **kusurwa dama-ƙasa** na canvas. Babu ƙayyadadden lamba mafi ƙasa: nisantawa yana tsayawa inda kallon ya cika filin zane daidai, don haka ya dogara da girman taga.
+Matakin zoom koyaushe ana nuna shi a **kusurwa dama-ƙasa** na canvas. Babu ƙayyadadden lamba mafi ƙasa: nisantawa yana tsayawa inda kallon ya cika filin zane daidai, don haka ya dogara da girman taga. A wannan iyaka ƙimar zoom tana zama ja har sai zoom ya bar ta.
 
 ## Zoom Out na kayan aiki da gilashin gilma
 

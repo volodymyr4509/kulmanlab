@@ -23,7 +23,7 @@ Spustelėkite įrankių juostos mygtuką **Zoom In** arba terminale įveskite `z
 | 10,00× | 15,00× |
 | 6 667× | 10 000× (apribota) |
 
-Mastelis visada rodomas drobės **apatiniame dešiniajame kampe** šalia užrašo `zoom`. Viršutinė riba yra **10 000×**; tolesni žingsniai nieko nedaro.
+Mastelis visada rodomas drobės **apatiniame dešiniajame kampe** šalia užrašo `zoom`. Viršutinė riba yra **10 000×**; tolesni žingsniai nieko nedaro, o mastelio reikšmė ten tampa raudona, kol mastelis nepasitraukia nuo ribos.
 
 ## Įrankių juostos Zoom In ir pelės ratukas
 

@@ -21,6 +21,12 @@ Pumapasok ang `Igalaw` command sa isang persistent na drag-to-scroll mode — i-
 
 Ang pinakamabilis na paraan para mag-pan: **hawakan ang middle mouse button at i-drag** anumang oras, kahit may ibang aktibong command. Hindi kailangan ng pag-activate ng command. Kapag binitawan ang middle button, babalik ka sa dating estado.
 
+## Ang gilid ng drawing space
+
+Hindi maaaring lumampas ang view sa 10,000,000,000 (10¹⁰) drawing unit mula sa origin sa anumang direksyon. Kapag nag-pan o nag-zoom hanggang sa gilid na ito, humihinto ang view at may lalabas na pulang linya sa gilid na tinulak, na unti-unting nawawala dalawang segundo pagkatapos ng huling tulak.
+
+Natatapos ang pan kung saan mo man bitawan ang mouse button, kahit nasa ibabaw ng terminal o sa labas ng browser window.
+
 ## Pan kumpara sa Zoom Control
 
 | Aksyon | Epekto | Kailangan ba ng Pan mode? |

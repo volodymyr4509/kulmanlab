@@ -23,7 +23,7 @@ Cliquez sur le bouton **Zoom In** dans la barre d'outils ou tapez `ZoomAvant` da
 | 10,00× | 15,00× |
 | 6 667× | 10 000× (limite maximale) |
 
-Le niveau de zoom est toujours affiché dans le **coin inférieur droit** du canevas à côté du libellé `zoom`. La limite supérieure est **10 000×** ; les étapes suivantes ne font rien.
+Le niveau de zoom est toujours affiché dans le **coin inférieur droit** du canevas à côté du libellé `zoom`. La limite supérieure est **10 000×** ; les étapes suivantes ne font rien, et la valeur du zoom devient rouge à cette limite jusqu'à ce que le zoom s'en éloigne.
 
 ## Bouton Zoom In vs molette de souris
 

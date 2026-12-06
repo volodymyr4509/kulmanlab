@@ -23,7 +23,7 @@ I-click ang **Zoom Out** button sa toolbar o i-type ang `Ilayo` sa terminal. Aga
 | 10.00× | 6.67× |
 | Nasa pinakamalayo na | Walang pagbabago |
 
-Palaging ipinapakita ang zoom level sa **kanang-ibabang sulok** ng canvas. Walang takdang pinakamababang numero: humihinto ang pag-zoom out kung saan sakto nang napupuno ng view ang drawing space, kaya nakadepende ito sa laki ng window.
+Palaging ipinapakita ang zoom level sa **kanang-ibabang sulok** ng canvas. Walang takdang pinakamababang numero: humihinto ang pag-zoom out kung saan sakto nang napupuno ng view ang drawing space, kaya nakadepende ito sa laki ng window. Sa limit na iyon, nagiging pula ang zoom value hanggang sa umalis ang zoom dito.
 
 ## Toolbar Zoom-Out kumpara sa Scroll Wheel
 

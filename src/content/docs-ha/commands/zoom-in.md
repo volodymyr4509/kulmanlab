@@ -23,7 +23,7 @@ Danna maɓallin kayan aiki na **Zoom In** ko rubuta `Kusanta` a tashar umarni. A
 | 10.00× | 15.00× |
 | 6,667× | 10,000× (an kwaɓe) |
 
-Matakin zoom koyaushe ana nuna shi a **kusurwa dama-ƙasa** na canvas kusa da alamar `zoom`. Iyaka mafi girma **10,000×**; matakai ƙari ba sa yin komai.
+Matakin zoom koyaushe ana nuna shi a **kusurwa dama-ƙasa** na canvas kusa da alamar `zoom`. Iyaka mafi girma **10,000×**; matakai ƙari ba sa yin komai, kuma ƙimar zoom tana zama ja a can har sai zoom ya bar iyakar.
 
 ## Zoom In na kayan aiki da gilashin gilma
 

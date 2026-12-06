@@ -21,6 +21,12 @@ O comando `Panorâmica` entra em um modo de arrastar persistente — clique e ar
 
 A forma mais rápida de fazer pan: **mantenha pressionado o botão do meio do mouse e arraste** a qualquer momento, mesmo enquanto outro comando está ativo. Não é necessária a ativação do comando. Soltar o botão do meio retorna ao estado anterior.
 
+## A borda do espaço de desenho
+
+A vista não pode ir além de 10.000.000.000 (10¹⁰) unidades de desenho da origem em nenhuma direção. Deslocar ou dar zoom contra essa borda para a vista e mostra uma linha vermelha ao longo do lado empurrado, que desaparece dois segundos após o último empurrão.
+
+Um pan termina onde você solta o botão do mouse, mesmo sobre o terminal ou fora da janela do navegador.
+
 ## Controles Pan vs Zoom
 
 | Ação | Efeito | Requer modo Pan? |

@@ -20,6 +20,12 @@ Lệnh `DờiKhungNhìn` vào chế độ kéo để cuộn liên tục — nh�
 
 Cách nhanh nhất để di chuyển: **giữ nút chuột giữa và kéo** bất kỳ lúc nào, ngay cả khi lệnh khác đang hoạt động. Không cần kích hoạt lệnh. Nhả nút giữa để trở lại trạng thái trước đó.
 
+## Mép của không gian bản vẽ
+
+Khung nhìn không thể vượt quá 10,000,000,000 (10¹⁰) đơn vị bản vẽ tính từ gốc tọa độ theo bất kỳ hướng nào. Khi di chuyển hoặc phóng to sát mép này, khung nhìn dừng lại và hiện một đường màu đỏ dọc theo phía bị đẩy, đường này mờ dần sau hai giây kể từ lần đẩy cuối cùng.
+
+Thao tác di chuyển kết thúc ở nơi bạn nhả nút chuột, kể cả khi con trỏ ở trên terminal hoặc bên ngoài cửa sổ trình duyệt.
+
 ## Pan vs điều khiển phóng to
 
 | Hành động | Tác dụng | Cần chế độ Pan? |

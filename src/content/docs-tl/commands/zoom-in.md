@@ -23,7 +23,7 @@ I-click ang **Zoom In** button sa toolbar o i-type ang `Ilapit` sa terminal. Aga
 | 10.00× | 15.00× |
 | 6,667× | 10,000× (naka-cap) |
 
-Palaging ipinapakita ang zoom level sa **kanang-ibabang sulok** ng canvas sa tabi ng `zoom` label. Ang upper limit ay **10,000×**; wala nang mangyayari sa mga susunod na step.
+Palaging ipinapakita ang zoom level sa **kanang-ibabang sulok** ng canvas sa tabi ng `zoom` label. Ang upper limit ay **10,000×**; wala nang mangyayari sa mga susunod na step, at nagiging pula ang zoom value doon hanggang sa umalis ang zoom sa limit.
 
 ## Toolbar Zoom-In kumpara sa Scroll Wheel
 

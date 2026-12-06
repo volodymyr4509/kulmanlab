@@ -21,6 +21,12 @@ Amri ya `Sogeza` huingia hali ya kudumu ya kusogeza kwa kuburuta — bonyeza na 
 
 Njia ya haraka ya kusogeza: **shikilia kitufe cha katikati cha panya na uburutu** wakati wowote, hata wakati amri nyingine iko hai. Hakuna uanzishaji wa amri unaohitajika. Kuacha kitufe cha katikati kunakurudisha katika hali yoyote uliyokuwa nayo.
 
+## Ukingo wa nafasi ya mchoro
+
+Mwonekano hauwezi kupita vipimo vya mchoro 10,000,000,000 (10¹⁰) kutoka asili kwa upande wowote. Kusogeza au kukuza dhidi ya ukingo huu husimamisha mwonekano na kuonyesha mstari mwekundu kando ya upande uliosukumwa, unaofifia sekunde mbili baada ya msukumo wa mwisho.
+
+Kusogeza kunaisha popote unapoachilia kitufe cha kipanya, hata juu ya terminal au nje ya dirisha la kivinjari.
+
 ## Kusogeza dhidi ya vidhibiti vya kukuza
 
 | Kitendo | Athari | Inahitaji hali ya Pan? |

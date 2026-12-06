@@ -23,7 +23,7 @@ Bonyeza kitufe cha **Zoom In** kwenye upau wa zana au andika `Kuza` kwenye termi
 | 10.00× | 15.00× |
 | 6,667× | 10,000× (imewekewa ukomo) |
 
-Kiwango cha zoom daima kinaonyeshwa katika **kona ya chini-kulia** ya kanvasi karibu na lebo ya `zoom`. Kikomo cha juu ni **10,000×**; hatua zaidi hazifanyi chochote.
+Kiwango cha zoom daima kinaonyeshwa katika **kona ya chini-kulia** ya kanvasi karibu na lebo ya `zoom`. Kikomo cha juu ni **10,000×**; hatua zaidi hazifanyi chochote, na thamani ya zoom inakuwa nyekundu hapo hadi zoom itoke kwenye kikomo.
 
 ## Kitufe cha Zoom In dhidi ya gurudumu la skrolini
 

@@ -21,6 +21,12 @@ La commande `Panoramique` entre dans un mode de glisser persistant pour déplace
 
 La façon la plus rapide de déplacer : **maintenez le bouton central de la souris enfoncé et faites glisser** à tout moment, même pendant qu'une autre commande est active. Aucune activation de commande n'est nécessaire. Relâcher le bouton central revient à l'état précédent.
 
+## Le bord de l'espace de dessin
+
+La vue ne peut pas s'éloigner de plus de 10 000 000 000 (10¹⁰) unités de dessin de l'origine, dans aucune direction. Un panoramique ou un zoom contre ce bord arrête la vue et affiche une ligne rouge le long du côté poussé, qui s'estompe deux secondes après la dernière poussée.
+
+Un panoramique se termine là où vous relâchez le bouton de la souris, même au-dessus du terminal ou en dehors de la fenêtre du navigateur.
+
 ## Pan vs contrôles de zoom
 
 | Action | Effet | Mode Pan requis ? |

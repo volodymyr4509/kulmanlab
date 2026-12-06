@@ -23,7 +23,7 @@ Klik butang bar alat **Zoom In** atau taip `Besarkan` dalam terminal. Zum diguna
 | 10.00× | 15.00× |
 | 6,667× | 10,000× (dihadkan) |
 
-Paras zum sentiasa ditunjukkan di **penjuru kanan bawah** kanvas di sebelah label `zoom`. Had atas adalah **10,000×**; langkah selanjutnya tidak membuat apa-apa.
+Paras zum sentiasa ditunjukkan di **penjuru kanan bawah** kanvas di sebelah label `zoom`. Had atas adalah **10,000×**; langkah selanjutnya tidak membuat apa-apa, dan nilai zum bertukar merah di situ sehingga zum beralih daripada had itu.
 
 ## Zum masuk bar alat berbanding roda tatal
 

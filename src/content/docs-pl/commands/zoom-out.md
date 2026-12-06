@@ -23,7 +23,7 @@ Kliknij przycisk **Pomniejsz** na pasku narzędzi lub wpisz `Pomniejsz` w termin
 | 10,00× | 6,67× |
 | Widok oddalony już maksymalnie | Bez zmian |
 
-Poziom powiększenia jest zawsze wyświetlany w **prawym dolnym rogu** płótna. Nie ma stałej dolnej wartości: pomniejszanie zatrzymuje się tam, gdzie widok akurat wypełnia przestrzeń rysunku, więc zależy to od rozmiaru okna.
+Poziom powiększenia jest zawsze wyświetlany w **prawym dolnym rogu** płótna. Nie ma stałej dolnej wartości: pomniejszanie zatrzymuje się tam, gdzie widok akurat wypełnia przestrzeń rysunku, więc zależy to od rozmiaru okna. Przy tym limicie wartość powiększenia zmienia kolor na czerwony, dopóki powiększenie nie oddali się od niego.
 
 ## Pomniejszenie przez pasek narzędzi a kółko myszy
 

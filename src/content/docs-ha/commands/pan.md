@@ -21,6 +21,12 @@ Umarnin `Gungura` yana shiga yanayin ja-zuwa-scroll mai dorewa — danna ka ja a
 
 Hanya mafi sauri ta pan: **riƙe maɓallin tsakiya na linzamin kwamfuta ka ja** a kowane lokaci, ko da wani umarni yana aiki. Babu bukatar kunna umarni. Sakin maɓallin tsakiya yana komawa zuwa yanayin da kake ciki.
 
+## Gefen filin zane
+
+Kallon ba zai iya wuce raka'o'in zane 10,000,000,000 (10¹⁰) daga asalin ba, ta kowace hanya. Motsa kallo ko zoom zuwa wannan gefe yana tsayar da kallon kuma yana nuna layi ja a gefen da aka tura, wanda yake dusashewa daƙiƙa biyu bayan turawa ta ƙarshe.
+
+Pan yana ƙarewa a duk inda ka saki maɓallin linzamin, ko da a kan terminal ne ko a wajen taga mai bincike.
+
 ## Pan da bakan zoom
 
 | Aiki | Sakamako | Yana bukatar yanayin Pan? |

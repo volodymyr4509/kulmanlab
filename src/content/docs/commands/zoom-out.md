@@ -23,7 +23,7 @@ Click the **Zoom Out** toolbar button or type `zoomout` in the terminal. The zoo
 | 10.00× | 6.67× |
 | Already as far out as it goes | No change |
 
-The zoom level is always shown in the **bottom-right corner** of the canvas. There is no fixed lower number: zooming out stops where the view just fills the drawing space, so it depends on the size of the window.
+The zoom level is always shown in the **bottom-right corner** of the canvas. There is no fixed lower number: zooming out stops where the view just fills the drawing space, so it depends on the size of the window. At that limit the zoom value turns red until the zoom moves off it.
 
 ## Toolbar zoom-out vs scroll wheel
 

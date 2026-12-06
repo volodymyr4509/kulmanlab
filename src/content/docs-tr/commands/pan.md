@@ -28,6 +28,12 @@ order: 1
 
 > Not: hareketin kendisi için klavye kısayolu yoktur. Herhangi bir komut sırasında pan için — orta fare düğmesini kullanın.
 
+## Çizim alanının kenarı
+
+Görünüm hiçbir yönde başlangıç noktasından 10.000.000.000 (10¹⁰) çizim biriminden öteye gidemez. Bu kenara karşı kaydırmak veya yakınlaştırmak görünümü durdurur ve itilen kenar boyunca kırmızı bir çizgi gösterir; çizgi son itmeden iki saniye sonra solar.
+
+Kaydırma, fare düğmesini bıraktığınız yerde biter; terminalin üzerinde ya da tarayıcı penceresinin dışında olsa bile.
+
 ## Pan - Zoom Karşılaştırması
 
 | | Pan | Zoom |

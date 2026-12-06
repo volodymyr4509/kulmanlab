@@ -21,6 +21,12 @@ Perintah `Geser` memasuki mode seret-untuk-gulir yang persisten — klik dan ser
 
 Cara tercepat untuk pan: **tahan tombol mouse tengah dan seret** kapan saja, bahkan saat perintah lain aktif. Tidak diperlukan aktivasi perintah. Melepaskan tombol tengah mengembalikan ke kondisi sebelumnya.
 
+## Tepi ruang gambar
+
+Tampilan tidak dapat melewati 10.000.000.000 (10¹⁰) satuan gambar dari titik asal ke arah mana pun. Menggeser atau mengzoom hingga mentok di tepi ini menghentikan tampilan dan menampilkan garis merah di sisi yang didorong, yang memudar dua detik setelah dorongan terakhir.
+
+Pan berakhir di mana pun Anda melepaskan tombol mouse, bahkan di atas terminal atau di luar jendela browser.
+
 ## Pan vs kontrol zoom
 
 | Aksi | Efek | Memerlukan mode Pan? |

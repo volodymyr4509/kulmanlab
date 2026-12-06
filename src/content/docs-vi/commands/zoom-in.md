@@ -22,7 +22,7 @@ Nhấp nút **Zoom In** trên thanh công cụ hoặc gõ `PhóngTo` trong termi
 | 10.00× | 15.00× |
 | 6,667× | 10,000× (giới hạn trên) |
 
-Mức phóng to luôn hiển thị ở **góc dưới bên phải** của canvas. Giới hạn trên là **10,000×**; các bước tiếp theo không có tác dụng.
+Mức phóng to luôn hiển thị ở **góc dưới bên phải** của canvas. Giới hạn trên là **10,000×**; các bước tiếp theo không có tác dụng, và giá trị phóng to chuyển sang màu đỏ tại đó cho đến khi mức phóng to rời khỏi giới hạn.
 
 ## Nút phóng to thanh công cụ vs bánh xe cuộn
 

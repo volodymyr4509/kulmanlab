@@ -4197,6 +4197,12 @@ The `pan` command enters a persistent drag-to-scroll mode — click and drag any
 
 The fastest way to pan: **hold the middle mouse button and drag** at any time, even while another command is active. No command activation needed. Releasing the middle button returns to whatever state you were in.
 
+## The edge of the drawing space
+
+The view can't go past 10,000,000,000 (10¹⁰) drawing units from the origin in any direction. Panning or zooming against that edge stops the view and shows a red line along the side that was pushed, which fades two seconds after the last push.
+
+A pan ends wherever you release the mouse button, even over the terminal or outside the browser window.
+
 ## Pan vs zoom controls
 
 | Action | Effect | Requires Pan mode? |
@@ -5653,7 +5659,7 @@ Click the **Zoom In** toolbar button or type `zoomin` in the terminal. The zoom 
 | 10.00× | 15.00× |
 | 6,667× | 10,000× (capped) |
 
-The zoom level is always shown in the **bottom-right corner** of the canvas next to the `zoom` label. The upper limit is **10,000×**; further steps do nothing.
+The zoom level is always shown in the **bottom-right corner** of the canvas next to the `zoom` label. The upper limit is **10,000×**; further steps do nothing, and the zoom value turns red there until the zoom moves off the limit.
 
 ## Toolbar zoom-in vs scroll wheel
 
@@ -5696,7 +5702,7 @@ Click the **Zoom Out** toolbar button or type `zoomout` in the terminal. The zoo
 | 10.00× | 6.67× |
 | Already as far out as it goes | No change |
 
-The zoom level is always shown in the **bottom-right corner** of the canvas. There is no fixed lower number: zooming out stops where the view just fills the drawing space, so it depends on the size of the window.
+The zoom level is always shown in the **bottom-right corner** of the canvas. There is no fixed lower number: zooming out stops where the view just fills the drawing space, so it depends on the size of the window. At that limit the zoom value turns red until the zoom moves off it.
 
 ## Toolbar zoom-out vs scroll wheel
 

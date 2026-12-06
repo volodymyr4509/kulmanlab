@@ -23,7 +23,7 @@ Click the **Zoom In** toolbar button or type `zoomin` in the terminal. The zoom 
 | 10.00× | 15.00× |
 | 6,667× | 10,000× (capped) |
 
-The zoom level is always shown in the **bottom-right corner** of the canvas next to the `zoom` label. The upper limit is **10,000×**; further steps do nothing.
+The zoom level is always shown in the **bottom-right corner** of the canvas next to the `zoom` label. The upper limit is **10,000×**; further steps do nothing, and the zoom value turns red there until the zoom moves off the limit.
 
 ## Toolbar zoom-in vs scroll wheel
 

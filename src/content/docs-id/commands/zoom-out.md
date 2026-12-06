@@ -23,7 +23,7 @@ Klik tombol toolbar **Zoom Out** atau ketik `Perkecil` di terminal. Zoom diterap
 | 10.00× | 6.67× |
 | Sudah sejauh mungkin | Tidak berubah |
 
-Tingkat zoom selalu ditampilkan di **sudut kanan bawah** kanvas. Tidak ada angka batas bawah yang tetap: zoom out berhenti saat tampilan pas mengisi ruang gambar, jadi bergantung pada ukuran jendela.
+Tingkat zoom selalu ditampilkan di **sudut kanan bawah** kanvas. Tidak ada angka batas bawah yang tetap: zoom out berhenti saat tampilan pas mengisi ruang gambar, jadi bergantung pada ukuran jendela. Pada batas itu nilai zoom menjadi merah sampai zoom bergeser dari batas tersebut.
 
 ## Tombol zoom-out vs roda gulir
 

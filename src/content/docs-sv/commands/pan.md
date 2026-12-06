@@ -21,6 +21,12 @@ order: 1
 
 Det snabbaste sättet att panorera: **håll ner mittenmusknappen och dra** när som helst, även när ett annat kommando är aktivt. Ingen kommandoaktivering krävs. Att släppa mittenknappen återgår till det tillstånd du befann dig i.
 
+## Ritutrymmets kant
+
+Vyn kan inte gå längre än 10 000 000 000 (10¹⁰) ritenheter från origo i någon riktning. Att panorera eller zooma mot den kanten stoppar vyn och visar en röd linje längs den sida som trycktes, som tonar bort två sekunder efter det sista trycket.
+
+En panorering slutar där du släpper musknappen, även över terminalen eller utanför webbläsarfönstret.
+
 ## Pan jämfört med zoomkontroller
 
 | Åtgärd | Effekt | Kräver Pan-läge? |

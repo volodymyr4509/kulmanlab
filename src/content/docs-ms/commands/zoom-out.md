@@ -23,7 +23,7 @@ Klik butang bar alat **Zoom Out** atau taip `Kecilkan` dalam terminal. Zum digun
 | 10.00× | 6.67× |
 | Sudah sejauh yang boleh | Tiada perubahan |
 
-Paras zum sentiasa ditunjukkan di **penjuru kanan bawah** kanvas. Tiada nombor bawah yang tetap: zum keluar berhenti apabila paparan betul-betul memenuhi ruang lukisan, jadi ia bergantung pada saiz tetingkap.
+Paras zum sentiasa ditunjukkan di **penjuru kanan bawah** kanvas. Tiada nombor bawah yang tetap: zum keluar berhenti apabila paparan betul-betul memenuhi ruang lukisan, jadi ia bergantung pada saiz tetingkap. Pada had itu nilai zum bertukar merah sehingga zum beralih daripada had tersebut.
 
 ## Zum keluar bar alat berbanding roda tatal
 

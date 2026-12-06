@@ -22,7 +22,7 @@ Nhấp nút **Zoom Out** trên thanh công cụ hoặc gõ `ThuNhỏ` trong term
 | 10.00× | 6.67× |
 | Đã thu nhỏ hết mức | Không thay đổi |
 
-Mức phóng to luôn hiển thị ở **góc dưới bên phải** của canvas. Không có giới hạn dưới cố định: việc thu nhỏ dừng khi khung nhìn vừa lấp đầy vùng vẽ, nên phụ thuộc vào kích thước cửa sổ.
+Mức phóng to luôn hiển thị ở **góc dưới bên phải** của canvas. Không có giới hạn dưới cố định: việc thu nhỏ dừng khi khung nhìn vừa lấp đầy vùng vẽ, nên phụ thuộc vào kích thước cửa sổ. Tại giới hạn đó, giá trị phóng to chuyển sang màu đỏ cho đến khi mức phóng to rời khỏi giới hạn.
 
 ## Nút thu nhỏ thanh công cụ vs bánh xe cuộn
 

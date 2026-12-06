@@ -23,7 +23,7 @@ Haz clic en el botón de la barra de herramientas **Zoom Out** o escribe `Alejar
 | 10,00× | 6,67× |
 | Ya alejado al máximo | Sin cambios |
 
-El nivel de zoom siempre se muestra en la **esquina inferior derecha** del lienzo. No hay un número mínimo fijo: el alejamiento se detiene cuando la vista llena justo el espacio de dibujo, así que depende del tamaño de la ventana.
+El nivel de zoom siempre se muestra en la **esquina inferior derecha** del lienzo. No hay un número mínimo fijo: el alejamiento se detiene cuando la vista llena justo el espacio de dibujo, así que depende del tamaño de la ventana. En ese límite el valor del zoom se pone en rojo hasta que el zoom se aleja de él.
 
 ## Botón Zoom Out vs rueda del ratón
 
