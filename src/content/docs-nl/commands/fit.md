@@ -34,7 +34,7 @@ Klik op de werkbalkknop **Fit** of typ `Passend` in de terminal. Het beeld past 
 | | Fit | Zoom In / Zoom Out | Scrollwiel |
 |---|-----|--------------------|-------------|
 | Centreert op | Alle entiteiten | Middelpunt van viewport | Cursor |
-| Stapgrootte | Automatisch (in één keer) | 1,5× per stap | ~1,1× per klik |
+| Stapgrootte | Automatisch (in één keer) | 1,5× per stap | ~1,03× per tick bij een gewone muis |
 | Beste voor | Verloren beeld herstellen, oriëntatie na import | Stapsgewijs in-/uitzoomen vanuit het midden | Precieze cursorgerichte zoom |
 
 ## Toetsenbordreferentie

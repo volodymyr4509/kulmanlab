@@ -34,7 +34,7 @@ Danna maɓallin kayan aiki na **Fit** ko rubuta `NunaDuka` a tashar umarni. Kall
 | | Fit | Zoom In / Zoom Out | Gilashin gilma |
 |---|-----|--------------------|-------------|
 | Yana ma tsakiya a | Dukkan abubuwa | Tsakiyar viewport | Mai nuni |
-| Girman mataki | Kai tsaye (harbi ɗaya) | 1.5× a kowane mataki | ~1.1× a kowane tik |
+| Girman mataki | Kai tsaye (harbi ɗaya) | 1.5× a kowane mataki | ~1.03× a kowane tik ga linzamin kwamfuta na yau da kullum |
 | Mafi kyau don | Dawo da kallo da ya ɓace, daidaitawa bayan shigo da fayil | Matakai ciki/waje daga tsakiya | Zoom mai daidaici mai maida hankali kan mai nuni |
 
 ## Marfe na maɓallan madannai

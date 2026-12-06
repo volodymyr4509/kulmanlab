@@ -30,7 +30,7 @@ Paras zum sentiasa ditunjukkan di **penjuru kanan bawah** kanvas. Tiada nombor b
 | | Butang Zoom Out | Roda tatal |
 |---|----------------|------------|
 | Pusat zum | Titik tengah viewport | Kedudukan kursor |
-| Saiz langkah | 1.5× setiap klik | ~1.1× setiap tick |
+| Saiz langkah | 1.5× setiap klik | ~1.03× setiap tick untuk tetikus biasa |
 | Pengaktifan diperlukan | Tidak | Tidak — berfungsi sentiasa |
 | Terbaik untuk | Melangkah kembali untuk melihat lebih banyak konteks | Zum keluar halus, berlabuh pada kursor |
 

@@ -34,7 +34,7 @@ Klik på **Fit**-knappen i værktøjslinjen eller skriv `Tilpas` i terminalen. V
 | | Fit | Zoom In / Zoom Out | Rullehjul |
 |---|-----|--------------------|-------------|
 | Centrerer på | Alle entiteter | Viewportens midtpunkt | Markøren |
-| Trinstørrelse | Automatisk (ét skud) | 1,5× pr. trin | ~1,1× pr. hak |
+| Trinstørrelse | Automatisk (ét skud) | 1,5× pr. trin | ~1,03× pr. hak med en almindelig mus |
 | Bedst til | Genskabe tabt visning, orientering efter import | Trinvis ind/ud fra centrum | Præcis markørstyret zoom |
 
 ## Tastaturreference

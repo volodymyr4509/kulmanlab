@@ -50,7 +50,7 @@ Le definizioni dei layer e le tabelle dei tipi di linea vengono importate dal fi
 
 Vengono importati anche i layout, ciascuno con il proprio formato carta, le proprie finestre e le proprie entità, e le loro schede si aprono nell’ordine del file. Ciò che è disegnato su un layout — un cartiglio, una cornice, delle note — resta su quel layout invece di finire nello spazio modello.
 
-Le entità che usano tipi DXF non supportati vengono ignorate silenziosamente — il resto del disegno viene comunque caricato.
+Le entità che usano tipi DXF non supportati vengono ignorate — il resto del disegno viene comunque caricato, e il terminale elenca ogni tipo ignorato con un conteggio.
 
 ## Nomi file e archiviazione
 

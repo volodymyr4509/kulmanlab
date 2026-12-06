@@ -8,7 +8,7 @@ order: 2
 
 # Zoom In
 
-O comando `Ampliar` multiplica o nível de zoom atual por **1,5×** e sai imediatamente, centralizado no ponto médio da viewport. É o equivalente na barra de ferramentas de um tick da roda do mouse ampliando em direção ao centro da tela em vez do cursor.
+O comando `Ampliar` multiplica o nível de zoom atual por **1,5×** e sai imediatamente, centralizado no ponto médio da viewport. Ele amplia em direção ao centro da tela em vez do cursor, com um passo muito maior que um tick da roda do mouse.
 
 ## Ampliando
 
@@ -30,7 +30,7 @@ O nível de zoom é sempre mostrado no **canto inferior direito** do canvas ao l
 | | Botão Zoom In | Roda do mouse |
 |---|--------------|---------------|
 | Centro do zoom | Ponto médio da viewport | Posição do cursor |
-| Tamanho do passo | 1,5× por clique | ~1,1× por tick |
+| Tamanho do passo | 1,5× por clique | ~1,03× por tick com um mouse típico |
 | Ativação necessária | Não | Não — funciona sempre |
 | Ideal para | Navegação grosseira | Zoom preciso para o cursor |
 

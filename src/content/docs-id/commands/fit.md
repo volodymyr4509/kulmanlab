@@ -34,7 +34,7 @@ Klik tombol toolbar **Fit** atau ketik `Paskan` di terminal. Tampilan menyesuaik
 | | Fit | Zoom In / Zoom Out | Roda gulir |
 |---|-----|--------------------|-------------|
 | Dipusatkan pada | Semua entitas | Titik tengah viewport | Kursor |
-| Ukuran langkah | Otomatis (satu kali) | 1.5× per langkah | ~1.1× per ketikan |
+| Ukuran langkah | Otomatis (satu kali) | 1.5× per langkah | ~1.03× per ketikan untuk mouse biasa |
 | Terbaik untuk | Memulihkan tampilan yang hilang, orientasi pasca-impor | Melangkah masuk/keluar dari pusat | Zoom tepat yang ditargetkan pada kursor |
 
 ## Referensi keyboard

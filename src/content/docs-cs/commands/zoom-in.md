@@ -8,7 +8,7 @@ order: 2
 
 # Zoom In
 
-Příkaz `zoomin` vynásobí aktuální úroveň zvětšení **1,5×** a okamžitě skončí, vystředěn na střed okna. Je to ekvivalent jednoho zářezu kolečka myši v panelu nástrojů, přibližující však ke středu obrazovky, nikoli ke kurzoru.
+Příkaz `zoomin` vynásobí aktuální úroveň zvětšení **1,5×** a okamžitě skončí, vystředěn na střed okna. Přibližuje ke středu obrazovky, nikoli ke kurzoru, a to mnohem větším krokem než jeden zářez kolečka myši.
 
 ## Přiblížení
 
@@ -30,7 +30,7 @@ Klikněte na tlačítko **Zoom In** v panelu nástrojů nebo napište `zoomin` d
 | | Tlačítko Zoom In | Kolečko myši |
 |---|------------------|--------------|
 | Střed zvětšení | Střed okna | Poloha kurzoru |
-| Velikost kroku | 1,5× na kliknutí | ~1,1× na zářez |
+| Velikost kroku | 1,5× na kliknutí | ~1,03× na zářez u běžné myši |
 | Nutná aktivace | Ne | Ne — funguje vždy |
 | Nejvhodnější pro | Hrubou navigaci | Přesné přiblížení k místu kurzoru |
 

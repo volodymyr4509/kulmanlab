@@ -30,7 +30,7 @@ Tingkat zoom selalu ditampilkan di **sudut kanan bawah** kanvas. Tidak ada angka
 | | Tombol Zoom Out | Roda gulir |
 |---|----------------|-------------|
 | Pusat zoom | Titik tengah viewport | Posisi kursor |
-| Ukuran langkah | 1.5× per klik | ~1.1× per ketikan |
+| Ukuran langkah | 1.5× per klik | ~1.03× per ketikan untuk mouse biasa |
 | Diperlukan aktivasi | Tidak | Tidak — selalu berfungsi |
 | Terbaik untuk | Mundur untuk melihat lebih banyak konteks | Zoom-out yang mulus dan ditambatkan pada kursor |
 

@@ -56,7 +56,7 @@ Geometrie (coördinaten, radius, lengte, enz.) wordt nooit beïnvloed.
 - Elke klik of sleep-selectie past de broneigenschappen direct toe — er is geen bevestigingsstap.
 - Gebiedsselectie volgt de standaardregels: sleep **rechts** voor strikte selectie (volledig omsloten), sleep **links** voor kruisende selectie (elke overlap).
 - Klikken op de bronentiteit als doel wordt genegeerd.
-- Voor entiteiten met tekst (**Text**, **Dimensions**, **Multileaders**) wordt alleen de teksthoogte gekopieerd — lettertype, vet, cursief en andere tekststijl-instellingen worden niet gematcht.
+- Bij entiteiten met tekst worden de tekst zelf, het lettertype, vet en cursief nooit gekopieerd. **Text** en **Multileaders** nemen de teksthoogte van de bron over (stukken met een eigen hoogte worden mee geschaald); **Dimensions** kopiëren die samen met hun andere eigenschappen, maar niet een aangepaste tekstvervanging.
 
 ## Gerelateerde commando's
 

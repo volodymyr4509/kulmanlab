@@ -30,7 +30,7 @@ Palaging ipinapakita ang zoom level sa **kanang-ibabang sulok** ng canvas. Walan
 | | Zoom Out button | Scroll wheel |
 |---|----------------|-------------|
 | Center ng zoom | Midpoint ng viewport | Posisyon ng cursor |
-| Laki ng step | 1.5× bawat click | ~1.1× bawat tick |
+| Laki ng step | 1.5× bawat click | ~1.03× bawat tick para sa karaniwang mouse |
 | Kailangan ba ng activation | Hindi | Hindi — laging gumagana |
 | Pinakamainam para sa | Pag-step palayo para makita ang mas malawak na context | Smooth, cursor-anchored na zoom-out |
 

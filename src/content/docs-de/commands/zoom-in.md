@@ -8,7 +8,7 @@ order: 2
 
 # Zoom In
 
-Der `Vergrößern`-Befehl multipliziert die aktuelle Zoomstufe mit **1,5×** und beendet sich sofort, zentriert auf den Viewport-Mittelpunkt. Er ist das Werkzeugleisten-Äquivalent eines Scrollrad-Ticks, der zur Bildschirmmitte hin gezoomt wird, anstatt zum Cursor.
+Der `Vergrößern`-Befehl multipliziert die aktuelle Zoomstufe mit **1,5×** und beendet sich sofort, zentriert auf den Viewport-Mittelpunkt. Er zoomt zur Bildschirmmitte hin statt zum Cursor, in einem deutlich größeren Schritt als ein Scrollrad-Tick.
 
 ## Heranzoomen
 
@@ -30,7 +30,7 @@ Die Zoomstufe wird immer in der **unteren rechten Ecke** der Zeichenfläche nebe
 | | Zoom In-Schaltfläche | Scrollrad |
 |---|---------------------|-----------|
 | Zoom-Mittelpunkt | Viewport-Mittelpunkt | Cursorposition |
-| Schrittgröße | 1,5× pro Klick | ~1,1× pro Tick |
+| Schrittgröße | 1,5× pro Klick | ~1,03× pro Tick bei einer normalen Maus |
 | Aktivierung erforderlich | Nein | Nein — funktioniert immer |
 | Optimal für | Grobe Navigation | Präzises, cursorgesteuertes Zoomen |
 

@@ -34,7 +34,7 @@ Haz clic en el botón **Fit** de la barra de herramientas o escribe `Ajustar` en
 | | Fit | Zoom In / Zoom Out | Rueda del ratón |
 |---|-----|--------------------|-----------------|
 | Se centra en | Todas las entidades | Centro de la ventana gráfica | Cursor |
-| Tamaño de paso | Automático (un solo disparo) | 1.5× por paso | ~1.1× por tick |
+| Tamaño de paso | Automático (un solo disparo) | 1.5× por paso | ~1.03× por tick con un ratón típico |
 | Mejor para | Recuperar vista perdida, orientarse tras importar | Acercar/alejar desde el centro | Zoom preciso centrado en el cursor |
 
 ## Referencia de teclado

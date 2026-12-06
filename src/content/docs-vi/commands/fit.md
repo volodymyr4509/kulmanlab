@@ -29,7 +29,7 @@ Nhấp nút **Fit** trên thanh công cụ hoặc gõ `VừaKhung` trong termina
 | | Fit | Zoom In / Zoom Out | Bánh xe cuộn |
 |---|------|------|------|
 | Tâm | Tất cả thực thể | Giữa khung nhìn | Con trỏ |
-| Bước | Tự động (một lần) | 1.5× mỗi bước | ~1.1× mỗi nhấp |
+| Bước | Tự động (một lần) | 1.5× mỗi bước | ~1.03× mỗi nấc với chuột thông thường |
 | Tốt nhất cho | Khôi phục khung nhìn bị mất, sau khi nhập | Bước vào/ra từ trung tâm | Phóng to chính xác hướng con trỏ |
 
 ## Các lệnh khung nhìn liên quan

@@ -56,7 +56,7 @@ Geometri (koordinater, radius, længde osv.) påvirkes aldrig.
 - Hvert klik eller træk-markering anvender kildeegenskaberne straks — der er intet bekræftelsestrin.
 - Områdemarkering følger standardreglerne: træk **mod højre** for streng markering (helt omsluttet), træk **mod venstre** for krydsningsmarkering (enhver krydsning).
 - At klikke kildeentiteten som et mål ignoreres.
-- For entiteter med tekst (**Text**, **Dimensions**, **Multileaders**) kopieres kun teksthøjden — skrifttype, fed, kursiv og andre tekststilindstillinger matches ikke.
+- For entiteter med tekst bliver selve teksten, skrifttypen, fed og kursiv aldrig kopieret. **Text** og **Multileaders** overtager kildens teksthøjde (stykker med egen højde skaleres tilsvarende); **Dimensions** kopierer den sammen med deres øvrige egenskaber, men ikke en tilpasset teksterstatning.
 
 ## Relaterede kommandoer
 

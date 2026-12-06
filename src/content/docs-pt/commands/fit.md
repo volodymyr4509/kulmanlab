@@ -34,7 +34,7 @@ Clique no botão **Fit** na barra de ferramentas ou digite `Ajustar` no terminal
 | | Fit | Zoom In / Zoom Out | Roda de scroll |
 |---|-----|--------------------|----------------|
 | Centraliza em | Todas as entidades | Ponto central da viewport | Cursor |
-| Tamanho do passo | Automático (único) | 1.5× por passo | ~1.1× por tick |
+| Tamanho do passo | Automático (único) | 1.5× por passo | ~1.03× por tick com um mouse típico |
 | Ideal para | Recuperar vista perdida, orientação pós-importação | Aumentar/diminuir a partir do centro | Zoom preciso direcionado ao cursor |
 
 ## Referência de teclado

@@ -50,7 +50,7 @@ Katman tanımları ve çizgi türü tabloları da mevcutsa DXF dosyasından içe
 
 Yerleşimler de içe aktarılır; her biri kendi kâğıt boyutu, görüntü pencereleri ve nesneleriyle gelir ve sekmeleri dosyanın kendi sırasıyla açılır. Bir yerleşime çizilen her şey — antet, çerçeve, notlar — model alanına düşmek yerine o yerleşimde kalır.
 
-Desteklenmeyen DXF türlerini kullanan nesneler sessizce atlanır — çizimin geri kalanı yine de yüklenir.
+Desteklenmeyen DXF türlerini kullanan nesneler atlanır — çizimin geri kalanı yine de yüklenir ve terminal atlanan her türü sayısıyla listeler.
 
 ## Dosya Adlandırma ve Depolama
 

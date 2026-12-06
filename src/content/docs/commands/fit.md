@@ -34,7 +34,7 @@ Click the **Fit** toolbar button or type `fit` in the terminal. The view adjusts
 | | Fit | Zoom In / Zoom Out | Scroll wheel |
 |---|-----|--------------------|-------------|
 | Centers on | All entities | Viewport midpoint | Cursor |
-| Step size | Automatic (one shot) | 1.5× per step | ~1.1× per tick |
+| Step size | Automatic (one shot) | 1.5× per step | ~1.03× per tick for a typical mouse |
 | Best for | Recovering lost view, post-import orient | Stepping in/out from center | Precise cursor-targeted zoom |
 
 ## Keyboard reference

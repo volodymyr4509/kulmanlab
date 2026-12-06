@@ -8,7 +8,7 @@ order: 2
 
 # Zoom In
 
-Kommandoen `ZoomInd` multiplicerer det aktuelle zoomniveau med **1,5×** og afslutter med det samme, centreret på viewportens midtpunkt. Det er værktøjslinje-modstykket til ét rullehjulshak zoomet mod skærmens centrum i stedet for markøren.
+Kommandoen `ZoomInd` multiplicerer det aktuelle zoomniveau med **1,5×** og afslutter med det samme, centreret på viewportens midtpunkt. Den zoomer mod skærmens centrum i stedet for markøren, i et meget større trin end ét rullehjulshak.
 
 ## Zoome ind
 
@@ -30,7 +30,7 @@ Zoomniveauet vises altid i **nederste højre hjørne** af lærredet ved siden af
 | | Zoom In-knap | Rullehjul |
 |---|--------------|-------------|
 | Zoom-centrum | Viewportens midtpunkt | Markørposition |
-| Trinstørrelse | 1,5× pr. klik | ~1,1× pr. hak |
+| Trinstørrelse | 1,5× pr. klik | ~1,03× pr. hak med en almindelig mus |
 | Kræver aktivering | Nej | Nej — fungerer altid |
 | Bedst til | Grov navigation | Præcis, markørstyret zoom |
 

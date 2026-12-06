@@ -8,7 +8,7 @@ order: 2
 
 # Zoom In
 
-`ZoomaIn`-kommandot multiplicerar den aktuella zoomnivån med **1,5×** och avslutas omedelbart, centrerat på vyportens mittpunkt. Det är verktygsfältets motsvarighet till ett klick på scrollhjulet, fast zoomat mot skärmens centrum istället för markören.
+`ZoomaIn`-kommandot multiplicerar den aktuella zoomnivån med **1,5×** och avslutas omedelbart, centrerat på vyportens mittpunkt. Det zoomar mot skärmens centrum istället för markören, i ett mycket större steg än ett klick på scrollhjulet.
 
 ## Zooma in
 
@@ -30,7 +30,7 @@ Zoomnivån visas alltid i ritytans **nedre högra hörn** bredvid `zoom`-etikett
 | | Zoom In-knapp | Scrollhjul |
 |---|--------------|-------------|
 | Zoomcentrum | Vyportens mittpunkt | Markörens position |
-| Stegstorlek | 1,5× per klick | ~1,1× per klick |
+| Stegstorlek | 1,5× per klick | ~1,03× per klick med en vanlig mus |
 | Aktivering krävs | Nej | Nej — fungerar alltid |
 | Bäst för | Grov navigering | Precis, markörriktad zoom |
 

@@ -34,7 +34,7 @@ Klikněte na tlačítko **Fit** v panelu nástrojů nebo napište `fit` do termi
 | | Fit | Zoom In / Zoom Out | Kolečko myši |
 |---|-----|--------------------|-------------|
 | Vystředí na | Všechny objekty | Střed okna | Kurzor |
-| Velikost kroku | Automatická (jednorázově) | 1,5× na krok | ~1,1× na zářez |
+| Velikost kroku | Automatická (jednorázově) | 1,5× na krok | ~1,03× na zářez u běžné myši |
 | Nejvhodnější pro | Obnovení ztraceného pohledu, orientaci po importu | Postupné přibližování/oddalování od středu | Přesné přiblížení k místu kurzoru |
 
 ## Přehled kláves

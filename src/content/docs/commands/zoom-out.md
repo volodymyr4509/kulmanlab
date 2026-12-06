@@ -30,7 +30,7 @@ The zoom level is always shown in the **bottom-right corner** of the canvas. The
 | | Zoom Out button | Scroll wheel |
 |---|----------------|-------------|
 | Zoom center | Viewport midpoint | Cursor position |
-| Step size | 1.5× per click | ~1.1× per tick |
+| Step size | 1.5× per click | ~1.03× per tick for a typical mouse |
 | Activation required | No | No — works always |
 | Best for | Stepping back to see more context | Smooth, cursor-anchored zoom-out |
 

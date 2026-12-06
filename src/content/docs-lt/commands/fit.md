@@ -34,7 +34,7 @@ Spustelėkite įrankių juostos mygtuką **Fit** arba terminale įveskite `fit`.
 | | Fit | Zoom In / Zoom Out | Pelės ratukas |
 |---|-----|--------------------|---------------|
 | Centruoja pagal | Visus objektus | Lango vidurio tašką | Žymeklį |
-| Žingsnio dydis | Automatinis (vienkartinis) | 1,5× kiekvienam žingsniui | ~1,1× kiekvienam spragtelėjimui |
+| Žingsnio dydis | Automatinis (vienkartinis) | 1,5× kiekvienam žingsniui | ~1,03× kiekvienam spragtelėjimui įprastai pelei |
 | Geriausiai tinka | Pamesto vaizdo atkūrimui, orientacijai po importo | Artinimui/tolinimui nuo centro | Tiksliam priartinimui žymeklio vietoje |
 
 ## Klavišų nuoroda

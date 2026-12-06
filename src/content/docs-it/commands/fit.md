@@ -34,7 +34,7 @@ Clicca il pulsante **Fit** nella barra degli strumenti o digita `Adatta` nel ter
 | | Fit | Zoom In / Zoom Out | Rotella scroll |
 |---|-----|--------------------|----------------|
 | Centra su | Tutte le entità | Punto centrale viewport | Cursore |
-| Incremento | Automatico (una volta) | 1.5× per step | ~1.1× per tick |
+| Incremento | Automatico (una volta) | 1.5× per step | ~1.03× per tick con un mouse tipico |
 | Ideale per | Recuperare vista persa, orientarsi dopo import | Avvicinarsi/allontanarsi dal centro | Zoom preciso mirato al cursore |
 
 ## Riferimento tastiera

@@ -8,7 +8,7 @@ order: 2
 
 # Zoom In
 
-Umarnin `Kusanta` yana ninka matakin zoom na yanzu da **1.5×** kuma yana fita nan take, an ma tsakiya a tsakiyar viewport. Wannan shine kamancin kayan aiki na tik ɗaya na gilashin gilma da aka zoom zuwa tsakiyar allo maimakon mai nuni.
+Umarnin `Kusanta` yana ninka matakin zoom na yanzu da **1.5×** kuma yana fita nan take, an ma tsakiya a tsakiyar viewport. Yana zoom zuwa tsakiyar allo maimakon mai nuni, da mataki mafi girma sosai fiye da tik ɗaya na gilashin gilma.
 
 ## Ƙara girman kallon
 
@@ -30,7 +30,7 @@ Matakin zoom koyaushe ana nuna shi a **kusurwa dama-ƙasa** na canvas kusa da al
 | | Maɓallin Zoom In | Gilashin gilma |
 |---|--------------|-------------|
 | Tsakiyar zoom | Tsakiyar viewport | Matsayin mai nuni |
-| Girman mataki | 1.5× ga kowace dannawa | ~1.1× ga kowane tik |
+| Girman mataki | 1.5× ga kowace dannawa | ~1.03× ga kowane tik ga linzamin kwamfuta na yau da kullum |
 | Yana bukatar kunnawa | Aʼa | Aʼa — yana aiki koyaushe |
 | Mafi kyau don | Kewayawa mai girma | Zoom mai daidaici mai maida hankali kan mai nuni |
 

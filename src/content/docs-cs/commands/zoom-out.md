@@ -30,7 +30,7 @@ Klikněte na tlačítko **Zoom Out** v panelu nástrojů nebo napište `zoomout`
 | | Tlačítko Zoom Out | Kolečko myši |
 |---|-------------------|--------------|
 | Střed zvětšení | Střed okna | Poloha kurzoru |
-| Velikost kroku | 1,5× na kliknutí | ~1,1× na zářez |
+| Velikost kroku | 1,5× na kliknutí | ~1,03× na zářez u běžné myši |
 | Nutná aktivace | Ne | Ne — funguje vždy |
 | Nejvhodnější pro | Krok zpět pro více souvislostí | Plynulé oddálení ukotvené ke kurzoru |
 

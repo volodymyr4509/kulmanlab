@@ -56,7 +56,7 @@ Geometri (koordinater, radie, längd, etc.) påverkas aldrig.
 - Varje klick eller dragmarkering applicerar källans egenskaper omedelbart — det finns inget bekräftelsesteg.
 - Områdesmarkering följer de vanliga reglerna: dra **åt höger** för strikt markering (helt inneslutet), dra **åt vänster** för korsande markering (vilken överlappning som helst).
 - Att klicka på källentiteten som ett mål ignoreras.
-- För entiteter med text (**Text**, **Dimensions**, **Multileaders**) kopieras endast texthöjden — typsnitt, fetstil, kursiv stil och andra textstilsinställningar matchas inte.
+- För entiteter med text kopieras aldrig själva texten, dess typsnitt, fetstil eller kursiv stil. **Text** och **Multileaders** tar källans texthöjd (avsnitt med egen höjd skalas i motsvarande mån); **Dimensions** kopierar den tillsammans med sina andra egenskaper, men inte en anpassad textersättning.
 
 ## Relaterade kommandon
 

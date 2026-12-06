@@ -54,7 +54,7 @@ Hình học (tọa độ, bán kính, chiều dài, v.v.) không bao giờ bị 
 - Mỗi lần nhấp hoặc kéo chọn áp dụng thuộc tính nguồn ngay — không có bước xác nhận.
 - Chọn theo vùng theo quy tắc chuẩn: kéo **sang phải** để chọn nghiêm ngặt (nằm trọn), kéo **sang trái** để chọn giao cắt.
 - Nhấp thực thể nguồn như mục tiêu bị bỏ qua.
-- Với thực thể có văn bản (**Text**, **Dimension**, **Leader**), chỉ chiều cao văn bản được sao chép — phông chữ, in đậm, in nghiêng và các cài đặt kiểu văn bản khác không được khớp.
+- Với thực thể có văn bản, nội dung văn bản, phông chữ, in đậm và in nghiêng không bao giờ được sao chép. **Text** và **Leader** nhận chiều cao văn bản của nguồn (các đoạn có chiều cao riêng được co giãn cho khớp); **Dimension** sao chép chiều cao cùng các thuộc tính khác, nhưng không sao chép văn bản ghi đè tùy chỉnh.
 
 ## Các lệnh liên quan
 

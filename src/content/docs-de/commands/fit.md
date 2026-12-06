@@ -34,7 +34,7 @@ Klicken Sie auf die Schaltfläche **Fit** in der Symbolleiste oder geben Sie `Ei
 | | Fit | Zoom In / Zoom Out | Scrollrad |
 |---|-----|--------------------|-----------|
 | Zentriert auf | Alle Elemente | Ansichtsfenster-Mittelpunkt | Mauszeiger |
-| Schrittgröße | Automatisch (einmalig) | 1,5× pro Schritt | ~1,1× pro Rastklick |
+| Schrittgröße | Automatisch (einmalig) | 1,5× pro Schritt | ~1,03× pro Rastklick bei einer normalen Maus |
 | Geeignet für | Verlorene Ansicht wiederfinden, nach Import orientieren | Schrittweises Zoomen von der Mitte | Präzises mauszeigerbezogenes Zoomen |
 
 ## Tastaturübersicht

@@ -8,7 +8,7 @@ order: 2
 
 # Zoom In
 
-`Yakınlaştır` komutu, mevcut yakınlaştırma seviyesini **1,5× ile çarpar** ve görünüm penceresi orta noktasına ortalanarak hemen çıkar. Ekran merkezine doğru yakınlaştıran bir kaydırma tekerleği tikine denk araç çubuğu eşdeğeridir.
+`Yakınlaştır` komutu, mevcut yakınlaştırma seviyesini **1,5× ile çarpar** ve görünüm penceresi orta noktasına ortalanarak hemen çıkar. İmleç yerine ekran merkezine doğru yakınlaştırır ve bir kaydırma tekerleği tikinden çok daha büyük bir adım atar.
 
 ## Yakınlaştırma
 
@@ -30,7 +30,7 @@ Yakınlaştırma seviyesi her zaman tuvaldeki **sağ alt köşede** `zoom` etike
 | | Zoom In düğmesi | Kaydırma tekerleği |
 |---|--------------|-------------|
 | Yakınlaştırma merkezi | Görünüm penceresi orta noktası | İmleç konumu |
-| Adım boyutu | Tıklama başına 1,5× | Tik başına ~1,1× |
+| Adım boyutu | Tıklama başına 1,5× | Tipik bir fare için tik başına ~1,03× |
 | Etkinleştirme gerekli | Hayır | Hayır — her zaman çalışır |
 | En iyi | Kaba gezinme | Hassas, imlece hedeflenmiş yakınlaştırma |
 

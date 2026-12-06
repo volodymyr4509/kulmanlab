@@ -56,7 +56,7 @@ Geometri (koordinat, jejari, panjang, dll.) tidak pernah terjejas.
 - Setiap klik atau pilih-seret menggunakan sifat sumber serta-merta — tiada langkah pengesahan.
 - Pemilihan kawasan mengikut peraturan standard: seret **kanan** untuk pemilihan ketat (terlampir sepenuhnya), seret **kiri** untuk pemilihan silang (mana-mana persimpangan).
 - Mengklik entiti sumber sebagai sasaran diabaikan.
-- Untuk entiti yang mempunyai teks (**Teks**, **Dimensi**, **Pelbagai Pemimpin**), hanya ketinggian teks yang disalin — fon, tebal, italik, dan tetapan gaya teks lain tidak disepadankan.
+- Untuk entiti yang mempunyai teks, teks itu sendiri, fon, tebal dan italik tidak pernah disalin. **Teks** dan **Pelbagai Pemimpin** mengambil ketinggian teks sumber (larian dengan ketinggian sendiri diskalakan supaya sepadan); **Dimensi** menyalinnya bersama sifat lain, tetapi bukan penggantian teks tersuai.
 
 ## Arahan berkaitan
 

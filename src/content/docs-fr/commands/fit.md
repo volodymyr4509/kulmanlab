@@ -34,7 +34,7 @@ Cliquez sur le bouton **Fit** dans la barre d'outils ou tapez `Cadrer` dans le t
 | | Fit | Zoom In / Zoom Out | Molette de souris |
 |---|-----|--------------------|------------------|
 | Se centre sur | Toutes les entités | Centre du viewport | Curseur |
-| Taille du pas | Automatique (un seul coup) | 1,5× par étape | ~1,1× par cran |
+| Taille du pas | Automatique (un seul coup) | 1,5× par étape | ~1,03× par cran pour une souris classique |
 | Idéal pour | Retrouver vue perdue, s'orienter après import | Rapprocher/éloigner depuis le centre | Zoom précis centré sur le curseur |
 
 ## Référence clavier

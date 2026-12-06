@@ -30,7 +30,7 @@ Mastelis visada rodomas drobės **apatiniame dešiniajame kampe**. Fiksuotos apa
 | | Zoom Out mygtukas | Pelės ratukas |
 |---|-------------------|---------------|
 | Mastelio centras | Lango vidurio taškas | Žymeklio padėtis |
-| Žingsnio dydis | 1,5× kiekvienam spustelėjimui | ~1,1× kiekvienam spragtelėjimui |
+| Žingsnio dydis | 1,5× kiekvienam spustelėjimui | ~1,03× kiekvienam spragtelėjimui įprastai pelei |
 | Reikalingas aktyvavimas | Ne | Ne — veikia visada |
 | Geriausiai tinka | Žingsniui atgal, kad matytųsi daugiau konteksto | Sklandžiam nutolinimui, ankeruotam prie žymeklio |
 

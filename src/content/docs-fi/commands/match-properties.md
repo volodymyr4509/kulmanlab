@@ -56,7 +56,7 @@ Geometriaan (koordinaatit, säde, pituus jne.) ei koskaan vaikuteta.
 - Jokainen napsautus tai vetovalinta soveltaa lähteen ominaisuudet välittömästi — vahvistusvaihetta ei ole.
 - Aluevalinta noudattaa standardisääntöjä: vedä **oikealle** tiukkaa valintaa varten (täysin sisällytetty), vedä **vasemmalle** risteysvalintaa varten (mikä tahansa leikkaus).
 - Lähde-entiteetin napsauttaminen kohteena ohitetaan.
-- Tekstiä sisältäville entiteeteille (**Text**, **Dimensions**, **Multileaders**) kopioidaan vain tekstin korkeus — fontti, lihavointi, kursivointi ja muut tekstityyliasetukset eivät sovi.
+- Tekstiä sisältävillä entiteeteillä itse tekstiä, fonttia, lihavointia ja kursivointia ei koskaan kopioida. **Text** ja **Multileaders** saavat lähteen tekstin korkeuden (omalla korkeudellaan olevat jaksot skaalataan vastaavasti); **Dimensions** kopioi sen muiden ominaisuuksien mukana, mutta ei mukautettua tekstikorvausta.
 
 ## Liittyvät komennot
 

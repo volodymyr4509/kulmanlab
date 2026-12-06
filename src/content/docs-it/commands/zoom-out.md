@@ -30,7 +30,7 @@ Il livello di zoom è sempre mostrato nell'**angolo in basso a destra** del canv
 | | Pulsante Zoom Out | Rotella del mouse |
 |---|------------------|------------------|
 | Centro zoom | Centro della finestra | Posizione del cursore |
-| Passo | 1,5× per clic | ~1,1× per tick |
+| Passo | 1,5× per clic | ~1,03× per tick con un mouse tipico |
 | Attivazione richiesta | No | No — funziona sempre |
 | Ideale per | Tornare indietro per vedere più contesto | Zoom indietro fluido ancorato al cursore |
 

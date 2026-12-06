@@ -8,7 +8,7 @@ order: 2
 
 # Zoom In
 
-Kommandoen `ZoomInn` multipliserer gjeldende zoomnivå med **1,5×** og avslutter umiddelbart, sentrert på viewportens midtpunkt. Det er verktøylinje-motstykket til ett rullehjulhakk zoomet mot skjermens senter i stedet for markøren.
+Kommandoen `ZoomInn` multipliserer gjeldende zoomnivå med **1,5×** og avslutter umiddelbart, sentrert på viewportens midtpunkt. Den zoomer mot skjermens senter i stedet for markøren, i et mye større trinn enn ett rullehjulhakk.
 
 ## Zoome inn
 
@@ -30,7 +30,7 @@ Zoomnivået vises alltid i **nedre høyre hjørne** av lerretet ved siden av `zo
 | | Zoom In-knapp | Rullehjul |
 |---|--------------|-------------|
 | Zoom-senter | Viewportens midtpunkt | Markørposisjon |
-| Trinnstørrelse | 1,5× per klikk | ~1,1× per hakk |
+| Trinnstørrelse | 1,5× per klikk | ~1,03× per hakk for en vanlig mus |
 | Krever aktivering | Nei | Nei — fungerer alltid |
 | Best til | Grov navigasjon | Presis, markørstyrt zoom |
 

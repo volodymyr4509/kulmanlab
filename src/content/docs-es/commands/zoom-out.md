@@ -30,7 +30,7 @@ El nivel de zoom siempre se muestra en la **esquina inferior derecha** del lienz
 | | Botón Zoom Out | Rueda del ratón |
 |---|----------------|----------------|
 | Centro de zoom | Punto medio de la ventana gráfica | Posición del cursor |
-| Tamaño del paso | 1,5× por clic | ~1,1× por tick |
+| Tamaño del paso | 1,5× por clic | ~1,03× por tick con un ratón típico |
 | Requiere activación | No | No — funciona siempre |
 | Ideal para | Retroceder para ver más contexto | Zoom de alejamiento suave anclado al cursor |
 

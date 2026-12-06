@@ -8,7 +8,7 @@ order: 2
 
 # Zoom In
 
-El comando `Acercar` multiplica el nivel de zoom actual por **1,5×** y sale inmediatamente, centrado en el punto medio de la ventana gráfica. Es el equivalente en la barra de herramientas de un tick de rueda del ratón con zoom hacia el centro de la pantalla en lugar de hacia el cursor.
+El comando `Acercar` multiplica el nivel de zoom actual por **1,5×** y sale inmediatamente, centrado en el punto medio de la ventana gráfica. Hace zoom hacia el centro de la pantalla en lugar de hacia el cursor, con un paso mucho mayor que un tick de la rueda del ratón.
 
 ## Hacer zoom de acercamiento
 
@@ -30,7 +30,7 @@ El nivel de zoom siempre se muestra en la **esquina inferior derecha** del lienz
 | | Botón Zoom In | Rueda del ratón |
 |---|--------------|----------------|
 | Centro de zoom | Punto medio de la ventana gráfica | Posición del cursor |
-| Tamaño del paso | 1,5× por clic | ~1,1× por tick |
+| Tamaño del paso | 1,5× por clic | ~1,03× por tick con un ratón típico |
 | Requiere activación | No | No — funciona siempre |
 | Ideal para | Navegación gruesa | Zoom preciso hacia el cursor |
 

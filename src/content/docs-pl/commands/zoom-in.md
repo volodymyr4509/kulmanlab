@@ -8,7 +8,7 @@ order: 2
 
 # Zoom In
 
-Polecenie `Powiększ` mnoży bieżący poziom powiększenia o **1,5×** i natychmiast kończy się, wyśrodkowane na środku widoku. Jest to odpowiednik paska narzędzi jednego kliknięcia kółkiem myszy w kierunku środka ekranu, a nie kursora.
+Polecenie `Powiększ` mnoży bieżący poziom powiększenia o **1,5×** i natychmiast kończy się, wyśrodkowane na środku widoku. Powiększa w kierunku środka ekranu, a nie kursora, znacznie większym krokiem niż jedno kliknięcie kółkiem myszy.
 
 ## Powiększanie
 
@@ -30,7 +30,7 @@ Poziom powiększenia jest zawsze wyświetlany w **prawym dolnym rogu** płótna 
 | | Przycisk Powiększ | Kółko myszy |
 |---|--------------|-------------|
 | Środek powiększenia | Środek widoku | Pozycja kursora |
-| Rozmiar kroku | 1,5× na kliknięcie | ~1,1× na krok |
+| Rozmiar kroku | 1,5× na kliknięcie | ~1,03× na krok dla typowej myszy |
 | Wymagana aktywacja | Nie | Nie — działa zawsze |
 | Najlepsze do | Gruba nawigacja | Precyzyjne powiększenie skierowane na kursor |
 

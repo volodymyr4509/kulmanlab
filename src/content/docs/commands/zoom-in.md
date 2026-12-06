@@ -8,7 +8,7 @@ order: 2
 
 # Zoom In
 
-The `zoomin` command multiplies the current zoom level by **1.5×** and exits immediately, centered on the viewport midpoint. It is the toolbar equivalent of one scroll-wheel tick zoomed toward screen center rather than cursor.
+The `zoomin` command multiplies the current zoom level by **1.5×** and exits immediately, centered on the viewport midpoint. It zooms toward the screen center rather than the cursor, in a much larger step than a scroll-wheel tick.
 
 ## Zooming in
 
@@ -30,7 +30,7 @@ The zoom level is always shown in the **bottom-right corner** of the canvas next
 | | Zoom In button | Scroll wheel |
 |---|--------------|-------------|
 | Zoom center | Viewport midpoint | Cursor position |
-| Step size | 1.5× per click | ~1.1× per tick |
+| Step size | 1.5× per click | ~1.03× per tick for a typical mouse |
 | Activation required | No | No — works always |
 | Best for | Coarse navigation | Precise, cursor-targeted zoom |
 

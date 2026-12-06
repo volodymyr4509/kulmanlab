@@ -30,7 +30,7 @@ Poziom powiększenia jest zawsze wyświetlany w **prawym dolnym rogu** płótna.
 | | Przycisk Pomniejsz | Kółko myszy |
 |---|----------------|-------------|
 | Środek powiększenia | Środek widoku | Pozycja kursora |
-| Rozmiar kroku | 1,5× na kliknięcie | ~1,1× na krok |
+| Rozmiar kroku | 1,5× na kliknięcie | ~1,03× na krok dla typowej myszy |
 | Wymagana aktywacja | Nie | Nie — działa zawsze |
 | Najlepsze do | Cofanie się, aby zobaczyć więcej kontekstu | Płynne pomniejszanie zakotwiczone na kursorze |
 

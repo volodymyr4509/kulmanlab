@@ -56,7 +56,7 @@ Hindi kailanman naaapektuhan ang geometry (coordinates, radius, length, atbp.).
 - Ang bawat click o drag-select ay agad na nag-a-apply ng source properties — walang confirmation step.
 - Sumusunod ang area selection sa standard rules: mag-drag pa**kanan** para sa strict selection (fully enclosed), mag-drag pa**kaliwa** para sa crossing selection (anumang intersection).
 - Hindi pinapansin ang pag-click sa source entity bilang target.
-- Para sa mga entity na may text (**Text**, **Dimensions**, **Multileaders**), text height lang ang kinokopya — hindi tinu-tugma ang font, bold, italic, at iba pang text style settings.
+- Para sa mga entity na may text, hindi kailanman kinokopya ang mismong text, font, bold at italic. Ang **Text** at **Multileaders** ay kumukuha ng text height ng source (ang mga run na may sariling height ay i-sine-scale para tumugma); kinokopya ito ng **Dimensions** kasama ng iba pang properties, pero hindi ang custom na text override.
 
 ## Kaugnay na commands
 

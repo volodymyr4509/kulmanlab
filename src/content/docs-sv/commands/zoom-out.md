@@ -30,7 +30,7 @@ Zoomnivån visas alltid i ritytans **nedre högra hörn**. Det finns inget fast 
 | | Zoom Out-knapp | Scrollhjul |
 |---|----------------|-------------|
 | Zoomcentrum | Vyportens mittpunkt | Markörens position |
-| Stegstorlek | 1,5× per klick | ~1,1× per klick |
+| Stegstorlek | 1,5× per klick | ~1,03× per klick med en vanlig mus |
 | Aktivering krävs | Nej | Nej — fungerar alltid |
 | Bäst för | Steg bakåt för att se mer kontext | Mjuk, markörförankrad utzoomning |
 

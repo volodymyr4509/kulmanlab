@@ -34,7 +34,7 @@ Bonyeza kitufe cha **Fit** kwenye upau wa zana au andika `OnyeshaYote` kwenye te
 | | Fit | Zoom In / Zoom Out | Gurudumu la kusogeza |
 |---|-----|--------------------|----------------------|
 | Inaweka katikati kwa | Viumbe vyote | Katikati ya dirisha | Kishale |
-| Ukubwa wa hatua | Kiotomatiki (mara moja) | 1.5× kwa kila hatua | ~1.1× kwa kila click |
+| Ukubwa wa hatua | Kiotomatiki (mara moja) | 1.5× kwa kila hatua | ~1.03× kwa kila click kwa kipanya cha kawaida |
 | Bora kwa | Kupata upya mtazamo uliopotea, kuorient baada ya kuingiza | Kuingia/kutoka kutoka katikati | Kukuza kwa usahihi kwa shabaha ya kishale |
 
 ## Marejeo ya kibodi

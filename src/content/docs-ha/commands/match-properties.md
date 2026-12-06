@@ -56,7 +56,7 @@ Geometry (daidaitawa, radius, tsawo, da sauransu) ba ta taɓa shafarwa ba.
 - Kowace dannawa ko ja-zaɓi yana amfani da abubuwan tushe nan take — babu wani mataki na tabbatarwa.
 - Zaɓen yanki yana bin dokoki na yau da kullum: ja **dama** don zaɓi mai tsauri (an rufe gaba ɗaya), ja **hagu** don zaɓi mai haɗuwa (kowace mahaɗa).
 - Dannawa abin tushe a matsayin manufa ana yin banza da shi.
-- Ga abubuwa masu rubutu (**Text**, **Dimensions**, **Multileaders**), tsayin rubutu kaɗai ake kwafi — font, mai-nauyi, karkatacce, da wasu saitunan salon rubutu ba a daidaita su ba.
+- Ga abubuwa masu rubutu, ba a taɓa kwafar rubutun kansa, font ɗinsa, mai-nauyi da karkatacce ba. **Text** da **Multileaders** suna ɗaukar tsayin rubutu na tushe (ɓangarorin da ke da nasu tsayi ana daidaita girmansu); **Dimensions** suna kwafar shi tare da sauran abubuwansu, amma ba rubutu na musamman da ke maye gurbin ƙima ba.
 
 ## Umarni masu alaƙa
 

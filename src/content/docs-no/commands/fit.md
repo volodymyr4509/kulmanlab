@@ -34,7 +34,7 @@ Klikk på **Fit**-knappen i verktøylinjen eller skriv `Tilpass` i terminalen. V
 | | Fit | Zoom In / Zoom Out | Rullehjul |
 |---|-----|--------------------|-------------|
 | Sentrerer på | Alle entiteter | Viewportens midtpunkt | Markøren |
-| Trinnstørrelse | Automatisk (ett skudd) | 1,5× per trinn | ~1,1× per hakk |
+| Trinnstørrelse | Automatisk (ett skudd) | 1,5× per trinn | ~1,03× per hakk for en vanlig mus |
 | Best til | Gjenopprette tapt visning, orientering etter import | Steg inn/ut fra senteret | Presis markørstyrt zoom |
 
 ## Tastaturreferanse

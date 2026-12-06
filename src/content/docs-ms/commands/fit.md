@@ -34,7 +34,7 @@ Klik butang bar alat **Fit** atau taip `Muatkan` dalam terminal. Pandangan menye
 | | Fit | Zoom In / Zoom Out | Roda tatal |
 |---|-----|--------------------|------------|
 | Berpusat pada | Semua entiti | Titik tengah viewport | Kursor |
-| Saiz langkah | Automatik (satu tembakan) | 1.5× setiap langkah | ~1.1× setiap tick |
+| Saiz langkah | Automatik (satu tembakan) | 1.5× setiap langkah | ~1.03× setiap tick untuk tetikus biasa |
 | Terbaik untuk | Memulihkan pandangan yang hilang, orient selepas import | Melangkah masuk/keluar dari pusat | Zum tepat tertuju pada kursor |
 
 ## Rujukan papan kekunci

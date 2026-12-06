@@ -8,7 +8,7 @@ order: 2
 
 # Zoom In
 
-Arahan `Besarkan` mendarab paras zum semasa sebanyak **1.5×** dan keluar serta-merta, berpusat pada titik tengah viewport. Ia adalah setara bar alat satu tick roda tatal yang dizum ke arah pusat skrin dan bukannya kursor.
+Arahan `Besarkan` mendarab paras zum semasa sebanyak **1.5×** dan keluar serta-merta, berpusat pada titik tengah viewport. Ia zum ke arah pusat skrin dan bukannya kursor, dengan langkah jauh lebih besar daripada satu tick roda tatal.
 
 ## Zum masuk
 
@@ -30,7 +30,7 @@ Paras zum sentiasa ditunjukkan di **penjuru kanan bawah** kanvas di sebelah labe
 | | Butang Zoom In | Roda tatal |
 |---|--------------|------------|
 | Pusat zum | Titik tengah viewport | Kedudukan kursor |
-| Saiz langkah | 1.5× setiap klik | ~1.1× setiap tick |
+| Saiz langkah | 1.5× setiap klik | ~1.03× setiap tick untuk tetikus biasa |
 | Pengaktifan diperlukan | Tidak | Tidak — berfungsi sentiasa |
 | Terbaik untuk | Navigasi kasar | Zum tepat, tertuju pada kursor |
 

@@ -8,7 +8,7 @@ order: 2
 
 # Zoom In
 
-Het `Inzoomen`-commando vermenigvuldigt het huidige zoomniveau met **1,5×** en sluit direct af, gecentreerd op het middelpunt van de viewport. Het is het werkbalkequivalent van één scrollwielklik die naar het midden van het scherm zoomt in plaats van naar de cursor.
+Het `Inzoomen`-commando vermenigvuldigt het huidige zoomniveau met **1,5×** en sluit direct af, gecentreerd op het middelpunt van de viewport. Het zoomt naar het midden van het scherm in plaats van naar de cursor, met een veel grotere stap dan één scrollwielklik.
 
 ## Inzoomen
 
@@ -30,7 +30,7 @@ Het zoomniveau wordt altijd weergegeven in de **rechterbenedenhoek** van het can
 | | Knop Zoom In | Scrollwiel |
 |---|--------------|-------------|
 | Zoomcentrum | Middelpunt viewport | Cursorpositie |
-| Stapgrootte | 1,5× per klik | ~1,1× per klik |
+| Stapgrootte | 1,5× per klik | ~1,03× per tick bij een gewone muis |
 | Activering vereist | Nee | Nee — werkt altijd |
 | Beste voor | Grove navigatie | Precieze, cursorgerichte zoom |
 

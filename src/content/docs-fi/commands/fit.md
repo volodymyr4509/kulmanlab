@@ -34,7 +34,7 @@ Napsauta **Fit**-painiketta työkalurivillä tai kirjoita `Sovita` terminaaliin.
 | | Fit | Zoom In / Zoom Out | Rullan pyöritys |
 |---|-----|--------------------|-------------|
 | Keskittyy | Kaikkiin entiteetteihin | Näkymäikkunan keskipisteeseen | Kohdistimeen |
-| Askelkoko | Automaattinen (yksi kerta) | 1,5× per askel | ~1,1× per rasti |
+| Askelkoko | Automaattinen (yksi kerta) | 1,5× per askel | ~1,03× per rasti tavallisella hiirellä |
 | Paras käyttö | Kadonneen näkymän palautus, suunnistautuminen tuonnin jälkeen | Askeltaminen sisään/ulos keskustasta | Tarkka kohdistinkohtainen zoomaus |
 
 ## Näppäinreferenssi

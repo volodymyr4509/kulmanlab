@@ -56,7 +56,7 @@ Geometrie (souřadnice, poloměr, délka atd.) se nikdy neovlivňuje.
 - Každé kliknutí nebo výběr tažením použije zdrojové vlastnosti okamžitě — potvrzovací krok neexistuje.
 - Výběr oblastí se řídí standardními pravidly: tažení **doprava** pro přísný výběr (zcela obsažené), tažení **doleva** pro protínající výběr (jakýkoli průsečík).
 - Kliknutí na zdrojový objekt jako na cíl se ignoruje.
-- U objektů s textem (**Text**, **Dimensions**, **Multileaders**) se kopíruje pouze výška textu — písmo, tučné, kurzíva a další nastavení stylu textu se nepřenášejí.
+- U objektů s textem se samotný text, písmo, tučné ani kurzíva nikdy nekopírují. **Text** a **Multileaders** převezmou výšku textu zdroje (úseky s vlastní výškou se odpovídajícím způsobem změní); **Dimensions** ji zkopírují spolu s ostatními vlastnostmi, ale ne vlastní přepsání textu.
 
 ## Související příkazy
 

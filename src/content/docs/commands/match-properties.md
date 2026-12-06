@@ -56,7 +56,7 @@ Geometry (coordinates, radius, length, etc.) is never affected.
 - Each click or drag-select applies the source properties immediately — there is no confirmation step.
 - Area selection follows the standard rules: drag **right** for strict selection (fully enclosed), drag **left** for crossing selection (any intersection).
 - Clicking the source entity as a target is ignored.
-- For entities with text (**Text**, **Dimensions**, **Multileaders**), only the text height is copied — font, bold, italic, and other text style settings are not matched.
+- For entities with text, the text itself, its font, bold and italic are never copied. **Text** and **Multileaders** take the source's text height (runs with their own height are scaled to match); **Dimensions** copy it with their other properties, but not a custom text override.
 
 ## Related commands
 

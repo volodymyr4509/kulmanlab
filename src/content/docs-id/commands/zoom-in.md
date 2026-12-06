@@ -8,7 +8,7 @@ order: 2
 
 # Zoom In
 
-Perintah `Perbesar` mengalikan tingkat zoom saat ini sebesar **1.5×** dan langsung keluar, dipusatkan pada titik tengah viewport. Ini adalah setara toolbar dari satu ketikan roda gulir yang di-zoom ke arah pusat layar, bukan kursor.
+Perintah `Perbesar` mengalikan tingkat zoom saat ini sebesar **1.5×** dan langsung keluar, dipusatkan pada titik tengah viewport. Perintah ini di-zoom ke arah pusat layar, bukan kursor, dengan langkah jauh lebih besar daripada satu ketikan roda gulir.
 
 ## Memperbesar
 
@@ -30,7 +30,7 @@ Tingkat zoom selalu ditampilkan di **sudut kanan bawah** kanvas di sebelah label
 | | Tombol Zoom In | Roda gulir |
 |---|--------------|-------------|
 | Pusat zoom | Titik tengah viewport | Posisi kursor |
-| Ukuran langkah | 1.5× per klik | ~1.1× per ketikan |
+| Ukuran langkah | 1.5× per klik | ~1.03× per ketikan untuk mouse biasa |
 | Diperlukan aktivasi | Tidak | Tidak — selalu berfungsi |
 | Terbaik untuk | Navigasi kasar | Zoom tepat yang ditargetkan pada kursor |
 

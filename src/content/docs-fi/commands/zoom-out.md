@@ -30,7 +30,7 @@ Zoomtaso näkyy aina piirtoalueen **oikeassa alakulmassa**. Kiinteää alarajaa 
 | | Zoom Out -painike | Rullan pyöritys |
 |---|----------------|-------------|
 | Zoomin keskus | Näkymäikkunan keskipiste | Kohdistimen sijainti |
-| Askelkoko | 1,5x per klikkaus | ~1,1x per rasti |
+| Askelkoko | 1,5x per klikkaus | ~1,03x per rasti tavallisella hiirellä |
 | Vaatii aktivointia | Ei | Ei — toimii aina |
 | Paras käyttö | Astuminen taaksepäin nähdäksesi enemmän kontekstia | Sileä, kohdistimeen ankkuroitu zoom-ulos |
 

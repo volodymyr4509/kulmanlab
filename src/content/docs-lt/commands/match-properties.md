@@ -56,7 +56,7 @@ Geometrija (koordinatės, spindulys, ilgis ir t. t.) niekada neveikiama.
 - Kiekvienas spustelėjimas ar pasirinkimas tempimu šaltinio savybes pritaiko iškart — patvirtinimo žingsnio nėra.
 - Srities pasirinkimas laikosi standartinių taisyklių: tempimas **į dešinę** griežtam pasirinkimui (visiškai apimta), tempimas **į kairę** kertančiam pasirinkimui (bet kuri sankirta).
 - Šaltinio objekto spustelėjimas kaip tikslo ignoruojamas.
-- Objektams su tekstu (**Text**, **Dimensions**, **Multileaders**) kopijuojamas tik teksto aukštis — šriftas, pusjuodis, kursyvas ir kiti teksto stiliaus nustatymai nesuderinami.
+- Objektams su tekstu pats tekstas, šriftas, pusjuodis ir kursyvas niekada nekopijuojami. **Text** ir **Multileaders** perima šaltinio teksto aukštį (fragmentai su savo aukščiu atitinkamai keičiami); **Dimensions** jį nukopijuoja kartu su kitomis savybėmis, bet ne pasirinktinio teksto pakeitimo.
 
 ## Susijusios komandos
 

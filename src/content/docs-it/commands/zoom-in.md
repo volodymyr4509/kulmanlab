@@ -8,7 +8,7 @@ order: 2
 
 # Zoom In
 
-Il comando `Ingrandisci` moltiplica il livello di zoom corrente per **1,5×** ed esce immediatamente, centrato sul centro della finestra. È l'equivalente nella barra degli strumenti di un tick della rotella del mouse zoomato verso il centro dello schermo anziché verso il cursore.
+Il comando `Ingrandisci` moltiplica il livello di zoom corrente per **1,5×** ed esce immediatamente, centrato sul centro della finestra. Esegue lo zoom verso il centro dello schermo anziché verso il cursore, con un passo molto più grande di un tick della rotella del mouse.
 
 ## Eseguire lo zoom avanti
 
@@ -30,7 +30,7 @@ Il livello di zoom è sempre mostrato nell'**angolo in basso a destra** del canv
 | | Pulsante Zoom In | Rotella del mouse |
 |---|-----------------|------------------|
 | Centro zoom | Centro della finestra | Posizione del cursore |
-| Passo | 1,5× per clic | ~1,1× per tick |
+| Passo | 1,5× per clic | ~1,03× per tick con un mouse tipico |
 | Attivazione richiesta | No | No — funziona sempre |
 | Ideale per | Navigazione grossolana | Zoom preciso verso il cursore |
 

@@ -8,7 +8,7 @@ order: 2
 
 # Zoom In
 
-Komanda `zoomin` padaugina dabartinį mastelį iš **1,5×** ir iškart išeina, centruojama pagal lango vidurio tašką. Tai įrankių juostos atitikmuo vienam pelės ratuko spragtelėjimui, artinančiam link ekrano centro, o ne žymeklio.
+Komanda `zoomin` padaugina dabartinį mastelį iš **1,5×** ir iškart išeina, centruojama pagal lango vidurio tašką. Ji artina link ekrano centro, o ne žymeklio, daug didesniu žingsniu nei vienas pelės ratuko spragtelėjimas.
 
 ## Priartinimas
 
@@ -30,7 +30,7 @@ Mastelis visada rodomas drobės **apatiniame dešiniajame kampe** šalia užraš
 | | Zoom In mygtukas | Pelės ratukas |
 |---|------------------|---------------|
 | Mastelio centras | Lango vidurio taškas | Žymeklio padėtis |
-| Žingsnio dydis | 1,5× kiekvienam spustelėjimui | ~1,1× kiekvienam spragtelėjimui |
+| Žingsnio dydis | 1,5× kiekvienam spustelėjimui | ~1,03× kiekvienam spragtelėjimui įprastai pelei |
 | Reikalingas aktyvavimas | Ne | Ne — veikia visada |
 | Geriausiai tinka | Grubiam naršymui | Tiksliam priartinimui žymeklio vietoje |
 

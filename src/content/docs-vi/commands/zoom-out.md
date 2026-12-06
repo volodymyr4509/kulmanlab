@@ -29,7 +29,7 @@ Mức phóng to luôn hiển thị ở **góc dưới bên phải** của canvas
 | | Nút Zoom Out | Bánh xe cuộn |
 |---|------|------|
 | Tâm phóng to | Giữa khung nhìn | Vị trí con trỏ |
-| Bước | 1.5× mỗi lần nhấp | ~1.1× mỗi nhấp |
+| Bước | 1.5× mỗi lần nhấp | ~1.03× mỗi nấc với chuột thông thường |
 | Yêu cầu kích hoạt | Không | Không — hoạt động luôn |
 | Tốt nhất cho | Lùi ra để xem nhiều bối cảnh hơn | Thu nhỏ mượt mà neo vào con trỏ |
 

@@ -30,7 +30,7 @@ Le niveau de zoom est toujours affiché dans le **coin inférieur droit** du can
 | | Bouton Zoom Out | Molette de souris |
 |---|-----------------|------------------|
 | Centre de zoom | Point médian du viewport | Position du curseur |
-| Taille du pas | 1,5× par clic | ~1,1× par cran |
+| Taille du pas | 1,5× par clic | ~1,03× par cran pour une souris classique |
 | Activation requise | Non | Non — fonctionne toujours |
 | Idéal pour | Reculer pour voir plus de contexte | Zoom arrière doux ancré au curseur |
 

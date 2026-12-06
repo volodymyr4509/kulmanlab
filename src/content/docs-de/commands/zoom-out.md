@@ -30,7 +30,7 @@ Die Zoomstufe wird immer in der **unteren rechten Ecke** der Zeichenfläche ange
 | | Zoom Out-Schaltfläche | Scrollrad |
 |---|----------------------|-----------|
 | Zoom-Mittelpunkt | Viewport-Mittelpunkt | Cursorposition |
-| Schrittgröße | 1,5× pro Klick | ~1,1× pro Tick |
+| Schrittgröße | 1,5× pro Klick | ~1,03× pro Tick bei einer normalen Maus |
 | Aktivierung erforderlich | Nein | Nein — funktioniert immer |
 | Optimal für | Schrittweises Zurückgehen für mehr Kontext | Gleichmäßiges, cursorverankertes Herauszoomen |
 

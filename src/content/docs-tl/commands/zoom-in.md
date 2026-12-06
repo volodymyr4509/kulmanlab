@@ -8,7 +8,7 @@ order: 2
 
 # Zoom In
 
-Pinaparami ng `Ilapit` command ang kasalukuyang zoom level nang **1.5×** at agad na magsasara, naka-center sa midpoint ng viewport. Ito ang toolbar equivalent ng isang scroll-wheel tick na naka-zoom papunta sa center ng screen sa halip na sa cursor.
+Pinaparami ng `Ilapit` command ang kasalukuyang zoom level nang **1.5×** at agad na magsasara, naka-center sa midpoint ng viewport. Nagzu-zoom ito papunta sa center ng screen sa halip na sa cursor, sa mas malaking step kaysa sa isang scroll-wheel tick.
 
 ## Pag-zoom In
 
@@ -30,7 +30,7 @@ Palaging ipinapakita ang zoom level sa **kanang-ibabang sulok** ng canvas sa tab
 | | Zoom In button | Scroll wheel |
 |---|--------------|-------------|
 | Center ng zoom | Midpoint ng viewport | Posisyon ng cursor |
-| Laki ng step | 1.5× bawat click | ~1.1× bawat tick |
+| Laki ng step | 1.5× bawat click | ~1.03× bawat tick para sa karaniwang mouse |
 | Kailangan ba ng activation | Hindi | Hindi — laging gumagana |
 | Pinakamainam para sa | Coarse na navigation | Precise, naka-target sa cursor na zoom |
 

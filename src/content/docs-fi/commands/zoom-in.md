@@ -8,7 +8,7 @@ order: 2
 
 # Zoom In
 
-Komento `Lähennä` kertoo nykyisen zoomtason **1,5x:llä** ja päättyy välittömästi, keskitettynä näkymäikkunan keskipisteeseen. Se on työkalurivin vastine yhdelle rullan rastille zoomattuna näytön keskustaa kohti kohdistimen sijaan.
+Komento `Lähennä` kertoo nykyisen zoomtason **1,5x:llä** ja päättyy välittömästi, keskitettynä näkymäikkunan keskipisteeseen. Se zoomaa näytön keskustaa kohti kohdistimen sijaan, paljon suuremmalla askeleella kuin yksi rullan rasti.
 
 ## Zoomaaminen sisään
 
@@ -30,7 +30,7 @@ Zoomtaso näkyy aina piirtoalueen **oikeassa alakulmassa** `zoom`-merkinnän vie
 | | Zoom In -painike | Rullan pyöritys |
 |---|--------------|-------------|
 | Zoomin keskus | Näkymäikkunan keskipiste | Kohdistimen sijainti |
-| Askelkoko | 1,5x per klikkaus | ~1,1x per rasti |
+| Askelkoko | 1,5x per klikkaus | ~1,03x per rasti tavallisella hiirellä |
 | Vaatii aktivointia | Ei | Ei — toimii aina |
 | Paras käyttö | Karkea navigointi | Tarkka, kohdistinkohtainen zoomaus |
 

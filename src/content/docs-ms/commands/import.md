@@ -50,7 +50,7 @@ Definisi lapisan dan jadual linetype juga diimport dari fail DXF apabila ada.
 
 Susun atur turut diimport, masing-masing dengan saiz kertas, port pandang dan entitinya sendiri, dan tabnya dibuka mengikut susunan fail itu sendiri. Apa sahaja yang dilukis pada susun atur — blok tajuk, bingkai, nota — kekal pada susun atur itu dan tidak masuk ke ruang model.
 
-Entiti yang menggunakan jenis DXF yang tidak disokong dilangkau secara senyap — baki lukisan masih dimuatkan.
+Entiti yang menggunakan jenis DXF yang tidak disokong dilangkau — baki lukisan masih dimuatkan, dan terminal menyenaraikan setiap jenis yang dilangkau beserta bilangannya.
 
 ## Penamaan fail dan storan
 

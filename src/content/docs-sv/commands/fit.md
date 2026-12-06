@@ -34,7 +34,7 @@ Klicka på **Fit**-knappen i verktygsfältet eller skriv `Anpassa` i terminalen.
 | | Fit | Zoom In / Zoom Out | Scrollhjul |
 |---|-----|--------------------|-------------|
 | Centreras på | Alla entiteter | Vyportens mittpunkt | Markören |
-| Stegstorlek | Automatisk (ett skott) | 1,5× per steg | ~1,1× per klick |
+| Stegstorlek | Automatisk (ett skott) | 1,5× per steg | ~1,03× per klick med en vanlig mus |
 | Bäst för | Återfå förlorad vy, orientering efter import | Steg in/ut från centrum | Precis markörriktad zoom |
 
 ## Snabbreferens tangentbord

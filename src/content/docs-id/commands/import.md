@@ -50,7 +50,7 @@ Definisi layer dan tabel tipe garis juga diimpor dari file DXF jika ada.
 
 Layout ikut diimpor, masing-masing dengan ukuran kertas, viewport, dan entitasnya sendiri, dan tabnya terbuka sesuai urutan di file. Apa pun yang digambar di layout — blok judul, bingkai, catatan — tetap di layout itu alih-alih masuk ke model space.
 
-Entitas yang menggunakan tipe DXF yang tidak didukung dilewati secara diam-diam — sisa gambar masih dimuat.
+Entitas yang menggunakan tipe DXF yang tidak didukung dilewati — sisa gambar masih dimuat, dan terminal mencantumkan setiap tipe yang dilewati beserta jumlahnya.
 
 ## Penamaan file dan penyimpanan
 

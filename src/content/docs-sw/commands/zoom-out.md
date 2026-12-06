@@ -30,7 +30,7 @@ Kiwango cha zoom daima kinaonyeshwa katika **kona ya chini-kulia** ya kanvasi. H
 | | Kitufe cha Zoom Out | Gurudumu la skrolini |
 |---|------------------|---------------------|
 | Kitovu cha zoom | Katikati ya mwonekano | Nafasi ya kishale |
-| Ukubwa wa hatua | 1.5× kwa kila bonyeza | ~1.1× kwa kila kishale |
+| Ukubwa wa hatua | 1.5× kwa kila bonyeza | ~1.03× kwa kila kishale kwa kipanya cha kawaida |
 | Kuhitaji kuwashwa | Hapana | Hapana — inafanya kazi wakati wote |
 | Bora kwa | Kurudi nyuma kuona muktadha zaidi | Kupunguza zoom laini, iliyoshikwa na kishale |
 

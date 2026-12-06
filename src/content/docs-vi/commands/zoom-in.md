@@ -7,7 +7,7 @@ order: 2
 
 # Zoom In
 
-Lệnh `PhóngTo` nhân mức phóng to hiện tại lên **1.5×** và thoát ngay lập tức, được căn giữa theo giữa khung nhìn. Đây là tương đương thanh công cụ của một nhấp bánh xe cuộn hướng về giữa màn hình thay vì con trỏ.
+Lệnh `PhóngTo` nhân mức phóng to hiện tại lên **1.5×** và thoát ngay lập tức, được căn giữa theo giữa khung nhìn. Lệnh phóng về giữa màn hình thay vì con trỏ, với bước lớn hơn nhiều so với một nấc bánh xe cuộn.
 
 ## Phóng to
 
@@ -29,7 +29,7 @@ Mức phóng to luôn hiển thị ở **góc dưới bên phải** của canvas
 | | Nút Zoom In | Bánh xe cuộn |
 |---|------|------|
 | Tâm phóng to | Giữa khung nhìn | Vị trí con trỏ |
-| Bước | 1.5× mỗi lần nhấp | ~1.1× mỗi nhấp |
+| Bước | 1.5× mỗi lần nhấp | ~1.03× mỗi nấc với chuột thông thường |
 | Yêu cầu kích hoạt | Không | Không — hoạt động luôn |
 | Tốt nhất cho | Điều hướng thô | Phóng to chính xác hướng con trỏ |
 

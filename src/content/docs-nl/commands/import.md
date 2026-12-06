@@ -50,7 +50,7 @@ Laagdefinities en lijntypetabellen worden ook geïmporteerd uit het DXF-bestand,
 
 Ook layouts worden ingelezen, elk met een eigen papierformaat, eigen viewports en entiteiten, en hun tabbladen openen in de volgorde van het bestand. Wat op een layout is getekend — een titelblok, een kader, notities — blijft op die layout in plaats van in de modelruimte te belanden.
 
-Entiteiten die niet-ondersteunde DXF-typen gebruiken, worden stilzwijgend overgeslagen — de rest van de tekening laadt nog steeds.
+Entiteiten die niet-ondersteunde DXF-typen gebruiken, worden overgeslagen — de rest van de tekening laadt nog steeds, en de terminal toont elk overgeslagen type met een aantal.
 
 ## Bestandsnaamgeving en opslag
 

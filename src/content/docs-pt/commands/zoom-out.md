@@ -30,7 +30,7 @@ O nível de zoom é sempre mostrado no **canto inferior direito** do canvas. Nã
 | | Botão Zoom Out | Roda do mouse |
 |---|---------------|---------------|
 | Centro do zoom | Ponto médio da viewport | Posição do cursor |
-| Tamanho do passo | 1,5× por clique | ~1,1× por tick |
+| Tamanho do passo | 1,5× por clique | ~1,03× por tick com um mouse típico |
 | Ativação necessária | Não | Não — funciona sempre |
 | Ideal para | Recuar para ver mais contexto | Zoom suave ancorado no cursor |
 

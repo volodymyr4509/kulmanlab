@@ -30,7 +30,7 @@ Yakınlaştırma seviyesi her zaman tuvalin **sağ alt köşesinde** gösterilir
 | | Zoom Out düğmesi | Kaydırma tekerleği |
 |---|----------------|-------------|
 | Yakınlaştırma merkezi | Görünüm penceresi orta noktası | İmleç konumu |
-| Adım boyutu | Tıklama başına 1,5× | Tik başına ~1,1× |
+| Adım boyutu | Tıklama başına 1,5× | Tipik bir fare için tik başına ~1,03× |
 | Etkinleştirme gerekli | Hayır | Hayır — her zaman çalışır |
 | En iyi | Daha fazla bağlam görmek için geri adım atma | Pürüzsüz, imlece çıpalı uzaklaştırma |
 

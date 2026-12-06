@@ -34,7 +34,7 @@ Kliknij przycisk **Dopasuj** na pasku narzędzi lub wpisz `Wyśrodkuj` w termina
 | | Dopasuj | Powiększ / Pomniejsz | Kółko myszy |
 |---|-----|--------------------|-------------|
 | Centruje na | Wszystkich elementach | Środku widoku | Kursorze |
-| Rozmiar kroku | Automatyczny (jednorazowy) | 1,5× na krok | ~1,1× na krok |
+| Rozmiar kroku | Automatyczny (jednorazowy) | 1,5× na krok | ~1,03× na krok dla typowej myszy |
 | Najlepsze do | Odzyskiwanie utraconego widoku, orientacja po imporcie | Stopniowe wchodzenie/wychodzenie ze środka | Precyzyjne powiększenie skierowane na kursor |
 
 ## Skróty klawiaturowe

@@ -30,7 +30,7 @@ Matakin zoom koyaushe ana nuna shi a **kusurwa dama-ƙasa** na canvas. Babu ƙay
 | | Maɓallin Zoom Out | Gilashin gilma |
 |---|----------------|-------------|
 | Tsakiyar zoom | Tsakiyar viewport | Matsayin mai nuni |
-| Girman mataki | 1.5× ga kowace dannawa | ~1.1× ga kowane tik |
+| Girman mataki | 1.5× ga kowace dannawa | ~1.03× ga kowane tik ga linzamin kwamfuta na yau da kullum |
 | Yana bukatar kunnawa | Aʼa | Aʼa — yana aiki koyaushe |
 | Mafi kyau don | Komawa baya don ganin ƙarin fage | Zoom-waje mai santsi mai maida hankali kan mai nuni |
 

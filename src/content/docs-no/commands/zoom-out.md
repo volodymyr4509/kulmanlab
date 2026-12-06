@@ -30,7 +30,7 @@ Zoomnivået vises alltid i **nedre høyre hjørne** av lerretet. Det finnes ikke
 | | Zoom Out-knapp | Rullehjul |
 |---|----------------|-------------|
 | Zoom-senter | Viewportens midtpunkt | Markørposisjon |
-| Trinnstørrelse | 1,5× per klikk | ~1,1× per hakk |
+| Trinnstørrelse | 1,5× per klikk | ~1,03× per hakk for en vanlig mus |
 | Krever aktivering | Nei | Nei — fungerer alltid |
 | Best til | Å gå tilbake for å se mer kontekst | Jevn, markørforankret zoom-ut |
 

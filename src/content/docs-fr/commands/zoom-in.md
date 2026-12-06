@@ -8,7 +8,7 @@ order: 2
 
 # Zoom In
 
-La commande `ZoomAvant` multiplie le niveau de zoom actuel par **1,5×** et se termine immédiatement, centré sur le point médian du viewport. C'est l'équivalent dans la barre d'outils d'un cran de molette de souris avec zoom vers le centre de l'écran plutôt que vers le curseur.
+La commande `ZoomAvant` multiplie le niveau de zoom actuel par **1,5×** et se termine immédiatement, centré sur le point médian du viewport. Elle zoome vers le centre de l'écran plutôt que vers le curseur, avec un pas bien plus grand qu'un cran de molette.
 
 ## Zoomer en avant
 
@@ -30,7 +30,7 @@ Le niveau de zoom est toujours affiché dans le **coin inférieur droit** du can
 | | Bouton Zoom In | Molette de souris |
 |---|----------------|------------------|
 | Centre de zoom | Point médian du viewport | Position du curseur |
-| Taille du pas | 1,5× par clic | ~1,1× par cran |
+| Taille du pas | 1,5× par clic | ~1,03× par cran pour une souris classique |
 | Activation requise | Non | Non — fonctionne toujours |
 | Idéal pour | Navigation grossière | Zoom précis vers le curseur |
 

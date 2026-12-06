@@ -30,7 +30,7 @@ Het zoomniveau wordt altijd weergegeven in de **rechterbenedenhoek** van het can
 | | Knop Zoom Out | Scrollwiel |
 |---|----------------|-------------|
 | Zoomcentrum | Middelpunt viewport | Cursorpositie |
-| Stapgrootte | 1,5× per klik | ~1,1× per klik |
+| Stapgrootte | 1,5× per klik | ~1,03× per tick bij een gewone muis |
 | Activering vereist | Nee | Nee — werkt altijd |
 | Beste voor | Stapsgewijs uitzoomen voor meer context | Vloeiend, cursorgeankerd uitzoomen |
 

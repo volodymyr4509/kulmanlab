@@ -50,7 +50,7 @@ Definicje warstw i tabele typów linii są również importowane z pliku DXF, gd
 
 Importowane są też układy, każdy z własnym formatem papieru, rzutniami i obiektami, a ich zakładki otwierają się w kolejności z pliku. To, co narysowano na układzie — tabliczka rysunkowa, ramka, notatki — zostaje na tym układzie, zamiast trafić do przestrzeni modelu.
 
-Elementy używające nieobsługiwanych typów DXF są po cichu pomijane — reszta rysunku i tak się ładuje.
+Elementy używające nieobsługiwanych typów DXF są pomijane — reszta rysunku i tak się ładuje, a terminal wymienia każdy pominięty typ wraz z liczbą.
 
 ## Nazewnictwo plików i przechowywanie
 

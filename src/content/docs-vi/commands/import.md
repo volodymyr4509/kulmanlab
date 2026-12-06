@@ -47,7 +47,7 @@ KulmanLab phân tích các loại thực thể DXF sau:
 
 Các layout cũng được nhập, mỗi layout có khổ giấy, viewport và thực thể riêng, và các tab mở theo đúng thứ tự trong tệp. Những gì vẽ trên một layout — khung tên, khung viền, ghi chú — vẫn nằm trên layout đó thay vì rơi vào model space.
 
-Các thực thể sử dụng loại DXF không được hỗ trợ sẽ bị bỏ qua yên lặng — phần còn lại của bản vẽ vẫn tải.
+Các thực thể sử dụng loại DXF không được hỗ trợ sẽ bị bỏ qua — phần còn lại của bản vẽ vẫn tải, và terminal liệt kê từng loại bị bỏ qua kèm số lượng.
 
 ## Đặt tên tệp và lưu trữ
 

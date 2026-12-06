@@ -35,7 +35,7 @@ order: 4
 
 | | Fit | Zoom In / Zoom Out | Tekerlek kaydırma |
 |---|-----|--------------------|-------------------|
-| Hassasiyet | Otomatik | 1.5× adımlar | 1.5× adımlar |
+| Hassasiyet | Otomatik | 1.5× adımlar | Tipik bir fare için tik başına ~1,03× |
 | Konum | Otomatik ortalanır | İmleç etrafında zoom | İmleç etrafında zoom |
 | En iyi | Tam çizime genel bakış | Belirli alana gitme | Pürüzsüz gezinme |
 

@@ -8,7 +8,7 @@ order: 2
 
 # Zoom In
 
-Amri ya `Kuza` huzidisha kiwango cha sasa cha zoom kwa **1.5×** na kutoka mara moja, imewekwa katikati ya katikati ya mwonekano. Ni sawa na kishale kimoja cha gurudumu la skrolini kilichopanuka kuelekea katikati ya skrini badala ya kishale.
+Amri ya `Kuza` huzidisha kiwango cha sasa cha zoom kwa **1.5×** na kutoka mara moja, imewekwa katikati ya katikati ya mwonekano. Hukuza kuelekea katikati ya skrini badala ya kishale, kwa hatua kubwa zaidi kuliko kishale kimoja cha gurudumu la skrolini.
 
 ## Kupanua
 
@@ -30,7 +30,7 @@ Kiwango cha zoom daima kinaonyeshwa katika **kona ya chini-kulia** ya kanvasi ka
 | | Kitufe cha Zoom In | Gurudumu la skrolini |
 |---|------------------|---------------------|
 | Kitovu cha zoom | Katikati ya mwonekano | Nafasi ya kishale |
-| Ukubwa wa hatua | 1.5× kwa kila bonyeza | ~1.1× kwa kila kishale |
+| Ukubwa wa hatua | 1.5× kwa kila bonyeza | ~1.03× kwa kila kishale kwa kipanya cha kawaida |
 | Kuhitaji kuwashwa | Hapana | Hapana — inafanya kazi wakati wote |
 | Bora kwa | Uabiri mkubwa | Zoom sahihi, inayolengwa kwa kishale |
 

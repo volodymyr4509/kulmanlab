@@ -34,7 +34,7 @@ I-click ang **Fit** button sa toolbar o i-type ang `Ibagay` sa terminal. Agad na
 | | Fit | Zoom In / Zoom Out | Scroll Wheel |
 |---|-----|--------------------|-------------|
 | Naka-center sa | Lahat ng entity | Midpoint ng viewport | Cursor |
-| Laki ng step | Automatic (isang beses lang) | 1.5× bawat step | ~1.1× bawat tick |
+| Laki ng step | Automatic (isang beses lang) | 1.5× bawat step | ~1.03× bawat tick para sa karaniwang mouse |
 | Pinakamainam para sa | Pagbawi ng nawalang view, pag-orient pagkatapos mag-import | Pag-step palapit/palayo mula sa center | Precise na zoom na naka-target sa cursor |
 
 ## Keyboard Reference
