@@ -3,7 +3,7 @@ title: LayerUnfreezeAll — Cire Daskarewa daga Layers a KulmanLab CAD
 description: Umarnin LayerUnfreezeAll yana wanke tutar daskarewa a kowace layer a zanen a mataki ɗaya.
 keywords: [layer unfreeze, cire daskarewa daga dukkan layers CAD, sarrafa layer na kulmanlab]
 group: layer
-order: 4
+order: 5
 ---
 
 # LayerUnfreezeAll

@@ -3,7 +3,7 @@ title: "LayerIsolate — منتخب کے علاوہ تمام لیئرز منجم
 description: "LayerIsolate کمانڈ منتخب اشیاء کے علاوہ تمام لیئرز منجمد کر دیتی ہے، جس سے آپ کچھ بھی حذف کیے بغیر مخصوص جیومیٹری پر توجہ مرکوز کر سکتے ہیں۔"
 keywords: [لیئر آئسولیٹ, لیئرز منجمد CAD, kulmanlab لیئر مینجمنٹ]
 group: layer
-order: 3
+order: 4
 ---
 
 # LayerIsolate

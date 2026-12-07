@@ -3,7 +3,7 @@ title: LayerIsolate — Daskare Layers Sai Waɗanda Aka Zaɓa
 description: Umarnin LayerIsolate yana daskare kowace layer sai waɗanda abubuwan da aka zaɓa suka yi amfani da su, yana barka ka mai da hankali kan geometry na musamman ba tare da share komai ba.
 keywords: [layer isolate, daskare layers CAD, keɓance layer kulmanlab, sarrafa layer na CAD]
 group: layer
-order: 3
+order: 4
 ---
 
 # LayerIsolate

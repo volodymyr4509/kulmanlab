@@ -3,7 +3,7 @@ title: "LayerMakeCurrent — کسی اینٹیٹی کا لیئر موجودہ ب
 description: "LayerMakeCurrent کمانڈ موجودہ ڈرائنگ لیئر کو کلک کی گئی اینٹیٹی کے لیئر سے ملانے کے لیے سیٹ کرتی ہے۔"
 keywords: [لیئر موجودہ بنائیں, موجودہ لیئر سیٹ CAD, kulmanlab لیئر مینجمنٹ]
 group: layer
-order: 1
+order: 2
 ---
 
 # LayerMakeCurrent
