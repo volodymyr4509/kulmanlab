@@ -18,7 +18,7 @@ Hai nút bật/tắt này độc lập với nhau — bạn có thể hiển th�
 
 ## Bật lưới và bắt điểm
 
-Nhấp **Lưới** hoặc **Bắt Điểm** trong thanh công cụ thanh điều khiển. Trạng thái hoạt động được tô sáng. Cài đặt được duy trì qua các phiên.
+Nhấp **Lưới** hoặc **Bắt Điểm** trong thanh công cụ thanh điều khiển. Trạng thái hoạt động được tô sáng. Cài đặt được duy trì qua các phiên. Ban đầu **Lưới** bật và **Bắt Điểm** tắt. Cả hai cũng nằm trong nhóm **Lưới** của cửa sổ [Cài đặt vẽ](../../commands/object-snap-settings/), và các bắt điểm đối tượng — gồm công tắc **Bắt dính đối tượng**, **F3** — cũng được trình bày ở đó.
 
 Khi **Bắt Điểm** được bật, lưới tự động chuyển hiển thị từ đường sang **chấm** — các chấm đánh dấu chính xác các điểm mà con trỏ sẽ bắt vào.
 
@@ -35,7 +35,7 @@ Khoảng cách lưới tự động điều chỉnh khi bạn phóng to để c�
 
 ## Ưu tiên bắt điểm
 
-**Bắt điểm điểm cuối và giao điểm luôn được ưu tiên hơn lưới.** Con trỏ chỉ bắt vào điểm lưới khi nó không gần bất kỳ ứng viên bắt điểm hình học nào (điểm cuối, điểm giữa, tâm hoặc giao điểm).
+**Các bắt điểm vào bản vẽ luôn được ưu tiên hơn lưới.** Con trỏ chỉ bắt vào điểm lưới khi nó không gần bất kỳ ứng viên bắt điểm hình học nào (điểm cuối, điểm giữa, tâm, giao điểm hoặc một bắt điểm đối tượng bạn đã bật như tiếp tuyến hay vuông góc). Bắt lưới được đánh dấu bằng dấu cộng màu nhấn, còn bắt điểm vào bản vẽ có màu xanh lục.
 
 ## Chế độ bố cục
 

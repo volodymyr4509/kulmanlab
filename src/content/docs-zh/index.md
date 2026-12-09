@@ -101,7 +101,7 @@ order: 1
 | [Zoom In](./commands/zoom-in/) | 放大视口 |
 | [Zoom Out](./commands/zoom-out/) | 缩小视口 |
 | [Fit](./commands/fit/) | 将所有图元适应到视口中 |
-| [Object Snap Settings](./commands/object-snap-settings/) | 在一个窗口中管理控制栏的全部设置 |
+| [Object Snap Settings](./commands/object-snap-settings/) | 草图设置：对象捕捉、追踪、栅格和输入集中在一个窗口 |
 
 ## 测量
 

@@ -8,7 +8,7 @@ order: 3
 
 # Distance Tracking
 
-**Distance Tracking** leidžia padėti tašką įvedant tikslų ilgį vietoj spustelėjimo. Jis valdomas **Dist** jungikliu valdymo juostoje, šalia [Pins](../vector-pins/) ir ANGL, ir yra **pagal numatytuosius nustatymus įjungtas**, o nustatymas išlieka tarp sesijų.
+**Distance Tracking** leidžia padėti tašką įvedant tikslų ilgį vietoj spustelėjimo. Jis valdomas **Dist** jungikliu valdymo juostoje, šalia [Pins](../vector-pins/) ir ANGL, ir yra **pagal numatytuosius nustatymus įjungtas**, o nustatymas išlieka tarp sesijų. Lange [Braižymo nustatymai](../../commands/object-snap-settings/) jis kabo po **Pins** ir pritemsta, kai smeigtukai išjungti.
 
 Jis prideda siaurą, bet naudingą galimybę: leidžia **paskutiniam vektoriniam smeigtukui** veikti kaip inkarui, nuo kurio matuoja kampo sekimas. Be jo komanda gali matuoti tik nuo taško, kurį jau pati surinko — o tai reiškia, kad *pirmasis* figūros taškas neturi nuo ko matuoti apskritai.
 
@@ -39,7 +39,7 @@ Taigi Dist niekada negali būti aktyvus, kai Pins neaktyvūs, tačiau galite pal
 
 1. Įjunkite **Pins**, **Dist** ir nustatykite **ANGL** į kampo žingsnį.
 2. Paleiskite komandą, kuri prašo taško — [Line](../../commands/line/), [Circle](../../commands/circle/), [Rectangle](../../commands/rectangle/) ir taip toliau.
-3. **Prisekite atskaitos tašką**: užveskite žymeklį ant esamo prisitraukimo taško, kol žymė virs užpildytu kvadratu.
+3. **Prisekite atskaitos tašką**: užveskite žymeklį ant esamo prisitraukimo taško, kol žymė virs žaliu pliusu.
 4. Perkelkite žymeklį nuo smeigtuko maždaug norimu kampu. Kai jis priartėja prie vieno iš ANGL žingsnių, kryptis **užsirakina** — nuo smeigtuko pasirodo sekimo indikatorius.
 5. **Įveskite ilgį** ir paspauskite **Enter** arba **Space**. Taškas padedamas tiksliai tokiu atstumu nuo smeigtuko užrakintu kampu.
 

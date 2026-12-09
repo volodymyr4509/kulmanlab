@@ -19,7 +19,7 @@ Os dois botões são independentes — você pode mostrar a grade sem snap, faze
 
 ## Ativando grade e snap
 
-Clique em **Grade** ou **Snap** na barra de controle. O estado ativo fica destacado. As configurações persistem entre sessões.
+Clique em **Grade** ou **Snap** na barra de controle. O estado ativo fica destacado. As configurações persistem entre sessões. **Grade** começa ativada e **Snap** desativado. Ambos também estão no grupo **Grade** da janela [Configurações de desenho](../../commands/object-snap-settings/), onde também são tratados os snaps de objeto — incluindo a chave **Snap de objeto**, **F3**.
 
 Quando o **Snap** está ativo, a grade muda automaticamente sua exibição de linhas para **pontos** — os pontos marcam os pontos exatos aos quais o cursor vai encaixar.
 
@@ -38,7 +38,7 @@ Isso significa que cada ponto de snap cai em uma coordenada redonda no espaço d
 
 ## Prioridade do snap
 
-**Snaps de endpoint e interseção sempre têm prioridade sobre a grade.** O cursor encaixa em um ponto da grade apenas quando não está próximo a nenhum candidato de snap geométrico (endpoint, ponto médio, centro ou interseção).
+**Os snaps ao desenho sempre têm prioridade sobre a grade.** O cursor encaixa em um ponto da grade apenas quando não está próximo a nenhum candidato de snap geométrico (endpoint, ponto médio, centro, interseção ou um snap de objeto que você ligou, como tangente ou perpendicular). Um snap à grade é marcado com um sinal de mais na cor de destaque, enquanto os snaps ao desenho são verdes.
 
 Isso significa que você pode desenhar com snap à grade ativo e ainda encaixar precisamente na geometria existente quando o cursor passa próximo o suficiente. A grade é um fallback, não um substituto.
 

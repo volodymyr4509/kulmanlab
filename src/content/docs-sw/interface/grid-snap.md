@@ -19,7 +19,7 @@ Vitufe viwili vya kubadilisha ni huru — unaweza kuonyesha gridi bila kufunga, 
 
 ## Kuwasha gridi na kufunga
 
-Bonyeza **Grid** au **Snap** kwenye upau wa udhibiti. Hali inayofanya kazi imewekwa alama. Mipangilio huhifadhiwa katika vikao.
+Bonyeza **Grid** au **Snap** kwenye upau wa udhibiti. Hali inayofanya kazi imewekwa alama. Mipangilio huhifadhiwa katika vikao. **Grid** imewashwa na **Snap** imezimwa mwanzoni. Vyote viwili pia viko katika kikundi cha **Gridi** cha dirisha la [Mipangilio ya kuchora](../../commands/object-snap-settings/), na kunasa vitu — ikijumuisha swichi ya **Kunasa vitu**, **F3** — pia kumeelezwa huko.
 
 **Snap** ikiwashwa, gridi hubadilisha maonyesho yake kutoka mistari hadi **nukta** — nukta zinaonyesha hasa nukta ambazo kishale kitafunga.
 
@@ -38,7 +38,7 @@ Hii inamaanisha kila nukta ya kufunga iko kwenye kuratibu ya karibu katika nafas
 
 ## Kipaumbele cha kufunga
 
-**Kufunga nukta za mwisho na makutano daima kunachukua kipaumbele juu ya gridi.** Kishale hufunga kwenye nukta ya gridi tu wakati si karibu na mgombea wowote wa kufunga jiometri (nukta ya mwisho, katikati, kitovu, au makutano).
+**Kufunga kwenye mchoro daima kunachukua kipaumbele juu ya gridi.** Kishale hufunga kwenye nukta ya gridi tu wakati si karibu na mgombea wowote wa kufunga jiometri (nukta ya mwisho, katikati, kitovu, makutano, au kunasa vitu ulichowasha kama tanjenti au pembe mraba). Kufunga kwenye gridi huwekewa alama ya kujumlisha ya rangi ya msisitizo, huku kufunga kwenye mchoro kukiwa kwa kijani.
 
 Hii inamaanisha unaweza kuchora na kufunga-kwenye-gridi kuwashwa na bado kufunga kwa usahihi kwenye jiometri iliyopo wakati kishale kinapopita karibu nazo. Gridi ni msaada wa ziada, si kubatilisha.
 

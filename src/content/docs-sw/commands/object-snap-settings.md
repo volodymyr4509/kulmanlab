@@ -1,7 +1,7 @@
 ---
-title: "Amri ya ObjectSnapSettings — Mipangilio yote ya upau wa udhibiti"
-description: "Amri ya ObjectSnapSettings hufungua dirisha moja lenye kila mpangilio wa upau wa udhibiti — kunasa, kunasa tanjenti, ufuatiliaji wa pembe, pini, uingizaji wa kuandika, lasso na uonyeshaji — kila mmoja ukielezwa kando ya orodha kwa mchoro mdogo."
-keywords: ["mipangilio ya kunasa vitu CAD", "kunasa tanjenti CAD", "object snap", "kulmanlab"]
+title: "Amri ya ObjectSnapSettings — Mipangilio ya kuchora katika dirisha moja"
+description: "Amri ya ObjectSnapSettings hufungua dirisha la Mipangilio ya kuchora — kunasa vitu, ufuatiliaji wa pembe, pini, gridi, uingizaji wa kuandika, lasso na uonyeshaji — kila mmoja ukielezwa kando ya orodha kwa mchoro mdogo."
+keywords: ["mipangilio ya kunasa vitu CAD", "kunasa tanjenti CAD", "kunasa pembe mraba CAD", "mipangilio ya kuchora", "object snap", "kulmanlab"]
 group: interface
 order: 9
 ---
@@ -9,42 +9,58 @@ order: 9
 
 # Object Snap Settings
 
-Amri ya `MipangilioYaKunata` hufungua dirisha linalokusanya kila mpangilio wa upau wa udhibiti. Kila mpangilio huelezwa kando ya orodha, kwa mchoro mdogo. Lifungue kwa kitufe cha gia kwenye upau wa udhibiti, au andika `MipangilioYaKunata`. Kubadilisha mpangilio hapa ni sawa na kubadilisha kitufe chake kwenye upau.
+Amri ya `MipangilioYaKunata` hufungua dirisha la **Mipangilio ya kuchora**, linalokusanya kila mpangilio wa upau wa udhibiti. Kila mpangilio huelezwa kando ya orodha, kwa mchoro mdogo uliochorwa kama kanvasi inavyochora. Lifungue kwa kitufe cha gia kwenye upau wa udhibiti, au andika `MipangilioYaKunata`. Kubadilisha mpangilio hapa ni sawa na kubadilisha kitufe chake kwenye upau.
 
 ## Mipangilio
 
-### Kishale kinapotua
+Dirisha lina vikundi vinne. Chini ya **Kunasa vitu**, kila kunasa kimeingizwa ndani chini ya swichi ya **OSNAP** na hufifia swichi hiyo ikizimwa, huku tiki yake ikibaki ili kirudi kama kilivyokuwa.
 
-| Upau wa udhibiti | Inafanya nini |
+### Kunasa vitu
+
+| Mpangilio | Inafanya nini |
 |---|---|
-| `Snap` | Kishale kinaruka hadi kwenye nukta ya gridi iliyo karibu zaidi, hivyo nukta unazochagua zinaangukia kwenye viwianishi kamili. Kunata kwenye kitu kilicho karibu na kishale bado kunatangulia. Hatua ya gridi inafuata ukuzaji. |
-| `TANG` | Wakati mstari unachorwa kutoka nukta fulani, sogeza kishale karibu na mahali ambapo ungegusa tu duara, tao, duaradufu au spline, nacho kitanata hapo. Hufanya kazi katika Mstari, Polilaini na amri nyingine, na unapovuta ncha ya mstari au polilaini. |
+| `OSNAP` | Huwasha au huzima kwa pamoja kunasa kote kwenye mchoro: nukta, makutano, tanjenti, pembe mraba, sambamba, mwendelezo na nukta za karibu. Kila moja huhifadhi mpangilio wake. Kunasa kwenye gridi, pini na ufuatiliaji wa pembe haviathiriwi. Pia hubadilishwa kwa **F3**. Umewashwa kwa chaguo-msingi. |
+| `INT` | Kishale hunasa mahali mistari miwili, matao, duara au maumbo mengine yanapokatana. Kishale kikishikiliwa kwenye pembe, hunasa pia mahali mwelekeo huo unapokata kitu kilichochorwa. Umewashwa kwa chaguo-msingi. |
+| `TANG` | Wakati mstari unachorwa kutoka nukta fulani, sogeza kishale karibu na mahali ambapo ungegusa tu duara, tao, duaradufu au spline, nacho kitanata hapo. Hufanya kazi katika Mstari, Polilaini na amri nyingine, na unapovuta ncha ya mstari au polilaini. Umezimwa kwa chaguo-msingi. |
+| `PERP` | Wakati mstari unachorwa kutoka kwenye nukta, leta kishale karibu na mstari, tao, duara, duaradufu, spline au polyline na kitanasa mahali mstari mpya unapokutana nao kwa pembe mraba, panapowekwa alama ya pembe mraba ya kijani. Hufanya kazi katika Line, Polyline na amri nyingine, unapovuta ncha ya mstari au polyline, na kupitia viewport za mpangilio. Umezimwa kwa chaguo-msingi. |
+| `PAR` | Wakati mstari unachorwa kutoka kwenye nukta, tulia kishale kwa muda kwenye mstari ulionyooka ili kuuwekea alama ya kujumlisha. Kisha, mstari mpya unapokwenda sambamba nao, kishale hushikiliwa kwenye mwale wa vistari wenye pembe yake, na urefu ulioandikwa huweka nukta umbali huo. Alama hudumu hadi amri iishe. Hufanya kazi ufuatiliaji wa pembe ukiwa umezimwa. Umezimwa kwa chaguo-msingi. |
+| `EXT` | Mstari ulionyooka, au sehemu ya polilaini iliyonyooka, inayoishia kwenye nukta ambayo amri inachora kutoka au kwenye nukta iliyobanwa, huendelea kupita mwisho huo. Ukisogea nje kuufuata, kishale hushikiliwa kwenye mwendelezo wa vitone wenye pembe yake, na hunasa mahali unapokutana na kilichochorwa, mahali miendelezo miwili inapokutana, na mahali mwale wa kufunga pembe unapokata mmoja wao. Urefu ulioandikwa ukiwa juu yake huweka nukta umbali huo kupita mwisho wa mstari. Umezimwa kwa chaguo-msingi. |
+| `NEAR` | Pasipo na sehemu nyingine ya kunata karibu, kishale hutua kwenye nukta iliyo karibu zaidi ya kilicho chini yake: mstari, tao, duara, duaradufu, spline au polilaini, au mistari ya bloku, kipimo au mstari elekezi. Hufanya kazi katika kila amri na unapovuta kishiko. Umezimwa kwa chaguo-msingi. |
 
-### Miongozo wakati wa kuchora
+Polilaini iliyofungwa hunasa pia katikati ya eneo inalozunguka, matao yake yakihesabiwa ili umbo lenye mviringo lipate kitovu chake halisi.
 
-| Upau wa udhibiti | Inafanya nini |
+Kunasa huku hushindana kwa umbali: kilicho karibu zaidi na kishale hushinda. Nukta ya pembe mraba chini ya kishale hushinda kufunga kwa sambamba, isipokuwa urefu unaandikwa kando ya mwale.
+
+### Ufuatiliaji
+
+| Mpangilio | Inafanya nini |
 |---|---|
-| `ANGL` | Kishale kinapokaribia mojawapo ya pembe hizi kutoka nukta ya mwisho, hujifunga kwenye mwelekeo huo, unaoonyeshwa kama mwale wa vistari. Kikiwa kimejifunga, andika urefu na ubonyeze Enter kuweka nukta umbali huo. |
-| `Pins` | Tuliza kishale kwa muda mfupi juu ya nukta ya kunata ili kuibandika. Nukta iliyobandikwa hutoa mistari ya mwongozo ya mlalo na wima, na kishale hunata juu yake na mahali inapokutana. |
-| `Dist` | Nukta iliyobandikwa mwisho inakuwa nukta ya kuanzia: kishale kinapojifunga kwenye pembe kutoka kwa pini, andika urefu na ubonyeze Enter kuweka nukta umbali huo kutoka kwake. Inahitaji pini za vekta. |
+| `ANGL` | Kishale kinapokaribia mojawapo ya pembe hizi kutoka nukta ya mwisho, hujifunga kwenye mwelekeo huo, unaoonyeshwa kama mwale wa vistari. Kikiwa kimejifunga, andika urefu na ubonyeze Enter kuweka nukta umbali huo. Mialeo kadhaa ikiwa karibu — hatua ya pembe, mstari uliowekewa alama, mwendelezo — ulio karibu zaidi na kishale hushinda. |
+| `PINS` | Tuliza kishale kwa muda mfupi juu ya nukta ya kunata ili kuibandika, ikiwekewa alama ya kujumlisha ya kijani. Nukta iliyobandikwa hutoa mistari ya mwongozo ya mlalo na wima, na kishale hunata juu yake na mahali inapokutana. |
+| `DIST` | Chini ya `PINS`, na hufifia pini zikizimwa. Nukta iliyobandikwa mwisho inakuwa nukta ya kuanzia: kishale kinapojifunga kwenye pembe kutoka kwa pini, andika urefu na ubonyeze Enter kuweka nukta umbali huo kutoka kwake. |
 
-### Ingizo na uteuzi
+### Gridi
 
-| Upau wa udhibiti | Inafanya nini |
+| Mpangilio | Inafanya nini |
 |---|---|
-| `Rel` | Nukta ya X,Y iliyoandikwa hupimwa kutoka nukta ya mwisho iliyochaguliwa, kana kwamba inaanza na @. Backspace huondoa @ kwa nukta katika viwianishi vya mchoro wenyewe. Ikizimwa, andika @ mwenyewe kwa usogezo. |
-| `Lasso` | Bonyeza na kuvuta kwenye nafasi tupu kuchora kitanzi huru kuzunguka unachotaka, badala ya mstatili. Kile kitanzi kinachozunguka huchaguliwa. |
+| `GRID` | Huonyesha gridi ya mandharinyuma. Nafasi yake hubadilika unapokuza. Kuizima hakusimamishi kunata kwenye gridi. |
+| `SNAP` | Kishale kinaruka hadi kwenye nukta ya gridi iliyo karibu zaidi, iliyowekewa alama ya kujumlisha ya rangi ya msisitizo, hivyo nukta unazochagua zinaangukia kwenye viwianishi kamili. Kunata kwenye kitu kilicho karibu na kishale bado kunatangulia. Hatua ya gridi inafuata ukuzaji. |
 
-### Onyesho
+### Ingizo na onyesho
 
-| Upau wa udhibiti | Inafanya nini |
+| Mpangilio | Inafanya nini |
 |---|---|
-| `Grid` | Huonyesha gridi ya mandharinyuma. Nafasi yake hubadilika unapokuza. Kuizima hakusimamishi kunata kwenye gridi. |
+| `REL` | Nukta ya X,Y iliyoandikwa hupimwa kutoka nukta ya mwisho iliyochaguliwa, kana kwamba inaanza na @. Backspace huondoa @ kwa nukta katika viwianishi vya mchoro wenyewe. Ikizimwa, andika @ mwenyewe kwa usogezo. |
+| `LASSO` | Bonyeza na kuvuta kwenye nafasi tupu kuchora kitanzi huru kuzunguka unachotaka, badala ya mstatili. Kile kitanzi kinachozunguka huchaguliwa. |
 | `LWT` | Huchora mistari kwa unene wake, hivyo mistari mizito huonekana minene zaidi. Ikizimwa, kila mstari huchorwa mwembamba, jambo linaloweza kurahisisha kusoma mchoro uliojaa. |
 
 **ANGL** ina safu yake kwa hatua: chagua 10°, 20°, 30°, 45° au 90°, au chagua **Maalum** na uandike pembe yoyote kutoka 1° hadi 180°.
 
-Kunasa tanjenti, uingizaji wa kulinganisha na lasso vimezimwa kwa chaguo-msingi. **Rejesha chaguo-msingi** hurudisha kila mpangilio katika hali yake ya mwanzo.
+## Kwenye upau wa udhibiti
+
+`LWT`, `GRID`, `SNAP`, `ANGL`, `PINS`, `DIST`, `REL` na `LASSO` ni vitufe kwenye upau. Kunasa vitu viko kwenye orodha nyuma ya kitufe chenye mraba na kishiko kidogo kwenye kona yake, kando ya gia; huwaka kunasa vitu kukiwa kumewashwa. Kila safu ya orodha huonyesha alama ambayo kanvasi hutumia kwa ajili yake, jina lake na tiki. Mstari wa kutenganisha huweka **Kunasa vitu** kando, na safu zilizo chini yake hufifia likizimwa. Bonyeza **F3** wakati wowote, hata katikati ya amri au unapoandika, kuwasha na kuzima kunasa vitu.
+
+Chaguo-msingi: kunasa vitu, makutano, onyesho la gridi, pini, ufuatiliaji wa umbali na unene wa mistari vimewashwa; ufuatiliaji wa pembe huanza kwa 45°. Kunata kwenye gridi, tanjenti, pembe mraba, sambamba, mwendelezo, karibu zaidi, uingizaji wa uwiano na lasso vimezimwa. **Rejesha chaguo-msingi** hurudisha kila mpangilio katika hali yake ya mwanzo.
 
 ---
 

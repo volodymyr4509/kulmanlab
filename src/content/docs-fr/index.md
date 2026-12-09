@@ -101,7 +101,7 @@ Bienvenue dans la référence des commandes **KulmanLab CAD**. [KulmanLab CAD](h
 | [Zoom In](./commands/zoom-in/) | Effectue un zoom avant dans la fenêtre de vue |
 | [Zoom Out](./commands/zoom-out/) | Effectue un zoom arrière dans la fenêtre de vue |
 | [Fit](./commands/fit/) | Ajuste toutes les entités dans la fenêtre de vue |
-| [Object Snap Settings](./commands/object-snap-settings/) | Tous les réglages de la barre de contrôle dans une seule fenêtre |
+| [Object Snap Settings](./commands/object-snap-settings/) | Réglages de dessin : accrochages aux objets, repérage, grille et saisie dans une seule fenêtre |
 
 ## Mesure
 

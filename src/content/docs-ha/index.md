@@ -101,7 +101,7 @@ Barka da zuwa jerin umarni na **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 | [Zoom In](./commands/zoom-in/) | Kara zom na viewport |
 | [Zoom Out](./commands/zoom-out/) | Rage zom na viewport |
 | [Fit](./commands/fit/) | Daidaita dukkan abubuwa cikin viewport |
-| [Object Snap Settings](./commands/object-snap-settings/) | Kowane saitin sandar sarrafawa a taga ɗaya |
+| [Object Snap Settings](./commands/object-snap-settings/) | Saitin zane: kamawar abubuwa, bibiya, grid da shigarwa a taga ɗaya |
 
 ## Awo
 

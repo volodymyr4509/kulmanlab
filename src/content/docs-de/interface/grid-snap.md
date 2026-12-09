@@ -19,7 +19,7 @@ Die beiden Umschalter sind unabhängig — Sie können das Raster anzeigen, ohne
 
 ## Raster und Einrasten aktivieren
 
-Klicken Sie in der Steuerleisten-Werkzeugleiste auf **Raster** oder **Einrasten**. Der aktive Zustand wird hervorgehoben. Einstellungen werden sitzungsübergreifend gespeichert.
+Klicken Sie in der Steuerleisten-Werkzeugleiste auf **Raster** oder **Einrasten**. Der aktive Zustand wird hervorgehoben. Einstellungen werden sitzungsübergreifend gespeichert. **Raster** ist anfangs an und **Einrasten** aus. Beide stehen auch in der Gruppe **Raster** des Fensters [Zeichnungseinstellungen](../../commands/object-snap-settings/), wo auch die Objektfänge — einschließlich des Schalters **Objektfang**, **F3** — erklärt sind.
 
 Wenn **Einrasten** aktiviert ist, wechselt das Raster automatisch seine Darstellung von Linien zu **Punkten** — die Punkte markieren die exakten Positionen, auf die der Cursor einrastet.
 
@@ -38,7 +38,7 @@ Das bedeutet, dass jeder Einrastpunkt auf eine runde Koordinate im Modellraum f�
 
 ## Einrast-Priorität
 
-**Endpunkt- und Schnittpunkt-Einrasten haben immer Vorrang vor dem Raster.** Der Cursor rastet nur dann auf einen Rasterpunkt ein, wenn er nicht in der Nähe eines geometrischen Einrastkandidaten ist (Endpunkt, Mittelpunkt, Zentrum oder Schnittpunkt).
+**Fänge an der Zeichnung haben immer Vorrang vor dem Raster.** Der Cursor rastet nur dann auf einen Rasterpunkt ein, wenn er nicht in der Nähe eines geometrischen Einrastkandidaten ist (Endpunkt, Mittelpunkt, Zentrum, Schnittpunkt oder ein von Ihnen eingeschalteter Objektfang wie Tangente oder Lot). Ein Rasterfang ist mit einem Plus in Akzentfarbe markiert, Fänge an der Zeichnung sind grün.
 
 Das bedeutet, Sie können mit aktiviertem Raster-Einrasten zeichnen und trotzdem präzise auf vorhandene Geometrie einrasten, wenn der Cursor nahe genug daran vorbeiführt. Das Raster ist ein Fallback, keine Überschreibung.
 

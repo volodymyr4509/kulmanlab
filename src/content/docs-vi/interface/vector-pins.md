@@ -10,13 +10,13 @@ order: 2
 
 **Vector Pins** là một công cụ hỗ trợ vẽ cho phép căn chỉnh hình học mới với các điểm hiện có mà không cần vẽ đường dựng hình. Giữ con trỏ trên một điểm bắt trong nửa giây để *ghim* nó — ghim sau đó chiếu các đường tham chiếu ngang và dọc vô hình, và con trỏ sẽ bắt vào chúng mỗi khi đến gần. Đây là tính năng tương đương của KulmanLab CAD với theo dõi bắt điểm đối tượng trong các ứng dụng CAD trên máy tính.
 
-Tính năng được điều khiển bằng nút bật/tắt **Pins** trên thanh điều khiển (cạnh Grid, Snap và ANGL). Nó **bật theo mặc định**, và cài đặt được giữ nguyên giữa các phiên làm việc.
+Tính năng được điều khiển bằng nút bật/tắt **Pins** trên thanh điều khiển (cạnh Grid, Snap và ANGL). Nó **bật theo mặc định**, và cài đặt được giữ nguyên giữa các phiên làm việc. Nó cũng được liệt kê trong nhóm **Theo dõi** của cửa sổ [Cài đặt vẽ](../../commands/object-snap-settings/).
 
 ## Ghim một điểm
 
 1. Bắt đầu một lệnh yêu cầu điểm — [Line](../../commands/line/), [Circle](../../commands/circle/), [Move](../../commands/move/), v.v.
 2. Di chuyển con trỏ lên một điểm bắt của hình học hiện có — điểm cuối, trung điểm hoặc dấu tâm.
-3. **Giữ con trỏ đứng yên trong 500 ms.** Dấu hiệu biến thành **hình vuông** đặc màu nhấn — điểm đã được ghim.
+3. **Giữ con trỏ đứng yên trong 500 ms.** Dấu hiệu biến thành **dấu cộng** màu xanh lục — điểm đã được ghim.
 4. Lặp lại để ghim bao nhiêu điểm tùy nhu cầu. Mỗi ghim tiếp tục chiếu các đường tham chiếu của nó.
 
 Việc ghim cũng hoạt động ngoài lệnh: giữ con trỏ trên một **điểm điều khiển** của thực thể đang được chọn sẽ ghim nó theo cách tương tự.
@@ -42,7 +42,7 @@ Tọa độ được bắt lấy trực tiếp từ ghim, nên việc căn chỉ
 
 ## Độ ưu tiên bắt điểm
 
-Các bắt điểm hình học thông thường — điểm cuối, trung điểm, tâm và giao điểm — **được ưu tiên** hơn các đường tham chiếu của ghim. Nếu con trỏ gần một bắt điểm hơn là gần đường tham chiếu, bắt điểm thắng. Theo dõi ghim lấp đầy khoảng trống giữa các hình; nó không bao giờ chặn việc bắt vào chính hình học.
+Các bắt điểm hình học thông thường — điểm cuối, trung điểm, tâm, giao điểm và các bắt điểm đối tượng khác — **được ưu tiên** hơn các đường tham chiếu của ghim. Nếu con trỏ gần một bắt điểm hơn là gần đường tham chiếu, bắt điểm thắng. Theo dõi ghim lấp đầy khoảng trống giữa các hình; nó không bao giờ chặn việc bắt vào chính hình học.
 
 ## Kết hợp với khóa góc
 
@@ -71,7 +71,7 @@ Trong một lệnh, bạn có thể ghim, vẽ, ghim tiếp và tiếp tục —
 Vẽ một đường thẳng bắt đầu ngay bên dưới tâm của một đường tròn:
 
 1. Gõ `line` (hoặc nhấp nút Line).
-2. Giữ con trỏ trên **dấu tâm** của đường tròn nửa giây — nó biến thành hình vuông màu nhấn.
+2. Giữ con trỏ trên **dấu tâm** của đường tròn nửa giây — nó biến thành dấu cộng màu xanh lục.
 3. Di chuyển con trỏ xuống dưới: gần đường dọc của đường tròn, con trỏ khóa vào đường tham chiếu nét đứt.
 4. Nhấp — đường thẳng bắt đầu chính xác tại tọa độ X của đường tròn.
 5. Tiếp tục vẽ đường như bình thường; ghim vẫn khả dụng cho các điểm tiếp theo.
@@ -81,4 +81,5 @@ Vẽ một đường thẳng bắt đầu ngay bên dưới tâm của một đ�
 - Việc giữ 500 ms hoạt động trên bất kỳ dấu bắt điểm nào con trỏ có thể chạm tới — kể cả các điểm bắt xuất hiện giữa lệnh.
 - Giữ con trỏ trên điểm đã ghim không có tác dụng gì; không có bỏ ghim bằng cách giữ chuột. Xóa ghim bằng **Escape** hoặc tắt **Pins**.
 - Khoảng cách bắt cho đường tham chiếu là cùng 12 pixel màn hình như bắt điểm thông thường, nên cảm giác nhất quán ở mọi mức thu phóng.
-- Các điểm đã ghim hiển thị dưới dạng hình vuông màu nhấn thay cho dấu bắt điểm thông thường.
+- Các điểm đã ghim hiển thị dưới dạng dấu cộng màu xanh lục thay cho dấu bắt điểm thông thường, nên ghim vẫn nhìn thấy được thay vì bị hình vuông đặc che mất.
+- Khi bắt điểm **Kéo dài** đang bật, một đường thẳng kết thúc tại điểm đã ghim sẽ tiếp tục vượt qua điểm đó thành phần kéo dài nét chấm mà con trỏ có thể bám theo.

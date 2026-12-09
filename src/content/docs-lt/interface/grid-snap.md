@@ -19,7 +19,7 @@ Abu jungikliai nepriklausomi — galite rodyti tinklelį be prisitraukimo, prisi
 
 ## Tinklelio ir prisitraukimo įjungimas
 
-Spustelėkite **Grid** arba **Snap** valdymo juostos įrankių juostoje. Aktyvi būsena paryškinama. Nustatymai išlieka tarp sesijų.
+Spustelėkite **Grid** arba **Snap** valdymo juostos įrankių juostoje. Aktyvi būsena paryškinama. Nustatymai išlieka tarp sesijų. **Grid** iš pradžių įjungtas, o **Snap** išjungtas. Abu rasite ir lango [Braižymo nustatymai](../../commands/object-snap-settings/) grupėje **Tinklelis**, o ten aprašyti ir objektų pritraukimai, įskaitant jungiklį **Objektų pritraukimas**, **F3**.
 
 Kai įjungtas **Snap**, tinklelis automatiškai perjungia savo rodymą iš linijų į **taškus** — taškai žymi tikslias vietas, prie kurių prisitrauks žymeklis.
 
@@ -38,7 +38,7 @@ Tai reiškia, kad kiekvienas prisitraukimo taškas nusileidžia ant apvalios koo
 
 ## Prisitraukimo pirmenybė
 
-**Prisitraukimas prie galų ir sankirtų visada turi pirmenybę prieš tinklelį.** Žymeklis prisitraukia prie tinklelio taško tik tada, kai nėra šalia jokio geometrijos prisitraukimo kandidato (galo, vidurio taško, centro ar sankirtos).
+**Pritraukimas prie brėžinio visada turi pirmenybę prieš tinklelį.** Žymeklis prisitraukia prie tinklelio taško tik tada, kai nėra šalia jokio geometrijos prisitraukimo kandidato (galo, vidurio taško, centro, sankirtos ar jūsų įjungto objekto pritraukimo, pavyzdžiui, liestinės ar statmens). Pritraukimas prie tinklelio žymimas akcento spalvos pliusu, o prie brėžinio — žaliu.
 
 Tai reiškia, kad galite braižyti su įjungtu prisitraukimu prie tinklelio ir vis tiek tiksliai prisitraukti prie esamos geometrijos, kai žymeklis praeina pakankamai arti. Tinklelis yra atsarginė galimybė, o ne pakeitimas.
 

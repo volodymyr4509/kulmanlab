@@ -8,7 +8,7 @@ order: 3
 
 # Ufuatiliaji wa umbali
 
-**Ufuatiliaji wa umbali** hukuruhusu kuweka kitone kwa kuandika urefu kamili badala ya kubofya. Unadhibitiwa na kitufe cha **Dist** kwenye upau wa udhibiti, kando ya [Pins](../vector-pins/) na ANGL, na **umewashwa kwa chaguo-msingi**, mpangilio ukibaki kati ya vipindi.
+**Ufuatiliaji wa umbali** hukuruhusu kuweka kitone kwa kuandika urefu kamili badala ya kubofya. Unadhibitiwa na kitufe cha **Dist** kwenye upau wa udhibiti, kando ya [Pins](../vector-pins/) na ANGL, na **umewashwa kwa chaguo-msingi**, mpangilio ukibaki kati ya vipindi. Katika dirisha la [Mipangilio ya kuchora](../../commands/object-snap-settings/) umewekwa chini ya **Pins** na hufifia pini zikizimwa.
 
 Kinachoongeza ni kidogo lakini cha manufaa: huruhusu **kitone cha vekta cha karibuni zaidi** kuwa nanga ambayo ufuatiliaji wa pembe hupimia. Bila hicho, amri inaweza kupima tu kutoka kitone ambacho yenyewe tayari imekusanya — maana yake kitone cha *kwanza* cha umbo hakina chochote cha kupimia.
 

@@ -101,7 +101,7 @@ order: 1
 | [Zoom In](./commands/zoom-in/) | ভিউপোর্ট জুম ইন করুন |
 | [Zoom Out](./commands/zoom-out/) | ভিউপোর্ট জুম আউট করুন |
 | [Fit](./commands/fit/) | ভিউপোর্টে সমস্ত সত্তা ফিট করুন |
-| [Object Snap Settings](./commands/object-snap-settings/) | কন্ট্রোল বারের প্রতিটি সেটিং এক উইন্ডোতে |
+| [Object Snap Settings](./commands/object-snap-settings/) | ড্রাফটিং সেটিংস: অবজেক্ট স্ন্যাপ, ট্র্যাকিং, গ্রিড ও ইনপুট এক উইন্ডোতে |
 
 ## পরিমাপ
 

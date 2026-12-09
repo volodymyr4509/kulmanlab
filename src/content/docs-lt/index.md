@@ -101,7 +101,7 @@ Sveiki atvykę į **KulmanLab CAD** komandų žinyną. [KulmanLab CAD](https://k
 | [Zoom In](./commands/zoom-in/) | Priartina vaizdą |
 | [Zoom Out](./commands/zoom-out/) | Nutolina vaizdą |
 | [Fit](./commands/fit/) | Pritaiko visus objektus lange |
-| [Object Snap Settings](./commands/object-snap-settings/) | Visi valdymo juostos nustatymai viename lange |
+| [Object Snap Settings](./commands/object-snap-settings/) | Braižymo nustatymai: objektų pritraukimai, sekimas, tinklelis ir įvestis viename lange |
 
 ## Measure
 

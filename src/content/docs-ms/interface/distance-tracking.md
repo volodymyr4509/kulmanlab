@@ -8,7 +8,7 @@ order: 3
 
 # Penjejakan jarak
 
-**Penjejakan jarak** membolehkan anda meletakkan titik dengan menaip panjang yang tepat dan bukan dengan mengklik. Ia dikawal oleh suis **Dist** pada bar kawalan, di sebelah [Pins](../vector-pins/) dan ANGL, dan **hidup secara lalai**, dengan tetapannya kekal antara sesi.
+**Penjejakan jarak** membolehkan anda meletakkan titik dengan menaip panjang yang tepat dan bukan dengan mengklik. Ia dikawal oleh suis **Dist** pada bar kawalan, di sebelah [Pins](../vector-pins/) dan ANGL, dan **hidup secara lalai**, dengan tetapannya kekal antara sesi. Dalam tetingkap [Tetapan lukisan](../../commands/object-snap-settings/) ia tergantung di bawah **Pins** dan pudar apabila pin dimatikan.
 
 Apa yang ditambahnya sempit tetapi berguna: ia membenarkan **pin vektor terbaharu** bertindak sebagai sauh yang diukur oleh penjejakan sudut. Tanpanya, sesuatu perintah hanya boleh mengukur daripada titik yang telah dikumpulkannya sendiri — bermakna titik *pertama* sesuatu bentuk langsung tiada apa-apa untuk diukur daripadanya.
 
@@ -39,7 +39,7 @@ Jadi Dist tidak pernah aktif semasa Pins tidak aktif, tetapi anda boleh mengekal
 
 1. Hidupkan **Pins** dan **Dist**, dan tetapkan **ANGL** pada satu langkah sudut.
 2. Mulakan perintah yang meminta titik — [Line](../../commands/line/), [Circle](../../commands/circle/), [Rectangle](../../commands/rectangle/) dan seterusnya.
-3. **Sematkan titik rujukan**: tuding kursor pada titik snap sedia ada sehingga penanda bertukar menjadi segi empat penuh.
+3. **Sematkan titik rujukan**: tuding kursor pada titik snap sedia ada sehingga penanda bertukar menjadi tanda tambah hijau.
 4. Jauhkan kursor daripada pin, lebih kurang pada sudut yang anda mahu. Apabila ia menghampiri salah satu langkah ANGL, arah itu **terkunci** — penunjuk penjejakan muncul daripada pin.
 5. **Taip panjangnya** dan tekan **Enter** atau **Space**. Titik itu diletakkan tepat sejauh itu daripada pin, sepanjang sudut yang terkunci.
 

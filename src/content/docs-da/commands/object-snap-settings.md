@@ -1,7 +1,7 @@
 ---
-title: "ObjectSnapSettings-kommando — Alle indstillinger i kontrollinjen"
-description: "ObjectSnapSettings-kommandoen åbner ét vindue med alle kontrollinjens indstillinger — snap, tangentsnap, vinkelsporing, nåle, indtastet input, lasso og visning — hver forklaret ved siden af listen med en lille tegning."
-keywords: ["indstillinger for objektsnap CAD", "tangentsnap CAD", "object snap", "kulmanlab"]
+title: "ObjectSnapSettings-kommando — Tegneindstillinger i ét vindue"
+description: "ObjectSnapSettings-kommandoen åbner vinduet Tegneindstillinger — objektsnap, vinkelsporing, nåle, gitter, indtastet input, lasso og visning — hver forklaret ved siden af listen med en lille tegning."
+keywords: ["indstillinger for objektsnap CAD", "tangentsnap CAD", "vinkelret snap CAD", "tegneindstillinger", "object snap", "kulmanlab"]
 group: interface
 order: 9
 ---
@@ -9,42 +9,58 @@ order: 9
 
 # Object Snap Settings
 
-Kommandoen `Fastgørelsesindstillinger` åbner ét vindue, der samler alle kontrollinjens indstillinger. Hver indstilling forklares ved siden af listen, med en lille tegning. Åbn det med tandhjulsknappen i kontrollinjen, eller skriv `Fastgørelsesindstillinger`. At ændre en indstilling her er det samme som at skifte dens knap i linjen.
+Kommandoen `Fastgørelsesindstillinger` åbner vinduet **Tegneindstillinger**, der samler alle kontrollinjens indstillinger. Hver indstilling forklares ved siden af listen, med en lille tegning tegnet, som lærredet tegner den. Åbn det med tandhjulsknappen i kontrollinjen, eller skriv `Fastgørelsesindstillinger`. At ændre en indstilling her er det samme som at skifte dens knap i linjen.
 
 ## Indstillingerne
 
-### Hvor markøren lander
+Vinduet har fire grupper. Under **Objektsnap** står hvert snap indrykket under kontakten **OSNAP** og bliver svagt, mens kontakten er slået fra; det beholder sit flueben, så det kommer tilbage som før.
 
-| Kontrollinje | Hvad den gør |
+### Objektsnap
+
+| Indstilling | Hvad den gør |
 |---|---|
-| `Snap` | Markøren springer til nærmeste gitterpunkt, så de punkter du vælger lander på runde koordinater. Fastgørelse til et objekt nær markøren vinder stadig. Gitterafstanden følger zoomen. |
-| `TANG` | Mens en linje tegnes fra et punkt, så før markøren hen hvor den lige ville røre en cirkel, bue, ellipse eller spline, og den fastgøres der. Virker i Linje, Polylinje og andre kommandoer og når enden af en linje eller polylinje trækkes. |
+| `OSNAP` | Slår al snap til tegningen til eller fra på én gang: punkter, skæringer, tangenter, vinkelrette, parallelle, forlængelser og nærmeste punkter. Hver beholder sin egen indstilling. Snap til gitter, nåle og vinkelsporing påvirkes ikke. Skiftes også med **F3**. Slået til som standard. |
+| `INT` | Markøren snapper til der, hvor to linjer, buer, cirkler eller andre former krydser hinanden. Mens markøren holdes på en vinkel, snapper den også til der, hvor den retning krydser noget tegnet. Slået til som standard. |
+| `TANG` | Mens en linje tegnes fra et punkt, så før markøren hen hvor den lige ville røre en cirkel, bue, ellipse eller spline, og den fastgøres der. Virker i Linje, Polylinje og andre kommandoer og når enden af en linje eller polylinje trækkes. Slået fra som standard. |
+| `PERP` | Mens en linje tegnes fra et punkt, så før markøren hen nær en linje, bue, cirkel, ellipse, spline eller polylinje, og den snapper til der, hvor den nye linje møder den i en ret vinkel, markeret med en grøn ret vinkel. Virker i Linje, Polylinje og andre kommandoer, ved træk i enden af en linje eller polylinje og gennem layoutviewporte. Slået fra som standard. |
+| `PAR` | Mens en linje tegnes fra et punkt, så hvil markøren et øjeblik på en lige linje for at markere den med et plus. Når den nye linje så løber parallelt med den, holdes markøren på en stiplet stråle med dens vinkel skrevet på, og en indtastet længde placerer punktet så langt ude. Markeringer varer, til kommandoen slutter. Virker også med vinkelsporing slået fra. Slået fra som standard. |
+| `EXT` | En lige linje, eller et ret polylinjestykke, der ender i punktet, kommandoen tegner fra, eller i et nålet punkt, fortsætter forbi enden. Bevæger du dig ud langs den, holdes markøren på den prikkede forlængelse med dens vinkel skrevet på, og den snapper til, hvor den møder noget tegnet, hvor to forlængelser mødes, og hvor en vinkellås' stråle krydser en. En indtastet længde, mens du er på den, placerer punktet så langt forbi linjens ende. Slået fra som standard. |
+| `NEAR` | Hvor intet andet fastgørelsespunkt er i nærheden, lander markøren på det nærmeste punkt af det, der ligger under den: en linje, bue, cirkel, ellipse, spline eller polylinje eller linjerne i en blok, et mål eller en henvisningslinje. Virker i alle kommandoer og når et greb trækkes. Slået fra som standard. |
 
-### Hjælpelinjer under tegning
+En lukket polylinje snapper også til midten af det område, den omslutter, med dens buer regnet med, så en afrundet form får sit rigtige centrum.
 
-| Kontrollinje | Hvad den gør |
+Disse snap konkurrerer på afstand: det nærmeste markøren vinder. Et vinkelret punkt under markøren vinder over en parallellås, medmindre en længde skrives langs strålen.
+
+### Sporing
+
+| Indstilling | Hvad den gør |
 |---|---|
-| `ANGL` | Når markøren kommer tæt på en af disse vinkler fra sidste punkt, låser den i den retning, vist som en stiplet stråle. Mens den er låst, skriv en længde og tryk Enter for at sætte punktet så langt ude. |
-| `Pins` | Hvil markøren et øjeblik på et fastgørelsespunkt for at nåle det. Et nålet punkt sender vandrette og lodrette hjælpelinjer ud, og markøren fastgøres til dem og til hvor de krydser. |
-| `Dist` | Det sidst nålede punkt bruges som startpunkt: når markøren låser på en vinkel fra nålen, skriv en længde og tryk Enter for at sætte punktet så langt fra den. Kræver vektornåle. |
+| `ANGL` | Når markøren kommer tæt på en af disse vinkler fra sidste punkt, låser den i den retning, vist som en stiplet stråle. Mens den er låst, skriv en længde og tryk Enter for at sætte punktet så langt ude. Når flere stråler er inden for rækkevidde — et vinkeltrin, en markeret linje, en forlængelse — vinder den nærmeste markøren. |
+| `PINS` | Hvil markøren et øjeblik på et fastgørelsespunkt for at nåle det; det markeres med et grønt plus. Et nålet punkt sender vandrette og lodrette hjælpelinjer ud, og markøren fastgøres til dem og til hvor de krydser. |
+| `DIST` | Under `PINS`, og svagt, mens nåle er slået fra. Det sidst nålede punkt bruges som startpunkt: når markøren låser på en vinkel fra nålen, skriv en længde og tryk Enter for at sætte punktet så langt fra den. |
 
-### Indtastning og markering
+### Gitter
 
-| Kontrollinje | Hvad den gør |
+| Indstilling | Hvad den gør |
 |---|---|
-| `Rel` | Et indtastet X,Y-punkt måles fra det sidst valgte punkt, som om det startede med @. Tilbage fjerner @ for et punkt i tegningens egne koordinater. Slået fra skriver du selv @ for en forskydning. |
-| `Lasso` | Tryk og træk på et tomt område for at tegne en fri løkke om det du vil have, i stedet for et rektangel. Det løkken omfatter, bliver markeret. |
+| `GRID` | Viser baggrundsgitteret. Afstanden ændres når du zoomer. At slå det fra stopper ikke fastgørelse til gitteret. |
+| `SNAP` | Markøren springer til nærmeste gitterpunkt, markeret med et accentfarvet plus, så de punkter du vælger lander på runde koordinater. Fastgørelse til et objekt nær markøren vinder stadig. Gitterafstanden følger zoomen. |
 
-### Visning
+### Indtastning og visning
 
-| Kontrollinje | Hvad den gør |
+| Indstilling | Hvad den gør |
 |---|---|
-| `Grid` | Viser baggrundsgitteret. Afstanden ændres når du zoomer. At slå det fra stopper ikke fastgørelse til gitteret. |
+| `REL` | Et indtastet X,Y-punkt måles fra det sidst valgte punkt, som om det startede med @. Tilbage fjerner @ for et punkt i tegningens egne koordinater. Slået fra skriver du selv @ for en forskydning. |
+| `LASSO` | Tryk og træk på et tomt område for at tegne en fri løkke om det du vil have, i stedet for et rektangel. Det løkken omfatter, bliver markeret. |
 | `LWT` | Tegner linjer i deres linjetykkelse, så tungere linjer ser tykkere ud. Slået fra tegnes hver linje tyndt, hvilket kan gøre en tæt tegning lettere at læse. |
 
 **ANGL** har en egen række til trinnet: vælg 10°, 20°, 30°, 45° eller 90°, eller vælg **Tilpasset** og skriv en vilkårlig vinkel fra 1° til 180°.
 
-Tangentsnap, relativt input og lasso er slået fra som standard. **Nulstil til standard** sætter alle indstillinger tilbage til startstilstanden.
+## I kontrollinjen
+
+`LWT`, `GRID`, `SNAP`, `ANGL`, `PINS`, `DIST`, `REL` og `LASSO` er knapper i linjen. Objektsnap ligger i en liste bag knappen med en firkant og et lille greb i hjørnet, ved siden af tandhjulet; den lyser, mens objektsnap er slået til. Hver række i listen viser det mærke, lærredet bruger for den, dens navn og et flueben. En skillelinje adskiller **Objektsnap**, og rækkerne under den bliver svage, mens det er slået fra. Tryk **F3** når som helst, også midt i en kommando eller under indtastning, for at slå objektsnap til og fra.
+
+Standarder: objektsnap, skæring, gittervisning, nåle, afstandssporing og linjetykkelser er slået til; vinkelsporing starter på 45°. Snap til gitter, tangent, vinkelret, parallel, forlængelse, nærmeste, relativt input og lasso er slået fra. **Nulstil til standard** sætter alle indstillinger tilbage til startstilstanden.
 
 ---
 

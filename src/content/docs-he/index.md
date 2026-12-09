@@ -101,7 +101,7 @@ order: 1
 | [Zoom In](./commands/zoom-in/) | הגדלת התצוגה של חלון התצוגה |
 | [Zoom Out](./commands/zoom-out/) | הקטנת התצוגה של חלון התצוגה |
 | [Fit](./commands/fit/) | התאמת כל הישויות לתוך חלון התצוגה |
-| [Object Snap Settings](./commands/object-snap-settings/) | כל הגדרות סרגל הבקרה בחלון אחד |
+| [Object Snap Settings](./commands/object-snap-settings/) | הגדרות שרטוט: הצמדה לאובייקטים, מעקב, רשת וקלט בחלון אחד |
 
 ## מדידה
 

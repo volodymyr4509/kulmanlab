@@ -101,7 +101,7 @@ order: 1
 | [Zoom In](./commands/zoom-in/) | تكبير إطار العرض |
 | [Zoom Out](./commands/zoom-out/) | تصغير إطار العرض |
 | [Fit](./commands/fit/) | احتواء جميع العناصر في إطار العرض |
-| [Object Snap Settings](./commands/object-snap-settings/) | كل إعدادات شريط التحكم في نافذة واحدة |
+| [Object Snap Settings](./commands/object-snap-settings/) | إعدادات الرسم: التقاط الكائنات والتتبع والشبكة والإدخال في نافذة واحدة |
 
 ## القياس
 

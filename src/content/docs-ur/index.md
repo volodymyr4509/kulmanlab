@@ -101,7 +101,7 @@ order: 1
 | [Zoom In](./commands/zoom-in/) | ویوپورٹ زوم ان کریں |
 | [Zoom Out](./commands/zoom-out/) | ویوپورٹ زوم آؤٹ کریں |
 | [Fit](./commands/fit/) | ویوپورٹ میں تمام اشیاء فٹ کریں |
-| [Object Snap Settings](./commands/object-snap-settings/) | کنٹرول بار کی ہر ترتیب ایک ونڈو میں |
+| [Object Snap Settings](./commands/object-snap-settings/) | ڈرافٹنگ ترتیبات: آبجیکٹ اسنیپ، ٹریکنگ، گرڈ اور ان پٹ ایک ونڈو میں |
 
 ## پیمائش
 

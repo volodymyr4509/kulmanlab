@@ -8,7 +8,7 @@ order: 3
 
 # Etäisyysseuranta
 
-**Etäisyysseurannan** avulla voit sijoittaa pisteen kirjoittamalla tarkan pituuden napsauttamisen sijaan. Sitä ohjaa ohjauspalkin **Dist**-kytkin, [Pins](../vector-pins/):n ja ANGL:n vieressä. Se on **oletuksena päällä**, ja asetus säilyy istuntojen välillä.
+**Etäisyysseurannan** avulla voit sijoittaa pisteen kirjoittamalla tarkan pituuden napsauttamisen sijaan. Sitä ohjaa ohjauspalkin **Dist**-kytkin, [Pins](../vector-pins/):n ja ANGL:n vieressä. Se on **oletuksena päällä**, ja asetus säilyy istuntojen välillä. [Piirtoasetukset](../../commands/object-snap-settings/)-ikkunassa se on **Pins**-kytkimen alla ja himmenee, kun nastat ovat pois päältä.
 
 Se, mitä se tuo, on kapeaa mutta hyödyllistä: se antaa **uusimman vektorinastan** toimia ankkurina, josta kulmaseuranta mittaa. Ilman sitä komento voi mitata vain pisteestä, jonka se on itse jo kerännyt — eli muodon *ensimmäisellä* pisteellä ei ole lainkaan mitään, mistä mitata.
 
@@ -39,7 +39,7 @@ Dist ei siis voi koskaan olla aktiivinen Pins:n ollessa pois päältä, mutta vo
 
 1. Kytke **Pins** ja **Dist** päälle ja aseta **ANGL** kulma-askeleeseen.
 2. Käynnistä komento, joka pyytää pistettä — [Line](../../commands/line/), [Circle](../../commands/circle/), [Rectangle](../../commands/rectangle/) ja niin edelleen.
-3. **Kiinnitä viitepiste**: pidä osoitin olemassa olevan tarttumispisteen päällä, kunnes merkki muuttuu täytetyksi neliöksi.
+3. **Kiinnitä viitepiste**: pidä osoitin olemassa olevan tarttumispisteen päällä, kunnes merkki muuttuu vihreäksi plusmerkiksi.
 4. Siirrä osoitinta pois nastasta suunnilleen haluamaasi kulmaan. Kun se lähestyy jotakin ANGL-askelta, suunta **lukittuu** — nastasta ilmestyy seurantaosoitin.
 5. **Kirjoita pituus** ja paina **Enter** tai **Space**. Piste sijoitetaan täsmälleen sen etäisyyden päähän nastasta, lukittua kulmaa pitkin.
 

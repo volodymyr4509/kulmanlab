@@ -101,7 +101,7 @@ order: 1
 | [Zoom In](./commands/zoom-in/) | ਵਿਊਪੋਰਟ ਨੂੰ ਜ਼ੂਮ ਇਨ ਕਰੋ |
 | [Zoom Out](./commands/zoom-out/) | ਵਿਊਪੋਰਟ ਨੂੰ ਜ਼ੂਮ ਆਊਟ ਕਰੋ |
 | [Fit](./commands/fit/) | ਸਾਰੀਆਂ ਇਕਾਈਆਂ ਨੂੰ ਵਿਊਪੋਰਟ ਵਿੱਚ ਫਿੱਟ ਕਰੋ |
-| [Object Snap Settings](./commands/object-snap-settings/) | ਕੰਟਰੋਲ ਬਾਰ ਦੀ ਹਰ ਸੈਟਿੰਗ ਇੱਕ ਵਿੰਡੋ ਵਿੱਚ |
+| [Object Snap Settings](./commands/object-snap-settings/) | ਡਰਾਫਟਿੰਗ ਸੈਟਿੰਗਾਂ: ਆਬਜੈਕਟ ਸਨੈਪ, ਟਰੈਕਿੰਗ, ਗ੍ਰਿਡ ਅਤੇ ਇਨਪੁਟ ਇੱਕ ਵਿੰਡੋ ਵਿੱਚ |
 
 ## ਮਾਪ
 

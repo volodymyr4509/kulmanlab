@@ -100,7 +100,7 @@ Karibu kwenye marejeo ya amri za **KulmanLab CAD**. [KulmanLab CAD](https://kulm
 | [Zoom In](./commands/zoom-in/) | Karibishe dirisha la kuangalia |
 | [Zoom Out](./commands/zoom-out/) | Rejesha nyuma dirisha la kuangalia |
 | [Fit](./commands/fit/) | Ingiza vipengele vyote kwenye dirisha la kuangalia |
-| [Object Snap Settings](./commands/object-snap-settings/) | Mipangilio yote ya upau wa udhibiti katika dirisha moja |
+| [Object Snap Settings](./commands/object-snap-settings/) | Mipangilio ya kuchora: kunasa vitu, ufuatiliaji, gridi na ingizo katika dirisha moja |
 
 ## Pima
 

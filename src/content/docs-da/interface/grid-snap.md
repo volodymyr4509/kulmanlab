@@ -19,7 +19,7 @@ De to knapper er uafhængige af hinanden — du kan vise gitteret uden at snappe
 
 ## Aktivere gitter og snap
 
-Klik på **Grid** eller **Snap** i værktøjslinjen. Aktiv tilstand markeres visuelt. Indstillingerne gemmes på tværs af sessioner.
+Klik på **Grid** eller **Snap** i værktøjslinjen. Aktiv tilstand markeres visuelt. Indstillingerne gemmes på tværs af sessioner. **Grid** er slået til og **Snap** fra som udgangspunkt. Begge findes også i gruppen **Gitter** i vinduet [Tegneindstillinger](../../commands/object-snap-settings/), og objektsnap — herunder kontakten **Objektsnap**, **F3** — er beskrevet dér.
 
 Når **Snap** er aktiveret, skifter gitteret automatisk visning fra linjer til **prikker** — prikkerne markerer de eksakte punkter markøren vil fæstne sig til.
 
@@ -38,7 +38,7 @@ Det betyder, at hvert snap-punkt lander på en rund koordinat i modelrummet — 
 
 ## Snap-prioritet
 
-**Endepunkt- og skæringspunkt-snap har altid prioritet over gitteret.** Markøren snapper kun til et gitterpunkt, når den ikke er i nærheden af en geometrisk snap-kandidat (endepunkt, midtpunkt, centrum eller skæringspunkt).
+**Snap til tegningen har altid prioritet over gitteret.** Markøren snapper kun til et gitterpunkt, når den ikke er i nærheden af en geometrisk snap-kandidat (endepunkt, midtpunkt, centrum, skæringspunkt eller et objektsnap, du har slået til, såsom tangent eller vinkelret). Et gittersnap markeres med et accentfarvet plus, mens snap til tegningen er grønne.
 
 Det betyder, at du kan tegne med snap-til-gitter aktiveret og stadig snappe præcist til eksisterende geometri, når markøren passerer tæt nok på den. Gitteret er en reserveløsning, ikke en overstyring.
 

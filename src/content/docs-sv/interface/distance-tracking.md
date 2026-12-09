@@ -8,7 +8,7 @@ order: 3
 
 # Avståndsspårning
 
-**Avståndsspårning** låter dig placera en punkt genom att skriva en exakt längd i stället för att klicka. Den styrs av knappen **Dist** i kontrollfältet, bredvid [Pins](../vector-pins/) och ANGL, och är **på som standard**, med inställningen bevarad mellan sessioner.
+**Avståndsspårning** låter dig placera en punkt genom att skriva en exakt längd i stället för att klicka. Den styrs av knappen **Dist** i kontrollfältet, bredvid [Pins](../vector-pins/) och ANGL, och är **på som standard**, med inställningen bevarad mellan sessioner. I fönstret [Ritinställningar](../../commands/object-snap-settings/) hänger den under **Pins** och tonas ned när nålar är av.
 
 Det den tillför är snävt men användbart: den låter den **senaste vektornålen** fungera som ankaret som vinkelspårningen mäter från. Utan den kan ett kommando bara mäta från en punkt det redan själv samlat in — vilket betyder att formens *första* punkt inte har något alls att mäta från.
 
@@ -39,7 +39,7 @@ Dist kan alltså aldrig vara aktivt medan Pins är inaktivt, men du kan behålla
 
 1. Slå på **Pins** och **Dist**, och sätt **ANGL** till ett vinkelsteg.
 2. Starta ett kommando som ber om en punkt — [Line](../../commands/line/), [Circle](../../commands/circle/), [Rectangle](../../commands/rectangle/) och så vidare.
-3. **Fäst en referenspunkt**: håll pekaren över en befintlig fästpunkt tills markören blir en fylld fyrkant.
+3. **Fäst en referenspunkt**: håll pekaren över en befintlig fästpunkt tills markören blir ett grönt plustecken.
 4. För pekaren bort från nålen, ungefär i den vinkel du vill ha. När den närmar sig ett av ANGL-stegen **låses** riktningen — en spårningsindikator visas från nålen.
 5. **Skriv längden** och tryck **Enter** eller **Space**. Punkten placeras exakt så långt från nålen, längs den låsta vinkeln.
 

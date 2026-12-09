@@ -8,7 +8,7 @@ order: 3
 
 # Binciken nisa
 
-**Binciken nisa** yana ba ka damar ajiye wuri ta hanyar rubuta tsayi daidai maimakon dannawa. Ana sarrafa shi da maɓallin **Dist** a kan sandar sarrafawa, kusa da [Pins](../vector-pins/) da ANGL, kuma yana **kunne ta asali**, saitin kuwa yana ci gaba tsakanin zaman aiki.
+**Binciken nisa** yana ba ka damar ajiye wuri ta hanyar rubuta tsayi daidai maimakon dannawa. Ana sarrafa shi da maɓallin **Dist** a kan sandar sarrafawa, kusa da [Pins](../vector-pins/) da ANGL, kuma yana **kunne ta asali**, saitin kuwa yana ci gaba tsakanin zaman aiki. A taga [Saitin zane](../../commands/object-snap-settings/) yana ƙarƙashin **Pins**, kuma yana dusashewa idan an kashe pins.
 
 Abin da yake ƙarawa ƙunci ne amma mai amfani: yana barin **filin vector na baya-bayan nan** ya zama sandar da binciken kusurwa yake awo daga gare ta. Ba tare da shi ba, umarni na iya awo daga wurin da shi kansa ya riga ya tara kaɗai — ma'ana wuri na *farko* na siffa ba shi da komai da zai auna daga gare shi.
 
@@ -39,7 +39,7 @@ Don haka Dist ba zai taɓa yin aiki ba yayin da Pins yake a kashe, amma za ka iy
 
 1. Kunna **Pins** da **Dist**, sannan ka saita **ANGL** a wani matakin kusurwa.
 2. Fara umarnin da yake neman wuri — [Line](../../commands/line/), [Circle](../../commands/circle/), [Rectangle](../../commands/rectangle/) da makamantansu.
-3. **Ɗora fil a wurin ishara**: sa alamar linzami a kan wurin kama da yake nan har alamar ta zama murabba'i cikakke.
+3. **Ɗora fil a wurin ishara**: sa alamar linzami a kan wurin kama da yake nan har alamar ta zama ƙari kore.
 4. Kai alamar linzami nesa da fil, kusan a kusurwar da kake so. Idan ta kusanci ɗaya daga cikin matakan ANGL, hanyar takan **kulle** — alamar bincike takan bayyana daga filin.
 5. **Rubuta tsayin** sannan ka danna **Enter** ko **Space**. Za a ajiye wurin daidai a wannan nisa daga filin, a kan kusurwar da aka kulle.
 

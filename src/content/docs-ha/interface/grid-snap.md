@@ -19,7 +19,7 @@ Maɓallan biyun suna aiki daban — za ka iya nuna grid ba tare da snap ba, snap
 
 ## Kunna grid da snap
 
-Danna **Grid** ko **Snap** a kayan aikin control bar. Ana haskaka yanayin mai aiki. Ana ajiye saitunan tsakanin zaman.
+Danna **Grid** ko **Snap** a kayan aikin control bar. Ana haskaka yanayin mai aiki. Ana ajiye saitunan tsakanin zaman. **Grid** yana kunne, **Snap** kuma a kashe a farko. Duka biyun suna cikin rukunin **Grid** na taga [Saitin zane](../../commands/object-snap-settings/), kuma ana bayyana kamawar abubuwa a can ma — har da maɓallin **Kamawar abubuwa**, **F3**.
 
 Idan an kunna **Snap**, grid yana canza nunin kansa kai tsaye daga layuka zuwa **ɗigo-ɗigo** — ɗigo-ɗigon suna nuna tabon daidai da mai nuni zai snap zuwa gare su.
 
@@ -38,7 +38,7 @@ Wannan yana nufin kowace tabon snap tana sauka a daidaitawa mai zagaye a model s
 
 ## Fifikon snap
 
-**Snaps na ƙarshe da mahaɗa koyaushe suna da fifiko fiye da grid.** Mai nuni yana snap zuwa tabon grid ne kawai idan bai kusa da wani mai takarar snap na geometry ba (ƙarshe, tsakiya, tsakiyar da'ira, ko mahaɗa).
+**Snaps zuwa zane koyaushe suna da fifiko fiye da grid.** Mai nuni yana snap zuwa tabon grid ne kawai idan bai kusa da wani mai takarar snap na geometry ba (ƙarshe, tsakiya, tsakiyar da'ira, mahaɗa, ko kamawar abu da ka kunna kamar tangent ko tsaye-tsaye). Ana alama snap na grid da ƙari mai launin accent, yayin da snaps zuwa zane kore ne.
 
 Wannan yana nufin za ka iya zana da snap-zuwa-grid an kunna kuma har yanzu ka snap daidai zuwa geometry da ke akwai idan mai nuni ya wuce kusa da ita. Grid gwargwado ne, ba dokar ƙarfi ba.
 

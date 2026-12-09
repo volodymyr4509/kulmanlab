@@ -19,7 +19,7 @@ Kaksi kytkintä ovat riippumattomia toisistaan — voit näyttää ruudukon tart
 
 ## Ruudukon ja tarttumisen ottaminen käyttöön
 
-Napsauta **Grid**- tai **Snap**-painiketta työkalurivillä. Aktiivinen tila korostetaan. Asetukset säilyvät istuntojen välillä.
+Napsauta **Grid**- tai **Snap**-painiketta työkalurivillä. Aktiivinen tila korostetaan. Asetukset säilyvät istuntojen välillä. **Grid** on aluksi päällä ja **Snap** pois päältä. Molemmat ovat myös [Piirtoasetukset](../../commands/object-snap-settings/)-ikkunan **Ruudukko**-ryhmässä, jossa selitetään myös objektitartunnat, mukaan lukien **Objektien kohdistus** -kytkin, **F3**.
 
 Kun **Snap** on käytössä, ruudukko vaihtaa automaattisesti näytön viivoista **pisteiksi** — pisteet merkitsevät tarkat kohdat, joihin kohdistin tarttuu.
 
@@ -38,7 +38,7 @@ Tämä tarkoittaa, että jokainen tarttumapiste osuu pyöreään koordinaattiin 
 
 ## Tarttumisen prioriteetti
 
-**Päätepiste- ja leikkauspistetarttuminen ovat aina ruudukkoa tärkeämpiä.** Kohdistin tarttuu ruudukon pisteeseen vain, kun se ei ole minkään geometrisen tarttumaehdokkaan (päätepiste, keskipiste, keskus tai leikkauspiste) lähellä.
+**Piirustukseen tarttuminen on aina ruudukkoa tärkeämpää.** Kohdistin tarttuu ruudukon pisteeseen vain, kun se ei ole minkään geometrisen tarttumaehdokkaan (päätepiste, keskipiste, keskus, leikkauspiste tai päälle kytkemäsi objektitartunta, kuten tangentti tai kohtisuora) lähellä. Ruudukkoon tarttuminen merkitään korostusvärisellä plusmerkillä, piirustukseen tarttuminen vihreällä.
 
 Tämä tarkoittaa, että voit piirtää ruudukkoon tarttuminen käytössä ja silti tarttua tarkasti olemassa olevaan geometriaan, kun kohdistin kulkee tarpeeksi lähellä sitä. Ruudukko on varajärjestely, ei ohitusta.
 

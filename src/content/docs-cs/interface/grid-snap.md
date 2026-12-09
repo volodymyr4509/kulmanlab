@@ -19,7 +19,7 @@ Oba přepínače jsou nezávislé — můžete mřížku zobrazit bez přichytá
 
 ## Zapnutí mřížky a přichycení
 
-Klikněte na **Grid** nebo **Snap** v panelu ovládací lišty. Aktivní stav je zvýrazněn. Nastavení se zachovává mezi relacemi.
+Klikněte na **Grid** nebo **Snap** v panelu ovládací lišty. Aktivní stav je zvýrazněn. Nastavení se zachovává mezi relacemi. **Grid** je na začátku zapnutá a **Snap** vypnutý. Obojí najdete také ve skupině **Mřížka** v okně [Nastavení kreslení](../../commands/object-snap-settings/), kde jsou popsána i uchopení objektů, včetně přepínače **Uchopení objektů**, **F3**.
 
 Když je zapnuto **Snap**, mřížka automaticky přepne zobrazení z čar na **tečky** — tečky označují přesné body, ke kterým se kurzor přichytí.
 
@@ -38,7 +38,7 @@ To znamená, že každý bod přichycení leží na kulaté souřadnici v prosto
 
 ## Priorita přichycení
 
-**Přichycení ke koncovým bodům a průsečíkům má vždy přednost před mřížkou.** Kurzor se k bodu mřížky přichytí, pouze když není poblíž žádného kandidáta na přichycení ke geometrii (koncový bod, střed úsečky, střed kružnice nebo průsečík).
+**Přichycení ke kresbě má vždy přednost před mřížkou.** Kurzor se k bodu mřížky přichytí, pouze když není poblíž žádného kandidáta na přichycení ke geometrii (koncový bod, střed úsečky, střed kružnice, průsečík nebo uchopení objektů, které jste zapnuli, například tečna nebo kolmice). Přichycení k mřížce je označeno zvýrazněným křížkem, přichycení ke kresbě je zelené.
 
 To znamená, že můžete kreslit se zapnutým přichytáváním k mřížce a přesto se přesně přichytávat k existující geometrii, když kurzor projde dostatečně blízko. Mřížka je záložní možnost, nikoli přepsání.
 

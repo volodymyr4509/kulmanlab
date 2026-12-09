@@ -10,13 +10,13 @@ order: 2
 
 I **Vector Pins** sono un aiuto al disegno che permette di allineare la nuova geometria ai punti esistenti senza disegnare linee di costruzione. Tieni il cursore su un punto di snap per mezzo secondo per *fissarlo* — il pin proietta quindi linee di riferimento orizzontali e verticali invisibili, e il cursore vi si aggancia ogni volta che si avvicina. È l'equivalente in KulmanLab CAD del puntamento snap oggetti delle applicazioni CAD desktop.
 
-La funzione è controllata dal pulsante **Pins** nella barra di controllo (accanto a Grid, Snap e ANGL). È **attiva per impostazione predefinita**, e l'impostazione persiste tra le sessioni.
+La funzione è controllata dal pulsante **Pins** nella barra di controllo (accanto a Grid, Snap e ANGL). È **attiva per impostazione predefinita**, e l'impostazione persiste tra le sessioni. È elencata anche sotto **Puntamento** nella finestra [Impostazioni disegno](../../commands/object-snap-settings/).
 
 ## Fissare un punto
 
 1. Avvia un comando che richiede un punto — [Line](../../commands/line/), [Circle](../../commands/circle/), [Move](../../commands/move/) e così via.
 2. Sposta il cursore su un punto di snap della geometria esistente — un indicatore di estremità, punto medio o centro.
-3. **Tieni il cursore fermo per 500 ms.** L'indicatore diventa un **quadrato** pieno color accento — il punto è ora fissato.
+3. **Tieni il cursore fermo per 500 ms.** L'indicatore diventa un **più** verde — il punto è ora fissato.
 4. Ripeti per fissare tutti i punti necessari. Ogni pin continua a proiettare le sue linee di riferimento.
 
 Il fissaggio funziona anche fuori da un comando: passare il cursore su un **grip** di un'entità selezionata lo fissa allo stesso modo.
@@ -42,7 +42,7 @@ Le coordinate agganciate sono prese direttamente dal pin, quindi l'allineamento 
 
 ## Priorità di snap
 
-Gli snap geometrici normali — estremità, punto medio, centro e intersezione — **hanno la precedenza** sulle linee di riferimento dei pin. Se il cursore è più vicino a uno snap puntuale che a una linea di riferimento, vince lo snap puntuale. Il tracciamento dei pin riempie gli spazi tra le geometrie; non blocca mai l'aggancio alla geometria stessa.
+Gli snap geometrici normali — estremità, punto medio, centro, intersezione e gli altri snap ad oggetto — **hanno la precedenza** sulle linee di riferimento dei pin. Se il cursore è più vicino a uno snap puntuale che a una linea di riferimento, vince lo snap puntuale. Il tracciamento dei pin riempie gli spazi tra le geometrie; non blocca mai l'aggancio alla geometria stessa.
 
 ## Combinazione con il blocco angolare
 
@@ -71,7 +71,7 @@ All'interno di un singolo comando puoi fissare, disegnare, fissare di nuovo e co
 Disegnare una linea che parte direttamente sotto il centro di un cerchio:
 
 1. Digita `line` (o clicca il pulsante Line).
-2. Tieni il cursore sull'**indicatore di centro** del cerchio per mezzo secondo — diventa un quadrato color accento.
+2. Tieni il cursore sull'**indicatore di centro** del cerchio per mezzo secondo — diventa un più verde.
 3. Sposta il cursore verso il basso: vicino alla verticale del cerchio, il cursore si blocca sulla linea di riferimento tratteggiata.
 4. Clicca — la linea inizia esattamente alla coordinata X del cerchio.
 5. Continua la linea come al solito; il pin resta disponibile per i punti successivi.
@@ -81,4 +81,5 @@ Disegnare una linea che parte direttamente sotto il centro di un cerchio:
 - L'attesa di 500 ms funziona su qualsiasi indicatore di snap raggiungibile dal cursore — inclusi i punti di snap che compaiono a metà comando.
 - Passare il cursore su un punto già fissato non fa nulla; non esiste lo sblocco tramite hover. Cancella i pin con **Escape** o disattivando **Pins**.
 - La distanza di aggancio delle linee di riferimento è la stessa dei normali snap puntuali, 12 pixel di schermo, quindi la sensazione è coerente a qualsiasi livello di zoom.
-- I punti fissati vengono disegnati come quadrati color accento al posto dei loro normali indicatori di snap.
+- I punti fissati vengono disegnati come più verdi al posto dei loro normali indicatori di snap, così un pin resta visibile invece di essere coperto da un quadrato pieno.
+- Con lo snap **Estensione** attivo, una linea retta che termina in un punto fissato prosegue oltre di esso come prolungamento punteggiato che il cursore può seguire.

@@ -19,7 +19,7 @@ Kontrol çubuğundaki iki geçiş düğmesi, referans ızgara katmanı eklemeniz
 
 ## Izgara ve Yakalamayı Etkinleştirme
 
-Kontrol çubuğu araç çubuğunda **Grid** veya **Snap**'e tıklayın. Etkin durum vurgulanır. Ayarlar oturumlar arasında kalıcı olarak korunur.
+Kontrol çubuğu araç çubuğunda **Grid** veya **Snap**'e tıklayın. Etkin durum vurgulanır. Ayarlar oturumlar arasında kalıcı olarak korunur. Başlangıçta **Grid** açık, **Snap** kapalıdır. İkisi de [Çizim ayarları](../../commands/object-snap-settings/) penceresinin **Izgara** grubunda yer alır; nesne yakalamalar — **Nesne yakalama** anahtarı, **F3** dahil — orada da anlatılır.
 
 **Snap** etkinleştirildiğinde, ızgara ekranını otomatik olarak çizgilerden **noktalara** geçirir — noktalar imlecin yakalanacağı tam noktaları işaretler.
 
@@ -38,7 +38,7 @@ Bu, her yakalama noktasının model uzayında yuvarlak koordinata denk geleceği
 
 ## Yakalama Önceliği
 
-**Uç nokta ve kesişim yakalamaları her zaman ızgaradan önce gelir.** İmleç yalnızca herhangi bir geometri yakalama adayına (uç nokta, orta nokta, merkez veya kesişim) yakın olmadığında ızgara noktasına yakalanır.
+**Çizime yapılan yakalamalar her zaman ızgaradan önce gelir.** İmleç yalnızca herhangi bir geometri yakalama adayına (uç nokta, orta nokta, merkez, kesişim veya açtığınız teğet ya da dik gibi bir nesne yakalama) yakın olmadığında ızgara noktasına yakalanır. Izgara yakalaması vurgu renkli bir artıyla işaretlenir, çizime yapılan yakalamalar ise yeşildir.
 
 Bu, ızgaraya yakalama etkinken çizim yapabileceğiniz ve imlecin yeterince yakınından geçtiğinde mevcut geometriye hâlâ kesin olarak yakalanabileceğiniz anlamına gelir. Izgara bir yedektir, geçersiz kılma değil.
 

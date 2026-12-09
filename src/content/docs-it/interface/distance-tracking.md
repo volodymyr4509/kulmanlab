@@ -8,7 +8,7 @@ order: 3
 
 # Tracciamento della distanza
 
-**Il tracciamento della distanza** consente di collocare un punto digitando una lunghezza esatta invece di fare clic. È governato dall'interruttore **Dist** nella barra di controllo, accanto a [Pins](../vector-pins/) e ANGL, ed è **attivo per impostazione predefinita**, con l'impostazione che persiste tra le sessioni.
+**Il tracciamento della distanza** consente di collocare un punto digitando una lunghezza esatta invece di fare clic. È governato dall'interruttore **Dist** nella barra di controllo, accanto a [Pins](../vector-pins/) e ANGL, ed è **attivo per impostazione predefinita**, con l'impostazione che persiste tra le sessioni. Nella finestra [Impostazioni disegno](../../commands/object-snap-settings/) sta sotto **Pins** e si attenua mentre i pin sono disattivati.
 
 Quello che aggiunge è circoscritto ma utile: lascia che il **pin vettoriale più recente** faccia da ancoraggio da cui il tracciamento angolare misura. Senza di esso un comando può misurare solo da un punto che ha già raccolto per conto suo — il che significa che il *primo* punto di una forma non ha nulla da cui misurare.
 
@@ -39,7 +39,7 @@ Dist non può quindi mai essere attivo mentre Pins è inattivo, ma puoi mantener
 
 1. Attiva **Pins** e **Dist**, e imposta **ANGL** su un passo angolare.
 2. Avvia un comando che chiede un punto — [Line](../../commands/line/), [Circle](../../commands/circle/), [Rectangle](../../commands/rectangle/) e così via.
-3. **Fissa un punto di riferimento**: passa il cursore su un punto di aggancio esistente finché il marcatore non diventa un quadrato pieno.
+3. **Fissa un punto di riferimento**: passa il cursore su un punto di aggancio esistente finché il marcatore non diventa un più verde.
 4. Allontana il cursore dal pin all'incirca nell'angolo desiderato. Quando si avvicina a uno dei passi di ANGL la direzione si **blocca** — dal pin compare un indicatore di tracciamento.
 5. **Digita la lunghezza** e premi **Enter** o **Space**. Il punto viene collocato esattamente a quella distanza dal pin, lungo l'angolo bloccato.
 

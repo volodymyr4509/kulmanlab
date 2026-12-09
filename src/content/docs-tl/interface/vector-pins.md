@@ -10,13 +10,13 @@ order: 2
 
 Ang **Vector Pins** ay isang tulong sa pagguhit na nagpapahintulot na ihanay ang bagong geometry sa mga umiiral na punto nang hindi gumuguhit ng construction line. Mag-hover sa isang snap point nang kalahating segundo para *i-pin* ito — ang pin ay magpo-project ng mga hindi nakikitang pahalang at patayong reference line, at ang cursor ay sasapit sa mga ito tuwing lalapit. Ito ang katumbas sa KulmanLab CAD ng object snap tracking sa mga desktop na CAD application.
 
-Ang tampok ay kinokontrol ng **Pins** toggle sa control bar (katabi ng Grid, Snap, at ANGL). Ito ay **naka-on bilang default**, at ang setting ay nananatili sa pagitan ng mga session.
+Ang tampok ay kinokontrol ng **Pins** toggle sa control bar (katabi ng Grid, Snap, at ANGL). Ito ay **naka-on bilang default**, at ang setting ay nananatili sa pagitan ng mga session. Nakalista rin ito sa ilalim ng **Pagsubaybay** sa window ng [Mga setting ng pagguhit](../../commands/object-snap-settings/).
 
 ## Pag-pin ng punto
 
 1. Magsimula ng command na humihingi ng punto — [Line](../../commands/line/), [Circle](../../commands/circle/), [Move](../../commands/move/), at iba pa.
 2. Ilipat ang cursor sa isang snap point ng umiiral na geometry — isang marker ng endpoint, midpoint, o center.
-3. **Panatilihing nakatigil ang cursor nang 500 ms.** Ang marker ay magiging solid na accent na **parisukat** — naka-pin na ang punto.
+3. **Panatilihing nakatigil ang cursor nang 500 ms.** Ang marker ay magiging berdeng **plus** — naka-pin na ang punto.
 4. Ulitin para mag-pin ng kasindami ng kailangan mo. Bawat pin ay patuloy na nagpo-project ng mga reference line nito.
 
 Gumagana rin ang pag-pin sa labas ng command: ang pag-hover sa isang **grip** ng napiling entity ay nagpi-pin dito sa parehong paraan.
@@ -42,7 +42,7 @@ Ang mga na-snap na coordinate ay kinukuha nang direkta mula sa pin, kaya eksakto
 
 ## Priyoridad ng snap
 
-Ang mga karaniwang geometry snap — endpoint, midpoint, center, at intersection — ay **may priyoridad** kaysa sa mga reference line ng pin. Kung ang cursor ay mas malapit sa isang point snap kaysa sa reference line, mananalo ang point snap. Pinupunan ng pin tracking ang mga puwang sa pagitan ng geometry; hindi nito kailanman hinahadlangan ang pag-snap sa mismong geometry.
+Ang mga karaniwang geometry snap — endpoint, midpoint, center, intersection at ang iba pang object snap — ay **may priyoridad** kaysa sa mga reference line ng pin. Kung ang cursor ay mas malapit sa isang point snap kaysa sa reference line, mananalo ang point snap. Pinupunan ng pin tracking ang mga puwang sa pagitan ng geometry; hindi nito kailanman hinahadlangan ang pag-snap sa mismong geometry.
 
 ## Pagsasama sa angle lock
 
@@ -71,7 +71,7 @@ Sa loob ng iisang command maaari kang mag-pin, gumuhit, mag-pin ulit, at magpatu
 Pagguhit ng linyang nagsisimula nang direkta sa ilalim ng center ng isang bilog:
 
 1. I-type ang `line` (o i-click ang Line button).
-2. Mag-hover sa **center marker** ng bilog nang kalahating segundo — magiging accent na parisukat ito.
+2. Mag-hover sa **center marker** ng bilog nang kalahating segundo — magiging berdeng plus ito.
 3. Ilipat ang cursor pababa: malapit sa patayong linya ng bilog, ang cursor ay lalapat sa dashed na reference line.
 4. Mag-click — ang linya ay magsisimula nang eksakto sa X coordinate ng bilog.
 5. Ipagpatuloy ang linya gaya ng dati; ang pin ay mananatiling magagamit para sa mga susunod na punto.
@@ -81,4 +81,5 @@ Pagguhit ng linyang nagsisimula nang direkta sa ilalim ng center ng isang bilog:
 - Ang 500 ms na hover ay gumagana sa anumang snap marker na maaabot ng cursor — kabilang ang mga snap point na lumilitaw sa gitna ng command.
 - Ang pag-hover sa puntong naka-pin na ay walang epekto; walang pag-unpin sa pamamagitan ng hover. Burahin ang mga pin gamit ang **Escape** o sa pagpatay ng **Pins**.
 - Ang snap distance para sa mga reference line ay parehong 12 screen pixel na ginagamit ng karaniwang point snapping, kaya pare-pareho ang pakiramdam sa anumang zoom level.
-- Ang mga naka-pin na punto ay iginuguhit bilang mga accent na parisukat kapalit ng kanilang karaniwang snap marker.
+- Ang mga naka-pin na punto ay iginuguhit bilang mga berdeng plus kapalit ng kanilang karaniwang snap marker, kaya nananatiling nakikita ang pin sa halip na matakpan ng solid na parisukat.
+- Kapag naka-on ang **Extension** snap, ang tuwid na linyang nagtatapos sa isang naka-pin na punto ay nagpapatuloy lampas dito bilang may-tuldok na karugtong na masusundan ng cursor.

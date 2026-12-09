@@ -8,7 +8,7 @@ order: 3
 
 # Pelacakan jarak
 
-**Pelacakan jarak** memungkinkan Anda menempatkan titik dengan mengetik panjang persis alih-alih mengeklik. Ia dikendalikan tombol **Dist** di bilah kontrol, di sebelah [Pins](../vector-pins/) dan ANGL, dan **aktif secara bawaan**, dengan pengaturannya bertahan antar sesi.
+**Pelacakan jarak** memungkinkan Anda menempatkan titik dengan mengetik panjang persis alih-alih mengeklik. Ia dikendalikan tombol **Dist** di bilah kontrol, di sebelah [Pins](../vector-pins/) dan ANGL, dan **aktif secara bawaan**, dengan pengaturannya bertahan antar sesi. Di jendela [Pengaturan gambar](../../commands/object-snap-settings/), fitur ini berada di bawah **Pins** dan memudar saat pin dimatikan.
 
 Yang ditambahkannya sempit tetapi berguna: ia membuat **pin vektor terbaru** berperan sebagai jangkar tempat pelacakan sudut mengukur. Tanpa itu, sebuah perintah hanya bisa mengukur dari titik yang sudah dikumpulkannya sendiri — artinya titik *pertama* sebuah bentuk sama sekali tidak punya acuan untuk diukur.
 
@@ -39,7 +39,7 @@ Jadi Dist tak pernah aktif selagi Pins nonaktif, tetapi Anda bisa mempertahankan
 
 1. Nyalakan **Pins** dan **Dist**, lalu setel **ANGL** ke sebuah langkah sudut.
 2. Mulai perintah yang meminta titik — [Line](../../commands/line/), [Circle](../../commands/circle/), [Rectangle](../../commands/rectangle/), dan seterusnya.
-3. **Sematkan titik acuan**: arahkan kursor ke titik snap yang ada sampai penandanya berubah menjadi kotak penuh.
+3. **Sematkan titik acuan**: arahkan kursor ke titik snap yang ada sampai penandanya berubah menjadi plus hijau.
 4. Jauhkan kursor dari pin, kira-kira pada sudut yang Anda inginkan. Ketika mendekati salah satu langkah ANGL, arahnya **terkunci** — indikator pelacakan muncul dari pin.
 5. **Ketik panjangnya** lalu tekan **Enter** atau **Space**. Titik ditempatkan tepat sejauh itu dari pin, sepanjang sudut yang terkunci.
 

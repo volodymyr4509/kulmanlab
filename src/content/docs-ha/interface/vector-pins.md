@@ -10,13 +10,13 @@ order: 2
 
 **Vector Pins** taimako ne na zane wanda ke barka ka daidaita sabuwar geometry da tabon da ke akwai ba tare da zana layukan gini ba. Riƙe tabon snap na rabin daƙiƙa don *ɗora* ta — sinar tana kwaɓe layukan ƙaʼida a kwance da a tsaye marasa gani, kuma mai nuni yana snap zuwa gare su a kowane lokaci da ya kusa. Wannan shine kamancin KulmanLab CAD na bin diddigin snap na abu a manhajojin CAD na tebur.
 
-Ana sarrafa fasalin da maɓallin **Pins** a control bar (kusa da Grid, Snap, da ANGL). Yana **an kunna ta tsoho**, kuma saitin yana wanzuwa tsakanin zaman.
+Ana sarrafa fasalin da maɓallin **Pins** a control bar (kusa da Grid, Snap, da ANGL). Yana **an kunna ta tsoho**, kuma saitin yana wanzuwa tsakanin zaman. Haka kuma an jera shi a ƙarƙashin **Bibiya** a taga [Saitin zane](../../commands/object-snap-settings/).
 
 ## Ɗora tabo
 
 1. Fara umarni da ke tambayar tabo — [Line](../../commands/line/), [Circle](../../commands/circle/), [Move](../../commands/move/), da sauransu.
 2. Motsa mai nuni a kan tabon snap na geometry da ke akwai — alamar ƙarshe, tsakiya, ko tsakiyar da'ira.
-3. **Riƙe mai nuni ba tare da motsi ba na milliseconds 500.** Alamar tana zama **murabbaʼi** cikakke mai launin accent — tabon yanzu an ɗora ta.
+3. **Riƙe mai nuni ba tare da motsi ba na milliseconds 500.** Alamar tana zama **ƙari** kore — tabon yanzu an ɗora ta.
 4. Sake maimaitawa don ɗora kowace tabo da kake bukata. Kowace sina tana ci gaba da kwaɓe layukan ƙaʼidarta.
 
 Ɗorawa kuma tana aiki a waje na umarni: riƙewa a kan **grip** na abu da aka zaɓa yana ɗora ta a irin hanya ɗaya.
@@ -42,7 +42,7 @@ Ana ɗaukar daidaitawa da aka snap ta kai tsaye daga sinar, don haka daidaitawa 
 
 ## Fifikon snap
 
-Snaps na geometry na yau da kullum — ƙarshe, tsakiya, tsakiyar da'ira, da mahaɗa — **suna da fifiko** fiye da layukan ƙaʼida na sinoni. Idan mai nuni ya fi kusa da snap na tabo fiye da layin ƙaʼida, snap na tabon yana nasara. Bin diddigin sina yana cika gibin tsakanin geometry, ba ya taɓa toshe snap zuwa geometry da kanta.
+Snaps na geometry na yau da kullum — ƙarshe, tsakiya, tsakiyar da'ira, mahaɗa da sauran kamawar abubuwa — **suna da fifiko** fiye da layukan ƙaʼida na sinoni. Idan mai nuni ya fi kusa da snap na tabo fiye da layin ƙaʼida, snap na tabon yana nasara. Bin diddigin sina yana cika gibin tsakanin geometry, ba ya taɓa toshe snap zuwa geometry da kanta.
 
 ## Haɗuwa da kulle-kusurwa
 
@@ -71,7 +71,7 @@ A cikin umarni guda ɗaya za ka iya ɗora, zana, sake ɗora, ka ci gaba — sino
 Zana layi wanda ke farawa kai tsaye ƙasa da tsakiyar da'ira:
 
 1. Rubuta `line` (ko danna maɓallin Line).
-2. Riƙe **alamar tsakiya** na da'irar na rabin daƙiƙa — tana zama murabbaʼi na accent.
+2. Riƙe **alamar tsakiya** na da'irar na rabin daƙiƙa — tana zama ƙari kore.
 3. Motsa mai nuni ƙasa: kusa da axis a tsaye na da'irar, mai nuni yana kulle zuwa layin ƙaʼida mai ɗigo-ɗigo.
 4. Danna — layin yana farawa daidai a daidaitawar X na da'irar.
 5. Ci gaba da layin kamar yadda aka saba; sina tana ci gaba da samuwa ga tabon na gaba.
@@ -81,4 +81,5 @@ Zana layi wanda ke farawa kai tsaye ƙasa da tsakiyar da'ira:
 - Riƙewar 500 ms yana aiki a kan kowace alamar snap da mai nuni zai iya kaiwa — ciki har da tabon snap da suke bayyana a tsakiyar umarni.
 - Riƙewar tabon da an riga an ɗora ba ta yin komai; babu cire-ɗorawa ta riƙewa. Wanke sinoni da **Escape** ko ta kashe **Pins**.
 - Nisa na snap ga layukan ƙaʼida iri ɗaya ce da pixels 12 na allo da ake amfani da su ga snap na tabo na yau da kullum, don haka ji yana daidaici a kowace matakin zoom.
-- Tabon da aka ɗora ana rinda su a matsayin murabbaʼan accent a maimakon alamun snap ɗinsu na yau da kullum.
+- Tabon da aka ɗora ana rinda su a matsayin ƙari kore a maimakon alamun snap ɗinsu na yau da kullum, don fil ya ci gaba da bayyana maimakon murabba'i cikakke ya rufe shi.
+- Idan snap na **Tsawaitawa** yana kunne, layi madaidaici da ya ƙare a tabon da aka ɗora yana ci gaba bayansa a matsayin tsawaitawa mai ɗigo-ɗigo da mai nuni zai iya bi.

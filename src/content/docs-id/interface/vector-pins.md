@@ -10,13 +10,13 @@ order: 2
 
 **Vector Pins** adalah alat bantu menggambar yang memungkinkan Anda menyejajarkan geometri baru dengan titik yang ada tanpa menggambar garis konstruksi. Arahkan kursor ke titik snap selama setengah detik untuk *menyematkannya* — pin kemudian memproyeksikan garis referensi horizontal dan vertikal yang tak terlihat, dan kursor menempel padanya setiap kali mendekat. Ini adalah padanan pelacakan snap objek aplikasi CAD desktop di KulmanLab CAD.
 
-Fitur ini dikendalikan oleh tombol **Pins** di bilah kontrol (di samping Grid, Snap, dan ANGL). Fitur ini **aktif secara default**, dan pengaturannya bertahan antar sesi.
+Fitur ini dikendalikan oleh tombol **Pins** di bilah kontrol (di samping Grid, Snap, dan ANGL). Fitur ini **aktif secara default**, dan pengaturannya bertahan antar sesi. Fitur ini juga tercantum di bawah **Pelacakan** pada jendela [Pengaturan gambar](../../commands/object-snap-settings/).
 
 ## Menyematkan titik
 
 1. Mulai perintah yang meminta titik — [Line](../../commands/line/), [Circle](../../commands/circle/), [Move](../../commands/move/), dan seterusnya.
 2. Gerakkan kursor ke titik snap dari geometri yang ada — penanda titik ujung, titik tengah, atau pusat.
-3. **Tahan kursor diam selama 500 ms.** Penanda berubah menjadi **persegi** terisi berwarna aksen — titik kini tersemat.
+3. **Tahan kursor diam selama 500 ms.** Penanda berubah menjadi **plus** hijau — titik kini tersemat.
 4. Ulangi untuk menyematkan sebanyak yang Anda butuhkan. Setiap pin terus memproyeksikan garis referensinya.
 
 Penyematan juga bekerja di luar perintah: mengarahkan kursor ke **grip** entitas yang dipilih menyematkannya dengan cara yang sama.
@@ -42,7 +42,7 @@ Koordinat yang tersnap diambil langsung dari pin, sehingga perataannya persis �
 
 ## Prioritas snap
 
-Snap geometri biasa — titik ujung, titik tengah, pusat, dan perpotongan — **lebih diutamakan** daripada garis referensi pin. Jika kursor lebih dekat ke snap titik daripada ke garis referensi, snap titik menang. Pelacakan pin mengisi celah di antara geometri; ia tidak pernah menghalangi snap ke geometri itu sendiri.
+Snap geometri biasa — titik ujung, titik tengah, pusat, perpotongan, dan snap objek lainnya — **lebih diutamakan** daripada garis referensi pin. Jika kursor lebih dekat ke snap titik daripada ke garis referensi, snap titik menang. Pelacakan pin mengisi celah di antara geometri; ia tidak pernah menghalangi snap ke geometri itu sendiri.
 
 ## Menggabungkan dengan kunci sudut
 
@@ -71,7 +71,7 @@ Dalam satu perintah Anda dapat menyematkan, menggambar, menyematkan lagi, dan te
 Menggambar garis yang dimulai tepat di bawah pusat lingkaran:
 
 1. Ketik `line` (atau klik tombol Line).
-2. Arahkan kursor ke **penanda pusat** lingkaran selama setengah detik — berubah menjadi persegi warna aksen.
+2. Arahkan kursor ke **penanda pusat** lingkaran selama setengah detik — berubah menjadi plus hijau.
 3. Gerakkan kursor ke bawah: di dekat garis vertikal lingkaran, kursor terkunci pada garis referensi putus-putus.
 4. Klik — garis dimulai persis di koordinat X lingkaran.
 5. Lanjutkan garis seperti biasa; pin tetap tersedia untuk titik-titik berikutnya.
@@ -81,4 +81,5 @@ Menggambar garis yang dimulai tepat di bawah pusat lingkaran:
 - Penantian 500 ms bekerja pada penanda snap mana pun yang dapat dijangkau kursor — termasuk titik snap yang muncul di tengah perintah.
 - Mengarahkan kursor ke titik yang sudah disematkan tidak melakukan apa pun; tidak ada pelepasan pin lewat hover. Hapus pin dengan **Escape** atau dengan mematikan **Pins**.
 - Jarak snap untuk garis referensi sama dengan 12 piksel layar yang digunakan snap titik biasa, sehingga rasanya konsisten di tingkat zoom mana pun.
-- Titik yang disematkan digambar sebagai persegi warna aksen menggantikan penanda snap biasanya.
+- Titik yang disematkan digambar sebagai plus hijau menggantikan penanda snap biasanya, sehingga pin tetap terlihat dan tidak tertutup persegi penuh.
+- Dengan snap **Perpanjangan** aktif, garis lurus yang berakhir di titik yang disematkan berlanjut melewatinya sebagai perpanjangan bertitik yang bisa diikuti kursor.

@@ -101,7 +101,7 @@ Selamat datang di referensi perintah **KulmanLab CAD**. [KulmanLab CAD](https://
 | [Zoom In](./commands/zoom-in/) | Memperbesar tampilan viewport |
 | [Zoom Out](./commands/zoom-out/) | Memperkecil tampilan viewport |
 | [Fit](./commands/fit/) | Menampilkan semua entitas dalam viewport |
-| [Object Snap Settings](./commands/object-snap-settings/) | Semua pengaturan bilah kontrol dalam satu jendela |
+| [Object Snap Settings](./commands/object-snap-settings/) | Pengaturan gambar: snap objek, pelacakan, grid, dan input dalam satu jendela |
 
 ## Ukur
 

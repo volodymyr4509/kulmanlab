@@ -101,7 +101,7 @@ Bem-vindo à referência de comandos do **KulmanLab CAD**. O [KulmanLab CAD](htt
 | [Zoom In](./commands/zoom-in/) | Amplia a viewport |
 | [Zoom Out](./commands/zoom-out/) | Reduz a viewport |
 | [Fit](./commands/fit/) | Ajusta todas as entidades na viewport |
-| [Object Snap Settings](./commands/object-snap-settings/) | Todas as configurações da barra de controle em uma única janela |
+| [Object Snap Settings](./commands/object-snap-settings/) | Configurações de desenho: snaps de objeto, rastreamento, grade e entrada em uma única janela |
 
 ## Medir
 

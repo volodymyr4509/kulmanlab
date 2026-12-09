@@ -101,7 +101,7 @@ order: 1
 | [Zoom In](./commands/zoom-in/) | 뷰포트 확대 |
 | [Zoom Out](./commands/zoom-out/) | 뷰포트 축소 |
 | [Fit](./commands/fit/) | 모든 객체가 뷰포트에 맞게 조정 |
-| [Object Snap Settings](./commands/object-snap-settings/) | 컨트롤 바의 모든 설정을 한 창에서 |
+| [Object Snap Settings](./commands/object-snap-settings/) | 제도 설정: 객체 스냅, 추적, 그리드, 입력을 한 창에서 |
 
 ## 측정
 

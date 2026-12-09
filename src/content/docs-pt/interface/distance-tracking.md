@@ -8,7 +8,7 @@ order: 3
 
 # Rastreamento de distância
 
-**O rastreamento de distância** permite colocar um ponto digitando um comprimento exato em vez de clicar. É controlado pela chave **Dist** na barra de controle, ao lado de [Pins](../vector-pins/) e ANGL, e vem **ativado por padrão**, com a configuração persistindo entre sessões.
+**O rastreamento de distância** permite colocar um ponto digitando um comprimento exato em vez de clicar. É controlado pela chave **Dist** na barra de controle, ao lado de [Pins](../vector-pins/) e ANGL, e vem **ativado por padrão**, com a configuração persistindo entre sessões. Na janela [Configurações de desenho](../../commands/object-snap-settings/) ela fica sob **Pins** e esmaece enquanto os pinos estão desligados.
 
 O que ele acrescenta é restrito, mas útil: deixa o **pino vetorial mais recente** servir de âncora a partir da qual o rastreamento angular mede. Sem ele, um comando só consegue medir a partir de um ponto que ele mesmo já coletou — o que significa que o *primeiro* ponto de uma forma não tem nada a partir do que medir.
 
@@ -39,7 +39,7 @@ Assim, Dist nunca fica ativo enquanto Pins está inativo, mas você pode manter 
 
 1. Ligue **Pins** e **Dist**, e ponha **ANGL** em um passo angular.
 2. Inicie um comando que peça um ponto — [Line](../../commands/line/), [Circle](../../commands/circle/), [Rectangle](../../commands/rectangle/) e assim por diante.
-3. **Fixe um ponto de referência**: passe o cursor sobre um ponto de precisão existente até o marcador virar um quadrado preenchido.
+3. **Fixe um ponto de referência**: passe o cursor sobre um ponto de precisão existente até o marcador virar um sinal de mais verde.
 4. Afaste o cursor do pino aproximadamente no ângulo desejado. Quando ele chegar perto de um dos passos de ANGL, a direção **trava** — aparece um indicador de rastreamento a partir do pino.
 5. **Digite o comprimento** e pressione **Enter** ou **Space**. O ponto é colocado exatamente a essa distância do pino, ao longo do ângulo travado.
 

@@ -10,13 +10,13 @@ order: 2
 
 **Vector Pins** is een tekenhulpmiddel waarmee u nieuwe geometrie kunt uitlijnen met bestaande punten zonder constructielijnen te tekenen. Hover een halve seconde over een snappunt om het *vast te pinnen* — de pin projecteert vervolgens onzichtbare horizontale en verticale referentielijnen, en de cursor snapt hierop zodra deze in de buurt komt. Het is het equivalent van object snap tracking uit desktop-CAD-toepassingen in KulmanLab CAD.
 
-Deze functie wordt bestuurd door de schakelaar **Pins** in de bedieningsbalk (naast Raster, Snap en ANGL). Deze staat **standaard aan**, en de instelling blijft behouden tussen sessies.
+Deze functie wordt bestuurd door de schakelaar **Pins** in de bedieningsbalk (naast Raster, Snap en ANGL). Deze staat **standaard aan**, en de instelling blijft behouden tussen sessies. Deze staat ook onder **Volgen** in het venster [Tekeninstellingen](../../commands/object-snap-settings/).
 
 ## Een punt vastpinnen
 
 1. Start een commando dat om een punt vraagt — [Line](../../commands/line/), [Circle](../../commands/circle/), [Move](../../commands/move/), enzovoort.
 2. Beweeg de cursor over een snappunt van bestaande geometrie — een eindpunt-, middelpunt- of centrummarkering.
-3. **Houd de cursor 500 ms stil.** De markering verandert in een gevuld **vierkant** in accentkleur — het punt is nu vastgepind.
+3. **Houd de cursor 500 ms stil.** De markering verandert in een groen **plusteken** — het punt is nu vastgepind.
 4. Herhaal dit om zoveel punten vast te pinnen als u nodig heeft. Elke pin blijft zijn referentielijnen projecteren.
 
 Vastpinnen werkt ook buiten een commando: door over een **grip** van een geselecteerde entiteit te hoveren, wordt deze op dezelfde manier vastgepind.
@@ -42,7 +42,7 @@ Gesnapte coördinaten worden rechtstreeks van de pin overgenomen, dus de uitlijn
 
 ## Snapprioriteit
 
-Reguliere geometrie-snaps — eindpunt, middelpunt, centrum en snijpunt — **hebben voorrang** op pin-referentielijnen. Als de cursor dichter bij een puntsnap is dan bij een referentielijn, wint de puntsnap. Pin-tracking vult de gaten tussen geometrie, en blokkeert nooit het snappen naar de geometrie zelf.
+Reguliere geometrie-snaps — eindpunt, middelpunt, centrum, snijpunt en de andere objectsnaps — **hebben voorrang** op pin-referentielijnen. Als de cursor dichter bij een puntsnap is dan bij een referentielijn, wint de puntsnap. Pin-tracking vult de gaten tussen geometrie, en blokkeert nooit het snappen naar de geometrie zelf.
 
 ## Combineren met hoekvergrendeling
 
@@ -71,7 +71,7 @@ Binnen één commando kunt u pinnen, tekenen, opnieuw pinnen en doorgaan — pin
 Teken een lijn die direct onder het middelpunt van een cirkel begint:
 
 1. Typ `line` (of klik op de knop Line).
-2. Hover een halve seconde over de **middelpuntmarkering** van de cirkel — deze wordt een vierkant in accentkleur.
+2. Hover een halve seconde over de **middelpuntmarkering** van de cirkel — deze wordt een groen plusteken.
 3. Beweeg de cursor omlaag: in de buurt van de verticale lijn van de cirkel vergrendelt de cursor op de gestreepte referentielijn.
 4. Klik — de lijn begint precies op de X-coördinaat van de cirkel.
 5. Ga verder met de lijn zoals gebruikelijk; de pin blijft beschikbaar voor de volgende punten.
@@ -81,4 +81,5 @@ Teken een lijn die direct onder het middelpunt van een cirkel begint:
 - De hover van 500 ms werkt op elke snapmarkering die de cursor kan bereiken — inclusief snappunten die halverwege een commando verschijnen.
 - Hoveren over een punt dat al is vastgepind heeft geen effect; er is geen manier om te ontpinnen door te hoveren. Wis pins met **Escape** of door **Pins** uit te schakelen.
 - De snapafstand voor referentielijnen is dezelfde 12 schermpixels die worden gebruikt voor regulier puntsnappen, zodat het gevoel bij elk zoomniveau consistent is.
-- Vastgepinde punten worden weergegeven als vierkanten in accentkleur in plaats van hun reguliere snapmarkeringen.
+- Vastgepinde punten worden weergegeven als groene plustekens in plaats van hun reguliere snapmarkeringen, zodat een pin zichtbaar blijft en niet door een gevuld vierkant wordt bedekt.
+- Met de snap **Verlengde** aan loopt een rechte lijn die in een vastgepind punt eindigt daarachter door als gestippeld verlengde dat de cursor kan volgen.

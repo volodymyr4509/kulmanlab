@@ -8,7 +8,7 @@ order: 3
 
 # Mesafe takibi
 
-**Mesafe takibi**, tıklamak yerine tam bir uzunluk yazarak nokta yerleştirmenizi sağlar. Kontrol çubuğundaki, [Pins](../vector-pins/) ve ANGL'nin yanındaki **Dist** düğmesiyle denetlenir; **varsayılan olarak açıktır** ve ayar oturumlar arasında korunur.
+**Mesafe takibi**, tıklamak yerine tam bir uzunluk yazarak nokta yerleştirmenizi sağlar. Kontrol çubuğundaki, [Pins](../vector-pins/) ve ANGL'nin yanındaki **Dist** düğmesiyle denetlenir; **varsayılan olarak açıktır** ve ayar oturumlar arasında korunur. [Çizim ayarları](../../commands/object-snap-settings/) penceresinde **Pins** altında yer alır ve iğneler kapalıyken soluklaşır.
 
 Kattığı şey dar ama işe yarar: **en son vektör iğnesinin**, açı takibinin ölçüm yaptığı çıpa olmasına izin verir. Bu olmadan bir komut yalnızca kendisinin daha önce topladığı bir noktadan ölçebilir — yani bir şeklin *ilk* noktasının ölçüm yapacağı hiçbir şey yoktur.
 

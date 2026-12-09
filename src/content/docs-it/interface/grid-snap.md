@@ -19,7 +19,7 @@ I due pulsanti sono indipendenti — puoi mostrare la griglia senza snap, fare s
 
 ## Abilitare griglia e snap
 
-Clicca **Griglia** o **Snap** nella barra di controllo. Lo stato attivo è evidenziato. Le impostazioni persistono tra le sessioni.
+Clicca **Griglia** o **Snap** nella barra di controllo. Lo stato attivo è evidenziato. Le impostazioni persistono tra le sessioni. **Griglia** è attiva e **Snap** disattivato all'inizio. Entrambi si trovano anche nel gruppo **Griglia** della finestra [Impostazioni disegno](../../commands/object-snap-settings/), dove sono trattati anche gli snap ad oggetto, compreso l'interruttore **Snap ad oggetto**, **F3**.
 
 Quando lo **Snap** è attivo, la griglia passa automaticamente dalla visualizzazione a linee a **punti** — i punti segnano i punti esatti su cui il cursore si aggancerà.
 
@@ -38,7 +38,7 @@ Questo significa che ogni punto di snap cade su una coordinata tonda nello spazi
 
 ## Priorità dello snap
 
-**Gli snap a endpoint e intersezione hanno sempre la priorità sulla griglia.** Il cursore si aggancia a un punto della griglia solo quando non è vicino a nessun candidato snap geometrico (endpoint, punto medio, centro o intersezione).
+**Gli snap al disegno hanno sempre la priorità sulla griglia.** Il cursore si aggancia a un punto della griglia solo quando non è vicino a nessun candidato snap geometrico (endpoint, punto medio, centro, intersezione o uno snap ad oggetto che hai attivato, come tangente o perpendicolare). Uno snap alla griglia è contrassegnato da un più color accento, mentre gli snap al disegno sono verdi.
 
 Questo significa che puoi disegnare con lo snap alla griglia attivo e comunque agganciarti con precisione alla geometria esistente quando il cursore passa abbastanza vicino a essa. La griglia è un fallback, non un override.
 

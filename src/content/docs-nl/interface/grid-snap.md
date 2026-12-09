@@ -19,7 +19,7 @@ De twee schakelaars zijn onafhankelijk — u kunt het raster tonen zonder te sna
 
 ## Raster en snap inschakelen
 
-Klik op **Raster** of **Snap** in de bedieningsbalk. De actieve status wordt gemarkeerd. Instellingen worden bewaard tussen sessies.
+Klik op **Raster** of **Snap** in de bedieningsbalk. De actieve status wordt gemarkeerd. Instellingen worden bewaard tussen sessies. **Raster** staat in het begin aan en **Snap** uit. Beide staan ook in de groep **Raster** van het venster [Tekeninstellingen](../../commands/object-snap-settings/), waar ook de objectsnaps worden behandeld — inclusief de schakelaar **Objectsnap**, **F3**.
 
 Wanneer **Snap** is ingeschakeld, schakelt het raster automatisch over van lijnen naar **punten** — de punten markeren de exacte posities waarop de cursor zal snappen.
 
@@ -38,7 +38,7 @@ Dit betekent dat elk snappunt terechtkomt op een ronde coördinaat in de modelru
 
 ## Snapprioriteit
 
-**Eindpunt- en snijpunt-snaps hebben altijd voorrang op het raster.** De cursor snapt alleen naar een rasterpunt wanneer deze niet in de buurt is van een geometrie-snapkandidaat (eindpunt, middelpunt, centrum of snijpunt).
+**Snaps naar de tekening hebben altijd voorrang op het raster.** De cursor snapt alleen naar een rasterpunt wanneer deze niet in de buurt is van een geometrie-snapkandidaat (eindpunt, middelpunt, centrum, snijpunt of een objectsnap die je hebt aangezet, zoals raaklijn of loodrecht). Een rastersnap wordt gemarkeerd met een plusteken in accentkleur, snaps naar de tekening zijn groen.
 
 Dit betekent dat u kunt tekenen met snappen-naar-raster ingeschakeld en toch precies kunt snappen naar bestaande geometrie wanneer de cursor er dichtbij genoeg langs komt. Het raster is een terugvaloptie, geen overschrijving.
 

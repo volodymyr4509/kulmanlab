@@ -10,13 +10,13 @@ order: 2
 
 **Vector Pins** jsou pomůcka pro kreslení, která umožňuje zarovnat novou geometrii s existujícími body bez kreslení konstrukčních čar. Najeďte na bod přichycení na půl sekundy, čímž jej *připnete* — špendlík pak promítá neviditelné vodorovné a svislé vztažné čáry a kurzor se na ně přichytí, kdykoli se přiblíží. Je to obdoba sledování objektového přichycení z desktopových CAD aplikací v KulmanLab CAD.
 
-Funkce se ovládá přepínačem **Pins** v ovládací liště (vedle Grid, Snap a ANGL). Je **ve výchozím stavu zapnutá** a nastavení se zachovává mezi relacemi.
+Funkce se ovládá přepínačem **Pins** v ovládací liště (vedle Grid, Snap a ANGL). Je **ve výchozím stavu zapnutá** a nastavení se zachovává mezi relacemi. Najdete ho také ve skupině **Trasování** v okně [Nastavení kreslení](../../commands/object-snap-settings/).
 
 ## Připnutí bodu
 
 1. Spusťte příkaz, který žádá o bod — [Line](../../commands/line/), [Circle](../../commands/circle/), [Move](../../commands/move/) a tak dále.
 2. Přesuňte kurzor nad bod přichycení existující geometrie — koncový bod, střed úsečky nebo značku středu.
-3. **Podržte kurzor v klidu 500 ms.** Značka se změní na vyplněný zvýrazněný **čtverec** — bod je nyní připnutý.
+3. **Podržte kurzor v klidu 500 ms.** Značka se změní na zelený **křížek** — bod je nyní připnutý.
 4. Opakováním připnete tolik bodů, kolik potřebujete. Každý špendlík dál promítá své vztažné čáry.
 
 Připínání funguje i mimo příkaz: najetí na **úchyt** vybraného objektu jej připne stejným způsobem.
@@ -42,7 +42,7 @@ Přichycené souřadnice se berou přímo ze špendlíku, takže zarovnání je 
 
 ## Priorita přichycení
 
-Běžná přichycení ke geometrii — koncový bod, střed úsečky, střed kružnice a průsečík — **mají přednost** před vztažnými čarami špendlíků. Pokud je kurzor blíž k bodovému přichycení než k vztažné čáře, vyhrává bodové přichycení. Sledování špendlíků vyplňuje mezery mezi geometrií, nikdy nebrání přichycení k samotné geometrii.
+Běžná přichycení ke geometrii — koncový bod, střed úsečky, střed kružnice, průsečík a další uchopení objektů — **mají přednost** před vztažnými čarami špendlíků. Pokud je kurzor blíž k bodovému přichycení než k vztažné čáře, vyhrává bodové přichycení. Sledování špendlíků vyplňuje mezery mezi geometrií, nikdy nebrání přichycení k samotné geometrii.
 
 ## Kombinace se zámkem úhlu
 
@@ -71,7 +71,7 @@ V rámci jednoho příkazu můžete připínat, kreslit, znovu připínat a pokr
 Nakreslete úsečku, která začíná přímo pod středem kružnice:
 
 1. Napište `line` (nebo klikněte na tlačítko Line).
-2. Najeďte na **značku středu** kružnice na půl sekundy — změní se na zvýrazněný čtverec.
+2. Najeďte na **značku středu** kružnice na půl sekundy — změní se na zelený křížek.
 3. Přesuňte kurzor dolů: poblíž svislice kružnice se kurzor zamkne na přerušovanou vztažnou čáru.
 4. Klikněte — úsečka začíná přesně na souřadnici X kružnice.
 5. Pokračujte v úsečce jako obvykle; špendlík zůstává k dispozici pro další body.
@@ -81,4 +81,5 @@ Nakreslete úsečku, která začíná přímo pod středem kružnice:
 - 500ms najetí funguje na jakékoli značce přichycení, kterou kurzor dosáhne — včetně bodů přichycení, které se objeví uprostřed příkazu.
 - Najetí na již připnutý bod nic nedělá; odepnutí najetím neexistuje. Špendlíky vymažete klávesou **Escape** nebo vypnutím **Pins**.
 - Vzdálenost přichycení pro vztažné čáry je stejných 12 pixelů obrazovky, jaké používá běžné bodové přichycení, takže pocit je konzistentní při jakémkoli zvětšení.
-- Připnuté body se vykreslují jako zvýrazněné čtverce místo svých běžných značek přichycení.
+- Připnuté body se vykreslují jako zelené křížky místo svých běžných značek přichycení, takže špendlík zůstane vidět a nezakryje ho vyplněný čtverec.
+- Když je zapnuté uchopení **Prodloužení**, přímá čára končící v připnutém bodě za ním pokračuje jako tečkované prodloužení, po kterém může kurzor sledovat.

@@ -19,7 +19,7 @@ De to bryterne er uavhengige av hverandre — du kan vise rutenettet uten å bru
 
 ## Aktivere rutenett og snap
 
-Klikk på **Grid** eller **Snap** i verktøylinjen. Aktiv tilstand markeres visuelt. Innstillingene lagres på tvers av økter.
+Klikk på **Grid** eller **Snap** i verktøylinjen. Aktiv tilstand markeres visuelt. Innstillingene lagres på tvers av økter. **Grid** er på og **Snap** av til å begynne med. Begge finnes også i gruppen **Rutenett** i vinduet [Tegneinnstillinger](../../commands/object-snap-settings/), og objektsnappene — inkludert **Objektfest**-bryteren, **F3** — er beskrevet der også.
 
 Når **Snap** er aktivert, bytter rutenettet automatisk visning fra linjer til **prikker** — prikkene markerer de eksakte punktene markøren vil feste seg til.
 
@@ -38,7 +38,7 @@ Dette betyr at hvert snap-punkt havner på en rund koordinat i modellrommet — 
 
 ## Snap-prioritet
 
-**Endepunkt- og skjæringspunkt-snap har alltid prioritet over rutenettet.** Markøren fester seg til et rutenettpunkt kun når den ikke er i nærheten av en geometrisk snap-kandidat (endepunkt, midtpunkt, senter eller skjæringspunkt).
+**Snap til tegningen har alltid prioritet over rutenettet.** Markøren fester seg til et rutenettpunkt kun når den ikke er i nærheten av en geometrisk snap-kandidat (endepunkt, midtpunkt, senter, skjæringspunkt eller et objektsnap du har slått på, som tangent eller vinkelrett). Et rutenettsnap markeres med et aksentfarget plusstegn, mens snap til tegningen er grønne.
 
 Dette betyr at du kan tegne med snap-til-rutenett aktivert og likevel feste deg presist til eksisterende geometri når markøren passerer nært nok til den. Rutenettet er en reserveløsning, ikke en overstyring.
 

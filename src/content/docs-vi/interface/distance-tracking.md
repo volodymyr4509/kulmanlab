@@ -8,7 +8,7 @@ order: 3
 
 # Theo dõi khoảng cách
 
-**Theo dõi khoảng cách** cho phép bạn đặt một điểm bằng cách gõ độ dài chính xác thay vì nhấp chuột. Nó được điều khiển bằng nút **Dist** trên thanh điều khiển, cạnh [Pins](../vector-pins/) và ANGL, và **bật sẵn theo mặc định**, thiết lập được giữ lại qua các phiên làm việc.
+**Theo dõi khoảng cách** cho phép bạn đặt một điểm bằng cách gõ độ dài chính xác thay vì nhấp chuột. Nó được điều khiển bằng nút **Dist** trên thanh điều khiển, cạnh [Pins](../vector-pins/) và ANGL, và **bật sẵn theo mặc định**, thiết lập được giữ lại qua các phiên làm việc. Trong cửa sổ [Cài đặt vẽ](../../commands/object-snap-settings/), nó treo bên dưới **Pins** và mờ đi khi ghim tắt.
 
 Thứ nó thêm vào thì hẹp nhưng hữu ích: nó cho phép **ghim vector mới nhất** đóng vai trò mốc neo mà việc theo dõi góc đo từ đó. Không có nó, một lệnh chỉ có thể đo từ một điểm mà chính nó đã thu thập được — nghĩa là điểm *đầu tiên* của một hình hoàn toàn không có gì để đo từ đó.
 

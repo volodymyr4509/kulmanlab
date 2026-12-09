@@ -8,7 +8,7 @@ order: 3
 
 # Afstandssporing
 
-**Afstandssporing** lader dig placere et punkt ved at skrive en præcis længde i stedet for at klikke. Den styres af knappen **Dist** i kontrollinjen, ved siden af [Pins](../vector-pins/) og ANGL, og er **slået til som standard**, hvor indstillingen bevares mellem sessioner.
+**Afstandssporing** lader dig placere et punkt ved at skrive en præcis længde i stedet for at klikke. Den styres af knappen **Dist** i kontrollinjen, ved siden af [Pins](../vector-pins/) og ANGL, og er **slået til som standard**, hvor indstillingen bevares mellem sessioner. I vinduet [Tegneindstillinger](../../commands/object-snap-settings/) hænger den under **Pins** og bliver svag, mens nåle er slået fra.
 
 Det, den tilføjer, er snævert, men nyttigt: den lader den **nyeste vektornål** fungere som det anker, vinkelsporingen måler fra. Uden den kan en kommando kun måle fra et punkt, den allerede selv har indsamlet — hvilket betyder, at formens *første* punkt slet intet har at måle fra.
 
@@ -39,7 +39,7 @@ Dist kan altså aldrig være aktiv, mens Pins er inaktiv, men du kan beholde nå
 
 1. Slå **Pins** og **Dist** til, og sæt **ANGL** til et vinkeltrin.
 2. Start en kommando, der beder om et punkt — [Line](../../commands/line/), [Circle](../../commands/circle/), [Rectangle](../../commands/rectangle/) og så videre.
-3. **Fastgør et referencepunkt**: hold markøren over et eksisterende fangpunkt, til markeringen bliver en udfyldt firkant.
+3. **Fastgør et referencepunkt**: hold markøren over et eksisterende fangpunkt, til markeringen bliver et grønt plus.
 4. Før markøren væk fra nålen, cirka i den ønskede vinkel. Når den nærmer sig et af ANGL-trinnene, **låses** retningen — der vises en sporingsindikator fra nålen.
 5. **Skriv længden**, og tryk **Enter** eller **Space**. Punktet placeres præcis så langt fra nålen, langs den låste vinkel.
 

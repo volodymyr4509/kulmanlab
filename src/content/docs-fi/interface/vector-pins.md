@@ -10,13 +10,13 @@ order: 2
 
 **Vector Pins** on piirtoapuväline, jonka avulla voit kohdistaa uutta geometriaa olemassa oleviin pisteisiin ilman apuviivojen piirtämistä. Pidä kohdistinta tarttumapisteen päällä puoli sekuntia *kiinnittääksesi* sen — kiinnitys projisoi sitten näkymättömiä vaaka- ja pystysuoria viitelinjoja, ja kohdistin tarttuu niihin, kun se tulee lähelle. Se on KulmanLab CAD:in vastine object snap trackingille työpöytä-CAD-ohjelmistoissa.
 
-Ominaisuutta ohjaa **Pins**-kytkin ohjauspalkissa (Grid-, Snap- ja ANGL-kytkinten vieressä). Se on **oletuksena päällä**, ja asetus säilyy istuntojen välillä.
+Ominaisuutta ohjaa **Pins**-kytkin ohjauspalkissa (Grid-, Snap- ja ANGL-kytkinten vieressä). Se on **oletuksena päällä**, ja asetus säilyy istuntojen välillä. Se on lueteltu myös **Seuranta**-ryhmässä [Piirtoasetukset](../../commands/object-snap-settings/)-ikkunassa.
 
 ## Pisteen kiinnittäminen
 
 1. Aloita komento, joka pyytää pistettä — [Line](../../commands/line/), [Circle](../../commands/circle/), [Move](../../commands/move/) ja niin edelleen.
 2. Siirrä kohdistin olemassa olevan geometrian tarttumapisteen päälle — päätepisteen, keskipisteen tai keskusmerkin.
-3. **Pidä kohdistin paikallaan 500 ms.** Merkki muuttuu täytetyksi korostusväriseksi **neliöksi** — piste on nyt kiinnitetty.
+3. **Pidä kohdistin paikallaan 500 ms.** Merkki muuttuu vihreäksi **plusmerkiksi** — piste on nyt kiinnitetty.
 4. Toista kiinnittääksesi niin monta pistettä kuin tarvitset. Jokainen kiinnitys jatkaa viitelinjojensa projisointia.
 
 Kiinnittäminen toimii myös komennon ulkopuolella: valitun entiteetin **kahvan** päällä hovering kiinnittää sen samalla tavalla.
@@ -42,7 +42,7 @@ Tarttuneet koordinaatit otetaan suoraan kiinnityksestä, joten kohdistus on tark
 
 ## Tarttumisen prioriteetti
 
-Tavalliset geometriset tarttumat — päätepiste, keskipiste, keskus ja leikkauspiste — **ovat etusijalla** kiinnityksen viitelinjoihin nähden. Jos kohdistin on lähempänä pistetarttumaa kuin viitelinjaa, pistetarttuma voittaa. Kiinnityksen seuranta täyttää aukot geometrian välillä, se ei koskaan estä tarttumista itse geometriaan.
+Tavalliset geometriset tarttumat — päätepiste, keskipiste, keskus, leikkauspiste ja muut objektitartunnat — **ovat etusijalla** kiinnityksen viitelinjoihin nähden. Jos kohdistin on lähempänä pistetarttumaa kuin viitelinjaa, pistetarttuma voittaa. Kiinnityksen seuranta täyttää aukot geometrian välillä, se ei koskaan estä tarttumista itse geometriaan.
 
 ## Yhdistäminen kulmalukitukseen
 
@@ -71,7 +71,7 @@ Yhden komennon sisällä voit kiinnittää, piirtää, kiinnittää uudelleen ja
 Piirrä viiva, joka alkaa suoraan ympyrän keskipisteen alapuolelta:
 
 1. Kirjoita `line` (tai napsauta Line-painiketta).
-2. Pidä kohdistin ympyrän **keskusmerkin** päällä puoli sekuntia — se muuttuu korostusväriseksi neliöksi.
+2. Pidä kohdistin ympyrän **keskusmerkin** päällä puoli sekuntia — se muuttuu vihreäksi plusmerkiksi.
 3. Siirrä kohdistinta alaspäin: ympyrän pystysuoran linjan lähellä kohdistin lukittuu katkoviivaiseen viitelinjaan.
 4. Napsauta — viiva alkaa tarkalleen ympyrän X-koordinaatista.
 5. Jatka viivaa normaalisti; kiinnitys pysyy käytettävissä seuraaville pisteille.
@@ -81,4 +81,5 @@ Piirrä viiva, joka alkaa suoraan ympyrän keskipisteen alapuolelta:
 - 500 ms:n hovering toimii millä tahansa tarttumamerkillä, johon kohdistin voi ulottua — mukaan lukien komennon aikana ilmestyvät tarttumapisteet.
 - Jo kiinnitetyn pisteen päällä hovering ei tee mitään; kiinnitystä ei voi poistaa hoveringilla. Poista kiinnitykset **Escape**-näppäimellä tai kytkemällä **Pins** pois.
 - Viitelinjojen tarttumisetäisyys on sama 12 näyttöpikseliä, jota tavallinen pistetarttuminen käyttää, joten tuntuma on johdonmukainen millä tahansa zoomtasolla.
-- Kiinnitetyt pisteet renderöityvät korostusvärisinä neliöinä tavallisten tarttumamerkkiensä sijaan.
+- Kiinnitetyt pisteet renderöityvät vihreinä plusmerkkeinä tavallisten tarttumamerkkiensä sijaan, joten nasta pysyy näkyvissä eikä täytetty neliö peitä sitä.
+- Kun **Jatke**-tartunta on päällä, suora viiva, joka päättyy kiinnitettyyn pisteeseen, jatkuu sen ohi pisteviivajatkeena, jota kohdistin voi seurata.

@@ -8,7 +8,7 @@ order: 3
 
 # Suivi de distance
 
-**Le suivi de distance** permet de placer un point en saisissant une longueur exacte plutôt qu'en cliquant. Il est commandé par le bouton **Dist** de la barre de contrôle, à côté de [Pins](../vector-pins/) et d'ANGL, et il est **actif par défaut**, le réglage étant conservé d'une session à l'autre.
+**Le suivi de distance** permet de placer un point en saisissant une longueur exacte plutôt qu'en cliquant. Il est commandé par le bouton **Dist** de la barre de contrôle, à côté de [Pins](../vector-pins/) et d'ANGL, et il est **actif par défaut**, le réglage étant conservé d'une session à l'autre. Dans la fenêtre [Paramètres de dessin](../../commands/object-snap-settings/), il se place sous **Pins** et s'estompe tant que les épingles sont désactivées.
 
 Ce qu'il apporte est limité mais utile : il laisse le **dernier repère vectoriel posé** servir d'ancrage depuis lequel le suivi angulaire mesure. Sans lui, une commande ne peut mesurer qu'à partir d'un point qu'elle a déjà recueilli elle-même — ce qui veut dire que le *premier* point d'une forme n'a rien depuis quoi mesurer.
 
@@ -39,7 +39,7 @@ Dist ne peut donc jamais être actif quand Pins ne l'est pas, mais vous pouvez c
 
 1. Activez **Pins** et **Dist**, et réglez **ANGL** sur un pas angulaire.
 2. Lancez une commande qui demande un point — [Line](../../commands/line/), [Circle](../../commands/circle/), [Rectangle](../../commands/rectangle/), etc.
-3. **Épinglez un point de référence** : survolez un point d'accrochage existant jusqu'à ce que le marqueur devienne un carré plein.
+3. **Épinglez un point de référence** : survolez un point d'accrochage existant jusqu'à ce que le marqueur devienne un plus vert.
 4. Éloignez le curseur du repère, à peu près dans l'angle voulu. Lorsqu'il approche l'un des pas d'ANGL, la direction se **verrouille** — un indicateur de suivi apparaît depuis le repère.
 5. **Saisissez la longueur** et appuyez sur **Enter** ou **Espace**. Le point est placé exactement à cette distance du repère, le long de l'angle verrouillé.
 

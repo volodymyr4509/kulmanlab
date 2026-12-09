@@ -8,7 +8,7 @@ order: 3
 
 # Śledzenie odległości
 
-**Śledzenie odległości** pozwala postawić punkt przez wpisanie dokładnej długości zamiast klikania. Steruje nim przełącznik **Dist** na pasku sterowania, obok [Pins](../vector-pins/) i ANGL; jest **domyślnie włączony**, a ustawienie zachowuje się między sesjami.
+**Śledzenie odległości** pozwala postawić punkt przez wpisanie dokładnej długości zamiast klikania. Steruje nim przełącznik **Dist** na pasku sterowania, obok [Pins](../vector-pins/) i ANGL; jest **domyślnie włączony**, a ustawienie zachowuje się między sesjami. W oknie [Ustawienia rysowania](../../commands/object-snap-settings/) wisi pod **Pins** i jest przygaszony, gdy pinezki są wyłączone.
 
 To, co dodaje, jest wąskie, ale przydatne: pozwala **najnowszej pinezce wektorowej** pełnić rolę kotwicy, od której mierzy śledzenie kątowe. Bez tego polecenie może mierzyć wyłącznie od punktu, który samo już zebrało — czyli *pierwszy* punkt kształtu nie ma od czego mierzyć w ogóle.
 
@@ -39,7 +39,7 @@ Dist nigdy więc nie bywa aktywne przy nieaktywnym Pins, ale możesz zachować �
 
 1. Włącz **Pins** i **Dist**, a **ANGL** ustaw na krok kątowy.
 2. Uruchom polecenie, które prosi o punkt — [Line](../../commands/line/), [Circle](../../commands/circle/), [Rectangle](../../commands/rectangle/) i tak dalej.
-3. **Przypnij punkt odniesienia**: najedź na istniejący punkt przyciągania, aż znacznik zmieni się w wypełniony kwadrat.
+3. **Przypnij punkt odniesienia**: najedź na istniejący punkt przyciągania, aż znacznik zmieni się w zielony plus.
 4. Odsuń kursor od pinezki mniej więcej pod żądanym kątem. Gdy zbliży się do jednego z kroków ANGL, kierunek się **zablokuje** — od pinezki pojawi się wskaźnik śledzenia.
 5. **Wpisz długość** i naciśnij **Enter** lub **Space**. Punkt zostanie postawiony dokładnie w tej odległości od pinezki, wzdłuż zablokowanego kąta.
 

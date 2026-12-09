@@ -101,7 +101,7 @@ order: 1
 | [Zoom In](./commands/zoom-in/) | Görünümü yakınlaştırır |
 | [Zoom Out](./commands/zoom-out/) | Görünümü uzaklaştırır |
 | [Fit](./commands/fit/) | Tüm nesneleri görünüm penceresine sığdırır |
-| [Object Snap Settings](./commands/object-snap-settings/) | Kontrol çubuğundaki tüm ayarlar tek pencerede |
+| [Object Snap Settings](./commands/object-snap-settings/) | Çizim ayarları: nesne yakalama, izleme, ızgara ve giriş tek pencerede |
 
 ## Ölçüm
 

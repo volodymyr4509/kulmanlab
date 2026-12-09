@@ -101,7 +101,7 @@ Vítejte v přehledu příkazů **KulmanLab CAD**. [KulmanLab CAD](https://kulma
 | [Zoom In](./commands/zoom-in/) | Přiblíží okno |
 | [Zoom Out](./commands/zoom-out/) | Oddálí okno |
 | [Fit](./commands/fit/) | Přizpůsobí okno všem objektům |
-| [Object Snap Settings](./commands/object-snap-settings/) | Všechna nastavení ovládací lišty v jednom okně |
+| [Object Snap Settings](./commands/object-snap-settings/) | Nastavení kreslení: uchopení objektů, trasování, mřížka a vstup v jednom okně |
 
 ## Measure
 

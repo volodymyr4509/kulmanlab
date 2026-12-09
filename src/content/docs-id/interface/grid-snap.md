@@ -19,7 +19,7 @@ Kedua toggle bersifat independen — Anda dapat menampilkan grid tanpa snap, sna
 
 ## Mengaktifkan grid dan snap
 
-Klik **Grid** atau **Snap** di control bar toolbar. Status aktif disorot. Pengaturan dipertahankan antar sesi.
+Klik **Grid** atau **Snap** di control bar toolbar. Status aktif disorot. Pengaturan dipertahankan antar sesi. **Grid** aktif dan **Snap** mati pada awalnya. Keduanya juga ada di grup **Grid** pada jendela [Pengaturan gambar](../../commands/object-snap-settings/), dan snap objek — termasuk sakelar **Snap objek**, **F3** — juga dibahas di sana.
 
 Ketika **Snap** diaktifkan, grid secara otomatis beralih tampilannya dari garis ke **titik** — titik-titik menandai titik tepat yang akan di-snap oleh kursor.
 
@@ -38,7 +38,7 @@ Ini berarti setiap titik snap mendarat pada koordinat bulat di model space — t
 
 ## Prioritas snap
 
-**Snap titik akhir dan perpotongan selalu lebih diprioritaskan dari grid.** Kursor hanya snap ke titik grid ketika tidak dekat dengan kandidat snap geometri mana pun (titik akhir, titik tengah, pusat, atau perpotongan).
+**Snap ke gambar selalu lebih diprioritaskan dari grid.** Kursor hanya snap ke titik grid ketika tidak dekat dengan kandidat snap geometri mana pun (titik akhir, titik tengah, pusat, perpotongan, atau snap objek yang Anda aktifkan seperti tangen atau tegak lurus). Snap grid ditandai dengan plus berwarna aksen, sedangkan snap ke gambar berwarna hijau.
 
 Ini berarti Anda dapat menggambar dengan snap ke grid diaktifkan dan masih snap secara tepat ke geometri yang ada ketika kursor melewati cukup dekat ke geometri tersebut. Grid adalah cadangan, bukan penggantian.
 

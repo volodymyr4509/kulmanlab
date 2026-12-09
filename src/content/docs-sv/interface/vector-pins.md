@@ -10,13 +10,13 @@ order: 2
 
 **Vector Pins** är ett rithjälpmedel som låter dig rikta in ny geometri mot befintliga punkter utan att rita konstruktionslinjer. Håll markören över en fästpunkt i en halv sekund för att *nåla fast* den — nålen projicerar sedan osynliga horisontella och vertikala referenslinjer, och markören fäster på dem så fort den kommer nära. Det är KulmanLab CAD:s motsvarighet till objektfästspårning i skrivbords-CAD-program.
 
-Funktionen styrs av **Pins**-knappen i kontrollfältet (bredvid Grid, Snap och ANGL). Den är **på som standard**, och inställningen bevaras mellan sessioner.
+Funktionen styrs av **Pins**-knappen i kontrollfältet (bredvid Grid, Snap och ANGL). Den är **på som standard**, och inställningen bevaras mellan sessioner. Den finns också under **Spårning** i fönstret [Ritinställningar](../../commands/object-snap-settings/).
 
 ## Nåla fast en punkt
 
 1. Starta ett kommando som ber om en punkt — [Line](../../commands/line/), [Circle](../../commands/circle/), [Move](../../commands/move/) och så vidare.
 2. Flytta markören över en fästpunkt på befintlig geometri — en ändpunkts-, mittpunkts- eller centrummarkör.
-3. **Håll markören stilla i 500 ms.** Markören förvandlas till en fylld **kvadrat** i accentfärg — punkten är nu fastnålad.
+3. **Håll markören stilla i 500 ms.** Markören förvandlas till ett grönt **plustecken** — punkten är nu fastnålad.
 4. Upprepa för att nåla fast så många punkter du behöver. Varje nål fortsätter att projicera sina referenslinjer.
 
 Nålning fungerar även utanför kommandon: att hovra över ett **grepp** på en vald entitet nålar fast det på samma sätt.
@@ -42,7 +42,7 @@ De fästa koordinaterna hämtas direkt från nålen, så inriktningen är exakt 
 
 ## Fästprioritet
 
-Vanliga geometrifästen — ändpunkt, mittpunkt, centrum och skärningspunkt — **har företräde** framför nålarnas referenslinjer. Om markören är närmare ett punktfäste än en referenslinje vinner punktfästet. Nålspårningen fyller luckorna mellan geometrin; den blockerar aldrig fästning mot själva geometrin.
+Vanliga geometrifästen — ändpunkt, mittpunkt, centrum, skärningspunkt och de andra objektfästena — **har företräde** framför nålarnas referenslinjer. Om markören är närmare ett punktfäste än en referenslinje vinner punktfästet. Nålspårningen fyller luckorna mellan geometrin; den blockerar aldrig fästning mot själva geometrin.
 
 ## Kombinera med vinkellås
 
@@ -71,7 +71,7 @@ Inom ett och samma kommando kan du nåla, rita, nåla igen och fortsätta — n�
 Rita en linje som börjar rakt under en cirkels centrum:
 
 1. Skriv `line` (eller klicka på Line-knappen).
-2. Håll markören över cirkelns **centrummarkör** i en halv sekund — den blir en kvadrat i accentfärg.
+2. Håll markören över cirkelns **centrummarkör** i en halv sekund — den blir ett grönt plustecken.
 3. Flytta markören nedåt: nära cirkelns vertikal låser markören fast vid den streckade referenslinjen.
 4. Klicka — linjen börjar exakt på cirkelns X-koordinat.
 5. Fortsätt linjen som vanligt; nålen förblir tillgänglig för nästa punkter.
@@ -81,4 +81,5 @@ Rita en linje som börjar rakt under en cirkels centrum:
 - 500 ms-hovringen fungerar på varje fästmarkör som markören kan nå — inklusive fästpunkter som dyker upp mitt i ett kommando.
 - Att hovra över en redan fastnålad punkt gör ingenting; det finns ingen avnålning via hovring. Rensa nålar med **Escape** eller genom att stänga av **Pins**.
 - Fästavståndet för referenslinjer är samma 12 skärmpixlar som används av vanlig punktfästning, så känslan är konsekvent på alla zoomnivåer.
-- Fastnålade punkter ritas som kvadrater i accentfärg i stället för sina vanliga fästmarkörer.
+- Fastnålade punkter ritas som gröna plustecken i stället för sina vanliga fästmarkörer, så att en nål förblir synlig i stället för att döljas av en fylld kvadrat.
+- Med fästet **Förlängning** på fortsätter en rak linje som slutar i en fastnålad punkt förbi den som en prickad förlängning som markören kan följa.

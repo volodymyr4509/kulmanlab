@@ -8,7 +8,7 @@ order: 3
 
 # Pagsubaybay sa distansya
 
-Ang **pagsubaybay sa distansya** ay nagpapahintulot sa iyong maglagay ng punto sa pamamagitan ng pag-type ng eksaktong haba sa halip na mag-click. Kinokontrol ito ng toggle na **Dist** sa control bar, katabi ng [Pins](../vector-pins/) at ANGL, at **naka-on ito bilang default**, na nananatili ang setting sa pagitan ng mga sesyon.
+Ang **pagsubaybay sa distansya** ay nagpapahintulot sa iyong maglagay ng punto sa pamamagitan ng pag-type ng eksaktong haba sa halip na mag-click. Kinokontrol ito ng toggle na **Dist** sa control bar, katabi ng [Pins](../vector-pins/) at ANGL, at **naka-on ito bilang default**, na nananatili ang setting sa pagitan ng mga sesyon. Sa window ng [Mga setting ng pagguhit](../../commands/object-snap-settings/), nakasabit ito sa ilalim ng **Pins** at kumukupas kapag naka-off ang mga pin.
 
 Makitid ang idinaragdag nito ngunit kapaki-pakinabang: hinahayaan nitong ang **pinakahuling vector pin** ang maging angkla kung saan sumusukat ang pagsubaybay sa anggulo. Kung wala ito, ang isang utos ay makasusukat lamang mula sa puntong nakalap na nito mismo — ibig sabihin, ang *unang* punto ng isang hugis ay walang anumang masusukatan.
 

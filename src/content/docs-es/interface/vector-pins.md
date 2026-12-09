@@ -10,13 +10,13 @@ order: 2
 
 Los **Vector Pins** son una ayuda de dibujo que permite alinear geometría nueva con puntos existentes sin dibujar líneas de construcción. Mantén el cursor sobre un punto de ajuste durante medio segundo para *fijarlo* — el pin proyecta entonces líneas de referencia horizontales y verticales invisibles, y el cursor se ajusta a ellas cada vez que se acerca. Es el equivalente en KulmanLab CAD al rastreo de referencia a objetos de las aplicaciones CAD de escritorio.
 
-La función se controla con el conmutador **Pins** de la barra de control (junto a Grid, Snap y ANGL). Está **activada por defecto**, y el ajuste persiste entre sesiones.
+La función se controla con el conmutador **Pins** de la barra de control (junto a Grid, Snap y ANGL). Está **activada por defecto**, y el ajuste persiste entre sesiones. También aparece en el grupo **Rastreo** de la ventana [Parámetros de dibujo](../../commands/object-snap-settings/).
 
 ## Fijar un punto
 
 1. Inicia un comando que pida un punto — [Line](../../commands/line/), [Circle](../../commands/circle/), [Move](../../commands/move/), etcétera.
 2. Mueve el cursor sobre un punto de ajuste de la geometría existente — un marcador de extremo, punto medio o centro.
-3. **Mantén el cursor quieto durante 500 ms.** El marcador se convierte en un **cuadrado** relleno de color de acento — el punto queda fijado.
+3. **Mantén el cursor quieto durante 500 ms.** El marcador se convierte en un **signo más** verde — el punto queda fijado.
 4. Repite para fijar tantos puntos como necesites. Cada pin sigue proyectando sus líneas de referencia.
 
 Fijar también funciona fuera de un comando: pasar el cursor sobre un **agarre** de una entidad seleccionada lo fija de la misma manera.
@@ -42,7 +42,7 @@ Las coordenadas ajustadas se toman directamente del pin, por lo que la alineaci�
 
 ## Prioridad de ajuste
 
-Los ajustes de geometría normales — extremo, punto medio, centro e intersección — **tienen prioridad** sobre las líneas de referencia de los pins. Si el cursor está más cerca de un ajuste de punto que de una línea de referencia, gana el ajuste de punto. El rastreo de pins llena los huecos entre la geometría; nunca bloquea el ajuste a la propia geometría.
+Los ajustes de geometría normales — extremo, punto medio, centro, intersección y las demás referencias a objetos — **tienen prioridad** sobre las líneas de referencia de los pins. Si el cursor está más cerca de un ajuste de punto que de una línea de referencia, gana el ajuste de punto. El rastreo de pins llena los huecos entre la geometría; nunca bloquea el ajuste a la propia geometría.
 
 ## Combinación con el bloqueo de ángulo
 
@@ -71,7 +71,7 @@ Dentro de un mismo comando puedes fijar, dibujar, fijar de nuevo y seguir — lo
 Dibujar una línea que empiece directamente debajo del centro de un círculo:
 
 1. Escribe `line` (o haz clic en el botón Line).
-2. Mantén el cursor sobre el **marcador de centro** del círculo medio segundo — se convierte en un cuadrado de color de acento.
+2. Mantén el cursor sobre el **marcador de centro** del círculo medio segundo — se convierte en un signo más verde.
 3. Mueve el cursor hacia abajo: cerca de la vertical del círculo, el cursor se engancha a la línea de referencia discontinua.
 4. Haz clic — la línea empieza exactamente en la coordenada X del círculo.
 5. Continúa la línea como de costumbre; el pin sigue disponible para los siguientes puntos.
@@ -81,4 +81,5 @@ Dibujar una línea que empiece directamente debajo del centro de un círculo:
 - La espera de 500 ms funciona sobre cualquier marcador de ajuste que el cursor pueda alcanzar — incluidos los puntos de ajuste que aparecen a mitad de comando.
 - Pasar el cursor sobre un punto ya fijado no hace nada; no existe el des-fijado por hover. Borra los pins con **Escape** o desactivando **Pins**.
 - La distancia de ajuste de las líneas de referencia es la misma de 12 píxeles de pantalla que usa el ajuste de puntos normal, así que la sensación es consistente a cualquier nivel de zoom.
-- Los puntos fijados se dibujan como cuadrados de color de acento en lugar de sus marcadores de ajuste normales.
+- Los puntos fijados se dibujan como signos más verdes en lugar de sus marcadores de ajuste normales, de modo que un pin siga siendo visible y no lo tape un cuadrado relleno.
+- Con la referencia **Extensión** activada, una línea recta que termina en un punto fijado continúa más allá como una prolongación punteada que el cursor puede seguir.

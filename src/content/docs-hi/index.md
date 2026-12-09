@@ -101,7 +101,7 @@ order: 1
 | [Zoom In](./commands/zoom-in/) | व्यूपोर्ट को ज़ूम इन करें |
 | [Zoom Out](./commands/zoom-out/) | व्यूपोर्ट को ज़ूम आउट करें |
 | [Fit](./commands/fit/) | सभी ऑब्जेक्ट को व्यूपोर्ट में फ़िट करें |
-| [Object Snap Settings](./commands/object-snap-settings/) | कंट्रोल बार की हर सेटिंग एक ही विंडो में |
+| [Object Snap Settings](./commands/object-snap-settings/) | ड्राफ्टिंग सेटिंग्स: ऑब्जेक्ट स्नैप, ट्रैकिंग, ग्रिड और इनपुट एक ही विंडो में |
 
 ## माप
 

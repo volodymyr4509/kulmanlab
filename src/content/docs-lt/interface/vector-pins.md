@@ -10,13 +10,13 @@ order: 2
 
 **Vector Pins** yra braižymo priemonė, leidžianti sulygiuoti naują geometriją su esamais taškais nebraižant konstrukcinių linijų. Užveskite žymeklį ant prisitraukimo taško pusei sekundės, kad jį *prisegtumėte* — smeigtukas tada projektuoja nematomas horizontalias ir vertikalias atskaitos linijas, o žymeklis prie jų prisitraukia, kai tik priartėja. Tai KulmanLab CAD atitikmuo objektų prisitraukimo sekimui darbalaukio CAD programose.
 
-Funkcija valdoma **Pins** jungikliu valdymo juostoje (šalia Grid, Snap ir ANGL). Ji **pagal numatytuosius nustatymus įjungta**, o nustatymas išlieka tarp sesijų.
+Funkcija valdoma **Pins** jungikliu valdymo juostoje (šalia Grid, Snap ir ANGL). Ji **pagal numatytuosius nustatymus įjungta**, o nustatymas išlieka tarp sesijų. Ji taip pat išvardyta grupėje **Sekimas** lange [Braižymo nustatymai](../../commands/object-snap-settings/).
 
 ## Taško prisegimas
 
 1. Paleiskite komandą, kuri prašo taško — [Line](../../commands/line/), [Circle](../../commands/circle/), [Move](../../commands/move/) ir taip toliau.
 2. Perkelkite žymeklį ant esamos geometrijos prisitraukimo taško — galo, vidurio taško ar centro žymos.
-3. **Palaikykite žymeklį nejudinamą 500 ms.** Žymė virsta užpildytu akcento **kvadratu** — taškas dabar prisegtas.
+3. **Palaikykite žymeklį nejudinamą 500 ms.** Žymė virsta žaliu **pliusu** — taškas dabar prisegtas.
 4. Kartokite, kad prisegtumėte tiek taškų, kiek reikia. Kiekvienas smeigtukas toliau projektuoja savo atskaitos linijas.
 
 Prisegimas veikia ir už komandos ribų: užvedus žymeklį ant pasirinkto objekto **rankenėlės** ji prisegama taip pat.
@@ -42,7 +42,7 @@ Prisitraukusios koordinatės imamos tiesiai iš smeigtuko, todėl lygiavimas tik
 
 ## Prisitraukimo pirmenybė
 
-Įprasti geometrijos prisitraukimai — galas, vidurio taškas, centras ir sankirta — **turi pirmenybę** prieš smeigtukų atskaitos linijas. Jei žymeklis arčiau taškinio prisitraukimo nei atskaitos linijos, laimi taškinis prisitraukimas. Smeigtukų sekimas užpildo tarpus tarp geometrijos, niekada neužblokuoja prisitraukimo prie pačios geometrijos.
+Įprasti geometrijos prisitraukimai — galas, vidurio taškas, centras, sankirta ir kiti objektų pritraukimai — **turi pirmenybę** prieš smeigtukų atskaitos linijas. Jei žymeklis arčiau taškinio prisitraukimo nei atskaitos linijos, laimi taškinis prisitraukimas. Smeigtukų sekimas užpildo tarpus tarp geometrijos, niekada neužblokuoja prisitraukimo prie pačios geometrijos.
 
 ## Derinimas su kampo užraktu
 
@@ -71,7 +71,7 @@ Vienos komandos viduje galite prisegti, braižyti, vėl prisegti ir tęsti — s
 Nubrėžkite liniją, kuri prasideda tiesiai po apskritimo centru:
 
 1. Įveskite `line` (arba spustelėkite Line mygtuką).
-2. Užveskite žymeklį ant apskritimo **centro žymos** pusei sekundės — ji tampa akcento kvadratu.
+2. Užveskite žymeklį ant apskritimo **centro žymos** pusei sekundės — ji tampa žaliu pliusu.
 3. Perkelkite žymeklį žemyn: arti apskritimo vertikalės žymeklis užsirakina ant brūkšninės atskaitos linijos.
 4. Spustelėkite — linija prasideda tiksliai ties apskritimo X koordinate.
 5. Tęskite liniją kaip įprasta; smeigtukas lieka prieinamas kitiems taškams.
@@ -81,4 +81,5 @@ Nubrėžkite liniją, kuri prasideda tiesiai po apskritimo centru:
 - 500 ms užvedimas veikia ant bet kurios prisitraukimo žymos, kurią žymeklis gali pasiekti — įskaitant prisitraukimo taškus, kurie atsiranda komandos viduryje.
 - Užvedimas ant jau prisegto taško nieko nedaro; atsegimo užvedimu nėra. Smeigtukus išvalykite paspausdami **Escape** arba išjungdami **Pins**.
 - Atskaitos linijų prisitraukimo atstumas yra tie patys 12 ekrano pikselių, naudojami įprastam taškiniam prisitraukimui, todėl pojūtis nuoseklus bet kokiu masteliu.
-- Prisegti taškai atvaizduojami kaip akcento kvadratai vietoj savo įprastų prisitraukimo žymų.
+- Prisegti taškai atvaizduojami kaip žali pliusai vietoj savo įprastų prisitraukimo žymų, todėl prisegtas taškas lieka matomas, o ne uždengtas užpildyto kvadrato.
+- Įjungus pritraukimą **Pratęsimas**, tiesi linija, kuri baigiasi prisegtame taške, tęsiasi už jo taškiniu tęsiniu, kuriuo gali sekti žymeklis.

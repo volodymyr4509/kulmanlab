@@ -19,7 +19,7 @@ Kedua-dua togel adalah bebas — anda boleh menunjukkan grid tanpa mensnap, mens
 
 ## Mengaktifkan grid dan snap
 
-Klik **Grid** atau **Snap** dalam bar alat kawalan. Keadaan aktif diserlahkan. Tetapan berterusan merentasi sesi.
+Klik **Grid** atau **Snap** dalam bar alat kawalan. Keadaan aktif diserlahkan. Tetapan berterusan merentasi sesi. **Grid** hidup dan **Snap** mati pada mulanya. Kedua-duanya juga ada dalam kumpulan **Grid** tetingkap [Tetapan lukisan](../../commands/object-snap-settings/), dan snap objek — termasuk suis **Snap objek**, **F3** — turut dihuraikan di sana.
 
 Apabila **Snap** diaktifkan, grid secara automatik menukar paparannya dari garis ke **titik** — titik-titik menandakan titik tepat yang akan disnapkan oleh kursor.
 
@@ -38,7 +38,7 @@ Ini bermakna setiap titik snap jatuh pada koordinat bundar dalam ruang model —
 
 ## Keutamaan snap
 
-**Snap titik akhir dan persimpangan sentiasa mendapat keutamaan berbanding grid.** Kursor snap ke titik grid hanya apabila ia tidak berhampiran mana-mana calon snap geometri (titik akhir, titik tengah, pusat, atau persimpangan).
+**Snap ke lukisan sentiasa mendapat keutamaan berbanding grid.** Kursor snap ke titik grid hanya apabila ia tidak berhampiran mana-mana calon snap geometri (titik akhir, titik tengah, pusat, persimpangan, atau snap objek yang anda hidupkan seperti tangen atau serenjang). Snap grid ditandakan dengan tanda tambah warna aksen, manakala snap ke lukisan berwarna hijau.
 
 Ini bermakna anda boleh melukis dengan snap ke grid diaktifkan dan masih snap dengan tepat ke geometri sedia ada apabila kursor cukup hampir dengannya. Grid adalah sandaran, bukan pengatasan.
 

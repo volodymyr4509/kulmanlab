@@ -8,7 +8,7 @@ order: 3
 
 # Distance Tracking
 
-**Distance Tracking** umožňuje umístit bod napsáním přesné délky místo kliknutí. Ovládá se přepínačem **Dist** v ovládací liště, vedle [Pins](../vector-pins/) a ANGL, a je **ve výchozím stavu zapnutý**; nastavení se zachovává mezi relacemi.
+**Distance Tracking** umožňuje umístit bod napsáním přesné délky místo kliknutí. Ovládá se přepínačem **Dist** v ovládací liště, vedle [Pins](../vector-pins/) a ANGL, a je **ve výchozím stavu zapnutý**; nastavení se zachovává mezi relacemi. V okně [Nastavení kreslení](../../commands/object-snap-settings/) visí pod **Pins** a když jsou špendlíky vypnuté, zesvětlí.
 
 Přidává úzkou, ale užitečnou věc: umožňuje, aby **poslední vektorový špendlík** sloužil jako kotva, od které sledování úhlu měří. Bez něj může příkaz měřit pouze od bodu, který již sám shromáždil — což znamená, že *první* bod tvaru nemá vůbec od čeho měřit.
 
@@ -39,7 +39,7 @@ Dist tedy nikdy nemůže být aktivní, když jsou Pins neaktivní, ale můžete
 
 1. Zapněte **Pins**, **Dist** a nastavte **ANGL** na krok úhlu.
 2. Spusťte příkaz, který žádá o bod — [Line](../../commands/line/), [Circle](../../commands/circle/), [Rectangle](../../commands/rectangle/) a tak dále.
-3. **Připněte vztažný bod**: najeďte na existující bod přichycení, dokud se značka nezmění na vyplněný čtverec.
+3. **Připněte vztažný bod**: najeďte na existující bod přichycení, dokud se značka nezmění na zelený křížek.
 4. Přesuňte kurzor od špendlíku přibližně pod požadovaným úhlem. Když se přiblíží k jednomu z kroků ANGL, směr se **zamkne** — od špendlíku se objeví indikátor sledování.
 5. **Napište délku** a stiskněte **Enter** nebo **Space**. Bod se umístí přesně v této vzdálenosti od špendlíku, podél zamčeného úhlu.
 

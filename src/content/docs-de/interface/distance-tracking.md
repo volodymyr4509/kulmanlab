@@ -8,7 +8,7 @@ order: 3
 
 # Abstandsverfolgung
 
-**Die Abstandsverfolgung** lässt Sie einen Punkt setzen, indem Sie eine exakte Länge eintippen statt zu klicken. Gesteuert wird sie über den Schalter **Dist** in der Steuerleiste, neben [Pins](../vector-pins/) und ANGL. Sie ist **standardmäßig aktiv** und die Einstellung bleibt über Sitzungen hinweg erhalten.
+**Die Abstandsverfolgung** lässt Sie einen Punkt setzen, indem Sie eine exakte Länge eintippen statt zu klicken. Gesteuert wird sie über den Schalter **Dist** in der Steuerleiste, neben [Pins](../vector-pins/) und ANGL. Sie ist **standardmäßig aktiv** und die Einstellung bleibt über Sitzungen hinweg erhalten. Im Fenster [Zeichnungseinstellungen](../../commands/object-snap-settings/) hängt sie unter **Pins** und blasst aus, solange Pins aus sind.
 
 Was sie hinzufügt, ist eng umrissen, aber nützlich: Sie lässt den **zuletzt gesetzten Vektor-Pin** als den Anker dienen, von dem aus die Winkelverfolgung misst. Ohne sie kann ein Befehl nur von einem Punkt aus messen, den er bereits selbst erfasst hat — was bedeutet, dass der *erste* Punkt einer Form überhaupt nichts hat, wovon aus gemessen werden könnte.
 
@@ -39,7 +39,7 @@ Dist kann also nie aktiv sein, während Pins inaktiv ist. Sie können die Pin-Ve
 
 1. Schalten Sie **Pins** und **Dist** ein und stellen Sie **ANGL** auf eine Winkelschrittweite.
 2. Starten Sie einen Befehl, der einen Punkt verlangt — [Line](../../commands/line/), [Circle](../../commands/circle/), [Rectangle](../../commands/rectangle/) und so weiter.
-3. **Pinnen Sie einen Bezugspunkt**: Halten Sie den Mauszeiger über einem vorhandenen Fangpunkt, bis die Markierung zu einem gefüllten Quadrat wird.
+3. **Pinnen Sie einen Bezugspunkt**: Halten Sie den Mauszeiger über einem vorhandenen Fangpunkt, bis die Markierung zu einem grünen Plus wird.
 4. Bewegen Sie den Mauszeiger vom Pin weg, ungefähr in den gewünschten Winkel. Kommt er einer der ANGL-Schrittweiten nahe, **rastet** die Richtung ein — vom Pin aus erscheint eine Verfolgungsanzeige.
 5. **Tippen Sie die Länge** und drücken Sie **Enter** oder **Space**. Der Punkt wird genau in diesem Abstand vom Pin gesetzt, entlang des gerasteten Winkels.
 

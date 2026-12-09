@@ -101,7 +101,7 @@ Velkommen til **KulmanLab CAD**s kommandoreferanse. [KulmanLab CAD](https://kulm
 | [Zoom In](./commands/zoom-in/) | Zoom inn viewporten |
 | [Zoom Out](./commands/zoom-out/) | Zoom ut viewporten |
 | [Fit](./commands/fit/) | Tilpass alle entiteter til viewporten |
-| [Object Snap Settings](./commands/object-snap-settings/) | Alle innstillingene i kontrollinjen i ett vindu |
+| [Object Snap Settings](./commands/object-snap-settings/) | Tegneinnstillinger: objektfest, sporing, rutenett og inndata i ett vindu |
 
 ## Mål
 

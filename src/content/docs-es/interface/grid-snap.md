@@ -19,7 +19,7 @@ Los dos controles son independientes — puedes mostrar la cuadrícula sin ajust
 
 ## Activar cuadrícula y ajuste
 
-Haz clic en **Grid** o **Snap** en la barra de herramientas del panel de control. El estado activo aparece resaltado. Los ajustes se conservan entre sesiones.
+Haz clic en **Grid** o **Snap** en la barra de herramientas del panel de control. El estado activo aparece resaltado. Los ajustes se conservan entre sesiones. **Grid** está activado y **Snap** desactivado al principio. Ambos están también en el grupo **Rejilla** de la ventana [Parámetros de dibujo](../../commands/object-snap-settings/), donde además se explican las referencias a objetos, incluido el interruptor **Referencia a objetos**, **F3**.
 
 Cuando **Snap** está activado, la cuadrícula cambia automáticamente su visualización de líneas a **puntos** — los puntos marcan los puntos exactos a los que se ajustará el cursor.
 
@@ -38,7 +38,7 @@ Esto significa que cada punto de ajuste cae en una coordenada redonda en el espa
 
 ## Prioridad de ajuste
 
-**Los ajustes a extremos e intersecciones siempre tienen prioridad sobre la cuadrícula.** El cursor se ajusta a un punto de cuadrícula solo cuando no está cerca de ningún candidato de ajuste de geometría (extremo, punto medio, centro o intersección).
+**Los ajustes al dibujo siempre tienen prioridad sobre la cuadrícula.** El cursor se ajusta a un punto de cuadrícula solo cuando no está cerca de ningún candidato de ajuste de geometría (extremo, punto medio, centro, intersección o una referencia a objetos que hayas activado, como tangente o perpendicular). Un ajuste a la cuadrícula se marca con un signo más del color de acento, mientras que los ajustes al dibujo son verdes.
 
 Esto significa que puedes dibujar con el ajuste a cuadrícula activado y aún así ajustarte con precisión a la geometría existente cuando el cursor pase suficientemente cerca. La cuadrícula es un recurso alternativo, no una anulación.
 

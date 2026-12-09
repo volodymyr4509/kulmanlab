@@ -101,7 +101,7 @@ Willkommen bei der **KulmanLab CAD** Befehlsreferenz. [KulmanLab CAD](https://ku
 | [Zoom In](./commands/zoom-in/) | Ansichtsfenster vergrößern |
 | [Zoom Out](./commands/zoom-out/) | Ansichtsfenster verkleinern |
 | [Fit](./commands/fit/) | Alle Elemente in das Ansichtsfenster einpassen |
-| [Object Snap Settings](./commands/object-snap-settings/) | Alle Einstellungen der Steuerleiste in einem Fenster |
+| [Object Snap Settings](./commands/object-snap-settings/) | Zeichnungseinstellungen: Objektfang, Spurverfolgung, Raster und Eingabe in einem Fenster |
 
 ## Messen
 

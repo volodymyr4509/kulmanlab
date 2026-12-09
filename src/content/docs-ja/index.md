@@ -101,7 +101,7 @@ order: 1
 | [Zoom In](./commands/zoom-in/) | ビューポートを拡大する |
 | [Zoom Out](./commands/zoom-out/) | ビューポートを縮小する |
 | [Fit](./commands/fit/) | すべてのエンティティをビューポートに収める |
-| [Object Snap Settings](./commands/object-snap-settings/) | コントロールバーのすべての設定を 1 つのウィンドウで |
+| [Object Snap Settings](./commands/object-snap-settings/) | 作図補助設定：オブジェクトスナップ、トラッキング、グリッド、入力を 1 つのウィンドウで |
 
 ## 計測
 

@@ -10,13 +10,13 @@ order: 2
 
 Les **Vector Pins** sont une aide au dessin qui permet d'aligner la nouvelle géométrie sur des points existants sans tracer de lignes de construction. Survolez un point d'accrochage pendant une demi-seconde pour l'*épingler* — l'épingle projette alors des lignes de référence horizontales et verticales invisibles, et le curseur s'y accroche dès qu'il s'en approche. C'est l'équivalent dans KulmanLab CAD du repérage d'accrochage aux objets des applications CAO de bureau.
 
-La fonctionnalité est contrôlée par le bouton **Pins** de la barre de contrôle (à côté de Grid, Snap et ANGL). Elle est **activée par défaut**, et le réglage persiste d'une session à l'autre.
+La fonctionnalité est contrôlée par le bouton **Pins** de la barre de contrôle (à côté de Grid, Snap et ANGL). Elle est **activée par défaut**, et le réglage persiste d'une session à l'autre. Elle figure aussi sous **Repérage** dans la fenêtre [Paramètres de dessin](../../commands/object-snap-settings/).
 
 ## Épingler un point
 
 1. Lancez une commande qui demande un point — [Line](../../commands/line/), [Circle](../../commands/circle/), [Move](../../commands/move/), etc.
 2. Déplacez le curseur sur un point d'accrochage de la géométrie existante — un marqueur d'extrémité, de milieu ou de centre.
-3. **Maintenez le curseur immobile pendant 500 ms.** Le marqueur devient un **carré** plein de couleur d'accent — le point est épinglé.
+3. **Maintenez le curseur immobile pendant 500 ms.** Le marqueur devient un **plus** vert — le point est épinglé.
 4. Répétez pour épingler autant de points que nécessaire. Chaque épingle continue de projeter ses lignes de référence.
 
 L'épinglage fonctionne aussi hors commande : survoler une **poignée** d'une entité sélectionnée l'épingle de la même façon.
@@ -42,7 +42,7 @@ Les coordonnées accrochées sont prises directement sur l'épingle : l'aligneme
 
 ## Priorité d'accrochage
 
-Les accrochages géométriques normaux — extrémité, milieu, centre et intersection — **ont priorité** sur les lignes de référence des épingles. Si le curseur est plus proche d'un accrochage ponctuel que d'une ligne de référence, l'accrochage ponctuel gagne. Le suivi des épingles comble les vides entre les géométries ; il ne bloque jamais l'accrochage à la géométrie elle-même.
+Les accrochages géométriques normaux — extrémité, milieu, centre, intersection et les autres accrochages aux objets — **ont priorité** sur les lignes de référence des épingles. Si le curseur est plus proche d'un accrochage ponctuel que d'une ligne de référence, l'accrochage ponctuel gagne. Le suivi des épingles comble les vides entre les géométries ; il ne bloque jamais l'accrochage à la géométrie elle-même.
 
 ## Combinaison avec le verrouillage d'angle
 
@@ -71,7 +71,7 @@ Au sein d'une même commande, vous pouvez épingler, dessiner, épingler à nouv
 Tracer une ligne qui commence directement sous le centre d'un cercle :
 
 1. Tapez `line` (ou cliquez sur le bouton Line).
-2. Survolez le **marqueur de centre** du cercle une demi-seconde — il devient un carré de couleur d'accent.
+2. Survolez le **marqueur de centre** du cercle une demi-seconde — il devient un plus vert.
 3. Déplacez le curseur vers le bas : près de la verticale du cercle, le curseur se cale sur la ligne de référence pointillée.
 4. Cliquez — la ligne commence exactement à la coordonnée X du cercle.
 5. Poursuivez la ligne normalement ; l'épingle reste disponible pour les points suivants.
@@ -81,4 +81,5 @@ Tracer une ligne qui commence directement sous le centre d'un cercle :
 - Le survol de 500 ms fonctionne sur tout marqueur d'accrochage que le curseur peut atteindre — y compris les points d'accrochage qui apparaissent en cours de commande.
 - Survoler un point déjà épinglé ne fait rien ; il n'y a pas de désépinglage par survol. Effacez les épingles avec **Échap** ou en désactivant **Pins**.
 - La distance d'accrochage des lignes de référence est la même que celle de l'accrochage ponctuel normal, 12 pixels d'écran, pour une sensation cohérente à tout niveau de zoom.
-- Les points épinglés s'affichent sous forme de carrés de couleur d'accent à la place de leurs marqueurs d'accrochage habituels.
+- Les points épinglés s'affichent sous forme de plus verts à la place de leurs marqueurs d'accrochage habituels, de sorte qu'une épingle reste visible au lieu d'être masquée par un carré plein.
+- Avec l'accrochage **Prolongement** activé, une ligne droite qui se termine à un point épinglé se prolonge au-delà sous forme de prolongement pointillé que le curseur peut suivre.

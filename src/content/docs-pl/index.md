@@ -101,7 +101,7 @@ Witaj w dokumentacji poleceń **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 | [Zoom In](./commands/zoom-in/) | Powiększa widok |
 | [Zoom Out](./commands/zoom-out/) | Pomniejsza widok |
 | [Fit](./commands/fit/) | Dopasowuje wszystkie elementy do widoku |
-| [Object Snap Settings](./commands/object-snap-settings/) | Wszystkie ustawienia paska sterowania w jednym oknie |
+| [Object Snap Settings](./commands/object-snap-settings/) | Ustawienia rysowania: przyciąganie do obiektów, śledzenie, siatka i wprowadzanie w jednym oknie |
 
 ## Pomiary
 

@@ -8,7 +8,7 @@ order: 3
 
 # Afstandsvolging
 
-**Afstandsvolging** laat je een punt plaatsen door een exacte lengte te typen in plaats van te klikken. Ze wordt bediend met de schakelaar **Dist** in de bedieningsbalk, naast [Pins](../vector-pins/) en ANGL, en staat **standaard aan**, waarbij de instelling tussen sessies bewaard blijft.
+**Afstandsvolging** laat je een punt plaatsen door een exacte lengte te typen in plaats van te klikken. Ze wordt bediend met de schakelaar **Dist** in de bedieningsbalk, naast [Pins](../vector-pins/) en ANGL, en staat **standaard aan**, waarbij de instelling tussen sessies bewaard blijft. In het venster [Tekeninstellingen](../../commands/object-snap-settings/) hangt ze onder **Pins** en wordt ze gedimd als pins uit staan.
 
 Wat ze toevoegt is beperkt maar nuttig: ze laat de **meest recente vectorpin** dienen als het ankerpunt waarvandaan hoekvolging meet. Zonder haar kan een opdracht alleen meten vanaf een punt dat ze zelf al verzameld heeft — wat betekent dat het *eerste* punt van een vorm helemaal niets heeft om vanaf te meten.
 
@@ -39,7 +39,7 @@ Dist kan dus nooit actief zijn terwijl Pins inactief is, maar je kunt pinvolging
 
 1. Zet **Pins** en **Dist** aan en zet **ANGL** op een hoekstap.
 2. Start een opdracht die om een punt vraagt — [Line](../../commands/line/), [Circle](../../commands/circle/), [Rectangle](../../commands/rectangle/), enzovoort.
-3. **Zet een referentiepunt vast**: zweef boven een bestaand vangpunt tot de markering een gevuld vierkant wordt.
+3. **Zet een referentiepunt vast**: zweef boven een bestaand vangpunt tot de markering een groen plusteken wordt.
 4. Beweeg de cursor van de pin weg, ongeveer in de gewenste hoek. Komt hij dicht bij een van de ANGL-stappen, dan **vergrendelt** de richting — vanaf de pin verschijnt een volgindicator.
 5. **Typ de lengte** en druk op **Enter** of **Space**. Het punt wordt precies op die afstand van de pin geplaatst, langs de vergrendelde hoek.
 

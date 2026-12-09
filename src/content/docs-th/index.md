@@ -101,7 +101,7 @@ order: 1
 | [Zoom In](./commands/zoom-in/) | ขยายพื้นที่แสดงผล |
 | [Zoom Out](./commands/zoom-out/) | ย่อพื้นที่แสดงผล |
 | [Fit](./commands/fit/) | จัดวัตถุทั้งหมดให้พอดีกับพื้นที่แสดงผล |
-| [Object Snap Settings](./commands/object-snap-settings/) | การตั้งค่าทั้งหมดของแถบควบคุมในหน้าต่างเดียว |
+| [Object Snap Settings](./commands/object-snap-settings/) | การตั้งค่าการเขียนแบบ: สแนปวัตถุ การติดตาม กริด และการป้อนข้อมูลในหน้าต่างเดียว |
 
 ## วัดขนาด
 

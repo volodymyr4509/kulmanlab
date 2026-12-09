@@ -101,7 +101,7 @@ order: 1
 | [Zoom In](./commands/zoom-in/) | Збільшити масштаб огляду |
 | [Zoom Out](./commands/zoom-out/) | Зменшити масштаб огляду |
 | [Fit](./commands/fit/) | Вмістити всі об'єкти у вікно перегляду |
-| [Object Snap Settings](./commands/object-snap-settings/) | Усі налаштування панелі керування в одному вікні |
+| [Object Snap Settings](./commands/object-snap-settings/) | Налаштування креслення: об'єктна прив'язка, відстеження, сітка й введення в одному вікні |
 
 ## Вимірювання
 

@@ -19,7 +19,7 @@ Les deux contrôles sont indépendants — vous pouvez afficher la grille sans a
 
 ## Activer la grille et l'accrochage
 
-Cliquez sur **Grid** ou **Snap** dans la barre d'outils du panneau de contrôle. L'état actif apparaît en surbrillance. Les paramètres sont conservés entre les sessions.
+Cliquez sur **Grid** ou **Snap** dans la barre d'outils du panneau de contrôle. L'état actif apparaît en surbrillance. Les paramètres sont conservés entre les sessions. **Grid** est activée et **Snap** désactivé au départ. Les deux se trouvent aussi dans le groupe **Grille** de la fenêtre [Paramètres de dessin](../../commands/object-snap-settings/), où sont également décrits les accrochages aux objets, y compris l'interrupteur **Accrochage aux objets** (**F3**).
 
 Quand **Snap** est activé, la grille change automatiquement son affichage de lignes en **points** — les points marquent les points exacts auxquels le curseur s'accrochera.
 
@@ -38,7 +38,7 @@ Cela signifie que chaque point d'accrochage tombe sur une coordonnée ronde dans
 
 ## Priorité d'accrochage
 
-**Les accrochages aux extrémités et intersections ont toujours la priorité sur la grille.** Le curseur s'accroche à un point de grille uniquement quand il n'est pas proche d'un candidat d'accrochage géométrique (extrémité, point médian, centre ou intersection).
+**Les accrochages au dessin ont toujours la priorité sur la grille.** Le curseur s'accroche à un point de grille uniquement quand il n'est pas proche d'un candidat d'accrochage géométrique (extrémité, point médian, centre, intersection ou un accrochage aux objets que vous avez activé, comme tangente ou perpendiculaire). Un accrochage à la grille est marqué d'un plus de couleur d'accent, tandis que les accrochages au dessin sont verts.
 
 Cela signifie que vous pouvez dessiner avec l'accrochage à la grille activé et quand même vous accrocher précisément à la géométrie existante quand le curseur passe suffisamment près. La grille est un repli, pas une priorité.
 

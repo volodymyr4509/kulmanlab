@@ -10,13 +10,13 @@ order: 2
 
 **Vector Pins**, yapım çizgileri çizmeden yeni geometriyi mevcut noktalarla hizalamanızı sağlayan bir çizim yardımcısıdır. Bir yakalama noktasının üzerinde yarım saniye durarak onu *sabitleyin* — pin, ardından görünmez yatay ve dikey referans çizgileri yansıtır ve imleç yaklaştığında bu çizgilere yakalanır. Masaüstü CAD uygulamalarındaki nesne yakalama izlemenin KulmanLab CAD karşılığıdır.
 
-Özellik, kontrol çubuğundaki **Pins** düğmesiyle (Grid, Snap ve ANGL'nin yanında) kontrol edilir. **Varsayılan olarak açıktır** ve ayar oturumlar arasında korunur.
+Özellik, kontrol çubuğundaki **Pins** düğmesiyle (Grid, Snap ve ANGL'nin yanında) kontrol edilir. **Varsayılan olarak açıktır** ve ayar oturumlar arasında korunur. Ayrıca [Çizim ayarları](../../commands/object-snap-settings/) penceresinde **İzleme** altında listelenir.
 
 ## Bir noktayı sabitleme
 
 1. Nokta isteyen bir komut başlatın — [Line](../../commands/line/), [Circle](../../commands/circle/), [Move](../../commands/move/) vb.
 2. İmleci mevcut geometrinin bir yakalama noktasının üzerine getirin — uç nokta, orta nokta veya merkez işareti.
-3. **İmleci 500 ms boyunca sabit tutun.** İşaret, dolu vurgu renkli bir **kareye** dönüşür — nokta artık sabitlenmiştir.
+3. **İmleci 500 ms boyunca sabit tutun.** İşaret, yeşil bir **artıya** dönüşür — nokta artık sabitlenmiştir.
 4. İhtiyacınız kadar noktayı sabitlemek için tekrarlayın. Her pin, referans çizgilerini yansıtmaya devam eder.
 
 Sabitleme komut dışında da çalışır: seçili bir nesnenin **tutamacının** üzerinde durmak onu aynı şekilde sabitler.
@@ -71,7 +71,7 @@ Tek bir komut içinde sabitleyebilir, çizebilir, tekrar sabitleyebilir ve devam
 Bir dairenin merkezinin tam altından başlayan bir çizgi çizmek:
 
 1. `line` yazın (veya Line düğmesine tıklayın).
-2. Dairenin **merkez işaretinin** üzerinde yarım saniye durun — vurgu renkli bir kareye dönüşür.
+2. Dairenin **merkez işaretinin** üzerinde yarım saniye durun — yeşil bir artıya dönüşür.
 3. İmleci aşağı hareket ettirin: dairenin dikeyinin yakınında imleç kesikli referans çizgisine kilitlenir.
 4. Tıklayın — çizgi tam olarak dairenin X koordinatında başlar.
 5. Çizgiye her zamanki gibi devam edin; pin sonraki noktalar için kullanılabilir kalır.
@@ -81,4 +81,5 @@ Bir dairenin merkezinin tam altından başlayan bir çizgi çizmek:
 - 500 ms bekleme, imlecin ulaşabildiği her yakalama işaretinde çalışır — komut ortasında beliren yakalama noktaları dahil.
 - Zaten sabitlenmiş bir noktanın üzerinde durmak hiçbir şey yapmaz; üzerinde durarak sabitliği kaldırma yoktur. Pinleri **Escape** ile veya **Pins**'i kapatarak temizleyin.
 - Referans çizgileri için yakalama mesafesi, normal nokta yakalamanın kullandığı aynı 12 ekran pikselidir; bu nedenle his her yakınlaştırma düzeyinde tutarlıdır.
-- Sabitlenmiş noktalar, normal yakalama işaretleri yerine vurgu renkli kareler olarak çizilir.
+- Sabitlenmiş noktalar, normal yakalama işaretleri yerine yeşil artılar olarak çizilir; böylece iğne dolu bir karenin altında kalmaz, görünür kalır.
+- **Uzantı** yakalaması açıkken, sabitlenmiş bir noktada biten düz bir çizgi, imlecin izleyebileceği noktalı bir uzantı olarak o noktanın ötesine devam eder.

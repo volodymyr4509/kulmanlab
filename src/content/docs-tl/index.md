@@ -101,7 +101,7 @@ Maligayang pagdating sa command reference ng **KulmanLab CAD**. Ang [KulmanLab C
 | [Zoom In](./commands/zoom-in/) | I-zoom in ang viewport |
 | [Zoom Out](./commands/zoom-out/) | I-zoom out ang viewport |
 | [Fit](./commands/fit/) | I-fit ang lahat ng entity sa viewport |
-| [Object Snap Settings](./commands/object-snap-settings/) | Lahat ng setting ng control bar sa iisang window |
+| [Object Snap Settings](./commands/object-snap-settings/) | Mga setting ng pagguhit: object snap, tracking, grid at input sa iisang window |
 
 ## Pagsukat
 

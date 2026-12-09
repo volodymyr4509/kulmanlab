@@ -1,7 +1,7 @@
 ---
-title: "Příkaz ObjectSnapSettings — všechna nastavení ovládací lišty"
-description: "Příkaz ObjectSnapSettings otevře jedno okno se všemi nastaveními ovládací lišty — uchopení, uchopení tečny, sledování úhlu, špendlíky, psaný vstup, laso a zobrazení — každé vysvětlené vedle seznamu malým obrázkem."
-keywords: ["nastavení uchopení objektů CAD", "uchopení tečny CAD", "object snap", "kulmanlab"]
+title: "Příkaz ObjectSnapSettings — nastavení kreslení v jednom okně"
+description: "Příkaz ObjectSnapSettings otevře okno Nastavení kreslení — uchopení objektů, sledování úhlu, špendlíky, mřížku, psaný vstup, laso a zobrazení — každé vysvětlené vedle seznamu malým obrázkem."
+keywords: ["nastavení uchopení objektů CAD", "uchopení tečny CAD", "uchopení kolmice CAD", "nastavení kreslení", "object snap", "kulmanlab"]
 group: interface
 order: 9
 ---
@@ -9,42 +9,58 @@ order: 9
 
 # Object Snap Settings
 
-Příkaz `NastaveníPřichycení` otevře jedno okno, které shromažďuje všechna nastavení ovládací lišty. Každé nastavení je vysvětleno vedle seznamu malým obrázkem. Otevřete ho tlačítkem ozubeného kola v ovládací liště nebo napište `NastaveníPřichycení`. Změna nastavení zde je totéž jako přepnutí jeho tlačítka v liště.
+Příkaz `NastaveníPřichycení` otevře okno **Nastavení kreslení**, které shromažďuje všechna nastavení ovládací lišty. Každé nastavení je vysvětleno vedle seznamu malým obrázkem, nakresleným tak, jak ho kreslí plátno. Otevřete ho tlačítkem ozubeného kola v ovládací liště nebo napište `NastaveníPřichycení`. Změna nastavení zde je totéž jako přepnutí jeho tlačítka v liště.
 
 ## Nastavení
 
-### Kam dopadne kurzor
+Okno má čtyři skupiny. Ve skupině **Uchopení objektů** je každé uchopení odsazeno pod přepínačem **OSNAP** a když je tento přepínač vypnutý, zesvětlí; zachová si svou značku, takže se vrátí, jak bylo.
 
-| Ovládací lišta | Co dělá |
+### Uchopení objektů
+
+| Nastavení | Co dělá |
 |---|---|
-| `Snap` | Kurzor skočí na nejbližší bod mřížky, takže vybrané body padnou na kulaté souřadnice. Přichycení k objektu u kurzoru má dál přednost. Krok mřížky se mění se zoomem. |
-| `TANG` | Když se kreslí čára z bodu, přiveďte kurzor tam, kde by se právě dotkla kružnice, oblouku, elipsy nebo splajnu, a přichytí se tam. Funguje v Úsečce, Křivce a dalších příkazech a při tažení konce úsečky nebo křivky. |
+| `OSNAP` | Zapne nebo vypne najednou všechna uchopení výkresu: body, průsečíky, tečny, kolmice, rovnoběžky, prodloužení a nejbližší body. Každé si ponechá své nastavení. Uchopení mřížky, špendlíky a sledování úhlu to neovlivní. Přepíná se také klávesou **F3**. Ve výchozím stavu zapnuto. |
+| `INT` | Kurzor se přichytí tam, kde se kříží dvě čáry, oblouky, kružnice či jiné tvary. Když je kurzor držen na úhlu, přichytí se i tam, kde tento směr protne něco nakresleného. Ve výchozím stavu zapnuto. |
+| `TANG` | Když se kreslí čára z bodu, přiveďte kurzor tam, kde by se právě dotkla kružnice, oblouku, elipsy nebo splajnu, a přichytí se tam. Funguje v Úsečce, Křivce a dalších příkazech a při tažení konce úsečky nebo křivky. Ve výchozím stavu vypnuto. |
+| `PERP` | Při kreslení čáry z bodu přiblížte kurzor k čáře, oblouku, kružnici, elipse, splajnu nebo křivce a přichytí se tam, kde ji nová čára protne v pravém úhlu, označeném zeleným pravým úhlem. Funguje v příkazech Úsečka, Křivka a dalších, při tažení konce čáry nebo křivky i skrz výřezy rozvržení. Ve výchozím stavu vypnuto. |
+| `PAR` | Při kreslení čáry z bodu podržte chvíli kurzor na přímé čáře, tím ji označíte křížkem. Když pak nová čára vede rovnoběžně s ní, kurzor se drží na čárkovaném paprsku s popisem jeho úhlu a zadaná délka umístí bod do této vzdálenosti. Značky trvají do konce příkazu. Funguje i při vypnutém sledování úhlu. Ve výchozím stavu vypnuto. |
+| `EXT` | Přímá čára nebo přímý segment křivky, který končí v bodě, ze kterého příkaz kreslí, nebo v připnutém bodě, pokračuje za tento konec. Při pohybu podél ní se kurzor drží na tečkovaném prodloužení s popisem jeho úhlu a přichytí se tam, kde se potká s nakresleným, kde se potkají dvě prodloužení a kde ji kříží paprsek zámku úhlu. Délka zadaná na prodloužení umístí bod do této vzdálenosti za konec čáry. Ve výchozím stavu vypnuto. |
+| `NEAR` | Když poblíž není jiné přichycení, kurzor dopadne na nejbližší bod toho, co je pod ním: úsečky, oblouku, kružnice, elipsy, splajnu nebo křivky, nebo čar bloku, kóty či odkazu. Funguje v každém příkazu a při tažení uzlu. Ve výchozím stavu vypnuto. |
 
-### Vodítka při kreslení
+Uzavřená křivka se přichytí také ke středu plochy, kterou ohraničuje, přičemž se počítají i její oblouky, takže zaoblený tvar dostane svůj skutečný střed.
 
-| Ovládací lišta | Co dělá |
+Tato uchopení soutěží vzdáleností: vyhrává to nejblíže kurzoru. Kolmý bod pod kurzorem vyhrává nad zámkem rovnoběžky, pokud se podél paprsku nezadává délka.
+
+### Trasování
+
+| Nastavení | Co dělá |
 |---|---|
-| `ANGL` | Když se kurzor přiblíží k jednomu z těchto úhlů od posledního bodu, zamkne se v tom směru, zobrazeném jako čárkovaný paprsek. Zatímco je zamčený, zadejte délku a stiskněte Enter pro umístění bodu v té vzdálenosti. |
-| `Pins` | Nechte kurzor chvíli na bodu přichycení, abyste ho připíchli. Připíchnutý bod vysílá vodorovná a svislá vodítka a kurzor se přichytí k nim i k jejich průsečíkům. |
-| `Dist` | Poslední připíchnutý bod slouží jako počáteční bod: když se kurzor zamkne na úhlu od špendlíku, zadejte délku a stiskněte Enter pro umístění bodu v té vzdálenosti. Vyžaduje vektorové špendlíky. |
+| `ANGL` | Když se kurzor přiblíží k jednomu z těchto úhlů od posledního bodu, zamkne se v tom směru, zobrazeném jako čárkovaný paprsek. Zatímco je zamčený, zadejte délku a stiskněte Enter pro umístění bodu v té vzdálenosti. Když je v dosahu několik paprsků — krok úhlu, označená čára, prodloužení — vyhrává ten nejblíže kurzoru. |
+| `PINS` | Nechte kurzor chvíli na bodu přichycení, abyste ho připíchli; označí se zeleným křížkem. Připíchnutý bod vysílá vodorovná a svislá vodítka a kurzor se přichytí k nim i k jejich průsečíkům. |
+| `DIST` | Pod `PINS`, a když jsou špendlíky vypnuté, je zesvětlené. Poslední připíchnutý bod slouží jako počáteční bod: když se kurzor zamkne na úhlu od špendlíku, zadejte délku a stiskněte Enter pro umístění bodu v té vzdálenosti. |
 
-### Zadávání a výběr
+### Mřížka
 
-| Ovládací lišta | Co dělá |
+| Nastavení | Co dělá |
 |---|---|
-| `Rel` | Zadaný bod X,Y se měří od posledního vybraného bodu, jako by začínal @. Backspace odstraní @ pro bod v souřadnicích výkresu. Když je vypnuto, napište @ pro posun sami. |
-| `Lasso` | Stiskněte a táhněte na prázdném místě a nakreslete volnou smyčku kolem toho, co chcete, místo obdélníku. Co smyčka obejme, se vybere. |
+| `GRID` | Zobrazuje mřížku v pozadí. Její rozestup se mění se zoomem. Vypnutí nezastaví přichycení k mřížce. |
+| `SNAP` | Kurzor skočí na nejbližší bod mřížky, označený zvýrazněným křížkem, takže vybrané body padnou na kulaté souřadnice. Přichycení k objektu u kurzoru má dál přednost. Krok mřížky se mění se zoomem. |
 
-### Zobrazení
+### Zadávání a zobrazení
 
-| Ovládací lišta | Co dělá |
+| Nastavení | Co dělá |
 |---|---|
-| `Grid` | Zobrazuje mřížku v pozadí. Její rozestup se mění se zoomem. Vypnutí nezastaví přichycení k mřížce. |
+| `REL` | Zadaný bod X,Y se měří od posledního vybraného bodu, jako by začínal @. Backspace odstraní @ pro bod v souřadnicích výkresu. Když je vypnuto, napište @ pro posun sami. |
+| `LASSO` | Stiskněte a táhněte na prázdném místě a nakreslete volnou smyčku kolem toho, co chcete, místo obdélníku. Co smyčka obejme, se vybere. |
 | `LWT` | Kreslí čáry v jejich tloušťce, takže těžší čáry vypadají silnější. Když je vypnuto, kreslí se každá čára tence, což může zpřehlednit hustý výkres. |
 
 **ANGL** má vlastní řádek pro krok: vyberte 10°, 20°, 30°, 45° nebo 90°, nebo vyberte **Vlastní** a napište libovolný úhel od 1° do 180°.
 
-Uchopení tečny, relativní vstup a laso jsou ve výchozím stavu vypnuté. **Obnovit výchozí** vrátí všechna nastavení do počátečního stavu.
+## V ovládací liště
+
+`LWT`, `GRID`, `SNAP`, `ANGL`, `PINS`, `DIST`, `REL` a `LASSO` jsou tlačítka v liště. Uchopení objektů jsou v seznamu za tlačítkem se čtvercem a malým uzlem v rohu, vedle ozubeného kola; svítí, když je uchopení objektů zapnuté. Každý řádek seznamu ukazuje značku, kterou pro něj používá plátno, jeho název a zaškrtnutí. Dělicí čára odděluje **Uchopení objektů** a řádky pod ní zesvětlí, když je vypnuté. Stiskem **F3** kdykoli, i uprostřed příkazu nebo při psaní, uchopení objektů zapnete a vypnete.
+
+Výchozí stav: uchopení objektů, průsečík, zobrazení mřížky, špendlíky, sledování vzdálenosti a tloušťky čar jsou zapnuté; sledování úhlu začíná na 45°. Uchopení mřížky, tečna, kolmice, rovnoběžka, prodloužení, nejbližší, relativní vstup a laso jsou vypnuté. **Obnovit výchozí** vrátí všechna nastavení do počátečního stavu.
 
 ---
 

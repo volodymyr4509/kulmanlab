@@ -19,7 +19,7 @@ De två reglagen är oberoende av varandra — du kan visa rutnätet utan att sn
 
 ## Aktivera rutnät och snap
 
-Klicka på **Grid** eller **Snap** i kontrollfältets verktygsfält. Aktivt tillstånd markeras. Inställningarna sparas mellan sessioner.
+Klicka på **Grid** eller **Snap** i kontrollfältets verktygsfält. Aktivt tillstånd markeras. Inställningarna sparas mellan sessioner. **Grid** är på och **Snap** av från början. Båda finns också i gruppen **Rutnät** i fönstret [Ritinställningar](../../commands/object-snap-settings/), där objektfästena — inklusive **Objektfäst**-knappen, **F3** — också beskrivs.
 
 När **Snap** är aktiverat växlar rutnätet automatiskt visning från linjer till **punkter** — punkterna markerar de exakta punkter som markören kommer att snappa till.
 
@@ -38,7 +38,7 @@ Detta innebär att varje snappunkt hamnar på en rund koordinat i modellutrymmet
 
 ## Snap-prioritet
 
-**Ändpunkts- och skärningssnap har alltid företräde framför rutnätet.** Markören snappar till en rutnätspunkt endast när den inte är i närheten av någon geometrisnap-kandidat (ändpunkt, mittpunkt, centrum eller skärningspunkt).
+**Snap mot ritningen har alltid företräde framför rutnätet.** Markören snappar till en rutnätspunkt endast när den inte är i närheten av någon geometrisnap-kandidat (ändpunkt, mittpunkt, centrum, skärningspunkt eller ett objektfäste du har slagit på, som tangent eller vinkelrät). Ett rutnätssnap markeras med ett plustecken i accentfärg, medan snap mot ritningen är gröna.
 
 Detta innebär att du kan rita med snap-till-rutnät aktiverat och ändå snappa exakt till befintlig geometri när markören passerar tillräckligt nära den. Rutnätet är en reservlösning, inte en överstyrning.
 

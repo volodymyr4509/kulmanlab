@@ -19,7 +19,7 @@ Oba przełączniki są niezależne — możesz pokazać siatkę bez przyciągani
 
 ## Włączanie siatki i przyciągania
 
-Kliknij **Siatka** lub **Przyciąganie** na pasku narzędzi sterowania. Aktywny stan jest podświetlony. Ustawienia są zachowywane między sesjami.
+Kliknij **Siatka** lub **Przyciąganie** na pasku narzędzi sterowania. Aktywny stan jest podświetlony. Ustawienia są zachowywane między sesjami. **Siatka** jest na początku włączona, a **Przyciąganie** wyłączone. Oba są też w grupie **Siatka** okna [Ustawienia rysowania](../../commands/object-snap-settings/), gdzie opisano również przyciąganie do obiektów — w tym przełącznik **Przyciąganie do obiektów**, **F3**.
 
 Gdy **Przyciąganie** jest włączone, siatka automatycznie przełącza swój wyświetlacz z linii na **kropki** — kropki oznaczają dokładne punkty, do których będzie przyciągał się kursor.
 
@@ -38,7 +38,7 @@ Oznacza to, że każdy punkt przyciągania trafia na okrągłą współrzędną 
 
 ## Priorytet przyciągania
 
-**Przyciąganie do punktów końcowych i przecięć ma zawsze pierwszeństwo przed siatką.** Kursor przyciąga do punktu siatki tylko wtedy, gdy nie jest blisko żadnego kandydata przyciągania geometrycznego (punkt końcowy, punkt środkowy, środek lub przecięcie).
+**Przyciąganie do rysunku ma zawsze pierwszeństwo przed siatką.** Kursor przyciąga do punktu siatki tylko wtedy, gdy nie jest blisko żadnego kandydata przyciągania geometrycznego (punkt końcowy, punkt środkowy, środek, przecięcie lub włączone przez ciebie przyciąganie do obiektów, np. do stycznej czy prostopadłej). Przyciąganie do siatki jest oznaczone plusem w kolorze akcentu, a przyciągania do rysunku są zielone.
 
 Oznacza to, że możesz rysować z włączonym przyciąganiem do siatki i nadal precyzyjnie przyciągać do istniejącej geometrii, gdy kursor przejdzie wystarczająco blisko. Siatka jest rezerwą, nie nadpisaniem.
 

@@ -8,7 +8,7 @@ order: 3
 
 # Seguimiento de distancia
 
-**El seguimiento de distancia** te permite situar un punto escribiendo una longitud exacta en lugar de hacer clic. Se controla con el interruptor **Dist** de la barra de control, junto a [Pins](../vector-pins/) y ANGL, y está **activado por defecto**, conservándose el ajuste entre sesiones.
+**El seguimiento de distancia** te permite situar un punto escribiendo una longitud exacta en lugar de hacer clic. Se controla con el interruptor **Dist** de la barra de control, junto a [Pins](../vector-pins/) y ANGL, y está **activado por defecto**, conservándose el ajuste entre sesiones. En la ventana [Parámetros de dibujo](../../commands/object-snap-settings/) cuelga de **Pins** y se atenúa mientras los pines están desactivados.
 
 Lo que añade es acotado pero útil: deja que el **pin vectorial más reciente** actúe como el ancla desde el que mide el seguimiento angular. Sin él, un comando solo puede medir desde un punto que ya haya recogido él mismo — lo que significa que el *primer* punto de una forma no tiene nada desde lo que medir.
 
@@ -39,7 +39,7 @@ Así, Dist nunca puede estar activo mientras Pins está inactivo, pero puedes co
 
 1. Activa **Pins** y **Dist**, y pon **ANGL** en un paso angular.
 2. Inicia un comando que pida un punto — [Line](../../commands/line/), [Circle](../../commands/circle/), [Rectangle](../../commands/rectangle/), etcétera.
-3. **Fija un punto de referencia**: pasa el cursor sobre un punto de referencia existente hasta que el marcador se convierta en un cuadrado relleno.
+3. **Fija un punto de referencia**: pasa el cursor sobre un punto de referencia existente hasta que el marcador se convierta en un signo más verde.
 4. Aleja el cursor del pin aproximadamente en el ángulo que quieras. Cuando se acerque a uno de los pasos de ANGL, la dirección se **bloquea** — aparece un indicador de seguimiento desde el pin.
 5. **Escribe la longitud** y pulsa **Enter** o **Space**. El punto se sitúa exactamente a esa distancia del pin, a lo largo del ángulo bloqueado.
 

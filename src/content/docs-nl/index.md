@@ -101,7 +101,7 @@ Welkom bij de **KulmanLab CAD**-opdrachtreferentie. [KulmanLab CAD](https://kulm
 | [Zoom In](./commands/zoom-in/) | Zoom in op de viewport |
 | [Zoom Out](./commands/zoom-out/) | Zoom uit op de viewport |
 | [Fit](./commands/fit/) | Pas alle entiteiten in de viewport |
-| [Object Snap Settings](./commands/object-snap-settings/) | Alle instellingen van de bedieningsbalk in één venster |
+| [Object Snap Settings](./commands/object-snap-settings/) | Tekeninstellingen: objectsnaps, volgen, raster en invoer in één venster |
 
 ## Meten
 
