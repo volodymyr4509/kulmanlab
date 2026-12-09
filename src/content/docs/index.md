@@ -101,7 +101,7 @@ Welcome to the **KulmanLab CAD** command reference. [KulmanLab CAD](https://kulm
 | [Zoom In](./commands/zoom-in/) | Zoom the viewport in |
 | [Zoom Out](./commands/zoom-out/) | Zoom the viewport out |
 | [Fit](./commands/fit/) | Fit all entities into the viewport |
-| [Object Snap Settings](./commands/object-snap-settings/) | Every control bar setting in one window |
+| [Object Snap Settings](./commands/object-snap-settings/) | Drafting settings: object snaps, tracking, grid and input in one window |
 
 ## Measure
 

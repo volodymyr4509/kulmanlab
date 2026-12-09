@@ -264,7 +264,7 @@ KulmanLab is a free, browser-based 2D CAD editor. No installation, no account, n
 - Snapping: endpoint, midpoint, center, intersection, perpendicular, tangent, nearest, grid
 - Angle tracking with configurable increments (10°, 20°, 30°, 45°, 90° or custom)
 - Coordinate entry wherever a point is asked: X,Y, @X,Y relative to the last point, and distance<angle polar points such as @100<90; a Rel toggle in the control bar makes typed points relative by default
-- Object Snap Settings: one window, opened by a gear in the control bar, with every control bar setting explained beside the list with a drawing; includes tangent snap (off by default) and a custom angle-tracking step from 1° to 180°
+- Object Snap Settings: one window, opened by a gear in the control bar, the Drafting Settings window, with every control bar setting explained beside the list with a drawing; includes the Object snap switch (F3) and Intersection, Tangent, Perpendicular, Parallel, Extension and Nearest snaps, and a custom angle-tracking step from 1° to 180°
 - Vector pins with distance tracking: pin a snap point, lock a direction, then type an exact length — places a point at a precise distance with no dragging, rolled out to nearly every command that asks for a point
 - Layout / paper space with multiple layouts and viewport editing; layout tabs reorder by dragging, and layouts — their paper, entities and viewports — survive a DXF export and re-import
 - Print manager: PDF and PNG/WebP export with DPI control
@@ -4041,42 +4041,62 @@ Clicking **New File** discards all entities on the current canvas without warnin
 <!-- Source: /docs/commands/object-snap-settings/ -->
 # Object Snap Settings
 
-The `objectsnapsettings` command opens one window that holds every control bar setting. Each setting is explained beside the list, with a small drawing. Open it with the gear button in the control bar, or type `objectsnapsettings`. A setting changed here is the same as switching its button in the bar.
+The `objectsnapsettings` command opens the **Drafting Settings** window, which holds every control bar setting. Each setting is explained beside the list, with a small drawing drawn the way the canvas draws it. Open it with the gear button in the control bar, or type `objectsnapsettings`. A setting changed here is the same as switching its button in the bar.
 
 ## The settings
 
-### Where the cursor lands
+The window has four groups. Under **Object snaps**, every snap sits indented below the **OSNAP** switch and fades while that switch is off, keeping its tick so it comes back as it was.
 
-| Control bar | What it does |
+### Object snaps
+
+| Setting | What it does |
 |---|---|
-| `Snap` | The cursor jumps to the nearest grid point, so the points you pick land on round coordinates. A snap to an object near the cursor still wins. The grid step follows the zoom. |
-| `TANG` | While a line is drawn from a point, bring the cursor near where it would just touch a circle, arc, ellipse or spline and it snaps there. Works in Line, Polyline and other commands, and when dragging the end of a line or polyline. |
+| `OSNAP` | Turns every snap to the drawing on or off at once: points, intersections, tangents, perpendiculars, parallels, extensions and nearest points. Each keeps its own setting. Snap to grid, pins and angle tracking aren't affected. Also toggled with **F3**. On by default. |
+| `INT` | The cursor snaps to where two lines, arcs, circles or other shapes cross. While the cursor is held on an angle, it also snaps to where that direction crosses something drawn. On by default. |
+| `TANG` | While a line is drawn from a point, bring the cursor near where it would just touch a circle, arc, ellipse or spline and it snaps there. Works in Line, Polyline and other commands, and when dragging the end of a line or polyline. Off by default. |
+| `PERP` | While a line is drawn from a point, bring the cursor near a line, arc, circle, ellipse, spline or polyline and it snaps to where the new line meets it at a right angle, marked with a green right angle. Works in Line, Polyline and other commands, when dragging the end of a line or polyline, and through layout viewports. Off by default. |
+| `PAR` | While a line is drawn from a point, rest the cursor on a straight line for a moment to mark it with a plus. When the new line then runs parallel to it, the cursor is held along a dashed ray labelled with its angle, and a typed length places the point that far along. Marks last until the command ends. Works with angle tracking off. Off by default. |
+| `EXT` | A straight line, or a straight polyline segment, ending at the point the command draws from or at a pinned point carries on past that end. Moving out along it holds the cursor on the dotted continuation, labelled with its angle, and snaps to where it meets what is drawn, where two continuations meet, and where an angle lock's ray crosses one. A length typed while on it places the point that far past the line's end. Off by default. |
+| `NEAR` | Where no other snap is near, the cursor lands on the closest point of whatever is under it: a line, arc, circle, ellipse, spline or polyline, or the lines of a block, dimension or leader. Works in every command and when dragging a grip. Off by default. |
 
-### Guides while drawing
+A closed polyline also snaps at the middle of the area it encloses, its arcs weighed in so a rounded shape gets its true centre.
 
-| Control bar | What it does |
+These snaps compete by distance: the one nearest the cursor wins. A perpendicular point under the cursor wins over a parallel lock, unless a length is being typed along the ray.
+
+### Tracking
+
+| Setting | What it does |
 |---|---|
-| `ANGL` | When the cursor comes close to one of these angles from the last point, it locks onto that direction, shown as a dashed ray. While it is locked, type a length and press Enter to place the point that far along. |
-| `Pins` | Rest the cursor on a snap point for a moment to pin it. A pinned point sends out horizontal and vertical guide lines, and the cursor snaps onto them and to where they cross. |
-| `Dist` | Lets the last pinned point act as a start point: when the cursor locks onto an angle from the pin, type a length and press Enter to place the point that far from it. Needs vector pins. |
+| `ANGL` | When the cursor comes close to one of these angles from the last point, it locks onto that direction, shown as a dashed ray. While it is locked, type a length and press Enter to place the point that far along. When several rays are in reach — an angle step, a marked line, a continuation — the nearest to the cursor wins. |
+| `PINS` | Rest the cursor on a snap point for a moment to pin it, marked with a green plus. A pinned point sends out horizontal and vertical guide lines, and the cursor snaps onto them and to where they cross. |
+| `DIST` | Under `PINS`, and faded while pins are off. Lets the last pinned point act as a start point: when the cursor locks onto an angle from the pin, type a length and press Enter to place the point that far from it. |
 
-### Typing and selecting
+### Grid
 
-| Control bar | What it does |
+| Setting | What it does |
 |---|---|
-| `Rel` | A typed X,Y point is measured from the last point picked, as if it started with @. Backspace removes the @ for a point in the drawing's own coordinates. With it off, type @ yourself for an offset. |
-| `Lasso` | Press and drag on empty space to draw a free-form loop around what you want, instead of a rectangle. What the loop takes in is selected. |
+| `GRID` | Shows the background grid. Its spacing changes as you zoom. Turning it off doesn't stop snapping to the grid. |
+| `SNAP` | The cursor jumps to the nearest grid point, marked with an accent plus, so the points you pick land on round coordinates. A snap to an object near the cursor still wins. The grid step follows the zoom. |
 
-### Display
+### Input and display
 
-| Control bar | What it does |
+| Setting | What it does |
 |---|---|
-| `Grid` | Shows the background grid. Its spacing changes as you zoom. Turning it off doesn't stop snapping to the grid. |
+| `REL` | A typed X,Y point is measured from the last point picked, as if it started with @. Backspace removes the @ for a point in the drawing's own coordinates. With it off, type @ yourself for an offset. |
+| `LASSO` | Press and drag on empty space to draw a free-form loop around what you want, instead of a rectangle. What the loop takes in is selected. |
 | `LWT` | Draws lines at their lineweight, so heavier lines look thicker. With it off every line is drawn thin, which can make a dense drawing easier to read. |
 
 **ANGL** has its own row for the step: pick 10°, 20°, 30°, 45° or 90°, or choose **Custom** and type any angle from 1° to 180°.
 
-Tangent snap, relative input and the lasso are off by default. **Reset to defaults** puts every setting back to how it starts.
+## In the control bar
+
+`LWT`, `GRID`, `SNAP`, `ANGL`, `PINS`, `DIST`, `REL` and `LASSO` are buttons on the bar. The object snaps live in a list behind the button with a square and a small grip at its corner, next to the gear; it is lit while object snap is on. Each row of the list shows the mark the canvas uses for it, its name and a tick. A divider sets **Object snap** apart, and the rows beneath it fade while it is off. Press **F3** at any time, even mid-command or while typing, to switch object snap on and off.
+
+Defaults: object snap, intersection, grid display, pins, distance tracking and lineweights are on; angle tracking starts at 45°. Snap to grid, tangent, perpendicular, parallel, extension, nearest, relative input and the lasso are off. **Reset to defaults** puts every setting back to how it starts.
+
+---
+
+*Related: [Vector Pins](https://kulmanlab.com/docs/interface/vector-pins/), [Distance Tracking](https://kulmanlab.com/docs/interface/distance-tracking/), [Grid & Snap](https://kulmanlab.com/docs/interface/grid-snap/), [Coordinate Entry](https://kulmanlab.com/docs/interface/coordinate-entry/)*
 
 ---
 
@@ -5778,7 +5798,7 @@ When the cursor is locked to an angle tracking ray, typing a number gives a dist
 <!-- Source: /docs/interface/distance-tracking/ -->
 # Distance Tracking
 
-**Distance Tracking** lets you place a point by typing an exact length instead of clicking. It is controlled by the **Dist** toggle in the control bar, next to [Pins](https://kulmanlab.com/docs/interface/vector-pins/) and ANGL, and it is **on by default** with the setting persisting across sessions.
+**Distance Tracking** lets you place a point by typing an exact length instead of clicking. It is controlled by the **Dist** toggle in the control bar, next to [Pins](https://kulmanlab.com/docs/vector-pins/) and ANGL, and it is **on by default** with the setting persisting across sessions. In the [Drafting Settings](https://kulmanlab.com/docs/commands/object-snap-settings/) window it hangs under **Pins** and fades while pins are off.
 
 What it adds is narrow but useful: it lets the **most recent vector pin** act as the anchor that angle tracking measures from. Without it, a command can only measure from a point it has already collected itself — which means the *first* point of a shape has nothing to measure from at all.
 
@@ -5788,7 +5808,7 @@ Distance Tracking is not self-contained. Two other toggles have to be in the rig
 
 | Toggle | Role |
 |--------|------|
-| **Pins** | Supplies the reference point. Hover a snap point for 500 ms to pin it — see [Vector Pins](https://kulmanlab.com/docs/interface/vector-pins/). |
+| **Pins** | Supplies the reference point. Hover a snap point for 500 ms to pin it — see [Vector Pins](https://kulmanlab.com/docs/vector-pins/). |
 | **ANGL** | Supplies the angle. Distance tracking only becomes available once the cursor is angle-locked, so ANGL must be set to a step (10°, 20°, 30°, 45°, 90°, Custom) rather than Off. |
 | **Dist** | Allows the pin to be used as the anchor rather than only the command's own point. |
 
@@ -5809,7 +5829,7 @@ So Dist can never be active while Pins is inactive, but you can keep pin trackin
 
 1. Turn on **Pins**, **Dist**, and set **ANGL** to an angle step.
 2. Start a command that asks for a point — [Line](https://kulmanlab.com/docs/commands/line/), [Circle](https://kulmanlab.com/docs/commands/circle/), [Rectangle](https://kulmanlab.com/docs/commands/rectangle/), and so on.
-3. **Pin a reference point**: hover an existing snap point until the marker turns into a filled square.
+3. **Pin a reference point**: hover an existing snap point until the marker turns into a green plus.
 4. Move the cursor away from the pin at roughly the angle you want. When it comes close to one of the ANGL steps, the direction **locks** — a tracking indicator appears from the pin.
 5. **Type the length** and press **Enter** or **Space**. The point is placed exactly that far from the pin, along the locked angle.
 
@@ -5858,8 +5878,8 @@ Distance tracking is available in every command that asks you to pick points:
 
 ## See also
 
-- [Vector Pins](https://kulmanlab.com/docs/interface/vector-pins/) — pinning points and tracking along their reference lines
-- [Grid & Snap](https://kulmanlab.com/docs/interface/grid-snap/) — the other precision aids in the control bar
+- [Vector Pins](https://kulmanlab.com/docs/vector-pins/) — pinning points and tracking along their reference lines
+- [Grid & Snap](https://kulmanlab.com/docs/grid-snap/) — the other precision aids in the control bar
 - [Distance](https://kulmanlab.com/docs/commands/distance/) — measuring an existing distance rather than typing a new one
 
 ---
@@ -5878,7 +5898,7 @@ The two toggles are independent — you can show the grid without snapping, snap
 
 ## Enabling grid and snap
 
-Click **Grid** or **Snap** in the control bar toolbar. Active state is highlighted. Settings are persisted across sessions.
+Click **Grid** or **Snap** in the control bar toolbar. Active state is highlighted. Settings are persisted across sessions. **Grid** is on and **Snap** off to begin with. Both are also in the **Grid** group of the [Drafting Settings](https://kulmanlab.com/docs/commands/object-snap-settings/) window, and the object snaps — including the **Object snap** switch, **F3** — are covered there too.
 
 When **Snap** is enabled, the grid automatically switches its display from lines to **dots** — the dots mark the exact points the cursor will snap to.
 
@@ -5897,7 +5917,7 @@ This means every snap point lands on a round coordinate in model space — no fl
 
 ## Snap priority
 
-**Endpoint and intersection snaps always take priority over the grid.** The cursor snaps to a grid point only when it is not near any geometry snap candidate (endpoint, midpoint, center, or intersection).
+**Snaps to the drawing always take priority over the grid.** The cursor snaps to a grid point only when it is not near any geometry snap candidate (endpoint, midpoint, center, intersection, or an object snap you have switched on such as tangent or perpendicular). A grid snap is marked with an accent plus, while snaps to the drawing are green.
 
 This means you can draw with snap-to-grid enabled and still snap precisely to existing geometry when the cursor passes close enough to it. The grid is a fallback, not an override.
 
@@ -6179,13 +6199,13 @@ Text labels are stored as **MTEXT** entities in the DXF file. Bold and italic us
 
 **Vector Pins** are a drawing aid that lets you align new geometry with existing points without drawing construction lines. Hover a snap point for half a second to *pin* it — the pin then projects invisible horizontal and vertical reference lines, and the cursor snaps onto them whenever it comes close. It is KulmanLab CAD's equivalent of object snap tracking in desktop CAD applications.
 
-The feature is controlled by the **Pins** toggle in the control bar (next to Grid, Snap, and ANGL). It is **on by default**, and the setting persists across sessions.
+The feature is controlled by the **Pins** toggle in the control bar (next to Grid, Snap, and ANGL). It is **on by default**, and the setting persists across sessions. It is also listed under **Tracking** in the [Drafting Settings](https://kulmanlab.com/docs/commands/object-snap-settings/) window.
 
 ## Pinning a point
 
 1. Start a command that asks for a point — [Line](https://kulmanlab.com/docs/commands/line/), [Circle](https://kulmanlab.com/docs/commands/circle/), [Move](https://kulmanlab.com/docs/commands/move/), and so on.
 2. Move the cursor over a snap point of existing geometry — an endpoint, midpoint, or center marker.
-3. **Hold the cursor still for 500 ms.** The marker turns into a filled accent **square** — the point is now pinned.
+3. **Hold the cursor still for 500 ms.** The marker turns into a green **plus** — the point is now pinned.
 4. Repeat to pin as many points as you need. Each pin keeps projecting its reference lines.
 
 Pinning also works outside a command: hovering a **grip** of a selected entity pins it the same way.
@@ -6211,7 +6231,7 @@ Snapped coordinates are taken directly from the pin, so alignment is exact — n
 
 ## Snap priority
 
-Regular geometry snaps — endpoint, midpoint, center, and intersection — **take precedence** over pin reference lines. If the cursor is closer to a point snap than to a reference line, the point snap wins. Pin tracking fills the gaps between geometry, it never blocks snapping to the geometry itself.
+Regular geometry snaps — endpoint, midpoint, center, intersection and the other object snaps — **take precedence** over pin reference lines. If the cursor is closer to a point snap than to a reference line, the point snap wins. Pin tracking fills the gaps between geometry, it never blocks snapping to the geometry itself.
 
 ## Combining with angle lock
 
@@ -6240,7 +6260,7 @@ Within a single command you can pin, draw, pin again, and keep going — pins su
 Draw a line that starts directly below a circle's center:
 
 1. Type `line` (or click the Line button).
-2. Hover the circle's **center marker** for half a second — it becomes an accent square.
+2. Hover the circle's **center marker** for half a second — it becomes a green plus.
 3. Move the cursor down: near the circle's vertical, the cursor locks onto the dashed reference line.
 4. Click — the line starts exactly at the circle's X coordinate.
 5. Continue the line as usual; the pin stays available for the next points.
@@ -6250,7 +6270,8 @@ Draw a line that starts directly below a circle's center:
 - The 500 ms hover works on any snap marker the cursor can reach — including snap points that appear mid-command.
 - Hovering a point that is already pinned does nothing; there is no unpin-by-hover. Clear pins with **Escape** or by toggling **Pins** off.
 - The snap distance for reference lines is the same 12 screen pixels used by regular point snapping, so the feel is consistent at any zoom level.
-- Pinned points render as accent squares in place of their regular snap markers.
+- Pinned points render as green pluses in place of their regular snap markers, so a pin stays visible instead of being covered by a filled square.
+- With the **Extension** snap on, a straight line that ends at a pinned point carries on past it as a dotted continuation the cursor can follow.
 
 ---
 
@@ -6350,7 +6371,7 @@ Welcome to the **KulmanLab CAD** command reference. [KulmanLab CAD](https://kulm
 | [Zoom In](https://kulmanlab.com/docs/commands/zoom-in/) | Zoom the viewport in |
 | [Zoom Out](https://kulmanlab.com/docs/commands/zoom-out/) | Zoom the viewport out |
 | [Fit](https://kulmanlab.com/docs/commands/fit/) | Fit all entities into the viewport |
-| [Object Snap Settings](https://kulmanlab.com/docs/commands/object-snap-settings/) | Every control bar setting in one window |
+| [Object Snap Settings](https://kulmanlab.com/docs/commands/object-snap-settings/) | Drafting settings: object snaps, tracking, grid and input in one window |
 
 ## Measure
 

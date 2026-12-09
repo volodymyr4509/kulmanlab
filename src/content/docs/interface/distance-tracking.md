@@ -8,7 +8,7 @@ order: 3
 
 # Distance Tracking
 
-**Distance Tracking** lets you place a point by typing an exact length instead of clicking. It is controlled by the **Dist** toggle in the control bar, next to [Pins](../vector-pins/) and ANGL, and it is **on by default** with the setting persisting across sessions.
+**Distance Tracking** lets you place a point by typing an exact length instead of clicking. It is controlled by the **Dist** toggle in the control bar, next to [Pins](../vector-pins/) and ANGL, and it is **on by default** with the setting persisting across sessions. In the [Drafting Settings](../../commands/object-snap-settings/) window it hangs under **Pins** and fades while pins are off.
 
 What it adds is narrow but useful: it lets the **most recent vector pin** act as the anchor that angle tracking measures from. Without it, a command can only measure from a point it has already collected itself — which means the *first* point of a shape has nothing to measure from at all.
 
@@ -39,7 +39,7 @@ So Dist can never be active while Pins is inactive, but you can keep pin trackin
 
 1. Turn on **Pins**, **Dist**, and set **ANGL** to an angle step.
 2. Start a command that asks for a point — [Line](../../commands/line/), [Circle](../../commands/circle/), [Rectangle](../../commands/rectangle/), and so on.
-3. **Pin a reference point**: hover an existing snap point until the marker turns into a filled square.
+3. **Pin a reference point**: hover an existing snap point until the marker turns into a green plus.
 4. Move the cursor away from the pin at roughly the angle you want. When it comes close to one of the ANGL steps, the direction **locks** — a tracking indicator appears from the pin.
 5. **Type the length** and press **Enter** or **Space**. The point is placed exactly that far from the pin, along the locked angle.
 

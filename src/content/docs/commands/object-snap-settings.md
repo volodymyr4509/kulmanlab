@@ -1,7 +1,7 @@
 ---
-title: "ObjectSnapSettings Command — Every Control Bar Setting in One Window"
-description: "The ObjectSnapSettings command opens one window with every control bar setting — snapping, tangent snap, angle tracking, pins, typed input, lasso and display — each explained beside the list with a small drawing."
-keywords: ["object snap settings CAD", "tangent snap CAD", "object snap", "kulmanlab"]
+title: "ObjectSnapSettings Command — Drafting Settings in One Window"
+description: "The ObjectSnapSettings command opens the Drafting Settings window — object snaps, angle tracking, pins, grid, typed input, lasso and display — each explained beside the list with a small drawing."
+keywords: ["object snap settings CAD", "tangent snap CAD", "perpendicular snap CAD", "drafting settings", "object snap", "kulmanlab"]
 group: interface
 order: 9
 ---
@@ -9,42 +9,58 @@ order: 9
 
 # Object Snap Settings
 
-The `objectsnapsettings` command opens one window that holds every control bar setting. Each setting is explained beside the list, with a small drawing. Open it with the gear button in the control bar, or type `objectsnapsettings`. A setting changed here is the same as switching its button in the bar.
+The `objectsnapsettings` command opens the **Drafting Settings** window, which holds every control bar setting. Each setting is explained beside the list, with a small drawing drawn the way the canvas draws it. Open it with the gear button in the control bar, or type `objectsnapsettings`. A setting changed here is the same as switching its button in the bar.
 
 ## The settings
 
-### Where the cursor lands
+The window has four groups. Under **Object snaps**, every snap sits indented below the **OSNAP** switch and fades while that switch is off, keeping its tick so it comes back as it was.
 
-| Control bar | What it does |
+### Object snaps
+
+| Setting | What it does |
 |---|---|
-| `Snap` | The cursor jumps to the nearest grid point, so the points you pick land on round coordinates. A snap to an object near the cursor still wins. The grid step follows the zoom. |
-| `TANG` | While a line is drawn from a point, bring the cursor near where it would just touch a circle, arc, ellipse or spline and it snaps there. Works in Line, Polyline and other commands, and when dragging the end of a line or polyline. |
+| `OSNAP` | Turns every snap to the drawing on or off at once: points, intersections, tangents, perpendiculars, parallels, extensions and nearest points. Each keeps its own setting. Snap to grid, pins and angle tracking aren't affected. Also toggled with **F3**. On by default. |
+| `INT` | The cursor snaps to where two lines, arcs, circles or other shapes cross. While the cursor is held on an angle, it also snaps to where that direction crosses something drawn. On by default. |
+| `TANG` | While a line is drawn from a point, bring the cursor near where it would just touch a circle, arc, ellipse or spline and it snaps there. Works in Line, Polyline and other commands, and when dragging the end of a line or polyline. Off by default. |
+| `PERP` | While a line is drawn from a point, bring the cursor near a line, arc, circle, ellipse, spline or polyline and it snaps to where the new line meets it at a right angle, marked with a green right angle. Works in Line, Polyline and other commands, when dragging the end of a line or polyline, and through layout viewports. Off by default. |
+| `PAR` | While a line is drawn from a point, rest the cursor on a straight line for a moment to mark it with a plus. When the new line then runs parallel to it, the cursor is held along a dashed ray labelled with its angle, and a typed length places the point that far along. Marks last until the command ends. Works with angle tracking off. Off by default. |
+| `EXT` | A straight line, or a straight polyline segment, ending at the point the command draws from or at a pinned point carries on past that end. Moving out along it holds the cursor on the dotted continuation, labelled with its angle, and snaps to where it meets what is drawn, where two continuations meet, and where an angle lock's ray crosses one. A length typed while on it places the point that far past the line's end. Off by default. |
+| `NEAR` | Where no other snap is near, the cursor lands on the closest point of whatever is under it: a line, arc, circle, ellipse, spline or polyline, or the lines of a block, dimension or leader. Works in every command and when dragging a grip. Off by default. |
 
-### Guides while drawing
+A closed polyline also snaps at the middle of the area it encloses, its arcs weighed in so a rounded shape gets its true centre.
 
-| Control bar | What it does |
+These snaps compete by distance: the one nearest the cursor wins. A perpendicular point under the cursor wins over a parallel lock, unless a length is being typed along the ray.
+
+### Tracking
+
+| Setting | What it does |
 |---|---|
-| `ANGL` | When the cursor comes close to one of these angles from the last point, it locks onto that direction, shown as a dashed ray. While it is locked, type a length and press Enter to place the point that far along. |
-| `Pins` | Rest the cursor on a snap point for a moment to pin it. A pinned point sends out horizontal and vertical guide lines, and the cursor snaps onto them and to where they cross. |
-| `Dist` | Lets the last pinned point act as a start point: when the cursor locks onto an angle from the pin, type a length and press Enter to place the point that far from it. Needs vector pins. |
+| `ANGL` | When the cursor comes close to one of these angles from the last point, it locks onto that direction, shown as a dashed ray. While it is locked, type a length and press Enter to place the point that far along. When several rays are in reach — an angle step, a marked line, a continuation — the nearest to the cursor wins. |
+| `PINS` | Rest the cursor on a snap point for a moment to pin it, marked with a green plus. A pinned point sends out horizontal and vertical guide lines, and the cursor snaps onto them and to where they cross. |
+| `DIST` | Under `PINS`, and faded while pins are off. Lets the last pinned point act as a start point: when the cursor locks onto an angle from the pin, type a length and press Enter to place the point that far from it. |
 
-### Typing and selecting
+### Grid
 
-| Control bar | What it does |
+| Setting | What it does |
 |---|---|
-| `Rel` | A typed X,Y point is measured from the last point picked, as if it started with @. Backspace removes the @ for a point in the drawing's own coordinates. With it off, type @ yourself for an offset. |
-| `Lasso` | Press and drag on empty space to draw a free-form loop around what you want, instead of a rectangle. What the loop takes in is selected. |
+| `GRID` | Shows the background grid. Its spacing changes as you zoom. Turning it off doesn't stop snapping to the grid. |
+| `SNAP` | The cursor jumps to the nearest grid point, marked with an accent plus, so the points you pick land on round coordinates. A snap to an object near the cursor still wins. The grid step follows the zoom. |
 
-### Display
+### Input and display
 
-| Control bar | What it does |
+| Setting | What it does |
 |---|---|
-| `Grid` | Shows the background grid. Its spacing changes as you zoom. Turning it off doesn't stop snapping to the grid. |
+| `REL` | A typed X,Y point is measured from the last point picked, as if it started with @. Backspace removes the @ for a point in the drawing's own coordinates. With it off, type @ yourself for an offset. |
+| `LASSO` | Press and drag on empty space to draw a free-form loop around what you want, instead of a rectangle. What the loop takes in is selected. |
 | `LWT` | Draws lines at their lineweight, so heavier lines look thicker. With it off every line is drawn thin, which can make a dense drawing easier to read. |
 
 **ANGL** has its own row for the step: pick 10°, 20°, 30°, 45° or 90°, or choose **Custom** and type any angle from 1° to 180°.
 
-Tangent snap, relative input and the lasso are off by default. **Reset to defaults** puts every setting back to how it starts.
+## In the control bar
+
+`LWT`, `GRID`, `SNAP`, `ANGL`, `PINS`, `DIST`, `REL` and `LASSO` are buttons on the bar. The object snaps live in a list behind the button with a square and a small grip at its corner, next to the gear; it is lit while object snap is on. Each row of the list shows the mark the canvas uses for it, its name and a tick. A divider sets **Object snap** apart, and the rows beneath it fade while it is off. Press **F3** at any time, even mid-command or while typing, to switch object snap on and off.
+
+Defaults: object snap, intersection, grid display, pins, distance tracking and lineweights are on; angle tracking starts at 45°. Snap to grid, tangent, perpendicular, parallel, extension, nearest, relative input and the lasso are off. **Reset to defaults** puts every setting back to how it starts.
 
 ---
 
