@@ -80,7 +80,7 @@ What each receiving application then does with it still varies — DXF support d
 
 ## DXF units
 
-The **DXF units** list under the lists says which unit the file declares: millimeters (the default), centimeters, meters, inches, feet or unitless. The numbers are written exactly as drawn; only the declared unit changes, which is what a laser cutter or another CAD tool reads to size the part. Your last choice is offered again until the page is reloaded.
+The **DXF units** list under the lists says which unit the file declares: millimeters (the default), centimeters, meters, inches, feet or unitless. The numbers are written exactly as drawn; only the declared unit changes, which is what a laser cutter or another CAD tool reads to size the part. The list starts from the **Units** row in [Options](../options/) each time Export Manager opens; a unit picked here is for that export only, and the next one starts from Options again.
 
 ## Exported file name
 

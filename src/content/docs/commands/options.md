@@ -1,0 +1,28 @@
+---
+title: "Options Command — Theme, Accent Colour, Language and DXF Units"
+description: "The Options command opens a small window for the app's own preferences — theme, accent colour, language and the DXF unit — applied at once and kept for you, not per drawing."
+keywords: ["CAD options", "dark mode CAD", "accent colour", "change language CAD", "DXF units", "kulmanlab"]
+group: overview
+order: 3
+---
+
+# Options
+
+The `options` command opens a small window with the app's own preferences. Open it with the gear in the top toolbar, or type `options` (or `op`). These settings belong to you, not to a drawing: they are kept in the browser and apply to every file.
+
+## The preferences
+
+| Row | What it does |
+|---|---|
+| **Theme** | Dark or Light, picked from a list. |
+| **Accent color** | The colour of selections, active buttons and highlights. The sample shows the current one; **Pick color…** opens a picker with ten suggested accents that read on both themes, or choose any colour you like. |
+| **Language** | The language of the interface, each shown under its own name. |
+| **Units** | The unit a DXF export says the drawing is in: millimeters, centimeters, meters, inches, feet or unitless. [Export Manager](../export-manager/) starts from it each time it opens. |
+
+## Trying a change
+
+A change shows at once, on the canvas too. **OK** keeps it. Any other way out — **Cancel**, the ✕, a click outside the window, or **Escape** — puts everything back as it was when you opened the window. **Reset to defaults** returns every row to how the app starts.
+
+---
+
+*Related: [Export Manager](../export-manager/), [Object Snap Settings](../object-snap-settings/), [Help](../help/)*

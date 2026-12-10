@@ -2254,7 +2254,7 @@ The **Style** list has three rows: text styles, leader styles and dimension styl
 
 **Linear Dimensions** covers linear, aligned, and continued dimensions: they are one entity type created by three different commands. Radius, diameter, and angular dimensions each get their own row.
 
-This is what makes a cut file straightforward. Untick Text, the dimension rows, Leaders, and Hatches, and **Export DXF** gives you cut geometry and nothing else — see [preparing a DXF for laser cutting](https://kulmanlab.com/blog/prepare-dxf-for-laser-cutting/).
+This is what makes a cut file straightforward. Untick Text, the dimension rows, Leaders, and Hatches, and **Export DXF** gives you cut geometry and nothing else — see [preparing a DXF for laser cutting](/blog/prepare-dxf-for-laser-cutting/).
 
 ## Choosing a format
 
@@ -2296,11 +2296,11 @@ Every entity type is included:
 
 The file is written as AC1032 DXF, so a drawing exported from KulmanLab opens with its annotation intact in other DXF-capable tools rather than arriving as bare geometry.
 
-What each receiving application then does with it still varies — DXF support differs between tools, and an older one may ignore entities a newer one reads. If a drawing has to look identical everywhere, [Print Manager](https://kulmanlab.com/docs/commands/print-manager/) captures it as a PDF or image instead.
+What each receiving application then does with it still varies — DXF support differs between tools, and an older one may ignore entities a newer one reads. If a drawing has to look identical everywhere, [Print Manager](https://kulmanlab.com/docs/print-manager/) captures it as a PDF or image instead.
 
 ## DXF units
 
-The **DXF units** list under the lists says which unit the file declares: millimeters (the default), centimeters, meters, inches, feet or unitless. The numbers are written exactly as drawn; only the declared unit changes, which is what a laser cutter or another CAD tool reads to size the part. Your last choice is offered again until the page is reloaded.
+The **DXF units** list under the lists says which unit the file declares: millimeters (the default), centimeters, meters, inches, feet or unitless. The numbers are written exactly as drawn; only the declared unit changes, which is what a laser cutter or another CAD tool reads to size the part. The list starts from the **Units** row in [Options](https://kulmanlab.com/docs/options/) each time Export Manager opens; a unit picked here is for that export only, and the next one starts from Options again.
 
 ## Exported file name
 
@@ -2315,13 +2315,13 @@ The downloaded file is named after the current drawing file (e.g. `myplan.json`)
 | Preserves layers & linetypes | Yes | No (rendered flat) |
 | Captures dimensions & leaders | Yes | Yes |
 
-Use **Export Manager** when you need an editable file. Use [Print Manager](https://kulmanlab.com/docs/commands/print-manager/) when you need a visual snapshot.
+Use **Export Manager** when you need an editable file. Use [Print Manager](https://kulmanlab.com/docs/print-manager/) when you need a visual snapshot.
 
 ## Related commands
 
-- [Import](https://kulmanlab.com/docs/commands/import/) — open a DXF or JSON file
-- [Print Manager](https://kulmanlab.com/docs/commands/print-manager/) — export the canvas as a PNG, JPEG, WebP, or PDF image
-- [File Manager](https://kulmanlab.com/docs/commands/file-manager/) — browse drawings saved in browser storage
+- [Import](https://kulmanlab.com/docs/import/) — open a DXF or JSON file
+- [Print Manager](https://kulmanlab.com/docs/print-manager/) — export the canvas as a PNG, JPEG, WebP, or PDF image
+- [File Manager](https://kulmanlab.com/docs/file-manager/) — browse drawings saved in browser storage
 
 ---
 
@@ -2875,39 +2875,27 @@ Hatches **export** to DXF as `HATCH` entities. The boundary loops go out with th
 <!-- Source: /docs/commands/help/ -->
 # Help
 
-Opens the in-app help panel with a summary of all keyboard shortcuts, navigation tips, and general usage.
+Opens the in-app help window and exits. It is a short note about sending ideas and bug reports, plus the details a report needs.
 
 ## How to use
 
-Click the **Help** toolbar button or type `help` in the terminal. The help panel opens immediately and the command exits.
+Click the **Help** toolbar button or type `help` in the terminal. Close it with **Got It**.
 
-## What's in the help panel
+## What's in the window
 
-**Navigation**
+- **Contact** — an invitation to send ideas and bug reports, with the email address and a **Copy email** button.
+- **Details** — what a report needs: the build version, browser and its full version where it will say, system, screen and window size, languages, storage used, the drawing's size and the snap settings in use.
+- **Copy details** — copies those details with English names, whatever language the app is in, ready to paste into a message.
 
-- Scroll to zoom at the cursor; drag with the middle button to pan.
-- Double-click the middle button to fit the whole drawing on screen.
+The tips that used to be here live elsewhere now: these docs, the prompt at the bottom of the screen that always says what the active command expects next, and [Object Snap Settings](https://kulmanlab.com/docs/object-snap-settings/).
 
-**Commands**
+## Contact
 
-- Just start typing a command name: **Tab** cycles the suggestions, **Enter** or **Space** runs it.
-- **Enter** or **Space** with nothing typed repeats the last command; **↑** / **↓** recall earlier ones.
-- The bottom bar always shows what the active command expects next.
-- **Escape** cancels the command or clears the selection.
+Questions, bug reports, or feature requests?
 
-**Selection** — drag to the right to select only what is fully inside, to the left to select anything the box touches.
+📧 **kulmanlab@gmail.com**
 
-**Drawing**
-
-- The cursor snaps to nearby endpoints and intersections.
-- Move far enough in one direction to lock the angle (45° steps by default), then type a length and press **Enter**.
-- Most prompts accept typed values: a point as X,Y, a radius, an angle or a scale factor.
-
-**Files** — every change is saved in the browser automatically; reopen earlier drawings from the [File Manager](https://kulmanlab.com/docs/commands/file-manager/). Export to `.dxf` for other CAD apps, or to `.json` to keep everything as it is.
-
-**Layouts** — right-click a layout tab to rename or delete it, or to set up its page. [ViewportRectangle](https://kulmanlab.com/docs/commands/viewport-rectangle/) and [ViewportCopy](https://kulmanlab.com/docs/commands/viewport-copy/) only work on a layout tab.
-
-The panel also shows the build version, with a button to copy it.
+We read every message.
 
 ---
 
@@ -4090,9 +4078,13 @@ These snaps compete by distance: the one nearest the cursor wins. A perpendicula
 
 ## In the control bar
 
-`LWT`, `GRID`, `SNAP`, `ANGL`, `PINS`, `DIST`, `REL` and `LASSO` are buttons on the bar. The object snaps live in a list behind the button with a square and a small grip at its corner, next to the gear; it is lit while object snap is on. Each row of the list shows the mark the canvas uses for it, its name and a tick. A divider sets **Object snap** apart, and the rows beneath it fade while it is off. Press **F3** at any time, even mid-command or while typing, to switch object snap on and off.
+`LWT`, `GRID`, `SNAP`, `ANGL`, `PINS`, `DIST`, `REL`, `LASSO` and `LOCK` are buttons on the bar, drawn as signs rather than words: grey while off, the accent colour while on. Hover one to see its name, and for `ANGL` the angle in use. The tags in this window name the same buttons. The object snaps live in a list behind the button with a square and a small grip at its corner, next to the gear; it is lit while object snap is on. Each row of the list shows the mark the canvas uses for it, its name and a tick. A divider sets **Object snap** apart, and the rows beneath it fade while it is off. A row that is only unticked doesn't fade; only rows whose switch above them is off do. Press **F3** at any time, even mid-command or while typing, to switch object snap on and off.
 
 Defaults: object snap, intersection, grid display, pins, distance tracking and lineweights are on; angle tracking starts at 45°. Snap to grid, tangent, perpendicular, parallel, extension, nearest, relative input and the lasso are off. **Reset to defaults** puts every setting back to how it starts.
+
+---
+
+*Related: [Vector Pins](https://kulmanlab.com/docs/interface/vector-pins/), [Distance Tracking](https://kulmanlab.com/docs/interface/distance-tracking/), [Grid & Snap](https://kulmanlab.com/docs/interface/grid-snap/), [Coordinate Entry](https://kulmanlab.com/docs/interface/coordinate-entry/)*
 
 ---
 
@@ -4171,6 +4163,30 @@ The distance stays set while the command runs, and is offered again the next tim
 
 ---
 
+<!-- Source: /docs/commands/options/ -->
+# Options
+
+The `options` command opens a small window with the app's own preferences. Open it with the gear in the top toolbar, or type `options` (or `op`). These settings belong to you, not to a drawing: they are kept in the browser and apply to every file.
+
+## The preferences
+
+| Row | What it does |
+|---|---|
+| **Theme** | Dark or Light, picked from a list. |
+| **Accent color** | The colour of selections, active buttons and highlights. The sample shows the current one; **Pick color…** opens a picker with ten suggested accents that read on both themes, or choose any colour you like. |
+| **Language** | The language of the interface, each shown under its own name. |
+| **Units** | The unit a DXF export says the drawing is in: millimeters, centimeters, meters, inches, feet or unitless. [Export Manager](https://kulmanlab.com/docs/export-manager/) starts from it each time it opens. |
+
+## Trying a change
+
+A change shows at once, on the canvas too. **OK** keeps it. Any other way out — **Cancel**, the ✕, a click outside the window, or **Escape** — puts everything back as it was when you opened the window. **Reset to defaults** returns every row to how the app starts.
+
+---
+
+*Related: [Export Manager](https://kulmanlab.com/docs/export-manager/), [Object Snap Settings](https://kulmanlab.com/docs/object-snap-settings/), [Help](https://kulmanlab.com/docs/help/)*
+
+---
+
 <!-- Source: /docs/commands/page-manager/ -->
 # PageManager
 
@@ -4195,6 +4211,7 @@ Changing the paper size or scale rescales all existing viewports in the layout p
 ## Notes
 
 - PageManager only applies to paper layouts. It is not available in model space.
+- Switching between Model and a layout ends the command that is running, as Escape does, because its points belong to the space it started in.
 - To add a new layout, click the **+** button in the tab bar at the bottom.
 - To rename or delete a layout, right-click its tab.
 - To reorder layouts, drag a tab along the tab bar and let go where it should sit; Model stays first. The new order is saved, can be undone, and is written to DXF.
@@ -6372,6 +6389,7 @@ Welcome to the **KulmanLab CAD** command reference. [KulmanLab CAD](https://kulm
 | [Zoom Out](https://kulmanlab.com/docs/commands/zoom-out/) | Zoom the viewport out |
 | [Fit](https://kulmanlab.com/docs/commands/fit/) | Fit all entities into the viewport |
 | [Object Snap Settings](https://kulmanlab.com/docs/commands/object-snap-settings/) | Drafting settings: object snaps, tracking, grid and input in one window |
+| [Options](https://kulmanlab.com/docs/commands/options/) | Theme, accent colour, language and DXF unit |
 
 ## Measure
 

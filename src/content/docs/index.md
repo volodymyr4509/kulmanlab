@@ -102,6 +102,7 @@ Welcome to the **KulmanLab CAD** command reference. [KulmanLab CAD](https://kulm
 | [Zoom Out](./commands/zoom-out/) | Zoom the viewport out |
 | [Fit](./commands/fit/) | Fit all entities into the viewport |
 | [Object Snap Settings](./commands/object-snap-settings/) | Drafting settings: object snaps, tracking, grid and input in one window |
+| [Options](./commands/options/) | Theme, accent colour, language and DXF unit |
 
 ## Measure
 

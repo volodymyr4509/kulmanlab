@@ -58,7 +58,7 @@ These snaps compete by distance: the one nearest the cursor wins. A perpendicula
 
 ## In the control bar
 
-`LWT`, `GRID`, `SNAP`, `ANGL`, `PINS`, `DIST`, `REL` and `LASSO` are buttons on the bar. The object snaps live in a list behind the button with a square and a small grip at its corner, next to the gear; it is lit while object snap is on. Each row of the list shows the mark the canvas uses for it, its name and a tick. A divider sets **Object snap** apart, and the rows beneath it fade while it is off. Press **F3** at any time, even mid-command or while typing, to switch object snap on and off.
+`LWT`, `GRID`, `SNAP`, `ANGL`, `PINS`, `DIST`, `REL`, `LASSO` and `LOCK` are buttons on the bar, drawn as signs rather than words: grey while off, the accent colour while on. Hover one to see its name, and for `ANGL` the angle in use. The tags in this window name the same buttons. The object snaps live in a list behind the button with a square and a small grip at its corner, next to the gear; it is lit while object snap is on. Each row of the list shows the mark the canvas uses for it, its name and a tick. A divider sets **Object snap** apart, and the rows beneath it fade while it is off. A row that is only unticked doesn't fade; only rows whose switch above them is off do. Press **F3** at any time, even mid-command or while typing, to switch object snap on and off.
 
 Defaults: object snap, intersection, grid display, pins, distance tracking and lineweights are on; angle tracking starts at 45°. Snap to grid, tangent, perpendicular, parallel, extension, nearest, relative input and the lasso are off. **Reset to defaults** puts every setting back to how it starts.
 
