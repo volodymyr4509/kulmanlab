@@ -1,48 +1,26 @@
 ---
 title: Help-Befehl
-description: Öffnet das In-App-Hilfe-Panel in KulmanLab CAD. Zeigt Tastenkombinationen, Navigationshinweise und Kontaktinformationen.
-keywords: [CAD, Hilfe, Tastenkombinationen, Kontakt, kulmanlab]
+description: "Öffnet das In-App-Hilfefenster in KulmanLab CAD: ein Hinweis, wie Sie Ideen und Fehlerberichte senden, mit den technischen Details, die ein Bericht braucht, und einer Schaltfläche zum Kopieren."
+keywords: [CAD, Hilfe, Kontakt, Fehlerbericht, kulmanlab]
 group: overview
 order: 2
 ---
 
 # Help
 
-Öffnet das In-App-Hilfe-Panel mit einer Übersicht aller Tastenkombinationen, Navigationshinweise und allgemeinen Nutzungshinweisen.
+Öffnet das In-App-Hilfefenster und endet. Es ist ein kurzer Hinweis zum Senden von Ideen und Fehlerberichten, dazu die Details, die ein Bericht braucht.
 
 ## So verwenden Sie es
 
-Klicken Sie auf die Schaltfläche **Help** in der Symbolleiste oder geben Sie `Hilfe` im Terminal ein. Das Hilfe-Panel öffnet sich sofort und der Befehl endet.
+Klicken Sie auf die Schaltfläche **Help** in der Symbolleiste oder geben Sie `Hilfe` im Terminal ein. Schließen Sie es mit **Verstanden**.
 
-## Inhalt des Hilfe-Panels
+## Inhalt des Fensters
 
-**Navigation**
+- **Kontakt** — eine Einladung, Ideen und Fehlerberichte zu senden, mit der E-Mail-Adresse und einer Schaltfläche **E-Mail kopieren**.
+- **Details** — was ein Bericht braucht: die Build-Version, Browser und seine vollständige Version, wo er sie verrät, System, Bildschirm- und Fenstergröße, Sprachen, belegter Speicher, die Größe der Zeichnung und die verwendeten Fangeinstellungen.
+- **Details kopieren** — kopiert diese Details mit englischen Namen, in welcher Sprache die App auch läuft, bereit zum Einfügen in eine Nachricht.
 
-- Mit dem Scrollrad am Mauszeiger zoomen; mit der mittleren Maustaste ziehen, um die Ansicht zu verschieben.
-- Doppelklick mit der mittleren Taste passt die ganze Zeichnung ins Fenster ein.
-
-**Befehle**
-
-- Tippen Sie einfach einen Befehlsnamen ein: **Tab** wechselt durch die Vorschläge, **Enter** oder **Space** führt ihn aus.
-- **Enter** oder **Space** ohne Eingabe wiederholt den letzten Befehl; **↑** / **↓** rufen frühere wieder auf.
-- Die untere Leiste zeigt immer, was der aktive Befehl als Nächstes erwartet.
-- **Escape** bricht den Befehl ab oder hebt die Auswahl auf.
-
-**Auswahl** — nach rechts ziehen, um nur auszuwählen, was vollständig innerhalb liegt, nach links, um alles auszuwählen, was der Rahmen berührt.
-
-**Zeichnen**
-
-- Der Cursor rastet an nahen Endpunkten und Schnittpunkten ein.
-- Bewegen Sie ihn weit genug in eine Richtung, um den Winkel zu sperren (standardmäßig 45°-Schritte), geben Sie dann eine Länge ein und drücken Sie **Enter**.
-- Die meisten Abfragen akzeptieren getippte Werte: einen Punkt als X,Y, einen Radius, einen Winkel oder einen Skalierfaktor.
-
-**Dateien** — jede Änderung wird automatisch im Browser gespeichert; frühere Zeichnungen öffnen Sie über den [File Manager](../file-manager/) wieder. Exportieren Sie nach `.dxf` für andere CAD-Programme oder nach `.json`, um alles so zu behalten, wie es ist.
-
-**Layouts** — Rechtsklick auf einen Layout-Tab, um ihn umzubenennen, zu löschen oder seine Seite einzurichten. [ViewportRectangle](../viewport-rectangle/) und [ViewportCopy](../viewport-copy/) funktionieren nur auf einem Layout-Tab.
-
-Das Panel zeigt außerdem die Build-Version mit einer Schaltfläche zum Kopieren.
-
----
+Die Tipps, die früher hier standen, finden Sie jetzt woanders: in dieser Dokumentation, in der Eingabeaufforderung am unteren Bildschirmrand, die immer anzeigt, was der aktive Befehl als Nächstes erwartet, und unter [Object Snap Settings](../object-snap-settings/).
 
 ## Kontakt
 

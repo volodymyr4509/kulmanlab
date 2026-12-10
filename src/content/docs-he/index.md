@@ -102,6 +102,7 @@ order: 1
 | [Zoom Out](./commands/zoom-out/) | הקטנת התצוגה של חלון התצוגה |
 | [Fit](./commands/fit/) | התאמת כל הישויות לתוך חלון התצוגה |
 | [Object Snap Settings](./commands/object-snap-settings/) | הגדרות שרטוט: הצמדה לאובייקטים, מעקב, רשת וקלט בחלון אחד |
+| [Options](./commands/options/) | ערכת נושא, צבע הדגשה, שפה ויחידת DXF |
 
 ## מדידה
 

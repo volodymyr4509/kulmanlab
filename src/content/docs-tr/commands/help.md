@@ -1,48 +1,26 @@
 ---
 title: Help Komutu
-description: KulmanLab CAD'de uygulama içi yardım panelini açın. Klavye kısayollarını, gezinme ipuçlarını ve iletişim bilgilerini gösterir.
-keywords: [CAD, yardım, klavye kısayolları, iletişim, kulmanlab]
+description: "KulmanLab CAD'de uygulama içi yardım penceresini açın: fikirlerin ve hata bildirimlerinin nasıl gönderileceğine dair bir not, bir bildirimin ihtiyaç duyduğu teknik ayrıntılar ve bunları kopyalamak için bir düğme."
+keywords: [CAD, yardım, iletişim, hata bildirimi, kulmanlab]
 group: overview
 order: 2
 ---
 
 # Help
 
-Tüm klavye kısayollarının, gezinme ipuçlarının ve genel kullanımın özetini içeren uygulama içi yardım panelini açar.
+Uygulama içi yardım penceresini açar ve çıkar. Fikir ve hata bildirimi göndermeye dair kısa bir nottur; bir bildirimin ihtiyaç duyduğu ayrıntıları da içerir.
 
 ## Nasıl kullanılır
 
-Araç çubuğundaki **Help** düğmesine tıklayın veya terminale `Yardım` yazın. Yardım paneli hemen açılır ve komut sona erer.
+Araç çubuğundaki **Help** düğmesine tıklayın ya da terminale `help` yazın. **Anladım** ile kapatın.
 
-## Yardım panelinde neler var
+## Penceredekiler
 
-**Gezinme**
+- **İletişim** — fikir ve hata bildirimi göndermeye davet, e-posta adresi ve bir **E-postayı kopyala** düğmesi.
+- **Ayrıntılar** — bir bildirimin ihtiyaç duyduğu şeyler: derleme sürümü, tarayıcı ve bildirdiği yerde tam sürümü, sistem, ekran ve pencere boyutu, diller, kullanılan depolama, çizimin boyutu ve kullanımdaki yakalama ayarları.
+- **Ayrıntıları kopyala** — uygulama hangi dilde olursa olsun bu ayrıntıları İngilizce adlarla kopyalar, bir mesaja yapıştırmaya hazır.
 
-- Fare tekerleği imleçte yakınlaştırır; görünümü kaydırmak için orta tuşla sürükleyin.
-- Tüm çizimi ekrana sığdırmak için orta tuşa çift tıklayın.
-
-**Komutlar**
-
-- Bir komut adı yazmaya başlamanız yeterli: **Tab** öneriler arasında gezinir, **Enter** veya **Boşluk** çalıştırır.
-- Hiçbir şey yazmadan **Enter** veya **Boşluk** son komutu tekrarlar; **↑** / **↓** öncekileri getirir.
-- Alt çubuk, etkin komutun ne beklediğini her zaman gösterir.
-- **Escape** komutu iptal eder veya seçimi temizler.
-
-**Seçim** — yalnızca tamamen kutunun içinde kalanları seçmek için sağa, kutunun değdiği her şey için sola sürükleyin.
-
-**Çizim**
-
-- İmleç yakındaki uç noktalara ve kesişimlere yapışır.
-- Açıyı kilitlemek için imleci bir yönde yeterince ilerletin (varsayılan 45° adımlar), sonra bir uzunluk yazıp **Enter** tuşuna basın.
-- Çoğu istem yazılan değerleri kabul eder: X,Y biçiminde nokta, yarıçap, açı veya ölçek çarpanı.
-
-**Dosyalar** — her değişiklik tarayıcıya otomatik kaydedilir; önceki çizimleri [File Manager](../file-manager/)'dan yeniden açın. Çizimi başka CAD uygulamaları için `.dxf`, her şeyi olduğu gibi korumak için `.json` olarak dışa aktarın.
-
-**Yerleşimler** — yeniden adlandırmak, silmek veya sayfasını ayarlamak için yerleşim sekmesine sağ tıklayın. [ViewportRectangle](../viewport-rectangle/) ve [ViewportCopy](../viewport-copy/) yalnızca yerleşim sekmesinde çalışır.
-
-Panel ayrıca derleme sürümünü, kopyalama düğmesiyle birlikte gösterir.
-
----
+Burada eskiden bulunan ipuçları artık başka yerlerde: bu belgeler, ekranın altındaki ve etkin komutun sırada ne beklediğini her zaman söyleyen istem ve [Object Snap Settings](../object-snap-settings/).
 
 ## İletişim
 

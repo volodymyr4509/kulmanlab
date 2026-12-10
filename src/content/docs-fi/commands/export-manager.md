@@ -80,7 +80,7 @@ Se, mitä kukin vastaanottava sovellus sillä sitten tekee, vaihtelee yhä — D
 
 ## DXF-yksiköt
 
-Luetteloiden alla oleva **DXF-yksiköt**-valikko kertoo, minkä yksikön tiedosto ilmoittaa: Millimetrit (oletus), Senttimetrit, Metrit, Tuumat, Jalat tai Ei yksikköä. Luvut kirjoitetaan täsmälleen piirretyssä muodossa; vain ilmoitettu yksikkö muuttuu, ja juuri sen perusteella laserleikkuri tai muu CAD-työkalu määrittää kappaleen koon. Viimeisin valintasi tarjotaan uudelleen, kunnes sivu ladataan uudelleen.
+Luetteloiden alla oleva **DXF-yksiköt**-valikko kertoo, minkä yksikön tiedosto ilmoittaa: Millimetrit (oletus), Senttimetrit, Metrit, Tuumat, Jalat tai Ei yksikköä. Luvut kirjoitetaan täsmälleen piirretyssä muodossa; vain ilmoitettu yksikkö muuttuu, ja juuri sen perusteella laserleikkuri tai muu CAD-työkalu määrittää kappaleen koon. Luettelo alkaa [Asetusten](../options/) **Yksiköt**-rivin arvosta aina, kun Vienninhallinta avataan; tässä valittu yksikkö koskee vain sitä vientiä, ja seuraava alkaa taas Asetuksista.
 
 ## Viedyn tiedoston nimi
 

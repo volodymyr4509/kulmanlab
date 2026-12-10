@@ -68,7 +68,7 @@ Všechny úpravy se provádějí na kopiích. **OK** použije přejmenování, p
 
 ## Kompatibilita s DXF
 
-KulmanLab importuje a exportuje záznamy `MLEADERSTYLE`. Název, šipka, velikost šipky, mezera u zalomení, výška textu, uchycení textu, rámeček a příznak anotativnosti se přenášejí jako pole pojmenovaného stylu. Při exportu ukazuje skupina `342` na TextStyle, jehož písmo, tučné, kurzíva a výška odpovídají LeaderStyle, s návratem na `Standard`, pokud žádný styl neodpovídá. Tento odkaz v DXF nedělá z rychlého předvyplnění v aplikaci živý odkaz. Jediné nastavení Text Attachment se zapisuje do levého i pravého pole uchycení, takže zůstává správné, i když odkazová čára změní stranu v AutoCADu.
+KulmanLab importuje a exportuje záznamy `MLEADERSTYLE`. Název, šipka, velikost šipky, mezera u zalomení, výška textu, uchycení textu, rámeček a příznak anotativnosti se přenášejí jako pole pojmenovaného stylu. Při exportu ukazuje skupina `342` na TextStyle, jehož písmo, tučné, kurzíva a výška odpovídají LeaderStyle, s návratem na `Standard`, pokud žádný styl neodpovídá. Tento odkaz v DXF nedělá z rychlého předvyplnění v aplikaci živý odkaz. Jediné nastavení Text Attachment se zapisuje do levého i pravého pole uchycení, takže zůstává správné, i když odkazová čára změní stranu.
 
 ## Související příkazy
 

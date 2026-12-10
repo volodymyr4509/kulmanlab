@@ -117,4 +117,4 @@ Sekcja **Właściwości** zawiera także wyrównanie poziome, szerokość odnies
 
 ## DXF — element MTEXT
 
-Etykiety są zapisywane jako encje **MTEXT**. Pogrubienie i kursywa używają `\f`, podkreślenie `\L`/`\l`, przekreślenie `\K`/`\k`, a wysokości znaków `\H`. Zachowywane są również szerokość odniesienia, interlinia, wyrównanie akapitu, obrót i punkt zaczepienia. Ramka jest eksportowana z flagą MTEXT i skalą obramowania zgodną z AutoCAD. Zobacz [StylTekstu](../text-style/) i [Menedżer czcionek](../font-manager/).
+Etykiety są zapisywane jako encje **MTEXT**. Pogrubienie i kursywa używają `\f`, podkreślenie `\L`/`\l`, przekreślenie `\K`/`\k`, a wysokości znaków `\H`. Zachowywane są również szerokość odniesienia, interlinia, wyrównanie akapitu, obrót i punkt zaczepienia. Ramka jest eksportowana z flagą MTEXT i skalą obramowania. Zobacz [StylTekstu](../text-style/) i [Menedżer czcionek](../font-manager/).

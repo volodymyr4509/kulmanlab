@@ -80,7 +80,7 @@ Was das empfangende Programm dann daraus macht, ist weiterhin unterschiedlich �
 
 ## DXF-Einheiten
 
-Die Liste **DXF-Einheiten** unter den Listen legt fest, welche Einheit die Datei angibt: Millimeter (Standard), Zentimeter, Meter, Zoll, Fuß oder Ohne Einheit. Die Zahlen werden genau wie gezeichnet geschrieben; nur die angegebene Einheit ändert sich, und diese liest ein Laserschneider oder ein anderes CAD-Werkzeug, um das Teil zu dimensionieren. Ihre letzte Wahl wird wieder angeboten, bis die Seite neu geladen wird.
+Die Liste **DXF-Einheiten** unter den Listen legt fest, welche Einheit die Datei angibt: Millimeter (Standard), Zentimeter, Meter, Zoll, Fuß oder Ohne Einheit. Die Zahlen werden genau wie gezeichnet geschrieben; nur die angegebene Einheit ändert sich, und diese liest ein Laserschneider oder ein anderes CAD-Werkzeug, um das Teil zu dimensionieren. Die Liste beginnt bei jedem Öffnen des Exportmanagers mit der Zeile **Einheiten** in den [Optionen](../options/); eine hier gewählte Einheit gilt nur für diesen Export, und der nächste beginnt wieder bei den Optionen.
 
 ## Name der exportierten Datei
 

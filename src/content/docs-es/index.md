@@ -102,6 +102,7 @@ Bienvenido a la referencia de comandos de **KulmanLab CAD**. [KulmanLab CAD](htt
 | [Zoom Out](./commands/zoom-out/) | Aleja la ventana gráfica |
 | [Fit](./commands/fit/) | Ajusta todas las entidades a la ventana gráfica |
 | [Object Snap Settings](./commands/object-snap-settings/) | Parámetros de dibujo: referencias a objetos, rastreo, rejilla y entrada en una sola ventana |
+| [Options](./commands/options/) | Tema, color de acento, idioma y unidad DXF |
 
 ## Medir
 

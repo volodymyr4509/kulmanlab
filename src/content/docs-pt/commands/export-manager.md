@@ -80,7 +80,7 @@ O que cada aplicação receptora faz com ele depois ainda varia — o suporte a 
 
 ## Unidades DXF
 
-A lista **Unidades DXF**, abaixo das listas, define qual unidade o arquivo declara: Milímetros (o padrão), Centímetros, Metros, Polegadas, Pés ou Sem unidade. Os números são gravados exatamente como desenhados; só muda a unidade declarada, que é o que uma cortadora a laser ou outra ferramenta CAD lê para dimensionar a peça. Sua última escolha é oferecida novamente até a página ser recarregada.
+A lista **Unidades DXF**, abaixo das listas, define qual unidade o arquivo declara: Milímetros (o padrão), Centímetros, Metros, Polegadas, Pés ou Sem unidade. Os números são gravados exatamente como desenhados; só muda a unidade declarada, que é o que uma cortadora a laser ou outra ferramenta CAD lê para dimensionar a peça. A lista parte da linha **Unidades** em [Opções](../options/) toda vez que o Export Manager abre; uma unidade escolhida aqui vale só para aquela exportação, e a próxima parte de Opções de novo.
 
 ## Nome do arquivo exportado
 

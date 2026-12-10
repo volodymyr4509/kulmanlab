@@ -117,4 +117,4 @@ Under **Egenskaper** visas även vågrät justering, referensbredd, radavstånd 
 
 ## DXF — MTEXT-entitet
 
-Textetiketter lagras som **MTEXT**. Fetstil och kursiv använder `\f`, understrykning `\L`/`\l`, genomstrykning `\K`/`\k` och teckenvisa höjder `\H`. Referensbredd, radavstånd, styckejustering, rotation och fästpunkt bevaras också. Ram exporteras med MTEXT-ramflaggan och en AutoCAD-kompatibel kantskala. Se [Textstil](../text-style/) och [Teckensnittshanteraren](../font-manager/).
+Textetiketter lagras som **MTEXT**. Fetstil och kursiv använder `\f`, understrykning `\L`/`\l`, genomstrykning `\K`/`\k` och teckenvisa höjder `\H`. Referensbredd, radavstånd, styckejustering, rotation och fästpunkt bevaras också. Ram exporteras med MTEXT-ramflaggan och en kantskala. Se [Textstil](../text-style/) och [Teckensnittshanteraren](../font-manager/).

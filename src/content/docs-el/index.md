@@ -102,6 +102,7 @@ order: 1
 | [Zoom Out](./commands/zoom-out/) | Σμίκρυνση του viewport |
 | [Fit](./commands/fit/) | Προσαρμόζει όλα τα αντικείμενα στο viewport |
 | [Object Snap Settings](./commands/object-snap-settings/) | Ρυθμίσεις σχεδίασης: έλξη αντικειμένων, ανίχνευση, πλέγμα και είσοδος σε ένα παράθυρο |
+| [Options](./commands/options/) | Θέμα, χρώμα έμφασης, γλώσσα και μονάδα DXF |
 
 ## Μέτρηση
 

@@ -61,4 +61,4 @@ Phần **Thuộc tính** cũng có căn ngang, chiều rộng tham chiếu, giã
 
 ## DXF — thực thể MTEXT
 
-Nhãn được lưu dưới dạng thực thể **MTEXT**. Đậm và nghiêng dùng `\f`, gạch chân dùng `\L`/`\l`, gạch ngang dùng `\K`/`\k`, còn chiều cao từng ký tự dùng `\H`. Chiều rộng tham chiếu, giãn dòng, căn đoạn, xoay và điểm đính kèm cũng được bảo toàn. Khung được xuất bằng cờ khung MTEXT và tỷ lệ viền tương thích AutoCAD. Xem [KiểuChữ](../text-style/) và [Trình quản lý phông](../font-manager/).
+Nhãn được lưu dưới dạng thực thể **MTEXT**. Đậm và nghiêng dùng `\f`, gạch chân dùng `\L`/`\l`, gạch ngang dùng `\K`/`\k`, còn chiều cao từng ký tự dùng `\H`. Chiều rộng tham chiếu, giãn dòng, căn đoạn, xoay và điểm đính kèm cũng được bảo toàn. Khung được xuất bằng cờ khung MTEXT và tỷ lệ viền. Xem [KiểuChữ](../text-style/) và [Trình quản lý phông](../font-manager/).

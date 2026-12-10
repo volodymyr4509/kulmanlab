@@ -102,6 +102,7 @@ Välkommen till **KulmanLab CAD**-kommandoreferensen. [KulmanLab CAD](https://ku
 | [Zoom Out](./commands/zoom-out/) | Zooma ut viewporten |
 | [Fit](./commands/fit/) | Anpassa alla entiteter till viewporten |
 | [Object Snap Settings](./commands/object-snap-settings/) | Ritinställningar: objektfästen, spårning, rutnät och inmatning i ett fönster |
+| [Alternativ](./commands/options/) | Tema, accentfärg, språk och DXF-enhet |
 
 ## Mät
 

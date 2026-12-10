@@ -1,48 +1,26 @@
 ---
 title: Comando Help
-description: Apri il pannello di aiuto in-app in KulmanLab CAD. Mostra scorciatoie da tastiera, suggerimenti per la navigazione e informazioni di contatto.
-keywords: [CAD, help, scorciatoie tastiera, contatto, kulmanlab]
+description: "Apre la finestra di aiuto in-app di KulmanLab CAD: una nota su come inviare idee e segnalazioni di bug, con i dettagli tecnici che una segnalazione richiede e un pulsante per copiarli."
+keywords: [CAD, help, contatto, segnalazione bug, kulmanlab]
 group: overview
 order: 2
 ---
 
 # Help
 
-Apre il pannello di aiuto in-app con un riepilogo di tutte le scorciatoie da tastiera, suggerimenti per la navigazione e utilizzo generale.
+Apre la finestra di aiuto in-app ed esce. È una breve nota su come inviare idee e segnalazioni di bug, con i dettagli che una segnalazione richiede.
 
 ## Come usarlo
 
-Clicca il pulsante **Help** nella barra degli strumenti o digita `Aiuto` nel terminale. Il pannello di aiuto si apre immediatamente e il comando termina.
+Clicca il pulsante **Help** nella barra degli strumenti o digita `Aiuto` nel terminale. Chiudila con **Ho capito**.
 
-## Cosa c'è nel pannello di aiuto
+## Cosa c'è nella finestra
 
-**Navigazione**
+- **Contatti** — un invito a inviare idee e segnalazioni di bug, con l’indirizzo e-mail e un pulsante **Copia e-mail**.
+- **Dettagli** — ciò che serve a una segnalazione: la versione della build, il browser e la sua versione completa dove la indica, il sistema, le dimensioni di schermo e finestra, le lingue, lo spazio usato, le dimensioni del disegno e le impostazioni di snap in uso.
+- **Copia i dettagli** — copia questi dettagli con nomi in inglese, qualunque sia la lingua dell’app, pronti da incollare in un messaggio.
 
-- La rotellina esegue lo zoom sul cursore; trascina con il tasto centrale per spostare la vista.
-- Doppio clic con il tasto centrale per adattare tutto il disegno allo schermo.
-
-**Comandi**
-
-- Inizia a digitare il nome di un comando: **Tab** scorre i suggerimenti, **Invio** o **Spazio** lo esegue.
-- **Invio** o **Spazio** senza digitare nulla ripete l'ultimo comando; **↑** / **↓** richiamano i precedenti.
-- La barra in basso mostra sempre cosa si aspetta il comando attivo.
-- **Escape** annulla il comando o cancella la selezione.
-
-**Selezione** — trascina verso destra per selezionare solo ciò che è interamente nel riquadro, verso sinistra per selezionare tutto ciò che il riquadro tocca.
-
-**Disegno**
-
-- Il cursore si aggancia a estremità e intersezioni vicine.
-- Sposta il cursore abbastanza in una direzione per bloccare l'angolo (passi di 45° per impostazione predefinita), poi digita una lunghezza e premi **Invio**.
-- La maggior parte dei prompt accetta valori digitati: un punto come X,Y, un raggio, un angolo o un fattore di scala.
-
-**File** — ogni modifica viene salvata automaticamente nel browser; riapri i disegni precedenti dal [Gestore file](../file-manager/). Esporta in `.dxf` per altri programmi CAD, o in `.json` per conservare tutto così com'è.
-
-**Layout** — clic destro su una scheda di layout per rinominarla, eliminarla o impostarne la pagina. [FinestraRettangolare](../viewport-rectangle/) e [CopiaFinestra](../viewport-copy/) funzionano solo in una scheda di layout.
-
-Il pannello mostra anche la versione build, con un pulsante per copiarla.
-
----
+I suggerimenti che stavano qui ora si trovano altrove: questa documentazione, il prompt in fondo allo schermo che dice sempre cosa si aspetta il comando attivo, e [Object Snap Settings](../object-snap-settings/).
 
 ## Contatto
 

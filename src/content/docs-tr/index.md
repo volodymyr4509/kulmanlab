@@ -102,6 +102,7 @@ order: 1
 | [Zoom Out](./commands/zoom-out/) | Görünümü uzaklaştırır |
 | [Fit](./commands/fit/) | Tüm nesneleri görünüm penceresine sığdırır |
 | [Object Snap Settings](./commands/object-snap-settings/) | Çizim ayarları: nesne yakalama, izleme, ızgara ve giriş tek pencerede |
+| [Options](./commands/options/) | Tema, vurgu rengi, dil ve DXF birimi |
 
 ## Ölçüm
 

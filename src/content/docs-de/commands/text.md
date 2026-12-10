@@ -117,4 +117,4 @@ Unter **Eigenschaften** stehen außerdem horizontale Ausrichtung, Referenzbreite
 
 ## DXF — MTEXT-Entität
 
-Textbeschriftungen werden als **MTEXT** gespeichert. Fett und Kursiv verwenden `\f`, Unterstreichen `\L`/`\l`, Durchstreichen `\K`/`\k` und zeichenweise Höhen `\H`. Referenzbreite, Zeilenabstand, Absatzausrichtung, Drehung und Anheftung werden ebenfalls rundgeführt. Ein Textrahmen wird mit dem MTEXT-Rahmenflag und einem AutoCAD-kompatiblen Randmaßstab exportiert. Siehe auch [Textstil](../text-style/) und [Schriftartenmanager](../font-manager/).
+Textbeschriftungen werden als **MTEXT** gespeichert. Fett und Kursiv verwenden `\f`, Unterstreichen `\L`/`\l`, Durchstreichen `\K`/`\k` und zeichenweise Höhen `\H`. Referenzbreite, Zeilenabstand, Absatzausrichtung, Drehung und Anheftung werden ebenfalls rundgeführt. Ein Textrahmen wird mit dem MTEXT-Rahmenflag und einem Randmaßstab exportiert. Siehe auch [Textstil](../text-style/) und [Schriftartenmanager](../font-manager/).

@@ -29,6 +29,7 @@ Kâğıt boyutunu veya ölçeği değiştirmek, konumları doğru kalsın diye y
 ## Notlar
 
 - PageManager yalnızca kâğıt yerleşimlerine uygulanır. Model uzayında kullanılamaz.
+- Model ile bir yerleşim arasında geçiş yapmak, çalışan komutu Escape gibi sonlandırır; çünkü noktaları başladığı uzaya aittir.
 - Yeni bir yerleşim eklemek için alttaki sekme çubuğunda **+** düğmesine tıklayın.
 - Bir yerleşimi yeniden adlandırmak veya silmek için sekmesine sağ tıklayın.
 - Yerleşimleri yeniden sıralamak için bir sekmeyi sekme çubuğu boyunca sürükleyip olması gereken yere bırakın; Model ilk sırada kalır. Yeni sıra kaydedilir, geri alınabilir ve DXF'e yazılır.

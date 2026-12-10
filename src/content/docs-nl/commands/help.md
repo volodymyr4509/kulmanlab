@@ -1,48 +1,26 @@
 ---
 title: Help-commando
-description: Open het Help-paneel in de app in KulmanLab CAD. Toont toetsenbordsnelkoppelingen, navigatietips en contactgegevens.
-keywords: [CAD, help, toetsenbordsnelkoppelingen, contact, kulmanlab]
+description: "Open het Help-venster in de app in KulmanLab CAD: een notitie over hoe je ideeën en bugmeldingen stuurt, met de technische details die een melding nodig heeft en een knop om ze te kopiëren."
+keywords: [CAD, help, contact, bugmelding, kulmanlab]
 group: overview
 order: 2
 ---
 
 # Help
 
-Opent het Help-paneel in de app met een overzicht van alle toetsenbordsnelkoppelingen, navigatietips en algemeen gebruik.
+Opent het Help-venster in de app en sluit af. Het is een korte notitie over het sturen van ideeën en bugmeldingen, plus de details die een melding nodig heeft.
 
 ## Gebruik
 
-Klik op de werkbalkknop **Help** of typ `Help` in de terminal. Het Help-paneel opent onmiddellijk en het commando sluit af.
+Klik op de werkbalkknop **Help** of typ `Help` in de terminal. Sluit het met **Begrepen**.
 
-## Wat staat er in het Help-paneel
+## Wat staat er in het venster
 
-**Navigatie**
+- **Contact** — een uitnodiging om ideeën en bugmeldingen te sturen, met het e-mailadres en een knop **E-mail kopiëren**.
+- **Details** — wat een melding nodig heeft: de buildversie, browser en waar mogelijk de volledige versie, systeem, scherm- en venstergrootte, talen, gebruikte opslag, de grootte van de tekening en de gebruikte snapinstellingen.
+- **Details kopiëren** — kopieert die details met Engelse namen, in welke taal de app ook staat, klaar om in een bericht te plakken.
 
-- Scrollen zoomt op de cursor; slepen met de middelste knop verschuift het beeld.
-- Dubbelklik met de middelste knop om de hele tekening passend te tonen.
-
-**Opdrachten**
-
-- Begin gewoon een commandonaam te typen: **Tab** bladert door de suggesties, **Enter** of **Spatie** voert hem uit.
-- **Enter** of **Spatie** zonder invoer herhaalt het laatste commando; **↑** / **↓** halen eerdere terug.
-- De onderste balk toont altijd wat het actieve commando verwacht.
-- **Escape** annuleert het commando of wist de selectie.
-
-**Selectie** — sleep naar rechts om alleen te selecteren wat helemaal binnen het kader valt, naar links alles wat het kader raakt.
-
-**Tekenen**
-
-- De cursor snapt naar nabije eindpunten en snijpunten.
-- Beweeg ver genoeg in één richting om de hoek te vergrendelen (standaard stappen van 45°), typ dan een lengte en druk op **Enter**.
-- De meeste prompts accepteren getypte waarden: een punt als X,Y, een straal, een hoek of een schaalfactor.
-
-**Bestanden** — elke wijziging wordt automatisch in de browser opgeslagen; open eerdere tekeningen via [Bestandsbeheer](../file-manager/). Exporteer naar `.dxf` voor andere CAD-programma's, of naar `.json` om alles precies te bewaren.
-
-**Layouts** — klik met rechts op een layouttabblad om het te hernoemen, te verwijderen of de pagina in te stellen. [VensterRechthoek](../viewport-rectangle/) en [VensterKopiëren](../viewport-copy/) werken alleen op een layouttabblad.
-
-Het paneel toont ook de buildversie, met een knop om die te kopiëren.
-
----
+De tips die hier vroeger stonden, staan nu elders: in deze documentatie, in de prompt onderaan het scherm die altijd zegt wat het actieve commando hierna verwacht, en in [Object Snap Settings](../object-snap-settings/).
 
 ## Contact
 

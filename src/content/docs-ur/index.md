@@ -102,6 +102,7 @@ order: 1
 | [Zoom Out](./commands/zoom-out/) | ویوپورٹ زوم آؤٹ کریں |
 | [Fit](./commands/fit/) | ویوپورٹ میں تمام اشیاء فٹ کریں |
 | [Object Snap Settings](./commands/object-snap-settings/) | ڈرافٹنگ ترتیبات: آبجیکٹ اسنیپ، ٹریکنگ، گرڈ اور ان پٹ ایک ونڈو میں |
+| [Options](./commands/options/) | تھیم، نمایاں رنگ، زبان اور DXF اکائی |
 
 ## پیمائش
 

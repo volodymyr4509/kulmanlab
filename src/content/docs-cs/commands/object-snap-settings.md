@@ -58,7 +58,7 @@ Tato uchopení soutěží vzdáleností: vyhrává to nejblíže kurzoru. Kolmý
 
 ## V ovládací liště
 
-`LWT`, `GRID`, `SNAP`, `ANGL`, `PINS`, `DIST`, `REL` a `LASSO` jsou tlačítka v liště. Uchopení objektů jsou v seznamu za tlačítkem se čtvercem a malým uzlem v rohu, vedle ozubeného kola; svítí, když je uchopení objektů zapnuté. Každý řádek seznamu ukazuje značku, kterou pro něj používá plátno, jeho název a zaškrtnutí. Dělicí čára odděluje **Uchopení objektů** a řádky pod ní zesvětlí, když je vypnuté. Stiskem **F3** kdykoli, i uprostřed příkazu nebo při psaní, uchopení objektů zapnete a vypnete.
+`LWT`, `GRID`, `SNAP`, `ANGL`, `PINS`, `DIST`, `REL`, `LASSO` a `LOCK` jsou tlačítka v liště, kreslená jako značky, ne slova: šedá, když jsou vypnutá, a v barvě zvýraznění, když jsou zapnutá. Najetím myší zobrazíte název a u `ANGL` i použitý úhel. Štítky v tomto okně pojmenovávají tytéž tlačítka. Uchopení objektů jsou v seznamu za tlačítkem se čtvercem a malým uzlem v rohu, vedle ozubeného kola; svítí, když je uchopení objektů zapnuté. Každý řádek seznamu ukazuje značku, kterou pro něj používá plátno, jeho název a zaškrtnutí. Dělicí čára odděluje **Uchopení objektů** a řádky pod ní zesvětlí, když je vypnuté. Řádek, který je jen nezaškrtnutý, nesvětlá; světlají jen řádky, jejichž přepínač nad nimi je vypnutý. Stiskem **F3** kdykoli, i uprostřed příkazu nebo při psaní, uchopení objektů zapnete a vypnete.
 
 Výchozí stav: uchopení objektů, průsečík, zobrazení mřížky, špendlíky, sledování vzdálenosti a tloušťky čar jsou zapnuté; sledování úhlu začíná na 45°. Uchopení mřížky, tečna, kolmice, rovnoběžka, prodloužení, nejbližší, relativní vstup a laso jsou vypnuté. **Obnovit výchozí** vrátí všechna nastavení do počátečního stavu.
 

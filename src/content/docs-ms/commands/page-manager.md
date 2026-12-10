@@ -29,6 +29,7 @@ Menukar saiz kertas atau skala mengskala semula semua viewport sedia ada dalam s
 ## Nota
 
 - PageManager hanya terpakai pada susun atur kertas. Ia tidak tersedia dalam ruang model.
+- Menukar antara Model dan susun atur menamatkan arahan yang sedang berjalan, seperti Escape, kerana titiknya milik ruang tempat ia bermula.
 - Untuk menambah susun atur baharu, klik butang **+** dalam bar tab di bahagian bawah.
 - Untuk menamakan semula atau memadam susun atur, klik kanan tabnya.
 - Untuk menyusun semula susun atur, seret tab di sepanjang bar tab dan lepaskan di tempat sepatutnya; Model kekal pertama. Susunan baharu disimpan, boleh dibuat asal dan ditulis ke DXF.

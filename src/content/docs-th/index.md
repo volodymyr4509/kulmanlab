@@ -102,6 +102,7 @@ order: 1
 | [Zoom Out](./commands/zoom-out/) | ย่อพื้นที่แสดงผล |
 | [Fit](./commands/fit/) | จัดวัตถุทั้งหมดให้พอดีกับพื้นที่แสดงผล |
 | [Object Snap Settings](./commands/object-snap-settings/) | การตั้งค่าการเขียนแบบ: สแนปวัตถุ การติดตาม กริด และการป้อนข้อมูลในหน้าต่างเดียว |
+| [Options](./commands/options/) | ธีม สีเน้น ภาษา และหน่วย DXF |
 
 ## วัดขนาด
 

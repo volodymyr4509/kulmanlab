@@ -29,6 +29,7 @@ Kommandoen `Sidebehandler` åpner sideinnstillingsdialogen for et layout, slik a
 ## Merknader
 
 - PageManager gjelder kun papirlayouter. Den er ikke tilgjengelig i modellrommet.
+- Å bytte mellom Model og et layout avslutter kommandoen som kjører, slik Escape gjør, fordi punktene dens hører til rommet den startet i.
 - For å legge til et nytt layout, klikk **+**-knappen i fanelinjen nederst.
 - For å gi nytt navn til eller slette et layout, høyreklikk fanen.
 - For å endre rekkefølgen på layouter drar du en fane langs fanelinjen og slipper den der den skal stå; Model forblir først. Den nye rekkefølgen lagres, kan angres og skrives til DXF.

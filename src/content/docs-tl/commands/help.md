@@ -1,48 +1,26 @@
 ---
 title: Help Command
-description: Buksan ang in-app help panel sa KulmanLab CAD. Nagpapakita ng keyboard shortcuts, navigation tips, at contact information.
-keywords: [CAD, help, keyboard shortcuts, contact, kulmanlab]
+description: "Buksan ang in-app help window sa KulmanLab CAD: isang paalala kung paano magpadala ng mga ideya at bug report, kasama ang mga teknikal na detalyeng kailangan ng ulat at isang button para kopyahin ang mga ito."
+keywords: [CAD, help, contact, bug report, kulmanlab]
 group: overview
 order: 2
 ---
 
 # Help
 
-Binubuksan ang in-app help panel na may buod ng lahat ng keyboard shortcuts, navigation tips, at pangkalahatang paggamit.
+Binubuksan ang in-app help window at lumalabas. Maikling paalala ito tungkol sa pagpapadala ng mga ideya at bug report, kasama ang mga detalyeng kailangan ng ulat.
 
 ## Paano gamitin
 
-I-click ang **Help** toolbar button o i-type ang `Tulong` sa terminal. Agad na magbubukas ang help panel at magsasara ang command.
+I-click ang **Help** toolbar button o i-type ang `help` sa terminal. Isara ito gamit ang **Nakuha**.
 
-## Ano ang laman ng help panel
+## Ano ang nasa window
 
-**Navigation**
+- **Kontak** — imbitasyong magpadala ng mga ideya at bug report, kasama ang email address at isang **Kopyahin ang email** button.
+- **Mga detalye** — ang kailangan ng ulat: bersyon ng build, browser at buong bersyon nito kung saan ito sinasabi, sistema, laki ng screen at window, mga wika, nagamit na storage, laki ng drawing at ang mga snap na ginagamit.
+- **Kopyahin ang mga detalye** — kinokopya ang mga detalyeng iyon sa mga pangalang Ingles, anuman ang wika ng app, handang i-paste sa mensahe.
 
-- Mag-scroll para mag-zoom sa kinaroroonan ng cursor; mag-drag gamit ang gitnang button para mag-pan.
-- I-double-click ang gitnang button para ikasya ang buong guhit sa screen.
-
-**Mga command**
-
-- Mag-type lang ng pangalan ng command: iniikot ng **Tab** ang mga mungkahi, pinatatakbo ito ng **Enter** o **Space**.
-- Inuulit ng **Enter** o **Space** nang walang tina-type ang huling command; binabalikan ng **↑** / **↓** ang mga nauna.
-- Laging ipinapakita ng bar sa ibaba kung ano ang susunod na inaasahan ng aktibong command.
-- Kinakansela ng **Escape** ang command o inaalis ang seleksyon.
-
-**Pagpili** — mag-drag pakanan para piliin lang ang buong nasa loob, pakaliwa para piliin ang anumang madaanan ng box.
-
-**Pagguhit**
-
-- Kumakapit ang cursor sa mga kalapit na endpoint at intersection.
-- Gumalaw nang sapat sa isang direksyon para i-lock ang anggulo (hakbang na 45° bilang default), pagkatapos ay mag-type ng haba at pindutin ang **Enter**.
-- Karamihan ng prompt ay tumatanggap ng na-type na halaga: punto bilang X,Y, radius, anggulo o scale factor.
-
-**Mga file** — kusang naka-save sa browser ang bawat pagbabago; buksan muli ang mga naunang guhit mula sa [File Manager](../file-manager/). Mag-export sa `.dxf` para sa ibang CAD app, o sa `.json` para panatilihin ang lahat gaya ng dati.
-
-**Mga layout** — i-right-click ang tab ng layout para palitan ang pangalan o burahin ito, o ayusin ang pahina nito. Sa tab ng layout lang gumagana ang [ViewportRectangle](../viewport-rectangle/) at [ViewportCopy](../viewport-copy/).
-
-Ipinapakita rin ng panel ang bersyon ng build, na may button para kopyahin ito.
-
----
+Nasa ibang lugar na ngayon ang mga tip na dating narito: ang mga docs na ito, ang prompt sa ibaba ng screen na laging nagsasabi kung ano ang susunod na inaasahan ng aktibong command, at ang [Object Snap Settings](../object-snap-settings/).
 
 ## Contact
 

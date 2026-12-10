@@ -1,48 +1,26 @@
 ---
 title: Polecenie Help
-description: Otwórz wbudowany panel pomocy w KulmanLab CAD. Pokazuje skróty klawiaturowe, wskazówki nawigacyjne i informacje kontaktowe.
-keywords: [CAD, pomoc, skróty klawiaturowe, kontakt, kulmanlab]
+description: "Otwórz okno pomocy w aplikacji KulmanLab CAD: notatka o tym, jak wysyłać pomysły i zgłoszenia błędów, z danymi technicznymi potrzebnymi do zgłoszenia i przyciskiem do ich skopiowania."
+keywords: [CAD, pomoc, kontakt, zgłoszenie błędu, kulmanlab]
 group: overview
 order: 2
 ---
 
 # Help
 
-Otwiera wbudowany panel pomocy z podsumowaniem wszystkich skrótów klawiaturowych, wskazówek nawigacyjnych i ogólnego użytkowania.
+Otwiera okno pomocy w aplikacji i kończy działanie. To krótka notatka o wysyłaniu pomysłów i zgłoszeń błędów oraz dane potrzebne do zgłoszenia.
 
 ## Jak używać
 
-Kliknij przycisk **Help** na pasku narzędzi lub wpisz `Pomoc` w terminalu. Panel pomocy otwiera się natychmiast i polecenie kończy się.
+Kliknij przycisk **Help** na pasku narzędzi lub wpisz `help` w terminalu. Zamknij okno przyciskiem **Rozumiem**.
 
-## Co zawiera panel pomocy
+## Co jest w oknie
 
-**Nawigacja**
+- **Kontakt** — zaproszenie do wysyłania pomysłów i zgłoszeń błędów, z adresem e-mail i przyciskiem **Kopiuj adres e-mail**.
+- **Szczegóły** — to, czego potrzebuje zgłoszenie: wersja kompilacji, przeglądarka i jej pełna wersja, jeśli ją podaje, system, rozmiar ekranu i okna, języki, zajęte miejsce, rozmiar rysunku i używane ustawienia przyciągania.
+- **Kopiuj szczegóły** — kopiuje te szczegóły z angielskimi nazwami, niezależnie od języka aplikacji, gotowe do wklejenia do wiadomości.
 
-- Kółkiem powiększasz w miejscu kursora; środkowym przyciskiem przesuwasz widok.
-- Dwukrotne kliknięcie środkowym przyciskiem mieści cały rysunek na ekranie.
-
-**Polecenia**
-
-- Po prostu zacznij pisać nazwę polecenia: **Tab** przełącza podpowiedzi, **Enter** lub **Spacja** uruchamia.
-- **Enter** lub **Spacja** bez wpisanego tekstu powtarza ostatnie polecenie; **↑** / **↓** przywracają wcześniejsze.
-- Dolny pasek zawsze pokazuje, czego oczekuje aktywne polecenie.
-- **Escape** anuluje polecenie lub czyści zaznaczenie.
-
-**Zaznaczanie** — przeciągnij w prawo, aby zaznaczyć tylko to, co w całości mieści się w ramce; w lewo — wszystko, czego ramka dotyka.
-
-**Rysowanie**
-
-- Kursor przyciąga się do pobliskich końców i przecięć.
-- Odsuń kursor dostatecznie daleko w jednym kierunku, aby zablokować kąt (domyślnie co 45°), potem wpisz długość i naciśnij **Enter**.
-- Większość zapytań przyjmuje wpisane wartości: punkt jako X,Y, promień, kąt lub współczynnik skali.
-
-**Pliki** — każda zmiana zapisuje się w przeglądarce automatycznie; wcześniejsze rysunki otworzysz z [Menedżera plików](../file-manager/). Eksportuj do `.dxf`, aby otworzyć rysunek w innych programach CAD, albo do `.json`, aby zachować wszystko bez zmian.
-
-**Arkusze** — kliknij zakładkę arkusza prawym przyciskiem, aby zmienić nazwę, usunąć go lub ustawić stronę. [ViewportRectangle](../viewport-rectangle/) i [ViewportCopy](../viewport-copy/) działają tylko na zakładce arkusza.
-
-Panel pokazuje też wersję kompilacji wraz z przyciskiem do jej skopiowania.
-
----
+Wskazówki, które były tu dawniej, są teraz gdzie indziej: w tej dokumentacji, w wierszu poleceń na dole ekranu, który zawsze mówi, czego aktywne polecenie oczekuje dalej, oraz w [Object Snap Settings](../object-snap-settings/).
 
 ## Kontakt
 

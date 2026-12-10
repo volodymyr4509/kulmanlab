@@ -29,6 +29,7 @@ Het wijzigen van het papierformaat of de schaal herschaalt alle bestaande viewpo
 ## Opmerkingen
 
 - PageManager is alleen van toepassing op papierlayouts. Het is niet beschikbaar in de modelruimte.
+- Wisselen tussen Model en een layout beëindigt het lopende commando, zoals Escape doet, omdat de punten ervan bij de ruimte horen waarin het begon.
 - Om een nieuwe layout toe te voegen, klikt u op de **+**-knop in de tabbalk onderaan.
 - Om een layout te hernoemen of te verwijderen, klikt u met de rechtermuisknop op de bijbehorende tab.
 - Om layouts te herschikken, sleept u een tabblad langs de tabbalk en laat u het los waar het moet komen; Model blijft vooraan. De nieuwe volgorde wordt opgeslagen, kan ongedaan worden gemaakt en wordt naar DXF geschreven.

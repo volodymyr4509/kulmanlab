@@ -80,7 +80,7 @@ Alıcı uygulamanın bununla ne yapacağı yine de değişir — DXF desteği ar
 
 ## DXF birimleri
 
-Listelerin altındaki **DXF birimleri** listesi dosyanın hangi birimi bildirdiğini belirler: milimetre (varsayılan), santimetre, metre, inç, fit veya birimsiz. Sayılar tam olarak çizildiği gibi yazılır; yalnızca bildirilen birim değişir. Bir lazer kesici veya başka bir CAD aracı parçayı boyutlandırmak için bunu okur. Son seçiminiz, sayfa yeniden yüklenene kadar yeniden sunulur.
+Listelerin altındaki **DXF birimleri** listesi dosyanın hangi birimi bildirdiğini belirler: milimetre (varsayılan), santimetre, metre, inç, fit veya birimsiz. Sayılar tam olarak çizildiği gibi yazılır; yalnızca bildirilen birim değişir. Bir lazer kesici veya başka bir CAD aracı parçayı boyutlandırmak için bunu okur. Liste, Export Manager her açıldığında [Seçenekler](../options/) içindeki **Birimler** satırından başlar; burada seçilen birim yalnızca o dışa aktarım içindir ve bir sonrakisi yine Seçenekler'den başlar.
 
 ## Dışa aktarılan dosyanın adı
 

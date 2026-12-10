@@ -41,7 +41,7 @@ This is what makes a cut file straightforward. Untick Text, the dimension rows, 
 | Format | Extension | Best for | Limitations |
 |--------|-----------|----------|-------------|
 | **JSON** *(native)* | `.json` | Saving work to reopen in KulmanLab CAD | Not compatible with other CAD tools |
-| **DXF** | `.dxf` | Sharing with FreeCAD, LibreCAD, AutoCAD, etc. | How much survives depends on the receiving application |
+| **DXF** | `.dxf` | Sharing with FreeCAD, LibreCAD, etc. | How much survives depends on the receiving application |
 
 **When to use JSON:** anytime you want to save a complete copy of your work. JSON is KulmanLab's native format and preserves every entity exactly — including dimensions, leaders, hatches, and all layer data.
 

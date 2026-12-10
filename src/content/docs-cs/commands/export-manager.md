@@ -41,7 +41,7 @@ Díky tomu je příprava řezného souboru snadná. Odškrtněte Text, řádky k
 | Formát | Přípona | Nejvhodnější pro | Omezení |
 |--------|---------|------------------|---------|
 | **JSON** *(nativní)* | `.json` | Uložení práce pro pozdější otevření v KulmanLab CAD | Nekompatibilní s jinými CAD nástroji |
-| **DXF** | `.dxf` | Sdílení s FreeCAD, LibreCAD, AutoCAD apod. | Kolik se zachová, závisí na přijímající aplikaci |
+| **DXF** | `.dxf` | Sdílení s FreeCAD, LibreCAD apod. | Kolik se zachová, závisí na přijímající aplikaci |
 
 **Kdy použít JSON:** kdykoli chcete uložit úplnou kopii své práce. JSON je nativní formát KulmanLab a zachovává každý objekt přesně — včetně kót, odkazových čar, šraf a všech dat hladin.
 
@@ -80,7 +80,7 @@ Co s ním pak která přijímající aplikace udělá, se stále liší — podp
 
 ## Jednotky DXF
 
-Seznam **Jednotky DXF** pod seznamy určuje, jakou jednotku soubor deklaruje: Milimetry (výchozí), Centimetry, Metry, Palce, Stopy nebo Bez jednotek. Čísla se zapisují přesně tak, jak jsou nakreslena; mění se jen deklarovaná jednotka, podle níž laserová řezačka nebo jiný CAD nástroj určí velikost dílu. Poslední volba se znovu nabízí, dokud se stránka nenačte znovu.
+Seznam **Jednotky DXF** pod seznamy určuje, jakou jednotku soubor deklaruje: Milimetry (výchozí), Centimetry, Metry, Palce, Stopy nebo Bez jednotek. Čísla se zapisují přesně tak, jak jsou nakreslena; mění se jen deklarovaná jednotka, podle níž laserová řezačka nebo jiný CAD nástroj určí velikost dílu. Seznam začíná u řádku **Jednotky** v [Možnostech](../options/) při každém otevření Správce exportu; jednotka vybraná zde platí jen pro tento export a další začíná zase z Možností.
 
 ## Název exportovaného souboru
 

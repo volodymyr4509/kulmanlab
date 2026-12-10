@@ -80,7 +80,7 @@ Hva hvert mottakerprogram så gjør med den, varierer fortsatt — DXF-støtten 
 
 ## DXF-enheter
 
-Listen **DXF-enheter** under de to listene angir hvilken enhet filen oppgir: Millimeter (standard), Centimeter, Meter, Tommer, Fot eller Uten enhet. Tallene skrives nøyaktig som tegnet; bare den oppgitte enheten endres, og det er den en laserskjærer eller et annet CAD-verktøy leser for å dimensjonere delen. Det siste valget ditt foreslås igjen til siden lastes inn på nytt.
+Listen **DXF-enheter** under de to listene angir hvilken enhet filen oppgir: Millimeter (standard), Centimeter, Meter, Tommer, Fot eller Uten enhet. Tallene skrives nøyaktig som tegnet; bare den oppgitte enheten endres, og det er den en laserskjærer eller et annet CAD-verktøy leser for å dimensjonere delen. Listen starter fra raden **Enheter** i [Alternativer](../options/) hver gang Eksportbehandler åpnes; en enhet valgt her gjelder bare den eksporten, og den neste starter fra Alternativer igjen.
 
 ## Navn på eksportert fil
 

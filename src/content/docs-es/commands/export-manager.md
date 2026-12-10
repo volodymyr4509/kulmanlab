@@ -80,7 +80,7 @@ Lo que cada aplicación receptora haga después con él sigue variando: el sopor
 
 ## Unidades DXF
 
-La lista **Unidades DXF**, bajo las listas, indica qué unidad declara el archivo: **Milímetros** (la predeterminada), **Centímetros**, **Metros**, **Pulgadas**, **Pies** o **Sin unidades**. Los números se escriben exactamente como se dibujaron; solo cambia la unidad declarada, que es lo que lee una cortadora láser u otra herramienta CAD para dimensionar la pieza. Tu última elección se vuelve a ofrecer hasta que se recarga la página.
+La lista **Unidades DXF**, bajo las listas, indica qué unidad declara el archivo: **Milímetros** (la predeterminada), **Centímetros**, **Metros**, **Pulgadas**, **Pies** o **Sin unidades**. Los números se escriben exactamente como se dibujaron; solo cambia la unidad declarada, que es lo que lee una cortadora láser u otra herramienta CAD para dimensionar la pieza. La lista parte de la fila **Unidades** de [Opciones](../options/) cada vez que se abre el Gestor de exportación; una unidad elegida aquí vale solo para esa exportación, y la siguiente vuelve a partir de Opciones.
 
 ## Nombre del archivo exportado
 

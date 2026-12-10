@@ -29,6 +29,7 @@ Paperikoon tai mittakaavan muuttaminen skaalaa kaikkia asettelun olemassa olevia
 ## Huomautuksia
 
 - PageManager koskee vain paperiasetteluja. Sitä ei voi käyttää mallitilassa.
+- Siirtyminen Modelin ja asettelun välillä päättää käynnissä olevan komennon, kuten Escape, koska sen pisteet kuuluvat tilaan, jossa se alkoi.
 - Lisätäksesi uuden asettelun, napsauta **+**-painiketta välilehtipalkissa alareunassa.
 - Nimetäksesi uudelleen tai poistaaksesi asettelun, napsauta hiiren oikealla painikkeella sen välilehteä.
 - Järjestä layoutit vetämällä välilehteä välilehtipalkkia pitkin ja vapauttamalla se kohtaan, jossa sen pitää olla; Model pysyy ensimmäisenä. Uusi järjestys tallennetaan, sen voi kumota ja se kirjoitetaan DXF:ään.

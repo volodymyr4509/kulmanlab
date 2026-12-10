@@ -102,6 +102,7 @@ Bem-vindo à referência de comandos do **KulmanLab CAD**. O [KulmanLab CAD](htt
 | [Zoom Out](./commands/zoom-out/) | Reduz a viewport |
 | [Fit](./commands/fit/) | Ajusta todas as entidades na viewport |
 | [Object Snap Settings](./commands/object-snap-settings/) | Configurações de desenho: snaps de objeto, rastreamento, grade e entrada em uma única janela |
+| [Opções](./commands/options/) | Tema, cor de destaque, idioma e unidade DXF |
 
 ## Medir
 

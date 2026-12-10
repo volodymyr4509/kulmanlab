@@ -2261,7 +2261,7 @@ This is what makes a cut file straightforward. Untick Text, the dimension rows, 
 | Format | Extension | Best for | Limitations |
 |--------|-----------|----------|-------------|
 | **JSON** *(native)* | `.json` | Saving work to reopen in KulmanLab CAD | Not compatible with other CAD tools |
-| **DXF** | `.dxf` | Sharing with FreeCAD, LibreCAD, AutoCAD, etc. | How much survives depends on the receiving application |
+| **DXF** | `.dxf` | Sharing with FreeCAD, LibreCAD, etc. | How much survives depends on the receiving application |
 
 **When to use JSON:** anytime you want to save a complete copy of your work. JSON is KulmanLab's native format and preserves every entity exactly — including dimensions, leaders, hatches, and all layer data.
 
@@ -3434,7 +3434,7 @@ All edits are made on copies. **OK** applies renames, additions, deletions, prop
 
 ## DXF compatibility
 
-KulmanLab imports and exports `MLEADERSTYLE` records. Name, arrowhead, arrow size, landing gap, text height, text attachment, frame, and the annotative flag round-trip as named-style fields. On export, group `342` points to the TextStyle whose font, bold, italic, and height match the LeaderStyle, falling back to `Standard` when no style matches. This DXF reference does not make the in-app quick fill a live link. The one Text Attachment setting is written to both the left and right attachment fields so it remains correct when a leader changes sides in AutoCAD.
+KulmanLab imports and exports `MLEADERSTYLE` records. Name, arrowhead, arrow size, landing gap, text height, text attachment, frame, and the annotative flag round-trip as named-style fields. On export, group `342` points to the TextStyle whose font, bold, italic, and height match the LeaderStyle, falling back to `Standard` when no style matches. This DXF reference does not make the in-app quick fill a live link. The one Text Attachment setting is written to both the left and right attachment fields so it remains correct when a leader changes sides.
 
 ## Related commands
 
@@ -5413,7 +5413,7 @@ Text does not have Linetype, Linetype Scale, or Thickness properties.
 
 ## DXF — MTEXT entity
 
-Text labels are stored as **MTEXT** entities in the DXF file. Bold and italic use inline font-switch codes (`\f`), underline uses `\L`/`\l`, strikethrough uses `\K`/`\k`, and per-character height overrides use `\H`. Reference width, line spacing, paragraph alignment, rotation, and attachment also round-trip. A Text frame is exported with the MTEXT frame flag and AutoCAD-compatible border scale.
+Text labels are stored as **MTEXT** entities in the DXF file. Bold and italic use inline font-switch codes (`\f`), underline uses `\L`/`\l`, strikethrough uses `\K`/`\k`, and per-character height overrides use `\H`. Reference width, line spacing, paragraph alignment, rotation, and attachment also round-trip. A Text frame is exported with the MTEXT frame flag and border scale.
 
 ## Related commands
 
@@ -6207,7 +6207,7 @@ Hard line breaks and per-character formatting are stored using the MTEXT format 
 
 ## DXF compatibility
 
-Text labels are stored as **MTEXT** entities in the DXF file. Bold and italic use inline font-switch codes (`\f`), underline uses `\L`/`\l`, strikethrough uses `\K`/`\k`, and per-character height overrides use `\H`. Reference width, line spacing, paragraph alignment, rotation, and attachment also round-trip. A Text frame is exported with the MTEXT frame flag and AutoCAD-compatible border scale.
+Text labels are stored as **MTEXT** entities in the DXF file. Bold and italic use inline font-switch codes (`\f`), underline uses `\L`/`\l`, strikethrough uses `\K`/`\k`, and per-character height overrides use `\H`. Reference width, line spacing, paragraph alignment, rotation, and attachment also round-trip. A Text frame is exported with the MTEXT frame flag and border scale.
 
 ---
 

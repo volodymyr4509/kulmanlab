@@ -58,7 +58,7 @@ Dessa fästen konkurrerar på avstånd: det som är närmast markören vinner. E
 
 ## I kontrollfältet
 
-`LWT`, `GRID`, `SNAP`, `ANGL`, `PINS`, `DIST`, `REL` och `LASSO` är knappar i fältet. Objektfästena finns i en lista bakom knappen med en kvadrat och ett litet handtag i hörnet, bredvid kugghjulet; den lyser medan objektfäste är på. Varje rad i listan visar märket arbetsytan använder för det, dess namn och en bock. En avdelare ställer **Objektfäst** för sig, och raderna under tonas ned medan det är av. Tryck **F3** när som helst, även mitt i ett kommando eller medan du skriver, för att slå objektfäste på och av.
+`LWT`, `GRID`, `SNAP`, `ANGL`, `PINS`, `DIST`, `REL`, `LASSO` och `LOCK` är knappar i fältet, ritade som tecken i stället för ord: grå när de är av, i accentfärgen när de är på. Håll muspekaren över en knapp för att se namnet, och för `ANGL` vinkeln som används. Etiketterna i det här fönstret namnger samma knappar. Objektfästena finns i en lista bakom knappen med en kvadrat och ett litet handtag i hörnet, bredvid kugghjulet; den lyser medan objektfäste är på. Varje rad i listan visar märket arbetsytan använder för det, dess namn och en bock. En avdelare ställer **Objektfäst** för sig, och raderna under tonas ned medan det är av. En rad som bara är obockad tonas inte ned; bara rader vars brytare ovanför är av gör det. Tryck **F3** när som helst, även mitt i ett kommando eller medan du skriver, för att slå objektfäste på och av.
 
 Standard: objektfäste, skärning, rutnätsvisning, nålar, avståndsspårning och linjetjocklekar är på; vinkelspårning börjar på 45°. Snäpp till rutnät, tangent, vinkelrät, parallell, förlängning, närmaste, relativ inmatning och lasso är av. **Återställ standard** återställer alla inställningar till startläget.
 

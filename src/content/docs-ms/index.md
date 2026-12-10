@@ -102,6 +102,7 @@ Selamat datang ke rujukan arahan **KulmanLab CAD**. [KulmanLab CAD](https://kulm
 | [Zoom Out](./commands/zoom-out/) | Zum keluar viewport |
 | [Fit](./commands/fit/) | Muatkan semua entiti ke dalam viewport |
 | [Object Snap Settings](./commands/object-snap-settings/) | Tetapan lukisan: snap objek, penjejakan, grid dan input dalam satu tetingkap |
+| [Pilihan](./commands/options/) | Tema, warna aksen, bahasa dan unit DXF |
 
 ## Ukur
 

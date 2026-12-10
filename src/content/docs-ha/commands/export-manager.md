@@ -80,7 +80,7 @@ Abin da kowace manhajar da ta karɓa za ta yi da shi kuma ya bambanta — goyon 
 
 ## Ma'aunin DXF
 
-Jerin **Ma'aunin DXF** da ke ƙarƙashin jerukan yana faɗin raka'ar da fayil ɗin ke ayyanawa: **Milimita** (tsoho), **Santimita**, **Mita**, **Inci**, **Ƙafa** ko **Babu ma'auni**. Ana rubuta lambobin daidai kamar yadda aka zana; raka'ar da aka ayyana kaɗai ke canzawa, ita ce abin da na'urar yankan laser ko wani kayan aikin CAD ke karantawa don auna girman sashin. Ana sake ba ka zaɓinka na ƙarshe har sai an sake loda shafin.
+Jerin **Ma'aunin DXF** da ke ƙarƙashin jerukan yana faɗin raka'ar da fayil ɗin ke ayyanawa: **Milimita** (tsoho), **Santimita**, **Mita**, **Inci**, **Ƙafa** ko **Babu ma'auni**. Ana rubuta lambobin daidai kamar yadda aka zana; raka'ar da aka ayyana kaɗai ke canzawa, ita ce abin da na'urar yankan laser ko wani kayan aikin CAD ke karantawa don auna girman sashin. Jerin yana farawa daga layin **Raka'a** a cikin [Zaɓuɓɓuka](../options/) duk lokacin da Export Manager ya buɗe; raka'ar da aka zaɓa a nan ta wannan fitarwar ce kaɗai, kuma ta gaba tana farawa daga Zaɓuɓɓuka kuma.
 
 ## Sunan fayil ɗin da aka fitar
 

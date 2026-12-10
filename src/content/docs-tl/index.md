@@ -102,6 +102,7 @@ Maligayang pagdating sa command reference ng **KulmanLab CAD**. Ang [KulmanLab C
 | [Zoom Out](./commands/zoom-out/) | I-zoom out ang viewport |
 | [Fit](./commands/fit/) | I-fit ang lahat ng entity sa viewport |
 | [Object Snap Settings](./commands/object-snap-settings/) | Mga setting ng pagguhit: object snap, tracking, grid at input sa iisang window |
+| [Options](./commands/options/) | Tema, kulay ng accent, wika at yunit ng DXF |
 
 ## Pagsukat
 

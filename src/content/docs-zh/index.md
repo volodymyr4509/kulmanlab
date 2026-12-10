@@ -102,6 +102,7 @@ order: 1
 | [Zoom Out](./commands/zoom-out/) | 缩小视口 |
 | [Fit](./commands/fit/) | 将所有图元适应到视口中 |
 | [Object Snap Settings](./commands/object-snap-settings/) | 草图设置：对象捕捉、追踪、栅格和输入集中在一个窗口 |
+| [Options](./commands/options/) | 主题、强调色、语言和 DXF 单位 |
 
 ## 测量
 

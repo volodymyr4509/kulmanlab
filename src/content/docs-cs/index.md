@@ -102,6 +102,7 @@ Vítejte v přehledu příkazů **KulmanLab CAD**. [KulmanLab CAD](https://kulma
 | [Zoom Out](./commands/zoom-out/) | Oddálí okno |
 | [Fit](./commands/fit/) | Přizpůsobí okno všem objektům |
 | [Object Snap Settings](./commands/object-snap-settings/) | Nastavení kreslení: uchopení objektů, trasování, mřížka a vstup v jednom okně |
+| [Options](./commands/options/) | Motiv, barva zvýraznění, jazyk a jednotka DXF |
 
 ## Measure
 

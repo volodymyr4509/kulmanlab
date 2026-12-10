@@ -117,4 +117,4 @@ Under **Egenskaper** vises også vannrett justering, referansebredde, linjeavsta
 
 ## DXF — MTEXT-entitet
 
-Tekstetiketter lagres som **MTEXT**. Fet og kursiv bruker `\f`, understreking `\L`/`\l`, gjennomstreking `\K`/`\k` og tegnvise høyder `\H`. Referansebredde, linjeavstand, avsnittsjustering, rotasjon og tilknytning bevares også. Ramme eksporteres med MTEXT-rammeflagget og en AutoCAD-kompatibel kantskala. Se [Tekststil](../text-style/) og [Skriftbehandling](../font-manager/).
+Tekstetiketter lagres som **MTEXT**. Fet og kursiv bruker `\f`, understreking `\L`/`\l`, gjennomstreking `\K`/`\k` og tegnvise høyder `\H`. Referansebredde, linjeavstand, avsnittsjustering, rotasjon og tilknytning bevares også. Ramme eksporteres med MTEXT-rammeflagget og en kantskala. Se [Tekststil](../text-style/) og [Skriftbehandling](../font-manager/).

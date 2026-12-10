@@ -41,7 +41,7 @@ Būtent tai padaro pjovimo failo paruošimą paprastą. Nuimkite žymėjimą nuo
 | Formatas | Plėtinys | Geriausiai tinka | Apribojimai |
 |----------|----------|------------------|-------------|
 | **JSON** *(vietinis)* | `.json` | Darbo išsaugojimui, kad vėl atvertumėte KulmanLab CAD | Nesuderinamas su kitais CAD įrankiais |
-| **DXF** | `.dxf` | Dalijimuisi su FreeCAD, LibreCAD, AutoCAD ir kt. | Kiek išlieka, priklauso nuo priimančios programos |
+| **DXF** | `.dxf` | Dalijimuisi su FreeCAD, LibreCAD ir kt. | Kiek išlieka, priklauso nuo priimančios programos |
 
 **Kada naudoti JSON:** kai tik norite išsaugoti pilną savo darbo kopiją. JSON yra vietinis KulmanLab formatas ir išsaugo kiekvieną objektą tiksliai — įskaitant matmenis, išnašas, brūkšniuotes ir visus sluoksnių duomenis.
 
@@ -80,7 +80,7 @@ Ką su juo daro kiekviena priimanti programa, vis tiek skiriasi — DXF palaikym
 
 ## DXF vienetai
 
-Po sąrašais esantis sąrašas **DXF vienetai** nurodo, kokį vienetą failas deklaruoja: Milimetrai (numatytasis), Centimetrai, Metrai, Coliai, Pėdos arba Be vienetų. Skaičiai įrašomi tiksliai taip, kaip nubraižyta; keičiasi tik deklaruojamas vienetas, kurį lazerinė pjovimo staklė ar kitas CAD įrankis skaito detalės dydžiui nustatyti. Paskutinis jūsų pasirinkimas siūlomas vėl, kol puslapis neįkeliamas iš naujo.
+Po sąrašais esantis sąrašas **DXF vienetai** nurodo, kokį vienetą failas deklaruoja: Milimetrai (numatytasis), Centimetrai, Metrai, Coliai, Pėdos arba Be vienetų. Skaičiai įrašomi tiksliai taip, kaip nubraižyta; keičiasi tik deklaruojamas vienetas, kurį lazerinė pjovimo staklė ar kitas CAD įrankis skaito detalės dydžiui nustatyti. Kai atsidaro Export Manager, sąrašas pradedamas nuo eilutės **Vienetai** [Parinktyse](../options/); čia pasirinktas vienetas galioja tik tam eksportui, o kitas vėl prasideda nuo Parinkčių.
 
 ## Eksportuoto failo pavadinimas
 

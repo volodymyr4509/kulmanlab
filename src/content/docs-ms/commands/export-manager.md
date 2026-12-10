@@ -80,7 +80,7 @@ Apa yang dilakukan setiap aplikasi penerima terhadapnya masih berbeza-beza — s
 
 ## Unit DXF
 
-Senarai **DXF units** di bawah senarai-senarai tersebut menyatakan unit yang diisytiharkan oleh fail: milimeter (lalai), sentimeter, meter, inci, kaki atau tanpa unit. Nombor ditulis tepat seperti yang dilukis; hanya unit yang diisytiharkan berubah, iaitu apa yang dibaca oleh pemotong laser atau alat CAD lain untuk menentukan saiz bahagian. Pilihan terakhir anda ditawarkan semula sehingga halaman dimuat semula.
+Senarai **DXF units** di bawah senarai-senarai tersebut menyatakan unit yang diisytiharkan oleh fail: milimeter (lalai), sentimeter, meter, inci, kaki atau tanpa unit. Nombor ditulis tepat seperti yang dilukis; hanya unit yang diisytiharkan berubah, iaitu apa yang dibaca oleh pemotong laser atau alat CAD lain untuk menentukan saiz bahagian. Senarai ini bermula daripada baris **Unit** dalam [Pilihan](../options/) setiap kali Export Manager dibuka; unit yang dipilih di sini hanya untuk eksport itu, dan eksport berikutnya bermula semula daripada Pilihan.
 
 ## Nama fail yang dieksport
 

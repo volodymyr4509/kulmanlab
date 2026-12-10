@@ -80,7 +80,7 @@ Kung ano naman ang gagawin dito ng bawat tumatanggap na aplikasyon ay nag-iiba p
 
 ## Mga yunit ng DXF
 
-Sinasabi ng listahang **Mga yunit ng DXF** sa ilalim ng mga listahan kung anong yunit ang idinedeklara ng file: Milimetro (default), Sentimetro, Metro, Pulgada, Talampakan o Walang yunit. Isinusulat ang mga numero nang eksakto gaya ng pagkakaguhit; ang idinedeklarang yunit lang ang nagbabago, na siyang binabasa ng laser cutter o ibang CAD tool para sukatin ang piyesa. Iniaalok muli ang huli mong pinili hanggang i-reload ang page.
+Sinasabi ng listahang **Mga yunit ng DXF** sa ilalim ng mga listahan kung anong yunit ang idinedeklara ng file: Milimetro (default), Sentimetro, Metro, Pulgada, Talampakan o Walang yunit. Isinusulat ang mga numero nang eksakto gaya ng pagkakaguhit; ang idinedeklarang yunit lang ang nagbabago, na siyang binabasa ng laser cutter o ibang CAD tool para sukatin ang piyesa. Nagsisimula ang listahan sa hanay na **Mga yunit** sa [Mga Opsyon](../options/) tuwing bubukas ang Export Manager; ang yunit na pinili rito ay para sa export na iyon lang, at ang susunod ay magsisimula muli sa Mga Opsyon.
 
 ## Pangalan ng na-export na file
 

@@ -58,7 +58,7 @@ Disse festene konkurrerer på avstand: det nærmest markøren vinner. Et vinkelr
 
 ## I kontrollinjen
 
-`LWT`, `GRID`, `SNAP`, `ANGL`, `PINS`, `DIST`, `REL` og `LASSO` er knapper i linjen. Objektfestene ligger i en liste bak knappen med en firkant og et lite gripepunkt i hjørnet, ved siden av tannhjulet; den lyser mens objektfest er på. Hver rad i listen viser merket lerretet bruker for den, navnet og en hake. En skillelinje setter **Objektfest** for seg, og radene under blekner mens det er av. Trykk **F3** når som helst, selv midt i en kommando eller mens du skriver, for å slå objektfest av og på.
+`LWT`, `GRID`, `SNAP`, `ANGL`, `PINS`, `DIST`, `REL`, `LASSO` og `LOCK` er knapper i linjen, tegnet som tegn i stedet for ord: grå når de er av, i aksentfargen når de er på. Hold musepekeren over en knapp for å se navnet, og for `ANGL` vinkelen som brukes. Merkelappene i dette vinduet navngir de samme knappene. Objektfestene ligger i en liste bak knappen med en firkant og et lite gripepunkt i hjørnet, ved siden av tannhjulet; den lyser mens objektfest er på. Hver rad i listen viser merket lerretet bruker for den, navnet og en hake. En skillelinje setter **Objektfest** for seg, og radene under blekner mens det er av. En rad som bare er uten hake, blekner ikke; bare rader der bryteren over dem er av, gjør det. Trykk **F3** når som helst, selv midt i en kommando eller mens du skriver, for å slå objektfest av og på.
 
 Standard: objektfest, skjæring, rutenettvisning, nåler, avstandssporing og linjetykkelser er på; vinkelsporing starter på 45°. Festing til rutenett, tangent, vinkelrett, parallell, forlengelse, nærmeste, relativ inndata og lasso er av. **Tilbakestill til standard** setter alle innstillinger tilbake til startstilstanden.
 

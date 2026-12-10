@@ -80,7 +80,7 @@ Wat elk ontvangend programma er vervolgens mee doet, verschilt nog steeds — DX
 
 ## DXF-eenheden
 
-De lijst **DXF-eenheden** onder de lijsten bepaalt welke eenheid het bestand opgeeft: Millimeter (standaard), Centimeter, Meter, Inch, Voet of Zonder eenheid. De getallen worden precies zo geschreven als getekend; alleen de opgegeven eenheid verandert, en die leest een lasersnijder of een ander CAD-gereedschap om het onderdeel op maat te brengen. Je laatste keuze wordt opnieuw aangeboden totdat de pagina opnieuw wordt geladen.
+De lijst **DXF-eenheden** onder de lijsten bepaalt welke eenheid het bestand opgeeft: Millimeter (standaard), Centimeter, Meter, Inch, Voet of Zonder eenheid. De getallen worden precies zo geschreven als getekend; alleen de opgegeven eenheid verandert, en die leest een lasersnijder of een ander CAD-gereedschap om het onderdeel op maat te brengen. De lijst begint elke keer dat Exportbeheer opent bij de rij **Eenheden** in [Opties](../options/); een hier gekozen eenheid geldt alleen voor die export, en de volgende begint weer bij Opties.
 
 ## Naam van het geëxporteerde bestand
 

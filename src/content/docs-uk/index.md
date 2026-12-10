@@ -102,6 +102,7 @@ order: 1
 | [Zoom Out](./commands/zoom-out/) | Зменшити масштаб огляду |
 | [Fit](./commands/fit/) | Вмістити всі об'єкти у вікно перегляду |
 | [Object Snap Settings](./commands/object-snap-settings/) | Налаштування креслення: об'єктна прив'язка, відстеження, сітка й введення в одному вікні |
+| [Options](./commands/options/) | Тема, колір акценту, мова й одиниця DXF |
 
 ## Вимірювання
 

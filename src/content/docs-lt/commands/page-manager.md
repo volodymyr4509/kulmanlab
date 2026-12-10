@@ -29,6 +29,7 @@ Pakeitus popieriaus dydį ar mastelį, visi esami maketo vaizdo langai proporcin
 ## Pastabos
 
 - PageManager taikomas tik popieriaus maketams. Modelio erdvėje jis neprieinamas.
+- Perjungimas tarp Model ir maketo nutraukia vykdomą komandą, kaip ir Escape, nes jos taškai priklauso erdvei, kurioje ji prasidėjo.
 - Norėdami pridėti naują maketą, spustelėkite mygtuką **+** skirtukų juostoje apačioje.
 - Norėdami pervadinti ar ištrinti maketą, spustelėkite jo skirtuką dešiniuoju klavišu.
 - Norėdami pakeisti išdėstymų tvarką, vilkite skirtuką skirtukų juosta ir paleiskite ten, kur jis turi būti; Model lieka pirmas. Nauja tvarka išsaugoma, ją galima atšaukti ir ji įrašoma į DXF.

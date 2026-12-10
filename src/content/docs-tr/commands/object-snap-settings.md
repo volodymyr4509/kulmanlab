@@ -58,7 +58,7 @@ Bu yakalamalar mesafeyle yarışır: imlece en yakın olan kazanır. İmlecin al
 
 ## Kontrol çubuğunda
 
-`LWT`, `GRID`, `SNAP`, `ANGL`, `PINS`, `DIST`, `REL` ve `LASSO` çubuktaki düğmelerdir. Nesne yakalamalar, dişlinin yanında, köşesinde bir kare ve küçük bir tutamaç bulunan düğmenin arkasındaki bir listede durur; nesne yakalama açıkken yanar. Listenin her satırı, tuvalin onun için kullandığı işareti, adını ve bir onay işaretini gösterir. Bir ayırıcı **Nesne yakalama**'yı ayırır ve altındaki satırlar kapalıyken soluklaşır. Nesne yakalamayı açıp kapatmak için komutun ortasında ya da yazarken bile her zaman **F3**'e basın.
+`LWT`, `GRID`, `SNAP`, `ANGL`, `PINS`, `DIST`, `REL`, `LASSO` ve `LOCK` çubuktaki düğmelerdir; sözcük yerine işaret olarak çizilirler: kapalıyken gri, açıkken vurgu renginde. Adını görmek için üzerine gelin; `ANGL` için kullanılan açı da görünür. Bu penceredeki etiketler aynı düğmeleri adlandırır. Nesne yakalamalar, dişlinin yanında, köşesinde bir kare ve küçük bir tutamaç bulunan düğmenin arkasındaki bir listede durur; nesne yakalama açıkken yanar. Listenin her satırı, tuvalin onun için kullandığı işareti, adını ve bir onay işaretini gösterir. Bir ayırıcı **Nesne yakalama**'yı ayırır ve altındaki satırlar kapalıyken soluklaşır. Yalnızca işareti kaldırılmış bir satır soluklaşmaz; yalnızca üstündeki anahtarı kapalı olan satırlar soluklaşır. Nesne yakalamayı açıp kapatmak için komutun ortasında ya da yazarken bile her zaman **F3**'e basın.
 
 Varsayılanlar: nesne yakalama, kesişim, ızgara görünümü, iğneler, mesafe izleme ve çizgi kalınlıkları açıktır; açı izleme 45°'de başlar. Izgara yakalama, teğet, dik, paralel, uzantı, en yakın, göreli giriş ve kement kapalıdır. **Varsayılanlara sıfırla** her ayarı başlangıçtaki haline döndürür.
 

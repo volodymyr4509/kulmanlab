@@ -1,48 +1,26 @@
 ---
 title: Umarnin Help
-description: Buɗe panel na taimako a cikin manhaja a KulmanLab CAD. Yana nuna gajerun hanyoyin madannai, shawarwarin kewayawa, da bayanan tuntuɓa.
-keywords: [CAD, taimako, gajerun hanyoyin madannai, tuntuɓa, kulmanlab]
+description: "Yana buɗe taga taimako a cikin KulmanLab CAD: bayani kan yadda ake aiko da ra'ayoyi da rahoton kuskure, tare da bayanan fasaha da rahoto yake buƙata da maɓallin kwafe su."
+keywords: [CAD, taimako, tuntuɓa, rahoton kuskure, kulmanlab]
 group: overview
 order: 2
 ---
 
 # Help
 
-Yana buɗe panel na taimako a cikin manhaja tare da taƙaitawar dukkan gajerun hanyoyin madannai, shawarwarin kewayawa, da amfani gaba ɗaya.
+Yana buɗe taga taimako a cikin manhaja kuma yana fita. Gajeren bayani ne kan aiko da ra'ayoyi da rahoton kuskure, tare da bayanan da rahoto yake buƙata.
 
 ## Yadda za a yi amfani
 
-Danna maɓallin kayan aiki na **Help** ko rubuta `Taimako` a tashar umarni. Panel na taimako yana buɗewa nan take kuma umarnin yana fita.
+Danna maɓallin kayan aiki na **Help** ko rubuta `Taimako` a tashar umarni. Rufe ta da **Na gane**.
 
-## Abin da ke cikin panel na taimako
+## Abin da ke cikin taga
 
-**Kewayawa**
+- **Tuntuɓa** — gayyata don aiko da ra'ayoyi da rahoton kuskure, tare da adireshin imel da maɓallin **Kwafa imel**.
+- **Bayanai** — abin da rahoto yake buƙata: siga ta ginin, burauza da cikakkiyar sigarta idan ta faɗa, tsari, girman allo da taga, harsuna, ma'ajiyar da aka yi amfani da ita, girman zane da saitunan kamawa da ake amfani da su.
+- **Kwafi bayanai** — yana kwafar waɗannan bayanai da sunaye cikin Turanci, ko da wane harshe manhajar take, a shirye don liƙawa cikin saƙo.
 
-- Gungura don zuƙowa a wurin mai nuni; ja da maɓallin tsakiya don motsa kallo.
-- Danna maɓallin tsakiya sau biyu don sanya dukkan zanen a allo.
-
-**Umarni**
-
-- Kawai fara rubuta sunan umarni: **Tab** yana juyawa tsakanin shawarwari, **Enter** ko **Space** yana gudanar da shi.
-- **Enter** ko **Space** ba tare da an rubuta komai ba yana maimaita umarnin ƙarshe; **↑** / **↓** suna kiran na baya.
-- Sandar ƙasa koyaushe tana nuna abin da umarnin da ke aiki ke jira na gaba.
-- **Escape** yana soke umarnin ko wanke zaɓi.
-
-**Zaɓi** — ja zuwa dama don zaɓar abin da ke cikakke a ciki kawai, zuwa hagu don zaɓar duk abin da akwatin ya taɓa.
-
-**Zane**
-
-- Mai nuni yana snap zuwa ƙarshe da mahaɗa na kusa.
-- Motsa nesa isasshe a shugabanci ɗaya don kulle kusurwa (matakan 45° a tsoho), sannan rubuta tsawo ka danna **Enter**.
-- Yawancin tambayoyi suna karɓar ƙimar da aka rubuta: tabo a matsayin X,Y, radius, kusurwa ko abin sikeli.
-
-**Fayiloli** — ana ajiye kowane canji a burauza kai tsaye; sake buɗe zanen baya daga [File Manager](../file-manager/). Fitar zuwa `.dxf` don sauran manhajojin CAD, ko zuwa `.json` don riƙe komai yadda yake.
-
-**Layouts** — danna dama a kan shafin layout don sake masa suna ko share shi, ko don saita shafinsa. [ViewportRectangle](../viewport-rectangle/) da [ViewportCopy](../viewport-copy/) suna aiki ne kawai a kan shafin layout.
-
-Panel ɗin kuma yana nuna sigar gini, tare da maɓallin kwafe ta.
-
----
+Shawarwarin da suke nan a da yanzu suna wani wuri: waɗannan takardun, sandar tambaya a ƙasan allo wadda koyaushe take faɗin abin da umarnin da ke aiki yake jira, da [Object Snap Settings](../object-snap-settings/).
 
 ## Tuntuɓa
 

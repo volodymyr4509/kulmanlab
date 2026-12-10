@@ -117,4 +117,4 @@ Sehemu ya **Sifa** pia huonyesha mpangilio mlalo, upana wa marejeo, nafasi ya mi
 
 ## DXF — kipande cha MTEXT
 
-Lebo huhifadhiwa kama vipengee vya **MTEXT**. Nzito na mlalo hutumia `\f`, mstari chini `\L`/`\l`, mstari katikati `\K`/`\k`, na urefu kwa herufi hutumia `\H`. Upana wa marejeo, nafasi ya mistari, mpangilio wa aya, mzunguko na kiambatisho pia huhifadhiwa. Fremu husafirishwa kwa alama ya fremu ya MTEXT na kipimo cha mpaka kinachooana na AutoCAD. Tazama [MtindoWaMaandishi](../text-style/) na [Kidhibiti Fonti](../font-manager/).
+Lebo huhifadhiwa kama vipengee vya **MTEXT**. Nzito na mlalo hutumia `\f`, mstari chini `\L`/`\l`, mstari katikati `\K`/`\k`, na urefu kwa herufi hutumia `\H`. Upana wa marejeo, nafasi ya mistari, mpangilio wa aya, mzunguko na kiambatisho pia huhifadhiwa. Fremu husafirishwa kwa alama ya fremu ya MTEXT na kipimo cha mpaka. Tazama [MtindoWaMaandishi](../text-style/) na [Kidhibiti Fonti](../font-manager/).

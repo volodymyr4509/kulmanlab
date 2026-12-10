@@ -102,6 +102,7 @@ Tervetuloa **KulmanLab CAD**:in komentoreferenssiin. [KulmanLab CAD](https://kul
 | [Zoom Out](./commands/zoom-out/) | Loitonna näkymäikkunaa |
 | [Fit](./commands/fit/) | Sovita kaikki entiteetit näkymäikkunaan |
 | [Object Snap Settings](./commands/object-snap-settings/) | Piirtoasetukset: objektien kohdistus, seuranta, ruudukko ja syöttö yhdessä ikkunassa |
+| [Options](./commands/options/) | Teema, korostusväri, kieli ja DXF-yksikkö |
 
 ## Mittaus
 

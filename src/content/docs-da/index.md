@@ -102,6 +102,7 @@ Velkommen til **KulmanLab CAD**s kommandoreference. [KulmanLab CAD](https://kulm
 | [Zoom Out](./commands/zoom-out/) | Zoom ud på viewporten |
 | [Fit](./commands/fit/) | Tilpas alle entiteter til viewporten |
 | [Object Snap Settings](./commands/object-snap-settings/) | Tegneindstillinger: objektsnap, sporing, gitter og input i ét vindue |
+| [Options](./commands/options/) | Tema, accentfarve, sprog og DXF-enhed |
 
 ## Mål
 

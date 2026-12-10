@@ -80,7 +80,7 @@ Vad varje mottagande program sedan gör med den varierar fortfarande — DXF-st�
 
 ## DXF-enheter
 
-Listan **DXF-enheter** under listorna anger vilken enhet filen deklarerar: Millimeter (standard), Centimeter, Meter, Tum, Fot eller Utan enhet. Talen skrivs exakt som de är ritade; bara den deklarerade enheten ändras, och det är den en laserskärare eller ett annat CAD-verktyg läser för att dimensionera detaljen. Ditt senaste val erbjuds igen tills sidan laddas om.
+Listan **DXF-enheter** under listorna anger vilken enhet filen deklarerar: Millimeter (standard), Centimeter, Meter, Tum, Fot eller Utan enhet. Talen skrivs exakt som de är ritade; bara den deklarerade enheten ändras, och det är den en laserskärare eller ett annat CAD-verktyg läser för att dimensionera detaljen. Listan utgår från raden **Enheter** i [Alternativ](../options/) varje gång Exporthanterare öppnas; en enhet som väljs här gäller bara den exporten, och nästa börjar från Alternativ igen.
 
 ## Namn på exporterad fil
 

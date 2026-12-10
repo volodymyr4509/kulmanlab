@@ -102,6 +102,7 @@ Welkom bij de **KulmanLab CAD**-opdrachtreferentie. [KulmanLab CAD](https://kulm
 | [Zoom Out](./commands/zoom-out/) | Zoom uit op de viewport |
 | [Fit](./commands/fit/) | Pas alle entiteiten in de viewport |
 | [Object Snap Settings](./commands/object-snap-settings/) | Tekeninstellingen: objectsnaps, volgen, raster en invoer in één venster |
+| [Opties](./commands/options/) | Thema, accentkleur, taal en DXF-eenheid |
 
 ## Meten
 

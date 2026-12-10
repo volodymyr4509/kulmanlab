@@ -80,7 +80,7 @@ Còn mỗi phần mềm nhận sẽ xử lý nó ra sao thì vẫn khác nhau �
 
 ## Đơn vị DXF
 
-Danh sách **Đơn vị DXF** bên dưới các danh sách cho biết tệp khai báo đơn vị nào: Milimét (mặc định), Xentimét, Mét, Inch, Feet hoặc Không đơn vị. Các con số được ghi đúng như đã vẽ; chỉ đơn vị khai báo thay đổi, và đó là thứ máy cắt laser hoặc công cụ CAD khác đọc để xác định kích thước chi tiết. Lựa chọn cuối của bạn được đề xuất lại cho đến khi trang được tải lại.
+Danh sách **Đơn vị DXF** bên dưới các danh sách cho biết tệp khai báo đơn vị nào: Milimét (mặc định), Xentimét, Mét, Inch, Feet hoặc Không đơn vị. Các con số được ghi đúng như đã vẽ; chỉ đơn vị khai báo thay đổi, và đó là thứ máy cắt laser hoặc công cụ CAD khác đọc để xác định kích thước chi tiết. Danh sách bắt đầu từ hàng **Đơn vị** trong [Tùy chọn](../options/) mỗi lần Export Manager mở; đơn vị chọn ở đây chỉ dùng cho lần xuất đó, và lần sau lại bắt đầu từ Tùy chọn.
 
 ## Tên tệp xuất
 

@@ -1,0 +1,28 @@
+---
+title: "Polecenie Opcje — motyw, kolor akcentu, język i jednostki DXF"
+description: "Polecenie Opcje otwiera małe okno z własnymi preferencjami aplikacji — motywem, kolorem akcentu, językiem i jednostką DXF — stosowanymi od razu i zapamiętanymi dla Ciebie, a nie dla rysunku."
+keywords: ["opcje CAD", "tryb ciemny CAD", "kolor akcentu", "zmiana języka CAD", "jednostki DXF", "kulmanlab"]
+group: overview
+order: 3
+---
+
+# Opcje
+
+Polecenie `Opcje` otwiera małe okno z własnymi preferencjami aplikacji. Otwórz je kołem zębatym na górnym pasku narzędzi albo wpisz `Opcje`. Te ustawienia należą do Ciebie, a nie do rysunku: są zapamiętane w przeglądarce i dotyczą każdego pliku.
+
+## Preferencje
+
+| Wiersz | Co robi |
+|---|---|
+| **Motyw** | Ciemny lub Jasny, wybierany z listy. |
+| **Kolor akcentu** | Kolor zaznaczeń, aktywnych przycisków i wyróżnień. Próbka pokazuje bieżący; **Wybierz kolor…** otwiera selektor z dziesięcioma proponowanymi akcentami czytelnymi w obu motywach albo wybierz dowolny kolor. |
+| **Język** | Język interfejsu, każdy pokazany pod własną nazwą. |
+| **Jednostki** | Jednostka, którą eksport DXF podaje dla rysunku: milimetry, centymetry, metry, cale, stopy lub bez jednostek. [Menedżer eksportu](../export-manager/) zaczyna od niej za każdym razem, gdy się otwiera. |
+
+## Wypróbowanie zmiany
+
+Zmiana jest widoczna od razu, także na płótnie. **OK** ją zachowuje. Każde inne wyjście — **Anuluj**, ✕, kliknięcie poza oknem lub **Escape** — przywraca wszystko do stanu z chwili otwarcia okna. **Przywróć domyślne** zwraca każdy wiersz do stanu, w jakim aplikacja startuje.
+
+---
+
+*Powiązane: [Export Manager](../export-manager/), [Object Snap Settings](../object-snap-settings/), [Help](../help/)*

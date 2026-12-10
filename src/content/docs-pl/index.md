@@ -102,6 +102,7 @@ Witaj w dokumentacji poleceń **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 | [Zoom Out](./commands/zoom-out/) | Pomniejsza widok |
 | [Fit](./commands/fit/) | Dopasowuje wszystkie elementy do widoku |
 | [Object Snap Settings](./commands/object-snap-settings/) | Ustawienia rysowania: przyciąganie do obiektów, śledzenie, siatka i wprowadzanie w jednym oknie |
+| [Opcje](./commands/options/) | Motyw, kolor akcentu, język i jednostka DXF |
 
 ## Pomiary
 

@@ -102,6 +102,7 @@ Sveiki atvykę į **KulmanLab CAD** komandų žinyną. [KulmanLab CAD](https://k
 | [Zoom Out](./commands/zoom-out/) | Nutolina vaizdą |
 | [Fit](./commands/fit/) | Pritaiko visus objektus lange |
 | [Object Snap Settings](./commands/object-snap-settings/) | Braižymo nustatymai: objektų pritraukimai, sekimas, tinklelis ir įvestis viename lange |
+| [Parinktys](./commands/options/) | Tema, akcento spalva, kalba ir DXF vienetas |
 
 ## Measure
 

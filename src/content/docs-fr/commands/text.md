@@ -117,4 +117,4 @@ La section **Propriétés** contient aussi l’alignement horizontal, la largeur
 
 ## DXF — entité MTEXT
 
-Les libellés sont stockés sous forme d’entités **MTEXT**. Gras et italique utilisent `\f`, le soulignement `\L`/`\l`, le barré `\K`/`\k` et les hauteurs par caractère `\H`. Largeur de référence, interligne, alignement de paragraphe, rotation et attache sont également conservés. Le cadre est exporté avec l’indicateur MTEXT et une échelle de bord compatible AutoCAD. Voir [StyleTexte](../text-style/) et [Gestionnaire de polices](../font-manager/).
+Les libellés sont stockés sous forme d’entités **MTEXT**. Gras et italique utilisent `\f`, le soulignement `\L`/`\l`, le barré `\K`/`\k` et les hauteurs par caractère `\H`. Largeur de référence, interligne, alignement de paragraphe, rotation et attache sont également conservés. Le cadre est exporté avec l’indicateur MTEXT et une échelle de bord. Voir [StyleTexte](../text-style/) et [Gestionnaire de polices](../font-manager/).

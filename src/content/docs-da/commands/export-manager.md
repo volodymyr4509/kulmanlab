@@ -80,7 +80,7 @@ Hvad hvert modtagende program så gør med den, varierer stadig — DXF-underst�
 
 ## DXF-enheder
 
-Listen **DXF-enheder** under listerne angiver, hvilken enhed filen erklærer: **Millimeter** (standard), **Centimeter**, **Meter**, **Tommer**, **Fod** eller **Uden enhed**. Tallene skrives præcis som tegnet; kun den erklærede enhed ændres, og det er den, en laserskærer eller et andet CAD-værktøj læser for at dimensionere emnet. Dit sidste valg foreslås igen, indtil siden genindlæses.
+Listen **DXF-enheder** under listerne angiver, hvilken enhed filen erklærer: **Millimeter** (standard), **Centimeter**, **Meter**, **Tommer**, **Fod** eller **Uden enhed**. Tallene skrives præcis som tegnet; kun den erklærede enhed ændres, og det er den, en laserskærer eller et andet CAD-værktøj læser for at dimensionere emnet. Listen starter fra rækken **Enheder** i [Indstillinger](../options/) hver gang Eksportstyring åbnes; en enhed valgt her gælder kun for den eksport, og den næste starter igen fra Indstillinger.
 
 ## Navn på den eksporterede fil
 

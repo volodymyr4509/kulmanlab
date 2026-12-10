@@ -117,4 +117,4 @@ Text-entiteetillä ei ole Linetype-, Linetype Scale- tai Thickness-ominaisuuksia
 
 ## DXF — MTEXT-entiteetti
 
-Tekstit tallennetaan **MTEXT**-entiteetteinä. Lihavointi ja kursivointi käyttävät `\f`, alleviivaus `\L`/`\l`, yliviivaus `\K`/`\k` ja merkkikohtainen korkeus `\H`. Myös viiteleveys, riviväli, kappaleen tasaus, kierto ja kiinnitys säilyvät. Kehys viedään MTEXT-kehyslipulla ja AutoCAD-yhteensopivalla reunaskaalalla. Katso [Tekstityyli](../text-style/) ja [Fontinhallinta](../font-manager/).
+Tekstit tallennetaan **MTEXT**-entiteetteinä. Lihavointi ja kursivointi käyttävät `\f`, alleviivaus `\L`/`\l`, yliviivaus `\K`/`\k` ja merkkikohtainen korkeus `\H`. Myös viiteleveys, riviväli, kappaleen tasaus, kierto ja kiinnitys säilyvät. Kehys viedään MTEXT-kehyslipulla ja reunaskaalalla. Katso [Tekstityyli](../text-style/) ja [Fontinhallinta](../font-manager/).

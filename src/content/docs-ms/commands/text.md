@@ -117,4 +117,4 @@ Bahagian **Sifat** turut memaparkan penjajaran mendatar, lebar rujukan, jarak ba
 
 ## DXF — entiti MTEXT
 
-Label disimpan sebagai entiti **MTEXT**. Tebal dan condong menggunakan `\f`, garis bawah `\L`/`\l`, coret `\K`/`\k`, dan tinggi setiap aksara menggunakan `\H`. Lebar rujukan, jarak baris, penjajaran perenggan, putaran dan lampiran turut dikekalkan. Bingkai dieksport dengan bendera bingkai MTEXT dan skala sempadan yang serasi dengan AutoCAD. Lihat [GayaTeks](../text-style/) dan [Pengurus Fon](../font-manager/).
+Label disimpan sebagai entiti **MTEXT**. Tebal dan condong menggunakan `\f`, garis bawah `\L`/`\l`, coret `\K`/`\k`, dan tinggi setiap aksara menggunakan `\H`. Lebar rujukan, jarak baris, penjajaran perenggan, putaran dan lampiran turut dikekalkan. Bingkai dieksport dengan bendera bingkai MTEXT dan skala sempadan. Lihat [GayaTeks](../text-style/) dan [Pengurus Fon](../font-manager/).

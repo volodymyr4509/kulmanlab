@@ -119,7 +119,7 @@ Text neturi savybių Linetype, Linetype Scale ar Thickness.
 
 ## DXF — MTEXT objektas
 
-Teksto užrašai DXF faile saugomi kaip **MTEXT** objektai. Pusjuodis ir kursyvas naudoja įterptuosius šrifto perjungimo kodus (`\f`), pabraukimas naudoja `\L`/`\l`, perbraukimas naudoja `\K`/`\k`, o atskirų simbolių aukščio pakeitimai naudoja `\H`. Referencinis plotis, eilučių tarpas, pastraipos lygiavimas, pasukimas ir prijungimas taip pat keliauja. Teksto rėmelis eksportuojamas su MTEXT rėmelio vėliavėle ir AutoCAD suderinamu krašto masteliu.
+Teksto užrašai DXF faile saugomi kaip **MTEXT** objektai. Pusjuodis ir kursyvas naudoja įterptuosius šrifto perjungimo kodus (`\f`), pabraukimas naudoja `\L`/`\l`, perbraukimas naudoja `\K`/`\k`, o atskirų simbolių aukščio pakeitimai naudoja `\H`. Referencinis plotis, eilučių tarpas, pastraipos lygiavimas, pasukimas ir prijungimas taip pat keliauja. Teksto rėmelis eksportuojamas su MTEXT rėmelio vėliavėle ir krašto masteliu.
 
 ## Susijusios komandos
 

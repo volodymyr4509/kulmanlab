@@ -102,6 +102,7 @@ order: 1
 | [Zoom Out](./commands/zoom-out/) | ভিউপোর্ট জুম আউট করুন |
 | [Fit](./commands/fit/) | ভিউপোর্টে সমস্ত সত্তা ফিট করুন |
 | [Object Snap Settings](./commands/object-snap-settings/) | ড্রাফটিং সেটিংস: অবজেক্ট স্ন্যাপ, ট্র্যাকিং, গ্রিড ও ইনপুট এক উইন্ডোতে |
+| [Options](./commands/options/) | থিম, অ্যাকসেন্ট রং, ভাষা ও DXF একক |
 
 ## পরিমাপ
 

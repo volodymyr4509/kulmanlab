@@ -80,7 +80,7 @@ Kile ambacho kila programu inayopokea hufanya nacho baadaye bado hutofautiana â€
 
 ## Vipimo vya DXF
 
-Orodha ya **Vipimo vya DXF** chini ya orodha hizo inasema faili linatangaza kipimo gani: Milimita (chaguo-msingi), Sentimita, Mita, Inchi, Futi au Bila kipimo. Nambari huandikwa hasa kama zilivyochorwa; kipimo kinachotangazwa pekee ndicho hubadilika, na ndicho mashine ya kukata kwa leza au zana nyingine ya CAD husoma kupima kipande. Chaguo lako la mwisho hutolewa tena hadi ukurasa upakiwe upya.
+Orodha ya **Vipimo vya DXF** chini ya orodha hizo inasema faili linatangaza kipimo gani: Milimita (chaguo-msingi), Sentimita, Mita, Inchi, Futi au Bila kipimo. Nambari huandikwa hasa kama zilivyochorwa; kipimo kinachotangazwa pekee ndicho hubadilika, na ndicho mashine ya kukata kwa leza au zana nyingine ya CAD husoma kupima kipande. Orodha huanza kutoka safu ya **Vipimo** katika [Chaguo](../options/) kila Export Manager inapofunguka; kipimo kilichochaguliwa hapa ni cha usafirishaji huo tu, na unaofuata huanza tena kutoka Chaguo.
 
 ## Jina la faili iliyohamishwa
 

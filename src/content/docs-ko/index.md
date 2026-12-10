@@ -102,6 +102,7 @@ order: 1
 | [Zoom Out](./commands/zoom-out/) | 뷰포트 축소 |
 | [Fit](./commands/fit/) | 모든 객체가 뷰포트에 맞게 조정 |
 | [Object Snap Settings](./commands/object-snap-settings/) | 제도 설정: 객체 스냅, 추적, 그리드, 입력을 한 창에서 |
+| [Options](./commands/options/) | 테마, 강조 색상, 언어, DXF 단위 |
 
 ## 측정
 

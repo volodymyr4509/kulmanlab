@@ -1,48 +1,26 @@
 ---
 title: Help komanda
-description: Atverkite programos pagalbos skydelį KulmanLab CAD. Rodo sparčiuosius klavišus, naršymo patarimus ir kontaktinę informaciją.
-keywords: [CAD, pagalba, spartieji klavišai, kontaktai, kulmanlab]
+description: "Atidarykite programos pagalbos langą KulmanLab CAD: pastaba, kaip siųsti idėjas ir pranešimus apie klaidas, su techninėmis detalėmis, kurių reikia pranešimui, ir mygtuku joms nukopijuoti."
+keywords: [CAD, pagalba, kontaktai, pranešimas apie klaidą, kulmanlab]
 group: overview
 order: 2
 ---
 
 # Help
 
-Atveria programos pagalbos skydelį su visų sparčiųjų klavišų, naršymo patarimų ir bendro naudojimo santrauka.
+Atidaro programos pagalbos langą ir išeina. Tai trumpa pastaba apie idėjų ir pranešimų apie klaidas siuntimą bei detalės, kurių reikia pranešimui.
 
 ## Kaip naudoti
 
-Spustelėkite įrankių juostos mygtuką **Help** arba terminale įveskite `help`. Pagalbos skydelis atsidaro iškart ir komanda išeina.
+Spustelėkite įrankių juostos mygtuką **Help** arba terminale įveskite `help`. Uždarykite mygtuku **Supratau**.
 
-## Kas yra pagalbos skydelyje
+## Kas yra lange
 
-**Naršymas**
+- **Kontaktai** — kvietimas siųsti idėjas ir pranešimus apie klaidas, su el. pašto adresu ir mygtuku **Kopijuoti el. pašto adresą**.
+- **Išsami informacija** — tai, ko reikia pranešimui: versija, naršyklė ir, kur ji pasako, pilna jos versija, sistema, ekrano ir lango dydis, kalbos, užimta saugykla, brėžinio dydis ir naudojami pritraukimo nustatymai.
+- **Kopijuoti informaciją** — nukopijuoja tą informaciją angliškais pavadinimais, kad ir kokia kalba būtų programa, paruoštą įklijuoti į žinutę.
 
-- Slinkite pelės ratuku, kad priartintumėte ties žymekliu; vilkite viduriniu mygtuku, kad paslinktumėte vaizdą.
-- Dukart spustelėkite viduriniu mygtuku, kad ekrane matytumėte visą brėžinį.
-
-**Komandos**
-
-- Tiesiog pradėkite rašyti komandos pavadinimą: **Tab** perjungia pasiūlymus, **Enter** arba **Space** ją paleidžia.
-- **Enter** arba **Space**, nieko neįvedus, pakartoja paskutinę komandą; **↑** / **↓** grąžina ankstesnes.
-- Apatinė juosta visada rodo, ko aktyvi komanda laukia toliau.
-- **Escape** atšaukia komandą arba panaikina pasirinkimą.
-
-**Pasirinkimas** — vilkite į dešinę, kad pasirinktumėte tik tai, kas visiškai viduje, į kairę – viską, ką liečia rėmelis.
-
-**Braižymas**
-
-- Žymeklis pritraukiamas prie artimų galinių taškų ir sankirtų.
-- Paslinkite pakankamai toli viena kryptimi, kad užsirakintų kampas (pagal numatytuosius nustatymus 45° žingsniais), tada įveskite ilgį ir paspauskite **Enter**.
-- Dauguma raginimų priima įvestas reikšmes: tašką kaip X,Y, spindulį, kampą ar mastelio koeficientą.
-
-**Failai** — kiekvienas pakeitimas automatiškai išsaugomas naršyklėje; ankstesnius brėžinius atidarysite per [File Manager](../file-manager/). Eksportuokite į `.dxf` kitoms CAD programoms arba į `.json`, kad viskas liktų nepakitę.
-
-**Maketai** — dešiniuoju pelės mygtuku spustelėkite maketo skirtuką, kad jį pervadintumėte, ištrintumėte ar nustatytumėte puslapį. [ViewportRectangle](../viewport-rectangle/) ir [ViewportCopy](../viewport-copy/) veikia tik maketo skirtuke.
-
-Skydelyje taip pat rodoma programos versija su mygtuku jai nukopijuoti.
-
----
+Čia buvusių patarimų dabar rasite kitur: šioje dokumentacijoje, apatinėje ekrano eilutėje, kuri visada parodo, ko aktyvi komanda laukia toliau, ir [Object Snap Settings](../object-snap-settings/).
 
 ## Kontaktai
 

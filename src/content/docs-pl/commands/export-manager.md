@@ -80,7 +80,7 @@ To, co następnie zrobi z nim każdy program odbierający, wciąż bywa różne 
 
 ## Jednostki DXF
 
-Lista **Jednostki DXF** pod listami określa, jaką jednostkę deklaruje plik: Milimetry (domyślnie), Centymetry, Metry, Cale, Stopy lub Bez jednostek. Liczby są zapisywane dokładnie tak, jak narysowano; zmienia się tylko zadeklarowana jednostka, którą wycinarka laserowa lub inne narzędzie CAD odczytuje, by ustalić wymiary części. Ostatni wybór jest proponowany ponownie do czasu przeładowania strony.
+Lista **Jednostki DXF** pod listami określa, jaką jednostkę deklaruje plik: Milimetry (domyślnie), Centymetry, Metry, Cale, Stopy lub Bez jednostek. Liczby są zapisywane dokładnie tak, jak narysowano; zmienia się tylko zadeklarowana jednostka, którą wycinarka laserowa lub inne narzędzie CAD odczytuje, by ustalić wymiary części. Lista zaczyna od wiersza **Jednostki** w [Opcjach](../options/) za każdym razem, gdy otwiera się Menedżer eksportu; jednostka wybrana tutaj dotyczy tylko tego eksportu, a następny znów zaczyna od Opcji.
 
 ## Nazwa eksportowanego pliku
 

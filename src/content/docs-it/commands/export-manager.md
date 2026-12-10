@@ -80,7 +80,7 @@ Che cosa ne faccia poi ciascuna applicazione ricevente continua a variare: il su
 
 ## Unità DXF
 
-L'elenco **Unità DXF** sotto le liste indica quale unità dichiara il file: millimetri (predefinito), centimetri, metri, pollici, piedi o senza unità. I numeri vengono scritti esattamente come disegnati; cambia solo l'unità dichiarata, che è ciò che una macchina di taglio laser o un altro programma CAD legge per dimensionare il pezzo. La tua ultima scelta viene riproposta finché la pagina non viene ricaricata.
+L'elenco **Unità DXF** sotto le liste indica quale unità dichiara il file: millimetri (predefinito), centimetri, metri, pollici, piedi o senza unità. I numeri vengono scritti esattamente come disegnati; cambia solo l'unità dichiarata, che è ciò che una macchina di taglio laser o un altro programma CAD legge per dimensionare il pezzo. L’elenco parte dalla riga **Unità** delle [Opzioni](../options/) a ogni apertura di Export Manager; un’unità scelta qui vale solo per quell’esportazione, e la successiva riparte dalle Opzioni.
 
 ## Nome del file esportato
 

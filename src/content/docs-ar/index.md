@@ -102,6 +102,7 @@ order: 1
 | [Zoom Out](./commands/zoom-out/) | تصغير إطار العرض |
 | [Fit](./commands/fit/) | احتواء جميع العناصر في إطار العرض |
 | [Object Snap Settings](./commands/object-snap-settings/) | إعدادات الرسم: التقاط الكائنات والتتبع والشبكة والإدخال في نافذة واحدة |
+| [Options](./commands/options/) | السمة ولون التمييز واللغة ووحدة DXF |
 
 ## القياس
 

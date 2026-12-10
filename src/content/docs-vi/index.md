@@ -102,6 +102,7 @@ Chào mừng bạn đến với tài liệu tham khảo lệnh **KulmanLab CAD**
 | [Zoom Out](./commands/zoom-out/) | Thu nhỏ khung nhìn |
 | [Fit](./commands/fit/) | Vừa khít tất cả đối tượng vào khung nhìn |
 | [Object Snap Settings](./commands/object-snap-settings/) | Cài đặt vẽ: bắt điểm đối tượng, theo dõi, lưới và nhập liệu trong một cửa sổ |
+| [Options](./commands/options/) | Giao diện, màu nhấn, ngôn ngữ và đơn vị DXF |
 
 ## Đo Lường
 

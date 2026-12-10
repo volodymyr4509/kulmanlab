@@ -1,48 +1,26 @@
 ---
 title: Commande Help
-description: Ouvre le panneau d'aide intégré dans KulmanLab CAD. Affiche les raccourcis clavier, les conseils de navigation et les informations de contact.
-keywords: [CAO, aide, raccourcis clavier, contact, kulmanlab]
+description: "Ouvre la fenêtre d’aide intégrée de KulmanLab CAD : une note pour envoyer idées et rapports de bugs, avec les détails techniques utiles à un rapport et un bouton pour les copier."
+keywords: [CAO, aide, contact, rapport de bug, kulmanlab]
 group: overview
 order: 2
 ---
 
 # Help
 
-Ouvre le panneau d'aide intégré avec un résumé de tous les raccourcis clavier, conseils de navigation et utilisation générale.
+Ouvre la fenêtre d’aide intégrée et se termine. C’est une courte note pour envoyer idées et rapports de bugs, avec les détails dont un rapport a besoin.
 
 ## Comment utiliser
 
-Cliquez sur le bouton **Help** dans la barre d'outils ou tapez `Aide` dans le terminal. Le panneau d'aide s'ouvre immédiatement et la commande se termine.
+Cliquez sur le bouton **Help** dans la barre d'outils ou tapez `Aide` dans le terminal. Fermez-la avec **Compris**.
 
-## Ce que contient le panneau d'aide
+## Ce que contient la fenêtre
 
-**Navigation**
+- **Contact** — une invitation à envoyer idées et rapports de bugs, avec l’adresse e-mail et un bouton **Copier l'e-mail**.
+- **Détails** — ce dont un rapport a besoin : la version de la build, le navigateur et sa version complète quand il l’indique, le système, la taille de l’écran et de la fenêtre, les langues, le stockage utilisé, la taille du dessin et les réglages d’accrochage en cours.
+- **Copier les détails** — copie ces détails avec des noms en anglais, quelle que soit la langue de l’application, prêts à coller dans un message.
 
-- La molette zoome sur le curseur ; faites glisser avec le bouton du milieu pour déplacer la vue.
-- Double-cliquez avec le bouton du milieu pour afficher tout le dessin.
-
-**Commandes**
-
-- Commencez simplement à taper le nom d'une commande : **Tab** parcourt les suggestions, **Entrée** ou **Espace** la lance.
-- **Entrée** ou **Espace** sans rien taper répète la dernière commande ; **↑** / **↓** rappellent les précédentes.
-- La barre du bas indique toujours ce que la commande active attend.
-- **Échap** annule la commande ou efface la sélection.
-
-**Sélection** — faites glisser vers la droite pour ne sélectionner que ce qui est entièrement dans le cadre, vers la gauche pour tout ce qu'il touche.
-
-**Dessin**
-
-- Le curseur s'accroche aux extrémités et intersections proches.
-- Déplacez le curseur assez loin dans une direction pour verrouiller l'angle (pas de 45° par défaut), puis tapez une longueur et appuyez sur **Entrée**.
-- La plupart des invites acceptent des valeurs tapées : un point en X,Y, un rayon, un angle ou un facteur d'échelle.
-
-**Fichiers** — chaque modification est enregistrée automatiquement dans le navigateur ; rouvrez vos anciens dessins depuis le [Gestionnaire de fichiers](../file-manager/). Exportez en `.dxf` pour d'autres logiciels de CAO, ou en `.json` pour tout conserver tel quel.
-
-**Présentations** — cliquez droit sur un onglet de présentation pour le renommer, le supprimer ou régler sa mise en page. [FenêtreRectangulaire](../viewport-rectangle/) et [CopierFenêtre](../viewport-copy/) ne fonctionnent que dans un onglet de présentation.
-
-Le panneau affiche aussi la version de l'application, avec un bouton pour la copier.
-
----
+Les conseils qui se trouvaient ici sont ailleurs désormais : dans cette documentation, dans l’invite en bas de l’écran qui indique toujours ce qu’attend la commande active, et dans [Object Snap Settings](../object-snap-settings/).
 
 ## Contact
 

@@ -1,48 +1,26 @@
 ---
 title: Arahan Help
-description: Buka panel bantuan dalam aplikasi dalam KulmanLab CAD. Menunjukkan pintasan papan kekunci, petua navigasi, dan maklumat hubungan.
-keywords: [CAD, bantuan, pintasan papan kekunci, hubungi, kulmanlab]
+description: "Buka tetingkap bantuan dalam aplikasi KulmanLab CAD: nota tentang cara menghantar idea dan laporan pepijat, dengan butiran teknikal yang diperlukan oleh laporan dan butang untuk menyalinnya."
+keywords: [CAD, bantuan, hubungi, laporan pepijat, kulmanlab]
 group: overview
 order: 2
 ---
 
 # Help
 
-Membuka panel bantuan dalam aplikasi dengan ringkasan semua pintasan papan kekunci, petua navigasi, dan penggunaan umum.
+Membuka tetingkap bantuan dalam aplikasi dan keluar. Ia ialah nota ringkas tentang menghantar idea dan laporan pepijat, serta butiran yang diperlukan oleh laporan.
 
 ## Cara menggunakan
 
-Klik butang bar alat **Help** atau taip `Bantuan` dalam terminal. Panel bantuan terbuka serta-merta dan arahan keluar.
+Klik butang bar alat **Help** atau taip `help` dalam terminal. Tutupnya dengan **Faham**.
 
-## Apa yang ada dalam panel bantuan
+## Kandungan tetingkap
 
-**Navigasi**
+- **Hubungi** — jemputan untuk menghantar idea dan laporan pepijat, dengan alamat e-mel dan butang **Salin e-mel**.
+- **Butiran** — apa yang diperlukan oleh laporan: versi binaan, pelayar dan versi penuhnya jika ada, sistem, saiz skrin dan tetingkap, bahasa, storan digunakan, saiz lukisan dan tetapan snap yang digunakan.
+- **Salin butiran** — menyalin butiran itu dengan nama bahasa Inggeris, apa pun bahasa aplikasi, sedia untuk ditampal ke dalam mesej.
 
-- Tatal untuk zum pada kursor; seret dengan butang tengah untuk menggeser.
-- Klik dua kali butang tengah untuk memuatkan keseluruhan lukisan pada skrin.
-
-**Arahan**
-
-- Cuma mula menaip nama arahan: **Tab** mengitar cadangan, **Enter** atau **Space** menjalankannya.
-- **Enter** atau **Space** tanpa apa-apa ditaip mengulang arahan terakhir; **↑** / **↓** memanggil semula yang terdahulu.
-- Bar bawah sentiasa menunjukkan apa yang dijangka seterusnya oleh arahan aktif.
-- **Escape** membatalkan arahan atau mengosongkan pemilihan.
-
-**Pemilihan** — seret ke kanan untuk memilih hanya yang sepenuhnya di dalam, ke kiri untuk memilih apa sahaja yang disentuh kotak.
-
-**Melukis**
-
-- Kursor snap ke titik akhir dan persilangan berdekatan.
-- Gerakkan cukup jauh dalam satu arah untuk mengunci sudut (langkah 45° secara lalai), kemudian taip panjang dan tekan **Enter**.
-- Kebanyakan gesaan menerima nilai yang ditaip: titik sebagai X,Y, jejari, sudut atau faktor skala.
-
-**Fail** — setiap perubahan disimpan dalam pelayar secara automatik; buka semula lukisan terdahulu daripada [File Manager](../file-manager/). Eksport ke `.dxf` untuk aplikasi CAD lain, atau ke `.json` untuk mengekalkan semuanya seadanya.
-
-**Susun atur** — klik kanan tab susun atur untuk menamakan semula atau memadamnya, atau untuk menyediakan halamannya. [ViewportRectangle](../viewport-rectangle/) dan [ViewportCopy](../viewport-copy/) hanya berfungsi pada tab susun atur.
-
-Panel ini juga menunjukkan versi binaan, dengan butang untuk menyalinnya.
-
----
+Petua yang dahulu terdapat di sini kini berada di tempat lain: dokumen ini, prompt di bahagian bawah skrin yang sentiasa menyatakan apa yang dijangka oleh arahan aktif seterusnya, dan [Object Snap Settings](../object-snap-settings/).
 
 ## Hubungi
 

@@ -80,7 +80,7 @@ Ce que chaque logiciel destinataire en fait ensuite varie toujours — la prise 
 
 ## Unités DXF
 
-La liste **Unités DXF**, sous les listes, indique l'unité que déclare le fichier : millimètres (par défaut), centimètres, mètres, pouces, pieds ou sans unité. Les nombres sont écrits exactement tels que dessinés ; seule l'unité déclarée change, et c'est elle qu'une découpeuse laser ou un autre outil CAO lit pour dimensionner la pièce. Votre dernier choix est reproposé jusqu'au rechargement de la page.
+La liste **Unités DXF**, sous les listes, indique l'unité que déclare le fichier : millimètres (par défaut), centimètres, mètres, pouces, pieds ou sans unité. Les nombres sont écrits exactement tels que dessinés ; seule l'unité déclarée change, et c'est elle qu'une découpeuse laser ou un autre outil CAO lit pour dimensionner la pièce. La liste part de la ligne **Unités** des [Options](../options/) à chaque ouverture du Gestionnaire d'exportation ; une unité choisie ici ne vaut que pour cet export, et le suivant repart des Options.
 
 ## Nom du fichier exporté
 

@@ -102,6 +102,7 @@ order: 1
 | [Zoom Out](./commands/zoom-out/) | ビューポートを縮小する |
 | [Fit](./commands/fit/) | すべてのエンティティをビューポートに収める |
 | [Object Snap Settings](./commands/object-snap-settings/) | 作図補助設定：オブジェクトスナップ、トラッキング、グリッド、入力を 1 つのウィンドウで |
+| [Options](./commands/options/) | テーマ、アクセントカラー、言語、DXF の単位 |
 
 ## 計測
 

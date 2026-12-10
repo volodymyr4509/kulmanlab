@@ -58,7 +58,7 @@ Các bắt điểm này cạnh tranh theo khoảng cách: cái gần con trỏ n
 
 ## Trên thanh điều khiển
 
-`LWT`, `GRID`, `SNAP`, `ANGL`, `PINS`, `DIST`, `REL` và `LASSO` là các nút trên thanh. Các bắt điểm đối tượng nằm trong một danh sách sau nút có hình vuông và một điểm nắm nhỏ ở góc, cạnh bánh răng; nút sáng lên khi bắt điểm đối tượng đang bật. Mỗi hàng của danh sách hiện dấu mà canvas dùng cho nó, tên của nó và một dấu tích. Một đường phân cách tách riêng **Bắt dính đối tượng**, và các hàng bên dưới mờ đi khi nó tắt. Nhấn **F3** bất cứ lúc nào, kể cả giữa lệnh hay khi đang gõ, để bật và tắt bắt điểm đối tượng.
+`LWT`, `GRID`, `SNAP`, `ANGL`, `PINS`, `DIST`, `REL`, `LASSO` và `LOCK` là các nút trên thanh, được vẽ thành ký hiệu thay vì chữ: xám khi tắt, màu nhấn khi bật. Rê chuột lên một nút để xem tên của nó, và với `ANGL` là góc đang dùng. Các thẻ trong cửa sổ này gọi tên chính những nút đó. Các bắt điểm đối tượng nằm trong một danh sách sau nút có hình vuông và một điểm nắm nhỏ ở góc, cạnh bánh răng; nút sáng lên khi bắt điểm đối tượng đang bật. Mỗi hàng của danh sách hiện dấu mà canvas dùng cho nó, tên của nó và một dấu tích. Một đường phân cách tách riêng **Bắt dính đối tượng**, và các hàng bên dưới mờ đi khi nó tắt. Một hàng chỉ bỏ dấu tích thì không mờ đi; chỉ những hàng có công tắc phía trên đang tắt mới mờ. Nhấn **F3** bất cứ lúc nào, kể cả giữa lệnh hay khi đang gõ, để bật và tắt bắt điểm đối tượng.
 
 Mặc định: bắt điểm đối tượng, giao điểm, hiển thị lưới, ghim, theo dõi khoảng cách và độ dày nét đang bật; theo dõi góc bắt đầu ở 45°. Bắt lưới, tiếp tuyến, vuông góc, song song, kéo dài, gần nhất, nhập tương đối và lasso đang tắt. **Khôi phục mặc định** đưa mọi cài đặt về như lúc bắt đầu.
 

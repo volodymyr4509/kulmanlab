@@ -80,7 +80,7 @@ Apa yang kemudian dilakukan tiap aplikasi penerima terhadapnya tetap berbeda-bed
 
 ## Satuan DXF
 
-Daftar **Satuan DXF** di bawah daftar-daftar tersebut menentukan satuan yang dinyatakan berkas: Milimeter (bawaan), Sentimeter, Meter, Inci, Kaki, atau Tanpa satuan. Angkanya ditulis persis seperti digambar; hanya satuan yang dinyatakan yang berubah, dan itulah yang dibaca pemotong laser atau perkakas CAD lain untuk menentukan ukuran benda. Pilihan terakhir Anda ditawarkan lagi sampai halaman dimuat ulang.
+Daftar **Satuan DXF** di bawah daftar-daftar tersebut menentukan satuan yang dinyatakan berkas: Milimeter (bawaan), Sentimeter, Meter, Inci, Kaki, atau Tanpa satuan. Angkanya ditulis persis seperti digambar; hanya satuan yang dinyatakan yang berubah, dan itulah yang dibaca pemotong laser atau perkakas CAD lain untuk menentukan ukuran benda. Daftar ini dimulai dari baris **Satuan** di [Opsi](../options/) setiap kali Export Manager dibuka; satuan yang dipilih di sini hanya untuk ekspor itu, dan ekspor berikutnya mulai lagi dari Opsi.
 
 ## Nama file yang diekspor
 

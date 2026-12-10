@@ -102,6 +102,7 @@ Willkommen bei der **KulmanLab CAD** Befehlsreferenz. [KulmanLab CAD](https://ku
 | [Zoom Out](./commands/zoom-out/) | Ansichtsfenster verkleinern |
 | [Fit](./commands/fit/) | Alle Elemente in das Ansichtsfenster einpassen |
 | [Object Snap Settings](./commands/object-snap-settings/) | Zeichnungseinstellungen: Objektfang, Spurverfolgung, Raster und Eingabe in einem Fenster |
+| [Options](./commands/options/) | Design, Akzentfarbe, Sprache und DXF-Einheit |
 
 ## Messen
 

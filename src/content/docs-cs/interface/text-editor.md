@@ -144,4 +144,4 @@ Pevná zalomení řádků a formátování po jednotlivých znacích se ukládaj
 
 ## Kompatibilita s DXF
 
-Textové popisky se v souboru DXF ukládají jako objekty **MTEXT**. Tučné a kurzíva používají vložené kódy přepnutí písma (`\f`), podtržení používá `\L`/`\l`, přeškrtnutí používá `\K`/`\k` a přepsání výšky po jednotlivých znacích používá `\H`. Referenční šířka, řádkování, zarovnání odstavce, otočení a uchycení se také přenášejí. Rámeček textu se exportuje s příznakem rámečku MTEXT a měřítkem okraje kompatibilním s AutoCADem.
+Textové popisky se v souboru DXF ukládají jako objekty **MTEXT**. Tučné a kurzíva používají vložené kódy přepnutí písma (`\f`), podtržení používá `\L`/`\l`, přeškrtnutí používá `\K`/`\k` a přepsání výšky po jednotlivých znacích používá `\H`. Referenční šířka, řádkování, zarovnání odstavce, otočení a uchycení se také přenášejí. Rámeček textu se exportuje s příznakem rámečku MTEXT a měřítkem okraje.

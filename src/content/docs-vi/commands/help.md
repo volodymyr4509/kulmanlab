@@ -1,47 +1,25 @@
 ---
 title: Lệnh Help
-description: Mở bảng trợ giúp trong ứng dụng KulmanLab CAD. Hiển thị các phím tắt bàn phím, mẹo điều hướng và thông tin liên hệ.
+description: "Mở cửa sổ trợ giúp trong ứng dụng KulmanLab CAD: một ghi chú về cách gửi ý tưởng và báo lỗi, kèm các chi tiết kỹ thuật mà báo cáo cần và một nút để sao chép chúng."
 group: overview
 order: 2
 ---
 
 # Help
 
-Mở bảng trợ giúp trong ứng dụng với tóm tắt tất cả các phím tắt bàn phím, mẹo điều hướng và hướng dẫn sử dụng chung.
+Mở cửa sổ trợ giúp trong ứng dụng rồi thoát lệnh. Đó là một ghi chú ngắn về việc gửi ý tưởng và báo lỗi, cùng các chi tiết mà báo cáo cần.
 
 ## Cách sử dụng
 
-Nhấp nút **Help** trên thanh công cụ hoặc gõ `TrợGiúp` trong terminal. Bảng trợ giúp mở ngay lập tức và lệnh kết thúc.
+Nhấp nút **Help** trên thanh công cụ hoặc gõ `help` trong terminal. Đóng bằng **Đã hiểu**.
 
-## Nội dung bảng trợ giúp
+## Trong cửa sổ có gì
 
-**Điều hướng**
+- **Liên hệ** — lời mời gửi ý tưởng và báo lỗi, kèm địa chỉ email và nút **Sao chép email**.
+- **Chi tiết** — những gì một báo cáo cần: phiên bản build, trình duyệt và phiên bản đầy đủ của nó khi nó cho biết, hệ thống, kích thước màn hình và cửa sổ, ngôn ngữ, dung lượng đã dùng, kích thước bản vẽ và các bắt điểm đang dùng.
+- **Sao chép chi tiết** — sao chép các chi tiết đó với tên tiếng Anh, dù ứng dụng đang ở ngôn ngữ nào, sẵn sàng dán vào tin nhắn.
 
-- Cuộn chuột để thu phóng tại con trỏ; kéo bằng nút giữa để dời khung nhìn.
-- Nhấp đúp nút giữa để hiện toàn bộ bản vẽ trên màn hình.
-
-**Lệnh**
-
-- Chỉ cần bắt đầu gõ tên lệnh: **Tab** để duyệt gợi ý, **Enter** hoặc **Space** để chạy.
-- **Enter** hoặc **Space** khi chưa gõ gì sẽ lặp lại lệnh cuối; **↑** / **↓** gọi lại các lệnh trước.
-- Thanh dưới cùng luôn cho biết lệnh đang chạy cần gì tiếp theo.
-- **Escape** hủy lệnh hoặc bỏ chọn.
-
-**Lựa chọn** — kéo sang phải để chỉ chọn những gì nằm trọn trong khung, kéo sang trái để chọn mọi thứ khung chạm vào.
-
-**Vẽ**
-
-- Con trỏ bắt dính vào điểm cuối và giao điểm gần đó.
-- Di con trỏ đủ xa theo một hướng để khóa góc (mặc định theo bước 45°), rồi gõ độ dài và nhấn **Enter**.
-- Hầu hết lời nhắc nhận giá trị gõ vào: một điểm dạng X,Y, bán kính, góc hoặc hệ số tỷ lệ.
-
-**Tệp** — mọi thay đổi được tự động lưu trong trình duyệt; mở lại bản vẽ cũ từ [File Manager](../file-manager/). Xuất ra `.dxf` cho phần mềm CAD khác, hoặc `.json` để giữ nguyên mọi thứ.
-
-**Bố trí** — nhấp chuột phải vào thẻ bố trí để đổi tên, xóa hoặc thiết lập trang. [ViewportRectangle](../viewport-rectangle/) và [ViewportCopy](../viewport-copy/) chỉ hoạt động trên thẻ bố trí.
-
-Bảng cũng hiển thị phiên bản build, kèm nút để sao chép.
-
----
+Những mẹo từng ở đây giờ nằm ở nơi khác: các tài liệu này, dòng nhắc ở cuối màn hình luôn cho biết lệnh đang chạy mong đợi gì tiếp theo, và [Object Snap Settings](../object-snap-settings/).
 
 ## Liên hệ
 

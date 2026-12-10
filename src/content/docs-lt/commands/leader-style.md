@@ -68,7 +68,7 @@ Visi redagavimai atliekami su kopijomis. **OK** kartu pritaiko pervadinimus, pri
 
 ## DXF suderinamumas
 
-KulmanLab importuoja ir eksportuoja `MLEADERSTYLE` įrašus. Pavadinimas, rodyklė, rodyklės dydis, lentynėlės tarpas, teksto aukštis, teksto prijungimas, rėmelis ir anotatyvumo vėliavėlė keliauja kaip įvardyto stiliaus laukai. Eksportuojant grupė `342` nurodo TextStyle, kurio šriftas, pusjuodis, kursyvas ir aukštis atitinka LeaderStyle, grįžtant prie `Standard`, kai joks stilius neatitinka. Ši DXF nuoroda nepadaro programos greito užpildymo gyva nuoroda. Vienas Text Attachment nustatymas rašomas ir į kairįjį, ir į dešinįjį prijungimo laukus, todėl lieka teisingas, kai išnaša AutoCAD pakeičia pusę.
+KulmanLab importuoja ir eksportuoja `MLEADERSTYLE` įrašus. Pavadinimas, rodyklė, rodyklės dydis, lentynėlės tarpas, teksto aukštis, teksto prijungimas, rėmelis ir anotatyvumo vėliavėlė keliauja kaip įvardyto stiliaus laukai. Eksportuojant grupė `342` nurodo TextStyle, kurio šriftas, pusjuodis, kursyvas ir aukštis atitinka LeaderStyle, grįžtant prie `Standard`, kai joks stilius neatitinka. Ši DXF nuoroda nepadaro programos greito užpildymo gyva nuoroda. Vienas Text Attachment nustatymas rašomas ir į kairįjį, ir į dešinįjį prijungimo laukus, todėl lieka teisingas, kai išnaša pakeičia pusę.
 
 ## Susijusios komandos
 
