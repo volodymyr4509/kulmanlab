@@ -77,6 +77,9 @@ Welcome to the **KulmanLab CAD** command reference. [KulmanLab CAD](https://kulm
 | [LayerMatch](./commands/layer-match/) | Reassign selected entities to match the layer of a source entity |
 | [LayerIsolate](./commands/layer-isolate/) | Freeze all layers except those of the selected entities |
 | [LayerUnfreezeAll](./commands/layer-unfreeze-all/) | Unfreeze all layers in one step |
+| [Isolate](./commands/isolate/) | Hide everything except the objects you pick |
+| [Hide](./commands/hide/) | Hide the objects you pick |
+| [Unisolate](./commands/unisolate/) | Show everything Isolate and Hide put away |
 
 ## Layouts
 

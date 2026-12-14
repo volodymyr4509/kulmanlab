@@ -422,6 +422,65 @@ Align works on every entity type supported by Move, Rotate, and Scale — the sa
 
 ---
 
+<!-- Source: /docs/commands/hide/ -->
+# Hide
+
+The `Hide` command hides the **objects you pick**, leaving everything else as it is. Nothing is deleted or changed. Use [Unisolate](https://kulmanlab.com/docs/unisolate/) to show them again.
+
+## Usage
+
+1. Type `Hide`, or choose **Hide objects** from the list under the isolation sign on the bar.
+2. Click the objects to hide, or drag an area. Click a picked object again to take it off the list.
+3. Press **Enter** or **Space**. The picked objects disappear, and the terminal says how many were hidden.
+
+If objects are already selected when you start, the command runs at once on them.
+
+## What hidden means
+
+Hidden objects are not drawn, picked, selected, snapped to, printed, or used as hatch boundaries. [Fit](https://kulmanlab.com/docs/fit/) and the print window's fit-all area leave them out too.
+
+## Session only
+
+Hiding is never saved. Opening another drawing, or reopening this one, shows everything, and [export](https://kulmanlab.com/docs/export-manager/) includes every object. While anything is hidden, the isolation sign on the bar is lit in the accent colour.
+
+---
+
+*Related: [Isolate](https://kulmanlab.com/docs/isolate/), [Unisolate](https://kulmanlab.com/docs/unisolate/), [LayerIsolate](https://kulmanlab.com/docs/layer-isolate/)*
+
+---
+
+<!-- Source: /docs/commands/isolate/ -->
+# Isolate
+
+The `Isolate` command hides everything in the space you are drawing in **except the objects you pick**, so you can work on one part of a busy drawing. Nothing is deleted or changed. Use [Unisolate](https://kulmanlab.com/docs/unisolate/) to bring everything back.
+
+## Usage
+
+1. Type `Isolate`, or choose **Isolate objects** from the list under the isolation sign on the bar (a square, a circle and a triangle).
+2. Click the objects to keep shown, or drag an area. Click a picked object again to take it off the list.
+3. Press **Enter** or **Space**. Everything else disappears.
+
+If objects are already selected when you start, the command runs at once on them. With nothing picked, Enter reports that no objects are selected.
+
+## What hidden means
+
+Hidden objects are not drawn, picked, selected, snapped to, printed, or used as hatch boundaries. [Fit](https://kulmanlab.com/docs/fit/) and the print window's fit-all area leave them out too, so an isolated part fills the view and the page.
+
+## Session only
+
+Hiding is never saved. Opening another drawing, or reopening this one, shows everything, and [export](https://kulmanlab.com/docs/export-manager/) includes every object. While anything is hidden, the isolation sign on the bar is lit in the accent colour.
+
+## Notes
+
+- It works on the space you are drawing in: Model, or the current layout.
+- To hide objects you pick instead, see [Hide](https://kulmanlab.com/docs/hide/). To work with layers rather than objects, see [LayerIsolate](https://kulmanlab.com/docs/layer-isolate/).
+
+---
+
+*Related: [Hide](https://kulmanlab.com/docs/hide/), [Unisolate](https://kulmanlab.com/docs/unisolate/), [LayerIsolate](https://kulmanlab.com/docs/layer-isolate/)*
+
+---
+
 <!-- Source: /docs/commands/stretch/ -->
 # Stretch
 
@@ -2557,7 +2616,7 @@ If the two picked segments already meet tangentially at a shared vertex — a st
 <!-- Source: /docs/commands/fit/ -->
 # Fit
 
-The `fit` command calculates the bounding box of all entities in the drawing and adjusts both zoom level and pan position so every entity is visible with a small margin. It is the fastest way to recover a lost view or orient yourself after importing a DXF file.
+The `fit` command calculates the bounding box of all entities in the drawing and adjusts both zoom level and pan position so every entity is visible with a small margin. Objects hidden with [Isolate](https://kulmanlab.com/docs/isolate/) or [Hide](https://kulmanlab.com/docs/hide/) are left out, so an isolated part fills the view. It is the fastest way to recover a lost view or orient yourself after importing a DXF file.
 
 ## Fitting the view
 
@@ -2594,9 +2653,9 @@ There is no keyboard shortcut for this command. Use the **middle mouse button do
 
 | Command | What it does |
 |---------|-------------|
-| [Pan](https://kulmanlab.com/docs/commands/pan/) | Shifts the viewport without zooming |
-| [Zoom In](https://kulmanlab.com/docs/commands/zoom-in/) | Multiplies zoom by 1.5× per step |
-| [Zoom Out](https://kulmanlab.com/docs/commands/zoom-out/) | Divides zoom by 1.5× per step |
+| [Pan](https://kulmanlab.com/docs/pan/) | Shifts the viewport without zooming |
+| [Zoom In](https://kulmanlab.com/docs/zoom-in/) | Multiplies zoom by 1.5× per step |
+| [Zoom Out](https://kulmanlab.com/docs/zoom-out/) | Divides zoom by 1.5× per step |
 
 ---
 
@@ -3127,6 +3186,9 @@ There's no indicator in the table for which layer is *current*; that's set by pi
 | [LayerMatch](https://kulmanlab.com/docs/commands/layer-match/) | Reassign selected entities to match the layer of a source entity |
 | [LayerIsolate](https://kulmanlab.com/docs/commands/layer-isolate/) | Freeze all layers except those of the selected entities |
 | [LayerUnfreezeAll](https://kulmanlab.com/docs/commands/layer-unfreeze-all/) | Unfreeze all layers in one step |
+| [Isolate](https://kulmanlab.com/docs/commands/isolate/) | Hide everything except the objects you pick |
+| [Hide](https://kulmanlab.com/docs/commands/hide/) | Hide the objects you pick |
+| [Unisolate](https://kulmanlab.com/docs/commands/unisolate/) | Show everything Isolate and Hide put away |
 
 ---
 
@@ -4173,13 +4235,17 @@ The `options` command opens a small window with the app's own preferences. Open 
 | Row | What it does |
 |---|---|
 | **Theme** | Dark or Light, picked from a list. |
-| **Accent color** | The colour of selections, active buttons and highlights. The sample shows the current one; **Pick color…** opens a picker with ten suggested accents that read on both themes, or choose any colour you like. |
+| **Accent color** | The colour of selections, active buttons and highlights. The sample shows the current one; **Pick color…** opens a picker with ten suggested accents that read on both themes, or choose any colour you like. The default is steel blue; a colour you already chose stays. |
 | **Language** | The language of the interface, each shown under its own name. |
 | **Units** | The unit a DXF export says the drawing is in: millimeters, centimeters, meters, inches, feet or unitless. [Export Manager](https://kulmanlab.com/docs/export-manager/) starts from it each time it opens. |
 
 ## Trying a change
 
 A change shows at once, on the canvas too. **OK** keeps it. Any other way out — **Cancel**, the ✕, a click outside the window, or **Escape** — puts everything back as it was when you opened the window. **Reset to defaults** returns every row to how the app starts.
+
+---
+
+*Related: [Export Manager](https://kulmanlab.com/docs/export-manager/), [Object Snap Settings](https://kulmanlab.com/docs/object-snap-settings/), [Help](https://kulmanlab.com/docs/help/)*
 
 ---
 
@@ -4568,7 +4634,7 @@ Each vertex also carries a **bulge** (DXF group code 42) — 0 for a straight se
 <!-- Source: /docs/commands/print-manager/ -->
 # Print Manager
 
-The `PrintManager` command opens the **Print Manager** — a dedicated export window with a live preview canvas, format selector (PNG / JPEG / WebP / PDF), a print Style selector (Default / Monochrome / Blueprint), and optional area crop. Nothing is sent to a physical printer; the output is downloaded as a file.
+The `PrintManager` command opens the **Print Manager** — a dedicated export window with a live preview canvas, format selector (PNG / JPEG / WebP / PDF), a print Style selector (Default / Monochrome / Blueprint), and optional area crop. Nothing is sent to a physical printer; the output is downloaded as a file. Objects hidden with [Isolate](https://kulmanlab.com/docs/isolate/) or [Hide](https://kulmanlab.com/docs/hide/) don't print, and the window's fit-all area leaves them out, so an isolated part fills the page.
 
 ## Opening the Print Manager
 
@@ -4623,7 +4689,7 @@ Changing Quality re-renders the preview immediately, so you see the actual sharp
 
 ## Selecting a custom export area
 
-By default the preview shows the bounding box of every entity in Model space — the same extent [Fit](https://kulmanlab.com/docs/commands/fit/) zooms to — or the full sheet on a layout. To export a specific region:
+By default the preview shows the bounding box of every entity in Model space — the same extent [Fit](https://kulmanlab.com/docs/fit/) zooms to — or the full sheet on a layout. To export a specific region:
 
 1. Click **Change Area** — the Print Manager hides and the canvas becomes interactive.
 2. **Click the first corner**, or type `X,Y` and press **Enter** for an exact coordinate.
@@ -5535,6 +5601,26 @@ Every entity mutation is recorded: drawing new entities, deleting entities, grip
 | Cleared by | Nothing — history accumulates until the 20-step limit | Any new drawing action |
 
 Use [Redo](https://kulmanlab.com/docs/commands/redo/) to reapply an undone action. The toolbar buttons are greyed out when the respective direction is unavailable.
+
+---
+
+<!-- Source: /docs/commands/unisolate/ -->
+# Unisolate
+
+The `Unisolate` command shows again **every object** that [Isolate](https://kulmanlab.com/docs/isolate/) and [Hide](https://kulmanlab.com/docs/hide/) put out of sight. It runs at once, with no selection or prompt, and the terminal says how many objects were shown again.
+
+## Usage
+
+Type `Unisolate`, or choose **End object isolation** from the list under the isolation sign on the bar. The entry is faded while nothing is hidden.
+
+## Notes
+
+- Closing the drawing does the same: hiding lasts the session only, so reopening a file shows everything anyway.
+- It doesn't touch frozen layers. For those, see [LayerUnfreezeAll](https://kulmanlab.com/docs/layer-unfreeze-all/).
+
+---
+
+*Related: [Isolate](https://kulmanlab.com/docs/isolate/), [Hide](https://kulmanlab.com/docs/hide/), [LayerUnfreezeAll](https://kulmanlab.com/docs/layer-unfreeze-all/)*
 
 ---
 

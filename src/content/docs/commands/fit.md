@@ -8,7 +8,7 @@ order: 4
 
 # Fit
 
-The `fit` command calculates the bounding box of all entities in the drawing and adjusts both zoom level and pan position so every entity is visible with a small margin. It is the fastest way to recover a lost view or orient yourself after importing a DXF file.
+The `fit` command calculates the bounding box of all entities in the drawing and adjusts both zoom level and pan position so every entity is visible with a small margin. Objects hidden with [Isolate](../isolate/) or [Hide](../hide/) are left out, so an isolated part fills the view. It is the fastest way to recover a lost view or orient yourself after importing a DXF file.
 
 ## Fitting the view
 

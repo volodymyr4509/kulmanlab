@@ -8,7 +8,7 @@ order: 4
 
 # Print Manager
 
-The `PrintManager` command opens the **Print Manager** — a dedicated export window with a live preview canvas, format selector (PNG / JPEG / WebP / PDF), a print Style selector (Default / Monochrome / Blueprint), and optional area crop. Nothing is sent to a physical printer; the output is downloaded as a file.
+The `PrintManager` command opens the **Print Manager** — a dedicated export window with a live preview canvas, format selector (PNG / JPEG / WebP / PDF), a print Style selector (Default / Monochrome / Blueprint), and optional area crop. Nothing is sent to a physical printer; the output is downloaded as a file. Objects hidden with [Isolate](../isolate/) or [Hide](../hide/) don't print, and the window's fit-all area leaves them out, so an isolated part fills the page.
 
 ## Opening the Print Manager
 

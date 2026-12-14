@@ -5,6 +5,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "en": {
     "Help": "Help",
     "Options": "Options",
+    "Isolate": "Isolate",
+    "Hide": "Hide",
+    "Unisolate": "Unisolate",
     "Line": "Line",
     "Polyline": "Polyline",
     "Rectangle": "Rectangle",
@@ -85,6 +88,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "de": {
     "Help": "Hilfe",
     "Options": "Optionen",
+    "Isolate": "ObjekteIsolieren",
+    "Hide": "ObjekteAusblenden",
+    "Unisolate": "IsolierungBeenden",
     "Line": "Linie",
     "Polyline": "Polylinie",
     "Rectangle": "Rechteck",
@@ -165,6 +171,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "es": {
     "Help": "Ayuda",
     "Options": "Opciones",
+    "Isolate": "AislarObjetos",
+    "Hide": "OcultarObjetos",
+    "Unisolate": "FinalizarAislamiento",
     "Line": "Línea",
     "Polyline": "Polilínea",
     "Rectangle": "Rectángulo",
@@ -245,6 +254,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "fr": {
     "Help": "Aide",
     "Options": "Options",
+    "Isolate": "IsolerObjets",
+    "Hide": "MasquerObjets",
+    "Unisolate": "TerminerIsolement",
     "Line": "Ligne",
     "Polyline": "Polyligne",
     "Rectangle": "Rectangle",
@@ -325,6 +337,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "it": {
     "Help": "Aiuto",
     "Options": "Opzioni",
+    "Isolate": "IsolaOggetti",
+    "Hide": "NascondiOggetti",
+    "Unisolate": "TerminaIsolamento",
     "Line": "Linea",
     "Polyline": "Polilinea",
     "Rectangle": "Rettangolo",
@@ -405,6 +420,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "pt": {
     "Help": "Ajuda",
     "Options": "Opções",
+    "Isolate": "IsolarObjetos",
+    "Hide": "OcultarObjetos",
+    "Unisolate": "EncerrarIsolamento",
     "Line": "Linha",
     "Polyline": "Polilinha",
     "Rectangle": "Retângulo",
@@ -485,6 +503,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "uk": {
     "Help": "Довідка",
     "Options": "Параметри",
+    "Isolate": "Ізолювати",
+    "Hide": "Сховати",
+    "Unisolate": "СкасуватиІзоляцію",
     "Line": "Лінія",
     "Polyline": "Полілінія",
     "Rectangle": "Прямокутник",
@@ -565,6 +586,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "tr": {
     "Help": "Yardım",
     "Options": "Seçenekler",
+    "Isolate": "NesneleriYalıt",
+    "Hide": "NesneleriGizle",
+    "Unisolate": "YalıtımıBitir",
     "Line": "Çizgi",
     "Polyline": "ÇokluÇizgi",
     "Rectangle": "Dikdörtgen",
@@ -645,6 +669,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "zh": {
     "Help": "Help 帮助",
     "Options": "选项",
+    "Isolate": "Isolate 隔离对象",
+    "Hide": "Hide 隐藏对象",
+    "Unisolate": "Unisolate 结束对象隔离",
     "Line": "Line 直线",
     "Polyline": "Polyline 多段线",
     "Rectangle": "Rectangle 矩形",
@@ -725,6 +752,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "hi": {
     "Help": "Help सहायता",
     "Options": "विकल्प",
+    "Isolate": "Isolate वस्तुएँअलगकरें",
+    "Hide": "Hide वस्तुएँछिपाएँ",
+    "Unisolate": "Unisolate सबफिरदिखाएँ",
     "Line": "Line रेखा",
     "Polyline": "Polyline पॉलीलाइन",
     "Rectangle": "Rectangle आयत",
@@ -805,6 +835,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "ar": {
     "Help": "مساعدة",
     "Options": "خيارات",
+    "Isolate": "عزلالعناصر",
+    "Hide": "إخفاءالعناصر",
+    "Unisolate": "إنهاءالعزل",
     "Line": "خط",
     "Polyline": "خطمتعدد",
     "Rectangle": "مستطيل",
@@ -885,6 +918,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "id": {
     "Help": "Bantuan",
     "Options": "Opsi",
+    "Isolate": "IsolasiObjek",
+    "Hide": "SembunyikanObjek",
+    "Unisolate": "AkhiriIsolasi",
     "Line": "Garis",
     "Polyline": "Polyline",
     "Rectangle": "PersegiPanjang",
@@ -965,6 +1001,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "ja": {
     "Help": "Help ヘルプ",
     "Options": "オプション",
+    "Isolate": "Isolate オブジェクトを選択表示",
+    "Hide": "Hide オブジェクトを非表示",
+    "Unisolate": "Unisolate 選択表示を終了",
     "Line": "Line 線分",
     "Polyline": "Polyline ポリライン",
     "Rectangle": "Rectangle 長方形",
@@ -1045,6 +1084,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "pl": {
     "Help": "Pomoc",
     "Options": "Opcje",
+    "Isolate": "IzolujObiekty",
+    "Hide": "UkryjObiekty",
+    "Unisolate": "ZakończIzolację",
     "Line": "Linia",
     "Polyline": "Polilinia",
     "Rectangle": "Prostokąt",
@@ -1125,6 +1167,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "ko": {
     "Help": "Help 도움말",
     "Options": "옵션",
+    "Isolate": "Isolate 객체 분리",
+    "Hide": "Hide 객체 숨기기",
+    "Unisolate": "Unisolate 객체 분리 해제",
     "Line": "Line 선",
     "Polyline": "Polyline 폴리선",
     "Rectangle": "Rectangle 직사각형",
@@ -1205,6 +1250,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "vi": {
     "Help": "TrợGiúp",
     "Options": "Tùy chọn",
+    "Isolate": "CôLậpĐốiTượng",
+    "Hide": "ẨnĐốiTượng",
+    "Unisolate": "KếtThúcCôLập",
     "Line": "ĐườngThẳng",
     "Polyline": "ĐaTuyến",
     "Rectangle": "HìnhChữNhật",
@@ -1285,6 +1333,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "th": {
     "Help": "Help วิธีใช้",
     "Options": "ตัวเลือก",
+    "Isolate": "Isolate แยกวัตถุ",
+    "Hide": "Hide ซ่อนวัตถุ",
+    "Unisolate": "Unisolate เลิกแยกวัตถุ",
     "Line": "Line เส้น",
     "Polyline": "Polyline โพลีไลน์",
     "Rectangle": "Rectangle สี่เหลี่ยมผืนผ้า",
@@ -1365,6 +1416,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "ms": {
     "Help": "Bantuan",
     "Options": "Pilihan",
+    "Isolate": "AsingkanObjek",
+    "Hide": "SembunyiObjek",
+    "Unisolate": "TamatkanPengasingan",
     "Line": "Garis",
     "Polyline": "Polyline",
     "Rectangle": "SegiEmpatTepat",
@@ -1445,6 +1499,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "bn": {
     "Help": "Help সহায়তা",
     "Options": "অপশন",
+    "Isolate": "Isolate অবজেক্ট আলাদা করুন",
+    "Hide": "Hide অবজেক্ট লুকান",
+    "Unisolate": "Unisolate সব আবার দেখান",
     "Line": "Line রেখা",
     "Polyline": "Polyline পলিলাইন",
     "Rectangle": "Rectangle আয়তক্ষেত্র",
@@ -1525,6 +1582,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "sw": {
     "Help": "Msaada",
     "Options": "Chaguo",
+    "Isolate": "TengaVitu",
+    "Hide": "FichaVitu",
+    "Unisolate": "MalizaKutenga",
     "Line": "Mstari",
     "Polyline": "Polilaini",
     "Rectangle": "Mstatili",
@@ -1605,6 +1665,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "ur": {
     "Help": "مدد",
     "Options": "اختیارات",
+    "Isolate": "اشیاالگکریں",
+    "Hide": "اشیاچھپائیں",
+    "Unisolate": "علیحدگیختمکریں",
     "Line": "لکیر",
     "Polyline": "پولیلائن",
     "Rectangle": "مستطیل",
@@ -1685,6 +1748,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "el": {
     "Help": "Βοήθεια",
     "Options": "Επιλογές",
+    "Isolate": "ΑπομόνωσηΑντικειμένων",
+    "Hide": "ΑπόκρυψηΑντικειμένων",
+    "Unisolate": "ΤέλοςΑπομόνωσης",
     "Line": "Γραμμή",
     "Polyline": "Πολυγραμμή",
     "Rectangle": "Ορθογώνιο",
@@ -1765,6 +1831,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "pa": {
     "Help": "Help ਮਦਦ",
     "Options": "ਵਿਕਲਪ",
+    "Isolate": "Isolate ਆਬਜੈਕਟ ਅਲੱਗ ਕਰੋ",
+    "Hide": "Hide ਆਬਜੈਕਟ ਲੁਕਾਓ",
+    "Unisolate": "Unisolate ਸਭ ਮੁੜ ਦਿਖਾਓ",
     "Line": "Line ਰੇਖਾ",
     "Polyline": "Polyline ਪੋਲੀਲਾਈਨ",
     "Rectangle": "Rectangle ਆਇਤ",
@@ -1845,6 +1914,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "sv": {
     "Help": "Hjälp",
     "Options": "Alternativ",
+    "Isolate": "IsoleraObjekt",
+    "Hide": "DöljObjekt",
+    "Unisolate": "AvslutaIsolering",
     "Line": "Linje",
     "Polyline": "Polylinje",
     "Rectangle": "Rektangel",
@@ -1925,6 +1997,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "tl": {
     "Help": "Tulong",
     "Options": "Mga Opsyon",
+    "Isolate": "IhiwalayObject",
+    "Hide": "ItagoObject",
+    "Unisolate": "TapusinPaghihiwalay",
     "Line": "Linya",
     "Polyline": "Polilinya",
     "Rectangle": "Parihaba",
@@ -2005,6 +2080,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "nl": {
     "Help": "Help",
     "Options": "Opties",
+    "Isolate": "ObjectenIsoleren",
+    "Hide": "ObjectenVerbergen",
+    "Unisolate": "IsolatieBeëindigen",
     "Line": "Lijn",
     "Polyline": "Polylijn",
     "Rectangle": "Rechthoek",
@@ -2085,6 +2163,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "he": {
     "Help": "עזרה",
     "Options": "אפשרויות",
+    "Isolate": "בידודאובייקטים",
+    "Hide": "הסתרתאובייקטים",
+    "Unisolate": "סיוםבידוד",
     "Line": "קו",
     "Polyline": "פוליליין",
     "Rectangle": "מלבן",
@@ -2165,6 +2246,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "ha": {
     "Help": "Taimako",
     "Options": "Zaɓuɓɓuka",
+    "Isolate": "KeɓeAbubuwa",
+    "Hide": "ƁoyeAbubuwa",
+    "Unisolate": "KawoƘarshenKeɓewa",
     "Line": "Layi",
     "Polyline": "Polilayi",
     "Rectangle": "Mustatili",
@@ -2245,6 +2329,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "no": {
     "Help": "Hjelp",
     "Options": "Alternativer",
+    "Isolate": "IsolerObjekter",
+    "Hide": "SkjulObjekter",
+    "Unisolate": "AvsluttIsolering",
     "Line": "Linje",
     "Polyline": "Polylinje",
     "Rectangle": "Rektangel",
@@ -2325,6 +2412,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "da": {
     "Help": "Hjælp",
     "Options": "Indstillinger",
+    "Isolate": "IsolerObjekter",
+    "Hide": "SkjulObjekter",
+    "Unisolate": "AfslutIsolering",
     "Line": "Linje",
     "Polyline": "Polylinje",
     "Rectangle": "Rektangel",
@@ -2405,6 +2495,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "fi": {
     "Help": "Ohje",
     "Options": "Asetukset",
+    "Isolate": "EristäObjektit",
+    "Hide": "PiilotaObjektit",
+    "Unisolate": "LopetaEristys",
     "Line": "Viiva",
     "Polyline": "Moniviiva",
     "Rectangle": "Suorakulmio",
@@ -2485,6 +2578,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "cs": {
     "Help": "Nápověda",
     "Options": "Možnosti",
+    "Isolate": "IzolovatObjekty",
+    "Hide": "SkrýtObjekty",
+    "Unisolate": "UkončitIzolaci",
     "Line": "Úsečka",
     "Polyline": "Křivka",
     "Rectangle": "Obdélník",
@@ -2565,6 +2661,9 @@ export const commandNames: Record<Lang, Record<string, string>> = {
   "lt": {
     "Help": "Pagalba",
     "Options": "Parinktys",
+    "Isolate": "IzoliuotiObjektus",
+    "Hide": "PaslėptiObjektus",
+    "Unisolate": "BaigtiIzoliavimą",
     "Line": "Linija",
     "Polyline": "Polilinija",
     "Rectangle": "Stačiakampis",
