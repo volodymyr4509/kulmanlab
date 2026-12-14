@@ -23,12 +23,12 @@ Each invocation reverses one recorded action. Invoke it repeatedly to step furth
 | Detail | Value |
 |--------|-------|
 | Steps per file | Up to **20** |
-| Storage | Browser (IndexedDB / localStorage), per file name |
+| Storage | Browser (IndexedDB), per file name |
 | Survives page reload | Yes — history is restored when you reopen the file |
 | New action after undo | Clears all redo entries ahead of the current position |
 | Oldest entry when full | Dropped to make room for the newest change |
 
-Every entity mutation is recorded: drawing new entities, deleting entities, grip-editing endpoints, applying Move, Rotate, Scale, Mirror, Trim, Extend, and Offset all create history entries.
+Every entity mutation is recorded: drawing new entities, deleting entities, grip-editing endpoints, applying Move, Rotate, Scale, Mirror, Trim, Extend, and Offset all create history entries. Changes to layouts and their viewports are recorded too; changes to layers, linetypes and styles are not.
 
 ## Undo vs Redo
 

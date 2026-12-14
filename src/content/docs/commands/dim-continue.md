@@ -8,7 +8,7 @@ order: 6
 
 # Dimension Continue
 
-The `dimcontinue` command chains new dimensions from the **second extension line** of an existing dimension. Each new segment is placed along the same measurement axis and at the same dimension-line offset as the base. All style properties — arrow size, text height, extension line lengths — are copied from the base automatically.
+The `DimensionContinue` command (alias `dco`) chains new dimensions from the **second extension line** of an existing dimension. Each new segment is placed along the same measurement axis and at the same dimension-line offset as the base. Arrowheads, sizes, extension line lengths, precision, and unit format are copied from the base automatically; font, bold, italic, frame, and text gap are not.
 
 ## How chained dimensions look
 
@@ -24,9 +24,9 @@ Each rectangle is a separate `DIMENSION` entity. They share the same dimension-l
 
 ## Starting a chain
 
-1. Type `dimcontinue` in the terminal or click the **Dimension Continue** toolbar button.
+1. Type `DimensionContinue` (or `dco`) in the terminal or click the **Dimension Continue** toolbar button.
 2. **The base is picked for you** — the last linear or aligned dimension in the drawing, with no click needed.
-3. **Only if the drawing has none** are you asked to click a base dimension.
+3. **Only if the drawing has none** are you asked to click a base dimension — place a linear or aligned one first.
 4. **Click the next extension line origin** — a preview shows the new dimension as you move the cursor. Or type `X,Y` and press **Enter** for an exact coordinate.
 5. Keep clicking (or typing) to extend the chain. Each placed dimension becomes the new base automatically.
 6. Press **Enter**, **Space**, or **Escape** to finish the chain.
@@ -38,10 +38,13 @@ Each rectangle is a separate `DIMENSION` entity. They share the same dimension-l
 | Measurement direction / angle | Yes — locked for the entire chain |
 | Dimension line offset (distance from measured points) | Yes |
 | Arrow size | Yes |
-| Text height | Yes |
+| Text height | Yes — the base's style height, not one changed on it afterwards |
 | Extension line offset and extension | Yes |
 | Text alignment | Yes |
-| Style name | Yes |
+| Arrowheads | Yes |
+| Precision and unit format | Yes |
+| Font, bold, italic | No — plain default text |
+| Frame and text gap | No — no frame, default gap |
 | Color, linetype, lineweight | Yes |
 | Layer | No — uses the current layer |
 
@@ -72,7 +75,7 @@ You cannot change the direction mid-chain. Start a new [Dimension Linear](../dim
 | Starting point | Fixed at last base's ext2 | Click anywhere |
 | Angle | Locked to base | Free |
 | Offset | Inherited from base | Set by cursor or typed |
-| Style | Inherited from base | Current style |
+| Style | Mostly inherited from base | Current style |
 | Best for | Cumulative measurements along a row | First dimension or changing direction |
 
 ## Editing labels after placement — simple mode
@@ -94,4 +97,4 @@ Each segment in the chain is stored as an independent `DIMENSION` entity in the 
 
 ## Dimension style
 
-The first dimension in a chain normally copies the current [DimensionStyle](../dimension-style/). Each continuation then inherits the complete appearance of its base dimension, so a chain remains consistent even if the current style changes while you work.
+The first dimension in a chain normally copies the current [DimensionStyle](../dimension-style/). Each continuation then copies the properties listed above from its base dimension rather than from the current style, even if the current style changes while you work.

@@ -46,8 +46,8 @@ An **arc segment** of a polyline is never picked for chamfering — only straigh
 
 ## What the command creates
 
-- The first entity's endpoint (or polyline vertex) nearest to the intersection is moved to point **T1**, located d1 along the first entity from the intersection.
-- The second entity's endpoint (or polyline vertex) nearest to the intersection is moved to point **T2**, located d2 along the second entity from the intersection.
+- The first entity's endpoint (or polyline vertex) on the far side of the intersection from your click — the nearer one when the entities don't cross — is moved to point **T1**, located d1 along the first entity from the intersection.
+- The second entity's endpoint (or polyline vertex), chosen the same way, is moved to point **T2**, located d2 along the second entity from the intersection.
 - A new Line entity is inserted from **T1** to **T2**.
 
 The inserted line inherits the current lineweight, color, layer, and linetype settings.
@@ -58,7 +58,7 @@ The inserted line inherits the current lineweight, color, layer, and linetype se
 |-----|--------|
 | `0`–`9`, `.` | Append digit to the current distance value |
 | `Backspace` | Delete last typed character |
-| `Enter` | Confirm the typed distance and advance |
+| `Enter` / `Space` | Confirm the typed distance and advance |
 | `Escape` | Cancel and reset |
 
 ## Supported entities

@@ -77,7 +77,7 @@ The new copies are added to the drawing and the command exits — the original s
 | | Array Grid | Copy |
 |---|-----------|------|
 | Point-picking | None — rows, columns, and spacing are typed | Base point and destination are clicked (or typed) |
-| Copies created | Rows × columns − 1 | Exactly 1 per copy operation |
+| Copies created | Rows × columns − 1 | One set per destination picked |
 | Layout | Regular rectangular grid | Anywhere, at any offset |
 | Best for | Repeating a unit across a regular pattern (holes, tiles, fasteners) | A single duplicate at an arbitrary position |
 

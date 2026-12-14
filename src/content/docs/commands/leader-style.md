@@ -13,7 +13,7 @@ The `LeaderStyle` command opens a dialog for creating, editing, and selecting na
 ## Opening the Leader Style dialog
 
 - Type `LeaderStyle` in the terminal, **or**
-- Click the **Leader Style** button in the Annotate panel.
+- Click the **Annotate** panel label to open its settings, then the **Leader Style** button.
 
 The list on the left contains every visible leader style. A check mark identifies the current style. Click a style to edit it; use the pencil beside its name to rename it.
 
@@ -43,32 +43,32 @@ The preview uses the same multileader renderer as the canvas and updates immedia
 
 ## Creating, renaming, and deleting styles
 
-- **New** duplicates the selected style under the next free name (`Leader1`, `Leader2`, …).
+- **Duplicate** copies the selected style under the next free name (`Leader1`, `Leader2`, …).
 - Use the pencil in the style row to rename it. `Standard` cannot be renamed.
 - **Delete** removes the selected style only when it is neither `Standard` nor the current style.
 
-Names must be non-empty, unique even among hidden styles, and valid for DXF. Names containing `< > / \ " : ; ? * | , = \`` are rejected, and **OK** remains disabled until every visible style has a valid name.
+Names must be non-empty, unique even among hidden styles, and valid for DXF. Names containing `` < > / \ " : ; ? * | , = ` `` are rejected, and **OK** remains disabled until every visible style has a valid name.
 
-Annotative styles imported from DXF are currently hidden because annotative scaling is not rendered yet. Their records remain in the drawing and are written back unchanged unless the visible style table is otherwise saved.
+Annotative styles imported from DXF are currently hidden because annotative scaling is not rendered yet. Their records remain in the drawing and are preserved.
 
 ## Setting the current style
 
-**Set Current** makes the selected style the default for future leaders. The dropdown beside **Leader Style** in the Annotate panel provides the same choice without opening the dialog.
+**Set Current** makes the selected style the default for future leaders. The dropdown beside **Leader Style** in the Annotate panel's settings provides the same choice without opening the dialog.
 
 A leader style is copied at creation time. Existing leaders are not live-linked and do not change when a style is edited, renamed, or deleted.
 
-## Saving or discarding changes
+## Saving changes
 
-All edits are made on copies. **OK** applies renames, additions, deletions, property changes, and the current-style choice together. **Close**, the window's close button, clicking the backdrop, or pressing `Escape` discards them.
+There is no cancel: edits are saved as you work — when you switch styles, duplicate, delete, set the current style, or close the dialog. **OK**, the **✕** button, clicking the backdrop, and `Escape` all close it and keep the changes. Nothing is saved while any style name is invalid, so fix it before closing.
 
 | Key | Action |
 |---|---|
 | `↑` / `↓` | Move through the style list when focus is not in an input |
-| `Escape` | Discard changes and close the dialog |
+| `Escape` | Close the dialog, keeping the changes |
 
 ## DXF compatibility
 
-KulmanLab imports and exports `MLEADERSTYLE` records. Name, arrowhead, arrow size, landing gap, text height, text attachment, frame, and the annotative flag round-trip as named-style fields. On export, group `342` points to the TextStyle whose font, bold, italic, and height match the LeaderStyle, falling back to `Standard` when no style matches. This DXF reference does not make the in-app quick fill a live link. The one Text Attachment setting is written to both the left and right attachment fields so it remains correct when a leader changes sides.
+KulmanLab imports and exports `MLEADERSTYLE` records. Name, arrowhead, arrow size, landing gap, text height, text attachment, frame, and the annotative flag round-trip as named-style fields. On export, group `342` points to the TextStyle whose font, bold, italic, and height match the LeaderStyle, falling back to `Standard` when no style matches. This DXF reference does not make the in-app quick fill a live link. Text Rotation is not stored in the style record. The one Text Attachment setting is written to both the left and right attachment fields so it remains correct when a leader changes sides.
 
 ## Related commands
 

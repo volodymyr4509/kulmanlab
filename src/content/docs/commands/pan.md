@@ -21,6 +21,8 @@ The `pan` command enters a persistent drag-to-scroll mode — click and drag any
 
 The fastest way to pan: **hold the middle mouse button and drag** at any time, even while another command is active. No command activation needed. Releasing the middle button returns to whatever state you were in.
 
+On a layout, a middle-drag that starts inside a selected, unlocked viewport pans the model inside that viewport instead of the sheet.
+
 ## The edge of the drawing space
 
 The view can't go past 10,000,000,000 (10¹⁰) drawing units from the origin in any direction. Panning or zooming against that edge stops the view and shows a red line along the side that was pushed, which fades two seconds after the last push.

@@ -89,6 +89,7 @@ Every entity type is supported. Geometry is reflected across the axis mathematic
 | Polyline / Rectangle | Every vertex reflected |
 | Text | Anchor point reflected; text string is **not** reversed |
 | Spline | All control vertices / fit points reflected |
+| Block reference | Reflected as a whole, so text drawn by the block reads reversed; attribute text stays readable |
 
 ## Mirror vs Copy
 

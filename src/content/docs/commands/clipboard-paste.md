@@ -27,6 +27,7 @@ The preview is anchored by the copy's **reference point** — the lower-left cor
 | **Translation** | Entities are offset by cursor − reference point |
 | **Layer merge** | Any referenced layer the destination drawing lacks is added by name |
 | **Linetype merge** | Any referenced linetype the destination drawing lacks is added by name |
+| **Block merge** | Any block definition the destination drawing lacks is added by name; where it already has one of that name, its own is used |
 | **Selection** | The previous selection is cleared and the pasted entities become the selection |
 
 ### Layer and linetype merging

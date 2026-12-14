@@ -8,14 +8,14 @@ order: 6
 
 # Ellipse
 
-The `ellipse` command draws an ellipse using three clicks: a center point, the endpoint of the first (major) semi-axis at any angle, and the length of the second (minor) semi-axis. The two axes are always perpendicular to each other — the second axis direction is derived automatically from the first.
+The `ellipse` command draws an ellipse using three clicks: a center point, the endpoint of the first semi-axis at any angle, and the length of the second semi-axis. Either one can be the longer. The two axes are always perpendicular to each other — the second axis direction is derived automatically from the first.
 
 ## Drawing an ellipse
 
 1. Type `ellipse` in the terminal or click the **Ellipse** toolbar button.
 2. **Click the center point**, or type `X,Y` and press **Enter** for an exact coordinate.
 3. **Click the first axis endpoint** — sets both the direction and the length of the first semi-axis. Coordinate entry works here too.
-4. **Set the second axis length** — move the cursor perpendicular to the first axis, then click or type a length.
+4. **Set the second axis length** — click (the length is the cursor's distance from the center) or type a length.
 
 ```
                ● ← first axis endpoint (step 3)
@@ -39,7 +39,7 @@ The ellipse is placed after step 4 and the command exits.
 |-----|--------|
 | `0`–`9`, `.` | Append digit to the axis length (second axis phase) |
 | `Backspace` | Delete the last typed character |
-| `Enter` | Place the axis endpoint at the typed length |
+| `Enter` / `Space` | Place the axis endpoint at the typed length |
 
 ## Coordinate entry (center and first axis endpoint)
 
@@ -55,20 +55,20 @@ The ellipse is placed after step 4 and the command exits.
 | `0`–`9`, `.`, `-` | Start X coordinate entry (center/first-axis phases), or axis length when angle-locked |
 | `,` | Lock X and move to Y entry |
 | `Backspace` | Delete last typed character |
-| `Enter` | Confirm typed coordinate or length |
+| `Enter` / `Space` | Confirm typed coordinate or length |
 | `Escape` | Cancel and reset |
 
 ## Grip editing — independent axis resizing
 
-A selected ellipse exposes five grips:
+A selected full ellipse exposes five grips:
 
 | Grip | Count | What it does |
 |------|-------|--------------|
 | **Center** | 1 | Moves the whole ellipse; both axes unchanged |
-| **Major axis endpoints** | 2 (opposite ends of the longer axis) | Drag to resize the major semi-axis length; minor axis absolute size stays constant |
-| **Minor axis endpoints** | 2 (opposite ends of the shorter axis) | Drag to resize the minor semi-axis length; major axis unchanged |
+| **First axis endpoints** | 2 (opposite ends of the first axis) | Drag to resize the first semi-axis; the second keeps its length |
+| **Second axis endpoints** | 2 (opposite ends of the second axis) | Drag to resize the second semi-axis; the first is unchanged |
 
-Major and minor axis grips are independent — you can reshape the ellipse without re-running the command.
+The two axes are independent — you can reshape the ellipse without re-running the command. An elliptical arc (from [Trim](../trim/) or an imported DXF) also has a grip on each of its two ends, which moves that end along the ellipse.
 
 ## Selecting ellipses
 
@@ -88,6 +88,8 @@ Major and minor axis grips are independent — you can reshape the ellipse witho
 | [Mirror](../mirror/) | Reflects the center and recalculates the major axis direction across the mirror axis |
 | [Scale](../scale/) | Scales the center position and multiplies both semi-axis lengths by the factor |
 | [Offset](../offset/) | Creates a concentric ellipse offset outward or inward by a fixed distance |
+| [Trim](../trim/) | Cuts away part of the ellipse between intersections, leaving an elliptical arc |
+| [Extend](../extend/) | Grows an end of an elliptical arc to a boundary |
 | [Delete](../delete/) | Removes the ellipse |
 
 ## Properties
@@ -100,15 +102,15 @@ Major and minor axis grips are independent — you can reshape the ellipse witho
 | Layer | `0` | Layer assignment |
 | Linetype | ByLayer | Named linetype pattern |
 | Linetype Scale | 1 | Scale factor on the linetype pattern |
-| Thickness | 0 | Extrusion thickness |
+| Lineweight | ByLayer | Stroke width on screen and in print |
 
 **Geometry**
 
 | Property | Meaning |
 |----------|---------|
 | Center X / Center Y | Center of the ellipse |
-| Major Axis X / Major Axis Y | Vector from center to the major axis endpoint (encodes both direction and length) |
-| Axis Ratio | Ratio of minor semi-axis to major semi-axis (0 < ratio ≤ 1) |
+| Major Axis X / Major Axis Y | Vector from center to the first axis endpoint (encodes both direction and length) |
+| Axis Ratio | Second semi-axis divided by the first; above 1 when the second is the longer one |
 | Start Angle / End Angle | Parametric angles in degrees; both are 0°/360° for a full ellipse |
 
 ## Ellipse vs Circle — when to use which
@@ -123,4 +125,4 @@ Major and minor axis grips are independent — you can reshape the ellipse witho
 
 ## DXF — ELLIPSE entity
 
-Ellipses are saved as `ELLIPSE` entities in the DXF file. The format stores the center point, the full major axis vector (direction + length), and the axis ratio. Rotation, shape, and all style properties round-trip without loss. A circle is **not** stored as a degenerate ellipse — the two entity types remain distinct in the DXF model.
+Ellipses are saved as `ELLIPSE` entities in the DXF file. The format stores the center point, the full major axis vector (direction + length), and the axis ratio. If the second axis is the longer one, it is written as the major axis, as DXF requires. Rotation, shape, and all style properties round-trip without loss. A circle is **not** stored as a degenerate ellipse — the two entity types remain distinct in the DXF model.

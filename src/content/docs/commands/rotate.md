@@ -39,19 +39,19 @@ A live ghost preview of the rotated entities follows the cursor angle after the 
 
 **Typed angle** — type a number (in degrees) at any time after the base point is placed. The preview snaps to the typed angle while you continue to adjust before pressing Enter.
 
-**Click angle** — if no typed value is present, clicking sets the angle equal to `atan2(cursorY − baseY, cursorX − baseX)` — the direction from base point to click, in degrees.
+**Click angle** — if no typed value is present, clicking sets the angle equal to `atan2(cursorY − baseY, cursorX − baseX)` — the direction from base point to click, in degrees. A cursor close to an angle tracking direction snaps to that angle.
 
 | Key | Action |
 |-----|--------|
 | `0`–`9`, `.` | Append digit to the angle value |
 | `-` | Negative angle (first character only) |
-| `C` | Toggle Copy mode (before typing any digits) |
+| `C` | Toggle Copy mode |
 | `Backspace` | Delete the last typed character |
 | `Enter` | Apply rotation at the typed angle |
 
 ## Rotating a copy
 
-Press **C** at the angle prompt — before typing any digits — to toggle **Copy** mode, the same inline-option pattern [Polyline](../polyline/)'s `Arc` toggle uses. The prompt shows the current state as `[Copy=true]` / `[Copy=false]`, and pressing **C** again flips it back.
+Press **C** at the angle prompt, before or after typing the angle, to toggle **Copy** mode, the same inline-option pattern [Polyline](../polyline/)'s `Arc` toggle uses. The prompt shows the current state as `[Copy=true]` / `[Copy=false]`, and pressing **C** again flips it back.
 
 With Copy on, applying the rotation leaves the original selection untouched in place and adds **new, rotated copies** of each selected entity instead. With Copy off (the default), the selection rotates in place as usual.
 
@@ -71,7 +71,7 @@ Common values: `90` = quarter turn, `180` = half turn, `-90` = opposite quarter 
 | `Enter` / `Space` | Confirm selection |
 | `0`–`9`, `.`, `-` | Start X coordinate entry (base-point phase), or angle value (angle phase) |
 | `,` | Lock X and move to Y entry (base-point phase) |
-| `C` | Toggle Copy mode (angle phase, before typing any digits) |
+| `C` | Toggle Copy mode (angle phase) |
 | `Backspace` | Delete last typed character |
 | `Enter` | Confirm coordinate or apply rotation |
 | `Escape` | Cancel and reset |

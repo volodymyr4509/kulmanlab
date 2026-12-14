@@ -13,7 +13,7 @@ The `Isolate` command hides everything in the space you are drawing in **except 
 ## Usage
 
 1. Type `Isolate`, or choose **Isolate objects** from the list under the isolation sign on the bar (a square, a circle and a triangle).
-2. Click the objects to keep shown, or drag an area. Click a picked object again to take it off the list.
+2. Click the objects to keep shown, or click two corners of a box. Click a picked object again to take it off the list.
 3. Press **Enter** or **Space**. Everything else disappears.
 
 If objects are already selected when you start, the command runs at once on them. With nothing picked, Enter reports that no objects are selected.

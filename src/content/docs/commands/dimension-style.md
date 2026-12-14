@@ -13,7 +13,7 @@ The `DimensionStyle` command opens a dialog for creating, editing, previewing, a
 ## Opening the Dimension Style dialog
 
 - Type `DimensionStyle` in the terminal, **or**
-- Click the **Dimension Style** button in the Annotate panel.
+- Click the **Annotate** panel label to open its settings, then the **Dimension Style** button.
 
 The list on the left contains every visible dimension style. A check mark identifies the current style. Click a style to edit it; use the pencil beside its name to rename it.
 
@@ -35,7 +35,7 @@ The list on the left contains every visible dimension style. A check mark identi
 | Font / Text Height | Typeface and label height for new dimensions. |
 | Bold / Italic / Frame Text | Label formatting and an optional rectangular frame. |
 | Text Gap | Space between the dimension line and label. |
-| Text Attachment | One of nine positions around the dimension line. |
+| Text Alignment | One of nine positions around the dimension line. |
 | Text Aligned | Rotates the label with the dimension line instead of keeping it horizontal. |
 | Unit Format | How lengths are written: Scientific, Decimal, Engineering, Architectural, Fractional, or System. |
 | Precision | Precision for linear, aligned, radius, and diameter values, read as the length unit format writes it. |
@@ -48,27 +48,27 @@ The preview uses the same renderers as the canvas. Switch between linear, radius
 
 ## Creating, renaming, and deleting styles
 
-- **New** duplicates the selected style under the next free name (`Dimension1`, `Dimension2`, …).
+- **Duplicate** copies the selected style under the next free name (`DimStyle1`, `DimStyle2`, …).
 - Use the pencil in the style row to rename it. `Standard` cannot be renamed.
 - **Delete** removes the selected style only when it is neither `Standard` nor the current style.
 
-Names must be non-empty, unique even among hidden styles, and valid for DXF. Names containing `< > / \ " : ; ? * | , = \`` are rejected, and **OK** remains disabled until every visible style has a valid name.
+Names must be non-empty, unique even among hidden styles, and valid for DXF. Names containing `` < > / \ " : ; ? * | , = ` `` are rejected, and **OK** remains disabled until every visible style has a valid name.
 
 Annotative styles imported from DXF are hidden because annotative scaling is not rendered yet. Their records remain in the drawing and are preserved on export.
 
 ## Setting the current style
 
-**Set Current** makes the selected style the default for future dimensions. The dropdown beside **Dimension Style** in the Annotate panel provides the same choice without opening the dialog.
+**Set Current** makes the selected style the default for future dimensions. The dropdown beside **Dimension Style** in the Annotate panel's settings provides the same choice without opening the dialog.
 
-A dimension style is copied at creation time. Existing dimensions do not change when the source style is edited, renamed, or deleted. [Dimension Continue](../dim-continue/) instead inherits the complete appearance of its base dimension.
+A dimension style is copied at creation time. Existing dimensions do not change when the source style is edited, renamed, or deleted. [Dimension Continue](../dim-continue/) instead copies most of its appearance from its base dimension.
 
-## Saving or discarding changes
+## Saving changes
 
-All edits are made on copies. **OK** applies renames, additions, deletions, property changes, and the current-style choice together. **Close**, the window's close button, clicking the backdrop, or pressing `Escape` discards them.
+There is no cancel: edits are saved as you work — when you switch styles, duplicate, delete, set the current style, or close the dialog. **OK**, the **✕** button, clicking the backdrop, and `Escape` all close it and keep the changes. Nothing is saved while any style name is invalid, so fix it before closing.
 
 ## DXF compatibility
 
-KulmanLab imports and exports named `DIMSTYLE` table records, including separate arrowheads, arrow size, extension-line offset and extension, text height and gap, text attachment and alignment, linear and angular precision, center-mark type and size, frames, text-style references, and the annotative flag. Per-entity `DSTYLE` overrides take precedence over the named style when a DXF is imported.
+KulmanLab imports and exports named `DIMSTYLE` table records, including separate arrowheads, arrow size, extension-line offset and extension, text height and gap, text attachment and alignment, linear and angular unit format and precision, center-mark type and size, frames, text-style references, and the annotative flag. Per-entity `DSTYLE` overrides take precedence over the named style when a DXF is imported. Font, bold, and italic are not `DIMSTYLE` fields: they come back only through a referenced text style other than `Standard` that matches them.
 
 On export, referenced `STYLE` records use variable height (`40 = 0`) and keep the last-used height in group `42`. This prevents a fixed text-style height from overriding the dimension style's own text height in other CAD applications.
 

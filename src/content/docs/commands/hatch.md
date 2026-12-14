@@ -34,7 +34,7 @@ The `hatch` command fills the region enclosing a picked point with a pattern. Th
 
 ## What can bound a region
 
-Any mix of these entity types can form a boundary, in any combination, as long as they connect end to end with no gap:
+Any mix of these entity types can form a boundary, in any combination, as long as they meet end to end or cross, with no gap:
 
 - [Line](../line/)
 - [Arc](../arc/)
@@ -43,11 +43,11 @@ Any mix of these entity types can form a boundary, in any combination, as long a
 - [Polyline](../polyline/) (open or closed) and [Rectangle](../rectangle/)
 - [Spline CV / Spline Fit](../spline-cv/) — each loop of a spline that crosses itself is a region of its own
 
-Text, Multileader, and Dimension entities are never treated as boundaries.
+Text, Multileader, Dimension, Point, and other Hatch entities are never treated as boundaries. The geometry inside block references counts; objects on frozen layers or hidden with [Isolate](../isolate/) or [Hide](../hide/) don't.
 
 ## Islands
 
-Anything fully closed sitting inside the region you picked — a circle, a closed polyline, another hatch's boundary — becomes an **island**: the fill stops at its edge and the island itself is left empty. Nest a closed shape inside another closed shape and the fill alternates, hole inside a fill inside a hole, following the same inside/outside rule at every level.
+Anything fully closed sitting inside the region you picked — a circle, a closed polyline, lines that close a loop — becomes an **island**: the fill stops at its edge and the island itself is left empty. Nest a closed shape inside another closed shape and the fill alternates, hole inside a fill inside a hole, following the same inside/outside rule at every level.
 
 ## When a pick fails
 
@@ -64,7 +64,7 @@ The command stays active after a failed pick — read the message, fix the drawi
 
 ## Choosing a pattern
 
-Every new hatch starts out filled with `ANSI31` (or whichever pattern the *last* hatch you edited used) — there's no pattern picker before you draw. To use a different pattern:
+Every new hatch starts out filled with `ANSI31` (or whichever pattern you *last picked* in the pattern picker) — there's no pattern picker before you draw. To use a different pattern:
 
 1. Select an existing hatch and open its **Pattern** field in the properties panel — this opens the pattern picker, a grid of named swatches grouped by where each pattern came from.
 2. Click a pattern to apply it — the fill updates immediately.
@@ -95,6 +95,7 @@ A selected hatch grips its boundary the way a Polyline grips its vertices — on
 | **Corner** | Moves that corner. A straight edge follows exactly; an arc refits itself to keep passing through both its neighbors; an ellipse or spline edge can only land on its own curve, so the corner snaps to the nearest point on it |
 | **Edge middle — line, ellipse, or spline edge** | Slides the whole edge; the edges on either side are trimmed or extended to stay joined to it |
 | **Edge middle — arc edge** | **Bows** the arc through the cursor instead of sliding it — both ends stay exactly where they were, and nothing else in the boundary moves |
+| **Spline control or fit point** | Bends that spline edge; the edges on either side are brought along |
 | **Center** (whole hatch) | Activates [Move](../move/) for the entire hatch |
 
 A drag preview shows the boundary as a dashed outline rather than a solid fill while you're dragging — the original fill stays visible underneath until you release, since a preview can only paint on top of what's there, never remove from it.

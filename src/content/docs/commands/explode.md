@@ -18,18 +18,18 @@ Two ways to run it, the same pattern as [Delete](../delete/):
 
 **Pre-select, then explode** — the fastest path:
 
-1. Select one or more polylines on the canvas.
+1. Select one or more polylines or block references on the canvas.
 2. Type `explode` in the terminal, or choose **Explode** from the dropdown in the Edit panel.
 
-The selected polylines are exploded instantly — no separate confirmation step, since something is already selected.
+The selected polylines and block references are exploded instantly — no separate confirmation step, since something is already selected.
 
 **Activate, then select**:
 
 1. Type `explode` or choose **Explode** from the dropdown with nothing selected.
 2. **Select polylines or block references** — click to toggle, or drag to select by area.
-3. Press **Enter** or **Space** to confirm and explode the selected polylines.
+3. Press **Enter** or **Space** to confirm and explode the selection.
 
-Only polylines and block references are picked up during selection — clicking a Line, Circle, or any other entity does nothing, and an area drag ignores everything else inside or crossing it.
+Only polylines and block references are picked up during selection — clicking a Line, Circle, or any other entity only reports `Cannot explode this object`, and an area drag ignores everything else inside or crossing it.
 
 ## What comes out
 
@@ -48,7 +48,7 @@ The explode is undoable as a single step with [Undo](../undo/), like any other e
 
 | Method | Behaviour |
 |--------|-----------|
-| **Click** | Toggles the polyline or block reference under the cursor in/out of the selection; clicking any other entity does nothing |
+| **Click** | Toggles the polyline or block reference under the cursor in/out of the selection; clicking any other entity selects nothing |
 | **Drag right** (strict) | Selects only polylines and block references fully inside the box |
 | **Drag left** (crossing) | Selects polylines and block references that intersect the box boundary |
 | **Enter** / **Space** | Confirms and explodes the selection |

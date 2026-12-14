@@ -12,14 +12,14 @@ Two toggle buttons in the control bar let you overlay a reference grid and lock 
 
 | Button | What it does |
 |--------|-------------|
-| **Grid** | Shows a visual dot or line grid on the canvas |
-| **Snap** | Locks the cursor to the nearest grid point when no geometry snap is closer |
+| **Grid** (*Show grid*) | Shows a line grid on the canvas |
+| **Snap** (*Snap to grid*) | Locks the cursor to the nearest grid point when no geometry snap applies, and shows those points as dots |
 
-The two toggles are independent — you can show the grid without snapping, snap without showing the grid, or use both together.
+The two toggles are independent: you can show the grid without snapping, or snap with Grid off. While Snap is on, its dots are shown either way.
 
 ## Enabling grid and snap
 
-Click **Grid** or **Snap** in the control bar toolbar. Active state is highlighted. Settings are persisted across sessions. **Grid** is on and **Snap** off to begin with. Both are also in the **Grid** group of the [Drafting Settings](../../commands/object-snap-settings/) window, and the object snaps — including the **Object snap** switch, **F3** — are covered there too.
+Click the **Show grid** or **Snap to grid** button in the control bar (the buttons are signs; hover one to see its name). Active state is highlighted. Settings are persisted across sessions. **Grid** is on and **Snap** off to begin with. Both are also in the **Grid** group of the [Drafting Settings](../../commands/object-snap-settings/) window, and the object snaps — including the **Object snap** switch, **F3** — are covered there too.
 
 When **Snap** is enabled, the grid automatically switches its display from lines to **dots** — the dots mark the exact points the cursor will snap to.
 
@@ -45,8 +45,8 @@ This means you can draw with snap-to-grid enabled and still snap precisely to ex
 ## Layout mode
 
 - **Model space** — dots or lines fill the entire visible canvas area.
-- **Layout (paper) space** — dots are clipped to the paper rectangle and do not extend outside it.
-- **Inside a viewport** — the grid follows the model coordinate system at the viewport's scale, so dots align with the same model units regardless of the viewport magnification.
+- **Layout (paper) space** — with Snap on, dots cover the paper rectangle, spaced and snapped in paper units. With only Grid on, the paper itself has no grid.
+- **Viewports** — with Grid on and Snap off, each viewport shows grid lines in model coordinates at the viewport's scale.
 
 ## Typical workflow
 

@@ -8,7 +8,7 @@ order: 4
 
 # Area
 
-The `area` command measures the enclosed area and perimeter of a polygon defined by three or more clicked points, and prints both results in the terminal to 4 decimal places. It is the third measurement command, alongside [Distance](../distance/) (straight-line length) and [Angle](../angle/) (interior angle at a vertex).
+The `area` command measures the enclosed area and perimeter of a polygon defined by three or more clicked points, and prints both results in the terminal to 4 decimal places. Its companions are [Measure](../measure/), [Distance](../distance/) (straight-line length) and [Angle](../angle/) (interior angle at a vertex).
 
 ## Anatomy of an area measurement
 
@@ -85,7 +85,7 @@ Instead of clicking, type an exact position for any vertex:
 | `0`–`9`, `.`, `-` | Start X coordinate entry, or edge-length entry while angle-locked |
 | `,` | Lock X and move to Y entry |
 | `Backspace` | Delete last typed character |
-| `Enter` / `Space` | Confirm a typed coordinate or length (Enter only); with 3+ vertices and no pending entry, closes the polygon |
+| `Enter` / `Space` | Confirm a typed coordinate or length; with 3+ vertices and no pending entry, closes the polygon |
 | `Escape` | End the command; vertices placed so far are discarded |
 
 ## Notes

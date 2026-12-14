@@ -97,4 +97,4 @@ See [Text Editor — rich mode](../../interface/text-editor/#rich-mode) for the 
 
 ## DXF compatibility
 
-KulmanLab reads and writes `MLEADER` entities and their named `MLEADERSTYLE` records. Arrowheads, arms, landing geometry, text content and formatting, attachment, rotation, frame, and the associated style are preserved where supported by DXF.
+KulmanLab reads and writes `MULTILEADER` entities and named `MLEADERSTYLE` records. Arrowheads, arms, landing geometry, text content and formatting, attachment, rotation, and frame are preserved where supported by DXF. A leader is not linked to a named style: exported leaders reference `Standard`.

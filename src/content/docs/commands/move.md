@@ -72,7 +72,7 @@ After the base point is set the command watches for the angle-tracking step set 
 
 ## Activating Move from a grip
 
-Clicking the **midpoint grip** of a selected [Line](../line/) launches Move automatically, with the midpoint already set as the base point and the move phase active. This is the fastest way to reposition a single line without going through the selection step.
+Clicking the **move grip** of a selected object — the midpoint of a [Line](../line/), the center of a [Circle](../circle/), [Arc](../arc/) or [Ellipse](../ellipse/), the insertion point of [Text](../text/), a [Point](../point/) or a block reference, or the middle of a [Hatch](../hatch/) — launches Move automatically, with that grip already set as the base point and the move phase active. This is the fastest way to reposition an object without going through the selection step.
 
 ## Selection during the command
 

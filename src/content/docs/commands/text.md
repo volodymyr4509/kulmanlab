@@ -58,11 +58,12 @@ Instead of clicking, type an exact position:
 
 ## Grip editing — repositioning
 
-A selected text label exposes one grip at the anchor point:
+A selected text label exposes a grip at its anchor point and grips on the left and right edges of its box (an edge grip that would coincide with the anchor is left out):
 
 | Grip | Position | What it does |
 |------|----------|--------------|
-| **Anchor** | Bottom-left of the text | Drag to reposition the label |
+| **Anchor** | The attachment point — top-left on new text | Drag to reposition the label |
+| **Left / right edge** | Middle of each side of the box | Drag to set the reference width used for word wrap |
 
 ## Selecting text
 
@@ -108,8 +109,7 @@ When a text label is selected the properties panel shows:
 
 | Property | Meaning |
 |----------|---------|
-| Content | The text string (MTEXT inline codes preserved) |
-| Attachment Point | Alignment code (1 = top-left … 9 = bottom-right) |
+| Attachment Point | Which point of the text box sits at the position: Top Left … Bottom Right |
 | Horizontal Alignment | Left, Center, Right, or Justify within the reference width |
 | Reference Width | Width used for wrapping and paragraph alignment; `0` means no explicit width |
 | Line Spacing | Multiplier applied between text rows |
@@ -119,7 +119,7 @@ Text does not have Linetype, Linetype Scale, or Thickness properties.
 
 ## DXF — MTEXT entity
 
-Text labels are stored as **MTEXT** entities in the DXF file. Bold and italic use inline font-switch codes (`\f`), underline uses `\L`/`\l`, strikethrough uses `\K`/`\k`, and per-character height overrides use `\H`. Reference width, line spacing, paragraph alignment, rotation, and attachment also round-trip. A Text frame is exported with the MTEXT frame flag and border scale.
+Text labels are stored as **MTEXT** entities in the DXF file. Bold and italic use inline font-switch codes (`\f`), underline uses `\L`/`\l`, strikethrough uses `\K`/`\k`, subscript and superscript use `\S` stacks, and per-character height overrides use `\H`. Reference width, line spacing, paragraph alignment, rotation, and attachment also round-trip. A Text frame is exported with the MTEXT frame flag and border scale.
 
 ## Related commands
 

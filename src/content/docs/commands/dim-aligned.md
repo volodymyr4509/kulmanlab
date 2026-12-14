@@ -8,7 +8,7 @@ order: 5
 
 # Dimension Aligned
 
-The `dimaligned` command places a dimension that measures the **true straight-line distance** between two points. The dimension line runs parallel to the line connecting the two points, so it can be at any angle. This is the key difference from [Dimension Linear](../dim-linear/), which is restricted to horizontal or vertical.
+The `DimensionAligned` command (alias `dal`) places a dimension that measures the **true straight-line distance** between two points. The dimension line runs parallel to the line connecting the two points, so it can be at any angle. This is the key difference from [Dimension Linear](../dim-linear/), which is restricted to horizontal or vertical.
 
 ## Anatomy of an aligned dimension
 
@@ -29,7 +29,7 @@ p1
 
 ## Placing an aligned dimension
 
-1. Type `dimaligned` in the terminal or click the **Dimension Aligned** toolbar button.
+1. Type `DimensionAligned` (or `dal`) in the terminal or click the **Dimension Aligned** toolbar button.
 2. **Click the first extension line origin** (p1), or type `X,Y` and press **Enter** for an exact coordinate.
 3. **Click the second extension line origin** (p2). Coordinate entry works here too.
 4. **Move the cursor** to one side to set the perpendicular offset of the dimension line.

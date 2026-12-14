@@ -12,7 +12,7 @@ The `LayerMakeCurrent` command sets the **current drawing layer** to whichever l
 
 ## Usage
 
-1. Type `LayerMakeCurrent` in the terminal or click the **Make Current** toolbar button (eyedropper icon).
+1. Type `LayerMakeCurrent` in the terminal or click the **Layer Make Current** button (ticked layer stack icon) in the Layer panel.
 2. **Click any entity** on the canvas.
 3. The current layer is updated to match that entity's layer. The command finishes immediately.
 
@@ -20,6 +20,6 @@ If you already have objects selected and they are all on one layer, running the 
 
 ## Behaviour details
 
-- If you click on empty canvas (no entity hit), the terminal shows `no object found` and the command stays active so you can try again.
+- If you click on empty canvas (no entity hit), the terminal shows `No object found` and the command stays active so you can try again.
 - Only the current layer setting is changed — no entities are modified.
 - The updated layer is reflected in the layer selector in the toolbar.

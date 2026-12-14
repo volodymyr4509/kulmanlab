@@ -12,7 +12,7 @@ The `PrintManager` command opens the **Print Manager** — a dedicated export wi
 
 ## Opening the Print Manager
 
-Click the **Print** toolbar button or type `PrintManager` in the terminal. The Print Manager opens immediately showing a preview of the current viewport.
+Click the **Print Manager** toolbar button, type `PrintManager` in the terminal, or press `Ctrl`+`P` (`Cmd`+`P` on macOS). The Print Manager opens immediately with a preview of the [export area](#selecting-a-custom-export-area).
 
 The preview is rendered through the exact same code path, at the exact same pixel resolution, as the file you eventually export — changing Quality, Style, or the export area all re-render the preview immediately, so what you see is what downloads, not an approximation of it.
 
@@ -20,7 +20,7 @@ The preview is rendered through the exact same code path, at the exact same pixe
 
 The window has two panels:
 - **Left sidebar** — all export controls.
-- **Right panel** — live preview canvas that updates as you change settings.
+- **Right panel** — live preview canvas that updates as you change settings. Scroll over it to zoom and drag to pan; this changes only the preview, not the export.
 
 ### Sidebar controls
 
@@ -31,6 +31,7 @@ The window has two panels:
 | **Style** dropdown | Default, Monochrome, or Blueprint — see *Print styles* below. Monochrome by default for clean print output |
 | **Format** dropdown | PNG, JPEG, WebP, or PDF |
 | **Export** button | Generate and download the file |
+| **Cancel** button | Close the Print Manager |
 
 ## Print styles
 
@@ -57,7 +58,7 @@ The **Quality** dropdown sets the DPI the export is rendered at:
 
 On large paper the DPI is lowered just enough for the sheet to fit what one browser canvas can hold, so the plot never comes out blank: A1 at Max plots at 568 DPI and A0 at 401. The DPI shown next to the Quality dropdown is the one actually used, and line weights and the PDF page size are worked out from it.
 
-Higher Quality produces a larger, sharper image at the same physical size — line weights scale up together with the resolution, so a line keeps the same *physical* thickness on paper at any Quality setting rather than looking thinner as DPI increases. The one exception is a hairline (lineweight `0`), conventionally defined as "the thinnest line the output device can draw" — it stays a fixed 1-pixel width at every Quality level instead of scaling, matching how it behaves on the live canvas.
+Higher Quality produces a larger, sharper image at the same physical size — line weights scale up together with the resolution, so a line keeps the same *physical* thickness on paper at any Quality setting rather than looking thinner as DPI increases. Hairlines (lineweight `0`) and lines at the Default lineweight scale the same way. With **Show lineweights** turned off in the control bar, lines are instead drawn at a fixed thin pixel width that doesn't scale with Quality.
 
 Changing Quality re-renders the preview immediately, so you see the actual sharpness (and file size trade-off) before exporting.
 
@@ -75,7 +76,7 @@ Press `Escape` during area selection to cancel and restore the previous area.
 
 The preview canvas resizes dynamically to match the **exact aspect ratio** of the selected area, so the preview is pixel-accurate.
 
-The chosen area is remembered separately for Model space and for each layout until you reload the page.
+The chosen area is remembered separately for Model space and for each layout until you open another drawing or reload the page.
 
 ## Export formats
 
@@ -90,10 +91,10 @@ The exported file is named `kulman-<number>.<ext>` — the number is the export 
 
 ## Export resolution and background
 
-- **Model space / viewport export**: capped at 2000 × 2000 pixels at the default Normal (150 DPI) Quality, scaled proportionally to the selected area; the cap scales with Quality too — Draft caps lower, Presentation and Max cap higher (up to 8000 × 8000 at Max/600 DPI).
-- **Layout (paper space) export**: sized directly from the layout's paper dimensions at the selected DPI — e.g. an A4 sheet (210 × 297 mm) at Normal quality exports at roughly 1240 × 1754 px — so it isn't subject to the 2000 px viewport cap.
+- **Model space export**: the longer side of the selected area is 2000 pixels at the default Normal (150 DPI) Quality, and the other side follows its proportions. This scales with Quality — 960 at Draft, 4000 at Presentation, 8000 at Max.
+- **Layout (paper space) export**: sized directly from the layout's paper dimensions at the selected DPI — e.g. an A4 sheet (210 × 297 mm) at Normal quality exports at roughly 1240 × 1754 px — so the Model space pixel size doesn't apply.
 - Background follows the selected print **Style** — white for Default and Monochrome, deep Prussian-blue for Blueprint (see *Print styles* above).
-- Layers marked as **non-plotting** are excluded from the export.
+- Layers marked as **non-plotting** are excluded from the export, except for model objects seen through a layout's viewport.
 
 ## Keyboard reference
 

@@ -41,7 +41,7 @@ After each placement the command returns to step 3 at the **same distance**, rea
 | **Circle** | Concentric circle; click outside → larger radius, inside → smaller radius |
 | **Arc** | Concentric arc at a new radius; same angular span preserved |
 | **Ellipse** | Both semi-axes increased or decreased by the same distance |
-| **Polyline** | Each segment offset independently; adjacent offset segments are mitered at corners |
+| **Polyline** | Each segment offset independently; adjacent offset segments are mitered at corners. Where the polyline is narrower than the distance, the result can come out in several pieces, or not at all |
 | **Spline** | A curve running parallel to the original at the offset distance |
 
 For **Circle**, **Arc**, and **Ellipse**: if the inward offset would reduce any radius or semi-axis to zero or below, the offset is not applied.

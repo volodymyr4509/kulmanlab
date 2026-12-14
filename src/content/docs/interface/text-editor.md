@@ -18,7 +18,7 @@ Used by: **Text** (MTEXT labels) and **Multileader** annotations.
 
 | Feature | Behaviour |
 |---------|-----------|
-| Bold / Italic / Underline / Strikethrough | Per-character (apply to selection, or whole entity if no selection) |
+| Bold / Italic / Underline / Strikethrough / Subscript / Superscript | Per-character (apply to selection, or whole entity if no selection) |
 | Font and Height | Per-character override, or whole-entity default |
 | Alignment (Left / Center / Right / Justify) | **Text only** — not available for Multileader |
 | `Enter` | Inserts a hard line break |
@@ -28,7 +28,7 @@ Used by: **Text** (MTEXT labels) and **Multileader** annotations.
 
 ### Simple mode
 
-Used by: **Dimension Linear**, **Dimension Aligned**, **Dimension Angular**, **Dimension Radius**, **Dimension Diameter**.
+Used by: **Dimension Linear**, **Dimension Aligned**, **Dimension Angular**, **Dimension Radius**, **Dimension Diameter**, and block attributes. The table below describes dimensions; a block attribute offers only the height field.
 
 The editor is pre-seeded with the current dimension's rendered label so you can position the cursor and edit the value directly.
 
@@ -48,8 +48,9 @@ The editor is pre-seeded with the current dimension's rendered label so you can 
 | Double-click an existing **Text** entity | Re-opens the editor in **rich** mode |
 | Double-click an existing **Multileader** | Opens the editor in **rich** mode |
 | Double-click a **dimension** entity | Opens the editor in **simple** mode |
-| Double-click a **block reference** | Edits the attribute under the cursor in **simple** mode, on one line — Enter finishes; the value changes for that reference only |
+| Double-click a **block reference** | Edits the attribute under the cursor in **simple** mode, on one line — Enter finishes; the value changes for that reference only. The toolbar has only the height field |
 | `Escape` inside the editor | Closes the editor and keeps all changes |
+| **✕** button, or a canvas click outside the text (for a dimension, any canvas click) | Closes the editor and keeps all changes |
 
 ## Toolbar
 
@@ -63,6 +64,10 @@ The toolbar floats above the text's bounding box and stays anchored to the entit
 | *I* | `Ctrl+I` / `Cmd+I` | Toggle italic |
 | <u>U</u> | `Ctrl+U` / `Cmd+U` | Toggle underline |
 | ~~S~~ | `Ctrl+Shift+X` / `Cmd+Shift+X` | Toggle strikethrough |
+| Subscript | `Ctrl+,` / `Cmd+,` | Toggle subscript (**rich** mode only) |
+| Superscript | `Ctrl+.` / `Cmd+.` | Toggle superscript (**rich** mode only) |
+
+Subscript and superscript are exclusive: turning one on turns the other off.
 
 **How toggling applies:**
 
@@ -74,7 +79,7 @@ The button appears highlighted (active) when every character in the current sele
 
 ### Font
 
-The dropdown groups available typefaces into **Default** (the built-in sans-serif), **User** (your own uploaded fonts, if any), **Free** (a set of bundled Google Fonts), and **System** (common OS fonts such as Helvetica, Times New Roman, Georgia, Courier New, Verdana, Tahoma, Trebuchet MS, Lucida Console, and Impact).
+The dropdown groups available typefaces into **Default** (the built-in sans-serif), **User** (your own uploaded fonts, if any), **Free** (a set of bundled Google Fonts), and **System** (common OS fonts such as Helvetica, Times New Roman, Georgia, Courier New, Arial, Verdana, Tahoma, Trebuchet MS, Lucida Console, and Impact).
 
 - **With a selection** — overrides the font for selected characters only.
 - **No selection** — applies the font to the whole entity.
@@ -90,7 +95,7 @@ The number field sets the **cap height** (height of a capital letter) in drawing
 - **With a selection** — overrides the height for selected characters, independently of the entity's base height.
 - **No selection** — changes the entity's base height (applies to all characters that do not have an individual height override).
 
-The field reflects the height of the character left of the cursor. Leave it blank to use the entity default.
+The field reflects the height of the character left of the cursor, and is blank when the selected characters differ in height. Values below `0.01` are rejected.
 
 ### Alignment
 
@@ -108,6 +113,8 @@ Four buttons — **Align Left** (`Ctrl+Shift+L` / `Cmd+Shift+L`), **Align Center
 | `Home` | Jump to the start of the current hard line |
 | `End` | Jump to the end of the current hard line |
 | `Shift` + `←` / `→` | Extend or shrink the selection |
+| Click, `Shift`+click, or drag in the text | Place the caret or select (not on dimensions) |
+| Double-click a word | Select the word (not on dimensions) |
 | `Backspace` | Delete the character to the left (or the selection) |
 | `Delete` | Delete the character to the right (or the selection) |
 | `Enter` | Insert a line break |
@@ -132,9 +139,9 @@ In **rich mode**, line breaks in the pasted text are preserved. In **simple mode
 
 When a text entity has a **reference width** set, long lines are soft-wrapped at word boundaries to fit within that width.
 
-To set or change the reference width while the entity is selected, drag the **resize grips** — the thin rectangles on the left and right edges of the dashed bounding box. The content reflows in real time as you drag.
+To set or change the reference width while the entity is selected, drag the **resize grips** — the thin rectangles on the left and right edges of the dashed bounding box. A Multileader has the grip only on the side away from where its text starts. The content reflows as you drag.
 
-Setting the reference width to zero (drag the grips together or delete the value in the properties panel) removes word wrap and lets lines grow freely.
+Setting the reference width to zero (drag the grips together, or enter `0` for **Reference Width** — **Text Width** on a Multileader — in the properties panel) removes word wrap and lets lines grow freely.
 
 ## Multi-line text
 
@@ -144,4 +151,4 @@ Hard line breaks and per-character formatting are stored using the MTEXT format 
 
 ## DXF compatibility
 
-Text labels are stored as **MTEXT** entities in the DXF file. Bold and italic use inline font-switch codes (`\f`), underline uses `\L`/`\l`, strikethrough uses `\K`/`\k`, and per-character height overrides use `\H`. Reference width, line spacing, paragraph alignment, rotation, and attachment also round-trip. A Text frame is exported with the MTEXT frame flag and border scale.
+Text labels are stored as **MTEXT** entities in the DXF file. Bold and italic use inline font-switch codes (`\f`), underline uses `\L`/`\l`, strikethrough uses `\K`/`\k`, subscript and superscript use `\S` stacks, and per-character height overrides use `\H`. Reference width, line spacing, paragraph alignment, rotation, and attachment also round-trip. A Text frame is exported with the MTEXT frame flag and border scale.

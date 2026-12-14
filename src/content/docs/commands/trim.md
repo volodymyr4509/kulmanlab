@@ -40,7 +40,7 @@ The command projects the cursor position onto the hovered entity and finds all i
 | Line | Up to two shorter Line entities |
 | Arc | Up to two shorter Arc entities |
 | Circle | One [Arc](../arc/) entity — the circle's closed shape is gone, so the remaining piece is stored as an arc |
-| Ellipse | One Ellipse entity with a start and end angle — the remaining piece stays an Ellipse, now a partial one |
+| Ellipse | A full ellipse leaves one Ellipse entity with a start and end angle — still an Ellipse, now a partial one; an elliptical arc leaves up to two |
 | Polyline (open) | Up to two shorter Polyline entities |
 | Polyline (closed) / Rectangle | One open Polyline entity — the closed shape is gone, so the remaining piece is stored open |
 | Spline | Up to two shorter Spline entities — each piece is the same curve over less of itself, stored by control vertices (a fit spline's fit points are dropped); a closed spline leaves one open piece |
@@ -65,7 +65,7 @@ The command projects the cursor position onto the hovered entity and finds all i
 | Spline | Yes — a closed spline requires 2 or more intersection points; a spline is also cut where it crosses itself |
 | Text, Dimension, Leader | No |
 
-The entities used as **cutting boundaries** can be a Line, Arc, Circle, Ellipse, Polyline, or Spline. Text, Dimension, and Leader entities never register intersections, so they can't act as boundaries either.
+The entities used as **cutting boundaries** can be a Line, Arc, Circle, Ellipse, Polyline, or Spline, including ones drawn inside a block reference. Text, Dimension, Leader, Hatch, and Point entities never register intersections, so they can't act as boundaries, and neither can objects that are hidden or on a frozen layer.
 
 A [Spline](../spline-cv/) is cut by knot insertion rather than refitted, so each piece lies exactly where the original curve did.
 
@@ -75,7 +75,7 @@ A [Polyline](../polyline/)'s **arc segments** (drawn with the Arc toggle, or imp
 
 | | Trim | Extend |
 |---|------|--------|
-| What it does | Removes a segment of an entity | Stretches a line endpoint to a boundary |
+| What it does | Removes a segment of an entity | Stretches an endpoint to a boundary |
 | Trigger | Hover over the segment to cut | Hover near the endpoint to extend |
-| Result | Entity splits or shortens | Line endpoint moves to the boundary |
+| Result | Entity splits or shortens | Endpoint moves to the boundary |
 | Supported entities | Line, Arc, Circle, Ellipse, Polyline, Spline | Line, Arc, Ellipse, Polyline |

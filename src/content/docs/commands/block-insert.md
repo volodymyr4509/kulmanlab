@@ -21,7 +21,7 @@ The `blockinsert` command opens a palette of previews of every block in the draw
 
 ## Good to know
 
-- To delete a block, click the bin on its tile and confirm. A block that has references in the drawing can't be deleted: its tile says **In use, can't be deleted**.
+- To delete a block, click the bin on its tile and confirm. Deleting a block can't be undone. A block that has references in the drawing can't be deleted: its tile says **In use, can't be deleted**.
 - A drawing with no blocks shows **This drawing has no blocks** in the palette.
 - **Escape** closes the palette when nothing is being placed. It is one of the docked panels, which show one at a time at the left.
 

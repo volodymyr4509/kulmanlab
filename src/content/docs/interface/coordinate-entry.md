@@ -1,6 +1,6 @@
 ---
 title: "Coordinate Entry — Type Exact, Relative and Polar Points"
-description: "Wherever a command asks for a point, type it instead of clicking: X,Y for an exact position, @X,Y to measure from the last point, and distance<angle for a polar point. The Rel toggle starts every typed point as relative."
+description: "Where a command asks for a point, type it instead of clicking: X,Y for an exact position, @X,Y to measure from the last point, and distance<angle for a polar point. The Rel toggle starts every typed point as relative."
 keywords: ["coordinate entry CAD", "relative coordinates CAD", "polar coordinates CAD", "coordinate entry", "kulmanlab"]
 group: interface
 order: 8
@@ -8,7 +8,7 @@ order: 8
 
 # Coordinate Entry
 
-Wherever a command asks for a point — the start of a [Line](../../commands/line/), a corner of a [Rectangle](../../commands/rectangle/), the base point of a [Move](../../commands/move/), or a grip you are dragging — you can type it instead of clicking. Start typing a number and the terminal shows what you type; press **Enter** or **Space** to place the point.
+Most commands that ask for a point — the start of a [Line](../../commands/line/), a corner of a [Rectangle](../../commands/rectangle/), the base point of a [Move](../../commands/move/), or a grip you are dragging — let you type it instead of clicking. A few take only a click, among them [Clipboard Paste](../../commands/clipboard-paste/), [Hatch](../../commands/hatch/) and the placing of angular, radius and diameter dimensions. Start typing a number and the terminal shows what you type; press **Enter** or **Space** to place the point.
 
 ## Four ways to write a point
 
@@ -49,4 +49,4 @@ When the cursor is locked to an angle tracking ray, typing a number gives a dist
 
 ---
 
-*Related: [Distance Tracking](../distance-tracking/) to type a length along a locked direction, and [Vector Pins](../vector-pins/) to measure from a pinned point.*
+*Related: [Distance Tracking](../distance-tracking/) to type a length along a locked direction, and [Object Snap Tracking](../vector-pins/) to measure from a pinned point.*

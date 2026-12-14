@@ -48,7 +48,7 @@ After the center is placed, typing immediately builds up a radius value:
 | `Backspace` | Delete the last typed character |
 | `Enter` | Place the circle at the typed radius |
 
-The accumulated value is shown in the terminal prompt (e.g. `enter radius of circle: 25`). The preview updates to show the typed radius while the cursor controls the direction of the radius line marker.
+The accumulated value is shown in the terminal prompt (after `Enter radius or [Diameter=false]:`). The preview updates to show the typed radius while the cursor controls the direction of the radius line marker.
 
 ## Other ways to draw a circle
 
@@ -65,12 +65,12 @@ You can also pick the way from the arrow on the **Circle** button, or by holding
 
 | Key | Action |
 |-----|--------|
-| `0`–`9`, `.`, `-` | Start X coordinate entry (center phase), or radius digit (radius phase) |
+| `0`–`9`, `.`, `-` | Start X coordinate entry (point picks), or radius digit (radius prompt; no `-`) |
 | `,` | Lock X and move to Y entry (center phase) |
 | `2P`, `3P` | Switch to the 2-Point or 3-Point way of drawing (first prompt) |
 | `D` | Give a diameter instead of a radius (radius prompt) |
 | `Backspace` | Delete last typed character |
-| `Enter` | Confirm typed coordinate or radius |
+| `Enter` / `Space` | Confirm typed coordinate or radius |
 | `Escape` | Cancel and reset |
 
 ## Grip editing — resizing the radius
@@ -105,6 +105,8 @@ All four cardinal grips behave identically — the new radius equals the distanc
 | [Mirror](../mirror/) | Reflects the center across the mirror axis; radius unchanged |
 | [Scale](../scale/) | Scales the center position and multiplies the radius by the scale factor |
 | [Offset](../offset/) | Creates a concentric circle at a larger or smaller radius |
+| [Trim](../trim/) | Cuts away part of the circle between intersections, leaving an arc |
+| [Fillet](../fillet/) | Joins the circle to another object with a tangent arc |
 | [Delete](../delete/) | Removes the circle |
 
 ## Properties
@@ -117,7 +119,7 @@ All four cardinal grips behave identically — the new radius equals the distanc
 | Layer | `0` | Layer assignment |
 | Linetype | ByLayer | Named linetype pattern |
 | Linetype Scale | 1 | Scale factor on the linetype pattern |
-| Thickness | 0 | Extrusion thickness |
+| Lineweight | ByLayer | Stroke width on screen and in print |
 
 **Geometry**
 
@@ -134,9 +136,9 @@ All four cardinal grips behave identically — the new radius equals the distanc
 | How to draw | Center + radius | Three points on the curve, or [other ways](../arc/) |
 | Typed input | Radius or diameter | Angle, chord length, radius or direction, depending on the way |
 | Resize grip | 4 cardinal points | Start and end points (angle + radius) |
-| Dimensioning | Radius: [Dim Radius](../dim-radius/) · Diameter: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
+| Dimensioning | Radius: [Dim Radius](../dim-radius/) · Diameter: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) · [Dim Diameter](../dim-diameter/) |
 | Best for | Full holes, bolt circles, round features | Fillets, partial curves, arched paths |
 
 ## DXF — CIRCLE entity
 
-Circles are saved as `CIRCLE` entities in the DXF file. Center coordinates, radius, color, layer, linetype, linetype scale, and thickness all round-trip without loss. Any DXF-compatible application reads these as standard circles.
+Circles are saved as `CIRCLE` entities in the DXF file. Center coordinates, radius, color, layer, linetype, linetype scale, and lineweight all round-trip without loss. Any DXF-compatible application reads these as standard circles.

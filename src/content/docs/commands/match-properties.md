@@ -21,7 +21,7 @@ Click the **Match Properties** toolbar button (paint roller icon) in the Stroke 
 1. Type `MatchProperties` or click the toolbar button with nothing pre-selected.
 2. **Click the source entity** — the one whose properties you want to copy.
 3. **Click each target entity** to apply the source properties. You can click multiple entities one by one.
-4. To apply to a group at once, **drag a selection box** over the targets.
+4. To apply to a group at once, **click two corners of a selection box** around the targets.
 5. Press **Enter** or **Escape** to finish.
 
 **Pre-select the source, then activate:**
@@ -39,7 +39,7 @@ What is copied depends on what the source and target have in common:
 | **Color**, **Layer** | Any two entities |
 | **Lineweight**, **Linetype**, **Linetype Scale** | Any two of: lines, polylines, circles, arcs, ellipses, splines, dimensions, leaders — they need not be the same type |
 
-When the source and target are of the same kind (both dimensions, for example), their type-specific properties are copied too — text height, arrow size, extension line settings and the like.
+When the source and target are of the same kind (both dimensions, for example), their type-specific properties are copied too — text height, arrow size, extension line settings and the like, or a hatch's pattern, scale and angle.
 
 Geometry (coordinates, radius, length, etc.) is never affected.
 
@@ -47,7 +47,7 @@ Geometry (coordinates, radius, length, etc.) is never affected.
 
 | Key | Action |
 |-----|--------|
-| `Enter` / `Space` | Confirm area selection or finish the command |
+| `Enter` / `Space` | Finish the command (once a source is picked) |
 | `Escape` | Finish applying (if source is set) or cancel |
 
 ## Behaviour details

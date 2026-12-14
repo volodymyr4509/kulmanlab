@@ -13,9 +13,9 @@ The `ViewportCopy` command copies a viewport to a new position, preserving its s
 ## Copying a viewport
 
 1. Switch to a paper layout tab.
-2. Optionally click a viewport to pre-select it.
-3. Type `ViewportCopy` in the terminal or click the **Viewport Copy** toolbar button.
-4. If no viewport was pre-selected, **click the viewport** to copy.
+2. Optionally click a viewport's border to pre-select it.
+3. Type `ViewportCopy` in the terminal or click the **Copy Viewport** button in the Viewport panel on the left.
+4. If no viewport was pre-selected, **click the border of the viewport** to copy.
 5. **Click the base point** — the reference for the displacement. Or type `X,Y` and press **Enter** for an exact coordinate.
 6. **Click the destination** — the viewport is placed at the base→destination offset. Or use coordinate entry / angle lock.
 

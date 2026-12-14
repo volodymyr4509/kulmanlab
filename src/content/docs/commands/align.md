@@ -67,6 +67,7 @@ Pressing a key at the scale prompt applies the alignment immediately — there's
 |-----|--------|
 | `Enter` / `Space` | Confirm selection and advance to the S1 phase |
 | `Enter` / `Space` (at the S2 step) | Skip rotation — apply a translate-only alignment using S1 and D1 |
+| `0`–`9`, `.`, `-`, `,` | Type an X,Y coordinate at any of the four point steps |
 | `Y` | Apply the alignment with scaling |
 | `N` / `Enter` (at the scale prompt) | Apply the alignment without scaling |
 | `Escape` | Cancel the command |

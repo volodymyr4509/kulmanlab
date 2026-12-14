@@ -23,8 +23,8 @@ The dialog opens as a floating panel; nothing needs to be selected first.
 |--------|-------------------|
 | Name | The layer's name, shown read-only in the table (set once, at creation) |
 | Freeze | Hides the layer's entities and excludes them from selection until unfrozen |
-| Lock | Prevents entities on the layer from being edited, without hiding them |
-| Plot | Whether the layer's entities are included when printing or exporting to PDF |
+| Lock | Prevents entities on the layer from being selected or edited, without hiding them; they are drawn faded |
+| Plot | Whether the layer's entities are included in [Print Manager](../print-manager/) output (PNG, JPEG, WebP or PDF) |
 | Color | The layer's ACI color — click the swatch to open the color picker |
 | Lineweight | The layer's line thickness — click the chip to open the lineweight picker |
 | Linetype | The layer's dash pattern — click the chip to open the linetype picker |
@@ -37,9 +37,9 @@ Toggling Freeze, Lock, or Plot takes effect immediately — there's no separate 
 1. Click **+ Add Layer** at the bottom of the table.
 2. Type a name and press **Enter** to confirm, or **Escape** to cancel.
 
-Layer names may contain letters, numbers, spaces, and `_`, `-`, `$`. A name that's empty, already in use, or contains any other character is rejected with an inline error, and the row stays open for another try.
+Layer names may contain Latin letters, numbers, spaces, and `_`, `-`, `$`. A name that's already in use or contains any other character is rejected with an inline error, and an empty name is ignored; either way the row stays open for another try.
 
-New layers start **unfrozen, unlocked, plottable**, with color 7 (white/black), lineweight Default, and linetype Continuous — the same defaults [Import](../import/) assigns to layer `0` in a blank drawing.
+New layers start **unfrozen, unlocked, plottable**, with color 7 (white/black), lineweight Default, and linetype Continuous — the same settings layer `0` has in a [new file](../new-file/).
 
 ## Deleting a layer
 
@@ -51,7 +51,7 @@ Each row ends with a **✕** button that removes the layer from the drawing. Del
 | Layer is assigned to at least one entity | Disabled — *Cannot delete: assigned to at least one entity* |
 | Layer `0` | No button at all |
 
-**"In use" spans the whole drawing**, not just what you're looking at. An entity sitting on a layout (paper space) counts exactly as much as one in model space, so a layer can look empty on screen and still refuse to delete. Frozen layers are no different: freezing hides entities but doesn't unassign them, so a frozen layer holding entities stays undeletable.
+**"In use" spans the whole drawing**, not just what you're looking at. An entity sitting on a layout (paper space) counts exactly as much as one in model space, so a layer can look empty on screen and still refuse to delete. Frozen layers are no different: freezing hides entities but doesn't unassign them, so a frozen layer holding entities stays undeletable. Entities inside block definitions are not counted.
 
 Layer `0` can never be deleted. It's the fallback every drawing is guaranteed to have, so the button isn't rendered for it at all rather than being shown disabled.
 

@@ -21,7 +21,7 @@ The `LayerIsolate` command freezes every layer **except** those belonging to the
 **Activate, then select**:
 
 1. Type `LayerIsolate` or click the toolbar button.
-2. **Pick objects** — click individual entities or drag to select by area.
+2. **Pick objects** — click individual entities, or click two corners of a box to select by area.
 3. Press **Enter** or **Space** to confirm — isolation is applied.
 
 ## Keyboard reference

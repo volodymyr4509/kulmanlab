@@ -23,7 +23,7 @@ This is the difference from [Copy](../copy/): Copy duplicates entities inside th
 **Activate, then select** — start with nothing selected:
 
 1. Press `Ctrl+C` or type `ClipboardCopy` with an empty selection.
-2. The prompt reads **pick objects to copy — Enter or Space to confirm**.
+2. The prompt reads **Pick objects to copy — Enter or Space to confirm**.
 3. **Select objects** — click to toggle individual entities, or drag to select by area.
 4. Press **Enter** or **Space** to copy the selection and exit.
 
@@ -39,6 +39,7 @@ The clipboard payload carries more than raw geometry, so a paste into an unrelat
 | **Reference point** | The lower-left corner of the selection's combined bounds — what ClipboardPaste anchors to the cursor |
 | **Layers** | Only the layers the copied entities actually reference, by name |
 | **Linetypes** | Only the linetypes the copied entities actually reference, by name |
+| **Blocks** | The definitions of the blocks the copied block references draw, nested ones included |
 
 Only *referenced* table entries travel with the copy — not the whole source drawing's layer and linetype tables. Hatch patterns are not bundled at all and don't need to be: a drawing's pattern table is the built-in default set, and any `.pat` files you have uploaded live in a per-user store that is already shared across tabs, so a pasted hatch resolves its own pattern.
 
@@ -47,7 +48,7 @@ Only *referenced* table entries travel with the copy — not the whole source dr
 On success the terminal reports how many entities were written:
 
 ```
-3 entities copied to clipboard
+3 entity(s) copied to clipboard — paste here or in another tab
 ```
 
 If the browser refuses clipboard access, the terminal shows **Copy failed: clipboard access denied** and nothing is written. This is a browser permission decision, not a drawing error — see [Clipboard permissions](#clipboard-permissions) below.

@@ -15,7 +15,7 @@ The `options` command opens a small window with the app's own preferences. Open 
 | Row | What it does |
 |---|---|
 | **Theme** | Dark or Light, picked from a list. |
-| **Accent color** | The colour of selections, active buttons and highlights. The sample shows the current one; **Pick color…** opens a picker with ten suggested accents that read on both themes, or choose any colour you like. The default is steel blue; a colour you already chose stays. |
+| **Accent color** | The colour of selections, active buttons and highlights. The sample shows the current one; **Pick color…** opens a picker with nine suggested accents that read on both themes, or choose any colour you like. The default is steel blue; a colour you already chose stays. |
 | **Language** | The language of the interface, each shown under its own name. |
 | **Units** | The unit a DXF export says the drawing is in: millimeters, centimeters, meters, inches, feet or unitless. [Export Manager](../export-manager/) starts from it each time it opens. |
 

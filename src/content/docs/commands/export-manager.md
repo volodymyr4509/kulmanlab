@@ -30,11 +30,12 @@ The **Style** list has three rows: text styles, leader styles and dimension styl
 - **One selection serves both formats.** What you untick is left out whether you click **Export JSON** or **Export DXF**.
 - **The checkbox in a list's header** ticks or unticks the whole list.
 - **The counts are a snapshot.** They are taken when the popup opens. Close and reopen to refresh them.
+- **The Entity list covers model space.** It counts and filters model-space entities only. Whatever is drawn on a layout, or inside a block definition, goes into the file whatever is ticked.
 - **Nothing is deleted.** Unticking shapes the exported file only — the drawing itself is untouched.
 
 **Linear Dimensions** covers linear, aligned, and continued dimensions: they are one entity type created by three different commands. Radius, diameter, and angular dimensions each get their own row.
 
-This is what makes a cut file straightforward. Untick Text, the dimension rows, Leaders, and Hatches, and **Export DXF** gives you cut geometry and nothing else — see [preparing a DXF for laser cutting](/blog/prepare-dxf-for-laser-cutting/).
+This is what makes a cut file straightforward. Untick Text, the dimension rows, Leaders, and Hatches, and **Export DXF** leaves only cut geometry in model space — see [preparing a DXF for laser cutting](/blog/prepare-dxf-for-laser-cutting/).
 
 ## Choosing a format
 
@@ -59,6 +60,7 @@ Every entity type is included:
 - Leaders (multileaders)
 - Hatches, including their pattern, scale, angle, and origin
 - Layers and linetypes
+- Layouts with their viewports, and text, leader and dimension styles
 - Solids and block references, with the blocks they draw
 
 ### DXF export

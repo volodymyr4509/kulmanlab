@@ -27,7 +27,7 @@ By default the `arc` command draws a circular arc through three points you click
 
 A line preview connects the first two clicks while you position the third. From the second click onward a live arc preview tracks the cursor.
 
-> **Collinear points**: if all three points lie on a straight line the arc cannot be computed and no entity is placed. Move the second point off the line and try again.
+> **Collinear points**: if all three points lie on a straight line the arc cannot be computed, no entity is placed and the command ends. Run `arc` again with a second point off the line.
 
 ## Other ways to draw an arc
 
@@ -64,10 +64,10 @@ At any of the three steps you can type an exact position instead of clicking:
 
 | Key | Action |
 |-----|--------|
-| `0`–`9`, `.`, `-` | Start X coordinate entry |
+| `0`–`9`, `.`, `-` | Start X coordinate entry, or type the number in a last step that takes one |
 | `,` | Lock X and move to Y entry |
 | `Backspace` | Delete last typed character |
-| `Enter` | Confirm typed coordinate |
+| `Enter` / `Space` | Confirm typed coordinate or number |
 | `C` `E` `A` `L` `D` `R` | Turn an option on or off: `C` Center, `E` End, `A` Angle, `L` Length, `D` Direction, `R` Radius |
 | `Escape` | Discard all placed points and exit |
 
@@ -78,10 +78,10 @@ A selected arc exposes three grips:
 | Grip | Position | What it does |
 |------|----------|--------------|
 | **Center** | Geometric center of the circumcircle | Moves the whole arc; radius and angles unchanged |
-| **Start** | First endpoint on the arc | Drag to move the start along the circumcircle — changes both start angle and radius |
-| **End** | Last endpoint on the arc | Drag to move the end along the circumcircle — changes both end angle and radius |
+| **Start** | Endpoint at the start angle | Drag to set a new start angle and radius |
+| **End** | Endpoint at the end angle | Drag to set a new end angle and radius |
 
-Dragging a start or end grip repositions it to the drag location and recalculates both the angle and the radius from that new position relative to the center. The opposite endpoint stays fixed.
+Dragging a start or end grip repositions it to the drag location and recalculates both the angle and the radius from that new position relative to the center. The center and the opposite end's angle stay the same, so the opposite endpoint moves in or out with the new radius.
 
 ## Selecting arcs
 
@@ -89,7 +89,7 @@ Dragging a start or end grip repositions it to the drag location and recalculate
 |--------|-----------|
 | **Click** | Selects if the click lands near the arc curve (not the chord) |
 | **Drag right** (strict) | Sample points distributed along the arc must all lie inside the box |
-| **Drag left** (crossing) | Any sample point on the arc that falls inside the box selects it |
+| **Drag left** (crossing) | Any part of the arc that falls inside or crosses the box selects it |
 
 ## Supported edit commands
 
@@ -101,6 +101,9 @@ Dragging a start or end grip repositions it to the drag location and recalculate
 | [Mirror](../mirror/) | Reflects the center and inverts start/end angles across the mirror axis |
 | [Scale](../scale/) | Scales the center position and multiplies the radius by the scale factor |
 | [Offset](../offset/) | Creates a concentric arc at a larger or smaller radius, same angle span |
+| [Trim](../trim/) | Cuts away part of the arc at intersections |
+| [Extend](../extend/) | Grows an end along its circle to a boundary |
+| [Fillet](../fillet/) | Joins the arc to another object with a tangent arc |
 | [Delete](../delete/) | Removes the arc |
 
 ## Properties
@@ -113,7 +116,7 @@ Dragging a start or end grip repositions it to the drag location and recalculate
 | Layer | `0` | Layer assignment |
 | Linetype | ByLayer | Named linetype pattern |
 | Linetype Scale | 1 | Scale factor on the linetype pattern |
-| Thickness | 0 | Extrusion thickness |
+| Lineweight | ByLayer | Stroke width on screen and in print |
 
 **Geometry**
 
@@ -136,4 +139,4 @@ Dragging a start or end grip repositions it to the drag location and recalculate
 
 ## DXF — ARC entity
 
-Arcs are saved as `ARC` entities in the DXF file, storing center coordinates, radius, start angle, and end angle. All properties — including color, layer, linetype, linetype scale, and thickness — round-trip without loss. Any DXF-compatible application (LibreCAD, FreeCAD, etc.) reads these as standard arcs.
+Arcs are saved as `ARC` entities in the DXF file, storing center coordinates, radius, start angle, and end angle. All properties — including color, layer, linetype, linetype scale, and lineweight — round-trip without loss. Any DXF-compatible application (LibreCAD, FreeCAD, etc.) reads these as standard arcs.

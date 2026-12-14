@@ -17,7 +17,7 @@ The `point` command places a point at every pick and stays active until you pres
    The arrow on that button (or holding it down) also lists [Point Divide](../point-divide/) and [Point Interval](../point-interval/). The button then shows the one you picked and starts it on a click, until the page is reloaded.
 
 2. **Click** where the point goes, or type `X,Y` and press **Enter** for an exact position. Each pick places a point and the terminal logs its coordinates; the command stays active for the next.
-3. Or lock a direction from a [vector pin](../../interface/vector-pins/) and type a distance — the point lands exactly that far along it.
+3. Or lock a direction from a [tracked point](../../interface/vector-pins/) and type a distance — the point lands exactly that far along it.
 4. Press **Enter**, **Space** or **Escape** to finish. Enter and Space finish only when nothing is being typed.
 
 ## How a point looks
@@ -36,4 +36,4 @@ Points are read from and written to DXF as `POINT` entities, with position, colo
 
 ---
 
-*Related: [Line](../line/) for the same coordinate entry, and [Vector Pins](../../interface/vector-pins/) for placing a point a set distance along a direction.*
+*Related: [Line](../line/) for the same coordinate entry, and [Object Snap Tracking](../../interface/vector-pins/) for placing a point a set distance along a direction.*

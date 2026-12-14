@@ -44,7 +44,7 @@ Instead of clicking a second corner, press `D` right after the first corner to s
 3. **Move the cursor** around the first corner — the rectangle previews live in whichever of the four quadrants (up-left, up-right, down-left, down-right) the cursor is currently over.
 4. **Click** to place it in that direction.
 
-Press `D` again at the direction-pick step to re-enter the width and height, pre-filled with what you just typed.
+Press `D` at the direction-pick step to turn Dimension entry off and go back to picking the opposite corner; press `D` again to re-enter the width and height, pre-filled with what you just typed.
 
 The width and height are remembered from the last rectangle you dimensioned: at either prompt the previous value appears pre-filled and ready to confirm with **Enter**, or you can just start typing to replace it with a new number.
 
@@ -54,8 +54,8 @@ The width and height are remembered from the last rectangle you dimensioned: at 
 |-----|--------|
 | `0`–`9`, `.`, `-` | Start X coordinate entry, or (in Dimension mode) the width/height field |
 | `,` | Lock X and move to Y entry |
-| `D` | After the first corner, switch to Dimension entry; at the direction-pick step, re-enter width/height |
-| `Enter` | Confirm the typed coordinate, width, or height |
+| `D` | After the first corner, turn Dimension entry on; press again to turn it off |
+| `Enter` / `Space` | Confirm the typed coordinate, width, or height |
 | `Escape` | Cancel |
 
 The sides are always horizontal and vertical — there is no angle locking for the rectangle command.
@@ -69,7 +69,7 @@ A selected rectangle shows grips at every vertex and at the midpoint of each sid
 | **Corner** | Each of the 4 vertices | Drag to move that vertex; the two adjacent sides stretch to follow — the opposite corner stays fixed |
 | **Side midpoint** | Centre of each of the 4 sides | Drag to translate both endpoints of that side together, keeping the side's length and angle |
 
-Dragging a corner grip turns the rectangle into a non-rectangular quadrilateral. If you only need a rectangle that is a different size, drag a corner while keeping the sides roughly orthogonal, or delete it and draw a new one.
+Dragging a corner grip turns the rectangle into a non-rectangular quadrilateral. To resize a rectangle and keep it rectangular, drag a side midpoint straight out, or use [Stretch](../stretch/).
 
 ## Selecting rectangles
 
@@ -94,6 +94,9 @@ All polyline edit commands apply. A rectangle is a closed polyline, so [Trim](..
 | [Scale](../scale/) | Scales all four vertices uniformly from the base point |
 | [Offset](../offset/) | Creates a parallel (inset or outset) rectangle at a fixed distance |
 | [Trim](../trim/) | Removes a stretch between two intersections, leaving an open polyline |
+| [Fillet](../fillet/) | Rounds a corner with a tangent arc |
+| [Chamfer](../chamfer/) | Bevels a corner |
+| [Explode](../explode/) | Breaks the rectangle into four separate lines |
 | [Delete](../delete/) | Removes the rectangle from the drawing |
 
 ## Properties
@@ -108,14 +111,13 @@ When a rectangle is selected the properties panel shows the same fields as any p
 | Layer | `0` | Layer assignment |
 | Linetype | ByLayer | Named linetype pattern |
 | Linetype Scale | 1 | Scale factor on the linetype pattern |
-| Thickness | 0 | Extrusion thickness |
+| Lineweight | ByLayer | Stroke width on screen and in print |
 
 **Geometry**
 
 | Property | Meaning |
 |----------|---------|
-| Closed | Always `true` for a rectangle |
-| Vertex Count | Always `4` for an unmodified rectangle |
+| Closed | `true` for a newly drawn rectangle |
 | Vertices | Coordinates of all four corners |
 
 ## Rectangle vs Polyline vs Line
@@ -130,6 +132,6 @@ When a rectangle is selected the properties panel shows the same fields as any p
 
 ## DXF — LWPOLYLINE entity
 
-Rectangles are saved as closed `LWPOLYLINE` entities with four vertices. All properties — vertex coordinates, color, layer, linetype, linetype scale, and thickness — round-trip without loss.
+Rectangles are saved as closed `LWPOLYLINE` entities with four vertices. All properties — vertex coordinates, color, layer, linetype, linetype scale, and lineweight — round-trip without loss.
 
 There is no dedicated `RECTANGLE` type in DXF. When a file is reopened, the shape appears as a closed four-vertex polyline rather than a rectangle. Any DXF viewer or editor that supports `LWPOLYLINE` (LibreCAD, FreeCAD, etc.) will display it correctly.

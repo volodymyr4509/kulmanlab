@@ -22,7 +22,7 @@ The `LayerMatch` command reassigns the layer of selected entities to match the l
 **Activate, then select**:
 
 1. Type `LayerMatch` or click the toolbar button with nothing selected.
-2. **Pick target objects** — click to toggle individual entities or drag to select by area.
+2. **Pick target objects** — click to toggle individual entities, or click two corners of a box to select by area.
 3. Press **Enter** or **Space** to confirm the selection.
 4. **Click the source object** — its layer is applied to all targets.
 

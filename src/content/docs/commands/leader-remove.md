@@ -12,8 +12,8 @@ The `LeaderRemove` command removes one arrowhead arm from an existing multileade
 
 ## Removing an arm
 
-1. Type `LeaderRemove` in the terminal.
-2. **Click a multileader** that has two or more arms. If the clicked leader has only one arm, the terminal shows an error and waits for a valid selection.
+1. Type `LeaderRemove` in the terminal or click the **Leader Remove** toolbar button.
+2. **Click a multileader** that has two or more arms (skipped if exactly one such leader is already selected). If the clicked leader has only one arm, the terminal shows an error and waits for a valid selection.
 3. **Move the cursor near the arm** you want to remove — the closest arm is highlighted with a marker.
 4. **Click** to remove that arm.
 
@@ -30,7 +30,7 @@ The arm is removed and the command stays on the same leader, so you can remove m
 
 ## How the closest arm is determined
 
-The command measures the perpendicular distance from the cursor to each arm's line segments (including the segment from the last arm point to the dogleg). The arm with the smallest distance is highlighted and will be removed on click.
+The command measures the distance from the cursor to each arm — the straight segment from its tip to the dogleg. The arm with the smallest distance is marked at its tip and will be removed on click.
 
 ## Keyboard reference
 

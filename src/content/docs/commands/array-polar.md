@@ -29,7 +29,7 @@ The `ArrayPolar` command makes copies of the selected objects round a center poi
 - Angle and Fill are two ways of stating the same thing, so changing one restates the other. Over a full turn the last item stops one step short of the first; over part of a turn it lands exactly at the fill angle.
 - To change a number, press its option's letter. The prompt is pre-filled with the current value — type to replace it, then press **Enter** or **Space**; confirming it unchanged leaves the array as it was.
 - Items takes whole numbers only; Angle and Fill take decimals, and a leading `-` for clockwise. An angle or fill of 0 is refused, and so is an angle over 180° or a fill over 360° — the terminal says why.
-- An Angle too small to fit every item drops the ones with no room, and the terminal reports the new count.
+- An Angle too large to fit every item drops the ones with no room, and the terminal reports the new count.
 - Works on every entity type: each copy is the original rotated about the center, or moved, exactly as [Rotate](../rotate/) and [Move](../move/) would do it.
 
 ## Keyboard reference

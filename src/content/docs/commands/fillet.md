@@ -15,7 +15,7 @@ Fillet works on **Line, Arc, Circle and Polyline** entities — including a poly
 ## Using fillet
 
 1. Type `fillet` in the terminal or click the **Fillet** toolbar button.
-2. **Type the fillet radius** and press **Enter**.
+2. **Type the fillet radius** and press **Enter**. The last radius is filled in the next time — press **Enter** to take it, or type a new one.
 3. **Click the first line, arc, circle, or polyline segment** — the portion you click determines which side of any intersection is kept.
 4. **Hover over the second entity** — a dashed arc preview shows the resulting fillet. Move the cursor to the side you want to keep.
 5. **Click** to apply.
@@ -53,7 +53,7 @@ The inserted or extended arc inherits the current lineweight, color, layer, and 
 
 ## Corners with no real angle to round
 
-If the two picked segments already meet tangentially at a shared vertex — a straight polyline corner, or a line running smoothly into a tangent-continuation arc segment — there's no real corner for any circle to round. Fillet detects this and refuses with `cannot fillet: no tangent circle fits there` instead of drawing a stray loop.
+If the two picked segments already meet tangentially at a shared vertex — a straight polyline corner, or a line running smoothly into a tangent-continuation arc segment — there's no real corner for any circle to round. Fillet detects this and refuses with `Cannot fillet, no tangent circle fits there` instead of drawing a stray loop.
 
 ## Keyboard reference
 

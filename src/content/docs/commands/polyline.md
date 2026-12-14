@@ -95,11 +95,11 @@ A selected polyline shows two types of grips:
 | Grip | Position | What it does |
 |------|----------|--------------|
 | **Vertex** | At each placed point | Drag to reposition that vertex; all connected segments stretch to follow |
-| **Segment midpoint** | Centre of each segment | Drag to translate **both** endpoints of that segment together, keeping the segment length and angle intact |
+| **Segment midpoint** | Centre of each segment | On a straight segment, drag to translate **both** endpoints together, keeping the segment length and angle intact; on an arc segment, drag to bend it |
 
-The segment-midpoint grip is unique to polylines — it lets you slide an individual segment sideways without changing its length. On a [Line](../line/), the midpoint grip instead activates the Move command for the whole entity.
+The segment-midpoint grip lets you slide an individual straight segment sideways without changing its length. On a [Line](../line/), the midpoint grip instead activates the Move command for the whole entity.
 
-An **arc segment** grips the same way as a straight one — dragging either endpoint vertex or the segment-midpoint grip reshapes the arc, holding its bulge (included angle) constant and refitting it through the new position, the same refit behavior an [Arc](../arc/) entity's own grips use.
+On an **arc segment**, dragging either endpoint vertex reshapes the arc, holding its bulge (included angle) constant and refitting it through the new position. Dragging its midpoint grip bends the arc instead: both endpoint vertices stay put and the arc passes through the dragged point.
 
 There is no single "move the whole polyline" grip. To move the entire path use the [Move](../move/) command.
 
@@ -108,7 +108,7 @@ There is no single "move the whole polyline" grip. To move the entire path use t
 | Method | Behaviour |
 |--------|-----------|
 | **Click** | Selects the polyline if the click lands within hit-test distance of any segment |
-| **Drag right** (strict) | All vertices must fall inside the box |
+| **Drag right** (strict) | The whole path, arcs included, must fall inside the box |
 | **Drag left** (crossing) | Any segment that crosses the box boundary selects the whole polyline |
 
 Because a polyline is one entity, a crossing selection that touches any segment selects all segments.
@@ -146,14 +146,13 @@ When a polyline is selected the properties panel shows:
 | Layer | `0` | Layer assignment |
 | Linetype | ByLayer | Named linetype pattern |
 | Linetype Scale | 1 | Scale factor on the linetype pattern |
-| Thickness | 0 | Extrusion thickness |
+| Lineweight | ByLayer | Stroke width on screen and in print |
 
 **Geometry**
 
 | Property | Meaning |
 |----------|---------|
 | Closed | Whether the last vertex connects back to the first |
-| Vertex Count | Total number of vertices |
 | Vertices | Coordinate list of all vertices |
 
 ## Polyline vs Line — when to use which
@@ -169,7 +168,7 @@ When a polyline is selected the properties panel shows:
 
 ## DXF — LWPOLYLINE entity
 
-Polylines are saved as `LWPOLYLINE` entities in the DXF file. All properties — vertex coordinates, closed flag, color, layer, linetype, linetype scale, and thickness — round-trip without loss. Rectangles drawn with the [Rectangle](../rectangle/) command also save as `LWPOLYLINE` (closed, four vertices) and are indistinguishable at the DXF level.
+Polylines are saved as `LWPOLYLINE` entities in the DXF file. All properties — vertex coordinates, closed flag, color, layer, linetype, linetype scale, and lineweight — round-trip without loss. Rectangles drawn with the [Rectangle](../rectangle/) command also save as `LWPOLYLINE` (closed, four vertices) and are indistinguishable at the DXF level.
 
 Each vertex also carries a **bulge** (DXF group code 42) — 0 for a straight segment to the next vertex, or the signed tangent-of-quarter-angle bulge value for a curved one (positive bulge sweeps counter-clockwise, negative clockwise). Bulges round-trip losslessly, so a polyline with arc segments imported from another CAD application's DXF renders, selects, grip-edits, trims, extends, and hatches exactly like one drawn here with the Arc option.
 

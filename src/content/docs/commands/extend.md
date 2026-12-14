@@ -34,7 +34,7 @@ The command looks at which end the cursor is closer to:
 - **Line and open Polyline** — cursor nearer the end point extends the end forward; cursor nearer the start point extends the start backward.
 - **Arc and partial Ellipse** — cursor nearer one angular end grows the arc in that direction, sweeping around the same center and radius (or the same ellipse shape) until it reaches the next boundary.
 
-A ray — or, for Arc and Ellipse, the entity's own underlying circle or curve — is cast from the chosen end, and the **closest intersection** with any other entity (excluding the entity itself and the ignored types) becomes the new endpoint.
+A ray — or, for Arc and Ellipse, the entity's own underlying circle or curve — is cast from the chosen end, and the **closest intersection** with a boundary becomes the new endpoint (an open polyline's end can also reach another of its own segments).
 
 If no intersection is found in that direction, no preview appears and clicking does nothing.
 
@@ -42,10 +42,13 @@ If no intersection is found in that direction, no preview appears and clicking d
 
 The following entity types are ignored as boundaries — an entity does not extend to meet them:
 
-- Text / Mtext
-- Multileader
+- Text
+- Leader
+- Dimension
+- Hatch
+- Point
 
-All other types (Line, Arc, Circle, Ellipse, Polyline, Spline, Dimension) serve as valid boundaries.
+Lines, Arcs, Circles, Ellipses, Polylines, and Splines serve as valid boundaries, including ones drawn inside a block reference. Objects that are hidden or on a frozen layer don't.
 
 If a [Polyline](../polyline/)'s **first or last segment** is itself an arc segment (drawn with the Arc toggle), extending it grows the arc along its own circle — the same way extending a standalone [Arc](../arc/) does — rather than treating it as a straight segment.
 
@@ -75,4 +78,4 @@ If a [Polyline](../polyline/)'s **first or last segment** is itself an arc segme
 | What it does | Stretches an entity's endpoint to a boundary | Removes a segment of an entity |
 | Trigger | Hover near the endpoint to stretch | Hover over the segment to cut |
 | Result | Endpoint moves outward | Entity splits or shortens |
-| Supported entities | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline |
+| Supported entities | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline, Spline |

@@ -22,7 +22,6 @@ Welcome to the **KulmanLab CAD** command reference. [KulmanLab CAD](https://kulm
 | [Arc](./commands/arc/) | Draw an arc through three points, or from its start, center, end, angle, length, direction or radius |
 | [Ellipse](./commands/ellipse/) | Draw an ellipse by center and two axes |
 | [Hatch](./commands/hatch/) | Fill the region enclosing a picked point with a pattern |
-| [Text](./commands/text/) | Place a text label on the canvas |
 | [Spline CV](./commands/spline-cv/) | Draw a spline by placing control vertices |
 | [Spline Fit](./commands/spline-fit/) | Draw a spline that passes through clicked points |
 | [Point](./commands/point/) | Place points at clicked or typed positions |
@@ -58,6 +57,7 @@ Welcome to the **KulmanLab CAD** command reference. [KulmanLab CAD](https://kulm
 
 | Command | What it does |
 |---------|-------------|
+| [Text](./commands/text/) | Place a text label on the canvas |
 | [Leader](./commands/leader/) | Draw a multileader annotation with arrowhead and text |
 | [LeaderAdd](./commands/leader-add/) | Add an extra arm to an existing multileader |
 | [LeaderRemove](./commands/leader-remove/) | Remove an arm from an existing multileader |
@@ -65,7 +65,7 @@ Welcome to the **KulmanLab CAD** command reference. [KulmanLab CAD](https://kulm
 | [Dimension Aligned](./commands/dim-aligned/) | Add a dimension aligned to two points |
 | [Dimension Continue](./commands/dim-continue/) | Chain a new dimension from the last one |
 | [Dimension Radius](./commands/dim-radius/) | Add a radius dimension to a circle or arc |
-| [Dimension Diameter](./commands/dim-diameter/) | Add a diameter dimension to a circle |
+| [Dimension Diameter](./commands/dim-diameter/) | Add a diameter dimension to a circle or arc |
 | [Dimension Angular](./commands/dim-angular/) | Add an angular dimension to two lines, an arc, or a circle |
 
 ## Layer
@@ -106,6 +106,7 @@ Welcome to the **KulmanLab CAD** command reference. [KulmanLab CAD](https://kulm
 | [Fit](./commands/fit/) | Fit all entities into the viewport |
 | [Object Snap Settings](./commands/object-snap-settings/) | Drafting settings: object snaps, tracking, grid and input in one window |
 | [Options](./commands/options/) | Theme, accent colour, language and DXF unit |
+| [Help](./commands/help/) | Contact address and the technical details a bug report needs |
 
 ## Measure
 
@@ -148,7 +149,7 @@ If the app crashes on every startup (for example, after working with extremely l
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-This deletes everything from the browser's local database and starts a fresh blank drawing. The `?resetKulmanLocalStorage` parameter removes itself from the URL automatically. Use this as a last resort when [WipeStorage](./commands/wipestorage/) is unreachable because the app won't load at all.
+This deletes everything from the browser's local database and opens the sample drawing the app starts with. The `?resetKulmanLocalStorage` parameter removes itself from the URL automatically. Use this as a last resort when [WipeStorage](./commands/wipestorage/) is unreachable because the app won't load at all.
 
 ## How commands work
 
@@ -165,8 +166,8 @@ Typed commands also accept the standard short aliases, such as `L` for Line, `C`
 Several edit commands (Move, Copy, Rotate, Mirror, Scale, Delete) share the same selection behaviour:
 
 - **Click** an entity to select or deselect it.
-- **Drag right** (left to right) for strict selection — only entities fully inside the box are selected.
-- **Drag left** (right to left) for crossing selection — any entity that intersects the box is selected.
+- **Box to the right** (click an empty spot, move left to right and click again) for strict selection — only entities fully inside the box are selected.
+- **Box to the left** (right to left) for crossing selection — any entity that intersects the box is selected.
 - Press **Enter** or **Space** to confirm the selection and proceed to the next step.
 
 With no command running, you can also select by **lasso**: press on an empty spot and drag around what you want. Drawn clockwise it takes only what lies wholly inside; drawn anticlockwise it also takes what it touches. It is off by default: turn it on with the **Lasso** toggle in the control bar.

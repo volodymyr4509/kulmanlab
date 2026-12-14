@@ -16,9 +16,15 @@ Click the **Fit** toolbar button or type `fit` in the terminal. The view adjusts
 
 **Double-click the middle mouse button** triggers the same Fit operation at any time without activating any command — the fastest shortcut to reset a lost view mid-drawing.
 
+## What Fit frames
+
+- **Model space:** every entity — or, if objects are selected, just the selection.
+- **A layout:** the whole sheet.
+- **A layout with a viewport selected:** the whole model, inside that viewport.
+
 ## How the bounding box fit works
 
-1. Fit finds the axis-aligned bounding box enclosing all entities (min X, max X, min Y, max Y).
+1. In Model space, Fit finds the axis-aligned bounding box enclosing the entities (min X, max X, min Y, max Y).
 2. The zoom level is set so the taller or wider dimension fills the canvas with a margin.
 3. The view is centered on the bounding box midpoint.
 

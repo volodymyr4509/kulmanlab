@@ -13,7 +13,7 @@ The `Hide` command hides the **objects you pick**, leaving everything else as it
 ## Usage
 
 1. Type `Hide`, or choose **Hide objects** from the list under the isolation sign on the bar.
-2. Click the objects to hide, or drag an area. Click a picked object again to take it off the list.
+2. Click the objects to hide, or click two corners of a box. Click a picked object again to take it off the list.
 3. Press **Enter** or **Space**. The picked objects disappear, and the terminal says how many were hidden.
 
 If objects are already selected when you start, the command runs at once on them.

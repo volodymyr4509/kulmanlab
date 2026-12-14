@@ -8,7 +8,7 @@ order: 4
 
 # Dimension Linear
 
-The `dimlinear` command places a horizontal or vertical dimension between two extension-line origins. The dimension line always runs either perfectly horizontal or perfectly vertical — it cannot be placed at an arbitrary angle. Use [Dimension Aligned](../dim-aligned/) when you need a dimension parallel to a diagonal line.
+The `DimensionLinear` command (alias `dli`) places a horizontal or vertical dimension between two extension-line origins. The dimension line always runs either perfectly horizontal or perfectly vertical — it cannot be placed at an arbitrary angle. Use [Dimension Aligned](../dim-aligned/) when you need a dimension parallel to a diagonal line.
 
 ## Anatomy of a linear dimension
 
@@ -25,7 +25,7 @@ The `dimlinear` command places a horizontal or vertical dimension between two ex
 
 ## Placing a linear dimension
 
-1. Type `dimlinear` in the terminal or click the **Dimension Linear** toolbar button.
+1. Type `DimensionLinear` (or `dli`) in the terminal or click the **Dimension Linear** toolbar button.
 2. **Click the first extension line origin** (p1), or type `X,Y` and press **Enter** for an exact coordinate.
 3. **Click the second extension line origin** (p2). Coordinate entry works here too.
 4. **Move the cursor** to position the dimension line. Orientation is detected automatically from cursor position.

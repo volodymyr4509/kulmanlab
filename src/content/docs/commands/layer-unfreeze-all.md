@@ -12,7 +12,7 @@ The `LayerUnfreezeAll` command clears the frozen flag on **every layer** in the 
 
 ## Usage
 
-Type `LayerUnfreezeAll` in the terminal or click the **Unfreeze All** toolbar button (sun icon). All frozen layers become visible immediately.
+Type `LayerUnfreezeAll` in the terminal or click the **Unfreeze All Layers** toolbar button (sun icon). All frozen layers become visible immediately.
 
 ## When to use
 

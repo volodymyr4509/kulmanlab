@@ -12,8 +12,8 @@ The `LeaderAdd` command adds a new arrowhead arm to an existing multileader. The
 
 ## Adding an arm
 
-1. Type `LeaderAdd` in the terminal.
-2. **Click an existing multileader** to select it.
+1. Type `LeaderAdd` in the terminal or click the **Leader Add** toolbar button.
+2. **Click an existing multileader** to select it. If exactly one multileader is already selected, this step is skipped.
 3. **Click the new arrowhead tip**, or type `X,Y` and press **Enter** for an exact coordinate. A preview line shows from the cursor to the leader's dogleg.
 
 The arm is placed and the command stays on the same leader, so each further pick adds another arm to it. Press **Enter** or **Space** to finish once at least one arm is added, or **Escape** at any time. To work on a different leader, run the command again.
@@ -48,7 +48,7 @@ Instead of clicking, you can type an exact position:
 
 ## Notes
 
-- Only **Multileader** entities can be selected — clicking any other entity type does nothing.
+- Only **Multileader** entities can be selected — clicking anything else only logs that no leader was found.
 - The new arm originates at the existing dogleg; you only choose where the arrowhead tip goes.
 - There is no limit on the number of arms a multileader can have.
 

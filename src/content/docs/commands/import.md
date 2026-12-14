@@ -35,7 +35,7 @@ KulmanLab parses the following DXF entity types:
 | Circle | `CIRCLE` | |
 | Arc | `ARC` | |
 | Ellipse | `ELLIPSE` | |
-| Polyline | `LWPOLYLINE` | |
+| Polyline | `LWPOLYLINE`, `POLYLINE` | Polygon and polyface meshes are skipped |
 | Spline | `SPLINE` | |
 | Point | `POINT` | |
 | Text | `TEXT`, `MTEXT` | |
@@ -46,7 +46,7 @@ KulmanLab parses the following DXF entity types:
 | Block Reference | `INSERT` | Drawn as the file saved it: attribute values shown, entities a dynamic block's state hides left out |
 | Solid | `SOLID` | A flat fill with three or four corners, such as a scale bar's black segments |
 
-Layer definitions and linetype tables are also imported from the DXF file when present.
+Layer definitions, linetype tables, and text, leader and dimension styles are also imported from the DXF file when present.
 
 Layouts come in too, each with its own paper size, viewports and entities, and their tabs open in the file's own order. Whatever is drawn on a layout — a title block, a border, notes — stays on that layout instead of landing in model space.
 
@@ -60,7 +60,7 @@ The drawing is automatically saved to browser storage (IndexedDB) after import, 
 
 ## What happens to the current drawing
 
-Importing replaces the current canvas. There is no merge or append. If you have unsaved changes, [export](../export-manager/) the current drawing first.
+Importing replaces the current canvas. There is no merge or append. The drawing you had open is already saved in browser storage and can be reopened from the [File Manager](../file-manager/).
 
 ## On startup
 

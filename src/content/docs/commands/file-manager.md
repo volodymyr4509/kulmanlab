@@ -33,7 +33,7 @@ The card for whichever file is currently open in the editor is marked with an ac
 
 ## Deleting a file
 
-Clicking the trash icon does not delete immediately — it arms a confirmation overlay on that card ("Delete this file?" with **Delete** / **Cancel** buttons), since deletion is permanent and cannot be undone. Clicking **Cancel**, clicking a different card's trash icon, or clicking elsewhere on the card all drop the pending confirmation without deleting anything.
+Clicking the trash icon does not delete immediately — it arms a confirmation overlay on that card ("Delete this file?" with **Delete** / **Cancel** buttons), since deletion is permanent and cannot be undone. Clicking **Cancel** drops the confirmation without deleting anything, and clicking a different card's trash icon moves it to that card. While a confirmation is showing, clicking a thumbnail doesn't open anything.
 
 ## Renaming a file
 
@@ -58,7 +58,7 @@ KulmanLab saves drawings to **IndexedDB**, a database built into your browser:
 
 ## Automatic file loading on startup
 
-When you open KulmanLab CAD, the app automatically loads the **most recently modified file** from storage. You do not need to manually open it from the File Manager each time.
+When you open KulmanLab CAD, the app automatically loads the **most recently modified file** from storage. You do not need to manually open it from the File Manager each time. If more than one drawing is saved, the File Manager panel also opens beside it.
 
 ## Managing storage
 

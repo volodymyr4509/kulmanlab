@@ -111,6 +111,8 @@ Lines work with [Trim](../trim/), [Extend](../extend/) and all standard transfor
 | [Offset](../offset/) | Creates a parallel line at a fixed perpendicular distance |
 | [Trim](../trim/) | Cuts the line at intersections |
 | [Extend](../extend/) | Stretches the nearest endpoint to reach a boundary |
+| [Fillet](../fillet/) | Joins the line to another object with a tangent arc or a sharp corner |
+| [Chamfer](../chamfer/) | Bevels the corner with another line or polyline |
 | [Delete](../delete/) | Removes the line from the drawing |
 
 ## Properties
@@ -125,7 +127,7 @@ When a line is selected the properties panel shows every field that the DXF `LIN
 | Layer | `0` | Layer assignment |
 | Linetype | ByLayer | Named linetype pattern |
 | Linetype Scale | 1 | Scale factor on the linetype pattern |
-| Thickness | 0 | Extrusion thickness |
+| Lineweight | ByLayer | Stroke width on screen and in print |
 
 **Geometry**
 
@@ -148,6 +150,6 @@ All fields are editable directly in the panel without re-running the command.
 
 ## DXF — LINE entity
 
-Lines are saved as `LINE` entities in the DXF file. Every property — start/end coordinates, color, layer, linetype, linetype scale, and thickness — round-trips without loss. When you open a DXF that contains `LINE` entities they become fully editable `Line` objects in the editor.
+Lines are saved as `LINE` entities in the DXF file. Every property — start/end coordinates, color, layer, linetype, linetype scale, and lineweight — round-trips without loss. When you open a DXF that contains `LINE` entities they become fully editable `Line` objects in the editor.
 
 Lines drawn in the editor are also written as `LINE` entities on save, so they are readable by LibreCAD, FreeCAD, and any other DXF-compatible application.

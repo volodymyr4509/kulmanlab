@@ -37,9 +37,9 @@ Instead of clicking, type an exact position for any fit point:
 | Key | Action |
 |-----|--------|
 | `0`–`9`, `.`, `-` | Start X coordinate entry |
-| `,` | Lock X and move to Y entry |
+| `,` or `Space` | Lock X and move to Y entry |
 | `Backspace` | Delete last typed character |
-| `Enter` / `Space` | Confirm typed coordinate (Enter only), or finish the spline if no input is in progress and ≥ 2 points exist |
+| `Enter` / `Space` | Confirm typed coordinate, or finish the spline if no input is in progress and ≥ 2 points exist |
 | `Escape` | Discard all points and exit |
 
 ## Grip editing — reshaping via fit points
@@ -66,12 +66,12 @@ There is no "move whole spline" grip. To translate the entire spline, use the [M
 
 | Command | What happens to the spline |
 |---------|---------------------------|
-| [Move](../move/) | Translates all fit points and recomputed CVs by the same displacement |
+| [Move](../move/) | Translates all fit points and CVs by the same displacement |
 | [Copy](../copy/) | Creates an identical spline at a new position |
 | [Rotate](../rotate/) | Rotates all fit points around the chosen base point |
 | [Mirror](../mirror/) | Reflects all fit points across the mirror axis |
 | [Scale](../scale/) | Scales all fit points uniformly from the base point |
-| [Trim](../trim/) | Cuts the spline at its intersections — each piece is the same curve over less of itself |
+| [Trim](../trim/) | Cuts the spline at its intersections — each piece is the same curve over less of itself, and is a control-vertex spline with no fit points |
 | [Offset](../offset/) | Creates a spline at a set distance from this one |
 | [Delete](../delete/) | Removes the spline |
 
@@ -87,13 +87,13 @@ Splines support **Trim** and **Offset**, but not **Extend**.
 | Layer | `0` | Layer assignment |
 | Linetype | ByLayer | Named linetype pattern |
 | Linetype Scale | 1 | Scale factor on the linetype pattern |
-| Thickness | 0 | Extrusion thickness |
+| Lineweight | ByLayer | Stroke width on screen and in print |
 
 **Geometry**
 
 | Property | Meaning |
 |----------|---------|
-| Degree | Polynomial degree — always 3 (cubic) |
+| Degree | Polynomial degree — 3 (cubic) for a spline drawn with this command; an imported spline keeps its own |
 | Fit Points | Coordinates of all clicked pass-through points |
 | Control Vertices | Internally computed CVs used to render the curve |
 
@@ -108,4 +108,4 @@ Splines support **Trim** and **Offset**, but not **Extend**.
 
 ## DXF — SPLINE entity (fit-point form)
 
-Fit splines are saved as `SPLINE` entities in the DXF file, storing both the fit point coordinates and the computed control vertices. The `splineFlag` is set to `8` (fit-point spline) so a reloading application knows which set of points to display as editable grips. All properties — color, layer, linetype, linetype scale, and thickness — round-trip without loss. DXF applications that support fit-point splines (LibreCAD, FreeCAD) will display the fit points as the primary editable data.
+Fit splines are saved as `SPLINE` entities in the DXF file, storing both the fit point coordinates and the computed control vertices. The fit points are preserved on reload, so they stay the editable grips. All properties — color, layer, linetype, linetype scale, and lineweight — round-trip without loss. DXF applications that support fit-point splines (LibreCAD, FreeCAD) will display the fit points as the primary editable data.

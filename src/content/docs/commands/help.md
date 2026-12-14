@@ -16,7 +16,7 @@ Click the **Help** toolbar button or type `help` in the terminal. Close it with 
 
 ## What's in the window
 
-- **Contact** — an invitation to send ideas and bug reports, with the email address and a **Copy email** button.
+- **Contact** — an invitation to send ideas and bug reports, with the email address; click the address to copy it.
 - **Details** — what a report needs: the build version, browser and its full version where it will say, system, screen and window size, languages, storage used, the drawing's size and the snap settings in use.
 - **Copy details** — copies those details with English names, whatever language the app is in, ready to paste into a message.
 

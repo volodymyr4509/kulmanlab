@@ -12,7 +12,7 @@ The `splinecv` command draws a **cubic B-spline** by placing control vertices (C
 
 ## Drawing a spline by control vertices
 
-1. Type `splinecv` in the terminal or click the **Spline CV** toolbar button.
+1. Type `splinecv` in the terminal or click the **Spline Control Vertices** toolbar button.
 2. **Click to place control vertices** — each click adds a vertex. Or type `X,Y` and press **Enter** for an exact coordinate.
 3. Press **Enter** or **Space** to finish (at least 2 vertices required).
 
@@ -40,9 +40,9 @@ Instead of clicking, type an exact position for any control vertex:
 | Key | Action |
 |-----|--------|
 | `0`–`9`, `.`, `-` | Start X coordinate entry |
-| `,` | Lock X and move to Y entry |
+| `,` or `Space` | Lock X and move to Y entry |
 | `Backspace` | Delete last typed character |
-| `Enter` / `Space` | Confirm typed coordinate (Enter only), or finish the spline if no input is in progress and ≥ 2 vertices exist |
+| `Enter` / `Space` | Confirm typed coordinate, or finish the spline if no input is in progress and ≥ 2 vertices exist |
 | `Escape` | Discard all vertices and exit |
 
 ## Grip editing — reshaping via control vertices
@@ -88,13 +88,13 @@ Splines support **Trim** and **Offset**, but not **Extend**.
 | Layer | `0` | Layer assignment |
 | Linetype | ByLayer | Named linetype pattern |
 | Linetype Scale | 1 | Scale factor on the linetype pattern |
-| Thickness | 0 | Extrusion thickness |
+| Lineweight | ByLayer | Stroke width on screen and in print |
 
 **Geometry**
 
 | Property | Meaning |
 |----------|---------|
-| Degree | Polynomial degree — always 3 (cubic) |
+| Degree | Polynomial degree — 3 (cubic) for a spline drawn with this command; an imported spline keeps its own |
 | Control Vertices | Coordinates of all CVs |
 | Fit Points | Empty for CV splines; populated only for fit-point splines |
 
@@ -109,4 +109,4 @@ Splines support **Trim** and **Offset**, but not **Extend**.
 
 ## DXF — SPLINE entity (control-vertex form)
 
-CV splines are saved as `SPLINE` entities in the DXF file, storing the degree, the knot vector, and all control vertex coordinates. All properties — color, layer, linetype, linetype scale, and thickness — round-trip without loss. The `splineFlag` is set to `9` (CV spline) so the form is preserved on reload. Any DXF application that supports `SPLINE` entities with CV data reads these correctly.
+CV splines are saved as `SPLINE` entities in the DXF file, storing the degree, the knot vector, and all control vertex coordinates. All properties — color, layer, linetype, linetype scale, and lineweight — round-trip without loss. The form is preserved on reload, because a CV spline carries no fit points. Any DXF application that supports `SPLINE` entities with CV data reads these correctly.

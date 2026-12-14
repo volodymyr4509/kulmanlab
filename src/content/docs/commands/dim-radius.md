@@ -8,25 +8,25 @@ order: 7
 
 # Dimension Radius
 
-The `dimradius` command places a radius dimension on an arc or circle. The dimension line runs from the center to a point on the circumference in the cursor's direction, labeled `R <value>`. To dimension a full diameter instead, use [Dimension Diameter](../dim-diameter/).
+The `DimensionRadius` command (alias `dra`) places a radius dimension on an arc or circle. The arrowhead sits on the circumference in the cursor's direction from the center, and a radial leader joins it to the label, inside or outside the circle. The label reads `R<value>`. To dimension a full diameter instead, use [Dimension Diameter](../dim-diameter/).
 
 ## Anatomy of a radius dimension
 
 ```
   ● (center)
    \
-    \  R 5.00
+    \  R5.00
      \
       ●────── text (cursor side)
    (arc point)
 ```
 
-- **Dimension line** — from center through an arc point toward the cursor, with an arrowhead at the arc.
+- **Dimension line** — a leader along the radial direction, from the arrowhead on the arc to the cursor, with a short horizontal stub carrying the label.
 - **Label** — `R` followed by the radius value.
 
 ## Placing a radius dimension
 
-1. Type `dimradius` in the terminal or click the **Dimension Radius** toolbar button.
+1. Type `DimensionRadius` (or `dra`) in the terminal or click the **Dimension Radius** toolbar button.
 2. **Click an arc or circle** to select it.
 3. **Move the cursor** to orient the dimension line — the arc-point tracks the cursor direction from the center.
 4. **Click** to place the dimension.
@@ -44,14 +44,14 @@ Only **Arc** and **Circle** entities can be selected. Clicking any other entity 
 | | Dimension Radius | Dimension Diameter |
 |---|-----------------|-------------------|
 | Measures | Radius (center to edge) | Diameter (edge to edge through center) |
-| Dimension line | Center → arc point | Arc point → arc point (through center) |
+| Dimension line | Radial leader from the arc to the label | Across the circle through the center, or a leader from the arc when the label is outside |
 | Label prefix | `R` | `⌀` |
-| Arrowheads | One (at arc point) | Two (at both arc points) |
+| Arrowheads | One (at arc point) | Two with the label inside, one with it outside |
 | Best for | Annotating one side of a curved feature | Annotating full circular dimensions |
 
 ## Editing the label — simple mode
 
-**Double-click** a placed radius dimension to open the text editor in **simple** mode. The editor is pre-seeded with the current rendered value (e.g. `R 5.00`) so you can position the cursor and edit it directly.
+**Double-click** a placed radius dimension to open the text editor in **simple** mode. The editor is pre-seeded with the current rendered value (e.g. `R5.00`) so you can position the cursor and edit it directly.
 
 | Feature | Behaviour |
 |---------|-----------|

@@ -8,11 +8,11 @@ order: 10
 
 # Polygon
 
-The `polygon` command draws a regular polygon — all sides and angles equal — with 3 to 1024 sides. Type `polygon` in the terminal. The result is a **closed `LWPOLYLINE`**, so once placed it behaves like any other [Polyline](../polyline/) and every polyline edit applies to it.
+The `polygon` command draws a regular polygon — all sides and angles equal — with 3 to 1024 sides. Type `polygon` in the terminal or click **Polygon** in the Shapes panel. The result is a **closed `LWPOLYLINE`**, so once placed it behaves like any other [Polyline](../polyline/) and every polyline edit applies to it.
 
 ## Drawing a polygon
 
-1. Type `polygon` in the terminal and enter the **number of sides** — a whole number from 3 to 1024 — then press **Enter** or **Space**. The prompt is pre-filled with the last count you used (4 the first time); start typing to replace it. Anything else is refused and stays in the prompt to correct.
+1. Start `polygon` and enter the **number of sides** — a whole number from 3 to 1024 — then press **Enter** or **Space**. The prompt is pre-filled with the last count you used (4 the first time); start typing to replace it. Anything else is refused and stays in the prompt to correct.
 2. **Click the center**, or type `X,Y` and press **Enter** for an exact coordinate. Press `E` first to start from an edge instead (see below).
 3. **Click the radius** — the polygon previews live — or type the radius and press **Enter** or **Space**.
 4. The polygon is placed and the command exits.

@@ -8,7 +8,7 @@ order: 3
 
 # Angle
 
-The `angle` command measures the interior angle at a vertex formed by two line segments through three clicked points. The result — always between 0° and 180° — is displayed in the terminal to 4 decimal places. It is one of three measurement commands — [Distance](../distance/) measures straight-line length, and [Area](../area/) measures the enclosed area and perimeter of a polygon.
+The `angle` command measures the interior angle at a vertex formed by two line segments through three clicked points. The result — always between 0° and 180° — is displayed in the terminal to 4 decimal places. Alongside [Measure](../measure/), which reads the drawing without picked points, there are two more: [Distance](../distance/) measures straight-line length, and [Area](../area/) measures the enclosed area and perimeter of a polygon.
 
 ## Anatomy of an angle measurement
 
@@ -71,10 +71,10 @@ Instead of clicking, type an exact position for any of the three points:
 
 | Key | Action |
 |-----|--------|
-| `0`–`9`, `.`, `-` | Start X coordinate entry |
+| `0`–`9`, `.`, `-` | Start X coordinate entry, or type a length while the cursor is angle-locked |
 | `,` | Lock X and move to Y entry |
 | `Backspace` | Delete last typed character |
-| `Enter` | Confirm typed coordinate |
+| `Enter` / `Space` | Confirm typed coordinate or length |
 | `Escape` | Cancel and exit |
 
 ## Notes

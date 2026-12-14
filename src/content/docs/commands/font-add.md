@@ -8,11 +8,11 @@ order: 3
 
 # FontAdd
 
-The `FontAdd` command opens your system's file picker to upload a custom `.ttf` font, without opening the [Font Manager](../font-manager/) dialog first. It's the same upload the Font Manager's **Add Font** button triggers — FontAdd is just a direct way to reach it from the terminal.
+The `FontAdd` command opens your system's file picker to upload a custom `.ttf` font, without opening the [Font Manager](../font-manager/) dialog first. It's the same upload the Font Manager's **Add .ttf Font File** button triggers — FontAdd is just a direct way to reach it from the terminal.
 
 ## Uploading a font
 
-1. Type `FontAdd` in the terminal, or click **Add Font** in the [Font Manager](../font-manager/) dialog footer.
+1. Type `FontAdd` in the terminal, or click **Add .ttf Font File** in the [Font Manager](../font-manager/) dialog footer.
 2. Choose a `.ttf` file in the system picker. Only TrueType fonts are supported — `.otf` and `.woff`/`.woff2` are not.
 
 The command finishes as soon as the file picker opens — there's no further prompt, click, or terminal input. The font is registered and appears in the **User** group as soon as the file is selected.
@@ -31,5 +31,5 @@ FontAdd has no keyboard interaction of its own — the entire command is the bro
 
 | Command | What it does |
 |---------|-------------|
-| [Font Manager](../font-manager/) | Browse, preview, select, and remove fonts, including custom uploads |
+| [Font Manager](../font-manager/) | Browse, preview, and remove fonts, including custom uploads |
 | [Text](../text/) | Places the text labels that font choices apply to |

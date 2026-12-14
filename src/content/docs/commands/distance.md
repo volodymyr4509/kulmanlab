@@ -8,7 +8,7 @@ order: 2
 
 # Distance
 
-The `distance` command measures the straight-line (Euclidean) distance between two clicked points and prints the result in the terminal to 4 decimal places. It is one of three measurement commands — [Angle](../angle/) measures the angular opening at a vertex, and [Area](../area/) measures the enclosed area and perimeter of a polygon.
+The `distance` command measures the straight-line (Euclidean) distance between two clicked points and prints the result in the terminal to 4 decimal places. Alongside [Measure](../measure/), which reads the drawing without picked points, there are two more: [Angle](../angle/) measures the angular opening at a vertex, and [Area](../area/) measures the enclosed area and perimeter of a polygon.
 
 ## Anatomy of a distance measurement
 
@@ -60,10 +60,10 @@ Instead of clicking, type an exact position for either point:
 
 | Key | Action |
 |-----|--------|
-| `0`–`9`, `.`, `-` | Start X coordinate entry |
+| `0`–`9`, `.`, `-` | Start X coordinate entry, or type a length while the cursor is angle-locked |
 | `,` | Lock X and move to Y entry |
 | `Backspace` | Delete last typed character |
-| `Enter` | Confirm typed coordinate |
+| `Enter` / `Space` | Confirm typed coordinate or length |
 | `Escape` | Cancel and exit |
 
 ## Notes

@@ -12,7 +12,7 @@ Selecting many entities at once opens the property panel in its multi-selection 
 
 ## Opening the filter
 
-1. Select several entities — drag a selection box, draw a lasso, Shift-click, or Ctrl+A.
+1. Select several entities — box them, draw a lasso, click them one by one, or press Ctrl+A.
 2. Click the **filter icon** (funnel) in the property panel header.
 3. A popup opens below the button with a checklist for each property that actually varies across the selection.
 
@@ -28,7 +28,7 @@ The popup can show up to five facets, each built live from the current selection
 | **Lineweight** | Lineweight value |
 | **Linetype** | Linetype name |
 
-A facet only appears if the selection actually contains more than one distinct value for it — selecting ten lines all on the same layer won't show a Layer facet, since checking it couldn't narrow anything. Entities that don't carry a given property at all (Hatch and Text have no lineweight or linetype, for example) are simply not counted toward that facet — they're never excluded by it either.
+A facet only appears if the selection actually contains more than one distinct value for it — selecting ten lines all on the same layer won't show a Layer facet, since checking it couldn't narrow anything. Entities that don't carry a given property at all (Text, Point and block references have no lineweight or linetype, and Hatch has no linetype, for example) are simply not counted toward that facet — they're never excluded by it either.
 
 ## Narrowing the selection
 
@@ -42,7 +42,7 @@ Use the popup's reset control to clear every checked box and return to the full 
 
 ## Editing values in the property panel
 
-Every value you type in the property panel is checked first. Something that isn't a number is refused with **Enter a number**, and a value that can't be used — a radius, text height, line spacing, scale or axis ratio of 0 or less — is refused with the reason shown under the field, such as **Must be greater than 0**. The entity keeps its old value until a valid one is entered.
+Every value you type in the property panel is checked first. Something that isn't a number is refused with **Enter a number**, and a value that can't be used — a radius, text height, scale or axis ratio of 0 or less, or a line spacing outside 0.25 to 4 — is refused with the reason shown under the field, such as **Must be greater than 0**. The entity keeps its old value until a valid one is entered.
 
 With several entities selected, the panel lists every field they all share.
 

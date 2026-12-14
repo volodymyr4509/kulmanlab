@@ -12,7 +12,7 @@ The `DimensionAngular` command places an **angular dimension** arc annotation on
 
 ## How to activate
 
-Click the **Dimension Angular** toolbar button in the Annotate panel, or type `DimensionAngular` in the terminal.
+Click the **Dimension Angular** toolbar button in the Annotate panel, or type `DimensionAngular` (or `dan`) in the terminal.
 
 ## Three input modes
 
@@ -46,7 +46,7 @@ Parallel lines cannot form an angular dimension; the command ignores the second 
 ## Behaviour details
 
 - The dimension arc is always drawn on the side of the vertex where you place it — move the cursor across the vertex to flip to the supplementary angle.
-- The measured angle is shown in degrees and updates live as you move the cursor during placement.
+- The measured angle is written in the current style's angular unit format (decimal degrees by default) and updates live as you move the cursor during placement.
 - The resulting annotation is a full `DimensionAngular` entity stored on the current layer. Its appearance properties (arrow size, text height, extension line length) can be adjusted in the Properties panel.
 - Angular dimensions export to both JSON and DXF, written in DXF as standard `DIMENSION` entities.
 

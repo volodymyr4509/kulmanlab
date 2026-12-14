@@ -34,7 +34,7 @@ The `scale` command resizes selected entities uniformly around a base point. All
 
 ## Typing the scale factor
 
-After the base point is placed the terminal shows `enter scale factor:` and waits for keyboard input:
+After the base point is placed the terminal shows `Enter scale factor or [Copy=false]:` and waits for keyboard input:
 
 | Key | Action |
 |-----|--------|

@@ -44,7 +44,7 @@ Click entity → press Delete key → done
 
 ## Recovering deleted entities
 
-Deletions are undoable with the [Undo](../undo/) command (type `undo` or use the toolbar button). Up to **20 steps** can be reversed per file, and the history persists across page reloads. If you have exceeded 20 deletions without saving, earlier deletions cannot be recovered.
+Deletions are undoable with the [Undo](../undo/) command (type `undo` or use the toolbar button). Up to **20 steps** can be reversed per file, and the history persists across page reloads. A deletion more than 20 changes back cannot be recovered with Undo.
 
 ## Supported entities
 

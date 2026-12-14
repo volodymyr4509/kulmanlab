@@ -29,12 +29,12 @@ Lengths and angles are written as the current [DimensionStyle](../dimension-styl
 
 A click inside a closed area fills it and puts its area and perimeter in the prompt and the history. The region is found the way [Hatch](../hatch/) finds one: separate lines that meet end to end close an area just as a polyline does, and anything closed inside it is left out as an island — its edge counts toward the perimeter and its area is taken off.
 
-The area is a plain number of square drawing units — feet and inches have no way to write one — while the perimeter follows the unit format. Click inside another area to measure it. If nothing closed surrounds the point, the terminal says why, with the same messages as Hatch: no boundary found, point is not enclosed, or boundary is open.
+The area is a plain number of square drawing units — feet and inches have no way to write one — while the perimeter follows the unit format. Click inside another area to measure it. If nothing closed surrounds the point, the terminal says why, with the same messages as Hatch: no boundary found, point is not enclosed, boundary is open, or boundary too complex.
 
 ## Good to know
 
-- It measures against lines, arcs, circles, ellipses, polylines and splines; lengths and areas are exact, including for ellipses and splines.
-- Objects on frozen layers are ignored; objects on locked layers are measured.
+- It measures against lines, arcs, circles, ellipses, polylines and splines, including those inside block references; lengths and areas are exact, including for ellipses and splines.
+- Objects on frozen layers and objects hidden with [Isolate](../isolate/) or [Hide](../hide/) are ignored; objects on locked layers are measured.
 - In a large drawing it only looks at what is near the cursor, so it stays responsive.
 
 ---

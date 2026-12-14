@@ -13,7 +13,7 @@ The `TextStyle` command opens a dialog listing every named text style in the dra
 ## Opening the Text Style dialog
 
 - Type `TextStyle` in the terminal, **or**
-- Click the **Text Style** button in the Annotate panel.
+- Click the **Annotate** panel label to open its settings, then the **Text Style** button.
 
 The dialog opens as a floating window: every style listed down the left, the selected one's properties on the right.
 
@@ -44,36 +44,36 @@ The preview draws a two-line pangram through the same renderer as canvas Text. F
 
 Annotative styles imported from DXF are currently hidden because annotative scaling is not rendered yet. Their records are preserved, but they cannot be selected or edited in this dialog.
 
-A name that's empty, already used by another style, or contains a character a DXF file can't hold (`< > / \ " : ; ? * | , = \``) is rejected with an inline error, and **OK** stays disabled until every style's name is valid.
+A name that's empty, already used by another style, or contains a character a DXF file can't hold (`` < > / \ " : ; ? * | , = ` ``) is rejected with an inline error, and **OK** stays disabled until every style's name is valid.
 
 ## Creating and deleting styles
 
-- **New** duplicates the selected style—all its formatting defaults—under the next free name (`Style1`, `Style2`, …), and selects it for editing.
+- **Duplicate** copies the selected style—all its formatting defaults—under the next free name (`Style1`, `Style2`, …), and selects it for editing.
 - **Delete** removes the selected style, but only when it's neither `Standard` nor the current style; the button is disabled otherwise.
 
 ## Setting the current style
 
-**Set Current** makes the selected style the one new Text is created with, and is disabled once that style is already current. The same switch is available without opening the dialog: the dropdown next to **Text Style** in the Annotate panel lists every visible style.
+**Set Current** makes the selected style the one new Text is created with, and is disabled once that style is already current. The same switch is available without opening the dialog: the dropdown next to **Text Style** in the Annotate panel's settings lists every visible style.
 
 A style is a *template at the moment of creation*. Font, height, bold, italic, line spacing, alignment, and frame are copied onto the new Text entity; the entity is not kept live-linked to the style. Editing or deleting the style later does not change existing Text.
 
-## Saving or discarding changes
+## Saving changes
 
-Every edit here works on a copy of the style table. **OK** writes the copies back — renames, new styles, deletions, and the current-style choice all take effect together — and closes the dialog. **Close** (or `Escape`) discards everything, whether you clicked New, Delete, or a checkbox, and leaves the drawing exactly as it was.
+There is no cancel: edits are saved as you work — when you switch styles, duplicate, delete, set the current style, or close the dialog. **OK**, the **✕** button, clicking the backdrop, and `Escape` all close it and keep the changes. Nothing is saved while any style name is invalid, so fix it before closing.
 
 ## Keyboard reference
 
 | Key | Action |
 |-----|--------|
 | `↑` / `↓` | Move the selection up or down the style list |
-| `Escape` | Discard changes and close the dialog |
+| `Escape` | Close the dialog, keeping the changes |
 
 ## Related commands
 
 | Command | What it does |
 |---------|-------------|
 | [Text](../text/) | Draws a text label — takes its font, weight, and height from the current text style |
-| [FontManager](../font-manager/) | Browse, select, and upload the custom fonts a text style's Font field draws from |
+| [FontManager](../font-manager/) | Browse, preview, and upload the custom fonts a text style's Font field draws from |
 | [MatchProperties](../match-properties/) | Copies a text entity's height to others — not its font, bold, or italic |
 
 ## DXF compatibility
