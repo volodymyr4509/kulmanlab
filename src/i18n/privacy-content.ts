@@ -18,10 +18,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: 'Privacy Policy — KulmanLab',
     desc: 'How KulmanLab handles your data: drawings stay on your device, no accounts. Google Analytics for anonymous usage metrics; ads in the app via Google AdSense.',
     heading: 'Privacy Policy',
-    updated: "Last updated: October 5, 2026",
+    updated: "Last updated: December 16, 2026",
     summaryHeading: 'The short version',
     summary: [
-      'Your drawings are stored in your browser and never leave your device. All your work belongs to you.',
+      'Your drawings are stored in your browser and stay on your device, unless you choose to save them to your own Google Drive. All your work belongs to you.',
       'There are no accounts, no sign-up, and no email. We do not know who you are.',
       'We use Google Analytics to count visits and understand which features are used. It never sees your drawing content.',
       "The app reports crashes and errors to Sentry so they can be fixed. Reports contain the error, the browser and the app version — never your drawings, file names, or anything that identifies you.",
@@ -31,8 +31,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: 'Your drawings stay on your device',
         blocks: [
-          { t: 'p', html: "Everything you draw in KulmanLab CAD is saved to your browser's local storage (IndexedDB) on your own device. Drawings are never uploaded, transmitted, or stored on any server. After the first load the app works fully offline — no server is involved in opening, editing, or saving your files." },
+          { t: 'p', html: "Everything you draw in KulmanLab CAD is saved to your browser's local storage (IndexedDB) on your own device. Drawings are never uploaded to any server of ours — they leave your device only if you save them to your own Google Drive, as described below. After the first load the app works fully offline — no server is involved in opening, editing, or saving your files." },
           { t: 'p', html: 'Because your files exist only in your browser, you are in full control of them. You can delete individual drawings from the <a href="/docs/commands/file-manager/">File Manager panel</a>, erase everything at once with the <a href="/docs/commands/wipestorage/">wipestorage</a> command, or clear the site data in your browser settings. We cannot access, restore, or delete your files for you — we never have them.' },
+        ],
+      },
+      {
+        h: "Google Drive",
+        blocks: [
+          { t: 'p', html: "Saving to <strong>Google Drive</strong> is optional. If you choose Google Drive in Export Manager, the app saves that export to a KulmanLab folder in your own Google Drive. Nothing is sent to Google Drive unless you choose it, and the first time you do, Google asks you to sign in and allow access." },
+          { t: 'p', html: "The app asks Google only for the <code>drive.file</code> permission: it can see and change only the files it saves to your Drive itself, never anything else in your Drive. It does not receive your name, email address, or any other Google data. Files go directly from your browser to Google — they never pass through or stay on any server of ours — and nothing from your Drive is used for advertising or analytics, or shared with anyone." },
+          { t: 'p', html: "The access Google grants is kept only in the open page's memory: it is never saved, and is gone when you close or reload the tab. You can remove KulmanLab's access at any time in your <a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">Google Account settings</a>. Files already saved stay in your Drive, where you manage or delete them like any other file." },
+          { t: 'p', html: "KulmanLab's use and transfer of information received from Google APIs to any other app will adhere to the <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a>, including the Limited Use requirements." },
         ],
       },
       {
@@ -102,10 +111,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: 'מדיניות פרטיות — KulmanLab',
     desc: 'כיצד KulmanLab מטפל בנתונים שלכם: השרטוטים נשארים במכשיר שלכם, ללא חשבונות. Google Analytics למדדי שימוש אנונימיים; פרסומות באפליקציה דרך Google AdSense.',
     heading: 'מדיניות פרטיות',
-    updated: "עודכן לאחרונה: 5 באוקטובר 2026",
+    updated: "עודכן לאחרונה: 16 בדצמבר 2026",
     summaryHeading: 'הגרסה הקצרה',
     summary: [
-      'השרטוטים שלכם נשמרים בדפדפן שלכם ולעולם לא עוזבים את המכשיר. כל העבודה שלכם שייכת לכם.',
+      'השרטוטים שלכם נשמרים בדפדפן ונשארים במכשיר, אלא אם תבחרו לשמור אותם ב-Google Drive שלכם. כל העבודה שלכם שייכת לכם.',
       'אין חשבונות, אין הרשמה ואין דוא"ל. אנחנו לא יודעים מי אתם.',
       'אנחנו משתמשים ב-Google Analytics כדי לספור ביקורים ולהבין אילו תכונות בשימוש. הוא לעולם לא רואה את תוכן השרטוט שלכם.',
       "האפליקציה מדווחת על קריסות ושגיאות ל-Sentry כדי שאפשר יהיה לתקן אותן. הדיווחים כוללים את השגיאה, הדפדפן וגרסת האפליקציה — לעולם לא את השרטוטים שלך, שמות קבצים או משהו שמזהה אותך.",
@@ -115,8 +124,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: 'השרטוטים שלכם נשארים במכשיר שלכם',
         blocks: [
-          { t: 'p', html: 'כל מה ששרטטתם ב-KulmanLab CAD נשמר באחסון המקומי של הדפדפן שלכם (IndexedDB) על המכשיר שלכם. שרטוטים לעולם לא מועלים, משודרים או נשמרים בשום שרת. לאחר הטעינה הראשונה האפליקציה פועלת במלואה במצב אופליין — שום שרת לא מעורב בפתיחה, עריכה או שמירה של הקבצים שלכם.' },
+          { t: 'p', html: 'כל מה ששרטטתם ב-KulmanLab CAD נשמר באחסון המקומי של הדפדפן שלכם (IndexedDB) על המכשיר שלכם. שרטוטים לעולם לא מועלים לשום שרת שלנו — הם יוצאים מהמכשיר רק אם תשמרו אותם ב-Google Drive שלכם, כמתואר בהמשך. לאחר הטעינה הראשונה האפליקציה פועלת במלואה במצב אופליין — שום שרת לא מעורב בפתיחה, עריכה או שמירה של הקבצים שלכם.' },
           { t: 'p', html: 'מכיוון שהקבצים שלכם קיימים רק בדפדפן שלכם, אתם בשליטה מלאה עליהם. תוכלו למחוק שרטוטים בודדים מ<a href="/he/docs/commands/file-manager/">פאנל הקבצים</a>, למחוק הכול בבת אחת עם הפקודה <a href="/he/docs/commands/wipestorage/">wipestorage</a>, או לנקות את נתוני האתר בהגדרות הדפדפן שלכם. אנחנו לא יכולים לגשת לקבצים שלכם, לשחזר אותם או למחוק אותם עבורכם — הם מעולם לא נמצאו אצלנו.' },
+        ],
+      },
+      {
+        h: "Google Drive",
+        blocks: [
+          { t: 'p', html: "השמירה ב-<strong>Google Drive</strong> היא אופציונלית. אם תבחרו ב-Google Drive במנהל הייצוא, האפליקציה תשמור את הייצוא בתיקיית KulmanLab ב-Google Drive שלכם. שום דבר לא נשלח ל-Google Drive אלא אם תבחרו בכך, ובפעם הראשונה Google תבקש מכם להתחבר ולאשר גישה." },
+          { t: 'p', html: "האפליקציה מבקשת מ-Google רק את ההרשאה <code>drive.file</code>: היא יכולה לראות ולשנות רק את הקבצים שהיא עצמה שומרת ב-Drive שלכם, ואף פעם לא שום דבר אחר ב-Drive. היא לא מקבלת את שמכם, את כתובת האימייל שלכם או כל מידע אחר מ-Google. הקבצים עוברים ישירות מהדפדפן ל-Google — הם אף פעם לא עוברים דרך שרת שלנו ולא נשמרים בו — ושום דבר מה-Drive שלכם לא משמש לפרסום או לניתוח נתונים ולא משותף עם אף אחד." },
+          { t: 'p', html: "הגישה ש-Google מעניקה נשמרת רק בזיכרון של הדף הפתוח: היא לעולם לא נשמרת לצמיתות, והיא נעלמת כשסוגרים את הכרטיסייה או טוענים אותה מחדש. אפשר לבטל את הגישה של KulmanLab בכל עת ב<a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">הגדרות חשבון Google</a>. קבצים שכבר נשמרו נשארים ב-Drive שלכם, ושם אפשר לנהל או למחוק אותם כמו כל קובץ אחר." },
+          { t: 'p', html: "השימוש של KulmanLab במידע שמתקבל מממשקי ה-API של Google והעברתו לכל אפליקציה אחרת יעמדו ב-<a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a>, כולל דרישות השימוש המוגבל (Limited Use)." },
         ],
       },
       {
@@ -186,10 +204,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: 'Datenschutzerklärung — KulmanLab',
     desc: 'Wie KulmanLab mit Ihren Daten umgeht: Zeichnungen bleiben auf Ihrem Gerät, keine Konten. Google Analytics für anonyme Nutzungsmetriken; Werbung in der App über Google AdSense.',
     heading: 'Datenschutzerklärung',
-    updated: "Zuletzt aktualisiert: 5. Oktober 2026",
+    updated: "Zuletzt aktualisiert: 16. Dezember 2026",
     summaryHeading: 'Die Kurzfassung',
     summary: [
-      'Ihre Zeichnungen werden in Ihrem Browser gespeichert und verlassen niemals Ihr Gerät. Ihre gesamte Arbeit gehört Ihnen.',
+      'Ihre Zeichnungen werden in Ihrem Browser gespeichert und bleiben auf Ihrem Gerät, außer Sie speichern sie selbst in Ihrem eigenen Google Drive. Ihre gesamte Arbeit gehört Ihnen.',
       'Es gibt keine Konten, keine Registrierung und keine E-Mail. Wir wissen nicht, wer Sie sind.',
       'Wir verwenden Google Analytics, um Besuche zu zählen und zu verstehen, welche Funktionen genutzt werden. Ihre Zeichnungsinhalte sieht es nie.',
       "Die App meldet Abstürze und Fehler an Sentry, damit sie behoben werden können. Berichte enthalten den Fehler, den Browser und die App-Version — niemals Ihre Zeichnungen, Dateinamen oder etwas, das Sie identifiziert.",
@@ -199,8 +217,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: 'Ihre Zeichnungen bleiben auf Ihrem Gerät',
         blocks: [
-          { t: 'p', html: 'Alles, was Sie in KulmanLab CAD zeichnen, wird im lokalen Speicher Ihres Browsers (IndexedDB) auf Ihrem eigenen Gerät gespeichert. Zeichnungen werden niemals hochgeladen, übertragen oder auf einem Server gespeichert. Nach dem ersten Laden funktioniert die App vollständig offline — kein Server ist am Öffnen, Bearbeiten oder Speichern Ihrer Dateien beteiligt.' },
+          { t: 'p', html: 'Alles, was Sie in KulmanLab CAD zeichnen, wird im lokalen Speicher Ihres Browsers (IndexedDB) auf Ihrem eigenen Gerät gespeichert. Zeichnungen werden niemals auf einen unserer Server hochgeladen — sie verlassen Ihr Gerät nur, wenn Sie sie in Ihrem eigenen Google Drive speichern, wie unten beschrieben. Nach dem ersten Laden funktioniert die App vollständig offline — kein Server ist am Öffnen, Bearbeiten oder Speichern Ihrer Dateien beteiligt.' },
           { t: 'p', html: 'Da Ihre Dateien nur in Ihrem Browser existieren, haben Sie die volle Kontrolle über sie. Sie können einzelne Zeichnungen im <a href="/de/docs/commands/file-manager/">Dateien-Panel</a> löschen, mit dem Befehl <a href="/de/docs/commands/wipestorage/">wipestorage</a> alles auf einmal entfernen oder die Websitedaten in Ihren Browsereinstellungen löschen. Wir können nicht auf Ihre Dateien zugreifen, sie wiederherstellen oder für Sie löschen — wir haben sie nie.' },
+        ],
+      },
+      {
+        h: "Google Drive",
+        blocks: [
+          { t: 'p', html: "Das Speichern in <strong>Google Drive</strong> ist optional. Wenn Sie im Exportmanager Google Drive wählen, speichert die App diesen Export in einem KulmanLab-Ordner in Ihrem eigenen Google Drive. Nichts wird an Google Drive gesendet, solange Sie es nicht wählen, und beim ersten Mal bittet Google Sie, sich anzumelden und den Zugriff zu erlauben." },
+          { t: 'p', html: "Die App bittet Google nur um die Berechtigung <code>drive.file</code>: Sie kann nur die Dateien sehen und ändern, die sie selbst in Ihrem Drive speichert, niemals etwas anderes darin. Sie erhält weder Ihren Namen noch Ihre E-Mail-Adresse noch andere Google-Daten. Dateien gehen direkt von Ihrem Browser zu Google — sie laufen nie über einen unserer Server und werden dort nie gespeichert —, und nichts aus Ihrem Drive wird für Werbung oder Analysen verwendet oder an Dritte weitergegeben." },
+          { t: 'p', html: "Der von Google gewährte Zugriff liegt nur im Arbeitsspeicher der geöffneten Seite: Er wird nie gespeichert und ist weg, sobald Sie den Tab schließen oder neu laden. Sie können KulmanLab den Zugriff jederzeit in Ihren <a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">Google-Kontoeinstellungen</a> entziehen. Bereits gespeicherte Dateien bleiben in Ihrem Drive, wo Sie sie wie jede andere Datei verwalten oder löschen." },
+          { t: 'p', html: "Die Nutzung von Informationen, die KulmanLab über Google-APIs erhält, und ihre Übertragung an andere Apps erfolgen gemäß der <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a>, einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use)." },
         ],
       },
       {
@@ -270,10 +297,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: 'Política de privacidad — KulmanLab',
     desc: 'Cómo KulmanLab trata tus datos: los dibujos permanecen en tu dispositivo, sin cuentas. Google Analytics para métricas de uso anónimas; anuncios en la app mediante Google AdSense.',
     heading: 'Política de privacidad',
-    updated: "Última actualización: 5 de octubre de 2026",
+    updated: "Última actualización: 16 de diciembre de 2026",
     summaryHeading: 'La versión corta',
     summary: [
-      'Tus dibujos se guardan en tu navegador y nunca salen de tu dispositivo. Todo tu trabajo te pertenece.',
+      'Tus dibujos se guardan en tu navegador y se quedan en tu dispositivo, salvo que elijas guardarlos en tu propio Google Drive. Todo tu trabajo te pertenece.',
       'No hay cuentas, ni registro, ni correo electrónico. No sabemos quién eres.',
       'Usamos Google Analytics para contar visitas y entender qué funciones se usan. Nunca ve el contenido de tus dibujos.',
       "La aplicación informa de bloqueos y errores a Sentry para poder corregirlos. Los informes contienen el error, el navegador y la versión de la aplicación — nunca sus dibujos, nombres de archivo ni nada que lo identifique.",
@@ -283,8 +310,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: 'Tus dibujos permanecen en tu dispositivo',
         blocks: [
-          { t: 'p', html: 'Todo lo que dibujas en KulmanLab CAD se guarda en el almacenamiento local de tu navegador (IndexedDB), en tu propio dispositivo. Los dibujos nunca se suben, se transmiten ni se almacenan en ningún servidor. Tras la primera carga, la app funciona completamente sin conexión — ningún servidor interviene al abrir, editar o guardar tus archivos.' },
+          { t: 'p', html: 'Todo lo que dibujas en KulmanLab CAD se guarda en el almacenamiento local de tu navegador (IndexedDB), en tu propio dispositivo. Los dibujos nunca se suben a ningún servidor nuestro: solo salen de tu dispositivo si los guardas en tu propio Google Drive, como se describe más abajo. Tras la primera carga, la app funciona completamente sin conexión — ningún servidor interviene al abrir, editar o guardar tus archivos.' },
           { t: 'p', html: 'Como tus archivos existen solo en tu navegador, tienes control total sobre ellos. Puedes eliminar dibujos individuales desde el <a href="/es/docs/commands/file-manager/">panel de Archivos</a>, borrarlo todo de una vez con el comando <a href="/es/docs/commands/wipestorage/">wipestorage</a>, o limpiar los datos del sitio en la configuración de tu navegador. No podemos acceder a tus archivos, restaurarlos ni eliminarlos por ti — nunca los tenemos.' },
+        ],
+      },
+      {
+        h: "Google Drive",
+        blocks: [
+          { t: 'p', html: "Guardar en <strong>Google Drive</strong> es opcional. Si eliges Google Drive en el Gestor de exportación, la app guarda esa exportación en una carpeta KulmanLab de tu propio Google Drive. No se envía nada a Google Drive salvo que lo elijas, y la primera vez Google te pide iniciar sesión y permitir el acceso." },
+          { t: 'p', html: "La app solo pide a Google el permiso <code>drive.file</code>: puede ver y cambiar únicamente los archivos que ella misma guarda en tu Drive, nunca nada más de tu Drive. No recibe tu nombre, tu correo electrónico ni ningún otro dato de Google. Los archivos van directamente de tu navegador a Google —nunca pasan por ningún servidor nuestro ni se guardan en él— y nada de tu Drive se usa para publicidad ni análisis, ni se comparte con nadie." },
+          { t: 'p', html: "El acceso que concede Google se guarda solo en la memoria de la página abierta: nunca se almacena y desaparece al cerrar o recargar la pestaña. Puedes retirar el acceso de KulmanLab en cualquier momento en la <a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">configuración de tu cuenta de Google</a>. Los archivos ya guardados siguen en tu Drive, donde los gestionas o eliminas como cualquier otro archivo." },
+          { t: 'p', html: "El uso y la transferencia a cualquier otra app de la información que KulmanLab recibe de las API de Google se ajustarán a la <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a>, incluidos los requisitos de uso limitado (Limited Use)." },
         ],
       },
       {
@@ -354,10 +390,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: 'Politique de confidentialité — KulmanLab',
     desc: "Comment KulmanLab traite vos données : les dessins restent sur votre appareil, aucun compte. Google Analytics pour des statistiques anonymes ; publicités dans l'app via Google AdSense.",
     heading: 'Politique de confidentialité',
-    updated: "Dernière mise à jour : 5 octobre 2026",
+    updated: "Dernière mise à jour : 16 décembre 2026",
     summaryHeading: 'La version courte',
     summary: [
-      'Vos dessins sont stockés dans votre navigateur et ne quittent jamais votre appareil. Tout votre travail vous appartient.',
+      'Vos dessins sont stockés dans votre navigateur et restent sur votre appareil, sauf si vous choisissez de les enregistrer dans votre propre Google Drive. Tout votre travail vous appartient.',
       "Il n'y a ni compte, ni inscription, ni e-mail. Nous ne savons pas qui vous êtes.",
       "Nous utilisons Google Analytics pour compter les visites et comprendre quelles fonctionnalités sont utilisées. Il ne voit jamais le contenu de vos dessins.",
       "L'application signale les plantages et les erreurs à Sentry afin de pouvoir les corriger. Les rapports contiennent l'erreur, le navigateur et la version de l'application — jamais vos dessins, noms de fichiers ni rien qui vous identifie.",
@@ -367,8 +403,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: 'Vos dessins restent sur votre appareil',
         blocks: [
-          { t: 'p', html: "Tout ce que vous dessinez dans KulmanLab CAD est enregistré dans le stockage local de votre navigateur (IndexedDB), sur votre propre appareil. Les dessins ne sont jamais téléversés, transmis ni stockés sur un serveur. Après le premier chargement, l'app fonctionne entièrement hors ligne — aucun serveur n'intervient pour ouvrir, modifier ou enregistrer vos fichiers." },
+          { t: 'p', html: "Tout ce que vous dessinez dans KulmanLab CAD est enregistré dans le stockage local de votre navigateur (IndexedDB), sur votre propre appareil. Les dessins ne sont jamais téléversés sur un de nos serveurs — ils ne quittent votre appareil que si vous les enregistrez dans votre propre Google Drive, comme décrit plus bas. Après le premier chargement, l'app fonctionne entièrement hors ligne — aucun serveur n'intervient pour ouvrir, modifier ou enregistrer vos fichiers." },
           { t: 'p', html: 'Comme vos fichiers n\'existent que dans votre navigateur, vous en avez le contrôle total. Vous pouvez supprimer des dessins individuellement depuis le <a href="/fr/docs/commands/file-manager/">panneau Fichiers</a>, tout effacer d\'un coup avec la commande <a href="/fr/docs/commands/wipestorage/">wipestorage</a>, ou vider les données du site dans les réglages de votre navigateur. Nous ne pouvons ni accéder à vos fichiers, ni les restaurer, ni les supprimer à votre place — nous ne les avons jamais.' },
+        ],
+      },
+      {
+        h: "Google Drive",
+        blocks: [
+          { t: 'p', html: "L'enregistrement dans <strong>Google Drive</strong> est facultatif. Si vous choisissez Google Drive dans le gestionnaire d'export, l'app enregistre cet export dans un dossier KulmanLab de votre propre Google Drive. Rien n'est envoyé à Google Drive si vous ne le choisissez pas, et la première fois, Google vous demande de vous connecter et d'autoriser l'accès." },
+          { t: 'p', html: "L'app ne demande à Google que l'autorisation <code>drive.file</code> : elle ne peut voir et modifier que les fichiers qu'elle enregistre elle-même dans votre Drive, jamais le reste de votre Drive. Elle ne reçoit ni votre nom, ni votre adresse e-mail, ni aucune autre donnée Google. Les fichiers vont directement de votre navigateur à Google — ils ne passent jamais par un de nos serveurs et n'y sont jamais stockés — et rien de votre Drive n'est utilisé pour la publicité ou les statistiques, ni partagé avec qui que ce soit." },
+          { t: 'p', html: "L'accès accordé par Google est conservé uniquement dans la mémoire de la page ouverte : il n'est jamais enregistré et disparaît dès que vous fermez ou rechargez l'onglet. Vous pouvez retirer l'accès de KulmanLab à tout moment dans les <a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">paramètres de votre compte Google</a>. Les fichiers déjà enregistrés restent dans votre Drive, où vous les gérez ou les supprimez comme n'importe quel autre fichier." },
+          { t: 'p', html: "L'utilisation et le transfert vers toute autre app des informations que KulmanLab reçoit des API Google respecteront la <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a>, y compris les exigences d'utilisation limitée (Limited Use)." },
         ],
       },
       {
@@ -438,10 +483,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: 'Informativa sulla privacy — KulmanLab',
     desc: "Come KulmanLab gestisce i tuoi dati: i disegni restano sul tuo dispositivo, nessun account. Google Analytics per metriche d'uso anonime; annunci nell'app tramite Google AdSense.",
     heading: 'Informativa sulla privacy',
-    updated: "Ultimo aggiornamento: 5 ottobre 2026",
+    updated: "Ultimo aggiornamento: 16 dicembre 2026",
     summaryHeading: 'La versione breve',
     summary: [
-      'I tuoi disegni sono salvati nel tuo browser e non lasciano mai il tuo dispositivo. Tutto il tuo lavoro appartiene a te.',
+      'I tuoi disegni sono salvati nel tuo browser e restano sul tuo dispositivo, a meno che tu non scelga di salvarli nel tuo Google Drive. Tutto il tuo lavoro appartiene a te.',
       'Non ci sono account, registrazioni né e-mail. Non sappiamo chi sei.',
       'Usiamo Google Analytics per contare le visite e capire quali funzioni vengono usate. Non vede mai il contenuto dei tuoi disegni.',
       "L'app segnala arresti anomali ed errori a Sentry per poterli correggere. I rapporti contengono l'errore, il browser e la versione dell'app — mai i tuoi disegni, i nomi dei file o qualcosa che ti identifichi.",
@@ -451,8 +496,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: 'I tuoi disegni restano sul tuo dispositivo',
         blocks: [
-          { t: 'p', html: "Tutto ciò che disegni in KulmanLab CAD viene salvato nella memoria locale del tuo browser (IndexedDB), sul tuo dispositivo. I disegni non vengono mai caricati, trasmessi o memorizzati su alcun server. Dopo il primo caricamento l'app funziona completamente offline — nessun server è coinvolto nell'apertura, modifica o salvataggio dei tuoi file." },
+          { t: 'p', html: "Tutto ciò che disegni in KulmanLab CAD viene salvato nella memoria locale del tuo browser (IndexedDB), sul tuo dispositivo. I disegni non vengono mai caricati su alcun nostro server — lasciano il tuo dispositivo solo se li salvi nel tuo Google Drive, come descritto più avanti. Dopo il primo caricamento l'app funziona completamente offline — nessun server è coinvolto nell'apertura, modifica o salvataggio dei tuoi file." },
           { t: 'p', html: 'Poiché i tuoi file esistono solo nel tuo browser, ne hai il pieno controllo. Puoi eliminare i singoli disegni dal <a href="/it/docs/commands/file-manager/">pannello File</a>, cancellare tutto in una volta con il comando <a href="/it/docs/commands/wipestorage/">wipestorage</a>, oppure cancellare i dati del sito nelle impostazioni del browser. Non possiamo accedere ai tuoi file, ripristinarli o eliminarli per te — non li abbiamo mai.' },
+        ],
+      },
+      {
+        h: "Google Drive",
+        blocks: [
+          { t: 'p', html: "Il salvataggio su <strong>Google Drive</strong> è facoltativo. Se scegli Google Drive nel Gestore esportazione, l'app salva quell'esportazione in una cartella KulmanLab del tuo Google Drive. Nulla viene inviato a Google Drive se non lo scegli, e la prima volta Google ti chiede di accedere e di consentire l'accesso." },
+          { t: 'p', html: "L'app chiede a Google solo l'autorizzazione <code>drive.file</code>: può vedere e modificare solo i file che salva essa stessa nel tuo Drive, mai nient'altro del tuo Drive. Non riceve il tuo nome, il tuo indirizzo email né altri dati Google. I file vanno direttamente dal tuo browser a Google — non passano mai da nessun nostro server né vi restano — e nulla del tuo Drive viene usato per pubblicità o statistiche, né condiviso con nessuno." },
+          { t: 'p', html: "L'accesso concesso da Google resta solo nella memoria della pagina aperta: non viene mai salvato e scompare quando chiudi o ricarichi la scheda. Puoi revocare l'accesso di KulmanLab in qualsiasi momento nelle <a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">impostazioni del tuo account Google</a>. I file già salvati restano nel tuo Drive, dove li gestisci o li elimini come qualsiasi altro file." },
+          { t: 'p', html: "L'uso e il trasferimento ad altre app delle informazioni che KulmanLab riceve dalle API di Google rispetteranno la <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a>, inclusi i requisiti di uso limitato (Limited Use)." },
         ],
       },
       {
@@ -522,10 +576,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: 'Política de Privacidade — KulmanLab',
     desc: 'Como o KulmanLab trata seus dados: os desenhos ficam no seu dispositivo, sem contas. Google Analytics para métricas de uso anônimas; anúncios no app via Google AdSense.',
     heading: 'Política de Privacidade',
-    updated: "Última atualização: 5 de outubro de 2026",
+    updated: "Última atualização: 16 de dezembro de 2026",
     summaryHeading: 'A versão curta',
     summary: [
-      'Seus desenhos são armazenados no seu navegador e nunca saem do seu dispositivo. Todo o seu trabalho pertence a você.',
+      'Seus desenhos são armazenados no seu navegador e ficam no seu dispositivo, a menos que você escolha salvá-los no seu próprio Google Drive. Todo o seu trabalho pertence a você.',
       'Não há contas, cadastro nem e-mail. Não sabemos quem você é.',
       'Usamos o Google Analytics para contar visitas e entender quais recursos são usados. Ele nunca vê o conteúdo dos seus desenhos.',
       "O aplicativo reporta falhas e erros ao Sentry para que possam ser corrigidos. Os relatórios contêm o erro, o navegador e a versão do aplicativo — nunca seus desenhos, nomes de arquivos ou qualquer coisa que o identifique.",
@@ -535,8 +589,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: 'Seus desenhos ficam no seu dispositivo',
         blocks: [
-          { t: 'p', html: 'Tudo o que você desenha no KulmanLab CAD é salvo no armazenamento local do seu navegador (IndexedDB), no seu próprio dispositivo. Os desenhos nunca são enviados, transmitidos ou armazenados em servidor algum. Após o primeiro carregamento, o app funciona totalmente offline — nenhum servidor participa da abertura, edição ou salvamento dos seus arquivos.' },
+          { t: 'p', html: 'Tudo o que você desenha no KulmanLab CAD é salvo no armazenamento local do seu navegador (IndexedDB), no seu próprio dispositivo. Os desenhos nunca são enviados a nenhum servidor nosso — só saem do seu dispositivo se você os salvar no seu próprio Google Drive, como descrito abaixo. Após o primeiro carregamento, o app funciona totalmente offline — nenhum servidor participa da abertura, edição ou salvamento dos seus arquivos.' },
           { t: 'p', html: 'Como seus arquivos existem apenas no seu navegador, você tem controle total sobre eles. Você pode excluir desenhos individuais no <a href="/pt/docs/commands/file-manager/">painel Arquivos</a>, apagar tudo de uma vez com o comando <a href="/pt/docs/commands/wipestorage/">wipestorage</a>, ou limpar os dados do site nas configurações do navegador. Não podemos acessar, restaurar ou excluir seus arquivos por você — nós nunca os temos.' },
+        ],
+      },
+      {
+        h: "Google Drive",
+        blocks: [
+          { t: 'p', html: "Salvar no <strong>Google Drive</strong> é opcional. Se você escolher Google Drive no Gerenciador de exportação, o app salva essa exportação em uma pasta KulmanLab no seu próprio Google Drive. Nada é enviado ao Google Drive a menos que você escolha, e na primeira vez o Google pede que você faça login e permita o acesso." },
+          { t: 'p', html: "O app pede ao Google apenas a permissão <code>drive.file</code>: ele só pode ver e alterar os arquivos que ele mesmo salva no seu Drive, nunca qualquer outra coisa do seu Drive. Ele não recebe seu nome, seu endereço de e-mail nem nenhum outro dado do Google. Os arquivos vão diretamente do seu navegador para o Google — nunca passam por nenhum servidor nosso nem ficam armazenados nele — e nada do seu Drive é usado para publicidade ou análise, nem compartilhado com ninguém." },
+          { t: 'p', html: "O acesso concedido pelo Google fica apenas na memória da página aberta: nunca é salvo e desaparece quando você fecha ou recarrega a guia. Você pode remover o acesso do KulmanLab a qualquer momento nas <a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">configurações da sua Conta do Google</a>. Os arquivos já salvos continuam no seu Drive, onde você os gerencia ou exclui como qualquer outro arquivo." },
+          { t: 'p', html: "O uso e a transferência para qualquer outro app das informações que o KulmanLab recebe das APIs do Google seguirão a <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a>, incluindo os requisitos de uso limitado (Limited Use)." },
         ],
       },
       {
@@ -606,10 +669,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: 'Політика конфіденційності — KulmanLab',
     desc: 'Як KulmanLab поводиться з вашими даними: креслення залишаються на вашому пристрої, без облікових записів. Google Analytics для анонімної статистики; реклама в застосунку через Google AdSense.',
     heading: 'Політика конфіденційності',
-    updated: "Останнє оновлення: 5 жовтня 2026",
+    updated: "Останнє оновлення: 16 грудня 2026",
     summaryHeading: 'Коротко',
     summary: [
-      'Ваші креслення зберігаються у вашому браузері й ніколи не залишають ваш пристрій. Уся ваша робота належить вам.',
+      'Ваші креслення зберігаються у вашому браузері й залишаються на вашому пристрої, якщо ви самі не збережете їх на власний Google Диск. Уся ваша робота належить вам.',
       'Немає облікових записів, реєстрації та електронної пошти. Ми не знаємо, хто ви.',
       'Ми використовуємо Google Analytics, щоб рахувати відвідування та розуміти, які функції використовуються. Він ніколи не бачить вміст ваших креслень.',
       "Застосунок повідомляє про збої та помилки до Sentry, щоб їх можна було виправити. Звіти містять помилку, браузер і версію застосунку — ніколи ваші креслення, назви файлів чи щось, що вас ідентифікує.",
@@ -619,8 +682,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: 'Ваші креслення залишаються на вашому пристрої',
         blocks: [
-          { t: 'p', html: 'Усе, що ви креслите в KulmanLab CAD, зберігається в локальному сховищі вашого браузера (IndexedDB) на вашому власному пристрої. Креслення ніколи не завантажуються на сервер, не передаються й не зберігаються на жодному сервері. Після першого завантаження застосунок працює повністю офлайн — жоден сервер не бере участі у відкритті, редагуванні чи збереженні ваших файлів.' },
+          { t: 'p', html: 'Усе, що ви креслите в KulmanLab CAD, зберігається в локальному сховищі вашого браузера (IndexedDB) на вашому власному пристрої. Креслення ніколи не завантажуються на жоден наш сервер — вони залишають ваш пристрій, лише якщо ви збережете їх на власний Google Диск, як описано нижче. Після першого завантаження застосунок працює повністю офлайн — жоден сервер не бере участі у відкритті, редагуванні чи збереженні ваших файлів.' },
           { t: 'p', html: 'Оскільки ваші файли існують лише у вашому браузері, ви маєте повний контроль над ними. Ви можете видаляти окремі креслення в <a href="/uk/docs/commands/file-manager/">панелі «Файли»</a>, стерти все одразу командою <a href="/uk/docs/commands/wipestorage/">wipestorage</a> або очистити дані сайту в налаштуваннях браузера. Ми не можемо отримати доступ до ваших файлів, відновити чи видалити їх за вас — у нас їх ніколи немає.' },
+        ],
+      },
+      {
+        h: "Google Диск",
+        blocks: [
+          { t: 'p', html: "Збереження на <strong>Google Диск</strong> — необов'язкове. Якщо в Менеджері експорту ви оберете Google Диск, застосунок збереже цей експорт у папку KulmanLab на вашому власному Google Диску. Нічого не надсилається на Google Диск, якщо ви цього не оберете, а першого разу Google попросить вас увійти й надати доступ." },
+          { t: 'p', html: "Застосунок просить у Google лише дозвіл <code>drive.file</code>: він може бачити й змінювати тільки ті файли, які сам зберігає на ваш Диск, і ніколи — нічого іншого на ньому. Він не отримує вашого імені, адреси електронної пошти чи будь-яких інших даних Google. Файли йдуть безпосередньо з вашого браузера до Google — вони ніколи не проходять через наші сервери й не зберігаються на них, — і ніщо з вашого Диска не використовується для реклами чи аналітики й ні з ким не передається." },
+          { t: 'p', html: "Доступ, наданий Google, зберігається лише в пам'яті відкритої сторінки: він ніколи не записується й зникає, щойно ви закриєте або перезавантажите вкладку. Ви будь-коли можете скасувати доступ KulmanLab у <a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">налаштуваннях облікового запису Google</a>. Уже збережені файли залишаються на вашому Диску, де ви керуєте ними чи видаляєте їх, як і будь-які інші файли." },
+          { t: 'p', html: "Використання й передавання іншим застосункам інформації, яку KulmanLab отримує через API Google, відповідатимуть <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a>, зокрема вимогам щодо обмеженого використання (Limited Use)." },
         ],
       },
       {
@@ -690,10 +762,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: 'Gizlilik Politikası — KulmanLab',
     desc: 'KulmanLab verilerinizi nasıl işler: çizimler cihazınızda kalır, hesap yok. Anonim kullanım metrikleri için Google Analytics; uygulamada Google AdSense reklamları.',
     heading: 'Gizlilik Politikası',
-    updated: "Son güncelleme: 5 Ekim 2026",
+    updated: "Son güncelleme: 16 Aralık 2026",
     summaryHeading: 'Kısa özet',
     summary: [
-      'Çizimleriniz tarayıcınızda saklanır ve cihazınızdan asla ayrılmaz. Tüm çalışmalarınız size aittir.',
+      'Çizimleriniz tarayıcınızda saklanır ve kendi Google Drive\'ınıza kaydetmeyi seçmediğiniz sürece cihazınızda kalır. Tüm çalışmalarınız size aittir.',
       'Hesap, kayıt ve e-posta yoktur. Kim olduğunuzu bilmiyoruz.',
       'Ziyaretleri saymak ve hangi özelliklerin kullanıldığını anlamak için Google Analytics kullanıyoruz. Çizim içeriğinizi asla görmez.',
       "Uygulama, çökmeleri ve hataları düzeltilebilmesi için Sentry'ye bildirir. Raporlar hatayı, tarayıcıyı ve uygulama sürümünü içerir — çizimlerinizi, dosya adlarınızı veya sizi tanımlayan hiçbir şeyi asla içermez.",
@@ -703,8 +775,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: 'Çizimleriniz cihazınızda kalır',
         blocks: [
-          { t: 'p', html: 'KulmanLab CAD\'de çizdiğiniz her şey, kendi cihazınızda tarayıcınızın yerel depolamasına (IndexedDB) kaydedilir. Çizimler hiçbir zaman yüklenmez, iletilmez veya herhangi bir sunucuda saklanmaz. İlk yüklemeden sonra uygulama tamamen çevrimdışı çalışır — dosyalarınızı açarken, düzenlerken veya kaydederken hiçbir sunucu devreye girmez.' },
+          { t: 'p', html: 'KulmanLab CAD\'de çizdiğiniz her şey, kendi cihazınızda tarayıcınızın yerel depolamasına (IndexedDB) kaydedilir. Çizimler hiçbir zaman bizim herhangi bir sunucumuza yüklenmez — yalnızca aşağıda anlatıldığı gibi kendi Google Drive\'ınıza kaydederseniz cihazınızdan çıkar. İlk yüklemeden sonra uygulama tamamen çevrimdışı çalışır — dosyalarınızı açarken, düzenlerken veya kaydederken hiçbir sunucu devreye girmez.' },
           { t: 'p', html: 'Dosyalarınız yalnızca tarayıcınızda bulunduğundan, üzerlerinde tam denetim sizdedir. Tek tek çizimleri <a href="/tr/docs/commands/file-manager/">Dosyalar panelinden</a> silebilir, <a href="/tr/docs/commands/wipestorage/">wipestorage</a> komutuyla her şeyi bir kerede temizleyebilir veya tarayıcı ayarlarından site verilerini silebilirsiniz. Dosyalarınıza erişemez, onları geri yükleyemez veya sizin adınıza silemeyiz — onlar hiçbir zaman bizde olmaz.' },
+        ],
+      },
+      {
+        h: "Google Drive",
+        blocks: [
+          { t: 'p', html: "<strong>Google Drive</strong>'a kaydetmek isteğe bağlıdır. Dışa Aktarma Yöneticisi'nde Google Drive'ı seçerseniz uygulama bu dışa aktarımı kendi Google Drive'ınızdaki KulmanLab klasörüne kaydeder. Siz seçmedikçe Google Drive'a hiçbir şey gönderilmez; ilk seferde Google sizden oturum açmanızı ve erişime izin vermenizi ister." },
+          { t: 'p', html: "Uygulama Google'dan yalnızca <code>drive.file</code> iznini ister: yalnızca Drive'ınıza kendisinin kaydettiği dosyaları görebilir ve değiştirebilir, Drive'ınızdaki başka hiçbir şeye erişmez. Adınızı, e-posta adresinizi veya başka herhangi bir Google verisini almaz. Dosyalar doğrudan tarayıcınızdan Google'a gider — hiçbir zaman bizim sunucularımızdan geçmez veya orada saklanmaz — ve Drive'ınızdaki hiçbir şey reklam ya da analiz için kullanılmaz, kimseyle paylaşılmaz." },
+          { t: 'p', html: "Google'ın verdiği erişim yalnızca açık sayfanın belleğinde tutulur: hiçbir zaman kaydedilmez ve sekmeyi kapattığınızda ya da yenilediğinizde kaybolur. KulmanLab'in erişimini istediğiniz zaman <a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">Google Hesabı ayarlarınızdan</a> kaldırabilirsiniz. Daha önce kaydedilen dosyalar Drive'ınızda kalır; onları diğer dosyalar gibi yönetir veya silersiniz." },
+          { t: 'p', html: "KulmanLab'in Google API'lerinden aldığı bilgileri kullanması ve başka herhangi bir uygulamaya aktarması, Sınırlı Kullanım (Limited Use) gereklilikleri dahil olmak üzere <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a> ile uyumlu olacaktır." },
         ],
       },
       {
@@ -774,10 +855,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: '隐私政策 — KulmanLab',
     desc: 'KulmanLab 如何处理您的数据：图纸保留在您的设备上，无需账户。使用 Google Analytics 收集匿名使用指标；应用内通过 Google AdSense 展示广告。',
     heading: '隐私政策',
-    updated: "最后更新：2026年10月5日",
+    updated: "最后更新：2026年12月16日",
     summaryHeading: '简要说明',
     summary: [
-      '您的图纸存储在您的浏览器中，永远不会离开您的设备。您的所有作品都属于您自己。',
+      '您的图纸存储在您的浏览器中，除非您选择将其保存到您自己的 Google 云端硬盘，否则不会离开您的设备。您的所有作品都属于您自己。',
       '没有账户、无需注册、不收集电子邮件。我们不知道您是谁。',
       '我们使用 Google Analytics 统计访问量并了解哪些功能被使用。它永远看不到您的图纸内容。',
       "应用会将崩溃和错误报告给 Sentry，以便修复。报告包含错误、浏览器和应用版本——绝不包含您的图纸、文件名或任何能识别您身份的信息。",
@@ -787,8 +868,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: '您的图纸保留在您的设备上',
         blocks: [
-          { t: 'p', html: '您在 KulmanLab CAD 中绘制的所有内容都保存在您自己设备上的浏览器本地存储（IndexedDB）中。图纸绝不会被上传、传输或存储到任何服务器。首次加载后，应用可完全离线运行——打开、编辑或保存文件时不涉及任何服务器。' },
+          { t: 'p', html: '您在 KulmanLab CAD 中绘制的所有内容都保存在您自己设备上的浏览器本地存储（IndexedDB）中。图纸绝不会上传到我们的任何服务器——只有在您将其保存到自己的 Google 云端硬盘时才会离开您的设备，详见下文。首次加载后，应用可完全离线运行——打开、编辑或保存文件时不涉及任何服务器。' },
           { t: 'p', html: '由于您的文件只存在于您的浏览器中，您对它们拥有完全的控制权。您可以在<a href="/zh/docs/commands/file-manager/">文件面板</a>中删除单个图纸，使用 <a href="/zh/docs/commands/wipestorage/">wipestorage</a> 命令一次性清除全部内容，或在浏览器设置中清除站点数据。我们无法访问、恢复或替您删除文件——我们从未持有它们。' },
+        ],
+      },
+      {
+        h: "Google 云端硬盘",
+        blocks: [
+          { t: 'p', html: "保存到 <strong>Google 云端硬盘</strong>是可选的。如果您在导出管理器中选择 Google 云端硬盘，应用会把这次导出保存到您自己 Google 云端硬盘中的 KulmanLab 文件夹。除非您主动选择，否则不会向 Google 云端硬盘发送任何内容；第一次使用时，Google 会请您登录并允许访问。" },
+          { t: 'p', html: "应用只向 Google 申请 <code>drive.file</code> 权限：它只能查看和更改它自己保存到您云端硬盘中的文件，绝不会访问云端硬盘中的其他任何内容。它不会获得您的姓名、电子邮件地址或任何其他 Google 数据。文件直接从您的浏览器传到 Google——绝不会经过或存放在我们的任何服务器上——您云端硬盘中的任何内容都不会用于广告或分析，也不会与任何人共享。" },
+          { t: 'p', html: "Google 授予的访问权限只保存在已打开页面的内存中：绝不会被存储，关闭或重新加载标签页后即消失。您可以随时在<a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">Google 帐号设置</a>中撤销 KulmanLab 的访问权限。已保存的文件会留在您的云端硬盘中，您可以像管理其他文件一样管理或删除它们。" },
+          { t: 'p', html: "KulmanLab 对从 Google API 获得的信息的使用以及向任何其他应用的传输，将遵守<a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a>，包括其中的有限使用（Limited Use）要求。" },
         ],
       },
       {
@@ -858,10 +948,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: 'गोपनीयता नीति — KulmanLab',
     desc: 'KulmanLab आपके डेटा को कैसे संभालता है: ड्रॉइंग आपके डिवाइस पर रहती हैं, कोई खाता नहीं। अनाम उपयोग मेट्रिक्स के लिए Google Analytics; ऐप में Google AdSense के विज्ञापन।',
     heading: 'गोपनीयता नीति',
-    updated: "अंतिम अद्यतन: 5 अक्टूबर 2026",
+    updated: "अंतिम अद्यतन: 16 दिसंबर 2026",
     summaryHeading: 'संक्षेप में',
     summary: [
-      'आपकी ड्रॉइंग आपके ब्राउज़र में संग्रहीत होती हैं और कभी आपके डिवाइस से बाहर नहीं जातीं। आपका सारा काम आपका है।',
+      'आपकी ड्रॉइंग आपके ब्राउज़र में संग्रहीत होती हैं और आपके डिवाइस पर ही रहती हैं, जब तक आप उन्हें अपनी Google Drive में सहेजना न चुनें। आपका सारा काम आपका है।',
       'कोई खाता नहीं, कोई साइन-अप नहीं, कोई ईमेल नहीं। हम नहीं जानते कि आप कौन हैं।',
       'हम विज़िट गिनने और यह समझने के लिए Google Analytics का उपयोग करते हैं कि कौन-सी सुविधाएँ उपयोग होती हैं। यह आपकी ड्रॉइंग की सामग्री कभी नहीं देखता।',
       "ऐप क्रैश और त्रुटियों की रिपोर्ट Sentry को भेजता है ताकि उन्हें ठीक किया जा सके। रिपोर्ट में त्रुटि, ब्राउज़र और ऐप का संस्करण होता है — आपके ड्रॉइंग, फ़ाइल नाम या आपको पहचानने वाली कोई भी चीज़ कभी नहीं।",
@@ -871,8 +961,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: 'आपकी ड्रॉइंग आपके डिवाइस पर रहती हैं',
         blocks: [
-          { t: 'p', html: 'KulmanLab CAD में आप जो कुछ भी बनाते हैं, वह आपके अपने डिवाइस पर ब्राउज़र के लोकल स्टोरेज (IndexedDB) में सहेजा जाता है। ड्रॉइंग कभी अपलोड, प्रसारित या किसी सर्वर पर संग्रहीत नहीं होतीं। पहली बार लोड होने के बाद ऐप पूरी तरह ऑफ़लाइन काम करता है — आपकी फ़ाइलें खोलने, संपादित करने या सहेजने में कोई सर्वर शामिल नहीं होता।' },
+          { t: 'p', html: 'KulmanLab CAD में आप जो कुछ भी बनाते हैं, वह आपके अपने डिवाइस पर ब्राउज़र के लोकल स्टोरेज (IndexedDB) में सहेजा जाता है। ड्रॉइंग कभी हमारे किसी सर्वर पर अपलोड नहीं होतीं — वे आपके डिवाइस से बाहर तभी जाती हैं जब उन्हें आपकी अपनी Google Drive में सहेजा जाए, जैसा नीचे बताया गया है। पहली बार लोड होने के बाद ऐप पूरी तरह ऑफ़लाइन काम करता है — आपकी फ़ाइलें खोलने, संपादित करने या सहेजने में कोई सर्वर शामिल नहीं होता।' },
           { t: 'p', html: 'चूँकि आपकी फ़ाइलें केवल आपके ब्राउज़र में मौजूद हैं, उन पर पूरा नियंत्रण आपका है। आप <a href="/hi/docs/commands/file-manager/">फ़ाइल पैनल</a> से अलग-अलग ड्रॉइंग हटा सकते हैं, <a href="/hi/docs/commands/wipestorage/">wipestorage</a> कमांड से एक साथ सब कुछ मिटा सकते हैं, या ब्राउज़र सेटिंग्स में साइट डेटा साफ़ कर सकते हैं। हम आपकी फ़ाइलों तक न पहुँच सकते हैं, न उन्हें पुनर्स्थापित कर सकते हैं, न आपकी ओर से हटा सकते हैं — वे कभी हमारे पास होती ही नहीं।' },
+        ],
+      },
+      {
+        h: "Google Drive",
+        blocks: [
+          { t: 'p', html: "<strong>Google Drive</strong> में सहेजना वैकल्पिक है। एक्सपोर्ट मैनेजर में Google Drive चुनने पर ऐप वह एक्सपोर्ट आपकी अपनी Google Drive के KulmanLab फ़ोल्डर में सहेजता है। जब तक आप इसे न चुनें, Google Drive पर कुछ नहीं भेजा जाता, और पहली बार Google साइन इन करने और अनुमति देने के लिए कहता है।" },
+          { t: 'p', html: "ऐप Google से केवल <code>drive.file</code> अनुमति माँगता है: वह केवल वही फ़ाइलें देख और बदल सकता है जो वह ख़ुद आपकी Drive में सहेजता है, आपकी Drive की कोई और चीज़ कभी नहीं। उसे आपका नाम, ईमेल पता या कोई अन्य Google डेटा नहीं मिलता। फ़ाइलें सीधे आपके ब्राउज़र से Google तक जाती हैं — वे कभी हमारे किसी सर्वर से होकर नहीं गुज़रतीं और न वहाँ रखी जाती हैं — और आपकी Drive की किसी भी चीज़ का उपयोग विज्ञापन या एनालिटिक्स के लिए नहीं होता, न ही उसे किसी से साझा किया जाता है।" },
+          { t: 'p', html: "Google से मिली पहुँच केवल खुले पेज की मेमोरी में रहती है: इसे कभी सहेजा नहीं जाता, और टैब बंद या रीलोड करते ही यह समाप्त हो जाती है। KulmanLab की पहुँच कभी भी <a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">Google खाता सेटिंग</a> में हटाई जा सकती है। पहले से सहेजी गई फ़ाइलें आपकी Drive में रहती हैं, जहाँ उन्हें किसी भी अन्य फ़ाइल की तरह प्रबंधित किया या हटाया जा सकता है।" },
+          { t: 'p', html: "Google API से प्राप्त जानकारी का KulmanLab द्वारा उपयोग और किसी अन्य ऐप को उसका हस्तांतरण <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a> का पालन करेगा, जिसमें सीमित उपयोग (Limited Use) की आवश्यकताएँ भी शामिल हैं।" },
         ],
       },
       {
@@ -942,10 +1041,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: 'سياسة الخصوصية — KulmanLab',
     desc: 'كيف يتعامل KulmanLab مع بياناتك: تبقى الرسومات على جهازك، بدون حسابات. Google Analytics لمقاييس استخدام مجهولة الهوية؛ إعلانات في التطبيق عبر Google AdSense.',
     heading: 'سياسة الخصوصية',
-    updated: "آخر تحديث: 5 أكتوبر 2026",
+    updated: "آخر تحديث: 16 ديسمبر 2026",
     summaryHeading: 'النسخة المختصرة',
     summary: [
-      'تُخزَّن رسوماتك في متصفحك ولا تغادر جهازك أبدًا. كل عملك ملك لك.',
+      'تُخزَّن رسوماتك في متصفحك وتبقى على جهازك، إلا إذا اخترت حفظها في Google Drive الخاص بك. كل عملك ملك لك.',
       'لا توجد حسابات ولا تسجيل ولا بريد إلكتروني. نحن لا نعرف من أنت.',
       'نستخدم Google Analytics لعدّ الزيارات وفهم الميزات المستخدمة. وهو لا يرى محتوى رسوماتك أبدًا.',
       "يبلغ التطبيق Sentry عن الأعطال والأخطاء ليتسنى إصلاحها. تحتوي التقارير على الخطأ والمتصفح وإصدار التطبيق — ولا تحتوي أبدًا على رسوماتك أو أسماء ملفاتك أو أي شيء يحدد هويتك.",
@@ -955,8 +1054,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: 'رسوماتك تبقى على جهازك',
         blocks: [
-          { t: 'p', html: 'كل ما ترسمه في KulmanLab CAD يُحفظ في التخزين المحلي لمتصفحك (IndexedDB) على جهازك الخاص. لا تُرفَع الرسومات أبدًا ولا تُنقَل ولا تُخزَّن على أي خادم. بعد التحميل الأول يعمل التطبيق دون اتصال بالكامل — لا يشارك أي خادم في فتح ملفاتك أو تحريرها أو حفظها.' },
+          { t: 'p', html: 'كل ما ترسمه في KulmanLab CAD يُحفظ في التخزين المحلي لمتصفحك (IndexedDB) على جهازك الخاص. لا تُرفَع الرسومات أبدًا إلى أي خادم تابع لنا — ولا تغادر جهازك إلا إذا حفظتها في Google Drive الخاص بك، كما هو موضّح أدناه. بعد التحميل الأول يعمل التطبيق دون اتصال بالكامل — لا يشارك أي خادم في فتح ملفاتك أو تحريرها أو حفظها.' },
           { t: 'p', html: 'ولأن ملفاتك موجودة في متصفحك فقط، فأنت تتحكم فيها تحكمًا كاملًا. يمكنك حذف رسومات فردية من <a href="/ar/docs/commands/file-manager/">لوحة الملفات</a>، أو مسح كل شيء دفعة واحدة بأمر <a href="/ar/docs/commands/wipestorage/">wipestorage</a>، أو مسح بيانات الموقع من إعدادات المتصفح. لا يمكننا الوصول إلى ملفاتك أو استعادتها أو حذفها نيابة عنك — فهي ليست لدينا أصلًا.' },
+        ],
+      },
+      {
+        h: "Google Drive",
+        blocks: [
+          { t: 'p', html: "الحفظ في <strong>Google Drive</strong> اختياري. إذا اخترت Google Drive في مدير التصدير، يحفظ التطبيق ذلك التصدير في مجلد KulmanLab على Google Drive الخاص بك. لا يُرسَل أي شيء إلى Google Drive ما لم تختر ذلك، وفي المرة الأولى تطلب منك Google تسجيل الدخول والسماح بالوصول." },
+          { t: 'p', html: "لا يطلب التطبيق من Google إلا إذن <code>drive.file</code>: يمكنه رؤية وتعديل الملفات التي يحفظها هو نفسه في Drive فقط، ولا يصل أبدًا إلى أي شيء آخر فيه. لا يتلقى اسمك ولا عنوان بريدك الإلكتروني ولا أي بيانات أخرى من Google. تنتقل الملفات مباشرةً من متصفحك إلى Google — ولا تمر أبدًا عبر أي خادم تابع لنا ولا تُخزَّن عليه — ولا يُستخدم أي شيء من Drive الخاص بك للإعلانات أو التحليلات، ولا يُشارَك مع أي أحد." },
+          { t: 'p', html: "يُحفظ الوصول الذي تمنحه Google في ذاكرة الصفحة المفتوحة فقط: لا يُخزَّن أبدًا، ويزول عند إغلاق علامة التبويب أو إعادة تحميلها. يمكنك إلغاء وصول KulmanLab في أي وقت من <a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">إعدادات حساب Google</a>. تبقى الملفات المحفوظة مسبقًا في Drive الخاص بك، حيث تديرها أو تحذفها مثل أي ملف آخر." },
+          { t: 'p', html: "سيلتزم استخدام KulmanLab للمعلومات الواردة من واجهات Google البرمجية ونقلها إلى أي تطبيق آخر بـ<a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a>، بما في ذلك متطلبات الاستخدام المحدود (Limited Use)." },
         ],
       },
       {
@@ -1026,10 +1134,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: 'Kebijakan Privasi — KulmanLab',
     desc: 'Cara KulmanLab menangani data Anda: gambar tetap di perangkat Anda, tanpa akun. Google Analytics untuk metrik penggunaan anonim; iklan di aplikasi melalui Google AdSense.',
     heading: 'Kebijakan Privasi',
-    updated: "Terakhir diperbarui: 5 Oktober 2026",
+    updated: "Terakhir diperbarui: 16 Desember 2026",
     summaryHeading: 'Versi singkat',
     summary: [
-      'Gambar Anda disimpan di browser dan tidak pernah meninggalkan perangkat Anda. Semua karya Anda adalah milik Anda.',
+      'Gambar Anda disimpan di browser dan tetap berada di perangkat Anda, kecuali Anda memilih menyimpannya ke Google Drive milik Anda sendiri. Semua karya Anda adalah milik Anda.',
       'Tidak ada akun, tidak ada pendaftaran, dan tidak ada email. Kami tidak tahu siapa Anda.',
       'Kami menggunakan Google Analytics untuk menghitung kunjungan dan memahami fitur mana yang digunakan. Ia tidak pernah melihat isi gambar Anda.',
       "Aplikasi melaporkan crash dan kesalahan ke Sentry agar dapat diperbaiki. Laporan berisi kesalahan, browser, dan versi aplikasi — tidak pernah gambar Anda, nama file, atau apa pun yang mengidentifikasi Anda.",
@@ -1039,8 +1147,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: 'Gambar Anda tetap di perangkat Anda',
         blocks: [
-          { t: 'p', html: 'Semua yang Anda gambar di KulmanLab CAD disimpan di penyimpanan lokal browser (IndexedDB) di perangkat Anda sendiri. Gambar tidak pernah diunggah, dikirim, atau disimpan di server mana pun. Setelah pemuatan pertama, aplikasi berjalan sepenuhnya offline — tidak ada server yang terlibat saat membuka, mengedit, atau menyimpan file Anda.' },
+          { t: 'p', html: 'Semua yang Anda gambar di KulmanLab CAD disimpan di penyimpanan lokal browser (IndexedDB) di perangkat Anda sendiri. Gambar tidak pernah diunggah ke server kami mana pun — gambar hanya meninggalkan perangkat Anda jika Anda menyimpannya ke Google Drive milik Anda sendiri, seperti dijelaskan di bawah. Setelah pemuatan pertama, aplikasi berjalan sepenuhnya offline — tidak ada server yang terlibat saat membuka, mengedit, atau menyimpan file Anda.' },
           { t: 'p', html: 'Karena file Anda hanya ada di browser Anda, Anda memegang kendali penuh atasnya. Anda dapat menghapus gambar satu per satu dari <a href="/id/docs/commands/file-manager/">panel File</a>, menghapus semuanya sekaligus dengan perintah <a href="/id/docs/commands/wipestorage/">wipestorage</a>, atau membersihkan data situs di pengaturan browser. Kami tidak dapat mengakses, memulihkan, atau menghapus file Anda untuk Anda — kami tidak pernah memilikinya.' },
+        ],
+      },
+      {
+        h: "Google Drive",
+        blocks: [
+          { t: 'p', html: "Menyimpan ke <strong>Google Drive</strong> bersifat opsional. Jika Anda memilih Google Drive di Pengelola Ekspor, aplikasi menyimpan ekspor tersebut ke folder KulmanLab di Google Drive Anda sendiri. Tidak ada yang dikirim ke Google Drive kecuali Anda memilihnya, dan pertama kali Anda melakukannya, Google meminta Anda masuk dan mengizinkan akses." },
+          { t: 'p', html: "Aplikasi hanya meminta izin <code>drive.file</code> dari Google: aplikasi hanya dapat melihat dan mengubah file yang disimpannya sendiri ke Drive Anda, tidak pernah isi Drive Anda yang lain. Aplikasi tidak menerima nama, alamat email, atau data Google lainnya milik Anda. File berpindah langsung dari browser Anda ke Google — tidak pernah melewati atau tersimpan di server kami mana pun — dan tidak ada isi Drive Anda yang digunakan untuk iklan atau analitik, atau dibagikan kepada siapa pun." },
+          { t: 'p', html: "Akses yang diberikan Google hanya disimpan di memori halaman yang sedang terbuka: tidak pernah disimpan permanen, dan hilang saat Anda menutup atau memuat ulang tab. Anda dapat mencabut akses KulmanLab kapan saja di <a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">setelan Akun Google</a> Anda. File yang sudah disimpan tetap ada di Drive Anda, tempat Anda mengelola atau menghapusnya seperti file lainnya." },
+          { t: 'p', html: "Penggunaan dan pengalihan informasi yang diterima KulmanLab dari Google API ke aplikasi lain akan mematuhi <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a>, termasuk persyaratan Penggunaan Terbatas (Limited Use)." },
         ],
       },
       {
@@ -1110,10 +1227,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: 'プライバシーポリシー — KulmanLab',
     desc: 'KulmanLab のデータの取り扱い：図面はお使いのデバイスに保存され、アカウントは不要です。匿名の利用統計に Google Analytics を使用し、アプリ内では Google AdSense の広告を表示します。',
     heading: 'プライバシーポリシー',
-    updated: "最終更新日：2026年10月5日",
+    updated: "最終更新日：2026年12月16日",
     summaryHeading: '要約',
     summary: [
-      '図面はブラウザ内に保存され、デバイスの外に出ることはありません。作品はすべてあなたのものです。',
+      '図面はブラウザ内に保存され、ご自身の Google ドライブへの保存を選ばない限り、デバイスの外に出ることはありません。作品はすべてあなたのものです。',
       'アカウントも登録もメールアドレスも不要です。私たちはあなたが誰であるかを知りません。',
       '訪問数の集計と機能の利用状況の把握のために Google Analytics を使用しています。図面の内容が見られることはありません。',
       "アプリはクラッシュやエラーを修正できるよう Sentry に報告します。レポートにはエラー、ブラウザ、アプリのバージョンが含まれ、図面、ファイル名、あなたを特定できるものは一切含まれません。",
@@ -1123,8 +1240,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: '図面はデバイスから出ません',
         blocks: [
-          { t: 'p', html: 'KulmanLab CAD で描いたものはすべて、お使いのデバイス上のブラウザのローカルストレージ（IndexedDB）に保存されます。図面がアップロード・送信されたり、サーバーに保存されたりすることは一切ありません。初回読み込み後はアプリは完全にオフラインで動作します — ファイルの読み込み・編集・保存にサーバーは一切関与しません。' },
+          { t: 'p', html: 'KulmanLab CAD で描いたものはすべて、お使いのデバイス上のブラウザのローカルストレージ（IndexedDB）に保存されます。図面が当方のサーバーにアップロードされることは一切ありません。デバイスの外に出るのは、下記のとおりご自身の Google ドライブに保存した場合だけです。初回読み込み後はアプリは完全にオフラインで動作します — ファイルの読み込み・編集・保存にサーバーは一切関与しません。' },
           { t: 'p', html: 'ファイルはブラウザ内にのみ存在するため、完全にあなたの管理下にあります。<a href="/ja/docs/commands/file-manager/">ファイルパネル</a>から個別の図面を削除する、<a href="/ja/docs/commands/wipestorage/">wipestorage</a> コマンドで一括消去する、あるいはブラウザ設定でサイトデータを消去することができます。私たちがファイルにアクセスしたり、復元・削除を代行したりすることはできません — そもそもファイルを保持していないからです。' },
+        ],
+      },
+      {
+        h: "Google ドライブ",
+        blocks: [
+          { t: 'p', html: "<strong>Google ドライブ</strong>への保存は任意です。書き出し管理で Google ドライブを選ぶと、アプリはその書き出しをご自身の Google ドライブの KulmanLab フォルダに保存します。選ばない限り Google ドライブには何も送信されません。初めて使うときは、Google からログインとアクセスの許可を求められます。" },
+          { t: 'p', html: "アプリが Google に求めるのは <code>drive.file</code> 権限だけです。アプリが見たり変更したりできるのは、アプリ自身がドライブに保存したファイルだけで、ドライブのそれ以外の内容には一切アクセスしません。お名前、メールアドレス、その他の Google データを受け取ることもありません。ファイルはブラウザから Google へ直接送られ、当方のサーバーを経由したり保存されたりすることはありません。また、ドライブの内容が広告や分析に使われたり、誰かと共有されたりすることもありません。" },
+          { t: 'p', html: "Google が許可したアクセスは、開いているページのメモリにのみ保持されます。保存されることはなく、タブを閉じるか再読み込みすると消えます。KulmanLab のアクセスは、<a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">Google アカウントの設定</a>からいつでも取り消せます。すでに保存したファイルはドライブに残り、ほかのファイルと同じように管理・削除できます。" },
+          { t: 'p', html: "KulmanLab による Google API から受け取った情報の使用および他のアプリへの転送は、限定的使用（Limited Use）の要件を含め、<a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a>に準拠します。" },
         ],
       },
       {
@@ -1194,10 +1320,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: 'Polityka prywatności — KulmanLab',
     desc: 'Jak KulmanLab obchodzi się z Twoimi danymi: rysunki pozostają na Twoim urządzeniu, bez kont. Google Analytics do anonimowych statystyk użycia; reklamy w aplikacji przez Google AdSense.',
     heading: 'Polityka prywatności',
-    updated: "Ostatnia aktualizacja: 5 października 2026",
+    updated: "Ostatnia aktualizacja: 16 grudnia 2026",
     summaryHeading: 'W skrócie',
     summary: [
-      'Twoje rysunki są przechowywane w przeglądarce i nigdy nie opuszczają Twojego urządzenia. Cała Twoja praca należy do Ciebie.',
+      'Twoje rysunki są przechowywane w przeglądarce i pozostają na Twoim urządzeniu, chyba że zdecydujesz się zapisać je na własnym Dysku Google. Cała Twoja praca należy do Ciebie.',
       'Nie ma kont, rejestracji ani e-maila. Nie wiemy, kim jesteś.',
       'Używamy Google Analytics, aby liczyć odwiedziny i wiedzieć, które funkcje są używane. Nigdy nie widzi zawartości Twoich rysunków.',
       "Aplikacja zgłasza awarie i błędy do Sentry, aby można je było naprawić. Raporty zawierają błąd, przeglądarkę i wersję aplikacji — nigdy Twoich rysunków, nazw plików ani niczego, co Cię identyfikuje.",
@@ -1207,8 +1333,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: 'Twoje rysunki pozostają na Twoim urządzeniu',
         blocks: [
-          { t: 'p', html: 'Wszystko, co rysujesz w KulmanLab CAD, jest zapisywane w lokalnej pamięci przeglądarki (IndexedDB) na Twoim własnym urządzeniu. Rysunki nigdy nie są przesyłane ani przechowywane na żadnym serwerze. Po pierwszym załadowaniu aplikacja działa całkowicie offline — żaden serwer nie uczestniczy w otwieraniu, edytowaniu ani zapisywaniu Twoich plików.' },
+          { t: 'p', html: 'Wszystko, co rysujesz w KulmanLab CAD, jest zapisywane w lokalnej pamięci przeglądarki (IndexedDB) na Twoim własnym urządzeniu. Rysunki nigdy nie są przesyłane na żaden nasz serwer — opuszczają Twoje urządzenie tylko wtedy, gdy zapiszesz je na własnym Dysku Google, jak opisano poniżej. Po pierwszym załadowaniu aplikacja działa całkowicie offline — żaden serwer nie uczestniczy w otwieraniu, edytowaniu ani zapisywaniu Twoich plików.' },
           { t: 'p', html: 'Ponieważ Twoje pliki istnieją tylko w Twojej przeglądarce, masz nad nimi pełną kontrolę. Możesz usuwać pojedyncze rysunki w <a href="/pl/docs/commands/file-manager/">panelu Pliki</a>, wymazać wszystko naraz poleceniem <a href="/pl/docs/commands/wipestorage/">wipestorage</a> lub wyczyścić dane witryny w ustawieniach przeglądarki. Nie możemy uzyskać dostępu do Twoich plików, przywrócić ich ani usunąć za Ciebie — nigdy ich nie mamy.' },
+        ],
+      },
+      {
+        h: "Dysk Google",
+        blocks: [
+          { t: 'p', html: "Zapisywanie na <strong>Dysku Google</strong> jest opcjonalne. Jeśli wybierzesz Dysk Google w Menedżerze eksportu, aplikacja zapisze ten eksport w folderze KulmanLab na Twoim własnym Dysku Google. Nic nie jest wysyłane na Dysk Google, dopóki tego nie wybierzesz, a za pierwszym razem Google poprosi Cię o zalogowanie się i zezwolenie na dostęp." },
+          { t: 'p', html: "Aplikacja prosi Google tylko o uprawnienie <code>drive.file</code>: może widzieć i zmieniać wyłącznie pliki, które sama zapisuje na Twoim Dysku, nigdy nic innego na Dysku. Nie otrzymuje Twojego imienia, adresu e-mail ani żadnych innych danych Google. Pliki trafiają bezpośrednio z przeglądarki do Google — nigdy nie przechodzą przez żaden nasz serwer ani nie są na nim przechowywane — a nic z Twojego Dysku nie jest wykorzystywane do reklam ani analityki ani nikomu udostępniane." },
+          { t: 'p', html: "Dostęp przyznany przez Google jest przechowywany tylko w pamięci otwartej strony: nigdy nie jest zapisywany i znika po zamknięciu lub odświeżeniu karty. Dostęp KulmanLab możesz w każdej chwili odebrać w <a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">ustawieniach konta Google</a>. Już zapisane pliki zostają na Twoim Dysku, gdzie możesz nimi zarządzać lub je usunąć jak każdy inny plik." },
+          { t: 'p', html: "Wykorzystywanie i przekazywanie do innych aplikacji informacji otrzymanych przez KulmanLab z interfejsów API Google będzie zgodne z <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a>, w tym z wymaganiami dotyczącymi ograniczonego użytkowania (Limited Use)." },
         ],
       },
       {
@@ -1278,10 +1413,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: '개인정보 처리방침 — KulmanLab',
     desc: 'KulmanLab의 데이터 처리 방식: 도면은 기기에 남고 계정은 없습니다. 익명 사용 통계에 Google Analytics를 사용하며, 앱에서는 Google AdSense 광고가 표시됩니다.',
     heading: '개인정보 처리방침',
-    updated: "최종 업데이트: 2026년 10월 5일",
+    updated: "최종 업데이트: 2026년 12월 16일",
     summaryHeading: '요약',
     summary: [
-      '도면은 브라우저에 저장되며 기기를 벗어나지 않습니다. 모든 작업물은 당신의 것입니다.',
+      '도면은 브라우저에 저장되며, 본인의 Google 드라이브에 저장하기로 직접 선택하지 않는 한 기기를 벗어나지 않습니다. 모든 작업물은 당신의 것입니다.',
       '계정도, 가입도, 이메일도 없습니다. 우리는 당신이 누구인지 모릅니다.',
       '방문 수를 세고 어떤 기능이 사용되는지 파악하기 위해 Google Analytics를 사용합니다. 도면 내용은 절대 보지 않습니다.',
       "앱은 충돌과 오류를 수정할 수 있도록 Sentry에 보고합니다. 보고서에는 오류, 브라우저, 앱 버전이 포함되며 — 도면, 파일 이름 또는 사용자를 식별할 수 있는 정보는 절대 포함되지 않습니다.",
@@ -1291,8 +1426,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: '도면은 기기에 남습니다',
         blocks: [
-          { t: 'p', html: 'KulmanLab CAD에서 그리는 모든 것은 사용자 기기의 브라우저 로컬 저장소(IndexedDB)에 저장됩니다. 도면이 업로드되거나 전송되거나 서버에 저장되는 일은 절대 없습니다. 첫 로드 이후 앱은 완전히 오프라인으로 작동하며, 파일을 열고 편집하고 저장하는 데 어떤 서버도 관여하지 않습니다.' },
+          { t: 'p', html: 'KulmanLab CAD에서 그리는 모든 것은 사용자 기기의 브라우저 로컬 저장소(IndexedDB)에 저장됩니다. 도면은 당사의 어떤 서버에도 업로드되지 않습니다. 아래에 설명한 대로 본인의 Google 드라이브에 저장할 때만 기기 밖으로 나갑니다. 첫 로드 이후 앱은 완전히 오프라인으로 작동하며, 파일을 열고 편집하고 저장하는 데 어떤 서버도 관여하지 않습니다.' },
           { t: 'p', html: '파일이 브라우저에만 존재하므로 완전한 통제권은 사용자에게 있습니다. <a href="/ko/docs/commands/file-manager/">파일 패널</a>에서 개별 도면을 삭제하거나, <a href="/ko/docs/commands/wipestorage/">wipestorage</a> 명령으로 한 번에 모두 지우거나, 브라우저 설정에서 사이트 데이터를 삭제할 수 있습니다. 우리는 파일에 접근하거나 복원하거나 대신 삭제할 수 없습니다 — 애초에 파일을 갖고 있지 않기 때문입니다.' },
+        ],
+      },
+      {
+        h: "Google 드라이브",
+        blocks: [
+          { t: 'p', html: "<strong>Google 드라이브</strong>에 저장하는 것은 선택 사항입니다. 내보내기 관리자에서 Google 드라이브를 선택하면 앱이 해당 내보내기를 본인 Google 드라이브의 KulmanLab 폴더에 저장합니다. 직접 선택하지 않는 한 Google 드라이브로는 아무것도 전송되지 않으며, 처음 사용할 때 Google이 로그인과 액세스 허용을 요청합니다." },
+          { t: 'p', html: "앱은 Google에 <code>drive.file</code> 권한만 요청합니다. 앱이 보고 변경할 수 있는 것은 앱이 직접 드라이브에 저장한 파일뿐이며, 드라이브의 다른 내용에는 절대 접근하지 않습니다. 이름, 이메일 주소 등 다른 어떤 Google 데이터도 받지 않습니다. 파일은 브라우저에서 Google로 바로 전송되며 당사 서버를 거치거나 그곳에 저장되지 않습니다. 또한 드라이브의 어떤 내용도 광고나 분석에 사용되거나 다른 사람과 공유되지 않습니다." },
+          { t: 'p', html: "Google이 허용한 액세스는 열려 있는 페이지의 메모리에만 보관됩니다. 저장되지 않으며, 탭을 닫거나 새로고침하면 사라집니다. KulmanLab의 액세스는 언제든지 <a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">Google 계정 설정</a>에서 해제할 수 있습니다. 이미 저장된 파일은 드라이브에 남아 있으며, 다른 파일처럼 관리하거나 삭제할 수 있습니다." },
+          { t: 'p', html: "KulmanLab이 Google API로부터 받은 정보를 사용하고 다른 앱으로 전송하는 것은 제한적 사용(Limited Use) 요구사항을 포함한 <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a>를 준수합니다." },
         ],
       },
       {
@@ -1362,10 +1506,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: 'Chính sách quyền riêng tư — KulmanLab',
     desc: 'Cách KulmanLab xử lý dữ liệu của bạn: bản vẽ ở lại trên thiết bị, không có tài khoản. Google Analytics cho số liệu sử dụng ẩn danh; quảng cáo trong ứng dụng qua Google AdSense.',
     heading: 'Chính sách quyền riêng tư',
-    updated: "Cập nhật lần cuối: 5 tháng 10, 2026",
+    updated: "Cập nhật lần cuối: 16 tháng 12, 2026",
     summaryHeading: 'Tóm tắt',
     summary: [
-      'Bản vẽ của bạn được lưu trong trình duyệt và không bao giờ rời khỏi thiết bị. Mọi thành quả đều thuộc về bạn.',
+      'Bản vẽ của bạn được lưu trong trình duyệt và ở lại trên thiết bị, trừ khi bạn chọn lưu chúng vào Google Drive của chính mình. Mọi thành quả đều thuộc về bạn.',
       'Không có tài khoản, không đăng ký, không email. Chúng tôi không biết bạn là ai.',
       'Chúng tôi dùng Google Analytics để đếm lượt truy cập và hiểu tính năng nào được sử dụng. Nó không bao giờ thấy nội dung bản vẽ của bạn.',
       "Ứng dụng báo cáo sự cố và lỗi cho Sentry để có thể sửa chúng. Báo cáo gồm lỗi, trình duyệt và phiên bản ứng dụng — không bao giờ có bản vẽ, tên tệp của bạn hay bất cứ thứ gì nhận dạng bạn.",
@@ -1375,8 +1519,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: 'Bản vẽ của bạn ở lại trên thiết bị',
         blocks: [
-          { t: 'p', html: 'Mọi thứ bạn vẽ trong KulmanLab CAD được lưu vào bộ nhớ cục bộ của trình duyệt (IndexedDB) trên chính thiết bị của bạn. Bản vẽ không bao giờ được tải lên, truyền đi hay lưu trên bất kỳ máy chủ nào. Sau lần tải đầu tiên, ứng dụng hoạt động hoàn toàn ngoại tuyến — không máy chủ nào tham gia vào việc mở, chỉnh sửa hay lưu tệp của bạn.' },
+          { t: 'p', html: 'Mọi thứ bạn vẽ trong KulmanLab CAD được lưu vào bộ nhớ cục bộ của trình duyệt (IndexedDB) trên chính thiết bị của bạn. Bản vẽ không bao giờ được tải lên bất kỳ máy chủ nào của chúng tôi — chúng chỉ rời khỏi thiết bị khi bạn lưu vào Google Drive của chính mình, như mô tả bên dưới. Sau lần tải đầu tiên, ứng dụng hoạt động hoàn toàn ngoại tuyến — không máy chủ nào tham gia vào việc mở, chỉnh sửa hay lưu tệp của bạn.' },
           { t: 'p', html: 'Vì tệp của bạn chỉ tồn tại trong trình duyệt, bạn có toàn quyền kiểm soát chúng. Bạn có thể xóa từng bản vẽ trong <a href="/vi/docs/commands/file-manager/">bảng Tệp</a>, xóa tất cả cùng lúc bằng lệnh <a href="/vi/docs/commands/wipestorage/">wipestorage</a>, hoặc xóa dữ liệu trang web trong cài đặt trình duyệt. Chúng tôi không thể truy cập, khôi phục hay xóa tệp thay bạn — chúng tôi chưa bao giờ có chúng.' },
+        ],
+      },
+      {
+        h: "Google Drive",
+        blocks: [
+          { t: 'p', html: "Lưu vào <strong>Google Drive</strong> là tùy chọn. Nếu bạn chọn Google Drive trong Trình quản lý xuất, ứng dụng sẽ lưu bản xuất đó vào thư mục KulmanLab trong Google Drive của chính bạn. Không có gì được gửi tới Google Drive trừ khi bạn chọn, và lần đầu tiên Google sẽ yêu cầu bạn đăng nhập và cho phép truy cập." },
+          { t: 'p', html: "Ứng dụng chỉ xin Google quyền <code>drive.file</code>: ứng dụng chỉ có thể xem và thay đổi các tệp do chính nó lưu vào Drive của bạn, không bao giờ truy cập nội dung nào khác trong Drive. Ứng dụng không nhận tên, địa chỉ email hay bất kỳ dữ liệu Google nào khác của bạn. Tệp đi thẳng từ trình duyệt của bạn tới Google — không bao giờ đi qua hay được lưu trên bất kỳ máy chủ nào của chúng tôi — và không có nội dung nào trong Drive của bạn được dùng cho quảng cáo hay phân tích, hoặc chia sẻ với bất kỳ ai." },
+          { t: 'p', html: "Quyền truy cập Google cấp chỉ được giữ trong bộ nhớ của trang đang mở: không bao giờ được lưu lại và sẽ mất khi bạn đóng hoặc tải lại thẻ. Bạn có thể thu hồi quyền truy cập của KulmanLab bất cứ lúc nào trong <a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">cài đặt Tài khoản Google</a>. Các tệp đã lưu vẫn nằm trong Drive của bạn, nơi bạn quản lý hoặc xóa chúng như mọi tệp khác." },
+          { t: 'p', html: "Việc KulmanLab sử dụng và chuyển thông tin nhận được từ API của Google sang bất kỳ ứng dụng nào khác sẽ tuân thủ <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a>, bao gồm các yêu cầu về Sử dụng có giới hạn (Limited Use)." },
         ],
       },
       {
@@ -1446,10 +1599,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: 'นโยบายความเป็นส่วนตัว — KulmanLab',
     desc: 'KulmanLab จัดการข้อมูลของคุณอย่างไร: แบบเขียนอยู่บนอุปกรณ์ของคุณ ไม่มีบัญชี ใช้ Google Analytics เก็บสถิติการใช้งานแบบไม่ระบุตัวตน และมีโฆษณาในแอปผ่าน Google AdSense',
     heading: 'นโยบายความเป็นส่วนตัว',
-    updated: "อัปเดตล่าสุด: 5 ตุลาคม 2026",
+    updated: "อัปเดตล่าสุด: 16 ธันวาคม 2026",
     summaryHeading: 'สรุปสั้น ๆ',
     summary: [
-      'แบบเขียนของคุณถูกเก็บในเบราว์เซอร์และไม่มีวันออกจากอุปกรณ์ของคุณ ผลงานทั้งหมดเป็นของคุณ',
+      'แบบเขียนของคุณถูกเก็บในเบราว์เซอร์และอยู่บนอุปกรณ์ของคุณ เว้นแต่คุณเลือกบันทึกไว้ใน Google ไดรฟ์ของคุณเอง ผลงานทั้งหมดเป็นของคุณ',
       'ไม่มีบัญชี ไม่ต้องสมัครสมาชิก ไม่ต้องใช้อีเมล เราไม่รู้ว่าคุณเป็นใคร',
       'เราใช้ Google Analytics เพื่อนับจำนวนผู้เข้าชมและดูว่าฟีเจอร์ใดถูกใช้งาน มันไม่มีวันเห็นเนื้อหาแบบเขียนของคุณ',
       "แอปรายงานการขัดข้องและข้อผิดพลาดไปยัง Sentry เพื่อให้แก้ไขได้ รายงานประกอบด้วยข้อผิดพลาด เบราว์เซอร์ และเวอร์ชันของแอป — ไม่มีแบบร่าง ชื่อไฟล์ หรือสิ่งใดที่ระบุตัวตนของคุณเลย",
@@ -1459,8 +1612,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: 'แบบเขียนของคุณอยู่บนอุปกรณ์ของคุณ',
         blocks: [
-          { t: 'p', html: 'ทุกสิ่งที่คุณเขียนใน KulmanLab CAD จะถูกบันทึกลงในพื้นที่จัดเก็บภายในของเบราว์เซอร์ (IndexedDB) บนอุปกรณ์ของคุณเอง แบบเขียนไม่มีวันถูกอัปโหลด ส่งต่อ หรือเก็บบนเซิร์ฟเวอร์ใด ๆ หลังจากโหลดครั้งแรก แอปทำงานแบบออฟไลน์ได้อย่างสมบูรณ์ — ไม่มีเซิร์ฟเวอร์ใดเกี่ยวข้องกับการเปิด แก้ไข หรือบันทึกไฟล์ของคุณ' },
+          { t: 'p', html: 'ทุกสิ่งที่คุณเขียนใน KulmanLab CAD จะถูกบันทึกลงในพื้นที่จัดเก็บภายในของเบราว์เซอร์ (IndexedDB) บนอุปกรณ์ของคุณเอง แบบเขียนไม่มีวันถูกอัปโหลดไปยังเซิร์ฟเวอร์ใด ๆ ของเรา — จะออกจากอุปกรณ์ก็ต่อเมื่อคุณบันทึกไว้ใน Google ไดรฟ์ของคุณเองตามที่อธิบายด้านล่าง หลังจากโหลดครั้งแรก แอปทำงานแบบออฟไลน์ได้อย่างสมบูรณ์ — ไม่มีเซิร์ฟเวอร์ใดเกี่ยวข้องกับการเปิด แก้ไข หรือบันทึกไฟล์ของคุณ' },
           { t: 'p', html: 'เนื่องจากไฟล์ของคุณมีอยู่เฉพาะในเบราว์เซอร์ คุณจึงควบคุมมันได้เต็มที่ คุณสามารถลบแบบเขียนทีละไฟล์จาก<a href="/th/docs/commands/file-manager/">แผงไฟล์</a> ล้างทั้งหมดในครั้งเดียวด้วยคำสั่ง <a href="/th/docs/commands/wipestorage/">wipestorage</a> หรือล้างข้อมูลเว็บไซต์ในการตั้งค่าเบราว์เซอร์ เราไม่สามารถเข้าถึง กู้คืน หรือลบไฟล์แทนคุณได้ — เราไม่เคยมีไฟล์เหล่านั้นเลย' },
+        ],
+      },
+      {
+        h: "Google ไดรฟ์",
+        blocks: [
+          { t: 'p', html: "การบันทึกไปยัง <strong>Google ไดรฟ์</strong> เป็นทางเลือก หากคุณเลือก Google ไดรฟ์ในตัวจัดการการส่งออก แอปจะบันทึกการส่งออกนั้นลงในโฟลเดอร์ KulmanLab ใน Google ไดรฟ์ของคุณเอง จะไม่มีสิ่งใดถูกส่งไปยัง Google ไดรฟ์เว้นแต่คุณเลือก และในครั้งแรก Google จะขอให้คุณลงชื่อเข้าใช้และอนุญาตการเข้าถึง" },
+          { t: 'p', html: "แอปขอสิทธิ์จาก Google เพียง <code>drive.file</code> เท่านั้น: แอปดูและแก้ไขได้เฉพาะไฟล์ที่แอปบันทึกลงในไดรฟ์ของคุณเอง และไม่เข้าถึงสิ่งอื่นในไดรฟ์ของคุณเลย แอปไม่ได้รับชื่อ ที่อยู่อีเมล หรือข้อมูล Google อื่นใดของคุณ ไฟล์จะถูกส่งจากเบราว์เซอร์ของคุณไปยัง Google โดยตรง — ไม่ผ่านหรือถูกเก็บไว้บนเซิร์ฟเวอร์ใด ๆ ของเรา — และไม่มีสิ่งใดจากไดรฟ์ของคุณถูกใช้เพื่อโฆษณาหรือการวิเคราะห์ หรือถูกแชร์กับผู้ใด" },
+          { t: 'p', html: "สิทธิ์การเข้าถึงที่ Google มอบให้จะถูกเก็บไว้เฉพาะในหน่วยความจำของหน้าที่เปิดอยู่: ไม่มีการบันทึกเก็บไว้ และจะหายไปเมื่อปิดหรือโหลดแท็บใหม่ คุณสามารถยกเลิกการเข้าถึงของ KulmanLab ได้ทุกเมื่อใน<a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">การตั้งค่าบัญชี Google</a> ไฟล์ที่บันทึกไว้แล้วจะยังอยู่ในไดรฟ์ของคุณ ซึ่งคุณจัดการหรือลบได้เหมือนไฟล์อื่น ๆ" },
+          { t: 'p', html: "การใช้และการโอนข้อมูลที่ KulmanLab ได้รับจาก Google API ไปยังแอปอื่นใดจะเป็นไปตาม<a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a> รวมถึงข้อกำหนดการใช้งานแบบจำกัด (Limited Use)" },
         ],
       },
       {
@@ -1530,10 +1692,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: 'Dasar Privasi — KulmanLab',
     desc: 'Cara KulmanLab mengendalikan data anda: lukisan kekal pada peranti anda, tiada akaun. Google Analytics untuk metrik penggunaan tanpa nama; iklan dalam aplikasi melalui Google AdSense.',
     heading: 'Dasar Privasi',
-    updated: "Kemas kini terakhir: 5 Oktober 2026",
+    updated: "Kemas kini terakhir: 16 Disember 2026",
     summaryHeading: 'Versi ringkas',
     summary: [
-      'Lukisan anda disimpan dalam pelayar dan tidak pernah meninggalkan peranti anda. Semua hasil kerja anda adalah milik anda.',
+      'Lukisan anda disimpan dalam pelayar dan kekal pada peranti anda, melainkan anda memilih untuk menyimpannya ke Google Drive anda sendiri. Semua hasil kerja anda adalah milik anda.',
       'Tiada akaun, tiada pendaftaran dan tiada e-mel. Kami tidak tahu siapa anda.',
       'Kami menggunakan Google Analytics untuk mengira lawatan dan memahami ciri yang digunakan. Ia tidak pernah melihat kandungan lukisan anda.',
       "Aplikasi melaporkan ranap dan ralat kepada Sentry supaya ia boleh dibaiki. Laporan mengandungi ralat, pelayar dan versi aplikasi — tidak sekali-kali lukisan anda, nama fail, atau apa-apa yang mengenal pasti anda.",
@@ -1543,8 +1705,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: 'Lukisan anda kekal pada peranti anda',
         blocks: [
-          { t: 'p', html: 'Semua yang anda lukis dalam KulmanLab CAD disimpan dalam storan setempat pelayar (IndexedDB) pada peranti anda sendiri. Lukisan tidak pernah dimuat naik, dihantar atau disimpan pada mana-mana pelayan. Selepas pemuatan pertama, aplikasi berfungsi sepenuhnya di luar talian — tiada pelayan terlibat dalam membuka, mengedit atau menyimpan fail anda.' },
+          { t: 'p', html: 'Semua yang anda lukis dalam KulmanLab CAD disimpan dalam storan setempat pelayar (IndexedDB) pada peranti anda sendiri. Lukisan tidak pernah dimuat naik ke mana-mana pelayan kami — ia hanya meninggalkan peranti anda jika anda menyimpannya ke Google Drive anda sendiri, seperti yang diterangkan di bawah. Selepas pemuatan pertama, aplikasi berfungsi sepenuhnya di luar talian — tiada pelayan terlibat dalam membuka, mengedit atau menyimpan fail anda.' },
           { t: 'p', html: 'Oleh sebab fail anda wujud hanya dalam pelayar anda, anda mempunyai kawalan penuh ke atasnya. Anda boleh memadamkan lukisan satu persatu daripada <a href="/ms/docs/commands/file-manager/">panel Fail</a>, memadamkan semuanya sekali gus dengan perintah <a href="/ms/docs/commands/wipestorage/">wipestorage</a>, atau mengosongkan data tapak dalam tetapan pelayar. Kami tidak boleh mengakses, memulihkan atau memadamkan fail anda bagi pihak anda — kami tidak pernah memilikinya.' },
+        ],
+      },
+      {
+        h: "Google Drive",
+        blocks: [
+          { t: 'p', html: "Menyimpan ke <strong>Google Drive</strong> adalah pilihan. Jika anda memilih Google Drive dalam Pengurus Eksport, aplikasi menyimpan eksport itu ke folder KulmanLab dalam Google Drive anda sendiri. Tiada apa-apa dihantar ke Google Drive melainkan anda memilihnya, dan kali pertama, Google meminta anda log masuk dan membenarkan akses." },
+          { t: 'p', html: "Aplikasi hanya meminta kebenaran <code>drive.file</code> daripada Google: ia hanya boleh melihat dan mengubah fail yang disimpannya sendiri ke Drive anda, tidak sekali-kali kandungan lain dalam Drive anda. Ia tidak menerima nama, alamat e-mel atau sebarang data Google lain anda. Fail dihantar terus dari pelayar anda ke Google — tidak sekali-kali melalui atau disimpan pada mana-mana pelayan kami — dan tiada kandungan Drive anda digunakan untuk pengiklanan atau analitik, atau dikongsi dengan sesiapa." },
+          { t: 'p', html: "Akses yang diberikan Google hanya disimpan dalam memori halaman yang dibuka: ia tidak pernah disimpan, dan hilang apabila anda menutup atau memuat semula tab. Anda boleh menarik balik akses KulmanLab pada bila-bila masa dalam <a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">tetapan Akaun Google</a> anda. Fail yang telah disimpan kekal dalam Drive anda, tempat anda mengurus atau memadamnya seperti fail lain." },
+          { t: 'p', html: "Penggunaan dan pemindahan maklumat yang diterima KulmanLab daripada API Google kepada mana-mana aplikasi lain akan mematuhi <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a>, termasuk keperluan Penggunaan Terhad (Limited Use)." },
         ],
       },
       {
@@ -1614,10 +1785,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: 'গোপনীয়তা নীতি — KulmanLab',
     desc: 'KulmanLab আপনার ডেটা কীভাবে সামলায়: অঙ্কন আপনার ডিভাইসেই থাকে, কোনো অ্যাকাউন্ট নেই। বেনামি ব্যবহার পরিসংখ্যানের জন্য Google Analytics; অ্যাপে Google AdSense-এর বিজ্ঞাপন।',
     heading: 'গোপনীয়তা নীতি',
-    updated: "সর্বশেষ আপডেট: ৫ অক্টোবর ২০২৬",
+    updated: "সর্বশেষ আপডেট: ১৬ ডিসেম্বর ২০২৬",
     summaryHeading: 'সংক্ষেপে',
     summary: [
-      'আপনার অঙ্কন আপনার ব্রাউজারে সংরক্ষিত হয় এবং কখনো আপনার ডিভাইস ছেড়ে যায় না। আপনার সব কাজ আপনারই।',
+      'আপনার অঙ্কন আপনার ব্রাউজারে সংরক্ষিত হয় এবং আপনার ডিভাইসেই থাকে, যদি না আপনি নিজের Google Drive-এ সংরক্ষণ করতে বেছে নেন। আপনার সব কাজ আপনারই।',
       'কোনো অ্যাকাউন্ট নেই, সাইন-আপ নেই, ইমেইল নেই। আমরা জানি না আপনি কে।',
       'ভিজিট গণনা এবং কোন ফিচার ব্যবহৃত হয় তা বোঝার জন্য আমরা Google Analytics ব্যবহার করি। এটি কখনো আপনার অঙ্কনের বিষয়বস্তু দেখে না।',
       "অ্যাপটি ক্র্যাশ ও ত্রুটি Sentry-তে রিপোর্ট করে, যাতে সেগুলো ঠিক করা যায়। রিপোর্টে থাকে ত্রুটি, ব্রাউজার ও অ্যাপের সংস্করণ — আপনার ড্রয়িং, ফাইলের নাম বা আপনাকে শনাক্ত করে এমন কিছুই কখনও থাকে না।",
@@ -1627,8 +1798,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: 'আপনার অঙ্কন আপনার ডিভাইসেই থাকে',
         blocks: [
-          { t: 'p', html: 'KulmanLab CAD-এ আপনি যা কিছু আঁকেন, তা আপনার নিজের ডিভাইসে ব্রাউজারের লোকাল স্টোরেজে (IndexedDB) সংরক্ষিত হয়। অঙ্কন কখনো আপলোড, প্রেরণ বা কোনো সার্ভারে সংরক্ষণ করা হয় না। প্রথমবার লোড হওয়ার পর অ্যাপটি সম্পূর্ণ অফলাইনে কাজ করে — আপনার ফাইল খোলা, সম্পাদনা বা সংরক্ষণে কোনো সার্ভার জড়িত নয়।' },
+          { t: 'p', html: 'KulmanLab CAD-এ আপনি যা কিছু আঁকেন, তা আপনার নিজের ডিভাইসে ব্রাউজারের লোকাল স্টোরেজে (IndexedDB) সংরক্ষিত হয়। অঙ্কন কখনো আমাদের কোনো সার্ভারে আপলোড করা হয় না — আপনি নিজের Google Drive-এ সংরক্ষণ করলেই কেবল তা আপনার ডিভাইসের বাইরে যায়, যেমনটি নিচে বর্ণনা করা হয়েছে। প্রথমবার লোড হওয়ার পর অ্যাপটি সম্পূর্ণ অফলাইনে কাজ করে — আপনার ফাইল খোলা, সম্পাদনা বা সংরক্ষণে কোনো সার্ভার জড়িত নয়।' },
           { t: 'p', html: 'যেহেতু আপনার ফাইল শুধু আপনার ব্রাউজারেই আছে, সেগুলোর পূর্ণ নিয়ন্ত্রণ আপনার হাতে। আপনি <a href="/bn/docs/commands/file-manager/">ফাইল প্যানেল</a> থেকে আলাদা আলাদা অঙ্কন মুছতে পারেন, <a href="/bn/docs/commands/wipestorage/">wipestorage</a> কমান্ড দিয়ে একবারে সব মুছে ফেলতে পারেন, অথবা ব্রাউজার সেটিংসে সাইট ডেটা পরিষ্কার করতে পারেন। আমরা আপনার ফাইলে প্রবেশ করতে, পুনরুদ্ধার করতে বা আপনার হয়ে মুছতে পারি না — সেগুলো কখনোই আমাদের কাছে থাকে না।' },
+        ],
+      },
+      {
+        h: "Google Drive",
+        blocks: [
+          { t: 'p', html: "<strong>Google Drive</strong>-এ সংরক্ষণ ঐচ্ছিক। এক্সপোর্ট ম্যানেজারে Google Drive বেছে নিলে অ্যাপটি সেই এক্সপোর্ট আপনার নিজের Google Drive-এর KulmanLab ফোল্ডারে সংরক্ষণ করে। আপনি বেছে না নিলে Google Drive-এ কিছুই পাঠানো হয় না, আর প্রথমবার Google আপনাকে সাইন ইন করে অ্যাক্সেসের অনুমতি দিতে বলে।" },
+          { t: 'p', html: "অ্যাপটি Google-এর কাছে শুধু <code>drive.file</code> অনুমতি চায়: এটি কেবল নিজে আপনার Drive-এ সংরক্ষণ করা ফাইলগুলোই দেখতে ও বদলাতে পারে, আপনার Drive-এর অন্য কিছু কখনো নয়। এটি আপনার নাম, ইমেল ঠিকানা বা অন্য কোনো Google ডেটা পায় না। ফাইলগুলো সরাসরি আপনার ব্রাউজার থেকে Google-এ যায় — কখনো আমাদের কোনো সার্ভারের মধ্য দিয়ে যায় না বা সেখানে থাকে না — এবং আপনার Drive-এর কিছুই বিজ্ঞাপন বা অ্যানালিটিক্সে ব্যবহার করা হয় না বা কারো সঙ্গে শেয়ার করা হয় না।" },
+          { t: 'p', html: "Google-এর দেওয়া অ্যাক্সেস শুধু খোলা পেজের মেমোরিতে থাকে: এটি কখনো সংরক্ষণ করা হয় না, এবং ট্যাব বন্ধ বা রিলোড করলেই চলে যায়। আপনি যেকোনো সময় আপনার <a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">Google অ্যাকাউন্ট সেটিংসে</a> KulmanLab-এর অ্যাক্সেস সরিয়ে দিতে পারেন। আগে সংরক্ষিত ফাইলগুলো আপনার Drive-এ থেকে যায়, যেখানে অন্য যেকোনো ফাইলের মতোই সেগুলো পরিচালনা বা মুছে ফেলতে পারেন।" },
+          { t: 'p', html: "Google API থেকে পাওয়া তথ্যের KulmanLab-এর ব্যবহার এবং অন্য যেকোনো অ্যাপে তার স্থানান্তর <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a> মেনে চলবে, যার মধ্যে সীমিত ব্যবহারের (Limited Use) শর্তাবলিও রয়েছে।" },
         ],
       },
       {
@@ -1698,10 +1878,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: 'Sera ya Faragha — KulmanLab',
     desc: 'Jinsi KulmanLab inavyoshughulikia data yako: michoro hukaa kwenye kifaa chako, hakuna akaunti. Google Analytics kwa takwimu za matumizi zisizo na utambulisho; matangazo ndani ya programu kupitia Google AdSense.',
     heading: 'Sera ya Faragha',
-    updated: "Ilisasishwa mwisho: 5 Oktoba 2026",
+    updated: "Ilisasishwa mwisho: 16 Desemba 2026",
     summaryHeading: 'Toleo fupi',
     summary: [
-      'Michoro yako huhifadhiwa kwenye kivinjari chako na kamwe haiondoki kwenye kifaa chako. Kazi yako yote ni mali yako.',
+      'Michoro yako huhifadhiwa kwenye kivinjari chako na hubaki kwenye kifaa chako, isipokuwa ukichagua kuihifadhi kwenye Hifadhi yako ya Google. Kazi yako yote ni mali yako.',
       'Hakuna akaunti, hakuna usajili, wala barua pepe. Hatujui wewe ni nani.',
       'Tunatumia Google Analytics kuhesabu wageni na kuelewa vipengele vinavyotumika. Kamwe haioni maudhui ya michoro yako.',
       "Programu huripoti hitilafu na kuharibika kwa programu kwa Sentry ili ziweze kurekebishwa. Ripoti zina hitilafu, kivinjari na toleo la programu — kamwe hazina michoro yako, majina ya faili, wala chochote kinachokutambulisha.",
@@ -1711,8 +1891,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: 'Michoro yako hukaa kwenye kifaa chako',
         blocks: [
-          { t: 'p', html: 'Kila kitu unachochora katika KulmanLab CAD huhifadhiwa kwenye hifadhi ya ndani ya kivinjari chako (IndexedDB) kwenye kifaa chako mwenyewe. Michoro kamwe haipakiwi, haitumwi, wala kuhifadhiwa kwenye seva yoyote. Baada ya kupakia mara ya kwanza, programu hufanya kazi kikamilifu bila mtandao — hakuna seva inayohusika katika kufungua, kuhariri au kuhifadhi faili zako.' },
+          { t: 'p', html: 'Kila kitu unachochora katika KulmanLab CAD huhifadhiwa kwenye hifadhi ya ndani ya kivinjari chako (IndexedDB) kwenye kifaa chako mwenyewe. Michoro kamwe haipakiwi kwenye seva yetu yoyote — huondoka kwenye kifaa chako tu ukiihifadhi kwenye Hifadhi yako ya Google, kama ilivyoelezwa hapa chini. Baada ya kupakia mara ya kwanza, programu hufanya kazi kikamilifu bila mtandao — hakuna seva inayohusika katika kufungua, kuhariri au kuhifadhi faili zako.' },
           { t: 'p', html: 'Kwa kuwa faili zako zipo kwenye kivinjari chako pekee, una udhibiti kamili juu yake. Unaweza kufuta michoro moja moja kutoka kwenye <a href="/sw/docs/commands/file-manager/">paneli ya Faili</a>, kufuta yote kwa mara moja kwa amri ya <a href="/sw/docs/commands/wipestorage/">wipestorage</a>, au kufuta data ya tovuti katika mipangilio ya kivinjari. Hatuwezi kufikia, kurejesha au kufuta faili zako kwa niaba yako — kamwe hatuna faili hizo.' },
+        ],
+      },
+      {
+        h: "Hifadhi ya Google",
+        blocks: [
+          { t: 'p', html: "Kuhifadhi kwenye <strong>Hifadhi ya Google</strong> ni hiari. Ukichagua Hifadhi ya Google katika Kidhibiti cha Uhamishaji, programu huhifadhi uhamishaji huo kwenye folda ya KulmanLab katika Hifadhi yako ya Google. Hakuna kinachotumwa kwenye Hifadhi ya Google usipochagua, na mara ya kwanza Google itakuomba uingie na kuruhusu ufikiaji." },
+          { t: 'p', html: "Programu huiomba Google ruhusa ya <code>drive.file</code> pekee: inaweza kuona na kubadilisha faili inazohifadhi yenyewe kwenye Hifadhi yako tu, kamwe si kitu kingine chochote ndani yake. Haipokei jina lako, anwani yako ya barua pepe wala data nyingine yoyote ya Google. Faili husafiri moja kwa moja kutoka kivinjari chako hadi Google — kamwe hazipiti wala kuhifadhiwa kwenye seva yetu yoyote — na hakuna chochote kutoka Hifadhi yako kinachotumika kwa matangazo au uchanganuzi, wala kushirikiwa na mtu yeyote." },
+          { t: 'p', html: "Ufikiaji ambao Google hutoa huwekwa kwenye kumbukumbu ya ukurasa uliofunguliwa tu: hauhifadhiwi kamwe, na hupotea unapofunga au kupakia upya kichupo. Unaweza kuondoa ufikiaji wa KulmanLab wakati wowote katika <a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">mipangilio ya Akaunti yako ya Google</a>. Faili zilizokwisha hifadhiwa hubaki kwenye Hifadhi yako, ambapo unazisimamia au kuzifuta kama faili nyingine yoyote." },
+          { t: 'p', html: "Matumizi ya KulmanLab ya taarifa zinazopokelewa kutoka API za Google na uhamishaji wake kwenda programu nyingine yoyote yatazingatia <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a>, ikiwemo masharti ya Matumizi Machache (Limited Use)." },
         ],
       },
       {
@@ -1782,10 +1971,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: 'رازداری کی پالیسی — KulmanLab',
     desc: 'KulmanLab آپ کے ڈیٹا کو کیسے سنبھالتا ہے: ڈرائنگز آپ کے آلے پر رہتی ہیں، کوئی اکاؤنٹ نہیں۔ گمنام استعمال کے اعداد و شمار کے لیے Google Analytics؛ ایپ میں Google AdSense کے اشتہارات۔',
     heading: 'رازداری کی پالیسی',
-    updated: "آخری تازہ کاری: 5 اکتوبر 2026",
+    updated: "آخری تازہ کاری: 16 دسمبر 2026",
     summaryHeading: 'مختصر خلاصہ',
     summary: [
-      'آپ کی ڈرائنگز آپ کے براؤزر میں محفوظ ہوتی ہیں اور کبھی آپ کے آلے سے باہر نہیں جاتیں۔ آپ کا سارا کام آپ کی ملکیت ہے۔',
+      'آپ کی ڈرائنگز آپ کے براؤزر میں محفوظ ہوتی ہیں اور آپ کے آلے پر ہی رہتی ہیں، جب تک آپ انہیں اپنی Google Drive میں محفوظ کرنا منتخب نہ کریں۔ آپ کا سارا کام آپ کی ملکیت ہے۔',
       'نہ کوئی اکاؤنٹ ہے، نہ سائن اپ، نہ ای میل۔ ہم نہیں جانتے کہ آپ کون ہیں۔',
       'ہم وزٹ گننے اور یہ سمجھنے کے لیے کہ کون سے فیچر استعمال ہوتے ہیں Google Analytics استعمال کرتے ہیں۔ یہ آپ کی ڈرائنگ کا مواد کبھی نہیں دیکھتا۔',
       "ایپ کریش اور خرابیوں کی اطلاع Sentry کو دیتی ہے تاکہ انہیں ٹھیک کیا جا سکے۔ رپورٹس میں خرابی، براؤزر اور ایپ کا ورژن ہوتا ہے — آپ کی ڈرائنگز، فائل کے نام یا آپ کی شناخت کرنے والی کوئی چیز کبھی نہیں ہوتی۔",
@@ -1795,8 +1984,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: 'آپ کی ڈرائنگز آپ کے آلے پر رہتی ہیں',
         blocks: [
-          { t: 'p', html: 'KulmanLab CAD میں آپ جو کچھ بھی بناتے ہیں وہ آپ کے اپنے آلے پر براؤزر کے لوکل اسٹوریج (IndexedDB) میں محفوظ ہوتا ہے۔ ڈرائنگز کبھی اپ لوڈ، منتقل یا کسی سرور پر محفوظ نہیں کی جاتیں۔ پہلی بار لوڈ ہونے کے بعد ایپ مکمل طور پر آف لائن کام کرتی ہے — آپ کی فائلیں کھولنے، ترمیم کرنے یا محفوظ کرنے میں کوئی سرور شامل نہیں ہوتا۔' },
+          { t: 'p', html: 'KulmanLab CAD میں آپ جو کچھ بھی بناتے ہیں وہ آپ کے اپنے آلے پر براؤزر کے لوکل اسٹوریج (IndexedDB) میں محفوظ ہوتا ہے۔ ڈرائنگز کبھی ہمارے کسی سرور پر اپ لوڈ نہیں کی جاتیں — یہ آپ کے آلے سے صرف تب باہر جاتی ہیں جب آپ انہیں اپنی Google Drive میں محفوظ کریں، جیسا کہ نیچے بیان کیا گیا ہے۔ پہلی بار لوڈ ہونے کے بعد ایپ مکمل طور پر آف لائن کام کرتی ہے — آپ کی فائلیں کھولنے، ترمیم کرنے یا محفوظ کرنے میں کوئی سرور شامل نہیں ہوتا۔' },
           { t: 'p', html: 'چونکہ آپ کی فائلیں صرف آپ کے براؤزر میں موجود ہیں، ان پر مکمل اختیار آپ کا ہے۔ آپ <a href="/ur/docs/commands/file-manager/">فائل پینل</a> سے انفرادی ڈرائنگز حذف کر سکتے ہیں، <a href="/ur/docs/commands/wipestorage/">wipestorage</a> کمانڈ سے ایک ساتھ سب کچھ مٹا سکتے ہیں، یا براؤزر کی ترتیبات میں سائٹ ڈیٹا صاف کر سکتے ہیں۔ ہم آپ کی فائلوں تک نہ رسائی حاصل کر سکتے ہیں، نہ انہیں بحال کر سکتے ہیں، نہ آپ کی طرف سے حذف کر سکتے ہیں — وہ کبھی ہمارے پاس ہوتی ہی نہیں۔' },
+        ],
+      },
+      {
+        h: "Google Drive",
+        blocks: [
+          { t: 'p', html: "<strong>Google Drive</strong> میں محفوظ کرنا اختیاری ہے۔ اگر آپ ایکسپورٹ مینیجر میں Google Drive منتخب کریں تو ایپ وہ ایکسپورٹ آپ کی اپنی Google Drive کے KulmanLab فولڈر میں محفوظ کرتی ہے۔ جب تک آپ اسے منتخب نہ کریں، Google Drive پر کچھ نہیں بھیجا جاتا، اور پہلی بار Google سائن اِن کرنے اور رسائی کی اجازت دینے کو کہتا ہے۔" },
+          { t: 'p', html: "ایپ Google سے صرف <code>drive.file</code> اجازت مانگتی ہے: یہ صرف وہی فائلیں دیکھ اور بدل سکتی ہے جو یہ خود آپ کی Drive میں محفوظ کرتی ہے، آپ کی Drive کی کوئی اور چیز کبھی نہیں۔ اسے آپ کا نام، ای میل پتہ یا کوئی اور Google ڈیٹا نہیں ملتا۔ فائلیں براہِ راست آپ کے براؤزر سے Google تک جاتی ہیں — یہ کبھی ہمارے کسی سرور سے نہیں گزرتیں اور نہ وہاں رکھی جاتی ہیں — اور آپ کی Drive کی کوئی چیز اشتہارات یا تجزیات کے لیے استعمال نہیں ہوتی، نہ کسی کے ساتھ شیئر کی جاتی ہے۔" },
+          { t: 'p', html: "Google کی دی ہوئی رسائی صرف کھلے صفحے کی میموری میں رہتی ہے: اسے کبھی محفوظ نہیں کیا جاتا، اور ٹیب بند یا ری لوڈ کرنے پر یہ ختم ہو جاتی ہے۔ KulmanLab کی رسائی کسی بھی وقت <a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">Google اکاؤنٹ کی ترتیبات</a> میں ختم کی جا سکتی ہے۔ پہلے سے محفوظ فائلیں آپ کی Drive میں رہتی ہیں، جہاں انہیں کسی بھی دوسری فائل کی طرح منظم یا حذف کیا جا سکتا ہے۔" },
+          { t: 'p', html: "Google API سے حاصل ہونے والی معلومات کا KulmanLab کی جانب سے استعمال اور کسی دوسری ایپ کو اس کی منتقلی <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a> کے مطابق ہوگی، بشمول محدود استعمال (Limited Use) کی شرائط۔" },
         ],
       },
       {
@@ -1866,10 +2064,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: 'Πολιτική Απορρήτου — KulmanLab',
     desc: 'Πώς το KulmanLab χειρίζεται τα δεδομένα σας: τα σχέδια μένουν στη συσκευή σας, χωρίς λογαριασμούς. Google Analytics για ανώνυμα στατιστικά χρήσης· διαφημίσεις στην εφαρμογή μέσω Google AdSense.',
     heading: 'Πολιτική Απορρήτου',
-    updated: "Τελευταία ενημέρωση: 5 Οκτωβρίου 2026",
+    updated: "Τελευταία ενημέρωση: 16 Δεκεμβρίου 2026",
     summaryHeading: 'Η σύντομη εκδοχή',
     summary: [
-      'Τα σχέδιά σας αποθηκεύονται στον περιηγητή σας και δεν φεύγουν ποτέ από τη συσκευή σας. Όλη η δουλειά σας ανήκει σε εσάς.',
+      'Τα σχέδιά σας αποθηκεύονται στον περιηγητή σας και μένουν στη συσκευή σας, εκτός αν επιλέξετε να τα αποθηκεύσετε στο δικό σας Google Drive. Όλη η δουλειά σας ανήκει σε εσάς.',
       'Δεν υπάρχουν λογαριασμοί, εγγραφή ή email. Δεν ξέρουμε ποιοι είστε.',
       'Χρησιμοποιούμε το Google Analytics για να μετράμε επισκέψεις και να καταλαβαίνουμε ποιες λειτουργίες χρησιμοποιούνται. Δεν βλέπει ποτέ το περιεχόμενο των σχεδίων σας.',
       "Η εφαρμογή αναφέρει καταρρεύσεις και σφάλματα στο Sentry ώστε να μπορούν να διορθωθούν. Οι αναφορές περιέχουν το σφάλμα, το πρόγραμμα περιήγησης και την έκδοση της εφαρμογής — ποτέ τα σχέδιά σας, τα ονόματα αρχείων ή οτιδήποτε σας προσδιορίζει.",
@@ -1879,8 +2077,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: 'Τα σχέδιά σας μένουν στη συσκευή σας',
         blocks: [
-          { t: 'p', html: 'Ό,τι σχεδιάζετε στο KulmanLab CAD αποθηκεύεται στον τοπικό χώρο αποθήκευσης του περιηγητή σας (IndexedDB), στη δική σας συσκευή. Τα σχέδια δεν ανεβαίνουν, δεν μεταδίδονται και δεν αποθηκεύονται ποτέ σε κανέναν διακομιστή. Μετά την πρώτη φόρτωση, η εφαρμογή λειτουργεί πλήρως εκτός σύνδεσης — κανένας διακομιστής δεν εμπλέκεται στο άνοιγμα, την επεξεργασία ή την αποθήκευση των αρχείων σας.' },
+          { t: 'p', html: 'Ό,τι σχεδιάζετε στο KulmanLab CAD αποθηκεύεται στον τοπικό χώρο αποθήκευσης του περιηγητή σας (IndexedDB), στη δική σας συσκευή. Τα σχέδια δεν ανεβαίνουν ποτέ σε κανέναν δικό μας διακομιστή — φεύγουν από τη συσκευή σας μόνο αν τα αποθηκεύσετε στο δικό σας Google Drive, όπως περιγράφεται παρακάτω. Μετά την πρώτη φόρτωση, η εφαρμογή λειτουργεί πλήρως εκτός σύνδεσης — κανένας διακομιστής δεν εμπλέκεται στο άνοιγμα, την επεξεργασία ή την αποθήκευση των αρχείων σας.' },
           { t: 'p', html: 'Επειδή τα αρχεία σας υπάρχουν μόνο στον περιηγητή σας, έχετε τον πλήρη έλεγχό τους. Μπορείτε να διαγράψετε μεμονωμένα σχέδια από το <a href="/el/docs/commands/file-manager/">πάνελ Αρχείων</a>, να τα σβήσετε όλα μαζί με την εντολή <a href="/el/docs/commands/wipestorage/">wipestorage</a>, ή να καθαρίσετε τα δεδομένα ιστότοπου στις ρυθμίσεις του περιηγητή. Δεν μπορούμε να αποκτήσουμε πρόσβαση στα αρχεία σας, να τα επαναφέρουμε ή να τα διαγράψουμε για λογαριασμό σας — δεν τα έχουμε ποτέ.' },
+        ],
+      },
+      {
+        h: "Google Drive",
+        blocks: [
+          { t: 'p', html: "Η αποθήκευση στο <strong>Google Drive</strong> είναι προαιρετική. Αν επιλέξετε Google Drive στη Διαχείριση εξαγωγής, η εφαρμογή αποθηκεύει την εξαγωγή σε φάκελο KulmanLab στο δικό σας Google Drive. Τίποτα δεν στέλνεται στο Google Drive αν δεν το επιλέξετε, και την πρώτη φορά η Google σας ζητά να συνδεθείτε και να επιτρέψετε την πρόσβαση." },
+          { t: 'p', html: "Η εφαρμογή ζητά από την Google μόνο την άδεια <code>drive.file</code>: μπορεί να βλέπει και να αλλάζει μόνο τα αρχεία που αποθηκεύει η ίδια στο Drive σας, ποτέ τίποτα άλλο σε αυτό. Δεν λαμβάνει το όνομά σας, τη διεύθυνση email σας ή άλλα δεδομένα Google. Τα αρχεία πηγαίνουν απευθείας από τον περιηγητή σας στην Google — δεν περνούν ποτέ από κάποιον διακομιστή μας ούτε αποθηκεύονται εκεί — και τίποτα από το Drive σας δεν χρησιμοποιείται για διαφημίσεις ή αναλύσεις ούτε κοινοποιείται σε κανέναν." },
+          { t: 'p', html: "Η πρόσβαση που δίνει η Google κρατιέται μόνο στη μνήμη της ανοιχτής σελίδας: δεν αποθηκεύεται ποτέ και χάνεται μόλις κλείσετε ή ανανεώσετε την καρτέλα. Μπορείτε να αφαιρέσετε την πρόσβαση του KulmanLab οποιαδήποτε στιγμή από τις <a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">ρυθμίσεις του Λογαριασμού Google</a>. Τα αρχεία που έχουν ήδη αποθηκευτεί μένουν στο Drive σας, όπου τα διαχειρίζεστε ή τα διαγράφετε όπως κάθε άλλο αρχείο." },
+          { t: 'p', html: "Η χρήση και η μεταφορά σε οποιαδήποτε άλλη εφαρμογή των πληροφοριών που λαμβάνει το KulmanLab από τα API της Google θα συμμορφώνονται με την <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a>, συμπεριλαμβανομένων των απαιτήσεων περιορισμένης χρήσης (Limited Use)." },
         ],
       },
       {
@@ -1950,10 +2157,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: 'ਪਰਦੇਦਾਰੀ ਨੀਤੀ — KulmanLab',
     desc: 'KulmanLab ਤੁਹਾਡੇ ਡੇਟਾ ਨੂੰ ਕਿਵੇਂ ਸੰਭਾਲਦਾ ਹੈ: ਡਰਾਇੰਗਾਂ ਤੁਹਾਡੀ ਡਿਵਾਈਸ ਤੇ ਰਹਿੰਦੀਆਂ ਹਨ, ਕੋਈ ਖਾਤਾ ਨਹੀਂ। ਗੁਮਨਾਮ ਵਰਤੋਂ ਅੰਕੜਿਆਂ ਲਈ Google Analytics; ਐਪ ਵਿੱਚ Google AdSense ਰਾਹੀਂ ਇਸ਼ਤਿਹਾਰ।',
     heading: 'ਪਰਦੇਦਾਰੀ ਨੀਤੀ',
-    updated: "ਆਖਰੀ ਅੱਪਡੇਟ: 5 ਅਕਤੂਬਰ 2026",
+    updated: "ਆਖਰੀ ਅੱਪਡੇਟ: 16 ਦਸੰਬਰ 2026",
     summaryHeading: 'ਸੰਖੇਪ ਵਿੱਚ',
     summary: [
-      'ਤੁਹਾਡੀਆਂ ਡਰਾਇੰਗਾਂ ਤੁਹਾਡੇ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਸਟੋਰ ਹੁੰਦੀਆਂ ਹਨ ਅਤੇ ਕਦੇ ਵੀ ਤੁਹਾਡੀ ਡਿਵਾਈਸ ਤੋਂ ਬਾਹਰ ਨਹੀਂ ਜਾਂਦੀਆਂ। ਤੁਹਾਡਾ ਸਾਰਾ ਕੰਮ ਤੁਹਾਡਾ ਹੈ।',
+      'ਤੁਹਾਡੀਆਂ ਡਰਾਇੰਗਾਂ ਤੁਹਾਡੇ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਸਟੋਰ ਹੁੰਦੀਆਂ ਹਨ ਅਤੇ ਤੁਹਾਡੀ ਡਿਵਾਈਸ ਤੇ ਹੀ ਰਹਿੰਦੀਆਂ ਹਨ, ਜਦੋਂ ਤੱਕ ਉਹਨਾਂ ਨੂੰ ਤੁਹਾਡੀ ਆਪਣੀ Google Drive ਵਿੱਚ ਸੰਭਾਲਣਾ ਨਾ ਚੁਣਿਆ ਜਾਵੇ। ਤੁਹਾਡਾ ਸਾਰਾ ਕੰਮ ਤੁਹਾਡਾ ਹੈ।',
       'ਕੋਈ ਖਾਤਾ ਨਹੀਂ, ਕੋਈ ਸਾਈਨ-ਅੱਪ ਨਹੀਂ, ਕੋਈ ਈਮੇਲ ਨਹੀਂ। ਸਾਨੂੰ ਨਹੀਂ ਪਤਾ ਕਿ ਤੁਸੀਂ ਕੌਣ ਹੋ।',
       'ਅਸੀਂ ਮੁਲਾਕਾਤਾਂ ਗਿਣਨ ਅਤੇ ਇਹ ਸਮਝਣ ਲਈ ਕਿ ਕਿਹੜੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਵਰਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ, Google Analytics ਵਰਤਦੇ ਹਾਂ। ਇਹ ਤੁਹਾਡੀ ਡਰਾਇੰਗ ਦੀ ਸਮੱਗਰੀ ਕਦੇ ਨਹੀਂ ਦੇਖਦਾ।',
       "ਐਪ ਕ੍ਰੈਸ਼ ਅਤੇ ਗਲਤੀਆਂ ਦੀ ਰਿਪੋਰਟ Sentry ਨੂੰ ਭੇਜਦੀ ਹੈ ਤਾਂ ਜੋ ਉਹਨਾਂ ਨੂੰ ਠੀਕ ਕੀਤਾ ਜਾ ਸਕੇ। ਰਿਪੋਰਟਾਂ ਵਿੱਚ ਗਲਤੀ, ਬ੍ਰਾਊਜ਼ਰ ਅਤੇ ਐਪ ਦਾ ਵਰਜਨ ਹੁੰਦਾ ਹੈ — ਤੁਹਾਡੀਆਂ ਡਰਾਇੰਗਾਂ, ਫ਼ਾਈਲ ਨਾਮ ਜਾਂ ਤੁਹਾਨੂੰ ਪਛਾਣਨ ਵਾਲੀ ਕੋਈ ਵੀ ਚੀਜ਼ ਕਦੇ ਨਹੀਂ।",
@@ -1963,8 +2170,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: 'ਤੁਹਾਡੀਆਂ ਡਰਾਇੰਗਾਂ ਤੁਹਾਡੀ ਡਿਵਾਈਸ ਤੇ ਰਹਿੰਦੀਆਂ ਹਨ',
         blocks: [
-          { t: 'p', html: 'ਜੋ ਕੁਝ ਵੀ ਤੁਸੀਂ KulmanLab CAD ਵਿੱਚ ਬਣਾਉਂਦੇ ਹੋ, ਉਹ ਤੁਹਾਡੀ ਆਪਣੀ ਡਿਵਾਈਸ ਤੇ ਬ੍ਰਾਊਜ਼ਰ ਦੇ ਲੋਕਲ ਸਟੋਰੇਜ (IndexedDB) ਵਿੱਚ ਸੰਭਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਡਰਾਇੰਗਾਂ ਕਦੇ ਵੀ ਅੱਪਲੋਡ, ਟ੍ਰਾਂਸਮਿਟ ਜਾਂ ਕਿਸੇ ਸਰਵਰ ਤੇ ਸਟੋਰ ਨਹੀਂ ਹੁੰਦੀਆਂ। ਪਹਿਲੀ ਵਾਰ ਲੋਡ ਹੋਣ ਤੋਂ ਬਾਅਦ ਐਪ ਪੂਰੀ ਤਰ੍ਹਾਂ ਔਫਲਾਈਨ ਕੰਮ ਕਰਦੀ ਹੈ — ਤੁਹਾਡੀਆਂ ਫਾਈਲਾਂ ਖੋਲ੍ਹਣ, ਸੋਧਣ ਜਾਂ ਸੰਭਾਲਣ ਵਿੱਚ ਕੋਈ ਸਰਵਰ ਸ਼ਾਮਲ ਨਹੀਂ ਹੁੰਦਾ।' },
+          { t: 'p', html: 'ਜੋ ਕੁਝ ਵੀ ਤੁਸੀਂ KulmanLab CAD ਵਿੱਚ ਬਣਾਉਂਦੇ ਹੋ, ਉਹ ਤੁਹਾਡੀ ਆਪਣੀ ਡਿਵਾਈਸ ਤੇ ਬ੍ਰਾਊਜ਼ਰ ਦੇ ਲੋਕਲ ਸਟੋਰੇਜ (IndexedDB) ਵਿੱਚ ਸੰਭਾਲਿਆ ਜਾਂਦਾ ਹੈ। ਡਰਾਇੰਗਾਂ ਕਦੇ ਵੀ ਸਾਡੇ ਕਿਸੇ ਸਰਵਰ ਤੇ ਅੱਪਲੋਡ ਨਹੀਂ ਹੁੰਦੀਆਂ — ਉਹ ਤੁਹਾਡੀ ਡਿਵਾਈਸ ਤੋਂ ਸਿਰਫ਼ ਤਾਂ ਬਾਹਰ ਜਾਂਦੀਆਂ ਹਨ ਜਦੋਂ ਉਹਨਾਂ ਨੂੰ ਤੁਹਾਡੀ ਆਪਣੀ Google Drive ਵਿੱਚ ਸੰਭਾਲਿਆ ਜਾਵੇ, ਜਿਵੇਂ ਹੇਠਾਂ ਦੱਸਿਆ ਗਿਆ ਹੈ। ਪਹਿਲੀ ਵਾਰ ਲੋਡ ਹੋਣ ਤੋਂ ਬਾਅਦ ਐਪ ਪੂਰੀ ਤਰ੍ਹਾਂ ਔਫਲਾਈਨ ਕੰਮ ਕਰਦੀ ਹੈ — ਤੁਹਾਡੀਆਂ ਫਾਈਲਾਂ ਖੋਲ੍ਹਣ, ਸੋਧਣ ਜਾਂ ਸੰਭਾਲਣ ਵਿੱਚ ਕੋਈ ਸਰਵਰ ਸ਼ਾਮਲ ਨਹੀਂ ਹੁੰਦਾ।' },
           { t: 'p', html: 'ਕਿਉਂਕਿ ਤੁਹਾਡੀਆਂ ਫਾਈਲਾਂ ਸਿਰਫ਼ ਤੁਹਾਡੇ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਹਨ, ਉਹਨਾਂ ਤੇ ਪੂਰਾ ਕੰਟਰੋਲ ਤੁਹਾਡਾ ਹੈ। ਤੁਸੀਂ <a href="/pa/docs/commands/file-manager/">ਫਾਈਲ ਪੈਨਲ</a> ਤੋਂ ਵੱਖ-ਵੱਖ ਡਰਾਇੰਗਾਂ ਮਿਟਾ ਸਕਦੇ ਹੋ, <a href="/pa/docs/commands/wipestorage/">wipestorage</a> ਕਮਾਂਡ ਨਾਲ ਇੱਕੋ ਵਾਰ ਸਭ ਕੁਝ ਮਿਟਾ ਸਕਦੇ ਹੋ, ਜਾਂ ਬ੍ਰਾਊਜ਼ਰ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਸਾਈਟ ਡੇਟਾ ਸਾਫ਼ ਕਰ ਸਕਦੇ ਹੋ। ਅਸੀਂ ਤੁਹਾਡੀਆਂ ਫਾਈਲਾਂ ਤੱਕ ਨਾ ਪਹੁੰਚ ਸਕਦੇ ਹਾਂ, ਨਾ ਬਹਾਲ ਕਰ ਸਕਦੇ ਹਾਂ, ਨਾ ਤੁਹਾਡੀ ਥਾਂ ਮਿਟਾ ਸਕਦੇ ਹਾਂ — ਉਹ ਕਦੇ ਸਾਡੇ ਕੋਲ ਹੁੰਦੀਆਂ ਹੀ ਨਹੀਂ।' },
+        ],
+      },
+      {
+        h: "Google Drive",
+        blocks: [
+          { t: 'p', html: "<strong>Google Drive</strong> ਵਿੱਚ ਸੰਭਾਲਣਾ ਵਿਕਲਪਿਕ ਹੈ। ਜੇ ਐਕਸਪੋਰਟ ਮੈਨੇਜਰ ਵਿੱਚ Google Drive ਚੁਣਿਆ ਜਾਵੇ, ਤਾਂ ਐਪ ਉਹ ਐਕਸਪੋਰਟ ਤੁਹਾਡੀ ਆਪਣੀ Google Drive ਦੇ KulmanLab ਫੋਲਡਰ ਵਿੱਚ ਸੰਭਾਲਦੀ ਹੈ। ਜਦੋਂ ਤੱਕ ਇਹ ਚੁਣਿਆ ਨਾ ਜਾਵੇ, Google Drive ਤੇ ਕੁਝ ਨਹੀਂ ਭੇਜਿਆ ਜਾਂਦਾ, ਅਤੇ ਪਹਿਲੀ ਵਾਰ Google ਸਾਈਨ ਇਨ ਕਰਨ ਅਤੇ ਪਹੁੰਚ ਦੀ ਇਜਾਜ਼ਤ ਦੇਣ ਲਈ ਕਹਿੰਦਾ ਹੈ।" },
+          { t: 'p', html: "ਐਪ Google ਤੋਂ ਸਿਰਫ਼ <code>drive.file</code> ਇਜਾਜ਼ਤ ਮੰਗਦੀ ਹੈ: ਇਹ ਸਿਰਫ਼ ਉਹੀ ਫਾਈਲਾਂ ਦੇਖ ਅਤੇ ਬਦਲ ਸਕਦੀ ਹੈ ਜੋ ਇਹ ਖੁਦ ਤੁਹਾਡੀ Drive ਵਿੱਚ ਸੰਭਾਲਦੀ ਹੈ, ਤੁਹਾਡੀ Drive ਦੀ ਕੋਈ ਹੋਰ ਚੀਜ਼ ਕਦੇ ਨਹੀਂ। ਇਸਨੂੰ ਤੁਹਾਡਾ ਨਾਮ, ਈਮੇਲ ਪਤਾ ਜਾਂ ਕੋਈ ਹੋਰ Google ਡਾਟਾ ਨਹੀਂ ਮਿਲਦਾ। ਫਾਈਲਾਂ ਸਿੱਧੀਆਂ ਤੁਹਾਡੇ ਬ੍ਰਾਊਜ਼ਰ ਤੋਂ Google ਤੱਕ ਜਾਂਦੀਆਂ ਹਨ — ਉਹ ਕਦੇ ਵੀ ਸਾਡੇ ਕਿਸੇ ਸਰਵਰ ਵਿੱਚੋਂ ਨਹੀਂ ਲੰਘਦੀਆਂ ਅਤੇ ਨਾ ਉੱਥੇ ਰੱਖੀਆਂ ਜਾਂਦੀਆਂ ਹਨ — ਅਤੇ ਤੁਹਾਡੀ Drive ਦੀ ਕੋਈ ਵੀ ਚੀਜ਼ ਇਸ਼ਤਿਹਾਰਾਂ ਜਾਂ ਵਿਸ਼ਲੇਸ਼ਣ ਲਈ ਵਰਤੀ ਨਹੀਂ ਜਾਂਦੀ, ਨਾ ਕਿਸੇ ਨਾਲ ਸਾਂਝੀ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।" },
+          { t: 'p', html: "Google ਵੱਲੋਂ ਦਿੱਤੀ ਪਹੁੰਚ ਸਿਰਫ਼ ਖੁੱਲ੍ਹੇ ਪੰਨੇ ਦੀ ਮੈਮਰੀ ਵਿੱਚ ਰਹਿੰਦੀ ਹੈ: ਇਹ ਕਦੇ ਸੰਭਾਲੀ ਨਹੀਂ ਜਾਂਦੀ, ਅਤੇ ਟੈਬ ਬੰਦ ਜਾਂ ਰੀਲੋਡ ਕਰਨ ਤੇ ਖ਼ਤਮ ਹੋ ਜਾਂਦੀ ਹੈ। KulmanLab ਦੀ ਪਹੁੰਚ ਕਿਸੇ ਵੀ ਵੇਲੇ <a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">Google ਖਾਤਾ ਸੈਟਿੰਗਾਂ</a> ਵਿੱਚ ਹਟਾਈ ਜਾ ਸਕਦੀ ਹੈ। ਪਹਿਲਾਂ ਸੰਭਾਲੀਆਂ ਫਾਈਲਾਂ ਤੁਹਾਡੀ Drive ਵਿੱਚ ਰਹਿੰਦੀਆਂ ਹਨ, ਜਿੱਥੇ ਉਹਨਾਂ ਨੂੰ ਕਿਸੇ ਵੀ ਹੋਰ ਫਾਈਲ ਵਾਂਗ ਸੰਭਾਲਿਆ ਜਾਂ ਮਿਟਾਇਆ ਜਾ ਸਕਦਾ ਹੈ।" },
+          { t: 'p', html: "Google API ਤੋਂ ਪ੍ਰਾਪਤ ਜਾਣਕਾਰੀ ਦੀ KulmanLab ਵੱਲੋਂ ਵਰਤੋਂ ਅਤੇ ਕਿਸੇ ਹੋਰ ਐਪ ਨੂੰ ਉਸਦਾ ਤਬਾਦਲਾ <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a> ਦੀ ਪਾਲਣਾ ਕਰੇਗਾ, ਜਿਸ ਵਿੱਚ ਸੀਮਤ ਵਰਤੋਂ (Limited Use) ਦੀਆਂ ਸ਼ਰਤਾਂ ਵੀ ਸ਼ਾਮਲ ਹਨ।" },
         ],
       },
       {
@@ -2034,10 +2250,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: 'Integritetspolicy — KulmanLab',
     desc: 'Hur KulmanLab hanterar dina data: ritningar stannar på din enhet, inga konton. Google Analytics för anonym användningsstatistik; annonser i appen via Google AdSense.',
     heading: 'Integritetspolicy',
-    updated: "Senast uppdaterad: 5 oktober 2026",
+    updated: "Senast uppdaterad: 16 december 2026",
     summaryHeading: 'Den korta versionen',
     summary: [
-      'Dina ritningar lagras i din webbläsare och lämnar aldrig din enhet. Allt ditt arbete tillhör dig.',
+      'Dina ritningar lagras i din webbläsare och stannar på din enhet, om du inte själv väljer att spara dem i din egen Google Drive. Allt ditt arbete tillhör dig.',
       'Det finns inga konton, ingen registrering och ingen e-post. Vi vet inte vem du är.',
       'Vi använder Google Analytics för att räkna besök och förstå vilka funktioner som används. Det ser aldrig innehållet i dina ritningar.',
       "Appen rapporterar krascher och fel till Sentry så att de kan åtgärdas. Rapporterna innehåller felet, webbläsaren och appens version — aldrig dina ritningar, filnamn eller något som identifierar dig.",
@@ -2047,8 +2263,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: 'Dina ritningar stannar på din enhet',
         blocks: [
-          { t: 'p', html: 'Allt du ritar i KulmanLab CAD sparas i webbläsarens lokala lagring (IndexedDB) på din egen enhet. Ritningar laddas aldrig upp, skickas aldrig och lagras aldrig på någon server. Efter den första inläsningen fungerar appen helt offline — ingen server är inblandad när du öppnar, redigerar eller sparar dina filer.' },
+          { t: 'p', html: 'Allt du ritar i KulmanLab CAD sparas i webbläsarens lokala lagring (IndexedDB) på din egen enhet. Ritningar laddas aldrig upp till någon av våra servrar — de lämnar din enhet bara om du sparar dem i din egen Google Drive, som beskrivs nedan. Efter den första inläsningen fungerar appen helt offline — ingen server är inblandad när du öppnar, redigerar eller sparar dina filer.' },
           { t: 'p', html: 'Eftersom dina filer bara finns i din webbläsare har du full kontroll över dem. Du kan ta bort enskilda ritningar i <a href="/sv/docs/commands/file-manager/">filpanelen</a>, radera allt på en gång med kommandot <a href="/sv/docs/commands/wipestorage/">wipestorage</a>, eller rensa webbplatsdata i webbläsarens inställningar. Vi kan inte komma åt, återställa eller ta bort dina filer åt dig — vi har dem aldrig.' },
+        ],
+      },
+      {
+        h: "Google Drive",
+        blocks: [
+          { t: 'p', html: "Att spara i <strong>Google Drive</strong> är frivilligt. Om du väljer Google Drive i exporthanteraren sparar appen exporten i en KulmanLab-mapp i din egen Google Drive. Ingenting skickas till Google Drive om du inte väljer det, och första gången ber Google dig logga in och tillåta åtkomst." },
+          { t: 'p', html: "Appen ber Google bara om behörigheten <code>drive.file</code>: den kan bara se och ändra de filer den själv sparar i din Drive, aldrig något annat där. Den får inte ditt namn, din e-postadress eller någon annan Google-data. Filerna går direkt från din webbläsare till Google — de passerar aldrig genom och lagras aldrig på någon av våra servrar — och ingenting från din Drive används för annonser eller analys eller delas med någon." },
+          { t: 'p', html: "Åtkomsten som Google ger hålls bara i den öppna sidans minne: den sparas aldrig och försvinner när du stänger eller laddar om fliken. Du kan när som helst ta bort KulmanLabs åtkomst i <a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">inställningarna för ditt Google-konto</a>. Filer som redan sparats ligger kvar i din Drive, där du hanterar eller raderar dem som vilka filer som helst." },
+          { t: 'p', html: "KulmanLabs användning och överföring till andra appar av information som tas emot från Googles API:er följer <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a>, inklusive kraven på begränsad användning (Limited Use)." },
         ],
       },
       {
@@ -2118,10 +2343,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: 'Patakaran sa Privacy — KulmanLab',
     desc: 'Paano hinahawakan ng KulmanLab ang iyong data: nananatili sa iyong device ang mga drawing, walang account. Google Analytics para sa anonymous na istatistika ng paggamit; mga ad sa app sa pamamagitan ng Google AdSense.',
     heading: 'Patakaran sa Privacy',
-    updated: "Huling na-update: Oktubre 5, 2026",
+    updated: "Huling na-update: Disyembre 16, 2026",
     summaryHeading: 'Ang maikling bersyon',
     summary: [
-      'Ang iyong mga drawing ay nakaimbak sa iyong browser at hindi kailanman umaalis sa iyong device. Lahat ng iyong gawa ay pagmamay-ari mo.',
+      'Ang iyong mga drawing ay nakaimbak sa iyong browser at nananatili sa iyong device, maliban kung pipiliin mong i-save ang mga ito sa sarili mong Google Drive. Lahat ng iyong gawa ay pagmamay-ari mo.',
       'Walang account, walang pag-sign-up, at walang email. Hindi namin alam kung sino ka.',
       'Gumagamit kami ng Google Analytics para bilangin ang mga pagbisita at maunawaan kung aling mga feature ang ginagamit. Hindi nito kailanman nakikita ang nilalaman ng iyong mga drawing.',
       "Iniuulat ng app ang mga pag-crash at error sa Sentry para maayos ang mga ito. Naglalaman ang mga ulat ng error, browser, at bersyon ng app — hindi kailanman ang iyong mga drowing, pangalan ng file, o anumang nagpapakilala sa iyo.",
@@ -2131,8 +2356,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: 'Nananatili sa iyong device ang iyong mga drawing',
         blocks: [
-          { t: 'p', html: 'Lahat ng iginuguhit mo sa KulmanLab CAD ay naka-save sa lokal na storage ng iyong browser (IndexedDB) sa sarili mong device. Hindi kailanman ina-upload, ipinapadala, o iniimbak ang mga drawing sa anumang server. Pagkatapos ng unang pag-load, ganap na gumagana ang app nang offline — walang server na kasangkot sa pagbubukas, pag-edit, o pag-save ng iyong mga file.' },
+          { t: 'p', html: 'Lahat ng iginuguhit mo sa KulmanLab CAD ay naka-save sa lokal na storage ng iyong browser (IndexedDB) sa sarili mong device. Hindi kailanman ina-upload ang mga drawing sa alinman sa aming mga server — umaalis lang ang mga ito sa iyong device kung ise-save mo sa sarili mong Google Drive, gaya ng inilalarawan sa ibaba. Pagkatapos ng unang pag-load, ganap na gumagana ang app nang offline — walang server na kasangkot sa pagbubukas, pag-edit, o pag-save ng iyong mga file.' },
           { t: 'p', html: 'Dahil ang iyong mga file ay nasa browser mo lamang, ikaw ang may buong kontrol sa mga ito. Maaari mong burahin ang mga indibidwal na drawing mula sa <a href="/tl/docs/commands/file-manager/">panel ng Files</a>, burahin ang lahat nang sabay-sabay gamit ang command na <a href="/tl/docs/commands/wipestorage/">wipestorage</a>, o i-clear ang data ng site sa mga setting ng browser. Hindi namin maaaring ma-access, maibalik, o mabura ang iyong mga file para sa iyo — hindi kailanman napupunta sa amin ang mga ito.' },
+        ],
+      },
+      {
+        h: "Google Drive",
+        blocks: [
+          { t: 'p', html: "Opsyonal ang pag-save sa <strong>Google Drive</strong>. Kung pipiliin mo ang Google Drive sa Export Manager, ise-save ng app ang export na iyon sa isang KulmanLab folder sa sarili mong Google Drive. Walang ipinapadala sa Google Drive maliban kung pipiliin mo ito, at sa unang pagkakataon, hihilingin ng Google na mag-sign in ka at payagan ang access." },
+          { t: 'p', html: "Ang hinihingi lang ng app sa Google ay ang pahintulot na <code>drive.file</code>: ang tanging nakikita at nababago nito ay ang mga file na ito mismo ang nag-save sa iyong Drive, hindi kailanman ang iba pang laman ng Drive mo. Hindi nito natatanggap ang iyong pangalan, email address, o anumang iba pang data mula sa Google. Direktang napupunta ang mga file mula sa iyong browser papunta sa Google — hindi kailanman dumadaan o naiimbak sa alinman sa aming mga server — at walang anumang mula sa iyong Drive ang ginagamit para sa advertising o analytics, o ibinabahagi kaninuman." },
+          { t: 'p', html: "Ang access na ibinibigay ng Google ay nakatago lang sa memory ng nakabukas na page: hindi ito kailanman sine-save, at nawawala ito kapag isinara o ni-reload mo ang tab. Maaari mong alisin ang access ng KulmanLab anumang oras sa <a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">mga setting ng iyong Google Account</a>. Mananatili sa iyong Drive ang mga file na na-save na, kung saan mo pinamamahalaan o binubura ang mga ito gaya ng ibang file." },
+          { t: 'p', html: "Ang paggamit at paglilipat ng KulmanLab sa anumang ibang app ng impormasyong natatanggap mula sa mga Google API ay susunod sa <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a>, kasama ang mga kinakailangan sa Limited Use." },
         ],
       },
       {
@@ -2202,10 +2436,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: 'Privacybeleid — KulmanLab',
     desc: 'Hoe KulmanLab met uw gegevens omgaat: tekeningen blijven op uw apparaat, geen accounts. Google Analytics voor anonieme gebruiksstatistieken; advertenties in de app via Google AdSense.',
     heading: 'Privacybeleid',
-    updated: "Laatst bijgewerkt: 5 oktober 2026",
+    updated: "Laatst bijgewerkt: 16 december 2026",
     summaryHeading: 'De korte versie',
     summary: [
-      'Uw tekeningen worden opgeslagen in uw browser en verlaten nooit uw apparaat. Al uw werk is van u.',
+      'Uw tekeningen worden opgeslagen in uw browser en blijven op uw apparaat, tenzij u ervoor kiest ze in uw eigen Google Drive op te slaan. Al uw werk is van u.',
       'Er zijn geen accounts, geen registratie en geen e-mail. Wij weten niet wie u bent.',
       'Wij gebruiken Google Analytics om bezoeken te tellen en te begrijpen welke functies worden gebruikt. Het ziet nooit de inhoud van uw tekeningen.',
       "De app meldt crashes en fouten aan Sentry zodat ze verholpen kunnen worden. Meldingen bevatten de fout, de browser en de appversie — nooit je tekeningen, bestandsnamen of iets dat jou identificeert.",
@@ -2215,8 +2449,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: 'Uw tekeningen blijven op uw apparaat',
         blocks: [
-          { t: 'p', html: "Alles wat u tekent in KulmanLab CAD wordt opgeslagen in de lokale opslag (IndexedDB) van uw browser, op uw eigen apparaat. Tekeningen worden nooit geüpload, verzonden of op een server opgeslagen. Na de eerste keer laden werkt de app volledig offline — er is geen server betrokken bij het openen, bewerken of opslaan van uw bestanden." },
+          { t: 'p', html: "Alles wat u tekent in KulmanLab CAD wordt opgeslagen in de lokale opslag (IndexedDB) van uw browser, op uw eigen apparaat. Tekeningen worden nooit naar een server van ons geüpload — ze verlaten uw apparaat alleen als u ze in uw eigen Google Drive opslaat, zoals hieronder beschreven. Na de eerste keer laden werkt de app volledig offline — er is geen server betrokken bij het openen, bewerken of opslaan van uw bestanden." },
           { t: 'p', html: 'Omdat uw bestanden alleen in uw browser bestaan, heeft u er volledige controle over. U kunt individuele tekeningen verwijderen via het <a href="/nl/docs/commands/file-manager/">Bestanden-paneel</a>, alles in één keer wissen met het commando <a href="/nl/docs/commands/wipestorage/">wipestorage</a>, of de sitegegevens wissen in uw browserinstellingen. Wij kunnen uw bestanden niet voor u benaderen, herstellen of verwijderen — wij hebben ze nooit gehad.' },
+        ],
+      },
+      {
+        h: "Google Drive",
+        blocks: [
+          { t: 'p', html: "Opslaan in <strong>Google Drive</strong> is optioneel. Als u in Exportbeheer Google Drive kiest, slaat de app die export op in een KulmanLab-map in uw eigen Google Drive. Er wordt niets naar Google Drive gestuurd tenzij u dat kiest, en de eerste keer vraagt Google u om in te loggen en toegang te geven." },
+          { t: 'p', html: "De app vraagt Google alleen om de machtiging <code>drive.file</code>: hij kan alleen de bestanden zien en wijzigen die hij zelf in uw Drive opslaat, nooit iets anders in uw Drive. Hij ontvangt uw naam, e-mailadres of andere Google-gegevens niet. Bestanden gaan rechtstreeks van uw browser naar Google — ze gaan nooit via een server van ons en worden daar nooit opgeslagen — en niets uit uw Drive wordt gebruikt voor advertenties of analyses, of met iemand gedeeld." },
+          { t: 'p', html: "De toegang die Google verleent, wordt alleen in het geheugen van de geopende pagina bewaard: hij wordt nooit opgeslagen en verdwijnt zodra u het tabblad sluit of herlaadt. U kunt de toegang van KulmanLab op elk moment intrekken in de <a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">instellingen van uw Google-account</a>. Al opgeslagen bestanden blijven in uw Drive staan, waar u ze beheert of verwijdert zoals elk ander bestand." },
+          { t: 'p', html: "Het gebruik door KulmanLab van informatie die via Google API's is ontvangen, en de overdracht daarvan naar andere apps, voldoet aan de <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a>, inclusief de vereisten voor beperkt gebruik (Limited Use)." },
         ],
       },
       {
@@ -2286,10 +2529,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: 'Manufar Sirri — KulmanLab',
     desc: 'Yadda KulmanLab ke sarrafa bayananka: zanen-zane suna zama a naʼurarka, babu asusu. Google Analytics don ƙididdigar amfani ba tare da bayyana suna ba; tallace-tallace a cikin manhajar ta hanyar Google AdSense.',
     heading: 'Manufar Sirri',
-    updated: "An sabunta na ƙarshe: 5 Oktoba, 2026",
+    updated: "An sabunta na ƙarshe: 16 Disamba, 2026",
     summaryHeading: 'Gajeriyar sigar',
     summary: [
-      'Ana ajiye zanen-zanenka a burauzarka kuma ba sa taɓa barin naʼurarka. Dukkan aikinka naka ne.',
+      'Ana ajiye zanen-zanenka a burauzarka kuma suna zama a naʼurarka, sai dai idan ka zaɓi ajiye su a Google Drive ɗinka. Dukkan aikinka naka ne.',
       'Babu asusu, babu rijista, kuma babu imel. Ba mu san ko su waye ba.',
       'Muna amfani da Google Analytics don ƙidaya ziyara da fahimtar waɗanne fasaloli ake amfani da su. Ba ya taɓa ganin abin da ke cikin zanenka.',
       "Manhajar tana ba Sentry rahoton rushewa da kurakurai domin a gyara su. Rahotannin sun ƙunshi kuskuren, burauza da sigar manhajar — ba za su taɓa ƙunsar zane-zanenka, sunayen fayiloli ko wani abu da ke gane ka ba.",
@@ -2299,8 +2542,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: 'Zanen-zanenka suna zama a naʼurarka',
         blocks: [
-          { t: 'p', html: 'Duk abin da ka zana a KulmanLab CAD ana ajiye shi a ajiyar gida ta burauzarka (IndexedDB) a naʼurarka. Ba a taɓa loda zanen-zane, aika su, ko ajiye su a wani uwar garke ba. Bayan lodawa ta farko, manhajar tana aiki gaba ɗaya ba tare da intanet ba — babu uwar garke da ke shiga cikin buɗewa, gyarawa, ko ajiye fayilolinka.' },
+          { t: 'p', html: 'Duk abin da ka zana a KulmanLab CAD ana ajiye shi a ajiyar gida ta burauzarka (IndexedDB) a naʼurarka. Ba a taɓa loda zanen-zane zuwa wani uwar garkenmu ba — suna barin naʼurarka ne kawai idan ka ajiye su a Google Drive ɗinka, kamar yadda aka bayyana a ƙasa. Bayan lodawa ta farko, manhajar tana aiki gaba ɗaya ba tare da intanet ba — babu uwar garke da ke shiga cikin buɗewa, gyarawa, ko ajiye fayilolinka.' },
           { t: 'p', html: 'Tunda fayilolinka suna wanzuwa a burauzarka kaɗai, kana da cikakken iko a kansu. Za ka iya share zanen-zane guda ɗaya daga <a href="/ha/docs/commands/file-manager/">panel na Files</a>, share komai lokaci guda da umarnin <a href="/ha/docs/commands/wipestorage/">wipestorage</a>, ko share bayanan shafi a saitunan burauzarka. Ba za mu iya shiga, mayar da su, ko share fayilolinka a madadinka ba — ba mu taɓa samun su ba.' },
+        ],
+      },
+      {
+        h: "Google Drive",
+        blocks: [
+          { t: 'p', html: "Ajiye a <strong>Google Drive</strong> zaɓi ne. Idan ka zaɓi Google Drive a Manajan Fitarwa, manhajar tana ajiye wannan fitarwar a babban fayil na KulmanLab a Google Drive ɗinka. Ba a aika komai zuwa Google Drive sai idan ka zaɓa, kuma a karon farko Google zai nemi ka shiga ka kuma ba da izinin shiga." },
+          { t: 'p', html: "Manhajar tana neman izinin <code>drive.file</code> kawai daga Google: tana iya gani da canza fayilolin da ita kanta ta ajiye a Drive ɗinka kawai, ba wani abu dabam a cikinsa ba. Ba ta karɓar sunanka, adireshin imel ɗinka, ko wasu bayanan Google. Fayiloli suna tafiya kai tsaye daga burauzarka zuwa Google — ba sa taɓa wucewa ta wani uwar garkenmu ko a ajiye su a can — kuma ba a amfani da komai daga Drive ɗinka don talla ko nazari, ko a raba shi da kowa." },
+          { t: 'p', html: "Izinin da Google ke bayarwa ana ajiye shi ne kawai a ƙwaƙwalwar shafin da ke buɗe: ba a taɓa ajiye shi ba, kuma yana ɓacewa idan ka rufe ko ka sake loda shafin. Kana iya cire izinin KulmanLab a kowane lokaci a <a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">saitunan Asusun Google ɗinka</a>. Fayilolin da aka riga aka ajiye suna nan a Drive ɗinka, inda kake sarrafa su ko goge su kamar kowane fayil." },
+          { t: 'p', html: "Amfanin KulmanLab da bayanan da aka karɓa daga API na Google da kuma tura su zuwa wata manhaja za su bi <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a>, har da ƙaʼidodin Ƙayyadadden Amfani (Limited Use)." },
         ],
       },
       {
@@ -2370,10 +2622,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: 'Personvernerklæring — KulmanLab',
     desc: 'Hvordan KulmanLab håndterer dataene dine: tegninger forblir på enheten din, ingen kontoer. Google Analytics for anonyme bruksmålinger; annonser i appen via Google AdSense.',
     heading: 'Personvernerklæring',
-    updated: "Sist oppdatert: 5. oktober 2026",
+    updated: "Sist oppdatert: 16. desember 2026",
     summaryHeading: 'Kortversjonen',
     summary: [
-      'Tegningene dine lagres i nettleseren din og forlater aldri enheten din. Alt arbeidet ditt tilhører deg.',
+      'Tegningene dine lagres i nettleseren din og blir på enheten din, med mindre du selv velger å lagre dem i din egen Google Disk. Alt arbeidet ditt tilhører deg.',
       'Det finnes ingen kontoer, ingen registrering og ingen e-post. Vi vet ikke hvem du er.',
       'Vi bruker Google Analytics til å telle besøk og forstå hvilke funksjoner som brukes. Den ser aldri tegneinnholdet ditt.',
       "Appen rapporterer krasj og feil til Sentry slik at de kan rettes. Rapportene inneholder feilen, nettleseren og appversjonen — aldri tegningene dine, filnavn eller noe som identifiserer deg.",
@@ -2383,8 +2635,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: 'Tegningene dine forblir på enheten din',
         blocks: [
-          { t: 'p', html: 'Alt du tegner i KulmanLab CAD lagres i nettleserens lokale lagring (IndexedDB) på din egen enhet. Tegninger lastes aldri opp, overføres eller lagres på noen server. Etter den første innlastingen fungerer appen helt uten internett — ingen server er involvert i å åpne, redigere eller lagre filene dine.' },
+          { t: 'p', html: 'Alt du tegner i KulmanLab CAD lagres i nettleserens lokale lagring (IndexedDB) på din egen enhet. Tegninger lastes aldri opp til noen av våre servere — de forlater enheten din bare hvis du lagrer dem i din egen Google Disk, som beskrevet nedenfor. Etter den første innlastingen fungerer appen helt uten internett — ingen server er involvert i å åpne, redigere eller lagre filene dine.' },
           { t: 'p', html: 'Fordi filene dine kun finnes i nettleseren din, har du full kontroll over dem. Du kan slette individuelle tegninger fra <a href="/no/docs/commands/file-manager/">Files-panelet</a>, slette alt på én gang med <a href="/no/docs/commands/wipestorage/">wipestorage</a>-kommandoen, eller tømme nettstedsdataene i nettleserinnstillingene dine. Vi kan ikke få tilgang til, gjenopprette eller slette filene dine for deg — vi har dem aldri.' },
+        ],
+      },
+      {
+        h: "Google Disk",
+        blocks: [
+          { t: 'p', html: "Lagring i <strong>Google Disk</strong> er valgfritt. Hvis du velger Google Disk i eksportbehandleren, lagrer appen eksporten i en KulmanLab-mappe i din egen Google Disk. Ingenting sendes til Google Disk med mindre du velger det, og første gang ber Google deg logge inn og gi tilgang." },
+          { t: 'p', html: "Appen ber Google bare om tillatelsen <code>drive.file</code>: den kan bare se og endre filene den selv lagrer i Disken din, aldri noe annet der. Den får ikke navnet ditt, e-postadressen din eller andre Google-data. Filene går direkte fra nettleseren din til Google — de går aldri via og lagres aldri på noen av våre servere — og ingenting fra Disken din brukes til annonser eller analyse eller deles med noen." },
+          { t: 'p', html: "Tilgangen Google gir, holdes bare i minnet til den åpne siden: den lagres aldri og forsvinner når du lukker eller laster inn fanen på nytt. Du kan når som helst fjerne KulmanLabs tilgang i <a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">innstillingene for Google-kontoen din</a>. Filer som allerede er lagret, blir liggende i Disken din, der du administrerer eller sletter dem som alle andre filer." },
+          { t: 'p', html: "KulmanLabs bruk og overføring til andre apper av informasjon mottatt fra Googles API-er vil følge <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a>, inkludert kravene om begrenset bruk (Limited Use)." },
         ],
       },
       {
@@ -2454,10 +2715,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: 'Privatlivspolitik — KulmanLab',
     desc: 'Sådan håndterer KulmanLab dine data: tegninger forbliver på din enhed, ingen konti. Google Analytics til anonyme brugsmålinger; reklamer i appen via Google AdSense.',
     heading: 'Privatlivspolitik',
-    updated: "Sidst opdateret: 5. oktober 2026",
+    updated: "Sidst opdateret: 16. december 2026",
     summaryHeading: 'Den korte version',
     summary: [
-      'Dine tegninger gemmes i din browser og forlader aldrig din enhed. Alt dit arbejde tilhører dig.',
+      'Dine tegninger gemmes i din browser og bliver på din enhed, medmindre du selv vælger at gemme dem i dit eget Google Drev. Alt dit arbejde tilhører dig.',
       'Der er ingen konti, ingen tilmelding og ingen e-mail. Vi ved ikke, hvem du er.',
       'Vi bruger Google Analytics til at tælle besøg og forstå, hvilke funktioner der bruges. Det ser aldrig dit tegneindhold.',
       "Appen rapporterer nedbrud og fejl til Sentry, så de kan rettes. Rapporterne indeholder fejlen, browseren og appversionen — aldrig dine tegninger, filnavne eller noget, der identificerer dig.",
@@ -2467,8 +2728,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: 'Dine tegninger forbliver på din enhed',
         blocks: [
-          { t: 'p', html: 'Alt du tegner i KulmanLab CAD gemmes i din browsers lokale lagring (IndexedDB) på din egen enhed. Tegninger uploades, overføres eller gemmes aldrig på nogen server. Efter den første indlæsning fungerer appen fuldt ud offline — ingen server er involveret i at åbne, redigere eller gemme dine filer.' },
+          { t: 'p', html: 'Alt du tegner i KulmanLab CAD gemmes i din browsers lokale lagring (IndexedDB) på din egen enhed. Tegninger uploades aldrig til nogen af vores servere — de forlader kun din enhed, hvis du gemmer dem i dit eget Google Drev, som beskrevet nedenfor. Efter den første indlæsning fungerer appen fuldt ud offline — ingen server er involveret i at åbne, redigere eller gemme dine filer.' },
           { t: 'p', html: 'Fordi dine filer kun findes i din browser, har du fuld kontrol over dem. Du kan slette individuelle tegninger fra <a href="/da/docs/commands/file-manager/">Files-panelet</a>, slette alt på én gang med <a href="/da/docs/commands/wipestorage/">wipestorage</a>-kommandoen, eller rydde webstedsdataene i dine browserindstillinger. Vi kan ikke tilgå, gendanne eller slette dine filer for dig — vi har dem aldrig.' },
+        ],
+      },
+      {
+        h: "Google Drev",
+        blocks: [
+          { t: 'p', html: "Det er valgfrit at gemme i <strong>Google Drev</strong>. Hvis du vælger Google Drev i eksportstyringen, gemmer appen eksporten i en KulmanLab-mappe i dit eget Google Drev. Intet sendes til Google Drev, medmindre du vælger det, og første gang beder Google dig om at logge ind og give adgang." },
+          { t: 'p', html: "Appen beder kun Google om tilladelsen <code>drive.file</code>: den kan kun se og ændre de filer, den selv gemmer i dit Drev, aldrig noget andet i det. Den modtager ikke dit navn, din e-mailadresse eller andre Google-data. Filerne går direkte fra din browser til Google — de passerer aldrig gennem og gemmes aldrig på nogen af vores servere — og intet fra dit Drev bruges til annoncer eller analyse eller deles med nogen." },
+          { t: 'p', html: "Den adgang, Google giver, opbevares kun i den åbne sides hukommelse: den gemmes aldrig og forsvinder, når du lukker eller genindlæser fanen. Du kan til enhver tid fjerne KulmanLabs adgang i <a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">indstillingerne for din Google-konto</a>. Filer, der allerede er gemt, bliver i dit Drev, hvor du administrerer eller sletter dem som alle andre filer." },
+          { t: 'p', html: "KulmanLabs brug og overførsel til andre apps af oplysninger modtaget fra Googles API'er vil overholde <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a>, herunder kravene om begrænset brug (Limited Use)." },
         ],
       },
       {
@@ -2538,10 +2808,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: 'Tietosuojakäytäntö — KulmanLab',
     desc: 'Miten KulmanLab käsittelee tietojasi: piirustukset pysyvät laitteellasi, ei tilejä. Google Analytics anonyymiin käyttötilastointiin; mainoksia sovelluksessa Google AdSensen kautta.',
     heading: 'Tietosuojakäytäntö',
-    updated: "Viimeksi päivitetty: 5. lokakuuta 2026",
+    updated: "Viimeksi päivitetty: 16. joulukuuta 2026",
     summaryHeading: 'Lyhyt versio',
     summary: [
-      'Piirustuksesi tallennetaan selaimeesi eivätkä ne koskaan poistu laitteeltasi. Kaikki työsi kuuluu sinulle.',
+      'Piirustuksesi tallennetaan selaimeesi ja pysyvät laitteellasi, ellet itse valitse niiden tallentamista omaan Google Driveesi. Kaikki työsi kuuluu sinulle.',
       'Tilejä, rekisteröitymistä tai sähköpostia ei ole. Emme tiedä, kuka olet.',
       'Käytämme Google Analyticsia laskeaksemme vierailuja ja ymmärtääksemme mitä ominaisuuksia käytetään. Se ei koskaan näe piirustussisältöäsi.',
       "Sovellus ilmoittaa kaatumisista ja virheistä Sentrylle, jotta ne voidaan korjata. Raportit sisältävät virheen, selaimen ja sovelluksen version — ei koskaan piirustuksiasi, tiedostonimiä tai mitään, mikä tunnistaa sinut.",
@@ -2551,8 +2821,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: 'Piirustuksesi pysyvät laitteellasi',
         blocks: [
-          { t: 'p', html: 'Kaikki KulmanLab CAD:issa piirtämäsi tallennetaan selaimesi paikalliseen tallennustilaan (IndexedDB) omalle laitteellesi. Piirustuksia ei koskaan ladata, siirretä tai tallenneta millekään palvelimelle. Ensimmäisen latauksen jälkeen sovellus toimii täysin offline-tilassa — mikään palvelin ei ole mukana tiedostojesi avaamisessa, muokkaamisessa tai tallentamisessa.' },
+          { t: 'p', html: 'Kaikki KulmanLab CAD:issa piirtämäsi tallennetaan selaimesi paikalliseen tallennustilaan (IndexedDB) omalle laitteellesi. Piirustuksia ei koskaan ladata millekään palvelimellemme — ne lähtevät laitteeltasi vain, jos tallennat ne omaan Google Driveesi, kuten alla kuvataan. Ensimmäisen latauksen jälkeen sovellus toimii täysin offline-tilassa — mikään palvelin ei ole mukana tiedostojesi avaamisessa, muokkaamisessa tai tallentamisessa.' },
           { t: 'p', html: 'Koska tiedostosi ovat olemassa vain selaimessasi, olet täysin niiden hallinnassa. Voit poistaa yksittäisiä piirustuksia <a href="/fi/docs/commands/file-manager/">Files-paneelista</a>, poistaa kaiken kerralla <a href="/fi/docs/commands/wipestorage/">wipestorage</a>-komennolla, tai tyhjentää sivuston tiedot selaimesi asetuksista. Emme voi käyttää, palauttaa tai poistaa tiedostojasi puolestasi — emme koskaan saa niitä.' },
+        ],
+      },
+      {
+        h: "Google Drive",
+        blocks: [
+          { t: 'p', html: "Tallentaminen <strong>Google Driveen</strong> on vapaaehtoista. Jos valitset vientityökalussa Google Driven, sovellus tallentaa viennin KulmanLab-kansioon omassa Google Drivessasi. Google Driveen ei lähetetä mitään, ellet itse valitse sitä, ja ensimmäisellä kerralla Google pyytää sinua kirjautumaan ja sallimaan pääsyn." },
+          { t: 'p', html: "Sovellus pyytää Googlelta vain <code>drive.file</code>-oikeuden: se näkee ja voi muuttaa vain tiedostoja, jotka se itse tallentaa Driveesi, ei koskaan mitään muuta Drivessasi. Se ei saa nimeäsi, sähköpostiosoitettasi eikä muita Google-tietoja. Tiedostot kulkevat suoraan selaimestasi Googlelle — ne eivät koskaan kulje palvelimiemme kautta eivätkä tallennu niille — eikä mitään Drivestasi käytetä mainontaan tai analytiikkaan tai jaeta kenellekään." },
+          { t: 'p', html: "Googlen myöntämä pääsy säilyy vain avoimen sivun muistissa: sitä ei koskaan tallenneta, ja se häviää, kun suljet välilehden tai lataat sen uudelleen. Voit poistaa KulmanLabin pääsyn milloin tahansa <a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">Google-tilisi asetuksista</a>. Jo tallennetut tiedostot jäävät Driveesi, jossa hallitset tai poistat niitä kuten muitakin tiedostoja." },
+          { t: 'p', html: "KulmanLabin tapa käyttää Googlen rajapinnoista saatuja tietoja ja siirtää niitä muihin sovelluksiin noudattaa käytäntöä <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a>, mukaan lukien rajoitetun käytön (Limited Use) vaatimukset." },
         ],
       },
       {
@@ -2622,10 +2901,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: 'Zásady ochrany soukromí — KulmanLab',
     desc: 'Jak KulmanLab nakládá s vašimi daty: výkresy zůstávají ve vašem zařízení, žádné účty. Google Analytics pro anonymní statistiky použití; reklamy v aplikaci přes Google AdSense.',
     heading: 'Zásady ochrany soukromí',
-    updated: "Poslední aktualizace: 5. října 2026",
+    updated: "Poslední aktualizace: 16. prosince 2026",
     summaryHeading: 'Ve zkratce',
     summary: [
-      'Vaše výkresy jsou uloženy ve vašem prohlížeči a nikdy neopouštějí vaše zařízení. Veškerá vaše práce patří vám.',
+      'Vaše výkresy jsou uloženy ve vašem prohlížeči a zůstávají ve vašem zařízení, pokud se sami nerozhodnete uložit je na svůj Google Drive. Veškerá vaše práce patří vám.',
       'Žádné účty, žádná registrace, žádný e-mail. Nevíme, kdo jste.',
       'Google Analytics používáme k počítání návštěv a k pochopení, které funkce se používají. Obsah vašich výkresů nikdy nevidí.',
       "Aplikace hlásí pády a chyby do Sentry, aby je bylo možné opravit. Hlášení obsahují chybu, prohlížeč a verzi aplikace — nikdy vaše výkresy, názvy souborů ani nic, co vás identifikuje.",
@@ -2635,8 +2914,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: 'Vaše výkresy zůstávají ve vašem zařízení',
         blocks: [
-          { t: 'p', html: 'Vše, co v KulmanLab CAD nakreslíte, se ukládá do místního úložiště prohlížeče (IndexedDB) ve vašem vlastním zařízení. Výkresy se nikdy nenahrávají, nepřenášejí ani neukládají na žádný server. Po prvním načtení aplikace funguje plně offline — při otevírání, úpravách ani ukládání souborů není zapojen žádný server.' },
+          { t: 'p', html: 'Vše, co v KulmanLab CAD nakreslíte, se ukládá do místního úložiště prohlížeče (IndexedDB) ve vašem vlastním zařízení. Výkresy se nikdy nenahrávají na žádný náš server — zařízení opouštějí jen tehdy, když je uložíte na svůj vlastní Google Drive, jak je popsáno níže. Po prvním načtení aplikace funguje plně offline — při otevírání, úpravách ani ukládání souborů není zapojen žádný server.' },
           { t: 'p', html: 'Protože vaše soubory existují pouze ve vašem prohlížeči, máte nad nimi plnou kontrolu. Jednotlivé výkresy můžete smazat v panelu <a href="/cs/docs/commands/file-manager/">File Manager</a>, vše najednou smažete příkazem <a href="/cs/docs/commands/wipestorage/">wipestorage</a> nebo vymažete data webu v nastavení prohlížeče. Nemůžeme vaše soubory zobrazit, obnovit ani za vás smazat — nikdy je totiž nemáme.' },
+        ],
+      },
+      {
+        h: "Google Drive",
+        blocks: [
+          { t: 'p', html: "Ukládání na <strong>Google Drive</strong> je volitelné. Pokud ve Správci exportu zvolíte Google Drive, aplikace uloží export do složky KulmanLab na vašem vlastním Google Drive. Na Google Drive se nic neodesílá, dokud to nezvolíte, a poprvé vás Google požádá o přihlášení a povolení přístupu." },
+          { t: 'p', html: "Aplikace žádá Google jen o oprávnění <code>drive.file</code>: může vidět a měnit pouze soubory, které sama uloží na váš Drive, nikdy nic jiného. Nedostává vaše jméno, e-mailovou adresu ani žádná jiná data Google. Soubory putují přímo z vašeho prohlížeče do Googlu — nikdy neprocházejí žádným naším serverem ani se na něm neukládají — a nic z vašeho Drive se nepoužívá k reklamě ani analytice ani se s nikým nesdílí." },
+          { t: 'p', html: "Přístup, který Google udělí, se drží jen v paměti otevřené stránky: nikdy se neukládá a zmizí, jakmile kartu zavřete nebo znovu načtete. Přístup KulmanLab můžete kdykoli odebrat v <a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">nastavení účtu Google</a>. Již uložené soubory zůstávají na vašem Drive, kde je spravujete nebo mažete jako jakékoli jiné soubory." },
+          { t: 'p', html: "Používání informací získaných z rozhraní API Google aplikací KulmanLab a jejich předávání jakékoli jiné aplikaci bude v souladu se zásadami <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a>, včetně požadavků na omezené použití (Limited Use)." },
         ],
       },
       {
@@ -2705,10 +2993,10 @@ export const privacyContent: Record<string, PrivacyContent> = {
     title: 'Privatumo politika — KulmanLab',
     desc: 'Kaip KulmanLab tvarko jūsų duomenis: brėžiniai lieka jūsų įrenginyje, jokių paskyrų. Google Analytics anoniminei naudojimo statistikai; programoje rodoma reklama per Google AdSense.',
     heading: 'Privatumo politika',
-    updated: "Paskutinį kartą atnaujinta: 2026 m. spalio 5 d.",
+    updated: "Paskutinį kartą atnaujinta: 2026 m. gruodžio 16 d.",
     summaryHeading: 'Trumpai',
     summary: [
-      'Jūsų brėžiniai saugomi jūsų naršyklėje ir niekada nepalieka jūsų įrenginio. Visas jūsų darbas priklauso jums.',
+      'Jūsų brėžiniai saugomi jūsų naršyklėje ir lieka jūsų įrenginyje, nebent patys nuspręsite juos įrašyti į savo Google Drive. Visas jūsų darbas priklauso jums.',
       'Nėra paskyrų, registracijos ir el. pašto. Mes nežinome, kas jūs esate.',
       'Naudojame Google Analytics apsilankymams skaičiuoti ir suprasti, kurios funkcijos naudojamos. Ji niekada nemato jūsų brėžinių turinio.',
       "Programa praneša apie strigimus ir klaidas Sentry, kad jas būtų galima ištaisyti. Ataskaitose yra klaida, naršyklė ir programos versija — niekada jūsų brėžiniai, failų pavadinimai ar kas nors, kas jus identifikuoja.",
@@ -2718,8 +3006,17 @@ export const privacyContent: Record<string, PrivacyContent> = {
       {
         h: 'Jūsų brėžiniai lieka jūsų įrenginyje',
         blocks: [
-          { t: 'p', html: "Viskas, ką nubraižote KulmanLab CAD, išsaugoma jūsų naršyklės vietinėje saugykloje (IndexedDB) jūsų pačių įrenginyje. Brėžiniai niekada neįkeliami, neperduodami ir nesaugomi jokiame serveryje. Po pirmojo įkėlimo programa veikia visiškai neprisijungus — atverti, redaguoti ar išsaugoti failų serveris nereikalingas." },
+          { t: 'p', html: "Viskas, ką nubraižote KulmanLab CAD, išsaugoma jūsų naršyklės vietinėje saugykloje (IndexedDB) jūsų pačių įrenginyje. Brėžiniai niekada neįkeliami į jokį mūsų serverį — jūsų įrenginį jie palieka tik tada, kai juos įrašote į savo Google Drive, kaip aprašyta toliau. Po pirmojo įkėlimo programa veikia visiškai neprisijungus — atverti, redaguoti ar išsaugoti failų serveris nereikalingas." },
           { t: 'p', html: 'Kadangi jūsų failai egzistuoja tik jūsų naršyklėje, jūs visiškai juos valdote. Atskirus brėžinius galite ištrinti <a href="/lt/docs/commands/file-manager/">Failų tvarkytuvės skydelyje</a>, viską ištrinti iš karto komanda <a href="/lt/docs/commands/wipestorage/">wipestorage</a> arba išvalyti svetainės duomenis naršyklės nustatymuose. Mes negalime pasiekti, atkurti ar ištrinti jūsų failų už jus — jų niekada neturime.' },
+        ],
+      },
+      {
+        h: "Google Drive",
+        blocks: [
+          { t: 'p', html: "Įrašymas į <strong>Google Drive</strong> yra neprivalomas. Jei Eksporto tvarkyklėje pasirinksite Google Drive, programa įrašys tą eksportą į KulmanLab aplanką jūsų pačių Google Drive. Į Google Drive nieko nesiunčiama, kol to nepasirenkate, o pirmą kartą Google paprašys prisijungti ir leisti prieigą." },
+          { t: 'p', html: "Programa prašo Google tik <code>drive.file</code> leidimo: ji gali matyti ir keisti tik tuos failus, kuriuos pati įrašo į jūsų Drive, niekada nieko kito jame. Ji negauna jūsų vardo, el. pašto adreso ar kitų Google duomenų. Failai keliauja tiesiai iš jūsų naršyklės į Google — jie niekada nepereina per jokį mūsų serverį ir nėra jame saugomi — ir niekas iš jūsų Drive nenaudojama reklamai ar analitikai ir su niekuo nebendrinama." },
+          { t: 'p', html: "Google suteikta prieiga laikoma tik atidaryto puslapio atmintyje: ji niekada neįrašoma ir dingsta, kai uždarote ar iš naujo įkeliate skirtuką. KulmanLab prieigą bet kada galite atšaukti <a href=\"https://myaccount.google.com/permissions\" target=\"_blank\" rel=\"noopener\">Google paskyros nustatymuose</a>. Jau įrašyti failai lieka jūsų Drive, kur juos tvarkote ar ištrinate kaip bet kuriuos kitus failus." },
+          { t: 'p', html: "KulmanLab iš Google API gautos informacijos naudojimas ir perdavimas bet kuriai kitai programai atitiks <a href=\"https://developers.google.com/terms/api-services-user-data-policy\" target=\"_blank\" rel=\"noopener\">Google API Services User Data Policy</a>, įskaitant ribotojo naudojimo (Limited Use) reikalavimus." },
         ],
       },
       {
