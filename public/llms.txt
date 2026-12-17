@@ -7,7 +7,6 @@
 - App: https://app.kulmanlab.com
 - Landing page: https://kulmanlab.com
 - Docs: https://kulmanlab.com/docs/
-- Changelog: https://kulmanlab.com/changelog/
 - Blog: https://kulmanlab.com/blog/ (English only)
 - FAQ: https://kulmanlab.com/faq/
 - About: https://kulmanlab.com/about/
@@ -20,7 +19,6 @@
 
 - Landing page (DE): https://kulmanlab.com/de/
 - Docs (DE): https://kulmanlab.com/de/docs/
-- Changelog (DE): https://kulmanlab.com/de/changelog/
 - FAQ (DE): https://kulmanlab.com/de/faq/
 - About (DE): https://kulmanlab.com/de/about/
 - Privacy (DE): https://kulmanlab.com/de/privacy/
@@ -29,7 +27,6 @@
 
 - Landing page (ES): https://kulmanlab.com/es/
 - Docs (ES): https://kulmanlab.com/es/docs/
-- Changelog (ES): https://kulmanlab.com/es/changelog/
 - FAQ (ES): https://kulmanlab.com/es/faq/
 - About (ES): https://kulmanlab.com/es/about/
 - Privacy (ES): https://kulmanlab.com/es/privacy/
@@ -38,7 +35,6 @@
 
 - Landing page (FR): https://kulmanlab.com/fr/
 - Docs (FR): https://kulmanlab.com/fr/docs/
-- Changelog (FR): https://kulmanlab.com/fr/changelog/
 - FAQ (FR): https://kulmanlab.com/fr/faq/
 - About (FR): https://kulmanlab.com/fr/about/
 - Privacy (FR): https://kulmanlab.com/fr/privacy/
@@ -47,7 +43,6 @@
 
 - Landing page (IT): https://kulmanlab.com/it/
 - Docs (IT): https://kulmanlab.com/it/docs/
-- Changelog (IT): https://kulmanlab.com/it/changelog/
 - FAQ (IT): https://kulmanlab.com/it/faq/
 - About (IT): https://kulmanlab.com/it/about/
 - Privacy (IT): https://kulmanlab.com/it/privacy/
@@ -56,7 +51,6 @@
 
 - Landing page (PT): https://kulmanlab.com/pt/
 - Docs (PT): https://kulmanlab.com/pt/docs/
-- Changelog (PT): https://kulmanlab.com/pt/changelog/
 - FAQ (PT): https://kulmanlab.com/pt/faq/
 - About (PT): https://kulmanlab.com/pt/about/
 - Privacy (PT): https://kulmanlab.com/pt/privacy/
@@ -65,7 +59,6 @@
 
 - Landing page (UK): https://kulmanlab.com/uk/
 - Docs (UK): https://kulmanlab.com/uk/docs/
-- Changelog (UK): https://kulmanlab.com/uk/changelog/
 - FAQ (UK): https://kulmanlab.com/uk/faq/
 - About (UK): https://kulmanlab.com/uk/about/
 - Privacy (UK): https://kulmanlab.com/uk/privacy/
@@ -74,7 +67,6 @@
 
 - Landing page (TR): https://kulmanlab.com/tr/
 - Docs (TR): https://kulmanlab.com/tr/docs/
-- Changelog (TR): https://kulmanlab.com/tr/changelog/
 - FAQ (TR): https://kulmanlab.com/tr/faq/
 - About (TR): https://kulmanlab.com/tr/about/
 - Privacy (TR): https://kulmanlab.com/tr/privacy/
@@ -83,7 +75,6 @@
 
 - Landing page (ID): https://kulmanlab.com/id/
 - Docs (ID): https://kulmanlab.com/id/docs/
-- Changelog (ID): https://kulmanlab.com/id/changelog/
 - FAQ (ID): https://kulmanlab.com/id/faq/
 - About (ID): https://kulmanlab.com/id/about/
 - Privacy (ID): https://kulmanlab.com/id/privacy/
@@ -92,7 +83,6 @@
 
 - Landing page (AR): https://kulmanlab.com/ar/
 - Docs (AR): https://kulmanlab.com/ar/docs/
-- Changelog (AR): https://kulmanlab.com/ar/changelog/
 - FAQ (AR): https://kulmanlab.com/ar/faq/
 - About (AR): https://kulmanlab.com/ar/about/
 - Privacy (AR): https://kulmanlab.com/ar/privacy/
@@ -101,7 +91,6 @@
 
 - Landing page (HI): https://kulmanlab.com/hi/
 - Docs (HI): https://kulmanlab.com/hi/docs/
-- Changelog (HI): https://kulmanlab.com/hi/changelog/
 - FAQ (HI): https://kulmanlab.com/hi/faq/
 - About (HI): https://kulmanlab.com/hi/about/
 - Privacy (HI): https://kulmanlab.com/hi/privacy/
@@ -110,7 +99,6 @@
 
 - Landing page (JA): https://kulmanlab.com/ja/
 - Docs (JA): https://kulmanlab.com/ja/docs/
-- Changelog (JA): https://kulmanlab.com/ja/changelog/
 - FAQ (JA): https://kulmanlab.com/ja/faq/
 - About (JA): https://kulmanlab.com/ja/about/
 - Privacy (JA): https://kulmanlab.com/ja/privacy/
@@ -119,7 +107,6 @@
 
 - Landing page (ZH): https://kulmanlab.com/zh/
 - Docs (ZH): https://kulmanlab.com/zh/docs/
-- Changelog (ZH): https://kulmanlab.com/zh/changelog/
 - FAQ (ZH): https://kulmanlab.com/zh/faq/
 - About (ZH): https://kulmanlab.com/zh/about/
 - Privacy (ZH): https://kulmanlab.com/zh/privacy/
@@ -128,7 +115,6 @@
 
 - Landing page (PL): https://kulmanlab.com/pl/
 - Docs (PL): https://kulmanlab.com/pl/docs/
-- Changelog (PL): https://kulmanlab.com/pl/changelog/
 - FAQ (PL): https://kulmanlab.com/pl/faq/
 - About (PL): https://kulmanlab.com/pl/about/
 - Privacy (PL): https://kulmanlab.com/pl/privacy/
@@ -137,7 +123,6 @@
 
 - Landing page (KO): https://kulmanlab.com/ko/
 - Docs (KO): https://kulmanlab.com/ko/docs/
-- Changelog (KO): https://kulmanlab.com/ko/changelog/
 - FAQ (KO): https://kulmanlab.com/ko/faq/
 - About (KO): https://kulmanlab.com/ko/about/
 - Privacy (KO): https://kulmanlab.com/ko/privacy/
@@ -146,7 +131,6 @@
 
 - Landing page (VI): https://kulmanlab.com/vi/
 - Docs (VI): https://kulmanlab.com/vi/docs/
-- Changelog (VI): https://kulmanlab.com/vi/changelog/
 - FAQ (VI): https://kulmanlab.com/vi/faq/
 - About (VI): https://kulmanlab.com/vi/about/
 - Privacy (VI): https://kulmanlab.com/vi/privacy/
@@ -155,7 +139,6 @@
 
 - Landing page (BN): https://kulmanlab.com/bn/
 - Docs (BN): https://kulmanlab.com/bn/docs/
-- Changelog (BN): https://kulmanlab.com/bn/changelog/
 - FAQ (BN): https://kulmanlab.com/bn/faq/
 - About (BN): https://kulmanlab.com/bn/about/
 - Privacy (BN): https://kulmanlab.com/bn/privacy/
@@ -164,7 +147,6 @@
 
 - Landing page (SW): https://kulmanlab.com/sw/
 - Docs (SW): https://kulmanlab.com/sw/docs/
-- Changelog (SW): https://kulmanlab.com/sw/changelog/
 - FAQ (SW): https://kulmanlab.com/sw/faq/
 - About (SW): https://kulmanlab.com/sw/about/
 - Privacy (SW): https://kulmanlab.com/sw/privacy/
@@ -173,7 +155,6 @@
 
 - Landing page (TH): https://kulmanlab.com/th/
 - Docs (TH): https://kulmanlab.com/th/docs/
-- Changelog (TH): https://kulmanlab.com/th/changelog/
 - FAQ (TH): https://kulmanlab.com/th/faq/
 - About (TH): https://kulmanlab.com/th/about/
 - Privacy (TH): https://kulmanlab.com/th/privacy/
@@ -182,7 +163,6 @@
 
 - Landing page (MS): https://kulmanlab.com/ms/
 - Docs (MS): https://kulmanlab.com/ms/docs/
-- Changelog (MS): https://kulmanlab.com/ms/changelog/
 - FAQ (MS): https://kulmanlab.com/ms/faq/
 - About (MS): https://kulmanlab.com/ms/about/
 - Privacy (MS): https://kulmanlab.com/ms/privacy/
@@ -191,7 +171,6 @@
 
 - Landing page (UR): https://kulmanlab.com/ur/
 - Docs (UR): https://kulmanlab.com/ur/docs/
-- Changelog (UR): https://kulmanlab.com/ur/changelog/
 - FAQ (UR): https://kulmanlab.com/ur/faq/
 - About (UR): https://kulmanlab.com/ur/about/
 - Privacy (UR): https://kulmanlab.com/ur/privacy/
@@ -200,7 +179,6 @@
 
 - Landing page (EL): https://kulmanlab.com/el/
 - Docs (EL): https://kulmanlab.com/el/docs/
-- Changelog (EL): https://kulmanlab.com/el/changelog/
 - FAQ (EL): https://kulmanlab.com/el/faq/
 - About (EL): https://kulmanlab.com/el/about/
 - Privacy (EL): https://kulmanlab.com/el/privacy/
@@ -209,7 +187,6 @@
 
 - Landing page (PA): https://kulmanlab.com/pa/
 - Docs (PA): https://kulmanlab.com/pa/docs/
-- Changelog (PA): https://kulmanlab.com/pa/changelog/
 - FAQ (PA): https://kulmanlab.com/pa/faq/
 - About (PA): https://kulmanlab.com/pa/about/
 - Privacy (PA): https://kulmanlab.com/pa/privacy/
@@ -218,7 +195,6 @@
 
 - Landing page (SV): https://kulmanlab.com/sv/
 - Docs (SV): https://kulmanlab.com/sv/docs/
-- Changelog (SV): https://kulmanlab.com/sv/changelog/
 - FAQ (SV): https://kulmanlab.com/sv/faq/
 - About (SV): https://kulmanlab.com/sv/about/
 - Privacy (SV): https://kulmanlab.com/sv/privacy/
@@ -227,7 +203,6 @@
 
 - Landing page (TL): https://kulmanlab.com/tl/
 - Docs (TL): https://kulmanlab.com/tl/docs/
-- Changelog (TL): https://kulmanlab.com/tl/changelog/
 - FAQ (TL): https://kulmanlab.com/tl/faq/
 - About (TL): https://kulmanlab.com/tl/about/
 - Privacy (TL): https://kulmanlab.com/tl/privacy/
@@ -236,7 +211,6 @@
 
 - Landing page (NL): https://kulmanlab.com/nl/
 - Docs (NL): https://kulmanlab.com/nl/docs/
-- Changelog (NL): https://kulmanlab.com/nl/changelog/
 - FAQ (NL): https://kulmanlab.com/nl/faq/
 - About (NL): https://kulmanlab.com/nl/about/
 - Privacy (NL): https://kulmanlab.com/nl/privacy/
@@ -245,7 +219,6 @@
 
 - Landing page (HE): https://kulmanlab.com/he/
 - Docs (HE): https://kulmanlab.com/he/docs/
-- Changelog (HE): https://kulmanlab.com/he/changelog/
 - FAQ (HE): https://kulmanlab.com/he/faq/
 - About (HE): https://kulmanlab.com/he/about/
 - Privacy (HE): https://kulmanlab.com/he/privacy/
@@ -254,7 +227,6 @@
 
 - Landing page (HA): https://kulmanlab.com/ha/
 - Docs (HA): https://kulmanlab.com/ha/docs/
-- Changelog (HA): https://kulmanlab.com/ha/changelog/
 - FAQ (HA): https://kulmanlab.com/ha/faq/
 - About (HA): https://kulmanlab.com/ha/about/
 - Privacy (HA): https://kulmanlab.com/ha/privacy/
@@ -413,4 +385,4 @@ KulmanLab collects no drawing data. Your DXF files and canvas state are stored l
 
 ## Release cadence
 
-KulmanLab ships updates continuously — typically every few days. See https://kulmanlab.com/changelog/ for the full release history.
+KulmanLab ships updates continuously — typically every few days.

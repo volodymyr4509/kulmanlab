@@ -4,7 +4,7 @@ import type { Lang } from '../i18n/translations';
 
 interface Props {
   lang?: Lang;
-  page?: 'home' | 'faq' | 'changelog' | 'blog';
+  page?: 'home' | 'faq' | 'blog';
   docsSlug?: string;
   blogSlug?: string;
   blogLangs?: Lang[];
@@ -23,7 +23,6 @@ function hrefFor(code: string): string {
   }
   if (page === 'blog') return `${prefix}/blog/`;
   if (page === 'faq') return `${prefix}/faq/` || '/faq/';
-  if (page === 'changelog') return `${prefix}/changelog/` || '/changelog/';
   return prefix ? `${prefix}/` : '/';
 }
 ---
@@ -104,7 +103,7 @@ function hrefFor(code: string): string {
     if (/^\/(docs|privacy|about|friends|how-to)\b/.test(bare)) {
       return lang === 'en' ? bare : `/${lang}${bare}`;
     }
-    // Standard locale pages (home, faq, changelog)
+    // Standard locale pages (home, faq)
     const suffix = page === 'home' ? '/' : `/${page}/`;
     return lang === 'en' ? suffix : `/${lang}${suffix}`;
   }
