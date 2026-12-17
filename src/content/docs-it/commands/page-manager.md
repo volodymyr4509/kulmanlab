@@ -13,22 +13,24 @@ Il comando `GestorePagine` apre la finestra di dialogo delle impostazioni di pag
 ## Aprire il Page Manager
 
 - Digita `GestorePagine` nel terminale, **oppure**
-- Fai clic destro su una scheda layout in basso e scegli **Page Manager**.
+- Fai clic destro su una scheda layout in basso (o sul canvas mentre sei in quel layout) e scegli **Impostazione pagina**.
 
 ## Impostazioni
 
 | Impostazione | Descrizione |
 |-------------|-------------|
 | **Layout** | A quale layout si applicano le impostazioni |
-| **Formato carta** | Dimensione foglio standard (A4, A3, A2, Lettera, ecc.) |
+| **Formato pagina** | Dimensione foglio standard (A4, A3, A2, Lettera, ecc.) |
 | **Orientamento** | Verticale o Orizzontale |
 | **Scala** | Come le unità di disegno si mappano sulla carta: scegli dall'elenco, oppure digita la tua come tanti mm o pollici = tante unità |
 
-Modificare il formato carta o la scala ridimensiona proporzionalmente tutti i viewport esistenti nel layout in modo che le loro posizioni rimangano corrette.
+Clicca **OK** o premi `Invio` per applicare; **Annulla**, `Esc` o un clic fuori dalla finestra la chiudono senza modifiche.
+
+Cambiare la scala ridimensiona proporzionalmente tutti i viewport esistenti nel layout, che restano nello stesso punto del foglio. Cambiando solo il formato pagina i viewport restano come sono.
 
 ## Note
 
-- PageManager si applica solo ai layout carta. Non è disponibile nello spazio modello.
+- PageManager si applica solo ai layout carta. Eseguito dallo spazio Modello, si apre sul primo layout; scegline un altro nella riga **Layout**.
 - Passare tra Model e un layout termina il comando in corso, come Esc, perché i suoi punti appartengono allo spazio in cui è iniziato.
 - Per aggiungere un nuovo layout, clicca il pulsante **+** nella barra delle schede in basso.
 - Per rinominare o eliminare un layout, fai clic destro sulla sua scheda.

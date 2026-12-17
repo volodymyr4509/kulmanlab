@@ -19,13 +19,15 @@ Tệp mới được tạo bắt đầu với:
 
 - **Không có thực thể** nào trên canvas.
 - **Một lớp mặc định** có tên `0` với màu trắng và kiểu đường `Continuous`.
+- **Một tab layout**, `layout1`, là tờ A4 với một viewport.
 - **Tên tệp được tạo**, `kulman.dxf` — hoặc `kulman (2).dxf`, `kulman (3).dxf`, … nếu tên đó đã được dùng.
 
+Lớp, màu, kiểu đường, độ dày nét và các kiểu hiện hành trở về mặc định, bất kể bản vẽ trước đã dùng gì.
 Tệp được lưu vào bộ nhớ trình duyệt tự động, xuất hiện trong [File Manager](../file-manager/), và có thể được [đổi tên](../file-manager/#đổi-tên-một-tệp) bất cứ lúc nào.
 
-## Cảnh báo — công việc chưa lưu bị xóa
+## Bản vẽ trước được giữ lại
 
-Nhấp **New File** xóa tất cả thực thể trên canvas hiện tại mà không có cảnh báo. Nếu bạn muốn giữ bản vẽ hiện tại, hãy [Export Manager](../export-manager/) nó trước.
+**New File** xóa canvas mà không hỏi, nhưng không mất gì: bản vẽ đang mở đã được lưu trong bộ nhớ trình duyệt và có thể mở lại từ [File Manager](../file-manager/). Hãy [xuất](../export-manager/) nó để giữ một bản bên ngoài trình duyệt.
 
 ## Khi nào dùng New File vs Import
 

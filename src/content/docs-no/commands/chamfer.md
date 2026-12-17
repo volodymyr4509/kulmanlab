@@ -48,8 +48,8 @@ Et buesegment i en polylinje velges aldri for fasing — bare rette segmenter te
 
 ## Hva kommandoen oppretter
 
-- Den første entitetens endepunkt (eller polylinje-hjørne) nærmest skjæringspunktet flyttes til punkt **T1**, plassert d1 langs den første entiteten fra skjæringspunktet.
-- Den andre entitetens endepunkt (eller polylinje-hjørne) nærmest skjæringspunktet flyttes til punkt **T2**, plassert d2 langs den andre entiteten fra skjæringspunktet.
+- Den første entitetens endepunkt (eller polylinje-hjørne) på motsatt side av skjæringspunktet fra klikket ditt — det nærmeste når entitetene ikke krysser — flyttes til punkt **T1**, plassert d1 langs den første entiteten fra skjæringspunktet.
+- Den andre entitetens endepunkt (eller polylinje-hjørne), valgt på samme måte, flyttes til punkt **T2**, plassert d2 langs den andre entiteten fra skjæringspunktet.
 - En ny Line-entitet settes inn fra **T1** til **T2**.
 
 Den innsatte linjen arver gjeldende lineweight-, farge-, lag- og linetype-innstillinger.
@@ -60,7 +60,7 @@ Den innsatte linjen arver gjeldende lineweight-, farge-, lag- og linetype-innsti
 |-----|--------|
 | `0`–`9`, `.` | Legg til siffer i gjeldende avstandsverdi |
 | `Backspace` | Slett sist skrevne tegn |
-| `Enter` | Bekreft den inntastede avstanden og gå videre |
+| `Enter` / `Space` | Bekreft den inntastede avstanden og gå videre |
 | `Escape` | Avbryt og tilbakestill |
 
 ## Støttede entiteter

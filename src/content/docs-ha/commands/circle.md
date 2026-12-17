@@ -48,7 +48,7 @@ Bayan an sanya tsakiya, rubuta yana nan take gina ƙimar radius:
 | `Backspace` | Share tsohon harafi na ƙarshe da aka rubuta |
 | `Enter` | Sanya da'ira a radius da aka rubuta |
 
-Ana nuna ƙimar da aka tara a tambayar tashar umarni (misali `enter radius of circle: 25`). Preview yana sabuntawa don nuna radius da aka rubuta yayin da mai nuni ke sarrafa shugabancin alamar layin radius.
+Ana nuna ƙimar da aka tara a tambayar tashar umarni (bayan `Shigar da radiyas ko [Diamita=kashe]:`). Preview yana sabuntawa don nuna radius da aka rubuta yayin da mai nuni ke sarrafa shugabancin alamar layin radius.
 
 ## Wasu hanyoyin zana da'ira
 
@@ -65,12 +65,12 @@ Za ka kuma iya zaɓar hanyar daga kibiyar da ke kan maɓallin **Circle**, ko ta 
 
 | Maɓalli | Aiki |
 |-----|--------|
-| `0`–`9`, `.`, `-` | Fara shigar da daidaitawar X (mataki na tsakiya), ko lamba na radius (mataki na radius) |
+| `0`–`9`, `.`, `-` | Fara shigar da daidaitawar X (zaɓen wurare), ko lamba na radius (tambayar radius; ba `-`) |
 | `,` | Kulle X ka koma shigar da Y (mataki na tsakiya) |
 | `2P`, `3P` | Sauya zuwa hanyar Ɗigo 2 ko Ɗigo 3 (tambaya ta farko) |
 | `D` | Bayar da diamita maimakon radius (tambayar radius) |
 | `Backspace` | Share tsohon harafi na ƙarshe da aka rubuta |
-| `Enter` | Tabbatar da daidaitawa ko radius da aka rubuta |
+| `Enter` / `Space` | Tabbatar da daidaitawa ko radius da aka rubuta |
 | `Escape` | Soke ka sake saita |
 
 ## Gyaran grip — sake girman radius
@@ -105,6 +105,8 @@ Dukkan grips na cardinal huɗu suna aiki iri ɗaya — sabon radius yana daidai 
 | [Mirror](../mirror/) | Yana yin madubi na tsakiya a kan axis na madubi; radius ba ya canzawa |
 | [Scale](../scale/) | Yana canza girman matsayin tsakiya kuma yana ninka radius da abin da aka canza girmarsa |
 | [Offset](../offset/) | Yana ƙirƙirar da'ira concentric a babban ko ƙaramin radius |
+| [Yanke](../trim/) | Yana yanke wani ɓangare na da'ira tsakanin mahaɗa, ya bar baka |
+| [Zagaye](../fillet/) | Yana haɗa da'ira da wani abu ta baka mai taɓawa |
 | [Delete](../delete/) | Yana cire da'ira |
 
 ## Abubuwan
@@ -117,7 +119,7 @@ Dukkan grips na cardinal huɗu suna aiki iri ɗaya — sabon radius yana daidai 
 | Layer | `0` | Sanya layer |
 | Nauʼin layi | ByLayer | Tsarin nauʼin layi mai suna |
 | Girman nauʼin layi | 1 | Abin da aka canza girman tsarin nauʼin layi |
-| Kauri | 0 | Kaurin extrusion |
+| Kaurin layi | ByLayer | Faɗin layi a allo da wajen bugawa |
 
 **Geometry**
 
@@ -134,9 +136,9 @@ Dukkan grips na cardinal huɗu suna aiki iri ɗaya — sabon radius yana daidai 
 | Yadda ake zanawa | Tsakiya + radius | Tabo uku a kan curve, ko [wasu hanyoyi](../arc/) |
 | Shigarwar rubutu | Radius ko diamita | Kusurwa, tsawon chord, radius ko alkibla, bisa ga hanyar |
 | Grip na sake girma | Tabo 4 na cardinal | Tabo na farko da ƙarshe (kusurwa + radius) |
-| Girma-girma | Radius: [Dim Radius](../dim-radius/) · Diameter: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
+| Girma-girma | Radius: [Dim Radius](../dim-radius/) · Diameter: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) · [Dim Diameter](../dim-diameter/) |
 | Mafi kyau don | Ramuka cikakke, da'irar bolt, fasaloli masu zagaye | Fillets, curves na sashi, hanyoyi masu lanƙwasa |
 
 ## DXF — Abin CIRCLE
 
-Ana ajiye da'irori a matsayin abubuwan `CIRCLE` a fayil ɗin DXF. Daidaitawar tsakiya, radius, launi, layer, nauʼin layi, girman nauʼin layi, da kauri duka suna juyawa ba tare da asara ba. Kowace manhaja mai dacewa da DXF tana karanta waɗannan a matsayin da'irori na yau da kullum.
+Ana ajiye da'irori a matsayin abubuwan `CIRCLE` a fayil ɗin DXF. Daidaitawar tsakiya, radius, launi, layer, nauʼin layi, girman nauʼin layi, da kaurin layi duka suna juyawa ba tare da asara ba. Kowace manhaja mai dacewa da DXF tana karanta waɗannan a matsayin da'irori na yau da kullum.

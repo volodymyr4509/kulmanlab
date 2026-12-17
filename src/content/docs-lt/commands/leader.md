@@ -81,14 +81,6 @@ Kol atidarytas teksto redaktorius, galioja jo klavišai — žr. [Teksto redakto
 
 | Klavišas | Veiksmas |
 |----------|----------|
-| Spausdinamas simbolis | Įterpia žymeklio vietoje |
-| `←` / `→` | Perkelia žymeklį |
-| `Backspace` | Ištrina kairėje |
-| `Delete` | Ištrina dešinėje |
-| `Enter` | Padeda išnašą |
-
-| Klavišas | Veiksmas |
-|----------|----------|
 | `Escape` | Atšaukia komandą (taškų fazėse) arba patvirtina užrašą (teksto redaktoriuje) |
 
 ## Esamos išnašos redagavimas
@@ -105,4 +97,4 @@ Pilną nuorodą žr. [Teksto redaktorius — išplėstinis režimas](../../inter
 
 ## DXF suderinamumas
 
-KulmanLab skaito ir rašo `MLEADER` objektus ir jų įvardytus `MLEADERSTYLE` įrašus. Rodyklės, šakos, lentynėlės geometrija, teksto turinys ir formatavimas, prijungimas, pasukimas, rėmelis ir susietas stilius išsaugomi ten, kur DXF tai palaiko.
+KulmanLab skaito ir rašo `MULTILEADER` objektus ir įvardytus `MLEADERSTYLE` įrašus. Rodyklės, šakos, lentynėlės geometrija, teksto turinys ir formatavimas, prijungimas, pasukimas ir rėmelis išsaugomi, kiek tai palaiko DXF. Išnaša nėra susieta su įvardytu stiliumi: eksportuotos išnašos nurodo `Standard`.

@@ -18,18 +18,18 @@ Två sätt att köra det, samma mönster som [Delete](../delete/):
 
 **Markera först, sedan explodera** — den snabbaste vägen:
 
-1. Markera en eller flera polylinjer på ritytan.
+1. Markera en eller flera polylinjer eller blockreferenser på ritytan.
 2. Skriv `DelaUpp` i terminalen, eller välj **Explode** i rullgardinsmenyn i panelen Edit.
 
-De markerade polylinjerna exploderas omedelbart — inget separat bekräftelsesteg, eftersom något redan är markerat.
+De markerade polylinjerna och blockreferenserna exploderas omedelbart — inget separat bekräftelsesteg, eftersom något redan är markerat.
 
 **Aktivera, sedan markera**:
 
 1. Skriv `DelaUpp` eller välj **Explode** i rullgardinsmenyn när inget är markerat.
 2. **Markera polylinjer eller blockreferenser** — klicka för att växla, eller dra för att markera ett område.
-3. Tryck på **Enter** eller **Mellanslag** för att bekräfta och explodera de markerade polylinjerna.
+3. Tryck på **Enter** eller **Mellanslag** för att bekräfta och explodera markeringen.
 
-Under markeringen tas bara polylinjer och blockreferenser med — ett klick på en Line, Circle eller någon annan entitet gör ingenting, och en områdesdragning ignorerar allt annat inuti eller som korsar den.
+Under markeringen tas bara polylinjer och blockreferenser med — ett klick på en Line, Circle eller någon annan entitet rapporterar bara `Kan inte dela upp det här objektet`, och en områdesdragning ignorerar allt annat inuti eller som korsar den.
 
 ## Vad som kommer ut
 
@@ -48,7 +48,7 @@ Explosionen kan ångras i ett enda steg med [Undo](../undo/), precis som all ann
 
 | Metod | Beteende |
 |-------|----------|
-| **Klick** | Lägger till eller tar bort polylinjen eller blockreferensen under markören ur markeringen; ett klick på en annan entitet gör ingenting |
+| **Klick** | Lägger till eller tar bort polylinjen eller blockreferensen under markören ur markeringen; ett klick på en annan entitet markerar ingenting |
 | **Dra åt höger** (strikt) | Markerar bara polylinjer och blockreferenser helt inuti rutan |
 | **Dra åt vänster** (korsande) | Markerar polylinjer och blockreferenser som skär rutans kant |
 | **Enter** / **Space** | Bekräftar och delar upp markeringen |

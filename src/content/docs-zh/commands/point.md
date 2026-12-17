@@ -17,7 +17,7 @@ order: 11
    该按钮上的箭头（或按住按钮）还会列出 [Point Divide](../point-divide/) 和 [Point Interval](../point-interval/)。按钮随后会显示你选择的那一项，单击即启动它，直到页面重新加载。
 
 2. 在点要放置的位置**单击**，或输入 `X,Y` 并按 **Enter** 指定精确位置。每次指定都会放置一个点，命令行会记录其坐标；命令保持活动以放置下一个。
-3. 或者从[矢量图钉](../../interface/vector-pins/)锁定一个方向并输入距离——点会恰好落在沿该方向相应距离处。
+3. 或者从[追踪点](../../interface/vector-pins/)锁定一个方向并输入距离——点会恰好落在沿该方向相应距离处。
 4. 按 **Enter**、**Space** 或 **Escape** 结束。Enter 和 Space 仅在没有正在输入内容时才会结束。
 
 ## 点的外观
@@ -36,4 +36,4 @@ order: 11
 
 ---
 
-*相关：相同的坐标输入见 [Line](../line/)，沿某方向按固定距离放置点见 [Vector Pins](../../interface/vector-pins/)。*
+*相关：相同的坐标输入见 [Line](../line/)，沿某方向按固定距离放置点见 [对象捕捉追踪](../../interface/vector-pins/)。*

@@ -12,7 +12,7 @@ order: 9
 
 ## Hur man aktiverar
 
-Klicka på **Dimension Angular**-knappen i verktygsfältet i Anteckningar-panelen, eller skriv `MåttVinkel` i terminalen.
+Klicka på **Dimension Angular**-knappen i verktygsfältet i Anteckningar-panelen, eller skriv `MåttVinkel` (eller `dan`) i terminalen.
 
 ## Tre inmatningslägen
 
@@ -46,7 +46,7 @@ Parallella linjer kan inte bilda ett vinkelmått; kommandot ignorerar det andra 
 ## Beteendedetaljer
 
 - Måttbågen ritas alltid på den sida av hörnpunkten där du placerar den — flytta markören över hörnpunkten för att växla till den supplementära vinkeln.
-- Den uppmätta vinkeln visas i grader och uppdateras live medan du flyttar markören under placeringen.
+- Den uppmätta vinkeln skrivs i aktuell stils vinkelenhetsformat (decimalgrader som standard) och uppdateras live medan du flyttar markören under placeringen.
 - Den resulterande annotationen är en fullständig `MåttVinkel`-entitet lagrad på det aktuella lagret. Dess utseendeegenskaper (pilstorlek, texthöjd, hjälplinjelängd) kan justeras i Properties-panelen.
 - Vinkelmått exporteras till både JSON och DXF, och skrivs i DXF som vanliga `DIMENSION`-objekt.
 

@@ -1,6 +1,6 @@
 ---
 title: Font Manager — Upload og Administrer Egne TTF-skrifttyper
-description: Font Manager-kommandoen åbner en dialog til at gennemse, forhåndsvise og vælge skrifttyper, og til at uploade egne .ttf-filer. Uploadede skrifttyper gemmes i browseren og indlejres med navn i DXF-eksporter.
+description: Font Manager-kommandoen åbner en dialog til at gennemse og forhåndsvise skrifttyper, og til at uploade egne .ttf-filer. Uploadede skrifttyper gemmes i browseren og indlejres med navn i DXF-eksporter.
 keywords: [font manager, brugerdefineret skrifttype CAD, upload ttf, brugerdefineret skrifttype CAD, google fonts CAD, tekstskrift CAD, kulmanlab]
 group: style
 order: 2
@@ -8,7 +8,7 @@ order: 2
 
 # Font Manager
 
-Kommandoen `Skrifttypestyring` åbner en dialog til at gennemse og vælge skrifttyper, og til at uploade dine egne `.ttf`-filer til brug i [Text](../text/)- og [Multileader](../leader/)-entiteter.
+Kommandoen `Skrifttypestyring` åbner en dialog til at gennemse og forhåndsvise skrifttyper, og til at uploade dine egne `.ttf`-filer til brug i [Text](../text/)- og [Multileader](../leader/)-entiteter. For at anvende en skrifttype skal du bruge rullelisten Font i [teksteditoren](../../interface/text-editor/) eller en [TextStyle](../text-style/).
 
 ## Åbne Font Manager
 
@@ -22,13 +22,13 @@ Kommandoen `Skrifttypestyring` åbner en dialog til at gennemse og vælge skrift
 | **Default** | Den indbyggede grotesk-skrift — altid tilgængelig |
 | **User** | Dine egne uploadede `.ttf`-skrifttyper (vises kun når du har tilføjet én) |
 | **Free** | 15 medfølgende Google Fonts (EB Garamond, Fira Code, Inter, Lato, Merriweather, Montserrat, Nunito, Open Sans, Oswald, Playfair Display, Poppins, Raleway, Roboto, Roboto Condensed, Source Code Pro) |
-| **System** | Almindelige OS-skrifttyper (Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
+| **System** | Almindelige OS-skrifttyper (Arial, Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
 
 Klik en hvilken som helst skrifttype i listen for at forhåndsvise den til højre — navn, alfabetprøve, et pangram og cifre.
 
 ## Uploade en brugerdefineret skrifttype
 
-1. Klik **Add Font** i dialogens fodtekst (eller skriv [`SkrifttypeTilføj`](../font-add/) i terminalen for at åbne filvælgeren direkte).
+1. Klik **Tilføj .ttf-fil** i dialogens fodtekst (eller skriv [`SkrifttypeTilføj`](../font-add/) i terminalen for at åbne filvælgeren direkte).
 2. Vælg en `.ttf`-fil. Kun TrueType-skrifttyper understøttes — `.otf` og `.woff`/`.woff2` understøttes ikke.
 3. Filnavnet (uden filtypen) bliver skrifttypens navn i **User**-gruppen. For eksempel tilføjer upload af `MyFont.ttf` en skrifttype ved navn `MyFont`.
 

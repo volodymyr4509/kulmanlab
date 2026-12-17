@@ -44,7 +44,7 @@ Užuot spustelėję antrą kampą, iškart po pirmo kampo paspauskite `M`, kad p
 3. **Judinkite žymeklį** aplink pirmą kampą — stačiakampis gyvai rodomas tame iš keturių kvadrantų (aukštyn-kairėn, aukštyn-dešinėn, žemyn-kairėn, žemyn-dešinėn), virš kurio šiuo metu yra žymeklis.
 4. **Spustelėkite**, kad padėtumėte jį ta kryptimi.
 
-Dar kartą paspauskite `M` krypties pasirinkimo žingsnyje, kad iš naujo įvestumėte plotį ir aukštį, užpildytus tuo, ką ką tik įvedėte.
+Krypties pasirinkimo žingsnyje paspauskite `M`, kad išjungtumėte matmenų įvedimą ir grįžtumėte prie priešingo kampo nurodymo; dar kartą paspauskite `M`, kad iš naujo įvestumėte plotį ir aukštį, užpildytus tuo, ką ką tik įvedėte.
 
 Plotis ir aukštis pamenami iš paskutinio jūsų nurodytų matmenų stačiakampio: abiejuose raginimuose ankstesnė reikšmė pasirodo iš anksto užpildyta ir paruošta patvirtinti **Enter**, arba galite tiesiog pradėti rinkti, kad ją pakeistumėte nauju skaičiumi.
 
@@ -54,8 +54,8 @@ Plotis ir aukštis pamenami iš paskutinio jūsų nurodytų matmenų stačiakamp
 |----------|----------|
 | `0`–`9`, `.`, `-` | Pradeda X koordinatės įvedimą arba (matmenų režime) pločio/aukščio lauką |
 | `,` | Užrakina X ir pereina prie Y įvedimo |
-| `M` | Po pirmo kampo pereina prie matmenų įvedimo; krypties pasirinkimo žingsnyje iš naujo įveda plotį/aukštį |
-| `Enter` | Patvirtina įvestą koordinatę, plotį ar aukštį |
+| `M` | Po pirmo kampo įjungia matmenų įvedimą; paspaudus dar kartą – išjungia |
+| `Enter` / `Space` | Patvirtina įvestą koordinatę, plotį ar aukštį |
 | `Escape` | Atšaukia |
 
 Kraštinės visada horizontalios ir vertikalios — kampo užrakto stačiakampio komandai nėra.
@@ -69,7 +69,7 @@ Pasirinktas stačiakampis rodo rankenėles kiekvienoje viršūnėje ir kiekvieno
 | **Corner** | Kiekviena iš 4 viršūnių | Tempkite, kad perkeltumėte tą viršūnę; dvi gretimos kraštinės išsitempia ją sekdamos — priešingas kampas lieka nekintamas |
 | **Side midpoint** | Kiekvienos iš 4 kraštinių vidurys | Tempkite, kad perkeltumėte abu tos kraštinės galus kartu, išlaikant kraštinės ilgį ir kampą |
 
-Kampo rankenėlės tempimas paverčia stačiakampį nestačiakampiu keturkampiu. Jei reikia tik kito dydžio stačiakampio, tempkite kampą išlaikydami kraštines maždaug ortogonalias arba ištrinkite jį ir nubraižykite naują.
+Kampo rankenėlės tempimas paverčia stačiakampį nestačiakampiu keturkampiu. Norėdami pakeisti stačiakampio dydį ir išlaikyti jį stačiakampį, tempkite kraštinės vidurio tašką tiesiai į išorę arba naudokite [Stretch](../stretch/).
 
 ## Stačiakampių pasirinkimas
 
@@ -94,6 +94,9 @@ Taikomos visos polilinijos redagavimo komandos. Stačiakampis yra uždara polili
 | [Scale](../scale/) | Vienodai keičia visų keturių viršūnių mastelį nuo bazinio taško |
 | [Offset](../offset/) | Sukuria lygiagretų (sumažintą ar padidintą) stačiakampį fiksuotu atstumu |
 | [Trim](../trim/) | Pašalina ruožą tarp dviejų sankirtų, palikdama atvirą poliliniją |
+| [Fillet](../fillet/) | Suapvalina kampą liestiniu lanku |
+| [Chamfer](../chamfer/) | Nusklembia kampą |
+| [Explode](../explode/) | Suskaido stačiakampį į keturias atskiras linijas |
 | [Delete](../delete/) | Pašalina stačiakampį iš brėžinio |
 
 ## Savybės
@@ -108,14 +111,13 @@ Kai stačiakampis pasirinktas, savybių skydelis rodo tuos pačius laukus kaip b
 | Layer | `0` | Sluoksnio priskyrimas |
 | Linetype | ByLayer | Įvardytas linijos tipo raštas |
 | Linetype Scale | 1 | Linijos tipo rašto mastelio daugiklis |
-| Thickness | 0 | Ištempimo storis |
+| Lineweight | ByLayer | Linijos storis ekrane ir spausdinant |
 
 **Geometrija**
 
 | Savybė | Reikšmė |
 |--------|---------|
-| Closed | Stačiakampiui visada `true` |
-| Vertex Count | Nepakeistam stačiakampiui visada `4` |
+| Closed | Naujai nubraižytam stačiakampiui `true` |
 | Vertices | Visų keturių kampų koordinatės |
 
 ## Rectangle, Polyline ir Line
@@ -130,6 +132,6 @@ Kai stačiakampis pasirinktas, savybių skydelis rodo tuos pačius laukus kaip b
 
 ## DXF — LWPOLYLINE objektas
 
-Stačiakampiai saugomi kaip uždaros `LWPOLYLINE` su keturiomis viršūnėmis. Visos savybės — viršūnių koordinatės, spalva, sluoksnis, linijos tipas, linijos tipo mastelis ir storis — keliauja be praradimų.
+Stačiakampiai saugomi kaip uždaros `LWPOLYLINE` su keturiomis viršūnėmis. Visos savybės — viršūnių koordinatės, spalva, sluoksnis, linijos tipas, linijos tipo mastelis ir linijos storis — keliauja be praradimų.
 
 DXF nėra atskiro `RECTANGLE` tipo. Vėl atvėrus failą, figūra pasirodo kaip uždara keturių viršūnių polilinija, o ne stačiakampis. Bet kuri DXF peržiūros programa ar redaktorius, palaikantis `LWPOLYLINE` (LibreCAD, FreeCAD ir kt.), ją parodys teisingai.

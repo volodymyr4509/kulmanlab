@@ -1,6 +1,6 @@
 ---
 title: "Font Manager کمانڈ — کسٹم TTF فونٹس اپ لوڈ اور منظم کریں"
-description: "Font Manager کمانڈ فونٹس براؤز کرنے، پیش نظارہ کرنے، اور منتخب کرنے کے لیے، اور اپنی .ttf فائلیں اپ لوڈ کرنے کے لیے ایک ڈائیلاگ کھولتی ہے۔ اپ لوڈ کردہ فونٹس براؤزر میں محفوظ ہوتے ہیں اور DXF ایکسپورٹس میں نام کے ساتھ ایمبیڈ ہوتے ہیں۔"
+description: "Font Manager کمانڈ فونٹس براؤز کرنے، اور پیش نظارہ کرنے کے لیے، اور اپنی .ttf فائلیں اپ لوڈ کرنے کے لیے ایک ڈائیلاگ کھولتی ہے۔ اپ لوڈ کردہ فونٹس براؤزر میں محفوظ ہوتے ہیں اور DXF ایکسپورٹس میں نام کے ساتھ ایمبیڈ ہوتے ہیں۔"
 keywords: [font manager, کسٹم فونٹ CAD, ttf اپ لوڈ, کسٹم ٹائپ فیس CAD, google fonts CAD, ٹیکسٹ فونٹ CAD, kulmanlab]
 group: style
 order: 2
@@ -8,7 +8,7 @@ order: 2
 
 # Font Manager
 
-`فونٹمدیر` کمانڈ فونٹس براؤز اور منتخب کرنے کے لیے، اور [Text](../text/) اور [Multileader](../leader/) اینٹیٹیز میں استعمال کے لیے اپنی `.ttf` فائلیں اپ لوڈ کرنے کے لیے ایک ڈائیلاگ کھولتی ہے۔
+`فونٹمدیر` کمانڈ فونٹس براؤز اور پیش نظارہ کرنے کے لیے، اور [Text](../text/) اور [Multileader](../leader/) اینٹیٹیز میں استعمال کے لیے اپنی `.ttf` فائلیں اپ لوڈ کرنے کے لیے ایک ڈائیلاگ کھولتی ہے۔ فونٹ لگانے کے لیے [متن ایڈیٹر](../../interface/text-editor/) کی Font فہرست یا [TextStyle](../text-style/) استعمال کریں۔
 
 ## Font Manager کھولنا
 
@@ -22,13 +22,13 @@ order: 2
 | **Default** | بلٹ اِن sans-serif فونٹ — ہمیشہ دستیاب |
 | **User** | آپ کے اپنے اپ لوڈ کردہ `.ttf` فونٹس (صرف اس وقت دکھائے جاتے ہیں جب آپ ایک شامل کریں) |
 | **Free** | 15 بنڈل شدہ Google Fonts (EB Garamond, Fira Code, Inter, Lato, Merriweather, Montserrat, Nunito, Open Sans, Oswald, Playfair Display, Poppins, Raleway, Roboto, Roboto Condensed, Source Code Pro) |
-| **System** | عام OS فونٹس (Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
+| **System** | عام OS فونٹس (Arial, Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
 
 پیش نظارے کے لیے فہرست میں کسی بھی فونٹ پر کلک کریں، جو دائیں جانب دکھایا جائے گا — نام، حروفِ تہجی کا نمونہ، ایک پینگرام، اور ہندسے۔
 
 ## کسٹم فونٹ اپ لوڈ کرنا
 
-1. ڈائیلاگ کے نچلے حصے میں **Add Font** پر کلک کریں (یا فائل منتخب کرنے کا ڈائیلاگ براہ راست کھولنے کے لیے ٹرمینل میں [`فونٹشامل`](../font-add/) ٹائپ کریں)۔
+1. ڈائیلاگ کے نچلے حصے میں **Add .ttf Font File** پر کلک کریں (یا فائل منتخب کرنے کا ڈائیلاگ براہ راست کھولنے کے لیے ٹرمینل میں [`فونٹشامل`](../font-add/) ٹائپ کریں)۔
 2. ایک `.ttf` فائل منتخب کریں۔ صرف TrueType فونٹس کو سپورٹ کیا جاتا ہے — `.otf` اور `.woff`/`.woff2` کو سپورٹ نہیں کیا جاتا۔
 3. فائل کا نام (ایکسٹینشن کے بغیر) **User** گروپ میں فونٹ کا نام بن جاتا ہے۔ مثال کے طور پر، `MyFont.ttf` اپ لوڈ کرنے سے `MyFont` نامی فونٹ شامل ہو جاتا ہے۔
 

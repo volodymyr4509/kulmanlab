@@ -1,6 +1,6 @@
 ---
 title: Font Manager — Przesyłanie i zarządzanie czcionkami TTF
-description: Polecenie Font Manager otwiera okno dialogowe do przeglądania, podglądu i wybierania czcionek oraz przesyłania własnych plików .ttf. Przesłane czcionki są zapisywane w przeglądarce i osadzane pod nazwą w eksportach DXF.
+description: Polecenie Font Manager otwiera okno dialogowe do przeglądania, podglądu czcionek oraz przesyłania własnych plików .ttf. Przesłane czcionki są zapisywane w przeglądarce i osadzane pod nazwą w eksportach DXF.
 keywords: [menedżer czcionek, niestandardowa czcionka CAD, przesyłanie TTF, niestandardowy krój pisma CAD, Google Fonts CAD, czcionka tekstu CAD, kulmanlab]
 group: style
 order: 2
@@ -8,7 +8,7 @@ order: 2
 
 # Font Manager
 
-Polecenie `MenedżerCzcionek` otwiera okno dialogowe do przeglądania i wybierania czcionek oraz przesyłania własnych plików `.ttf` do użycia w elementach [Text](../text/) i [Multileader](../leader/).
+Polecenie `MenedżerCzcionek` otwiera okno dialogowe do przeglądania i podglądu czcionek oraz przesyłania własnych plików `.ttf` do użycia w elementach [Text](../text/) i [Multileader](../leader/). Aby zastosować czcionkę, użyj listy Font w [edytorze tekstu](../../interface/text-editor/) lub [TextStyle](../text-style/).
 
 ## Otwieranie Font Manager
 
@@ -22,13 +22,13 @@ Polecenie `MenedżerCzcionek` otwiera okno dialogowe do przeglądania i wybieran
 | **Default** | Wbudowana czcionka bezszeryfowa — zawsze dostępna |
 | **User** | Twoje własne przesłane czcionki `.ttf` (widoczne dopiero po dodaniu jednej) |
 | **Free** | 15 dołączonych czcionek Google Fonts (EB Garamond, Fira Code, Inter, Lato, Merriweather, Montserrat, Nunito, Open Sans, Oswald, Playfair Display, Poppins, Raleway, Roboto, Roboto Condensed, Source Code Pro) |
-| **System** | Popularne czcionki systemowe (Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
+| **System** | Popularne czcionki systemowe (Arial, Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
 
 Kliknij dowolną czcionkę na liście, aby zobaczyć jej podgląd po prawej stronie — nazwę, próbkę alfabetu, pangram i cyfry.
 
 ## Przesyłanie niestandardowej czcionki
 
-1. Kliknij **Add Font** w stopce okna dialogowego (lub wpisz [`CzcionkaDodaj`](../font-add/) w terminalu, aby bezpośrednio otworzyć okno wyboru pliku).
+1. Kliknij **Dodaj plik .ttf** w stopce okna dialogowego (lub wpisz [`CzcionkaDodaj`](../font-add/) w terminalu, aby bezpośrednio otworzyć okno wyboru pliku).
 2. Wybierz plik `.ttf`. Obsługiwane są tylko czcionki TrueType — `.otf` oraz `.woff`/`.woff2` nie są obsługiwane.
 3. Nazwa pliku (bez rozszerzenia) staje się nazwą czcionki w grupie **User**. Na przykład przesłanie `MyFont.ttf` dodaje czcionkę o nazwie `MyFont`.
 

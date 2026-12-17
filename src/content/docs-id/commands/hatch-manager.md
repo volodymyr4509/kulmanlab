@@ -1,6 +1,6 @@
 ---
 title: Perintah Hatch Manager — Jelajahi dan Unggah Pola .pat
-description: Perintah Hatch Manager membuka dialog untuk menjelajahi pola hatch dengan pratinjau swatch langsung, dan untuk mengunggah file pola .pat Anda sendiri. File yang diunggah disimpan di browser dan menggantikan pola bawaan dengan nama yang sama.
+description: Perintah Hatch Manager membuka dialog untuk menjelajahi pola hatch dengan pratinjau swatch langsung, dan untuk mengunggah file pola .pat Anda sendiri. Pola yang diunggah disimpan di browser dan menggantikan pola bawaan dengan nama yang sama.
 keywords: [hatch manager, pola hatch kustom CAD, unggah file pat, acad.pat, pustaka pola hatch, ANSI31, kulmanlab]
 group: style
 order: 4
@@ -12,7 +12,7 @@ Perintah `ManajerArsir` membuka dialog untuk menjelajahi pola hatch dengan prati
 
 ## Membuka Hatch Manager
 
-Ketik `ManajerArsir` di terminal. Ini terpisah dari pemilih pola yang terbuka saat Anda mengklik chip **Pattern** pada hatch — pemilih memilih pola untuk satu hatch, Hatch Manager adalah tempat Anda menambah atau menghapus file `.pat`.
+Ketik `ManajerArsir` di terminal, atau klik **Manajer Arsir** di bagian bawah pemilih pola. Ini terpisah dari pemilih pola yang terbuka saat Anda mengklik chip **Pattern** pada hatch — pemilih memilih pola untuk satu hatch, Hatch Manager adalah tempat Anda menambah atau menghapus file `.pat`.
 
 ## Grup Pola
 
@@ -29,7 +29,7 @@ Klik pola apa pun dalam daftar (atau gunakan `↑`/`↓`) untuk melihat pratinja
 2. Pilih file `.pat` — format pola hatch standar. Satu file sering mendefinisikan banyak pola bernama sekaligus; semuanya muncul sebagai entri terpisah di grup **User**, didaftar menurut nama. File-nya sendiri tidak disimpan.
 3. Pola-pola disimpan secara permanen di browser (IndexedDB) dan dimuat ulang secara otomatis saat berikutnya Anda membuka KulmanLab CAD.
 
-Mengunggah file yang mendefinisikan pola dengan nama yang sama seperti pola bawaan akan **menggantikan** default — ini adalah cara yang didukung untuk mendapatkan definisi pola resmi Autodesk: unggah `acad.pat` asli, dan versi ANSI31 dan nama standar lainnya mengambil alih dari perkiraan KulmanLab sendiri.
+Mengunggah file yang mendefinisikan pola dengan nama yang sama seperti pola bawaan akan **menggantikan** default — ini adalah cara yang didukung untuk mendapatkan definisi pola resmi: unggah `acad.pat` asli, dan versi ANSI31 dan nama standar lainnya mengambil alih dari perkiraan KulmanLab sendiri.
 
 Jika gambar merujuk ke nama pola yang tidak ada di pustaka Anda — diimpor dari DXF yang menggunakan pola dari `acad.pat` yang belum Anda unggah — hatch tetap dirender, menggunakan `ANSI31` sebagai pengganti, alih-alih kembali ke isian datar tanpa pola.
 
@@ -46,5 +46,5 @@ Klik **×** di sebelah pola dalam grup **User** untuk menghapusnya. Setiap pola 
 
 ## Perintah Terkait
 
-- [Hatch](../hatch/) — mengisi area yang diklik menggunakan pola yang saat ini dipilih
+- [Hatch](../hatch/) — mengisi area yang diklik menggunakan pola yang terakhir dipilih di pemilih pola
 - [Font Manager](../font-manager/) — pola unggah/jelajah yang sama, untuk font kustom alih-alih pola hatch

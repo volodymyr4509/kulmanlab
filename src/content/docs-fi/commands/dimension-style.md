@@ -1,54 +1,78 @@
 ---
 title: "MittaTyyli-komento — nimettyjen mittatyylien luonti ja hallinta"
-description: "Luo CAD-mittatyylejä nuolille, apuviivoille, keskiömerkeille, tekstille, tarkkuudelle, tasaukselle ja DXF DIMSTYLElle."
-keywords: [DimensionStyle, DIMSTYLE, CAD, DXF, KulmanLab]
+description: "Luo ja hallitse nimettyjä CAD-mittatyylejä: nuolenkärjet, apuviivat, keskimerkit, teksti, tarkkuus, tasaus ja DXF DIMSTYLE -yhteensopivuus."
+keywords: [DimensionStyle, DIMSTYLE, CAD-mittatyyli, DXF, kulmanlab]
 group: style
 order: 8
 ---
 
-# MittaTyyli
+# DimensionStyle
 
-Komento avaa valintaikkunan nimettyjen mittatyylien luontiin, muokkaukseen, esikatseluun ja valintaan. Uudet lineaariset, kohdistetut, säde-, halkaisija- ja kulmamitat kopioivat nykyisen tyylin luotaessa; olemassa olevat mitat eivät pysy linkitettyinä.
+Komento `MittaTyyli` avaa valintaikkunan, jossa nimettyjä mittatyylejä luodaan, muokataan, esikatsellaan ja valitaan. Jokainen uusi lineaarinen, tasattu, säde-, halkaisija- tai kulmamitta kopioi *nykyisen* tyylin luontihetkellä. Olemassa olevat mitat eivät pysy sidoksissa tyyliin.
 
-## Valintaikkunan avaaminen
+## Mittatyylin valintaikkunan avaaminen
 
-Kirjoita lokalisoitu komento terminaaliin tai napsauta **Mittatyyli**-painiketta **Merkinnät**-paneelissa. Vasemmalla näkyvät tyylit; valintamerkki osoittaa nykyisen tyylin ja kynä nimeää sen uudelleen.
+- Kirjoita `MittaTyyli` terminaaliin, **tai**
+- napsauta **Merkinnät**-paneelin otsikkoa avataksesi sen asetukset ja sitten **Mittatyyli**-painiketta.
+
+Vasemmalla olevassa luettelossa ovat kaikki näkyvät mittatyylit. Valintamerkki osoittaa nykyisen tyylin. Muokkaa tyyliä napsauttamalla sitä; nimeä se uudelleen nimen vieressä olevalla kynällä.
 
 ## Viivat ja nuolet
 
-**Nuoli 1 / Nuoli 2 · Nuolen koko · Apuviivojen etäisyys · Apuviivojen jatke · Keskipistemerkki · Keskipistemerkin koko**
-
-Aseta kaksi nuolenkärkeä erikseen, nuolen koko, apuviivojen etäisyys ja jatke sekä keskiömerkin tyyppi ja koko (`Ei mitään`, `Merkki` tai `Viivat`).
+| Kenttä | Mitä se ohjaa |
+|---|---|
+| Nuoli 1 / Nuoli 2 | Kaksi nuolenkärjen symbolia. Valitaan erikseen. |
+| Nuolen koko | Nuolenkärkien koko piirustusyksiköissä. |
+| Apuviivan siirtymä | Väli mitattavan geometrian ja kunkin apuviivan alun välillä. |
+| Apuviivan jatke | Kuinka paljon kumpikin apuviiva jatkuu mittaviivan yli. |
+| Keskimerkki / Koko | `Ei mitään`, keski-`Merkki` tai keski-`Viivat` säde- ja halkaisijamitoille sekä niiden koko. |
 
 ## Teksti
 
-**Tekstityyli · Fontti · Tekstin korkeus · Tekstin kehys · Tekstin väli · Tekstin kiinnitys · Teksti tasattu · Tarkkuus · Kulman tarkkuus**
+| Kenttä | Mitä se ohjaa |
+|---|---|
+| Tekstityyli | Täyttää kertaluontoisesti fontin, tekstin korkeuden, lihavoinnin, kursivoinnin ja kehyksen nimetystä [TextStyle](../text-style/)-tyylistä. |
+| Fontti / Tekstin korkeus | Uusien mittojen merkinnän fontti ja korkeus. |
+| Lihavointi / Kursivointi / Tekstin kehys | Merkinnän muotoilu ja valinnainen suorakulmainen kehys. |
+| Tekstiväli | Mittaviivan ja merkinnän välinen etäisyys. |
+| Tekstin tasaus | Yksi yhdeksästä sijainnista mittaviivan ympärillä. |
+| Tasattu teksti | Kiertää merkintää mittaviivan mukana sen sijaan, että se pysyisi vaakasuorassa. |
+| Yksikkömuoto | Miten pituudet kirjoitetaan: Scientific, Decimal, Engineering, Architectural, Fractional tai System. |
+| Tarkkuus | Lineaaristen, tasattujen, säde- ja halkaisija-arvojen tarkkuus yksikkömuodon kirjoitustavalla. |
+| Kulmayksikkömuoto | Miten kulmat kirjoitetaan: Decimal Degrees, Deg/Min/Sec, Gradians tai Radians. |
+| Kulman tarkkuus | Kulma-arvojen tarkkuus kulmayksikkömuodon kirjoitustavalla. |
 
-Tekstiosio hallitsee tekstityylistä pikatäyttöä, fonttia, korkeutta, lihavointia, kursivointia, kehystä, väliä, yhtä yhdeksästä kiinnityskohdasta, mittaviivan mukaista tasausta sekä lineaarista ja kulmatarkkuutta. Tekstityyli kopioi arvot kerran eikä ole elävä linkki.
+Tekstityyli on kertaluontoinen täyttö, ei elävä sidos. Kopioidun kentän muuttaminen ei muuta lähdetekstityyliä, eivätkä sen myöhemmät muutokset päivitä mittatyyliä.
 
-Esikatselu käyttää samoja renderöijiä kuin piirtoalue. Vaihda lineaarisen, säde-, halkaisija- ja kulmanäytteen välillä tarkistaaksesi nuolet, keskiön, tekstin sijainnin, tarkkuuden ja kehykset.
+Esikatselu käyttää samoja piirtimiä kuin piirtoalue. Vaihtele lineaarisen, säde-, halkaisija- ja kulmanäytteen välillä tarkistaaksesi nuolenkärjet, keskimerkit, tekstin sijainnin, tarkkuuden ja kehykset ennen tallennusta.
 
-**Unit Format** ja **Angular Unit Format** määräävät, miten tyyli kirjoittaa pituudet (Scientific, Decimal, Engineering, Architectural, Fractional, System) ja kulmat (Decimal Degrees, Deg/Min/Sec, Gradians, Radians). Kumpikin on suoraan sen tarkkuuden yläpuolella, johon se kuuluu, ja molemmat tarkkuusluettelot luetaan niin kuin niiden muoto ne kirjoittaa. Uusi mitoitus kopioi molemmat tyylistä.
+## Tyylien luonti, nimeäminen ja poisto
 
-## Tyylien luonti ja hallinta
+- **Monista** kopioi valitun tyylin seuraavalla vapaalla nimellä (`DimStyle1`, `DimStyle2`, …).
+- Nimeä se uudelleen rivin kynällä. `Standard`-tyyliä ei voi nimetä uudelleen.
+- **Poista** poistaa valitun tyylin vain, kun se ei ole `Standard` eikä nykyinen.
 
-**Uusi** monistaa valitun tyylin. `Standard`-tyyliä ei voi nimetä uudelleen tai poistaa, eikä nykyistä tyyliä voi poistaa. Nimien on oltava yksilöllisiä, ei tyhjiä ja kelvollisia DXF:lle. Tuodut annotatiiviset tyylit piilotetaan mutta säilytetään.
+Nimet eivät saa olla tyhjiä, niiden on oltava yksilöllisiä myös piilotettujen tyylien kesken ja kelvollisia DXF:ssä. Merkkejä `` < > / \ " : ; ? * | , = ` `` sisältävät nimet hylätään, ja **OK** pysyy poissa käytöstä, kunnes jokaisella näkyvällä tyylillä on kelvollinen nimi.
+
+DXF:stä tuodut annotatiiviset tyylit piilotetaan, koska annotatiivista skaalausta ei vielä piirretä. Niiden tietueet jäävät piirustukseen ja säilyvät viennissä.
 
 ## Nykyisen tyylin asettaminen
 
-**Aseta nykyiseksi** tekee valitusta tyylistä uusien mittojen mallin; Merkinnät-paneelin luettelo tarjoaa saman valinnan. Arvot kopioidaan luonnin yhteydessä. Dimension Continue perii koko ulkoasun perusmitalta.
+**Aseta nykyiseksi** tekee valitusta tyylistä tulevien mittojen oletuksen. **Mittatyyli**-painikkeen vieressä oleva pudotusvalikko Merkinnät-paneelin asetuksissa tekee saman valinnan avaamatta valintaikkunaa.
 
-## Tallentaminen tai hylkääminen
+Mittatyyli kopioidaan luontihetkellä. Olemassa olevat mitat eivät muutu, kun lähdetyyliä muokataan, nimetään uudelleen tai se poistetaan. [Dimension Continue](../dim-continue/) kopioi sen sijaan suurimman osan ulkoasustaan perusmitasta.
 
-**OK** ottaa nimeämiset, lisäykset, poistot, ominaisuudet ja nykyisen tyylin käyttöön yhdessä. **Sulje**, taustan napsautus tai `Escape` hylkää muutokset.
+## Muutosten tallentaminen
+
+Peruutusta ei ole: muutokset tallennetaan työn edetessä — kun vaihdat tyyliä, monistat, poistat, asetat nykyisen tyylin tai suljet valintaikkunan. **OK**, **✕**-painike, napsautus taustaan ja `Escape` sulkevat sen ja säilyttävät muutokset. Mitään ei tallenneta, kun jonkin tyylin nimi on virheellinen, joten korjaa se ennen sulkemista.
 
 ## DXF-yhteensopivuus
 
-KulmanLab tuo ja vie nimetyt `DIMSTYLE`-tietueet erillisine nuolineen, apuviivoineen, teksteineen, tarkkuuksineen, keskiömerkkeineen, kehyksineen, tekstityyliviitteineen ja annotatiivisine lippuineen. Tuonnissa oliokohtaiset `DSTYLE`-ohitukset ovat etusijalla.
+KulmanLab tuo ja vie nimettyjä `DIMSTYLE`-taulukkotietueita, mukaan lukien erilliset nuolenkärjet, nuolen koon, apuviivan siirtymän ja jatkeen, tekstin korkeuden ja välin, tekstin kiinnityksen ja tasauksen, pituuksien ja kulmien yksikkömuodon ja tarkkuuden, keskimerkin tyypin ja koon, kehykset, tekstityyliviittaukset ja annotatiivisen lipun. DXF-tuonnissa entiteettikohtaiset `DSTYLE`-ohitukset menevät nimetyn tyylin edelle. Fontti, lihavointi ja kursivointi eivät ole `DIMSTYLE`-kenttiä: ne palautuvat vain sopivan viitatun tekstityylin kautta, joka ei ole `Standard`.
 
-Viennissä viitattu `STYLE` käyttää muuttuvaa korkeutta (`40 = 0`) ja tallentaa viimeisen korkeuden ryhmään `42`. Kiinteä tekstityylin korkeus ei näin ohita mittatyylin omaa tekstikorkeutta.
+Viennissä viitatut `STYLE`-tietueet käyttävät muuttuvaa korkeutta (`40 = 0`) ja säilyttävät viimeisimmän korkeuden ryhmässä `42`. Näin kiinteä tekstityylin korkeus ei korvaa mittatyylin tekstin korkeutta muissa CAD-sovelluksissa.
 
-## Liittyvät komennot
+## Aiheeseen liittyvät komennot
 
 - [Dimension Linear](../dim-linear/)
 - [Dimension Aligned](../dim-aligned/)

@@ -34,7 +34,7 @@ Der Befehl prüft, welchem Ende der Mauszeiger näher ist:
 - **Line und offene Polyline** — Mauszeiger näher am Endpunkt verlängert das Ende vorwärts; Mauszeiger näher am Startpunkt verlängert den Start rückwärts.
 - **Arc und teilweise Ellipse** — Mauszeiger näher an einem der beiden Winkel-Enden lässt den Bogen in diese Richtung wachsen, entlang desselben Mittelpunkts und Radius (bzw. derselben Ellipsenform), bis er die nächste Begrenzung erreicht.
 
-Ein Strahl — oder bei Arc und Ellipse der zugrunde liegende Kreis bzw. die zugrunde liegende Kurve des Elements — wird vom gewählten Ende ausgeworfen, und der **nächste Schnittpunkt** mit jedem anderen Element (ausgenommen das Element selbst und die ignorierten Typen) wird zum neuen Endpunkt.
+Ein Strahl — oder bei Arc und Ellipse der zugrunde liegende Kreis bzw. die zugrunde liegende Kurve des Elements — wird vom gewählten Ende ausgeworfen, und der **nächste Schnittpunkt** mit einer Begrenzung wird zum neuen Endpunkt (das Ende einer offenen Polyline kann auch ein anderes ihrer eigenen Segmente erreichen).
 
 Wenn in dieser Richtung kein Schnittpunkt gefunden wird, erscheint keine Vorschau und das Klicken hat keine Wirkung.
 
@@ -42,10 +42,13 @@ Wenn in dieser Richtung kein Schnittpunkt gefunden wird, erscheint keine Vorscha
 
 Die folgenden Elementtypen werden als Begrenzungen ignoriert — ein Element verlängert sich nicht bis zu ihnen:
 
-- Text / Mtext
-- Multileader
+- Text
+- Führungslinie
+- Bemaßung
+- Schraffur
+- Punkt
 
-Alle anderen Typen (Line, Arc, Circle, Ellipse, Polyline, Spline, Dimension) dienen als gültige Begrenzungen.
+Lines, Arcs, Circles, Ellipses, Polylines und Splines dienen als gültige Begrenzungen, auch solche, die innerhalb einer Blockreferenz gezeichnet sind. Ausgeblendete Objekte oder Objekte auf einem eingefrorenen Layer nicht.
 
 Ist das erste oder letzte Segment einer Polyline selbst ein Bogensegment (mit dem Arc-Umschalter gezeichnet), lässt eine Verlängerung den Bogen entlang seines eigenen Kreises wachsen — genauso, wie eine Verlängerung eines eigenständigen Arc funktioniert — statt es als gerades Segment zu behandeln.
 
@@ -75,4 +78,4 @@ Ist das erste oder letzte Segment einer Polyline selbst ein Bogensegment (mit de
 | Was es tut | Dehnt den Endpunkt eines Elements bis zu einer Begrenzung | Entfernt ein Segment eines Elements |
 | Auslöser | Hovern nahe dem zu dehnenden Endpunkt | Hovern über dem zu schneidenden Segment |
 | Ergebnis | Endpunkt bewegt sich nach außen | Element teilt sich oder wird kürzer |
-| Unterstützte Elemente | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline |
+| Unterstützte Elemente | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline, Spline |

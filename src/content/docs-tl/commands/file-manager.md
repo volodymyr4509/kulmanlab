@@ -33,7 +33,7 @@ Ang card ng file na kasalukuyang bukas sa editor ay minamarkahan ng accent-color
 
 ## Pagbura ng file
 
-Ang pag-click sa trash icon ay hindi agad nagbubura — nag-a-arm ito ng confirmation overlay sa card na iyon ("Delete this file?" na may mga button na **Delete** / **Cancel**), dahil permanente ang pagbura at hindi na maibabalik pa. Ang pag-click sa **Cancel**, pag-click sa trash icon ng ibang card, o pag-click sa ibang bahagi ng card ay nag-aalis sa pending na kumpirmasyon nang hindi nagbubura ng anuman.
+Hindi agad nagbubura ang pag-click sa trash icon — nagpapakita ito ng kumpirmasyon sa card na iyon ("Tanggalin ang file na ito?" na may mga button na **Burahin** / **Kanselahin**), dahil permanente at hindi mababawi ang pagbura. Inaalis ng **Kanselahin** ang kumpirmasyon nang walang binubura, at inililipat ito ng pag-click sa trash icon ng ibang card sa card na iyon. Habang may kumpirmasyong nakikita, walang binubuksan ang pag-click sa thumbnail.
 
 ## Pagpapalit ng pangalan ng file
 
@@ -58,7 +58,7 @@ Sino-save ng KulmanLab ang mga drawing sa **IndexedDB**, isang database na built
 
 ## Awtomatikong pag-load ng file sa startup
 
-Kapag binuksan mo ang KulmanLab CAD, awtomatikong nilo-load ng app ang **pinakahuling binagong file** mula sa storage. Hindi mo na kailangang manu-manong buksan ito mula sa File Manager sa bawat pagkakataon.
+Kapag binuksan mo ang KulmanLab CAD, awtomatikong nilo-load ng app ang **pinakahuling binagong file** mula sa storage. Hindi mo na kailangang buksan ito nang mano-mano mula sa File Manager. Kung higit sa isang drawing ang naka-save, bumubukas din ang File Manager panel sa tabi nito.
 
 ## Pamamahala ng storage
 

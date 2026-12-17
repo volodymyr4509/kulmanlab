@@ -8,7 +8,7 @@ order: 2
 
 # Distance
 
-La commande `Distance` mesure la distance en ligne droite (euclidienne) entre deux points sélectionnés et affiche le résultat dans le terminal avec 4 décimales. C'est l'une des trois commandes de mesure — [Angle](../angle/) mesure l'ouverture angulaire à un sommet, et [Area](../area/) mesure l'aire délimitée et le périmètre d'un polygone.
+La commande `Distance` mesure la distance en ligne droite (euclidienne) entre deux points sélectionnés et affiche le résultat dans le terminal avec 4 décimales. Outre [Mesurer](../measure/), qui lit le dessin sans points à désigner, il en existe deux autres :  [Angle](../angle/) mesure l'ouverture angulaire à un sommet, et [Area](../area/) mesure l'aire délimitée et le périmètre d'un polygone.
 
 ## Anatomie d'une mesure de distance
 
@@ -60,10 +60,10 @@ Au lieu de cliquer, tapez une position exacte pour l'un ou l'autre des points :
 
 | Touche | Action |
 |--------|--------|
-| `0`–`9`, `.`, `-` | Commencer la saisie de coordonnée X |
+| `0`–`9`, `.`, `-` | Commencer la saisie de coordonnée X, ou taper une longueur quand le curseur est verrouillé sur un angle |
 | `,` | Verrouiller X et passer à la saisie Y |
 | `Retour arrière` | Supprimer le dernier caractère saisi |
-| `Entrée` | Confirmer la coordonnée saisie |
+| `Entrée` / `Espace` | Confirmer la coordonnée ou la longueur saisie |
 | `Échap` | Annuler et quitter |
 
 ## Notes

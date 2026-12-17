@@ -1,6 +1,6 @@
 ---
 title: "Saisie de coordonnées — taper des points exacts, relatifs et polaires"
-description: "Dès qu’une commande demande un point, tapez-le au lieu de cliquer : X,Y pour une position exacte, @X,Y pour mesurer depuis le dernier point, et distance<angle pour un point polaire. Le bouton Rel rend chaque point tapé relatif."
+description: "Quand une commande demande un point,  tapez-le au lieu de cliquer : X,Y pour une position exacte, @X,Y pour mesurer depuis le dernier point, et distance<angle pour un point polaire. Le bouton Rel rend chaque point tapé relatif."
 keywords: ["saisie de coordonnées CAO", "coordonnées relatives CAO", "coordonnées polaires CAO", "coordinate entry", "kulmanlab"]
 group: interface
 order: 8
@@ -8,7 +8,7 @@ order: 8
 
 # Saisie de coordonnées
 
-Dès qu’une commande demande un point — le début d’une [Line](../../commands/line/), un coin d’un [Rectangle](../../commands/rectangle/), le point de base d’un [Move](../../commands/move/) ou une poignée que vous faites glisser —, vous pouvez le taper au lieu de cliquer. Commencez à taper un nombre et le terminal affiche la saisie ; appuyez sur **Entrée** ou **Espace** pour placer le point.
+La plupart des commandes qui demandent un point — le début d’une [Line](../../commands/line/), un coin d’un [Rectangle](../../commands/rectangle/), le point de base d’un [Move](../../commands/move/) ou une poignée que vous faites glisser — vous permettent de le taper au lieu de cliquer. Quelques-unes n’acceptent qu’un clic, notamment [Coller depuis le presse-papiers](../../commands/clipboard-paste/), [Hatch](../../commands/hatch/) et le placement des cotes angulaires, de rayon et de diamètre. Commencez à taper un nombre et le terminal affiche la saisie ; appuyez sur **Entrée** ou **Espace** pour placer le point.
 
 ## Quatre façons d’écrire un point
 
@@ -49,4 +49,4 @@ Quand le curseur est verrouillé sur un rayon de repérage angulaire, taper un n
 
 ---
 
-*Voir aussi : [Suivi de distance](../distance-tracking/) pour taper une longueur le long d’une direction verrouillée, et [Vector Pins](../vector-pins/) pour mesurer depuis un point épinglé.*
+*Voir aussi : [Suivi de distance](../distance-tracking/) pour taper une longueur le long d’une direction verrouillée, et [Repérage par accrochage aux objets](../vector-pins/) pour mesurer depuis un point épinglé.*

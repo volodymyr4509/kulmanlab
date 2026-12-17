@@ -22,7 +22,7 @@ Komento `TasoKutenLähde` kohdistaa valittujen entiteettien tason uudelleen vast
 **Aktivoi, valitse sitten**:
 
 1. Kirjoita `TasoKutenLähde` tai napsauta työkalurivin painiketta ilman mitään valittuna.
-2. **Valitse kohdeobjektit** — napsauta vaihtaaksesi yksittäisiä entiteettejä tai vedä valitaksesi alueen mukaan.
+2. **Valitse kohdeobjektit** — napsauta vaihtaaksesi yksittäisiä entiteettejä tai valitse alue napsauttamalla laatikon kahta kulmaa.
 3. Paina **Enter** tai **Space** vahvistaaksesi valinnan.
 4. **Napsauta lähdeobjektia** — sen taso sovelletaan kaikkiin kohteisiin.
 

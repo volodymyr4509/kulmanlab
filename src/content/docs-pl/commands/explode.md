@@ -18,18 +18,18 @@ Dwa sposoby uruchomienia, ten sam wzorzec co [Delete](../delete/):
 
 **Najpierw zaznacz, potem rozbij** — najszybsza ścieżka:
 
-1. Zaznacz jedną lub więcej polilinii na płótnie.
+1. Zaznacz jedną lub więcej polilinii albo odniesień do bloków na płótnie.
 2. Wpisz `Rozbij` w terminalu albo wybierz **Explode** z rozwijanego menu panelu Edit.
 
-Zaznaczone polilinie są natychmiast rozbijane — bez osobnego kroku potwierdzenia, ponieważ coś jest już zaznaczone.
+Zaznaczone polilinie i odniesienia do bloków są natychmiast rozbijane — bez osobnego kroku potwierdzenia, ponieważ coś jest już zaznaczone.
 
 **Aktywuj, potem zaznacz**:
 
 1. Wpisz `Rozbij` albo wybierz **Explode** z rozwijanego menu, gdy nic nie jest zaznaczone.
 2. **Zaznacz polilinie lub odniesienia do bloków** — klikaj, aby przełączać, lub przeciągnij, aby zaznaczyć obszar.
-3. Naciśnij **Enter** lub **Spację**, aby potwierdzić i rozbić zaznaczone polilinie.
+3. Naciśnij **Enter** lub **Spację**, aby potwierdzić i rozbić zaznaczenie.
 
-Podczas zaznaczania brane są tylko polilinie i odniesienia do bloków — kliknięcie Line, Circle czy innego obiektu nic nie robi, a przeciągnięcie obszaru pomija wszystko inne w środku lub na przecięciu.
+Podczas zaznaczania brane są tylko polilinie i odniesienia do bloków — kliknięcie Line, Circle czy innego obiektu tylko wyświetla `Nie można rozbić tego obiektu`, a przeciągnięcie obszaru pomija wszystko inne w środku lub na przecięciu.
 
 ## Co powstaje w wyniku
 
@@ -48,7 +48,7 @@ Rozbicie można cofnąć jednym krokiem za pomocą [Undo](../undo/), tak jak ka�
 
 | Metoda | Zachowanie |
 |--------|-----------|
-| **Kliknięcie** | Dodaje do zaznaczenia lub usuwa z niego polilinię albo odniesienie do bloku pod kursorem; kliknięcie innego obiektu nic nie robi |
+| **Kliknięcie** | Dodaje do zaznaczenia lub usuwa z niego polilinię albo odniesienie do bloku pod kursorem; kliknięcie innego obiektu niczego nie zaznacza |
 | **Przeciągnięcie w prawo** (ścisłe) | Zaznacza tylko polilinie i odniesienia do bloków całkowicie wewnątrz ramki |
 | **Przeciągnięcie w lewo** (przecięcie) | Zaznacza polilinie i odniesienia do bloków przecinające krawędź ramki |
 | **Enter** / **Space** | Potwierdza i rozbija zaznaczenie |

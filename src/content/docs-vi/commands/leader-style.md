@@ -1,34 +1,79 @@
 ---
-title: Lệnh KiểuĐườngDẫn — Quản lý kiểu đường dẫn
-description: Tạo kiểu đường dẫn CAD với đầu mũi tên, điểm gắn chữ, khoảng hở, góc xoay, phông, chiều cao và khung chữ.
-keywords: [kiểu đường dẫn CAD, kiểu đa đường dẫn, MLEADERSTYLE, đầu mũi tên CAD, điểm gắn chữ, kiểu DXF, kulmanlab]
+title: Lệnh LeaderStyle — Tạo và Quản Lý Kiểu Đường Dẫn Có Tên
+description: Tạo và quản lý kiểu đường dẫn CAD có tên với đầu mũi tên, cỡ mũi tên, khoảng hở đoạn ngang, điểm gắn chữ, góc xoay, phông, chiều cao, định dạng và khung mặc định.
 group: style
 order: 7
 ---
 
 # LeaderStyle
 
-Lệnh `KiểuĐườngDẫn` mở trình quản lý các kiểu đường dẫn có tên. Mỗi [Đường dẫn](../leader/) mới sẽ sao chép thiết lập của kiểu *hiện tại* khi được tạo.
+Lệnh `LeaderStyle` mở hộp thoại để tạo, sửa và chọn kiểu đường dẫn có tên. Mỗi [Leader](../leader/) mới sao chép thiết lập đường dẫn và chữ của kiểu *hiện hành* khi được tạo.
 
-## Chỉnh sửa kiểu
+## Mở hộp thoại Kiểu đường dẫn
 
-Nhập `KiểuĐườngDẫn` hoặc bấm **Kiểu đường dẫn** trong bảng chú thích. Dấu ✓ chỉ kiểu hiện tại; dùng biểu tượng bút chì cạnh tên để đổi tên. Bản xem trước cập nhật ngay bằng cùng bộ kết xuất với bản vẽ.
+- Gõ `LeaderStyle` trong terminal, **hoặc**
+- Nhấp tên bảng **Chú thích** để mở thiết lập, rồi nhấp nút **Kiểu đường dẫn**.
 
-| Trường | Chức năng |
+Bên trái liệt kê mọi kiểu đường dẫn nhìn thấy được. Dấu tích đánh dấu kiểu hiện hành. Nhấp một kiểu để sửa; dùng bút chì để đổi tên.
+
+## Thiết lập đường dẫn
+
+| Trường | Điều khiển |
 |---|---|
-| Điểm gắn chữ | Trên, Giữa, Dưới hoặc Gạch chân |
-| Đầu / Cỡ mũi tên | Ký hiệu và kích thước ở đầu mỗi nhánh |
-| Khoảng hở đoạn nằm ngang | Khoảng cách giữa đoạn ngang và chữ |
-| Góc xoay chữ | Góc của nhãn tính bằng độ |
-| Kiểu chữ | Sao chép một lần phông, chiều cao, đậm và nghiêng từ [TextStyle](../text-style/) |
-| Phông / Chiều cao chữ | Kiểu chữ và chiều cao của nhãn |
-| Đậm / Nghiêng | Định dạng chữ độc lập |
+| Điểm gắn chữ | Đoạn ngang gặp nhãn ở đâu: trên, giữa, dưới hoặc gạch chân |
+| Đầu mũi tên | Ký hiệu ở mũi mỗi nhánh, chọn từ danh sách có hình |
+| Cỡ mũi tên | Kích thước đầu mũi tên theo đơn vị bản vẽ |
+| Khoảng hở đoạn nằm ngang | Khoảng cách giữa cuối đoạn ngang và chữ |
+| Góc xoay chữ | Góc xoay nhãn tính bằng độ; để trống ô sẽ đặt lại `0` |
+
+## Thiết lập chữ
+
+| Trường | Điều khiển |
+|---|---|
+| Kiểu chữ | Điền nhanh phông, chiều cao, đậm và nghiêng từ một [TextStyle](../text-style/) có tên |
+| Phông chữ | Phông cho nhãn đường dẫn mới |
+| Chiều cao chữ | Chiều cao nhãn theo đơn vị bản vẽ |
+| Đậm / Nghiêng | Định dạng mặc định độc lập |
 | Khung chữ | Khung chữ nhật quanh nhãn |
 
-**Mới** nhân bản kiểu đang chọn. Không thể đổi tên hoặc xóa `Standard`; cũng không thể xóa kiểu hiện tại. **Đặt làm hiện tại** chỉ ảnh hưởng đến đường dẫn tạo sau đó — đối tượng hiện có không thay đổi. Tên trống, trùng hoặc không hợp lệ trong DXF sẽ khóa **OK**. Kiểu chú thích đã nhập bị ẩn nhưng vẫn được giữ lại.
+Kiểu chữ là thao tác điền một lần, không phải liên kết trực tiếp. Đổi giá trị đã sao chép không sửa kiểu chữ nguồn, và sửa kiểu chữ sau đó không cập nhật kiểu đường dẫn.
 
-## Lưu và DXF
+Bản xem trước cập nhật ngay bằng cùng trình kết xuất đường dẫn đa với canvas. Giá trị thu phóng là tỉ lệ để vừa toàn bộ mũi tên, đoạn ngang và chữ.
 
-KulmanLab nhập và xuất bản ghi `MLEADERSTYLE`. Tên, đầu và cỡ mũi tên, khoảng hở, chiều cao, đính kèm văn bản, khung và cờ chú thích được bảo toàn như các trường của kiểu. Khi xuất, nhóm `342` trỏ đến KiểuChữ có phông, đậm, nghiêng và chiều cao khớp; nếu không khớp thì dùng `Standard`. Tham chiếu DXF này không biến thao tác sao chép một lần trong ứng dụng thành liên kết trực tiếp. Một giá trị đính kèm được ghi vào cả trường DXF trái và phải.
+## Tạo, đổi tên và xóa kiểu
 
-Xem thêm [Leader](../leader/), [LeaderAdd](../leader-add/) và [LeaderRemove](../leader-remove/).
+- **Nhân bản** sao chép kiểu được chọn sang tên trống tiếp theo (`Leader1`, `Leader2`, …).
+- Dùng bút chì ở hàng kiểu để đổi tên. Không thể đổi tên `Standard`.
+- **Xóa** chỉ xóa kiểu được chọn khi nó không phải `Standard` hay kiểu hiện hành.
+
+Tên phải không trống, duy nhất kể cả với các kiểu ẩn, và hợp lệ cho DXF. Tên chứa `` < > / \ " : ; ? * | , = ` `` bị từ chối, và **OK** bị vô hiệu cho đến khi mọi tên nhìn thấy được hợp lệ.
+
+Kiểu chú thích (annotative) nhập từ DXF hiện được ẩn vì chưa hiển thị được tỉ lệ chú thích. Bản ghi của chúng vẫn được giữ trong bản vẽ.
+
+## Đặt kiểu hiện hành
+
+**Đặt làm hiện tại** biến kiểu được chọn thành mặc định cho các đường dẫn sau này. Danh sách cạnh **Kiểu đường dẫn** trong thiết lập bảng Chú thích cho cùng lựa chọn mà không mở hộp thoại.
+
+Kiểu đường dẫn được sao chép lúc tạo. Đường dẫn đã có không liên kết với nó và không đổi khi sửa, đổi tên hay xóa kiểu.
+
+## Lưu thay đổi
+
+Không có hủy: chỉnh sửa được lưu trong lúc bạn làm — khi đổi kiểu, nhân bản, xóa, đặt hiện hành hoặc đóng hộp thoại. **OK**, nút **✕**, nhấp nền và `Escape` đều đóng và giữ thay đổi. Khi còn tên kiểu không hợp lệ thì không có gì được lưu, nên hãy sửa trước khi đóng.
+
+| Phím | Hành động |
+|---|---|
+| `↑` / `↓` | Di chuyển trong danh sách kiểu khi không có trường nào được chọn |
+| `Escape` | Đóng hộp thoại, giữ thay đổi |
+
+## Tương thích DXF
+
+KulmanLab nhập và xuất bản ghi `MLEADERSTYLE`. Tên, đầu mũi tên, cỡ mũi tên, khoảng hở đoạn ngang, chiều cao chữ, điểm gắn chữ, khung và cờ chú thích được giữ làm trường của kiểu. Khi xuất, nhóm `342` trỏ đến TextStyle có phông, đậm, nghiêng và chiều cao khớp LeaderStyle, nếu không thì `Standard`. Tham chiếu DXF này không biến thao tác điền nhanh trong ứng dụng thành liên kết trực tiếp. Góc xoay chữ không được lưu trong bản ghi kiểu. Một thiết lập điểm gắn được ghi vào cả trường trái và phải để vẫn đúng khi đường dẫn đổi phía.
+
+## Các lệnh liên quan
+
+| Lệnh | Tác dụng |
+|---|---|
+| [Leader](../leader/) | Vẽ đường dẫn đa bằng kiểu hiện hành |
+| [LeaderAdd](../leader-add/) | Thêm nhánh mũi tên cho đường dẫn đã có |
+| [LeaderRemove](../leader-remove/) | Xóa một nhánh khỏi đường dẫn nhiều nhánh |
+| [TextStyle](../text-style/) | Cung cấp thiết lập chữ qua điền nhanh |

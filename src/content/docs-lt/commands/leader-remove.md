@@ -12,8 +12,8 @@ Komanda `LeaderRemove` pašalina vieną rodyklės šaką iš esamos daugiašakė
 
 ## Šakos pašalinimas
 
-1. Terminale įveskite `LeaderRemove`.
-2. **Spustelėkite daugiašakę išnašą**, turinčią dvi ar daugiau šakų. Jei spustelėta išnaša turi tik vieną šaką, terminalas parodo klaidą ir laukia tinkamo pasirinkimo.
+1. Terminale įveskite `LeaderRemove` arba spustelėkite įrankių juostos mygtuką **Pašalinti išnašos šaką**.
+2. **Spustelėkite daugiašakę išnašą**, turinčią dvi ar daugiau šakų (praleidžiama, jei lygiai viena tokia išnaša jau pažymėta). Jei spustelėta išnaša turi tik vieną šaką, terminalas parodo klaidą ir laukia tinkamo pasirinkimo.
 3. **Perkelkite žymeklį šalia šakos**, kurią norite pašalinti — artimiausia šaka paryškinama žymekliu.
 4. **Spustelėkite**, kad pašalintumėte tą šaką.
 
@@ -30,7 +30,7 @@ Komanda `LeaderRemove` pašalina vieną rodyklės šaką iš esamos daugiašakė
 
 ## Kaip nustatoma artimiausia šaka
 
-Komanda matuoja statmeną atstumą nuo žymeklio iki kiekvienos šakos linijos atkarpų (įskaitant atkarpą nuo paskutinio šakos taško iki lūžio). Šaka su mažiausiu atstumu paryškinama ir bus pašalinta spustelėjus.
+Komanda matuoja atstumą nuo žymeklio iki kiekvienos šakos — tiesios atkarpos nuo jos smaigalio iki lūžio. Šaka su mažiausiu atstumu pažymima ties smaigaliu ir bus pašalinta spustelėjus.
 
 ## Klavišų nuoroda
 

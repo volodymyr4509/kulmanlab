@@ -22,7 +22,6 @@ Sveiki atvykę į **KulmanLab CAD** komandų žinyną. [KulmanLab CAD](https://k
 | [Arc](./commands/arc/) | Nubrėžia lanką per tris taškus arba pagal pradžią, centrą, pabaigą, kampą, ilgį, kryptį ar spindulį |
 | [Ellipse](./commands/ellipse/) | Nubrėžia elipsę pagal centrą ir dvi ašis |
 | [Hatch](./commands/hatch/) | Užpildo sritį, supančią pasirinktą tašką, raštu |
-| [Text](./commands/text/) | Padeda teksto užrašą drobėje |
 | [Spline CV](./commands/spline-cv/) | Nubrėžia splainą dedant valdymo viršūnes |
 | [Spline Fit](./commands/spline-fit/) | Nubrėžia splainą, einantį per spustelėtus taškus |
 | [Point](./commands/point/) | Deda taškus spustelėtose ar įvestose vietose |
@@ -58,6 +57,7 @@ Sveiki atvykę į **KulmanLab CAD** komandų žinyną. [KulmanLab CAD](https://k
 
 | Komanda | Ką daro |
 |---------|---------|
+| [Text](./commands/text/) | Padeda teksto užrašą drobėje |
 | [Leader](./commands/leader/) | Nubrėžia daugiašakės išnašos anotaciją su rodykle ir tekstu |
 | [LeaderAdd](./commands/leader-add/) | Prideda papildomą šaką prie esamos daugiašakės išnašos |
 | [LeaderRemove](./commands/leader-remove/) | Pašalina šaką iš esamos daugiašakės išnašos |
@@ -65,7 +65,7 @@ Sveiki atvykę į **KulmanLab CAD** komandų žinyną. [KulmanLab CAD](https://k
 | [Dimension Aligned](./commands/dim-aligned/) | Prideda matmenį, sulygiuotą pagal du taškus |
 | [Dimension Continue](./commands/dim-continue/) | Sugrandina naują matmenį nuo paskutinio |
 | [Dimension Radius](./commands/dim-radius/) | Prideda spindulio matmenį apskritimui ar lankui |
-| [Dimension Diameter](./commands/dim-diameter/) | Prideda skersmens matmenį apskritimui |
+| [Dimension Diameter](./commands/dim-diameter/) | Prideda skersmens matmenį apskritimui ar lankui |
 | [Dimension Angular](./commands/dim-angular/) | Prideda kampinį matmenį dviem linijoms, lankui ar apskritimui |
 
 ## Layer
@@ -77,6 +77,9 @@ Sveiki atvykę į **KulmanLab CAD** komandų žinyną. [KulmanLab CAD](https://k
 | [LayerMatch](./commands/layer-match/) | Priskiria pasirinktus objektus šaltinio objekto sluoksniui |
 | [LayerIsolate](./commands/layer-isolate/) | Užšaldo visus sluoksnius, išskyrus pasirinktų objektų sluoksnius |
 | [LayerUnfreezeAll](./commands/layer-unfreeze-all/) | Atšildo visus sluoksnius vienu žingsniu |
+| [Isolate](./commands/isolate/) | Paslepia viską, išskyrus pasirinktus objektus |
+| [Hide](./commands/hide/) | Paslepia pasirinktus objektus |
+| [Unisolate](./commands/unisolate/) | Parodo viską, ką paslėpė Isolate ir Hide |
 
 ## Layouts
 
@@ -103,6 +106,7 @@ Sveiki atvykę į **KulmanLab CAD** komandų žinyną. [KulmanLab CAD](https://k
 | [Fit](./commands/fit/) | Pritaiko visus objektus lange |
 | [Object Snap Settings](./commands/object-snap-settings/) | Braižymo nustatymai: objektų pritraukimai, sekimas, tinklelis ir įvestis viename lange |
 | [Parinktys](./commands/options/) | Tema, akcento spalva, kalba ir DXF vienetas |
+| [Help](./commands/help/) | Kontaktinis adresas ir techniniai duomenys, kurių reikia pranešant apie klaidą |
 
 ## Measure
 
@@ -145,7 +149,7 @@ Jei programa strigsta kiekvieną kartą paleidžiant (pavyzdžiui, dirbant su it
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Tai ištrina viską iš naršyklės vietinės duomenų bazės ir pradeda naują tuščią brėžinį. Parametras `?resetKulmanLocalStorage` pats automatiškai pašalinamas iš URL. Naudokite tai kaip paskutinę priemonę, kai [WipeStorage](./commands/wipestorage/) nepasiekiamas, nes programa visiškai neįsikelia.
+Tai ištrina viską iš naršyklės vietinės duomenų bazės ir atveria pavyzdinį brėžinį, su kuriuo programa paleidžiama. Parametras `?resetKulmanLocalStorage` pats automatiškai pašalinamas iš URL. Naudokite tai kaip paskutinę priemonę, kai [WipeStorage](./commands/wipestorage/) nepasiekiamas, nes programa visiškai neįsikelia.
 
 ## Kaip veikia komandos
 
@@ -162,8 +166,8 @@ Kiekviena komanda vadovaujasi tuo pačiu principu:
 Kelios redagavimo komandos (Move, Copy, Rotate, Mirror, Scale, Delete) dalijasi ta pačia pasirinkimo elgsena:
 
 - **Spustelėkite** objektą, kad jį pasirinktumėte ar panaikintumėte pasirinkimą.
-- **Tempkite į dešinę** (iš kairės į dešinę) griežtam pasirinkimui — pasirenkami tik objektai, visiškai esantys rėmelyje.
-- **Tempkite į kairę** (iš dešinės į kairę) kertančiam pasirinkimui — pasirenkamas kiekvienas objektas, kertantis rėmelį.
+- **Rėmelis į dešinę** (spustelėkite tuščią vietą, veskite iš kairės į dešinę ir spustelėkite dar kartą) griežtam pasirinkimui — pasirenkami tik objektai, visiškai esantys rėmelyje.
+- **Rėmelis į kairę** (iš dešinės į kairę) kertančiam pasirinkimui — pasirenkamas kiekvienas objektas, kertantis rėmelį.
 - Paspauskite **Enter** arba **Space**, kad patvirtintumėte pasirinkimą ir pereitumėte prie kito žingsnio.
 
 Kai nevykdoma jokia komanda, galite žymėti ir **lasu**: paspauskite tuščią vietą ir vilkite aplink tai, ko norite. Nubrėžtas pagal laikrodžio rodyklę, jis paima tik tai, kas visiškai viduje; prieš laikrodžio rodyklę — ir tai, ką paliečia. Pagal numatytuosius nustatymus jis išjungtas: įjunkite jį valdymo juostos jungikliu **Lasso**.

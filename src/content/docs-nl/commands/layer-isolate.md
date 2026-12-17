@@ -21,7 +21,7 @@ Het `LaagIsoleren`-commando bevriest elke laag **behalve** die van de geselectee
 **Eerst activeren, dan selecteren**:
 
 1. Typ `LaagIsoleren` of klik op de werkbalkknop.
-2. **Kies objecten** — klik op individuele entiteiten of sleep om per gebied te selecteren.
+2. **Kies objecten** — klik op individuele entiteiten of klik op twee hoeken van een kader om per gebied te selecteren.
 3. Druk op **Enter** of **Spatie** om te bevestigen — isolatie wordt toegepast.
 
 ## Toetsenbordreferentie

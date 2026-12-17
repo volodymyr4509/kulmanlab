@@ -18,7 +18,7 @@ Używany przez: **Text** (etykiety MTEXT) i adnotacje **Multileader**.
 
 | Funkcja | Zachowanie |
 |---------|-----------|
-| Bold / Italic / Underline / Strikethrough | Dla poszczególnych znaków (stosuje się do zaznaczenia lub całego elementu bez zaznaczenia) |
+| Bold / Italic / Underline / Strikethrough / Subscript / Superscript | Dla poszczególnych znaków (stosuje się do zaznaczenia lub całego elementu bez zaznaczenia) |
 | Font i Height | Nadpisanie dla poszczególnych znaków lub domyślna całego elementu |
 | Alignment (Left / Center / Right / Justify) | **Tylko tekst** — niedostępne dla Multileader |
 | `Enter` | Wstawia twardy podział wiersza |
@@ -28,7 +28,7 @@ Używany przez: **Text** (etykiety MTEXT) i adnotacje **Multileader**.
 
 ### Tryb simple
 
-Używany przez: **Dimension Linear**, **Dimension Aligned**, **Dimension Angular**, **Dimension Radius**, **Dimension Diameter**.
+Używany przez: **Dimension Linear**, **Dimension Aligned**, **Dimension Angular**, **Dimension Radius**, **Dimension Diameter** oraz atrybuty bloków. Poniższa tabela opisuje wymiary; atrybut bloku oferuje tylko pole wysokości.
 
 Edytor jest wstępnie wypełniony bieżącą wyrenderowaną etykietą wymiaru, dzięki czemu możesz ustawić kursor i edytować wartość bezpośrednio.
 
@@ -48,9 +48,10 @@ Edytor jest wstępnie wypełniony bieżącą wyrenderowaną etykietą wymiaru, d
 | Dwukrotne kliknięcie istniejącego elementu **Text** | Ponownie otwiera edytor w trybie **rich** |
 | Dwukrotne kliknięcie istniejącego elementu **Multileader** | Otwiera edytor w trybie **rich** |
 | Dwukrotne kliknięcie elementu **wymiarowego** | Otwiera edytor w trybie **simple** |
-| Dwuklik na **odniesieniu do bloku** | Edytuje atrybut pod kursorem w trybie **simple**, w jednej linii — Enter kończy; wartość zmienia się tylko dla tego odniesienia |
+| Dwuklik na **odniesieniu do bloku** | Edytuje atrybut pod kursorem w trybie **simple**, w jednej linii — Enter kończy; wartość zmienia się tylko dla tego odniesienia. Pasek narzędzi ma tylko pole wysokości |
 | `Escape` wewnątrz edytora | Zamyka edytor i zachowuje wszystkie zmiany |
 
+| Przycisk **✕** lub kliknięcie płótna poza tekstem (dla wymiaru dowolne kliknięcie płótna) | Zamyka edytor i zachowuje wszystkie zmiany |
 ## Pasek narzędzi
 
 Pasek narzędzi unosi się nad prostokątem ograniczającym tekstu i pozostaje zakotwiczony do elementu podczas panoramowania lub powiększania. Poniższe skróty klawiszowe używają **Ctrl** w Windows/Linux i **Cmd** na Mac — podpowiedź każdego przycisku pokazuje właściwy klawisz dla Twojej platformy.
@@ -64,6 +65,10 @@ Pasek narzędzi unosi się nad prostokątem ograniczającym tekstu i pozostaje z
 | <u>U</u> | `Ctrl+U` / `Cmd+U` | Przełącz podkreślenie |
 | ~~S~~ | `Ctrl+Shift+X` / `Cmd+Shift+X` | Przełącz przekreślenie |
 
+| Indeks dolny | `Ctrl+,` / `Cmd+,` | Przełącz indeks dolny (tylko tryb **rich**) |
+| Indeks górny | `Ctrl+.` / `Cmd+.` | Przełącz indeks górny (tylko tryb **rich**) |
+
+Indeks dolny i górny wykluczają się: włączenie jednego wyłącza drugi.
 **Jak przełączanie ma zastosowanie:**
 
 - **Z zaznaczonym tekstem** — styl jest stosowany dokładnie tylko do zaznaczonych znaków.
@@ -74,7 +79,7 @@ Przycisk pojawia się podświetlony (aktywny), gdy każdy znak w bieżącym zazn
 
 ### Czcionka
 
-Lista rozwijana grupuje dostępne czcionki na **Default** (wbudowana czcionka bezszeryfowa), **User** (Twoje własne przesłane czcionki, jeśli takie są), **Free** (zestaw dołączonych czcionek Google Fonts) i **System** (popularne czcionki systemowe, takie jak Helvetica, Times New Roman, Georgia, Courier New, Verdana, Tahoma, Trebuchet MS, Lucida Console i Impact).
+Lista rozwijana grupuje dostępne czcionki na **Default** (wbudowana czcionka bezszeryfowa), **User** (Twoje własne przesłane czcionki, jeśli takie są), **Free** (zestaw dołączonych czcionek Google Fonts) i **System** (popularne czcionki systemowe, takie jak Helvetica, Times New Roman, Georgia, Courier New, Arial, Verdana, Tahoma, Trebuchet MS, Lucida Console i Impact).
 
 - **Z zaznaczeniem** — nadpisuje czcionkę tylko dla zaznaczonych znaków.
 - **Bez zaznaczenia** — stosuje czcionkę do całego elementu.
@@ -90,7 +95,7 @@ Pole liczbowe ustawia **wysokość kapitalika** (wysokość dużej litery) w jed
 - **Z zaznaczeniem** — nadpisuje wysokość dla zaznaczonych znaków, niezależnie od podstawowej wysokości elementu.
 - **Bez zaznaczenia** — zmienia podstawową wysokość elementu (stosuje się do wszystkich znaków, które nie mają indywidualnego nadpisania wysokości).
 
-Pole odzwierciedla wysokość znaku po lewej stronie kursora. Zostaw puste, aby użyć domyślnej wartości elementu.
+Pole odzwierciedla wysokość znaku po lewej stronie kursora i jest puste, gdy zaznaczone znaki różnią się wysokością. Wartości poniżej `0.01` są odrzucane.
 
 ### Wyrównanie
 
@@ -109,6 +114,8 @@ Cztery przyciski — **Align Left** (`Ctrl+Shift+L` / `Cmd+Shift+L`), **Align Ce
 | `End` | Przejdź na koniec bieżącego twardego wiersza |
 | `Shift` + `←` / `→` | Rozszerz lub zmniejsz zaznaczenie |
 | `Backspace` | Usuń znak po lewej stronie (lub zaznaczenie) |
+| Kliknięcie, `Shift`+kliknięcie lub przeciągnięcie w tekście | Ustaw kursor lub zaznacz (nie w wymiarach) |
+| Dwuklik na słowie | Zaznacz słowo (nie w wymiarach) |
 | `Delete` | Usuń znak po prawej stronie (lub zaznaczenie) |
 | `Enter` | Wstaw podział wiersza |
 | `Escape` | Zamknij edytor |
@@ -132,9 +139,9 @@ W **trybie rich** podziały wiersza we wklejonym tekście są zachowywane. W **t
 
 Gdy element tekstowy ma ustawioną **szerokość odniesienia**, długie wiersze są miękko zawijane na granicach wyrazów, aby mieścić się w tej szerokości.
 
-Aby ustawić lub zmienić szerokość odniesienia podczas gdy element jest zaznaczony, przeciągnij **uchwyty zmiany rozmiaru** — cienkie prostokąty na lewej i prawej krawędzi przerywanego prostokąta ograniczającego. Treść przepływa w czasie rzeczywistym podczas przeciągania.
+Aby ustawić lub zmienić szerokość odniesienia podczas gdy element jest zaznaczony, przeciągnij **uchwyty zmiany rozmiaru** — cienkie prostokąty na lewej i prawej krawędzi przerywanego prostokąta ograniczającego. Multileader ma uchwyt tylko po stronie przeciwnej do tej, od której zaczyna się tekst. Treść przepływa w czasie rzeczywistym podczas przeciągania.
 
-Ustawienie szerokości odniesienia na zero (przeciągnij uchwyty razem lub usuń wartość w panelu właściwości) usuwa zawijanie tekstu i pozwala wierszom rosnąć swobodnie.
+Ustawienie szerokości odniesienia na zero (przeciągnij uchwyty razem lub wpisz `0` dla **Szerokość odniesienia** — **Szerokość tekstu** w Multileader — w panelu właściwości) usuwa zawijanie tekstu i pozwala wierszom rosnąć swobodnie.
 
 ## Tekst wieloliniowy
 
@@ -144,4 +151,4 @@ Twarde podziały wierszy i formatowanie poszczególnych znaków są przechowywan
 
 ## Zgodność z DXF
 
-Etykiety są zapisywane jako encje **MTEXT**. Pogrubienie i kursywa używają `\f`, podkreślenie `\L`/`\l`, przekreślenie `\K`/`\k`, a wysokości znaków `\H`. Zachowywane są również szerokość odniesienia, interlinia, wyrównanie akapitu, obrót i punkt zaczepienia. Ramka jest eksportowana z flagą MTEXT i skalą obramowania. Zobacz [StylTekstu](../../commands/text-style/) i [Menedżer czcionek](../../commands/font-manager/).
+Etykiety są zapisywane jako encje **MTEXT**. Pogrubienie i kursywa używają `\f`, podkreślenie `\L`/`\l`, przekreślenie `\K`/`\k`, indeksy dolne i górne stosów `\S`, a wysokości znaków `\H`. Zachowywane są również szerokość odniesienia, interlinia, wyrównanie akapitu, obrót i punkt zaczepienia. Ramka jest eksportowana z flagą MTEXT i skalą obramowania. Zobacz [StylTekstu](../../commands/text-style/) i [Menedżer czcionek](../../commands/font-manager/).

@@ -48,8 +48,8 @@ Un segment d'arc d'une polyligne n'est jamais sélectionné pour un chamfer — 
 
 ## Ce que la commande crée
 
-- L'extrémité de la première entité (ou sommet de polyligne) la plus proche de l'intersection est déplacée vers le point **T1**, situé à d1 le long de la première entité depuis l'intersection.
-- L'extrémité de la deuxième entité (ou sommet de polyligne) la plus proche de l'intersection est déplacée vers le point **T2**, situé à d2 le long de la deuxième entité depuis l'intersection.
+- L'extrémité de la première entité (ou sommet de polyligne) située de l'autre côté de l'intersection par rapport à votre clic — la plus proche quand les entités ne se croisent pas — est déplacée vers le point **T1**, situé à d1 le long de la première entité depuis l'intersection.
+- L'extrémité de la deuxième entité (ou sommet de polyligne) choisie de la même façon, est déplacée vers le point **T2**, situé à d2 le long de la deuxième entité depuis l'intersection.
 - Une nouvelle entité Line est insérée de **T1** à **T2**.
 
 La ligne insérée hérite des paramètres actuels d'épaisseur de trait, de couleur, de calque et de type de ligne.
@@ -60,7 +60,7 @@ La ligne insérée hérite des paramètres actuels d'épaisseur de trait, de cou
 |--------|--------|
 | `0`–`9`, `.` | Ajouter un chiffre à la valeur de distance actuelle |
 | `Retour arrière` | Supprimer le dernier caractère saisi |
-| `Entrée` | Confirmer la distance saisie et avancer |
+| `Entrée` / `Espace` | Confirmer la distance saisie et avancer |
 | `Échap` | Annuler et réinitialiser |
 
 ## Entités supportées

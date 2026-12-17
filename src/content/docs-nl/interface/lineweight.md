@@ -15,7 +15,7 @@ De **lijndikte**-chip in de werkbalk bepaalt de lijnbreedte die wordt toegewezen
 | Waarde | Betekenis |
 |-------|---------|
 | **Van laag** | Entiteit erft de lijndikte die is gedefinieerd op de laag. De werkelijk getoonde breedte hangt af van de laaginstelling. |
-| **Standaard** | Gebruikt de standaardbreedte van de toepassing — weergegeven als een dunne lijn (1 px). Overschrijft de laaginstelling in DXF niet. |
+| **Standaard** | Gebruikt de standaardbreedte van de toepassing — weergegeven als een dunne lijn (1 px). De lijndikte van de laag wordt niet gebruikt. |
 | **0,00 mm – 2,11 mm** | Een expliciete vaste breedte. De entiteit behoudt deze waarde ongeacht de lijndikte van de laag. |
 
 Standaard DXF-lijndiktewaarden zijn beschikbaar: 0,00, 0,05, 0,09, 0,13, 0,15, 0,18, 0,20, 0,25, 0,30, 0,35, 0,40, 0,50, 0,53, 0,60, 0,70, 0,80, 0,90, 1,00, 1,06, 1,20, 1,40, 1,58, 2,00 en 2,11 mm.
@@ -28,8 +28,8 @@ Om de lijndikte van bestaande entiteiten te wijzigen, selecteert u deze en bewer
 
 ## Weergave
 
-Lijndiktes worden weergegeven op een schaal van **3,78 px per mm** (96 dpi). Een lijn van 0,25 mm is op het scherm ongeveer 1 px breed; een lijn van 1,00 mm is ongeveer 4 px. Zeer dunne waarden (0,00 mm en negatieve waarden) worden altijd weergegeven met minimaal 0,5 px, zodat ze op elk zoomniveau zichtbaar blijven.
+Lijndiktes worden weergegeven op een schaal van **3,78 px per mm** (96 dpi). Een lijn van 0,25 mm is op het scherm ongeveer 1 px breed; een lijn van 1,00 mm is ongeveer 4 px. Een lijn van 0,00 mm wordt als haarlijn van 0,5 px getekend, en **Standaard** als 1 px. Met **Lijndiktes tonen** (`LWT`) uit in de besturingsbalk wordt elke lijn dun getekend.
 
 ## DXF-compatibiliteit
 
-Lijndiktewaarden worden opgeslagen als gehele getallen in honderdsten van een millimeter (bijv. 25 = 0,25 mm) in de DXF-records `LWPOLYLINE`, `LINE`, `CIRCLE` en andere entiteiten. **Van laag** wordt opgeslagen als `-1` en **Standaard** als `-3`, in overeenstemming met de DXF-specificatie. Bestanden gaan zonder verlies door een volledige rondgang in elke DXF-compatibele toepassing.
+Lijndiktewaarden worden opgeslagen als gehele getallen in honderdsten van een millimeter (bijv. 25 = 0,25 mm) in de DXF-records `LWPOLYLINE`, `LINE`, `CIRCLE` en andere entiteiten. Een object met **Van laag** wordt zonder lijndiktecode geschreven, wat DXF als ByLayer leest, en **Standaard** wordt als `-3` geschreven. Bestanden gaan zonder verlies door een volledige rondgang in elke DXF-compatibele toepassing.

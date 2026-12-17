@@ -30,11 +30,12 @@ Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text �
 - **하나의 선택이 두 형식에 모두 적용됩니다.** 해제한 항목은 **Export JSON**을 누르든 **Export DXF**를 누르든 빠집니다.
 - **목록 머리글의 체크박스**는 목록 전체를 선택하거나 해제합니다.
 - **개수는 그 시점의 값입니다.** 팝업을 열 때 집계됩니다. 닫았다 다시 열면 새로 집계됩니다.
+- **Entity 목록은 모델 공간을 대상으로 합니다.** 모델 공간의 객체만 세고 걸러 냅니다. 배치에 그렸거나 블록 정의 안에 있는 것은 무엇을 체크하든 파일에 기록됩니다.
 - **삭제되는 것은 없습니다.** 체크 해제는 내보내는 파일만 다듬을 뿐, 도면 자체는 그대로입니다.
 
 **Linear Dimensions**는 선형·정렬·연속 치수를 아우릅니다. 서로 다른 세 명령이 만드는 하나의 엔티티 유형이며, 반지름·지름·각도는 각각 별도의 행을 갖습니다.
 
-절단용 파일을 만들려면 Text, 치수 행들, Leaders, Hatches의 체크를 해제한 뒤 **Export DXF**를 누르십시오 — [레이저 절단용 DXF 준비하기](/ko/blog/prepare-dxf-for-laser-cutting/) 참고.
+절단용 파일을 만들려면 Text, 치수 행들, Leaders, Hatches의 체크를 해제한 뒤 **Export DXF**를 누르면 모델 공간에는 절단용 형상만 남습니다 — [레이저 절단용 DXF 준비하기](/ko/blog/prepare-dxf-for-laser-cutting/) 참고.
 
 ## 형식 선택
 
@@ -59,6 +60,7 @@ Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text �
 - Leaders(멀티리더)
 - Hatches(패턴, 스케일, 각도, 원점 포함)
 - Layers 및 Linetypes
+- 배치와 그 뷰포트, 그리고 텍스트·지시선·치수 스타일
 - 솔리드와 블록 참조(그리는 블록 포함)
 
 ### DXF 내보내기

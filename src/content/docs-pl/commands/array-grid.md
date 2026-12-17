@@ -77,7 +77,7 @@ Nowe kopie są dodawane do rysunku i polecenie kończy się — oryginalne zazna
 | | Array Grid | Copy |
 |---|-----------|------|
 | Wybór punktów | Brak — wiersze, kolumny i odstęp są wpisywane | Punkt bazowy i cel są klikane (lub wpisywane) |
-| Utworzone kopie | Wiersze × Kolumny − 1 | Dokładnie 1 na operację kopiowania |
+| Utworzone kopie | Wiersze × Kolumny − 1 | Jeden zestaw na każdy wskazany punkt docelowy |
 | Układ | Regularna prostokątna siatka | Gdziekolwiek, przy dowolnym przesunięciu |
 | Najlepsze do | Powtarzania jednostki w regularnym wzorze (otwory, płytki, elementy mocujące) | Pojedynczy duplikat w dowolnej pozycji |
 

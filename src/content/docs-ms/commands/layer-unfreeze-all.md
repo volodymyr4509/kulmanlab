@@ -12,7 +12,7 @@ Arahan `LapisanNyahbekuSemua` mengosongkan bendera beku pada **setiap lapisan** 
 
 ## Penggunaan
 
-Taip `LapisanNyahbekuSemua` dalam terminal atau klik butang bar alat **Unfreeze All** (ikon matahari). Semua lapisan yang dibekukan menjadi kelihatan serta-merta.
+Taip `LapisanNyahbekuSemua` dalam terminal atau klik butang bar alat **Nyahbeku semua lapisan** (ikon matahari). Semua lapisan yang dibekukan menjadi kelihatan serta-merta.
 
 ## Bila digunakan
 

@@ -95,20 +95,20 @@ Nagpapakita ang napiling polyline ng dalawang uri ng grip:
 | Grip | Posisyon | Ano ang ginagawa nito |
 |------|----------|--------------|
 | **Vertex** | Sa bawat nailagay na punto | I-drag para baguhin ang posisyon ng vertex na iyon; nag-sti-stretch ang lahat ng nakakonektang segment para sumunod |
-| **Segment midpoint** | Gitna ng bawat segment | I-drag para ilipat nang sabay ang **parehong** endpoint ng segment na iyon, na nananatiling buo ang length at angle ng segment |
+| **Segment midpoint** | Gitna ng bawat segment | Sa tuwid na segment, i-drag para ilipat nang sabay ang **parehong** endpoint, na pinananatili ang haba at anggulo; sa arc segment, i-drag para baluktutin ito |
 
-Ang segment-midpoint grip ay eksklusibo sa mga polyline — nagbibigay-daan ito na idausdos ang isang indibidwal na segment nang pahiga nang hindi binabago ang haba nito. Sa isang [Line](../line/), sa halip, ino-activate ng midpoint grip ang Move command para sa buong entity.
+Hinahayaan ka ng segment-midpoint grip na idausdos pahalang ang isang tuwid na segment nang hindi binabago ang haba nito. Sa [Line](../line/), ang midpoint grip ay sa halip nagpapatakbo ng Move command para sa buong entity.
 
 Walang iisang grip para "ilipat ang buong polyline". Para ilipat ang buong path, gamitin ang [Move](../move/) command.
 
-Ang **arc segment** ay hinahawakan gaya ng tuwid — ang pag-drag ng alinmang endpoint vertex o ng segment-midpoint grip ay nagbabago sa hugis ng arc, pinananatili ang bulge (included angle) nito at muling inilalapat sa bagong posisyon, gaya ng ginagawa ng sariling mga grip ng [Arc](../arc/).
+Sa **arc segment**, hinuhubog muli ng pag-drag sa alinmang endpoint vertex ang arc, pinananatili ang bulge (included angle) at inaangkop ito sa bagong posisyon. Ang pag-drag sa midpoint grip nito ay binabaluktot ang arc: nananatili ang dalawang endpoint vertex at dumadaan ang arc sa hinilang punto.
 
 ## Pagpili ng mga Polyline
 
 | Method | Kilos |
 |--------|-----------|
 | **Click** | Napipili ang polyline kung napapadpad ang click sa loob ng hit-test distance ng anumang segment |
-| **Drag right** (strict) | Kailangang nasa loob ng box ang lahat ng vertex |
+| **I-drag pakanan** (strict) | Dapat nasa loob ng kahon ang buong path, pati ang mga arc |
 | **Drag left** (crossing) | Ang anumang segment na sumasalubong sa boundary ng box ay pumipili sa buong polyline |
 
 Dahil iisang entity ang polyline, ang crossing selection na humihipo sa anumang segment ay pumipili sa lahat ng segment.
@@ -146,14 +146,13 @@ Kapag napili ang isang polyline, ipinapakita ng properties panel ang mga sumusun
 | Layer | `0` | Layer assignment |
 | Linetype | ByLayer | Named linetype pattern |
 | Linetype Scale | 1 | Scale factor sa linetype pattern |
-| Thickness | 0 | Extrusion thickness |
+| Lineweight | ByLayer | Kapal ng stroke sa screen at sa print |
 
 **Geometry**
 
 | Property | Kahulugan |
 |----------|---------|
 | Closed | Kung ang huling vertex ay bumabalik-konekta sa una |
-| Vertex Count | Kabuuang bilang ng vertex |
 | Vertices | Listahan ng coordinate ng lahat ng vertex |
 
 ## Polyline kumpara sa Line — Kailan Gagamitin ang Alin
@@ -169,7 +168,7 @@ Kapag napili ang isang polyline, ipinapakita ng properties panel ang mga sumusun
 
 ## DXF — LWPOLYLINE Entity
 
-Ang mga polyline ay naka-save bilang `LWPOLYLINE` entities sa DXF file. Lahat ng property — vertex coordinate, closed flag, color, layer, linetype, linetype scale, at thickness — ay nagro-round-trip nang walang loss. Ang mga rectangle na iginuhit gamit ang [Rectangle](../rectangle/) command ay naka-save din bilang `LWPOLYLINE` (closed, apat na vertex) at hindi makikilala ang pagkakaiba sa DXF level.
+Sine-save ang mga polyline bilang `LWPOLYLINE` entity sa DXF file. Lahat ng property — coordinates ng vertex, closed flag, kulay, layer, linetype, linetype scale at lineweight — ay naibabalik nang walang nawawala. Ang mga parihabang iginuhit ng [Rectangle](../rectangle/) command ay sine-save din bilang `LWPOLYLINE` (sarado, apat na vertex) at hindi maipagkakaiba sa antas ng DXF.
 
 Bawat vertex ay may dala ring **bulge** (DXF group code 42) — 0 para sa tuwid na segment papunta sa susunod na vertex, o ang may sign na bulge value (tangent ng sangkapat ng anggulo) para sa kurbado (positibo ay pakaliwa, negatibo ay pakanan). Nagra-round-trip ang mga bulge nang walang nawawala, kaya ang polyline na may arc segment na na-import mula sa DXF ng ibang CAD application ay nare-render, napipili, na-grip-edit, na-trim, na-extend at naha-hatch gaya ng iginuhit dito gamit ang opsyong Arko.
 

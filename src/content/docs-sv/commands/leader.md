@@ -97,4 +97,4 @@ Se [Textredigerare — rikt läge](../../interface/text-editor/#rich-mode) för 
 
 ## DXF-kompatibilitet
 
-KulmanLab läser och skriver `MLEADER`-entiteter och deras namngivna `MLEADERSTYLE`-poster. Pilspetsar, armar, ansatsgeometri, text, fäste, rotation, ram och tillhörande stil bevaras där DXF stöder dem.
+KulmanLab läser och skriver `MULTILEADER`-entiteter och namngivna `MLEADERSTYLE`-poster. Pilspetsar, armar, ansatsgeometri, text och formatering, fäste, rotation och ram bevaras där DXF stöder det. En leader är inte länkad till en namngiven stil: exporterade leaders refererar till `Standard`.

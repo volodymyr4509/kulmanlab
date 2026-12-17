@@ -49,4 +49,4 @@ Gdy kursor jest zablokowany na promieniu śledzenia kąta, wpisana liczba daje o
 
 ---
 
-*Powiązane: [Śledzenie odległości](../distance-tracking/), aby wpisać długość wzdłuż zablokowanego kierunku, oraz [Vector Pins](../vector-pins/), aby mierzyć od przypiętego punktu.*
+*Powiązane: [Śledzenie odległości](../distance-tracking/), aby wpisać długość wzdłuż zablokowanego kierunku, oraz [Śledzenie przyciągania do obiektów](../vector-pins/), aby mierzyć od przypiętego punktu.*

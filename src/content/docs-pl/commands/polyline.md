@@ -85,9 +85,11 @@ Zaznaczona polilinia pokazuje dwa typy uchwytów:
 | Uchwyt | Pozycja | Co robi |
 |--------|---------|---------|
 | **Wierzchołek** | W każdym umieszczonym punkcie | Przeciągnij, aby zmienić położenie tego wierzchołka; wszystkie połączone segmenty rozciągają się za nim |
-| **Punkt środkowy segmentu** | Środek każdego segmentu | Przeciągnij, aby translować **oba** punkty końcowe tego segmentu razem, zachowując długość i kąt segmentu |
+| **Punkt środkowy segmentu** | Środek każdego segmentu | Na segmencie prostym przeciągnij, aby translować **oba** punkty końcowe razem, zachowując długość i kąt segmentu; na segmencie łukowym przeciągnij, aby go wygiąć |
 
-Uchwyt punktu środkowego segmentu jest unikalny dla polilinii — pozwala przesuwać pojedynczy segment w bok bez zmiany jego długości. W przypadku [Line](../line/) uchwyt punktu środkowego zamiast tego aktywuje polecenie Move dla całego elementu.
+Uchwyt punktu środkowego segmentu pozwala przesuwać pojedynczy prosty segment w bok bez zmiany jego długości. W przypadku [Line](../line/) uchwyt punktu środkowego zamiast tego aktywuje polecenie Move dla całego elementu.
+
+Na **segmencie łukowym** przeciągnięcie któregokolwiek wierzchołka końcowego zmienia kształt łuku, zachowując jego bulge (kąt środkowy) i dopasowując go przez nową pozycję. Przeciągnięcie uchwytu środkowego wygina łuk: oba wierzchołki końcowe zostają na miejscu, a łuk przechodzi przez przeciągnięty punkt.
 
 Nie ma uchwytu "przesuń całą polilinię". Aby przesunąć całą ścieżkę, użyj polecenia [Move](../move/).
 
@@ -96,7 +98,7 @@ Nie ma uchwytu "przesuń całą polilinię". Aby przesunąć całą ścieżkę, 
 | Metoda | Zachowanie |
 |--------|-----------|
 | **Kliknięcie** | Zaznacza polilinię, jeśli kliknięcie trafia w odległości testu trafienia od dowolnego segmentu |
-| **Przeciągnij w prawo** (ścisłe) | Wszystkie wierzchołki muszą mieścić się wewnątrz ramki |
+| **Przeciągnij w prawo** (ścisłe) | Cała ścieżka, łącznie z łukami, musi mieścić się wewnątrz ramki |
 | **Przeciągnij w lewo** (przecinające) | Dowolny segment przecinający granicę ramki zaznacza całą polilinię |
 
 Ponieważ polilinia jest jednym elementem, zaznaczenie przecinające dotykające dowolnego segmentu zaznacza wszystkie segmenty.
@@ -134,14 +136,13 @@ Gdy polilinia jest zaznaczona, panel właściwości pokazuje:
 | Warstwa | `0` | Przypisanie warstwy |
 | Typ linii | ByLayer | Wzór nazwanego typu linii |
 | Skala typu linii | 1 | Współczynnik skali wzoru typu linii |
-| Grubość | 0 | Grubość wyciągnięcia |
+| Grubość linii | ByLayer | Szerokość kreski na ekranie i na wydruku |
 
 **Geometria**
 
 | Właściwość | Znaczenie |
 |------------|-----------|
 | Zamknięty | Czy ostatni wierzchołek łączy się z powrotem do pierwszego |
-| Liczba wierzchołków | Całkowita liczba wierzchołków |
 | Wierzchołki | Lista współrzędnych wszystkich wierzchołków |
 
 ## Polilinia a Linia — kiedy której używać
@@ -157,6 +158,6 @@ Gdy polilinia jest zaznaczona, panel właściwości pokazuje:
 
 ## DXF — element LWPOLYLINE
 
-Polilinie zapisywane są jako elementy `LWPOLYLINE` w pliku DXF. Wszystkie właściwości — współrzędne wierzchołków, flaga zamknięcia, kolor, warstwa, typ linii, skala typu linii i grubość — zachowywane są bez utraty danych. Prostokąty narysowane poleceniem [Rectangle](../rectangle/) są również zapisywane jako `LWPOLYLINE` (zamknięty, cztery wierzchołki) i są nieodróżnialne na poziomie DXF.
+Polilinie zapisywane są jako elementy `LWPOLYLINE` w pliku DXF. Wszystkie właściwości — współrzędne wierzchołków, flaga zamknięcia, kolor, warstwa, typ linii, skala typu linii i grubość linii — zachowywane są bez utraty danych. Prostokąty narysowane poleceniem [Rectangle](../rectangle/) są również zapisywane jako `LWPOLYLINE` (zamknięty, cztery wierzchołki) i są nieodróżnialne na poziomie DXF.
 
 Elementy `LWPOLYLINE` z dowolnej aplikacji zgodnej z DXF (LibreCAD, FreeCAD itp.) są odczytywane z powrotem jako w pełni edytowalne polilinie w edytorze.

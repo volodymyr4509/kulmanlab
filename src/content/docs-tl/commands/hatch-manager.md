@@ -1,6 +1,6 @@
 ---
 title: Hatch Manager Command — Mag-browse at Mag-upload ng .pat Patterns
-description: Ang Hatch Manager command ay nagbubukas ng dialog para mag-browse ng hatch patterns na may live swatch preview, at para mag-upload ng sarili mong .pat pattern files. Ang mga na-upload na file ay naka-save sa browser at binabalewala ang built-in patterns na may parehong pangalan.
+description: Binubuksan ng Hatch Manager command ang dialog para mag-browse ng mga hatch pattern na may live na swatch preview, at mag-upload ng sarili mong .pat file. Sine-save sa browser ang mga na-upload na pattern at tinatabunan ang mga built-in na may parehong pangalan.
 keywords: [hatch manager, custom hatch pattern CAD, mag-upload ng pat file, acad.pat, hatch pattern library, ANSI31, kulmanlab]
 group: style
 order: 4
@@ -12,7 +12,7 @@ Ang `TagapamahalaNgPadron` command ay nagbubukas ng dialog para mag-browse ng ha
 
 ## Pagbukas ng Hatch Manager
 
-I-type ang `TagapamahalaNgPadron` sa terminal. Hiwalay ito sa pattern picker na bumubukas kapag na-click mo ang **Pattern** chip ng isang hatch — pinipili ng picker ang pattern para sa isang hatch, ang Hatch Manager ay kung saan mo idinaragdag o inaalis ang mga `.pat` file.
+I-type ang `TagapamahalaNgPadron` sa terminal, o i-click ang **Tagapamahala ng padron** sa ibaba ng pattern picker. Hiwalay ito sa pattern picker na bumubukas kapag na-click mo ang **Padron** chip ng isang hatch — pumipili ang picker ng pattern para sa isang hatch, at sa Hatch Manager ka nagdaragdag o nagtatanggal ng mga `.pat` file.
 
 ## Mga Grupo ng Pattern
 
@@ -29,7 +29,7 @@ I-click ang anumang pattern sa listahan (o gamitin ang `↑`/`↓`) para i-previ
 2. Pumili ng `.pat` file — ang standard na hatch pattern format. Madalas na tinutukoy ng iisang file ang maraming pinangalanang pattern nang sabay-sabay; lahat ng ito ay lumalabas bilang magkakahiwalay na entry sa grupong **User**, nakalista ayon sa pangalan. Hindi iniingatan ang file mismo.
 3. Permanenteng naka-save sa browser (IndexedDB) ang mga pattern at awtomatikong nire-reload sa susunod na buksan mo ang KulmanLab CAD.
 
-Ang pag-upload ng file na tumutukoy ng pattern na may parehong pangalan ng isang built-in ay **babalewala** sa default — ito ang suportadong paraan para makuha ang opisyal na pattern definitions ng Autodesk: mag-upload ng tunay na `acad.pat`, at ang mga bersyon nito ng ANSI31 at ng ibang standard na pangalan ay papalit sa sariling approximations ng KulmanLab.
+Ang pag-upload ng file na may pattern na kapangalan ng built-in ay **tumatabon** sa default — ito ang suportadong paraan para makuha ang mga awtoritatibong depinisyon ng pattern: mag-upload ng tunay na `acad.pat` at papalit ang mga bersyon nito ng ANSI31 at iba pang karaniwang pangalan sa mga sariling pagtatantya ng KulmanLab.
 
 Kung ang isang drawing ay tumutukoy sa isang pangalan ng pattern na wala sa library mo — na-import mula sa isang DXF na gumamit ng pattern mula sa isang `acad.pat` na hindi mo na-upload — nagre-render pa rin ang hatch, gamit ang `ANSI31` bilang panghalili, sa halip na bumalik sa isang patag, walang-pattern na fill.
 
@@ -46,5 +46,5 @@ I-click ang **×** sa tabi ng pattern sa grupong **User** para alisin ito. Hiwal
 
 ## Mga Kaugnay na Command
 
-- [Hatch](../hatch/) — pinupuno ang isang na-click na area gamit ang kasalukuyang napiling pattern
+- [Hatch](../hatch/) — pinupunan ang piniling lugar gamit ang huling pinili sa pattern picker
 - [Font Manager](../font-manager/) — ang parehong upload/browse na pattern, para sa custom fonts sa halip na hatch patterns

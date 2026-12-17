@@ -89,6 +89,7 @@ Każdy typ elementu jest obsługiwany. Geometria jest matematycznie odbijana prz
 | Polilinia / Prostokąt | Każdy wierzchołek odbity |
 | Tekst | Punkt kotwicy odbity; ciąg tekstu **nie** jest odwracany |
 | Splajn | Wszystkie wierzchołki kontrolne / punkty dopasowania odbite |
+| Odniesienie do bloku | Odbijane w całości, więc tekst rysowany przez blok czyta się wspak; tekst atrybutów pozostaje czytelny |
 
 ## Odbij a Kopiuj
 

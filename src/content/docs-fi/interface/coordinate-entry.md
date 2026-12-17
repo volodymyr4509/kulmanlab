@@ -1,6 +1,6 @@
 ---
 title: "Koordinaattien syöttö — tarkat, suhteelliset ja napapisteet"
-description: "Kun komento pyytää pistettä, kirjoita se napsauttamisen sijaan: X,Y tarkkaan sijaintiin, @X,Y mittaamiseen viimeisestä pisteestä ja etäisyys<kulma napakoordinaattipisteeseen. Rel-kytkin aloittaa jokaisen kirjoitetun pisteen suhteellisena."
+description: "Kun komento pyytää pistettä, voit kirjoittaa se napsauttamisen sijaan: X,Y tarkkaan sijaintiin, @X,Y mittaamiseen viimeisestä pisteestä ja etäisyys<kulma napakoordinaattipisteeseen. Rel-kytkin aloittaa jokaisen kirjoitetun pisteen suhteellisena."
 keywords: ["koordinaattien syöttö CAD", "suhteelliset koordinaatit CAD", "napakoordinaatit CAD", "coordinate entry", "kulmanlab"]
 group: interface
 order: 8
@@ -8,7 +8,7 @@ order: 8
 
 # Koordinaattien syöttö
 
-Kun komento pyytää pistettä — [Line](../../commands/line/)n alkua, [Rectangle](../../commands/rectangle/)n kulmaa, [Move](../../commands/move/)n peruspistettä tai kahvaa, jota vedät — voit kirjoittaa sen napsauttamisen sijaan. Aloita luvun kirjoittaminen, niin terminaali näyttää kirjoittamasi; sijoita piste painamalla **Enter** tai **Space**.
+Useimmat pistettä pyytävät komennot — [Line](../../commands/line/)n alku, [Rectangle](../../commands/rectangle/)n kulma, [Move](../../commands/move/)n peruspiste tai kahva, jota vedät — antavat kirjoittaa pisteen napsauttamisen sijaan. Jotkin hyväksyvät vain napsautukset, kuten [Clipboard Paste](../../commands/clipboard-paste/), [Hatch](../../commands/hatch/) sekä kulma-, säde- ja halkaisijamittojen sijoittaminen. Aloita luvun kirjoittaminen, niin terminaali näyttää kirjoittamasi; sijoita piste painamalla **Enter** tai **Space**.
 
 ## Neljä tapaa kirjoittaa piste
 
@@ -49,4 +49,4 @@ Kun kohdistin on lukittu kulmanseurannan säteeseen, kirjoitettu luku antaa etä
 
 ---
 
-*Aiheeseen liittyvää: [Etäisyysseuranta](../distance-tracking/) pituuden kirjoittamiseen lukittua suuntaa pitkin ja [Vector Pins](../vector-pins/) mittaamiseen kiinnitetystä pisteestä.*
+*Aiheeseen liittyvää: [Etäisyysseuranta](../distance-tracking/) pituuden kirjoittamiseen lukittua suuntaa pitkin ja [Objektikohdistuksen seuranta](../vector-pins/) mittaamiseen kiinnitetystä pisteestä.*

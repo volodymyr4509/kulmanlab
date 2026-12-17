@@ -34,7 +34,7 @@ Polecenie sprawdza, do którego końca jest bliżej kursor:
 - **Line i otwarta Polyline** — kursor bliżej punktu końcowego przedłuża koniec do przodu; kursor bliżej punktu startowego przedłuża start do tyłu.
 - **Arc i częściowa Ellipse** — kursor bliżej jednego z końców kątowych powoduje wzrost łuku w tym kierunku, wokół tego samego środka i promienia (lub tego samego kształtu elipsy), aż do osiągnięcia następnej granicy.
 
-Promień — lub, dla Arc i Ellipse, własny okrąg lub krzywa elementu — jest rzucany od wybranego końca, a **najbliższe przecięcie** z dowolnym innym elementem (z wyłączeniem samego elementu i ignorowanych typów) staje się nowym punktem końcowym.
+Promień — lub, dla Arc i Ellipse, własny okrąg lub krzywa elementu — jest rzucany od wybranego końca, a **najbliższe przecięcie** z granicą staje się nowym punktem końcowym (koniec otwartej polilinii może też sięgnąć innego jej segmentu).
 
 Jeśli w tym kierunku nie zostanie znalezione żadne przecięcie, podgląd nie pojawia się i kliknięcie nic nie robi.
 
@@ -42,10 +42,13 @@ Jeśli w tym kierunku nie zostanie znalezione żadne przecięcie, podgląd nie p
 
 Następujące typy elementów są ignorowane jako granice — element nie przedłuża się, aby je spotkać:
 
-- Tekst / Mtext
-- Linia wielokierunkowa
+- Tekst
+- Linia odniesienia
+- Wymiar
+- Kreskowanie
+- Punkt
 
-Wszystkie inne typy (Line, Arc, Circle, Ellipse, Polyline, Splajn, Wymiar) służą jako prawidłowe granice.
+Jako granice służą Line, Arc, Circle, Ellipse, Polyline i Splajn, także te narysowane wewnątrz odniesienia do bloku. Obiekty ukryte lub na zamrożonej warstwie nimi nie są.
 
 Jeśli pierwszy lub ostatni segment Polyline sam jest segmentem łukowym (narysowanym przełącznikiem Arc), przedłużenie go powoduje wzrost łuku wzdłuż jego własnego okręgu — dokładnie tak, jak przy przedłużaniu samodzielnego Arc — zamiast traktować go jako segment prosty.
 

@@ -1,6 +1,6 @@
 ---
 title: Hatch Manager-commando — .pat-patronen doorbladeren en uploaden
-description: Het Hatch Manager-commando opent een dialoogvenster om hatch-patronen te doorbladeren met een live swatch-voorbeeld, en om uw eigen .pat-patroonbestanden te uploaden. Geüploade bestanden worden opgeslagen in de browser en overschaduwen ingebouwde patronen met dezelfde naam.
+description: Het Hatch Manager-commando opent een dialoogvenster om hatch-patronen te doorbladeren met een live swatch-voorbeeld, en om uw eigen .pat-patroonbestanden te uploaden. Geüploade patronen worden opgeslagen in de browser en overschaduwen ingebouwde patronen met dezelfde naam.
 keywords: [hatch manager, aangepast hatch-patroon CAD, pat-bestand uploaden, acad.pat, hatch-patroonbibliotheek, ANSI31, kulmanlab]
 group: style
 order: 4
@@ -12,7 +12,7 @@ Het commando `Arceringbeheer` opent een dialoogvenster om hatch-patronen te door
 
 ## De Hatch Manager openen
 
-Typ `Arceringbeheer` in de terminal. Dit is gescheiden van de patroonkiezer die opent wanneer u op de **Pattern**-chip van een hatch klikt — de kiezer kiest een patroon voor één hatch, de Hatch Manager is waar u `.pat`-bestanden toevoegt of verwijdert.
+Typ `Arceringbeheer` in de terminal, of klik op **Arceringbeheer** onderaan de patroonkiezer. Dit is gescheiden van de patroonkiezer die opent wanneer u op de **Pattern**-chip van een hatch klikt — de kiezer kiest een patroon voor één hatch, de Hatch Manager is waar u `.pat`-bestanden toevoegt of verwijdert.
 
 ## Patroongroepen
 
@@ -29,7 +29,7 @@ Klik op een patroon in de lijst (of gebruik `↑`/`↓`) om het rechts te bekijk
 2. Kies een `.pat`-bestand — het standaard hatch-patroonformaat. Eén bestand definieert vaak veel benoemde patronen tegelijk; ze verschijnen allemaal als afzonderlijke items in de groep **User**, op naam weergegeven. Het bestand zelf wordt niet bewaard.
 3. De patronen worden permanent opgeslagen in de browser (IndexedDB) en automatisch opnieuw geladen de volgende keer dat u KulmanLab CAD opent.
 
-Het uploaden van een bestand dat een patroon met dezelfde naam als een ingebouwd patroon definieert, **overschaduwt** de standaard — dit is de ondersteunde manier om Autodesks officiële patroondefinities te krijgen: upload een echte `acad.pat`, en de versies daarvan van ANSI31 en de andere standaardnamen nemen het over van KulmanLabs eigen benaderingen.
+Het uploaden van een bestand dat een patroon met dezelfde naam als een ingebouwd patroon definieert, **overschaduwt** de standaard — dit is de ondersteunde manier om gezaghebbende patroondefinities te krijgen: upload een echte `acad.pat`, en de versies daarvan van ANSI31 en de andere standaardnamen nemen het over van KulmanLabs eigen benaderingen.
 
 Als een tekening verwijst naar een patroonnaam die niet in uw bibliotheek staat — geïmporteerd uit een DXF die een patroon gebruikte uit een `acad.pat` die u niet heeft geüpload — wordt de hatch nog steeds weergegeven, met `ANSI31` als vervanging, in plaats van terug te vallen op een platte, patroonloze vulling.
 
@@ -46,5 +46,5 @@ Klik op de **×** naast een patroon in de **User**-groep om het te verwijderen. 
 
 ## Gerelateerde commando's
 
-- [Hatch](../hatch/) — vult een aangeklikt gebied met het momenteel geselecteerde patroon
+- [Hatch](../hatch/) — vult een aangeklikt gebied met het patroon dat het laatst in de patroonkiezer is gekozen
 - [Font Manager](../font-manager/) — hetzelfde upload-/doorblader-patroon, voor aangepaste lettertypen in plaats van hatch-patronen

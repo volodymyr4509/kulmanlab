@@ -22,7 +22,7 @@ Příkaz `LayerMatch` přiřadí vybraným objektům hladinu zdrojového objektu
 **Nejdřív aktivovat, pak vybrat**:
 
 1. Napište `LayerMatch` nebo klikněte na tlačítko v panelu nástrojů, když není nic vybráno.
-2. **Vyberte cílové objekty** — kliknutím přepínáte jednotlivé objekty, nebo tažením vyberete oblastí.
+2. **Vyberte cílové objekty** — kliknutím přepínáte jednotlivé objekty, nebo kliknutím na dva rohy rámečku vyberete oblastí.
 3. Stiskněte **Enter** nebo **Space** pro potvrzení výběru.
 4. **Klikněte na zdrojový objekt** — jeho hladina se použije na všechny cíle.
 

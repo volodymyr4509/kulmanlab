@@ -15,7 +15,7 @@ Il comando `Opzioni` (o `op`) apre una piccola finestra con le preferenze dell�
 | Riga | Cosa fa |
 |---|---|
 | **Tema** | Scuro o Chiaro, scelto da un elenco. |
-| **Colore di risalto** | Il colore di selezioni, pulsanti attivi ed evidenziazioni. L’esempio mostra quello attuale; **Scegli colore…** apre un selettore con dieci colori suggeriti che si leggono su entrambi i temi, oppure scegli un colore qualsiasi. |
+| **Colore di risalto** | Il colore di selezioni, pulsanti attivi ed evidenziazioni. L’esempio mostra quello attuale; **Scegli colore…** apre un selettore con nove colori suggeriti che si leggono su entrambi i temi, oppure scegli un colore qualsiasi. Il colore predefinito è il blu acciaio; un colore già scelto rimane. |
 | **Lingua** | La lingua dell’interfaccia, ciascuna mostrata con il proprio nome. |
 | **Unità** | L’unità in cui un’esportazione DXF dichiara il disegno: millimetri, centimetri, metri, pollici, piedi o senza unità. [Export Manager](../export-manager/) parte da qui a ogni apertura. |
 

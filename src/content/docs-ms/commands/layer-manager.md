@@ -23,8 +23,8 @@ Dialog dibuka sebagai panel terapung; tiada apa yang perlu dipilih terlebih dahu
 |-------|---------------------|
 | Name | Nama lapisan, dipaparkan hanya-baca dalam jadual (ditetapkan sekali, semasa penciptaan) |
 | Freeze | Menyembunyikan entiti lapisan dan mengecualikannya daripada pemilihan sehingga dinyahbeku |
-| Lock | Menghalang penyuntingan entiti pada lapisan, tanpa menyembunyikannya |
-| Plot | Sama ada entiti lapisan disertakan semasa mencetak atau eksport ke PDF |
+| Lock | Menghalang entiti pada lapisan daripada dipilih atau disunting, tanpa menyembunyikannya; ia dilukis pudar |
+| Plot | Sama ada entiti lapisan disertakan dalam output [Print Manager](../print-manager/) (PNG, JPEG, WebP atau PDF) |
 | Color | Warna ACI lapisan — klik contoh untuk membuka pemilih warna |
 | Lineweight | Ketebalan garis lapisan — klik chip untuk membuka pemilih ketebalan |
 | Linetype | Corak garis putus lapisan — klik chip untuk membuka pemilih jenis garis |
@@ -37,9 +37,9 @@ Menogol Freeze, Lock, atau Plot berkuat kuasa serta-merta — tiada langkah simp
 1. Klik **+ Add Layer** di bahagian bawah jadual.
 2. Taip nama dan tekan **Enter** untuk mengesahkan, atau **Escape** untuk membatalkan.
 
-Nama lapisan boleh mengandungi huruf, nombor, ruang, dan `_`, `-`, `$`. Nama yang kosong, sudah digunakan, atau mengandungi aksara lain akan ditolak dengan ralat sebaris, dan baris kekal terbuka untuk cubaan lain.
+Nama lapisan boleh mengandungi huruf Latin, nombor, ruang, dan `_`, `-`, `$`. Nama yang sudah digunakan atau mengandungi aksara lain akan ditolak dengan ralat sebaris, dan nama kosong diabaikan; dalam kedua-dua kes, baris kekal terbuka untuk cubaan lain.
 
-Lapisan baharu bermula sebagai **tidak dibekukan, tidak dikunci, boleh diplot**, dengan warna 7 (putih/hitam), ketebalan garis Default, dan jenis garis Continuous — nilai lalai yang sama yang [Import](../import/) berikan kepada lapisan `0` dalam lukisan kosong.
+Lapisan baharu bermula sebagai **tidak dibekukan, tidak dikunci, boleh diplot**, dengan warna 7 (putih/hitam), ketebalan garis Default, dan jenis garis Continuous — tetapan yang sama seperti lapisan `0` dalam [fail baharu](../new-file/).
 
 ## Memadam lapisan
 
@@ -51,7 +51,7 @@ Setiap baris berakhir dengan butang **✕** yang mengeluarkan lapisan daripada l
 | Lapisan diberikan kepada sekurang-kurangnya satu entiti | Dilumpuhkan — *Cannot delete: assigned to at least one entity* |
 | Lapisan `0` | Tiada butang langsung |
 
-**"Sedang digunakan" merangkumi keseluruhan lukisan**, bukan hanya apa yang sedang anda lihat. Entiti yang berada pada susun atur (ruang kertas) dikira sama seperti entiti dalam ruang model, jadi sesuatu lapisan boleh kelihatan kosong pada skrin namun tetap enggan dipadam. Lapisan yang dibekukan tidak berbeza: pembekuan menyembunyikan entiti tetapi tidak menarik balik penetapannya, jadi lapisan beku yang memuatkan entiti kekal tidak boleh dipadam.
+**"Sedang digunakan" merangkumi keseluruhan lukisan**, bukan hanya apa yang sedang anda lihat. Entiti yang berada pada susun atur (ruang kertas) dikira sama seperti entiti dalam ruang model, jadi sesuatu lapisan boleh kelihatan kosong pada skrin namun tetap enggan dipadam. Lapisan yang dibekukan tidak berbeza: pembekuan menyembunyikan entiti tetapi tidak menarik balik penetapannya, jadi lapisan beku yang memuatkan entiti kekal tidak boleh dipadam. Entiti di dalam definisi blok tidak dikira.
 
 Lapisan `0` tidak boleh dipadam sama sekali. Ia lapisan sandaran yang pasti dimiliki setiap lukisan, jadi butangnya langsung tidak dilukis, bukannya dipaparkan dalam keadaan dilumpuhkan.
 

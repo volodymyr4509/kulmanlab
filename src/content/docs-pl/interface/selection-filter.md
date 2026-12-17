@@ -12,7 +12,7 @@ Zaznaczenie wielu obiektów naraz otwiera panel właściwości w widoku zaznacze
 
 ## Otwieranie filtra
 
-1. Zaznacz kilka obiektów — przeciągnij ramkę zaznaczenia, narysuj lasso, Shift+kliknięcie lub Ctrl+A.
+1. Zaznacz kilka obiektów — obejmij je ramką, narysuj lasso, klikaj je po kolei lub naciśnij Ctrl+A.
 2. Kliknij **ikonę filtra** (lejek) w nagłówku panelu właściwości.
 3. Pod przyciskiem otworzy się okienko z listą wyboru dla każdej właściwości, która faktycznie różni się w obrębie zaznaczenia.
 
@@ -28,7 +28,7 @@ Okienko może pokazać do pięciu faset, każdą budowaną na żywo z bieżąceg
 | **Grubość linii** | Wartość grubości linii |
 | **Rodzaj linii** | Nazwa rodzaju linii |
 
-Faseta pojawia się tylko wtedy, gdy zaznaczenie rzeczywiście zawiera dla niej więcej niż jedną odrębną wartość — zaznaczenie dziesięciu linii leżących na tej samej warstwie nie pokaże fasety Warstwa, bo jej zaznaczenie niczego by nie zawęziło. Obiekty, które w ogóle nie mają danej właściwości (Hatch i Text nie mają na przykład ani grubości, ani rodzaju linii), po prostu nie są liczone w tej fasecie — i nigdy nie są przez nią wykluczane.
+Faseta pojawia się tylko wtedy, gdy zaznaczenie rzeczywiście zawiera dla niej więcej niż jedną odrębną wartość — zaznaczenie dziesięciu linii leżących na tej samej warstwie nie pokaże fasety Warstwa, bo jej zaznaczenie niczego by nie zawęziło. Obiekty, które w ogóle nie mają danej właściwości (Text, Point i odniesienia do bloku nie mają na przykład ani grubości, ani rodzaju linii, a Hatch nie ma rodzaju linii), po prostu nie są liczone w tej fasecie — i nigdy nie są przez nią wykluczane.
 
 ## Zawężanie zaznaczenia
 
@@ -42,7 +42,7 @@ Użyj przycisku resetowania w okienku, aby odznaczyć wszystkie pola i wrócić 
 
 ## Edycja wartości w panelu właściwości
 
-Każda wartość wpisana w panelu właściwości jest najpierw sprawdzana. To, co nie jest liczbą, jest odrzucane z **Wpisz liczbę**, a wartość nieużyteczna — promień, wysokość tekstu, interlinia, skala lub stosunek osi równe 0 lub mniejsze — jest odrzucana z powodem pod polem, np. **Wartość musi być większa od 0**. Obiekt zachowuje starą wartość, dopóki nie zostanie wpisana poprawna.
+Każda wartość wpisana w panelu właściwości jest najpierw sprawdzana. To, co nie jest liczbą, jest odrzucane z **Wpisz liczbę**, a wartość nieużyteczna — promień, wysokość tekstu, skala lub stosunek osi równe 0 lub mniejsze, albo interlinia spoza zakresu od 0,25 do 4 — jest odrzucana z powodem pod polem, np. **Wartość musi być większa od 0**. Obiekt zachowuje starą wartość, dopóki nie zostanie wpisana poprawna.
 
 Gdy zaznaczono kilka obiektów, panel wyświetla wszystkie pola, które mają wspólne.
 

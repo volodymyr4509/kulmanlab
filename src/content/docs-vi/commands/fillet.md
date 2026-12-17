@@ -15,7 +15,7 @@ Fillet hoạt động trên các thực thể **Line, Arc, Circle và Polyline**
 ## Sử dụng Fillet
 
 1. Gõ `BoTròn` trong terminal hoặc nhấp nút **Fillet** trên thanh công cụ.
-2. **Gõ bán kính bo góc** và nhấn **Enter**.
+2. **Gõ bán kính bo góc** và nhấn **Enter**. Lần sau, bán kính trước được điền sẵn — nhấn **Enter** để dùng hoặc gõ số mới.
 3. **Nhấp vào đường thẳng, cung, đường tròn hoặc đoạn polyline đầu tiên** — phần bạn nhấp xác định mặt nào của giao điểm được giữ lại.
 4. **Di chuyển con trỏ qua thực thể thứ hai** — bản xem trước cung nét đứt hiển thị kết quả bo góc. Di chuyển con trỏ sang phía muốn giữ lại.
 5. **Nhấp** để áp dụng.
@@ -53,7 +53,7 @@ Cung được chèn hoặc kéo dài kế thừa các cài đặt độ dày né
 
 ## Các góc không có góc thực sự để bo tròn
 
-Nếu hai đoạn được chọn đã gặp nhau tiếp tuyến tại một đỉnh chung — một góc polyline thẳng, hoặc một đường thẳng chuyển tiếp mượt mà vào một đoạn cung tiếp tuyến liên tục — thì không có góc thực sự nào để một đường tròn có thể bo tròn. Fillet phát hiện điều này và từ chối với thông báo `cannot fillet: no tangent circle fits there` thay vì vẽ một vòng lặp không mong muốn.
+Nếu hai đoạn được chọn đã gặp nhau tiếp tuyến tại một đỉnh chung — một góc polyline thẳng, hoặc một đường thẳng chuyển tiếp mượt mà vào một đoạn cung tiếp tuyến liên tục — thì không có góc thực sự nào để một đường tròn có thể bo tròn. Fillet phát hiện điều này và từ chối với thông báo `Không thể bo tròn, không có đường tròn tiếp xúc vừa ở đây` thay vì vẽ một vòng lặp không mong muốn.
 
 ## Tham khảo phím tắt
 

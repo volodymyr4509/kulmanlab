@@ -15,7 +15,7 @@ Kinokontrol ng **lineweight** chip sa toolbar ang stroke width na naka-assign sa
 | Value | Kahulugan |
 |-------|---------|
 | **From Layer** | Namamana ng entity ang lineweight na naka-define sa layer nito. Ang aktwal na width na ipinapakita ay depende sa setting ng layer. |
-| **Default** | Ginagamit ang default width ng application — na-render bilang manipis na linya (1 px). Hindi ino-override ang layer setting sa DXF. |
+| **Default** | Gumagamit ng default na lapad ng application — manipis na linya (1 px). Hindi ginagamit ang lineweight ng layer. |
 | **0.00 mm – 2.11 mm** | Isang explicit na fixed width. Dala ng entity ang value na ito anuman ang lineweight ng layer nito. |
 
 Available ang standard na DXF lineweight values: 0.00, 0.05, 0.09, 0.13, 0.15, 0.18, 0.20, 0.25, 0.30, 0.35, 0.40, 0.50, 0.53, 0.60, 0.70, 0.80, 0.90, 1.00, 1.06, 1.20, 1.40, 1.58, 2.00, at 2.11 mm.
@@ -28,8 +28,8 @@ Para baguhin ang lineweight ng mga umiiral na entity, piliin ang mga ito at i-ed
 
 ## Rendering
 
-Nire-render ang mga lineweight sa scale na **3.78 px per mm** (96 dpi). Ang linyang 0.25 mm ay humigit-kumulang 1 px ang lapad sa screen; ang linyang 1.00 mm ay humigit-kumulang 4 px. Ang mga napakanipis na value (0.00 mm at negative) ay laging nire-render nang hindi bababa sa 0.5 px para manatiling visible sa anumang zoom level.
+Nire-render ang mga lineweight sa scale na **3.78 px bawat mm** (96 dpi). Humigit-kumulang 1 px sa screen ang 0.25 mm na linya; mga 4 px ang 1.00 mm. Ang 0.00 mm ay iginuguhit bilang 0.5 px na hairline, at ang **Default** bilang 1 px. Kapag naka-off ang **Ipakita ang kapal ng linya** (`LWT`) sa control bar, manipis ang guhit ng bawat linya.
 
 ## DXF Compatibility
 
-Ang mga lineweight value ay naka-store bilang integers sa hundredths ng millimeter (hal. 25 = 0.25 mm) sa DXF `LWPOLYLINE`, `LINE`, `CIRCLE`, at iba pang entity records. Ang **From Layer** ay naka-store bilang `-1` at ang **Default** bilang `-3`, alinsunod sa DXF specification. Nagro-round-trip ang mga file nang walang loss sa anumang DXF-compatible na application.
+Iniimbak ang mga lineweight bilang buong numero sa sandaang bahagi ng milimetro (hal. 25 = 0.25 mm) sa DXF `LWPOLYLINE`, `LINE`, `CIRCLE` at iba pang record. Ang entity na **Mula sa layer** ay isinusulat nang walang lineweight code, na binabasa ng DXF bilang ByLayer, at ang **Default** ay isinusulat bilang `-3`. Naibabalik ang mga file nang walang nawawala sa alinmang DXF-compatible na application.

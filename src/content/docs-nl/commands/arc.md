@@ -27,7 +27,7 @@ Standaard tekent het commando `Boog` een cirkelboog door drie punten die u klikt
 
 Een lijnpreview verbindt de eerste twee klikken terwijl u het derde punt positioneert. Vanaf de tweede klik volgt een live boogpreview de cursor.
 
-> **Collineaire punten**: als alle drie de punten op een rechte lijn liggen, kan de boog niet worden berekend en wordt er geen entiteit geplaatst. Verplaats het tweede punt van de lijn af en probeer het opnieuw.
+> **Collineaire punten**: als alle drie de punten op een rechte lijn liggen, kan de boog niet worden berekend wordt er geen entiteit geplaatst en eindigt het commando. Voer `arc` opnieuw uit met een tweede punt buiten de lijn.
 
 ## Andere manieren om een boog te tekenen
 
@@ -64,10 +64,10 @@ Bij elk van de drie stappen kunt u in plaats van klikken een exacte positie type
 
 | Toets | Actie |
 |-----|--------|
-| `0`–`9`, `.`, `-` | Start X-coördinaatinvoer |
+| `0`–`9`, `.`, `-` | Start X-coördinaatinvoer, of typ het getal in een laatste stap die er een aanneemt |
 | `,` | Vergrendel X en ga naar Y-invoer |
 | `Backspace` | Verwijder laatst getypte teken |
-| `Enter` | Bevestig getypte coördinaat |
+| `Enter` / `Space` | Bevestig getypte coördinaat of getal |
 | `M` `E` `H` `L` `R` `S` | Optie aan- of uitzetten: `M` Middelpunt, `E` Einde, `H` Hoek, `L` Lengte, `R` Richting, `S` Straal |
 | `Escape` | Verwijder alle geplaatste punten en sluit af |
 
@@ -78,10 +78,10 @@ Een geselecteerde boog toont drie grips:
 | Grip | Positie | Wat het doet |
 |------|----------|--------------|
 | **Center** | Geometrisch middelpunt van de omgeschreven cirkel | Verplaatst de hele boog; radius en hoeken blijven ongewijzigd |
-| **Start** | Eerste uiteinde van de boog | Sleep om het startpunt langs de omgeschreven cirkel te verplaatsen — wijzigt zowel de starthoek als de radius |
-| **End** | Laatste uiteinde van de boog | Sleep om het eindpunt langs de omgeschreven cirkel te verplaatsen — wijzigt zowel de eindhoek als de radius |
+| **Start** | Uiteinde bij de starthoek | Sleep om een nieuwe starthoek en radius in te stellen |
+| **End** | Uiteinde bij de eindhoek | Sleep om een nieuwe eindhoek en radius in te stellen |
 
-Het slepen van een start- of eindgrip verplaatst deze naar de sleeplocatie en berekent zowel de hoek als de radius opnieuw vanaf die nieuwe positie ten opzichte van het middelpunt. Het tegenoverliggende uiteinde blijft vast.
+Het slepen van een start- of eindgrip verplaatst deze naar de sleeplocatie en berekent zowel de hoek als de radius opnieuw vanaf die nieuwe positie ten opzichte van het middelpunt. Het middelpunt en de hoek van het andere uiteinde blijven gelijk, dus het tegenoverliggende uiteinde schuift met de nieuwe radius naar binnen of buiten.
 
 ## Bogen selecteren
 
@@ -89,7 +89,7 @@ Het slepen van een start- of eindgrip verplaatst deze naar de sleeplocatie en be
 |--------|-----------|
 | **Klik** | Selecteert als de klik dicht bij de boogcurve landt (niet de koorde) |
 | **Sleep naar rechts** (strikt) | Steekproefpunten verdeeld over de boog moeten allemaal binnen het vak liggen |
-| **Sleep naar links** (kruisend) | Elk steekproefpunt op de boog dat binnen het vak valt, selecteert deze |
+| **Sleep naar links** (kruisend) | Elk deel van de boog dat binnen het vak valt of het kruist, selecteert deze |
 
 ## Ondersteunde bewerkingscommando's
 
@@ -101,6 +101,9 @@ Het slepen van een start- of eindgrip verplaatst deze naar de sleeplocatie en be
 | [Mirror](../mirror/) | Spiegelt het middelpunt en keert de start-/eindhoek om ten opzichte van de spiegelas |
 | [Scale](../scale/) | Schaalt de positie van het middelpunt en vermenigvuldigt de radius met de schaalfactor |
 | [Offset](../offset/) | Maakt een concentrische boog met een grotere of kleinere radius, dezelfde hoekspanne |
+| [Trim](../trim/) | Snijdt een deel van de boog weg bij snijpunten |
+| [Extend](../extend/) | Verlengt een uiteinde langs zijn cirkel tot een grens |
+| [Fillet](../fillet/) | Verbindt de boog met een ander object door een rakende boog |
 | [Delete](../delete/) | Verwijdert de boog |
 
 ## Eigenschappen
@@ -113,7 +116,7 @@ Het slepen van een start- of eindgrip verplaatst deze naar de sleeplocatie en be
 | Layer | `0` | Laagtoewijzing |
 | Linetype | ByLayer | Naam van het lijntypepatroon |
 | Linetype Scale | 1 | Schaalfactor op het lijntypepatroon |
-| Thickness | 0 | Extrusiedikte |
+| Lineweight | ByLayer | Lijndikte op het scherm en in de afdruk |
 
 **Geometrie**
 
@@ -136,4 +139,4 @@ Het slepen van een start- of eindgrip verplaatst deze naar de sleeplocatie en be
 
 ## DXF — ARC-entiteit
 
-Bogen worden opgeslagen als `ARC`-entiteiten in het DXF-bestand, met opslag van middelpuntcoördinaten, radius, starthoek en eindhoek. Alle eigenschappen — inclusief kleur, laag, lijntype, lijntypeschaal en dikte — worden zonder verlies overgezet. Elke DXF-compatibele toepassing (LibreCAD, FreeCAD, enz.) leest deze als standaardbogen.
+Bogen worden opgeslagen als `ARC`-entiteiten in het DXF-bestand, met opslag van middelpuntcoördinaten, radius, starthoek en eindhoek. Alle eigenschappen — inclusief kleur, laag, lijntype, lijntypeschaal en lijndikte — worden zonder verlies overgezet. Elke DXF-compatibele toepassing (LibreCAD, FreeCAD, enz.) leest deze als standaardbogen.

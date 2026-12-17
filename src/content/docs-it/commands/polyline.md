@@ -95,11 +95,11 @@ Una polilinea selezionata mostra due tipi di grip:
 | Grip | Posizione | Funzione |
 |------|-----------|---------|
 | **Vertice** | In ogni punto posizionato | Trascina per riposizionare quel vertice; tutti i segmenti connessi si allungano per seguire |
-| **Punto medio del segmento** | Al centro di ogni segmento | Trascina per traslare **entrambi** gli endpoint di quel segmento insieme, mantenendo lunghezza e angolo intatti |
+| **Punto medio del segmento** | Al centro di ogni segmento | Su un segmento dritto, trascina per traslare **entrambi** gli endpoint insieme mantenendo lunghezza e angolo; su un segmento ad arco, trascina per piegarlo |
 
-Il grip del punto medio del segmento è esclusivo delle polilinee — permette di far scorrere un singolo segmento lateralmente senza modificarne la lunghezza. Su una [Linea](../line/), il grip del punto medio attiva invece il comando Move per l'intera entità.
+Il grip del punto medio permette di far scorrere lateralmente un singolo segmento dritto senza modificarne la lunghezza. Su una [Linea](../line/), il grip del punto medio attiva invece il comando Move per l'intera entità.
 
-Un **segmento ad arco** ha i grip come uno dritto: trascinando un vertice estremo o il grip del punto medio l'arco viene ridisegnato mantenendo costante il bulge (angolo incluso) e riadattandolo alla nuova posizione, come fanno i grip di un'entità [Arc](../arc/).
+Su un **segmento ad arco**, trascinando uno dei vertici estremi l'arco viene ridisegnato mantenendo costante il bulge (angolo incluso) e riadattandolo alla nuova posizione. Trascinando il grip del punto medio l'arco invece si piega: i due vertici estremi restano fermi e l'arco passa per il punto trascinato.
 
 Non esiste un grip "sposta tutta la polilinea". Per spostare l'intero percorso usa il comando [Move](../move/).
 
@@ -108,7 +108,7 @@ Non esiste un grip "sposta tutta la polilinea". Per spostare l'intero percorso u
 | Metodo | Comportamento |
 |--------|--------------|
 | **Clic** | Seleziona la polilinea se il clic cade entro la distanza di hit-test da qualsiasi segmento |
-| **Trascina a destra** (stretta) | Tutti i vertici devono essere dentro il riquadro |
+| **Trascina a destra** (stretta) | L'intero percorso, archi compresi, deve essere dentro il riquadro |
 | **Trascina a sinistra** (incrociante) | Qualsiasi segmento che tocca il bordo del riquadro seleziona l'intera polilinea |
 
 Poiché una polilinea è un'unica entità, una selezione incrociante che tocca qualsiasi segmento seleziona tutti i segmenti.
@@ -146,14 +146,13 @@ Quando una polilinea è selezionata il pannello proprietà mostra:
 | Layer | `0` | Assegnazione layer |
 | Tipo di linea | ByLayer | Pattern tipo linea con nome |
 | Scala tipo di linea | 1 | Fattore di scala sul pattern tipo linea |
-| Spessore | 0 | Spessore di estrusione |
+| Lineweight | ByLayer | Spessore del tratto a schermo e in stampa |
 
 **Geometria**
 
 | Proprietà | Significato |
 |-----------|-------------|
 | Chiusa | Se l'ultimo vertice si ricollega al primo |
-| Numero vertici | Numero totale di vertici |
 | Vertici | Elenco delle coordinate di tutti i vertici |
 
 ## Polyline vs Linea — quando usare quale
@@ -169,7 +168,7 @@ Quando una polilinea è selezionata il pannello proprietà mostra:
 
 ## DXF — entità LWPOLYLINE
 
-Le polilinee vengono salvate come entità `LWPOLYLINE` nel file DXF. Tutte le proprietà — coordinate dei vertici, flag di chiusura, colore, livello, tipo di linea, scala del tipo di linea e spessore — vengono salvate e ripristinate senza perdita. I rettangoli disegnati con il comando [Rettangolo](../rectangle/) vengono anche salvati come `LWPOLYLINE` (chiusa, quattro vertici) e sono indistinguibili a livello DXF.
+Le polilinee vengono salvate come entità `LWPOLYLINE` nel file DXF. Tutte le proprietà — coordinate dei vertici, flag di chiusura, colore, livello, tipo di linea, scala del tipo di linea e spessore linea — vengono salvate e ripristinate senza perdita. I rettangoli disegnati con il comando [Rettangolo](../rectangle/) vengono anche salvati come `LWPOLYLINE` (chiusa, quattro vertici) e sono indistinguibili a livello DXF.
 
 Ogni vertice porta anche un **bulge** (codice di gruppo DXF 42): 0 per un segmento dritto verso il vertice successivo, oppure il valore con segno della tangente di un quarto dell'angolo per un segmento curvo (positivo in senso antiorario, negativo in senso orario). I bulge viaggiano senza perdita, quindi una polilinea con segmenti ad arco importata dal DXF di un'altra applicazione CAD si visualizza, si seleziona, si modifica con i grip, si taglia, si estende e si campisce esattamente come una disegnata qui con l'opzione Arc.
 

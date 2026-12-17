@@ -29,7 +29,7 @@ Gumagawa ang `ArrayPolar` command ng mga kopya ng mga napiling bagay sa paligid 
 - Ang Anggulo at Puno ay dalawang paraan ng pagsasabi ng iisang bagay, kaya ang pagbabago sa isa ay nire-restate ang isa pa. Sa buong ikot, humihinto ang huling item isang hakbang bago ang una; sa bahagi ng ikot, lumalapag ito eksakto sa fill angle.
 - Para magbago ng numero, pindutin ang letra ng opsyon nito. Naka-prefill ang prompt ng kasalukuyang halaga — mag-type para palitan ito, pagkatapos ay pindutin ang **Enter** o **Space**; ang pagkumpirma nang walang pagbabago ay iiwan ang array gaya ng dati.
 - Buong numero lang ang tinatanggap ng Bilang; decimal at nangunguna na `-` para sa pakanan ang tinatanggap ng Anggulo at Puno. Tinatanggihan ang anggulo o fill na 0, gayundin ang anggulong higit sa 180° o fill na higit sa 360° — sinasabi ng terminal kung bakit.
-- Ang Anggulo na masyadong maliit para magkasya ang lahat ng item ay nag-aalis ng mga walang espasyo, at iuulat ng terminal ang bagong bilang.
+- Ang Angle na masyadong malaki para magkasya ang bawat item ay inaalis ang mga walang lugar, at iniuulat ng terminal ang bagong bilang.
 - Gumagana sa bawat uri ng entity: ang bawat kopya ay ang orihinal na iniikot sa paligid ng gitna, o inilipat, eksakto gaya ng gagawin ng [Rotate](../rotate/) at [Move](../move/).
 
 ## Sanggunian sa keyboard

@@ -15,7 +15,7 @@ Amri ya `Chaguo` hufungua dirisha dogo lenye mapendeleo ya programu yenyewe. Lif
 | Safu | Inafanya nini |
 |---|---|
 | **Mandhari** | Giza au Mwangaza, vinachaguliwa kutoka kwenye orodha. |
-| **Rangi ya msisitizo** | Rangi ya uteuzi, vitufe vilivyo hai na vimulikizi. Sampuli inaonyesha ya sasa; **Chagua rangi…** hufungua kichaguzi chenye misisitizo kumi inayopendekezwa inayosomeka kwenye mandhari zote mbili, au chagua rangi yoyote unayopenda. |
+| **Rangi ya msisitizo** | Rangi ya uchaguzi, vitufe hai na mambo yanayoangaziwa. Sampuli huonyesha ya sasa; **Chagua rangi…** hufungua kichagua chenye rangi tisa za msisitizo zilizopendekezwa zinazosomeka kwenye mandhari zote mbili, au chagua rangi yoyote unayopenda. Chaguo-msingi ni bluu ya chuma; rangi uliyokwisha chagua hubaki. |
 | **Lugha** | Lugha ya kiolesura, kila moja ikionyeshwa kwa jina lake lenyewe. |
 | **Vipimo** | Kipimo ambacho usafirishaji wa DXF unasema mchoro uko ndani yake: milimita, sentimita, mita, inchi, futi au bila kipimo. [Export Manager](../export-manager/) huanzia hapa kila unapofunguka. |
 

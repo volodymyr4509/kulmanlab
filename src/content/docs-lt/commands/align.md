@@ -67,6 +67,7 @@ Paspaudus klavišą mastelio raginime, lygiavimas pritaikomas iškart — po Tai
 |----------|----------|
 | `Enter` / `Space` | Patvirtina pasirinkimą ir pereina į S1 fazę |
 | `Enter` / `Space` (S2 žingsnyje) | Praleidžia pasukimą — pritaiko tik perkėlimo lygiavimą naudojant S1 ir D1 |
+| `0`–`9`, `.`, `-`, `,` | Įveda X,Y koordinatę bet kuriame iš keturių taškų žingsnių |
 | `T` | Pritaiko lygiavimą su mastelio keitimu |
 | `N` / `Enter` (mastelio raginime) | Pritaiko lygiavimą be mastelio keitimo |
 | `Escape` | Atšaukia komandą |

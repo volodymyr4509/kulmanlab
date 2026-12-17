@@ -58,7 +58,7 @@ Sau khi đặt điểm cơ sở, lệnh theo dõi bước góc đặt bằng **A
 
 ## Kích hoạt Move từ điểm kéo
 
-Nhấp **điểm giữa** của một [Line](../line/) đang chọn sẽ tự khởi chạy Move, với điểm giữa đã là điểm cơ sở. Đây là cách nhanh nhất để dời một đường mà không qua bước chọn.
+Nhấp **điểm kéo di chuyển** của một thực thể đang chọn — điểm giữa của [Line](../line/), tâm của [Circle](../circle/), [Arc](../arc/) hoặc [Ellipse](../ellipse/), điểm chèn của [Text](../text/), [Point](../point/) hoặc tham chiếu khối, hay điểm giữa của [Hatch](../hatch/) — sẽ tự khởi chạy Move, với điểm đó làm điểm cơ sở. Đây là cách nhanh nhất để dời một thực thể mà không qua bước chọn.
 
 ## Chọn trong lệnh
 

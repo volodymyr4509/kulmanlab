@@ -34,7 +34,7 @@ O comando verifica de qual extremidade o cursor está mais próximo:
 - **Line e Polyline aberta** — cursor mais próximo do ponto final estende o final para frente; cursor mais próximo do ponto inicial estende o início para trás.
 - **Arc e Ellipse parcial** — cursor mais próximo de uma das extremidades angulares faz o arco crescer nessa direção, seguindo o mesmo centro e raio (ou a mesma forma da elipse), até alcançar o próximo limite.
 
-Um raio — ou, para Arc e Ellipse, a própria circunferência ou curva subjacente da entidade — é projetado a partir da extremidade escolhida, e a **interseção mais próxima** com qualquer outra entidade (excluindo a própria entidade e os tipos ignorados) torna-se o novo ponto final.
+Um raio — ou, para Arc e Ellipse, a própria circunferência ou curva subjacente da entidade — é projetado a partir da extremidade escolhida, e a **interseção mais próxima** com um limite torna-se o novo ponto final (a extremidade de uma polilinha aberta também pode alcançar outro segmento dela).
 
 Se nenhuma interseção for encontrada nessa direção, nenhuma pré-visualização aparece e clicar não faz nada.
 
@@ -42,10 +42,13 @@ Se nenhuma interseção for encontrada nessa direção, nenhuma pré-visualizaç
 
 Os seguintes tipos de entidade são ignorados como limites — uma entidade não se estende para encontrá-los:
 
-- Text / Mtext
-- Multileader
+- Text
+- Linha de chamada
+- Cota
+- Hachura
+- Ponto
 
-Todos os outros tipos (Line, Arc, Circle, Ellipse, Polyline, Spline, Dimension) servem como limites válidos.
+Line, Arc, Circle, Ellipse, Polyline e Spline servem como limites válidos, incluindo os desenhados dentro de uma referência de bloco. Objetos ocultos ou numa camada congelada não.
 
 Se o primeiro ou último segmento de uma Polyline for ele próprio um segmento de arco (desenhado com a opção Arc), estendê-lo faz o arco crescer ao longo do seu próprio círculo — da mesma forma que estender um Arc autônomo — em vez de tratá-lo como um segmento reto.
 

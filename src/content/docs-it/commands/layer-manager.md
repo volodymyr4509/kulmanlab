@@ -23,8 +23,8 @@ La finestra di dialogo si apre come pannello fluttuante; non serve selezionare n
 |---------|-----------------|
 | Name | Il nome del livello, mostrato in sola lettura nella tabella (impostato una volta, alla creazione) |
 | Freeze | Nasconde le entità del livello e le esclude dalla selezione finché non viene scongelato |
-| Lock | Impedisce la modifica delle entità sul livello, senza nasconderle |
-| Plot | Se le entità del livello sono incluse in stampa o nell'esportazione in PDF |
+| Lock | Impedisce di selezionare o modificare le entità sul livello, senza nasconderle; vengono disegnate sbiadite |
+| Plot | Se le entità del livello sono incluse nell'output del [Print Manager](../print-manager/) (PNG, JPEG, WebP o PDF) |
 | Color | Il colore ACI del livello — clicca sul campione per aprire il selettore colore |
 | Lineweight | Lo spessore linea del livello — clicca sul chip per aprire il selettore dello spessore |
 | Linetype | Il motivo tratteggiato del livello — clicca sul chip per aprire il selettore del tipo linea |
@@ -37,9 +37,9 @@ Attivare o disattivare Freeze, Lock o Plot ha effetto immediato — non c'è un 
 1. Clicca **+ Add Layer** in fondo alla tabella.
 2. Digita un nome e premi **Invio** per confermare, oppure **Escape** per annullare.
 
-I nomi dei livelli possono contenere lettere, numeri, spazi e `_`, `-`, `$`. Un nome vuoto, già in uso, o con qualsiasi altro carattere viene rifiutato con un errore mostrato in linea, e la riga resta aperta per un altro tentativo.
+I nomi dei livelli possono contenere lettere latine, numeri, spazi e `_`, `-`, `$`. Un nome già in uso o con qualsiasi altro carattere viene rifiutato con un errore mostrato in linea, e un nome vuoto viene ignorato; in entrambi i casi la riga resta aperta per un altro tentativo.
 
-I nuovi livelli iniziano **scongelati, sbloccati, stampabili**, con colore 7 (bianco/nero), spessore linea Default e tipo linea Continuous — le stesse impostazioni predefinite che [Import](../import/) assegna al livello `0` in un disegno vuoto.
+I nuovi livelli iniziano **scongelati, sbloccati, stampabili**, con colore 7 (bianco/nero), spessore linea Default e tipo linea Continuous — le stesse impostazioni che il livello `0` ha in un [nuovo file](../new-file/).
 
 ## Eliminare un layer
 
@@ -51,7 +51,7 @@ Ogni riga termina con un pulsante **✕** che rimuove il layer dal disegno. L'el
 | Il layer è assegnato ad almeno un'entità | Disattivato — *Cannot delete: assigned to at least one entity* |
 | Layer `0` | Nessun pulsante |
 
-**«In uso» riguarda l'intero disegno**, non solo ciò che stai guardando. Un'entità che si trova su un layout (spazio carta) conta esattamente quanto una nello spazio modello, quindi un layer può sembrare vuoto sullo schermo e rifiutarsi comunque di essere eliminato. I layer congelati non fanno eccezione: il congelamento nasconde le entità ma non ne annulla l'assegnazione, perciò un layer congelato che contiene entità resta non eliminabile.
+**«In uso» riguarda l'intero disegno**, non solo ciò che stai guardando. Un'entità che si trova su un layout (spazio carta) conta esattamente quanto una nello spazio modello, quindi un layer può sembrare vuoto sullo schermo e rifiutarsi comunque di essere eliminato. I layer congelati non fanno eccezione: il congelamento nasconde le entità ma non ne annulla l'assegnazione, perciò un layer congelato che contiene entità resta non eliminabile. Le entità dentro le definizioni di blocco non vengono contate.
 
 Il layer `0` non può mai essere eliminato. È il layer di riserva che ogni disegno possiede per certo, quindi il pulsante non viene proprio disegnato per esso, anziché mostrarlo disattivato.
 

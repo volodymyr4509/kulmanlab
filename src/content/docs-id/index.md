@@ -22,7 +22,6 @@ Selamat datang di referensi perintah **KulmanLab CAD**. [KulmanLab CAD](https://
 | [Arc](./commands/arc/) | Menggambar busur melalui tiga titik, atau dari awal, pusat, akhir, sudut, panjang, arah, atau radiusnya |
 | [Ellipse](./commands/ellipse/) | Menggambar elips berdasarkan pusat dan dua sumbu |
 | [Hatch](./commands/hatch/) | Mengisi wilayah yang mengelilingi titik yang diklik dengan pola |
-| [Text](./commands/text/) | Menempatkan label teks pada kanvas |
 | [Spline CV](./commands/spline-cv/) | Menggambar spline dengan menempatkan control vertex |
 | [Spline Fit](./commands/spline-fit/) | Menggambar spline yang melewati titik-titik yang diklik |
 | [Point](./commands/point/) | Letakkan titik pada posisi yang diklik atau diketik |
@@ -58,6 +57,7 @@ Selamat datang di referensi perintah **KulmanLab CAD**. [KulmanLab CAD](https://
 
 | Perintah | Fungsi |
 |---------|-------------|
+| [Text](./commands/text/) | Menempatkan label teks pada kanvas |
 | [Leader](./commands/leader/) | Menggambar anotasi multileader dengan kepala panah dan teks |
 | [LeaderAdd](./commands/leader-add/) | Menambahkan lengan tambahan ke multileader yang ada |
 | [LeaderRemove](./commands/leader-remove/) | Menghapus lengan dari multileader yang ada |
@@ -65,7 +65,7 @@ Selamat datang di referensi perintah **KulmanLab CAD**. [KulmanLab CAD](https://
 | [Dimension Aligned](./commands/dim-aligned/) | Menambahkan dimensi yang sejajar dengan dua titik |
 | [Dimension Continue](./commands/dim-continue/) | Merantai dimensi baru dari dimensi terakhir |
 | [Dimension Radius](./commands/dim-radius/) | Menambahkan dimensi radius ke lingkaran atau busur |
-| [Dimension Diameter](./commands/dim-diameter/) | Menambahkan dimensi diameter ke lingkaran |
+| [Dimension Diameter](./commands/dim-diameter/) | Menambahkan dimensi diameter ke lingkaran atau busur |
 | [Dimension Angular](./commands/dim-angular/) | Menambahkan dimensi sudut ke dua garis, busur, atau lingkaran |
 
 ## Layer
@@ -77,6 +77,9 @@ Selamat datang di referensi perintah **KulmanLab CAD**. [KulmanLab CAD](https://
 | [LayerMatch](./commands/layer-match/) | Menetapkan ulang entitas yang dipilih agar sesuai dengan layer entitas sumber |
 | [LayerIsolate](./commands/layer-isolate/) | Membekukan semua layer kecuali layer entitas yang dipilih |
 | [LayerUnfreezeAll](./commands/layer-unfreeze-all/) | Mencairkan semua layer dalam satu langkah |
+| [Isolate](./commands/isolate/) | Menyembunyikan semuanya kecuali objek yang Anda pilih |
+| [Hide](./commands/hide/) | Menyembunyikan objek yang Anda pilih |
+| [Unisolate](./commands/unisolate/) | Menampilkan lagi semua yang disembunyikan Isolate dan Hide |
 
 ## Layout
 
@@ -103,6 +106,7 @@ Selamat datang di referensi perintah **KulmanLab CAD**. [KulmanLab CAD](https://
 | [Fit](./commands/fit/) | Menampilkan semua entitas dalam viewport |
 | [Object Snap Settings](./commands/object-snap-settings/) | Pengaturan gambar: snap objek, pelacakan, grid, dan input dalam satu jendela |
 | [Options](./commands/options/) | Tema, warna aksen, bahasa, dan satuan DXF |
+| [Help](./commands/help/) | Alamat kontak dan detail teknis yang dibutuhkan laporan bug |
 
 ## Ukur
 
@@ -145,7 +149,7 @@ Jika aplikasi mengalami crash setiap kali dijalankan (misalnya, setelah bekerja 
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Ini menghapus semua data dari database lokal browser dan memulai gambar kosong yang baru. Parameter `?resetKulmanLocalStorage` akan menghapus dirinya sendiri dari URL secara otomatis. Gunakan ini sebagai upaya terakhir ketika [WipeStorage](./commands/wipestorage/) tidak dapat dijangkau karena aplikasi tidak dapat dimuat sama sekali.
+Ini menghapus semua data dari database lokal browser dan membuka gambar contoh yang dipakai aplikasi saat pertama kali dijalankan. Parameter `?resetKulmanLocalStorage` akan menghapus dirinya sendiri dari URL secara otomatis. Gunakan ini sebagai upaya terakhir ketika [WipeStorage](./commands/wipestorage/) tidak dapat dijangkau karena aplikasi tidak dapat dimuat sama sekali.
 
 ## Cara kerja perintah
 
@@ -162,8 +166,8 @@ Perintah yang diketik juga menerima alias pendek standar, seperti `L` untuk Line
 Beberapa perintah edit (Move, Copy, Rotate, Mirror, Scale, Delete) memiliki perilaku seleksi yang sama:
 
 - **Klik** entitas untuk memilih atau membatalkan pilihan.
-- **Seret ke kanan** (kiri ke kanan) untuk seleksi ketat — hanya entitas yang sepenuhnya berada di dalam kotak yang dipilih.
-- **Seret ke kiri** (kanan ke kiri) untuk seleksi persilangan — entitas mana pun yang berpotongan dengan kotak dipilih.
+- **Kotak ke kanan** (klik titik kosong, gerakkan dari kiri ke kanan, lalu klik lagi) untuk seleksi ketat — hanya entitas yang sepenuhnya berada di dalam kotak yang dipilih.
+- **Kotak ke kiri** (kanan ke kiri) untuk seleksi persilangan — entitas mana pun yang berpotongan dengan kotak dipilih.
 - Tekan **Enter** atau **Space** untuk mengonfirmasi seleksi dan melanjutkan ke langkah berikutnya.
 
 Saat tidak ada perintah yang berjalan, Anda juga bisa memilih dengan **laso**: tekan di titik kosong lalu seret mengelilingi yang Anda inginkan. Digambar searah jarum jam, ia hanya mengambil yang sepenuhnya di dalam; berlawanan arah jarum jam, ia juga mengambil yang disentuhnya. Secara bawaan fitur ini mati: nyalakan dengan tombol **Lasso** di bilah kontrol.

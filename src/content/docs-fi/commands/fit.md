@@ -8,7 +8,7 @@ order: 4
 
 # Fit
 
-Komento `Sovita` laskee kaikkien piirustuksen entiteettien rajauslaatikon ja säätää sekä zoomtason että panorointiasennon niin, että jokainen entiteetti on näkyvissä pienellä marginaalilla. Se on nopein tapa palauttaa kadonnut näkymä tai suunnistautua DXF-tiedoston tuonnin jälkeen.
+Komento `Sovita` laskee kaikkien piirustuksen entiteettien rajauslaatikon ja säätää sekä zoomtason että panorointiasennon niin, että jokainen entiteetti on näkyvissä pienellä marginaalilla. [Isolate](../isolate/)- tai [Hide](../hide/)-komennolla piilotetut objektit jätetään pois, joten eristetty osa täyttää näkymän. Se on nopein tapa palauttaa kadonnut näkymä tai suunnistautua DXF-tiedoston tuonnin jälkeen.
 
 ## Näkymän sovittaminen
 
@@ -16,9 +16,15 @@ Napsauta **Fit**-painiketta työkalurivillä tai kirjoita `Sovita` terminaaliin.
 
 **Keskimmäisen hiiripainikkeen kaksoisnapsautus** laukaisee saman Fit-toiminnon milloin tahansa aktivoimatta mitään komentoa — nopein pikakomento kadonneen näkymän nollaamiseksi kesken piirtämisen.
 
+## Mitä Fit kehystää
+
+- **Mallitila:** kaikki entiteetit — tai, jos objekteja on valittuna, pelkkä valinta.
+- **Asettelu:** koko paperiarkki.
+- **Asettelu, jossa näkymäikkuna on valittuna:** koko malli kyseisen näkymäikkunan sisällä.
+
 ## Miten rajauslaatikon sovitus toimii
 
-1. Fit löytää akseleihin kohdistetun rajauslaatikon, joka sisältää kaikki entiteetit (min X, maks X, min Y, maks Y).
+1. Mallitilassa Fit löytää akseleihin kohdistetun rajauslaatikon, joka sisältää entiteetit (min X, maks X, min Y, maks Y).
 2. Zoomtaso asetetaan niin, että pidempi tai leveämpi mitta täyttää piirtoalueen marginaalilla.
 3. Näkymä keskitetään rajauslaatikon keskipisteeseen.
 

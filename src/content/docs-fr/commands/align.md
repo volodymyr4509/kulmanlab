@@ -67,6 +67,7 @@ Appuyer sur une touche à l'invite de mise à l'échelle applique immédiatement
 |--------|--------|
 | `Entrée` / `Espace` | Confirmer la sélection et avancer à la phase S1 |
 | `Entrée` / `Espace` (à l'étape S2) | Ignorer la rotation — appliquer un alignement de translation seule avec S1 et D1 |
+| `0`–`9`, `.`, `-`, `,` | Saisir une coordonnée X,Y à n'importe laquelle des quatre étapes de point |
 | `O` | Appliquer l'alignement avec mise à l'échelle |
 | `N` / `Entrée` (à l'invite de mise à l'échelle) | Appliquer l'alignement sans mise à l'échelle |
 | `Échap` | Annuler la commande |

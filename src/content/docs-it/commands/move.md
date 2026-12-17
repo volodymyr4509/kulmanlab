@@ -72,7 +72,7 @@ Dopo che il punto base è impostato, il comando cerca il passo di puntamento ang
 
 ## Attivare Move da un grip
 
-Cliccare il **grip del punto medio** di una [Linea](../line/) selezionata avvia Move automaticamente, con il punto medio già impostato come punto base e la fase di spostamento attiva. Questo è il modo più rapido per riposizionare una singola linea senza passare per la fase di selezione.
+Cliccare il **grip di spostamento** di un oggetto selezionato — il punto medio di una [Linea](../line/), il centro di un [Circle](../circle/), [Arc](../arc/) o [Ellipse](../ellipse/), il punto di inserimento di un [Text](../text/), di un [Point](../point/) o di un riferimento a blocco, o il centro di un [Hatch](../hatch/) — avvia Move automaticamente, con quel grip già impostato come punto base e la fase di spostamento attiva. Questo è il modo più rapido per riposizionare un oggetto senza passare per la fase di selezione.
 
 ## Selezione durante il comando
 

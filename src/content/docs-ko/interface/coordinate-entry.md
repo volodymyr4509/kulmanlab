@@ -1,6 +1,6 @@
 ---
 title: "좌표 입력 — 정확한 점, 상대 점, 극좌표 점 입력"
-description: "명령이 점을 요구하면 클릭하는 대신 입력하세요. X,Y는 정확한 위치, @X,Y는 마지막 점에서의 위치, 거리<각도는 극좌표 점입니다. Rel 토글을 켜면 입력하는 모든 점이 상대 좌표로 시작합니다."
+description: "명령이 점을 요구할 때 클릭하는 대신 입력하세요. X,Y는 정확한 위치, @X,Y는 마지막 점에서의 위치, 거리<각도는 극좌표 점입니다. Rel 토글을 켜면 입력하는 모든 점이 상대 좌표로 시작합니다."
 keywords: ["CAD 좌표 입력", "CAD 상대 좌표", "CAD 극좌표", "coordinate entry", "kulmanlab"]
 group: interface
 order: 8
@@ -8,7 +8,7 @@ order: 8
 
 # 좌표 입력
 
-명령이 점을 요구할 때 — [Line](../../commands/line/)의 시작점, [Rectangle](../../commands/rectangle/)의 모서리, [Move](../../commands/move/)의 기준점, 드래그 중인 그립 등 — 클릭하는 대신 입력할 수 있습니다. 숫자를 입력하기 시작하면 터미널에 입력 내용이 표시되고, **Enter** 또는 **Space**를 누르면 점이 놓입니다.
+점을 요구하는 명령의 대부분은 — [Line](../../commands/line/)의 시작점, [Rectangle](../../commands/rectangle/)의 모서리, [Move](../../commands/move/)의 기준점, 드래그 중인 그립 등 — 클릭하는 대신 입력할 수 있습니다. [Clipboard Paste](../../commands/clipboard-paste/), [Hatch](../../commands/hatch/), 각도·반지름·지름 치수 배치처럼 클릭만 받는 것도 있습니다. 숫자를 입력하기 시작하면 터미널에 입력 내용이 표시되고, **Enter** 또는 **Space**를 누르면 점이 놓입니다.
 
 ## 점을 쓰는 네 가지 방법
 
@@ -49,4 +49,4 @@ order: 8
 
 ---
 
-*관련: 잠긴 방향을 따라 길이를 입력하려면 [거리 추적](../distance-tracking/), 고정한 점에서 재려면 [Vector Pins](../vector-pins/)을 참조하세요.*
+*관련: 잠긴 방향을 따라 길이를 입력하려면 [거리 추적](../distance-tracking/), 고정한 점에서 재려면 [객체 스냅 추적](../vector-pins/)을 참조하세요.*

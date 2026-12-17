@@ -67,6 +67,7 @@ Når både S2 og D2 er plassert:
 |-----|--------|
 | `Enter` / `Space` | Bekreft markering og gå videre til S1-fasen |
 | `Enter` / `Space` (ved S2-steget) | Hopp over rotasjon — bruk kun flytting med S1 og D1 |
+| `0`–`9`, `.`, `-`, `,` | Skriv en X,Y-koordinat på hvilket som helst av de fire punkttrinnene |
 | `J` | Bruk justeringen med skalering |
 | `N` / `Enter` (ved skaleringsspørsmålet) | Bruk justeringen uten skalering |
 | `Escape` | Avbryt kommandoen |

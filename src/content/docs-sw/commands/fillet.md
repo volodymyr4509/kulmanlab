@@ -15,7 +15,7 @@ Fillet inafanya kazi kwenye vipengele vya **Line, Arc, Circle na Polyline** — 
 ## Kutumia fillet
 
 1. Andika `Viringisha` kwenye terminal au bonyeza kitufe cha **Fillet** kwenye upau wa zana.
-2. **Andika radi ya fillet** na ubonyeze **Enter**.
+2. **Andika nusukipenyo cha fillet** na ubonyeze **Enter**. Nusukipenyo cha mwisho hujazwa mara inayofuata — bonyeza **Enter** kukitumia, au andika kipya.
 3. **Bonyeza mstari wa kwanza, upinde, duara, au sehemu ya polyline** — sehemu unayobonyeza inaamua upande gani wa makutano yoyote unaoachwa.
 4. **Hover juu ya kipengele cha pili** — onyesho la upinde wa nukta linaonyesha fillet itakayotokea. Sogeza kishale upande unaotaka kuacha.
 5. **Bonyeza** kutumia.
@@ -53,7 +53,7 @@ Upinde ulioingizwa au kupanuliwa unarithi unene wa mstari wa sasa, rangi, safu, 
 
 ## Kona zisizo na pembe halisi ya kupinda
 
-Ikiwa sehemu mbili zilizochaguliwa tayari zinakutana kwa tangent kwenye kilele kimoja — kona ya polyline iliyonyooka, au mstari unaobadilika kwa upole kuwa sehemu ya mviringo ya mwendelezo wa tangent — hakuna kona halisi ambayo duara lolote linaweza kuipinda. Fillet hugundua hali hii na kukataa badala ya kuunda kitanzi kisichofaa, ikionyesha ujumbe `cannot fillet: no tangent circle fits there`.
+Ikiwa sehemu mbili zilizochaguliwa tayari zinakutana kitanjenti kwenye kipeo wanachoshiriki — kona nyoofu ya polyline, au mstari unaoingia laini kwenye sehemu ya tao la mwendelezo wa tanjenti — hakuna kona halisi ya duara lolote kuviringisha. Fillet hugundua hili na kukataa kwa `Haiwezekani kuviringisha, hakuna duara tanjenti inayotosha hapa` badala ya kuchora kitanzi kisichohitajika.
 
 ## Marejeo ya kibodi
 

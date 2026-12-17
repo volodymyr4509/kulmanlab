@@ -21,6 +21,8 @@ Příkaz `pan` zapne trvalý režim posunu tažením — kliknutím a tažením 
 
 Nejrychlejší způsob posunu: **podržte prostřední tlačítko myši a táhněte** kdykoli, i když je aktivní jiný příkaz. Není třeba aktivovat žádný příkaz. Puštěním prostředního tlačítka se vrátíte do stavu, ve kterém jste byli.
 
+Na rozvržení tažení prostředním tlačítkem, které začne uvnitř vybraného odemčeného výřezu, posouvá model uvnitř výřezu, nikoli list.
+
 ## Okraj kreslicího prostoru
 
 Pohled nemůže zajít dál než 10 000 000 000 (10¹⁰) kreslicích jednotek od počátku v žádném směru. Posun nebo zvětšování o tento okraj zastaví pohled a podél strany, na kterou se tlačilo, ukáže červenou čáru, která zmizí dvě sekundy po posledním tlačení.

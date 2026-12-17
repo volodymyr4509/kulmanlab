@@ -35,7 +35,7 @@ KulmanLab tolkar följande DXF-entitetstyper:
 | Circle | `CIRCLE` | |
 | Arc | `ARC` | |
 | Ellipse | `ELLIPSE` | |
-| Polyline | `LWPOLYLINE` | |
+| Polyline | `LWPOLYLINE`, `POLYLINE` | Polygon- och polyface-nät hoppas över |
 | Spline | `SPLINE` | |
 | Punkt | `POINT` | |
 | Text | `TEXT`, `MTEXT` | |
@@ -46,7 +46,7 @@ KulmanLab tolkar följande DXF-entitetstyper:
 | Block Reference | `INSERT` | Ritas som filen sparade den: attributvärden visas, entiteter som ett dynamiskt blocks tillstånd döljer utelämnas |
 | Solid | `SOLID` | En platt fyllning med tre eller fyra hörn, som de svarta fälten i en skalstock |
 
-Lagerdefinitioner och linjetypstabeller importeras också från DXF-filen när de finns.
+Lagerdefinitioner linjetypstabeller samt text-, ledarlinje- och måttstilar importeras också från DXF-filen när de finns.
 
 Layouter följer också med, var och en med sin egen pappersstorlek, sina visningsfönster och entiteter, och flikarna öppnas i filens egen ordning. Det som är ritat på en layout — en titelruta, en ram, anteckningar — stannar på den layouten i stället för att hamna i modellrymden.
 
@@ -60,7 +60,7 @@ Ritningen sparas automatiskt i webbläsarens lagring (IndexedDB) efter importen,
 
 ## Vad som händer med den aktuella ritningen
 
-Import ersätter den aktuella ritytan. Det finns ingen sammanslagning eller tillägg. Om du har osparade ändringar, [exportera](../export-manager/) den aktuella ritningen först.
+Import ersätter den aktuella ritytan. Det finns ingen sammanslagning eller tillägg. Ritningen du hade öppen är redan sparad i webbläsarens lagring och kan öppnas igen från [File Manager](../file-manager/).
 
 ## Vid uppstart
 

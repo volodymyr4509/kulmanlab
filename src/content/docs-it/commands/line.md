@@ -111,6 +111,8 @@ Le linee funzionano con [Trim](../trim/), [Extend](../extend/) e tutti i comandi
 | [Offset](../offset/) | Crea una linea parallela a distanza perpendicolare fissa |
 | [Trim](../trim/) | Taglia la linea alle intersezioni |
 | [Extend](../extend/) | Allunga l'endpoint più vicino fino a raggiungere un bordo |
+| [Fillet](../fillet/) | Unisce la linea a un altro oggetto con un arco tangente o uno spigolo vivo |
+| [Chamfer](../chamfer/) | Smussa lo spigolo con un'altra linea o polilinea |
 | [Delete](../delete/) | Rimuove la linea dal disegno |
 
 ## Proprietà
@@ -125,7 +127,7 @@ Quando una linea è selezionata il pannello proprietà mostra tutti i campi del 
 | Livello | `0` | Assegnazione livello |
 | Tipo di linea | ByLayer | Schema tipo di linea |
 | Scala tipo di linea | 1 | Fattore di scala sullo schema tipo di linea |
-| Spessore | 0 | Spessore estrusione |
+| Lineweight | ByLayer | Spessore del tratto a schermo e in stampa |
 
 **Geometria**
 
@@ -148,6 +150,6 @@ Tutti i campi sono modificabili direttamente nel pannello senza rieseguire il co
 
 ## DXF — entità LINE
 
-Le linee sono salvate come entità `LINE` nel file DXF. Ogni proprietà — coordinate inizio/fine, colore, livello, tipo di linea, scala del tipo di linea e spessore — sopravvive al round-trip senza perdita. Quando apri un DXF che contiene entità `LINE` diventano oggetti `Line` completamente modificabili nell'editor.
+Le linee sono salvate come entità `LINE` nel file DXF. Ogni proprietà — coordinate inizio/fine, colore, livello, tipo di linea, scala del tipo di linea e spessore linea — sopravvive al round-trip senza perdita. Quando apri un DXF che contiene entità `LINE` diventano oggetti `Line` completamente modificabili nell'editor.
 
 Le linee disegnate nell'editor vengono scritte come entità `LINE` anche al salvataggio, quindi sono leggibili da LibreCAD, FreeCAD e da qualsiasi altra applicazione compatibile con DXF.

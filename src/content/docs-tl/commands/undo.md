@@ -23,12 +23,12 @@ Bawat invocation ay bumabaligtad ng isang itinalang aksyon. Ulitin ito para umat
 | Detalye | Value |
 |--------|-------|
 | Bilang ng hakbang bawat file | Hanggang **20** |
-| Storage | Browser (IndexedDB / localStorage), bawat file name |
+| Storage | Browser (IndexedDB), bawat pangalan ng file |
 | Nananatili kahit mag-reload ng page | Oo — nire-restore ang history kapag binuksan mo ulit ang file |
 | Bagong aksyon pagkatapos mag-undo | Kinukuha ang lahat ng redo entries na nasa unahan ng kasalukuyang posisyon |
 | Pinakamatandang entry kapag puno na | Tinatanggal para magkaroon ng puwang ang pinakabagong pagbabago |
 
-Itinatala ang bawat entity mutation: ang pagguhit ng bagong entity, pagtanggal ng entity, grip-editing ng mga endpoint, at ang pag-apply ng Move, Rotate, Scale, Mirror, Trim, Extend, at Offset ay lahat gumagawa ng history entries.
+Itinatala ang bawat pagbabago sa entity: pagguhit ng bago, pagbura, pag-grip-edit ng endpoint, at ang Move, Rotate, Scale, Mirror, Trim, Extend at Offset ay lumilikha lahat ng history entry. Itinatala rin ang mga pagbabago sa layout at viewport; hindi ang mga pagbabago sa layer, linetype at estilo.
 
 ## Undo kumpara sa Redo
 

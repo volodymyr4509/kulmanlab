@@ -13,9 +13,9 @@ Komanda `ViewportCopy` nukopijuoja vaizdo langą į naują padėtį, išlaikydam
 ## Vaizdo lango kopijavimas
 
 1. Persijunkite į popieriaus maketo skirtuką.
-2. Pasirinktinai spustelėkite vaizdo langą, kad jį iš anksto pasirinktumėte.
-3. Terminale įveskite `ViewportCopy` arba spustelėkite įrankių juostos mygtuką **Viewport Copy**.
-4. Jei vaizdo langas iš anksto nepasirinktas, **spustelėkite vaizdo langą**, kurį norite kopijuoti.
+2. Pasirinktinai spustelėkite rodinio lango kraštą, kad jį iš anksto pažymėtumėte.
+3. Terminale įveskite `ViewportCopy` arba spustelėkite mygtuką **Kopijuoti rodinio langą** kairėje esančiame rodinio langų skydelyje.
+4. Jei rodinio langas iš anksto nepažymėtas, **spustelėkite rodinio lango kraštą**, kurį norite kopijuoti.
 5. **Spustelėkite bazinį tašką** — atskaitos tašką poslinkiui. Arba įveskite `X,Y` ir paspauskite **Enter**, kad gautumėte tikslią koordinatę.
 6. **Spustelėkite paskirtį** — vaizdo langas padedamas bazė→paskirtis poslinkiu. Arba naudokite koordinačių įvedimą / kampo užraktą.
 

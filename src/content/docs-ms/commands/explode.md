@@ -18,18 +18,18 @@ Dua cara untuk menjalankannya, corak yang sama seperti [Delete](../delete/):
 
 **Pilih dahulu, kemudian explode** — laluan paling pantas:
 
-1. Pilih satu atau lebih polyline pada kanvas.
+1. Pilih satu atau lebih polyline atau rujukan blok pada kanvas.
 2. Taip `Leraikan` dalam terminal, atau pilih **Explode** daripada juntai bawah dalam panel Edit.
 
-Polyline yang dipilih akan di-explode serta-merta — tiada langkah pengesahan berasingan, kerana sesuatu telah dipilih.
+Polyline dan rujukan blok yang dipilih akan di-explode serta-merta — tiada langkah pengesahan berasingan, kerana sesuatu telah dipilih.
 
 **Aktifkan, kemudian pilih**:
 
 1. Taip `Leraikan` atau pilih **Explode** daripada juntai bawah tanpa apa-apa dipilih.
 2. **Pilih polyline atau rujukan blok** — klik untuk menogol, atau seret untuk memilih mengikut kawasan.
-3. Tekan **Enter** atau **Ruang** untuk mengesahkan dan meng-explode polyline yang dipilih.
+3. Tekan **Enter** atau **Ruang** untuk mengesahkan dan meng-explode pilihan.
 
-Semasa pemilihan hanya polyline dan rujukan blok diambil — mengklik Line, Circle atau entiti lain tidak berbuat apa-apa, dan seretan kawasan mengabaikan semua yang lain di dalam atau yang merentasinya.
+Semasa pemilihan hanya polyline dan rujukan blok diambil — mengklik Line, Circle atau entiti lain hanya melaporkan `Tidak boleh leraikan objek ini`, dan seretan kawasan mengabaikan semua yang lain di dalam atau yang merentasinya.
 
 ## Apa yang terhasil
 
@@ -48,7 +48,7 @@ Explode boleh dibuat asal dalam satu langkah dengan [Undo](../undo/), sama seper
 
 | Kaedah | Kelakuan |
 |--------|----------|
-| **Klik** | Memasukkan atau mengeluarkan polyline atau rujukan blok di bawah kursor daripada pilihan; mengklik entiti lain tidak berbuat apa-apa |
+| **Klik** | Memasukkan atau mengeluarkan polyline atau rujukan blok di bawah kursor daripada pilihan; mengklik entiti lain tidak memilih apa-apa |
 | **Seret ke kanan** (ketat) | Memilih hanya polyline dan rujukan blok yang sepenuhnya di dalam kotak |
 | **Seret ke kiri** (silang) | Memilih polyline dan rujukan blok yang memotong sempadan kotak |
 | **Enter** / **Space** | Mengesahkan dan memecahkan pilihan |

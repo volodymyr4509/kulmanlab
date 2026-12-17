@@ -8,7 +8,7 @@ order: 3
 
 # Angle
 
-Umarnin `Kusurwa` yana auna kusurwar ciki a wata kusurwa da aka kafa daga sassa biyu na layi ta cikin tabo uku da aka danna. Sakamako — koyaushe tsakanin 0° da 180° — ana nuna shi a tashar umarni har zuwa lambobi 4 bayan digit. Yana ɗaya daga cikin umarnin awo guda uku — [Distance](../distance/) yana auna tsawon layi madaidaici, kuma [Area](../area/) yana auna fili da kewaye na polygon da aka rufe.
+Umarnin `Kusurwa` yana auna kusurwar ciki a wata kusurwa da aka kafa daga sassa biyu na layi ta cikin tabo uku da aka danna. Sakamako — koyaushe tsakanin 0° da 180° — ana nuna shi a tashar umarni har zuwa lambobi 4 bayan digit. Baya ga [Auna](../measure/), wanda ke karanta zane ba tare da an zaɓi wurare ba, akwai wasu biyu:  [Distance](../distance/) yana auna tsawon layi madaidaici, kuma [Area](../area/) yana auna fili da kewaye na polygon da aka rufe.
 
 ## Yanayin auna kusurwa
 
@@ -71,10 +71,10 @@ Maimakon dannawa, rubuta madaidaicin matsayi ga kowane ɗaya daga cikin tabo uku
 
 | Maɓalli | Aiki |
 |-----|--------|
-| `0`–`9`, `.`, `-` | Fara shigar da daidaitawar X |
+| `0`–`9`, `.`, `-` | Fara shigar da daidaitawar X, ko rubuta tsawo yayin da kibiya take kulle a kusurwa |
 | `,` | Kulle X ka koma shigar da Y |
 | `Backspace` | Share tsohon harafi na ƙarshe da aka rubuta |
-| `Enter` | Tabbatar da daidaitawar da aka rubuta |
+| `Enter` / `Space` | Tabbatar da daidaitawa ko tsawon da aka rubuta |
 | `Escape` | Soke ka fita |
 
 ## Bayanan ƙari

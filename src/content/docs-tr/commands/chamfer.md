@@ -48,8 +48,8 @@ Bir çoklu çizginin yay segmenti hiçbir zaman pah için seçilmez — yalnızc
 
 ## Komutun Oluşturduğu Nesneler
 
-- Birinci nesnenin kesişime en yakın uç noktası (veya çoklu çizgi köşe noktası), kesişimden birinci nesne boyunca d1 mesafesindeki **T1** noktasına taşınır.
-- İkinci nesnenin kesişime en yakın uç noktası (veya çoklu çizgi köşe noktası), kesişimden ikinci nesne boyunca d2 mesafesindeki **T2** noktasına taşınır.
+- İlk nesnenin, tıklamanıza göre kesişimin öbür tarafında kalan ucu (veya çoklu çizgi köşesi) — nesneler kesişmiyorsa yakın olan uç — kesişimden ilk nesne boyunca d1 uzaklıktaki **T1** noktasına taşınır.
+- İkinci nesnenin aynı şekilde seçilen ucu (veya çoklu çizgi köşesi), kesişimden ikinci nesne boyunca d2 uzaklıktaki **T2** noktasına taşınır.
 - **T1**'den **T2**'ye yeni bir Çizgi nesnesi eklenir.
 
 Eklenen çizgi mevcut çizgi kalınlığı, renk, katman ve çizgi türü ayarlarını devralır.
@@ -60,7 +60,7 @@ Eklenen çizgi mevcut çizgi kalınlığı, renk, katman ve çizgi türü ayarla
 |-----|--------|
 | `0`–`9`, `.` | Mevcut mesafe değerine rakam ekler |
 | `Backspace` | Son girilen karakteri siler |
-| `Enter` | Yazılan mesafeyi onaylar ve ilerler |
+| `Enter` / `Boşluk` | Yazılan mesafeyi onaylayıp ilerler |
 | `Escape` | İptal eder ve sıfırlar |
 
 ## Desteklenen Nesneler

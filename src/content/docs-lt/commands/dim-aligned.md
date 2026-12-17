@@ -8,7 +8,7 @@ order: 5
 
 # Dimension Aligned
 
-Komanda `dimaligned` padeda matmenį, kuris matuoja **tikrąjį tiesios linijos atstumą** tarp dviejų taškų. Matmens linija eina lygiagrečiai linijai, jungiančiai du taškus, todėl gali būti bet kokiu kampu. Tai esminis skirtumas nuo [Dimension Linear](../dim-linear/), kuris apribotas horizontalia ar vertikalia kryptimi.
+Komanda `DimensionAligned` (trumpinys `dal`) padeda matmenį, kuris matuoja **tikrąjį tiesios linijos atstumą** tarp dviejų taškų. Matmens linija eina lygiagrečiai linijai, jungiančiai du taškus, todėl gali būti bet kokiu kampu. Tai esminis skirtumas nuo [Dimension Linear](../dim-linear/), kuris apribotas horizontalia ar vertikalia kryptimi.
 
 ## Lygiagretaus matmens anatomija
 
@@ -29,7 +29,7 @@ p1
 
 ## Lygiagretaus matmens padėjimas
 
-1. Terminale įveskite `dimaligned` arba spustelėkite įrankių juostos mygtuką **Dimension Aligned**.
+1. Terminale įveskite `DimensionAligned` (arba `dal`) arba spustelėkite įrankių juostos mygtuką **Dimension Aligned**.
 2. **Spustelėkite pirmosios pratęsimo linijos pradžią** (p1) arba įveskite `X,Y` ir paspauskite **Enter**, kad gautumėte tikslią koordinatę.
 3. **Spustelėkite antrosios pratęsimo linijos pradžią** (p2). Koordinačių įvedimas veikia ir čia.
 4. **Perkelkite žymeklį** į vieną pusę, kad nustatytumėte statmeną matmens linijos poslinkį.

@@ -23,8 +23,8 @@ Dialogas atsidaro kaip plaukiojantis skydelis; iš anksto nieko pasirinkti nerei
 |-----------|----------|
 | Name | Sluoksnio pavadinimas, lentelėje rodomas tik skaitymui (nustatomas vieną kartą, kuriant) |
 | Freeze | Paslepia sluoksnio objektus ir pašalina juos iš pasirinkimo, kol atšildomi |
-| Lock | Neleidžia redaguoti sluoksnio objektų jų neslėpdama |
-| Plot | Ar sluoksnio objektai įtraukiami spausdinant ar eksportuojant į PDF |
+| Lock | Neleidžia pasirinkti ar redaguoti sluoksnio objektų jų neslėpdama; jie braižomi blankiai |
+| Plot | Ar sluoksnio objektai įtraukiami į [Print Manager](../print-manager/) išvestį (PNG, JPEG, WebP ar PDF) |
 | Color | Sluoksnio ACI spalva — spustelėkite pavyzdį, kad atvertumėte spalvų pasirinkiklį |
 | Lineweight | Sluoksnio linijos storis — spustelėkite ženkliuką, kad atvertumėte linijos storio pasirinkiklį |
 | Linetype | Sluoksnio brūkšnių raštas — spustelėkite ženkliuką, kad atvertumėte linijos tipo pasirinkiklį |
@@ -37,9 +37,9 @@ Freeze, Lock ar Plot perjungimas įsigalioja iškart — atskiro išsaugojimo ž
 1. Spustelėkite **+ Add Layer** lentelės apačioje.
 2. Įveskite pavadinimą ir paspauskite **Enter**, kad patvirtintumėte, arba **Escape**, kad atšauktumėte.
 
-Sluoksnių pavadinimuose gali būti raidžių, skaičių, tarpų ir `_`, `-`, `$`. Pavadinimas, kuris tuščias, jau naudojamas ar turi bet kokį kitą simbolį, atmetamas su klaida eilutėje, o eilutė lieka atvira kitam bandymui.
+Sluoksnių pavadinimuose gali būti lotyniškų raidžių, skaičių, tarpų ir `_`, `-`, `$`. Pavadinimas, kuris jau naudojamas ar turi bet kokį kitą simbolį, atmetamas su klaida eilutėje, o tuščias pavadinimas ignoruojamas; abiem atvejais eilutė lieka atvira kitam bandymui.
 
-Nauji sluoksniai prasideda **neužšaldyti, neužrakinti, spausdinami**, su spalva 7 (balta/juoda), linijos storiu Default ir linijos tipu Continuous — tomis pačiomis numatytosiomis reikšmėmis, kurias [Import](../import/) priskiria sluoksniui `0` tuščiame brėžinyje.
+Nauji sluoksniai prasideda **neužšaldyti, neužrakinti, spausdinami**, su spalva 7 (balta/juoda), linijos storiu Default ir linijos tipu Continuous — tomis pačiomis reikšmėmis, kurias sluoksnis `0` turi [naujame faile](../new-file/).
 
 ## Sluoksnio ištrynimas
 
@@ -51,7 +51,7 @@ Kiekviena eilutė baigiasi mygtuku **✕**, kuris pašalina sluoksnį iš brėž
 | Sluoksnis priskirtas bent vienam objektui | Išjungtas — *Cannot delete: assigned to at least one entity* |
 | Sluoksnis `0` | Mygtuko nėra išvis |
 
-**„Naudojamas" apima visą brėžinį**, o ne tik tai, į ką šiuo metu žiūrite. Objektas makete (popieriaus erdvėje) skaičiuojamas lygiai taip pat, kaip modelio erdvėje, todėl sluoksnis ekrane gali atrodyti tuščias ir vis tiek atsisakyti trinti. Užšaldyti sluoksniai nėra išimtis: užšaldymas paslepia objektus, bet nenutraukia jų priskyrimo, todėl užšaldytas sluoksnis su objektais lieka netrinamas.
+**„Naudojamas" apima visą brėžinį**, o ne tik tai, į ką šiuo metu žiūrite. Objektas makete (popieriaus erdvėje) skaičiuojamas lygiai taip pat, kaip modelio erdvėje, todėl sluoksnis ekrane gali atrodyti tuščias ir vis tiek atsisakyti trinti. Užšaldyti sluoksniai nėra išimtis: užšaldymas paslepia objektus, bet nenutraukia jų priskyrimo, todėl užšaldytas sluoksnis su objektais lieka netrinamas. Objektai blokų apibrėžimuose neskaičiuojami.
 
 Sluoksnio `0` ištrinti negalima niekada. Tai atsarginis sluoksnis, kurį garantuotai turi kiekvienas brėžinys, todėl jam mygtukas visai nerodomas, užuot rodomas išjungtas.
 

@@ -16,7 +16,7 @@ Clicca il pulsante **Help** nella barra degli strumenti o digita `Aiuto` nel ter
 
 ## Cosa c'è nella finestra
 
-- **Contatti** — un invito a inviare idee e segnalazioni di bug, con l’indirizzo e-mail e un pulsante **Copia e-mail**.
+- **Contatti** — un invito a inviare idee e segnalazioni di bug, con l’indirizzo e-mail; clicca l’indirizzo per copiarlo.
 - **Dettagli** — ciò che serve a una segnalazione: la versione della build, il browser e la sua versione completa dove la indica, il sistema, le dimensioni di schermo e finestra, le lingue, lo spazio usato, le dimensioni del disegno e le impostazioni di snap in uso.
 - **Copia i dettagli** — copia questi dettagli con nomi in inglese, qualunque sia la lingua dell’app, pronti da incollare in un messaggio.
 

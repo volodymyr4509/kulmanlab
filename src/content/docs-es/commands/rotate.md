@@ -39,19 +39,19 @@ Una vista previa fantasma en vivo de las entidades rotadas sigue el ángulo del 
 
 **Ángulo escrito** — escribe un número (en grados) en cualquier momento después de colocar el punto base. La vista previa se ajusta al ángulo escrito mientras continúas ajustando antes de pulsar Enter.
 
-**Ángulo por clic** — si no hay ningún valor escrito, al hacer clic se establece el ángulo igual a `atan2(cursorY − baseY, cursorX − baseX)` — la dirección del punto base al clic, en grados.
+**Ángulo por clic** — si no hay ningún valor escrito, al hacer clic se establece el ángulo igual a `atan2(cursorY − baseY, cursorX − baseX)` — la dirección del punto base al clic, en grados. Un cursor cercano a una dirección de rastreo de ángulo se ajusta a ese ángulo.
 
 | Tecla | Acción |
 |-------|--------|
 | `0`–`9`, `.` | Añadir dígito al valor del ángulo |
 | `-` | Ángulo negativo (solo como primer carácter) |
-| `C` | Alternar el modo Copy (antes de escribir cualquier dígito) |
+| `C` | Alternar el modo Copy |
 | `Backspace` | Borrar el último carácter escrito |
 | `Enter` | Aplicar la rotación al ángulo escrito |
 
 ## Rotar una copia
 
-Presiona **C** en la solicitud de ángulo — antes de escribir cualquier dígito — para alternar el modo **Copy**, el mismo patrón de opción en línea que usa la opción `Arc` de [Polyline](../polyline/). La solicitud muestra el estado actual como `[Copia=activado]` / `[Copia=desactivado]`, y presionar **C** de nuevo lo revierte.
+Presiona **C** en la solicitud de ángulo , antes o después de escribir el ángulo, para alternar el modo **Copy**, el mismo patrón de opción en línea que usa la opción `Arc` de [Polyline](../polyline/). La solicitud muestra el estado actual como `[Copia=activado]` / `[Copia=desactivado]`, y presionar **C** de nuevo lo revierte.
 
 Con Copy activado, aplicar la rotación deja la selección original intacta en su lugar y en su lugar añade nuevas copias rotadas de cada entidad seleccionada. Con Copy desactivado (predeterminado), la selección rota en su lugar como de costumbre.
 
@@ -71,7 +71,7 @@ Valores habituales: `90` = un cuarto de vuelta, `180` = media vuelta, `-90` = el
 | `Enter` / `Space` | Confirmar selección |
 | `0`–`9`, `.`, `-` | Comenzar entrada de coordenada X (fase de punto base), o valor de ángulo (fase de ángulo) |
 | `,` | Fijar X y pasar a entrada Y (fase de punto base) |
-| `C` | Alternar el modo Copy (fase de ángulo, antes de escribir cualquier dígito) |
+| `C` | Alternar el modo Copy (fase de ángulo) |
 | `Backspace` | Borrar el último carácter escrito |
 | `Enter` | Confirmar coordenada o aplicar rotación |
 | `Escape` | Cancelar y reiniciar |

@@ -111,6 +111,8 @@ Linjer virker med [Trim](../trim/), [Extend](../extend/) og alle standard transf
 | [Offset](../offset/) | Opretter en parallel linje i en fast vinkelret afstand |
 | [Trim](../trim/) | Skærer linjen ved skæringspunkter |
 | [Extend](../extend/) | Strækker det nærmeste endepunkt for at nå en grænse |
+| [Fillet](../fillet/) | Forbinder linjen med et andet objekt med en tangentbue eller et skarpt hjørne |
+| [Chamfer](../chamfer/) | Affaser hjørnet med en anden linje eller polylinje |
 | [Delete](../delete/) | Fjerner linjen fra tegningen |
 
 ## Egenskaber
@@ -125,7 +127,7 @@ Når en linje er markeret, viser egenskabspanelet hvert felt DXF `LINE`-posten b
 | Lag | `0` | Lagtilhørsforhold |
 | Linetype | ByLayer | Navngivet stregmønster |
 | Linetype Scale | 1 | Skaleringsfaktor for stregmønsteret |
-| Thickness | 0 | Ekstruderingstykkelse |
+| Lineweight | ByLayer | Stregbredde på skærm og i udskrift |
 
 **Geometri**
 
@@ -148,6 +150,6 @@ Alle felter kan redigeres direkte i panelet uden at køre kommandoen igen.
 
 ## DXF — LINE-entitet
 
-Linjer gemmes som `LINE`-entiteter i DXF-filen. Hver egenskab — start-/slutkoordinater, farve, lag, linetype, linetype-skala og tykkelse — overlever en rundtur uden tab. Når du åbner en DXF, der indeholder `LINE`-entiteter, bliver de fuldt redigerbare `Line`-objekter i editoren.
+Linjer gemmes som `LINE`-entiteter i DXF-filen. Hver egenskab — start-/slutkoordinater, farve, lag, linetype, linetype-skala og linjetykkelse — overlever en rundtur uden tab. Når du åbner en DXF, der indeholder `LINE`-entiteter, bliver de fuldt redigerbare `Line`-objekter i editoren.
 
 Linjer tegnet i editoren skrives også som `LINE`-entiteter ved gemning, så de kan læses af LibreCAD, FreeCAD og enhver anden DXF-kompatibel applikation.

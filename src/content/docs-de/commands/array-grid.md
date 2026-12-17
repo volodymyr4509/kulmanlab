@@ -77,7 +77,7 @@ Die neuen Kopien werden der Zeichnung hinzugefügt und der Befehl endet — die 
 | | Array Grid | Copy |
 |---|-----------|------|
 | Punkte anklicken | Keine — Zeilen, Spalten und Abstand werden eingetippt | Basispunkt und Ziel werden angeklickt (oder eingetippt) |
-| Erstellte Kopien | Zeilen × Spalten − 1 | Genau 1 pro Kopiervorgang |
+| Erstellte Kopien | Zeilen × Spalten − 1 | Ein Satz je gewähltem Ziel |
 | Anordnung | Regelmäßiges rechteckiges Raster | Beliebig, in jedem Abstand |
 | Am besten für | Wiederholung einer Einheit in einem regelmäßigen Muster (Bohrungen, Fliesen, Befestigungselemente) | Ein einzelnes Duplikat an einer beliebigen Position |
 

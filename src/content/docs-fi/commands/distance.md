@@ -8,7 +8,7 @@ order: 2
 
 # Distance
 
-Komento `Etäisyys` mittaa suoran (euklidisen) etäisyyden kahden napsautetun pisteen välillä ja tulostaa tuloksen terminaaliin 4 desimaalin tarkkuudella. Se on yksi kolmesta mittauskomennosta — [Angle](../angle/) mittaa kulman avautumisen kärkipisteessä, ja [Area](../area/) mittaa monikulmion sisäalueen ja piirin.
+Komento `Etäisyys` mittaa suoran (euklidisen) etäisyyden kahden napsautetun pisteen välillä ja tulostaa tuloksen terminaaliin 4 desimaalin tarkkuudella. Komennon [Measure](../measure/) lisäksi, joka lukee piirustusta ilman napsautettavia pisteitä, mittauskomentoja on kaksi muuta: [Angle](../angle/) mittaa kulman avautumisen kärkipisteessä, ja [Area](../area/) mittaa monikulmion sisäalueen ja piirin.
 
 ## Etäisyyden mittauksen anatomia
 
@@ -60,10 +60,10 @@ Napsauttamisen sijaan voit kirjoittaa tarkan sijainnin jommallekummalle pisteell
 
 | Näppäin | Toiminto |
 |-----|--------|
-| `0`–`9`, `.`, `-` | Aloita X-koordinaatin syöttö |
+| `0`–`9`, `.`, `-` | Aloita X-koordinaatin syöttö, tai kirjoita pituus, kun kohdistin on lukittu kulmaan |
 | `,` | Lukitse X ja siirry Y:n syöttöön |
 | `Backspace` | Poista viimeksi kirjoitettu merkki |
-| `Enter` | Vahvista kirjoitettu koordinaatti |
+| `Enter` / `Space` | Vahvista kirjoitettu koordinaatti tai pituus |
 | `Escape` | Peruuta ja poistu |
 
 ## Huomautuksia

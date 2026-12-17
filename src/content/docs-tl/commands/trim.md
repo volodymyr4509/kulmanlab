@@ -40,7 +40,7 @@ Nag-p-project ang command ng posisyon ng cursor papunta sa hino-hover na entity 
 | Line | Hanggang dalawang mas maikling Line entity |
 | Arc | Hanggang dalawang mas maikling Arc entity |
 | Circle | Isang [Arc](../arc/) entity — mawawala ang saradong hugis ng circle, kaya nakaimbak ang natitirang bahagi bilang arc |
-| Ellipse | Isang Ellipse entity na may starting at ending angle — nananatiling Ellipse ang natitirang bahagi, pero ngayon ay bahagi na lang |
+| Ellipse | Ang buong ellipse ay nag-iiwan ng isang Ellipse entity na may start at end angle — Ellipse pa rin, bahagi na lang; ang elliptical arc ay nag-iiwan ng hanggang dalawa |
 | Polyline (bukas) | Hanggang dalawang mas maikling Polyline entity |
 | Polyline (sarado) / Rectangle | Isang bukas na Polyline entity — mawawala ang saradong hugis, kaya nakaimbak ang natitirang bahagi bilang bukas |
 | Spline | Hanggang dalawang mas maikling Spline — bawat piraso ay ang parehong kurba sa mas maliit na bahagi nito, iniimbak gamit ang mga control vertex (itinatapon ang mga fit point ng Fit spline); ang saradong spline ay nag-iiwan ng isang bukas na piraso |
@@ -65,7 +65,7 @@ Nag-p-project ang command ng posisyon ng cursor papunta sa hino-hover na entity 
 | Spline | Oo — ang saradong spline ay nangangailangan ng 2 o higit pang intersection point; pinuputol din ang spline kung saan nag-iintersect ito sa sarili |
 | Text, Dimension, Leader | Hindi |
 
-Ang mga objek na ginagamit bilang **hangganan ng pagputol** ay maaaring Line, Arc, Circle, Ellipse, Polyline, o Spline. Hindi kailanman nagtatala ng intersection ang mga objek na Text, Dimension, at Leader, kaya hindi rin sila maaaring maging hangganan.
+Ang mga entity na magagamit bilang **cutting boundary** ay Line, Arc, Circle, Ellipse, Polyline o Spline, kasama ang nakaguhit sa loob ng block reference. Hindi kailanman nagtatala ng interseksyon ang mga Text, Dimension, Leader, Hatch at Point entity, kaya hindi sila maaaring maging hangganan, pati ang mga object na nakatago o nasa frozen na layer.
 
 Ang mga **arc segment** ng Polyline (iginuhit gamit ang Arc toggle, o na-import) ay tinatrim nang eksaktong tulad ng mga straight segment nito — i-hover ang cursor sa bahagi ng arc sa pagitan ng dalawang intersection at i-click. Ang na-trim na gilid ay nananatili ang curvature nito; ang haba lang nito ang nagbabago.
 
@@ -73,7 +73,7 @@ Ang mga **arc segment** ng Polyline (iginuhit gamit ang Arc toggle, o na-import)
 
 | | Trim | Extend |
 |---|------|--------|
-| Ano ang ginagawa | Tinatanggal ang segment ng isang entity | Iniuunat ang endpoint ng linya papunta sa isang boundary |
+| Ano ang ginagawa | Nag-aalis ng segment ng entity | Pinahahaba ang endpoint hanggang hangganan |
 | Trigger | Mag-hover sa segment na puputulin | Mag-hover malapit sa endpoint para i-extend |
-| Resulta | Nahahati o napapaikli ang entity | Gumagalaw ang endpoint ng linya papunta sa boundary |
+| Resulta | Nahahati o umiikli ang entity | Lumilipat ang endpoint sa hangganan |
 | Mga suportadong entity | Line, Arc, Circle, Ellipse, Polyline, Spline | Line, Arc, Ellipse, Polyline |

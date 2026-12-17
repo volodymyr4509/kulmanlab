@@ -39,19 +39,19 @@ Pratinjau bayangan langsung dari entitas yang diputar mengikuti sudut kursor set
 
 **Sudut yang diketik** — ketik angka (dalam derajat) kapan saja setelah titik dasar ditempatkan. Pratinjau snap ke sudut yang diketik sementara Anda terus menyesuaikan sebelum menekan Enter.
 
-**Sudut klik** — jika tidak ada nilai yang diketik, mengklik menetapkan sudut sama dengan `atan2(kursorY − dasarY, kursorX − dasarX)` — arah dari titik dasar ke klik, dalam derajat.
+**Sudut klik** — jika tidak ada nilai yang diketik, mengklik menetapkan sudut sama dengan `atan2(kursorY − dasarY, kursorX − dasarX)` — arah dari titik dasar ke klik, dalam derajat. Kursor yang dekat dengan arah pelacakan sudut akan menempel pada sudut itu.
 
 | Tombol | Aksi |
 |-----|--------|
 | `0`–`9`, `.` | Tambahkan digit ke nilai sudut |
 | `-` | Sudut negatif (karakter pertama saja) |
-| `S` | Alihkan mode Salin (sebelum mengetik digit apa pun) |
+| `S` | Alihkan mode Salin |
 | `Backspace` | Hapus karakter terakhir yang diketik |
 | `Enter` | Terapkan rotasi pada sudut yang diketik |
 
 ## Memutar salinan
 
-Tekan **S** pada prompt sudut — sebelum mengetik digit apa pun — untuk mengalihkan mode **Salin**, pola opsi inline yang sama yang digunakan opsi Busur [Polyline](../polyline/). Prompt menampilkan status saat ini sebagai `[Salin=aktif]` / `[Salin=nonaktif]`, dan menekan **S** lagi akan membaliknya.
+Tekan **S** pada prompt sudut, sebelum atau sesudah mengetik sudut, untuk mengalihkan mode **Salin**, pola opsi inline yang sama yang digunakan opsi Busur [Polyline](../polyline/). Prompt menampilkan status saat ini sebagai `[Salin=aktif]` / `[Salin=nonaktif]`, dan menekan **S** lagi akan membaliknya.
 
 Dengan Salin aktif, menerapkan rotasi membiarkan seleksi asli tetap di tempatnya tanpa perubahan dan sebagai gantinya menambahkan salinan baru yang diputar dari setiap entitas yang dipilih. Dengan Salin nonaktif (default), seleksi berputar di tempat seperti biasa.
 
@@ -71,7 +71,7 @@ Nilai umum: `90` = seperempat putaran, `180` = setengah putaran, `-90` = seperem
 | `Enter` / `Space` | Konfirmasi seleksi |
 | `0`–`9`, `.`, `-` | Mulai entri koordinat X (fase titik dasar), atau nilai sudut (fase sudut) |
 | `,` | Kunci X dan pindah ke entri Y (fase titik dasar) |
-| `S` | Alihkan mode Salin (fase sudut, sebelum mengetik digit apa pun) |
+| `S` | Alihkan mode Salin (fase sudut) |
 | `Backspace` | Hapus karakter terakhir yang diketik |
 | `Enter` | Konfirmasi koordinat atau terapkan rotasi |
 | `Escape` | Batal dan reset |

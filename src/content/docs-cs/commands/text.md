@@ -58,11 +58,12 @@ Místo klikání napište přesnou polohu:
 
 ## Úprava úchyty — přemístění
 
-Vybraný textový popisek nabízí jeden úchyt v kotevním bodě:
+Vybraný textový popisek nabízí úchyt v kotevním bodě a úchyty na levém a pravém okraji svého rámečku (okrajový úchyt, který by splýval s kotvou, se vynechává):
 
 | Úchyt | Poloha | Co dělá |
 |-------|--------|---------|
-| **Kotva** | Vlevo dole u textu | Tažením popisek přemístíte |
+| **Kotva** | Bod uchycení — u nového textu vlevo nahoře | Tažením popisek přemístíte |
+| **Levý / pravý okraj** | Střed každé strany rámečku | Tažením nastavíte referenční šířku pro zalamování slov |
 
 ## Výběr textu
 
@@ -108,8 +109,7 @@ Když je textový popisek vybrán, panel vlastností zobrazí:
 
 | Vlastnost | Význam |
 |----------|--------|
-| Content | Textový řetězec (vložené kódy MTEXT zachovány) |
-| Attachment Point | Kód zarovnání (1 = vlevo nahoře … 9 = vpravo dole) |
+| Attachment Point | Který bod textového rámečku leží na pozici: Top Left … Bottom Right |
 | Horizontal Alignment | Left, Center, Right nebo Justify v rámci referenční šířky |
 | Reference Width | Šířka použitá pro zalamování a zarovnání odstavce; `0` znamená žádnou explicitní šířku |
 | Line Spacing | Násobitel použitý mezi řádky textu |
@@ -119,7 +119,7 @@ Text nemá vlastnosti Linetype, Linetype Scale ani Thickness.
 
 ## DXF — objekt MTEXT
 
-Textové popisky se v souboru DXF ukládají jako objekty **MTEXT**. Tučné a kurzíva používají vložené kódy přepnutí písma (`\f`), podtržení používá `\L`/`\l`, přeškrtnutí používá `\K`/`\k` a přepsání výšky po jednotlivých znacích používá `\H`. Referenční šířka, řádkování, zarovnání odstavce, otočení a uchycení se také přenášejí. Rámeček textu se exportuje s příznakem rámečku MTEXT a měřítkem okraje.
+Textové popisky se v souboru DXF ukládají jako objekty **MTEXT**. Tučné a kurzíva používají vložené kódy přepnutí písma (`\f`), podtržení používá `\L`/`\l`, přeškrtnutí používá `\K`/`\k`, dolní a horní index používají zásobníky `\S` a přepsání výšky po jednotlivých znacích používá `\H`. Referenční šířka, řádkování, zarovnání odstavce, otočení a uchycení se také přenášejí. Rámeček textu se exportuje s příznakem rámečku MTEXT a měřítkem okraje.
 
 ## Související příkazy
 

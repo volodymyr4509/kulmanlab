@@ -1,6 +1,6 @@
 ---
 title: Hatch Manager Komutu — .pat Desenlerine Göz Atın ve Yükleyin
-description: Hatch Manager komutu, canlı örnek önizlemesiyle hatch desenlerine göz atmak ve kendi .pat desen dosyalarınızı yüklemek için bir iletişim kutusu açar. Yüklenen dosyalar tarayıcıda saklanır ve aynı ada sahip yerleşik desenlerin önüne geçer.
+description: Hatch Manager komutu, canlı örnek önizlemesiyle tarama desenlerine göz atmak ve kendi .pat dosyalarınızı yüklemek için bir iletişim kutusu açar. Yüklenen desenler tarayıcıda saklanır ve aynı adlı yerleşik desenleri gölgeler.
 keywords: [hatch manager, özel hatch deseni CAD, pat dosyası yükleme, acad.pat, hatch desen kitaplığı, ANSI31, kulmanlab]
 group: style
 order: 4
@@ -12,7 +12,7 @@ order: 4
 
 ## Hatch Manager'ı Açma
 
-Terminale `TaramaYöneticisi` yazın. Bu, bir hatch'in **Pattern** çipine tıkladığınızda açılan desen seçiciden ayrıdır — seçici tek bir hatch için desen seçer, Hatch Manager ise `.pat` dosyaları eklediğiniz veya kaldırdığınız yerdir.
+Terminale `TaramaYöneticisi` yazın veya desen seçicinin altındaki **Tarama yöneticisi** düğmesine tıklayın. Bu, bir taramanın **Desen** çipine tıklayınca açılan desen seçiciden ayrıdır — seçici tek bir tarama için desen seçer, Hatch Manager ise `.pat` dosyalarını ekleyip kaldırdığınız yerdir.
 
 ## Desen Grupları
 
@@ -29,7 +29,7 @@ Listedeki herhangi bir desene tıklayın (veya `↑`/`↓` kullanın) sağda ön
 2. Bir `.pat` dosyası seçin — standart hatch desen formatı. Tek bir dosya genellikle birçok adlı deseni aynı anda tanımlar; hepsi **User** grubunda ada göre listelenen ayrı girişler olarak görünür. Dosyanın kendisi saklanmaz.
 3. Desenler tarayıcıda (IndexedDB) kalıcı olarak saklanır ve KulmanLab CAD'i bir sonraki açışınızda otomatik olarak yeniden yüklenir.
 
-Yerleşik bir desenle aynı ada sahip bir desen tanımlayan bir dosya yüklemek varsayılanın **önüne geçer** — bu, Autodesk'in yetkili desen tanımlarını almanın desteklenen yoludur: gerçek bir `acad.pat` yükleyin ve ANSI31'in ve diğer standart adların sürümleri KulmanLab'ın kendi yaklaşık değerlerinin yerini alır.
+Yerleşik bir desenle aynı adlı desen tanımlayan bir dosya yüklemek varsayılanı **gölgeler** — yetkili desen tanımlarını almanın desteklenen yolu budur: gerçek bir `acad.pat` yükleyin; ANSI31 ve diğer standart adların oradaki sürümleri KulmanLab'ın kendi yaklaşık tanımlarının yerini alır.
 
 Bir çizim, kitaplığınızda olmayan bir desen adına atıfta bulunuyorsa — yüklemediğiniz bir `acad.pat`'ten gelen bir desen kullanan bir DXF'den içe aktarılmışsa — hatch, düz, desensiz bir dolguya geri dönmek yerine, yer tutucu olarak `ANSI31`'i kullanarak yine de işlenir.
 
@@ -46,5 +46,5 @@ Bir çizim, kitaplığınızda olmayan bir desen adına atıfta bulunuyorsa — 
 
 ## İlgili Komutlar
 
-- [Hatch](../hatch/) — şu anda seçili deseni kullanarak tıklanan bir alanı doldurur
+- [Hatch](../hatch/) — seçilen alanı desen seçicide en son seçilen desenle doldurur
 - [Font Manager](../font-manager/) — hatch desenleri yerine özel yazı tipleri için aynı yükleme/göz atma deseni

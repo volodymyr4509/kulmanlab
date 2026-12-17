@@ -20,13 +20,16 @@ Een nieuw aangemaakt bestand begint met:
 
 - **Geen entiteiten** op het canvas.
 - **Eén standaardlaag** genaamd `0` met kleur wit en lijntype `Continuous`.
+- **Eén lay-outtabblad**, `layout1`, een A4-blad met één venster.
 - Een **gegenereerde bestandsnaam**, `kulman.dxf` — of `kulman (2).dxf`, `kulman (3).dxf`, … als die naam al bezet is.
+
+De huidige laag, kleur, lijntype, lijndikte en stijlen gaan terug naar hun standaardwaarden, wat de vorige tekening ook gebruikte.
 
 Het bestand wordt automatisch opgeslagen in browseropslag en verschijnt in [File Manager](../file-manager/), en kan op elk moment worden [hernoemd](../file-manager/#een-bestand-hernoemen).
 
-## Waarschuwing — niet-opgeslagen werk gaat verloren
+## De vorige tekening blijft bewaard
 
-Klikken op **New File** verwijdert alle entiteiten op het huidige canvas zonder waarschuwing. Als u de huidige tekening wilt behouden, [exporteer](../export-manager/) deze dan eerst.
+Klikken op **New File** maakt het canvas leeg zonder te vragen, maar er gaat niets verloren: de tekening die u open had, is al in de browseropslag bewaard en kan opnieuw worden geopend vanuit de [File Manager](../file-manager/). Wilt u een kopie buiten de browser bewaren, [exporteer](../export-manager/) haar dan.
 
 ## Wanneer New File versus Import gebruiken
 

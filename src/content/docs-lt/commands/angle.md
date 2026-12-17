@@ -8,7 +8,7 @@ order: 3
 
 # Angle
 
-Komanda `angle` matuoja vidinį kampą viršūnėje, kurią sudaro dvi linijų atkarpos per tris spustelėtus taškus. Rezultatas — visada tarp 0° ir 180° — rodomas terminale 4 skaitmenų po kablelio tikslumu. Tai viena iš trijų matavimo komandų — [Distance](../distance/) matuoja tiesios linijos ilgį, o [Area](../area/) matuoja daugiakampio apribotą plotą ir perimetrą.
+Komanda `angle` matuoja vidinį kampą viršūnėje, kurią sudaro dvi linijų atkarpos per tris spustelėtus taškus. Rezultatas — visada tarp 0° ir 180° — rodomas terminale 4 skaitmenų po kablelio tikslumu. Be [Measure](../measure/), kuri nuskaito brėžinį be nurodytų taškų, yra dar dvi: [Distance](../distance/) matuoja tiesios linijos ilgį, o [Area](../area/) matuoja daugiakampio apribotą plotą ir perimetrą.
 
 ## Kampo matavimo anatomija
 
@@ -71,10 +71,10 @@ Užuot spustelėję, galite įvesti tikslią padėtį bet kuriam iš trijų taš
 
 | Klavišas | Veiksmas |
 |----------|----------|
-| `0`–`9`, `.`, `-` | Pradeda X koordinatės įvedimą |
+| `0`–`9`, `.`, `-` | Pradeda X koordinatės įvedimą arba įveda ilgį, kol žymeklis užrakintas kampu |
 | `,` | Užrakina X ir pereina prie Y įvedimo |
 | `Backspace` | Ištrina paskutinį įvestą simbolį |
-| `Enter` | Patvirtina įvestą koordinatę |
+| `Enter` / `Space` | Patvirtina įvestą koordinatę ar ilgį |
 | `Escape` | Atšaukia ir išeina |
 
 ## Pastabos

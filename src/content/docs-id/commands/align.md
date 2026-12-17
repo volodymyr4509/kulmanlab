@@ -67,6 +67,7 @@ Menekan tombol apa pun di prompt penskalaan langsung menerapkan perataan — tid
 |-----|--------|
 | `Enter` / `Space` | Konfirmasi seleksi dan lanjut ke fase S1 |
 | `Enter` / `Space` (di langkah S2) | Lewati rotasi — terapkan perataan translasi saja menggunakan S1 dan D1 |
+| `0`–`9`, `.`, `-`, `,` | Ketik koordinat X,Y di salah satu dari empat langkah titik |
 | `Y` | Terapkan perataan dengan penskalaan |
 | `T` / `Enter` (di prompt penskalaan) | Terapkan perataan tanpa penskalaan |
 | `Escape` | Batalkan perintah |

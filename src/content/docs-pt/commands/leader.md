@@ -96,4 +96,4 @@ Consulte [Editor de Texto — rich mode](../../interface/text-editor/#rich-mode)
 
 ## Compatibilidade com DXF
 
-O KulmanLab lê e grava entidades `MLEADER` e seus registros `MLEADERSTYLE` nomeados. Pontas, braços, geometria do patamar, texto, fixação, rotação, moldura e estilo associado são preservados quando o DXF oferece suporte. Gerencie os padrões de novas chamadas com [LeaderStyle](../leader-style/).
+O KulmanLab lê e grava entidades `MULTILEADER` e registros `MLEADERSTYLE` nomeados. Pontas, braços, geometria do patamar, texto e formatação, fixação, rotação e moldura são preservados quando o DXF oferece suporte. Uma chamada não fica ligada a um estilo nomeado: as chamadas exportadas referenciam `Standard`.

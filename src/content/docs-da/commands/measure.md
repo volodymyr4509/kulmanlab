@@ -29,12 +29,12 @@ Længder og vinkler skrives, som den aktuelle [DimensionStyle](../dimension-styl
 
 Et klik inden i et lukket område fylder det og lægger dets areal og omkreds i prompten og historikken. Området findes, som [Hatch](../hatch/) finder et: separate linjer, der mødes ende mod ende, lukker et område ligesom en polylinje, og alt lukket inden i det udelades som en ø — dens kant tæller med i omkredsen, og dens areal trækkes fra.
 
-Arealet er et almindeligt tal i kvadrat-tegningsenheder — fod og tommer kan ikke skrive et — mens omkredsen følger enhedsformatet. Klik inden i et andet område for at måle det. Hvis intet lukket omgiver punktet, siger terminalen hvorfor, med samme beskeder som Hatch: no boundary found, point is not enclosed eller boundary is open.
+Arealet er et almindeligt tal i kvadrat-tegningsenheder — fod og tommer kan ikke skrive et — mens omkredsen følger enhedsformatet. Klik inden i et andet område for at måle det. Hvis intet lukket omgiver punktet, siger terminalen hvorfor, med samme beskeder som Hatch: Ingen grænse fundet, Punktet er ikke omsluttet, Grænsen er åben eller Grænsen er for kompleks.
 
 ## Godt at vide
 
-- Den måler mod linjer, buer, cirkler, ellipser, polylinjer og splines; længder og arealer er nøjagtige, også for ellipser og splines.
-- Objekter på frosne lag ignoreres; objekter på låste lag måles.
+- Den måler mod linjer, buer, cirkler, ellipser, polylinjer og splines, også dem inde i blokreferencer; længder og arealer er nøjagtige, også for ellipser og splines.
+- Objekter på frosne lag og objekter skjult med [Isolate](../isolate/) eller [Hide](../hide/) ignoreres; objekter på låste lag måles.
 - I en stor tegning ser den kun på det, der er nær markøren, så den forbliver hurtig.
 
 ---

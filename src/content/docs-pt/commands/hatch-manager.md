@@ -12,7 +12,7 @@ O comando `GerenciadorHachuras` abre uma caixa de diálogo para navegar por padr
 
 ## Abrindo o Hatch Manager
 
-Digite `GerenciadorHachuras` no terminal. Isso é separado do seletor de padrões que abre quando você clica no chip **Pattern** de um hatch — o seletor escolhe um padrão para um hatch, o Hatch Manager é onde você adiciona ou remove arquivos `.pat`.
+Digite `GerenciadorHachuras` no terminal, ou clique em **Gerenciador de hachuras** na parte inferior do seletor de padrões. Isso é separado do seletor de padrões que abre quando você clica no chip **Pattern** de um hatch — o seletor escolhe um padrão para um hatch, o Hatch Manager é onde você adiciona ou remove arquivos `.pat`.
 
 ## Grupos de padrões
 
@@ -29,7 +29,7 @@ Clique em qualquer padrão na lista (ou use `↑`/`↓`) para pré-visualizá-lo
 2. Escolha um arquivo `.pat` — o formato padrão de hatch. Um único arquivo frequentemente define muitos padrões nomeados de uma vez; todos aparecem como entradas separadas no grupo **User**, listados por nome. O arquivo em si não é guardado.
 3. Os padrões são salvos permanentemente no navegador (IndexedDB) e recarregados automaticamente na próxima vez que você abrir o KulmanLab CAD.
 
-Enviar um arquivo que define um padrão com o mesmo nome que um integrado **substitui** o padrão — esta é a forma suportada de obter as definições oficiais de padrão da Autodesk: envie um `acad.pat` real, e suas versões de ANSI31 e dos outros nomes padrão assumem o lugar das aproximações próprias do KulmanLab.
+Enviar um arquivo que define um padrão com o mesmo nome que um integrado **substitui** o padrão — esta é a forma suportada de obter as definições oficiais de padrão: envie um `acad.pat` real, e suas versões de ANSI31 e dos outros nomes padrão assumem o lugar das aproximações próprias do KulmanLab.
 
 Se um desenho faz referência a um nome de padrão que não está na sua biblioteca — importado de um DXF que usava um padrão de um `acad.pat` que você não enviou — o hatch ainda é renderizado, usando `ANSI31` como substituto, em vez de recorrer a um preenchimento plano e sem padrão.
 
@@ -46,5 +46,5 @@ Clique no **×** ao lado de um padrão no grupo **User** para removê-lo. Cada p
 
 ## Comandos relacionados
 
-- [Hatch](../hatch/) — preenche uma área clicada usando o padrão atualmente selecionado
+- [Hatch](../hatch/) — preenche uma área clicada usando o último padrão escolhido no seletor de padrões
 - [Font Manager](../font-manager/) — o mesmo padrão de envio/navegação, para fontes personalizadas em vez de padrões de hatch

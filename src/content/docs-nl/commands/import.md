@@ -35,7 +35,7 @@ KulmanLab verwerkt de volgende DXF-entiteitstypen:
 | Circle | `CIRCLE` | |
 | Arc | `ARC` | |
 | Ellipse | `ELLIPSE` | |
-| Polyline | `LWPOLYLINE` | |
+| Polyline | `LWPOLYLINE`, `POLYLINE` | Polygoon- en polyface-meshes worden overgeslagen |
 | Spline | `SPLINE` | |
 | Punt | `POINT` | |
 | Text | `TEXT`, `MTEXT` | |
@@ -46,7 +46,7 @@ KulmanLab verwerkt de volgende DXF-entiteitstypen:
 | Block Reference | `INSERT` | Getekend zoals het bestand haar opsloeg: attribuutwaarden zichtbaar, entiteiten die de toestand van een dynamisch blok verbergt weggelaten |
 | Solid | `SOLID` | Vlakke vulling met drie of vier hoeken, zoals de zwarte vakken van een schaalbalk |
 
-Laagdefinities en lijntypetabellen worden ook geïmporteerd uit het DXF-bestand, indien aanwezig.
+Laagdefinities, lijntypetabellen en tekst-, verwijslijn- en maatstijlen worden ook geïmporteerd uit het DXF-bestand, indien aanwezig.
 
 Ook layouts worden ingelezen, elk met een eigen papierformaat, eigen viewports en entiteiten, en hun tabbladen openen in de volgorde van het bestand. Wat op een layout is getekend — een titelblok, een kader, notities — blijft op die layout in plaats van in de modelruimte te belanden.
 
@@ -60,7 +60,7 @@ De tekening wordt na het importeren automatisch opgeslagen in de browseropslag (
 
 ## Wat er met de huidige tekening gebeurt
 
-Importeren vervangt het huidige canvas. Er is geen samenvoegen of toevoegen. Als u niet-opgeslagen wijzigingen heeft, [exporteer](../export-manager/) dan eerst de huidige tekening.
+Importeren vervangt het huidige canvas. Er is geen samenvoegen of toevoegen. De tekening die u open had, is al in de browseropslag bewaard en kan opnieuw worden geopend vanuit de [File Manager](../file-manager/).
 
 ## Bij het opstarten
 

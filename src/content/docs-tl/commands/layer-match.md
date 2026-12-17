@@ -22,7 +22,7 @@ Nire-reassign ng `ItugmaLayer` command ang layer ng mga napiling entities para t
 **I-activate muna, pagkatapos pumili**:
 
 1. I-type ang `ItugmaLayer` o i-click ang toolbar button nang walang napili.
-2. **Pumili ng target objects** — mag-click para i-toggle ang bawat entity o mag-drag para pumili ayon sa area.
+2. **Pumili ng mga target na object** — mag-click para ipasok o alisin ang bawat entity, o i-click ang dalawang sulok ng kahon para pumili ayon sa lugar.
 3. Pindutin ang **Enter** o **Space** para kumpirmahin ang selection.
 4. **I-click ang source object** — ilalapat ang layer nito sa lahat ng targets.
 

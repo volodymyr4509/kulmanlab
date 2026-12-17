@@ -44,7 +44,7 @@ Em vez de clicar em um segundo canto, pressione `D` logo após o primeiro canto 
 3. **Mova o cursor** ao redor do primeiro canto — o retângulo é pré-visualizado ao vivo no quadrante (superior-esquerdo, superior-direito, inferior-esquerdo, inferior-direito) em que o cursor está.
 4. **Clique** para posicioná-lo nessa direção.
 
-Pressione `D` novamente na etapa de escolha de direção para redigitar a largura e a altura, pré-preenchidas com o que você acabou de digitar.
+Pressione `D` na etapa de escolha de direção para desativar a Entrada de dimensões e voltar a escolher o canto oposto; pressione `D` novamente para redigitar a largura e a altura, pré-preenchidas com o que você acabou de digitar.
 
 A largura e a altura são lembradas do último retângulo dimensionado: em qualquer um dos prompts, o valor anterior aparece pré-preenchido e pronto para ser confirmado com **Enter**, ou você pode simplesmente começar a digitar para substituí-lo por um novo número.
 
@@ -54,8 +54,8 @@ A largura e a altura são lembradas do último retângulo dimensionado: em qualq
 |-------|------|
 | `0`–`9`, `.`, `-` | Começa a entrada de coordenada X, ou (no modo Entrada de dimensões) o campo largura/altura |
 | `,` | Bloqueia X e move para entrada Y |
-| `D` | Após o primeiro canto, muda para Entrada de dimensões; na etapa de direção, redigita largura/altura |
-| `Enter` | Confirma a coordenada, largura ou altura digitada |
+| `D` | Após o primeiro canto, ativa a Entrada de dimensões; pressione novamente para desativá-la |
+| `Enter` / `Espaço` | Confirma a coordenada, largura ou altura digitada |
 | `Escape` | Cancela |
 
 Os lados são sempre horizontais e verticais — não há travamento de ângulo para o comando retângulo.
@@ -69,7 +69,7 @@ Um retângulo selecionado mostra grips em cada vértice e no ponto médio de cad
 | **Canto** | Cada um dos 4 vértices | Arraste para mover esse vértice; os dois lados adjacentes se esticam para seguir — o canto oposto permanece fixo |
 | **Ponto médio do lado** | Centro de cada um dos 4 lados | Arraste para transladar ambos os endpoints desse lado juntos, mantendo comprimento e ângulo do lado |
 
-Arrastar um grip de canto transforma o retângulo em um quadrilátero não retangular. Se você só precisa de um retângulo de tamanho diferente, arraste um canto mantendo os lados aproximadamente ortogonais, ou exclua-o e desenhe um novo.
+Arrastar um grip de canto transforma o retângulo em um quadrilátero não retangular. Para redimensionar um retângulo mantendo-o retangular, arraste o ponto médio de um lado em linha reta para fora, ou use [Stretch](../stretch/).
 
 ## Selecionando retângulos
 
@@ -94,6 +94,9 @@ Todos os comandos de edição de polilinhas se aplicam. Um retângulo é uma pol
 | [Scale](../scale/) | Escala todos os quatro vértices uniformemente a partir do ponto base |
 | [Offset](../offset/) | Cria um retângulo paralelo (interno ou externo) a uma distância fixa |
 | [Trim](../trim/) | Remove um trecho entre duas interseções, deixando uma polilinha aberta |
+| [Fillet](../fillet/) | Arredonda um canto com um arco tangente |
+| [Chamfer](../chamfer/) | Chanfra um canto |
+| [Explode](../explode/) | Decompõe o retângulo em quatro linhas separadas |
 | [Delete](../delete/) | Remove o retângulo do desenho |
 
 ## Propriedades
@@ -108,14 +111,13 @@ Quando um retângulo é selecionado, o painel de propriedades mostra os mesmos c
 | Camada | `0` | Atribuição de camada |
 | Tipo de linha | ByLayer | Padrão de tipo de linha com nome |
 | Escala do tipo de linha | 1 | Fator de escala no padrão de tipo de linha |
-| Espessura | 0 | Espessura de extrusão |
+| Espessura de linha | ByLayer | Largura do traço na tela e na impressão |
 
 **Geometria**
 
 | Propriedade | Significado |
 |-------------|-------------|
-| Fechada | Sempre `true` para um retângulo |
-| Número de vértices | Sempre `4` para um retângulo não modificado |
+| Fechada | `true` para um retângulo recém-desenhado |
 | Vértices | Coordenadas dos quatro cantos |
 
 ## Rectangle vs Polilinha vs Linha
@@ -130,6 +132,6 @@ Quando um retângulo é selecionado, o painel de propriedades mostra os mesmos c
 
 ## DXF — entidade LWPOLYLINE
 
-Retângulos são salvos como entidades `LWPOLYLINE` fechadas com quatro vértices. Todas as propriedades — coordenadas dos vértices, cor, camada, tipo de linha, escala do tipo de linha e espessura — fazem round-trip sem perda.
+Retângulos são salvos como entidades `LWPOLYLINE` fechadas com quatro vértices. Todas as propriedades — coordenadas dos vértices, cor, camada, tipo de linha, escala do tipo de linha e espessura de linha — fazem round-trip sem perda.
 
 Não existe um tipo `RECTANGLE` dedicado em DXF. Quando um arquivo é reaberto, a forma aparece como uma polilinha fechada de quatro vértices em vez de um retângulo. Qualquer visualizador ou editor DXF que suporte `LWPOLYLINE` o exibirá corretamente.

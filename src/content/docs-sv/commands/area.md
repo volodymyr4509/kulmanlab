@@ -8,7 +8,7 @@ order: 4
 
 # Area
 
-`Area`-kommandot mäter den inneslutna arean och omkretsen av en polygon definierad av tre eller fler klickade punkter, och skriver ut båda resultaten i terminalen med 4 decimalers precision. Det är det tredje mätkommandot, tillsammans med [Distance](../distance/) (rak längd) och [Angle](../angle/) (inre vinkel vid en vertex).
+`Area`-kommandot mäter den inneslutna arean och omkretsen av en polygon definierad av tre eller fler klickade punkter, och skriver ut båda resultaten i terminalen med 4 decimalers precision. Dess följeslagare är [Measure](../measure/), [Distance](../distance/) (rak längd) och [Angle](../angle/) (inre vinkel vid en vertex).
 
 ## Anatomi av en areamätning
 
@@ -85,7 +85,7 @@ Istället för att klicka kan du skriva en exakt position för valfritt hörn:
 | `0`–`9`, `.`, `-` | Startar X-koordinatinmatning, eller kantlängdsinmatning när vinkellåsning är aktiv |
 | `,` | Låser X och går vidare till Y-inmatning |
 | `Backspace` | Tar bort senast skrivna tecken |
-| `Enter` / `Space` | Bekräftar en inskriven koordinat eller längd (endast Enter); med 3+ hörn och ingen väntande inmatning stängs polygonen |
+| `Enter` / `Space` | Bekräftar en inskriven koordinat eller längd; med 3+ hörn och ingen väntande inmatning stängs polygonen |
 | `Escape` | Avslutar kommandot; hittills placerade hörn förkastas |
 
 ## Anmärkningar

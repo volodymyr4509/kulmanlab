@@ -23,7 +23,7 @@ Il comando `CopiaNegliAppunti` scrive le entità selezionate negli **appunti di 
 **Attivare, poi selezionare** — partire senza nulla selezionato:
 
 1. Premi `Ctrl+C` o digita `CopiaNegliAppunti` con la selezione vuota.
-2. Il prompt indica **pick objects to copy — Enter or Space to confirm**.
+2. Il prompt indica **Selezionare gli oggetti da copiare — Invio o Spazio per confermare**.
 3. **Seleziona gli oggetti** — clicca per attivare/disattivare singole entità, oppure trascina per selezionare per area.
 4. Premi **Enter** o **Space** per copiare la selezione e uscire.
 
@@ -39,6 +39,7 @@ Il contenuto degli appunti porta con sé più della sola geometria, così un inc
 | **Punto di riferimento** | L'angolo inferiore sinistro dell'ingombro complessivo della selezione — ciò che ClipboardPaste ancora al cursore |
 | **Layer** | Solo i layer effettivamente referenziati dalle entità copiate, per nome |
 | **Tipi di linea** | Solo i tipi di linea effettivamente referenziati dalle entità copiate, per nome |
+| **Blocchi** | Le definizioni dei blocchi disegnati dai riferimenti a blocco copiati, compresi quelli annidati |
 
 Viaggiano solo le voci di tabella *referenziate*, non le intere tabelle di layer e tipi di linea del disegno di origine. I pattern di campitura non vengono inclusi e non serve: la tabella dei pattern di un disegno è l'insieme predefinito integrato, e i file `.pat` che hai caricato risiedono in un archivio per utente già condiviso tra le schede, quindi una campitura incollata risolve il proprio pattern da sé.
 
@@ -47,7 +48,7 @@ Viaggiano solo le voci di tabella *referenziate*, non le intere tabelle di layer
 In caso di successo il terminale riporta quante entità sono state scritte:
 
 ```
-3 entities copied to clipboard
+Oggetti copiati negli appunti: 3 — incollali qui o in un'altra scheda
 ```
 
 Se il browser nega l'accesso agli appunti, il terminale mostra **Copy failed: clipboard access denied** e non viene scritto nulla. È una decisione di permessi del browser, non un errore del disegno — vedi [Permessi degli appunti](#permessi-degli-appunti) più sotto.

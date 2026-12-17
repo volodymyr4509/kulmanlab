@@ -40,7 +40,7 @@ Umarnin yana projekta matsayin mai nuni a kan abin da aka riƙe kuma yana samun 
 | Line | Har zuwa abubuwan Line guntu biyu |
 | Arc | Har zuwa abubuwan Arc guntu biyu |
 | Circle | Abu ɗaya na [Arc](../arc/) — siffar rufaffiyar da'ira tana ɓacewa, don haka ana adana sashin da ya rage a matsayin baka |
-| Ellipse | Abu ɗaya na Ellipse mai kusurwar farawa da ƙarewa — sashin da ya rage yana ci gaba da zama Ellipse, yanzu na sashi |
+| Ellipse | Cikakken ellipse yana barin abu ɗaya na Ellipse mai kusurwar farawa da ƙarewa — har yanzu Ellipse ne, na sashi; bakan ellipse yana barin har biyu |
 | Polyline (mai buɗewa) | Har zuwa abubuwan Polyline guntu biyu |
 | Polyline (rufaffiya) / Rectangle | Abu ɗaya na Polyline mai buɗewa — siffar rufaffiya tana ɓacewa, don haka ana adana sashin da ya rage a buɗe |
 | Spline | Har zuwa abubuwan Spline gajeru biyu — kowane yanki shi ne lanƙwasa ɗaya a ƙaramin ɓangare, ana adana shi da kusurwoyin sarrafawa (ana jefar da wuraren fit na spline na Fit); rufaffen spline yana barin yanki ɗaya buɗaɗɗe |
@@ -65,7 +65,7 @@ Umarnin yana projekta matsayin mai nuni a kan abin da aka riƙe kuma yana samun 
 | Spline | Eh — rufaffen spline yana buƙatar wuraren giciye 2 ko fiye; ana kuma yanke spline inda yake gicciye kansa |
 | Text, Dimension, Leader | Aʼa |
 
-Abubuwan da ake amfani da su a matsayin **iyakokin yankewa** na iya zama Line, Arc, Circle, Ellipse, Polyline, ko Spline. Abubuwan Text, Dimension da Leader ba sa rajistar giciye ko kaɗan, don haka ba za su iya zama iyaka ba.
+Abubuwan da ake amfani da su a matsayin **iyakokin yankewa** na iya zama Line, Arc, Circle, Ellipse, Polyline, ko Spline, har da waɗanda aka zana a cikin block reference. Abubuwan Text, Dimension, Leader, Hatch da Point ba sa rajistar giciye ko kaɗan, don haka ba za su iya zama iyaka ba, haka kuma abubuwan da aka ɓoye ko a kan layer da aka daskarar.
 
 **Sassan baka** na Polyline (waɗanda aka zana da sauyawa Arc, ko aka shigo da su) suna yankewa daidai kamar sassansa madaidaita — riƙe da kai kan sashin baka tsakanin mahaɗai biyu sannan ka danna. Gefen da aka yanke yana ci gaba da lanƙwasarsa; tsawonsa kaɗai ke canjawa.
 
@@ -73,7 +73,7 @@ Abubuwan da ake amfani da su a matsayin **iyakokin yankewa** na iya zama Line, A
 
 | | Trim | Extend |
 |---|------|--------|
-| Abin da yake yi | Yana cire sashen abu | Yana tsawaita ƙarshen layi zuwa iyaka |
+| Abin da yake yi | Yana cire sashen abu | Yana tsawaita ƙarshe zuwa iyaka |
 | Kunnawa | Riƙe a kan sashen don yanke | Riƙe kusa da ƙarshen don tsawaita |
-| Sakamako | Abu yana rabuwa ko guntuwa | Ƙarshen layi yana motsawa zuwa iyaka |
+| Sakamako | Abu yana rabuwa ko guntuwa | Ƙarshen yana motsawa zuwa iyaka |
 | Abubuwan da ake goyon baya | Line, Arc, Circle, Ellipse, Polyline, Spline | Line, Arc, Ellipse, Polyline |

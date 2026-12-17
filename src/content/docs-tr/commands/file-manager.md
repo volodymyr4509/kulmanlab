@@ -33,7 +33,7 @@ Düzenleyicide o anda açık olan dosyanın kartı vurgu renkli bir halkayla iş
 
 ## Bir dosyayı silme
 
-Çöp kutusu simgesine tıklamak dosyayı hemen silmez — bu kart üzerinde bir onay katmanını devreye sokar ("Bu dosya silinsin mi?" ile **Delete** / **Cancel** düğmeleri), çünkü silme kalıcıdır ve geri alınamaz. **Cancel**'a tıklamak, başka bir kartın çöp kutusu simgesine tıklamak veya kartın başka bir yerine tıklamak, hiçbir şey silmeden bekleyen onayı iptal eder.
+Çöp kutusu simgesine tıklamak hemen silmez — silme kalıcı ve geri alınamaz olduğu için o kartın üzerinde bir onay katmanı açar (**Sil** / **İptal** düğmeleriyle "Bu dosya silinsin mi?"). **İptal** hiçbir şey silmeden onayı kaldırır; başka bir kartın çöp simgesine tıklamak onayı o karta taşır. Onay gösterilirken küçük resme tıklamak hiçbir şey açmaz.
 
 ## Bir dosyayı yeniden adlandırma
 
@@ -58,7 +58,7 @@ KulmanLab, çizimleri tarayıcınıza yerleşik bir veritabanı olan **IndexedDB
 
 ## Başlangıçta otomatik dosya yükleme
 
-KulmanLab CAD'i açtığınızda uygulama, depodan **en son değiştirilen dosyayı** otomatik olarak yükler. Onu File Manager'dan her seferinde manuel olarak açmanıza gerek yoktur.
+KulmanLab CAD'i açtığınızda uygulama depolamadaki **en son değiştirilen dosyayı** otomatik yükler. Her seferinde File Manager'dan elle açmanız gerekmez. Birden fazla çizim kayıtlıysa File Manager paneli de yanında açılır.
 
 ## Depoyu yönetme
 

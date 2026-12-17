@@ -29,7 +29,7 @@ De opdracht `ArrayPolar` maakt kopieën van de geselecteerde objecten rond een m
 - Hoek en Vulhoek zijn twee manieren om hetzelfde te zeggen, dus het wijzigen van de een herformuleert de ander. Over een volledige omwenteling stopt het laatste item één stap vóór het eerste; over een deel van een omwenteling landt het precies op de vulhoek.
 - Om een getal te wijzigen, drukt u op de letter van de bijbehorende optie. De prompt is vooraf ingevuld met de huidige waarde — typ om die te vervangen en druk op **Enter** of **Space**; ongewijzigd bevestigen laat de array zoals die was.
 - Aantal accepteert alleen gehele getallen; Hoek en Vulhoek accepteren decimalen en een voorafgaande `-` voor met de klok mee. Een hoek of vulling van 0 wordt geweigerd, evenals een hoek boven 180° of een vulling boven 360° — de terminal zegt waarom.
-- Een te kleine Hoek waarin niet alle items passen, laat de items zonder ruimte vallen, en de terminal meldt het nieuwe aantal.
+- Een te grote Hoek waarin niet alle items passen, laat de items zonder ruimte vallen, en de terminal meldt het nieuwe aantal.
 - Werkt op elk entiteitstype: elke kopie is het origineel om het middelpunt gedraaid of verplaatst, precies zoals [Rotate](../rotate/) en [Move](../move/) dat zouden doen.
 
 ## Toetsenbordoverzicht

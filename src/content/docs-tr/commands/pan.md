@@ -1,6 +1,6 @@
 ---
-title: Pan Komutu — KulmanLab CAD'de Çizim Görünümünü Kaydır
-description: Pan komutu, çizim görünümünü ölçeği değiştirmeden kaydırır. Ayrıca orta fare düğmesi basılı tutularak (diğer komutlar sırasında bile her zaman çalışır) veya Boşluk tuşuyla kullanılabilir.
+title: Pan Komutu — KulmanLab CAD'de Tıklayıp Sürükleyerek Görünümü Kaydırın
+description: Pan komutu kalıcı bir sürükle-kaydır moduna girer. Yakınlaştırmayı değiştirmeden görünümü kaydırmak için tuvalde herhangi bir yere tıklayıp sürükleyin. Orta tuşla sürükleme, Pan etkinleştirilmeden her zaman çalışır.
 keywords: [CAD pan komutu, görünümü kaydır CAD, tuvali sürükle CAD, orta fare düğmesi pan, kulmanlab]
 group: navigate
 order: 1
@@ -8,25 +8,20 @@ order: 1
 
 # Pan
 
-`Kaydır` komutu, çizim görünümünü kaydırır (ölçeklendirmeden). Çizim geometrisi değişmez — yalnızca bakış açısı hareket eder.
+`Kaydır` komutu kalıcı bir sürükle-kaydır moduna girer — görünümü kaydırmak için tuvalde herhangi bir yere tıklayıp sürükleyin. Yakınlaştırma düzeyi değişmez. Siz `Escape` tuşuna basana kadar mod etkin kalır; böylece tek etkinleştirmede defalarca sürükleyebilirsiniz.
 
-## Pan'ı Başlatma
+## Görünümü kaydırma
 
-**Komut modu Pan**:
-1. `Kaydır` yazın veya araç çubuğundaki **Pan** düğmesine basın.
-2. Herhangi bir yönde **tıklayıp sürükleyin**.
-3. Pan modundan çıkmak için **Escape** tuşuna basın.
+1. Terminale `Kaydır` yazın veya araç çubuğundaki **Pan** düğmesine tıklayın.
+2. Görünümü kaydırmak için tuvalde herhangi bir yere **tıklayıp sürükleyin**.
+3. Bırakın ve gerektiği kadar tekrar sürükleyin.
+4. Pan modundan çıkmak için `Escape` tuşuna basın.
 
-**Orta fare düğmesi (her zaman kullanılabilir)**:
-- **Orta fare düğmesini (tekerleği) basılı tutun** ve sürükleyin — başka bir komut çalışırken bile her zaman çalışır. Bıraktıktan sonra önceki komuta döner.
+## Orta tuşla sürükleme — komutu etkinleştirmeden kaydırma
 
-## Klavye Referansı
+Kaydırmanın en hızlı yolu: başka bir komut etkinken bile, istediğiniz an **orta fare düğmesini basılı tutup sürükleyin**. Komut etkinleştirmek gerekmez. Düğmeyi bırakınca önceki durumunuza dönersiniz.
 
-| Tuş | İşlem |
-|-----|-------|
-| `Escape` | Pan modundan çıkar |
-
-> Not: hareketin kendisi için klavye kısayolu yoktur. Herhangi bir komut sırasında pan için — orta fare düğmesini kullanın.
+Bir yerleşimde, seçili ve kilitsiz bir görünüm penceresinin içinde başlayan orta tuş sürüklemesi sayfayı değil, o pencerenin içindeki modeli kaydırır.
 
 ## Çizim alanının kenarı
 
@@ -34,16 +29,25 @@ Görünüm hiçbir yönde başlangıç noktasından 10.000.000.000 (10¹⁰) çi
 
 Kaydırma, fare düğmesini bıraktığınız yerde biter; terminalin üzerinde ya da tarayıcı penceresinin dışında olsa bile.
 
-## Pan - Zoom Karşılaştırması
+## Pan ve yakınlaştırma denetimleri
 
-| | Pan | Zoom |
-|---|-----|------|
-| Ne değişir | Görünüm konumu | Ölçek (yakınlaştırma seviyesi) |
-| Geometri | Değişmez | Değişmez |
-| Kısayol | Orta fare düğmesi | Fare tekerleği |
+| İşlem | Etki | Pan modu gerekir mi? |
+|--------|--------|-------------------|
+| Sol tuşla sürükleme (Pan modu) | Görünümü kaydırır | Evet |
+| Orta tuşla sürükleme | Görünümü kaydırır | Hayır — her zaman çalışır |
+| Fare tekerleği | İmlece doğru yakınlaştırır | Hayır — her zaman çalışır |
+| Orta tuşa çift tıklama | Tüm nesneleri sığdırır | Hayır — her zaman çalışır |
+| [Zoom In](../zoom-in/) / [Zoom Out](../zoom-out/) | 1,5× adımlarla yakınlaştırır | Hayır |
+| [Fit](../fit/) | Tüm nesneleri görünüme sığdırır | Hayır |
+
+## Klavye başvurusu
+
+| Tuş | İşlem |
+|-----|--------|
+| `Escape` | Pan modundan çıkar |
 
 ## İpuçları
 
-- **Kaydırma + Pan**: Yakınlaştırma için fare tekerleği, kaydırma için orta düğme — komutlar arasında geçiş yapmadan en hızlı gezinme.
-- **Orta düğmeye çift tıkla**: Manuel Pan yerine — orta düğmeye çift tıklamak tüm çizimi görmek için [Fit](../fit/) komutunu çalıştırır.
-- **Komut sırasında Pan**: Mevcut komutu kesintiye uğratmadan (örneğin Line noktaları yerleştirirken) geçici Pan için orta düğmeyi basılı tutun.
+- Hedef alana yaklaşmak için fare tekerleğini kullanın, ardından konumu ince ayarlamak için kaydırın.
+- **Orta fare düğmesine çift tıklamak** [Fit](../fit/) komutunu anında çalıştırır — kaybolan görünümü sıfırlamanın en hızlı yolu.
+- Bir komutun ortasındaysanız (örneğin çizgi ucu yerleştirirken), komutu iptal etmeden kaydırmak için orta tuşla sürükleyin.

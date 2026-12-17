@@ -29,7 +29,7 @@ Il comando `ArrayPolar` crea copie degli oggetti selezionati attorno a un punto 
 - Angle e Fill sono due modi di dire la stessa cosa, quindi cambiarne uno riformula l’altro. Su un giro completo l’ultimo elemento si ferma un passo prima del primo; su una parte di giro cade esattamente sull’angolo di riempimento.
 - Per cambiare un numero, premi la lettera della sua opzione. Il prompt è precompilato con il valore attuale — digita per sostituirlo e premi **Enter** o **Space**; confermarlo invariato lascia la matrice com’era.
 - Items accetta solo numeri interi; Angle e Fill accettano decimali e un `-` iniziale per il senso orario. Un angolo o riempimento pari a 0 viene rifiutato, come un angolo oltre 180° o un riempimento oltre 360° — il terminale ne spiega il motivo.
-- Un Angle troppo piccolo per contenere tutti gli elementi scarta quelli senza spazio, e il terminale riporta il nuovo numero.
+- Un Angle troppo grande per contenere tutti gli elementi scarta quelli senza spazio, e il terminale riporta il nuovo numero.
 - Funziona su ogni tipo di entità: ogni copia è l’originale ruotato attorno al centro, o spostato, esattamente come farebbero [Rotate](../rotate/) e [Move](../move/).
 
 ## Riferimento tastiera

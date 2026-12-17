@@ -22,7 +22,6 @@ Tervetuloa **KulmanLab CAD**:in komentoreferenssiin. [KulmanLab CAD](https://kul
 | [Arc](./commands/arc/) | Piirrä kaari kolmen pisteen kautta tai alusta, keskipisteestä, lopusta, kulmasta, pituudesta, suunnasta tai säteestä |
 | [Ellipse](./commands/ellipse/) | Piirrä ellipsi keskipisteen ja kahden akselin avulla |
 | [Hatch](./commands/hatch/) | Täytä napsautetun pisteen ympäröivä alue kuviolla |
-| [Text](./commands/text/) | Sijoita tekstimerkintä piirtoalueelle |
 | [Spline CV](./commands/spline-cv/) | Piirrä spline sijoittamalla ohjauspisteitä |
 | [Spline Fit](./commands/spline-fit/) | Piirrä spline joka kulkee napsautettujen pisteiden kautta |
 | [Point](./commands/point/) | Sijoita pisteitä napsautettuihin tai kirjoitettuihin paikkoihin |
@@ -58,6 +57,7 @@ Tervetuloa **KulmanLab CAD**:in komentoreferenssiin. [KulmanLab CAD](https://kul
 
 | Komento | Mitä se tekee |
 |---------|-------------|
+| [Text](./commands/text/) | Sijoita tekstimerkintä piirtoalueelle |
 | [Leader](./commands/leader/) | Piirrä monijohdinmerkintä nuolenkärjellä ja tekstillä |
 | [LeaderAdd](./commands/leader-add/) | Lisää ylimääräinen haara olemassa olevaan monijohtimeen |
 | [LeaderRemove](./commands/leader-remove/) | Poista haara olemassa olevasta monijohtimesta |
@@ -65,7 +65,7 @@ Tervetuloa **KulmanLab CAD**:in komentoreferenssiin. [KulmanLab CAD](https://kul
 | [Dimension Aligned](./commands/dim-aligned/) | Lisää kahteen pisteeseen kohdistettu mitta |
 | [Dimension Continue](./commands/dim-continue/) | Ketjuta uusi mitta edellisestä |
 | [Dimension Radius](./commands/dim-radius/) | Lisää säteen mitta ympyrälle tai kaarelle |
-| [Dimension Diameter](./commands/dim-diameter/) | Lisää halkaisijan mitta ympyrälle |
+| [Dimension Diameter](./commands/dim-diameter/) | Lisää halkaisijan mitta ympyrälle tai kaarelle |
 | [Dimension Angular](./commands/dim-angular/) | Lisää kulman mitta kahdelle viivalle, kaarelle tai ympyrälle |
 
 ## Tasot
@@ -77,6 +77,9 @@ Tervetuloa **KulmanLab CAD**:in komentoreferenssiin. [KulmanLab CAD](https://kul
 | [LayerMatch](./commands/layer-match/) | Kohdista valitut entiteetit uudelleen lähdeentiteetin tasolle |
 | [LayerIsolate](./commands/layer-isolate/) | Jäädytä kaikki tasot paitsi valittujen entiteettien tasot |
 | [LayerUnfreezeAll](./commands/layer-unfreeze-all/) | Poista kaikkien tasojen jäädytys yhdellä kertaa |
+| [Isolate](./commands/isolate/) | Piilota kaikki paitsi valitsemasi objektit |
+| [Hide](./commands/hide/) | Piilota valitsemasi objektit |
+| [Unisolate](./commands/unisolate/) | Näytä kaikki, minkä Isolate ja Hide piilottivat |
 
 ## Asettelut
 
@@ -103,6 +106,7 @@ Tervetuloa **KulmanLab CAD**:in komentoreferenssiin. [KulmanLab CAD](https://kul
 | [Fit](./commands/fit/) | Sovita kaikki entiteetit näkymäikkunaan |
 | [Object Snap Settings](./commands/object-snap-settings/) | Piirtoasetukset: objektien kohdistus, seuranta, ruudukko ja syöttö yhdessä ikkunassa |
 | [Options](./commands/options/) | Teema, korostusväri, kieli ja DXF-yksikkö |
+| [Help](./commands/help/) | Yhteysosoite ja virheraporttiin tarvittavat tekniset tiedot |
 
 ## Mittaus
 
@@ -145,7 +149,7 @@ Jos sovellus kaatuu joka käynnistyksellä (esimerkiksi erittäin suurten koordi
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Tämä poistaa kaiken selaimen paikallisesta tietokannasta ja aloittaa uuden, tyhjän piirustuksen. Parametri `?resetKulmanLocalStorage` poistaa itsensä URL-osoitteesta automaattisesti. Käytä tätä viimeisenä keinona, kun [WipeStorage](./commands/wipestorage/) ei ole käytettävissä, koska sovellus ei lataudu lainkaan.
+Tämä poistaa kaiken selaimen paikallisesta tietokannasta ja avaa esimerkkipiirustuksen, jolla sovellus käynnistyy. Parametri `?resetKulmanLocalStorage` poistaa itsensä URL-osoitteesta automaattisesti. Käytä tätä viimeisenä keinona, kun [WipeStorage](./commands/wipestorage/) ei ole käytettävissä, koska sovellus ei lataudu lainkaan.
 
 ## Näin komennot toimivat
 
@@ -162,8 +166,8 @@ Kirjoitetut komennot hyväksyvät myös tavalliset lyhyet aliakset, kuten `L` Li
 Useat muokkauskomennot (Move, Copy, Rotate, Mirror, Scale, Delete) jakavat saman valintakäyttäytymisen:
 
 - **Napsauta** entiteettiä valitaksesi tai poistaaksesi valinnan.
-- **Vedä oikealle** (vasemmalta oikealle) tiukkaa valintaa varten — vain kokonaan laatikon sisällä olevat entiteetit valitaan.
-- **Vedä vasemmalle** (oikealta vasemmalle) risteysvalintaa varten — mikä tahansa laatikon leikkaava entiteetti valitaan.
+- **Laatikko oikealle** (napsauta tyhjää kohtaa, siirrä vasemmalta oikealle ja napsauta uudelleen) tiukkaa valintaa varten — vain kokonaan laatikon sisällä olevat entiteetit valitaan.
+- **Laatikko vasemmalle** (oikealta vasemmalle) risteysvalintaa varten — mikä tahansa laatikon leikkaava entiteetti valitaan.
 - Paina **Enter** tai **Space** vahvistaaksesi valinnan ja siirtyäksesi seuraavaan vaiheeseen.
 
 Kun mikään komento ei ole käynnissä, voit valita myös **lassolla**: paina tyhjää kohtaa ja vedä haluamasi ympäri. Myötäpäivään piirrettynä se ottaa vain kokonaan sisällä olevan; vastapäivään piirrettynä myös sen, mihin se koskee. Se on oletuksena pois päältä: ota se käyttöön ohjauspalkin **Lasso**-kytkimellä.

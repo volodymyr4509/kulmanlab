@@ -12,7 +12,7 @@ Kun valitset monta objektia kerralla, ominaisuuspaneeli avautuu monivalintanäky
 
 ## Suodattimen avaaminen
 
-1. Valitse useita entiteettejä — vedä valintalaatikko, piirrä lasso, Vaihto-napsauta tai Ctrl+A.
+1. Valitse useita entiteettejä — rajaa ne laatikolla, piirrä lasso, napsauta yksi kerrallaan tai paina Ctrl+A.
 2. Napsauta ominaisuuspaneelin otsikossa olevaa **suodatinkuvaketta** (suppilo).
 3. Painikkeen alle avautuu ikkuna, jossa on valintaruutuluettelo jokaiselle ominaisuudelle, joka valinnan sisällä oikeasti vaihtelee.
 
@@ -28,7 +28,7 @@ Ikkuna voi näyttää enintään viisi fasettia, joista jokainen rakentuu eläv�
 | **Viivanpaksuus** | Viivanpaksuuden arvo |
 | **Viivatyyppi** | Viivatyypin nimi |
 
-Fasetti ilmestyy vain, jos valinnassa on sitä varten oikeasti useampi kuin yksi eri arvo — kymmenen samalla tasolla olevan viivan valitseminen ei tuo Taso-fasettia näkyviin, koska sen rastittaminen ei rajaisi mitään. Objektit, joilla ei ole kyseistä ominaisuutta lainkaan (esimerkiksi Hatch ja Text eivät kanna viivanpaksuutta eivätkä viivatyyppiä), eivät yksinkertaisesti lasketa mukaan siihen fasettiin — eikä se koskaan myöskään sulje niitä pois.
+Fasetti ilmestyy vain, jos valinnassa on sitä varten oikeasti useampi kuin yksi eri arvo — kymmenen samalla tasolla olevan viivan valitseminen ei tuo Taso-fasettia näkyviin, koska sen rastittaminen ei rajaisi mitään. Objektit, joilla ei ole kyseistä ominaisuutta lainkaan (esimerkiksi Text, Point ja lohkoviittaukset eivät kanna viivanpaksuutta eivätkä viivatyyppiä, eikä Hatch viivatyyppiä), eivät yksinkertaisesti lasketa mukaan siihen fasettiin — eikä se koskaan myöskään sulje niitä pois.
 
 ## Valinnan rajaaminen
 
@@ -42,7 +42,7 @@ Käytä ikkunan nollaustoimintoa tyhjentääksesi kaikki rastit ja palataksesi k
 
 ## Arvojen muokkaaminen ominaisuuspaneelissa
 
-Jokainen ominaisuuspaneeliin kirjoittamasi arvo tarkistetaan ensin. Mikä ei ole luku, hylätään viestillä **Syötä luku**, ja käyttökelvoton arvo — säde, tekstin korkeus, riviväli, mittakaava tai akselisuhde, joka on 0 tai pienempi — hylätään kentän alla näkyvällä syyllä, esimerkiksi **Arvon on oltava suurempi kuin 0**. Entiteetti säilyttää vanhan arvonsa, kunnes kelvollinen arvo annetaan.
+Jokainen ominaisuuspaneeliin kirjoittamasi arvo tarkistetaan ensin. Mikä ei ole luku, hylätään viestillä **Syötä luku**, ja käyttökelvoton arvo — säde, tekstin korkeus, mittakaava tai akselisuhde, joka on 0 tai pienempi, tai riviväli välin 0.25–4 ulkopuolella — hylätään kentän alla näkyvällä syyllä, esimerkiksi **Arvon on oltava suurempi kuin 0**. Entiteetti säilyttää vanhan arvonsa, kunnes kelvollinen arvo annetaan.
 
 Kun useita entiteettejä on valittuna, paneeli listaa kaikki kentät, jotka niillä on yhteisiä.
 

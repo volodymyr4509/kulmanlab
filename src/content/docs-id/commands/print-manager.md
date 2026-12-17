@@ -8,11 +8,11 @@ order: 4
 
 # Print Manager
 
-Perintah `ManajerCetak` membuka **Print Manager** — jendela ekspor khusus dengan kanvas pratinjau langsung, pemilih format (PNG / JPEG / WebP / PDF), pemilih Style (Default / Monochrome / Blueprint), dan pemotongan area opsional. Tidak ada yang dikirim ke printer fisik; output diunduh sebagai file.
+Perintah `ManajerCetak` membuka **Print Manager** — jendela ekspor khusus dengan kanvas pratinjau langsung, pemilih format (PNG / JPEG / WebP / PDF), pemilih Style (Default / Monochrome / Blueprint), dan pemotongan area opsional. Tidak ada yang dikirim ke printer fisik; output diunduh sebagai file. Objek yang disembunyikan dengan [Isolate](../isolate/) atau [Hide](../hide/) tidak ikut tercetak, dan area "tampilkan semua" di jendela ini tidak menyertakannya, sehingga bagian yang diisolasi memenuhi halaman.
 
 ## Membuka Print Manager
 
-Klik tombol toolbar **Print** atau ketik `ManajerCetak` di terminal. Print Manager langsung terbuka menampilkan pratinjau viewport saat ini.
+Klik tombol toolbar **Manajer Cetak**, ketik `ManajerCetak` di terminal, atau tekan `Ctrl`+`P` (`Cmd`+`P` di macOS). Print Manager langsung terbuka dengan pratinjau [area ekspor](#memilih-area-ekspor-kustom).
 
 Pratinjau dirender melalui jalur kode yang persis sama, pada resolusi piksel yang persis sama, seperti file yang akhirnya Anda ekspor — mengubah Quality, Style, atau area ekspor langsung merender ulang pratinjau, jadi apa yang Anda lihat adalah apa yang diunduh, bukan perkiraannya.
 
@@ -20,7 +20,7 @@ Pratinjau dirender melalui jalur kode yang persis sama, pada resolusi piksel yan
 
 Jendela memiliki dua panel:
 - **Sidebar kiri** — semua kontrol ekspor.
-- **Panel kanan** — kanvas pratinjau langsung yang diperbarui saat Anda mengubah pengaturan.
+- **Panel kanan** — kanvas pratinjau langsung yang diperbarui saat Anda mengubah pengaturan. Gulir di atasnya untuk memperbesar dan seret untuk menggeser; ini hanya mengubah pratinjau, bukan hasil ekspor.
 
 ### Kontrol sidebar
 
@@ -31,6 +31,7 @@ Jendela memiliki dua panel:
 | Dropdown **Style** | Default, Monochrome, atau Blueprint — lihat *Gaya cetak* di bawah. Monochrome secara default untuk output cetak yang bersih |
 | Dropdown **Format** | PNG, JPEG, WebP, atau PDF |
 | Tombol **Export** | Hasilkan dan unduh file |
+| Tombol **Batal** | Tutup Print Manager |
 
 ## Gaya cetak
 
@@ -57,7 +58,7 @@ Dropdown **Quality** menetapkan DPI tempat ekspor dirender:
 
 Pada kertas besar, DPI diturunkan secukupnya agar lembar muat dalam satu kanvas browser, sehingga hasil plot tidak pernah kosong: A1 pada Max di-plot pada 568 DPI dan A0 pada 401. DPI yang ditampilkan di samping dropdown Quality adalah yang benar-benar dipakai, dan tebal garis serta ukuran halaman PDF dihitung darinya.
 
-Kualitas yang lebih tinggi menghasilkan gambar yang lebih besar dan lebih tajam pada ukuran fisik yang sama — ketebalan garis ikut menskalakan bersama resolusi, sehingga garis mempertahankan ketebalan *fisik* yang sama di atas kertas pada pengaturan Kualitas apa pun, alih-alih terlihat lebih tipis saat DPI meningkat. Satu pengecualian adalah garis rambut (ketebalan garis `0`), yang secara konvensional didefinisikan sebagai "garis paling tipis yang dapat digambar oleh perangkat output" — garis ini tetap pada lebar tetap 1 piksel di setiap tingkat Kualitas, sama seperti perilakunya di kanvas langsung.
+Kualitas yang lebih tinggi menghasilkan gambar yang lebih besar dan lebih tajam pada ukuran fisik yang sama — ketebalan garis ikut menskalakan bersama resolusi, sehingga garis mempertahankan ketebalan *fisik* yang sama di atas kertas pada pengaturan Kualitas apa pun, alih-alih terlihat lebih tipis saat DPI meningkat. Garis rambut (ketebalan `0`) dan garis dengan ketebalan Default diskalakan dengan cara yang sama. Jika **Tampilkan tebal garis** dimatikan di bilah kontrol, garis digambar dengan lebar piksel tipis yang tetap dan tidak ikut berskala dengan Quality.
 
 Mengubah Kualitas langsung merender ulang pratinjau, sehingga Anda melihat ketajaman sebenarnya (dan trade-off ukuran file) sebelum mengekspor.
 
@@ -73,7 +74,7 @@ Tekan `Escape` selama seleksi area untuk membatalkan dan memulihkan area sebelum
 
 Kanvas pratinjau diubah ukurannya secara dinamis untuk cocok dengan **rasio aspek tepat** dari area yang dipilih, sehingga pratinjau akurat secara piksel.
 
-Area yang dipilih diingat secara terpisah untuk ruang Model dan setiap layout hingga Anda memuat ulang halaman.
+Area yang dipilih diingat secara terpisah untuk ruang Model dan setiap layout hingga Anda membuka gambar lain atau memuat ulang halaman.
 
 ## Format ekspor
 
@@ -88,10 +89,10 @@ File yang diekspor bernama `kulman-<angka>.<ekstensi>` — angka itu waktu ekspo
 
 ## Resolusi ekspor dan latar belakang
 
-- **Ekspor model space / viewport**: dibatasi hingga 2000 × 2000 piksel pada Quality Normal default (150 DPI), diskalakan secara proporsional ke area yang dipilih; batas ini juga ikut berskala dengan Quality — Draft lebih rendah, Presentation dan Max lebih tinggi (hingga 8000 × 8000 pada Max/600 DPI).
-- **Ekspor layout (ruang kertas)**: berukuran langsung dari dimensi kertas layout pada DPI yang dipilih — misalnya lembar A4 (210 × 297 mm) pada Quality Normal diekspor pada sekitar 1240 × 1754 px — sehingga tidak tunduk pada batas 2000 px viewport.
+- **Ekspor ruang Model**: sisi terpanjang area yang dipilih berukuran 2000 piksel pada Quality Normal default (150 DPI), dan sisi lainnya mengikuti proporsinya. Ukuran ini berskala dengan Quality — 960 pada Draft, 4000 pada Presentation, 8000 pada Max.
+- **Ekspor layout (ruang kertas)**: berukuran langsung dari dimensi kertas layout pada DPI yang dipilih — misalnya lembar A4 (210 × 297 mm) pada Quality Normal diekspor pada sekitar 1240 × 1754 px — sehingga ukuran piksel ruang Model tidak berlaku.
 - Latar belakang mengikuti **Style** cetak yang dipilih — putih untuk Default dan Monochrome, biru Prusia gelap untuk Blueprint (lihat *Gaya cetak* di atas).
-- Layer yang ditandai sebagai **non-plotting** dikecualikan dari ekspor.
+- Layer yang ditandai sebagai **non-plotting** dikecualikan dari ekspor, kecuali objek model yang terlihat melalui viewport layout.
 
 ## Referensi keyboard
 

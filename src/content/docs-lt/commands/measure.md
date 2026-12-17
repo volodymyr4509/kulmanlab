@@ -29,12 +29,12 @@ Ilgiai ir kampai užrašomi taip, kaip juos užrašo dabartinis [DimensionStyle]
 
 Spustelėjus uždaros srities viduje, ji užpildoma, o jos plotas ir perimetras įrašomi į raginimą ir istoriją. Sritis randama taip, kaip ją randa [Hatch](../hatch/): atskiros linijos, susitinkančios galas į galą, uždaro sritį kaip polilinija, o viskas, kas uždara viduje, paliekama kaip sala — jos kraštas įskaičiuojamas į perimetrą, o plotas atimamas.
 
-Plotas yra paprastas skaičius kvadratiniais brėžinio vienetais — pėdos ir coliai ploto užrašyti negali — o perimetras seka vienetų formatą. Spustelėkite kitos srities viduje, kad ją išmatuotumėte. Jei taško neaptveria nieko uždaro, terminalas pasako kodėl, tais pačiais pranešimais kaip Hatch: no boundary found, point is not enclosed arba boundary is open.
+Plotas yra paprastas skaičius kvadratiniais brėžinio vienetais — pėdos ir coliai ploto užrašyti negali — o perimetras seka vienetų formatą. Spustelėkite kitos srities viduje, kad ją išmatuotumėte. Jei taško neaptveria nieko uždaro, terminalas pasako kodėl, tais pačiais pranešimais kaip Hatch: no boundary found, point is not enclosed, boundary is open arba boundary too complex.
 
 ## Verta žinoti
 
-- Matuoja pagal linijas, lankus, apskritimus, elipses, polilinijas ir splainus; ilgiai ir plotai tikslūs, įskaitant elipses ir splainus.
-- Užšaldytų sluoksnių objektai ignoruojami; užrakintų sluoksnių objektai matuojami.
+- Matuoja pagal linijas, lankus, apskritimus, elipses, polilinijas ir splainus, įskaitant esančius blokų nuorodose; ilgiai ir plotai tikslūs, įskaitant elipses ir splainus.
+- Užšaldytų sluoksnių objektai ir su [Isolate](../isolate/) ar [Hide](../hide/) paslėpti objektai ignoruojami; užrakintų sluoksnių objektai matuojami.
 - Dideliame brėžinyje ji žiūri tik į tai, kas arti žymeklio, todėl išlieka greita.
 
 ---

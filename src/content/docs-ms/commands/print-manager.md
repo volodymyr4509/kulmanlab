@@ -8,11 +8,11 @@ order: 4
 
 # Pengurus Cetak
 
-Arahan `PengurusCetak` membuka **Pengurus Cetak** — tetingkap eksport khusus dengan kanvas pratonton langsung, pemilih format (PNG / JPEG / WebP / PDF), pemilih Style (Default / Monochrome / Blueprint), dan pemangkasan kawasan pilihan. Tiada apa-apa yang dihantar ke pencetak fizikal; output dimuat turun sebagai fail.
+Arahan `PengurusCetak` membuka **Pengurus Cetak** — tetingkap eksport khusus dengan kanvas pratonton langsung, pemilih format (PNG / JPEG / WebP / PDF), pemilih Style (Default / Monochrome / Blueprint), dan pemangkasan kawasan pilihan. Tiada apa-apa yang dihantar ke pencetak fizikal; output dimuat turun sebagai fail. Objek yang disembunyikan dengan [Isolate](../isolate/) atau [Hide](../hide/) tidak dicetak, dan kawasan muat semua dalam tetingkap mengecualikannya, jadi bahagian yang diasingkan memenuhi halaman.
 
 ## Membuka Pengurus Cetak
 
-Klik butang bar alat **Print** atau taip `PengurusCetak` dalam terminal. Pengurus Cetak terbuka serta-merta menunjukkan pratonton viewport semasa.
+Klik butang bar alat **Pengurus Cetak**, taip `PengurusCetak` dalam terminal, atau tekan `Ctrl`+`P` (`Cmd`+`P` pada macOS). Pengurus Cetak terbuka serta-merta dengan pratonton [kawasan eksport](#memilih-kawasan-eksport-tersuai).
 
 Pratonton dipaparkan melalui laluan kod yang tepat sama, pada resolusi piksel yang tepat sama, seperti fail yang akhirnya anda eksport — menukar Quality, Style, atau kawasan eksport serta-merta memaparkan semula pratonton, jadi apa yang anda lihat adalah apa yang dimuat turun, bukan anggarannya.
 
@@ -20,7 +20,7 @@ Pratonton dipaparkan melalui laluan kod yang tepat sama, pada resolusi piksel ya
 
 Tetingkap mempunyai dua panel:
 - **Bar sisi kiri** — semua kawalan eksport.
-- **Panel kanan** — kanvas pratonton langsung yang dikemas kini semasa anda menukar tetapan.
+- **Panel kanan** — kanvas pratonton langsung yang dikemas kini semasa anda menukar tetapan. Tatal di atasnya untuk zum dan seret untuk menyorot; ini hanya mengubah pratonton, bukan eksport.
 
 ### Kawalan bar sisi
 
@@ -31,6 +31,7 @@ Tetingkap mempunyai dua panel:
 | Dropdown **Style** | Default, Monochrome, atau Blueprint — lihat *Gaya cetak* di bawah. Monochrome secara lalai untuk output cetak yang bersih |
 | Dropdown **Format** | PNG, JPEG, WebP, atau PDF |
 | Butang **Export** | Jana dan muat turun fail |
+| Butang **Cancel** | Tutup Pengurus Cetak |
 
 ## Gaya cetak
 
@@ -57,7 +58,7 @@ Menu lungsur **Quality** menetapkan DPI eksport dirender:
 
 Pada kertas besar, DPI diturunkan secukupnya supaya helaian muat dalam satu kanvas pelayar, jadi plot tidak pernah keluar kosong: A1 pada Max diplot pada 568 DPI dan A0 pada 401. DPI yang ditunjukkan di sebelah juntai bawah Quality ialah yang benar-benar digunakan, dan ketebalan garisan serta saiz halaman PDF dikira daripadanya.
 
-Kualiti yang lebih tinggi menghasilkan imej yang lebih besar dan lebih tajam pada saiz fizikal yang sama — ketebalan garis berskala bersama resolusi, jadi garis mengekalkan ketebalan *fizikal* yang sama di atas kertas pada mana-mana tetapan Kualiti, bukannya kelihatan lebih nipis apabila DPI meningkat. Satu pengecualian ialah garis rerambut (ketebalan garis `0`), yang ditakrifkan secara konvensional sebagai "garis paling nipis yang boleh dilukis oleh peranti output" — ia kekal pada lebar tetap 1 piksel pada mana-mana tahap Kualiti, sama seperti kelakuannya pada kanvas langsung.
+Kualiti yang lebih tinggi menghasilkan imej yang lebih besar dan lebih tajam pada saiz fizikal yang sama — ketebalan garis berskala bersama resolusi, jadi garis mengekalkan ketebalan *fizikal* yang sama di atas kertas pada mana-mana tetapan Kualiti, bukannya kelihatan lebih nipis apabila DPI meningkat. Garis rerambut (ketebalan garis `0`) dan garis pada ketebalan Default berskala dengan cara yang sama. Apabila **Tunjuk tebal garis** dimatikan di bar kawalan, garis dilukis pada lebar piksel nipis yang tetap dan tidak berskala dengan Quality.
 
 Menukar Kualiti serta-merta memberikan pratonton semula, jadi anda dapat melihat ketajaman sebenar (dan pertukaran saiz fail) sebelum mengeksport.
 
@@ -73,7 +74,7 @@ Tekan `Escape` semasa pemilihan kawasan untuk membatalkan dan memulihkan kawasan
 
 Kanvas pratonton mengubah saiz secara dinamik agar sepadan dengan **nisbah aspek tepat** kawasan yang dipilih, supaya pratonton adalah tepat piksel.
 
-Kawasan yang dipilih diingati secara berasingan bagi ruang Model dan setiap susun atur sehingga anda memuat semula halaman.
+Kawasan yang dipilih diingati secara berasingan bagi ruang Model dan setiap susun atur sehingga anda membuka lukisan lain atau memuat semula halaman.
 
 ## Format eksport
 
@@ -88,10 +89,10 @@ Fail yang dieksport dinamakan `kulman-<nombor>.<sambungan>` — nombor ialah mas
 
 ## Resolusi dan latar belakang eksport
 
-- **Eksport ruang model / viewport**: dihadkan kepada 2000 × 2000 piksel pada Quality Normal lalai (150 DPI), diskala secara berkadar kepada kawasan yang dipilih; had ini turut berskala dengan Quality — Draft lebih rendah, Presentation dan Max lebih tinggi (sehingga 8000 × 8000 pada Max/600 DPI).
-- **Eksport susun atur (ruang kertas)**: bersaiz terus daripada dimensi kertas susun atur pada DPI yang dipilih — cth. helaian A4 (210 × 297 mm) pada Quality Normal dieksport pada kira-kira 1240 × 1754 px — jadi ia tidak tertakluk kepada had 2000 px viewport.
+- **Eksport ruang model**: sisi panjang kawasan yang dipilih ialah 2000 piksel pada Quality Normal lalai (150 DPI), dan sisi yang satu lagi mengikut nisbahnya. Ini berskala dengan Quality — 960 pada Draft, 4000 pada Presentation, 8000 pada Max.
+- **Eksport susun atur (ruang kertas)**: bersaiz terus daripada dimensi kertas susun atur pada DPI yang dipilih — cth. helaian A4 (210 × 297 mm) pada Quality Normal dieksport pada kira-kira 1240 × 1754 px — jadi saiz piksel ruang Model tidak terpakai.
 - Latar belakang mengikut **Style** cetak yang dipilih — putih untuk Default dan Monochrome, biru Prussia gelap untuk Blueprint (lihat *Gaya cetak* di atas).
-- Lapisan yang ditandai sebagai **tidak dicetak** dikecualikan dari eksport.
+- Lapisan yang ditandai sebagai **tidak dicetak** dikecualikan dari eksport, kecuali bagi objek model yang dilihat melalui viewport susun atur.
 
 ## Rujukan papan kekunci
 

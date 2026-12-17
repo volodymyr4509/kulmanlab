@@ -34,7 +34,7 @@ Perintah `Arsir` mengisi wilayah yang mengelilingi titik yang diklik dengan pola
 
 ## Apa yang Dapat Membentuk Batas
 
-Kombinasi apa pun dari tipe entitas ini dapat membentuk batas, dalam kombinasi apa pun, selama mereka terhubung ujung ke ujung tanpa celah:
+Kombinasi apa pun dari tipe entitas ini dapat membentuk batas, dalam kombinasi apa pun, selama mereka bertemu ujung ke ujung atau saling memotong, tanpa celah:
 
 - [Line](../line/)
 - [Arc](../arc/)
@@ -43,11 +43,11 @@ Kombinasi apa pun dari tipe entitas ini dapat membentuk batas, dalam kombinasi a
 - [Polyline](../polyline/) (terbuka atau tertutup) dan [Rectangle](../rectangle/)
 - [Spline CV / Spline Fit](../spline-cv/) — setiap lengkung spline yang bersilang dengan dirinya sendiri adalah wilayah tersendiri
 
-Entitas Text, Multileader, dan Dimension tidak pernah diperlakukan sebagai batas.
+Entitas Text, Multileader, Dimension, Point, dan Hatch lain tidak pernah diperlakukan sebagai batas. Geometri di dalam referensi blok ikut dihitung; objek pada layer yang dibekukan atau disembunyikan dengan [Isolate](../isolate/) atau [Hide](../hide/) tidak.
 
 ## Pulau
 
-Apa pun yang tertutup sepenuhnya di dalam wilayah yang Anda klik — lingkaran, polyline tertutup, batas hatch lain — menjadi **pulau**: isian berhenti di tepinya dan pulau itu sendiri dibiarkan kosong. Letakkan bentuk tertutup di dalam bentuk tertutup lainnya dan isian berselang-seling, lubang di dalam isian di dalam lubang, mengikuti aturan dalam/luar yang sama di setiap tingkat.
+Apa pun yang tertutup sepenuhnya di dalam wilayah yang Anda klik — lingkaran, polyline tertutup, garis-garis yang menutup sebuah loop — menjadi **pulau**: isian berhenti di tepinya dan pulau itu sendiri dibiarkan kosong. Letakkan bentuk tertutup di dalam bentuk tertutup lainnya dan isian berselang-seling, lubang di dalam isian di dalam lubang, mengikuti aturan dalam/luar yang sama di setiap tingkat.
 
 ## Ketika Pemilihan Gagal
 
@@ -64,7 +64,7 @@ Perintah tetap aktif setelah pemilihan gagal — baca pesannya, perbaiki gambar 
 
 ## Memilih Pola
 
-Setiap hatch baru dimulai terisi dengan `ANSI31` (atau pola apa pun yang digunakan oleh hatch *terakhir* yang Anda edit) — tidak ada pemilih pola sebelum menggambar. Untuk menggunakan pola yang berbeda:
+Setiap hatch baru dimulai terisi dengan `ANSI31` (atau pola apa pun yang *terakhir Anda pilih* di pemilih pola) — tidak ada pemilih pola sebelum menggambar. Untuk menggunakan pola yang berbeda:
 
 1. Pilih hatch yang ada dan buka bidang **Pattern**-nya di panel properti — ini membuka pemilih pola, kisi swatch bernama yang dikelompokkan berdasarkan asal setiap pola.
 2. Klik pola untuk menerapkannya — isian diperbarui seketika.
@@ -95,6 +95,7 @@ Hatch yang dipilih memegang batasnya dengan cara yang sama seperti Polyline meme
 | **Sudut** | Memindahkan sudut tersebut. Tepi lurus mengikuti dengan tepat; busur menyesuaikan kembali untuk terus melewati kedua tetangganya; tepi elips atau spline hanya dapat mendarat di suatu tempat pada kurvanya sendiri, sehingga sudut menempel ke titik terdekat di atasnya |
 | **Tengah tepi — tepi garis, elips, atau spline** | Menggeser seluruh tepi; tepi di kedua sisi dipotong atau diperpanjang agar tetap terhubung dengannya |
 | **Tengah tepi — tepi busur** | **Melengkungkan** busur melalui kursor alih-alih menggesernya — kedua ujung tetap persis di tempatnya, dan tidak ada yang lain di batas yang bergerak |
+| **Titik kontrol atau titik fit spline** | Membengkokkan tepi spline tersebut; tepi di kedua sisinya ikut terbawa |
 | **Pusat** (seluruh hatch) | Mengaktifkan [Move](../move/) untuk seluruh hatch |
 
 Pratinjau seret menampilkan batas sebagai garis putus-putus alih-alih isian solid saat Anda menyeret — isian asli tetap terlihat di bawahnya hingga Anda melepaskan, karena pratinjau hanya dapat melukis di atas apa yang sudah ada, tidak pernah menghapus apa pun darinya.

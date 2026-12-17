@@ -13,22 +13,24 @@ Umarnin `SarrafaShafuka` yana buɗe akwatin tattaunawa na saitunan shafi na layo
 ## Buɗe Page Manager
 
 - Rubuta `SarrafaShafuka` a tashar umarni, **ko**
-- Danna dama a lasifikar layout a ƙasa ka zaɓi **Page Manager**.
+- Danna dama a lasifikar layout a ƙasa (ko a canvas yayin da kake kan wannan layout) ka zaɓi **Saita shafi**.
 
 ## Saitunan
 
 | Saitin | Bayani |
 |---------|-------------|
 | **Layout** | Layout ɗin da saitunan suka shafa |
-| **Tsarin takarda** | Girman takarda na yau da kullum (A4, A3, A2, Letter, da sauransu) |
+| **Girman shafi** | Girman takarda na yau da kullum (A4, A3, A2, Letter, da sauransu) |
 | **Shugabanci** | Portrait ko Landscape |
 | **Girma** | Yadda unit na zane ke shiga takarda: zaɓa daga jerin, ko rubuta naka a matsayin mm ko inci kaza = unit kaza |
 
-Canza girman takarda ko girma yana sake canza girman dukkan viewports da ke akwai a layout daidai gwargwado don matsayinsu ya ci gaba da zama daidai.
+Danna **OK** ko ka latsa `Enter` don aiwatarwa; **Cancel**, `Escape` ko dannawa a wajen taga yana rufe ta ba tare da canje-canje ba.
+
+Canza sikeli yana canza girman dukkan viewports da ke akwai a layout daidai gwargwado don su ci gaba da zama a wuri ɗaya a takarda. Canza girman shafi kaɗai yana barin viewports yadda suke.
 
 ## Bayanan ƙari
 
-- PageManager tana aiki ne kawai ga layouts na takarda. Ba ta akwai a model space ba.
+- PageManager tana aiki ne kawai ga layouts na takarda. Idan aka gudanar da ita daga Model space, tana buɗewa a layout na farko; zaɓi wani a layin **Layout**.
 - Sauya tsakanin Model da layout yana kawo ƙarshen umarnin da ke gudana, kamar yadda Escape yake yi, domin maki na umarnin na sararin da ya fara a ciki ne.
 - Don ƙara sabon layout, danna maɓallin **+** a jerin lasifikar a ƙasa.
 - Don sake suna ko share layout, danna dama a lasifikarsa.

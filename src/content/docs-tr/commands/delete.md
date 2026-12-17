@@ -44,7 +44,7 @@ Nesneyi tıkla → Delete tuşuna bas → tamamlandı
 
 ## Silinen Nesneleri Kurtarma
 
-Silme işlemleri [Geri Al](../undo/) komutuyla geri alınabilir (terminale `GeriAl` yazın veya araç çubuğu düğmesini kullanın). Dosya başına en fazla **20 adım** geri alınabilir ve geçmiş sayfa yeniden yüklemelerinde de korunur. Kaydetmeden 20'den fazla silme yaptıysanız, önceki silmeler kurtarılamaz.
+Silmeler [Undo](../undo/) komutuyla geri alınabilir (`GeriAl` yazın veya araç çubuğu düğmesini kullanın). Dosya başına en fazla **20 adım** geri alınabilir ve geçmiş sayfa yenilemelerinde korunur. 20 değişiklikten daha geride kalan bir silme Undo ile kurtarılamaz.
 
 ## Desteklenen Nesneler
 

@@ -8,7 +8,7 @@ order: 4
 
 # Area
 
-`Alan` komutu, üç veya daha fazla tıklanan noktayla tanımlanan bir çokgenin kapladığı alanı ve çevresini ölçer ve her iki sonucu da terminalde 4 ondalık basamak hassasiyetle yazdırır. Bu, [Distance](../distance/) (düz çizgi uzunluğu) ve [Angle](../angle/) (köşedeki iç açı) ile birlikte üçüncü ölçüm komutudur.
+`Alan` komutu, tıklanan üç veya daha fazla noktayla tanımlanan bir çokgenin kapalı alanını ve çevresini ölçer ve her iki sonucu terminalde 4 ondalık basamakla yazdırır. Eşlik eden komutlar [Measure](../measure/), [Distance](../distance/) (düz çizgi uzunluğu) ve [Angle](../angle/) (bir köşedeki iç açı) komutlarıdır.
 
 ## Alan Ölçümünün Anatomisi
 
@@ -85,7 +85,7 @@ Tıklamak yerine herhangi bir köşe noktası için tam konumu yazın:
 | `0`–`9`, `.`, `-` | X koordinatı girişini, veya açı kilidi aktifken kenar uzunluğu girişini başlatır |
 | `,` | X'i kilitler ve Y girişine geçer |
 | `Backspace` | Son girilen karakteri siler |
-| `Enter` / `Boşluk` | Yazılan koordinatı veya uzunluğu onaylar (yalnızca Enter); 3+ köşe noktası ve bekleyen giriş yokken çokgeni kapatır |
+| `Enter` / `Boşluk` | Yazılan koordinatı veya uzunluğu onaylar; 3+ köşe varken bekleyen giriş yoksa çokgeni kapatır |
 | `Escape` | Komutu sonlandırır; o ana kadar yerleştirilen köşe noktaları atılır |
 
 ## Notlar

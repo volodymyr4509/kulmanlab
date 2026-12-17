@@ -77,7 +77,7 @@ Les nouvelles copies sont ajoutées au dessin et la commande se termine — la s
 | | Array Grid | Copy |
 |---|-----------|------|
 | Sélection de points | Aucune — lignes, colonnes et espacement sont tapés | Le point de base et la destination sont cliqués (ou tapés) |
-| Copies créées | Lignes × colonnes − 1 | Exactement 1 par opération de copie |
+| Copies créées | Lignes × colonnes − 1 | Un jeu par destination désignée |
 | Disposition | Grille rectangulaire régulière | N'importe où, à n'importe quel décalage |
 | Idéal pour | Répéter une unité selon un motif régulier (trous, carreaux, fixations) | Un seul duplicata à une position arbitraire |
 

@@ -72,7 +72,7 @@ När basspunkten är satt bevakar kommandot vinkelspårningssteget som ställs i
 
 ## Aktivera Move från ett grepp
 
-Att klicka på **mittpunktsgreppet** på en vald [Line](../line/) startar Move automatiskt, med mittpunkten redan satt som basspunkt och flyttfasen aktiv. Detta är det snabbaste sättet att omplacera en enskild linje utan att gå igenom valsteget.
+Att klicka på **flyttgreppet** på ett valt objekt — mittpunkten på en [Line](../line/), centrum på en [Circle](../circle/), [Arc](../arc/) eller [Ellipse](../ellipse/), infogningspunkten för [Text](../text/), en [Point](../point/) eller blockreferens, eller mitten på en [Hatch](../hatch/) — startar Move automatiskt, med det greppet redan satt som basspunkt och flyttfasen aktiv. Detta är det snabbaste sättet att omplacera ett objekt utan att gå igenom valsteget.
 
 ## Val under kommandot
 

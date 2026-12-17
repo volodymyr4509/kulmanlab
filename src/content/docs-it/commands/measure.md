@@ -29,12 +29,12 @@ Lunghezze e angoli sono scritti come li scrive il [DimensionStyle](../dimension-
 
 Un clic dentro un’area chiusa la riempie e mette area e perimetro nel prompt e nella cronologia. La regione si trova come la trova [Hatch](../hatch/): linee separate che si incontrano estremo con estremo chiudono un’area proprio come una polilinea, e tutto ciò che è chiuso al suo interno viene escluso come isola — il suo bordo conta nel perimetro e la sua area viene sottratta.
 
-L’area è un semplice numero di unità di disegno al quadrato — piedi e pollici non sanno scrivere un’area — mentre il perimetro segue il formato delle unità. Fai clic dentro un’altra area per misurarla. Se nulla di chiuso circonda il punto, il terminale ne dice il motivo con gli stessi messaggi di Hatch: no boundary found, point is not enclosed o boundary is open.
+L’area è un semplice numero di unità di disegno al quadrato — piedi e pollici non sanno scrivere un’area — mentre il perimetro segue il formato delle unità. Fai clic dentro un’altra area per misurarla. Se nulla di chiuso circonda il punto, il terminale ne dice il motivo con gli stessi messaggi di Hatch: Nessun contorno trovato, Il punto non è racchiuso, Il contorno è aperto o Contorno troppo complesso.
 
 ## Da sapere
 
-- Misura rispetto a linee, archi, cerchi, ellissi, polilinee e spline; lunghezze e aree sono esatte, anche per ellissi e spline.
-- Gli oggetti sui layer congelati vengono ignorati; quelli sui layer bloccati vengono misurati.
+- Misura rispetto a linee, archi, cerchi, ellissi, polilinee e spline, comprese quelle dentro i riferimenti a blocco; lunghezze e aree sono esatte, anche per ellissi e spline.
+- Gli oggetti sui layer congelati e quelli nascosti con [Isolate](../isolate/) o [Hide](../hide/) vengono ignorati; quelli sui layer bloccati vengono misurati.
 - In un disegno grande guarda solo ciò che è vicino al cursore, quindi resta reattivo.
 
 ---

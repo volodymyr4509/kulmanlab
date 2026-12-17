@@ -96,4 +96,4 @@ Siehe [Texteditor — rich mode](../../interface/text-editor/#rich-mode) für di
 
 ## DXF-Kompatibilität
 
-KulmanLab liest und schreibt `MLEADER`-Entitäten und ihre benannten `MLEADERSTYLE`-Datensätze. Pfeilspitzen, Arme, Anlandungsgeometrie, Text, Anbindung, Drehung, Rahmen und zugehöriger Stil bleiben erhalten, soweit DXF sie unterstützt. Die Vorgaben für neue Führungslinien verwalten Sie mit [LeaderStyle](../leader-style/).
+KulmanLab liest und schreibt `MULTILEADER`-Entitäten und benannte `MLEADERSTYLE`-Datensätze. Pfeilspitzen, Arme, Anlandungsgeometrie, Text samt Formatierung, Anbindung, Drehung und Rahmen bleiben erhalten, soweit DXF sie unterstützt. Eine Führungslinie ist nicht mit einem benannten Stil verknüpft: exportierte Führungslinien verweisen auf `Standard`. Die Vorgaben für neue Führungslinien verwalten Sie mit [LeaderStyle](../leader-style/).

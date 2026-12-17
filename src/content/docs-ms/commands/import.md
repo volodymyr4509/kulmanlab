@@ -35,7 +35,7 @@ KulmanLab menghurai jenis entiti DXF berikut:
 | Circle | `CIRCLE` | |
 | Arc | `ARC` | |
 | Ellipse | `ELLIPSE` | |
-| Polyline | `LWPOLYLINE` | |
+| Polyline | `LWPOLYLINE`, `POLYLINE` | Jejaring poligon dan polyface dilangkau |
 | Spline | `SPLINE` | |
 | Titik | `POINT` | |
 | Text | `TEXT`, `MTEXT` | |
@@ -46,7 +46,7 @@ KulmanLab menghurai jenis entiti DXF berikut:
 | Block Reference | `INSERT` | Dilukis seperti yang disimpan fail: nilai atribut dipaparkan, entiti yang disembunyikan keadaan blok dinamik ditinggalkan |
 | Solid | `SOLID` | Isian rata dengan tiga atau empat bucu, seperti segmen hitam bar skala |
 
-Definisi lapisan dan jadual linetype juga diimport dari fail DXF apabila ada.
+Definisi lapisan, jadual linetype, serta gaya teks, penunjuk dan dimensi juga diimport dari fail DXF apabila ada.
 
 Susun atur turut diimport, masing-masing dengan saiz kertas, port pandang dan entitinya sendiri, dan tabnya dibuka mengikut susunan fail itu sendiri. Apa sahaja yang dilukis pada susun atur — blok tajuk, bingkai, nota — kekal pada susun atur itu dan tidak masuk ke ruang model.
 
@@ -60,7 +60,7 @@ Lukisan disimpan secara automatik ke storan pelayar (IndexedDB) selepas import, 
 
 ## Apa yang berlaku pada lukisan semasa
 
-Mengimport menggantikan kanvas semasa. Tiada penggabungan atau penambahan. Jika anda mempunyai perubahan yang belum disimpan, [eksport](../export-manager/) lukisan semasa dahulu.
+Mengimport menggantikan kanvas semasa. Tiada penggabungan atau penambahan. Lukisan yang sedang dibuka telah pun disimpan dalam storan pelayar dan boleh dibuka semula dari [File Manager](../file-manager/).
 
 ## Semasa permulaan
 

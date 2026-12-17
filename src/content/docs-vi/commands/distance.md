@@ -7,7 +7,7 @@ order: 2
 
 # Distance
 
-Lệnh `KhoảngCách` đo khoảng cách đường thẳng (Euclid) giữa hai điểm nhấp và in kết quả trong terminal đến 4 chữ số thập phân. Đây là một trong ba lệnh đo lường — [Angle](../angle/) đo góc mở tại một đỉnh, và [Area](../area/) đo diện tích và chu vi của một đa giác.
+Lệnh `KhoảngCách` đo khoảng cách đường thẳng (Euclid) giữa hai điểm nhấp và in kết quả trong terminal đến 4 chữ số thập phân. Ngoài [Measure](../measure/), lệnh đọc số đo của bản vẽ mà không cần chọn điểm, còn có hai lệnh: [Angle](../angle/) đo góc mở tại một đỉnh, và [Area](../area/) đo diện tích và chu vi của một đa giác.
 
 ## Cấu trúc phép đo khoảng cách
 
@@ -59,10 +59,10 @@ Thay vì nhấp, bạn có thể gõ vị trí chính xác cho một trong hai �
 
 | Phím | Hành động |
 |------|-----------|
-| `0`–`9`, `.`, `-` | Bắt đầu nhập tọa độ X |
+| `0`–`9`, `.`, `-` | Bắt đầu nhập tọa độ X, hoặc gõ độ dài khi con trỏ đã khóa theo một góc |
 | `,` | Khóa X và chuyển sang nhập Y |
 | `Backspace` | Xóa ký tự cuối |
-| `Enter` | Xác nhận tọa độ đã gõ |
+| `Enter` / `Space` | Xác nhận tọa độ hoặc độ dài đã gõ |
 | `Escape` | Hủy và thoát |
 
 ## Ghi chú

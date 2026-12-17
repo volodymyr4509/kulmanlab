@@ -41,7 +41,7 @@ Na elke plaatsing keert het commando terug naar stap 3 op **dezelfde afstand**, 
 | **Circle** | Concentrische cirkel; klik buiten → grotere radius, binnen → kleinere radius |
 | **Arc** | Concentrische boog op een nieuwe radius; dezelfde hoekopening behouden |
 | **Ellipse** | Beide halve assen vergroot of verkleind met dezelfde afstand |
-| **Polyline** | Elk segment onafhankelijk offset; aangrenzende offsetsegmenten worden op hoeken verstek gesneden |
+| **Polyline** | Elk segment onafhankelijk offset; aangrenzende offsetsegmenten worden op hoeken verstek gesneden. Waar de polylijn smaller is dan de afstand, kan het resultaat in meerdere stukken uitvallen, of helemaal niet |
 | **Spline** | Een curve die op de offsetafstand evenwijdig aan het origineel loopt |
 
 Voor **Circle**, **Arc** en **Ellipse**: als de naar binnen gerichte offset een radius of halve as tot nul of daaronder zou verkleinen, wordt de offset niet toegepast.

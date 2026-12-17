@@ -27,7 +27,7 @@ Par défaut, la commande `Arc` trace un arc circulaire à travers trois points q
 
 Un aperçu de ligne relie les deux premiers clics pendant que vous positionnez le troisième. À partir du deuxième clic, un aperçu d'arc en direct suit le curseur.
 
-> **Points colinéaires** : si les trois points sont sur une droite, l'arc ne peut pas être calculé et aucune entité n'est placée. Déplacez le deuxième point hors de la droite et réessayez.
+> **Points colinéaires** : si les trois points sont sur une droite, l'arc ne peut pas être calculé aucune entité n'est placée et la commande se termine. Relancez `Arc` avec un deuxième point hors de la droite.
 
 ## Autres façons de tracer un arc
 
@@ -64,10 +64,10 @@ Trois points est le mode par défaut. À certaines invites, le terminal propose 
 
 | Touche | Action |
 |--------|--------|
-| `0`–`9`, `.`, `-` | Démarrer la saisie de coordonnée X |
+| `0`–`9`, `.`, `-` | Démarrer la saisie de coordonnée X, ou taper le nombre à une dernière étape qui en attend un |
 | `,` | Verrouiller X et passer à la saisie Y |
 | `Retour arrière` | Supprimer le dernier caractère saisi |
-| `Entrée` | Confirmer la coordonnée saisie |
+| `Entrée` / `Espace` | Confirmer la coordonnée ou le nombre saisi |
 | `C` `F` `A` `L` `D` `R` | Activer ou désactiver une option : `C` Centre, `F` Fin, `A` Angle, `L` Longueur, `D` Direction, `R` Rayon |
 | `Échap` | Abandonner tous les points placés et quitter |
 
@@ -78,10 +78,10 @@ Un arc sélectionné expose trois poignées :
 | Poignée | Position | Ce qu'elle fait |
 |---------|----------|----------------|
 | **Centre** | Centre géométrique du cercle circonscrit | Déplace tout l'arc ; rayon et angles inchangés |
-| **Début** | Premier point final sur l'arc | Faites glisser pour déplacer le début le long du cercle — modifie l'angle de début et le rayon |
-| **Fin** | Dernier point final sur l'arc | Faites glisser pour déplacer la fin le long du cercle — modifie l'angle de fin et le rayon |
+| **Début** | Extrémité à l'angle de début | Faites glisser pour définir un nouvel angle de début et un nouveau rayon |
+| **Fin** | Extrémité à l'angle de fin | Faites glisser pour définir un nouvel angle de fin et un nouveau rayon |
 
-Faire glisser une poignée de début ou de fin la repositionne à l'emplacement de glissement et recalcule l'angle et le rayon depuis cette nouvelle position par rapport au centre. L'extrémité opposée reste fixe.
+Faire glisser une poignée de début ou de fin la repositionne à l'emplacement de glissement et recalcule l'angle et le rayon depuis cette nouvelle position par rapport au centre. Le centre et l'angle de l'extrémité opposée ne changent pas ; celle-ci se rapproche ou s'éloigne donc du centre avec le nouveau rayon.
 
 ## Sélectionner des arcs
 
@@ -89,7 +89,7 @@ Faire glisser une poignée de début ou de fin la repositionne à l'emplacement 
 |---------|-------------|
 | **Clic** | Sélectionne si le clic tombe près de la courbe de l'arc (pas la corde) |
 | **Glisser vers la droite** (strict) | Les points échantillonnés le long de l'arc doivent tous se trouver dans la zone |
-| **Glisser vers la gauche** (croisement) | Tout point échantillonné sur l'arc qui tombe dans la zone le sélectionne |
+| **Glisser vers la gauche** (croisement) | Toute partie de l'arc qui tombe dans la zone ou la croise le sélectionne |
 
 ## Commandes d'édition supportées
 
@@ -101,6 +101,9 @@ Faire glisser une poignée de début ou de fin la repositionne à l'emplacement 
 | [Mirror](../mirror/) | Symétrise le centre et inverse les angles de début/fin par rapport à l'axe de symétrie |
 | [Scale](../scale/) | Met à l'échelle la position du centre et multiplie le rayon par le facteur d'échelle |
 | [Offset](../offset/) | Crée un arc concentrique à un rayon plus grand ou plus petit, même étendue angulaire |
+| [Ajuster](../trim/) | Coupe une partie de l'arc aux intersections |
+| [Prolonger](../extend/) | Allonge une extrémité le long de son cercle jusqu'à une limite |
+| [Raccord](../fillet/) | Relie l'arc à un autre objet par un arc tangent |
 | [Delete](../delete/) | Supprime l'arc |
 
 ## Propriétés
@@ -113,7 +116,7 @@ Faire glisser une poignée de début ou de fin la repositionne à l'emplacement 
 | Calque | `0` | Affectation de calque |
 | Type de ligne | ByLayer | Motif de type de ligne nommé |
 | Échelle type de ligne | 1 | Facteur d'échelle du motif de type de ligne |
-| Épaisseur | 0 | Épaisseur d'extrusion |
+| Épaisseur de ligne | ByLayer | Épaisseur du trait à l'écran et à l'impression |
 
 **Géométrie**
 
@@ -136,4 +139,4 @@ Faire glisser une poignée de début ou de fin la repositionne à l'emplacement 
 
 ## DXF — entité ARC
 
-Les arcs sont enregistrés comme entités `ARC` dans le fichier DXF, stockant les coordonnées du centre, le rayon, l'angle de début et l'angle de fin. Toutes les propriétés — notamment la couleur, le calque, le type de ligne, l'échelle de type de ligne et l'épaisseur — font l'aller-retour sans perte. Toute application compatible DXF (LibreCAD, FreeCAD, etc.) lit ces arcs comme des arcs standard.
+Les arcs sont enregistrés comme entités `ARC` dans le fichier DXF, stockant les coordonnées du centre, le rayon, l'angle de début et l'angle de fin. Toutes les propriétés — notamment la couleur, le calque, le type de ligne, l'échelle de type de ligne et l'épaisseur de ligne —  font l'aller-retour sans perte. Toute application compatible DXF (LibreCAD, FreeCAD, etc.) lit ces arcs comme des arcs standard.

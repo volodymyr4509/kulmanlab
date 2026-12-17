@@ -35,7 +35,7 @@ KulmanLab analyse les types d'entités DXF suivants :
 | Cercle | `CIRCLE` | |
 | Arc | `ARC` | |
 | Ellipse | `ELLIPSE` | |
-| Polyligne | `LWPOLYLINE` | |
+| Polyligne | `LWPOLYLINE`, `POLYLINE` | Les maillages polygonaux et à faces multiples sont ignorés |
 | Spline | `SPLINE` | |
 | Point | `POINT` | |
 | Texte | `TEXT`, `MTEXT` | |
@@ -46,7 +46,7 @@ KulmanLab analyse les types d'entités DXF suivants :
 | Block Reference | `INSERT` | Dessinée comme le fichier l’a enregistrée : valeurs d’attribut affichées, entités masquées par l’état d’un bloc dynamique omises |
 | Solid | `SOLID` | Remplissage plein à trois ou quatre sommets, comme les cases noires d’une barre d’échelle |
 
-Les définitions de calques et les tables de types de ligne sont aussi importées du fichier DXF quand elles sont présentes.
+Les définitions de calques, les tables de types de ligne et les styles de texte, de ligne de repère et de cote sont aussi importés du fichier DXF quand ils sont présents.
 
 Les présentations sont importées aussi, chacune avec son format de papier, ses fenêtres et ses entités, et leurs onglets s’ouvrent dans l’ordre du fichier. Ce qui est dessiné sur une présentation — un cartouche, un cadre, des notes — reste sur cette présentation au lieu d’atterrir dans l’espace objet.
 
@@ -60,7 +60,7 @@ Le dessin est automatiquement sauvegardé dans le stockage du navigateur (Indexe
 
 ## Ce qui se passe avec le dessin actuel
 
-L'importation remplace le canevas actuel. Il n'y a pas de fusion ni d'ajout. Si vous avez des modifications non enregistrées, [exportez](../export-manager/) d'abord le dessin actuel.
+L'importation remplace le canevas actuel. Il n'y a pas de fusion ni d'ajout. Le dessin qui était ouvert est déjà enregistré dans le stockage du navigateur et peut être rouvert depuis le [File Manager](../file-manager/).
 
 ## Au démarrage
 

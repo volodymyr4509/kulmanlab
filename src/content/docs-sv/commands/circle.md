@@ -48,7 +48,7 @@ Efter att centrum har placerats bygger inmatning omedelbart upp ett radievärde:
 | `Backspace` | Ta bort det senast skrivna tecknet |
 | `Enter` | Placera cirkeln med den skrivna radien |
 
-Det ackumulerade värdet visas i terminalprompten (t.ex. `enter radius of circle: 25`). Förhandsvisningen uppdateras för att visa den skrivna radien medan markören styr riktningen på radielinjemarkören.
+Det ackumulerade värdet visas i terminalprompten (efter `Skriv radie eller [Diameter=av]:`). Förhandsvisningen uppdateras för att visa den skrivna radien medan markören styr riktningen på radielinjemarkören.
 
 ## Andra sätt att rita en cirkel
 
@@ -65,12 +65,12 @@ Du kan också välja sätt med pilen på knappen **Cirkel**, eller genom att hå
 
 | Tangent | Åtgärd |
 |-----|--------|
-| `0`–`9`, `.`, `-` | Starta X-koordinatinmatning (centrumfasen), eller radiesiffra (radiefasen) |
+| `0`–`9`, `.`, `-` | Starta X-koordinatinmatning (punktval), eller radiesiffra (radieuppmaningen; inget `-`) |
 | `,` | Lås X och gå till Y-inmatning (centrumfasen) |
 | `2P`, `3P` | Byt till 2-punkts- eller 3-punktssättet (första uppmaningen) |
 | `D` | Ange diameter i stället för radie (radieuppmaningen) |
 | `Backspace` | Ta bort senast skrivna tecken |
-| `Enter` | Bekräfta inmatad koordinat eller radie |
+| `Enter` / `Space` | Bekräfta inmatad koordinat eller radie |
 | `Escape` | Avbryt och återställ |
 
 ## Redigera med grepp — ändra radiens storlek
@@ -105,6 +105,8 @@ Alla fyra kardinalgrepp beter sig identiskt — den nya radien blir avståndet f
 | [Mirror](../mirror/) | Speglar centrum över spegelaxeln; radien oförändrad |
 | [Scale](../scale/) | Skalar centrumpositionen och multiplicerar radien med skalfaktorn |
 | [Offset](../offset/) | Skapar en koncentrisk cirkel med en större eller mindre radie |
+| [Trim](../trim/) | Klipper bort en del av cirkeln mellan skärningar och lämnar en båge |
+| [Fillet](../fillet/) | Förbinder cirkeln med ett annat objekt med en tangentbåge |
 | [Delete](../delete/) | Tar bort cirkeln |
 
 ## Egenskaper
@@ -117,7 +119,7 @@ Alla fyra kardinalgrepp beter sig identiskt — den nya radien blir avståndet f
 | Layer | `0` | Lagertilldelning |
 | Linetype | ByLayer | Namngivet linjetypsmönster |
 | Linetype Scale | 1 | Skalfaktor för linjetypsmönstret |
-| Thickness | 0 | Extruderingstjocklek |
+| Linjetjocklek | ByLayer | Streckets bredd på skärmen och i utskrift |
 
 **Geometri**
 
@@ -134,9 +136,9 @@ Alla fyra kardinalgrepp beter sig identiskt — den nya radien blir avståndet f
 | Hur man ritar | Centrum + radie | Tre punkter på kurvan, eller [andra sätt](../arc/) |
 | Skriven inmatning | Radie eller diameter | Vinkel, kordalängd, radie eller riktning, beroende på sätt |
 | Storleksgrepp | 4 kardinalpunkter | Start- och slutpunkter (vinkel + radie) |
-| Måttsättning | Radie: [Dim Radius](../dim-radius/) · Diameter: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
+| Måttsättning | Radie: [Dim Radius](../dim-radius/) · Diameter: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) · [Dim Diameter](../dim-diameter/) |
 | Bäst för | Fullständiga hål, bultcirklar, runda former | Avfasningar, delvisa kurvor, bågformade vägar |
 
 ## DXF — CIRCLE-entitet
 
-Cirklar sparas som `CIRCLE`-entiteter i DXF-filen. Centrumkoordinater, radie, färg, lager, linjetyp, linjetypsskala och tjocklek bevaras alla helt vid export och import. Alla DXF-kompatibla program läser dessa som vanliga cirklar.
+Cirklar sparas som `CIRCLE`-entiteter i DXF-filen. Centrumkoordinater, radie, färg, lager, linjetyp, linjetypsskala och linjetjocklek bevaras alla helt vid export och import. Alla DXF-kompatibla program läser dessa som vanliga cirklar.

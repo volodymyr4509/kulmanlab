@@ -12,7 +12,7 @@ Het `LaagHuidigMaken`-commando stelt de **huidige tekenlaag** in op de laag waar
 
 ## Gebruik
 
-1. Typ `LaagHuidigMaken` in de terminal of klik op de werkbalkknop **Make Current** (pipeticoon).
+1. Typ `LaagHuidigMaken` in de terminal of klik op de knop **Laag huidig maken** (pictogram van een lagenstapel met vinkje) in het paneel Layer.
 2. **Klik op een entiteit** op het canvas.
 3. De huidige laag wordt bijgewerkt naar de laag van die entiteit. Het commando sluit onmiddellijk af.
 

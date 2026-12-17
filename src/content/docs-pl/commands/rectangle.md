@@ -44,7 +44,7 @@ Zamiast klikać drugi narożnik, naciśnij `W` zaraz po pierwszym narożniku, ab
 3. **Przesuń kursor** wokół pierwszego narożnika — prostokąt jest podglądany na żywo w tej ćwiartce (lewy górny, prawy górny, lewy dolny, prawy dolny), nad którą aktualnie znajduje się kursor.
 4. **Kliknij**, aby umieścić go w tym kierunku.
 
-Naciśnij ponownie `W` w kroku wyboru kierunku, aby ponownie wprowadzić szerokość i wysokość, wstępnie wypełnione tym, co właśnie wpisano.
+Naciśnij `W` w kroku wyboru kierunku, aby wyłączyć Wprowadzanie wymiarów i wrócić do wskazywania przeciwległego narożnika; naciśnij `W` ponownie, aby ponownie wprowadzić szerokość i wysokość, wstępnie wypełnione tym, co właśnie wpisano.
 
 Szerokość i wysokość są zapamiętywane z ostatniego wymiarowanego prostokąta: przy obu monitach poprzednia wartość pojawia się wstępnie wypełniona i gotowa do potwierdzenia klawiszem **Enter**, albo możesz po prostu zacząć pisać, aby zastąpić ją nową liczbą.
 
@@ -54,8 +54,8 @@ Szerokość i wysokość są zapamiętywane z ostatniego wymiarowanego prostoką
 |---------|-------|
 | `0`–`9`, `.`, `-` | Rozpocznij wprowadzanie współrzędnej X, lub (w trybie Wprowadzania wymiarów) pole szerokości/wysokości |
 | `,` | Zablokuj X i przejdź do wprowadzania Y |
-| `W` | Po pierwszym narożniku: przełącz na Wprowadzanie wymiarów; w kroku kierunku: wprowadź ponownie szerokość/wysokość |
-| `Enter` | Potwierdź wpisaną współrzędną, szerokość lub wysokość |
+| `W` | Po pierwszym narożniku włącz Wprowadzanie wymiarów; naciśnij ponownie, aby je wyłączyć |
+| `Enter` / `Spacja` | Potwierdź wpisaną współrzędną, szerokość lub wysokość |
 | `Escape` | Anuluj |
 
 Boki są zawsze poziome i pionowe — nie ma blokowania kąta dla polecenia prostokąt.
@@ -69,7 +69,7 @@ Zaznaczony prostokąt pokazuje uchwyty w każdym wierzchołku i w punkcie środk
 | **Narożnik** | Każdy z 4 wierzchołków | Przeciągnij, aby przesunąć ten wierzchołek; dwa sąsiednie boki rozciągają się za nim — przeciwny narożnik pozostaje nieruchomy |
 | **Punkt środkowy boku** | Środek każdego z 4 boków | Przeciągnij, aby translować oba punkty końcowe tego boku razem, zachowując długość i kąt boku |
 
-Przeciąganie uchwytu narożnika zamienia prostokąt w nieortogonalny czworokąt. Jeśli potrzebujesz tylko prostokąta o innym rozmiarze, przeciągnij narożnik zachowując boki mniej więcej ortogonalne, lub usuń go i narysuj nowy.
+Przeciąganie uchwytu narożnika zamienia prostokąt w nieortogonalny czworokąt. Aby zmienić rozmiar prostokąta i zachować jego prostokątność, przeciągnij środek boku prosto na zewnątrz lub użyj [Stretch](../stretch/).
 
 ## Zaznaczanie prostokątów
 
@@ -94,6 +94,9 @@ Wszystkie polecenia edycji polilinii mają zastosowanie. Prostokąt jest zamkni�
 | [Scale](../scale/) | Skaluje wszystkie cztery wierzchołki równomiernie od punktu bazowego |
 | [Offset](../offset/) | Tworzy równoległy (wewnętrzny lub zewnętrzny) prostokąt w stałej odległości |
 | [Trim](../trim/) | Usuwa fragment między dwoma przecięciami, pozostawiając otwartą polilinię |
+| [Fillet](../fillet/) | Zaokrągla narożnik łukiem stycznym |
+| [Chamfer](../chamfer/) | Fazuje narożnik |
+| [Explode](../explode/) | Rozbija prostokąt na cztery osobne linie |
 | [Delete](../delete/) | Usuwa prostokąt z rysunku |
 
 ## Właściwości
@@ -108,14 +111,13 @@ Gdy prostokąt jest zaznaczony, panel właściwości pokazuje te same pola co ka
 | Warstwa | `0` | Przypisanie warstwy |
 | Typ linii | ByLayer | Wzór nazwanego typu linii |
 | Skala typu linii | 1 | Współczynnik skali wzoru typu linii |
-| Grubość | 0 | Grubość wyciągnięcia |
+| Grubość linii | ByLayer | Szerokość kreski na ekranie i na wydruku |
 
 **Geometria**
 
 | Właściwość | Znaczenie |
 |------------|-----------|
-| Zamknięty | Zawsze `prawda` dla prostokąta |
-| Liczba wierzchołków | Zawsze `4` dla niemodyfikowanego prostokąta |
+| Zamknięty | `prawda` dla nowo narysowanego prostokąta |
 | Wierzchołki | Współrzędne wszystkich czterech narożników |
 
 ## Prostokąt a Polilinia a Linia
@@ -130,6 +132,6 @@ Gdy prostokąt jest zaznaczony, panel właściwości pokazuje te same pola co ka
 
 ## DXF — element LWPOLYLINE
 
-Prostokąty zapisywane są jako zamknięte elementy `LWPOLYLINE` z czterema wierzchołkami. Wszystkie właściwości — współrzędne wierzchołków, kolor, warstwa, typ linii, skala typu linii i grubość — zachowywane są bez utraty danych.
+Prostokąty zapisywane są jako zamknięte elementy `LWPOLYLINE` z czterema wierzchołkami. Wszystkie właściwości — współrzędne wierzchołków, kolor, warstwa, typ linii, skala typu linii i grubość linii — zachowywane są bez utraty danych.
 
 W DXF nie ma dedykowanego typu `RECTANGLE`. Gdy plik jest ponownie otwierany, kształt pojawia się jako zamknięta polilinia z czterema wierzchołkami, a nie jako prostokąt. Każdy podgląd lub edytor DXF obsługujący `LWPOLYLINE` (LibreCAD, FreeCAD itp.) wyświetli go poprawnie.

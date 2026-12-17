@@ -12,8 +12,8 @@ Kommandoen `HenvisningFjern` fjerner én pilspissarm fra en eksisterende multile
 
 ## Fjerne en arm
 
-1. Skriv `HenvisningFjern` i terminalen.
-2. **Klikk en multileader** som har to eller flere armer. Hvis den klikkede lederen kun har én arm, viser terminalen en feilmelding og venter på en gyldig markering.
+1. Skriv `HenvisningFjern` i terminalen eller klikk på **Fjern henvisningsarm**-knappen i verktøylinjen.
+2. **Klikk en multileader** som har to eller flere armer (hoppes over hvis nøyaktig én slik henvisning allerede er markert). Hvis den klikkede lederen kun har én arm, viser terminalen en feilmelding og venter på en gyldig markering.
 3. **Flytt markøren nær armen** du vil fjerne — den nærmeste armen uthevet med en markør.
 4. **Klikk** for å fjerne den armen.
 
@@ -30,7 +30,7 @@ Armen fjernes og kommandoen blir stående på samme leder, så du kan fjerne fle
 
 ## Hvordan den nærmeste armen avgjøres
 
-Kommandoen måler den vinkelrette avstanden fra markøren til hver arms linjesegmenter (inkludert segmentet fra det siste armpunktet til doglegen). Armen med minst avstand uthevet og vil bli fjernet ved klikk.
+Kommandoen måler avstanden fra markøren til hver arm — det rette segmentet fra spissen til doglegen. Armen med minst avstand merkes ved spissen og fjernes ved klikk.
 
 ## Tastaturreferanse
 

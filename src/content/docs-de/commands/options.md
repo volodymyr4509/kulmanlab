@@ -15,7 +15,7 @@ Der Befehl `Optionen` öffnet ein kleines Fenster mit den eigenen Einstellungen 
 | Zeile | Was sie bewirkt |
 |---|---|
 | **Design** | Dunkel oder Hell, aus einer Liste gewählt. |
-| **Akzentfarbe** | Die Farbe von Auswahlen, aktiven Schaltflächen und Hervorhebungen. Das Muster zeigt die aktuelle; **Farbe wählen…** öffnet eine Auswahl mit zehn vorgeschlagenen Akzenten, die auf beiden Designs lesbar sind, oder wählen Sie eine beliebige Farbe. |
+| **Akzentfarbe** | Die Farbe von Auswahlen, aktiven Schaltflächen und Hervorhebungen. Das Muster zeigt die aktuelle; **Farbe wählen…** öffnet eine Auswahl mit neun vorgeschlagenen Akzenten, die auf beiden Designs lesbar sind, oder wählen Sie eine beliebige Farbe. Die Standardfarbe ist Stahlblau; eine bereits gewählte Farbe bleibt erhalten. |
 | **Sprache** | Die Sprache der Oberfläche, jede unter ihrem eigenen Namen angezeigt. |
 | **Einheiten** | Die Einheit, in der laut DXF-Export die Zeichnung vorliegt: Millimeter, Zentimeter, Meter, Zoll, Fuß oder ohne Einheit. Der [Export Manager](../export-manager/) beginnt bei jedem Öffnen damit. |
 

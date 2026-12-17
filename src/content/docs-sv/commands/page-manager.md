@@ -13,7 +13,7 @@ order: 3
 ## Öppna Page Manager
 
 - Skriv `Sidhanterare` i terminalen, **eller**
-- Högerklicka på en layoutflik längst ner och välj **Page Manager**.
+- Högerklicka på en layoutflik längst ner (eller på ritytan när du är på den layouten) och välj **Utskriftsformat**.
 
 ## Inställningar
 
@@ -24,11 +24,13 @@ order: 3
 | **Orientering** | Stående eller Liggande |
 | **Skala** | Hur ritningsenheter mappas till papperet: välj i listan, eller skriv in en egen som så många mm eller tum = så många enheter |
 
-Att ändra pappersstorleken eller skalan skalar om alla befintliga viewportar i layoutet proportionellt så att deras positioner förblir korrekta.
+Klicka **OK** eller tryck `Enter` för att tillämpa; **Avbryt**, `Escape` eller ett klick utanför fönstret stänger det utan ändringar.
+
+Att ändra skalan skalar om alla befintliga visningsfönster i layouten proportionellt så att de ligger kvar på samma plats på arket. Att bara ändra sidstorleken lämnar visningsfönstren som de är.
 
 ## Anteckningar
 
-- PageManager gäller endast för papperslayouter. Det är inte tillgängligt i modellutrymme.
+- PageManager gäller endast för papperslayouter. Körs det från modellrymden öppnas det på den första layouten; välj en annan i raden **Layout**.
 - Att växla mellan Model och ett layout avslutar kommandot som körs, på samma sätt som Escape, eftersom dess punkter hör till utrymmet där det startade.
 - För att lägga till ett nytt layout, klicka på **+**-knappen i fliklisten längst ner.
 - För att byta namn på eller ta bort ett layout, högerklicka på dess flik.

@@ -1,59 +1,83 @@
 ---
 title: "ÖlçüStili komutu — adlandırılmış ölçü stilleri oluşturma ve yönetme"
-description: "Oklar, uzatma çizgileri, merkez işaretleri, metin, hassasiyet, hizalama ve DXF DIMSTYLE için CAD ölçü stilleri oluşturun ve yönetin."
-keywords: [DimensionStyle, DIMSTYLE, CAD, DXF, KulmanLab]
+description: "Oklar, uzatma çizgileri, merkez işaretleri, metin, hassasiyet, hizalama ve DXF DIMSTYLE uyumluluğu için adlandırılmış CAD ölçü stilleri oluşturun ve yönetin."
+keywords: [CAD ölçü stili, DIMSTYLE, CAD ölçü yöneticisi, ölçü okları, ölçü hassasiyeti, merkez işaretleri, DXF ölçü stili, kulmanlab]
 group: style
 order: 8
 ---
 
 # ÖlçüStili
 
-Komut, adlandırılmış ölçü stillerini oluşturmak, düzenlemek, önizlemek ve seçmek için bir pencere açar. Yeni doğrusal, hizalı, yarıçap, çap ve açısal ölçüler oluşturulurken geçerli stili kopyalar; mevcut ölçüler canlı bağlı kalmaz.
+`ÖlçüStili` komutu, adlandırılmış ölçü stillerini oluşturmak, düzenlemek, önizlemek ve seçmek için bir pencere açar. Her yeni doğrusal, hizalı, yarıçap, çap veya açı ölçüsü oluşturulurken *geçerli* stili kopyalar. Mevcut ölçüler stile canlı bağlı değildir.
 
-## Pencereyi açma
+## Ölçü Stili penceresini açma
 
-Yerelleştirilmiş komutu terminale yazın veya **Açıklama** panelindeki **Ölçü Stili** düğmesine tıklayın. Soldaki liste görünür stilleri gösterir; onay işareti geçerli stili belirtir, kalem ise yeniden adlandırır.
+- Terminale `ÖlçüStili` yazın, **veya**
+- Ayarlarını açmak için **Açıklama** panel etiketine, ardından **Ölçü Stili** düğmesine tıklayın.
+
+Soldaki liste görünür tüm ölçü stillerini içerir. Onay işareti geçerli stili belirtir. Düzenlemek için bir stile tıklayın; yeniden adlandırmak için adının yanındaki kalemi kullanın.
 
 ## Çizgiler ve oklar
 
-**Ok 1 / Ok 2 · Ok boyutu · Uzatma çizgisi ötelemesi · Uzatma çizgisi taşması · Merkez işareti · Merkez işareti boyutu**
-
-İki ok ucunu ayrı ayrı, ok boyutunu, uzatma çizgisi ofsetini ve uzamasını, ayrıca merkez işareti türünü ve boyutunu (`Yok`, `İşaret` veya `Çizgiler`) ayarlayın.
+| Alan | Neyi denetler |
+|---|---|
+| Ok 1 / Ok 2 | İki ok ucu simgesi. Bağımsız seçilebilirler. |
+| Ok boyutu | Çizim birimi cinsinden ok ucu boyutu. |
+| Uzatma çizgisi ötelemesi | Ölçülen geometri ile her uzatma çizgisinin başlangıcı arasındaki boşluk. |
+| Uzatma çizgisi taşması | Her uzatma çizgisinin ölçü çizgisini aştığı mesafe. |
+| Merkez işareti / Merkez işareti boyutu | `None`, ortada bir `Mark` veya yarıçap ve çap ölçüleri için merkez `Lines`, ve boyutları. |
 
 ## Metin
 
-**Metin stili · Yazı tipi · Metin yüksekliği · Metin çerçevesi · Metin boşluğu · Metin bağlantısı · Metin hizalı · Hassasiyet · Açı hassasiyeti**
+| Alan | Neyi denetler |
+|---|---|
+| Metin stili | Yazı tipi, Metin yüksekliği, Kalın, İtalik ve Çerçeve alanlarını adlandırılmış bir [MetinStili](../text-style/) üzerinden bir kez doldurur. |
+| Yazı tipi / Metin yüksekliği | Yeni ölçülerin yazı tipi ve etiket yüksekliği. |
+| Kalın / İtalik / Çerçeve | Etiket biçimlendirmesi ve isteğe bağlı dikdörtgen çerçeve. |
+| Metin boşluğu | Ölçü çizgisi ile etiket arasındaki boşluk. |
+| Metin hizalaması | Ölçü çizgisi çevresindeki dokuz konumdan biri. |
+| Metin çizgiye hizalı | Etiketi yatay tutmak yerine ölçü çizgisiyle birlikte döndürür. |
+| Birim biçimi | Uzunlukların yazılışı: Scientific, Decimal, Engineering, Architectural, Fractional veya System. |
+| Hassasiyet | Doğrusal, hizalı, yarıçap ve çap değerlerinin hassasiyeti; uzunluk birimi biçiminin yazdığı şekilde okunur. |
+| Açı birimi biçimi | Açıların yazılışı: Decimal Degrees, Deg/Min/Sec, Gradians veya Radians. |
+| Açı hassasiyeti | Açı değerlerinin hassasiyeti; açı birimi biçiminin yazdığı şekilde okunur. |
 
-Metin bölümü; Metin Stili hızlı doldurmasını, yazı tipini, yüksekliği, kalın ve italik biçimi, çerçeveyi, aralığı, dokuz bağlama konumundan birini, ölçü çizgisine hizalamayı ve doğrusal/açısal hassasiyeti yönetir. Metin Stili değerleri bir kez kopyalar; canlı bağlantı değildir.
+Metin stili canlı bir bağlantı değil, hızlı doldurmadır. Kopyalanan bir alanı değiştirmek kaynak metin stilini değiştirmez; metin stilinde sonradan yapılan düzenlemeler de ölçü stilini güncellemez.
 
-Önizleme tuvalle aynı çizicileri kullanır. Okları, merkez işaretlerini, metin konumunu, hassasiyeti ve çerçeveleri denetlemek için doğrusal, yarıçap, çap ve açısal örnekler arasında geçiş yapın.
+Önizleme tuvalle aynı çizicileri kullanır. Kaydetmeden önce okları, merkez işaretlerini, metin yerleşimini, hassasiyeti ve çerçeveyi denetlemek için doğrusal, yarıçap, çap ve açı örnekleri arasında geçiş yapın.
 
-**Unit Format** ve **Angular Unit Format**, bir stilin uzunlukları (Scientific, Decimal, Engineering, Architectural, Fractional, System) ve açıları (Decimal Degrees, Deg/Min/Sec, Gradians, Radians) nasıl yazacağını belirler. Her biri ait olduğu hassasiyetin hemen üstündedir ve iki hassasiyet listesi de kendi biçiminin yazdığı şekilde okunur. Yeni bir ölçülendirme ikisini de stilden kopyalar.
+## Stil oluşturma, yeniden adlandırma ve silme
 
-## Stil oluşturma ve yönetme
+- **Çoğalt**, seçili stili sıradaki boş adla kopyalar (`DimStyle1`, `DimStyle2`, …).
+- Yeniden adlandırmak için stil satırındaki kalemi kullanın. `Standard` yeniden adlandırılamaz.
+- **Sil**, seçili stili yalnızca `Standard` veya geçerli stil değilse kaldırır.
 
-**Yeni** seçilen stili çoğaltır. `Standard` yeniden adlandırılamaz veya silinemez; geçerli stil de silinemez. Adlar benzersiz, boş olmayan ve DXF için geçerli olmalıdır. İçe aktarılan açıklayıcı stiller gizli kalır ancak korunur.
+Adlar boş olmamalı, gizli stiller arasında bile benzersiz ve DXF için geçerli olmalıdır. `` < > / \ " : ; ? * | , = ` `` içeren adlar reddedilir ve görünür her stilin adı geçerli olana kadar **OK** devre dışı kalır.
+
+DXF'ten içe aktarılan annotative stiller, annotative ölçekleme henüz çizilmediği için gizlidir. Kayıtları çizimde kalır ve dışa aktarımda korunur.
 
 ## Geçerli stili ayarlama
 
-**Geçerli Yap**, seçilen stili yeni ölçüler için şablon yapar; Açıklama panelindeki liste de aynı seçimi sunar. Değerler oluşturma anında kopyalanır. Dimension Continue ise temel ölçünün tüm görünümünü devralır.
+**Geçerli yap**, seçili stili sonraki ölçülerin varsayılanı yapar. Açıklama panelinin ayarlarındaki **Ölçü Stili** yanındaki açılır liste, pencereyi açmadan aynı seçimi sunar.
 
-## Kaydetme veya vazgeçme
+Ölçü stili oluşturma anında kopyalanır. Kaynak stil düzenlendiğinde, yeniden adlandırıldığında veya silindiğinde mevcut ölçüler değişmez. [Ölçü sürekli](../dim-continue/) ise görünümünün çoğunu temel ölçüsünden kopyalar.
 
-**Tamam** yeniden adlandırma, ekleme, silme, özellik ve geçerli stil seçimini birlikte uygular. **Kapat**, arka plana tıklama veya `Escape` değişiklikleri atar.
+## Değişiklikleri kaydetme
+
+İptal yoktur: düzenlemeler çalışırken kaydedilir — stil değiştirdiğinizde, çoğalttığınızda, sildiğinizde, geçerli stili ayarladığınızda veya pencereyi kapattığınızda. **OK**, **✕** düğmesi, arka plana tıklamak ve `Escape` pencereyi kapatır ve değişiklikleri korur. Herhangi bir stil adı geçersizken hiçbir şey kaydedilmez; kapatmadan önce düzeltin.
 
 ## DXF uyumluluğu
 
-KulmanLab; ayrı oklar, uzatma çizgileri, metin, hassasiyet, merkez işaretleri, çerçeve, metin stili başvurusu ve açıklayıcı bayrak dahil adlandırılmış `DIMSTYLE` kayıtlarını içe ve dışa aktarır. İçe aktarmada nesneye özel `DSTYLE` geçersiz kılmaları önceliklidir.
+KulmanLab, adlandırılmış `DIMSTYLE` tablo kayıtlarını içe ve dışa aktarır: ayrı ok uçları, ok boyutu, uzatma çizgisi ötelemesi ve taşması, metin yüksekliği ve boşluğu, metin bağlantısı ve hizalaması, uzunluk ve açı birimi biçimi ve hassasiyeti, merkez işareti türü ve boyutu, çerçeve, metin stili başvuruları ve annotative bayrağı. DXF içe aktarılırken nesne başına `DSTYLE` geçersiz kılmaları adlandırılmış stilden önceliklidir. Yazı tipi, kalın ve italik `DIMSTYLE` alanı değildir: yalnızca bunlarla eşleşen, `Standard` dışındaki başvurulan bir metin stili üzerinden geri gelir.
 
-Dışa aktarımda başvurulan `STYLE` değişken yükseklik (`40 = 0`) kullanır ve son yüksekliği grup `42` içinde saklar. Böylece sabit metin stili yüksekliği, ölçü stilinin kendi metin yüksekliğini geçersiz kılmaz.
+Dışa aktarımda başvurulan `STYLE` kayıtları değişken yükseklik (`40 = 0`) kullanır ve son kullanılan yüksekliği `42` grubunda tutar. Bu, sabit bir metin stili yüksekliğinin diğer CAD uygulamalarında ölçü stilinin kendi metin yüksekliğini ezmesini önler.
 
 ## İlgili komutlar
 
-- [Dimension Linear](../dim-linear/)
-- [Dimension Aligned](../dim-aligned/)
-- [Dimension Continue](../dim-continue/)
-- [Dimension Radius](../dim-radius/)
-- [Dimension Diameter](../dim-diameter/)
-- [Dimension Angular](../dim-angular/)
-- [TextStyle](../text-style/)
+- [Ölçü doğrusal](../dim-linear/)
+- [Ölçü hizalı](../dim-aligned/)
+- [Ölçü sürekli](../dim-continue/)
+- [Ölçü yarıçap](../dim-radius/)
+- [Ölçü çap](../dim-diameter/)
+- [Ölçü açı](../dim-angular/)
+- [MetinStili](../text-style/)

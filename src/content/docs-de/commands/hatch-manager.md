@@ -1,6 +1,6 @@
 ---
 title: Hatch Manager-Befehl — .pat-Muster durchsuchen und hochladen
-description: Der Hatch Manager-Befehl öffnet einen Dialog zum Durchsuchen von Hatch-Mustern mit einer Live-Vorschau und zum Hochladen eigener .pat-Musterdateien. Hochgeladene Dateien werden im Browser gespeichert und überlagern eingebaute Muster mit demselben Namen.
+description: Der Hatch Manager-Befehl öffnet einen Dialog zum Durchsuchen von Hatch-Mustern mit einer Live-Vorschau und zum Hochladen eigener .pat-Musterdateien. Hochgeladene Muster werden im Browser gespeichert und überlagern eingebaute Muster mit demselben Namen.
 keywords: [hatch manager, benutzerdefiniertes hatch-muster CAD, pat-datei hochladen, acad.pat, hatch-musterbibliothek, ANSI31, kulmanlab]
 group: style
 order: 4
@@ -12,7 +12,7 @@ Der Befehl `Schraffurmanager` öffnet einen Dialog zum Durchsuchen von Hatch-Mus
 
 ## Den Hatch Manager öffnen
 
-Geben Sie `Schraffurmanager` im Terminal ein. Dies ist getrennt von der Musterauswahl, die sich öffnet, wenn Sie auf den **Pattern**-Chip eines Hatch klicken — die Auswahl wählt ein Muster für einen einzelnen Hatch, der Hatch Manager ist, wo Sie `.pat`-Dateien hinzufügen oder entfernen.
+Geben Sie `Schraffurmanager` im Terminal ein oder klicken Sie unten in der Musterauswahl auf **Schraffurmanager**. Dies ist getrennt von der Musterauswahl, die sich öffnet, wenn Sie auf den **Pattern**-Chip eines Hatch klicken — die Auswahl wählt ein Muster für einen einzelnen Hatch, der Hatch Manager ist, wo Sie `.pat`-Dateien hinzufügen oder entfernen.
 
 ## Mustergruppen
 
@@ -29,7 +29,7 @@ Klicken Sie auf ein beliebiges Muster in der Liste (oder verwenden Sie `↑`/`�
 2. Wählen Sie eine `.pat`-Datei — das übliche Hatch-Musterformat. Eine einzelne Datei definiert oft viele benannte Muster auf einmal; alle erscheinen als separate Einträge in der Gruppe **User**, nach Namen aufgelistet. Die Datei selbst wird nicht aufbewahrt.
 3. Die Muster werden dauerhaft im Browser (IndexedDB) gespeichert und beim nächsten Öffnen von KulmanLab CAD automatisch neu geladen.
 
-Das Hochladen einer Datei, die ein Muster mit demselben Namen wie ein eingebautes definiert, **überlagert** den Standard — dies ist der unterstützte Weg, um Autodesks maßgebliche Musterdefinitionen zu erhalten: Laden Sie eine echte `acad.pat` hoch, und ihre Versionen von ANSI31 und den anderen Standardnamen übernehmen von KulmanLabs eigenen Näherungen.
+Das Hochladen einer Datei, die ein Muster mit demselben Namen wie ein eingebautes definiert, **überlagert** den Standard — dies ist der unterstützte Weg, um maßgebliche Musterdefinitionen zu erhalten: Laden Sie eine echte `acad.pat` hoch, und ihre Versionen von ANSI31 und den anderen Standardnamen übernehmen von KulmanLabs eigenen Näherungen.
 
 Wenn eine Zeichnung auf einen Musternamen verweist, der nicht in Ihrer Bibliothek ist — importiert aus einer DXF, die ein Muster aus einer nicht hochgeladenen `acad.pat` verwendet hat — wird der Hatch dennoch gerendert, mit `ANSI31` als Platzhalter, statt auf eine flache, musterlose Füllung zurückzufallen.
 
@@ -46,5 +46,5 @@ Klicken Sie auf das **×** neben einem Muster in der Gruppe **User**, um es zu e
 
 ## Verwandte Befehle
 
-- [Hatch](../hatch/) — füllt eine angeklickte Fläche mit dem aktuell ausgewählten Muster
+- [Hatch](../hatch/) — füllt eine angeklickte Fläche mit dem zuletzt in der Musterauswahl gewählten Muster
 - [Font Manager](../font-manager/) — dasselbe Hochlade-/Durchsuch-Muster, für benutzerdefinierte Schriftarten statt Hatch-Muster

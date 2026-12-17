@@ -12,7 +12,7 @@ Komento `MittaKulma` sijoittaa **kulmamitan** kaarimerkinnän piirustukseen. Se 
 
 ## Aktivointi
 
-Napsauta **Dimension Angular**-painiketta työkalurivillä Merkinnät-paneelissa, tai kirjoita `MittaKulma` terminaaliin.
+Napsauta **Dimension Angular**-painiketta työkalurivillä Merkinnät-paneelissa, tai kirjoita `MittaKulma` (tai `dan`) terminaaliin.
 
 ## Kolme syöttötilaa
 
@@ -46,7 +46,7 @@ Yhdensuuntaiset viivat eivät voi muodostaa kulmamittaa; komento ohittaa toisen 
 ## Käyttäytymisen yksityiskohdat
 
 - Mittakaari piirretään aina sillä puolella kärkeä, johon sen sijoitat — siirrä kohdistin kärjen yli vaihtaaksesi täydennyskulmaan.
-- Mitattu kulma näytetään asteina ja päivittyy elävästi liikuttaessasi kohdistinta sijoituksen aikana.
+- Mitattu kulma kirjoitetaan nykyisen tyylin kulmayksikkömuodossa (oletuksena desimaaliasteet) ja päivittyy elävästi liikuttaessasi kohdistinta sijoituksen aikana.
 - Tuloksena oleva merkintä on täysi `MittaKulma`-entiteetti, joka tallennetaan nykyiselle tasolle. Sen ulkoasuominaisuuksia (nuolen koko, tekstin korkeus, apuviivan pituus) voidaan säätää Properties-paneelissa.
 - Kulmamitat viedään sekä JSON- että DXF-muotoon, ja DXF:ssä ne kirjoitetaan tavallisina `DIMENSION`-objekteina.
 

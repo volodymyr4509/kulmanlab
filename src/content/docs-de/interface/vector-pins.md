@@ -1,25 +1,25 @@
 ---
-title: Vector Pins — Referenzlinien angehefteter Punkte einrasten
-description: Mit Vector Pins heften Sie einen Fangpunkt an, indem Sie ihn eine halbe Sekunde mit dem Cursor überfahren, und verfolgen dann gestrichelte horizontale und vertikale Referenzlinien durch den angehefteten Punkt — neue Geometrie an vorhandenen Punkten ausrichten, ganz ohne Konstruktionslinien.
+title: Objektfangspuren — Referenzlinien angehefteter Punkte einrasten
+description: Mit den Objektfangspuren heften Sie einen Fangpunkt an, indem Sie ihn eine halbe Sekunde mit dem Cursor überfahren, und verfolgen dann gestrichelte horizontale und vertikale Referenzlinien durch den angehefteten Punkt — neue Geometrie an vorhandenen Punkten ausrichten, ganz ohne Konstruktionslinien.
 keywords: [Vector Pins, Objektfang-Verfolgung, Referenzlinien, Ausrichtungsverfolgung, Fangverfolgung CAD, Konstruktionslinien, kulmanlab]
 group: interface
 order: 2
 ---
 
-# Vector Pins
+# Objektfangspuren
 
-**Vector Pins** sind eine Zeichenhilfe, mit der Sie neue Geometrie an vorhandenen Punkten ausrichten, ohne Konstruktionslinien zu zeichnen. Überfahren Sie einen Fangpunkt eine halbe Sekunde lang, um ihn *anzuheften* — der Pin projiziert dann unsichtbare horizontale und vertikale Referenzlinien, und der Cursor rastet auf ihnen ein, sobald er in ihre Nähe kommt. Es ist das Äquivalent von KulmanLab CAD zur Objektfang-Verfolgung in Desktop-CAD-Anwendungen.
+**Objektfangspuren** sind eine Zeichenhilfe, mit der Sie neue Geometrie an vorhandenen Punkten ausrichten, ohne Konstruktionslinien zu zeichnen. Überfahren Sie einen Fangpunkt eine halbe Sekunde lang, um ihn *anzuheften* — der Pin projiziert dann unsichtbare horizontale und vertikale Referenzlinien, und der Cursor rastet auf ihnen ein, sobald er in ihre Nähe kommt.
 
-Die Funktion wird über den **Pins**-Schalter in der Kontrollleiste gesteuert (neben Grid, Snap und ANGL). Sie ist **standardmäßig aktiviert**, und die Einstellung bleibt über Sitzungen hinweg erhalten. Sie steht außerdem unter **Spurverfolgung** im Fenster [Zeichnungseinstellungen](../../commands/object-snap-settings/).
+Die Funktion wird über die Schaltfläche **Objektfangspuren** (`OTRACK`) in der Steuerleiste gesteuert. Sie ist **standardmäßig aktiviert**, und die Einstellung bleibt über Sitzungen hinweg erhalten. Sie steht außerdem unter **Spurverfolgung** im Fenster [Zeichnungseinstellungen](../../commands/object-snap-settings/).
 
 ## Einen Punkt anheften
 
 1. Starten Sie einen Befehl, der nach einem Punkt fragt — [Line](../../commands/line/), [Circle](../../commands/circle/), [Move](../../commands/move/) und so weiter.
 2. Bewegen Sie den Cursor über einen Fangpunkt vorhandener Geometrie — eine Endpunkt-, Mittelpunkt- oder Zentrumsmarkierung.
-3. **Halten Sie den Cursor 500 ms still.** Die Markierung wird zu einem grünen **Plus** — der Punkt ist jetzt angeheftet.
+3. **Halten Sie den Cursor 500 ms still.** Auf der Markierung erscheint ein grünes **Plus** — der Punkt ist jetzt angeheftet.
 4. Wiederholen Sie das, um beliebig viele Punkte anzuheften. Jeder Pin projiziert weiterhin seine Referenzlinien.
 
-Das Anheften funktioniert auch außerhalb eines Befehls: Das Überfahren eines **Griffs** einer ausgewählten Entität heftet ihn auf dieselbe Weise an.
+Das Anheften funktioniert auch außerhalb eines Befehls: Das Überfahren eines **Griffs** einer ausgewählten Entität heftet ihn auf dieselbe Weise an. Während eines Befehls muss zum Anheften der **Objektfang** eingeschaltet sein, denn er bringt den Cursor auf die Fangpunkte.
 
 ## Verfolgung entlang der Referenzlinien
 
@@ -42,16 +42,16 @@ Die eingerasteten Koordinaten werden direkt vom Pin übernommen, die Ausrichtung
 
 ## Fangpriorität
 
-Reguläre Geometriefänge — Endpunkt, Mittelpunkt, Zentrum, Schnittpunkt und die übrigen Objektfänge — haben **Vorrang** vor den Pin-Referenzlinien. Ist der Cursor näher an einem Punktfang als an einer Referenzlinie, gewinnt der Punktfang. Die Pin-Verfolgung füllt die Lücken zwischen der Geometrie, sie blockiert nie das Einrasten auf der Geometrie selbst.
+Geometriefänge — Endpunkt, Mittelpunkt, Zentrum, Schnittpunkt, Tangente und Lot — haben **Vorrang** vor den Pin-Referenzlinien. Ist der Cursor näher an einem Punktfang als an einer Referenzlinie, gewinnt der Punktfang. Die Pin-Verfolgung füllt die Lücken zwischen der Geometrie, sie blockiert nie das Einrasten auf der Geometrie selbst.
 
 ## Kombination mit der Winkelsperre
 
-Vector Pins arbeiten mit dem Winkelraster (dem **ANGL**-Schalter in der Kontrollleiste) zusammen. Wenn ein Befehl den Cursor auf einen Winkelraster-Strahl gesperrt hat:
+Die Objektfangspuren arbeiten mit dem Winkelraster (dem **ANGL**-Schalter in der Kontrollleiste) zusammen. Wenn ein Befehl den Cursor auf einen Winkelraster-Strahl gesperrt hat:
 
 - Der Cursor bleibt auf die gesperrte Richtung beschränkt.
 - Das Pin-Einrasten zielt dann auf die **Schnittpunkte des gesperrten Strahls mit den Pin-Referenzlinien** (nur vor dem Strahlursprung).
 
-Das beantwortet Fragen wie *„Wo kreuzt die 45°-Richtung von meinem letzten Punkt die Höhe des Zentrums jenes Kreises?"* — sperren Sie den Winkel, und der Cursor rastet im Kreuzungspunkt ein. Das Strahl-Einrasten funktioniert in jedem Befehl mit Winkelsperre: Line, Polyline, Arc, Circle, Move, Copy, Area, Leader und ViewportCopy.
+Das beantwortet Fragen wie *„Wo kreuzt die 45°-Richtung von meinem letzten Punkt die Höhe des Zentrums jenes Kreises?"* — sperren Sie den Winkel, und der Cursor rastet im Kreuzungspunkt ein. Das Strahl-Einrasten funktioniert in Befehlen mit Winkelsperre, etwa Line, Polyline, Arc, Circle, Move, Copy, Area, Leader und ViewportCopy.
 
 ## Lebenszyklus der Pins
 
@@ -60,8 +60,9 @@ Pins sind für die aktuelle Operation gedacht, nicht als dauerhafte Markierungen
 | Ereignis | Grund |
 |----------|-------|
 | Ein **neuer Befehl** startet | Jede Operation beginnt mit einem sauberen Satz an Referenzen |
+| Der laufende Befehl **endet** | Seine Referenzen werden nicht mehr gebraucht |
 | **Escape** gedrückt wird | Standardverhalten „alles abbrechen" |
-| Der **Pins**-Schalter ausgeschaltet wird | Das Abschalten der Funktion entfernt ihren Zustand |
+| Die **Objektfangspuren** werden ausgeschaltet | Das Abschalten der Funktion entfernt ihren Zustand |
 | Zwischen **Modell- und Papierbereich** gewechselt wird | Pin-Koordinaten gelten nur für einen Bereich |
 
 Innerhalb eines einzelnen Befehls können Sie anheften, zeichnen, erneut anheften und weitermachen — Pins überstehen jeden Klick eines Mehrpunktbefehls wie Polyline.
@@ -78,8 +79,8 @@ Eine Linie zeichnen, die direkt unterhalb des Zentrums eines Kreises beginnt:
 
 ## Hinweise
 
-- Das 500-ms-Überfahren funktioniert auf jeder Fangmarkierung, die der Cursor erreichen kann — auch auf Fangpunkten, die mitten im Befehl erscheinen.
-- Das Überfahren eines bereits angehefteten Punkts bewirkt nichts; es gibt kein Lösen durch Überfahren. Löschen Sie Pins mit **Escape** oder durch Ausschalten von **Pins**.
+- Das 500-ms-Überfahren funktioniert auf den Fangpunkten der Geometrie, etwa End-, Mittel- und Zentrumspunkten — auch bei mitten im Befehl gezeichneten. Es heftet keine Schnittpunkt-, Tangenten-, Lot-, Nächster- oder Rasterfänge an.
+- Das Überfahren eines bereits angehefteten Punkts bewirkt nichts; es gibt kein Lösen durch Überfahren. Löschen Sie Pins mit **Escape** oder durch Ausschalten der **Objektfangspuren**.
 - Die Fangdistanz für Referenzlinien beträgt dieselben 12 Bildschirmpixel wie beim regulären Punktfang, das Verhalten fühlt sich also bei jeder Zoomstufe gleich an.
-- Angeheftete Punkte werden anstelle ihrer regulären Fangmarkierungen als grüne Pluszeichen dargestellt, sodass ein Pin sichtbar bleibt und nicht von einem gefüllten Quadrat verdeckt wird.
+- Angeheftete Punkte werden mit grünen Pluszeichen markiert. Ruht der Cursor auf einem, erscheint das Fangquadrat um das Plus.
 - Ist der Fang **Verlängerung** an, setzt sich eine gerade Linie, die in einem angehefteten Punkt endet, darüber hinaus als gepunktete Verlängerung fort, der der Cursor folgen kann.

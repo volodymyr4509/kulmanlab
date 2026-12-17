@@ -22,7 +22,6 @@ Benvenuto nel riferimento comandi di **KulmanLab CAD**. [KulmanLab CAD](https://
 | [Arc](./commands/arc/) | Traccia un arco attraverso tre punti, o a partire da inizio, centro, fine, angolo, lunghezza, direzione o raggio |
 | [Ellipse](./commands/ellipse/) | Traccia un'ellisse per centro e due assi |
 | [Hatch](./commands/hatch/) | Riempie la regione che circonda un punto cliccato con un motivo |
-| [Text](./commands/text/) | Posiziona un'etichetta di testo sulla lavagna |
 | [Spline CV](./commands/spline-cv/) | Traccia una spline posizionando vertici di controllo |
 | [Spline Fit](./commands/spline-fit/) | Traccia una spline che passa per i punti cliccati |
 | [Point](./commands/point/) | Posiziona punti in posizioni cliccate o digitate |
@@ -58,6 +57,7 @@ Benvenuto nel riferimento comandi di **KulmanLab CAD**. [KulmanLab CAD](https://
 
 | Comando | Cosa fa |
 |---------|---------|
+| [Text](./commands/text/) | Posiziona un'etichetta di testo sulla lavagna |
 | [Leader](./commands/leader/) | Traccia un'annotazione multilinea guida con punta di freccia e testo |
 | [LeaderAdd](./commands/leader-add/) | Aggiunge un braccio aggiuntivo a una linea guida multipla esistente |
 | [LeaderRemove](./commands/leader-remove/) | Rimuove un braccio da una linea guida multipla esistente |
@@ -65,7 +65,7 @@ Benvenuto nel riferimento comandi di **KulmanLab CAD**. [KulmanLab CAD](https://
 | [Dimension Aligned](./commands/dim-aligned/) | Aggiunge una quota allineata a due punti |
 | [Dimension Continue](./commands/dim-continue/) | Concatena una nuova quota dall'ultima |
 | [Dimension Radius](./commands/dim-radius/) | Aggiunge una quota di raggio a un cerchio o arco |
-| [Dimension Diameter](./commands/dim-diameter/) | Aggiunge una quota di diametro a un cerchio |
+| [Dimension Diameter](./commands/dim-diameter/) | Aggiunge una quota di diametro a un cerchio o arco |
 | [Dimension Angular](./commands/dim-angular/) | Aggiunge una quota angolare a due linee, un arco o un cerchio |
 
 ## Livello
@@ -77,6 +77,9 @@ Benvenuto nel riferimento comandi di **KulmanLab CAD**. [KulmanLab CAD](https://
 | [LayerMatch](./commands/layer-match/) | Riassegna le entità selezionate al livello di un'entità sorgente |
 | [LayerIsolate](./commands/layer-isolate/) | Congela tutti i livelli tranne quelli delle entità selezionate |
 | [LayerUnfreezeAll](./commands/layer-unfreeze-all/) | Scongela tutti i livelli in un solo passaggio |
+| [Isolate](./commands/isolate/) | Nasconde tutto tranne gli oggetti che scegli |
+| [Hide](./commands/hide/) | Nasconde gli oggetti che scegli |
+| [Unisolate](./commands/unisolate/) | Mostra di nuovo tutto ciò che Isolate e Hide hanno nascosto |
 
 ## Tavole
 
@@ -103,6 +106,7 @@ Benvenuto nel riferimento comandi di **KulmanLab CAD**. [KulmanLab CAD](https://
 | [Fit](./commands/fit/) | Adatta tutte le entità nella finestra di visualizzazione |
 | [Object Snap Settings](./commands/object-snap-settings/) | Impostazioni disegno: snap ad oggetto, puntamento, griglia e input in un'unica finestra |
 | [Options](./commands/options/) | Tema, colore di risalto, lingua e unità DXF |
+| [Help](./commands/help/) | Indirizzo di contatto e dettagli tecnici necessari per segnalare un bug |
 
 ## Misura
 
@@ -145,7 +149,7 @@ Se l'applicazione si blocca ad ogni avvio (ad esempio dopo aver lavorato con coo
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Questo elimina tutto dal database locale del browser e avvia un nuovo disegno vuoto. Il parametro `?resetKulmanLocalStorage` si rimuove automaticamente dall'URL. Usalo come ultima risorsa quando [Wipe Storage](./commands/wipestorage/) non è accessibile perché l'applicazione non si carica del tutto.
+Questo elimina tutto dal database locale del browser e apre il disegno di esempio con cui parte l'applicazione. Il parametro `?resetKulmanLocalStorage` si rimuove automaticamente dall'URL. Usalo come ultima risorsa quando [Wipe Storage](./commands/wipestorage/) non è accessibile perché l'applicazione non si carica del tutto.
 
 ## Come funzionano i comandi
 
@@ -162,8 +166,8 @@ I comandi digitati accettano anche gli alias brevi standard, come `L` per Line, 
 Diversi comandi di modifica (Move, Copy, Rotate, Mirror, Scale, Delete) condividono lo stesso comportamento di selezione:
 
 - **Clicca** su un'entità per selezionarla o deselezionarla.
-- **Trascina verso destra** (da sinistra a destra) per la selezione rigorosa — vengono selezionate solo le entità completamente all'interno del riquadro.
-- **Trascina verso sinistra** (da destra a sinistra) per la selezione incrociata — viene selezionata qualsiasi entità che interseca il riquadro.
+- **Riquadro verso destra** (clicca un punto vuoto, spostati da sinistra a destra e clicca di nuovo) per la selezione rigorosa — vengono selezionate solo le entità completamente all'interno del riquadro.
+- **Riquadro verso sinistra** (da destra a sinistra) per la selezione incrociata — viene selezionata qualsiasi entità che interseca il riquadro.
 - Premi **Invio** o **Spazio** per confermare la selezione e passare al passaggio successivo.
 
 Senza comandi in corso puoi anche selezionare con il **lazo**: premi su un punto vuoto e trascina attorno a ciò che vuoi. Tracciato in senso orario prende solo ciò che sta interamente dentro; in senso antiorario anche ciò che tocca. È disattivato per impostazione predefinita: attivalo con l’interruttore **Lasso** nella barra di controllo.

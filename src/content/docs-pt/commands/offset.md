@@ -41,7 +41,7 @@ Após cada posicionamento o comando retorna à etapa 3 na **mesma distância**, 
 | **Círculo** | Círculo concêntrico; clic fora → raio maior, dentro → raio menor |
 | **Arco** | Arco concêntrico em novo raio; mesma extensão angular preservada |
 | **Elipse** | Ambos os semi-eixos aumentados ou diminuídos pela mesma distância |
-| **Polilinha** | Cada segmento deslocado independentemente; segmentos de offset adjacentes são unidos nas esquinas |
+| **Polilinha** | Cada segmento deslocado independentemente; segmentos de offset adjacentes são unidos nas esquinas. Onde a polilinha é mais estreita que a distância, o resultado pode sair em várias partes, ou nem sair |
 | **Spline** | Curva paralela à original na distância do offset |
 
 Para **Círculo**, **Arco** e **Elipse**: se o offset interno reduziria qualquer raio ou semi-eixo a zero ou abaixo, o offset não é aplicado.

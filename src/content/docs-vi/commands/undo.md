@@ -22,12 +22,12 @@ Mỗi lần gọi đảo ngược một hành động đã ghi. Gọi nhiều l�
 | Chi tiết | Giá trị |
 |---------|--------|
 | Bước theo tệp | Tối đa **20** |
-| Bộ lưu trữ | Trình duyệt (IndexedDB / localStorage), theo tên tệp |
+| Bộ lưu trữ | Trình duyệt (IndexedDB), theo tên tệp |
 | Tồn tại qua tải lại trang | Có — lịch sử được khôi phục khi bạn mở lại tệp |
 | Hành động mới sau hoàn tác | Xóa tất cả mục làm lại trước vị trí hiện tại |
 | Mục cũ nhất khi đầy | Bị xóa để nhường chỗ cho thay đổi mới nhất |
 
-Mọi thay đổi thực thể đều được ghi: vẽ mới, xóa, chỉnh điểm kéo, Move, Rotate, Scale, Mirror, Trim, Extend và Offset đều tạo mục lịch sử.
+Mọi thay đổi thực thể đều được ghi: vẽ mới, xóa, chỉnh điểm kéo, Move, Rotate, Scale, Mirror, Trim, Extend và Offset đều tạo mục lịch sử. Thay đổi layout và viewport của chúng cũng được ghi; thay đổi lớp, kiểu đường và kiểu thì không.
 
 ## Undo vs Redo
 

@@ -97,4 +97,4 @@ Když je textový editor otevřený, platí jeho vlastní klávesy — viz [Text
 
 ## Kompatibilita s DXF
 
-KulmanLab čte a zapisuje objekty `MLEADER` a jejich pojmenované záznamy `MLEADERSTYLE`. Šipky, ramena, geometrie zalomení, obsah a formátování textu, uchycení, otočení, rámeček i přidružený styl se zachovávají tam, kde to DXF podporuje.
+KulmanLab čte a zapisuje objekty `MULTILEADER` a pojmenované záznamy `MLEADERSTYLE`. Šipky, ramena, geometrie zalomení, obsah a formátování textu, uchycení, otočení a rámeček se zachovávají tam, kde to DXF podporuje. Odkaz není navázán na pojmenovaný styl: exportované odkazy se odvolávají na `Standard`.

@@ -29,12 +29,12 @@ Las longitudes y los ángulos se escriben como los escribe el [DimensionStyle](.
 
 Un clic dentro de una zona cerrada la rellena y pone su área y su perímetro en la solicitud y el historial. La región se halla como la halla [Hatch](../hatch/): líneas sueltas que se encuentran extremo con extremo cierran una zona igual que una polilínea, y todo lo cerrado en su interior se deja fuera como isla — su borde cuenta en el perímetro y su área se resta.
 
-El área es un número simple de unidades de dibujo cuadradas — los pies y las pulgadas no pueden escribir un área — mientras que el perímetro sigue el formato de unidades. Haz clic dentro de otra zona para medirla. Si nada cerrado rodea el punto, el terminal dice por qué, con los mismos mensajes que Hatch: no boundary found, point is not enclosed o boundary is open.
+El área es un número simple de unidades de dibujo cuadradas — los pies y las pulgadas no pueden escribir un área — mientras que el perímetro sigue el formato de unidades. Haz clic dentro de otra zona para medirla. Si nada cerrado rodea el punto, el terminal dice por qué, con los mismos mensajes que Hatch: no hay contorno, el punto no está dentro de un área cerrada, el contorno está abierto o es demasiado complejo.
 
 ## Conviene saber
 
-- Mide respecto a líneas, arcos, círculos, elipses, polilíneas y splines; las longitudes y las áreas son exactas, también para elipses y splines.
-- Se ignoran los objetos de capas congeladas; se miden los de capas bloqueadas.
+- Mide respecto a líneas, arcos, círculos, elipses, polilíneas y splines, incluidas las que están dentro de referencias a bloque; las longitudes y las áreas son exactas, también para elipses y splines.
+- Se ignoran los objetos de capas congeladas y los ocultos con [Isolate](../isolate/) o [Hide](../hide/); se miden los de capas bloqueadas.
 - En un dibujo grande solo mira lo que está cerca del cursor, así que sigue siendo ágil.
 
 ---

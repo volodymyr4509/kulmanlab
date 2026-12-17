@@ -23,12 +23,12 @@ Kila mwito hubatilisha kitendo kimoja kilichorekodiwa. Iita mara kwa mara kusoge
 | Maelezo | Thamani |
 |---------|---------|
 | Hatua kwa kila faili | Hadi **20** |
-| Uhifadhi | Kivinjari (IndexedDB / localStorage), kwa kila jina la faili |
+| Hifadhi | Kivinjari (IndexedDB), kwa kila jina la faili |
 | Husalia baada ya kupakia upya ukurasa | Ndiyo — historia inarejeshwa unapofungua tena faili |
 | Kitendo kipya baada ya kufuta | Hufuta maingizo yote ya redo mbele ya nafasi ya sasa |
 | Ingizo kongwe likiwa rafu imejaa | Hudondoshwa kutoa nafasi kwa mabadiliko mapya zaidi |
 
-Kila mabadiliko ya kipande hurekodiwa: kuchora vipande vipya, kufuta vipande, uhariri wa vishiko vya nukta za mwisho, kutumia Move, Rotate, Scale, Mirror, Trim, Extend, na Offset vyote huunda maingizo ya historia.
+Kila badiliko la kitu hurekodiwa: kuchora vitu vipya, kufuta vitu, kuhariri ncha kwa vishiko, kutumia Move, Rotate, Scale, Mirror, Trim, Extend na Offset vyote huunda maingizo ya historia. Mabadiliko ya mipangilio na madirisha yake hurekodiwa pia; mabadiliko ya tabaka, aina za mistari na mitindo hayarekodiwi.
 
 ## Undo dhidi ya Redo
 

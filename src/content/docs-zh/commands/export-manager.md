@@ -30,11 +30,12 @@ Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text �
 - **一份选择同时用于两种格式。**无论点击**导出 JSON** 还是**导出 DXF**，取消勾选的内容都会被排除。
 - **列表表头的复选框**可勾选或取消勾选整个列表。
 - **数量是一次快照。**它在弹窗打开时统计。关闭后重新打开即可刷新。
+- **Entity 列表只涵盖模型空间。** 它只统计和筛选模型空间对象。绘制在布局上或块定义内部的内容无论复选框如何都会写入文件。
 - **不会删除任何东西。**取消勾选只影响导出的文件，图纸本身原封不动。
 
 **Linear Dimensions** 涵盖线性、对齐和连续标注：同一种实体类型，由三条不同的命令创建。半径、直径和角度标注各占一行。
 
-要做切割文件，取消勾选 Text、各标注行、Leaders 和 Hatches，**导出 DXF** 便只给你切割几何图形，别无其他——参见[为激光切割准备 DXF](/zh/blog/prepare-dxf-for-laser-cutting/)。
+要做切割文件，取消勾选 Text、各标注行、Leaders 和 Hatches，**导出 DXF** 模型空间便只剩切割几何图形——参见[为激光切割准备 DXF](/zh/blog/prepare-dxf-for-laser-cutting/)。
 
 ## 选择格式
 
@@ -59,6 +60,7 @@ Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text �
 - Leaders（多重引线）
 - Hatches，包括其图案、比例、角度和原点
 - Layers 和 Linetypes
+- 带视口的布局，以及文字、引线和标注样式
 - 实体填充和块参照，以及它们所绘制的块
 
 ### DXF 导出

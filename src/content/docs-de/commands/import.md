@@ -35,7 +35,7 @@ KulmanLab analysiert die folgenden DXF-Entitätstypen:
 | Kreis | `CIRCLE` | |
 | Bogen | `ARC` | |
 | Ellipse | `ELLIPSE` | |
-| Polylinie | `LWPOLYLINE` | |
+| Polylinie | `LWPOLYLINE`, `POLYLINE` | Polygon- und Vielflächennetze werden übersprungen |
 | Spline | `SPLINE` | |
 | Punkt | `POINT` | |
 | Text | `TEXT`, `MTEXT` | |
@@ -46,7 +46,7 @@ KulmanLab analysiert die folgenden DXF-Entitätstypen:
 | Block Reference | `INSERT` | Gezeichnet, wie die Datei sie gespeichert hat: Attributwerte sichtbar, vom Zustand eines dynamischen Blocks ausgeblendete Entitäten weggelassen |
 | Solid | `SOLID` | Flache Füllung mit drei oder vier Ecken, etwa die schwarzen Felder eines Maßstabsbalkens |
 
-Layerdefinitionen und Linientyptabellen werden ebenfalls aus der DXF-Datei importiert, sofern vorhanden.
+Layerdefinitionen, Linientyptabellen sowie Text-, Führungslinien- und Bemaßungsstile werden ebenfalls aus der DXF-Datei importiert, sofern vorhanden.
 
 Auch Layouts werden übernommen, jedes mit eigenem Papierformat, eigenen Ansichtsfenstern und Entitäten, und ihre Tabs öffnen sich in der Reihenfolge der Datei. Was auf einem Layout gezeichnet ist — ein Schriftfeld, ein Rahmen, Notizen —, bleibt auf diesem Layout, statt im Modellbereich zu landen.
 
@@ -60,7 +60,7 @@ Die Zeichnung wird nach dem Import automatisch im Browser-Speicher (IndexedDB) g
 
 ## Was mit der aktuellen Zeichnung passiert
 
-Beim Import wird die aktuelle Zeichenfläche ersetzt. Es gibt keine Zusammenführung oder Ergänzung. Wenn Sie nicht gespeicherte Änderungen haben, [exportieren](../export-manager/) Sie die aktuelle Zeichnung zuerst.
+Beim Import wird die aktuelle Zeichenfläche ersetzt. Es gibt keine Zusammenführung oder Ergänzung. Die zuvor geöffnete Zeichnung ist bereits im Browser-Speicher gesichert und kann über den [File Manager](../file-manager/) wieder geöffnet werden.
 
 ## Beim Start
 

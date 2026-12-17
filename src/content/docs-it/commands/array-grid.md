@@ -77,7 +77,7 @@ Le nuove copie vengono aggiunte al disegno e il comando termina — la selezione
 | | Array Grid | Copy |
 |---|-----------|------|
 | Selezione punti | Nessuna — righe, colonne e spaziatura sono digitate | Punto base e destinazione sono cliccati (o digitati) |
-| Copie create | Righe × colonne − 1 | Esattamente 1 per operazione di copia |
+| Copie create | Righe × colonne − 1 | Un gruppo per ogni destinazione scelta |
 | Disposizione | Griglia rettangolare regolare | Ovunque, a qualsiasi sfasamento |
 | Ideale per | Ripetere un'unità in un motivo regolare (fori, piastrelle, fissaggi) | Un singolo duplicato in una posizione arbitraria |
 

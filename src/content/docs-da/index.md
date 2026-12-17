@@ -22,7 +22,6 @@ Velkommen til **KulmanLab CAD**s kommandoreference. [KulmanLab CAD](https://kulm
 | [Arc](./commands/arc/) | Tegn en bue gennem tre punkter, eller ud fra start, centrum, slut, vinkel, længde, retning eller radius |
 | [Ellipse](./commands/ellipse/) | Tegn en ellipse med centrum og to akser |
 | [Hatch](./commands/hatch/) | Udfyld området omkring et klikket punkt med et mønster |
-| [Text](./commands/text/) | Placér en tekstetiket på lærredet |
 | [Spline CV](./commands/spline-cv/) | Tegn en spline ved at placere kontrolpunkter |
 | [Spline Fit](./commands/spline-fit/) | Tegn en spline der går gennem klikkede punkter |
 | [Point](./commands/point/) | Placér punkter ved klikkede eller indtastede positioner |
@@ -58,6 +57,7 @@ Velkommen til **KulmanLab CAD**s kommandoreference. [KulmanLab CAD](https://kulm
 
 | Kommando | Hvad den gør |
 |---------|-------------|
+| [Text](./commands/text/) | Placér en tekstetiket på lærredet |
 | [Leader](./commands/leader/) | Tegn en multileader-annotation med pilespids og tekst |
 | [LeaderAdd](./commands/leader-add/) | Tilføj en ekstra arm på en eksisterende multileader |
 | [LeaderRemove](./commands/leader-remove/) | Fjern en arm fra en eksisterende multileader |
@@ -65,7 +65,7 @@ Velkommen til **KulmanLab CAD**s kommandoreference. [KulmanLab CAD](https://kulm
 | [Dimension Aligned](./commands/dim-aligned/) | Tilføj et mål justeret mod to punkter |
 | [Dimension Continue](./commands/dim-continue/) | Kæd et nyt mål fra det forrige |
 | [Dimension Radius](./commands/dim-radius/) | Tilføj et radiusmål på en cirkel eller bue |
-| [Dimension Diameter](./commands/dim-diameter/) | Tilføj et diametermål på en cirkel |
+| [Dimension Diameter](./commands/dim-diameter/) | Tilføj et diametermål på en cirkel eller bue |
 | [Dimension Angular](./commands/dim-angular/) | Tilføj et vinkelmål på to linjer, en bue eller en cirkel |
 
 ## Lag
@@ -77,6 +77,9 @@ Velkommen til **KulmanLab CAD**s kommandoreference. [KulmanLab CAD](https://kulm
 | [LayerMatch](./commands/layer-match/) | Tildel markerede entiteter på ny til laget for en kildeentitet |
 | [LayerIsolate](./commands/layer-isolate/) | Frys alle lag undtagen de markerede entiteters |
 | [LayerUnfreezeAll](./commands/layer-unfreeze-all/) | Fjern frysning af alle lag i ét trin |
+| [Isolate](./commands/isolate/) | Skjul alt undtagen de objekter, du vælger |
+| [Hide](./commands/hide/) | Skjul de objekter, du vælger |
+| [Unisolate](./commands/unisolate/) | Vis alt det, Isolate og Hide har gemt væk |
 
 ## Layouts
 
@@ -103,6 +106,7 @@ Velkommen til **KulmanLab CAD**s kommandoreference. [KulmanLab CAD](https://kulm
 | [Fit](./commands/fit/) | Tilpas alle entiteter til viewporten |
 | [Object Snap Settings](./commands/object-snap-settings/) | Tegneindstillinger: objektsnap, sporing, gitter og input i ét vindue |
 | [Options](./commands/options/) | Tema, accentfarve, sprog og DXF-enhed |
+| [Help](./commands/help/) | Kontaktadresse og de tekniske oplysninger, en fejlrapport kræver |
 
 ## Mål
 
@@ -145,7 +149,7 @@ Hvis appen går ned ved hver opstart (for eksempel efter at have arbejdet med ek
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Dette sletter alt fra browserens lokale database og starter en ny, tom tegning. Parameteren `?resetKulmanLocalStorage` fjerner sig selv fra URL'en automatisk. Brug dette som en sidste udvej, når [WipeStorage](./commands/wipestorage/) er utilgængelig, fordi appen slet ikke indlæser.
+Dette sletter alt fra browserens lokale database og åbner eksempeltegningen, som appen starter med. Parameteren `?resetKulmanLocalStorage` fjerner sig selv fra URL'en automatisk. Brug dette som en sidste udvej, når [WipeStorage](./commands/wipestorage/) er utilgængelig, fordi appen slet ikke indlæser.
 
 ## Sådan fungerer kommandoer
 
@@ -162,8 +166,8 @@ Indtastede kommandoer accepterer også de gængse korte aliasser, som `L` for Li
 Flere redigeringskommandoer (Move, Copy, Rotate, Mirror, Scale, Delete) deler samme markeringsadfærd:
 
 - **Klik** på en entitet for at vælge eller fravælge den.
-- **Træk mod højre** (venstre til højre) for streng markering — kun entiteter helt inde i boksen bliver valgt.
-- **Træk mod venstre** (højre til venstre) for krydsningsmarkering — enhver entitet der krydser boksen bliver valgt.
+- **Boks mod højre** (klik på et tomt sted, flyt fra venstre mod højre og klik igen) for streng markering — kun entiteter helt inde i boksen bliver valgt.
+- **Boks mod venstre** (højre til venstre) for krydsningsmarkering — enhver entitet der krydser boksen bliver valgt.
 - Tryk **Enter** eller **Space** for at bekræfte markeringen og gå videre til næste trin.
 
 Når ingen kommando kører, kan du også vælge med **lasso**: tryk på et tomt sted og træk rundt om det, du vil have. Tegnet med uret tager den kun det, der ligger helt indenfor; mod uret tager den også det, den rører. Den er slået fra som standard: slå den til med knappen **Lasso** i kontrollinjen.

@@ -39,19 +39,19 @@ Preview mai fatalwa mai rai na abubuwan da aka juya yana bin kusurwar mai nuni b
 
 **Kusurwa da aka rubuta** — rubuta lamba (a digiri) a kowane lokaci bayan an sanya tabon tushe. Preview yana snap zuwa kusurwar da aka rubuta yayin da kake ci gaba da daidaitawa kafin danna Enter.
 
-**Kusurwa ta danna** — idan babu ƙima da aka rubuta, dannawa yana saita kusurwar daidai da `atan2(cursorY − baseY, cursorX − baseX)` — shugabancin daga tabon tushe zuwa dannawa, a digiri.
+**Kusurwa ta danna** — idan babu ƙima da aka rubuta, dannawa yana saita kusurwar daidai da `atan2(cursorY − baseY, cursorX − baseX)` — shugabancin daga tabon tushe zuwa dannawa, a digiri. Kibiya da ke kusa da alkiblar bin kusurwa tana manne a wannan kusurwar.
 
 | Maɓalli | Aiki |
 |-----|--------|
 | `0`–`9`, `.` | Ƙara lamba zuwa ƙimar kusurwar |
 | `-` | Kusurwa mara kyau (haruf na farko kaɗai) |
-| `K` | Sauya yanayin Copy (kafin rubuta wani lamba) |
+| `K` | Sauya yanayin Copy |
 | `Backspace` | Share tsohon harafi na ƙarshe da aka rubuta |
 | `Enter` | Yi amfani da juyawa a kusurwar da aka rubuta |
 
 ## Juya kwafi
 
-Danna **K** a tambayar kusurwa — kafin rubuta wani lamba — don sauya yanayin **Kwafi**, irin salon zaɓi na cikin layi ɗaya wanda zaɓin Baka na [Polyline](../polyline/) ke amfani da shi. Tambayar tana nuna yanayin yanzu a matsayin `[Kwafi=kunne]` / `[Kwafi=kashe]`, kuma sake danna **K** yana mayar da shi.
+Danna **K** a tambayar kusurwa — kafin ko bayan rubuta kusurwar —  don sauya yanayin **Kwafi**, irin salon zaɓi na cikin layi ɗaya wanda zaɓin Baka na [Polyline](../polyline/) ke amfani da shi. Tambayar tana nuna yanayin yanzu a matsayin `[Kwafi=kunne]` / `[Kwafi=kashe]`, kuma sake danna **K** yana mayar da shi.
 
 Idan an kunna Copy, yin amfani da juyawa yana barin zaɓin asali ba tare da canzawa a wurinsa ba kuma a maimako yana ƙara sabbin kwafi, waɗanda aka juya na kowane abu da aka zaɓa. Idan an kashe Copy (tsohuwar), zaɓin yana juyawa a wurinsa kamar yadda aka saba.
 
@@ -71,7 +71,7 @@ Kusurwoyi suna bin **ka'idar DXF**:
 | `Enter` / `Space` | Tabbatar da zaɓi |
 | `0`–`9`, `.`, `-` | Fara shigar da daidaitawar X (mataki na tabon tushe), ko ƙimar kusurwa (mataki na kusurwa) |
 | `,` | Kulle X ka koma shigar da Y (mataki na tabon tushe) |
-| `K` | Sauya yanayin Copy (mataki na kusurwa, kafin rubuta wani lamba) |
+| `K` | Sauya yanayin Copy (mataki na kusurwa) |
 | `Backspace` | Share tsohon harafi na ƙarshe da aka rubuta |
 | `Enter` | Tabbatar da daidaitawa ko yin amfani da juyawa |
 | `Escape` | Soke ka sake saita |

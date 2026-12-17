@@ -30,11 +30,12 @@ Jerin **Salo** yana da layuka uku: salon rubutu, salon leader da salon aunawa. C
 - **Zaɓi ɗaya yana yi wa tsari biyun aiki.** Abin da ka cire wa alama ana barinsa ko ka danna **Fitar da JSON** ko **Fitar da DXF**.
 - **Akwatin zaɓi a kan taken jerin** yana sa ko cire alama ga dukkan jerin.
 - **Adadin hoto ne na lokaci ɗaya.** Ana ɗauka lokacin buɗe taga. Rufe ka sake buɗewa domin sabuntawa.
+- **Jerin Entity ya shafi model space ne.** Yana ƙirga kuma yana tace abubuwan model space kawai. Duk abin da aka zana a layout, ko cikin ma'anar block, yana shiga fayil ɗin ko me aka yi wa alama.
 - **Ba a share komai ba.** Cire alama tana tsara fayil ɗin da aka fitar kawai; zanen kansa bai canza ba.
 
 **Linear Dimensions** ya haɗa da ma'aunin madaidaici, na jeri da na ci gaba: nau'i ɗaya da umarni uku daban-daban ke ƙirƙira. Radius, diamita da kusurwa kowanne yana da layinsa.
 
-Domin fayil ɗin yankewa, cire alamar Text, layukan ma'auni, Leaders da Hatches sannan ka danna **Fitar da DXF** — duba [shirya DXF domin yankewa da laser](/ha/blog/prepare-dxf-for-laser-cutting/).
+Domin fayil ɗin yankewa, cire alamar Text, layukan ma'auni, Leaders da Hatches sannan ka danna **Fitar da DXF**, geometry na yankewa kaɗai zai rage a model space —  duba [shirya DXF domin yankewa da laser](/ha/blog/prepare-dxf-for-laser-cutting/).
 
 ## Zaɓen tsari
 
@@ -59,6 +60,7 @@ Kowane nau'in entity yana ciki:
 - Leaders (multileaders)
 - Hatches, ciki har da pattern, scale, angle, da origin nasu
 - Layers da Linetypes
+- Layout-layout da tagogin kallonsu, da salon rubutu, na jagora da na aunawa
 - Solids da block references, tare da blocks da suke zanawa
 
 ### Fitar da DXF

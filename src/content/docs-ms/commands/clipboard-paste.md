@@ -27,6 +27,7 @@ Pratonton ditambat oleh **titik rujukan** salinan — sudut kiri bawah sempadan 
 | **Peralihan** | Entiti dianjak sebanyak kursor − titik rujukan |
 | **Gabungan lapisan** | Setiap lapisan yang dirujuk tetapi tiada dalam lukisan destinasi ditambah mengikut nama |
 | **Gabungan jenis garisan** | Setiap jenis garisan yang dirujuk tetapi tiada dalam lukisan destinasi ditambah mengikut nama |
+| **Gabungan blok** | Sebarang definisi blok yang tiada dalam lukisan destinasi ditambah mengikut nama; jika nama itu sudah ada, definisi lukisan itu sendiri digunakan |
 | **Pilihan** | Pilihan terdahulu dikosongkan dan entiti yang ditampal menjadi pilihan |
 
 ### Gabungan lapisan dan jenis garisan

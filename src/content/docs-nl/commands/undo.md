@@ -23,12 +23,12 @@ Elke aanroep draait één vastgelegde actie terug. Roep het herhaaldelijk aan om
 | Detail | Waarde |
 |--------|-------|
 | Stappen per bestand | Tot **20** |
-| Opslag | Browser (IndexedDB / localStorage), per bestandsnaam |
+| Opslag | Browser (IndexedDB), per bestandsnaam |
 | Blijft behouden bij herladen | Ja — de geschiedenis wordt hersteld wanneer u het bestand opnieuw opent |
 | Nieuwe actie na undo | Wist alle redo-items vóór de huidige positie |
 | Oudste item wanneer vol | Verwijderd om ruimte te maken voor de nieuwste wijziging |
 
-Elke entiteitsmutatie wordt vastgelegd: het tekenen van nieuwe entiteiten, het verwijderen van entiteiten, het grip-bewerken van eindpunten, en het toepassen van Move, Rotate, Scale, Mirror, Trim, Extend en Offset creëren allemaal geschiedenisitems.
+Elke entiteitsmutatie wordt vastgelegd: het tekenen van nieuwe entiteiten, het verwijderen van entiteiten, het grip-bewerken van eindpunten, en het toepassen van Move, Rotate, Scale, Mirror, Trim, Extend en Offset creëren allemaal geschiedenisitems. Wijzigingen aan lay-outs en hun vensters worden ook vastgelegd; wijzigingen aan lagen, lijntypen en stijlen niet.
 
 ## Undo vs Redo
 

@@ -48,8 +48,8 @@ Een boogsegment van een polylijn wordt nooit geselecteerd voor afschuinen — al
 
 ## Wat het commando maakt
 
-- Het eindpunt (of polylijnhoekpunt) van de eerste entiteit dat het dichtst bij de kruising ligt, wordt verplaatst naar punt **T1**, gelegen op afstand d1 langs de eerste entiteit vanaf de kruising.
-- Het eindpunt (of polylijnhoekpunt) van de tweede entiteit dat het dichtst bij de kruising ligt, wordt verplaatst naar punt **T2**, gelegen op afstand d2 langs de tweede entiteit vanaf de kruising.
+- Het eindpunt (of polylijnhoekpunt) van de eerste entiteit aan de andere kant van het snijpunt dan uw klik — het dichtstbijzijnde als de entiteiten elkaar niet kruisen — wordt verplaatst naar punt **T1**, gelegen op afstand d1 langs de eerste entiteit vanaf de kruising.
+- Het eindpunt (of polylijnhoekpunt) van de tweede entiteit, op dezelfde manier gekozen, wordt verplaatst naar punt **T2**, gelegen op afstand d2 langs de tweede entiteit vanaf de kruising.
 - Een nieuwe Line-entiteit wordt ingevoegd van **T1** naar **T2**.
 
 De ingevoegde lijn erft de huidige instellingen voor lijndikte, kleur, laag en lijntype.
@@ -60,7 +60,7 @@ De ingevoegde lijn erft de huidige instellingen voor lijndikte, kleur, laag en l
 |-----|--------|
 | `0`–`9`, `.` | Cijfer toevoegen aan de huidige afstandswaarde |
 | `Backspace` | Verwijder laatst getypte teken |
-| `Enter` | Bevestig de getypte afstand en ga verder |
+| `Enter` / `Space` | Bevestig de getypte afstand en ga verder |
 | `Escape` | Annuleer en reset |
 
 ## Ondersteunde entiteiten

@@ -44,7 +44,7 @@ Klik entitet → tryk Delete-tasten → færdig
 
 ## Gendanne slettede entiteter
 
-Slettelser kan fortrydes med [Undo](../undo/)-kommandoen (skriv `FortrydHandling` eller brug værktøjslinjeknappen). Op til **20 trin** kan fortrydes pr. fil, og historikken bevares på tværs af sideindlæsninger. Hvis du har overskredet 20 slettelser uden at gemme, kan tidligere slettelser ikke gendannes.
+Slettelser kan fortrydes med [Undo](../undo/)-kommandoen (skriv `FortrydHandling` eller brug værktøjslinjeknappen). Op til **20 trin** kan fortrydes pr. fil, og historikken bevares på tværs af sideindlæsninger. En sletning, der ligger mere end 20 ændringer tilbage, kan ikke gendannes med Undo.
 
 ## Understøttede entiteter
 

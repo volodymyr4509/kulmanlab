@@ -12,7 +12,7 @@ Umarnin `NarkarDukaMatakai` yana wanke tutar daskarewa a **kowace layer** a zane
 
 ## Amfani
 
-Rubuta `NarkarDukaMatakai` a tashar umarni ko danna maɓallin kayan aiki na **Unfreeze All** (alamar rana). Dukkan layers masu daskarewa suna bayyana nan take.
+Rubuta `NarkarDukaMatakai` a tashar umarni ko danna maɓallin kayan aiki na **Narkar duka matakai** (alamar rana). Dukkan layers masu daskarewa suna bayyana nan take.
 
 ## Yaushe za a yi amfani
 

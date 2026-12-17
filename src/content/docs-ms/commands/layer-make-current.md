@@ -12,7 +12,7 @@ Arahan `LapisanJadikanSemasa` menetapkan **lapisan lukisan semasa** kepada lapis
 
 ## Penggunaan
 
-1. Taip `LapisanJadikanSemasa` dalam terminal atau klik butang bar alat **Make Current** (ikon penitis mata).
+1. Taip `LapisanJadikanSemasa` dalam terminal atau klik butang **Jadikan lapisan semasa** (ikon timbunan lapisan bertanda) dalam panel Layer.
 2. **Klik mana-mana entiti** pada kanvas.
 3. Lapisan semasa dikemas kini untuk sepadan dengan lapisan entiti tersebut. Arahan selesai serta-merta.
 

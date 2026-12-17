@@ -106,6 +106,8 @@ Kéo một điểm cuối không bao giờ ảnh hưởng đến điểm kia. Đ
 | [Offset](../offset/) | Tạo đường thẳng song song ở khoảng cách cố định |
 | [Trim](../trim/) | Cắt đường thẳng tại giao điểm |
 | [Extend](../extend/) | Kéo dài điểm cuối gần nhất đến ranh giới |
+| [Fillet](../fillet/) | Nối đường thẳng với thực thể khác bằng cung tiếp tuyến hoặc góc nhọn |
+| [Chamfer](../chamfer/) | Vát góc với đường thẳng hoặc polyline khác |
 | [Delete](../delete/) | Xóa đường thẳng khỏi bản vẽ |
 
 ## Thuộc tính
@@ -120,7 +122,7 @@ Khi một đường được chọn, bảng thuộc tính hiển thị mọi tr�
 | Layer | `0` | Gán lớp |
 | Linetype | ByLayer | Kiểu đường nét có tên |
 | Linetype Scale | 1 | Hệ số tỉ lệ trên kiểu đường nét |
-| Thickness | 0 | Độ dày đùn |
+| Lineweight | ByLayer | Độ rộng nét trên màn hình và khi in |
 
 **Hình học**
 
@@ -143,4 +145,4 @@ Mọi trường đều sửa trực tiếp được trong bảng mà không cầ
 
 ## DXF — thực thể LINE
 
-Đường thẳng được lưu dưới dạng thực thể `LINE` trong tệp DXF. Mỗi thuộc tính — tọa độ bắt đầu/cuối, màu sắc, lớp, kiểu đường, tỉ lệ kiểu đường và độ dày — được lưu trữ đầy đủ và không bị mất.
+Đường thẳng được lưu dưới dạng thực thể `LINE` trong tệp DXF. Mỗi thuộc tính — tọa độ bắt đầu/cuối, màu sắc, lớp, kiểu đường, tỉ lệ kiểu đường và độ dày nét — được lưu trữ đầy đủ và không bị mất.

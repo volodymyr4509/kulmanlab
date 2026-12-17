@@ -37,9 +37,9 @@ In plaats van klikken kunt u een exacte positie typen voor elk fit-punt:
 | Toets | Actie |
 |-----|--------|
 | `0`–`9`, `.`, `-` | Start X-coördinaatinvoer |
-| `,` | Vergrendel X en ga naar Y-invoer |
+| `,` of `Space` | Vergrendel X en ga naar Y-invoer |
 | `Backspace` | Verwijder laatst getypte teken |
-| `Enter` / `Space` | Bevestig getypte coördinaat (alleen Enter), of rond de spline af als er geen invoer actief is en er ≥ 2 punten bestaan |
+| `Enter` / `Space` | Bevestig getypte coördinaat, of rond de spline af als er geen invoer actief is en er ≥ 2 punten bestaan |
 | `Escape` | Verwijder alle punten en sluit af |
 
 ## Grip-bewerking — vorm aanpassen via fit-punten
@@ -66,12 +66,12 @@ Er is geen "hele spline verplaatsen"-grip. Gebruik het [Move](../move/)-commando
 
 | Commando | Wat er met de spline gebeurt |
 |---------|---------------------------|
-| [Move](../move/) | Verplaatst alle fit-punten en herberekende controlepunten met dezelfde verschuiving |
+| [Move](../move/) | Verplaatst alle fit-punten en controlepunten met dezelfde verschuiving |
 | [Copy](../copy/) | Maakt een identieke spline op een nieuwe positie |
 | [Rotate](../rotate/) | Roteert alle fit-punten rond het gekozen basispunt |
 | [Mirror](../mirror/) | Spiegelt alle fit-punten over de spiegelas |
 | [Scale](../scale/) | Schaalt alle fit-punten uniform vanaf het basispunt |
-| [Trim](../trim/) | Knipt de spline bij zijn snijpunten — elk stuk is dezelfde curve over een kleiner deel van zichzelf |
+| [Trim](../trim/) | Knipt de spline bij zijn snijpunten — elk stuk is dezelfde curve over een kleiner deel van zichzelf, en is een spline met controlepunten zonder fit-punten |
 | [Offset](../offset/) | Maakt een spline op een ingestelde afstand van deze |
 | [Delete](../delete/) | Verwijdert de spline |
 
@@ -87,13 +87,13 @@ Splines ondersteunen **Trim** en **Offset**, maar niet **Extend**.
 | Layer | `0` | Laagtoewijzing |
 | Linetype | ByLayer | Naam van het lijntypepatroon |
 | Linetype Scale | 1 | Schaalfactor op het lijntypepatroon |
-| Thickness | 0 | Extrusiedikte |
+| Lineweight | ByLayer | Lijndikte op het scherm en in de afdruk |
 
 **Geometrie**
 
 | Eigenschap | Betekenis |
 |----------|---------|
-| Degree | Polynoomgraad — altijd 3 (kubisch) |
+| Degree | Polynoomgraad — 3 (kubisch) voor een spline die met dit commando is getekend; een geïmporteerde spline houdt zijn eigen graad |
 | Fit Points | Coördinaten van alle aangeklikte doorloop-punten |
 | Control Vertices | Intern berekende controlepunten die de curve weergeven |
 
@@ -108,4 +108,4 @@ Splines ondersteunen **Trim** en **Offset**, maar niet **Extend**.
 
 ## DXF — SPLINE-entiteit (fit-punt-vorm)
 
-Fit-splines worden opgeslagen als `SPLINE`-entiteiten in het DXF-bestand, met zowel de coördinaten van de fit-punten als de berekende controlepunten. De `splineFlag` wordt ingesteld op `8` (fit-point-spline), zodat een toepassing bij het herladen weet welke reeks punten als bewerkbare grips moet worden weergegeven. Alle eigenschappen — kleur, laag, lijntype, lijntypeschaal en dikte — behouden hun waarde bij export en import. DXF-toepassingen die fit-point-splines ondersteunen (LibreCAD, FreeCAD) tonen de fit-punten als de primaire bewerkbare gegevens.
+Fit-splines worden opgeslagen als `SPLINE`-entiteiten in het DXF-bestand, met zowel de coördinaten van de fit-punten als de berekende controlepunten. De fit-punten blijven bij herladen behouden, zodat ze de bewerkbare grips blijven. Alle eigenschappen — kleur, laag, lijntype, lijntypeschaal en lijndikte — behouden hun waarde bij export en import. DXF-toepassingen die fit-point-splines ondersteunen (LibreCAD, FreeCAD) tonen de fit-punten als de primaire bewerkbare gegevens.

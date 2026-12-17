@@ -8,7 +8,7 @@ order: 2
 
 # Distance
 
-Komanda `distance` matuoja tiesų (Euklido) atstumą tarp dviejų spustelėtų taškų ir išspausdina rezultatą terminale 4 skaitmenų po kablelio tikslumu. Tai viena iš trijų matavimo komandų — [Angle](../angle/) matuoja kampinį atsivėrimą viršūnėje, o [Area](../area/) matuoja daugiakampio apribotą plotą ir perimetrą.
+Komanda `distance` matuoja tiesų (Euklido) atstumą tarp dviejų spustelėtų taškų ir išspausdina rezultatą terminale 4 skaitmenų po kablelio tikslumu. Be [Measure](../measure/), kuri nuskaito brėžinį be nurodytų taškų, yra dar dvi: [Angle](../angle/) matuoja kampinį atsivėrimą viršūnėje, o [Area](../area/) matuoja daugiakampio apribotą plotą ir perimetrą.
 
 ## Atstumo matavimo anatomija
 
@@ -60,10 +60,10 @@ Užuot spustelėję, galite įvesti tikslią bet kurio taško padėtį:
 
 | Klavišas | Veiksmas |
 |----------|----------|
-| `0`–`9`, `.`, `-` | Pradeda X koordinatės įvedimą |
+| `0`–`9`, `.`, `-` | Pradeda X koordinatės įvedimą arba įveda ilgį, kol žymeklis užrakintas kampu |
 | `,` | Užrakina X ir pereina prie Y įvedimo |
 | `Backspace` | Ištrina paskutinį įvestą simbolį |
-| `Enter` | Patvirtina įvestą koordinatę |
+| `Enter` / `Space` | Patvirtina įvestą koordinatę ar ilgį |
 | `Escape` | Atšaukia ir išeina |
 
 ## Pastabos

@@ -12,7 +12,7 @@ Het `AlleLagenOntdooien`-commando wist de bevriezingsvlag op **elke laag** in de
 
 ## Gebruik
 
-Typ `AlleLagenOntdooien` in de terminal of klik op de werkbalkknop **Unfreeze All** (zonicoon). Alle bevroren lagen worden onmiddellijk zichtbaar.
+Typ `AlleLagenOntdooien` in de terminal of klik op de werkbalkknop **Alle lagen ontdooien** (zonicoon). Alle bevroren lagen worden onmiddellijk zichtbaar.
 
 ## Wanneer te gebruiken
 

@@ -12,7 +12,7 @@ order: 9
 
 ## 激活方式
 
-在注释面板中单击**Dimension Angular** 工具栏按钮，或在命令行中输入 `DimensionAngular`。
+在注释面板中单击**Dimension Angular** 工具栏按钮，或在命令行中输入 `DimensionAngular`（或 `dan`）。
 
 ## 三种输入模式
 
@@ -46,7 +46,7 @@ order: 9
 ## 行为详情
 
 - 标注弧始终绘制在您放置它的顶点一侧 — 将光标移过顶点可切换到补角。
-- 测量的角度以度数显示，并在放置阶段移动光标时实时更新。
+- 测量的角度按当前样式的角度单位格式书写（默认为十进制度数），并在放置阶段移动光标时实时更新。
 - 生成的注释是存储在当前图层上的完整 `DimensionAngular` 实体。其外观属性（箭头大小、文字高度、延伸线长度）可在属性面板中调整。
 - 角度标注同时导出到 JSON 和 DXF，在 DXF 中写为标准 `DIMENSION` 实体。
 
@@ -69,7 +69,6 @@ order: 9
 - [Dimension Aligned](../dim-aligned/) — 与两点对齐的标注
 - [Dimension Radius](../dim-radius/) — 圆弧和圆的半径标注
 - [Dimension Diameter](../dim-diameter/) — 圆的直径标注
-
 
 ## 单位格式与精度
 

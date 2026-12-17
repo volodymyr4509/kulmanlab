@@ -22,7 +22,6 @@ Bienvenue dans la référence des commandes **KulmanLab CAD**. [KulmanLab CAD](h
 | [Arc](./commands/arc/) | Trace un arc par trois points, ou à partir de son début, centre, fin, angle, longueur, direction ou rayon |
 | [Ellipse](./commands/ellipse/) | Trace une ellipse par centre et deux axes |
 | [Hatch](./commands/hatch/) | Remplit la région entourant un point cliqué avec un motif |
-| [Text](./commands/text/) | Place un label de texte sur le canevas |
 | [Spline CV](./commands/spline-cv/) | Trace une spline en plaçant des sommets de contrôle |
 | [Spline Fit](./commands/spline-fit/) | Trace une spline passant par les points cliqués |
 | [Point](./commands/point/) | Place des points à des positions cliquées ou saisies |
@@ -58,6 +57,7 @@ Bienvenue dans la référence des commandes **KulmanLab CAD**. [KulmanLab CAD](h
 
 | Commande | Ce qu'elle fait |
 |----------|----------------|
+| [Text](./commands/text/) | Place un label de texte sur le canevas |
 | [Leader](./commands/leader/) | Trace une annotation multi-repère avec pointe de flèche et texte |
 | [LeaderAdd](./commands/leader-add/) | Ajoute un bras supplémentaire à un multi-repère existant |
 | [LeaderRemove](./commands/leader-remove/) | Supprime un bras d'un multi-repère existant |
@@ -65,7 +65,7 @@ Bienvenue dans la référence des commandes **KulmanLab CAD**. [KulmanLab CAD](h
 | [Dimension Aligned](./commands/dim-aligned/) | Ajoute une cote alignée sur deux points |
 | [Dimension Continue](./commands/dim-continue/) | Enchaîne une nouvelle cote à partir de la dernière |
 | [Dimension Radius](./commands/dim-radius/) | Ajoute une cote de rayon à un cercle ou un arc |
-| [Dimension Diameter](./commands/dim-diameter/) | Ajoute une cote de diamètre à un cercle |
+| [Dimension Diameter](./commands/dim-diameter/) | Ajoute une cote de diamètre à un cercle ou un arc |
 | [Dimension Angular](./commands/dim-angular/) | Ajoute une cote angulaire à deux lignes, un arc ou un cercle |
 
 ## Calque
@@ -77,6 +77,9 @@ Bienvenue dans la référence des commandes **KulmanLab CAD**. [KulmanLab CAD](h
 | [LayerMatch](./commands/layer-match/) | Réassigne les entités sélectionnées au calque d'une entité source |
 | [LayerIsolate](./commands/layer-isolate/) | Gèle tous les calques sauf ceux des entités sélectionnées |
 | [LayerUnfreezeAll](./commands/layer-unfreeze-all/) | Dégèle tous les calques en une seule étape |
+| [Isolate](./commands/isolate/) | Masque tout sauf les objets désignés |
+| [Hide](./commands/hide/) | Masque les objets désignés |
+| [Unisolate](./commands/unisolate/) | Réaffiche tout ce qu'Isolate et Hide ont mis de côté |
 
 ## Mises en page
 
@@ -103,6 +106,7 @@ Bienvenue dans la référence des commandes **KulmanLab CAD**. [KulmanLab CAD](h
 | [Fit](./commands/fit/) | Ajuste toutes les entités dans la fenêtre de vue |
 | [Object Snap Settings](./commands/object-snap-settings/) | Réglages de dessin : accrochages aux objets, repérage, grille et saisie dans une seule fenêtre |
 | [Options](./commands/options/) | Thème, couleur d’accent, langue et unité DXF |
+| [Help](./commands/help/) | Adresse de contact et détails techniques nécessaires à un signalement de bug |
 
 ## Mesure
 
@@ -145,7 +149,7 @@ Si l'application plante à chaque démarrage (par exemple après avoir travaill�
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Cela supprime tout de la base de données locale du navigateur et démarre un nouveau dessin vierge. Le paramètre `?resetKulmanLocalStorage` se supprime automatiquement de l'URL. Utilisez ceci en dernier recours lorsque [WipeStorage](./commands/wipestorage/) est inaccessible parce que l'application ne se charge pas du tout.
+Cela supprime tout de la base de données locale du navigateur et ouvre le dessin d'exemple avec lequel l'application démarre. Le paramètre `?resetKulmanLocalStorage` se supprime automatiquement de l'URL. Utilisez ceci en dernier recours lorsque [WipeStorage](./commands/wipestorage/) est inaccessible parce que l'application ne se charge pas du tout.
 
 ## Comment fonctionnent les commandes
 
@@ -162,8 +166,8 @@ Les commandes tapées acceptent aussi les alias courts habituels, comme `L` pour
 Plusieurs commandes d'édition (Move, Copy, Rotate, Mirror, Scale, Delete) partagent le même comportement de sélection :
 
 - **Cliquez** sur une entité pour la sélectionner ou la désélectionner.
-- **Faites glisser vers la droite** (de gauche à droite) pour la sélection stricte — seules les entités entièrement dans le cadre sont sélectionnées.
-- **Faites glisser vers la gauche** (de droite à gauche) pour la sélection croisée — toute entité qui croise le cadre est sélectionnée.
+- **Cadre vers la droite** (cliquez sur un endroit vide, déplacez de gauche à droite et cliquez à nouveau) pour la sélection stricte — seules les entités entièrement dans le cadre sont sélectionnées.
+- **Cadre vers la gauche** (de droite à gauche) pour la sélection croisée — toute entité qui croise le cadre est sélectionnée.
 - Appuyez sur **Entrée** ou **Espace** pour confirmer la sélection et passer à l'étape suivante.
 
 Sans commande en cours, vous pouvez aussi sélectionner au **lasso** : appuyez sur un endroit vide et faites glisser autour de ce que vous voulez. Tracé dans le sens horaire, il ne prend que ce qui est entièrement à l’intérieur ; dans le sens antihoraire, il prend aussi ce qu’il touche. Il est désactivé par défaut : activez-le avec le bouton **Lasso** de la barre de contrôle.

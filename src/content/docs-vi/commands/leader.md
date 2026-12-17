@@ -95,4 +95,4 @@ Khi trình soạn văn bản đang mở, các phím riêng của nó được á
 
 ## Tương thích DXF
 
-KulmanLab đọc và ghi thực thể `MLEADER` cùng bản ghi `MLEADERSTYLE` có tên. Đầu mũi tên, nhánh, hình học đoạn ngang, văn bản, điểm gắn, góc xoay, khung và kiểu liên kết được giữ lại khi DXF hỗ trợ. Quản lý giá trị mặc định cho đường dẫn mới bằng [LeaderStyle](../leader-style/).
+KulmanLab đọc và ghi thực thể `MULTILEADER` cùng bản ghi `MLEADERSTYLE` có tên. Đầu mũi tên, nhánh, hình học đoạn ngang, nội dung và định dạng văn bản, điểm gắn, góc xoay và khung được giữ lại khi DXF hỗ trợ. Đường dẫn không gắn với kiểu có tên: đường dẫn xuất ra tham chiếu `Standard`. Quản lý giá trị mặc định cho đường dẫn mới bằng [LeaderStyle](../leader-style/).

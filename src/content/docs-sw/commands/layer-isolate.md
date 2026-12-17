@@ -21,7 +21,7 @@ Amri ya `TengaTabaka` inaganda kila safu **isipokuwa** zile zinazomilikiwa na vi
 **Washa kwanza, kisha chagua**:
 
 1. Andika `TengaTabaka` au bonyeza kitufe cha upau wa zana.
-2. **Chagua vitu** — bonyeza vitu mmoja mmoja au buruta ili kuchagua kwa eneo.
+2. **Chagua vitu** — bonyeza vitu kimoja kimoja, au bonyeza kona mbili za sanduku kuchagua kwa eneo.
 3. Bonyeza **Enter** au **Space** kuthibitisha — utenganishaji unatekelezwa.
 
 ## Marejeo ya kibodi

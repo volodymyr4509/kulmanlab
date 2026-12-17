@@ -41,7 +41,7 @@ Bayan kowace sanyawa umarnin yana komawa mataki na 3 a **nisa iri ɗaya**, a shi
 | **Circle** | Da'ira concentric; danna waje → radius mafi girma, ciki → radius mafi ƙarami |
 | **Arc** | Baka concentric a sabon radius; ana kiyaye zango na kusurwa iri ɗaya |
 | **Ellipse** | Semi-axes biyu suna ƙaruwa ko raguwa da nisa iri ɗaya |
-| **Polyline** | Kowace sashe offset daban; sassan offset makwabta suna miter a kusurwoyi |
+| **Polyline** | Kowace sashe offset daban; sassan offset makwabta suna miter a kusurwoyi. Inda polyline ya fi nisan kunkunta, sakamakon zai iya fitowa a guntaye da yawa, ko ya ƙi fitowa kwata-kwata |
 | **Spline** | Curve mai gudana a daidaice da asalin a nisan offset |
 
 Ga **Circle**, **Arc**, da **Ellipse**: idan offset ta ciki za ta rage radius ko semi-axis zuwa sifili ko ƙasa, ba a yin amfani da offset.

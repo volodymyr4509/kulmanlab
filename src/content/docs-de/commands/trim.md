@@ -40,7 +40,7 @@ Der Befehl projiziert die Cursorposition auf die überfahrene Entität und finde
 | Line | Bis zu zwei kürzere Line-Entitäten |
 | Arc | Bis zu zwei kürzere Arc-Entitäten |
 | Circle | Eine [Arc](../arc/)-Entität — die geschlossene Form des Circle ist verschwunden, daher wird der verbleibende Teil als Bogen gespeichert |
-| Ellipse | Eine Ellipse-Entität mit Start- und Endwinkel — der verbleibende Teil bleibt eine Ellipse, nun eine teilweise |
+| Ellipse | Eine vollständige Ellipse hinterlässt eine Ellipse-Entität mit Start- und Endwinkel — weiterhin eine Ellipse, nun eine teilweise; ein elliptischer Bogen hinterlässt bis zu zwei |
 | Polyline (offen) | Bis zu zwei kürzere Polyline-Entitäten |
 | Polyline (geschlossen) / Rectangle | Eine offene Polyline-Entität — die geschlossene Form ist verschwunden, daher wird der verbleibende Teil offen gespeichert |
 | Spline | Bis zu zwei kürzere Spline-Entitäten — jedes Teilstück ist dieselbe Kurve über einen kleineren Bereich, gespeichert über Kontrollpunkte (die Fit-Punkte eines Fit-Splines entfallen); ein geschlossener Spline hinterlässt ein offenes Teilstück |
@@ -65,7 +65,7 @@ Der Befehl projiziert die Cursorposition auf die überfahrene Entität und finde
 | Spline | Ja — ein geschlossener Spline benötigt 2 oder mehr Schnittpunkte; ein Spline wird außerdem dort geschnitten, wo er sich selbst kreuzt |
 | Text, Bemaßung, Leader | Nein |
 
-Die als **Schnittgrenzen** verwendeten Entitäten können eine Line, ein Arc, Circle, eine Ellipse, Polyline oder ein Spline sein. Text-, Bemaßungs- und Leader-Entitäten registrieren nie Schnittpunkte und können daher ebenfalls keine Grenzen sein.
+Die als **Schnittgrenzen** verwendeten Entitäten können eine Line, ein Arc, Circle, eine Ellipse, Polyline oder ein Spline sein. Auch solche innerhalb einer Blockreferenz zählen. Text-, Bemaßungs-, Leader-, Schraffur- und Punkt-Entitäten registrieren nie Schnittpunkte und können daher keine Grenzen sein, ebenso wenig wie ausgeblendete Objekte oder Objekte auf einem eingefrorenen Layer.
 
 Ein Polyline-**Bogensegment** (mit dem Arc-Umschalter gezeichnet oder importiert) wird genauso wie seine geraden Segmente geschnitten — über den Bogenabschnitt zwischen zwei Schnittpunkten fahren und klicken. Die geschnittene Kante behält ihre Krümmung; nur ihre Länge ändert sich.
 
@@ -73,7 +73,7 @@ Ein Polyline-**Bogensegment** (mit dem Arc-Umschalter gezeichnet oder importiert
 
 | | Trim | Extend |
 |---|------|--------|
-| Funktion | Entfernt ein Segment einer Entität | Verlängert einen Linienendpunkt bis zu einer Grenze |
+| Funktion | Entfernt ein Segment einer Entität | Verlängert einen Endpunkt bis zu einer Grenze |
 | Auslöser | Cursor über das zu schneidende Segment fahren | Cursor nahe dem zu verlängernden Endpunkt |
-| Ergebnis | Entität wird geteilt oder verkürzt | Linienendpunkt bewegt sich zur Grenze |
+| Ergebnis | Entität wird geteilt oder verkürzt | Endpunkt bewegt sich zur Grenze |
 | Unterstützte Entitäten | Line, Arc, Circle, Ellipse, Polyline, Spline | Line, Arc, Ellipse, Polyline |

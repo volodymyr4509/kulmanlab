@@ -77,7 +77,7 @@ As novas cópias são adicionadas ao desenho e o comando termina — a seleção
 | | Array Grid | Copy |
 |---|-----------|------|
 | Seleção de pontos | Nenhuma — linhas, colunas e espaçamento são digitados | Ponto base e destino são clicados (ou digitados) |
-| Cópias criadas | Linhas × colunas − 1 | Exatamente 1 por operação de cópia |
+| Cópias criadas | Linhas × colunas − 1 | Um conjunto por destino escolhido |
 | Layout | Grade retangular regular | Em qualquer lugar, a qualquer deslocamento |
 | Ideal para | Repetir uma unidade em um padrão regular (furos, azulejos, fixadores) | Uma única duplicata em uma posição arbitrária |
 

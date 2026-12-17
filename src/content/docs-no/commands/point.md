@@ -17,7 +17,7 @@ Kommandoen `Punkt` plasserer et punkt ved hvert valg og forblir aktiv til du try
    Pilen på den knappen (eller å holde den nede) viser også [Point Divide](../point-divide/) og [Point Interval](../point-interval/). Knappen viser deretter den du valgte og starter den med et klikk, til siden lastes inn på nytt.
 
 2. **Klikk** der punktet skal være, eller skriv `X,Y` og trykk **Enter** for en nøyaktig posisjon. Hvert valg plasserer et punkt, og terminalen logger koordinatene; kommandoen forblir aktiv for neste.
-3. Eller lås en retning fra en [vektorpinne](../../interface/vector-pins/) og skriv en avstand — punktet lander nøyaktig så langt langs den.
+3. Eller lås en retning fra et [sporet punkt](../../interface/vector-pins/) og skriv en avstand — punktet lander nøyaktig så langt langs den.
 4. Trykk **Enter**, **Space** eller **Escape** for å avslutte. Enter og Space avslutter bare når ingenting skrives.
 
 ## Hvordan et punkt ser ut
@@ -36,4 +36,4 @@ Punkter leses fra og skrives til DXF som `POINT`-entiteter med posisjon, farge o
 
 ---
 
-*Relatert: [Line](../line/) for samme koordinatinnskriving og [Vector Pins](../../interface/vector-pins/) for å plassere et punkt en bestemt avstand langs en retning.*
+*Relatert: [Line](../line/) for samme koordinatinnskriving og [Objektfestsporing](../../interface/vector-pins/) for å plassere et punkt en bestemt avstand langs en retning.*

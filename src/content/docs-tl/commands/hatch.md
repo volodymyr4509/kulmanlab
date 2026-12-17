@@ -34,7 +34,7 @@ Pinupuno ng `Pagpupuno` command ang region na nakapaligid sa isang na-click na p
 
 ## Ano ang Puwedeng Bumuo ng Boundary
 
-Anumang kombinasyon ng mga entity types na ito ay puwedeng bumuo ng boundary, sa anumang kombinasyon, hangga't magkakakonekta sila dulo-hanggang-dulo nang walang puwang:
+Anumang halo ng mga uri ng entity na ito ay maaaring maging hangganan, basta nagtatagpo sa dulo o nagtatawid, nang walang puwang:
 
 - [Line](../line/)
 - [Arc](../arc/)
@@ -43,11 +43,11 @@ Anumang kombinasyon ng mga entity types na ito ay puwedeng bumuo ng boundary, sa
 - [Polyline](../polyline/) (bukas o sarado) at [Rectangle](../rectangle/)
 - [Spline CV / Spline Fit](../spline-cv/) — ang bawat loop ng spline na nag-iintersect sa sarili ay sariling rehiyon
 
-Ang mga Text, Multileader, at Dimension entities ay hindi kailanman itinuturing na boundaries.
+Hindi kailanman itinuturing na hangganan ang mga Text, Multileader, Dimension, Point at ibang Hatch entity. Binibilang ang heometriya sa loob ng block reference; hindi ang mga object sa frozen na layer o itinago ng [Isolate](../isolate/) o [Hide](../hide/).
 
 ## Mga Isla
 
-Anumang bagay na ganap na sarado sa loob ng region na na-click mo — isang circle, isang saradong polyline, ang boundary ng ibang hatch — ay nagiging isang **isla**: humihinto ang fill sa gilid nito at ang isla mismo ay nananatiling walang laman. Maglagay ng saradong hugis sa loob ng ibang saradong hugis at nag-aalternate ang fill, butas sa loob ng fill sa loob ng butas, sinusunod ang parehong loob/labas na patakaran sa bawat antas.
+Anumang ganap na saradong nasa loob ng piniling rehiyon — bilog, saradong polyline, mga linyang bumubuo ng loop — ay nagiging **isla**: humihinto ang punan sa gilid nito at iniiwang blangko ang isla. Kapag nagsalansan ng saradong hugis sa loob ng isa pa, nagsasalit-salit ang punan, butas sa loob ng punan sa loob ng butas, sa parehong tuntuning loob/labas sa bawat antas.
 
 ## Kapag Nabigo ang Isang Click
 
@@ -64,7 +64,7 @@ Nananatiling aktibo ang command pagkatapos ng nabigong click — basahin ang men
 
 ## Pagpili ng Pattern
 
-Ang bawat bagong hatch ay nagsisimulang napuno ng `ANSI31` (o kung anong pattern ang ginamit ng *huling* hatch na in-edit mo) — walang pattern picker bago maggambar. Para gumamit ng ibang pattern:
+Nagsisimula ang bawat bagong hatch na may punang `ANSI31` (o ang pattern na **huli mong pinili** sa pattern picker) — walang pattern picker bago ka gumuhit. Para gumamit ng ibang pattern:
 
 1. Piliin ang isang existing hatch at buksan ang **Pattern** field nito sa properties panel — bubuksan nito ang pattern picker, isang grid ng mga pinangalanang swatch na naka-grupo ayon sa pinagmulan ng bawat pattern.
 2. I-click ang isang pattern para i-apply ito — agad na ina-update ang fill.
@@ -95,6 +95,7 @@ Ang isang napiling hatch ay hinahawakan ang boundary nito sa parehong paraan na 
 | **Corner** | Inililipat ang corner na iyon. Eksaktong sumusunod ang tuwid na edge; nag-a-adjust ulit ang arc para patuloy na dumaan sa parehong kapitbahay nito; ang edge ng ellipse o spline ay puwede lang dumapo sa isang lugar sa sarili nitong curve, kaya kumakapit ang corner sa pinakamalapit na punto dito |
 | **Gitna ng edge — line, ellipse, o spline edge** | Isinasalansang ang buong edge; pinuputol o pinapahaba ang mga edge sa magkabilang panig para manatiling konektado dito |
 | **Gitna ng edge — arc edge** | **Yumuyuko** ang arc sa cursor sa halip na isalansang ito — nananatili ang parehong dulo sa eksaktong kinaroroonan nila, at walang ibang gumagalaw sa boundary |
+| **Control o fit point ng spline** | Binabaluktot ang gilid na spline na iyon; isinasama ang mga gilid sa magkabilang panig |
 | **Center** (buong hatch) | Ina-activate ang [Move](../move/) para sa buong hatch |
 
 Ipinapakita ng drag preview ang boundary bilang isang dashed outline sa halip na solid fill habang kumakaladkad ka — nananatiling nakikita ang orihinal na fill sa ilalim hanggang sa mabitawan mo, dahil ang preview ay puwede lamang mag-paint sa ibabaw ng kung ano na ang nariyan, hindi kailanman mag-alis ng kahit ano mula rito.

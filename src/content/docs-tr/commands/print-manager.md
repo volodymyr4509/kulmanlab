@@ -8,11 +8,11 @@ order: 4
 
 # Print Manager
 
-`YazdırmaYöneticisi` komutu, önizleme, format seçimi (PNG / JPEG / WebP / PDF), bir Style seçici (Default / Monochrome / Blueprint) ve isteğe bağlı alan kırpmasıyla özel dışa aktarma penceresi olan **Print Manager**'ı açar. Fiziksel yazıcıya hiçbir şey gönderilmez — sonuç dosya olarak indirilir.
+`YazdırmaYöneticisi` komutu, önizleme, format seçimi (PNG / JPEG / WebP / PDF), bir Style seçici (Default / Monochrome / Blueprint) ve isteğe bağlı alan kırpmasıyla özel dışa aktarma penceresi olan **Print Manager**'ı açar. Fiziksel yazıcıya hiçbir şey gönderilmez — sonuç dosya olarak indirilir. [Isolate](../isolate/) veya [Hide](../hide/) ile gizlenen nesneler yazdırılmaz ve pencerenin tümünü sığdır alanı onları dışarıda bırakır; böylece yalıtılan bölüm sayfayı doldurur.
 
 ## Print Manager'ı Açma
 
-Araç çubuğundaki **Print** düğmesine basın veya terminale `YazdırmaYöneticisi` yazın. Print Manager hemen açılır ve geçerli görünümün önizlemesini gösterir.
+Araç çubuğundaki **Yazdırma yöneticisi** düğmesine tıklayın, terminale `YazdırmaYöneticisi` yazın veya `Ctrl`+`P` (macOS'ta `Cmd`+`P`) tuşlarına basın. Print Manager, [dışa aktarma alanının](#selecting-a-custom-export-area) önizlemesiyle hemen açılır.
 
 Önizleme, sonunda dışa aktaracağınız dosyayla tamamen aynı kod yolundan, tamamen aynı piksel çözünürlüğünde render edilir — Quality, Style veya dışa aktarma alanını değiştirmek önizlemeyi hemen yeniden render eder, böylece gördüğünüz şey yaklaşık bir tahmin değil, indirilecek olanın ta kendisidir.
 
@@ -20,7 +20,7 @@ Araç çubuğundaki **Print** düğmesine basın veya terminale `YazdırmaYönet
 
 Pencere iki bölmeden oluşur:
 - **Sol kenar çubuğu** — tüm dışa aktarma kontrolleri.
-- **Sağ bölme** — ayarlar değiştikçe güncellenen önizleme tuvali.
+- **Sağ panel** — ayarları değiştirdikçe güncellenen canlı önizleme tuvali. Yakınlaştırmak için üzerinde kaydırın, kaydırmak için sürükleyin; bu yalnızca önizlemeyi değiştirir, dışa aktarımı değil.
 
 ### Kenar Çubuğu Kontrolleri
 
@@ -31,6 +31,7 @@ Pencere iki bölmeden oluşur:
 | **Style** açılır menüsü | Default, Monochrome veya Blueprint — aşağıdaki *Baskı stilleri* bölümüne bakın. Temiz baskı çıktısı için varsayılan olarak Monochrome |
 | **Format** listesi | PNG, JPEG, WebP veya PDF |
 | **Export** düğmesi | Dosyayı oluşturur ve indirir |
+| **İptal** düğmesi | Print Manager'ı kapatır |
 
 ## Baskı stilleri
 
@@ -57,7 +58,7 @@ Blueprint, geleneksel bir siyanotip mimari baskının görünümünü yeniden ü
 
 Büyük kâğıtta DPI, sayfa tek bir tarayıcı tuvaline sığacak kadar düşürülür; böylece çıktı asla boş çıkmaz: Max kalitesinde A1 568 DPI'da, A0 401'de çizdirilir. Quality açılır menüsünün yanında gösterilen DPI gerçekte kullanılandır; çizgi kalınlıkları ve PDF sayfa boyutu ondan hesaplanır.
 
-Daha yüksek Kalite, aynı fiziksel boyutta daha büyük ve daha net bir görüntü üretir — çizgi kalınlıkları çözünürlükle birlikte ölçeklenir, böylece bir çizgi DPI arttıkça daha ince görünmek yerine herhangi bir Kalite ayarında kağıt üzerinde aynı *fiziksel* kalınlığı korur. Tek istisna, geleneksel olarak "çıktı cihazının çizebileceği en ince çizgi" olarak tanımlanan ince çizgidir (çizgi kalınlığı `0`) — canlı tuvaldeki davranışıyla tamamen aynı şekilde, her Kalite seviyesinde sabit 1 piksel genişliğinde kalır.
+Daha yüksek Kalite, aynı fiziksel boyutta daha büyük ve keskin bir görüntü üretir — çizgi kalınlıkları çözünürlükle birlikte büyür, böylece çizgi DPI arttıkça incelmek yerine her Kalite ayarında kağıtta aynı *fiziksel* kalınlığı korur. Kıl çizgiler (kalınlık `0`) ve Varsayılan kalınlıktaki çizgiler de aynı şekilde ölçeklenir. Kontrol çubuğunda **Çizgi kalınlıklarını göster** kapalıyken çizgiler Kalite ile ölçeklenmeyen sabit ince bir piksel genişliğinde çizilir.
 
 Kaliteyi değiştirmek önizlemeyi hemen yeniden render eder, böylece dışa aktarmadan önce gerçek netliği (ve dosya boyutu ödünleşimini) görürsünüz.
 
@@ -73,7 +74,7 @@ Alan seçimini iptal etmek ve önceki alana dönmek için `Escape` tuşuna bası
 
 Önizleme tuvali seçilen alanın **tam en-boy oranına** göre dinamik olarak yeniden boyutlandırılır, bu nedenle önizleme piksel düzeyinde doğrudur.
 
-Seçilen alan, sayfayı yeniden yükleyene kadar Model uzayı ve her düzen için ayrı ayrı hatırlanır.
+Seçilen alan, başka bir çizim açana veya sayfayı yenileyene kadar Model uzayı ve her yerleşim için ayrı hatırlanır.
 
 ## Dışa Aktarma Formatları
 
@@ -88,10 +89,10 @@ Dışa aktarılan dosya `kulman-<sayı>.<uzantı>` adını taşır — sayı, d�
 
 ## Çözünürlük ve Arka Plan
 
-- **Model uzayı / görünüm dışa aktarma**: varsayılan Normal (150 DPI) Kalitede 2000 × 2000 piksel ile sınırlıdır, seçilen alanla orantılı olarak ölçeklenir; sınır da Quality ile birlikte ölçeklenir — Draft daha düşük, Presentation ve Max daha yüksektir (Max/600 DPI'da 8000 × 8000'e kadar).
-- **Düzen (kağıt alanı) dışa aktarma**: seçilen DPI'da düzenin kağıt boyutlarından doğrudan boyutlandırılır — örn. bir A4 sayfası (210 × 297 mm) Normal kalitede yaklaşık 1240 × 1754 px olarak dışa aktarılır — bu nedenle görünümün 2000 px sınırına tabi değildir.
+- **Model uzayı dışa aktarımı**: varsayılan Normal (150 DPI) Kalitede seçilen alanın uzun kenarı 2000 pikseldir, diğer kenar oranını izler. Bu, Kalite ile ölçeklenir — Draft'ta 960, Presentation'da 4000, Max'ta 8000.
+- **Yerleşim (kağıt uzayı) dışa aktarımı**: doğrudan yerleşimin kağıt boyutlarından seçilen DPI'da hesaplanır — örn. A4 sayfa (210 × 297 mm) Normal kalitede yaklaşık 1240 × 1754 px olur — bu yüzden Model uzayının piksel boyutu uygulanmaz.
 - Arka plan, seçilen baskı **Style**'ını izler — Default ve Monochrome için beyaz, Blueprint için derin Prusya mavisi (yukarıdaki *Baskı stilleri* bölümüne bakın).
-- **Yazdırılmaz** olarak işaretlenmiş katmanlar dışa aktarmadan hariç tutulur.
+- **Yazdırılmaz** işaretli katmanlar dışa aktarıma dahil edilmez; yerleşimin görünüm penceresinden görülen model nesneleri hariç.
 
 ## Klavye Referansı
 

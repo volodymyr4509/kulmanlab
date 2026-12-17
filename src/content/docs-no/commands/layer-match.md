@@ -22,7 +22,7 @@ Kommandoen `LagSomKilde` tildeler laget til markerte entiteter på nytt til å s
 **Aktiver, marker deretter**:
 
 1. Skriv `LagSomKilde` eller klikk på verktøylinjeknappen uten noe markert.
-2. **Velg målobjekter** — klikk for å slå enkeltentiteter av/på eller dra for å markere etter område.
+2. **Velg målobjekter** — klikk for å slå enkeltentiteter av/på eller klikk to hjørner av en boks for å markere etter område.
 3. Trykk **Enter** eller **Space** for å bekrefte markeringen.
 4. **Klikk kildeobjektet** — laget dets brukes på alle mål.
 

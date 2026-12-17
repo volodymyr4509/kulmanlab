@@ -12,8 +12,8 @@ Il comando `AggiungiBraccioDirettrice` aggiunge un nuovo braccio con punta di fr
 
 ## Aggiungere un braccio
 
-1. Digita `AggiungiBraccioDirettrice` nel terminale.
-2. **Clicca un multileader esistente** per selezionarlo.
+1. Digita `AggiungiBraccioDirettrice` nel terminale o clicca il pulsante **Aggiungi braccio direttrice** nella barra degli strumenti.
+2. **Clicca un multileader esistente** per selezionarlo. Se è già selezionato esattamente un multileader, questo passaggio viene saltato.
 3. **Clicca la nuova punta della freccia**, oppure digita `X,Y` e premi **Invio** per una coordinata esatta. Una linea di anteprima mostra dal cursore al dogleg del leader.
 
 Il braccio viene posizionato e il comando resta sulla stessa linea di richiamo, quindi ogni clic successivo le aggiunge un altro braccio. Premi **Invio** o **Spazio** per terminare dopo aver aggiunto almeno un braccio, oppure **Esc** in qualsiasi momento. Per lavorare su un'altra linea di richiamo, esegui di nuovo il comando.
@@ -48,7 +48,7 @@ Invece di cliccare, puoi digitare una posizione esatta:
 
 ## Note
 
-- Solo le entità **Multileader** possono essere selezionate — cliccare qualsiasi altro tipo di entità non fa nulla.
+- Solo le entità **Multileader** possono essere selezionate — cliccare qualsiasi altra cosa registra solo che non è stata trovata alcuna direttrice.
 - Il nuovo braccio parte dal dogleg esistente; scegli solo dove va la punta della freccia.
 - Non c'è limite al numero di bracci che un multileader può avere.
 

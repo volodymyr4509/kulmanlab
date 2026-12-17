@@ -46,8 +46,8 @@ Polilinijos **lanko atkarpa** niekada nepasirenkama nusklembimui — skaičiuoja
 
 ## Ką komanda sukuria
 
-- Pirmo objekto galas (ar polilinijos viršūnė), artimiausias sankirtai, perkeliamas į tašką **T1**, esantį d1 atstumu išilgai pirmo objekto nuo sankirtos.
-- Antro objekto galas (ar polilinijos viršūnė), artimiausias sankirtai, perkeliamas į tašką **T2**, esantį d2 atstumu išilgai antro objekto nuo sankirtos.
+- Pirmo objekto galas (ar polilinijos viršūnė), esantis kitoje sankirtos pusėje nei jūsų spustelėjimas — arba artimesnis, kai objektai nesikerta — perkeliamas į tašką **T1**, esantį d1 atstumu išilgai pirmo objekto nuo sankirtos.
+- Antro objekto galas (ar polilinijos viršūnė), parinktas taip pat, perkeliamas į tašką **T2**, esantį d2 atstumu išilgai antro objekto nuo sankirtos.
 - Įterpiamas naujas Line objektas nuo **T1** iki **T2**.
 
 Įterpta linija paveldi dabartinius linijos storio, spalvos, sluoksnio ir linijos tipo nustatymus.
@@ -58,7 +58,7 @@ Polilinijos **lanko atkarpa** niekada nepasirenkama nusklembimui — skaičiuoja
 |----------|----------|
 | `0`–`9`, `.` | Prideda skaitmenį prie dabartinio atstumo reikšmės |
 | `Backspace` | Ištrina paskutinį įvestą simbolį |
-| `Enter` | Patvirtina įvestą atstumą ir pereina toliau |
+| `Enter` / `Space` | Patvirtina įvestą atstumą ir pereina toliau |
 | `Escape` | Atšaukia ir atstato |
 
 ## Palaikomi objektai

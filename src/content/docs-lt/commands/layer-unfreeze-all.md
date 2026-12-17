@@ -12,7 +12,7 @@ Komanda `LayerUnfreezeAll` iškart nuima užšaldymo vėliavėlę nuo **kiekvien
 
 ## Naudojimas
 
-Terminale įveskite `LayerUnfreezeAll` arba spustelėkite įrankių juostos mygtuką **Unfreeze All** (saulės piktograma). Visi užšaldyti sluoksniai iškart tampa matomi.
+Terminale įveskite `LayerUnfreezeAll` arba spustelėkite įrankių juostos mygtuką **Atšildyti visus sluoksnius** (saulės piktograma). Visi užšaldyti sluoksniai iškart tampa matomi.
 
 ## Kada naudoti
 

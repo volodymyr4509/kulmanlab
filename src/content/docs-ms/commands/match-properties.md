@@ -21,7 +21,7 @@ Klik butang bar alat **Match Properties** (ikon penggelek cat) dalam panel Garis
 1. Taip `SalinSifat` atau klik butang bar alat tanpa apa-apa yang dipra-pilih.
 2. **Klik entiti sumber** — yang sifatnya ingin anda salin.
 3. **Klik setiap entiti sasaran** untuk menggunakan sifat sumber. Anda boleh mengklik berbilang entiti satu demi satu.
-4. Untuk menggunakan pada kumpulan sekaligus, **seret kotak pemilihan** ke atas sasaran.
+4. Untuk menggunakan pada kumpulan sekaligus, **klik dua bucu kotak pemilihan** di sekeliling sasaran.
 5. Tekan **Enter** atau **Escape** untuk selesai.
 
 **Pra-pilih sumber, kemudian aktifkan:**
@@ -39,7 +39,7 @@ Apa yang disalin bergantung pada persamaan antara sumber dan sasaran:
 | **Color**, **Layer** | Mana-mana dua entiti |
 | **Lineweight**, **Linetype**, **Linetype Scale** | Mana-mana dua daripada: garis, poliline, bulatan, lengkok, elips, spline, dimensi, leader — tidak perlu daripada jenis yang sama |
 
-Apabila sumber dan sasaran daripada jenis yang sama (cth. kedua-duanya dimensi), sifat khusus jenisnya turut disalin — ketinggian teks, saiz anak panah, tetapan garis sambungan dan seumpamanya.
+Apabila sumber dan sasaran daripada jenis yang sama (cth. kedua-duanya dimensi), sifat khusus jenisnya turut disalin — ketinggian teks, saiz anak panah, tetapan garis sambungan dan seumpamanya, atau corak, skala dan sudut hatch.
 
 Geometri (koordinat, jejari, panjang, dll.) tidak pernah terjejas.
 
@@ -47,7 +47,7 @@ Geometri (koordinat, jejari, panjang, dll.) tidak pernah terjejas.
 
 | Kekunci | Tindakan |
 |---------|---------|
-| `Enter` / `Space` | Sahkan pemilihan kawasan atau selesaikan arahan |
+| `Enter` / `Space` | Selesaikan arahan (setelah sumber dipilih) |
 | `Escape` | Selesai menggunakan (jika sumber ditetapkan) atau batal |
 
 ## Butiran tingkah laku

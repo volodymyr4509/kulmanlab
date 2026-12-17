@@ -8,14 +8,14 @@ order: 6
 
 # Ellipse
 
-Het commando `Ellips` tekent een ellips met drie klikken: een middelpunt, het eindpunt van de eerste (lange) halve as onder een willekeurige hoek, en de lengte van de tweede (korte) halve as. De twee assen staan altijd loodrecht op elkaar — de richting van de tweede as wordt automatisch afgeleid van de eerste.
+Het commando `Ellips` tekent een ellips met drie klikken: een middelpunt, het eindpunt van de eerste halve as onder een willekeurige hoek, en de lengte van de tweede halve as. Elk van beide kan de langste zijn. De twee assen staan altijd loodrecht op elkaar — de richting van de tweede as wordt automatisch afgeleid van de eerste.
 
 ## Een ellips tekenen
 
 1. Typ `Ellips` in de terminal of klik op de werkbalkknop **Ellipse**.
 2. **Klik op het middelpunt**, of typ `X,Y` en druk op **Enter** voor een exacte coördinaat.
 3. **Klik op het eindpunt van de eerste as** — bepaalt zowel de richting als de lengte van de eerste halve as. Coördinaatinvoer werkt hier ook.
-4. **Stel de lengte van de tweede as in** — beweeg de cursor loodrecht op de eerste as, klik dan of typ een lengte.
+4. **Stel de lengte van de tweede as in** — klik (de lengte is de afstand van de cursor tot het middelpunt) of typ een lengte.
 
 ```
                ● ← eindpunt eerste as (stap 3)
@@ -39,7 +39,7 @@ De ellips wordt na stap 4 geplaatst en het commando sluit af.
 |-----|--------|
 | `0`–`9`, `.` | Cijfer toevoegen aan de aslengte (fase tweede as) |
 | `Backspace` | Verwijder het laatst getypte teken |
-| `Enter` | Plaats het aseindpunt op de getypte lengte |
+| `Enter` / `Space` | Plaats het aseindpunt op de getypte lengte |
 
 ## Coördinaatinvoer (middelpunt en eindpunt eerste as)
 
@@ -55,20 +55,20 @@ De ellips wordt na stap 4 geplaatst en het commando sluit af.
 | `0`–`9`, `.`, `-` | Start X-coördinaatinvoer (middelpunt-/eerste-as-fase), of aslengte bij hoekvergrendeling |
 | `,` | Vergrendel X en ga naar Y-invoer |
 | `Backspace` | Verwijder laatst getypte teken |
-| `Enter` | Bevestig getypte coördinaat of lengte |
+| `Enter` / `Space` | Bevestig getypte coördinaat of lengte |
 | `Escape` | Annuleer en reset |
 
 ## Grip bewerken — assen onafhankelijk aanpassen
 
-Een geselecteerde ellips toont vijf grips:
+Een geselecteerde volledige ellips toont vijf grips:
 
 | Grip | Aantal | Wat het doet |
 |------|-------|--------------|
 | **Center** | 1 | Verplaatst de hele ellips; beide assen ongewijzigd |
-| **Eindpunten hoofdas** | 2 (tegenoverliggende uiteinden van de langste as) | Sleep om de lengte van de hoofdhalve-as aan te passen; de absolute grootte van de nevenas blijft gelijk |
-| **Eindpunten nevenas** | 2 (tegenoverliggende uiteinden van de kortste as) | Sleep om de lengte van de nevenhalve-as aan te passen; hoofdas ongewijzigd |
+| **Eindpunten eerste as** | 2 (tegenoverliggende uiteinden van de eerste as) | Sleep om de eerste halve as aan te passen; de tweede behoudt zijn lengte |
+| **Eindpunten tweede as** | 2 (tegenoverliggende uiteinden van de tweede as) | Sleep om de tweede halve as aan te passen; de eerste blijft ongewijzigd |
 
-De grips van de hoofd- en nevenas zijn onafhankelijk — u kunt de ellips van vorm veranderen zonder het commando opnieuw uit te voeren.
+De twee assen zijn onafhankelijk — u kunt de ellips van vorm veranderen zonder het commando opnieuw uit te voeren. Een elliptische boog (uit [Trim](../trim/) of een geïmporteerde DXF) heeft ook een grip op elk van zijn twee uiteinden, waarmee u dat uiteinde langs de ellips verplaatst.
 
 ## Ellipsen selecteren
 
@@ -88,6 +88,8 @@ De grips van de hoofd- en nevenas zijn onafhankelijk — u kunt de ellips van vo
 | [Mirror](../mirror/) | Spiegelt het middelpunt en herberekent de richting van de hoofdas ten opzichte van de spiegelas |
 | [Scale](../scale/) | Schaalt de positie van het middelpunt en vermenigvuldigt beide halve-aslengtes met de factor |
 | [Offset](../offset/) | Maakt een concentrische ellips die naar buiten of binnen verschoven is met een vaste afstand |
+| [Trim](../trim/) | Snijdt een deel van de ellips weg tussen snijpunten, zodat een elliptische boog overblijft |
+| [Extend](../extend/) | Verlengt een uiteinde van een elliptische boog tot een grens |
 | [Delete](../delete/) | Verwijdert de ellips |
 
 ## Eigenschappen
@@ -100,15 +102,15 @@ De grips van de hoofd- en nevenas zijn onafhankelijk — u kunt de ellips van vo
 | Layer | `0` | Laagtoewijzing |
 | Linetype | ByLayer | Naam van het lijntypepatroon |
 | Linetype Scale | 1 | Schaalfactor op het lijntypepatroon |
-| Thickness | 0 | Extrusiedikte |
+| Lineweight | ByLayer | Lijndikte op het scherm en in de afdruk |
 
 **Geometrie**
 
 | Eigenschap | Betekenis |
 |----------|---------|
 | Center X / Center Y | Middelpunt van de ellips |
-| Major Axis X / Major Axis Y | Vector van het middelpunt naar het eindpunt van de hoofdas (bevat zowel richting als lengte) |
-| Axis Ratio | Verhouding van nevenhalve-as tot hoofdhalve-as (0 < verhouding ≤ 1) |
+| Major Axis X / Major Axis Y | Vector van het middelpunt naar het eindpunt van de eerste as (bevat zowel richting als lengte) |
+| Axis Ratio | Tweede halve as gedeeld door de eerste; groter dan 1 als de tweede de langste is |
 | Start Angle / End Angle | Parametrische hoeken in graden; beide zijn 0°/360° voor een volledige ellips |
 
 ## Ellipse versus Circle — wanneer wat gebruiken
@@ -123,4 +125,4 @@ De grips van de hoofd- en nevenas zijn onafhankelijk — u kunt de ellips van vo
 
 ## DXF — ELLIPSE-entiteit
 
-Ellipsen worden opgeslagen als `ELLIPSE`-entiteiten in het DXF-bestand. Het formaat slaat het middelpunt, de volledige hoofdasvector (richting + lengte) en de asverhouding op. Rotatie, vorm en alle stijleigenschappen worden zonder verlies overgezet. Een cirkel wordt **niet** opgeslagen als een gedegenereerde ellips — de twee entiteittypen blijven afzonderlijk in het DXF-model.
+Ellipsen worden opgeslagen als `ELLIPSE`-entiteiten in het DXF-bestand. Het formaat slaat het middelpunt, de volledige hoofdasvector (richting + lengte) en de asverhouding op. Als de tweede as de langste is, wordt die als hoofdas geschreven, zoals DXF vereist. Rotatie, vorm en alle stijleigenschappen worden zonder verlies overgezet. Een cirkel wordt **niet** opgeslagen als een gedegenereerde ellips — de twee entiteittypen blijven afzonderlijk in het DXF-model.

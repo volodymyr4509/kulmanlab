@@ -77,7 +77,7 @@ Yeni kopyalar çizime eklenir ve komut çıkar — orijinal seçim temizlenir. *
 | | Array Grid | Copy |
 |---|-----------|------|
 | Nokta seçimi | Yok — satır, sütun ve boşluk yazılır | Temel nokta ve hedef tıklanır (veya yazılır) |
-| Oluşturulan kopyalar | Satır × Sütun − 1 | Kopyalama işlemi başına tam olarak 1 |
+| Oluşturulan kopya | Satır × sütun − 1 | Seçilen her hedef için bir takım |
 | Düzen | Düzenli dikdörtgen ızgara | Herhangi bir yerde, herhangi bir kaymada |
 | En iyi | Düzenli bir desende bir birimi tekrarlama (delikler, fayanslar, bağlantı elemanları) | Rastgele bir konumda tek bir kopya |
 

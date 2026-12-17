@@ -21,7 +21,7 @@ O comando `IsolarCamada` congela todas as camadas **exceto** as pertencentes aos
 **Ativar, depois selecionar**:
 
 1. Digite `IsolarCamada` ou clique no botão da barra de ferramentas.
-2. **Selecione os objetos** — clique em entidades individuais ou arraste para selecionar por área.
+2. **Selecione os objetos** — clique em entidades individuais ou clique em dois cantos de um retângulo para selecionar por área.
 3. Pressione **Enter** ou **Espaço** para confirmar — o isolamento é aplicado.
 
 ## Referência de teclado

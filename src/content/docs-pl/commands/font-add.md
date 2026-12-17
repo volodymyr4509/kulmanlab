@@ -8,11 +8,11 @@ order: 3
 
 # FontAdd
 
-Polecenie `CzcionkaDodaj` otwiera systemowe okno wyboru pliku, aby przesłać własną czcionkę `.ttf`, bez wcześniejszego otwierania okna dialogowego [Font Manager](../font-manager/). To ten sam mechanizm przesyłania, który uruchamia przycisk **Add Font** w Font Manager — FontAdd to po prostu bezpośrednia droga do niego z terminala.
+Polecenie `CzcionkaDodaj` otwiera systemowe okno wyboru pliku, aby przesłać własną czcionkę `.ttf`, bez wcześniejszego otwierania okna dialogowego [Font Manager](../font-manager/). To ten sam mechanizm przesyłania, który uruchamia przycisk **Dodaj plik .ttf** w Font Manager — FontAdd to po prostu bezpośrednia droga do niego z terminala.
 
 ## Przesyłanie czcionki
 
-1. Wpisz `CzcionkaDodaj` w terminalu lub kliknij **Add Font** w stopce okna dialogowego [Font Manager](../font-manager/).
+1. Wpisz `CzcionkaDodaj` w terminalu lub kliknij **Dodaj plik .ttf** w stopce okna dialogowego [Font Manager](../font-manager/).
 2. Wybierz plik `.ttf` w systemowym oknie wyboru. Obsługiwane są tylko czcionki TrueType — `.otf` oraz `.woff`/`.woff2` nie są obsługiwane.
 
 Polecenie kończy się, gdy tylko otworzy się okno wyboru pliku — nie ma dalszego kliknięcia ani wpisywania w terminalu. Czcionka zostaje zarejestrowana i pojawia się w grupie **User** zaraz po wybraniu pliku.
@@ -31,5 +31,5 @@ FontAdd nie ma własnej obsługi klawiatury — całe polecenie sprowadza się d
 
 | Polecenie | Co robi |
 |-----------|---------|
-| [Font Manager](../font-manager/) | Przeglądaj, podglądaj, wybieraj i usuwaj czcionki, w tym własne przesłane pliki |
+| [Font Manager](../font-manager/) | Przeglądaj, podglądaj i usuwaj czcionki, w tym własne przesłane pliki |
 | [Text](../text/) | Umieszcza etykiety tekstowe, do których stosuje się wybór czcionki |

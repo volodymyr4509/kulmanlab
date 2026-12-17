@@ -1,6 +1,6 @@
 ---
 title: Font Manager — Eigene TTF-Schriftarten hochladen und verwalten
-description: Der Befehl Font Manager öffnet einen Dialog zum Durchsuchen, Vorschauen und Auswählen von Schriftarten sowie zum Hochladen eigener .ttf-Dateien. Hochgeladene Schriftarten werden im Browser gespeichert und in DXF-Exporten namentlich eingebettet.
+description: Der Befehl Font Manager öffnet einen Dialog zum Durchsuchen, Vorschauen von Schriftarten sowie zum Hochladen eigener .ttf-Dateien. Hochgeladene Schriftarten werden im Browser gespeichert und in DXF-Exporten namentlich eingebettet.
 keywords: [font manager, eigene Schriftart CAD, TTF hochladen, benutzerdefinierte Schriftart CAD, google fonts CAD, Textschriftart CAD, kulmanlab]
 group: style
 order: 2
@@ -8,7 +8,7 @@ order: 2
 
 # Font Manager
 
-Der Befehl `Schriftartenmanager` öffnet einen Dialog zum Durchsuchen und Auswählen von Schriftarten sowie zum Hochladen eigener `.ttf`-Dateien zur Verwendung in [Text](../text/)- und [Multileader](../leader/)-Entitäten.
+Der Befehl `Schriftartenmanager` öffnet einen Dialog zum Durchsuchen und Vorschauen von Schriftarten sowie zum Hochladen eigener `.ttf`-Dateien zur Verwendung in [Text](../text/)- und [Multileader](../leader/)-Entitäten. Um eine Schriftart anzuwenden, verwenden Sie die Schriftart-Auswahlliste des [Texteditors](../../interface/text-editor/) oder einen [Textstil](../text-style/).
 
 ## Den Font Manager öffnen
 
@@ -22,13 +22,13 @@ Der Befehl `Schriftartenmanager` öffnet einen Dialog zum Durchsuchen und Auswä
 | **Default** | Die integrierte Sans-Serif-Schriftart — immer verfügbar |
 | **User** | Ihre eigenen hochgeladenen `.ttf`-Schriftarten (wird erst angezeigt, sobald Sie eine hinzugefügt haben) |
 | **Free** | 15 integrierte Google Fonts (EB Garamond, Fira Code, Inter, Lato, Merriweather, Montserrat, Nunito, Open Sans, Oswald, Playfair Display, Poppins, Raleway, Roboto, Roboto Condensed, Source Code Pro) |
-| **System** | Gängige Betriebssystem-Schriftarten (Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
+| **System** | Gängige Betriebssystem-Schriftarten (Arial, Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
 
 Klicken Sie auf eine beliebige Schriftart in der Liste, um sie rechts in der Vorschau zu sehen — Name, Alphabet-Beispiel, ein Pangramm und Ziffern.
 
 ## Eigene Schriftart hochladen
 
-1. Klicken Sie im Fußbereich des Dialogs auf **Add Font** (oder geben Sie [`SchriftartHinzufügen`](../font-add/) im Terminal ein, um die Dateiauswahl direkt zu öffnen).
+1. Klicken Sie im Fußbereich des Dialogs auf **.ttf-Datei hinzufügen** (oder geben Sie [`SchriftartHinzufügen`](../font-add/) im Terminal ein, um die Dateiauswahl direkt zu öffnen).
 2. Wählen Sie eine `.ttf`-Datei aus. Es werden nur TrueType-Schriftarten unterstützt — `.otf` sowie `.woff`/`.woff2` nicht.
 3. Der Dateiname (ohne Erweiterung) wird zum Namen der Schriftart in der Gruppe **User**. Wenn Sie beispielsweise `MyFont.ttf` hochladen, wird eine Schriftart namens `MyFont` hinzugefügt.
 

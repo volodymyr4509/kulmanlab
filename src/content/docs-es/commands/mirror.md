@@ -89,6 +89,7 @@ Se admite todo tipo de entidad. La geometría se refleja a través del eje matem
 | Polyline / Rectangle | Cada vértice reflejado |
 | Text | Punto de ancla reflejado; la cadena de texto **no** se invierte |
 | Spline | Todos los vértices de control / puntos de ajuste reflejados |
+| Referencia a bloque | Se refleja como un todo, por lo que el texto que dibuja el bloque se lee al revés; el texto de los atributos sigue siendo legible |
 
 ## Mirror vs Copy
 

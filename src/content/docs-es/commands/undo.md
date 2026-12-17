@@ -23,12 +23,12 @@ Cada invocación revierte una acción registrada. Invócalo repetidamente para r
 | Detalle | Valor |
 |---------|-------|
 | Pasos por archivo | Hasta **20** |
-| Almacenamiento | Navegador (IndexedDB / localStorage), por nombre de archivo |
+| Almacenamiento | Navegador (IndexedDB), por nombre de archivo |
 | Sobrevive a recarga de página | Sí — el historial se restaura al reabrir el archivo |
 | Nueva acción después de deshacer | Borra todas las entradas de redo por delante de la posición actual |
 | Entrada más antigua cuando está lleno | Se descarta para hacer sitio al cambio más reciente |
 
-Cada mutación de entidad se registra: dibujar nuevas entidades, eliminar entidades, editar extremos con agarres, y aplicar Move, Rotate, Scale, Mirror, Trim, Extend y Offset crean entradas de historial.
+Cada mutación de entidad se registra: dibujar nuevas entidades, eliminar entidades, editar extremos con agarres, y aplicar Move, Rotate, Scale, Mirror, Trim, Extend y Offset crean entradas de historial. También se registran los cambios en presentaciones y ventanas; los de capas, tipos de línea y estilos no.
 
 ## Undo vs Redo
 

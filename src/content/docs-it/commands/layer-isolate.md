@@ -21,7 +21,7 @@ Il comando `IsolaLayer` congela ogni layer **tranne** quelli appartenenti agli o
 **Attiva, poi seleziona**:
 
 1. Digita `IsolaLayer` o clicca il pulsante nella barra degli strumenti.
-2. **Seleziona gli oggetti** — clicca singole entità o trascina per selezionare per area.
+2. **Seleziona gli oggetti** — clicca singole entità o clicca due angoli di un riquadro per selezionare per area.
 3. Premi **Invio** o **Spazio** per confermare — l'isolamento viene applicato.
 
 ## Riferimento tastiera

@@ -18,18 +18,18 @@ Kaksi tapaa suorittaa se, sama kaava kuin [Delete](../delete/):ssä:
 
 **Valitse ensin, sitten pilko** — nopein reitti:
 
-1. Valitse yksi tai useampi polyline piirtoalueelta.
+1. Valitse yksi tai useampi polyline tai lohkoviittaus piirtoalueelta.
 2. Kirjoita `Hajota` terminaaliin tai valitse **Explode** Edit-paneelin pudotusvalikosta.
 
-Valitut polylinet pilkotaan välittömästi — ei erillistä vahvistusvaihetta, koska jotain on jo valittuna.
+Valitut polylinet ja lohkoviittaukset pilkotaan välittömästi — ei erillistä vahvistusvaihetta, koska jotain on jo valittuna.
 
 **Aktivoi, valitse sitten**:
 
 1. Kirjoita `Hajota` tai valitse **Explode** pudotusvalikosta, kun mitään ei ole valittu.
 2. **Valitse murtoviivoja tai lohkoviittauksia** — napsauta vaihtaaksesi tai vedä valitaksesi alueen.
-3. Paina **Enter** tai **Välilyönti** vahvistaaksesi ja pilkkoaksesi valitut polylinet.
+3. Paina **Enter** tai **Välilyönti** vahvistaaksesi ja pilkkoaksesi valinnan.
 
-Valinnan aikana mukaan tulevat vain murtoviivat ja lohkoviittaukset — Line-, Circle- tai muun entiteetin napsautus ei tee mitään, ja aluevalinta ohittaa kaiken muun sen sisällä tai sen poikki.
+Valinnan aikana mukaan tulevat vain murtoviivat ja lohkoviittaukset — Line-, Circle- tai muun entiteetin napsautus vain ilmoittaa `Tätä objektia ei voi hajottaa`, ja aluevalinta ohittaa kaiken muun sen sisällä tai sen poikki.
 
 ## Mitä syntyy
 
@@ -48,7 +48,7 @@ Pilkkomisen voi kumota yhdellä askeleella [Undo](../undo/)-komennolla, kuten mi
 
 | Menetelmä | Käyttäytyminen |
 |-----------|-----------------|
-| **Napsautus** | Lisää kohdistimen alla olevan murtoviivan tai lohkoviittauksen valintaan tai poistaa sen; muun entiteetin napsautus ei tee mitään |
+| **Napsautus** | Lisää kohdistimen alla olevan murtoviivan tai lohkoviittauksen valintaan tai poistaa sen; muun entiteetin napsautus ei valitse mitään |
 | **Veto oikealle** (tiukka) | Valitsee vain murtoviivat ja lohkoviittaukset, jotka ovat kokonaan laatikon sisällä |
 | **Veto vasemmalle** (leikkaava) | Valitsee murtoviivat ja lohkoviittaukset, jotka leikkaavat laatikon reunaa |
 | **Enter** / **Space** | Vahvistaa ja purkaa valinnan |

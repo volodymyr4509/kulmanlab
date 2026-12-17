@@ -1,6 +1,6 @@
 ---
 title: "Uingizaji wa viwianishi — nukta kamili, za kulinganisha na polar"
-description: "Popote amri inapoomba nukta, iandike badala ya kubofya: X,Y kwa mahali kamili, @X,Y kupima kutoka nukta ya mwisho, na umbali<pembe kwa nukta ya polar. Kitufe cha Rel hufanya kila nukta iliyoandikwa ianze kwa kulinganisha."
+description: "Pale amri inapouliza nukta, iandike badala ya kubonyeza: X,Y kwa nafasi halisi, @X,Y kupima kutoka nukta ya mwisho, na umbali<pembe kwa nukta ya polar. Swichi ya Rel huanza kila nukta iliyoandikwa kama ya jamaa."
 keywords: ["uingizaji wa viwianishi CAD", "viwianishi vya kulinganisha CAD", "viwianishi vya polar CAD", "coordinate entry", "kulmanlab"]
 group: interface
 order: 8
@@ -8,7 +8,7 @@ order: 8
 
 # Uingizaji wa viwianishi
 
-Popote amri inapoomba nukta — mwanzo wa [Line](../../commands/line/), kona ya [Rectangle](../../commands/rectangle/), nukta ya msingi ya [Move](../../commands/move/), au grip unayoburuta — unaweza kuiandika badala ya kubofya. Anza kuandika nambari na terminal huonyesha unachoandika; bonyeza **Enter** au **Space** kuweka nukta.
+Amri nyingi zinazouliza nukta — mwanzo wa [Line](../../commands/line/), kona ya [Rectangle](../../commands/rectangle/), nukta ya msingi ya [Move](../../commands/move/), au kishiko unachokiburuta — hukuruhusu kuiandika badala ya kubonyeza. Chache hupokea mbonyezo tu, zikiwemo [Clipboard Paste](../../commands/clipboard-paste/), [Hatch](../../commands/hatch/) na uwekaji wa vipimo vya pembe, nusukipenyo na kipenyo. Anza kuandika nambari na terminal huonyesha unachoandika; bonyeza **Enter** au **Space** kuweka nukta.
 
 ## Njia nne za kuandika nukta
 
@@ -49,4 +49,4 @@ Kishale kikiwa kimefungwa kwenye mwale wa ufuatiliaji wa pembe, kuandika nambari
 
 ---
 
-*Yanayohusiana: [Ufuatiliaji wa umbali](../distance-tracking/) kuandika urefu kando ya mwelekeo uliofungwa, na [Vector Pins](../vector-pins/) kupima kutoka nukta iliyobanwa.*
+*Zinazohusiana: [Distance Tracking](../distance-tracking/) kuandika urefu kufuata mwelekeo uliofungwa, na [Ufuatiliaji wa kunasa kwa vitu](../vector-pins/) kupima kutoka nukta iliyobandikwa.*

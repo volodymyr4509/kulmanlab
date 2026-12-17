@@ -75,11 +75,11 @@ Một đường đa đoạn được chọn có hai loại điểm kéo:
 | Điểm kéo | Vị trí | Tác dụng |
 |----------|--------|---------|
 | **Đỉnh** | Tại mỗi điểm đã đặt | Kéo để định vị lại đỉnh đó; tất cả đoạn nối tiếp kéo dài theo |
-| **Điểm giữa đoạn** | Trung tâm của mỗi đoạn | Kéo để dịch chuyển **cả hai** điểm cuối của đoạn đó cùng nhau |
+| **Điểm giữa đoạn** | Trung tâm của mỗi đoạn | Trên đoạn thẳng, kéo để dịch chuyển **cả hai** điểm cuối cùng nhau, giữ độ dài và góc; trên đoạn cung, nó uốn cung |
 
-Điểm kéo điểm giữa đoạn là duy nhất đối với đường đa đoạn — nó cho phép bạn trượt một đoạn riêng lẻ sang bên mà không thay đổi độ dài của nó.
+Điểm kéo giữa đoạn cho phép bạn trượt một đoạn thẳng riêng lẻ sang bên mà không thay đổi độ dài của nó. Trên [Line](../line/), điểm kéo giữa kích hoạt lệnh Move cho cả thực thể.
 
-Trên [Line](../line/), điểm kéo giữa lại kích hoạt lệnh Move cho cả thực thể. **Đoạn cung** có điểm kéo giống đoạn thẳng — kéo đỉnh đầu mút hoặc điểm giữa đoạn sẽ đổi hình cung, giữ nguyên bulge (góc ôm) và khớp lại qua vị trí mới, giống điểm kéo của thực thể [Arc](../arc/).
+Kéo một đỉnh đầu mút của **đoạn cung** sẽ đổi hình cung, giữ nguyên bulge (góc ôm) và khớp lại qua vị trí mới. Kéo điểm giữa của nó sẽ uốn cung: hai đỉnh đầu mút giữ nguyên và cung đi qua điểm được kéo.
 
 Không có điểm kéo "di chuyển cả đa tuyến". Để dời cả đường, dùng lệnh [Move](../move/).
 
@@ -88,7 +88,7 @@ Không có điểm kéo "di chuyển cả đa tuyến". Để dời cả đườ
 | Phương pháp | Hành vi |
 |-------------|---------|
 | **Nhấp** | Chọn đa tuyến nếu nhấp trong khoảng bắt của bất kỳ đoạn nào |
-| **Kéo sang phải** (nghiêm ngặt) | Mọi đỉnh phải nằm trong khung |
+| **Kéo sang phải** (nghiêm ngặt) | Toàn bộ đường đi, kể cả cung, phải nằm trong khung |
 | **Kéo sang trái** (giao cắt) | Bất kỳ đoạn nào cắt đường viền khung sẽ chọn cả đa tuyến |
 
 ## Các lệnh chỉnh sửa được hỗ trợ
@@ -138,14 +138,13 @@ Khi chọn một đa tuyến, bảng thuộc tính hiển thị:
 | Layer | `0` | Gán lớp |
 | Linetype | ByLayer | Kiểu đường nét có tên |
 | Linetype Scale | 1 | Hệ số tỉ lệ trên kiểu đường nét |
-| Thickness | 0 | Độ dày đùn |
+| Lineweight | ByLayer | Độ rộng nét trên màn hình và khi in |
 
 **Hình học**
 
 | Thuộc tính | Ý nghĩa |
 |------------|---------|
 | Closed | Đỉnh cuối có nối về đỉnh đầu hay không |
-| Vertex Count | Tổng số đỉnh |
 | Vertices | Danh sách tọa độ mọi đỉnh |
 
 ## Polyline vs Line — khi nào dùng cái nào
@@ -157,9 +156,10 @@ Khi chọn một đa tuyến, bảng thuộc tính hiển thị:
 | Đoạn cung | Có, theo từng đoạn qua tùy chọn `Cung` | Không — cần một thực thể [Arc](../arc/) riêng |
 | Trim / Extend | Có | Có — từng đoạn |
 | Tốt nhất cho | Đường viền, vật thể bạn giữ nguyên | Đường xây dựng, hình học bạn sẽ cắt |
+| Điểm kéo giữa đoạn | Dịch chuyển cả đoạn | Kích hoạt Move cho thực thể |
 
 ## DXF — thực thể LWPOLYLINE
 
-Đường đa đoạn được lưu dưới dạng thực thể `LWPOLYLINE` trong tệp DXF. Tất cả thuộc tính — tọa độ đỉnh, cờ đóng, màu sắc, lớp, kiểu đường, tỉ lệ kiểu đường và độ dày — được lưu trữ đầy đủ và không bị mất.
+Đường đa đoạn được lưu dưới dạng thực thể `LWPOLYLINE` trong tệp DXF. Tất cả thuộc tính — tọa độ đỉnh, cờ đóng, màu sắc, lớp, kiểu đường, tỉ lệ kiểu đường và độ dày nét — được lưu trữ đầy đủ và không bị mất.
 
 Mỗi đỉnh còn mang giá trị **bulge** (mã nhóm DXF 42) — 0 cho đoạn thẳng, hoặc giá trị có dấu cho đoạn cong (dương quét ngược chiều kim đồng hồ). Bulge được lưu trọn vẹn, nên đa tuyến có cung nhập từ DXF của ứng dụng khác hiển thị, chọn, chỉnh điểm kéo, cắt, kéo dài và tô mặt cắt giống hệt đa tuyến vẽ ở đây.

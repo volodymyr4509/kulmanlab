@@ -1,6 +1,6 @@
 ---
 title: "Polecenie ObjectSnapSettings — ustawienia rysowania w jednym oknie"
-description: "Polecenie ObjectSnapSettings otwiera okno Ustawienia rysowania — przyciąganie do obiektów, śledzenie kąta, pinezki, siatkę, wpisywanie, lasso i wyświetlanie — każde ustawienie wyjaśnione obok listy małym rysunkiem."
+description: "Polecenie ObjectSnapSettings otwiera okno Ustawienia rysowania — przyciąganie do obiektów, śledzenie kąta, śledzenie przyciągania do obiektów, siatkę, wpisywanie, lasso i wyświetlanie — każde ustawienie wyjaśnione obok listy małym rysunkiem."
 keywords: ["ustawienia przyciągania do obiektów CAD", "przyciąganie do stycznej CAD", "przyciąganie do prostopadłej CAD", "ustawienia rysowania", "object snap", "kulmanlab"]
 group: interface
 order: 9
@@ -9,7 +9,7 @@ order: 9
 
 # Object Snap Settings
 
-Polecenie `UstawieniaPrzyciągania` otwiera okno **Ustawienia rysowania**, w którym są wszystkie ustawienia paska sterowania. Każde ustawienie jest wyjaśnione obok listy, z małym rysunkiem narysowanym tak, jak rysuje go płótno. Otwórz je przyciskiem z kołem zębatym na pasku sterowania albo wpisz `UstawieniaPrzyciągania`. Zmiana ustawienia tutaj to to samo, co przełączenie jego przycisku na pasku.
+Polecenie `UstawieniaPrzyciągania` otwiera okno **Ustawienia rysowania**, w którym są ustawienia rysowania z paska sterowania. Każde ustawienie jest wyjaśnione obok listy, z małym rysunkiem narysowanym tak, jak rysuje go płótno. Otwórz je przyciskiem z kołem zębatym na pasku sterowania albo wpisz `UstawieniaPrzyciągania`. Zmiana ustawienia tutaj to to samo, co przełączenie jego przycisku na pasku, i widać ją od razu; **OK** zachowuje zmiany, a **Anuluj** lub zamknięcie okna przywraca poprzedni stan.
 
 ## Ustawienia
 
@@ -19,7 +19,7 @@ Okno ma cztery grupy. W grupie **Przyciąganie do obiektów** każde przyciągan
 
 | Ustawienie | Co robi |
 |---|---|
-| `OSNAP` | Włącza lub wyłącza naraz całe przyciąganie do rysunku: punkty, przecięcia, styczne, prostopadłe, równoległe, przedłużenia i najbliższe punkty. Każde zachowuje własne ustawienie. Nie dotyczy to przyciągania do siatki, pinezek ani śledzenia kąta. Przełącza się też klawiszem **F3**. Domyślnie włączone. |
+| `OSNAP` | Włącza lub wyłącza naraz całe przyciąganie do rysunku: punkty, przecięcia, styczne, prostopadłe, równoległe, przedłużenia i najbliższe punkty. Każde zachowuje własne ustawienie. Nie dotyczy to przyciągania do siatki, śledzenia przyciągania do obiektów ani śledzenia kąta. Przełącza się też klawiszem **F3**. Domyślnie włączone. |
 | `INT` | Kursor przyciąga się tam, gdzie przecinają się dwie linie, łuki, okręgi lub inne kształty. Gdy kursor jest trzymany na kącie, przyciąga się też tam, gdzie ten kierunek przecina coś narysowanego. Domyślnie włączone. |
 | `TANG` | Gdy linia jest rysowana od punktu, zbliż kursor do miejsca, w którym ledwie dotknęłaby okręgu, łuku, elipsy lub splajnu, a kursor się tam przyciągnie. Działa w Linii, Polilinii i innych poleceniach oraz przy przeciąganiu końca linii lub polilinii. Domyślnie wyłączone. |
 | `PERP` | Podczas rysowania linii z punktu zbliż kursor do linii, łuku, okręgu, elipsy, splajnu lub polilinii, a przyciągnie się tam, gdzie nowa linia spotyka ją pod kątem prostym, oznaczonym zielonym kątem prostym. Działa w poleceniach Linia, Polilinia i innych, przy przeciąganiu końca linii lub polilinii oraz przez rzutnie układu. Domyślnie wyłączone. |
@@ -36,8 +36,7 @@ Te przyciągania rywalizują odległością: wygrywa to, które jest najbliżej 
 | Ustawienie | Co robi |
 |---|---|
 | `ANGL` | Gdy kursor zbliży się do jednego z tych kątów od ostatniego punktu, blokuje się w tym kierunku, pokazanym jako przerywany promień. Gdy jest zablokowany, wpisz długość i naciśnij Enter, aby postawić punkt w tej odległości. Gdy w zasięgu jest kilka promieni — krok kąta, oznaczona linia, przedłużenie — wygrywa ten najbliższy kursora. |
-| `PINS` | Przytrzymaj chwilę kursor nad punktem przyciągania, aby go przypiąć; przypięty punkt jest oznaczony zielonym plusem. Przypięty punkt wysyła poziome i pionowe linie pomocnicze, a kursor przyciąga się do nich i do miejsc ich przecięcia. |
-| `DIST` | Pod `PINS` i blaknie, gdy pinezki są wyłączone. Ostatnio przypięty punkt służy jako punkt początkowy: gdy kursor zablokuje się na kącie od pinezki, wpisz długość i naciśnij Enter, aby postawić punkt w tej odległości. |
+| `OTRACK` | **Śledzenie przyciągania do obiektów.** Przytrzymaj chwilę kursor nad punktem przyciągania, aby go przypiąć; przypięty punkt jest oznaczony zielonym plusem. Przypięty punkt wysyła poziome i pionowe linie pomocnicze, a kursor przyciąga się do nich i do miejsc ich przecięcia. Ostatnio przypięty punkt może też służyć jako punkt początkowy: gdy kursor zablokuje się na kącie od niego, wpisz długość i naciśnij Enter, aby postawić punkt w tej odległości. |
 
 ### Siatka
 
@@ -58,10 +57,10 @@ Te przyciągania rywalizują odległością: wygrywa to, które jest najbliżej 
 
 ## Na pasku sterowania
 
-`LWT`, `GRID`, `SNAP`, `ANGL`, `PINS`, `DIST`, `REL`, `LASSO` i `LOCK` to przyciski na pasku, narysowane jako znaki, a nie słowa: szare, gdy wyłączone, w kolorze akcentu, gdy włączone. Najedź na przycisk, aby zobaczyć jego nazwę, a dla `ANGL` używany kąt. Etykiety w tym oknie nazywają te same przyciski. Przyciągania do obiektów mieszczą się na liście za przyciskiem z kwadratem i małym uchwytem w rogu, obok koła zębatego; świeci się, gdy przyciąganie do obiektów jest włączone. Każdy wiersz listy pokazuje znacznik, którego używa dla niego płótno, jego nazwę i znacznik wyboru. Separator wyróżnia **Przyciąganie do obiektów**, a wiersze pod nim blakną, gdy jest wyłączone. Wiersz, który jest tylko odznaczony, nie blaknie; blakną tylko wiersze, których przełącznik nad nimi jest wyłączony. Naciśnij **F3** w dowolnej chwili, nawet w trakcie polecenia lub pisania, aby włączyć i wyłączyć przyciąganie do obiektów.
+`LWT`, `GRID`, `SNAP`, `ANGL`, `REL`, `LASSO` i `OTRACK` to przyciski na pasku, narysowane jako znaki, a nie słowa: szare, gdy wyłączone, w kolorze akcentu, gdy włączone. Najedź na przycisk, aby zobaczyć jego nazwę, a dla `ANGL` używany kąt. Etykiety w tym oknie nazywają te same przyciski. Na arkuszu z zaznaczoną rzutnią blokada i skala rzutni są na pasku pierwsze. Przyciągania do obiektów mieszczą się na liście za przyciskiem z kwadratem i małym uchwytem w rogu, przed przyciskiem izolacji obiektów i kołem zębatym; świeci się, gdy przyciąganie do obiektów jest włączone. Każdy wiersz listy pokazuje znacznik, którego używa dla niego płótno, jego nazwę i znacznik wyboru. Separator wyróżnia **Przyciąganie do obiektów**, a wiersze pod nim blakną, gdy jest wyłączone. Wiersz, który jest tylko odznaczony, nie blaknie; blakną tylko wiersze, których przełącznik nad nimi jest wyłączony. Naciśnij **F3** w dowolnej chwili, nawet w trakcie polecenia lub pisania, aby włączyć i wyłączyć przyciąganie do obiektów.
 
-Domyślnie: przyciąganie do obiektów, przecięcie, wyświetlanie siatki, pinezki, śledzenie odległości i grubości linii są włączone; śledzenie kąta zaczyna od 45°. Przyciąganie do siatki, stycznej, prostopadłej, równoległej, przedłużenia, najbliższego punktu, wpisywanie względne i lasso są wyłączone. **Przywróć domyślne** przywraca wszystkim ustawieniom stan początkowy.
+Domyślnie: przyciąganie do obiektów, przecięcie, wyświetlanie siatki, śledzenie przyciągania do obiektów i grubości linii są włączone; śledzenie kąta zaczyna od 45°. Przyciąganie do siatki, stycznej, prostopadłej, równoległej, przedłużenia, najbliższego punktu, wpisywanie względne i lasso są wyłączone. **Przywróć domyślne** przywraca wszystkim ustawieniom stan początkowy.
 
 ---
 
-*Powiązane: [Vector Pins](../../interface/vector-pins/), [Śledzenie odległości](../../interface/distance-tracking/), [Siatka i przyciąganie](../../interface/grid-snap/), [Wprowadzanie współrzędnych](../../interface/coordinate-entry/)*
+*Powiązane: [Śledzenie przyciągania do obiektów](../../interface/vector-pins/), [Śledzenie odległości](../../interface/distance-tracking/), [Siatka i przyciąganie](../../interface/grid-snap/), [Wprowadzanie współrzędnych](../../interface/coordinate-entry/)*

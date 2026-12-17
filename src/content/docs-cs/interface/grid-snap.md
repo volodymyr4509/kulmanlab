@@ -12,14 +12,14 @@ Dvě přepínací tlačítka v ovládací liště umožňují překrýt plátno 
 
 | Tlačítko | Co dělá |
 |----------|---------|
-| **Grid** | Zobrazí na plátně vizuální mřížku z teček nebo čar |
-| **Snap** | Zamkne kurzor na nejbližší bod mřížky, když není blíž žádné přichycení ke geometrii |
+| **Grid** (*Zobrazit mřížku*) | Zobrazí na plátně mřížku z čar |
+| **Snap** (*Přichytit k mřížce*) | Zamkne kurzor na nejbližší bod mřížky, když neplatí žádné přichycení ke geometrii, a tyto body zobrazí jako tečky |
 
-Oba přepínače jsou nezávislé — můžete mřížku zobrazit bez přichytávání, přichytávat bez zobrazení mřížky, nebo použít obojí společně.
+Oba přepínače jsou nezávislé: můžete mřížku zobrazit bez přichytávání, nebo přichytávat s vypnutou Grid. Dokud je Snap zapnutý, jeho tečky se zobrazují v obou případech.
 
 ## Zapnutí mřížky a přichycení
 
-Klikněte na **Grid** nebo **Snap** v panelu ovládací lišty. Aktivní stav je zvýrazněn. Nastavení se zachovává mezi relacemi. **Grid** je na začátku zapnutá a **Snap** vypnutý. Obojí najdete také ve skupině **Mřížka** v okně [Nastavení kreslení](../../commands/object-snap-settings/), kde jsou popsána i uchopení objektů, včetně přepínače **Uchopení objektů**, **F3**.
+Klikněte v ovládací liště na tlačítko **Zobrazit mřížku** nebo **Přichytit k mřížce** (tlačítka jsou značky; najetím na některé uvidíte jeho název). Aktivní stav je zvýrazněn. Nastavení se zachovává mezi relacemi. **Grid** je na začátku zapnutá a **Snap** vypnutý. Obojí najdete také ve skupině **Mřížka** v okně [Nastavení kreslení](../../commands/object-snap-settings/), kde jsou popsána i uchopení objektů, včetně přepínače **Uchopení objektů**, **F3**.
 
 Když je zapnuto **Snap**, mřížka automaticky přepne zobrazení z čar na **tečky** — tečky označují přesné body, ke kterým se kurzor přichytí.
 
@@ -45,8 +45,8 @@ To znamená, že můžete kreslit se zapnutým přichytáváním k mřížce a p
 ## Režim rozvržení
 
 - **Modelový prostor** — tečky nebo čáry vyplňují celou viditelnou oblast plátna.
-- **Prostor rozvržení (papír)** — tečky jsou oříznuty na obdélník papíru a nepřesahují za něj.
-- **Uvnitř výřezu** — mřížka sleduje souřadnicový systém modelu v měřítku výřezu, takže tečky odpovídají stejným jednotkám modelu bez ohledu na zvětšení výřezu.
+- **Prostor rozvržení (papír)** — se zapnutým Snap tečky pokrývají obdélník papíru, s roztečí a přichytáváním v jednotkách papíru. Je-li zapnutá jen Grid, samotný papír žádnou mřížku nemá.
+- **Výřezy** — se zapnutou Grid a vypnutým Snap zobrazuje každý výřez čáry mřížky v souřadnicích modelu v měřítku výřezu.
 
 ## Typický postup
 

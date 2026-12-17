@@ -29,12 +29,12 @@ Uzunluklar ve açılar, geçerli [DimensionStyle](../dimension-style/)'ın yazd�
 
 Kapalı bir bölgenin içine tıklamak onu doldurur ve alanıyla çevresini isteme ve geçmişe yazar. Bölge, [Hatch](../hatch/)'in bulduğu gibi bulunur: uç uca buluşan ayrı çizgiler tıpkı bir polyline gibi bölgeyi kapatır ve içindeki kapalı her şey ada olarak dışarıda bırakılır — kenarı çevreye sayılır, alanı çıkarılır.
 
-Alan, kare çizim birimlerinde sade bir sayıdır — fit ve inç alanı yazamaz — çevre ise birim biçimini izler. Başka bir bölgeyi ölçmek için içine tıklayın. Noktayı kapalı bir şey çevrelemiyorsa terminal nedenini Hatch ile aynı mesajlarla söyler: no boundary found, point is not enclosed veya boundary is open.
+Alan, çizim birimi karesi cinsinden düz bir sayıdır — fit ve inçle yazılamaz — çevre ise birim biçimini izler. Ölçmek için başka bir alanın içine tıklayın. Noktayı kapalı hiçbir şey çevrelemiyorsa terminal Hatch ile aynı mesajlarla nedenini söyler: sınır bulunamadı, nokta çevrelenmemiş, sınır açık veya sınır çok karmaşık.
 
 ## Bilmekte fayda var
 
-- Çizgilere, yaylara, dairelere, elipslere, polyline'lara ve spline'lara göre ölçer; uzunluklar ve alanlar, elips ve spline'lar için de dahil, kesindir.
-- Dondurulmuş katmanlardaki nesneler yok sayılır; kilitli katmanlardaki nesneler ölçülür.
+- Blok referanslarının içindekiler dahil çizgi, yay, daire, elips, çoklu çizgi ve spline'lara göre ölçer; elips ve spline dahil uzunluklar ve alanlar kesindir.
+- Dondurulmuş katmanlardaki ve [Isolate](../isolate/) veya [Hide](../hide/) ile gizlenen nesneler yok sayılır; kilitli katmanlardaki nesneler ölçülür.
 - Büyük bir çizimde yalnızca imlecin yakınındakilere bakar, bu yüzden hızlı kalır.
 
 ---

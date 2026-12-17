@@ -1,6 +1,6 @@
 ---
 title: "Font Manager কমান্ড — কাস্টম TTF ফন্ট আপলোড ও পরিচালনা"
-description: "Font Manager কমান্ড ফন্ট ব্রাউজ, প্রিভিউ এবং নির্বাচন করার জন্য এবং আপনার নিজের .ttf ফাইল আপলোড করার জন্য একটি ডায়ালগ খোলে। আপলোড করা ফন্টগুলি ব্রাউজারে সংরক্ষিত হয় এবং DXF এক্সপোর্টে নাম অনুসারে এমবেড করা হয়।"
+description: "Font Manager কমান্ড ফন্ট ব্রাউজ, এবং প্রিভিউ করার জন্য এবং আপনার নিজের .ttf ফাইল আপলোড করার জন্য একটি ডায়ালগ খোলে। আপলোড করা ফন্টগুলি ব্রাউজারে সংরক্ষিত হয় এবং DXF এক্সপোর্টে নাম অনুসারে এমবেড করা হয়।"
 keywords: [font manager, কাস্টম ফন্ট CAD, ttf আপলোড, কাস্টম টাইপফেস CAD, google fonts CAD, টেক্সট ফন্ট CAD, kulmanlab]
 group: style
 order: 2
@@ -8,7 +8,7 @@ order: 2
 
 # Font Manager
 
-`FontManager` কমান্ড ফন্ট ব্রাউজ ও নির্বাচন করার জন্য, এবং [Text](../text/) ও [Multileader](../leader/) এন্টিটিতে ব্যবহারের জন্য নিজের `.ttf` ফাইল আপলোড করার জন্য একটি ডায়ালগ খোলে।
+`FontManager` কমান্ড ফন্ট ব্রাউজ ও প্রিভিউ করার জন্য, এবং [Text](../text/) ও [Multileader](../leader/) এন্টিটিতে ব্যবহারের জন্য নিজের `.ttf` ফাইল আপলোড করার জন্য একটি ডায়ালগ খোলে। কোনো ফন্ট প্রয়োগ করতে [টেক্সট এডিটর](../../interface/text-editor/)-এর Font ড্রপডাউন বা একটি [TextStyle](../text-style/) ব্যবহার করুন।
 
 ## Font Manager খোলা
 
@@ -22,13 +22,13 @@ order: 2
 | **Default** | বিল্ট-ইন sans-serif ফন্ট — সবসময় উপলব্ধ |
 | **User** | আপনার নিজের আপলোড করা `.ttf` ফন্ট (শুধুমাত্র একটি যোগ করার পরে দেখানো হয়) |
 | **Free** | ১৫টি বান্ডিল করা Google Fonts (EB Garamond, Fira Code, Inter, Lato, Merriweather, Montserrat, Nunito, Open Sans, Oswald, Playfair Display, Poppins, Raleway, Roboto, Roboto Condensed, Source Code Pro) |
-| **System** | সাধারণ OS ফন্ট (Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
+| **System** | সাধারণ OS ফন্ট (Arial, Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
 
 তালিকার যেকোনো ফন্টে ক্লিক করলে ডানদিকে প্রিভিউ দেখা যায় — নাম, বর্ণমালার নমুনা, একটি প্যানগ্রাম এবং সংখ্যা।
 
 ## কাস্টম ফন্ট আপলোড করা
 
-1. ডায়ালগের নিচের অংশে **Add Font**-এ ক্লিক করুন (অথবা ফাইল পিকার সরাসরি খুলতে টার্মিনালে [`FontAdd`](../font-add/) টাইপ করুন)।
+1. ডায়ালগের নিচের অংশে **যোগ করুন .ttf ফন্ট ফাইল**-এ ক্লিক করুন (অথবা ফাইল পিকার সরাসরি খুলতে টার্মিনালে [`FontAdd`](../font-add/) টাইপ করুন)।
 2. একটি `.ttf` ফাইল বেছে নিন। শুধুমাত্র TrueType ফন্ট সমর্থিত — `.otf` এবং `.woff`/`.woff2` সমর্থিত নয়।
 3. ফাইলের নাম (এক্সটেনশন ছাড়া) **User** গ্রুপে ফন্টের নাম হয়ে যায়। উদাহরণস্বরূপ, `MyFont.ttf` আপলোড করলে `MyFont` নামে একটি ফন্ট যোগ হয়।
 

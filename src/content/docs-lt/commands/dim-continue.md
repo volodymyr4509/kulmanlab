@@ -8,7 +8,7 @@ order: 6
 
 # Dimension Continue
 
-Komanda `dimcontinue` grandina naujus matmenis nuo esamo matmens **antrosios pratęsimo linijos**. Kiekvienas naujas segmentas dedamas išilgai tos pačios matavimo ašies ir su tuo pačiu matmens linijos poslinkiu kaip bazinis. Visos stiliaus savybės — rodyklės dydis, teksto aukštis, pratęsimo linijų ilgiai — nukopijuojamos iš bazinio automatiškai.
+Komanda `DimensionContinue` (trumpinys `dco`) grandina naujus matmenis nuo esamo matmens **antrosios pratęsimo linijos**. Kiekvienas naujas segmentas dedamas išilgai tos pačios matavimo ašies ir su tuo pačiu matmens linijos poslinkiu kaip bazinis. Rodyklės, dydžiai, pratęsimo linijų ilgiai, tikslumas ir vienetų formatas nukopijuojami iš bazinio automatiškai; šriftas, paryškinimas, kursyvas, rėmelis ir teksto tarpas – ne.
 
 ## Kaip atrodo sugrandinti matmenys
 
@@ -24,9 +24,9 @@ Kiekvienas stačiakampis yra atskiras `DIMENSION` objektas. Jie dalijasi ta pač
 
 ## Grandinės pradžia
 
-1. Terminale įveskite `dimcontinue` arba spustelėkite įrankių juostos mygtuką **Dimension Continue**.
+1. Terminale įveskite `DimensionContinue` (arba `dco`) arba spustelėkite įrankių juostos mygtuką **Dimension Continue**.
 2. **Bazinis matmuo parenkamas už jus** — paskutinis linijinis ar lygiagretus brėžinio matmuo, spustelėti nereikia.
-3. **Tik jei brėžinyje tokio nėra**, prašoma spustelėti bazinį matmenį.
+3. **Tik jei brėžinyje tokio nėra**, prašoma spustelėti bazinį matmenį – pirmiausia padėkite linijinį arba lygiagretų.
 4. **Spustelėkite kitos pratęsimo linijos pradžią** — judinant žymeklį peržiūra rodo naują matmenį. Arba įveskite `X,Y` ir paspauskite **Enter**, kad gautumėte tikslią koordinatę.
 5. Toliau spustelėdami (ar rinkdami) pratęsiate grandinę. Kiekvienas padėtas matmuo automatiškai tampa nauju baziniu.
 6. Grandinę užbaigiate paspaudę **Enter**, **Space** arba **Escape**.
@@ -38,10 +38,13 @@ Kiekvienas stačiakampis yra atskiras `DIMENSION` objektas. Jie dalijasi ta pač
 | Matavimo kryptis / kampas | Taip — užrakinta visai grandinei |
 | Matmens linijos poslinkis (atstumas nuo matuojamų taškų) | Taip |
 | Rodyklės dydis | Taip |
-| Teksto aukštis | Taip |
+| Teksto aukštis | Taip — bazinio stiliaus aukštis, ne vėliau jam pakeistas |
 | Pratęsimo linijų poslinkis ir išsikišimas | Taip |
 | Teksto lygiavimas | Taip |
-| Stiliaus pavadinimas | Taip |
+| Rodyklės | Taip |
+| Tikslumas ir vienetų formatas | Taip |
+| Šriftas, paryškinimas, kursyvas | Ne — paprastas numatytasis tekstas |
+| Rėmelis ir teksto tarpas | Ne — be rėmelio, numatytasis tarpas |
 | Spalva, linijos tipas, linijos storis | Taip |
 | Sluoksnis | Ne — naudojamas dabartinis sluoksnis |
 
@@ -72,7 +75,7 @@ Krypties grandinės viduryje pakeisti negalima. Norėdami žymėti kita kryptimi
 | Pradžios taškas | Fiksuotas ties paskutinio bazinio ext2 | Spustelėjimas bet kur |
 | Kampas | Užrakintas pagal bazinį | Laisvas |
 | Poslinkis | Paveldėtas iš bazinio | Nustatomas žymekliu ar įvedimu |
-| Stilius | Paveldėtas iš bazinio | Dabartinis stilius |
+| Stilius | Daugiausia paveldėtas iš bazinio | Dabartinis stilius |
 | Geriausiai tinka | Kaupiamiesiems matavimams išilgai eilės | Pirmam matmeniui ar krypties pakeitimui |
 
 ## Užrašų redagavimas po padėjimo — paprastasis režimas
@@ -95,4 +98,4 @@ Kiekvienas grandinės segmentas DXF faile saugomas kaip atskiras `DIMENSION` obj
 
 ## Matmenų stilius
 
-Pirmasis grandinės matmuo paprastai nukopijuoja dabartinį [matmenų stilių](../dimension-style/). Kiekvienas tęsinys paveldi visą pagrindinio matmens išvaizdą, todėl grandinė išlieka vientisa net pakeitus dabartinį stilių.
+Pirmasis grandinės matmuo paprastai nukopijuoja dabartinį [matmenų stilių](../dimension-style/). Toliau kiekvienas tęsinys aukščiau išvardytas savybes kopijuoja iš savo bazinio matmens, o ne iš dabartinio stiliaus, net jei dabartinis stilius pakeičiamas jums dirbant.

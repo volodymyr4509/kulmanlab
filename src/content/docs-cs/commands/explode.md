@@ -18,18 +18,18 @@ Dva způsoby spuštění, stejný princip jako u [Delete](../delete/):
 
 **Nejdřív vybrat, pak explode** — nejrychlejší cesta:
 
-1. Vyberte na plátně jednu nebo více polyline.
+1. Vyberte na plátně jednu nebo více polyline nebo referencí bloku.
 2. Napište `explode` do terminálu, nebo zvolte **Explode** v rozbalovací nabídce panelu Edit.
 
-Vybrané polyline se rozloží okamžitě — bez samostatného potvrzení, protože už je něco vybráno.
+Vybrané polyline a reference bloků se rozloží okamžitě — bez samostatného potvrzení, protože už je něco vybráno.
 
 **Nejdřív aktivovat, pak vybrat**:
 
 1. Napište `explode` nebo zvolte **Explode** v rozbalovací nabídce, když není nic vybráno.
 2. **Vyberte polylinie nebo reference bloků** — kliknutím přepínáte, tažením vyberete oblast.
-3. Stiskněte **Enter** nebo **Space** pro potvrzení a rozložení vybraných polyline.
+3. Stiskněte **Enter** nebo **Space** pro potvrzení a rozložení výběru.
 
-Při výběru se berou jen polylinie a reference bloků — kliknutí na Line, Circle nebo jinou entitu nic neudělá a tažení oblasti ignoruje vše ostatní uvnitř nebo napříč.
+Při výběru se berou jen polylinie a reference bloků — kliknutí na Line, Circle nebo jinou entitu jen ohlásí `Tento objekt nelze rozložit` a tažení oblasti ignoruje vše ostatní uvnitř nebo napříč.
 
 ## Co z toho vznikne
 
@@ -48,7 +48,7 @@ Rozložení lze vrátit jedním krokem pomocí [Undo](../undo/), jako každou ji
 
 | Metoda | Chování |
 |--------|---------|
-| **Kliknutí** | Přidá do výběru nebo z něj odebere polylinii či referenci bloku pod kurzorem; kliknutí na jinou entitu nic neudělá |
+| **Kliknutí** | Přidá do výběru nebo z něj odebere polylinii či referenci bloku pod kurzorem; kliknutí na jinou entitu nic nevybere |
 | **Tažení doprava** (striktní) | Vybere jen polylinie a reference bloků celé uvnitř rámečku |
 | **Tažení doleva** (křížové) | Vybere polylinie a reference bloků, které protínají hranici rámečku |
 | **Enter** / **Space** | Potvrdí a rozloží výběr |

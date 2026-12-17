@@ -27,7 +27,7 @@ Som standard tegner kommandoen `Bue` en sirkelbue gjennom tre punkter du klikker
 
 En linjeforhåndsvisning kobler de to første klikkene mens du posisjonerer det tredje. Fra det andre klikket og utover følger en levende bueforhåndsvisning markøren.
 
-> **Kollineære punkter**: hvis alle tre punktene ligger på en rett linje kan ikke buen beregnes, og ingen entitet plasseres. Flytt det andre punktet ut av linjen og prøv igjen.
+> **Kollineære punkter**: hvis alle tre punktene ligger på en rett linje kan ikke buen beregnes, ingen entitet plasseres, og kommandoen avsluttes. Kjør `arc` på nytt med et andrepunkt utenfor linjen.
 
 ## Andre måter å tegne en bue på
 
@@ -64,10 +64,10 @@ Ved hvert av de tre stegene kan du skrive inn en eksakt posisjon i stedet for å
 
 | Tast | Handling |
 |-----|--------|
-| `0`–`9`, `.`, `-` | Start X-koordinatinntasting |
+| `0`–`9`, `.`, `-` | Start X-koordinatinntasting, eller skriv tallet i et siste trinn som tar et |
 | `,` | Lås X og gå til Y-inntasting |
 | `Backspace` | Slett sist skrevne tegn |
-| `Enter` | Bekreft skrevet koordinat |
+| `Enter` / `Space` | Bekreft skrevet koordinat eller tall |
 | `S` `L` `V` `R` `A` | Slå et valg på eller av: `S` Sentrum, `L` Slutt eller Lengde (etter trinnet), `V` Vinkel, `R` Retning, `A` Radius |
 | `Escape` | Forkast alle plasserte punkter og avslutt |
 
@@ -78,10 +78,10 @@ En markert bue viser tre grep:
 | Grep | Posisjon | Hva den gjør |
 |------|----------|--------------|
 | **Senter** | Geometrisk senter av den omskrevne sirkelen | Flytter hele buen; radius og vinkler forblir uendret |
-| **Start** | Første endepunkt på buen | Dra for å flytte starten langs den omskrevne sirkelen — endrer både startvinkel og radius |
-| **Slutt** | Siste endepunkt på buen | Dra for å flytte slutten langs den omskrevne sirkelen — endrer både sluttvinkel og radius |
+| **Start** | Endepunktet ved startvinkelen | Dra for å sette ny startvinkel og radius |
+| **Slutt** | Endepunktet ved sluttvinkelen | Dra for å sette ny sluttvinkel og radius |
 
-Å dra et start- eller sluttgrep flytter det til dra-posisjonen og beregner både vinkelen og radiusen på nytt fra den nye posisjonen relativt til senteret. Det motsatte endepunktet forblir fast.
+Å dra et start- eller sluttgrep flytter det til dra-posisjonen og beregner både vinkelen og radiusen på nytt fra den nye posisjonen relativt til senteret. Senteret og vinkelen til den motsatte enden forblir de samme, så det motsatte endepunktet flyttes inn eller ut med den nye radiusen.
 
 ## Markere buer
 
@@ -89,7 +89,7 @@ En markert bue viser tre grep:
 |--------|-----------|
 | **Klikk** | Markerer hvis klikket lander nær buekurven (ikke korden) |
 | **Dra til høyre** (streng) | Prøvepunkter fordelt langs buen må alle ligge inni boksen |
-| **Dra til venstre** (krysning) | Ethvert prøvepunkt på buen som havner inni boksen markerer den |
+| **Dra til venstre** (krysning) | Enhver del av buen som havner inni eller krysser boksen, markerer den |
 
 ## Støttede redigeringskommandoer
 
@@ -101,6 +101,9 @@ En markert bue viser tre grep:
 | [Mirror](../mirror/) | Speilvender senteret og inverterer start-/sluttvinkler over speilaksen |
 | [Scale](../scale/) | Skalerer senterposisjonen og multipliserer radiusen med skaleringsfaktoren |
 | [Offset](../offset/) | Oppretter en konsentrisk bue med større eller mindre radius, samme vinkelspenn |
+| [Trim](../trim/) | Skjærer bort en del av buen ved skjæringspunkter |
+| [Extend](../extend/) | Forlenger en ende langs sirkelen sin til en grense |
+| [Fillet](../fillet/) | Forbinder buen med et annet objekt med en tangerende bue |
 | [Delete](../delete/) | Fjerner buen |
 
 ## Egenskaper
@@ -113,7 +116,7 @@ En markert bue viser tre grep:
 | Lag | `0` | Lagtilhørighet |
 | Linetype | ByLayer | Navngitt strekmønster |
 | Linetype Scale | 1 | Skaleringsfaktor for strekmønsteret |
-| Thickness | 0 | Ekstruderingstykkelse |
+| Lineweight | ByLayer | Strekbredde på skjermen og i utskrift |
 
 **Geometri**
 
@@ -136,4 +139,4 @@ En markert bue viser tre grep:
 
 ## DXF — ARC-entitet
 
-Buer lagres som `ARC`-entiteter i DXF-filen, og lagrer senterkoordinater, radius, startvinkel og sluttvinkel. Alle egenskaper — inkludert farge, lag, linetype, linetype-skala og tykkelse — overlever en rundtur uten tap. Enhver DXF-kompatibel applikasjon (LibreCAD, FreeCAD osv.) leser disse som standardbuer.
+Buer lagres som `ARC`-entiteter i DXF-filen, og lagrer senterkoordinater, radius, startvinkel og sluttvinkel. Alle egenskaper — inkludert farge, lag, linetype, linetype-skala og lineweight — overlever en rundtur uten tap. Enhver DXF-kompatibel applikasjon (LibreCAD, FreeCAD osv.) leser disse som standardbuer.

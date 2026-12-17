@@ -44,7 +44,7 @@ Invece di cliccare un secondo angolo, premi `D` subito dopo il primo angolo per 
 3. **Sposta il cursore** intorno al primo angolo — il rettangolo viene anteprima in tempo reale nel quadrante (alto-sinistra, alto-destra, basso-sinistra, basso-destra) su cui si trova il cursore.
 4. **Clicca** per posizionarlo in quella direzione.
 
-Premi di nuovo `D` nel passaggio di scelta della direzione per reinserire larghezza e altezza, precompilate con quanto appena digitato.
+Premi `D` nel passaggio di scelta della direzione per disattivare Inserimento dimensioni e tornare a scegliere l'angolo opposto; premi di nuovo `D` per reinserire larghezza e altezza, precompilate con quanto appena digitato.
 
 Larghezza e altezza vengono ricordate dall'ultimo rettangolo dimensionato: a entrambi i prompt il valore precedente appare precompilato e pronto per essere confermato con **Invio**, oppure puoi semplicemente iniziare a digitare per sostituirlo con un nuovo numero.
 
@@ -54,8 +54,8 @@ Larghezza e altezza vengono ricordate dall'ultimo rettangolo dimensionato: a ent
 |-------|--------|
 | `0`–`9`, `.`, `-` | Inizia l'inserimento coordinata X, oppure (in modalità Inserimento dimensioni) il campo larghezza/altezza |
 | `,` | Blocca X e passa all'inserimento Y |
-| `D` | Dopo il primo angolo, passa a Inserimento dimensioni; nel passaggio di direzione, reinserisce larghezza/altezza |
-| `Invio` | Conferma la coordinata, larghezza o altezza digitata |
+| `D` | Dopo il primo angolo, attiva Inserimento dimensioni; premi di nuovo per disattivarlo |
+| `Invio` / `Spazio` | Conferma la coordinata, larghezza o altezza digitata |
 | `Esc` | Annulla |
 
 I lati sono sempre orizzontali e verticali — non c'è blocco angolo per il comando rettangolo.
@@ -69,7 +69,7 @@ Un rettangolo selezionato mostra grip in ogni vertice e al punto medio di ogni l
 | **Angolo** | Ognuno dei 4 vertici | Trascina per spostare quel vertice; i due lati adiacenti si allungano per seguire — l'angolo opposto rimane fisso |
 | **Punto medio del lato** | Centro di ognuno dei 4 lati | Trascina per traslare entrambi gli endpoint di quel lato insieme, mantenendo lunghezza e angolo del lato |
 
-Trascinare un grip d'angolo trasforma il rettangolo in un quadrilatero non rettangolare. Se hai bisogno solo di un rettangolo di dimensioni diverse, trascina un angolo mantenendo i lati approssimativamente ortogonali, o cancellalo e disegnane uno nuovo.
+Trascinare un grip d'angolo trasforma il rettangolo in un quadrilatero non rettangolare. Per ridimensionare un rettangolo mantenendolo rettangolare, trascina il punto medio di un lato dritto verso l'esterno, o usa [Stretch](../stretch/).
 
 ## Selezione dei rettangoli
 
@@ -94,6 +94,9 @@ Si applicano tutti i comandi di modifica delle polilinee. Un rettangolo è una p
 | [Scale](../scale/) | Scala tutti e quattro i vertici uniformemente dal punto base |
 | [Offset](../offset/) | Crea un rettangolo parallelo (interno o esterno) a una distanza fissa |
 | [Trim](../trim/) | Rimuove un tratto tra due intersezioni, lasciando una polilinea aperta |
+| [Fillet](../fillet/) | Arrotonda un angolo con un arco tangente |
+| [Chamfer](../chamfer/) | Smussa un angolo |
+| [Explode](../explode/) | Scompone il rettangolo in quattro linee separate |
 | [Delete](../delete/) | Rimuove il rettangolo dal disegno |
 
 ## Proprietà
@@ -108,14 +111,13 @@ Quando un rettangolo è selezionato il pannello proprietà mostra gli stessi cam
 | Layer | `0` | Assegnazione layer |
 | Tipo di linea | ByLayer | Pattern tipo linea con nome |
 | Scala tipo di linea | 1 | Fattore di scala sul pattern tipo linea |
-| Spessore | 0 | Spessore di estrusione |
+| Lineweight | ByLayer | Spessore del tratto a schermo e in stampa |
 
 **Geometria**
 
 | Proprietà | Significato |
 |-----------|-------------|
-| Chiusa | Sempre `true` per un rettangolo |
-| Numero vertici | Sempre `4` per un rettangolo non modificato |
+| Chiusa | `true` per un rettangolo appena disegnato |
 | Vertici | Coordinate dei quattro angoli |
 
 ## Rectangle vs Polyline vs Linea
@@ -130,6 +132,6 @@ Quando un rettangolo è selezionato il pannello proprietà mostra gli stessi cam
 
 ## DXF — entità LWPOLYLINE
 
-I rettangoli vengono salvati come entità `LWPOLYLINE` chiuse con quattro vertici. Tutte le proprietà — coordinate dei vertici, colore, livello, tipo di linea, scala del tipo di linea e spessore — vengono salvate e ripristinate senza perdita.
+I rettangoli vengono salvati come entità `LWPOLYLINE` chiuse con quattro vertici. Tutte le proprietà — coordinate dei vertici, colore, livello, tipo di linea, scala del tipo di linea e spessore linea — vengono salvate e ripristinate senza perdita.
 
 Non esiste un tipo `RECTANGLE` dedicato in DXF. Quando un file viene riaperto, la forma appare come una polilinea chiusa a quattro vertici anziché come un rettangolo. Qualsiasi visualizzatore o editor DXF che supporti `LWPOLYLINE` la visualizzerà correttamente.

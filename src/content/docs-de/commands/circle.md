@@ -48,7 +48,7 @@ Nachdem der Mittelpunkt platziert wurde, baut die Texteingabe sofort einen Radiu
 | `Backspace` | Zuletzt eingegebenes Zeichen löschen |
 | `Enter` | Kreis mit dem eingegebenen Radius platzieren |
 
-Der akkumulierte Wert wird in der Terminal-Eingabeaufforderung angezeigt (z. B. `enter radius of circle: 25`). Die Vorschau aktualisiert sich, um den eingegebenen Radius zu zeigen, während der Mauszeiger die Richtung der Radiuslinie steuert.
+Der akkumulierte Wert wird in der Terminal-Eingabeaufforderung angezeigt (nach `Radius eingeben oder [Durchmesser=aus]:`). Die Vorschau aktualisiert sich, um den eingegebenen Radius zu zeigen, während der Mauszeiger die Richtung der Radiuslinie steuert.
 
 ## Weitere Möglichkeiten, einen Kreis zu zeichnen
 
@@ -65,12 +65,12 @@ Sie können die Art auch über den Pfeil an der Schaltfläche **Circle** wählen
 
 | Taste | Aktion |
 |-------|--------|
-| `0`–`9`, `.`, `-` | X-Koordinateneingabe starten (Mittelpunkt-Phase) oder Radius-Ziffer (Radius-Phase) |
+| `0`–`9`, `.`, `-` | X-Koordinateneingabe starten (Punktauswahl) oder Radius-Ziffer (Radiusabfrage; kein `-`) |
 | `,` | X sperren und zu Y-Eingabe wechseln (Mittelpunkt-Phase) |
 | `2P`, `3P` | Zur Zeichenart 2 Punkte oder 3 Punkte wechseln (erste Abfrage) |
 | `D` | Durchmesser statt Radius angeben (Radius-Abfrage) |
 | `Backspace` | Zuletzt eingegebenes Zeichen löschen |
-| `Enter` | Eingegebene Koordinate oder Radius bestätigen |
+| `Enter` / `Space` | Eingegebene Koordinate oder Radius bestätigen |
 | `Escape` | Abbrechen und zurücksetzen |
 
 ## Griffpunkt-Bearbeitung — Radius ändern
@@ -105,6 +105,8 @@ Alle vier Kardinal-Griffpunkte verhalten sich identisch — der neue Radius ents
 | [Mirror](../mirror/) | Spiegelt den Mittelpunkt über die Spiegelachse; Radius unverändert |
 | [Scale](../scale/) | Skaliert die Mittelpunktposition und multipliziert den Radius mit dem Skalierungsfaktor |
 | [Offset](../offset/) | Erstellt einen konzentrischen Kreis mit größerem oder kleinerem Radius |
+| [Trim](../trim/) | Schneidet einen Teil des Kreises zwischen Schnittpunkten weg; zurück bleibt ein Bogen |
+| [Fillet](../fillet/) | Verbindet den Kreis mit einem Tangentenbogen mit einem anderen Objekt |
 | [Delete](../delete/) | Entfernt den Kreis |
 
 ## Eigenschaften
@@ -117,7 +119,7 @@ Alle vier Kardinal-Griffpunkte verhalten sich identisch — der neue Radius ents
 | Ebene | `0` | Ebenenzuweisung |
 | Linientyp | ByLayer | Benanntes Linientypenmuster |
 | Linientyp-Skalierung | 1 | Skalierungsfaktor des Linientypmusters |
-| Stärke | 0 | Extrusionsstärke |
+| Linienstärke | ByLayer | Strichbreite auf dem Bildschirm und im Druck |
 
 **Geometrie**
 
@@ -134,9 +136,9 @@ Alle vier Kardinal-Griffpunkte verhalten sich identisch — der neue Radius ents
 | Wie zeichnen | Mittelpunkt + Radius | Drei Punkte auf der Kurve oder [andere Arten](../arc/) |
 | Texteingabe | Radius oder Durchmesser | Winkel, Sehnenlänge, Radius oder Richtung, je nach Art |
 | Griffpunkt-Größenänderung | 4 Kardinalpunkte | Start- und Endpunkte (Winkel + Radius) |
-| Bemaßung | Radius: [Dim Radius](../dim-radius/) · Durchmesser: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
+| Bemaßung | Radius: [Dim Radius](../dim-radius/) · Durchmesser: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) · [Dim Diameter](../dim-diameter/) |
 | Geeignet für | Vollständige Löcher, Lochkreise, runde Merkmale | Abrundungen, Teilkurven, Bogenpfade |
 
 ## DXF — CIRCLE-Element
 
-Kreise werden als `CIRCLE`-Elemente in der DXF-Datei gespeichert. Mittelpunktkoordinaten, Radius, Farbe, Ebene, Linientyp, Linientyp-Skalierung und Stärke werden alle verlustfrei übertragen. Jede DXF-kompatible Anwendung liest diese als Standardkreise.
+Kreise werden als `CIRCLE`-Elemente in der DXF-Datei gespeichert. Mittelpunktkoordinaten, Radius, Farbe, Ebene, Linientyp, Linientyp-Skalierung und Linienstärke werden alle verlustfrei übertragen. Jede DXF-kompatible Anwendung liest diese als Standardkreise.

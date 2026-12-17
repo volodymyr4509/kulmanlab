@@ -21,7 +21,7 @@ Klikk på **Match Properties**-knappen (malerulleikon) i Strek-panelet, eller sk
 1. Skriv `KopierEgenskaper` eller klikk på verktøylinjeknappen uten noe forhåndsmarkert.
 2. **Klikk kildeentiteten** — den hvis egenskaper du vil kopiere.
 3. **Klikk hver målentitet** for å bruke kildeegenskapene. Du kan klikke flere entiteter én etter én.
-4. For å bruke på en gruppe samtidig, **dra en markeringsboks** over målene.
+4. For å bruke på en gruppe samtidig, **klikk to hjørner av en markeringsboks** rundt målene.
 5. Trykk **Enter** eller **Escape** for å avslutte.
 
 **Marker kilden først, aktiver deretter:**
@@ -39,7 +39,7 @@ Hva som kopieres, avhenger av hva kilden og målet har til felles:
 | **Farge**, **Lag** | Alle to entiteter |
 | **Linjetykkelse**, **Linetype**, **Linetype Scale** | To vilkårlige av: linjer, polylinjer, sirkler, buer, ellipser, splines, mål, henvisninger — de trenger ikke være av samme type |
 
-Når kilden og målet er av samme slag (for eksempel begge mål), kopieres også de typespesifikke egenskapene — teksthøyde, pilstørrelse, hjelpelinjeinnstillinger og lignende.
+Når kilden og målet er av samme slag (for eksempel begge mål), kopieres også de typespesifikke egenskapene — teksthøyde, pilstørrelse, hjelpelinjeinnstillinger og lignende, eller en skraverings mønster, skala og vinkel.
 
 Geometri (koordinater, radius, lengde osv.) påvirkes aldri.
 
@@ -47,7 +47,7 @@ Geometri (koordinater, radius, lengde osv.) påvirkes aldri.
 
 | Tast | Handling |
 |-----|--------|
-| `Enter` / `Space` | Bekreft områdemarkering eller avslutt kommandoen |
+| `Enter` / `Space` | Avslutt kommandoen (når en kilde er valgt) |
 | `Escape` | Avslutt bruk (hvis kilde er satt) eller avbryt |
 
 ## Oppførselsdetaljer

@@ -8,7 +8,7 @@ order: 6
 
 # Dimension Continue
 
-Kommandoen `dimcontinue` kjeder nye mål fra **den andre hjelpelinjen** til et eksisterende mål. Hvert nye segment plasseres langs samme måleakse og med samme mållinjeforskyvning som basisen. Alle stilegenskaper — pilstørrelse, teksthøyde, hjelpelinjelengder — kopieres automatisk fra basisen.
+Kommandoen `DimensionContinue` (alias `dco`) kjeder nye mål fra **den andre hjelpelinjen** til et eksisterende mål. Hvert nye segment plasseres langs samme måleakse og med samme mållinjeforskyvning som basisen. Pilspisser, størrelser, hjelpelinjelengder, presisjon og enhetsformat kopieres automatisk fra basisen; skrift, fet, kursiv, ramme og tekstavstand gjør det ikke.
 
 ## Slik ser kjedede mål ut
 
@@ -24,9 +24,9 @@ Hvert rektangel er en egen `DIMENSION`-entitet. De deler samme mållinjeposisjon
 
 ## Starte en kjede
 
-1. Skriv `dimcontinue` i terminalen eller klikk på **Dimension Continue**-knappen i verktøylinjen.
+1. Skriv `DimensionContinue` (eller `dco`) i terminalen eller klikk på **Dimension Continue**-knappen i verktøylinjen.
 2. **Basisen velges for deg** — det siste lineære eller justerte målet i tegningen, uten at du trenger å klikke.
-3. **Bare hvis tegningen ikke har noe**, blir du bedt om å klikke et basismål.
+3. **Bare hvis tegningen ikke har noe**, blir du bedt om å klikke et basismål — plasser et lineært eller justert mål først.
 4. **Klikk opprinnelsen til den neste hjelpelinjen** — en forhåndsvisning viser det nye målet mens du flytter markøren. Eller skriv `X,Y` og trykk **Enter** for en eksakt koordinat.
 5. Fortsett å klikke (eller skrive) for å forlenge kjeden. Hvert plasserte mål blir automatisk den nye basisen.
 6. Trykk **Enter**, **Space** eller **Escape** for å avslutte kjeden.
@@ -38,10 +38,13 @@ Hvert rektangel er en egen `DIMENSION`-entitet. De deler samme mållinjeposisjon
 | Måleretning / vinkel | Ja — låst for hele kjeden |
 | Mållinjeforskyvning (avstand fra målte punkter) | Ja |
 | Pilstørrelse | Ja |
-| Teksthøyde | Ja |
+| Teksthøyde | Ja — stilhøyden til basisen, ikke en som er endret på den etterpå |
 | Hjelpelinjeforskyvning og -forlengelse | Ja |
 | Tekstjustering | Ja |
-| Stilnavn | Ja |
+| Pilspisser | Ja |
+| Presisjon og enhetsformat | Ja |
+| Skrift, fet, kursiv | Nei — vanlig standardtekst |
+| Ramme og tekstavstand | Nei — ingen ramme, standardavstand |
 | Farge, linetype, linjetykkelse | Ja |
 | Lag | Nei — bruker gjeldende lag |
 
@@ -72,7 +75,7 @@ Du kan ikke endre retningen midt i kjeden. Start et nytt [Dimension Linear](../d
 | Startpunkt | Fast ved siste basis' hjelp2 | Klikk hvor som helst |
 | Vinkel | Låst til basisen | Fri |
 | Forskyvning | Arvet fra basisen | Satt av markør eller skrevet inn |
-| Stil | Arvet fra basisen | Gjeldende stil |
+| Stil | Stort sett arvet fra basisen | Gjeldende stil |
 | Best til | Kumulative målinger langs en rad | Første mål eller endring av retning |
 
 ## Redigere etiketter etter plassering — enkel modus
@@ -95,4 +98,4 @@ Hvert segment i kjeden lagres som en uavhengig `DIMENSION`-entitet i DXF-filen. 
 
 ## Målstil
 
-Det første målet i en kjede kopierer vanligvis gjeldende [målstil](../dimension-style/). Hver fortsettelse arver deretter hele utseendet fra basismålet, slik at kjeden forblir ensartet om gjeldende stil endres.
+Det første målet i en kjede kopierer vanligvis gjeldende [målstil](../dimension-style/). Hver fortsettelse kopierer deretter egenskapene oppført ovenfor fra basismålet sitt i stedet for fra gjeldende stil, selv om gjeldende stil endres mens du arbeider.

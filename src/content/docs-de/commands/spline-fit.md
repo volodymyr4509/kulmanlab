@@ -37,9 +37,9 @@ Statt zu klicken, geben Sie eine exakte Position für jeden Fit-Punkt ein:
 | Taste | Aktion |
 |-------|--------|
 | `0`–`9`, `.`, `-` | X-Koordinateneingabe starten |
-| `,` | X sperren und zu Y-Eingabe wechseln |
+| `,` oder `Space` | X sperren und zu Y-Eingabe wechseln |
 | `Backspace` | Letztes eingegebenes Zeichen löschen |
-| `Enter` / `Space` | Eingegebene Koordinate bestätigen (nur Enter), oder den Spline fertigstellen, wenn keine Eingabe aktiv ist und ≥ 2 Punkte vorhanden sind |
+| `Enter` / `Space` | Eingegebene Koordinate bestätigen, oder den Spline fertigstellen, wenn keine Eingabe aktiv ist und ≥ 2 Punkte vorhanden sind |
 | `Escape` | Alle Punkte verwerfen und beenden |
 
 ## Griffpunkt-Bearbeitung — Umformen über Fit-Punkte
@@ -66,12 +66,12 @@ Es gibt keinen „ganzen Spline verschieben"-Griffpunkt. Um den gesamten Spline 
 
 | Befehl | Auswirkung auf den Spline |
 |--------|--------------------------|
-| [Move](../move/) | Verschiebt alle Fit-Punkte und neu berechneten CVs um denselben Versatz |
+| [Move](../move/) | Verschiebt alle Fit-Punkte und CVs um denselben Versatz |
 | [Copy](../copy/) | Erstellt einen identischen Spline an einer neuen Position |
 | [Rotate](../rotate/) | Dreht alle Fit-Punkte um den gewählten Basispunkt |
 | [Mirror](../mirror/) | Spiegelt alle Fit-Punkte an der Spiegelachse |
 | [Scale](../scale/) | Skaliert alle Fit-Punkte gleichmäßig vom Basispunkt aus |
-| [Trim](../trim/) | Kürzt den Spline an seinen Schnittpunkten — jedes Teilstück ist dieselbe Kurve über einen kleineren Bereich |
+| [Trim](../trim/) | Kürzt den Spline an seinen Schnittpunkten — jedes Teilstück ist dieselbe Kurve über einen kleineren Bereich und ein Kontrollpunkt-Spline ohne Fit-Punkte |
 | [Offset](../offset/) | Erstellt einen Spline in einem festen Abstand von diesem |
 | [Delete](../delete/) | Entfernt den Spline |
 
@@ -87,13 +87,13 @@ Splines unterstützen **Trim** und **Offset**, aber nicht **Extend**.
 | Layer | `0` | Layer-Zuweisung |
 | Linientyp | ByLayer | Benanntes Linienmuster |
 | Linientyp-Skalierung | 1 | Skalierungsfaktor für das Linienmuster |
-| Stärke | 0 | Extrusionsstärke |
+| Linienstärke | ByLayer | Strichbreite auf dem Bildschirm und im Druck |
 
 **Geometrie**
 
 | Eigenschaft | Bedeutung |
 |-------------|-----------|
-| Grad | Polynomgrad — immer 3 (kubisch) |
+| Grad | Polynomgrad — 3 (kubisch) bei einem mit diesem Befehl gezeichneten Spline; ein importierter Spline behält seinen eigenen |
 | Fit-Punkte | Koordinaten aller geklickten Durchlaufpunkte |
 | Kontrollpunkte | Intern berechnete CVs zum Rendern der Kurve |
 
@@ -108,4 +108,4 @@ Splines unterstützen **Trim** und **Offset**, aber nicht **Extend**.
 
 ## DXF — SPLINE-Entität (Fit-Punktform)
 
-Fit-Splines werden als `SPLINE`-Entitäten in der DXF-Datei gespeichert und speichern sowohl die Fit-Punktkoordinaten als auch die berechneten Kontrollpunkte. Der `splineFlag` wird auf `8` (Fit-Punkt-Spline) gesetzt, damit eine neu ladende Anwendung weiß, welche Punktmenge als bearbeitbare Griffpunkte angezeigt werden soll. Alle Eigenschaften — Farbe, Layer, Linientyp, Linientyp-Skalierung und Stärke — werden verlustfrei übertragen. DXF-Anwendungen, die Fit-Punkt-Splines unterstützen (LibreCAD, FreeCAD), zeigen die Fit-Punkte als primär bearbeitbare Daten an.
+Fit-Splines werden als `SPLINE`-Entitäten in der DXF-Datei gespeichert und speichern sowohl die Fit-Punktkoordinaten als auch die berechneten Kontrollpunkte. Die Fit-Punkte bleiben beim Neuladen erhalten und sind weiterhin die bearbeitbaren Griffpunkte. Alle Eigenschaften — Farbe, Layer, Linientyp, Linientyp-Skalierung und Linienstärke — werden verlustfrei übertragen. DXF-Anwendungen, die Fit-Punkt-Splines unterstützen (LibreCAD, FreeCAD), zeigen die Fit-Punkte als primär bearbeitbare Daten an.

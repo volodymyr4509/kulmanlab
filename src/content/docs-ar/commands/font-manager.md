@@ -1,6 +1,6 @@
 ---
 title: أمر Font Manager — رفع وإدارة خطوط TTF مخصصة في KulmanLab CAD
-description: يفتح أمر Font Manager حواراً لتصفح الخطوط ومعاينتها واختيارها، ولرفع ملفات .ttf الخاصة بك. تُحفظ الخطوط التي تم رفعها في المتصفح وتُضمَّن بالاسم في ملفات DXF المُصدَّرة.
+description: يفتح أمر Font Manager حواراً لتصفح الخطوط ومعاينتها، ولرفع ملفات .ttf الخاصة بك. تُحفظ الخطوط التي تم رفعها في المتصفح وتُضمَّن بالاسم في ملفات DXF المُصدَّرة.
 keywords: [مدير الخطوط, خط مخصص CAD, رفع TTF, خط طباعة مخصص CAD, خطوط google CAD, خط النص CAD, kulmanlab]
 group: style
 order: 2
@@ -8,7 +8,7 @@ order: 2
 
 # Font Manager
 
-يفتح أمر `مديرالخطوط` حواراً لتصفح الخطوط واختيارها، ولرفع ملفات `.ttf` الخاصة بك لاستخدامها في عناصر [Text](../text/) و[Multileader](../leader/).
+يفتح أمر `مديرالخطوط` حواراً لتصفح الخطوط ومعاينتها، ولرفع ملفات `.ttf` الخاصة بك لاستخدامها في عناصر [Text](../text/) و[Multileader](../leader/). لتطبيق خط، استخدم قائمة Font المنسدلة في [محرر النص](../../interface/text-editor/) أو [TextStyle](../text-style/).
 
 ## فتح Font Manager
 
@@ -22,13 +22,13 @@ order: 2
 | **Default** | الخط المدمج بلا زوائد (sans-serif) — متوفر دائماً |
 | **User** | خطوط `.ttf` التي رفعتها بنفسك (تظهر فقط بعد إضافة خط واحد على الأقل) |
 | **Free** | 15 خطاً من Google Fonts مضمّنة (EB Garamond، Fira Code، Inter، Lato، Merriweather، Montserrat، Nunito، Open Sans، Oswald، Playfair Display، Poppins، Raleway، Roboto، Roboto Condensed، Source Code Pro) |
-| **System** | خطوط نظام التشغيل الشائعة (Courier New، Georgia، Helvetica، Impact، Lucida Console، Tahoma، Times New Roman، Trebuchet MS، Verdana) |
+| **System** | خطوط نظام التشغيل الشائعة (Arial، Courier New، Georgia، Helvetica، Impact، Lucida Console، Tahoma، Times New Roman، Trebuchet MS، Verdana) |
 
 انقر على أي خط في القائمة لمعاينته على اليمين — الاسم وعينة الأبجدية وجملة بانجرام والأرقام.
 
 ## رفع خط مخصص
 
-1. انقر على **Add Font** في تذييل الحوار (أو اكتب [`إضافةخط`](../font-add/) في المحطة لفتح منتقي الملفات مباشرةً).
+1. انقر على **إضافة خط .ttf** في تذييل الحوار (أو اكتب [`إضافةخط`](../font-add/) في المحطة لفتح منتقي الملفات مباشرةً).
 2. اختر ملف `.ttf`. تُدعم خطوط TrueType فقط — `.otf` و`.woff`/`.woff2` غير مدعومة.
 3. يصبح اسم الملف (بدون الامتداد) اسم الخط في مجموعة **User**. على سبيل المثال، رفع `MyFont.ttf` يضيف خطاً باسم `MyFont`.
 

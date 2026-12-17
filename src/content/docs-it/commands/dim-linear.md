@@ -8,7 +8,7 @@ order: 4
 
 # Dimension Linear
 
-Il comando `dimlinear` posiziona una quota orizzontale o verticale tra due origini delle linee di estensione. La linea di quota va sempre perfettamente in orizzontale o in verticale — non può essere posizionata a un angolo arbitrario. Usa [Dimension Aligned](../dim-aligned/) quando hai bisogno di una quota parallela a una linea diagonale.
+Il comando `QuotaLineare` (alias `dli`) posiziona una quota orizzontale o verticale tra due origini delle linee di estensione. La linea di quota va sempre perfettamente in orizzontale o in verticale — non può essere posizionata a un angolo arbitrario. Usa [Dimension Aligned](../dim-aligned/) quando hai bisogno di una quota parallela a una linea diagonale.
 
 ## Anatomia di una quota lineare
 
@@ -25,7 +25,7 @@ Il comando `dimlinear` posiziona una quota orizzontale o verticale tra due origi
 
 ## Posizionamento di una quota lineare
 
-1. Digita `dimlinear` nel terminale o clicca il pulsante **Dimension Linear** nella barra degli strumenti.
+1. Digita `QuotaLineare` (o `dli`) nel terminale o clicca il pulsante **Dimension Linear** nella barra degli strumenti.
 2. **Clicca il primo punto di estensione** (p1), oppure digita `X,Y` e premi **Invio** per una coordinata esatta.
 3. **Clicca il secondo punto di estensione** (p2). L'inserimento di coordinate funziona anche qui.
 4. **Sposta il cursore** per posizionare la linea di quota. L'orientamento viene rilevato automaticamente dalla posizione del cursore.

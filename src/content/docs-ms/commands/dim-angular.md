@@ -12,7 +12,7 @@ Arahan `DimensiSudut` meletakkan anotasi lengkok **dimensi sudut** pada lukisan.
 
 ## Cara mengaktifkan
 
-Klik butang bar alat **Dimension Angular** dalam panel Anotasi, atau taip `DimensiSudut` dalam terminal.
+Klik butang bar alat **Dimension Angular** dalam panel Anotasi, atau taip `DimensiSudut` (atau `dan`) dalam terminal.
 
 ## Tiga mod input
 
@@ -46,7 +46,7 @@ Garis selari tidak boleh membentuk dimensi sudut; arahan mengabaikan klik kedua 
 ## Butiran tingkah laku
 
 - Lengkok dimensi sentiasa dilukis di sisi bucu di mana anda meletakkannya — gerakkan kursor merentasi bucu untuk beralih ke sudut tambahan.
-- Sudut yang diukur ditunjukkan dalam darjah dan dikemas kini secara langsung semasa anda menggerakkan kursor semasa peletakan.
+- Sudut yang diukur ditulis dalam format unit sudut gaya semasa (darjah perpuluhan secara lalai) dan dikemas kini secara langsung semasa anda menggerakkan kursor semasa peletakan.
 - Anotasi yang dihasilkan adalah entiti `DimensiSudut` penuh yang disimpan pada lapisan semasa. Sifat penampilannya (saiz anak panah, ketinggian teks, panjang garis sambungan) boleh dilaraskan dalam panel Sifat.
 - Dimensi sudut dieksport ke JSON dan DXF, dan dalam DXF ditulis sebagai entiti `DIMENSION` biasa.
 

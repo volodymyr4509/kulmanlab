@@ -39,19 +39,19 @@ En levande ghost-förhandsvisning av de roterade entiteterna följer markörens 
 
 **Inskriven vinkel** — skriv ett tal (i grader) när som helst efter att basspunkten är placerad. Förhandsvisningen fångas till den inskrivna vinkeln medan du fortsätter justera innan du trycker Enter.
 
-**Klickad vinkel** — om inget inskrivet värde finns sätter ett klick vinkeln lika med `atan2(cursorY − baseY, cursorX − baseX)` — riktningen från basspunkten till klicket, i grader.
+**Klickad vinkel** — om inget inskrivet värde finns sätter ett klick vinkeln lika med `atan2(cursorY − baseY, cursorX − baseX)` — riktningen från basspunkten till klicket, i grader. En markör nära en riktning för vinkelspårning fäster mot den vinkeln.
 
 | Tangent | Åtgärd |
 |-----|--------|
 | `0`–`9`, `.` | Lägger till en siffra i vinkelvärdet |
 | `-` | Negativ vinkel (endast första tecknet) |
-| `K` | Växla Kopia-läge (innan du skriver några siffror) |
+| `K` | Växla Kopia-läge |
 | `Backspace` | Tar bort senast skrivna tecken |
 | `Enter` | Utför rotationen med den inskrivna vinkeln |
 
 ## Rotera en kopia
 
-Tryck på **K** vid vinkelfrågan — innan du skriver några siffror — för att växla läget **Kopia**, samma inline-alternativmönster som [Polyline](../polyline/)s Båge-alternativ använder. Frågan visar det aktuella läget som `[Kopia=på]` / `[Kopia=av]`, och att trycka på **K** igen växlar tillbaka det.
+Tryck på **K** vid vinkelfrågan — före eller efter att du skrivit vinkeln — för att växla läget **Kopia**, samma inline-alternativmönster som [Polyline](../polyline/)s Båge-alternativ använder. Frågan visar det aktuella läget som `[Kopia=på]` / `[Kopia=av]`, och att trycka på **K** igen växlar tillbaka det.
 
 Med Kopia på lämnar tillämpning av rotationen den ursprungliga markeringen orörd på plats och lägger istället till nya, roterade kopior av varje markerad entitet. Med Kopia av (standard) roterar markeringen på plats som vanligt.
 
@@ -71,7 +71,7 @@ Vanliga värden: `90` = kvartsvarv, `180` = halvvarv, `-90` = motsatt kvartsvarv
 | `Enter` / `Space` | Bekräftar valet |
 | `0`–`9`, `.`, `-` | Startar X-koordinatinmatning (basspunktsfasen), eller vinkelvärde (vinkelfasen) |
 | `,` | Låser X och går vidare till Y-inmatning (basspunktsfasen) |
-| `K` | Växla Kopia-läge (vinkelfasen, innan du skriver några siffror) |
+| `K` | Växla Kopia-läge (vinkelfasen) |
 | `Backspace` | Tar bort senast skrivna tecken |
 | `Enter` | Bekräftar koordinat eller utför rotationen |
 | `Escape` | Avbryter och återställer |

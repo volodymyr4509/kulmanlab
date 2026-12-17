@@ -8,7 +8,7 @@ order: 4
 
 # Fit
 
-Kommandoen `Tilpass` beregner avgrensningsboksen for alle entiteter i tegningen og justerer både zoomnivå og panoreringsposisjon slik at hver entitet er synlig med en liten margin. Det er den raskeste måten å gjenopprette en tapt visning på, eller orientere deg etter å ha importert en DXF-fil.
+Kommandoen `Tilpass` beregner avgrensningsboksen for alle entiteter i tegningen og justerer både zoomnivå og panoreringsposisjon slik at hver entitet er synlig med en liten margin. Objekter som er skjult med [Isolate](../isolate/) eller [Hide](../hide/), utelates, slik at en isolert del fyller visningen. Det er den raskeste måten å gjenopprette en tapt visning på, eller orientere deg etter å ha importert en DXF-fil.
 
 ## Tilpasse visningen
 
@@ -16,9 +16,15 @@ Klikk på **Fit**-knappen i verktøylinjen eller skriv `Tilpass` i terminalen. V
 
 **Dobbeltklikk på midtre museknapp** utløser den samme Fit-operasjonen når som helst uten å aktivere noen kommando — den raskeste snarveien for å tilbakestille en tapt visning midt i tegningen.
 
+## Hva Fit rammer inn
+
+- **Modellområdet:** alle entiteter — eller, hvis objekter er markert, bare utvalget.
+- **Et oppsett:** hele arket.
+- **Et oppsett med et markert visningsvindu:** hele modellen, inne i det visningsvinduet.
+
 ## Hvordan tilpasningen til avgrensningsboksen fungerer
 
-1. Fit finner den akse-justerte avgrensningsboksen som omslutter alle entiteter (min X, maks X, min Y, maks Y).
+1. I modellområdet finner Fit den akse-justerte avgrensningsboksen som omslutter alle entiteter (min X, maks X, min Y, maks Y).
 2. Zoomnivået settes slik at den høyeste eller bredeste dimensjonen fyller lerretet med en margin.
 3. Visningen sentreres på avgrensningsboksens midtpunkt.
 

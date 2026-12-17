@@ -48,7 +48,7 @@ Po umieszczeniu środka wpisywanie natychmiast buduje wartość promienia:
 | `Backspace` | Usuń ostatnio wpisany znak |
 | `Enter` | Umieść okrąg przy wpisanym promieniu |
 
-Skumulowana wartość wyświetlana jest w wierszu zachęty terminala (np. `podaj promień okręgu: 25`). Podgląd aktualizuje się, pokazując wpisany promień, podczas gdy kursor kontroluje kierunek znacznika linii promienia.
+Skumulowana wartość wyświetlana jest w wierszu zachęty terminala (po `Wpisz promień lub [Średnica (D)=wyłączony]:`). Podgląd aktualizuje się, pokazując wpisany promień, podczas gdy kursor kontroluje kierunek znacznika linii promienia.
 
 ## Inne sposoby rysowania okręgu
 
@@ -65,12 +65,12 @@ Sposób można też wybrać strzałką przy przycisku **Okrąg** albo przytrzymu
 
 | Klawisz | Akcja |
 |---------|-------|
-| `0`–`9`, `.`, `-` | Rozpocznij wprowadzanie współrzędnej X (faza środka) lub cyfra promienia (faza promienia) |
+| `0`–`9`, `.`, `-` | Rozpocznij wprowadzanie współrzędnej X (wskazywanie punktów) lub cyfra promienia (monit o promień; bez `-`) |
 | `,` | Zablokuj X i przejdź do wprowadzania Y (faza środka) |
 | `2P`, `3P` | Przełącz na rysowanie przez 2 lub 3 punkty (pierwszy monit) |
 | `D` | Podaj średnicę zamiast promienia (monit o promień) |
 | `Backspace` | Usuń ostatnio wpisany znak |
-| `Enter` | Potwierdź wpisaną współrzędną lub promień |
+| `Enter` / `Spacja` | Potwierdź wpisaną współrzędną lub promień |
 | `Escape` | Anuluj i zresetuj |
 
 ## Edycja uchwytów — zmiana rozmiaru promienia
@@ -105,6 +105,8 @@ Wszystkie cztery uchwyty kardynalne zachowują się identycznie — nowy promie�
 | [Mirror](../mirror/) | Odbija środek przez oś odbicia; promień bez zmian |
 | [Scale](../scale/) | Skaluje pozycję środka i mnoży promień przez współczynnik skali |
 | [Offset](../offset/) | Tworzy współśrodkowy okrąg przy większym lub mniejszym promieniu |
+| [Trim](../trim/) | Odcina część okręgu między przecięciami, pozostawiając łuk |
+| [Fillet](../fillet/) | Łączy okrąg z innym obiektem łukiem stycznym |
 | [Delete](../delete/) | Usuwa okrąg |
 
 ## Właściwości
@@ -117,7 +119,7 @@ Wszystkie cztery uchwyty kardynalne zachowują się identycznie — nowy promie�
 | Warstwa | `0` | Przypisanie warstwy |
 | Typ linii | ByLayer | Wzór nazwanego typu linii |
 | Skala typu linii | 1 | Współczynnik skali wzoru typu linii |
-| Grubość | 0 | Grubość wyciągnięcia |
+| Grubość linii | ByLayer | Szerokość kreski na ekranie i na wydruku |
 
 **Geometria**
 
@@ -134,9 +136,9 @@ Wszystkie cztery uchwyty kardynalne zachowują się identycznie — nowy promie�
 | Jak rysować | Środek + promień | Trzy punkty na krzywej lub [inne sposoby](../arc/) |
 | Wpisane wejście | Promień lub średnica | Kąt, długość cięciwy, promień lub kierunek, zależnie od sposobu |
 | Uchwyt zmiany rozmiaru | 4 punkty kardynalne | Punkty początku i końca (kąt + promień) |
-| Wymiarowanie | Promień: [Dimension Radius](../dim-radius/) · Średnica: [Dimension Diameter](../dim-diameter/) | [Dimension Radius](../dim-radius/) |
+| Wymiarowanie | Promień: [Dimension Radius](../dim-radius/) · Średnica: [Dimension Diameter](../dim-diameter/) | [Dimension Radius](../dim-radius/) · [Dimension Diameter](../dim-diameter/) |
 | Najlepsze do | Pełne otwory, okrągłe rozmieszczenie otworów, okrągłe cechy | Zaokrąglenia, częściowe krzywe, łukowe ścieżki |
 
 ## DXF — element CIRCLE
 
-Okręgi zapisywane są jako elementy `CIRCLE` w pliku DXF. Współrzędne środka, promień, kolor, warstwa, typ linii, skala typu linii i grubość zachowywane są bez utraty danych. Każda aplikacja zgodna z DXF odczytuje je jako standardowe okręgi.
+Okręgi zapisywane są jako elementy `CIRCLE` w pliku DXF. Współrzędne środka, promień, kolor, warstwa, typ linii, skala typu linii i grubość linii zachowywane są bez utraty danych. Każda aplikacja zgodna z DXF odczytuje je jako standardowe okręgi.

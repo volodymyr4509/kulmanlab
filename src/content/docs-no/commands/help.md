@@ -16,7 +16,7 @@ Klikk verktøylinjeknappen **Help** eller skriv `help` i terminalen. Lukk det me
 
 ## Hva som står i vinduet
 
-- **Kontakt** — en invitasjon til å sende ideer og feilrapporter, med e-postadressen og en knapp **Kopier e-post**.
+- **Kontakt** — en invitasjon til å sende ideer og feilrapporter, med e-postadressen; klikk på adressen for å kopiere den.
 - **Detaljer** — det en rapport trenger: byggversjonen, nettleseren og den fulle versjonen der den oppgir den, system, skjerm- og vindusstørrelse, språk, brukt lagring, tegningens størrelse og festeinnstillingene som er i bruk.
 - **Kopier detaljer** — kopierer disse detaljene med engelske navn, uansett hvilket språk appen står på, klare til å limes inn i en melding.
 

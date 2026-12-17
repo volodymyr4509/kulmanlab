@@ -111,6 +111,8 @@ Lijnen werken met [Trim](../trim/), [Extend](../extend/) en alle standaard trans
 | [Offset](../offset/) | Maakt een parallelle lijn op een vaste loodrechte afstand |
 | [Trim](../trim/) | Snijdt de lijn bij snijpunten |
 | [Extend](../extend/) | Rekt het dichtstbijzijnde eindpunt uit tot een grens |
+| [Fillet](../fillet/) | Verbindt de lijn met een ander object door een rakende boog of een scherpe hoek |
+| [Chamfer](../chamfer/) | Schuint de hoek met een andere lijn of polylijn af |
 | [Delete](../delete/) | Verwijdert de lijn uit de tekening |
 
 ## Eigenschappen
@@ -125,7 +127,7 @@ Wanneer een lijn is geselecteerd, toont het eigenschappenpaneel elk veld dat de 
 | Laag | `0` | Laagtoewijzing |
 | Lijntype | ByLayer | Benoemd lijntypepatroon |
 | Lijntypeschaal | 1 | Schaalfactor op het lijntypepatroon |
-| Dikte | 0 | Extrusiedikte |
+| Lineweight | ByLayer | Lijndikte op het scherm en in de afdruk |
 
 **Geometrie**
 
@@ -148,6 +150,6 @@ Alle velden zijn direct in het paneel bewerkbaar zonder het commando opnieuw uit
 
 ## DXF — LINE-entiteit
 
-Lijnen worden opgeslagen als `LINE`-entiteiten in het DXF-bestand. Elke eigenschap — start-/eindcoördinaten, kleur, laag, lijntype, lijntypeschaal en dikte — blijft zonder verlies behouden bij de roundtrip. Wanneer u een DXF opent met `LINE`-entiteiten, worden ze volledig bewerkbare `Line`-objecten in de editor.
+Lijnen worden opgeslagen als `LINE`-entiteiten in het DXF-bestand. Elke eigenschap — start-/eindcoördinaten, kleur, laag, lijntype, lijntypeschaal en lijndikte — blijft zonder verlies behouden bij de roundtrip. Wanneer u een DXF opent met `LINE`-entiteiten, worden ze volledig bewerkbare `Line`-objecten in de editor.
 
 Lijnen die in de editor worden getekend, worden bij het opslaan ook als `LINE`-entiteiten geschreven, zodat ze leesbaar zijn voor LibreCAD, FreeCAD en elke andere DXF-compatibele toepassing.

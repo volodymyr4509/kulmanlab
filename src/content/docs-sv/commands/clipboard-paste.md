@@ -27,6 +27,7 @@ Förhandsvisningen är förankrad i kopians **referenspunkt** — nedre vänstra
 | **Förflyttning** | Entiteterna förskjuts med markör − referenspunkt |
 | **Sammanfogning av lager** | Varje refererat lager som saknas i målritningen läggs till per namn |
 | **Sammanfogning av linjetyper** | Varje refererad linjetyp som saknas i målritningen läggs till per namn |
+| **Blocksammanslagning** | Varje blockdefinition som saknas i målritningen läggs till efter namn; om den redan har en med det namnet används dess egen |
 | **Markering** | Den tidigare markeringen rensas och de inklistrade entiteterna blir markeringen |
 
 ### Sammanfogning av lager och linjetyper

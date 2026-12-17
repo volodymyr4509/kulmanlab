@@ -16,7 +16,7 @@ Clique no botão **Help** da barra de ferramentas ou digite `help` no terminal. 
 
 ## O que há na janela
 
-- **Contato** — um convite para enviar ideias e relatos de bugs, com o endereço de e-mail e um botão **Copiar e-mail**.
+- **Contato** — um convite para enviar ideias e relatos de bugs, com o endereço de e-mail; clique no endereço para copiá-lo.
 - **Detalhes** — o que um relato precisa: a versão do build, o navegador e sua versão completa quando ele a informa, sistema, tamanho da tela e da janela, idiomas, armazenamento usado, o tamanho do desenho e as configurações de snap em uso.
 - **Copiar detalhes** — copia esses detalhes com nomes em inglês, seja qual for o idioma do aplicativo, prontos para colar em uma mensagem.
 

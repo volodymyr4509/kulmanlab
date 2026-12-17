@@ -1,6 +1,6 @@
 ---
 title: Linetype Toolbar Picker — Kontrolin ang Dash Pattern
-description: Itinatakda ng linetype picker sa toolbar ng KulmanLab CAD ang dash pattern na ilalapat sa lahat ng bagong guhit na entity. Suportado ang lahat ng linetype na na-load mula sa kasalukuyang DXF file kasama ang built-in na ByLayer, ByBlock, at Continuous na opsyon.
+description: Itinatakda ng linetype picker sa toolbar ng KulmanLab CAD ang dash pattern ng lahat ng bagong guhit na entity. Sinusuportahan ang lahat ng linetype mula sa kasalukuyang DXF file pati ang mga built-in, Mula sa layer (ByLayer) at Continuous.
 keywords: [CAD linetype, dash pattern, dashed na linya, DXF linetype, ByLayer linetype, kulmanlab]
 group: interface
 order: 4
@@ -15,9 +15,8 @@ Kinokontrol ng **linetype** chip sa toolbar ang dash pattern na naka-assign sa b
 | Value | Kahulugan |
 |-------|---------|
 | **From Layer** | Namamana ng entity ang linetype na naka-define sa layer nito. Ipinapakita bilang `ByLayer` sa DXF. |
-| **ByBlock** | Namamana ng entity ang linetype ng block na kinabibilangan nito. Walang visible na epekto sa labas ng block. |
 | **Continuous** | Solid at unbroken na linya — walang dash pattern. |
-| **Named linetypes** | Anumang linetype na na-load mula sa kasalukuyang DXF file (hal. `DASHED`, `CENTER`, `HIDDEN`, `PHANTOM`, …). Ipinapakita ng dropdown ang live preview ng bawat pattern at ang definition string nito. |
+| **Mga pinangalanang linetype** | Anumang dashed na linetype sa drawing (hal. `DASHED`, `CENTER`, `HIDDEN`, `PHANTOM`, …). Nagpapakita ang dropdown ng live preview ng bawat pattern at ng definition string nito. |
 
 ## Paano Ito Nalalapat
 
@@ -31,10 +30,10 @@ May **Linetype Scale** property din ang bawat entity (default `1`). Pinaparami n
 
 ## Mga Available na Linetype
 
-Ang dropdown ay naglilista lang ng mga linetype na nasa kasalukuyang na-load na DXF file. Ang bagong ginawang file ay may `ByLayer`, `ByBlock`, at `Continuous` lang. Kapag nag-import ka ng DXF, magiging available ang lahat ng linetype na naka-define sa `$LTYPE` table ng file.
+Inililista ng dropdown ang mga linetype ng kasalukuyang drawing. May karaniwang set na agad ang bagong drawing — `ACAD_ISO02W100` hanggang `ACAD_ISO15W100`, at `BORDER`, `CENTER`, `DASHDOT`, `DASHED`, `DIVIDE`, `DOT`, `HIDDEN` at `PHANTOM` kasama ang kanilang `2` at `X2` na laki. Kapag nag-import ng DXF, nauuna ang mga linetype sa `LTYPE` table nito, kasunod ang mga karaniwang hindi pinangalanan ng file.
 
-Kung kailangan mo ng partikular na linetype (hal. `DASHED2`) na wala sa listahan, mag-import ng DXF file na naglalaman nito — lalabas na ang linetype sa picker para sa kasalukuyang session.
+Kung kailangan mo ng linetype na wala sa listahan, mag-import ng DXF file na mayroon nito — lalabas ito sa picker para sa drawing na iyon.
 
 ## DXF Compatibility
 
-Ang mga pangalan ng linetype ay naka-store bilang strings sa entity records. Ang `ByLayer` at `ByBlock` ay ang standard na DXF sentinel values. Napapanatili nang eksakto ang lahat ng named linetype at ang mga dash pattern nito sa export at nagro-round-trip nang walang loss sa LibreCAD, FreeCAD, at iba pang DXF-compatible na application.
+Iniimbak bilang string ang mga pangalan ng linetype sa mga record ng entity. Ang `ByLayer` at `ByBlock` ay karaniwang sentinel value ng DXF. Pinananatili sa export ang mga pinangalanang linetype at ang mga pattern nila ng dash, puwang at tuldok. Hindi ang mga hugis o tekstong naka-embed sa complex na linetype.

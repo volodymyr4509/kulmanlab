@@ -13,7 +13,7 @@ Komanda `PageManager` atveria maketo puslapio nustatymų dialogą, leidžiantį 
 ## Page Manager atvėrimas
 
 - Terminale įveskite `PageManager`, **arba**
-- dešiniuoju pelės klavišu spustelėkite maketo skirtuką apačioje ir pasirinkite **Page Manager**.
+- dešiniuoju pelės klavišu spustelėkite maketo skirtuką apačioje (arba drobę, būdami tame makete) ir pasirinkite **Puslapio sąranka**.
 
 ## Nustatymai
 
@@ -24,11 +24,13 @@ Komanda `PageManager` atveria maketo puslapio nustatymų dialogą, leidžiantį 
 | **Orientacija** | Stačias arba Gulsčias |
 | **Mastelis** | Kaip brėžinio vienetai atvaizduojami popieriuje: pasirinkite iš sąrašo arba įveskite savo – tiek mm ar colių = tiek vienetų |
 
-Pakeitus popieriaus dydį ar mastelį, visi esami maketo vaizdo langai proporcingai perskaičiuojami, kad jų padėtys išliktų teisingos.
+Spustelėkite **OK** arba paspauskite `Enter`, kad pritaikytumėte; **Atšaukti**, `Escape` arba spustelėjimas už lango ribų jį uždaro be pakeitimų.
+
+Pakeitus mastelį, visi esami maketo rodinio langai proporcingai perskaičiuojami, kad liktų toje pačioje lapo vietoje. Pakeitus tik puslapio dydį, rodinio langai nesikeičia.
 
 ## Pastabos
 
-- PageManager taikomas tik popieriaus maketams. Modelio erdvėje jis neprieinamas.
+- PageManager taikomas tik popieriaus maketams. Paleistas modelio erdvėje, jis atsiveria su pirmuoju maketu; kitą pasirinkite eilutėje **Maketas**.
 - Perjungimas tarp Model ir maketo nutraukia vykdomą komandą, kaip ir Escape, nes jos taškai priklauso erdvei, kurioje ji prasidėjo.
 - Norėdami pridėti naują maketą, spustelėkite mygtuką **+** skirtukų juostoje apačioje.
 - Norėdami pervadinti ar ištrinti maketą, spustelėkite jo skirtuką dešiniuoju klavišu.

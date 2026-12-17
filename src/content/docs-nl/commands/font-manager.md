@@ -1,6 +1,6 @@
 ---
 title: Font Manager-commando — Aangepaste TTF-lettertypen Uploaden
-description: Het Font Manager-commando opent een dialoogvenster voor het bladeren, bekijken en selecteren van lettertypen, en voor het uploaden van eigen .ttf-bestanden. Geüploade lettertypen worden in de browser opgeslagen en op naam ingesloten in DXF-exports.
+description: Het Font Manager-commando opent een dialoogvenster voor het bladeren en bekijken van lettertypen, en voor het uploaden van eigen .ttf-bestanden. Geüploade lettertypen worden in de browser opgeslagen en op naam ingesloten in DXF-exports.
 keywords: [font manager, aangepast lettertype CAD, ttf uploaden, aangepast font CAD, google fonts CAD, tekstlettertype CAD, kulmanlab]
 group: style
 order: 2
@@ -8,7 +8,7 @@ order: 2
 
 # Font Manager
 
-Het `Lettertypebeheer`-commando opent een dialoogvenster voor het bladeren en selecteren van lettertypen, en voor het uploaden van eigen `.ttf`-bestanden voor gebruik in [Text](../text/)- en [Multileader](../leader/)-entiteiten.
+Het `Lettertypebeheer`-commando opent een dialoogvenster voor het bladeren en bekijken van lettertypen, en voor het uploaden van eigen `.ttf`-bestanden voor gebruik in [Text](../text/)- en [Multileader](../leader/)-entiteiten. Een lettertype past u toe met de keuzelijst Lettertype van de [tekstverwerker](../../interface/text-editor/) of met een [TextStyle](../text-style/).
 
 ## Font Manager openen
 
@@ -22,13 +22,13 @@ Het `Lettertypebeheer`-commando opent een dialoogvenster voor het bladeren en se
 | **Default** | Het ingebouwde schreefloze lettertype — altijd beschikbaar |
 | **User** | Uw eigen geüploade `.ttf`-lettertypen (alleen zichtbaar zodra u er één heeft toegevoegd) |
 | **Free** | 15 meegeleverde Google Fonts (EB Garamond, Fira Code, Inter, Lato, Merriweather, Montserrat, Nunito, Open Sans, Oswald, Playfair Display, Poppins, Raleway, Roboto, Roboto Condensed, Source Code Pro) |
-| **System** | Veelgebruikte OS-lettertypen (Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
+| **System** | Veelgebruikte OS-lettertypen (Arial, Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
 
 Klik op een lettertype in de lijst om het rechts te bekijken — naam, alfabetvoorbeeld, een pangram en cijfers.
 
 ## Een aangepast lettertype uploaden
 
-1. Klik op **Add Font** onderaan het dialoogvenster (of typ [`LettertypeToevoegen`](../font-add/) in de terminal om de bestandskiezer direct te openen).
+1. Klik op **.ttf-bestand toevoegen** onderaan het dialoogvenster (of typ [`LettertypeToevoegen`](../font-add/) in de terminal om de bestandskiezer direct te openen).
 2. Kies een `.ttf`-bestand. Alleen TrueType-lettertypen worden ondersteund — `.otf` en `.woff`/`.woff2` niet.
 3. De bestandsnaam (zonder extensie) wordt de naam van het lettertype in de groep **User**. Als u bijvoorbeeld `MyFont.ttf` uploadt, wordt een lettertype met de naam `MyFont` toegevoegd.
 

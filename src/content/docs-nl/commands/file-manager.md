@@ -33,7 +33,7 @@ De kaart van het bestand dat momenteel in de editor geopend is, is gemarkeerd me
 
 ## Een bestand verwijderen
 
-Klikken op het prullenbakicoon verwijdert niet meteen — het activeert een bevestigingsoverlay op die kaart ("Delete this file?" met de knoppen **Delete** / **Cancel**), aangezien verwijderen permanent is en niet ongedaan kan worden gemaakt. Klikken op **Cancel**, klikken op het prullenbakicoon van een andere kaart, of ergens anders op de kaart klikken, laat de openstaande bevestiging vallen zonder iets te verwijderen.
+Klikken op het prullenbakicoon verwijdert niet meteen — het activeert een bevestigingsoverlay op die kaart ("Delete this file?" met de knoppen **Delete** / **Cancel**), aangezien verwijderen permanent is en niet ongedaan kan worden gemaakt. Klikken op **Cancel** laat de bevestiging vallen zonder iets te verwijderen, en klikken op het prullenbakicoon van een andere kaart verplaatst haar naar die kaart. Zolang een bevestiging zichtbaar is, opent klikken op een miniatuur niets.
 
 ## Een bestand hernoemen
 
@@ -58,7 +58,7 @@ KulmanLab slaat tekeningen op in **IndexedDB**, een database die ingebouwd is in
 
 ## Automatisch bestand laden bij opstart
 
-Wanneer u KulmanLab CAD opent, laadt de app automatisch het **meest recent gewijzigde bestand** uit de opslag. U hoeft dit niet elke keer handmatig te openen vanuit de File Manager.
+Wanneer u KulmanLab CAD opent, laadt de app automatisch het **meest recent gewijzigde bestand** uit de opslag. U hoeft dit niet elke keer handmatig te openen vanuit de File Manager. Als er meer dan één tekening is opgeslagen, opent ook het File Manager-paneel ernaast.
 
 ## Opslag beheren
 

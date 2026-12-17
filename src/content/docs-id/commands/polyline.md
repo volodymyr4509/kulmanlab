@@ -95,11 +95,11 @@ Polyline yang dipilih menampilkan dua jenis grip:
 | Grip | Posisi | Fungsi |
 |------|----------|--------------|
 | **Vertex** | Di setiap titik yang ditempatkan | Seret untuk memposisikan ulang vertex tersebut; semua segmen yang terhubung meregang mengikuti |
-| **Titik tengah segmen** | Titik tengah setiap segmen | Seret untuk menerjemahkan **kedua** titik akhir segmen tersebut bersama-sama, menjaga panjang dan sudut segmen tetap utuh |
+| **Titik tengah segmen** | Titik tengah setiap segmen | Pada segmen lurus, seret untuk memindahkan **kedua** titik akhir bersama-sama dengan panjang dan sudut tetap utuh; pada segmen busur, seret untuk membengkokkannya |
 
-Grip titik tengah segmen unik untuk polyline — memungkinkan Anda menggeser segmen individual ke samping tanpa mengubah panjangnya. Pada [Line](../line/), grip titik tengah justru mengaktifkan perintah Move untuk seluruh entitas.
+Grip titik tengah segmen memungkinkan Anda menggeser satu segmen lurus ke samping tanpa mengubah panjangnya. Pada [Line](../line/), grip titik tengah justru mengaktifkan perintah Move untuk seluruh entitas.
 
-**Segmen busur** punya grip yang sama seperti segmen lurus — menyeret salah satu vertex ujung atau grip titik tengah segmen membentuk ulang busur, mempertahankan bulge-nya (sudut tercakup) dan menyesuaikannya melalui posisi baru, perilaku yang sama dengan grip entitas [Arc](../arc/).
+Pada **segmen busur**, menyeret salah satu vertex ujung membentuk ulang busur, mempertahankan bulge-nya (sudut tercakup) dan menyesuaikannya melalui posisi baru. Menyeret grip titik tengahnya justru membengkokkan busur: kedua vertex ujung tetap di tempat dan busur melewati titik yang diseret.
 
 Tidak ada grip "pindahkan seluruh polyline". Untuk memindahkan seluruh jalur, gunakan perintah [Move](../move/).
 
@@ -108,7 +108,7 @@ Tidak ada grip "pindahkan seluruh polyline". Untuk memindahkan seluruh jalur, gu
 | Metode | Perilaku |
 |--------|-----------|
 | **Klik** | Memilih polyline jika klik mendarat dalam jarak hit-test dari segmen mana pun |
-| **Seret ke kanan** (ketat) | Semua vertex harus berada di dalam kotak |
+| **Seret ke kanan** (ketat) | Seluruh jalur, termasuk busurnya, harus berada di dalam kotak |
 | **Seret ke kiri** (persilangan) | Segmen mana pun yang melintasi batas kotak memilih seluruh polyline |
 
 Karena polyline adalah satu entitas, seleksi persilangan yang menyentuh segmen mana pun memilih semua segmen.
@@ -146,14 +146,13 @@ Ketika polyline dipilih, panel properti menampilkan:
 | Layer | `0` | Penetapan layer |
 | Linetype | ByLayer | Pola tipe garis bernama |
 | Linetype Scale | 1 | Faktor skala pada pola tipe garis |
-| Thickness | 0 | Ketebalan ekstrusi |
+| Lineweight | ByLayer | Tebal garis di layar dan saat dicetak |
 
 **Geometri**
 
 | Properti | Arti |
 |----------|---------|
 | Closed | Apakah vertex terakhir terhubung kembali ke vertex pertama |
-| Vertex Count | Total jumlah vertex |
 | Vertices | Daftar koordinat semua vertex |
 
 ## Polyline vs Line — kapan menggunakan yang mana
@@ -169,7 +168,7 @@ Ketika polyline dipilih, panel properti menampilkan:
 
 ## DXF — entitas LWPOLYLINE
 
-Polyline disimpan sebagai entitas `LWPOLYLINE` dalam file DXF. Semua properti — koordinat vertex, flag close, warna, layer, tipe garis, skala tipe garis, dan ketebalan — dapat dipertukarkan tanpa kehilangan data. Persegi panjang yang digambar dengan perintah [Rectangle](../rectangle/) juga disimpan sebagai `LWPOLYLINE` (tertutup, empat vertex) dan tidak dapat dibedakan pada level DXF.
+Polyline disimpan sebagai entitas `LWPOLYLINE` dalam file DXF. Semua properti — koordinat vertex, flag close, warna, layer, tipe garis, skala tipe garis, dan tebal garis — dapat dipertukarkan tanpa kehilangan data. Persegi panjang yang digambar dengan perintah [Rectangle](../rectangle/) juga disimpan sebagai `LWPOLYLINE` (tertutup, empat vertex) dan tidak dapat dibedakan pada level DXF.
 
 Setiap vertex juga membawa **bulge** (kode grup DXF 42) — 0 untuk segmen lurus ke vertex berikutnya, atau nilai bulge bertanda (tangen seperempat sudut) untuk segmen melengkung (bulge positif menyapu berlawanan arah jarum jam, negatif searah). Bulge dipertukarkan tanpa kehilangan, sehingga polyline bersegmen busur yang diimpor dari DXF aplikasi CAD lain dirender, dipilih, diedit grip, dipotong, diperpanjang, dan diarsir persis seperti yang digambar di sini dengan opsi Arc.
 

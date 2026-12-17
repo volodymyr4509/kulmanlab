@@ -17,7 +17,7 @@ El comando `Punto` coloca un punto en cada selección y sigue activo hasta que p
    La flecha de ese botón (o mantenerlo pulsado) también muestra [Point Divide](../point-divide/) y [Point Interval](../point-interval/). El botón muestra entonces el que elegiste y lo inicia con un clic, hasta que se recargue la página.
 
 2. **Haz clic** donde va el punto, o escribe `X,Y` y pulsa **Enter** para una posición exacta. Cada selección coloca un punto y el terminal registra sus coordenadas; el comando sigue activo para el siguiente.
-3. O bloquea una dirección desde un [pin de vector](../../interface/vector-pins/) y escribe una distancia: el punto cae exactamente a esa distancia a lo largo de ella.
+3. O bloquea una dirección desde un [punto rastreado](../../interface/vector-pins/) y escribe una distancia: el punto cae exactamente a esa distancia a lo largo de ella.
 4. Pulsa **Enter**, **Space** o **Escape** para terminar. Enter y Space solo terminan cuando no se está escribiendo nada.
 
 ## Cómo se ve un punto
@@ -36,4 +36,4 @@ Los puntos se leen y escriben en DXF como entidades `POINT` con posición, color
 
 ---
 
-*Relacionado: [Line](../line/) para la misma entrada de coordenadas y [Vector Pins](../../interface/vector-pins/) para colocar un punto a una distancia fija a lo largo de una dirección.*
+*Relacionado: [Line](../line/) para la misma entrada de coordenadas y [Rastreo de referencia a objetos](../../interface/vector-pins/) para colocar un punto a una distancia fija a lo largo de una dirección.*

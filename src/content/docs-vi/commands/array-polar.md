@@ -29,7 +29,7 @@ Lệnh `MảngTròn` tạo các bản sao của đối tượng đã chọn quan
 - Góc và Lấp đầy là hai cách nói cùng một điều, nên đổi cái này thì cái kia được diễn đạt lại. Trên một vòng đầy đủ, mục cuối dừng cách mục đầu một bước; trên một phần vòng, nó rơi đúng vào góc điền.
 - Để đổi một số, nhấn chữ cái của tùy chọn đó. Lời nhắc được điền sẵn giá trị hiện tại — gõ để thay thế, rồi nhấn **Enter** hoặc **Space**; xác nhận mà không đổi sẽ giữ mảng như cũ.
 - Số lượng chỉ nhận số nguyên; Góc và Lấp đầy nhận số thập phân và dấu `-` ở đầu cho chiều kim đồng hồ. Góc hoặc Lấp đầy bằng 0 bị từ chối, góc trên 180° hoặc Lấp đầy trên 360° cũng vậy — terminal nêu lý do.
-- Góc quá nhỏ để chứa mọi mục sẽ bỏ những mục không còn chỗ, và terminal báo số lượng mới.
+- Góc quá lớn để chứa mọi mục sẽ bỏ những mục không còn chỗ, và terminal báo số lượng mới.
 - Hoạt động với mọi loại thực thể: mỗi bản sao là bản gốc xoay quanh tâm, hoặc di chuyển, đúng như [Rotate](../rotate/) và [Move](../move/) sẽ làm.
 
 ## Tham khảo phím

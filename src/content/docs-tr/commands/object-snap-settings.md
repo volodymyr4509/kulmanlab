@@ -1,6 +1,6 @@
 ---
 title: "ObjectSnapSettings Komutu — Çizim ayarları tek pencerede"
-description: "ObjectSnapSettings komutu Çizim ayarları penceresini açar — nesne yakalama, açı izleme, pinler, ızgara, yazılan giriş, kement ve görünüm — her biri listenin yanında küçük bir çizimle açıklanır."
+description: "ObjectSnapSettings komutu Çizim ayarları penceresini açar — nesne yakalamalar, açı izleme, nesne yakalama izleme, ızgara, yazılan giriş, kement ve görünüm — her biri listenin yanında küçük bir çizimle açıklanır."
 keywords: ["nesne yakalama ayarları CAD", "teğet yakalama CAD", "dik yakalama CAD", "çizim ayarları", "object snap", "kulmanlab"]
 group: interface
 order: 9
@@ -9,7 +9,7 @@ order: 9
 
 # Object Snap Settings
 
-`NesneYakalamaAyarları` komutu, kontrol çubuğunun tüm ayarlarını bir arada tutan **Çizim ayarları** penceresini açar. Her ayar listenin yanında, tuvalin çizdiği biçimde çizilmiş küçük bir çizimle açıklanır. Kontrol çubuğundaki dişli düğmesiyle açın ya da `NesneYakalamaAyarları` yazın. Burada bir ayarı değiştirmek, çubuktaki düğmesini çevirmekle aynıdır.
+`NesneYakalamaAyarları` komutu, kontrol çubuğunun çizim ayarlarını barındıran **Çizim ayarları** penceresini açar. Her ayar listenin yanında, tuvalin çizdiği şekilde çizilmiş küçük bir resimle açıklanır. Kontrol çubuğundaki dişli düğmesiyle açın veya `NesneYakalamaAyarları` yazın. Burada değiştirilen ayar, çubuktaki düğmesini değiştirmekle aynıdır ve hemen görünür; **OK** değişiklikleri korur, **İptal** veya pencereyi kapatmak eski hali geri getirir.
 
 ## Ayarlar
 
@@ -19,7 +19,7 @@ Pencerenin dört grubu vardır. **Nesne yakalama** altında her yakalama **OSNAP
 
 | Ayar | Ne yapar |
 |---|---|
-| `OSNAP` | Çizime yapılan tüm yakalamaları tek seferde açar veya kapatır: noktalar, kesişimler, teğetler, dikler, paraleller, uzantılar ve en yakın noktalar. Her biri kendi ayarını korur. Izgara yakalama, iğneler ve açı izleme etkilenmez. **F3** ile de değiştirilir. Varsayılan olarak açıktır. |
+| `OSNAP` | Çizime yapılan tüm yakalamaları tek seferde açar veya kapatır: noktalar, kesişimler, teğetler, dikler, paraleller, uzantılar ve en yakın noktalar. Her biri kendi ayarını korur. Izgaraya yapışma, nesne yakalama izleme ve açı izleme etkilenmez. **F3** ile de değiştirilir. Varsayılan olarak açıktır. |
 | `INT` | İmleç iki çizginin, yayın, dairenin veya başka şeklin kesiştiği yere yakalanır. İmleç bir açıda tutulurken o yönün çizilmiş bir şeyi kestiği yere de yakalanır. Varsayılan olarak açıktır. |
 | `TANG` | Bir noktadan çizgi çizilirken imleci, çizginin bir daireye, yaya, elipse veya eğriye tam değeceği yere getirin; orada yakalanır. Çizgi, Çoklu çizgi ve diğer komutlarda ve bir çizginin ya da çoklu çizginin ucu sürüklenirken çalışır. Varsayılan olarak kapalıdır. |
 | `PERP` | Bir noktadan çizgi çizilirken imleci bir çizgi, yay, daire, elips, spline veya çoklu çizginin yakınına getirin; yeni çizginin onunla dik açıyla buluştuğu yere yakalanır ve yeşil bir dik açıyla işaretlenir. Line, Polyline ve diğer komutlarda, bir çizginin ya da çoklu çizginin ucunu sürüklerken ve yerleşim görünüm alanları üzerinden çalışır. Varsayılan olarak kapalıdır. |
@@ -36,8 +36,7 @@ Bu yakalamalar mesafeyle yarışır: imlece en yakın olan kazanır. İmlecin al
 | Ayar | Ne yapar |
 |---|---|
 | `ANGL` | İmleç son noktadan bu açılardan birine yaklaşınca o yönde kilitlenir; bu, kesikli bir ışınla gösterilir. Kilitliyken bir uzunluk yazıp Enter'a basarak noktayı o mesafeye koyun. Birkaç ışın erişimdeyse — bir açı adımı, işaretlenmiş bir çizgi, bir uzantı — imlece en yakın olan kazanır. |
-| `PINS` | İmleci bir yakalama noktası üzerinde bir an bekleterek onu iğneleyin; yeşil bir artı ile işaretlenir. İğnelenmiş nokta yatay ve dikey kılavuz çizgileri yayar; imleç bunlara ve kesiştikleri yerlere yakalanır. |
-| `DIST` | `PINS` altındadır ve iğneler kapalıyken soluklaşır. Son iğnelenen nokta başlangıç noktası olur: imleç iğneden bir açıya kilitlenince bir uzunluk yazıp Enter'a basarak noktayı ondan o mesafeye koyun. |
+| `OTRACK` | **Nesne yakalama izleme.** İmleci bir yakalama noktası üzerinde bir an bekleterek onu iğneleyin; yeşil bir artı ile işaretlenir. İğnelenmiş nokta yatay ve dikey kılavuz çizgileri yayar; imleç bunlara ve kesiştikleri yerlere yakalanır. Son iğnelenen nokta başlangıç noktası da olabilir: imleç ondan bir açıya kilitlenince bir uzunluk yazıp Enter'a basarak noktayı ondan o mesafeye koyun. |
 
 ### Izgara
 
@@ -58,10 +57,10 @@ Bu yakalamalar mesafeyle yarışır: imlece en yakın olan kazanır. İmlecin al
 
 ## Kontrol çubuğunda
 
-`LWT`, `GRID`, `SNAP`, `ANGL`, `PINS`, `DIST`, `REL`, `LASSO` ve `LOCK` çubuktaki düğmelerdir; sözcük yerine işaret olarak çizilirler: kapalıyken gri, açıkken vurgu renginde. Adını görmek için üzerine gelin; `ANGL` için kullanılan açı da görünür. Bu penceredeki etiketler aynı düğmeleri adlandırır. Nesne yakalamalar, dişlinin yanında, köşesinde bir kare ve küçük bir tutamaç bulunan düğmenin arkasındaki bir listede durur; nesne yakalama açıkken yanar. Listenin her satırı, tuvalin onun için kullandığı işareti, adını ve bir onay işaretini gösterir. Bir ayırıcı **Nesne yakalama**'yı ayırır ve altındaki satırlar kapalıyken soluklaşır. Yalnızca işareti kaldırılmış bir satır soluklaşmaz; yalnızca üstündeki anahtarı kapalı olan satırlar soluklaşır. Nesne yakalamayı açıp kapatmak için komutun ortasında ya da yazarken bile her zaman **F3**'e basın.
+`LWT`, `GRID`, `SNAP`, `ANGL`, `REL`, `LASSO` ve `OTRACK` çubuktaki düğmelerdir; sözcük yerine işaret olarak çizilirler: kapalıyken gri, açıkken vurgu renginde. Adını görmek için üzerine gelin; `ANGL` için kullanılan açı da görünür. Bu penceredeki etiketler aynı düğmeleri adlandırır. Görünüm penceresi seçili bir yerleşimde, pencerenin kilidi ve ölçeği çubukta ilk sırada gelir. Nesne yakalamalar, köşesinde küçük bir tutamaç bulunan kareli düğmenin arkasındaki listededir; bu düğme nesne yalıtma düğmesi ve dişliden önce gelir ve nesne yakalama açıkken yanar. Listenin her satırı tuvalin kullandığı işareti, adını ve bir onay işaretini gösterir. Bir ayırıcı **Nesne yakalama**'yı ayırır ve altındaki satırlar kapalıyken soluklaşır. Yalnızca işareti kaldırılmış satır soluklaşmaz; yalnızca üstündeki anahtarı kapalı olanlar soluklaşır. Nesne yakalamayı açıp kapatmak için komutun ortasında veya yazarken bile **F3**'e basın.
 
-Varsayılanlar: nesne yakalama, kesişim, ızgara görünümü, iğneler, mesafe izleme ve çizgi kalınlıkları açıktır; açı izleme 45°'de başlar. Izgara yakalama, teğet, dik, paralel, uzantı, en yakın, göreli giriş ve kement kapalıdır. **Varsayılanlara sıfırla** her ayarı başlangıçtaki haline döndürür.
+Varsayılanlar: nesne yakalama, kesişim, ızgara görünümü, nesne yakalama izleme ve çizgi kalınlıkları açık; açı izleme 45° ile başlar. Izgaraya yapışma, teğet, dik, paralel, uzantı, en yakın, göreli giriş ve kement kapalıdır. **Varsayılanlara sıfırla** her ayarı başlangıç haline döndürür.
 
 ---
 
-*İlgili: [Vector Pins](../../interface/vector-pins/), [Mesafe takibi](../../interface/distance-tracking/), [Izgara ve Yakalama](../../interface/grid-snap/), [Koordinat girişi](../../interface/coordinate-entry/)*
+*İlgili: [Nesne yakalama izleme](../../interface/vector-pins/), [Distance Tracking](../../interface/distance-tracking/), [Grid & Snap](../../interface/grid-snap/), [Coordinate Entry](../../interface/coordinate-entry/)*

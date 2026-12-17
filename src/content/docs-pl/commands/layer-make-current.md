@@ -12,7 +12,7 @@ Polecenie `WarstwaUstawBieżącą` ustawia **bieżącą warstwę rysunkową** na
 
 ## Użytkowanie
 
-1. Wpisz `WarstwaUstawBieżącą` w terminalu lub kliknij przycisk **Ustaw bieżącą** na pasku narzędzi (ikona pipety).
+1. Wpisz `WarstwaUstawBieżącą` w terminalu lub kliknij przycisk **Ustaw warstwę jako bieżącą** (ikona stosu warstw z ptaszkiem) w panelu warstw.
 2. **Kliknij dowolny element** na płótnie.
 3. Bieżąca warstwa jest aktualizowana, aby odpowiadać warstwie tego elementu. Polecenie kończy się natychmiast.
 

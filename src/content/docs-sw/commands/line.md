@@ -111,6 +111,8 @@ Mistari hufanya kazi na [Trim](../trim/), [Extend](../extend/) na amri zote za k
 | [Offset](../offset/) | Huunda mstari sambamba kwa umbali wa perpendicular uliowekwa |
 | [Trim](../trim/) | Hukata mstari katika makutano |
 | [Extend](../extend/) | Hunyoosha nukta ya karibu zaidi ya mwisho kufikia mpaka |
+| [Fillet](../fillet/) | Huunganisha mstari na kitu kingine kwa tao tanjenti au kona kali |
+| [Chamfer](../chamfer/) | Hukata bevel kwenye kona na mstari au polyline nyingine |
 | [Delete](../delete/) | Huondoa mstari kutoka kwa mchoro |
 
 ## Sifa
@@ -125,7 +127,7 @@ Mstari unapochaguliwa paneli ya sifa inaonyesha kila uga ambao rekodi ya DXF `LI
 | Safu | `0` | Ugawaji wa safu |
 | Aina ya mstari | ByLayer | Mfumo wa aina ya mstari uliopewa jina |
 | Kiwango cha Aina ya Mstari | 1 | Kiwango cha kipengele kwenye mfumo wa aina ya mstari |
-| Unene | 0 | Unene wa uchomaji |
+| Lineweight | ByLayer | Upana wa mstari kwenye skrini na kwenye uchapishaji |
 
 **Jiometri**
 
@@ -148,6 +150,6 @@ Nyuga zote zinaweza kuhaririwa moja kwa moja kwenye paneli bila kuendesha tena a
 
 ## DXF — kipande cha LINE
 
-Mistari huhifadhiwa kama vipande vya `LINE` katika faili ya DXF. Kila sifa — kuratibu za mwanzo/mwisho, rangi, safu, aina ya mstari, kiwango cha aina ya mstari, na unene — hufanywa safari ya kwenda na kurudi bila kupoteza. Unapofungua DXF iliyo na vipande vya `LINE` vinakuwa vitu vya `Line` vinavyoweza kuhaririwa kikamilifu katika kihariri.
+Mistari huhifadhiwa kama vipengele vya `LINE` katika faili ya DXF. Kila sifa — kuratibu za mwanzo/mwisho, rangi, tabaka, aina ya mstari, kipimo cha aina ya mstari na unene wa mstari — hurudi bila kupotea. Ukifungua DXF yenye vitu vya `LINE` vinakuwa vitu vya `Line` vinavyoharirika kikamilifu katika kihariri.
 
 Mistari iliyochorwa katika kihariri pia huandikwa kama vipande vya `LINE` wakati wa kuhifadhi, hivyo inaweza kusomwa na LibreCAD, FreeCAD, na programu nyingine yoyote inayolingana na DXF.

@@ -21,7 +21,7 @@ Cliquez sur le bouton **Match Properties** dans la barre d'outils (icône roulea
 1. Tapez `CopierPropriétés` ou cliquez sur le bouton de la barre d'outils sans rien de pré-sélectionné.
 2. **Cliquez sur l'entité source** — celle dont vous souhaitez copier les propriétés.
 3. **Cliquez sur chaque entité cible** pour appliquer les propriétés de la source. Vous pouvez cliquer sur plusieurs entités une par une.
-4. Pour appliquer à un groupe à la fois, **faites glisser un cadre de sélection** sur les cibles.
+4. Pour appliquer à un groupe à la fois, **cliquez sur deux coins d'un cadre de sélection** autour des cibles.
 5. Appuyez sur **Entrée** ou **Échap** pour terminer.
 
 **Pré-sélectionner la source puis activer :**
@@ -39,7 +39,7 @@ Ce qui est copié dépend de ce que la source et la cible ont en commun :
 | **Couleur**, **Calque** | Deux entités quelconques |
 | **Épaisseur de ligne**, **Type de ligne**, **Échelle type de ligne** | Deux quelconques parmi : lignes, polylignes, cercles, arcs, ellipses, splines, cotes, repères — pas forcément du même type |
 
-Quand la source et la cible sont du même genre (deux cotes, par exemple), leurs propriétés propres au type sont aussi copiées — hauteur du texte, taille de flèche, réglages des lignes d'attache, etc.
+Quand la source et la cible sont du même genre (deux cotes, par exemple), leurs propriétés propres au type sont aussi copiées — hauteur du texte, taille de flèche, réglages des lignes d'attache, etc., ou le motif, l'échelle et l'angle d'une hachure.
 
 La géométrie (coordonnées, rayon, longueur, etc.) n'est jamais affectée.
 
@@ -47,7 +47,7 @@ La géométrie (coordonnées, rayon, longueur, etc.) n'est jamais affectée.
 
 | Touche | Action |
 |--------|--------|
-| `Entrée` / `Espace` | Confirmer la sélection par zone ou terminer la commande |
+| `Entrée` / `Espace` | Terminer la commande (une fois la source choisie) |
 | `Échap` | Terminer l'application (si la source est définie) ou annuler |
 
 ## Détails de comportement

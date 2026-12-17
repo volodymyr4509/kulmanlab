@@ -8,11 +8,11 @@ order: 3
 
 # FontAdd
 
-`FontAdd` 命令会打开系统文件选择器以上传自定义 `.ttf` 字体，而无需先打开 [Font Manager](../font-manager/) 对话框。这与 Font Manager 中 **Add Font** 按钮触发的上传操作完全相同 —— FontAdd 只是从命令行直接到达那里的一条捷径。
+`FontAdd` 命令会打开系统文件选择器以上传自定义 `.ttf` 字体，而无需先打开 [Font Manager](../font-manager/) 对话框。这与 Font Manager 中 **Add .ttf Font File** 按钮触发的上传操作完全相同 —— FontAdd 只是从命令行直接到达那里的一条捷径。
 
 ## 上传字体
 
-1. 在命令行中输入 `FontAdd`，或单击 [Font Manager](../font-manager/) 对话框底部的 **Add Font**。
+1. 在命令行中输入 `FontAdd`，或单击 [Font Manager](../font-manager/) 对话框底部的 **Add .ttf Font File**。
 2. 在系统选择器中选择一个 `.ttf` 文件。仅支持 TrueType 字体 —— 不支持 `.otf` 和 `.woff`/`.woff2`。
 
 文件选择器一打开，命令即结束 —— 之后不会再有点击或命令行输入。选定文件后，字体会立即注册并出现在 **User** 分组中。
@@ -31,5 +31,5 @@ FontAdd 没有自己的键盘操作 —— 整个命令就是浏览器原生的�
 
 | 命令 | 功能 |
 |------|------|
-| [Font Manager](../font-manager/) | 浏览、预览、选择和删除字体，包括您自己上传的字体 |
+| [Font Manager](../font-manager/) | 浏览、预览和删除字体，包括您自己上传的字体 |
 | [Text](../text/) | 放置应用字体选择的文字标签 |

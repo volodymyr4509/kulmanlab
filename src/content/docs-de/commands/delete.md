@@ -44,7 +44,7 @@ Element klicken → Delete-Taste drücken → fertig
 
 ## Gelöschte Elemente wiederherstellen
 
-Löschungen können mit dem [Undo](../undo/)-Befehl rückgängig gemacht werden (geben Sie `Rückgängig` ein oder verwenden Sie die Symbolleisten-Schaltfläche). Bis zu **20 Schritte** können pro Datei rückgängig gemacht werden, und der Verlauf bleibt auch nach Seitenaktualisierungen erhalten. Wenn Sie mehr als 20 Löschungen ohne Speichern vorgenommen haben, können frühere Löschungen nicht wiederhergestellt werden.
+Löschungen können mit dem [Undo](../undo/)-Befehl rückgängig gemacht werden (geben Sie `Rückgängig` ein oder verwenden Sie die Symbolleisten-Schaltfläche). Bis zu **20 Schritte** können pro Datei rückgängig gemacht werden, und der Verlauf bleibt auch nach Seitenaktualisierungen erhalten. Eine Löschung, die mehr als 20 Änderungen zurückliegt, kann mit Undo nicht wiederhergestellt werden.
 
 ## Unterstützte Elemente
 

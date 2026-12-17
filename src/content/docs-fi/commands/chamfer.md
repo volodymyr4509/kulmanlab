@@ -48,8 +48,8 @@ Polyviivan kaarisegmenttiä ei koskaan valita viistoamiseen — vain suorat segm
 
 ## Mitä komento luo
 
-- Ensimmäisen entiteetin leikkauspistettä lähinnä oleva päätepiste (tai polylinjen kärki) siirretään pisteeseen **T1**, joka sijaitsee d1:n etäisyydellä ensimmäistä entiteettiä pitkin leikkauspisteestä.
-- Toisen entiteetin leikkauspistettä lähinnä oleva päätepiste (tai polylinjen kärki) siirretään pisteeseen **T2**, joka sijaitsee d2:n etäisyydellä toista entiteettiä pitkin leikkauspisteestä.
+- Ensimmäisen entiteetin se päätepiste (tai polylinjen kärki), joka on leikkauspisteen vastakkaisella puolella napsautukseesi nähden — lähempi, kun entiteetit eivät leikkaa — siirretään pisteeseen **T1**, joka sijaitsee d1:n etäisyydellä ensimmäistä entiteettiä pitkin leikkauspisteestä.
+- Toisen entiteetin päätepiste (tai polylinjen kärki), valittuna samalla tavalla, siirretään pisteeseen **T2**, joka sijaitsee d2:n etäisyydellä toista entiteettiä pitkin leikkauspisteestä.
 - Uusi Line-entiteetti lisätään pisteestä **T1** pisteeseen **T2**.
 
 Lisätty viiva perii nykyiset lineweight-, väri-, taso- ja linetype-asetukset.
@@ -60,7 +60,7 @@ Lisätty viiva perii nykyiset lineweight-, väri-, taso- ja linetype-asetukset.
 |-----|--------|
 | `0`–`9`, `.` | Lisää numero nykyiseen etäisyysarvoon |
 | `Backspace` | Poista viimeksi kirjoitettu merkki |
-| `Enter` | Vahvista kirjoitettu etäisyys ja siirry eteenpäin |
+| `Enter` / `Space` | Vahvista kirjoitettu etäisyys ja siirry eteenpäin |
 | `Escape` | Peruuta ja nollaa |
 
 ## Tuetut entiteetit

@@ -17,7 +17,7 @@ Der Befehl `Punkt` setzt bei jeder Wahl einen Punkt und bleibt aktiv, bis Sie En
    Der Pfeil an dieser Schaltfläche (oder das Gedrückthalten) listet auch [Point Divide](../point-divide/) und [Point Interval](../point-interval/) auf. Die Schaltfläche zeigt dann den gewählten Befehl und startet ihn per Klick, bis die Seite neu geladen wird.
 
 2. **Klicken Sie**, wo der Punkt hin soll, oder geben Sie `X,Y` ein und drücken Sie **Enter** für eine exakte Position. Jede Wahl setzt einen Punkt, und das Terminal protokolliert seine Koordinaten; der Befehl bleibt für den nächsten aktiv.
-3. Oder fixieren Sie eine Richtung von einem [Vektor-Pin](../../interface/vector-pins/) aus und geben Sie einen Abstand ein — der Punkt landet genau so weit entlang davon.
+3. Oder fixieren Sie eine Richtung von einem [verfolgten Punkt](../../interface/vector-pins/) aus und geben Sie einen Abstand ein — der Punkt landet genau so weit entlang davon.
 4. Drücken Sie **Enter**, **Space** oder **Escape** zum Beenden. Enter und Space beenden nur, wenn gerade nichts eingegeben wird.
 
 ## Wie ein Punkt aussieht
@@ -36,4 +36,4 @@ Punkte werden als `POINT`-Entitäten mit Position, Farbe und Layer (Gruppencodes
 
 ---
 
-*Verwandt: [Line](../line/) für dieselbe Koordinateneingabe und [Vector Pins](../../interface/vector-pins/), um einen Punkt in festem Abstand entlang einer Richtung zu setzen.*
+*Verwandt: [Line](../line/) für dieselbe Koordinateneingabe und [Objektfangspuren](../../interface/vector-pins/), um einen Punkt in festem Abstand entlang einer Richtung zu setzen.*

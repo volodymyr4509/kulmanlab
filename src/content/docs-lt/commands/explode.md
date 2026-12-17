@@ -18,18 +18,18 @@ Du paleidimo būdai, kaip ir [Delete](../delete/):
 
 **Pirmiausia pasirinkti, tada skaidyti** — greičiausias kelias:
 
-1. Drobėje pasirinkite vieną ar kelias polilinijas.
+1. Drobėje pasirinkite vieną ar kelias polilinijas arba blokų nuorodas.
 2. Terminale įveskite `explode` arba skydelio Edit išskleidžiamajame meniu pasirinkite **Explode**.
 
-Pasirinktos polilinijos suskaidomos iškart — be atskiro patvirtinimo žingsnio, nes kažkas jau pasirinkta.
+Pasirinktos polilinijos ir blokų nuorodos suskaidomos iškart — be atskiro patvirtinimo žingsnio, nes kažkas jau pasirinkta.
 
 **Pirmiausia aktyvuoti, tada pasirinkti**:
 
 1. Įveskite `explode` arba išskleidžiamajame meniu pasirinkite **Explode**, kai niekas nepažymėta.
 2. **Pažymėkite polilinijas ar blokų nuorodas** — spustelėkite, kad perjungtumėte, arba vilkite, kad pažymėtumėte sritį.
-3. Paspauskite **Enter** arba **Space**, kad patvirtintumėte ir suskaidytumėte pasirinktas polilinijas.
+3. Paspauskite **Enter** arba **Space**, kad patvirtintumėte ir suskaidytumėte pasirinktus objektus.
 
-Žymint imamos tik polilinijos ir blokų nuorodos — spustelėjus Line, Circle ar kitą objektą nieko nevyksta, o srities vilkimas nepaiso visko kito viduje ar kertančio ribą.
+Žymint imamos tik polilinijos ir blokų nuorodos — spustelėjus Line, Circle ar kitą objektą tik pranešama `Šio objekto išskaidyti negalima`, o srities vilkimas nepaiso visko kito viduje ar kertančio ribą.
 
 ## Kas gaunama
 
@@ -48,7 +48,7 @@ Skaidymą galima atšaukti vienu žingsniu su [Undo](../undo/), kaip ir bet kur�
 
 | Metodas | Elgsena |
 |---------|---------|
-| **Spustelėjimas** | Prideda prie žymėjimo arba pašalina poliliniją ar bloko nuorodą po žymekliu; spustelėjus kitą objektą nieko nevyksta |
+| **Spustelėjimas** | Prideda prie žymėjimo arba pašalina poliliniją ar bloko nuorodą po žymekliu; spustelėjus kitą objektą niekas nepažymima |
 | **Vilkimas į dešinę** (griežtas) | Pažymi tik polilinijas ir blokų nuorodas, esančias visiškai rėmelio viduje |
 | **Vilkimas į kairę** (kertantis) | Pažymi polilinijas ir blokų nuorodas, kertančias rėmelio ribą |
 | **Enter** / **Space** | Patvirtina ir išskaido žymėjimą |

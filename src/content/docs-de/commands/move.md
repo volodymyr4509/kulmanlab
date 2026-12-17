@@ -72,7 +72,7 @@ Nachdem der Basispunkt gesetzt ist, überwacht der Befehl den mit **ANGL** einge
 
 ## Move über einen Griffpunkt aktivieren
 
-Das Anklicken des **Mittelpunkt-Griffpunkts** einer ausgewählten [Linie](../line/) startet move automatisch, wobei der Mittelpunkt bereits als Basispunkt gesetzt und die Verschiebungsphase aktiv ist. Dies ist der schnellste Weg, eine einzelne Linie neu zu positionieren, ohne den Auswahlschritt durchlaufen zu müssen.
+Das Anklicken des **Verschiebe-Griffpunkts** eines ausgewählten Objekts — der Mittelpunkt einer [Linie](../line/), das Zentrum eines [Circle](../circle/), [Arc](../arc/) oder einer [Ellipse](../ellipse/), der Einfügepunkt eines [Text](../text/), eines [Point](../point/) oder einer Blockreferenz oder die Mitte einer [Hatch](../hatch/) — startet Move automatisch, wobei dieser Griffpunkt bereits als Basispunkt gesetzt und die Verschiebungsphase aktiv ist. Dies ist der schnellste Weg, ein Objekt neu zu positionieren, ohne den Auswahlschritt durchlaufen zu müssen.
 
 ## Auswahl während des Befehls
 

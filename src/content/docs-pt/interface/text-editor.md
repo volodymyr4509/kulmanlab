@@ -18,7 +18,7 @@ Usado por: **Text** (etiquetas MTEXT) e anotações **Multileader**.
 
 | Feature | Comportamento |
 |---------|--------------|
-| Bold / Italic / Underline / Strikethrough | Por caractere (aplica à seleção, ou à entidade inteira se não houver seleção) |
+| Bold / Italic / Underline / Strikethrough / Subscript / Superscript | Por caractere (aplica à seleção, ou à entidade inteira se não houver seleção) |
 | Font e Height | Substituição por caractere, ou padrão da entidade |
 | Alignment (Left / Center / Right / Justify) | **Somente texto** — não disponível para Multileader |
 | `Enter` | Insere uma quebra de linha dura |
@@ -28,7 +28,7 @@ Usado por: **Text** (etiquetas MTEXT) e anotações **Multileader**.
 
 ### Simple mode
 
-Usado por: **Dimension Linear**, **Dimension Aligned**, **Dimension Angular**, **Dimension Radius**, **Dimension Diameter**.
+Usado por: **Dimension Linear**, **Dimension Aligned**, **Dimension Angular**, **Dimension Radius**, **Dimension Diameter** e atributos de bloco. A tabela abaixo descreve as cotas; um atributo de bloco oferece apenas o campo de altura.
 
 O editor é pré-preenchido com a etiqueta renderizada atual da cota para que você possa posicionar o cursor e editar o valor diretamente.
 
@@ -48,9 +48,10 @@ O editor é pré-preenchido com a etiqueta renderizada atual da cota para que vo
 | Duplo clique em uma entidade **Text** existente | Reabre o editor em **rich** mode |
 | Duplo clique em um **Multileader** existente | Abre o editor em **rich** mode |
 | Duplo clique em uma entidade de **cota** | Abre o editor em **simple** mode |
-| Clique duplo numa **referência de bloco** | Edita o atributo sob o cursor no modo **simple**, numa linha — Enter conclui; o valor muda só para aquela referência |
+| Clique duplo numa **referência de bloco** | Edita o atributo sob o cursor no modo **simple**, numa linha — Enter conclui; o valor muda só para aquela referência. A barra de ferramentas tem apenas o campo de altura |
 | `Escape` dentro do editor | Fecha o editor e mantém todas as alterações |
 
+| Botão **✕**, ou clique no canvas fora do texto (para uma cota, qualquer clique no canvas) | Fecha o editor e mantém todas as alterações |
 ## Barra de ferramentas
 
 A barra de ferramentas flutua acima da caixa delimitadora do texto e permanece ancorada à entidade enquanto você faz pan ou zoom. Os atalhos de teclado abaixo usam **Ctrl** no Windows/Linux e **Cmd** no Mac — a dica de cada botão mostra a tecla correta para sua plataforma.
@@ -64,6 +65,10 @@ A barra de ferramentas flutua acima da caixa delimitadora do texto e permanece a
 | <u>U</u> | `Ctrl+U` / `Cmd+U` | Alterna sublinhado |
 | ~~S~~ | `Ctrl+Shift+X` / `Cmd+Shift+X` | Alterna tachado |
 
+| Subscrito | `Ctrl+,` / `Cmd+,` | Alterna subscrito (somente modo **rich**) |
+| Sobrescrito | `Ctrl+.` / `Cmd+.` | Alterna sobrescrito (somente modo **rich**) |
+
+Subscrito e sobrescrito são exclusivos: ligar um desliga o outro.
 **Como a alternância se aplica:**
 
 - **Com uma seleção de texto** — o estilo é aplicado exatamente apenas aos caracteres selecionados.
@@ -74,7 +79,7 @@ O botão aparece destacado (ativo) quando cada caractere na seleção atual — 
 
 ### Fonte
 
-O menu agrupa as fontes disponíveis em **Default** (a fonte sans-serif integrada), **User** (suas próprias fontes enviadas, se houver), **Free** (um conjunto de Google Fonts incluídas) e **System** (fontes comuns do sistema operacional, como Helvetica, Times New Roman, Georgia, Courier New, Verdana, Tahoma, Trebuchet MS, Lucida Console e Impact).
+O menu agrupa as fontes disponíveis em **Default** (a fonte sans-serif integrada), **User** (suas próprias fontes enviadas, se houver), **Free** (um conjunto de Google Fonts incluídas) e **System** (fontes comuns do sistema operacional, como Helvetica, Times New Roman, Georgia, Courier New, Arial, Verdana, Tahoma, Trebuchet MS, Lucida Console e Impact).
 
 - **Com uma seleção** — substitui a fonte apenas para os caracteres selecionados.
 - **Sem seleção** — aplica a fonte a toda a entidade.
@@ -90,7 +95,7 @@ O campo numérico define a **altura das maiúsculas** (altura de uma letra maiú
 - **Com uma seleção** — substitui a altura para os caracteres selecionados, independentemente da altura de base da entidade.
 - **Sem seleção** — altera a altura de base da entidade (aplica a todos os caracteres que não têm uma substituição de altura individual).
 
-O campo reflete a altura do caractere à esquerda do cursor. Deixe em branco para usar o padrão da entidade.
+O campo reflete a altura do caractere à esquerda do cursor e fica em branco quando os caracteres selecionados têm alturas diferentes. Valores abaixo de `0.01` são rejeitados.
 
 ### Alinhamento
 
@@ -109,6 +114,8 @@ Quatro botões — **Align Left** (`Ctrl+Shift+L` / `Cmd+Shift+L`), **Align Cent
 | `End` | Salta para o fim da linha dura atual |
 | `Shift` + `←` / `→` | Estende ou reduz a seleção |
 | `Backspace` | Exclui o caractere à esquerda (ou a seleção) |
+| Clique, `Shift`+clique ou arraste no texto | Posiciona o cursor ou seleciona (não em cotas) |
+| Clique duplo numa palavra | Seleciona a palavra (não em cotas) |
 | `Delete` | Exclui o caractere à direita (ou a seleção) |
 | `Enter` | Insere uma quebra de linha |
 | `Escape` | Fecha o editor |
@@ -132,9 +139,9 @@ No **Rich mode**, as quebras de linha no texto colado são preservadas. No **Sim
 
 Quando uma entidade de texto tem uma **largura de referência** definida, linhas longas são quebradas automaticamente nos limites de palavras para caber dentro dessa largura.
 
-Para definir ou alterar a largura de referência enquanto a entidade está selecionada, arraste os **grips de redimensionamento** — os retângulos finos nas bordas esquerda e direita da caixa delimitadora tracejada. O conteúdo reflui em tempo real enquanto você arrasta.
+Para definir ou alterar a largura de referência enquanto a entidade está selecionada, arraste os **grips de redimensionamento** — os retângulos finos nas bordas esquerda e direita da caixa delimitadora tracejada. Um Multileader tem o grip apenas no lado oposto àquele em que o texto começa. O conteúdo reflui em tempo real enquanto você arrasta.
 
-Definir a largura de referência para zero (arraste os grips juntos ou exclua o valor no painel de propriedades) remove a quebra automática e deixa as linhas crescerem livremente.
+Definir a largura de referência para zero (arraste os grips juntos, ou digite `0` em **Largura de referência** — **Largura do texto** num Multileader — no painel de propriedades) remove a quebra automática e deixa as linhas crescerem livremente.
 
 ## Texto multi-linha
 
@@ -144,4 +151,4 @@ Quebras de linha duras e formatação por caractere são armazenadas usando o fo
 
 ## Compatibilidade DXF
 
-Os rótulos são gravados como entidades **MTEXT**. Negrito e itálico usam `\f`, sublinhado `\L`/`\l`, tachado `\K`/`\k` e alturas por caractere usam `\H`. Largura de referência, espaçamento, alinhamento de parágrafo, rotação e fixação também são preservados. A moldura é exportada com o sinalizador MTEXT e escala de borda. Veja [EstiloTexto](../../commands/text-style/) e [FontManager](../../commands/font-manager/).
+Os rótulos são gravados como entidades **MTEXT**. Negrito e itálico usam `\f`, sublinhado `\L`/`\l`, tachado `\K`/`\k` subscrito e sobrescrito usam pilhas `\S`, e alturas por caractere usam `\H`. Largura de referência, espaçamento, alinhamento de parágrafo, rotação e fixação também são preservados. A moldura é exportada com o sinalizador MTEXT e escala de borda. Veja [EstiloTexto](../../commands/text-style/) e [FontManager](../../commands/font-manager/).

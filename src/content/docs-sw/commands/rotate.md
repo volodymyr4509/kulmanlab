@@ -39,19 +39,19 @@ Hakiki ya kivuli ya vipande vilivyozungushwa inafuata pembe ya kishale baada ya 
 
 **Pembe iliyoandikwa** — andika nambari (katika digrii) wakati wowote baada ya nukta ya msingi kuwekwa. Hakiki inakuwa kwenye pembe iliyoandikwa ukiendelea kubadilisha kabla ya kubonyeza Enter.
 
-**Pembe ya bonyeza** — kama hakuna thamani iliyoandikwa, kubonyeza huweka pembe sawa na `atan2(kishaleY − msingiY, kishaleX − msingiX)` — mwelekeo kutoka kwa nukta ya msingi hadi bonyeza, katika digrii.
+**Pembe ya kubonyeza** — ikiwa hakuna thamani iliyoandikwa, kubonyeza huweka pembe sawa na `atan2(kishaleY − msingiY, kishaleX − msingiX)` — mwelekeo kutoka nukta ya msingi hadi ulipobonyeza, kwa digrii. Kishale kilicho karibu na mwelekeo wa ufuatiliaji wa pembe hunasa kwenye pembe hiyo.
 
 | Kitufe | Kitendo |
 |--------|---------|
 | `0`–`9`, `.` | Ongeza tarakimu kwa thamani ya pembe |
 | `-` | Pembe hasi (herufi ya kwanza tu) |
-| `N` | Badilisha hali ya Nakala (kabla ya kuandika tarakimu yoyote) |
+| `N` | Badilisha hali ya Nakala |
 | `Backspace` | Futa herufi ya mwisho iliyoandikwa |
 | `Enter` | Tekeleza kuzungushwa kwa pembe iliyoandikwa |
 
 ## Kuzungusha nakala
 
-Bonyeza **N** kwenye ombi la pembe — kabla ya kuandika tarakimu yoyote — kubadilisha hali ya **Nakala**, mtindo uleule wa chaguo la ndani ya mstari ambao chaguo la Tao la [Polyline](../polyline/) hutumia. Ombi linaonyesha hali ya sasa kama `[Nakala=imewashwa]` / `[Nakala=imezimwa]`, na kubonyeza **N** tena hubadilisha kurudi.
+Bonyeza **N** kwenye kiashiria cha pembe, kabla au baada ya kuandika pembe, kubadilisha hali ya **Nakala**, mtindo uleule wa chaguo la ndani ya mstari ambao chaguo la `Arc` la [Polyline](../polyline/) linatumia. Kiashiria huonyesha hali ya sasa kama `[Nakala=imewashwa]` / `[Nakala=imezimwa]`, na kubonyeza **N** tena huigeuza.
 
 Nakala ikiwa imewashwa, kutekeleza mzunguko huacha uteuzi wa awali bila kubadilika mahali pake na badala yake huongeza nakala mpya, zilizozungushwa za kila kipande kilichochaguliwa. Nakala ikiwa imezimwa (chaguo-msingi), uteuzi huzunguka mahali pake kama kawaida.
 
@@ -71,7 +71,7 @@ Thamani za kawaida: `90` = zamu ya robo, `180` = zamu ya nusu, `-90` = zamu ya r
 | `Enter` / `Space` | Thibitisha uchaguzi |
 | `0`–`9`, `.`, `-` | Anza uingizaji wa kuratibu ya X (awamu ya nukta ya msingi), au thamani ya pembe (awamu ya pembe) |
 | `,` | Funga X na nenda kwa uingizaji wa Y (awamu ya nukta ya msingi) |
-| `N` | Badilisha hali ya Nakala (awamu ya pembe, kabla ya kuandika tarakimu yoyote) |
+| `N` | Badilisha hali ya Nakala (awamu ya pembe) |
 | `Backspace` | Futa herufi ya mwisho iliyoandikwa |
 | `Enter` | Thibitisha kuratibu au tekeleza kuzungushwa |
 | `Escape` | Futa na rejesha |

@@ -58,11 +58,12 @@ Zamiast klikać, wpisz dokładną pozycję:
 
 ## Edycja uchwytu — repozycjonowanie
 
-Zaznaczona etykieta tekstowa eksponuje jeden uchwyt w punkcie kotwicy:
+Zaznaczona etykieta tekstowa ma uchwyt w punkcie kotwicy oraz uchwyty na lewej i prawej krawędzi swojej ramki (uchwyt krawędzi pokrywający się z kotwicą jest pomijany):
 
 | Uchwyt | Pozycja | Co robi |
 |--------|---------|---------|
-| **Kotwica** | Lewy dolny róg tekstu | Przeciągnij, aby zmienić położenie etykiety |
+| **Kotwica** | Punkt zaczepienia — w nowym tekście lewy górny róg | Przeciągnij, aby zmienić położenie etykiety |
+| **Lewa / prawa krawędź** | Środek każdego boku ramki | Przeciągnij, aby ustawić szerokość odniesienia używaną do zawijania wierszy |
 
 ## Zaznaczanie tekstu
 
@@ -108,13 +109,21 @@ Gdy etykieta tekstowa jest zaznaczona, panel właściwości pokazuje:
 
 | Właściwość | Znaczenie |
 |------------|-----------|
-| Treść | Ciąg tekstowy (zachowane kody wbudowane MTEXT) |
-| Punkt przyczepu | Kod wyrównania (1 = lewy górny … 9 = prawy dolny) |
+| Punkt wstawienia | Który punkt ramki tekstu leży w pozycji: Góra lewo … Dół prawo |
+| Wyrównanie poziome | Do lewej, Do środka, Do prawej lub Wyjustuj w obrębie szerokości odniesienia |
+| Szerokość odniesienia | Szerokość używana do zawijania i wyrównania akapitu; `0` oznacza brak jawnej szerokości |
+| Interlinia | Mnożnik stosowany między wierszami tekstu |
+| Ramka | Rysuje prostokątną ramkę wokół tekstu |
 
 Tekst nie ma właściwości Typ linii, Skala typu linii ani Grubość.
 
-Sekcja **Właściwości** zawiera także wyrównanie poziome, szerokość odniesienia, interlinię i ramkę.
-
 ## DXF — element MTEXT
 
-Etykiety są zapisywane jako encje **MTEXT**. Pogrubienie i kursywa używają `\f`, podkreślenie `\L`/`\l`, przekreślenie `\K`/`\k`, a wysokości znaków `\H`. Zachowywane są również szerokość odniesienia, interlinia, wyrównanie akapitu, obrót i punkt zaczepienia. Ramka jest eksportowana z flagą MTEXT i skalą obramowania. Zobacz [StylTekstu](../text-style/) i [Menedżer czcionek](../font-manager/).
+Etykiety są zapisywane jako encje **MTEXT**. Pogrubienie i kursywa używają `\f`, podkreślenie `\L`/`\l`, przekreślenie `\K`/`\k`, indeksy dolne i górne stosów `\S`, a wysokości znaków `\H`. Zachowywane są również szerokość odniesienia, interlinia, wyrównanie akapitu, obrót i punkt zaczepienia. Ramka jest eksportowana z flagą MTEXT i skalą obramowania.
+
+## Powiązane polecenia
+
+| Polecenie | Co robi |
+|---|---|
+| [StylTekstu](../text-style/) | Ustawia domyślne formatowanie kopiowane przez nowo tworzony tekst |
+| [Menedżer czcionek](../font-manager/) | Zarządza czcionkami dostępnymi dla Text i StylTekstu |

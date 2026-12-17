@@ -12,7 +12,7 @@ Příkaz `LayerMakeCurrent` nastaví **aktuální kreslicí hladinu** na hladinu
 
 ## Použití
 
-1. Napište `LayerMakeCurrent` do terminálu nebo klikněte na tlačítko **Make Current** v panelu nástrojů (ikona kapátka).
+1. Napište `LayerMakeCurrent` do terminálu nebo klikněte na tlačítko **Nastavit hladinu jako aktuální** (ikona zaškrtnutého stohu hladin) v panelu hladin.
 2. **Klikněte na libovolný objekt** na plátně.
 3. Aktuální hladina se změní podle hladiny tohoto objektu. Příkaz okamžitě skončí.
 

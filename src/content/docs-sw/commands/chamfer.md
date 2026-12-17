@@ -48,8 +48,8 @@ Sehemu ya mviringo ya polyline haichaguliwi kamwe kwa chamfer — sehemu za moja
 
 ## Amri inachounda
 
-- Ncha ya kipengele cha kwanza (au kilele cha polyline) kilicho karibu zaidi na makutano kinahamishiwa pointi **T1**, iko d1 kando ya kipengele cha kwanza kutoka makutano.
-- Ncha ya kipengele cha pili (au kilele cha polyline) kilicho karibu zaidi na makutano kinahamishiwa pointi **T2**, iko d2 kando ya kipengele cha pili kutoka makutano.
+- Ncha ya kitu cha kwanza (au kipeo cha polyline) iliyo upande wa pili wa makutano kutoka ulipobonyeza — ile iliyo karibu zaidi vitu visipokatana — huhamishiwa kwenye nukta **T1**, iliyo umbali wa d1 kwenye kitu cha kwanza kutoka makutano.
+- Ncha ya kitu cha pili (au kipeo cha polyline), iliyochaguliwa kwa njia hiyohiyo, huhamishiwa kwenye nukta **T2**, iliyo umbali wa d2 kwenye kitu cha pili kutoka makutano.
 - Kipengele kipya cha Line kinaingizwa kutoka **T1** hadi **T2**.
 
 Mstari uliowekwa unaurithi mzigo wa sasa wa mstari, rangi, safu, na mipangilio ya aina ya mstari.
@@ -60,7 +60,7 @@ Mstari uliowekwa unaurithi mzigo wa sasa wa mstari, rangi, safu, na mipangilio y
 |--------|---------|
 | `0`–`9`, `.` | Ongeza nambari kwenye thamani ya umbali wa sasa |
 | `Backspace` | Futa herufi ya mwisho iliyoandikwa |
-| `Enter` | Thibitisha umbali ulioandikwa na uendelee |
+| `Enter` / `Space` | Thibitisha umbali ulioandikwa na uendelee |
 | `Escape` | Ghairi na urudi mwanzo |
 
 ## Vipengele vinavyosaidiwa

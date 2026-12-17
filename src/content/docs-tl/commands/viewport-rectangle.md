@@ -13,11 +13,11 @@ Gumagawa ang `ParihabangViewport` command ng bagong viewport sa aktibong paper l
 ## Paggawa ng Viewport
 
 1. Lumipat sa paper layout gamit ang tab sa ibaba ng screen.
-2. I-type ang `ParihabangViewport` sa terminal o i-click ang **Viewport Rectangle** toolbar button.
+2. I-type ang `ParihabangViewport` sa terminal o i-click ang button na **Bagong viewport** sa Viewport panel sa kaliwa.
 3. **I-click ang unang sulok**, o i-type ang `X,Y` at pindutin ang **Enter** para sa eksaktong coordinate.
 4. **I-click ang kasalungat na sulok** — agad na malalagay ang viewport. Gumagana rin dito ang coordinate entry.
 
-Ipinapakita ng bagong viewport ang buong model sa default scale ng layout. Gamitin ang scroll wheel sa loob ng viewport para mag-zoom, o middle-drag para mag-pan sa model view.
+Ipinapakita ng bagong viewport ang model space na nakasentro sa origin (0,0) nito sa default scale ng layout. Habang napili ang viewport, gamitin ang scroll wheel sa loob nito para mag-zoom, middle-drag para i-pan ang model view, o patakbuhin ang [Fit](../fit/) para magkasya rito ang buong model.
 
 ## Coordinate Entry
 
@@ -39,12 +39,13 @@ Sa bawat hakbang ng sulok, puwede kang mag-type ng eksaktong coordinate:
 
 ## Pag-edit ng Viewport
 
-Pagkatapos ilagay ang viewport, i-click ito para piliin:
+Pagkatapos maglagay ng viewport, i-click ang border nito para piliin:
 
-- **I-drag ang edges o corners** para i-resize.
-- **I-drag ang center grip** para ilipat ito.
+- **I-click ang edge o corner grip**, gumalaw, at mag-click muli para i-resize.
+- **I-click ang center grip**, gumalaw, at mag-click muli para ilipat.
+- Pindutin ang **Delete** o **Backspace** para burahin.
 - Gamitin ang **scale selector** sa control bar para mag-set ng eksaktong scale (hal. 1:50). Para mag-enter ng scale na wala sa listahan, i-type ito nang direkta sa input field sa ibaba ng dropdown — tumatanggap ng ratio format (`1:200`, `5:1`) o plain decimal (`0.005`), pagkatapos pindutin ang **Enter**.
-- I-right-click ang viewport at gamitin ang **Lock** para maiwasan ang aksidenteng pagbabago.
+- Gamitin ang button na **Ikandado ang iskala ng viewport** sa control bar para maiwasan ang aksidenteng pagbabago: hindi mare-resize, maililipat, mazu-zoom, mapa-pan o mabubura ang naka-lock na viewport.
 
 ## Mga Tala
 

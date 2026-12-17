@@ -23,12 +23,12 @@ Každé vyvolání vrátí jednu zaznamenanou akci. Opakovaným vyvoláním se v
 | Podrobnost | Hodnota |
 |------------|---------|
 | Kroků na soubor | Až **20** |
-| Úložiště | Prohlížeč (IndexedDB / localStorage), podle názvu souboru |
+| Úložiště | Prohlížeč (IndexedDB), podle názvu souboru |
 | Přežije obnovení stránky | Ano — historie se obnoví při opětovném otevření souboru |
 | Nová akce po undo | Vymaže všechny položky redo před aktuální pozicí |
 | Nejstarší položka při zaplnění | Zahozena, aby uvolnila místo nejnovější změně |
 
-Zaznamenává se každá změna objektů: kreslení nových objektů, mazání objektů, úpravy koncových bodů úchyty, použití Move, Rotate, Scale, Mirror, Trim, Extend a Offset — všechny vytvářejí položky historie.
+Zaznamenává se každá změna objektů: kreslení nových objektů, mazání objektů, úpravy koncových bodů úchyty, použití Move, Rotate, Scale, Mirror, Trim, Extend a Offset — všechny vytvářejí položky historie. Zaznamenávají se i změny rozvržení a jejich výřezů; změny hladin, typů čar a stylů nikoli.
 
 ## Undo vs Redo
 

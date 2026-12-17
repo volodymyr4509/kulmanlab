@@ -13,9 +13,9 @@ order: 2
 ## Kopiera en viewport
 
 1. Växla till en papperslayoutflik.
-2. Klicka eventuellt på en viewport för att förvälja den.
-3. Skriv `KopieraVisningsfönster` i terminalen eller klicka på verktygsfältsknappen **Viewport Copy**.
-4. Om ingen viewport var förvald, **klicka på viewporten** som ska kopieras.
+2. Klicka eventuellt på en viewports kant för att förvälja den.
+3. Skriv `KopieraVisningsfönster` i terminalen eller klicka på knappen **Kopiera visningsfönster** i panelen Visningsfönster till vänster.
+4. Om ingen viewport var förvald, **klicka på kanten av viewporten** som ska kopieras.
 5. **Klicka på baspunkten** — referensen för förskjutningen. Eller skriv `X,Y` och tryck **Enter** för en exakt koordinat.
 6. **Klicka på destinationen** — viewporten placeras vid bas→destination-förskjutningen. Eller använd koordinatinmatning / vinkellås.
 

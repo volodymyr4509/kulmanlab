@@ -12,7 +12,7 @@ Ginuguhit ng `SplineVertex` command ang **cubic B-spline** sa paglalagay ng cont
 
 ## Pagguhit ng Spline gamit ang Control Vertices
 
-1. I-type ang `SplineVertex` sa terminal o i-click ang **Spline CV** button sa toolbar.
+1. I-type ang `SplineVertex` sa terminal o i-click ang **Spline sa mga kontrol na vertex** toolbar button.
 2. **Mag-click para maglagay ng control vertices** — bawat click ay nagdaragdag ng vertex. O i-type ang `X,Y` at pindutin ang **Enter** para sa eksaktong coordinate.
 3. Pindutin ang **Enter** o **Space** para tapusin (kailangan ng hindi bababa sa 2 vertex).
 
@@ -40,9 +40,9 @@ Sa halip na mag-click, mag-type ng eksaktong posisyon para sa anumang control ve
 | Key | Aksyon |
 |-----|--------|
 | `0`–`9`, `.`, `-` | Simulan ang X coordinate entry |
-| `,` | I-lock ang X at lumipat sa Y entry |
+| `,` o `Space` | I-lock ang X at lumipat sa pagpasok ng Y |
 | `Backspace` | Burahin ang huling na-type na character |
-| `Enter` / `Space` | Kumpirmahin ang na-type na coordinate (Enter lang), o tapusin ang spline kung walang isinasagawang input at mayroon nang ≥ 2 vertex |
+| `Enter` / `Space` | Kumpirmahin ang na-type na coordinate, o tapusin ang spline kung walang input na isinasagawa at may ≥ 2 vertex |
 | `Escape` | Itapon ang lahat ng vertex at magsara |
 
 ## Grip Editing — Pagbabago ng Hugis sa Pamamagitan ng Control Vertices
@@ -88,13 +88,13 @@ Sinusuportahan ng mga spline ang **Trim** at **Offset**, ngunit hindi ang **Exte
 | Layer | `0` | Layer assignment |
 | Linetype | ByLayer | Named linetype pattern |
 | Linetype Scale | 1 | Scale factor ng linetype pattern |
-| Thickness | 0 | Extrusion thickness |
+| Lineweight | ByLayer | Kapal ng stroke sa screen at sa print |
 
 **Geometry**
 
 | Property | Kahulugan |
 |----------|---------|
-| Degree | Polynomial degree — palaging 3 (cubic) |
+| Degree | Degree ng polynomial — 3 (cubic) para sa spline na iginuhit ng command na ito; pinananatili ng na-import na spline ang sarili nito |
 | Control Vertices | Coordinates ng lahat ng CV |
 | Fit Points | Walang laman para sa CV spline; napopopulate lamang para sa fit-point spline |
 
@@ -109,4 +109,4 @@ Sinusuportahan ng mga spline ang **Trim** at **Offset**, ngunit hindi ang **Exte
 
 ## DXF — SPLINE Entity (Control-Vertex na Form)
 
-Nase-save ang mga CV spline bilang `SPLINE` entities sa DXF file, na iniimbak ang degree, ang knot vector, at lahat ng control vertex coordinates. Lahat ng properties — color, layer, linetype, linetype scale, at thickness — nagra-round-trip nang walang nawawala. Naka-set ang `splineFlag` sa `9` (CV spline) para mapanatili ang form kapag na-reload. Anumang DXF application na sumusuporta sa `SPLINE` entities na may CV data ay tama ang pagbabasa nito.
+Sine-save ang mga CV spline bilang `SPLINE` entity sa DXF file, na nag-iimbak ng degree, knot vector at coordinates ng lahat ng control vertex. Lahat ng property — kulay, layer, linetype, linetype scale at lineweight — ay naibabalik nang walang nawawala. Napapanatili ang anyo sa pag-reload, dahil walang fit point ang CV spline. Tamang binabasa ito ng alinmang DXF application na sumusuporta sa `SPLINE` entity na may CV data.

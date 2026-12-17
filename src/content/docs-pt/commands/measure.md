@@ -29,12 +29,12 @@ Comprimentos e ângulos são escritos como o [DimensionStyle](../dimension-style
 
 Um clique dentro de uma região fechada a preenche e coloca sua área e seu perímetro no prompt e no histórico. A região é encontrada como o [Hatch](../hatch/) a encontra: linhas separadas que se encontram ponta a ponta fecham uma região como uma polilinha, e tudo o que está fechado dentro dela é deixado de fora como ilha — sua borda conta no perímetro e sua área é subtraída.
 
-A área é um número simples em unidades de desenho quadradas — pés e polegadas não têm como escrevê-la — enquanto o perímetro segue o formato de unidades. Clique dentro de outra região para medi-la. Se nada fechado cerca o ponto, o terminal diz por quê, com as mesmas mensagens do Hatch: no boundary found, point is not enclosed ou boundary is open.
+A área é um número simples em unidades de desenho quadradas — pés e polegadas não têm como escrevê-la — enquanto o perímetro segue o formato de unidades. Clique dentro de outra região para medi-la. Se nada fechado cerca o ponto, o terminal diz por quê, com as mesmas mensagens do Hatch: no boundary found, point is not enclosed, boundary is open ou boundary too complex.
 
 ## Bom saber
 
-- Mede em relação a linhas, arcos, círculos, elipses, polilinhas e splines; comprimentos e áreas são exatos, inclusive para elipses e splines.
-- Objetos em layers congeladas são ignorados; objetos em layers bloqueadas são medidos.
+- Mede em relação a linhas, arcos, círculos, elipses, polilinhas e splines, incluindo os que estão dentro de referências de bloco; comprimentos e áreas são exatos, inclusive para elipses e splines.
+- Objetos em layers congeladas e objetos ocultos com [Isolate](../isolate/) ou [Hide](../hide/) são ignorados; objetos em layers bloqueadas são medidos.
 - Em um desenho grande, olha apenas para o que está perto do cursor, então continua ágil.
 
 ---

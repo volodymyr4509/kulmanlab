@@ -33,7 +33,7 @@ O cartão do arquivo que está aberto no editor no momento é marcado com um ane
 
 ## Excluindo um arquivo
 
-Clicar no ícone de lixeira não exclui imediatamente — isso ativa uma sobreposição de confirmação naquele cartão ("Delete this file?" com os botões **Delete** / **Cancel**), já que a exclusão é permanente e não pode ser desfeita. Clicar em **Cancel**, clicar no ícone de lixeira de outro cartão, ou clicar em qualquer outro lugar do cartão — todos cancelam a confirmação pendente sem excluir nada.
+Clicar no ícone de lixeira não exclui imediatamente — isso ativa uma sobreposição de confirmação naquele cartão ("Delete this file?" com os botões **Delete** / **Cancel**), já que a exclusão é permanente e não pode ser desfeita. Clicar em **Cancel** cancela a confirmação sem excluir nada, e clicar no ícone de lixeira de outro cartão move-a para esse cartão. Enquanto uma confirmação está visível, clicar numa miniatura não abre nada.
 
 ## Renomeando um arquivo
 
@@ -58,7 +58,7 @@ O KulmanLab salva desenhos no **IndexedDB**, um banco de dados embutido no seu n
 
 ## Carregamento automático de arquivo na inicialização
 
-Quando você abre o KulmanLab CAD, o aplicativo carrega automaticamente o **arquivo modificado mais recentemente** do armazenamento. Você não precisa abri-lo manualmente pelo File Manager toda vez.
+Quando você abre o KulmanLab CAD, o aplicativo carrega automaticamente o **arquivo modificado mais recentemente** do armazenamento. Você não precisa abri-lo manualmente pelo File Manager toda vez. Se houver mais de um desenho salvo, o painel do File Manager também abre ao lado.
 
 ## Gerenciando armazenamento
 

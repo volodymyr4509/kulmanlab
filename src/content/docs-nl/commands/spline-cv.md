@@ -12,7 +12,7 @@ Het `SplineControlepunten`-commando tekent een **kubische B-spline** door contro
 
 ## Een spline tekenen met controlepunten
 
-1. Typ `SplineControlepunten` in de terminal of klik op de **Spline CV**-werkbalkknop.
+1. Typ `SplineControlepunten` in de terminal of klik op de werkbalkknop **Spline via controlepunten**.
 2. **Klik om controlepunten te plaatsen** — elke klik voegt een punt toe. Of typ `X,Y` en druk op **Enter** voor een exacte coördinaat.
 3. Druk op **Enter** of **Space** om af te ronden (minimaal 2 punten vereist).
 
@@ -40,9 +40,9 @@ In plaats van klikken kunt u een exacte positie typen voor elk controlepunt:
 | Toets | Actie |
 |-----|--------|
 | `0`–`9`, `.`, `-` | Start X-coördinaatinvoer |
-| `,` | Vergrendel X en ga naar Y-invoer |
+| `,` of `Space` | Vergrendel X en ga naar Y-invoer |
 | `Backspace` | Verwijder laatst getypte teken |
-| `Enter` / `Space` | Bevestig getypte coördinaat (alleen Enter), of rond de spline af als er geen invoer actief is en er ≥ 2 punten bestaan |
+| `Enter` / `Space` | Bevestig getypte coördinaat, of rond de spline af als er geen invoer actief is en er ≥ 2 punten bestaan |
 | `Escape` | Verwijder alle punten en sluit af |
 
 ## Grip-bewerking — vorm aanpassen via controlepunten
@@ -88,13 +88,13 @@ Splines ondersteunen **Trim** en **Offset**, maar niet **Extend**.
 | Layer | `0` | Laagtoewijzing |
 | Linetype | ByLayer | Naam van het lijntypepatroon |
 | Linetype Scale | 1 | Schaalfactor op het lijntypepatroon |
-| Thickness | 0 | Extrusiedikte |
+| Lineweight | ByLayer | Lijndikte op het scherm en in de afdruk |
 
 **Geometrie**
 
 | Eigenschap | Betekenis |
 |----------|---------|
-| Degree | Polynoomgraad — altijd 3 (kubisch) |
+| Degree | Polynoomgraad — 3 (kubisch) voor een spline die met dit commando is getekend; een geïmporteerde spline houdt zijn eigen graad |
 | Control Vertices | Coördinaten van alle controlepunten |
 | Fit Points | Leeg voor CV-splines; alleen gevuld voor fit-point-splines |
 
@@ -109,4 +109,4 @@ Splines ondersteunen **Trim** en **Offset**, maar niet **Extend**.
 
 ## DXF — SPLINE-entiteit (controlepunt-vorm)
 
-CV-splines worden opgeslagen als `SPLINE`-entiteiten in het DXF-bestand, met de graad, de knopenvector en alle coördinaten van controlepunten. Alle eigenschappen — kleur, laag, lijntype, lijntypeschaal en dikte — behouden hun waarde bij export en import. De `splineFlag` wordt ingesteld op `9` (CV-spline), zodat de vorm behouden blijft bij herladen. Elke DXF-toepassing die `SPLINE`-entiteiten met CV-gegevens ondersteunt, leest deze correct.
+CV-splines worden opgeslagen als `SPLINE`-entiteiten in het DXF-bestand, met de graad, de knopenvector en alle coördinaten van controlepunten. Alle eigenschappen — kleur, laag, lijntype, lijntypeschaal en lijndikte — behouden hun waarde bij export en import. De vorm blijft bij herladen behouden, omdat een CV-spline geen fit-punten bevat. Elke DXF-toepassing die `SPLINE`-entiteiten met CV-gegevens ondersteunt, leest deze correct.

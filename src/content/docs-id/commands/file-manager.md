@@ -33,7 +33,7 @@ Kartu untuk file yang sedang terbuka di editor ditandai dengan cincin berwarna a
 
 ## Menghapus file
 
-Mengklik ikon tempat sampah tidak langsung menghapus — ini mengaktifkan overlay konfirmasi pada kartu tersebut ("Delete this file?" dengan tombol **Delete** / **Cancel**), karena penghapusan bersifat permanen dan tidak dapat dibatalkan. Mengklik **Cancel**, mengklik ikon tempat sampah kartu lain, atau mengklik di tempat lain pada kartu — semuanya membatalkan konfirmasi yang tertunda tanpa menghapus apa pun.
+Mengklik ikon tempat sampah tidak langsung menghapus — ini mengaktifkan overlay konfirmasi pada kartu tersebut ("Delete this file?" dengan tombol **Delete** / **Cancel**), karena penghapusan bersifat permanen dan tidak dapat dibatalkan. Mengklik **Cancel** membatalkan konfirmasi tanpa menghapus apa pun, dan mengklik ikon tempat sampah kartu lain memindahkannya ke kartu tersebut. Selama konfirmasi ditampilkan, mengklik thumbnail tidak membuka apa pun.
 
 ## Mengganti nama file
 
@@ -58,7 +58,7 @@ KulmanLab menyimpan gambar ke **IndexedDB**, sebuah database yang terpasang di b
 
 ## Pemuatan file otomatis saat startup
 
-Ketika Anda membuka KulmanLab CAD, aplikasi secara otomatis memuat **file yang paling baru dimodifikasi** dari penyimpanan. Anda tidak perlu membukanya secara manual dari File Manager setiap kali.
+Ketika Anda membuka KulmanLab CAD, aplikasi secara otomatis memuat **file yang paling baru dimodifikasi** dari penyimpanan. Anda tidak perlu membukanya secara manual dari File Manager setiap kali. Jika lebih dari satu gambar tersimpan, panel File Manager juga terbuka di sampingnya.
 
 ## Mengelola penyimpanan
 

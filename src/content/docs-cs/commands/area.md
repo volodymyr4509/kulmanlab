@@ -8,7 +8,7 @@ order: 4
 
 # Area
 
-Příkaz `area` měří uzavřenou plochu a obvod mnohoúhelníku určeného třemi nebo více kliknutými body a vypíše oba výsledky do terminálu na 4 desetinná místa. Je třetím měřicím příkazem, vedle [Distance](../distance/) (délka přímé spojnice) a [Angle](../angle/) (vnitřní úhel ve vrcholu).
+Příkaz `area` měří uzavřenou plochu a obvod mnohoúhelníku určeného třemi nebo více kliknutými body a vypíše oba výsledky do terminálu na 4 desetinná místa. Doplňují ho příkazy [Measure](../measure/), [Distance](../distance/) (délka přímé spojnice) a [Angle](../angle/) (vnitřní úhel ve vrcholu).
 
 ## Anatomie měření plochy
 
@@ -85,7 +85,7 @@ Místo klikání můžete napsat přesnou polohu kteréhokoli vrcholu:
 | `0`–`9`, `.`, `-` | Zahájí zadávání souřadnice X, nebo zadání délky hrany při zamčeném úhlu |
 | `,` | Zamkne X a přejde na zadávání Y |
 | `Backspace` | Smaže poslední zadaný znak |
-| `Enter` / `Space` | Potvrdí zadanou souřadnici nebo délku (pouze Enter); se 3+ vrcholy a bez rozepsaného zadání uzavře mnohoúhelník |
+| `Enter` / `Space` | Potvrdí zadanou souřadnici nebo délku; se 3+ vrcholy a bez rozepsaného zadání uzavře mnohoúhelník |
 | `Escape` | Ukončí příkaz; dosud umístěné vrcholy se zahodí |
 
 ## Poznámky

@@ -12,7 +12,7 @@ Umarnin `MaauninKusurwa` yana sanya bayanin **girma-girma na angular** a kan zan
 
 ## Yadda ake kunnawa
 
-Danna maɓallin kayan aiki na **Dimension Angular** a panel na Bayani, ko rubuta `MaauninKusurwa` a tashar umarni.
+Danna maɓallin kayan aiki na **Dimension Angular** a panel na Bayani, ko rubuta `MaauninKusurwa` (ko `dan`) a tashar umarni.
 
 ## Yanayi uku na shigarwa
 
@@ -46,7 +46,7 @@ Layi masu daidaici ba za su iya samar da girma-girma na angular ba; umarnin yana
 ## Bayanan hali
 
 - Bakan girma-girma koyaushe ana zana shi a gefen kusurwar da ka sanya shi — motsa mai nuni ta cikin kusurwar don juyawa zuwa kusurwar mai ƙari.
-- Ana nuna kusurwar da aka auna a digiri kuma tana sabuntawa a lokaci na rai yayin da kake motsa mai nuni a lokacin sanyawa.
+- Ana rubuta kusurwar da aka auna a tsarin raka'ar kusurwa na salon yanzu (digirin goma ta asali) kuma tana sabuntawa a lokaci na rai yayin da kake motsa mai nuni a lokacin sanyawa.
 - Bayanin da aka samu abin `MaauninKusurwa` ne cikakke da aka ajiye a layer na yanzu. Ana iya daidaita abubuwan bayyanarsa (girman kibiya, tsayin rubutu, tsawon layin extension) a panel na Properties.
 - Ana fitar da ma'aunin kusurwa zuwa JSON da DXF duka, kuma a DXF ana rubuta su a matsayin abubuwan `DIMENSION` na yau da kullun.
 

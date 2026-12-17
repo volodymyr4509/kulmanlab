@@ -48,7 +48,7 @@ Pagkatapos mailagay ang center, agad na gumagawa ng radius value ang pag-type:
 | `Backspace` | Burahin ang huling na-type na character |
 | `Enter` | Ilagay ang circle sa na-type na radius |
 
-Ipinapakita ang naipong value sa terminal prompt (hal. `Ilagay ang radyus o [Diyametro=sarado]: 25`). Nag-a-update ang preview para ipakita ang na-type na radius habang kinokontrol ng cursor ang direksyon ng radius line marker.
+Ipinapakita ang naipong value sa terminal prompt (pagkatapos ng `Ilagay ang radyus o [Diyametro=sarado]:`). Nag-a-update ang preview para ipakita ang na-type na radius habang kinokontrol ng cursor ang direksyon ng marker ng linya ng radius.
 
 ## Iba pang paraan ng pagguhit ng circle
 
@@ -65,12 +65,12 @@ Mapipili rin ang paraan mula sa arrow sa **Circle** button, o sa pagpindot nang 
 
 | Key | Aksyon |
 |-----|--------|
-| `0`–`9`, `.`, `-` | Simulan ang X coordinate entry (center phase), o radius digit (radius phase) |
+| `0`–`9`, `.`, `-` | Simulan ang pagpasok ng X coordinate (pagpili ng punto), o digit ng radius (radius prompt; walang `-`) |
 | `,` | I-lock ang X at lumipat sa Y entry (center phase) |
 | `2P`, `3P` | Lumipat sa 2-Point o 3-Point na paraan (unang prompt) |
 | `D` | Magbigay ng diameter sa halip na radius (radius prompt) |
 | `Backspace` | Burahin ang huling na-type na character |
-| `Enter` | Kumpirmahin ang na-type na coordinate o radius |
+| `Enter` / `Space` | Kumpirmahin ang na-type na coordinate o radius |
 | `Escape` | Kanselahin at i-reset |
 
 ## Grip Editing — Pag-resize ng Radius
@@ -105,6 +105,8 @@ Magkatulad ang kilos ng lahat ng apat na cardinal grip — ang bagong radius ay 
 | [Mirror](../mirror/) | Sinasalamin ang center sa kabilang panig ng mirror axis; hindi nagbabago ang radius |
 | [Scale](../scale/) | Sinu-scale ang posisyon ng center at pinarami ang radius sa scale factor |
 | [Offset](../offset/) | Gumagawa ng concentric na circle sa mas malaki o mas maliit na radius |
+| [Trim](../trim/) | Pinuputol ang bahagi ng bilog sa pagitan ng mga interseksyon, na nag-iiwan ng arc |
+| [Fillet](../fillet/) | Idinudugtong ang bilog sa ibang object gamit ang tangent na arc |
 | [Delete](../delete/) | Tinatanggal ang circle |
 
 ## Properties
@@ -117,7 +119,7 @@ Magkatulad ang kilos ng lahat ng apat na cardinal grip — ang bagong radius ay 
 | Layer | `0` | Layer assignment |
 | Linetype | ByLayer | Named linetype pattern |
 | Linetype Scale | 1 | Scale factor ng linetype pattern |
-| Thickness | 0 | Extrusion thickness |
+| Lineweight | ByLayer | Kapal ng stroke sa screen at sa print |
 
 **Geometry**
 
@@ -134,9 +136,9 @@ Magkatulad ang kilos ng lahat ng apat na cardinal grip — ang bagong radius ay 
 | Paraan ng pagguhit | Center + radius | Tatlong punto sa curve, o [iba pang paraan](../arc/) |
 | Typed input | Radius o diameter | Anggulo, haba ng chord, radius o direksyon, depende sa paraan |
 | Resize grip | 4 cardinal na punto | Start at end point (angle + radius) |
-| Dimensioning | Radius: [Dim Radius](../dim-radius/) · Diameter: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
+| Pagsusukat | Radius: [Dim Radius](../dim-radius/) · Diameter: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) · [Dim Diameter](../dim-diameter/) |
 | Pinakamainam para sa | Buong butas, bolt circle, round na feature | Fillet, partial na curve, arched na path |
 
 ## DXF — CIRCLE Entity
 
-Nase-save ang mga circle bilang `CIRCLE` entities sa DXF file. Ang center coordinates, radius, color, layer, linetype, linetype scale, at thickness ay lahat nagra-round-trip nang walang nawawala. Anumang DXF-compatible na application ay babasahin ito bilang standard na circle.
+Sine-save ang mga bilog bilang `CIRCLE` entity sa DXF file. Ang coordinates ng center, radius, kulay, layer, linetype, linetype scale at lineweight ay naibabalik lahat nang walang nawawala. Binabasa ito ng alinmang DXF-compatible na application bilang karaniwang bilog.

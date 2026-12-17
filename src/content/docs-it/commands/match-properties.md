@@ -21,7 +21,7 @@ Clicca il pulsante **Match Properties** nella barra degli strumenti (icona rullo
 1. Digita `CopiaProprietà` o clicca il pulsante della barra degli strumenti senza nulla preselezionato.
 2. **Clicca l'entità sorgente** — quella le cui proprietà vuoi copiare.
 3. **Clicca ogni entità di destinazione** per applicare le proprietà sorgente. Puoi cliccare più entità una alla volta.
-4. Per applicare a un gruppo contemporaneamente, **trascina un riquadro di selezione** sulle destinazioni.
+4. Per applicare a un gruppo contemporaneamente, **clicca due angoli di un riquadro di selezione** attorno alle destinazioni.
 5. Premi **Invio** o **Esc** per terminare.
 
 **Preseleziona la sorgente, poi attiva:**
@@ -39,7 +39,7 @@ Cosa viene copiato dipende da ciò che sorgente e destinazione hanno in comune:
 | **Colore**, **Livello** | Due entità qualsiasi |
 | **Spessore linea**, **Tipo di linea**, **Scala tipo di linea** | Due qualsiasi tra: linee, polilinee, cerchi, archi, ellissi, spline, quote, direttrici — non devono essere dello stesso tipo |
 
-Quando sorgente e destinazione sono dello stesso genere (per esempio due quote), vengono copiate anche le proprietà specifiche del tipo: altezza del testo, dimensione della freccia, impostazioni delle linee di estensione e simili.
+Quando sorgente e destinazione sono dello stesso genere (per esempio due quote), vengono copiate anche le proprietà specifiche del tipo: altezza del testo, dimensione della freccia, impostazioni delle linee di estensione e simili, oppure motivo, scala e angolo di un tratteggio.
 
 La geometria (coordinate, raggio, lunghezza, ecc.) non viene mai influenzata.
 
@@ -47,7 +47,7 @@ La geometria (coordinate, raggio, lunghezza, ecc.) non viene mai influenzata.
 
 | Tasto | Azione |
 |-------|--------|
-| `Invio` / `Spazio` | Conferma la selezione per area o termina il comando |
+| `Invio` / `Spazio` | Termina il comando (una volta scelta la sorgente) |
 | `Esc` | Termina l'applicazione (se la sorgente è impostata) o annulla |
 
 ## Dettagli di comportamento

@@ -20,6 +20,8 @@ Il comando `Panoramica` entra in una modalità di trascinamento persistente — 
 ## Trascinamento con clic centrale — pan senza attivare il comando
 
 Il modo più rapido di fare pan: **tieni premuto il tasto centrale del mouse e trascina** in qualsiasi momento, anche mentre un altro comando è attivo. Non è necessaria l'attivazione del comando. Rilasciare il tasto centrale ritorna allo stato precedente.
+In un layout, un trascinamento con il tasto centrale che inizia dentro un viewport selezionato e non bloccato sposta il modello dentro quel viewport anziché il foglio.
+
 
 ## Il bordo dello spazio di disegno
 

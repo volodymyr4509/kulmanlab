@@ -22,7 +22,7 @@ Il comando `UguagliaLayer` riassegna il layer delle entità selezionate per corr
 **Attiva, poi seleziona**:
 
 1. Digita `UguagliaLayer` o clicca il pulsante nella barra degli strumenti senza nulla selezionato.
-2. **Seleziona le entità target** — clicca per attivare/disattivare singole entità o trascina per selezionare per area.
+2. **Seleziona le entità target** — clicca per attivare/disattivare singole entità o clicca due angoli di un riquadro per selezionare per area.
 3. Premi **Invio** o **Spazio** per confermare la selezione.
 4. **Clicca l'oggetto sorgente** — il suo layer viene applicato a tutti i target.
 

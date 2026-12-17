@@ -1,6 +1,6 @@
 ---
 title: "ObjectSnapSettings-komento — Piirtoasetukset yhdessä ikkunassa"
-description: "ObjectSnapSettings-komento avaa Piirtoasetukset-ikkunan — objektien kohdistus, kulmanseuranta, nastat, ruudukko, kirjoitettu syöte, lasso ja näyttö — kukin selitettynä luettelon vieressä pienellä piirroksella."
+description: "ObjectSnapSettings-komento avaa Piirtoasetukset-ikkunan — objektien kohdistus, kulmanseuranta, objektikohdistuksen seuranta, ruudukko, kirjoitettu syöte, lasso ja näyttö — kukin selitettynä luettelon vieressä pienellä piirroksella."
 keywords: ["objektien kohdistuksen asetukset CAD", "tangenttitartunta CAD", "kohtisuoratartunta CAD", "piirtoasetukset", "object snap", "kulmanlab"]
 group: interface
 order: 9
@@ -9,7 +9,7 @@ order: 9
 
 # Object Snap Settings
 
-`Tarttumisasetukset`-komento avaa **Piirtoasetukset**-ikkunan, johon on koottu ohjauspalkin kaikki asetukset. Jokainen asetus selitetään luettelon vieressä pienellä piirroksella, joka on piirretty samalla tavalla kuin piirtoalue sen piirtää. Avaa se ohjauspalkin hammaspyöräpainikkeella tai kirjoita `Tarttumisasetukset`. Asetuksen muuttaminen täällä on sama kuin sen painikkeen kääntäminen palkissa.
+`Tarttumisasetukset`-komento avaa **Piirtoasetukset**-ikkunan, johon on koottu ohjauspalkin piirtoasetukset. Jokainen asetus selitetään luettelon vieressä pienellä piirroksella, joka on piirretty samalla tavalla kuin piirtoalue sen piirtää. Avaa se ohjauspalkin hammaspyöräpainikkeella tai kirjoita `Tarttumisasetukset`. Asetuksen muuttaminen täällä on sama kuin sen painikkeen kääntäminen palkissa ja näkyy heti; **OK** säilyttää muutokset, kun taas **Peruuta** tai ikkunan sulkeminen palauttaa aiemman tilan.
 
 ## Asetukset
 
@@ -19,7 +19,7 @@ Ikkunassa on neljä ryhmää. **Objektien kohdistus** -ryhmässä jokainen tartu
 
 | Asetus | Mitä se tekee |
 |---|---|
-| `OSNAP` | Kytkee kaikki piirustukseen kohdistuvat tartunnat kerralla päälle tai pois: pisteet, leikkauspisteet, tangentit, kohtisuorat, yhdensuuntaiset, jatkeet ja lähimmät pisteet. Kukin säilyttää oman asetuksensa. Ruudukkoon tarttuminen, nastat ja kulmanseuranta eivät muutu. Kytkentä onnistuu myös **F3**-näppäimellä. Oletuksena päällä. |
+| `OSNAP` | Kytkee kaikki piirustukseen kohdistuvat tartunnat kerralla päälle tai pois: pisteet, leikkauspisteet, tangentit, kohtisuorat, yhdensuuntaiset, jatkeet ja lähimmät pisteet. Kukin säilyttää oman asetuksensa. Ruudukkoon tarttuminen, objektikohdistuksen seuranta ja kulmanseuranta eivät muutu. Kytkentä onnistuu myös **F3**-näppäimellä. Oletuksena päällä. |
 | `INT` | Kohdistin tarttuu kohtaan, jossa kaksi viivaa, kaarta, ympyrää tai muuta muotoa leikkaavat. Kun kohdistin pidetään kulmassa, se tarttuu myös kohtaan, jossa suunta leikkaa jotain piirrettyä. Oletuksena päällä. |
 | `TANG` | Kun viivaa piirretään pisteestä, vie kursori kohtaan, jossa se juuri koskettaisi ympyrää, kaarta, ellipsiä tai splinikäyrää, niin se tarttuu siihen. Toimii Viivassa, Murtoviivassa ja muissa komennoissa sekä viivan tai murtoviivan päätä vedettäessä. Oletuksena pois päältä. |
 | `PERP` | Kun viivaa piirretään pisteestä, vie kohdistin viivan, kaaren, ympyrän, ellipsin, splinin tai murtoviivan lähelle, niin se kohdistuu kohtaan, jossa uusi viiva kohtaa sen suorassa kulmassa, merkittynä vihreällä suoralla kulmalla. Toimii Viiva-, Murtoviiva- ja muissa komennoissa, viivan tai murtoviivan päätä vedettäessä sekä asettelun näkymäikkunoiden läpi. Oletuksena pois päältä. |
@@ -36,8 +36,7 @@ Nämä tartunnat kilpailevat etäisyydellä: kohdistinta lähin voittaa. Kohdist
 | Asetus | Mitä se tekee |
 |---|---|
 | `ANGL` | Kun kursori tulee lähelle jotakin näistä kulmista viimeisestä pisteestä, se lukittuu siihen suuntaan, joka näkyy katkoviivasäteenä. Lukittuna kirjoita pituus ja paina Enter, niin piste asettuu sille etäisyydelle. Kun useita säteitä on ulottuvilla — kulma-askel, merkitty viiva, jatke — kohdistinta lähin voittaa. |
-| `PINS` | Pidä kursoria hetki tartuntapisteen päällä kiinnittääksesi sen; se merkitään vihreällä plusmerkillä. Kiinnitetty piste lähettää vaaka- ja pystysuorat apuviivat, ja kursori tarttuu niihin ja niiden leikkauskohtiin. |
-| `DIST` | `PINS`:n alla, ja himmennetty, kun nastat ovat pois päältä. Viimeksi kiinnitetty piste toimii aloituspisteenä: kun kursori lukittuu kulmaan nastasta, kirjoita pituus ja paina Enter, niin piste asettuu sille etäisyydelle siitä. |
+| `OTRACK` | **Objektikohdistuksen seuranta.** Pidä kursoria hetki tartuntapisteen päällä kiinnittääksesi sen; se merkitään vihreällä plusmerkillä. Kiinnitetty piste lähettää vaaka- ja pystysuorat apuviivat, ja kursori tarttuu niihin ja niiden leikkauskohtiin. Viimeksi kiinnitetty piste voi toimia myös aloituspisteenä: kun kursori lukittuu kulmaan siitä, kirjoita pituus ja paina Enter, niin piste asettuu sille etäisyydelle. |
 
 ### Ruudukko
 
@@ -58,10 +57,10 @@ Nämä tartunnat kilpailevat etäisyydellä: kohdistinta lähin voittaa. Kohdist
 
 ## Ohjauspalkissa
 
-`LWT`, `GRID`, `SNAP`, `ANGL`, `PINS`, `DIST`, `REL`, `LASSO` ja `LOCK` ovat palkin painikkeita, piirrettyinä merkkeinä sanojen sijaan: harmaina, kun ne ovat pois päältä, ja korostusvärillä, kun ne ovat päällä. Vie hiiri yhden päälle nähdäksesi sen nimen ja `ANGL`-painikkeen kohdalla käytössä olevan kulman. Tämän ikkunan tunnisteet nimeävät samat painikkeet. Objektitartunnat ovat luettelossa sen painikkeen takana, jossa on neliö ja sen kulmassa pieni kahva, hammaspyörän vieressä; se palaa, kun objektien kohdistus on päällä. Luettelon jokaisella rivillä näkyy merkki, jota piirtoalue käyttää sille, sen nimi ja valintamerkki. Jakoviiva erottaa **Objektien kohdistus** -kohdan, ja sen alla olevat rivit himmenevät, kun se on pois päältä. Rivi, josta on vain poistettu valinta, ei himmene; himmenevät vain rivit, joiden yläpuolella oleva kytkin on pois päältä. Paina **F3** milloin tahansa, myös kesken komennon tai kirjoittaessa, kytkeäksesi objektien kohdistuksen päälle ja pois.
+`LWT`, `GRID`, `SNAP`, `ANGL`, `REL`, `LASSO` ja `OTRACK` ovat palkin painikkeita, piirrettyinä merkkeinä sanojen sijaan: harmaina, kun ne ovat pois päältä, ja korostusvärillä, kun ne ovat päällä. Vie hiiri yhden päälle nähdäksesi sen nimen ja `ANGL`-painikkeen kohdalla käytössä olevan kulman. Tämän ikkunan tunnisteet nimeävät samat painikkeet. Asettelussa, jossa näkymäikkuna on valittuna, näkymäikkunan lukitus ja mittakaava tulevat palkissa ensin. Objektitartunnat ovat luettelossa sen painikkeen takana, jossa on neliö ja sen kulmassa pieni kahva, ennen objektien eristyksen painiketta ja hammaspyörää; se palaa, kun objektien kohdistus on päällä. Luettelon jokaisella rivillä näkyy merkki, jota piirtoalue käyttää sille, sen nimi ja valintamerkki. Jakoviiva erottaa **Objektien kohdistus** -kohdan, ja sen alla olevat rivit himmenevät, kun se on pois päältä. Rivi, josta on vain poistettu valinta, ei himmene; himmenevät vain rivit, joiden yläpuolella oleva kytkin on pois päältä. Paina **F3** milloin tahansa, myös kesken komennon tai kirjoittaessa, kytkeäksesi objektien kohdistuksen päälle ja pois.
 
-Oletukset: objektien kohdistus, leikkauspiste, ruudukon näyttö, nastat, etäisyysseuranta ja viivanpaksuudet ovat päällä; kulmanseuranta alkaa 45°:sta. Ruudukkoon tarttuminen, tangentti, kohtisuora, yhdensuuntainen, jatke, lähin, suhteellinen syöte ja lasso ovat pois päältä. **Palauta oletukset** palauttaa kaikki asetukset alkutilaansa.
+Oletukset: objektien kohdistus, leikkauspiste, ruudukon näyttö, objektikohdistuksen seuranta ja viivanpaksuudet ovat päällä; kulmanseuranta alkaa 45°:sta. Ruudukkoon tarttuminen, tangentti, kohtisuora, yhdensuuntainen, jatke, lähin, suhteellinen syöte ja lasso ovat pois päältä. **Palauta oletukset** palauttaa kaikki asetukset alkutilaansa.
 
 ---
 
-*Aiheeseen liittyvää: [Vector Pins](../../interface/vector-pins/), [Etäisyysseuranta](../../interface/distance-tracking/), [Ruudukko ja Tarttuminen](../../interface/grid-snap/), [Koordinaattien syöttö](../../interface/coordinate-entry/)*
+*Aiheeseen liittyvää: [Objektikohdistuksen seuranta](../../interface/vector-pins/), [Etäisyysseuranta](../../interface/distance-tracking/), [Ruudukko ja Tarttuminen](../../interface/grid-snap/), [Koordinaattien syöttö](../../interface/coordinate-entry/)*

@@ -18,18 +18,18 @@ Dalawang paraan para patakbuhin ito, parehong pattern gaya ng [Delete](../delete
 
 **Piliin muna, saka i-explode** — ang pinakamabilis na paraan:
 
-1. Pumili ng isa o higit pang polyline sa canvas.
+1. Pumili ng isa o higit pang polyline o block reference sa canvas.
 2. I-type ang `Hatiin` sa terminal, o piliin ang **Explode** mula sa dropdown sa Edit panel.
 
-Agad na na-explode ang mga napiling polyline — walang hiwalay na hakbang ng kumpirmasyon, dahil may nakapili na.
+Agad na hinahati ang mga napiling polyline at block reference — walang hiwalay na kumpirmasyon, dahil may napili na.
 
 **I-activate, saka pumili**:
 
 1. I-type ang `Hatiin` o piliin ang **Explode** mula sa dropdown nang walang napili.
 2. **Pumili ng mga polyline o block reference** — mag-click para i-toggle, o i-drag para pumili ayon sa lugar.
-3. Pindutin ang **Enter** o **Space** para kumpirmahin at i-explode ang mga napiling polyline.
+3. Pindutin ang **Enter** o **Space** para kumpirmahin at hatiin ang seleksyon.
 
-Habang pumipili, mga polyline at block reference lang ang kinukuha — walang nangyayari sa pag-click sa Line, Circle o ibang entity, at binabalewala ng area drag ang lahat ng iba pang nasa loob o tumatawid dito.
+Mga polyline at block reference lang ang napipili — ang pag-click sa Line, Circle o ibang entity ay nag-uulat lang ng `Hindi mahati ang object na ito`, at binabalewala ng area drag ang lahat ng iba pa sa loob o tumatawid dito.
 
 ## Ano ang lumalabas
 
@@ -48,7 +48,7 @@ Ang pag-explode ay maaaring i-undo bilang iisang hakbang gamit ang [Undo](../und
 
 | Paraan | Kilos |
 |--------|-------|
-| **Click** | Idinadagdag o inaalis sa pagpili ang polyline o block reference sa ilalim ng cursor; walang nangyayari sa pag-click sa ibang entity |
+| **Click** | Ipinapasok o inaalis sa seleksyon ang polyline o block reference sa ilalim ng cursor; walang napipili kapag ibang entity ang na-click |
 | **I-drag pakanan** (mahigpit) | Pinipili lang ang mga polyline at block reference na buong nasa loob ng kahon |
 | **I-drag pakaliwa** (crossing) | Pinipili ang mga polyline at block reference na tumatawid sa hangganan ng kahon |
 | **Enter** / **Space** | Kinukumpirma at hinahati ang napili |

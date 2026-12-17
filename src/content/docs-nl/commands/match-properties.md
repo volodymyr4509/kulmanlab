@@ -21,7 +21,7 @@ Klik op de **Match Properties**-werkbalkknop (verfrollericoon) in het Lijn-panee
 1. Typ `EigenschappenKopiëren` of klik op de werkbalkknop zonder iets voorgeselecteerd.
 2. **Klik op de bronentiteit** — die waarvan u de eigenschappen wilt kopiëren.
 3. **Klik op elke doelentiteit** om de broneigenschappen toe te passen. U kunt meerdere entiteiten één voor één aanklikken.
-4. Om op een groep tegelijk toe te passen, **sleept u een selectievak** over de doelen.
+4. Om op een groep tegelijk toe te passen, **klikt u op twee hoeken van een selectievak** rond de doelen.
 5. Druk op **Enter** of **Escape** om te voltooien.
 
 **Eerst bron voorselecteren, dan activeren:**
@@ -39,7 +39,7 @@ Wat er wordt gekopieerd, hangt af van wat bron en doel gemeen hebben:
 | **Kleur**, **Laag** | Elke twee entiteiten |
 | **Lijndikte**, **Lijntype**, **Lijntypeschaal** | Elke twee van: lijnen, polylijnen, cirkels, bogen, ellipsen, splines, maatvoeringen, leaders — ze hoeven niet van hetzelfde type te zijn |
 
-Wanneer bron en doel van dezelfde soort zijn (bijvoorbeeld beide maatvoeringen), worden ook hun typespecifieke eigenschappen gekopieerd — teksthoogte, pijlgrootte, instellingen voor hulplijnen en dergelijke.
+Wanneer bron en doel van dezelfde soort zijn (bijvoorbeeld beide maatvoeringen), worden ook hun typespecifieke eigenschappen gekopieerd — teksthoogte, pijlgrootte, instellingen voor hulplijnen en dergelijke, of het patroon, de schaal en de hoek van een arcering.
 
 Geometrie (coördinaten, radius, lengte, enz.) wordt nooit beïnvloed.
 
@@ -47,7 +47,7 @@ Geometrie (coördinaten, radius, lengte, enz.) wordt nooit beïnvloed.
 
 | Toets | Actie |
 |-----|--------|
-| `Enter` / `Spatie` | Gebiedsselectie bevestigen of commando voltooien |
+| `Enter` / `Spatie` | Het commando voltooien (zodra een bron is gekozen) |
 | `Escape` | Toepassen voltooien (als bron is ingesteld) of annuleren |
 
 ## Gedragsdetails

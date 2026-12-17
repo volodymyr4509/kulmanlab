@@ -97,4 +97,4 @@ Tam referans için [Metin Düzenleyici — rich mode](../../interface/text-edito
 
 ## DXF uyumluluğu
 
-KulmanLab `MLEADER` nesnelerini ve adlandırılmış `MLEADERSTYLE` kayıtlarını okur ve yazar. Ok uçları, kollar, yatay bölüm geometrisi, metin, bağlantı, dönüş, çerçeve ve ilişkili stil DXF tarafından desteklendiği ölçüde korunur. Yeni göstergelerin varsayılanlarını [LeaderStyle](../leader-style/) ile yönetin.
+KulmanLab `MULTILEADER` nesnelerini ve adlandırılmış `MLEADERSTYLE` kayıtlarını okur ve yazar. Ok uçları, kollar, iniş geometrisi, metin ve biçimlendirmesi, bağlantı, dönüş ve çerçeve DXF'in desteklediği ölçüde korunur. Kılavuz adlandırılmış bir stile bağlı değildir: dışa aktarılan kılavuzlar `Standard` stiline başvurur.

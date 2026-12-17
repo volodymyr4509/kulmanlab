@@ -34,7 +34,7 @@ Umarnin `Cikawa` yana cika yankin da ke kewaye da wurin da aka danna da pattern.
 
 ## Abin da zai iya zama iyaka
 
-Kowace hadewar wadannan nau'ukan abubuwa na iya zama iyaka, a kowace hadewa, muddin sun hadu karshe da karshe ba tare da wani gibi ba:
+Kowace hadewar wadannan nau'ukan abubuwa na iya zama iyaka, a kowace hadewa, muddin sun hadu karshe da karshe ko sun gicciye, ba tare da wani gibi ba:
 
 - [Line](../line/)
 - [Arc](../arc/)
@@ -43,11 +43,11 @@ Kowace hadewar wadannan nau'ukan abubuwa na iya zama iyaka, a kowace hadewa, mud
 - [Polyline](../polyline/) (a bude ko a rufe) da [Rectangle](../rectangle/)
 - [Spline CV / Spline Fit](../spline-cv/) — kowane madauki na spline mai gicciye kansa yanki ne na kansa
 
-Abubuwan Text, Multileader, da Dimension ba a taba dauke su a matsayin iyaka ba.
+Abubuwan Text, Multileader, Dimension, Point da sauran abubuwan Hatch ba a taba dauke su a matsayin iyaka ba. Geometry da ke cikin block reference yana ƙidaya; abubuwan da ke kan layer daskararru ko da aka ɓoye da [Isolate](../isolate/) ko [Hide](../hide/) ba sa ƙidaya.
 
 ## Tsibirai
 
-Duk abin da aka rufe gabaki daya a cikin yankin da ka danna — da'ira, polyline da aka rufe, iyakar wani hatch — ya zama **tsibiri**: cikawar ta tsaya a gefenta kuma tsibirin da kansa ya rage babu kowa. Sanya siffa da aka rufe a cikin wata siffa da aka rufe kuma cikawar tana canzawa, rami a cikin cikawa a cikin rami, bin doka daya na ciki/waje a kowane mataki.
+Duk abin da aka rufe gabaki daya a cikin yankin da ka danna — da'ira, polyline da aka rufe, layuka da suka rufe zobe — ya zama **tsibiri**: cikawar ta tsaya a gefenta kuma tsibirin da kansa ya rage babu kowa. Sanya siffa da aka rufe a cikin wata siffa da aka rufe kuma cikawar tana canzawa, rami a cikin cikawa a cikin rami, bin doka daya na ciki/waje a kowane mataki.
 
 ## Idan dannawa ta gaza
 
@@ -64,7 +64,7 @@ Umarnin ya kasance a aiki bayan gazawar dannawa — karanta sako, gyara zanen ko
 
 ## Zaben Pattern
 
-Kowane sabon hatch yana farawa an cika shi da `ANSI31` (ko wani pattern da hatch na *karshe* da ka gyara ya yi amfani da shi) — babu mai zaben pattern kafin zanawa. Don amfani da wani pattern daban:
+Kowane sabon hatch yana farawa an cika shi da `ANSI31` (ko pattern da ka *zaɓa na ƙarshe* a mai zaɓen pattern) — babu mai zaben pattern kafin zanawa. Don amfani da wani pattern daban:
 
 1. Zabi hatch da ke akwai kuma bude filin **Pattern** a cikin panel na properties — wannan yana bude mai zaben pattern, tebur na swatches masu suna wadanda aka rukuna bisa inda kowane pattern ya fito.
 2. Danna wani pattern don amfani da shi — cikawar tana sabuntawa nan take.
@@ -95,6 +95,7 @@ Hatch da aka zaba yana kama iyakarsa kamar yadda Polyline take kama kusurwoyinta
 | **Kusurwa** | Yana motsa wannan kusurwa. Gefen dai-dai yana bi daidai; baka yana sake daidaitawa don ci gaba da wucewa ta wuraren biyu da ke kusa da shi; gefen ellipse ko spline zai iya sauka kawai a wani wuri a kan curve dinsa, don haka kusurwar tana manne wa wurin da ke kusa da ita a kansa |
 | **Tsakiyar gefe — gefen layi, ellipse, ko spline** | Yana zamewa dukkan gefen; ana yanke ko kara gefunan da ke bangarorin biyu don su kasance a hade da shi |
 | **Tsakiyar gefe — gefen baka** | Yana **lankwasa** bakan ta cikin cursor maimakon zamewar sa — karshen biyu suna rage daidai inda suke, kuma babu wani abu da ke motsawa a cikin iyaka |
+| **Ɗigon sarrafawa ko na fit na spline** | Yana lanƙwasa wannan gefen spline; ana kawo gefunan da ke gefe tare |
 | **Tsakiya** (dukkan hatch) | Yana kunna [Move](../move/) don dukkan hatch |
 
 Preview na ja yana nuna iyaka a matsayin layin da aka tsagaggi maimakon cikawa mai kauri yayin da kake ja — cikawa ta asali ta rage a bayyane a kasa har sai ka saki, saboda preview zai iya zana ne kawai a kan abin da ke akwai, ba zai taba cire komai daga ciki ba.

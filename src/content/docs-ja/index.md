@@ -22,7 +22,6 @@ order: 1
 | [Arc](./commands/arc/) | 3 点を通る円弧、または始点・中心・終点・角度・長さ・方向・半径から円弧を描く |
 | [Ellipse](./commands/ellipse/) | 中心と 2 軸で楕円を描く |
 | [Hatch](./commands/hatch/) | クリックした点を囲む領域をパターンで塗りつぶす |
-| [Text](./commands/text/) | キャンバスにテキストラベルを配置する |
 | [Spline CV](./commands/spline-cv/) | コントロール頂点を配置してスプラインを描く |
 | [Spline Fit](./commands/spline-fit/) | クリック点を通過するスプラインを描く |
 | [Point](./commands/point/) | クリックまたは入力した位置に点を置く |
@@ -58,6 +57,7 @@ order: 1
 
 | コマンド | 機能 |
 |---------|------|
+| [Text](./commands/text/) | キャンバスにテキストラベルを配置する |
 | [Leader](./commands/leader/) | 矢印とテキストを持つ引出線注釈を描く |
 | [LeaderAdd](./commands/leader-add/) | 既存の引出線にアームを追加する |
 | [LeaderRemove](./commands/leader-remove/) | 既存の引出線からアームを削除する |
@@ -65,7 +65,7 @@ order: 1
 | [Dimension Aligned](./commands/dim-aligned/) | 2 点に整列した寸法を追加する |
 | [Dimension Continue](./commands/dim-continue/) | 直前の寸法から連続寸法を追加する |
 | [Dimension Radius](./commands/dim-radius/) | 円または円弧に半径寸法を追加する |
-| [Dimension Diameter](./commands/dim-diameter/) | 円に直径寸法を追加する |
+| [Dimension Diameter](./commands/dim-diameter/) | 円または円弧に直径寸法を追加する |
 | [Dimension Angular](./commands/dim-angular/) | 2 直線・円弧・円に角度寸法を追加する |
 
 ## レイヤー
@@ -77,6 +77,9 @@ order: 1
 | [LayerMatch](./commands/layer-match/) | 選択エンティティをソースエンティティのレイヤーに合わせて変更する |
 | [LayerIsolate](./commands/layer-isolate/) | 選択エンティティのレイヤー以外をすべてフリーズする |
 | [LayerUnfreezeAll](./commands/layer-unfreeze-all/) | すべてのレイヤーを一括でフリーズ解除する |
+| [Isolate](./commands/isolate/) | 選んだオブジェクト以外をすべて非表示にする |
+| [Hide](./commands/hide/) | 選んだオブジェクトを非表示にする |
+| [Unisolate](./commands/unisolate/) | Isolate と Hide で非表示にしたものをすべて表示する |
 
 ## レイアウト
 
@@ -103,6 +106,7 @@ order: 1
 | [Fit](./commands/fit/) | すべてのエンティティをビューポートに収める |
 | [Object Snap Settings](./commands/object-snap-settings/) | 作図補助設定：オブジェクトスナップ、トラッキング、グリッド、入力を 1 つのウィンドウで |
 | [Options](./commands/options/) | テーマ、アクセントカラー、言語、DXF の単位 |
+| [Help](./commands/help/) | 連絡先アドレスと、不具合報告に必要な技術情報 |
 
 ## 計測
 
@@ -145,7 +149,7 @@ order: 1
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-このコマンドはブラウザのローカルデータベースからすべてのデータを削除し、空白の新しい図面を開始します。`?resetKulmanLocalStorage` パラメータは自動的に URL から削除されます。アプリが全く起動しないために [WipeStorage](./commands/wipestorage/) に到達できない場合の最終手段として使用してください。
+このコマンドはブラウザのローカルデータベースからすべてのデータを削除し、アプリが最初に開くサンプル図面を開きます。`?resetKulmanLocalStorage` パラメータは自動的に URL から削除されます。アプリが全く起動しないために [WipeStorage](./commands/wipestorage/) に到達できない場合の最終手段として使用してください。
 
 ## コマンドの仕組み
 
@@ -162,8 +166,8 @@ https://kulmanlab.com/?resetKulmanLocalStorage
 複数の編集コマンド（Move、Copy、Rotate、Mirror、Scale、Delete）は同じ選択動作を共有します:
 
 - エンティティを**クリック**して選択/選択解除します。
-- **右方向にドラッグ**（左から右）すると厳密選択 — ボックス内に完全に入っているエンティティのみが選択されます。
-- **左方向にドラッグ**（右から左）すると交差選択 — ボックスと交差するエンティティが選択されます。
+- **右側へのボックス**（何もない場所をクリックし、左から右へ移動してもう一度クリック）は厳密選択 — ボックス内に完全に入っているエンティティのみが選択されます。
+- **左側へのボックス**（右から左）は交差選択 — ボックスと交差するエンティティが選択されます。
 - **Enter** または **Space** を押して選択を確定し、次のステップに進みます。
 
 コマンドを実行していないときは、**投げ縄**でも選択できます。何もない場所を押して、選びたいものの周りをドラッグします。時計回りに描くと完全に内側にあるものだけ、反時計回りに描くと触れたものも選択されます。既定ではオフです。コントロールバーの **Lasso** トグルでオンにします。

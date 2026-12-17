@@ -12,7 +12,7 @@ Chọn cùng lúc nhiều đối tượng sẽ mở bảng thuộc tính ở ch�
 
 ## Mở bộ lọc
 
-1. Chọn nhiều thực thể — kéo hộp chọn, vẽ lasso, Shift-nhấp hoặc Ctrl+A.
+1. Chọn nhiều thực thể — khoanh hộp chọn, vẽ lasso, nhấp từng cái, hoặc nhấn Ctrl+A.
 2. Nhấp vào **biểu tượng bộ lọc** (hình phễu) trên đầu bảng thuộc tính.
 3. Một cửa sổ mở ra bên dưới nút, với danh sách đánh dấu cho từng thuộc tính thực sự có sự khác biệt trong vùng chọn.
 
@@ -28,7 +28,7 @@ Cửa sổ có thể hiển thị tối đa năm khía cạnh, mỗi khía cạn
 | **Bề dày nét** | Giá trị bề dày nét |
 | **Kiểu nét** | Tên kiểu nét |
 
-Một khía cạnh chỉ xuất hiện nếu vùng chọn thực sự chứa nhiều hơn một giá trị khác nhau cho nó — chọn mười đường thẳng cùng nằm trên một lớp sẽ không hiện khía cạnh Lớp, vì đánh dấu ở đó chẳng thu hẹp được gì. Những đối tượng hoàn toàn không mang một thuộc tính nào đó (chẳng hạn Hatch và Text không có bề dày nét lẫn kiểu nét) đơn giản là không được tính vào khía cạnh ấy — và cũng không bao giờ bị nó loại ra.
+Một khía cạnh chỉ xuất hiện nếu vùng chọn thực sự chứa nhiều hơn một giá trị khác nhau cho nó — chọn mười đường thẳng cùng nằm trên một lớp sẽ không hiện khía cạnh Lớp, vì đánh dấu ở đó chẳng thu hẹp được gì. Những đối tượng hoàn toàn không mang một thuộc tính nào đó (chẳng hạn Text, Point và tham chiếu khối không có bề dày nét lẫn kiểu nét, còn Hatch không có kiểu nét) đơn giản là không được tính vào khía cạnh ấy — và cũng không bao giờ bị nó loại ra.
 
 ## Thu hẹp vùng chọn
 
@@ -42,7 +42,7 @@ Dùng nút đặt lại trong cửa sổ để bỏ hết các dấu chọn và 
 
 ## Chỉnh sửa giá trị trong bảng thuộc tính
 
-Mỗi giá trị bạn gõ trong bảng thuộc tính được kiểm tra trước. Thứ không phải số bị từ chối với **Nhập một số**, và giá trị không dùng được — bán kính, chiều cao chữ, giãn dòng, tỉ lệ hay tỉ số trục bằng 0 hoặc nhỏ hơn — bị từ chối kèm lý do dưới trường, ví dụ **Phải lớn hơn 0**. Thực thể giữ giá trị cũ cho đến khi nhập giá trị hợp lệ.
+Mỗi giá trị bạn gõ trong bảng thuộc tính được kiểm tra trước. Thứ không phải số bị từ chối với **Nhập một số**, và giá trị không dùng được — bán kính, chiều cao chữ, tỉ lệ hay tỉ số trục bằng 0 hoặc nhỏ hơn, hoặc giãn dòng ngoài khoảng 0,25 đến 4 — — bị từ chối kèm lý do dưới trường, ví dụ **Phải lớn hơn 0**. Thực thể giữ giá trị cũ cho đến khi nhập giá trị hợp lệ.
 
 Khi chọn nhiều thực thể, bảng liệt kê mọi trường mà chúng cùng có.
 

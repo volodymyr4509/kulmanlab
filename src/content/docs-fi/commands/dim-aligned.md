@@ -8,7 +8,7 @@ order: 5
 
 # Dimension Aligned
 
-Komento `dimaligned` sijoittaa mitan, joka mittaa **todellisen suoraviivaisen etäisyyden** kahden pisteen välillä. Mittaviiva kulkee samansuuntaisesti kahta pistettä yhdistävän linjan kanssa, joten se voi olla missä tahansa kulmassa. Tämä on keskeinen ero [Dimension Linear](../dim-linear/)-komentoon, joka on rajoitettu vaaka- tai pystysuoraan.
+Komento `MittaTasattu` (lyhenne `dal`) sijoittaa mitan, joka mittaa **todellisen suoraviivaisen etäisyyden** kahden pisteen välillä. Mittaviiva kulkee samansuuntaisesti kahta pistettä yhdistävän linjan kanssa, joten se voi olla missä tahansa kulmassa. Tämä on keskeinen ero [Dimension Linear](../dim-linear/)-komentoon, joka on rajoitettu vaaka- tai pystysuoraan.
 
 ## Kohdistetun mitan anatomia
 
@@ -29,7 +29,7 @@ p1
 
 ## Kohdistetun mitan sijoittaminen
 
-1. Kirjoita `dimaligned` terminaaliin tai napsauta **Dimension Aligned**-painiketta työkalurivillä.
+1. Kirjoita `MittaTasattu` (tai `dal`) terminaaliin tai napsauta **Dimension Aligned**-painiketta työkalurivillä.
 2. **Napsauta ensimmäisen apuviivan lähtöpistettä** (p1), tai kirjoita `X,Y` ja paina **Enter** tarkkaa koordinaattia varten.
 3. **Napsauta toisen apuviivan lähtöpistettä** (p2). Koordinaattien syöttö toimii myös täällä.
 4. **Siirrä kohdistinta** toiselle puolelle asettaaksesi mittaviivan kohtisuoran siirtymän.

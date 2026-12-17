@@ -1,6 +1,6 @@
 ---
 title: "Comando ObjectSnapSettings — Configurações de desenho em uma janela"
-description: "O comando ObjectSnapSettings abre a janela Configurações de desenho — ajustes a objetos, rastreamento de ângulo, pinos, grade, entrada digitada, laço e exibição —, cada um explicado ao lado da lista com um pequeno desenho."
+description: "O comando ObjectSnapSettings abre a janela Configurações de desenho — ajustes a objetos, rastreamento de ângulo, rastreamento de snap de objeto, grade, entrada digitada, laço e exibição —, cada um explicado ao lado da lista com um pequeno desenho."
 keywords: ["configurações de snap a objetos CAD", "snap tangente CAD", "snap perpendicular CAD", "configurações de desenho", "object snap", "kulmanlab"]
 group: interface
 order: 9
@@ -9,7 +9,7 @@ order: 9
 
 # Object Snap Settings
 
-O comando `ConfigAjusteObjeto` abre a janela **Configurações de desenho**, que reúne todas as configurações da barra de controle. Cada configuração é explicada ao lado da lista, com um pequeno desenho feito do jeito que a tela o desenha. Abra-a com o botão de engrenagem da barra de controle ou digite `ConfigAjusteObjeto`. Mudar uma configuração aqui equivale a alternar o botão dela na barra.
+O comando `ConfigAjusteObjeto` abre a janela **Configurações de desenho**, que reúne as configurações de desenho da barra de controle. Cada configuração é explicada ao lado da lista, com um pequeno desenho feito do jeito que a tela o desenha. Abra-a com o botão de engrenagem da barra de controle ou digite `ConfigAjusteObjeto`. Mudar uma configuração aqui equivale a alternar o botão dela na barra, e aparece na hora; **OK** mantém as mudanças, enquanto **Cancelar** ou fechar a janela repõe o que havia.
 
 ## As configurações
 
@@ -19,7 +19,7 @@ A janela tem quatro grupos. Em **Ajustes a objetos**, cada ajuste fica recuado s
 
 | Configuração | O que faz |
 |---|---|
-| `OSNAP` | Liga ou desliga de uma vez todos os snaps ao desenho: pontos, interseções, tangentes, perpendiculares, paralelos, extensões e pontos mais próximos. Cada um mantém a sua configuração. Snap à grade, pinos e rastreamento de ângulo não são afetados. Também alternado com **F3**. Ligado por padrão. |
+| `OSNAP` | Liga ou desliga de uma vez todos os snaps ao desenho: pontos, interseções, tangentes, perpendiculares, paralelos, extensões e pontos mais próximos. Cada um mantém a sua configuração. Snap à grade, rastreamento de snap de objeto e rastreamento de ângulo não são afetados. Também alternado com **F3**. Ligado por padrão. |
 | `INT` | O cursor se ajusta onde duas linhas, arcos, círculos ou outras formas se cruzam. Enquanto o cursor está preso a um ângulo, ele também se ajusta onde essa direção cruza algo desenhado. Ligado por padrão. |
 | `TANG` | Enquanto uma linha é desenhada a partir de um ponto, leve o cursor para perto de onde ela tocaria um círculo, arco, elipse ou spline e ele se ajusta ali. Funciona em Linha, Polilinha e outros comandos, e ao arrastar a ponta de uma linha ou polilinha. Desligado por padrão. |
 | `PERP` | Enquanto uma linha é desenhada a partir de um ponto, aproxime o cursor de uma linha, arco, círculo, elipse, spline ou polilinha e ele se ajusta onde a nova linha a encontra em ângulo reto, marcado com um ângulo reto verde. Funciona em Linha, Polilinha e outros comandos, ao arrastar a ponta de uma linha ou polilinha, e através de viewports do layout. Desligado por padrão. |
@@ -36,8 +36,7 @@ Esses snaps competem por distância: vence o mais próximo do cursor. Um ponto p
 | Configuração | O que faz |
 |---|---|
 | `ANGL` | Quando o cursor se aproxima de um destes ângulos a partir do último ponto, ele trava nessa direção, mostrada como um raio tracejado. Enquanto travado, digite um comprimento e pressione Enter para colocar o ponto a essa distância. Quando vários raios estão ao alcance — um passo de ângulo, uma linha marcada, um prolongamento — vence o mais próximo do cursor. |
-| `PINS` | Deixe o cursor um instante sobre um ponto de ajuste para fixá-lo, marcado com um sinal de mais verde. Um ponto fixado emite linhas-guia horizontais e verticais, e o cursor se ajusta a elas e aos seus cruzamentos. |
-| `DIST` | Sob `PINS`, e esmaece enquanto os pinos estão desligados. O último ponto fixado serve como ponto de partida: quando o cursor trava em um ângulo a partir dele, digite um comprimento e pressione Enter para colocar o ponto a essa distância. |
+| `OTRACK` | **Rastreamento de snap de objeto.** Deixe o cursor um instante sobre um ponto de ajuste para fixá-lo, marcado com um sinal de mais verde. Um ponto fixado emite linhas-guia horizontais e verticais, e o cursor se ajusta a elas e aos seus cruzamentos. O último ponto fixado também pode servir como ponto de partida: quando o cursor trava em um ângulo a partir dele, digite um comprimento e pressione Enter para colocar o ponto a essa distância. |
 
 ### Grade
 
@@ -58,10 +57,10 @@ Esses snaps competem por distância: vence o mais próximo do cursor. Um ponto p
 
 ## Na barra de controle
 
-`LWT`, `GRID`, `SNAP`, `ANGL`, `PINS`, `DIST`, `REL`, `LASSO` e `LOCK` são botões da barra, desenhados como sinais em vez de palavras: cinza quando desligados, na cor de destaque quando ligados. Passe o mouse sobre um deles para ver seu nome e, no caso de `ANGL`, o ângulo em uso. As etiquetas desta janela nomeiam os mesmos botões. Os ajustes a objetos ficam numa lista atrás do botão com um quadrado e uma pequena alça no canto, ao lado da engrenagem; ele fica aceso enquanto o snap de objeto está ligado. Cada linha da lista mostra a marca que a tela usa para ele, seu nome e uma marca de seleção. Um divisor separa **Snap de objeto**, e as linhas abaixo dele esmaecem enquanto está desligado. Uma linha apenas desmarcada não esmaece; só esmaecem as linhas cuja chave acima delas está desligada. Pressione **F3** a qualquer momento, até no meio de um comando ou ao digitar, para ligar e desligar o snap de objeto.
+`LWT`, `GRID`, `SNAP`, `ANGL`, `REL`, `LASSO` e `OTRACK` são botões da barra, desenhados como sinais em vez de palavras: cinza quando desligados, na cor de destaque quando ligados. Passe o mouse sobre um deles para ver seu nome e, no caso de `ANGL`, o ângulo em uso. As etiquetas desta janela nomeiam os mesmos botões. Num layout com uma janela selecionada, a trava e a escala da janela vêm primeiro na barra. Os ajustes a objetos ficam numa lista atrás do botão com um quadrado e uma pequena alça no canto, antes do botão de isolamento de objetos e da engrenagem; ele fica aceso enquanto o snap de objeto está ligado. Cada linha da lista mostra a marca que a tela usa para ele, seu nome e uma marca de seleção. Um divisor separa **Snap de objeto**, e as linhas abaixo dele esmaecem enquanto está desligado. Uma linha apenas desmarcada não esmaece; só esmaecem as linhas cuja chave acima delas está desligada. Pressione **F3** a qualquer momento, até no meio de um comando ou ao digitar, para ligar e desligar o snap de objeto.
 
-Padrões: snap de objeto, interseção, exibição da grade, pinos, rastreamento de distância e espessuras de linha ligados; o rastreamento de ângulo começa em 45°. Snap à grade, tangente, perpendicular, paralelo, extensão, mais próximo, entrada relativa e laço desligados. **Restaurar padrões** devolve todas as configurações ao estado inicial.
+Padrões: snap de objeto, interseção, exibição da grade, rastreamento de snap de objeto e espessuras de linha ligados; o rastreamento de ângulo começa em 45°. Snap à grade, tangente, perpendicular, paralelo, extensão, mais próximo, entrada relativa e laço desligados. **Restaurar padrões** devolve todas as configurações ao estado inicial.
 
 ---
 
-*Relacionado: [Vector Pins](../../interface/vector-pins/), [Rastreamento de distância](../../interface/distance-tracking/), [Grade e Snap](../../interface/grid-snap/), [Entrada de coordenadas](../../interface/coordinate-entry/)*
+*Relacionado: [Rastreamento de snap de objeto](../../interface/vector-pins/), [Rastreamento de distância](../../interface/distance-tracking/), [Grade e Snap](../../interface/grid-snap/), [Entrada de coordenadas](../../interface/coordinate-entry/)*

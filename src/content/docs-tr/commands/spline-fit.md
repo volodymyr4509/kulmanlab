@@ -37,9 +37,9 @@ Tıklamak yerine herhangi bir uyum noktası için tam konumu yazın:
 | Tuş | İşlem |
 |-----|--------|
 | `0`–`9`, `.`, `-` | X koordinatı girişini başlatır |
-| `,` | X'i kilitler ve Y girişine geçer |
+| `,` veya `Boşluk` | X'i kilitler ve Y girişine geçer |
 | `Backspace` | Son girilen karakteri siler |
-| `Enter` / `Boşluk` | Yazılan koordinatı onaylar (yalnızca Enter) veya giriş yapılmıyorsa ve ≥ 2 nokta varsa spline'ı bitirir |
+| `Enter` / `Boşluk` | Yazılan koordinatı onaylar veya giriş yoksa ve ≥ 2 nokta varsa spline'ı bitirir |
 | `Escape` | Tüm noktaları atar ve çıkar |
 
 ## Tutamaç Düzenleme — Uyum Noktaları Aracılığıyla Yeniden Şekillendirme
@@ -66,12 +66,13 @@ Bir tutamacı sürüklemek tüm eğriyi yeniden uydurur, yalnızca komşu segmen
 
 | Komut | Spline'a ne olur |
 |---------|---------------------------|
-| [Move](../move/) | Tüm uyum noktalarını ve yeniden hesaplanan CV'leri aynı yer değiştirmeyle ötelemek |
+| [Move](../move/) | Tüm geçiş noktalarını ve CV'leri aynı ötelemeyle taşır |
 | [Copy](../copy/) | Yeni konumda özdeş spline oluşturur |
 | [Rotate](../rotate/) | Tüm uyum noktalarını seçilen temel nokta etrafında döndürür |
 | [Mirror](../mirror/) | Tüm uyum noktalarını yansıtma ekseni üzerinden yansıtır |
 | [Scale](../scale/) | Tüm uyum noktalarını temel noktadan düzgün şekilde ölçekler |
-| [Trim](../trim/) | Spline'ı kesişimlerinde keser — her parça kendisinin daha küçük bir bölümü olan aynı eğridir |
+| [Trim](../trim/) | Spline'ı kesişimlerinden keser — her parça aynı eğrinin daha kısa bölümüdür ve geçiş noktası olmayan bir kontrol noktalı spline'dır |
+| [Offset](../offset/) | Bu spline'dan belirli bir mesafede bir spline oluşturur |
 | [Delete](../delete/) | Spline'ı kaldırır |
 
 Spline'lar **Trim** ve **Offset**'i destekler, ancak **Extend**'i desteklemez.
@@ -86,13 +87,13 @@ Spline'lar **Trim** ve **Offset**'i destekler, ancak **Extend**'i desteklemez.
 | Katman | `0` | Katman ataması |
 | Çizgi türü | Katmana Göre | Adlandırılmış çizgi türü deseni |
 | Çizgi türü ölçeği | 1 | Çizgi türü desenindeki ölçek faktörü |
-| Kalınlık | 0 | Ekstrüzyon kalınlığı |
+| Lineweight | ByLayer | Ekranda ve baskıda çizgi kalınlığı |
 
 **Geometri**
 
 | Özellik | Anlam |
 |----------|---------|
-| Derece | Polinom derecesi — her zaman 3 (kübik) |
+| Degree | Polinom derecesi — bu komutla çizilen spline için 3 (kübik); içe aktarılan spline kendi derecesini korur |
 | Uyum Noktaları | Tüm tıklanan geçiş noktalarının koordinatları |
 | Kontrol Noktaları | Eğriyi oluşturmak için dahili olarak hesaplanan CV'ler |
 
@@ -107,4 +108,4 @@ Spline'lar **Trim** ve **Offset**'i destekler, ancak **Extend**'i desteklemez.
 
 ## DXF — SPLINE nesnesi (uyum noktası biçimi)
 
-Uyum spline'lar DXF dosyasında `SPLINE` nesneleri olarak kaydedilir; hem uyum noktası koordinatları hem de hesaplanan kontrol noktaları saklanır. `splineFlag`, `8` (uyum noktalı spline) olarak ayarlanır, böylece yeniden yüklenen uygulama düzenlenebilir tutamaçlar olarak hangi nokta kümesini görüntüleyeceğini bilir. Tüm özellikler — renk, katman, çizgi türü, çizgi türü ölçeği ve kalınlık — kayıpsız round-trip yapar. Uyum noktalı spline'ları destekleyen DXF uygulamaları (LibreCAD, FreeCAD) uyum noktalarını birincil düzenlenebilir veri olarak görüntüler.
+Fit spline'ları DXF dosyasında hem geçiş noktası koordinatları hem hesaplanan kontrol noktaları saklanarak `SPLINE` nesnesi olarak kaydedilir. Geçiş noktaları yeniden yüklemede korunur, böylece düzenlenebilir tutamaçlar olarak kalır. Tüm özellikler — renk, katman, çizgi türü, çizgi türü ölçeği ve çizgi kalınlığı — kayıpsız gidip gelir. Geçiş noktalı spline destekleyen DXF uygulamaları (LibreCAD, FreeCAD) geçiş noktalarını birincil düzenlenebilir veri olarak gösterir.

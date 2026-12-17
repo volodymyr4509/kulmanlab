@@ -12,7 +12,7 @@ Zaɓar abubuwa da yawa lokaci ɗaya yana buɗe faifan siffofi cikin yanayin zaɓ
 
 ## Buɗe tacen
 
-1. Zaɓi abubuwa da yawa — ja akwatin zaɓi, zana lasso, Shift-danna ko Ctrl+A.
+1. Zaɓi abubuwa da yawa — ja akwatin zaɓi, zana lasso, danna su ɗaya bayan ɗaya, ko Ctrl+A.
 2. Danna **aikon tace** (mazurari) a kan kanun faifan siffofi.
 3. Taga takan buɗe ƙarƙashin maɓallin, tare da jerin alamomi ga kowace siffa da take bambanta da gaske a cikin zaɓin.
 
@@ -28,7 +28,7 @@ Tagar tana iya nuna har fuskoki biyar, kowanne ana gina shi kai tsaye daga zaɓi
 | **Kaurin layi** | Ƙimar kaurin layi |
 | **Nau'in layi** | Sunan nau'in layi |
 
-Fuska takan bayyana ne kawai idan zaɓin yana da ƙimomi fiye da ɗaya mabambanta don ita — zaɓar layuka goma da duk suke a yadudduka ɗaya ba zai nuna fuskar Yadudduka ba, tunda sanya alama a wurin ba zai rage komai ba. Abubuwan da ba su ɗauke da wata siffa kwata-kwata (misali Hatch da Text ba su da kaurin layi ko nau'in layi) ba a ƙidaya su a wannan fuska — kuma ba a taɓa cire su saboda ita ba.
+Fuska takan bayyana ne kawai idan zaɓin yana da ƙimomi fiye da ɗaya mabambanta don ita — zaɓar layuka goma da duk suke a yadudduka ɗaya ba zai nuna fuskar Yadudduka ba, tunda sanya alama a wurin ba zai rage komai ba. Abubuwan da ba su ɗauke da wata siffa kwata-kwata (misali Text, Point da block reference ba su da kaurin layi ko nau'in layi, Hatch kuma ba shi da nau'in layi) ba a ƙidaya su a wannan fuska — kuma ba a taɓa cire su saboda ita ba.
 
 ## Rage zaɓin
 
@@ -42,7 +42,7 @@ Yi amfani da maɓallin sake saitin taga don share dukan alamomi ka koma ga cikak
 
 ## Gyaran ƙimomi a paneli na sifofi
 
-Ana fara duba kowace ƙima da ka rubuta a paneli na sifofi. Abin da ba lamba ba ana ƙin sa da **Shigar da lamba**, kuma ƙimar da ba za a iya amfani da ita ba — radius, tsayin rubutu, tazarar layi, sikeli ko rabon axis na 0 ko ƙasa — ana ƙin ta da dalili ƙarƙashin filin, kamar **Dole ya fi 0**. Entity tana riƙe tsohuwar ƙimarta har sai an shigar da wadda ta dace.
+Ana fara duba kowace ƙima da ka rubuta a paneli na sifofi. Abin da ba lamba ba ana ƙin sa da **Shigar da lamba**, kuma ƙimar da ba za a iya amfani da ita ba — radius, tsayin rubutu, sikeli ko rabon axis na 0 ko ƙasa, ko tazarar layi a wajen 0.25 zuwa 4 —  ana ƙin ta da dalili ƙarƙashin filin, kamar **Dole ya fi 0**. Entity tana riƙe tsohuwar ƙimarta har sai an shigar da wadda ta dace.
 
 Idan an zaɓi entities da yawa, paneli yana jera kowane filin da suke tarayya a kai.
 

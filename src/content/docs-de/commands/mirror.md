@@ -89,6 +89,7 @@ Jeder Entitätstyp wird unterstützt. Geometrie wird mathematisch über die Achs
 | Polylinie / Rechteck | Jeder Scheitelpunkt gespiegelt |
 | Text | Ankerpunkt gespiegelt; Textzeichenkette wird **nicht** umgekehrt |
 | Spline | Alle Kontrollpunkte / Anpasspunkte gespiegelt |
+| Blockreferenz | Als Ganzes gespiegelt, sodass vom Block gezeichneter Text seitenverkehrt erscheint; Attributtext bleibt lesbar |
 
 ## mirror vs. copy
 

@@ -15,7 +15,7 @@ Komanda `Parinktys` atidaro nedidelį langą su paties programos nuostatomis. At
 | Eilutė | Ką daro |
 |---|---|
 | **Tema** | Tamsi arba šviesi, pasirenkama iš sąrašo. |
-| **Akcento spalva** | Pažymėjimų, aktyvių mygtukų ir paryškinimų spalva. Pavyzdys rodo dabartinę; **Pasirinkti spalvą…** atidaro parinkiklį su dešimčia siūlomų akcentų, kurie gerai matosi abiejose temose, arba pasirinkite bet kurią norimą spalvą. |
+| **Akcento spalva** | Pažymėjimų, aktyvių mygtukų ir paryškinimų spalva. Pavyzdys rodo dabartinę; **Pasirinkti spalvą…** atidaro parinkiklį su dešimčia siūlomų akcentų, kurie gerai matosi abiejose temose, arba pasirinkite bet kurią norimą spalvą. Numatytoji – plieno mėlyna; jau pasirinkta spalva išlieka. |
 | **Kalba** | Sąsajos kalba, kiekviena rodoma savo pavadinimu. |
 | **Vienetai** | Vienetas, kuriuo DXF eksportas nurodo brėžinio matavimus: milimetrai, centimetrai, metrai, coliai, pėdos arba be vienetų. [Export Manager](../export-manager/) kiekvieną kartą atsidarydamas pradeda nuo jo. |
 

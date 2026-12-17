@@ -21,7 +21,7 @@ order: 2
 
 ## Hyvä tietää
 
-- Poistaaksesi lohkon napsauta ruudun roskakoria ja vahvista. Lohkoa, johon on viittauksia piirustuksessa, ei voi poistaa: sen ruutu sanoo **Käytössä, ei voi poistaa**.
+- Poistaaksesi lohkon napsauta ruudun roskakoria ja vahvista. Lohkon poistoa ei voi kumota. Lohkoa, johon on viittauksia piirustuksessa, ei voi poistaa: sen ruutu sanoo **Käytössä, ei voi poistaa**.
 - Piirustus ilman lohkoja näyttää paletissa **Piirustuksessa ei ole lohkoja**.
 - **Escape** sulkee paletin, kun mitään ei sijoiteta. Se on yksi telakoiduista paneeleista, joista vasemmalla näkyy kerrallaan vain yksi.
 

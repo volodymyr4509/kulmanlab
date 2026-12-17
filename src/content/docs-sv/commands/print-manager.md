@@ -8,11 +8,11 @@ order: 4
 
 # Print Manager
 
-`Utskriftshanterare`-kommandot öppnar **Print Manager** — ett dedikerat exportfönster med en direktuppdaterad förhandsgranskningsyta, formatväljare (PNG / JPEG / WebP / PDF), en Style-väljare (Default / Monochrome / Blueprint) och valfri områdesbeskärning. Ingenting skickas till en fysisk skrivare — resultatet laddas ner som en fil.
+`Utskriftshanterare`-kommandot öppnar **Print Manager** — ett dedikerat exportfönster med en direktuppdaterad förhandsgranskningsyta, formatväljare (PNG / JPEG / WebP / PDF), en Style-väljare (Default / Monochrome / Blueprint) och valfri områdesbeskärning. Ingenting skickas till en fysisk skrivare — resultatet laddas ner som en fil. Objekt som dolts med [Isolate](../isolate/) eller [Hide](../hide/) skrivs inte ut, och fönstrets passa-allt-område utelämnar dem, så en isolerad del fyller sidan.
 
 ## Öppna Print Manager
 
-Klicka på verktygsfältsknappen **Print** eller skriv `Utskriftshanterare` i terminalen. Print Manager öppnas omedelbart och visar en förhandsgranskning av den aktuella vyporten.
+Klicka på verktygsfältsknappen **Utskriftshanterare**, skriv `Utskriftshanterare` i terminalen eller tryck `Ctrl`+`P` (`Cmd`+`P` på macOS). Print Manager öppnas omedelbart med en förhandsgranskning av exportområdet.
 
 Förhandsgranskningen renderas via exakt samma kodväg, i exakt samma pixelupplösning, som filen du så småningom exporterar — att ändra Quality, Style eller exportområdet renderar om förhandsgranskningen direkt, så det du ser är det som laddas ner, inte en approximation av det.
 
@@ -20,7 +20,7 @@ Förhandsgranskningen renderas via exakt samma kodväg, i exakt samma pixeluppl�
 
 Fönstret har två paneler:
 - **Vänster sidofält** — alla exportkontroller.
-- **Höger panel** — förhandsgranskningsyta som uppdateras i realtid när du ändrar inställningar.
+- **Höger panel** — förhandsgranskningsyta som uppdateras i realtid när du ändrar inställningar. Skrolla över den för att zooma och dra för att panorera; det ändrar bara förhandsgranskningen, inte exporten.
 
 ### Kontroller i sidofältet
 
@@ -31,6 +31,7 @@ Fönstret har två paneler:
 | **Style**-rullgardinsmeny | Default, Monochrome eller Blueprint — se *Utskriftsstilar* nedan. Monochrome som standard för rent utskriftsresultat |
 | **Format**-rullgardinsmeny | PNG, JPEG, WebP eller PDF |
 | **Export**-knapp | Generera och ladda ner filen |
+| Knappen **Avbryt** | Stäng Print Manager |
 
 ## Utskriftsstilar
 
@@ -57,7 +58,7 @@ Rullgardinsmenyn **Quality** ställer in vilken DPI exporten renderas i:
 
 På stort papper sänks DPI precis så mycket att arket ryms i en enda webbläsarduk, så att plotten aldrig blir tom: A1 på Max plottas med 568 DPI och A0 med 401. DPI-värdet bredvid Quality-listan är det som faktiskt används, och linjetjocklekar och PDF-sidans storlek räknas fram ur det.
 
-Högre Quality ger en större, skarpare bild i samma fysiska storlek — linjetjocklekar skalas tillsammans med upplösningen, så en linje behåller samma *fysiska* tjocklek på papper vid vilken Quality-inställning som helst, istället för att se tunnare ut när DPI ökar. Det enda undantaget är en hårlinje (linjetjocklek `0`), som traditionellt definieras som "den tunnaste linjen utenheten kan rita" — den förblir en fast bredd på 1 pixel på varje Quality-nivå, precis som den beter sig på ritytan live.
+Högre Quality ger en större, skarpare bild i samma fysiska storlek — linjetjocklekar skalas tillsammans med upplösningen, så en linje behåller samma *fysiska* tjocklek på papper vid vilken Quality-inställning som helst, istället för att se tunnare ut när DPI ökar. Hårlinjer (linjetjocklek `0`) och linjer med tjockleken Default skalas på samma sätt. Med **Visa linjetjocklekar** avstängt i kontrollfältet ritas linjerna i stället med en fast tunn pixelbredd som inte skalas med Quality.
 
 Att ändra Quality renderar om förhandsgranskningen omedelbart, så du ser den faktiska skärpan (och avvägningen i filstorlek) innan du exporterar.
 
@@ -73,7 +74,7 @@ Tryck `Escape` under områdesmarkering för att avbryta och återställa det fö
 
 Förhandsgranskningsytan ändrar storlek dynamiskt för att matcha det valda områdets **exakta bildförhållande**, så förhandsgranskningen är pixelexakt.
 
-Det valda området kommer ihåg separat för modellrymden och för varje layout tills du laddar om sidan.
+Det valda området kommer ihåg separat för modellrymden och för varje layout tills du öppnar en annan ritning eller laddar om sidan.
 
 ## Exportformat
 
@@ -88,10 +89,10 @@ Den exporterade filen heter `kulman-<tal>.<ändelse>` — talet är exporttiden 
 
 ## Exportupplösning och bakgrund
 
-- **Model space-/vyport-export**: begränsad till 2000 × 2000 pixlar vid standard Normal-kvalitet (150 DPI), skalad proportionellt till det valda området; gränsen skalas också med Quality — Draft har en lägre gräns, Presentation och Max en högre (upp till 8000 × 8000 vid Max/600 DPI).
-- **Layout-export (pappersyta)**: dimensionerad direkt utifrån layoutens pappersmått vid vald DPI — t.ex. exporteras ett A4-ark (210 × 297 mm) vid Normal-kvalitet på cirka 1240 × 1754 px — och omfattas därmed inte av vyportens gräns på 2000 px.
+- **Export från modellrymden**: det valda områdets längre sida är 2000 pixlar vid standard Normal-kvalitet (150 DPI), och den andra sidan följer proportionerna. Detta skalas med Quality — 960 vid Draft, 4000 vid Presentation, 8000 vid Max.
+- **Layout-export (pappersyta)**: dimensionerad direkt utifrån layoutens pappersmått vid vald DPI — t.ex. exporteras ett A4-ark (210 × 297 mm) vid Normal-kvalitet på cirka 1240 × 1754 px — så pixelstorleken för modellrymden gäller inte.
 - Bakgrunden följer den valda utskrifts-**Style** — vit för Default och Monochrome, djupt preussiskt blått för Blueprint (se *Utskriftsstilar* ovan).
-- Lager markerade som **non-plotting** exkluderas från exporten.
+- Lager markerade som **non-plotting** exkluderas från exporten, utom för modellobjekt som syns genom en layouts visningsfönster.
 
 ## Tangentbordsreferens
 

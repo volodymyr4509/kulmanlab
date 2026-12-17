@@ -13,9 +13,9 @@ Kommandoen `VisningsvinduKopier` kopierer en viewport til en ny posisjon, og bev
 ## Kopiere en viewport
 
 1. Bytt til en papirlayout-fane.
-2. Klikk eventuelt en viewport for å forhåndsmarkere den.
-3. Skriv `VisningsvinduKopier` i terminalen eller klikk på **Viewport Copy**-knappen i verktøylinjen.
-4. Hvis ingen viewport ble forhåndsmarkert, **klikk viewporten** som skal kopieres.
+2. Klikk eventuelt på rammen til et visningsvindu for å forhåndsmarkere det.
+3. Skriv `VisningsvinduKopier` i terminalen eller klikk på knappen **Kopier visningsvindu** i visningsvindupanelet til venstre.
+4. Hvis ingen visningsvindu var forhåndsmarkert, **klikk på rammen til visningsvinduet** som skal kopieres.
 5. **Klikk basispunktet** — referansen for forskyvningen. Eller skriv `X,Y` og trykk **Enter** for en eksakt koordinat.
 6. **Klikk målet** — viewporten plasseres ved forskyvningen basis→mål. Eller bruk koordinatinntasting / vinkellås.
 

@@ -30,11 +30,12 @@ Listan **Stil** har tre rader: textstilar, ledarstilar och måttstilar. Bockar d
 - **Ett val gäller båda formaten.** Det du bockar ur utelämnas oavsett om du klickar på **Exportera JSON** eller **Exportera DXF**.
 - **Kryssrutan i en listas rubrik** bockar i eller ur hela listan.
 - **Antalen är en ögonblicksbild.** De tas när fönstret öppnas. Stäng och öppna igen för att förnya dem.
+- **Entity-listan gäller modellutrymmet.** Den räknar och filtrerar bara entiteter i modellutrymmet. Allt som ritats på en layout, eller inuti en blockdefinition, följer med i filen oavsett vad som är ikryssat.
 - **Ingenting raderas.** Urbockningen formar bara den exporterade filen; själva ritningen lämnas orörd.
 
 **Linear Dimensions** täcker linjära, riktade och fortsatta mått: en enda objekttyp skapad av tre olika kommandon. Radie, diameter och vinkel har var sin rad.
 
-För en skärfil bockar du ur Text, måttraderna, Leaders och Hatches, så ger **Exportera DXF** enbart skärgeometri — se [att förbereda en DXF för laserskärning](/sv/blog/prepare-dxf-for-laser-cutting/).
+För en skärfil bockar du ur Text, måttraderna, Leaders och Hatches, så lämnar **Exportera DXF** bara skärgeometri i modellutrymmet — se [att förbereda en DXF för laserskärning](/sv/blog/prepare-dxf-for-laser-cutting/).
 
 ## Välja ett format
 
@@ -59,6 +60,7 @@ Varje entitetstyp ingår:
 - Leaders (multiledare)
 - Hatches, inklusive deras mönster, skala, vinkel och ursprung
 - Layers och Linetypes
+- Layouter med sina visningsfönster samt text-, ledarlinje- och måttstilar
 - Solider och blockreferenser, med de block de ritar
 
 ### DXF-export

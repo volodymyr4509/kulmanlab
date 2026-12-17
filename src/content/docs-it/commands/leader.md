@@ -97,4 +97,4 @@ Vedi [Editor di Testo — rich mode](../../interface/text-editor/#rich-mode) per
 
 ## Compatibilità DXF
 
-KulmanLab legge e scrive entità `MLEADER` e i relativi record `MLEADERSTYLE` con nome. Punta, bracci, geometria dell’approdo, testo, aggancio, rotazione, cornice e stile associato sono conservati dove DXF li supporta.
+KulmanLab legge e scrive entità `MULTILEADER` e record `MLEADERSTYLE` con nome. Punta, bracci, geometria dell’approdo, testo e formattazione, aggancio, rotazione e cornice sono conservati dove DXF li supporta. Una direttrice non è collegata a uno stile con nome: le direttrici esportate fanno riferimento a `Standard`.

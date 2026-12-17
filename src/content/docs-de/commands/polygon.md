@@ -8,11 +8,11 @@ order: 10
 
 # Polygon
 
-Der Befehl `polygon` zeichnet ein regelmäßiges Vieleck — alle Seiten und Winkel sind gleich — mit 3 bis 1024 Seiten. Geben Sie `polygon` im Terminal ein. Das Ergebnis ist eine **geschlossene `LWPOLYLINE`**, die sich nach dem Platzieren wie jede andere [Polyline](../polyline/) verhält; alle Polylinien-Bearbeitungen gelten.
+Der Befehl `polygon` zeichnet ein regelmäßiges Vieleck — alle Seiten und Winkel sind gleich — mit 3 bis 1024 Seiten. Geben Sie `polygon` im Terminal ein oder klicken Sie im Formen-Panel auf **Polygon**. Das Ergebnis ist eine **geschlossene `LWPOLYLINE`**, die sich nach dem Platzieren wie jede andere [Polyline](../polyline/) verhält; alle Polylinien-Bearbeitungen gelten.
 
 ## Ein Polygon zeichnen
 
-1. Geben Sie `polygon` im Terminal ein und tragen Sie die **Anzahl der Seiten** ein — eine ganze Zahl von 3 bis 1024 — und drücken Sie **Enter** oder **Space**. Die Abfrage ist mit der zuletzt verwendeten Anzahl vorbelegt (beim ersten Mal 4); beginnen Sie zu tippen, um sie zu ersetzen. Alles andere wird abgelehnt und bleibt zur Korrektur in der Abfrage.
+1. Starten Sie `polygon` und tragen Sie die **Anzahl der Seiten** ein — eine ganze Zahl von 3 bis 1024 — und drücken Sie **Enter** oder **Space**. Die Abfrage ist mit der zuletzt verwendeten Anzahl vorbelegt (beim ersten Mal 4); beginnen Sie zu tippen, um sie zu ersetzen. Alles andere wird abgelehnt und bleibt zur Korrektur in der Abfrage.
 2. **Klicken Sie auf den Mittelpunkt**, oder geben Sie `X,Y` ein und drücken Sie **Enter** für eine exakte Koordinate. Drücken Sie zuerst `S`, um stattdessen von einer Kante auszugehen (siehe unten).
 3. **Klicken Sie auf den Radius** — das Polygon wird live vorgeschaut — oder geben Sie den Radius ein und drücken Sie **Enter** oder **Space**.
 4. Das Polygon wird platziert und der Befehl beendet.

@@ -40,7 +40,7 @@ Arahan mengunjurkan kedudukan kursor ke atas entiti yang dituding dan mencari se
 | Line | Sehingga dua entiti Line yang lebih pendek |
 | Arc | Sehingga dua entiti Arc yang lebih pendek |
 | Circle | Satu entiti [Arc](../arc/) — bentuk tertutup bulatan hilang, jadi bahagian yang tinggal disimpan sebagai lengkok |
-| Ellipse | Satu entiti Ellipse dengan sudut permulaan dan penghujung — bahagian yang tinggal kekal sebagai Ellipse, kini separa |
+| Ellipse | Elips penuh meninggalkan satu entiti Ellipse dengan sudut permulaan dan penghujung — masih Ellipse, kini separa; lengkok elips meninggalkan sehingga dua |
 | Polyline (terbuka) | Sehingga dua entiti Polyline yang lebih pendek |
 | Polyline (tertutup) / Rectangle | Satu entiti Polyline terbuka — bentuk tertutup hilang, jadi bahagian yang tinggal disimpan terbuka |
 | Spline | Sehingga dua objek Spline yang lebih pendek — setiap kepingan ialah lengkung yang sama pada bahagian yang lebih kecil, disimpan dengan bucu kawalan (titik muat bagi spline Fit dibuang); spline tertutup meninggalkan satu kepingan terbuka |
@@ -65,7 +65,7 @@ Arahan mengunjurkan kedudukan kursor ke atas entiti yang dituding dan mencari se
 | Spline | Ya — spline tertutup memerlukan 2 atau lebih titik persilangan; spline juga dipotong di tempat ia bersilang dengan dirinya sendiri |
 | Text, Dimension, Leader | Tidak |
 
-Objek yang digunakan sebagai **sempadan pemotongan** boleh jadi Line, Arc, Circle, Ellipse, Polyline atau Spline. Objek Text, Dimension dan Leader tidak pernah mendaftarkan persilangan, jadi ia juga tidak boleh menjadi sempadan.
+Objek yang digunakan sebagai **sempadan pemotongan** boleh jadi Line, Arc, Circle, Ellipse, Polyline atau Spline, termasuk yang dilukis di dalam rujukan blok. Objek Text, Dimension, Leader, Hatch dan Point tidak pernah mendaftarkan persilangan, jadi ia tidak boleh menjadi sempadan, begitu juga objek yang disembunyikan atau berada pada lapisan beku.
 
 **Segmen lengkok** Polyline (dilukis dengan suis Arc, atau diimport) dipotong sama seperti segmen lurusnya — tuding kursor ke atas bahagian lengkok antara dua persilangan dan klik. Tepi yang dipotong mengekalkan kelengkungannya; hanya panjangnya berubah.
 
@@ -73,7 +73,7 @@ Objek yang digunakan sebagai **sempadan pemotongan** boleh jadi Line, Arc, Circl
 
 | | Trim | Extend |
 |---|------|--------|
-| Fungsinya | Membuang segmen entiti | Meregangkan titik akhir garis ke sempadan |
+| Fungsinya | Membuang segmen entiti | Meregangkan titik akhir ke sempadan |
 | Pencetus | Tuding ke segmen yang ingin dipotong | Tuding berhampiran titik akhir untuk dipanjangkan |
-| Hasil | Entiti berpecah atau memendek | Titik akhir garis bergerak ke sempadan |
+| Hasil | Entiti berpecah atau memendek | Titik akhir bergerak ke sempadan |
 | Entiti yang disokong | Line, Arc, Circle, Ellipse, Polyline, Spline | Line, Arc, Ellipse, Polyline |

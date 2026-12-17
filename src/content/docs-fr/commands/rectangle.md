@@ -44,7 +44,7 @@ Au lieu de cliquer un second coin, appuyez sur `D` juste après le premier coin 
 3. **Déplacez le curseur** autour du premier coin — le rectangle s'affiche en direct dans celui des quatre quadrants (haut-gauche, haut-droite, bas-gauche, bas-droite) où se trouve le curseur.
 4. **Cliquez** pour le placer dans cette direction.
 
-Appuyez à nouveau sur `D` à l'étape de choix de direction pour ressaisir la largeur et la hauteur, pré-remplies avec ce que vous venez de taper.
+Appuyez sur `D` à l'étape de choix de direction pour désactiver la saisie des dimensions et revenir à la désignation du coin opposé ; appuyez de nouveau sur `D` pour ressaisir la largeur et la hauteur, préremplies avec ce que vous venez de taper.
 
 La largeur et la hauteur sont mémorisées depuis le dernier rectangle dimensionné : à chaque invite, la valeur précédente apparaît pré-remplie et prête à être confirmée avec **Entrée**, ou vous pouvez simplement commencer à taper pour la remplacer par un nouveau nombre.
 
@@ -54,8 +54,8 @@ La largeur et la hauteur sont mémorisées depuis le dernier rectangle dimension
 |--------|--------|
 | `0`–`9`, `.`, `-` | Démarrer la saisie de coordonnée X, ou (en mode Saisie des dimensions) le champ largeur/hauteur |
 | `,` | Verrouiller X et passer à la saisie Y |
-| `D` | Après le premier coin, passer à la Saisie des dimensions ; à l'étape de direction, ressaisir largeur/hauteur |
-| `Entrée` | Confirmer la coordonnée, la largeur ou la hauteur saisie |
+| `D` | Après le premier coin, activer la saisie des dimensions ; appuyez de nouveau pour la désactiver |
+| `Entrée` / `Espace` | Confirmer la coordonnée, la largeur ou la hauteur saisie |
 | `Échap` | Annuler |
 
 Les côtés sont toujours horizontaux et verticaux — il n'y a pas de verrouillage d'angle pour la commande rectangle.
@@ -69,7 +69,7 @@ Un rectangle sélectionné affiche des poignées à chaque sommet et au milieu d
 | **Coin** | Chacun des 4 sommets | Faites glisser pour déplacer ce sommet ; les deux côtés adjacents s'étirent pour suivre — le coin opposé reste fixe |
 | **Milieu de côté** | Centre de chacun des 4 côtés | Faites glisser pour translater les deux extrémités de ce côté ensemble, en conservant la longueur et l'angle du côté |
 
-Faire glisser une poignée de coin transforme le rectangle en un quadrilatère non rectangulaire. Si vous avez seulement besoin d'un rectangle de taille différente, faites glisser un coin en conservant les côtés globalement orthogonaux, ou supprimez-le et tracez-en un nouveau.
+Faire glisser une poignée de coin transforme le rectangle en un quadrilatère non rectangulaire. Pour redimensionner un rectangle en le gardant rectangulaire, faites glisser le milieu d'un côté droit vers l'extérieur, ou utilisez [Étirer](../stretch/).
 
 ## Sélectionner des rectangles
 
@@ -94,6 +94,9 @@ Toutes les commandes d'édition de polyligne s'appliquent. Un rectangle est une 
 | [Scale](../scale/) | Met à l'échelle les quatre sommets uniformément depuis le point de base |
 | [Offset](../offset/) | Crée un rectangle parallèle (intérieur ou extérieur) à une distance fixe |
 | [Trim](../trim/) | Supprime une portion entre deux intersections, laissant une polyligne ouverte |
+| [Raccord](../fillet/) | Arrondit un coin par un arc tangent |
+| [Chanfrein](../chamfer/) | Biseaute un coin |
+| [Décomposer](../explode/) | Sépare le rectangle en quatre lignes distinctes |
 | [Delete](../delete/) | Supprime le rectangle du dessin |
 
 ## Propriétés
@@ -108,14 +111,13 @@ Quand un rectangle est sélectionné, le panneau des propriétés affiche les m�
 | Layer | `0` | Attribution de calque |
 | Linetype | ByLayer | Motif de type de ligne nommé |
 | Linetype Scale | 1 | Facteur d'échelle sur le motif de type de ligne |
-| Thickness | 0 | Épaisseur d'extrusion |
+| Épaisseur de ligne | ByLayer | Épaisseur du trait à l'écran et à l'impression |
 
 **Géométrie**
 
 | Propriété | Signification |
 |-----------|---------------|
-| Closed | Toujours `true` pour un rectangle |
-| Vertex Count | Toujours `4` pour un rectangle non modifié |
+| Closed | `true` pour un rectangle nouvellement tracé |
 | Vertices | Coordonnées des quatre coins |
 
 ## Rectangle vs Polyline vs Line
@@ -130,6 +132,6 @@ Quand un rectangle est sélectionné, le panneau des propriétés affiche les m�
 
 ## DXF — entité LWPOLYLINE
 
-Les rectangles sont enregistrés comme entités `LWPOLYLINE` fermées à quatre sommets. Toutes les propriétés — coordonnées des sommets, couleur, calque, type de ligne, échelle de type de ligne et épaisseur — font l'aller-retour sans perte.
+Les rectangles sont enregistrés comme entités `LWPOLYLINE` fermées à quatre sommets. Toutes les propriétés — coordonnées des sommets, couleur, calque, type de ligne, échelle de type de ligne et épaisseur de ligne —  font l'aller-retour sans perte.
 
 Il n'existe pas de type `RECTANGLE` dédié en DXF. Quand un fichier est rouvert, la forme apparaît comme une polyligne fermée à quatre sommets plutôt que comme un rectangle. Tout visualiseur ou éditeur DXF qui supporte `LWPOLYLINE` (LibreCAD, FreeCAD, etc.) l'affichera correctement.

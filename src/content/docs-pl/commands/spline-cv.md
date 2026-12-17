@@ -12,7 +12,7 @@ Polecenie `SplajnWierzchołki` rysuje **sześcienny B-splajn** przez umieszczani
 
 ## Rysowanie splajnu przez wierzchołki kontrolne
 
-1. Wpisz `SplajnWierzchołki` w terminalu lub kliknij przycisk **Splajn CV** na pasku narzędzi.
+1. Wpisz `SplajnWierzchołki` w terminalu lub kliknij przycisk **Splajn z wierzchołków** na pasku narzędzi.
 2. **Kliknij, aby umieścić wierzchołki kontrolne** — każde kliknięcie dodaje wierzchołek. Lub wpisz `X,Y` i naciśnij **Enter** dla dokładnej współrzędnej.
 3. Naciśnij **Enter** lub **Spację**, aby zakończyć (wymagane co najmniej 2 wierzchołki).
 
@@ -40,9 +40,9 @@ Zamiast klikać, wpisz dokładną pozycję dla dowolnego wierzchołka kontrolneg
 | Klawisz | Akcja |
 |---------|-------|
 | `0`–`9`, `.`, `-` | Rozpocznij wprowadzanie współrzędnej X |
-| `,` | Zablokuj X i przejdź do wprowadzania Y |
+| `,` lub `Spacja` | Zablokuj X i przejdź do wprowadzania Y |
 | `Backspace` | Usuń ostatnio wpisany znak |
-| `Enter` / `Spacja` | Potwierdź wpisaną współrzędną (tylko Enter) lub zakończ splajn jeśli nie ma aktywnego wejścia i istnieje ≥ 2 wierzchołki |
+| `Enter` / `Spacja` | Potwierdź wpisaną współrzędną lub zakończ splajn jeśli nie ma aktywnego wejścia i istnieje ≥ 2 wierzchołki |
 | `Escape` | Odrzuć wszystkie wierzchołki i wyjdź |
 
 ## Edycja uchwytów — przekształcanie przez wierzchołki kontrolne
@@ -88,13 +88,13 @@ Splajny obsługują **Trim** i **Offset**, ale nie **Extend**.
 | Warstwa | `0` | Przypisanie warstwy |
 | Typ linii | ByLayer | Wzór nazwanego typu linii |
 | Skala typu linii | 1 | Współczynnik skali wzoru typu linii |
-| Grubość | 0 | Grubość wyciągnięcia |
+| Grubość linii | ByLayer | Szerokość kreski na ekranie i na wydruku |
 
 **Geometria**
 
 | Właściwość | Znaczenie |
 |------------|-----------|
-| Stopień | Stopień wielomianu — zawsze 3 (sześcienny) |
+| Stopień | Stopień wielomianu — 3 (sześcienny) dla splajnu narysowanego tym poleceniem; importowany splajn zachowuje własny |
 | Wierzchołki kontrolne | Współrzędne wszystkich CV |
 | Punkty dopasowania | Puste dla splajnów CV; wypełnione tylko dla splajnów przez punkty dopasowania |
 
@@ -109,4 +109,4 @@ Splajny obsługują **Trim** i **Offset**, ale nie **Extend**.
 
 ## DXF — element SPLINE (forma wierzchołków kontrolnych)
 
-Splajny CV zapisywane są jako elementy `SPLINE` w pliku DXF, przechowując stopień, wektor węzłów i wszystkie współrzędne wierzchołków kontrolnych. Wszystkie właściwości — kolor, warstwa, typ linii, skala typu linii i grubość — zachowywane są bez utraty danych. Flaga `splineFlag` jest ustawiona na `9` (splajn CV), więc forma jest zachowywana po ponownym załadowaniu. Każda aplikacja DXF obsługująca elementy `SPLINE` z danymi CV odczytuje je poprawnie.
+Splajny CV zapisywane są jako elementy `SPLINE` w pliku DXF, przechowując stopień, wektor węzłów i wszystkie współrzędne wierzchołków kontrolnych. Wszystkie właściwości — kolor, warstwa, typ linii, skala typu linii i grubość linii — zachowywane są bez utraty danych. Forma jest zachowywana po ponownym załadowaniu, ponieważ splajn CV nie ma punktów dopasowania. Każda aplikacja DXF obsługująca elementy `SPLINE` z danymi CV odczytuje je poprawnie.

@@ -77,7 +77,7 @@ Nové kopie se přidají do výkresu a příkaz se ukončí — původní výbě
 | | Array Grid | Copy |
 |---|-----------|------|
 | Výběr bodů | Žádný — řádky, sloupce a rozteče se píšou | Základní bod a cíl se klikají (nebo píšou) |
-| Vytvořené kopie | Řádky × sloupce − 1 | Přesně 1 na jednu operaci kopírování |
+| Vytvořené kopie | Řádky × sloupce − 1 | Jedna sada na každý zvolený cíl |
 | Rozvržení | Pravidelná obdélníková mřížka | Kdekoli, s libovolným odsazením |
 | Nejvhodnější pro | Opakování jednotky v pravidelném vzoru (otvory, dlaždice, spojovací prvky) | Jediný duplikát na libovolném místě |
 

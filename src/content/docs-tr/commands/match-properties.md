@@ -21,7 +21,7 @@ Kontur panelindeki **Match Properties** araç çubuğu düğmesine (boya rulosu 
 1. Hiçbir şey önceden seçilmemişken `ÖzellikleriEşleştir` yazın veya araç çubuğu düğmesine tıklayın.
 2. **Kaynak nesneyi tıklayın** — özelliklerini kopyalamak istediğiniz nesne.
 3. Kaynak özelliklerini uygulamak için **her hedef nesneyi tıklayın**. Nesneleri teker teker tıklayabilirsiniz.
-4. Aynı anda bir gruba uygulamak için hedeflerin üzerine **seçim çerçevesi sürükleyin**.
+4. Bir gruba tek seferde uygulamak için hedeflerin çevresinde **bir seçim kutusunun iki köşesine tıklayın**.
 5. Bitirmek için **Enter** veya **Escape** tuşuna basın.
 
 **Kaynağı önceden seç, sonra etkinleştir:**
@@ -39,7 +39,7 @@ Neyin kopyalanacağı, kaynak ile hedefin ortak yönlerine bağlıdır:
 | **Renk**, **Katman** | Herhangi iki nesne |
 | **Çizgi kalınlığı**, **Çizgi türü**, **Çizgi türü ölçeği** | Şunlardan herhangi ikisi: çizgiler, çoklu çizgiler, daireler, yaylar, elipsler, spline'lar, ölçüler, kılavuzlar — aynı türde olmaları gerekmez |
 
-Kaynak ve hedef aynı nesne türündeyse (örneğin her ikisi de ölçü), türe özgü ek özellikler de kopyalanır — örneğin metin yüksekliği, ok boyutu, uzatma çizgisi ayarları.
+Kaynak ve hedef aynı türdeyse (örneğin ikisi de ölçü), türe özgü özellikler de kopyalanır — metin yüksekliği, ok boyutu, uzatma çizgisi ayarları ve benzerleri ya da bir taramanın deseni, ölçeği ve açısı.
 
 Geometri (koordinatlar, yarıçap, uzunluk vb.) hiçbir zaman etkilenmez.
 
@@ -47,7 +47,7 @@ Geometri (koordinatlar, yarıçap, uzunluk vb.) hiçbir zaman etkilenmez.
 
 | Tuş | İşlem |
 |-----|--------|
-| `Enter` / `Boşluk` | Alan seçimini onaylar veya komutu bitirir |
+| `Enter` / `Boşluk` | Komutu bitirir (kaynak seçildikten sonra) |
 | `Escape` | Uygulamayı bitirir (kaynak ayarlanmışsa) veya iptal eder |
 
 ## Davranış Ayrıntıları

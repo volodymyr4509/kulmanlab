@@ -16,7 +16,7 @@ Napsauta työkalupalkin **Help**-painiketta tai kirjoita `Ohje` terminaaliin. Su
 
 ## Mitä ikkunassa on
 
-- **Yhteystiedot** — kutsu lähettää ideoita ja virheraportteja, sähköpostiosoite ja **Kopioi sähköposti** -painike.
+- **Yhteystiedot** — kutsu lähettää ideoita ja virheraportteja, ja sähköpostiosoite; kopioi osoite napsauttamalla sitä.
 - **Tiedot** — mitä raportti tarvitsee: version rakennusnumero, selain ja sen täysi versio, jos se sen kertoo, järjestelmä, näytön ja ikkunan koko, kielet, käytetty tallennustila, piirustuksen koko ja käytössä olevat kohdistusasetukset.
 - **Kopioi tiedot** — kopioi nämä tiedot englanninkielisillä nimillä sovelluksen kielestä riippumatta, valmiina liitettäväksi viestiin.
 

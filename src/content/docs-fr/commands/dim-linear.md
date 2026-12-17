@@ -8,7 +8,7 @@ order: 4
 
 # Dimension Linear
 
-La commande `dimlinear` place une cote horizontale ou verticale entre deux origines de lignes d'extension. La ligne de cote est toujours parfaitement horizontale ou parfaitement verticale — elle ne peut pas être placée à un angle arbitraire. Utilisez [Dimension Aligned](../dim-aligned/) quand vous avez besoin d'une cote parallèle à une ligne diagonale.
+La commande `CoteLinéaire` (alias `dli`) place une cote horizontale ou verticale entre deux origines de lignes d'extension. La ligne de cote est toujours parfaitement horizontale ou parfaitement verticale — elle ne peut pas être placée à un angle arbitraire. Utilisez [Dimension Aligned](../dim-aligned/) quand vous avez besoin d'une cote parallèle à une ligne diagonale.
 
 ## Anatomie d'une cote linéaire
 
@@ -25,7 +25,7 @@ La commande `dimlinear` place une cote horizontale ou verticale entre deux origi
 
 ## Placer une cote linéaire
 
-1. Tapez `dimlinear` dans le terminal ou cliquez sur **Dimension Linear** dans la barre d'outils.
+1. Tapez `CoteLinéaire` (ou `dli`) dans le terminal ou cliquez sur **Dimension Linear** dans la barre d'outils.
 2. **Cliquez sur l'origine de la première ligne d'extension** (p1), ou tapez `X,Y` et appuyez sur **Entrée** pour une coordonnée exacte.
 3. **Cliquez sur l'origine de la deuxième ligne d'extension** (p2). La saisie de coordonnées fonctionne aussi ici.
 4. **Déplacez le curseur** pour positionner la ligne de cote. L'orientation est détectée automatiquement selon la position du curseur.

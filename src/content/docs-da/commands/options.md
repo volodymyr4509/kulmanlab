@@ -15,7 +15,7 @@ Kommandoen `Indstillinger` åbner et lille vindue med appens egne præferencer. 
 | Række | Hvad den gør |
 |---|---|
 | **Tema** | Mørkt eller Lyst, valgt fra en liste. |
-| **Accentfarve** | Farven på markeringer, aktive knapper og fremhævninger. Prøven viser den nuværende; **Vælg farve…** åbner en vælger med ti foreslåede accenter, der kan læses på begge temaer, eller vælg en hvilken som helst farve. |
+| **Accentfarve** | Farven på markeringer, aktive knapper og fremhævninger. Prøven viser den nuværende; **Vælg farve…** åbner en vælger med ni foreslåede accenter, der kan læses på begge temaer, eller vælg en hvilken som helst farve. Standarden er stålblå; en farve, du allerede har valgt, bevares. |
 | **Sprog** | Grænsefladens sprog, hvert vist under sit eget navn. |
 | **Enheder** | Den enhed, en DXF-eksport siger, at tegningen er i: millimeter, centimeter, meter, tommer, fod eller uden enhed. [Export Manager](../export-manager/) starter fra den, hver gang den åbner. |
 

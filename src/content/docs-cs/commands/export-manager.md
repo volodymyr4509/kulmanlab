@@ -30,11 +30,12 @@ Seznam **Styl** má tři řádky: styly textu, styly odkazů a kótovací styly.
 - **Jeden výběr platí pro oba formáty.** Co odškrtnete, se vynechá, ať kliknete na **Exportovat JSON** nebo **Exportovat DXF**.
 - **Políčko v záhlaví seznamu** zaškrtne nebo odškrtne celý seznam.
 - **Počty jsou momentka.** Zjišťují se při otevření okna. Zavřete a znovu otevřete pro jejich obnovení.
+- **Seznam Entity se týká modelového prostoru.** Počítá a filtruje jen objekty modelového prostoru. Cokoli nakreslené na rozvržení nebo uvnitř definice bloku se do souboru dostane bez ohledu na zaškrtnutí.
 - **Nic se nemaže.** Odškrtnutí formuje pouze exportovaný soubor — samotný výkres zůstává nedotčen.
 
 **Linear Dimensions** zahrnují lineární, zarovnané a navazující kóty: jde o jeden typ objektu vytvářený třemi různými příkazy. Kóty poloměru, průměru a úhlu mají každá svůj vlastní řádek.
 
-Díky tomu je příprava řezného souboru snadná. Odškrtněte Text, řádky kót, Leaders a Hatches a **Exportovat DXF** vám dá řezanou geometrii a nic jiného — viz [příprava DXF pro laserové řezání](/cs/blog/prepare-dxf-for-laser-cutting/).
+Díky tomu je příprava řezného souboru snadná. Odškrtněte Text, řádky kót, Leaders a Hatches a **Exportovat DXF** ponechá v modelovém prostoru jen řezanou geometrii — viz [příprava DXF pro laserové řezání](/cs/blog/prepare-dxf-for-laser-cutting/).
 
 ## Výběr formátu
 
@@ -59,6 +60,7 @@ Zahrnuty jsou všechny typy objektů:
 - Leaders (vícenásobné odkazové čáry)
 - Hatches včetně vzoru, měřítka, úhlu a počátku
 - Hladiny a typy čar
+- Rozvržení s jejich výřezy a styly textu, odkazů a kót
 - Výplně SOLID a reference bloků včetně bloků, které kreslí
 
 ### Export DXF

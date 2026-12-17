@@ -34,7 +34,7 @@ Il comando `Scala` ridimensiona le entità selezionate uniformemente attorno a u
 
 ## Digitare il fattore di scala
 
-Dopo che il punto base è posizionato il terminale mostra `Immettere il fattore di scala` e attende l'input da tastiera:
+Dopo che il punto base è posizionato il terminale mostra `Immettere il fattore di scala o [Copia=disattivato]:` e attende l'input da tastiera:
 
 | Tasto | Azione |
 |-------|--------|

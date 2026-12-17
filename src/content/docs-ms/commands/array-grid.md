@@ -77,7 +77,7 @@ Salinan baharu ditambah ke lukisan dan arahan keluar — pemilihan asal dikosong
 | | Array Grid | Copy |
 |---|-----------|------|
 | Pemilihan titik | Tiada — baris, lajur, dan jarak ditaip | Titik asas dan destinasi diklik (atau ditaip) |
-| Salinan dicipta | Baris × Lajur − 1 | Tepat 1 setiap operasi salin |
+| Salinan dicipta | Baris × Lajur − 1 | Satu set bagi setiap destinasi yang dipilih |
 | Susun atur | Grid segi empat tepat teratur | Di mana-mana, pada sebarang offset |
 | Terbaik untuk | Mengulang satu unit dalam corak teratur (lubang, jubin, alat pengikat) | Satu duplikat tunggal pada kedudukan sembarangan |
 

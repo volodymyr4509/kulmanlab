@@ -87,11 +87,11 @@ En markerad polyline visar två typer av grepp:
 | Grepp | Position | Vad det gör |
 |------|----------|--------------|
 | **Vertex** | Vid varje placerad punkt | Dra för att omplacera den vertexen; alla anslutna segment sträcks för att följa med |
-| **Segmentmittpunkt** | Mitten av varje segment | Dra för att förflytta **båda** slutpunkterna på det segmentet tillsammans, samtidigt som segmentets längd och vinkel behålls |
+| **Segmentmittpunkt** | Mitten av varje segment | På ett rakt segment, dra för att förflytta **båda** slutpunkterna tillsammans, med segmentets längd och vinkel bevarade; på ett bågsegment, dra för att böja det |
 
-Segmentmittpunktsgreppet är unikt för polylinjer — det låter dig glida ett enskilt segment i sidled utan att ändra dess längd. På en [Line](../line/) aktiverar mittpunktsgreppet istället Move-kommandot för hela entiteten.
+Segmentmittpunktsgreppet låter dig glida ett enskilt rakt segment i sidled utan att ändra dess längd. På en [Line](../line/) aktiverar mittpunktsgreppet istället Move-kommandot för hela entiteten.
 
-Ett **bågsegment** har grepp på samma sätt som ett rakt — att dra endera ändvertexen eller segmentmittpunktsgreppet omformar bågen, med dess bulge (mittpunktsvinkel) konstant och anpassad genom den nya positionen, samma beteende som greppen på en [Arc](../arc/)-entitet.
+På ett **bågsegment** omformar en dragning av endera ändvertexen bågen, med dess bulge (mittpunktsvinkel) konstant och anpassad genom den nya positionen. En dragning av mittpunktsgreppet böjer bågen: båda ändvertexerna ligger kvar och bågen går genom den dragna punkten.
 
 Det finns inget enda "flytta hela polylinjen"-grepp. Använd [Move](../move/)-kommandot för att flytta hela banan.
 
@@ -100,7 +100,7 @@ Det finns inget enda "flytta hela polylinjen"-grepp. Använd [Move](../move/)-ko
 | Metod | Beteende |
 |--------|-----------|
 | **Klicka** | Markerar polylinjen om klicket hamnar inom träffavståndet för något segment |
-| **Dra åt höger** (strikt) | Alla vertexer måste hamna innanför rutan |
+| **Dra åt höger** (strikt) | Hela banan, bågar inräknade, måste hamna innanför rutan |
 | **Dra åt vänster** (korsande) | Varje segment som korsar rutans gräns markerar hela polylinjen |
 
 Eftersom en polyline är en enda entitet markerar en korsande markering som berör något segment alla segment.
@@ -138,14 +138,13 @@ När en polyline är markerad visar egenskapspanelen:
 | Layer | `0` | Lagertilldelning |
 | Linetype | ByLayer | Namngivet linjetypsmönster |
 | Linetype Scale | 1 | Skalfaktor på linjetypsmönstret |
-| Thickness | 0 | Extruderingstjocklek |
+| Linjetjocklek | ByLayer | Streckets bredd på skärmen och i utskrift |
 
 **Geometri**
 
 | Egenskap | Betydelse |
 |----------|---------|
 | Closed | Om den sista vertexen ansluter tillbaka till den första |
-| Vertex Count | Totalt antal vertexer |
 | Vertices | Koordinatlista för alla vertexer |
 
 ## Polyline vs Line — vilken ska du använda
@@ -161,7 +160,7 @@ När en polyline är markerad visar egenskapspanelen:
 
 ## DXF — LWPOLYLINE-entitet
 
-Polylinjer sparas som `LWPOLYLINE`-entiteter i DXF-filen. Alla egenskaper — vertexkoordinater, close-flagga, färg, lager, linjetyp, linjetypsskala och tjocklek — genomgår en tur-och-retur utan förlust. Rektanglar ritade med [Rectangle](../rectangle/)-kommandot sparas också som `LWPOLYLINE` (sluten, fyra vertexer) och går inte att skilja åt på DXF-nivå.
+Polylinjer sparas som `LWPOLYLINE`-entiteter i DXF-filen. Alla egenskaper — vertexkoordinater, close-flagga, färg, lager, linjetyp, linjetypsskala och linjetjocklek — genomgår en tur-och-retur utan förlust. Rektanglar ritade med [Rectangle](../rectangle/)-kommandot sparas också som `LWPOLYLINE` (sluten, fyra vertexer) och går inte att skilja åt på DXF-nivå.
 
 Varje vertex bär också en **bulge** (DXF-gruppkod 42) — 0 för ett rakt segment till nästa vertex, eller det teckenbehäftade värdet tangens av en fjärdedel av vinkeln för ett böjt (positivt går moturs, negativt medurs). Bulge-värden bevaras förlustfritt, så en polylinje med bågsegment importerad från ett annat CAD-programs DXF renderas, markeras, grippredigeras, klipps, förlängs och skrafferas precis som en som ritats här med Båge-alternativet.
 

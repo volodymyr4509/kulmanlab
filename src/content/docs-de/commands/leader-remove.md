@@ -12,8 +12,8 @@ Der Befehl `FührungsarmEntfernen` entfernt einen Pfeilspitzen-Arm von einer vor
 
 ## Einen Arm entfernen
 
-1. Geben Sie `FührungsarmEntfernen` im Terminal ein.
-2. **Klicken Sie auf eine Mehrfachführungslinie** mit zwei oder mehr Armen. Hat die angeklickte Führungslinie nur einen Arm, zeigt das Terminal eine Fehlermeldung an und wartet auf eine gültige Auswahl.
+1. Geben Sie `FührungsarmEntfernen` im Terminal ein oder klicken Sie auf die Schaltfläche **Führungsarm entfernen**.
+2. **Klicken Sie auf eine Mehrfachführungslinie** mit zwei oder mehr Armen (entfällt, wenn bereits genau eine solche Führungslinie ausgewählt ist). Hat die angeklickte Führungslinie nur einen Arm, zeigt das Terminal eine Fehlermeldung an und wartet auf eine gültige Auswahl.
 3. **Bewegen Sie den Cursor in die Nähe des Arms**, den Sie entfernen möchten — der nächstgelegene Arm wird mit einer Markierung hervorgehoben.
 4. **Klicken**, um diesen Arm zu entfernen.
 
@@ -30,7 +30,7 @@ Der Arm wird entfernt und der Befehl bleibt bei derselben Führungslinie, sodass
 
 ## Wie der nächstgelegene Arm bestimmt wird
 
-Der Befehl misst den senkrechten Abstand vom Cursor zu den Liniensegmenten jedes Arms (einschließlich des Segments vom letzten Armpunkt zum Knickpunkt). Der Arm mit dem kleinsten Abstand wird hervorgehoben und beim Klicken entfernt.
+Der Befehl misst den Abstand vom Cursor zu jedem Arm — der geraden Strecke von seiner Spitze zum Knickpunkt. Der Arm mit dem kleinsten Abstand wird an seiner Spitze markiert und beim Klicken entfernt.
 
 ## Tastaturkürzel
 

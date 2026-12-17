@@ -15,7 +15,7 @@ Lệnh `options` mở một cửa sổ nhỏ chứa các tùy chọn riêng củ
 | Hàng | Tác dụng |
 |---|---|
 | **Giao diện** | Tối hoặc Sáng, chọn từ một danh sách. |
-| **Màu nhấn** | Màu của vùng chọn, các nút đang hoạt động và phần được làm nổi bật. Ô mẫu hiện màu hiện tại; **Chọn màu…** mở bộ chọn với mười màu nhấn gợi ý đọc rõ trên cả hai giao diện, hoặc chọn bất kỳ màu nào bạn thích. |
+| **Màu nhấn** | Màu của vùng chọn, các nút đang hoạt động và phần được làm nổi bật. Ô mẫu hiện màu hiện tại; **Chọn màu…** mở bộ chọn với chín màu nhấn gợi ý đọc rõ trên cả hai giao diện, hoặc chọn bất kỳ màu nào bạn thích. Màu mặc định là xanh thép; màu bạn đã chọn trước đó được giữ nguyên. |
 | **Ngôn ngữ** | Ngôn ngữ của giao diện, mỗi ngôn ngữ hiện bằng tên riêng của nó. |
 | **Đơn vị** | Đơn vị mà bản xuất DXF khai báo cho bản vẽ: milimét, xentimét, mét, inch, feet hoặc không đơn vị. [Export Manager](../export-manager/) bắt đầu từ đây mỗi lần mở. |
 

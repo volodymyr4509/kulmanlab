@@ -23,12 +23,12 @@ Her çağrı, kayıtlı bir işlemi tersine çevirir. Daha geri gitmek için tek
 | Ayrıntı | Değer |
 |--------|-------|
 | Dosya başına adım | En fazla **20** |
-| Depolama | Tarayıcı (IndexedDB / localStorage), dosya adı başına |
+| Depolama | Tarayıcı (IndexedDB), dosya adı başına |
 | Sayfa yeniden yüklemesini atlatır | Evet — dosyayı yeniden açtığınızda geçmiş geri yüklenir |
 | Geri alındıktan sonra yeni işlem | Mevcut konumun ilerisindeki tüm redo girişlerini temizler |
 | Dolu olduğunda en eski giriş | En yeni değişikliğe yer açmak için bırakılır |
 
-Her nesne mutasyonu kaydedilir: yeni nesne çizme, nesne silme, uç noktaları tutamaçla düzenleme, Move, Rotate, Scale, Mirror, Trim, Extend ve Offset uygulama geçmiş girişleri oluşturur.
+Her nesne değişikliği kaydedilir: yeni nesne çizmek, silmek, uçları tutamaçla düzenlemek, Move, Rotate, Scale, Mirror, Trim, Extend ve Offset uygulamak geçmiş girdisi oluşturur. Yerleşim ve görünüm penceresi değişiklikleri de kaydedilir; katman, çizgi türü ve stil değişiklikleri kaydedilmez.
 
 ## Undo - Redo Karşılaştırması
 

@@ -66,6 +66,7 @@ Kurudi karibu na nukta ya msingi kunazima ufungaji.
 
 | Kitufe | Kitendo |
 |--------|---------|
+| `Enter` / `Space` | Thibitisha uchaguzi na uende hatua ya nukta ya msingi |
 | `0`–`9`, `.`, `-` | Anza uingizaji wa kuratibu ya X, au umbali wakati pembe imefungwa |
 | `,` | Funga X na nenda kwa uingizaji wa Y |
 | `Backspace` | Futa herufi ya mwisho iliyoandikwa |
@@ -74,11 +75,7 @@ Kurudi karibu na nukta ya msingi kunazima ufungaji.
 
 ## Kuanzisha Move kutoka kwa kushika
 
-Unaweza kuanzisha Move moja kwa moja kutoka kwa gridi ya kishika badala ya terminal:
-
-- **Vishiko vya laini (Line)**: Bonyeza **kishiko cha katikati** cha mstari uliochaguliwa. Hii huanzisha Move kwa kutumia nafasi ya kishiko kama nukta ya msingi kiotomatiki. Kisha bonyeza tu nafasi ya lengwa (au andika umbali ukiwa umefungwa pembe).
-
-Njia hii ni ya haraka kwa mabadiliko ya ndogo ambapo tayari unajua unachotaka kuhamisha na upenda kuepuka hatua ya kuchagua nukta ya msingi kwa mkono.
+Kubonyeza **kishiko cha kuhamisha** cha kitu kilichochaguliwa — katikati ya [Line](../line/), kitovu cha [Circle](../circle/), [Arc](../arc/) au [Ellipse](../ellipse/), nukta ya kuingizia ya [Text](../text/), [Point](../point/) au rejeo la bloku, au katikati ya [Hatch](../hatch/) — huanzisha Move moja kwa moja, kishiko hicho kikiwa tayari nukta ya msingi na awamu ya kuhamisha ikiwa hai. Hii ndiyo njia ya haraka zaidi ya kuhamisha kitu bila kupitia hatua ya kuchagua.
 
 ## Uchaguzi wakati wa amri
 

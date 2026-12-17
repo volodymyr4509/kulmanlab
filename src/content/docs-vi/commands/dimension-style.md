@@ -1,54 +1,77 @@
 ---
-title: "Lệnh KiểuKíchThước — tạo và quản lý kiểu kích thước có tên"
-description: "Tạo và quản lý kiểu kích thước CAD cho mũi tên, đường dóng, dấu tâm, chữ, độ chính xác, căn chỉnh và DXF DIMSTYLE."
-keywords: [DimensionStyle, DIMSTYLE, CAD, DXF, KulmanLab]
+title: Lệnh DimensionStyle — Tạo và Quản Lý Kiểu Kích Thước Có Tên
+description: Tạo và quản lý kiểu kích thước CAD có tên với mũi tên, đường gióng, dấu tâm, chữ, độ chính xác, căn chỉnh và tương thích DXF DIMSTYLE.
 group: style
 order: 8
 ---
 
-# KiểuKíchThước
+# DimensionStyle
 
-Lệnh mở hộp thoại để tạo, sửa, xem trước và chọn kiểu kích thước có tên. Kích thước thẳng, song song, bán kính, đường kính và góc mới sao chép kiểu hiện hành khi được tạo; kích thước đã có không liên kết trực tiếp.
+Lệnh `DimensionStyle` mở hộp thoại để tạo, sửa, xem trước và chọn kiểu kích thước có tên. Mỗi kích thước thẳng, căn chỉnh, bán kính, đường kính hoặc góc mới sao chép kiểu *hiện hành* khi được tạo. Kích thước đã có không liên kết với kiểu.
 
-## Mở hộp thoại
+## Mở hộp thoại Kiểu kích thước
 
-Nhập lệnh đã bản địa hóa trong terminal hoặc bấm nút **Kiểu kích thước** ở bảng **Chú thích**. Danh sách trái chứa các kiểu hiển thị; dấu chọn cho biết kiểu hiện hành và biểu tượng bút chì dùng để đổi tên.
+- Gõ `DimensionStyle` trong terminal, **hoặc**
+- Nhấp tên bảng **Chú thích** để mở thiết lập, rồi nhấp nút **Kiểu kích thước**.
+
+Bên trái liệt kê mọi kiểu kích thước nhìn thấy được. Dấu tích đánh dấu kiểu hiện hành. Nhấp một kiểu để sửa; dùng bút chì để đổi tên.
 
 ## Đường và mũi tên
 
-**Mũi tên 1 / Mũi tên 2 · Cỡ mũi tên · Khoảng hở đường gióng · Độ vươn đường gióng · Dấu tâm · Cỡ dấu tâm**
+| Trường | Điều khiển |
+|---|---|
+| Mũi tên 1 / Mũi tên 2 | Ký hiệu của hai đầu mũi tên. Có thể chọn riêng từng cái. |
+| Cỡ mũi tên | Kích thước đầu mũi tên theo đơn vị bản vẽ. |
+| Khoảng hở đường gióng | Khoảng cách giữa hình được đo và gốc mỗi đường gióng. |
+| Độ vươn đường gióng | Mỗi đường gióng vượt quá đường kích thước bao xa. |
+| Dấu tâm / Cỡ dấu tâm | `None`, `Mark` hoặc `Lines` ở tâm cho kích thước bán kính và đường kính, cùng kích thước của chúng. |
 
-Đặt riêng hai đầu mũi tên, kích thước mũi tên, độ lệch và phần kéo dài của đường dóng, cùng loại và kích thước dấu tâm (`Không`, `Dấu` hoặc `Đường`).
+## Chữ
 
-## Văn bản
+| Trường | Điều khiển |
+|---|---|
+| Kiểu chữ | Điền một lần phông, chiều cao, đậm, nghiêng và khung từ một [TextStyle](../text-style/) có tên. |
+| Phông chữ / Chiều cao chữ | Phông và chiều cao nhãn cho kích thước mới. |
+| Đậm / Nghiêng / Khung chữ | Định dạng nhãn và khung chữ nhật tùy chọn. |
+| Khoảng cách chữ | Khoảng trống giữa đường kích thước và nhãn. |
+| Căn chỉnh chữ | Một trong chín vị trí quanh đường kích thước. |
+| Chữ song song đường kích thước | Xoay nhãn theo đường kích thước thay vì giữ nằm ngang. |
+| Định dạng đơn vị | Cách ghi độ dài: Scientific, Decimal, Engineering, Architectural, Fractional hoặc System. |
+| Độ chính xác | Độ chính xác cho giá trị thẳng, căn chỉnh, bán kính và đường kính, ghi theo cách định dạng độ dài ghi. |
+| Định dạng đơn vị góc | Cách ghi góc: độ thập phân, độ/phút/giây, grad hoặc radian. |
+| Độ chính xác góc | Độ chính xác cho giá trị góc, ghi theo cách định dạng góc ghi. |
 
-**Kiểu chữ · Phông chữ · Chiều cao chữ · Khung chữ · Khoảng cách chữ · Điểm gắn chữ · Chữ song song · Độ chính xác · Độ chính xác góc**
+Kiểu chữ là thao tác điền nhanh, không phải liên kết trực tiếp. Đổi một trường đã sao chép không sửa kiểu chữ nguồn, và sửa kiểu chữ sau đó không cập nhật kiểu kích thước.
 
-Phần chữ điều khiển điền nhanh từ Kiểu chữ, phông, chiều cao, đậm, nghiêng, khung, khoảng cách, một trong chín vị trí gắn, căn theo đường kích thước và độ chính xác thẳng/góc. Kiểu chữ chỉ sao chép giá trị một lần, không phải liên kết trực tiếp.
+Bản xem trước dùng cùng trình kết xuất với canvas. Chuyển giữa mẫu thẳng, bán kính, đường kính và góc để kiểm tra mũi tên, dấu tâm, vị trí chữ, độ chính xác và khung trước khi lưu.
 
-Xem trước dùng cùng bộ dựng hình với vùng vẽ. Chuyển giữa mẫu thẳng, bán kính, đường kính và góc để kiểm tra mũi tên, dấu tâm, vị trí chữ, độ chính xác và khung.
+## Tạo, đổi tên và xóa kiểu
 
-**Unit Format** và **Angular Unit Format** đặt cách một kiểu ghi độ dài (Scientific, Decimal, Engineering, Architectural, Fractional, System) và góc (Decimal Degrees, Deg/Min/Sec, Gradians, Radians). Mỗi mục nằm ngay trên độ chính xác mà nó đi cùng, và cả hai danh sách độ chính xác được đọc theo cách định dạng của chúng ghi. Kích thước mới sao chép cả hai từ kiểu.
+- **Nhân bản** sao chép kiểu được chọn sang tên trống tiếp theo (`DimStyle1`, `DimStyle2`, …).
+- Dùng bút chì ở hàng kiểu để đổi tên. Không thể đổi tên `Standard`.
+- **Xóa** chỉ xóa kiểu được chọn khi nó không phải `Standard` hay kiểu hiện hành.
 
-## Tạo và quản lý kiểu
+Tên phải không trống, duy nhất kể cả với các kiểu ẩn, và hợp lệ cho DXF. Tên chứa `` < > / \ " : ; ? * | , = ` `` bị từ chối, và **OK** bị vô hiệu cho đến khi mọi tên nhìn thấy được hợp lệ.
 
-**Mới** nhân bản kiểu đã chọn. `Standard` không thể đổi tên hoặc xóa; kiểu hiện hành cũng không thể xóa. Tên phải duy nhất, không rỗng và hợp lệ với DXF. Kiểu chú thích nhập vào được ẩn nhưng vẫn bảo toàn.
+Kiểu chú thích (annotative) nhập từ DXF được ẩn vì chưa hiển thị được tỉ lệ chú thích. Bản ghi của chúng vẫn nằm trong bản vẽ và được giữ khi xuất.
 
 ## Đặt kiểu hiện hành
 
-**Đặt hiện hành** biến kiểu đã chọn thành mẫu cho kích thước mới; danh sách trong bảng Chú thích có cùng lựa chọn. Giá trị được sao chép khi tạo. Dimension Continue kế thừa toàn bộ hình thức của kích thước gốc.
+**Đặt làm hiện tại** biến kiểu được chọn thành mặc định cho các kích thước sau này. Danh sách cạnh **Kiểu kích thước** trong thiết lập bảng Chú thích cho cùng lựa chọn mà không mở hộp thoại.
 
-## Lưu hoặc hủy
+Kiểu kích thước được sao chép lúc tạo. Sửa, đổi tên hay xóa kiểu nguồn không đổi kích thước đã có. [Dimension Continue](../dim-continue/) thay vào đó sao chép phần lớn hình thức từ kích thước gốc.
 
-**OK** áp dụng đồng thời đổi tên, thêm, xóa, thuộc tính và lựa chọn kiểu hiện hành. **Đóng**, bấm nền hoặc `Escape` sẽ hủy thay đổi.
+## Lưu thay đổi
+
+Không có hủy: chỉnh sửa được lưu trong lúc bạn làm — khi đổi kiểu, nhân bản, xóa, đặt hiện hành hoặc đóng hộp thoại. **OK**, nút **✕**, nhấp nền và `Escape` đều đóng và giữ thay đổi. Khi còn tên kiểu không hợp lệ thì không có gì được lưu, nên hãy sửa trước khi đóng.
 
 ## Tương thích DXF
 
-KulmanLab nhập và xuất bản ghi `DIMSTYLE` có tên, gồm các mũi tên riêng, đường dóng, chữ, độ chính xác, dấu tâm, khung, tham chiếu kiểu chữ và cờ chú thích. Khi nhập, ghi đè `DSTYLE` riêng của thực thể được ưu tiên.
+KulmanLab nhập và xuất bản ghi `DIMSTYLE` có tên, gồm các mũi tên riêng, cỡ mũi tên, khoảng hở và độ vươn đường gióng, chiều cao và khoảng cách chữ, điểm gắn và căn chỉnh chữ, định dạng đơn vị và độ chính xác cho độ dài và góc, loại và cỡ dấu tâm, khung, tham chiếu kiểu chữ và cờ chú thích. Khi nhập, ghi đè `DSTYLE` của thực thể được ưu tiên hơn kiểu có tên. Phông, đậm và nghiêng không phải trường của `DIMSTYLE`: chúng chỉ được khôi phục từ một kiểu chữ khớp được tham chiếu, khác `Standard`.
 
-Khi xuất, `STYLE` được tham chiếu dùng chiều cao biến đổi (`40 = 0`) và lưu chiều cao cuối ở nhóm `42`. Nhờ vậy chiều cao kiểu chữ cố định không ghi đè chiều cao chữ riêng của kiểu kích thước.
+Khi xuất, các bản ghi `STYLE` được tham chiếu dùng chiều cao thay đổi (`40 = 0`) và giữ chiều cao cuối ở nhóm `42`. Nhờ vậy chiều cao kiểu chữ cố định không ghi đè chiều cao chữ riêng của kiểu kích thước trong ứng dụng CAD khác.
 
-## Lệnh liên quan
+## Các lệnh liên quan
 
 - [Dimension Linear](../dim-linear/)
 - [Dimension Aligned](../dim-aligned/)

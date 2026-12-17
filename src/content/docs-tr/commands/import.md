@@ -35,7 +35,7 @@ KulmanLab aşağıdaki DXF nesne türlerini ayrıştırır:
 | Daire | `CIRCLE` | |
 | Yay | `ARC` | |
 | Elips | `ELLIPSE` | |
-| Çoklu çizgi | `LWPOLYLINE` | |
+| Polyline | `LWPOLYLINE`, `POLYLINE` | Çokgen ve çok yüzlü ağlar atlanır |
 | Spline | `SPLINE` | |
 | Nokta | `POINT` | |
 | Metin | `TEXT`, `MTEXT` | |
@@ -46,7 +46,7 @@ KulmanLab aşağıdaki DXF nesne türlerini ayrıştırır:
 | Block Reference | `INSERT` | Dosyanın kaydettiği gibi çizilir: öznitelik değerleri gösterilir, dinamik bir bloğun durumunun gizlediği nesneler dışarıda kalır |
 | Solid | `SOLID` | Bir ölçek çubuğunun siyah bölümleri gibi üç ya da dört köşeli düz dolgu |
 
-Katman tanımları ve çizgi türü tabloları da mevcutsa DXF dosyasından içe aktarılır.
+Varsa katman tanımları, çizgi türü tabloları ve metin, kılavuz ve ölçü stilleri de DXF dosyasından içe aktarılır.
 
 Yerleşimler de içe aktarılır; her biri kendi kâğıt boyutu, görüntü pencereleri ve nesneleriyle gelir ve sekmeleri dosyanın kendi sırasıyla açılır. Bir yerleşime çizilen her şey — antet, çerçeve, notlar — model alanına düşmek yerine o yerleşimde kalır.
 
@@ -60,7 +60,7 @@ Desteklenmeyen DXF türlerini kullanan nesneler atlanır — çizimin geri kalan
 
 ## Geçerli Çizime Ne Olur
 
-İçe aktarma, geçerli tuvali değiştirir. Birleştirme veya ekleme yoktur. Kaydedilmemiş değişiklikleriniz varsa, önce geçerli çizimi [dışa aktarın](../export-manager/).
+İçe aktarma geçerli tuvalin yerini alır. Birleştirme veya ekleme yoktur. Açık olan çizim tarayıcı depolamasında zaten kayıtlıdır ve [File Manager](../file-manager/) üzerinden yeniden açılabilir.
 
 ## Başlangıçta
 

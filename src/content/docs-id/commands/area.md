@@ -8,7 +8,7 @@ order: 4
 
 # Area
 
-Perintah `Luas` mengukur luas yang tertutup dan keliling poligon yang ditentukan oleh tiga titik yang diklik atau lebih, dan mencetak kedua hasil di terminal hingga 4 desimal. Ini adalah perintah pengukuran ketiga, bersama [Distance](../distance/) (panjang garis lurus) dan [Angle](../angle/) (sudut interior pada vertex).
+Perintah `Luas` mengukur luas yang tertutup dan keliling poligon yang ditentukan oleh tiga titik yang diklik atau lebih, dan mencetak kedua hasil di terminal hingga 4 desimal. Pendampingnya adalah [Measure](../measure/), [Distance](../distance/) (panjang garis lurus) dan [Angle](../angle/) (sudut interior pada vertex).
 
 ## Anatomi pengukuran luas
 
@@ -85,7 +85,7 @@ Alih-alih mengklik, ketik posisi tepat untuk vertex mana pun:
 | `0`–`9`, `.`, `-` | Memulai entri koordinat X, atau entri panjang sisi saat kunci sudut aktif |
 | `,` | Kunci X dan pindah ke entri Y |
 | `Backspace` | Hapus karakter terakhir yang diketik |
-| `Enter` / `Space` | Konfirmasi koordinat atau panjang yang diketik (hanya Enter); dengan 3+ vertex dan tanpa entri yang tertunda, menutup poligon |
+| `Enter` / `Space` | Konfirmasi koordinat atau panjang yang diketik; dengan 3+ vertex dan tanpa entri yang tertunda, menutup poligon |
 | `Escape` | Akhiri perintah; vertex yang sudah ditempatkan dibuang |
 
 ## Catatan

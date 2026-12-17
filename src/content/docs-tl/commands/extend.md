@@ -34,7 +34,7 @@ Tinitingnan ng command kung aling dulo ang mas malapit sa cursor:
 - **Line at bukas na Polyline** — cursor na mas malapit sa end point ang nag-e-extend sa dulo pasulong; cursor na mas malapit sa start point ang nag-e-extend sa simula pabalik.
 - **Arc at bahagyang Ellipse** — cursor na mas malapit sa isa sa mga angular na dulo ang nagpapalaki sa arc sa direksyong iyon, sa paligid ng parehong sentro at radius (o parehong hugis ng ellipse), hanggang maabot ang susunod na boundary.
 
-May ray — o, para sa Arc at Ellipse, ang sariling circle o curve ng entity — na itinatapon mula sa napiling dulo, at ang **pinakamalapit na intersection** sa alinmang ibang entity (maliban sa entity mismo at sa mga ignored types) ang magiging bagong endpoint.
+Isang ray — o, para sa Arc at Ellipse, ang sariling bilog o kurba ng entity — ang ipinupukol mula sa piniling dulo, at ang **pinakamalapit na interseksyon** sa isang hangganan ang nagiging bagong endpoint (maaabot din ng dulo ng bukas na polyline ang iba pa nitong segment).
 
 Kung walang nahanap na intersection sa direksyong iyon, walang lalabas na preview at wala ring mangyayari sa pag-click.
 
@@ -42,10 +42,13 @@ Kung walang nahanap na intersection sa direksyong iyon, walang lalabas na previe
 
 Ang mga sumusunod na entity type ay hindi kinikilala bilang boundaries — hindi nag-e-extend ang isang entity para makasalubong sa mga ito:
 
-- Text / Mtext
-- Multileader
+- Text
+- Leader
+- Dimension
+- Hatch
+- Point
 
-Ang lahat ng ibang types (Line, Arc, Circle, Ellipse, Polyline, Spline, Dimension) ay balidong boundaries.
+Balidong hangganan ang mga Line, Arc, Circle, Ellipse, Polyline at Spline, kasama ang mga nakaguhit sa loob ng block reference. Hindi ang mga object na nakatago o nasa frozen na layer.
 
 Kung ang unang o huling segment ng Polyline ay mismong isang arc segment (iginuhit gamit ang Arc toggle), ang pag-extend nito ay nagpapalaki sa arc kasunod ng sarili nitong bilog — tulad mismo ng pag-extend ng nag-iisang Arc — sa halip na ituring itong straight segment.
 
@@ -75,4 +78,4 @@ Kung ang unang o huling segment ng Polyline ay mismong isang arc segment (iginuh
 | Ano ang ginagawa | Ini-stretch ang endpoint ng entity papunta sa boundary | Tinatanggal ang segment ng entity |
 | Trigger | I-hover malapit sa endpoint na i-stretch | I-hover sa segment na puputulin |
 | Resulta | Gumagalaw palabas ang endpoint | Nahahati o pumapaikli ang entity |
-| Mga supported na entity | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline |
+| Sinusuportahang entity | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline, Spline |

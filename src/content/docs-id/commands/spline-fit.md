@@ -37,9 +37,9 @@ Alih-alih mengklik, ketik posisi tepat untuk titik fit mana saja:
 | Tombol | Aksi |
 |-----|--------|
 | `0`–`9`, `.`, `-` | Mulai entri koordinat X |
-| `,` | Kunci X dan pindah ke entri Y |
+| `,` atau `Space` | Kunci X dan pindah ke entri Y |
 | `Backspace` | Hapus karakter terakhir yang diketik |
-| `Enter` / `Space` | Konfirmasi koordinat yang diketik (hanya Enter), atau selesaikan spline jika tidak ada input yang sedang berlangsung dan ≥ 2 titik ada |
+| `Enter` / `Space` | Konfirmasi koordinat yang diketik, atau selesaikan spline jika tidak ada input yang sedang berlangsung dan ≥ 2 titik ada |
 | `Escape` | Buang semua titik dan keluar |
 
 ## Pengeditan grip — membentuk ulang melalui titik fit
@@ -66,12 +66,12 @@ Tidak ada grip "pindahkan seluruh spline". Untuk menerjemahkan seluruh spline, g
 
 | Perintah | Apa yang terjadi pada spline |
 |---------|---------------------------|
-| [Move](../move/) | Menerjemahkan semua titik fit dan CV yang dihitung ulang dengan perpindahan yang sama |
+| [Move](../move/) | Memindahkan semua titik fit dan CV dengan perpindahan yang sama |
 | [Copy](../copy/) | Membuat spline identik di posisi baru |
 | [Rotate](../rotate/) | Memutar semua titik fit di sekitar titik dasar yang dipilih |
 | [Mirror](../mirror/) | Memantulkan semua titik fit melintasi sumbu cermin |
 | [Scale](../scale/) | Menskalakan semua titik fit secara seragam dari titik dasar |
-| [Trim](../trim/) | Memotong spline pada perpotongannya — setiap potongan adalah kurva yang sama pada bagian yang lebih kecil |
+| [Trim](../trim/) | Memotong spline pada perpotongannya — setiap potongan adalah kurva yang sama pada bagian yang lebih kecil, dan merupakan spline control vertex tanpa titik fit |
 | [Offset](../offset/) | Membuat spline pada jarak tertentu dari spline ini |
 | [Delete](../delete/) | Menghapus spline |
 
@@ -87,13 +87,13 @@ Spline mendukung **Trim** dan **Offset**, tetapi tidak mendukung **Extend**.
 | Layer | `0` | Penetapan layer |
 | Linetype | ByLayer | Pola tipe garis bernama |
 | Linetype Scale | 1 | Faktor skala pada pola tipe garis |
-| Thickness | 0 | Ketebalan ekstrusi |
+| Lineweight | ByLayer | Tebal garis di layar dan saat dicetak |
 
 **Geometri**
 
 | Properti | Arti |
 |----------|---------|
-| Degree | Derajat polinomial — selalu 3 (kubik) |
+| Degree | Derajat polinomial — 3 (kubik) untuk spline yang digambar dengan perintah ini; spline impor mempertahankan derajatnya sendiri |
 | Fit Points | Koordinat semua titik pass-through yang diklik |
 | Control Vertices | CV yang dihitung secara internal yang digunakan untuk merender kurva |
 
@@ -108,4 +108,4 @@ Spline mendukung **Trim** dan **Offset**, tetapi tidak mendukung **Extend**.
 
 ## DXF — entitas SPLINE (bentuk titik fit)
 
-Spline fit disimpan sebagai entitas `SPLINE` dalam file DXF, menyimpan koordinat titik fit dan control vertex yang dihitung. `splineFlag` diatur ke `8` (spline titik fit) sehingga aplikasi yang memuat ulang tahu set titik mana yang ditampilkan sebagai grip yang dapat diedit. Semua properti — warna, layer, tipe garis, skala tipe garis, dan ketebalan — dapat dipertukarkan tanpa kehilangan data. Aplikasi DXF yang mendukung spline titik fit (LibreCAD, FreeCAD) akan menampilkan titik fit sebagai data yang dapat diedit utama.
+Spline fit disimpan sebagai entitas `SPLINE` dalam file DXF, menyimpan koordinat titik fit dan control vertex yang dihitung. Titik fit dipertahankan saat dimuat ulang, sehingga tetap menjadi grip yang dapat diedit. Semua properti — warna, layer, tipe garis, skala tipe garis, dan tebal garis — dapat dipertukarkan tanpa kehilangan data. Aplikasi DXF yang mendukung spline titik fit (LibreCAD, FreeCAD) akan menampilkan titik fit sebagai data yang dapat diedit utama.

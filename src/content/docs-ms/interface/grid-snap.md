@@ -12,14 +12,14 @@ Dua butang togel dalam bar kawalan membolehkan anda melapisi grid rujukan dan me
 
 | Butang | Fungsinya |
 |--------|-----------|
-| **Grid** | Menunjukkan grid titik atau garis visual pada kanvas |
-| **Snap** | Mengunci kursor ke titik grid terdekat apabila tiada snap geometri yang lebih hampir |
+| **Grid** (*Tunjuk grid*) | Menunjukkan grid garisan pada kanvas |
+| **Snap** (*Snap ke grid*) | Mengunci kursor ke titik grid terdekat apabila tiada snap geometri terpakai, dan memaparkan titik itu sebagai dot |
 
-Kedua-dua togel adalah bebas — anda boleh menunjukkan grid tanpa mensnap, mensnap tanpa menunjukkan grid, atau menggunakan kedua-duanya bersama.
+Kedua-dua togol adalah bebas: anda boleh menunjukkan grid tanpa snap, atau snap dengan Grid dimatikan. Selagi Snap hidup, dotnya tetap dipaparkan.
 
 ## Mengaktifkan grid dan snap
 
-Klik **Grid** atau **Snap** dalam bar alat kawalan. Keadaan aktif diserlahkan. Tetapan berterusan merentasi sesi. **Grid** hidup dan **Snap** mati pada mulanya. Kedua-duanya juga ada dalam kumpulan **Grid** tetingkap [Tetapan lukisan](../../commands/object-snap-settings/), dan snap objek — termasuk suis **Snap objek**, **F3** — turut dihuraikan di sana.
+Klik butang **Tunjuk grid** atau **Snap ke grid** dalam bar kawalan (butang itu berupa tanda; halakan kursor untuk melihat namanya). Keadaan aktif diserlahkan. Tetapan berterusan merentasi sesi. **Grid** hidup dan **Snap** mati pada mulanya. Kedua-duanya juga ada dalam kumpulan **Grid** tetingkap [Tetapan lukisan](../../commands/object-snap-settings/), dan snap objek — termasuk suis **Snap objek**, **F3** — turut dihuraikan di sana.
 
 Apabila **Snap** diaktifkan, grid secara automatik menukar paparannya dari garis ke **titik** — titik-titik menandakan titik tepat yang akan disnapkan oleh kursor.
 
@@ -45,8 +45,8 @@ Ini bermakna anda boleh melukis dengan snap ke grid diaktifkan dan masih snap de
 ## Mod susun atur
 
 - **Ruang model** — titik atau garis memenuhi keseluruhan kawasan kanvas yang kelihatan.
-- **Ruang susun atur (kertas)** — titik dipotong ke segi empat tepat kertas dan tidak melanjut ke luarnya.
-- **Di dalam viewport** — grid mengikuti sistem koordinat model pada skala viewport, supaya titik selaras dengan unit model yang sama tanpa mengira pembesaran viewport.
+- **Ruang susun atur (kertas)** — dengan Snap hidup, dot meliputi segi empat tepat kertas, berjarak dan disnap dalam unit kertas. Dengan hanya Grid hidup, kertas itu sendiri tiada grid.
+- **Viewport** — dengan Grid hidup dan Snap mati, setiap viewport memaparkan garisan grid dalam koordinat model pada skala viewport.
 
 ## Aliran kerja tipikal
 

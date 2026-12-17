@@ -15,7 +15,7 @@ Příkaz `Možnosti` otevře malé okno s vlastními předvolbami aplikace. Otev
 | Řádek | Co dělá |
 |---|---|
 | **Motiv** | Tmavý nebo Světlý, vybraný ze seznamu. |
-| **Barva zvýraznění** | Barva výběrů, aktivních tlačítek a zvýraznění. Vzorek ukazuje aktuální barvu; **Vybrat barvu…** otevře výběr s deseti navrženými barvami, které jsou čitelné v obou motivech, nebo zvolte libovolnou barvu. |
+| **Barva zvýraznění** | Barva výběrů, aktivních tlačítek a zvýraznění. Vzorek ukazuje aktuální barvu; **Vybrat barvu…** otevře výběr s devíti navrženými barvami, které jsou čitelné v obou motivech, nebo zvolte libovolnou barvu. Výchozí je ocelově modrá; barva, kterou jste si už vybrali, zůstane. |
 | **Jazyk** | Jazyk rozhraní, každý uvedený pod vlastním názvem. |
 | **Jednotky** | Jednotka, ve které export DXF uvádí, že je výkres: milimetry, centimetry, metry, palce, stopy nebo bez jednotek. [Export Manager](../export-manager/) z ní vychází při každém otevření. |
 

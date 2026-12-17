@@ -21,7 +21,7 @@ De opdracht `BlokInvoegen` opent een palet met voorbeelden van elk blok in de te
 
 ## Goed om te weten
 
-- Om een blok te verwijderen klikt u op de prullenbak op zijn tegel en bevestigt u. Een blok met verwijzingen in de tekening kan niet worden verwijderd: zijn tegel zegt **In gebruik, kan niet worden verwijderd**.
+- Om een blok te verwijderen klikt u op de prullenbak op zijn tegel en bevestigt u. Het verwijderen van een blok kan niet ongedaan worden gemaakt. Een blok met verwijzingen in de tekening kan niet worden verwijderd: zijn tegel zegt **In gebruik, kan niet worden verwijderd**.
 - Een tekening zonder blokken toont **Deze tekening heeft geen blokken** in het palet.
 - **Escape** sluit het palet als er niets wordt geplaatst. Het is een van de gedockte panelen, waarvan links er telkens maar één wordt getoond.
 

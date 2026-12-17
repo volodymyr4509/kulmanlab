@@ -8,7 +8,7 @@ order: 5
 
 # Dimension Aligned
 
-Perintah `dimaligned` menempatkan dimensi yang mengukur **jarak garis lurus yang sebenarnya** antara dua titik. Garis dimensi berjalan sejajar dengan garis yang menghubungkan dua titik, sehingga dapat berada pada sudut mana saja. Ini adalah perbedaan utama dari [Dimension Linear](../dim-linear/), yang dibatasi horizontal atau vertikal.
+Perintah `DimensiSejajar` (alias `dal`) menempatkan dimensi yang mengukur **jarak garis lurus yang sebenarnya** antara dua titik. Garis dimensi berjalan sejajar dengan garis yang menghubungkan dua titik, sehingga dapat berada pada sudut mana saja. Ini adalah perbedaan utama dari [Dimension Linear](../dim-linear/), yang dibatasi horizontal atau vertikal.
 
 ## Anatomi dimensi sejajar
 
@@ -29,7 +29,7 @@ p1
 
 ## Menempatkan dimensi sejajar
 
-1. Ketik `dimaligned` di terminal atau klik tombol toolbar **Dimension Aligned**.
+1. Ketik `DimensiSejajar` (atau `dal`) di terminal atau klik tombol toolbar **Dimension Aligned**.
 2. **Klik asal garis ekstensi pertama** (p1), atau ketik `X,Y` dan tekan **Enter** untuk koordinat tepat.
 3. **Klik asal garis ekstensi kedua** (p2). Entri koordinat juga berfungsi di sini.
 4. **Gerakkan kursor** ke satu sisi untuk mengatur offset tegak lurus garis dimensi.

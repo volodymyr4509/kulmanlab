@@ -8,7 +8,7 @@ order: 5
 
 # Dimension Aligned
 
-La commande `dimaligned` place une cote qui mesure la **distance réelle en ligne droite** entre deux points. La ligne de cote est parallèle à la ligne reliant les deux points, elle peut donc être à tout angle. C'est la différence clé avec [Dimension Linear](../dim-linear/), qui est limitée à l'horizontal ou au vertical.
+La commande `CoteAlignée` (alias `dal`) place une cote qui mesure la **distance réelle en ligne droite** entre deux points. La ligne de cote est parallèle à la ligne reliant les deux points, elle peut donc être à tout angle. C'est la différence clé avec [Dimension Linear](../dim-linear/), qui est limitée à l'horizontal ou au vertical.
 
 ## Anatomie d'une cote alignée
 
@@ -29,7 +29,7 @@ p1
 
 ## Placer une cote alignée
 
-1. Tapez `dimaligned` dans le terminal ou cliquez sur **Dimension Aligned** dans la barre d'outils.
+1. Tapez `CoteAlignée` (ou `dal`) dans le terminal ou cliquez sur **Dimension Aligned** dans la barre d'outils.
 2. **Cliquez sur l'origine de la première ligne d'extension** (p1), ou tapez `X,Y` et appuyez sur **Entrée** pour une coordonnée exacte.
 3. **Cliquez sur l'origine de la deuxième ligne d'extension** (p2). La saisie de coordonnées fonctionne aussi ici.
 4. **Déplacez le curseur** d'un côté pour établir le décalage perpendiculaire de la ligne de cote.

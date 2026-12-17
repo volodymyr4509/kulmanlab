@@ -41,7 +41,7 @@ Her yerleştirmeden sonra komut, sonraki ofset için hazır olmak üzere **aynı
 | **Daire** | Eşmerkezli daire; dışına tıkla → daha büyük yarıçap, içine tıkla → daha küçük yarıçap |
 | **Yay** | Yeni yarıçapta eşmerkezli yay; aynı açısal kapsam korunur |
 | **Elips** | Her iki yarı eksen aynı mesafede artırılır veya azaltılır |
-| **Çoklu Çizgi** | Her segment bağımsız olarak ofsete alınır; komşu ofset segmentler köşelerde gönye yapılır |
+| **Polyline** | Her parça ayrı ötelenir; komşu parçalar köşelerde gönyeli birleşir. Çoklu çizginin mesafeden dar olduğu yerlerde sonuç birkaç parça çıkabilir veya hiç çıkmayabilir |
 | **Spline** | Orijinale ofset mesafesinde paralel giden bir eğri |
 
 **Daire**, **Yay** ve **Elips** için: içe ofset herhangi bir yarıçapı veya yarı ekseni sıfıra veya altına düşürürse, ofset uygulanmaz.

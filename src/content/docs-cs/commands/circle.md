@@ -48,7 +48,7 @@ Po umístění středu se psaním okamžitě sestavuje hodnota poloměru:
 | `Backspace` | Smaže poslední zadaný znak |
 | `Enter` | Umístí kružnici se zadaným poloměrem |
 
-Nashromážděná hodnota se zobrazuje ve výzvě terminálu (např. `Zadejte poloměr nebo [Průměr (D)=vypnuto]: 25`). Náhled se aktualizuje a ukazuje zadaný poloměr, zatímco kurzor řídí směr značky úsečky poloměru.
+Nashromážděná hodnota se zobrazuje ve výzvě terminálu (za `Zadejte poloměr nebo [Průměr (D)=vypnuto]:`). Náhled se aktualizuje a ukazuje zadaný poloměr, zatímco kurzor řídí směr značky úsečky poloměru.
 
 ## Další způsoby kreslení kružnice
 
@@ -65,12 +65,12 @@ Způsob lze vybrat i šipkou u tlačítka **Kružnice** nebo podržením tlačí
 
 | Klávesa | Akce |
 |---------|------|
-| `0`–`9`, `.`, `-` | Zahájí zadávání souřadnice X (fáze středu), nebo číslici poloměru (fáze poloměru) |
+| `0`–`9`, `.`, `-` | Zahájí zadávání souřadnice X (výběr bodů), nebo číslici poloměru (výzva k poloměru; bez `-`) |
 | `,` | Zamkne X a přejde na zadávání Y (fáze středu) |
 | `2P`, `3P` | Přepne na kreslení 2 body nebo 3 body (první výzva) |
 | `D` | Zadání průměru místo poloměru (výzva k poloměru) |
 | `Backspace` | Smaže poslední zadaný znak |
-| `Enter` | Potvrdí zadanou souřadnici nebo poloměr |
+| `Enter` / `Space` | Potvrdí zadanou souřadnici nebo poloměr |
 | `Escape` | Zruší a resetuje |
 
 ## Úpravy úchyty — změna poloměru
@@ -105,6 +105,8 @@ Všechny čtyři kvadrantové úchyty se chovají stejně — nový poloměr se 
 | [Mirror](../mirror/) | Zrcadlí střed podle osy zrcadlení; poloměr beze změny |
 | [Scale](../scale/) | Změní polohu středu a vynásobí poloměr činitelem měřítka |
 | [Offset](../offset/) | Vytvoří soustřednou kružnici s větším nebo menším poloměrem |
+| [Trim](../trim/) | Odřízne část kružnice mezi průsečíky a zůstane oblouk |
+| [Fillet](../fillet/) | Spojí kružnici s jiným objektem tečným obloukem |
 | [Delete](../delete/) | Odstraní kružnici |
 
 ## Vlastnosti
@@ -117,7 +119,7 @@ Všechny čtyři kvadrantové úchyty se chovají stejně — nový poloměr se 
 | Layer | `0` | Přiřazení do hladiny |
 | Linetype | ByLayer | Pojmenovaný vzor typu čáry |
 | Linetype Scale | 1 | Činitel měřítka vzoru typu čáry |
-| Thickness | 0 | Tloušťka vytažení |
+| Lineweight | ByLayer | Šířka čáry na obrazovce a v tisku |
 
 **Geometrie**
 
@@ -134,9 +136,9 @@ Všechny čtyři kvadrantové úchyty se chovají stejně — nový poloměr se 
 | Jak kreslit | Střed + poloměr | Tři body na křivce nebo [jiné způsoby](../arc/) |
 | Zadání z klávesnice | Poloměr nebo průměr | Úhel, délka tětivy, poloměr nebo směr, podle způsobu |
 | Úchyt pro změnu velikosti | 4 kvadrantové body | Počáteční a koncový bod (úhel + poloměr) |
-| Kótování | Poloměr: [Dim Radius](../dim-radius/) · Průměr: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
+| Kótování | Poloměr: [Dim Radius](../dim-radius/) · Průměr: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) · [Dim Diameter](../dim-diameter/) |
 | Nejvhodnější pro | Plné otvory, roztečné kružnice šroubů, kulaté prvky | Zaoblení, částečné křivky, klenuté trasy |
 
 ## DXF — objekt CIRCLE
 
-Kružnice se do souboru DXF ukládají jako objekty `CIRCLE`. Souřadnice středu, poloměr, barva, hladina, typ čáry, měřítko typu čáry a tloušťka se přenášejí beze ztráty. Jakákoli aplikace kompatibilní s DXF je čte jako standardní kružnice.
+Kružnice se do souboru DXF ukládají jako objekty `CIRCLE`. Souřadnice středu, poloměr, barva, hladina, typ čáry, měřítko typu čáry a tloušťka čáry se přenášejí beze ztráty. Jakákoli aplikace kompatibilní s DXF je čte jako standardní kružnice.

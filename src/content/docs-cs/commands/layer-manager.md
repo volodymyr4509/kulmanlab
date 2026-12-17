@@ -23,8 +23,8 @@ Dialog se otevře jako plovoucí panel; předem není třeba nic vybírat.
 |---------|-----------|
 | Name | Název hladiny, v tabulce pouze pro čtení (nastavuje se jednou, při vytvoření) |
 | Freeze | Skryje objekty hladiny a vyloučí je z výběru, dokud nejsou rozmrazeny |
-| Lock | Zabrání úpravám objektů na hladině, aniž by je skrylo |
-| Plot | Zda jsou objekty hladiny zahrnuty při tisku nebo exportu do PDF |
+| Lock | Zabrání výběru i úpravám objektů na hladině, aniž by je skrylo; kreslí se vybledle |
+| Plot | Zda jsou objekty hladiny zahrnuty ve výstupu [Správce tisku](../print-manager/) (PNG, JPEG, WebP nebo PDF) |
 | Color | Barva ACI hladiny — kliknutím na vzorek otevřete výběr barvy |
 | Lineweight | Tloušťka čáry hladiny — kliknutím na čip otevřete výběr tloušťky čáry |
 | Linetype | Přerušovaný vzor čáry hladiny — kliknutím na čip otevřete výběr typu čáry |
@@ -37,9 +37,9 @@ Přepnutí Freeze, Lock nebo Plot se projeví okamžitě — žádný samostatn�
 1. Klikněte na **+ Add Layer** ve spodní části tabulky.
 2. Napište název a stiskněte **Enter** pro potvrzení, nebo **Escape** pro zrušení.
 
-Názvy hladin mohou obsahovat písmena, číslice, mezery a `_`, `-`, `$`. Název, který je prázdný, už se používá nebo obsahuje jakýkoli jiný znak, se zamítne s chybou přímo v řádku a řádek zůstane otevřený pro další pokus.
+Názvy hladin mohou obsahovat latinská písmena, číslice, mezery a `_`, `-`, `$`. Název, který se už používá nebo obsahuje jakýkoli jiný znak, se zamítne s chybou přímo v řádku a prázdný název se ignoruje; v obou případech zůstane řádek otevřený pro další pokus.
 
-Nové hladiny začínají **rozmrazené, odemčené, tisknutelné**, s barvou 7 (bílá/černá), tloušťkou čáry Default a typem čáry Continuous — stejné výchozí hodnoty, které [Import](../import/) přiřazuje hladině `0` v prázdném výkresu.
+Nové hladiny začínají **rozmrazené, odemčené, tisknutelné**, s barvou 7 (bílá/černá), tloušťkou čáry Default a typem čáry Continuous — stejná nastavení, jaká má hladina `0` v [novém souboru](../new-file/).
 
 ## Smazání hladiny
 
@@ -51,7 +51,7 @@ Každý řádek končí tlačítkem **✕**, které hladinu z výkresu odstraní
 | Hladina je přiřazena alespoň jednomu objektu | Zakázáno — *Cannot delete: assigned to at least one entity* |
 | Hladina `0` | Žádné tlačítko |
 
-**„Používaná" se vztahuje na celý výkres**, nejen na to, na co se právě díváte. Objekt na rozvržení (papírový prostor) se počítá stejně jako objekt v modelovém prostoru, takže hladina může na obrazovce vypadat prázdně a přesto odmítnout smazání. Zmrazené hladiny nejsou výjimkou: zmrazení objekty skryje, ale nezruší jejich přiřazení, takže zmrazená hladina s objekty zůstává nesmazatelná.
+**„Používaná" se vztahuje na celý výkres**, nejen na to, na co se právě díváte. Objekt na rozvržení (papírový prostor) se počítá stejně jako objekt v modelovém prostoru, takže hladina může na obrazovce vypadat prázdně a přesto odmítnout smazání. Zmrazené hladiny nejsou výjimkou: zmrazení objekty skryje, ale nezruší jejich přiřazení, takže zmrazená hladina s objekty zůstává nesmazatelná. Objekty uvnitř definic bloků se nepočítají.
 
 Hladinu `0` nelze nikdy smazat. Je to záložní hladina, kterou má zaručeně každý výkres, takže se pro ni tlačítko vůbec nevykresluje, místo aby bylo zobrazeno jako zakázané.
 

@@ -1,6 +1,6 @@
 ---
 title: "ObjectSnapSettings-kommando — Tegneinnstillinger i ett vindu"
-description: "ObjectSnapSettings-kommandoen åpner vinduet Tegneinnstillinger — objektfest, vinkelsporing, nåler, rutenett, inntastet inndata, lasso og visning — hver forklart ved siden av listen med en liten tegning."
+description: "ObjectSnapSettings-kommandoen åpner vinduet Tegneinnstillinger — objektfest, vinkelsporing, objektfestsporing, rutenett, inntastet inndata, lasso og visning — hver forklart ved siden av listen med en liten tegning."
 keywords: ["innstillinger for objektfesting CAD", "tangentfesting CAD", "vinkelrett festing CAD", "tegneinnstillinger", "object snap", "kulmanlab"]
 group: interface
 order: 9
@@ -9,7 +9,7 @@ order: 9
 
 # Object Snap Settings
 
-Kommandoen `Festeinnstillinger` åpner vinduet **Tegneinnstillinger**, som samler alle kontrollinjens innstillinger. Hver innstilling forklares ved siden av listen, med en liten tegning som er tegnet slik lerretet tegner den. Åpne det med tannhjulknappen i kontrollinjen, eller skriv `Festeinnstillinger`. Å endre en innstilling her er det samme som å slå knappen i linjen av eller på.
+Kommandoen `Festeinnstillinger` åpner vinduet **Tegneinnstillinger**, som samler kontrollinjens tegneinnstillinger. Hver innstilling forklares ved siden av listen, med en liten tegning som er tegnet slik lerretet tegner den. Åpne det med tannhjulknappen i kontrollinjen, eller skriv `Festeinnstillinger`. Å endre en innstilling her er det samme som å slå knappen i linjen av eller på. Endringen vises med en gang; **OK** beholder endringene, mens **Avbryt** eller å lukke vinduet setter tilbake det som var.
 
 ## Innstillingene
 
@@ -19,7 +19,7 @@ Vinduet har fire grupper. Under **Objektfest** står hvert fest innrykket under 
 
 | Innstilling | Hva den gjør |
 |---|---|
-| `OSNAP` | Slår all festing til tegningen av eller på samtidig: punkter, skjæringer, tangenter, vinkelrette, parallelle, forlengelser og nærmeste punkter. Hver beholder sin egen innstilling. Festing til rutenett, nåler og vinkelsporing påvirkes ikke. Slås også av og på med **F3**. På som standard. |
+| `OSNAP` | Slår all festing til tegningen av eller på samtidig: punkter, skjæringer, tangenter, vinkelrette, parallelle, forlengelser og nærmeste punkter. Hver beholder sin egen innstilling. Festing til rutenett, objektfestsporing og vinkelsporing påvirkes ikke. Slås også av og på med **F3**. På som standard. |
 | `INT` | Markøren fester seg der to linjer, buer, sirkler eller andre former krysser hverandre. Mens markøren holdes på en vinkel, fester den seg også der den retningen krysser noe tegnet. På som standard. |
 | `TANG` | Mens en linje tegnes fra et punkt, før markøren dit den akkurat ville berøre en sirkel, bue, ellipse eller spline, så fester den seg der. Virker i Linje, Polylinje og andre kommandoer, og når enden av en linje eller polylinje dras. Av som standard. |
 | `PERP` | Mens en linje tegnes fra et punkt, før markøren nær en linje, bue, sirkel, ellipse, spline eller polylinje, så fester den seg der den nye linjen møter den i rett vinkel, markert med en grønn rett vinkel. Virker i Linje, Polylinje og andre kommandoer, når du drar enden av en linje eller polylinje, og gjennom layoutvisninger. Av som standard. |
@@ -36,8 +36,7 @@ Disse festene konkurrerer på avstand: det nærmest markøren vinner. Et vinkelr
 | Innstilling | Hva den gjør |
 |---|---|
 | `ANGL` | Når markøren kommer nær en av disse vinklene fra siste punkt, låses den i den retningen, vist som en stiplet stråle. Mens den er låst, skriv en lengde og trykk Enter for å sette punktet så langt ute. Når flere stråler er innenfor rekkevidde — et vinkeltrinn, en merket linje, en forlengelse — vinner den nærmest markøren. |
-| `PINS` | La markøren hvile et øyeblikk på et festepunkt for å nåle det, markert med et grønt pluss. Et nålet punkt sender ut vannrette og loddrette hjelpelinjer, og markøren fester seg til dem og der de krysser. |
-| `DIST` | Under `PINS`, og blekner mens nåler er av. Det sist nålede punktet blir startpunkt: når markøren låses på en vinkel fra nålen, skriv en lengde og trykk Enter for å sette punktet så langt fra den. |
+| `OTRACK` | **Objektfestsporing.** La markøren hvile et øyeblikk på et festepunkt for å nåle det, markert med et grønt pluss. Et nålet punkt sender ut vannrette og loddrette hjelpelinjer, og markøren fester seg til dem og der de krysser. Det sist nålede punktet kan også være startpunkt: når markøren låses på en vinkel fra det, skriv en lengde og trykk Enter for å sette punktet så langt fra det. |
 
 ### Rutenett
 
@@ -58,10 +57,10 @@ Disse festene konkurrerer på avstand: det nærmest markøren vinner. Et vinkelr
 
 ## I kontrollinjen
 
-`LWT`, `GRID`, `SNAP`, `ANGL`, `PINS`, `DIST`, `REL`, `LASSO` og `LOCK` er knapper i linjen, tegnet som tegn i stedet for ord: grå når de er av, i aksentfargen når de er på. Hold musepekeren over en knapp for å se navnet, og for `ANGL` vinkelen som brukes. Merkelappene i dette vinduet navngir de samme knappene. Objektfestene ligger i en liste bak knappen med en firkant og et lite gripepunkt i hjørnet, ved siden av tannhjulet; den lyser mens objektfest er på. Hver rad i listen viser merket lerretet bruker for den, navnet og en hake. En skillelinje setter **Objektfest** for seg, og radene under blekner mens det er av. En rad som bare er uten hake, blekner ikke; bare rader der bryteren over dem er av, gjør det. Trykk **F3** når som helst, selv midt i en kommando eller mens du skriver, for å slå objektfest av og på.
+`LWT`, `GRID`, `SNAP`, `ANGL`, `REL`, `LASSO` og `OTRACK` er knapper i linjen, tegnet som tegn i stedet for ord: grå når de er av, i aksentfargen når de er på. Hold musepekeren over en knapp for å se navnet, og for `ANGL` vinkelen som brukes. Merkelappene i dette vinduet navngir de samme knappene. I et oppsett med et markert visningsvindu kommer låsen og skalaen til visningsvinduet først på linjen. Objektfestene ligger i en liste bak knappen med en firkant og et lite gripepunkt i hjørnet, foran knappen for objektisolering og tannhjulet; den lyser mens objektfest er på. Hver rad i listen viser merket lerretet bruker for den, navnet og en hake. En skillelinje setter **Objektfest** for seg, og radene under blekner mens det er av. En rad som bare er uten hake, blekner ikke; bare rader der bryteren over dem er av, gjør det. Trykk **F3** når som helst, selv midt i en kommando eller mens du skriver, for å slå objektfest av og på.
 
-Standard: objektfest, skjæring, rutenettvisning, nåler, avstandssporing og linjetykkelser er på; vinkelsporing starter på 45°. Festing til rutenett, tangent, vinkelrett, parallell, forlengelse, nærmeste, relativ inndata og lasso er av. **Tilbakestill til standard** setter alle innstillinger tilbake til startstilstanden.
+Standard: objektfest, skjæring, rutenettvisning, objektfestsporing og linjetykkelser er på; vinkelsporing starter på 45°. Festing til rutenett, tangent, vinkelrett, parallell, forlengelse, nærmeste, relativ inndata og lasso er av. **Tilbakestill til standard** setter alle innstillinger tilbake til startstilstanden.
 
 ---
 
-*Relatert: [Vector Pins](../../interface/vector-pins/), [Avstandssporing](../../interface/distance-tracking/), [Grid & Snap](../../interface/grid-snap/), [Koordinatinndata](../../interface/coordinate-entry/)*
+*Relatert: [Objektfestsporing](../../interface/vector-pins/), [Avstandssporing](../../interface/distance-tracking/), [Grid & Snap](../../interface/grid-snap/), [Koordinatinndata](../../interface/coordinate-entry/)*

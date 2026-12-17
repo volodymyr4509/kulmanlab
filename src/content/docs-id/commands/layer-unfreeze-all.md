@@ -12,7 +12,7 @@ Perintah `LapisanCairkanSemua` menghapus flag beku pada **setiap layer** dalam g
 
 ## Penggunaan
 
-Ketik `LapisanCairkanSemua` di terminal atau klik tombol toolbar **Unfreeze All** (ikon matahari). Semua layer yang beku langsung menjadi terlihat.
+Ketik `LapisanCairkanSemua` di terminal atau klik tombol toolbar **Cairkan semua lapisan** (ikon matahari). Semua layer yang beku langsung menjadi terlihat.
 
 ## Kapan digunakan
 

@@ -20,13 +20,16 @@ Un archivo recién creado comienza con:
 
 - **Sin entidades** en el lienzo.
 - **Una capa predeterminada** llamada `0` con color blanco y tipo de línea `Continuous`.
+- **Una pestaña de presentación**, `layout1`, una hoja A4 con una ventana.
 - Un **nombre de archivo generado**, `kulman.dxf` — o `kulman (2).dxf`, `kulman (3).dxf`, … si ese nombre ya está en uso.
+
+La capa, el color, el tipo de línea, el grosor y los estilos actuales vuelven a sus valores predeterminados, usara lo que usara el último dibujo.
 
 El archivo se guarda automáticamente en el almacenamiento del navegador y aparece en el [File Manager](../file-manager/), y se puede [renombrar](../file-manager/#renombrar-un-archivo) en cualquier momento.
 
-## Advertencia — el trabajo no guardado se descarta
+## El dibujo anterior se conserva
 
-Hacer clic en **New File** descarta todas las entidades del lienzo actual sin advertencia. Si deseas conservar el dibujo actual, [expórtalo](../export-manager/) primero.
+Hacer clic en **New File** limpia el lienzo sin preguntar, pero no se pierde nada: el dibujo que tenías abierto ya está guardado en el almacenamiento del navegador y se puede reabrir desde el [File Manager](../file-manager/). Para conservar una copia fuera del navegador, [expórtalo](../export-manager/).
 
 ## Cuándo usar New File vs Import
 

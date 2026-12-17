@@ -44,7 +44,7 @@ Klikk entitet → trykk Delete-tasten → ferdig
 
 ## Gjenopprette slettede entiteter
 
-Slettinger kan angres med [Undo](../undo/)-kommandoen (skriv `Angre` eller bruk verktøylinjeknappen). Opptil **20 steg** kan angres per fil, og historikken lagres på tvers av sideinnlastinger. Hvis du har overskredet 20 slettinger uten å lagre, kan tidligere slettinger ikke gjenopprettes.
+Slettinger kan angres med [Undo](../undo/)-kommandoen (skriv `Angre` eller bruk verktøylinjeknappen). Opptil **20 steg** kan angres per fil, og historikken lagres på tvers av sideinnlastinger. En sletting som ligger mer enn 20 endringer tilbake, kan ikke gjenopprettes med Undo.
 
 ## Støttede entiteter
 

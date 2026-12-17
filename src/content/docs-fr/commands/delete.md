@@ -44,7 +44,7 @@ Cliquer sur l'entité → appuyer sur Suppr → terminé
 
 ## Récupérer les entités supprimées
 
-Les suppressions sont annulables avec la commande [Undo](../undo/) (tapez `Annuler` ou utilisez le bouton de la barre d'outils). Jusqu'à **20 étapes** peuvent être annulées par fichier, et l'historique persiste entre les rechargements de page. Si vous avez dépassé 20 suppressions sans sauvegarder, les suppressions antérieures ne peuvent pas être récupérées.
+Les suppressions sont annulables avec la commande [Undo](../undo/) (tapez `Annuler` ou utilisez le bouton de la barre d'outils). Jusqu'à **20 étapes** peuvent être annulées par fichier, et l'historique persiste entre les rechargements de page. Une suppression remontant à plus de 20 modifications ne peut pas être récupérée avec Annuler.
 
 ## Entités supportées
 

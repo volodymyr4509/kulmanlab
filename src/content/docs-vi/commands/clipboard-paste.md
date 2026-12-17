@@ -27,6 +27,7 @@ Bản xem trước được neo bằng **điểm tham chiếu** của bản sao 
 | **Tịnh tiến** | Các đối tượng được dời đi một khoảng bằng con trỏ − điểm tham chiếu |
 | **Hợp nhất lớp** | Mọi lớp được tham chiếu mà bản vẽ đích còn thiếu sẽ được thêm theo tên |
 | **Hợp nhất kiểu đường** | Mọi kiểu đường được tham chiếu mà bản vẽ đích còn thiếu sẽ được thêm theo tên |
+| **Hợp nhất khối** | Định nghĩa khối mà bản vẽ đích còn thiếu sẽ được thêm theo tên; khối đã có cùng tên thì được dùng lại |
 | **Vùng chọn** | Vùng chọn trước đó bị xóa và các đối tượng vừa dán trở thành vùng chọn |
 
 ### Hợp nhất lớp và kiểu đường

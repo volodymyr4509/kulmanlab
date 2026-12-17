@@ -8,7 +8,7 @@ order: 4
 
 # Fit
 
-`Anpassa`-kommandot beräknar avgränsningsrutan för alla entiteter i ritningen och justerar både zoomnivå och panoreringsposition så att alla entiteter blir synliga med en liten marginal. Det är det snabbaste sättet att återfå en förlorad vy eller orientera dig efter att ha importerat en DXF-fil.
+`Anpassa`-kommandot beräknar avgränsningsrutan för alla entiteter i ritningen och justerar både zoomnivå och panoreringsposition så att alla entiteter blir synliga med en liten marginal. Det är det snabbaste sättet att återfå en förlorad vy eller orientera dig efter att ha importerat en DXF-fil. Objekt som dolts med [Isolate](../isolate/) eller [Hide](../hide/) utelämnas, så en isolerad del fyller vyn.
 
 ## Anpassa vyn
 
@@ -16,9 +16,15 @@ Klicka på **Fit**-knappen i verktygsfältet eller skriv `Anpassa` i terminalen.
 
 **Dubbelklick med mittenmusknappen** utlöser samma Fit-operation när som helst utan att aktivera något kommando — den snabbaste genvägen för att återställa en förlorad vy mitt i ritandet.
 
+## Vad Fit ramar in
+
+- **Modellutrymmet:** alla entiteter — eller, om objekt är markerade, bara markeringen.
+- **En layout:** hela arket.
+- **En layout med ett visningsfönster markerat:** hela modellen, inuti det visningsfönstret.
+
 ## Så fungerar anpassningen av avgränsningsrutan
 
-1. Fit hittar den axelparallella avgränsningsrutan som omsluter alla entiteter (min X, max X, min Y, max Y).
+1. I modellutrymmet hittar Fit den axelparallella avgränsningsrutan som omsluter entiteterna (min X, max X, min Y, max Y).
 2. Zoomnivån sätts så att den högre eller bredare dimensionen fyller ritytan med en marginal.
 3. Vyn centreras på avgränsningsrutans mittpunkt.
 

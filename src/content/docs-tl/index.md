@@ -22,7 +22,6 @@ Maligayang pagdating sa command reference ng **KulmanLab CAD**. Ang [KulmanLab C
 | [Arc](./commands/arc/) | Gumuhit ng arc sa tatlong punto, o mula sa simula, gitna, dulo, anggulo, haba, direksyon o radius nito |
 | [Ellipse](./commands/ellipse/) | Gumuhit ng ellipse gamit ang center at dalawang axis |
 | [Hatch](./commands/hatch/) | Punan ang region na nakapaligid sa isang na-click na punto ng pattern |
-| [Text](./commands/text/) | Maglagay ng text label sa canvas |
 | [Spline CV](./commands/spline-cv/) | Gumuhit ng spline sa pamamagitan ng paglalagay ng control vertex |
 | [Spline Fit](./commands/spline-fit/) | Gumuhit ng spline na dumadaan sa mga na-click na punto |
 | [Point](./commands/point/) | Maglagay ng mga punto sa mga posisyong na-click o na-type |
@@ -58,6 +57,7 @@ Maligayang pagdating sa command reference ng **KulmanLab CAD**. Ang [KulmanLab C
 
 | Command | Ano ang ginagawa nito |
 |---------|-------------|
+| [Text](./commands/text/) | Maglagay ng text label sa canvas |
 | [Leader](./commands/leader/) | Gumuhit ng multileader annotation na may arrowhead at text |
 | [LeaderAdd](./commands/leader-add/) | Magdagdag ng extra na arm sa umiiral na multileader |
 | [LeaderRemove](./commands/leader-remove/) | Alisin ang isang arm mula sa umiiral na multileader |
@@ -65,7 +65,7 @@ Maligayang pagdating sa command reference ng **KulmanLab CAD**. Ang [KulmanLab C
 | [Dimension Aligned](./commands/dim-aligned/) | Magdagdag ng dimension na naka-align sa dalawang punto |
 | [Dimension Continue](./commands/dim-continue/) | Ikadena ang bagong dimension mula sa huling dimension |
 | [Dimension Radius](./commands/dim-radius/) | Magdagdag ng radius dimension sa circle o arc |
-| [Dimension Diameter](./commands/dim-diameter/) | Magdagdag ng diameter dimension sa circle |
+| [Dimension Diameter](./commands/dim-diameter/) | Magdagdag ng diameter dimension sa bilog o arc |
 | [Dimension Angular](./commands/dim-angular/) | Magdagdag ng angular dimension sa dalawang linya, arc, o circle |
 
 ## Layer
@@ -77,6 +77,9 @@ Maligayang pagdating sa command reference ng **KulmanLab CAD**. Ang [KulmanLab C
 | [LayerMatch](./commands/layer-match/) | Baguhin ang layer ng mga napiling entity para tumugma sa layer ng source entity |
 | [LayerIsolate](./commands/layer-isolate/) | I-freeze ang lahat ng layer maliban sa mga layer ng napiling entity |
 | [LayerUnfreezeAll](./commands/layer-unfreeze-all/) | I-unfreeze ang lahat ng layer sa isang hakbang |
+| [Isolate](./commands/isolate/) | Itago ang lahat maliban sa mga object na pinili mo |
+| [Hide](./commands/hide/) | Itago ang mga object na pinili mo |
+| [Unisolate](./commands/unisolate/) | Ipakita ang lahat ng itinago ng Isolate at Hide |
 
 ## Mga Layout
 
@@ -103,6 +106,7 @@ Maligayang pagdating sa command reference ng **KulmanLab CAD**. Ang [KulmanLab C
 | [Fit](./commands/fit/) | I-fit ang lahat ng entity sa viewport |
 | [Object Snap Settings](./commands/object-snap-settings/) | Mga setting ng pagguhit: object snap, tracking, grid at input sa iisang window |
 | [Options](./commands/options/) | Tema, kulay ng accent, wika at yunit ng DXF |
+| [Help](./commands/help/) | Contact address at ang mga teknikal na detalyeng kailangan ng ulat ng bug |
 
 ## Pagsukat
 
@@ -145,7 +149,7 @@ Kung nag-crash ang app sa bawat startup (halimbawa, pagkatapos gumamit ng napaka
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Binubura nito ang lahat mula sa local database ng browser at nagsisimula ng bagong blangkong drawing. Awtomatikong tinatanggal ng `?resetKulmanLocalStorage` parameter ang sarili nito sa URL. Gamitin ito bilang huling opsyon kapag hindi ma-access ang [WipeStorage](./commands/wipestorage/) dahil hindi na talaga nag-lo-load ang app.
+Binubura nito ang lahat mula sa lokal na database ng browser at binubuksan ang sample drawing na pinagsisimulan ng app. Kusang naaalis sa URL ang parameter na `?resetKulmanLocalStorage`. Gamitin ito bilang huling paraan kapag hindi maabot ang [WipeStorage](./commands/wipestorage/) dahil ayaw mag-load ng app.
 
 ## Paano Gumagana ang mga Command
 
@@ -162,8 +166,8 @@ Tumatanggap din ang mga tina-type na command ng karaniwang maiikling alias, gaya
 Maraming edit command (Move, Copy, Rotate, Mirror, Scale, Delete) ang may parehong selection behavior:
 
 - **I-click** ang isang entity para piliin o alisin ito sa pagkakapili.
-- **I-drag pakanan** (kaliwa papuntang kanan) para sa strict selection — mapipili lang ang mga entity na buong nasa loob ng box.
-- **I-drag pakaliwa** (kanan papuntang kaliwa) para sa crossing selection — mapipili ang anumang entity na sumasalubong sa box.
+- **Kahon pakanan** (mag-click sa bakanteng lugar, gumalaw mula kaliwa pakanan at mag-click muli) para sa strict na pagpili — mga entity lang na ganap na nasa loob ang pinipili.
+- **Kahon pakaliwa** (kanan pakaliwa) para sa crossing na pagpili — pinipili ang anumang entity na tumatawid sa kahon.
 - Pindutin ang **Enter** o **Space** para kumpirmahin ang selection at magpatuloy sa susunod na hakbang.
 
 Kapag walang tumatakbong command, maaari ka ring pumili gamit ang **lasso**: pindutin ang bakanteng puwesto at i-drag sa paligid ng gusto mo. Kapag iginuhit pakanan, kinukuha lang nito ang buong nasa loob; kapag pakaliwa, kinukuha rin ang nadadaanan nito. Naka-off ito bilang default: i-on ito gamit ang **Lasso** toggle sa control bar.

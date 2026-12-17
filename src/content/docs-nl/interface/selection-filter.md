@@ -12,7 +12,7 @@ Veel entiteiten tegelijk selecteren opent het eigenschappenpaneel in de weergave
 
 ## Het filter openen
 
-1. Selecteer meerdere entiteiten — sleep een selectiekader, teken een lasso, Shift-klik of Ctrl+A.
+1. Selecteer meerdere entiteiten — trek er een kader om, teken een lasso, klik ze een voor een aan of druk op Ctrl+A.
 2. Klik op het **filterpictogram** (trechter) in de kop van het eigenschappenpaneel.
 3. Onder de knop opent een venster met een aankruislijst voor elke eigenschap die binnen de selectie daadwerkelijk varieert.
 
@@ -28,7 +28,7 @@ Het venster kan tot vijf facetten tonen, elk live opgebouwd uit de huidige selec
 | **Lijndikte** | Waarde van de lijndikte |
 | **Lijntype** | Naam van het lijntype |
 
-Een facet verschijnt alleen als de selectie er werkelijk meer dan één afzonderlijke waarde voor bevat — tien lijnen selecteren die allemaal op dezelfde laag liggen levert geen Laag-facet op, want aankruisen zou daar niets beperken. Entiteiten die een bepaalde eigenschap helemaal niet dragen (Hatch en Text hebben bijvoorbeeld geen lijndikte of lijntype) tellen simpelweg niet mee voor dat facet — en worden er ook nooit door uitgesloten.
+Een facet verschijnt alleen als de selectie er werkelijk meer dan één afzonderlijke waarde voor bevat — tien lijnen selecteren die allemaal op dezelfde laag liggen levert geen Laag-facet op, want aankruisen zou daar niets beperken. Entiteiten die een bepaalde eigenschap helemaal niet dragen (Text, Point en blokverwijzingen hebben bijvoorbeeld geen lijndikte of lijntype, en Hatch heeft geen lijntype) tellen simpelweg niet mee voor dat facet — en worden er ook nooit door uitgesloten.
 
 ## De selectie beperken
 
@@ -42,7 +42,7 @@ Gebruik de resetknop van het venster om alle vakjes leeg te maken en terug te ke
 
 ## Waarden bewerken in het eigenschappenpaneel
 
-Elke waarde die u in het eigenschappenpaneel typt, wordt eerst gecontroleerd. Wat geen getal is, wordt geweigerd met **Voer een getal in**, en een onbruikbare waarde — een straal, teksthoogte, regelafstand, schaal of asverhouding van 0 of minder — wordt geweigerd met de reden onder het veld, zoals **Moet groter dan 0 zijn**. De entiteit houdt haar oude waarde tot er een geldige is ingevoerd.
+Elke waarde die u in het eigenschappenpaneel typt, wordt eerst gecontroleerd. Wat geen getal is, wordt geweigerd met **Voer een getal in**, en een onbruikbare waarde — een straal, teksthoogte, schaal of asverhouding van 0 of minder, of een regelafstand buiten 0,25 tot 4 — wordt geweigerd met de reden onder het veld, zoals **Moet groter dan 0 zijn**. De entiteit houdt haar oude waarde tot er een geldige is ingevoerd.
 
 Als meerdere entiteiten zijn geselecteerd, toont het paneel alle velden die ze gemeen hebben.
 

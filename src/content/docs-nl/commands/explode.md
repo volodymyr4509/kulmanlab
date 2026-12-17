@@ -18,18 +18,18 @@ Twee manieren om het uit te voeren, hetzelfde patroon als [Delete](../delete/):
 
 **Eerst selecteren, dan exploderen** — de snelste weg:
 
-1. Selecteer één of meer polylijnen op het canvas.
+1. Selecteer één of meer polylijnen of blokverwijzingen op het canvas.
 2. Typ `Opsplitsen` in de terminal, of kies **Explode** in het uitklapmenu van het Edit-paneel.
 
-De geselecteerde polylijnen worden direct geëxplodeerd — geen aparte bevestigingsstap, omdat er al iets geselecteerd is.
+De geselecteerde polylijnen en blokverwijzingen worden direct geëxplodeerd — geen aparte bevestigingsstap, omdat er al iets geselecteerd is.
 
 **Activeren, dan selecteren**:
 
 1. Typ `Opsplitsen` of kies **Explode** in het uitklapmenu terwijl niets geselecteerd is.
 2. **Selecteer polylijnen of blokverwijzingen** — klik om te wisselen, of sleep om per gebied te selecteren.
-3. Druk op **Enter** of **Spatie** om de geselecteerde polylijnen te bevestigen en te exploderen.
+3. Druk op **Enter** of **Spatie** om de selectie te bevestigen en te exploderen.
 
-Tijdens het selecteren worden alleen polylijnen en blokverwijzingen opgepikt — klikken op een Line, Circle of andere entiteit doet niets, en een gebiedssleep negeert al het andere erin of erdoorheen.
+Tijdens het selecteren worden alleen polylijnen en blokverwijzingen opgepikt — klikken op een Line, Circle of andere entiteit meldt alleen `Kan dit object niet opsplitsen`, en een gebiedssleep negeert al het andere erin of erdoorheen.
 
 ## Wat eruit komt
 
@@ -48,7 +48,7 @@ De explosie is in één stap ongedaan te maken met [Undo](../undo/), net als elk
 
 | Methode | Gedrag |
 |---------|--------|
-| **Klik** | Zet de polylijn of blokverwijzing onder de cursor in of uit de selectie; klikken op een andere entiteit doet niets |
+| **Klik** | Zet de polylijn of blokverwijzing onder de cursor in of uit de selectie; klikken op een andere entiteit selecteert niets |
 | **Naar rechts slepen** (strikt) | Selecteert alleen polylijnen en blokverwijzingen die volledig binnen het kader liggen |
 | **Naar links slepen** (kruisend) | Selecteert polylijnen en blokverwijzingen die de rand van het kader snijden |
 | **Enter** / **Space** | Bevestigt en splitst de selectie op |

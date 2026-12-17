@@ -111,6 +111,8 @@ Linijos veikia su [Trim](../trim/), [Extend](../extend/) ir visomis standartinė
 | [Offset](../offset/) | Sukuria lygiagrečią liniją fiksuotu statmenu atstumu |
 | [Trim](../trim/) | Perpjauna liniją sankirtose |
 | [Extend](../extend/) | Ištempia artimiausią galą iki ribos |
+| [Fillet](../fillet/) | Sujungia liniją su kitu objektu liestiniu lanku arba aštriu kampu |
+| [Chamfer](../chamfer/) | Nusklembia kampą su kita linija ar polilinija |
 | [Delete](../delete/) | Pašalina liniją iš brėžinio |
 
 ## Savybės
@@ -125,7 +127,7 @@ Kai linija pasirinkta, savybių skydelis rodo kiekvieną lauką, kurį neša DXF
 | Layer | `0` | Sluoksnio priskyrimas |
 | Linetype | ByLayer | Įvardytas linijos tipo raštas |
 | Linetype Scale | 1 | Linijos tipo rašto mastelio daugiklis |
-| Thickness | 0 | Ištempimo storis |
+| Lineweight | ByLayer | Linijos storis ekrane ir spausdinant |
 
 **Geometrija**
 
@@ -148,6 +150,6 @@ Visi laukai redaguojami tiesiogiai skydelyje neperleidžiant komandos iš naujo.
 
 ## DXF — LINE objektas
 
-Linijos DXF faile saugomos kaip `LINE` objektai. Kiekviena savybė — pradžios/galo koordinatės, spalva, sluoksnis, linijos tipas, linijos tipo mastelis ir storis — keliauja tam ir atgal be praradimų. Atvėrus DXF, kuriame yra `LINE` objektų, jie redaktoriuje tampa visiškai redaguojamais `Line` objektais.
+Linijos DXF faile saugomos kaip `LINE` objektai. Kiekviena savybė — pradžios/galo koordinatės, spalva, sluoksnis, linijos tipas, linijos tipo mastelis ir linijos storis — keliauja tam ir atgal be praradimų. Atvėrus DXF, kuriame yra `LINE` objektų, jie redaktoriuje tampa visiškai redaguojamais `Line` objektais.
 
 Redaktoriuje nubrėžtos linijos išsaugant taip pat rašomos kaip `LINE` objektai, todėl jas gali skaityti LibreCAD, FreeCAD ir bet kuri kita su DXF suderinama programa.

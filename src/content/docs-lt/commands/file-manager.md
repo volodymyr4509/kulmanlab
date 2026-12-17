@@ -33,7 +33,7 @@ Kortelė to failo, kuris šiuo metu atidarytas redaktoriuje, pažymima akcento s
 
 ## Failo ištrynimas
 
-Spustelėjus šiukšliadėžės piktogramą, ištrinama ne iškart — toje kortelėje įjungiamas patvirtinimo perdanga („Delete this file?" su mygtukais **Delete** / **Cancel**), nes ištrynimas nuolatinis ir jo negalima atšaukti. Spustelėjus **Cancel**, kitos kortelės šiukšliadėžės piktogramą ar bet kur kitur toje kortelėje, laukiantis patvirtinimas atmetamas nieko neištrynus.
+Spustelėjus šiukšliadėžės piktogramą, ištrinama ne iškart — toje kortelėje įjungiamas patvirtinimo perdanga („Delete this file?" su mygtukais **Delete** / **Cancel**), nes ištrynimas nuolatinis ir jo negalima atšaukti. Spustelėjus **Cancel**, patvirtinimas atmetamas nieko neištrynus, o spustelėjus kitos kortelės šiukšliadėžės piktogramą jis perkeliamas į tą kortelę. Kol rodomas patvirtinimas, spustelėjus miniatiūrą niekas neatveriama.
 
 ## Failo pervadinimas
 
@@ -58,7 +58,7 @@ KulmanLab išsaugo brėžinius **IndexedDB** — jūsų naršyklėje įtaisytoje
 
 ## Automatinis failo įkėlimas paleidžiant
 
-Atvėrus KulmanLab CAD, programa automatiškai įkelia iš saugyklos **paskutinį pakeistą failą**. Kiekvieną kartą jo atverti rankiniu būdu iš File Manager nereikia.
+Atvėrus KulmanLab CAD, programa automatiškai įkelia iš saugyklos **paskutinį pakeistą failą**. Kiekvieną kartą jo atverti rankiniu būdu iš File Manager nereikia. Jei išsaugotas daugiau nei vienas brėžinys, šalia taip pat atsidaro File Manager skydelis.
 
 ## Saugyklos valdymas
 

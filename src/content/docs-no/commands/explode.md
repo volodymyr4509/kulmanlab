@@ -18,18 +18,18 @@ To måter å kjøre det på, samme mønster som [Delete](../delete/):
 
 **Velg først, deretter eksploder** — den raskeste veien:
 
-1. Velg én eller flere polylinjer på lerretet.
+1. Velg én eller flere polylinjer eller blokkreferanser på lerretet.
 2. Skriv `Oppløs` i terminalen, eller velg **Explode** i nedtrekksmenyen i panelet Edit.
 
-De valgte polylinjene eksploderes umiddelbart — ingen egen bekreftelse, siden noe allerede er valgt.
+De valgte polylinjene og blokkreferansene eksploderes umiddelbart — ingen egen bekreftelse, siden noe allerede er valgt.
 
 **Aktiver, deretter velg**:
 
 1. Skriv `Oppløs` eller velg **Explode** i nedtrekksmenyen når ingenting er valgt.
 2. **Velg polylinjer eller blokkreferanser** — klikk for å veksle, eller dra for å velge et område.
-3. Trykk **Enter** eller **Mellomrom** for å bekrefte og eksplodere de valgte polylinjene.
+3. Trykk **Enter** eller **Mellomrom** for å bekrefte og eksplodere utvalget.
 
-Under valget tas bare polylinjer og blokkreferanser med — et klikk på en Line, Circle eller annen entitet gjør ingenting, og et områdedrag overser alt annet inni eller på tvers.
+Under valget tas bare polylinjer og blokkreferanser med — et klikk på en Line, Circle eller annen entitet melder bare `Kan ikke oppløse dette objektet`, og et områdedrag overser alt annet inni eller på tvers.
 
 ## Hva som kommer ut
 
@@ -48,7 +48,7 @@ Eksplosjonen kan angres i ett steg med [Undo](../undo/), akkurat som enhver anne
 
 | Metode | Oppførsel |
 |--------|-----------|
-| **Klikk** | Legger polylinjen eller blokkreferansen under markøren til eller fjerner den fra utvalget; et klikk på en annen entitet gjør ingenting |
+| **Klikk** | Legger polylinjen eller blokkreferansen under markøren til eller fjerner den fra utvalget; et klikk på en annen entitet velger ingenting |
 | **Dra mot høyre** (streng) | Velger bare polylinjer og blokkreferanser helt inne i boksen |
 | **Dra mot venstre** (kryssende) | Velger polylinjer og blokkreferanser som krysser boksens kant |
 | **Enter** / **Space** | Bekrefter og deler opp utvalget |

@@ -97,4 +97,4 @@ Lihat [Text Editor — mode kaya](../../interface/text-editor/#mode-kaya) untuk 
 
 ## Kompatibilitas DXF
 
-KulmanLab membaca dan menulis entitas `MLEADER` beserta rekaman `MLEADERSTYLE` bernama. Mata panah, lengan, geometri landasan, teks, lekatan, rotasi, bingkai, dan gaya terkait dipertahankan jika didukung DXF.
+KulmanLab membaca dan menulis entitas `MULTILEADER` serta rekaman `MLEADERSTYLE` bernama. Mata panah, lengan, geometri landasan, teks dan formatnya, lekatan, rotasi, dan bingkai dipertahankan jika didukung DXF. Penunjuk tidak tertaut ke gaya bernama: penunjuk yang diekspor merujuk `Standard`.

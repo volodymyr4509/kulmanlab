@@ -12,7 +12,7 @@ Memilih banyak entiti serentak membuka panel sifat dalam paparan pemilihan berbi
 
 ## Membuka penapis
 
-1. Pilih beberapa entiti — seret kotak pilihan, lukis laso, Shift-klik atau Ctrl+A.
+1. Pilih beberapa entiti — kotakkannya, lukis laso, klik satu demi satu, atau tekan Ctrl+A.
 2. Klik **ikon penapis** (corong) pada kepala panel sifat.
 3. Sebuah tetingkap terbuka di bawah butang itu, dengan senarai tanda semak bagi setiap sifat yang memang berbeza-beza dalam pemilihan.
 
@@ -28,7 +28,7 @@ Tetingkap boleh memaparkan sehingga lima faset, setiap satunya dibina secara lan
 | **Ketebalan garisan** | Nilai ketebalan garisan |
 | **Jenis garisan** | Nama jenis garisan |
 
-Sesuatu faset hanya muncul jika pemilihan benar-benar mengandungi lebih daripada satu nilai berbeza untuknya — memilih sepuluh garisan yang semuanya berada pada lapisan yang sama tidak akan memaparkan faset Lapisan, kerana menandanya tidak akan mempersempit apa-apa. Entiti yang langsung tidak membawa sesuatu sifat (Hatch dan Text, contohnya, tiada ketebalan mahupun jenis garisan) sekadar tidak dikira dalam faset itu — dan tidak pernah pula disingkirkan olehnya.
+Sesuatu faset hanya muncul jika pemilihan benar-benar mengandungi lebih daripada satu nilai berbeza untuknya — memilih sepuluh garisan yang semuanya berada pada lapisan yang sama tidak akan memaparkan faset Lapisan, kerana menandanya tidak akan mempersempit apa-apa. Entiti yang langsung tidak membawa sesuatu sifat (contohnya, Text, Point dan rujukan blok tiada lineweight atau jenis garisan, dan Hatch tiada jenis garisan) sekadar tidak dikira dalam faset itu — dan tidak pernah pula disingkirkan olehnya.
 
 ## Mempersempit pemilihan
 
@@ -42,7 +42,7 @@ Gunakan kawalan set semula pada tetingkap untuk mengosongkan semua tanda dan kem
 
 ## Menyunting nilai dalam panel sifat
 
-Setiap nilai yang anda taip dalam panel sifat disemak dahulu. Yang bukan nombor ditolak dengan **Taip nombor**, dan nilai yang tidak boleh digunakan — jejari, tinggi teks, jarak baris, skala atau nisbah paksi 0 atau kurang — ditolak dengan sebab di bawah medan, seperti **Mesti lebih besar daripada 0**. Entiti mengekalkan nilai lamanya sehingga nilai yang sah dimasukkan.
+Setiap nilai yang anda taip dalam panel sifat disemak dahulu. Yang bukan nombor ditolak dengan **Taip nombor**, dan nilai yang tidak boleh digunakan — jejari, tinggi teks, skala atau nisbah paksi 0 atau kurang, atau jarak baris di luar 0.25 hingga 4 — ditolak dengan sebab di bawah medan, seperti **Mesti lebih besar daripada 0**. Entiti mengekalkan nilai lamanya sehingga nilai yang sah dimasukkan.
 
 Apabila beberapa entiti dipilih, panel menyenaraikan semua medan yang dikongsi mereka.
 

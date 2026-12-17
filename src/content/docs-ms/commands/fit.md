@@ -8,7 +8,7 @@ order: 4
 
 # Fit
 
-Arahan `Muatkan` mengira kotak sempadan semua entiti dalam lukisan dan melaraskan paras zum dan kedudukan pan supaya setiap entiti kelihatan dengan margin kecil. Ia adalah cara terpantas untuk memulihkan pandangan yang hilang atau mengorientasi diri selepas mengimport fail DXF.
+Arahan `Muatkan` mengira kotak sempadan semua entiti dalam lukisan dan melaraskan paras zum dan kedudukan pan supaya setiap entiti kelihatan dengan margin kecil. Objek yang disembunyikan dengan [Isolate](../isolate/) atau [Hide](../hide/) dikecualikan, jadi bahagian yang diasingkan memenuhi paparan. Ia adalah cara terpantas untuk memulihkan pandangan yang hilang atau mengorientasi diri selepas mengimport fail DXF.
 
 ## Memuatkan pandangan
 
@@ -16,9 +16,15 @@ Klik butang bar alat **Fit** atau taip `Muatkan` dalam terminal. Pandangan menye
 
 **Klik dua kali butang tetikus tengah** mencetuskan operasi Fit yang sama pada bila-bila masa tanpa mengaktifkan mana-mana arahan — pintasan terpantas untuk menetapkan semula pandangan yang hilang di pertengahan lukisan.
 
+## Apa yang dibingkaikan oleh Fit
+
+- **Ruang model:** setiap entiti — atau, jika objek dipilih, pilihan itu sahaja.
+- **Susun atur:** seluruh helaian.
+- **Susun atur dengan viewport dipilih:** seluruh model, di dalam viewport itu.
+
 ## Bagaimana fit kotak sempadan berfungsi
 
-1. Fit mencari kotak sempadan sejajar paksi yang melingkungi semua entiti (min X, max X, min Y, max Y).
+1. Dalam ruang Model, Fit mencari kotak sempadan sejajar paksi yang melingkungi semua entiti (min X, max X, min Y, max Y).
 2. Paras zum ditetapkan supaya dimensi yang lebih tinggi atau lebih lebar memenuhi kanvas dengan margin.
 3. Pandangan dipusatkan pada titik tengah kotak sempadan.
 

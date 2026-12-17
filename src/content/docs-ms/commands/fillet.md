@@ -15,7 +15,7 @@ Fillet berfungsi pada entiti **Line, Arc, Circle dan Polyline** — termasuk seg
 ## Menggunakan fillet
 
 1. Taip `Fillet` dalam terminal atau klik butang bar alat **Fillet**.
-2. **Taip jejari fillet** dan tekan **Enter**.
+2. **Taip jejari fillet** dan tekan **Enter**. Jejari terakhir diisi pada kali berikutnya — tekan **Enter** untuk menerimanya, atau taip yang baharu.
 3. **Klik garis, lengkok, bulatan atau segmen poliline pertama** — bahagian yang anda klik menentukan sisi mana persimpangan yang dikekalkan.
 4. **Tuding ke entiti kedua** — pratonton lengkok bertitik-titik menunjukkan fillet yang akan dihasilkan. Gerakkan kursor ke sisi yang ingin anda kekalkan.
 5. **Klik** untuk menggunakan.

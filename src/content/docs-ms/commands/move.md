@@ -72,7 +72,7 @@ Selepas titik asas ditetapkan, arahan memerhati langkah penjejakan sudut yang di
 
 ## Mengaktifkan Move dari grip
 
-Mengklik **grip titik tengah** [Line](../line/) yang dipilih melancarkan Move secara automatik, dengan titik tengah sudah ditetapkan sebagai titik asas dan fasa pindah aktif. Ini adalah cara terpantas untuk mengubah kedudukan satu garis tanpa melalui langkah pemilihan.
+Mengklik **grip pindah** objek yang dipilih — titik tengah [Line](../line/), pusat [Circle](../circle/), [Arc](../arc/) atau [Ellipse](../ellipse/), titik sisipan [Text](../text/), [Point](../point/) atau rujukan blok, atau bahagian tengah [Hatch](../hatch/) — melancarkan Move secara automatik, dengan grip itu sudah ditetapkan sebagai titik asas dan fasa pindah aktif. Ini adalah cara terpantas untuk mengubah kedudukan objek tanpa melalui langkah pemilihan.
 
 ## Pemilihan semasa arahan
 

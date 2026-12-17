@@ -34,7 +34,7 @@ order: 7
 
 ## Sınırı Ne Oluşturabilir
 
-Aşağıdaki nesne türlerinin herhangi bir kombinasyonu, boşluk olmadan uç uca bağlandıkları sürece herhangi bir kombinasyonda sınır oluşturabilir:
+Bu nesne türlerinin herhangi bir karışımı, boşluk bırakmadan uç uca birleştiği veya kesiştiği sürece sınır oluşturabilir:
 
 - [Line](../line/)
 - [Arc](../arc/)
@@ -43,11 +43,11 @@ Aşağıdaki nesne türlerinin herhangi bir kombinasyonu, boşluk olmadan uç uc
 - [Polyline](../polyline/) (açık veya kapalı) ve [Rectangle](../rectangle/)
 - [Spline CV / Spline Fit](../spline-cv/) — kendini kesen bir spline'ın her döngüsü ayrı bir bölgedir
 
-Text, Multileader ve Dimension nesneleri asla sınır olarak kabul edilmez.
+Text, Multileader, Dimension, Point ve diğer Hatch nesneleri asla sınır sayılmaz. Blok referanslarının içindeki geometri sayılır; dondurulmuş katmanlardaki veya [Isolate](../isolate/) ya da [Hide](../hide/) ile gizlenen nesneler sayılmaz.
 
 ## Adalar
 
-Tıkladığınız bölgenin içinde tamamen kapalı olan her şey — bir daire, kapalı bir polyline, başka bir hatch'in sınırı — bir **ada** haline gelir: dolgu kenarında durur ve adanın kendisi boş kalır. Kapalı bir şekli başka bir kapalı şeklin içine yerleştirin ve dolgu, her seviyede aynı iç/dış kuralını izleyerek, bir doldurmanın içindeki delikte delik olacak şekilde değişir.
+Seçtiğiniz bölgenin içinde tamamen kapalı olan her şey — daire, kapalı çoklu çizgi, döngü kapatan çizgiler — bir **ada** olur: dolgu kenarında durur ve adanın kendisi boş kalır. Kapalı bir şeklin içine başka bir kapalı şekil koyarsanız dolgu sırayla değişir; her düzeyde aynı iç/dış kuralıyla dolgunun içinde delik, deliğin içinde dolgu.
 
 ## Bir Tıklama Başarısız Olduğunda
 
@@ -64,7 +64,7 @@ Komut, başarısız bir tıklamadan sonra etkin kalır — mesajı okuyun, çizi
 
 ## Bir Desen Seçme
 
-Her yeni hatch, `ANSI31` ile dolu olarak başlar (veya *son* düzenlediğiniz hatch'in kullandığı desenle) — çizmeden önce bir desen seçici yoktur. Farklı bir desen kullanmak için:
+Her yeni tarama `ANSI31` ile (veya desen seçicide **en son seçtiğiniz** desenle) dolu başlar — çizmeden önce desen seçici yoktur. Farklı bir desen kullanmak için:
 
 1. Mevcut bir hatch seçin ve özellikler panelinde **Pattern** alanını açın — bu, her desenin nereden geldiğine göre gruplandırılmış adlı örneklerden oluşan bir ızgara olan desen seçiciyi açar.
 2. Uygulamak için bir desene tıklayın — dolgu anında güncellenir.
@@ -95,6 +95,7 @@ Seçili bir hatch, sınırını tıpkı bir Polyline'ın köşe noktalarını tu
 | **Köşe** | O köşeyi taşır. Düz bir kenar tam olarak takip eder; bir yay, her iki komşusundan geçmeye devam etmek için yeniden uyum sağlar; bir elips veya spline kenarı yalnızca kendi eğrisi üzerinde bir yere inebilir, bu yüzden köşe üzerindeki en yakın noktaya yapışır |
 | **Kenar ortası — çizgi, elips veya spline kenarı** | Kenarın tamamını kaydırır; her iki taraftaki kenarlar ona bağlı kalmak için kesilir veya uzatılır |
 | **Kenar ortası — yay kenarı** | Kaydırmak yerine yayı imleç üzerinden **büker** — her iki uç da tam olarak oldukları yerde kalır ve sınırda başka hiçbir şey hareket etmez |
+| **Spline kontrol veya geçiş noktası** | O spline kenarını büker; iki yandaki kenarlar da birlikte gelir |
 | **Merkez** (tüm hatch) | Tüm hatch için [Move](../move/)'u etkinleştirir |
 
 Bir sürükleme önizlemesi, siz sürüklerken sınırı katı bir dolgu yerine kesikli bir çizgi olarak gösterir — bırakana kadar orijinal dolgu altta görünür kalır, çünkü bir önizleme yalnızca zaten var olanın üzerine boyayabilir, asla ondan hiçbir şeyi kaldıramaz.

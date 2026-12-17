@@ -37,9 +37,9 @@ Invece di cliccare, digita una posizione esatta per qualsiasi punto di adattamen
 | Tasto | Azione |
 |-------|--------|
 | `0`–`9`, `.`, `-` | Inizia l'inserimento coordinata X |
-| `,` | Blocca X e passa all'inserimento Y |
+| `,` o `Spazio` | Blocca X e passa all'inserimento Y |
 | `Canc ←` | Elimina l'ultimo carattere digitato |
-| `Invio` / `Spazio` | Conferma la coordinata digitata (solo Invio), o termina la spline se nessun input è in corso e ≥ 2 punti esistono |
+| `Invio` / `Spazio` | Conferma la coordinata digitata, o termina la spline se nessun input è in corso e ≥ 2 punti esistono |
 | `Esc` | Scarta tutti i punti ed esce |
 
 ## Modifica con grip — ridisegnare tramite punti di adattamento
@@ -66,12 +66,12 @@ Non esiste un grip "sposta tutta la spline". Per traslare l'intera spline, usa i
 
 | Comando | Effetto sulla spline |
 |---------|---------------------|
-| [Move](../move/) | Trasla tutti i punti di adattamento e i CV ricalcolati dello stesso spostamento |
+| [Move](../move/) | Trasla tutti i punti di adattamento e i CV dello stesso spostamento |
 | [Copy](../copy/) | Crea una spline identica in una nuova posizione |
 | [Rotate](../rotate/) | Ruota tutti i punti di adattamento attorno al punto base scelto |
 | [Mirror](../mirror/) | Riflette tutti i punti di adattamento rispetto all'asse speculare |
 | [Scale](../scale/) | Scala tutti i punti di adattamento uniformemente dal punto base |
-| [Trim](../trim/) | Taglia la spline alle sue intersezioni — ogni parte è la stessa curva su un tratto più breve |
+| [Trim](../trim/) | Taglia la spline alle sue intersezioni — ogni parte è la stessa curva su un tratto più breve, ed è una spline per vertici di controllo senza punti di adattamento |
 | [Offset](../offset/) | Crea una spline a una distanza impostata da questa |
 | [Delete](../delete/) | Rimuove la spline |
 
@@ -87,13 +87,13 @@ Le spline supportano **Trim** e **Offset**, ma non **Extend**.
 | Layer | `0` | Assegnazione layer |
 | Tipo di linea | ByLayer | Pattern tipo linea con nome |
 | Scala tipo di linea | 1 | Fattore di scala sul pattern tipo linea |
-| Spessore | 0 | Spessore di estrusione |
+| Lineweight | ByLayer | Spessore del tratto a schermo e in stampa |
 
 **Geometria**
 
 | Proprietà | Significato |
 |-----------|-------------|
-| Grado | Grado polinomiale — sempre 3 (cubica) |
+| Grado | Grado polinomiale — 3 (cubica) per una spline tracciata con questo comando; una spline importata mantiene il proprio |
 | Punti di adattamento | Coordinate di tutti i punti di passaggio cliccati |
 | Vertici di controllo | CV calcolati internamente usati per disegnare la curva |
 
@@ -108,4 +108,4 @@ Le spline supportano **Trim** e **Offset**, ma non **Extend**.
 
 ## DXF — entità SPLINE (forma a punti di adattamento)
 
-Le spline fit vengono salvate come entità `SPLINE` nel file DXF, memorizzando sia le coordinate dei punti di adattamento che i vertici di controllo calcolati. Il `splineFlag` è impostato a `8` (spline a punti di adattamento) in modo che un'applicazione di ricaricamento sappia quale set di punti visualizzare come grip modificabili. Tutte le proprietà — colore, livello, tipo di linea, scala del tipo di linea e spessore — vengono salvate e ripristinate senza perdita. Le applicazioni DXF che supportano le spline per punti (LibreCAD, FreeCAD) mostrano i punti di adattamento come dati modificabili principali.
+Le spline fit vengono salvate come entità `SPLINE` nel file DXF, memorizzando sia le coordinate dei punti di adattamento che i vertici di controllo calcolati. I punti di adattamento vengono conservati al ricaricamento, quindi restano i grip modificabili. Tutte le proprietà — colore, livello, tipo di linea, scala del tipo di linea e spessore linea — vengono salvate e ripristinate senza perdita. Le applicazioni DXF che supportano le spline per punti (LibreCAD, FreeCAD) mostrano i punti di adattamento come dati modificabili principali.

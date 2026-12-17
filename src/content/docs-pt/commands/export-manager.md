@@ -30,11 +30,12 @@ A lista **Estilo** tem três linhas: estilos de texto, estilos de chamada e esti
 - **Uma seleção vale para os dois formatos.** O que você desmarca fica de fora quer você clique em **Exportar JSON** ou em **Exportar DXF**.
 - **A caixa no cabeçalho de uma lista** marca ou desmarca a lista inteira.
 - **As contagens são um instantâneo.** São tiradas quando a janela abre. Feche e reabra para renová-las.
+- **A lista Entity abrange o espaço do modelo.** Ela conta e filtra apenas as entidades do espaço do modelo. Tudo o que estiver desenhado num layout, ou dentro de uma definição de bloco, vai para o arquivo independentemente do que estiver marcado.
 - **Nada é apagado.** Desmarcar molda apenas o arquivo exportado; o desenho em si fica intacto.
 
 **Linear Dimensions** cobre cotas lineares, alinhadas e contínuas: um mesmo tipo de entidade criado por três comandos diferentes. Raio, diâmetro e ângulo têm cada um sua linha.
 
-Para um arquivo de corte, desmarque Text, as linhas de cotas, Leaders e Hatches e clique em **Exportar DXF**, que entrega apenas a geometria de corte — veja [preparar um DXF para corte a laser](/pt/blog/prepare-dxf-for-laser-cutting/).
+Para um arquivo de corte, desmarque Text, as linhas de cotas, Leaders e Hatches e clique em **Exportar DXF**, que deixa no espaço do modelo apenas a geometria de corte — veja [preparar um DXF para corte a laser](/pt/blog/prepare-dxf-for-laser-cutting/).
 
 ## Escolhendo um formato
 
@@ -59,6 +60,7 @@ Cada tipo de entidade está incluído:
 - Leaders (multileaders)
 - Hatches, incluindo seu padrão, escala, ângulo e origem
 - Layers e Linetypes
+- Layouts com as suas janelas, e estilos de texto, de linha de chamada e de cota
 - Sólidos e referências de bloco, com os blocos que elas desenham
 
 ### Exportação DXF

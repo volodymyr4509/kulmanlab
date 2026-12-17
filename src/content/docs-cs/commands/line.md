@@ -111,6 +111,8 @@ Natažení jednoho koncového bodu nikdy neovlivní druhý. To se liší od úpr
 | [Offset](../offset/) | Vytvoří rovnoběžnou úsečku v pevné kolmé vzdálenosti |
 | [Trim](../trim/) | Ořízne úsečku v průsečících |
 | [Extend](../extend/) | Natáhne nejbližší koncový bod k hranici |
+| [Fillet](../fillet/) | Spojí úsečku s jiným objektem tečným obloukem nebo ostrým rohem |
+| [Chamfer](../chamfer/) | Zkosí roh s jinou úsečkou nebo polylinií |
 | [Delete](../delete/) | Odstraní úsečku z výkresu |
 
 ## Vlastnosti
@@ -125,7 +127,7 @@ Když je úsečka vybrána, panel vlastností zobrazí všechna pole, která nes
 | Layer | `0` | Přiřazení do hladiny |
 | Linetype | ByLayer | Pojmenovaný vzor typu čáry |
 | Linetype Scale | 1 | Činitel měřítka vzoru typu čáry |
-| Thickness | 0 | Tloušťka vytažení |
+| Lineweight | ByLayer | Šířka čáry na obrazovce a v tisku |
 
 **Geometrie**
 
@@ -148,6 +150,6 @@ Všechna pole lze upravovat přímo v panelu, aniž byste museli příkaz spouš
 
 ## DXF — objekt LINE
 
-Úsečky se do souboru DXF ukládají jako objekty `LINE`. Každá vlastnost — souřadnice začátku/konce, barva, hladina, typ čáry, měřítko typu čáry a tloušťka — se přenáší beze ztráty. Když otevřete DXF obsahující objekty `LINE`, stanou se v editoru plně upravitelnými objekty `Line`.
+Úsečky se do souboru DXF ukládají jako objekty `LINE`. Každá vlastnost — souřadnice začátku/konce, barva, hladina, typ čáry, měřítko typu čáry a tloušťka čáry — se přenáší beze ztráty. Když otevřete DXF obsahující objekty `LINE`, stanou se v editoru plně upravitelnými objekty `Line`.
 
 Úsečky nakreslené v editoru se při uložení zapisují také jako objekty `LINE`, takže je přečtou LibreCAD, FreeCAD i jakákoli jiná aplikace kompatibilní s DXF.

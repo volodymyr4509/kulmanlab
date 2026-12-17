@@ -41,7 +41,7 @@ Efter varje placering återgår kommandot till steg 3 med **samma avstånd**, re
 | **Circle** | Koncentrisk cirkel; klicka utanför → större radie, innanför → mindre radie |
 | **Arc** | Koncentrisk båge med ny radie; samma vinkelspann bevaras |
 | **Ellipse** | Båda halvaxlarna ökas eller minskas med samma avstånd |
-| **Polyline** | Varje segment offsetas oberoende; angränsande offsetsegment gerade i hörnen |
+| **Polyline** | Varje segment offsetas oberoende; angränsande offsetsegment gerade i hörnen. Där polylinjen är smalare än avståndet kan resultatet komma ut i flera delar, eller inte alls |
 | **Spline** | En kurva som löper parallellt med originalet på offsetavståndet |
 
 För **Circle**, **Arc** och **Ellipse**: om en inåtriktad offset skulle reducera en radie eller halvaxel till noll eller lägre, tillämpas inte offseten.

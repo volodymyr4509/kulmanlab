@@ -48,8 +48,8 @@ Ett bågsegment i en polyline väljs aldrig för fasning — bara raka segment r
 
 ## Vad kommandot skapar
 
-- Den första entitetens ändpunkt (eller polyline-vertex) närmast skärningen flyttas till punkten **T1**, belägen d1 längs den första entiteten från skärningen.
-- Den andra entitetens ändpunkt (eller polyline-vertex) närmast skärningen flyttas till punkten **T2**, belägen d2 längs den andra entiteten från skärningen.
+- Den första entitetens ändpunkt (eller polyline-vertex) på andra sidan skärningen från ditt klick — den närmare när entiteterna inte korsar varandra — flyttas till punkten **T1**, belägen d1 längs den första entiteten från skärningen.
+- Den andra entitetens ändpunkt (eller polyline-vertex), vald på samma sätt, flyttas till punkten **T2**, belägen d2 längs den andra entiteten från skärningen.
 - En ny Line-entitet infogas från **T1** till **T2**.
 
 Den infogade linjen ärver de aktuella inställningarna för linjevikt, färg, lager och linjetyp.
@@ -60,7 +60,7 @@ Den infogade linjen ärver de aktuella inställningarna för linjevikt, färg, l
 |-----|--------|
 | `0`–`9`, `.` | Lägg till siffra till det aktuella avståndsvärdet |
 | `Backspace` | Ta bort senast skrivna tecken |
-| `Enter` | Bekräfta det inskrivna avståndet och gå vidare |
+| `Enter` / `Space` | Bekräfta det inskrivna avståndet och gå vidare |
 | `Escape` | Avbryt och återställ |
 
 ## Entiteter som stöds

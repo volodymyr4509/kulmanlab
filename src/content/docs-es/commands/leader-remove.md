@@ -12,8 +12,8 @@ El comando `QuitarBrazoDirectriz` elimina un brazo de punta de flecha de una mul
 
 ## Eliminar un brazo
 
-1. Escribe `QuitarBrazoDirectriz` en el terminal.
-2. **Haz clic en una multireferencia** que tenga dos o más brazos. Si la referencia en la que hiciste clic tiene solo un brazo, el terminal muestra un error y espera una selección válida.
+1. Escribe `QuitarBrazoDirectriz` en el terminal o haz clic en el botón **Quitar brazo directriz**.
+2. **Haz clic en una multireferencia** que tenga dos o más brazos (se omite si ya hay exactamente una así seleccionada). Si la referencia en la que hiciste clic tiene solo un brazo, el terminal muestra un error y espera una selección válida.
 3. **Mueve el cursor cerca del brazo** que deseas eliminar — el brazo más cercano se resalta con un marcador.
 4. **Haz clic** para eliminar ese brazo.
 
@@ -30,7 +30,7 @@ El brazo se elimina y el comando sigue en la misma referencia, así que puedes e
 
 ## Cómo se determina el brazo más cercano
 
-El comando mide la distancia perpendicular desde el cursor hasta los segmentos de línea de cada brazo (incluido el segmento desde el último punto del brazo hasta el quiebre). El brazo con la distancia más pequeña se resalta y se eliminará al hacer clic.
+El comando mide la distancia desde el cursor a cada brazo — el segmento recto desde su punta hasta el quiebre. El brazo con la distancia más pequeña se marca en su punta y se elimina al hacer clic.
 
 ## Referencia de teclado
 

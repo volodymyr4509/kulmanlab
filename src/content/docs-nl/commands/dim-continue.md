@@ -8,7 +8,7 @@ order: 6
 
 # Dimension Continue
 
-Het `dimcontinue`-commando schakelt nieuwe maatvoeringen aaneen vanaf de **tweede hulplijn** van een bestaande maatvoering. Elk nieuw segment wordt op dezelfde meetas en op dezelfde maatlijnverschuiving als de basis geplaatst. Alle stijleigenschappen — pijlgrootte, teksthoogte, hulplijnlengtes — worden automatisch van de basis gekopieerd.
+Het `DimensionContinue`-commando (alias `dco`) schakelt nieuwe maatvoeringen aaneen vanaf de **tweede hulplijn** van een bestaande maatvoering. Elk nieuw segment wordt op dezelfde meetas en op dezelfde maatlijnverschuiving als de basis geplaatst. Pijlpunten, afmetingen, hulplijnlengtes, precisie en eenheidsnotatie worden automatisch van de basis gekopieerd; lettertype, vet, cursief, kader en tekstafstand niet.
 
 ## Hoe aaneengeschakelde maatvoeringen eruitzien
 
@@ -24,9 +24,9 @@ Elk rechthoekje is een aparte `DIMENSION`-entiteit. Ze delen dezelfde maatlijnpo
 
 ## Een keten starten
 
-1. Typ `dimcontinue` in de terminal of klik op de **Dimension Continue**-werkbalkknop.
+1. Typ `DimensionContinue` (of `dco`) in de terminal of klik op de **Dimension Continue**-werkbalkknop.
 2. **De basis wordt voor u gekozen** — de laatste lineaire of uitgelijnde maatvoering in de tekening, zonder klik.
-3. **Alleen als de tekening er geen heeft** wordt u gevraagd een basismaatvoering aan te klikken.
+3. **Alleen als de tekening er geen heeft** wordt u gevraagd een basismaatvoering aan te klikken — plaats eerst een lineaire of uitgelijnde.
 4. **Klik op de oorsprong van de volgende hulplijn** — een preview toont de nieuwe maatvoering terwijl u de cursor beweegt. Of typ `X,Y` en druk op **Enter** voor een exact coördinaat.
 5. Blijf klikken (of typen) om de keten te verlengen. Elke geplaatste maatvoering wordt automatisch de nieuwe basis.
 6. Druk op **Enter**, **Spatie** of **Escape** om de keten af te ronden.
@@ -38,10 +38,13 @@ Elk rechthoekje is een aparte `DIMENSION`-entiteit. Ze delen dezelfde maatlijnpo
 | Meetrichting / hoek | Ja — vergrendeld voor de hele keten |
 | Maatlijnverschuiving (afstand tot gemeten punten) | Ja |
 | Pijlgrootte | Ja |
-| Teksthoogte | Ja |
+| Teksthoogte | Ja — de stijlhoogte van de basis, niet een later daarop gewijzigde |
 | Hulplijnverschuiving en -verlenging | Ja |
 | Tekstuitlijning | Ja |
-| Stijlnaam | Ja |
+| Pijlpunten | Ja |
+| Precisie en eenheidsnotatie | Ja |
+| Lettertype, vet, cursief | Nee — gewone standaardtekst |
+| Kader en tekstafstand | Nee — geen kader, standaardafstand |
 | Kleur, lijntype, lijndikte | Ja |
 | Laag | Nee — gebruikt de huidige laag |
 
@@ -72,7 +75,7 @@ U kunt de richting niet halverwege de keten wijzigen. Start een nieuwe [Dimensio
 | Startpunt | Vast op hulplijn2 van de laatste basis | Overal klikken |
 | Hoek | Vergrendeld op basis | Vrij |
 | Verschuiving | Geërfd van basis | Ingesteld via cursor of typen |
-| Stijl | Geërfd van basis | Huidige stijl |
+| Stijl | Grotendeels geërfd van basis | Huidige stijl |
 | Ideaal voor | Cumulatieve metingen langs een rij | Eerste maatvoering of van richting veranderen |
 
 ## Labels bewerken na plaatsing — simple-modus
@@ -95,4 +98,4 @@ Elk segment in de keten wordt opgeslagen als een onafhankelijke `DIMENSION`-enti
 
 ## Maatstijl
 
-De eerste maat in een keten kopieert normaal de huidige [maatstijl](../dimension-style/). Elke voortzetting neemt daarna de volledige vormgeving van de basismat over, zodat de keten gelijk blijft wanneer de huidige stijl verandert.
+De eerste maat in een keten kopieert normaal de huidige [maatstijl](../dimension-style/). Elke voortzetting kopieert daarna de hierboven genoemde eigenschappen van zijn basismaat in plaats van uit de huidige stijl, ook als de huidige stijl tijdens het werk verandert.

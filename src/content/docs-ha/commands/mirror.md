@@ -89,6 +89,7 @@ Ana goyon bayan kowane nauʼin abu. Ana madubantar geometry ta hanyar lissafi a 
 | Polyline / Rectangle | Kowace vertex an madubantar ta |
 | Text | An madubantar tabon anchor; mahrukin rubutu **ba** a juye shi ba |
 | Spline | Dukkan control vertices / fit points an madubantar su |
+| Block reference | Ana juya shi gaba ɗaya, don haka rubutun da block ya zana yana karantuwa a juye; rubutun attribute yana nan ana iya karanta shi |
 
 ## Mirror da Copy
 

@@ -12,7 +12,7 @@ Kommandoen `MålVinkel` plasserer en **vinkelmål**-bueannotasjon på tegningen.
 
 ## Slik aktiverer du den
 
-Klikk på **Dimension Angular**-knappen i verktøylinjen i Merknader-panelet, eller skriv `MålVinkel` i terminalen.
+Klikk på **Dimension Angular**-knappen i verktøylinjen i Merknader-panelet, eller skriv `MålVinkel` (eller `dan`) i terminalen.
 
 ## Tre inndatamodus
 
@@ -46,7 +46,7 @@ Parallelle linjer kan ikke danne et vinkelmål; kommandoen ignorerer det andre k
 ## Oppførselsdetaljer
 
 - Målbuen tegnes alltid på siden av toppunktet der du plasserer den — flytt markøren over toppunktet for å bytte til tilleggsvinkelen.
-- Den målte vinkelen vises i grader og oppdateres live mens du beveger markøren under plassering.
+- Den målte vinkelen skrives i vinkelenhetsformatet til gjeldende stil (desimalgrader som standard) og oppdateres live mens du beveger markøren under plassering.
 - Den resulterende annotasjonen er en fullstendig `MålVinkel`-entitet lagret på gjeldende lag. Utseendeegenskapene (pilstørrelse, teksthøyde, hjelpelinjelengde) kan justeres i Properties-panelet.
 - Vinkelmål eksporteres til både JSON og DXF, og skrives i DXF som vanlige `DIMENSION`-objekter.
 

@@ -8,25 +8,25 @@ order: 7
 
 # Dimension Radius
 
-Der `dimradius`-Befehl platziert eine Radiusbemaßung auf einem Bogen oder Kreis. Die Bemaßungslinie verläuft vom Mittelpunkt zu einem Punkt auf dem Umfang in Richtung des Mauszeigers und ist mit `R <Wert>` beschriftet. Um stattdessen einen vollständigen Durchmesser zu bemaßen, verwenden Sie [Dimension Diameter](../dim-diameter/).
+Der Befehl `Radiusbemaßung` (Alias `dra`) platziert eine Radiusbemaßung auf einem Bogen oder Kreis. Die Pfeilspitze sitzt auf dem Umfang in Richtung des Cursors vom Mittelpunkt aus, und eine radiale Führungslinie verbindet sie mit der Beschriftung, innerhalb oder außerhalb des Kreises. Die Beschriftung lautet `R<Wert>`. Um stattdessen einen vollständigen Durchmesser zu bemaßen, verwenden Sie [Dimension Diameter](../dim-diameter/).
 
 ## Aufbau einer Radiusbemaßung
 
 ```
   ● (Mittelpunkt)
    \
-    \  R 5.00
+    \  R5.00
      \
       ●────── Text (Mauszeiger-Seite)
    (Bogenpunkt)
 ```
 
-- **Bemaßungslinie** — vom Mittelpunkt durch einen Bogenpunkt in Richtung Mauszeiger, mit einer Pfeilspitze am Bogen.
+- **Bemaßungslinie** — eine Führungslinie entlang der radialen Richtung, von der Pfeilspitze am Bogen zum Cursor, mit einem kurzen waagerechten Stück, das die Beschriftung trägt.
 - **Beschriftung** — `R` gefolgt vom Radiuswert.
 
 ## Eine Radiusbemaßung platzieren
 
-1. Geben Sie `dimradius` im Terminal ein oder klicken Sie auf die Schaltfläche **Dimension Radius** in der Symbolleiste.
+1. Geben Sie `Radiusbemaßung` (oder `dra`) im Terminal ein oder klicken Sie auf die Schaltfläche **Dimension Radius** in der Symbolleiste.
 2. **Bogen oder Kreis klicken**, um ihn auszuwählen.
 3. **Mauszeiger bewegen**, um die Bemaßungslinie auszurichten — der Bogenpunkt verfolgt die Mauszeiger-Richtung vom Mittelpunkt aus.
 4. **Klicken**, um die Bemaßung zu platzieren.
@@ -44,14 +44,14 @@ Es können nur **Arc**- und **Circle**-Elemente ausgewählt werden. Das Klicken 
 | | Dimension Radius | Dimension Diameter |
 |---|-----------------|-------------------|
 | Misst | Radius (Mittelpunkt bis Kante) | Durchmesser (Kante bis Kante durch Mittelpunkt) |
-| Bemaßungslinie | Mittelpunkt → Bogenpunkt | Bogenpunkt → Bogenpunkt (durch Mittelpunkt) |
+| Bemaßungslinie | Radiale Führungslinie vom Bogen zur Beschriftung | Quer durch den Kreis über den Mittelpunkt, oder eine Führungslinie vom Bogen, wenn die Beschriftung außen liegt |
 | Beschriftungspräfix | `R` | `⌀` |
-| Pfeilspitzen | Eine (am Bogenpunkt) | Zwei (an beiden Bogenpunkten) |
+| Pfeilspitzen | Eine (am Bogenpunkt) | Zwei mit der Beschriftung innen, eine mit ihr außen |
 | Geeignet für | Beschriftung einer Seite eines gekrümmten Merkmals | Beschriftung vollständiger Kreisbemaßungen |
 
 ## Beschriftung bearbeiten — simple mode
 
-**Doppelklicken** Sie auf eine platzierte Radiusbemaßung, um den Texteditor im **simple** mode zu öffnen. Der Editor ist mit dem aktuellen angezeigten Wert vorbelegt (z. B. `R 5.00`), sodass Sie den Cursor positionieren und ihn direkt bearbeiten können.
+**Doppelklicken** Sie auf eine platzierte Radiusbemaßung, um den Texteditor im **simple** mode zu öffnen. Der Editor ist mit dem aktuellen angezeigten Wert vorbelegt (z. B. `R5.00`), sodass Sie den Cursor positionieren und ihn direkt bearbeiten können.
 
 | Feature | Verhalten |
 |---------|-----------|

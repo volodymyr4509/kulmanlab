@@ -15,7 +15,7 @@ Het commando `Opties` opent een klein venster met de eigen voorkeuren van de app
 | Rij | Wat het doet |
 |---|---|
 | **Thema** | Donker of Licht, te kiezen uit een lijst. |
-| **Accentkleur** | De kleur van selecties, actieve knoppen en markeringen. Het voorbeeld toont de huidige kleur; **Kleur kiezen…** opent een kiezer met tien voorgestelde accenten die op beide thema's goed leesbaar zijn, of kies een kleur naar keuze. |
+| **Accentkleur** | De kleur van selecties, actieve knoppen en markeringen. Het voorbeeld toont de huidige kleur; **Kleur kiezen…** opent een kiezer met tien voorgestelde accenten die op beide thema's goed leesbaar zijn, of kies een kleur naar keuze. De standaard is staalblauw; een al gekozen kleur blijft. |
 | **Taal** | De taal van de interface, elk getoond onder zijn eigen naam. |
 | **Eenheden** | De eenheid die een DXF-export opgeeft voor de tekening: millimeter, centimeter, meter, inch, voet of zonder eenheid. [Exportbeheer](../export-manager/) begint er elke keer mee als het opent. |
 

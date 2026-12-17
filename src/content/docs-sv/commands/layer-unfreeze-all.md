@@ -12,7 +12,7 @@ order: 5
 
 ## Användning
 
-Skriv `TinaAllaLager` i terminalen eller klicka på verktygsfältsknappen **Unfreeze All** (solikon). Alla frysta lager blir omedelbart synliga.
+Skriv `TinaAllaLager` i terminalen eller klicka på verktygsfältsknappen **Tina alla lager** (solikon). Alla frysta lager blir omedelbart synliga.
 
 ## När det används
 

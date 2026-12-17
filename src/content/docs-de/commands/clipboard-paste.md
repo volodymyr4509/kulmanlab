@@ -27,6 +27,7 @@ Die Vorschau ist am **Referenzpunkt** der Kopie verankert — der linken unteren
 | **Verschiebung** | Elemente werden um Mauszeiger − Referenzpunkt versetzt |
 | **Layer-Zusammenführung** | Jeder referenzierte Layer, der in der Zielzeichnung fehlt, wird per Name hinzugefügt |
 | **Linientyp-Zusammenführung** | Jeder referenzierte Linientyp, der in der Zielzeichnung fehlt, wird per Name hinzugefügt |
+| **Block-Zusammenführung** | Jede Blockdefinition, die der Zielzeichnung fehlt, wird per Name hinzugefügt; hat sie bereits eine gleichnamige, wird ihre eigene verwendet |
 | **Auswahl** | Die vorherige Auswahl wird gelöscht und die eingefügten Elemente werden zur Auswahl |
 
 ### Zusammenführen von Layern und Linientypen

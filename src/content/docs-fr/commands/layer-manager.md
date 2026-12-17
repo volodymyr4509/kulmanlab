@@ -23,8 +23,8 @@ La boîte de dialogue s'ouvre comme un panneau flottant ; rien n'a besoin d'êtr
 |---------|----------------------|
 | Name | Le nom du calque, affiché en lecture seule dans le tableau (défini une seule fois, à la création) |
 | Freeze | Masque les entités du calque et les exclut de la sélection jusqu'à ce qu'il soit dégelé |
-| Lock | Empêche la modification des entités sur le calque, sans les masquer |
-| Plot | Si les entités du calque sont incluses lors de l'impression ou de l'export en PDF |
+| Lock | Empêche la sélection et la modification des entités du calque, sans les masquer ; elles sont dessinées estompées |
+| Plot | Si les entités du calque figurent dans la sortie du [Gestionnaire d'impression](../print-manager/) (PNG, JPEG, WebP ou PDF) |
 | Color | La couleur ACI du calque — cliquez sur la pastille pour ouvrir le sélecteur de couleur |
 | Lineweight | L'épaisseur de ligne du calque — cliquez sur la puce pour ouvrir le sélecteur d'épaisseur |
 | Linetype | Le motif de tirets du calque — cliquez sur la puce pour ouvrir le sélecteur de type de ligne |
@@ -37,9 +37,9 @@ Basculer Freeze, Lock ou Plot prend effet immédiatement — il n'y a pas d'éta
 1. Cliquez sur **+ Add Layer** en bas du tableau.
 2. Tapez un nom et appuyez sur **Entrée** pour confirmer, ou **Échap** pour annuler.
 
-Les noms de calque peuvent contenir des lettres, des chiffres, des espaces, et `_`, `-`, `$`. Un nom vide, déjà utilisé, ou contenant tout autre caractère est rejeté avec une erreur affichée en ligne, et la ligne reste ouverte pour un nouvel essai.
+Les noms de calque peuvent contenir des lettres latines,  des chiffres, des espaces, et `_`, `-`, `$`. Un nom déjà utilisé ou contenant tout autre caractère est rejeté avec une erreur affichée en ligne, et un nom vide est ignoré ; dans les deux cas, la ligne reste ouverte pour un nouvel essai.
 
-Les nouveaux calques démarrent **dégelés, déverrouillés, traçables**, avec la couleur 7 (blanc/noir), l'épaisseur de ligne Default et le type de ligne Continuous — les mêmes réglages que [Import](../import/) attribue au calque `0` dans un dessin vide.
+Les nouveaux calques démarrent **dégelés, déverrouillés, traçables**, avec la couleur 7 (blanc/noir), l'épaisseur de ligne Default et le type de ligne Continuous — les mêmes réglages que le calque `0` dans un [nouveau fichier](../new-file/).
 
 ## Supprimer un calque
 
@@ -51,7 +51,7 @@ Chaque ligne se termine par un bouton **✕** qui retire le calque du dessin. La
 | Le calque est affecté à au moins une entité | Désactivé — *Cannot delete: assigned to at least one entity* |
 | Calque `0` | Aucun bouton |
 
-**« Utilisé » couvre l'ensemble du dessin**, pas seulement ce que vous avez sous les yeux. Une entité posée sur une présentation (espace papier) compte exactement autant qu'une entité de l'espace objet : un calque peut donc paraître vide à l'écran et refuser malgré tout d'être supprimé. Les calques gelés ne font pas exception : le gel masque les entités mais ne les désaffecte pas, si bien qu'un calque gelé contenant des entités reste insupprimable.
+**« Utilisé » couvre l'ensemble du dessin**, pas seulement ce que vous avez sous les yeux. Une entité posée sur une présentation (espace papier) compte exactement autant qu'une entité de l'espace objet : un calque peut donc paraître vide à l'écran et refuser malgré tout d'être supprimé. Les calques gelés ne font pas exception : le gel masque les entités mais ne les désaffecte pas, si bien qu'un calque gelé contenant des entités reste insupprimable. Les entités à l'intérieur des définitions de blocs ne sont pas comptées.
 
 Le calque `0` ne peut jamais être supprimé. C'est le calque de repli dont tout dessin dispose à coup sûr, aussi le bouton n'est-il tout simplement pas affiché pour lui plutôt que montré désactivé.
 

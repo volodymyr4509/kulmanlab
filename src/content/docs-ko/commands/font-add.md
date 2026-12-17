@@ -8,11 +8,11 @@ order: 3
 
 # FontAdd
 
-`FontAdd` 명령어는 먼저 [Font Manager](../font-manager/) 대화 상자를 열지 않고 사용자 지정 `.ttf` 폰트를 업로드할 수 있도록 시스템 파일 선택 창을 엽니다. Font Manager의 **Add Font** 버튼이 실행하는 것과 동일한 업로드입니다 — FontAdd는 터미널에서 그곳으로 바로 가는 경로일 뿐입니다.
+`FontAdd` 명령어는 먼저 [Font Manager](../font-manager/) 대화 상자를 열지 않고 사용자 지정 `.ttf` 폰트를 업로드할 수 있도록 시스템 파일 선택 창을 엽니다. Font Manager의 **.ttf 글꼴 파일 추가** 버튼이 실행하는 것과 동일한 업로드입니다 — FontAdd는 터미널에서 그곳으로 바로 가는 경로일 뿐입니다.
 
 ## 폰트 업로드
 
-1. 터미널에 `FontAdd`를 입력하거나, [Font Manager](../font-manager/) 대화 상자 하단의 **Add Font**를 클릭합니다.
+1. 터미널에 `FontAdd`를 입력하거나, [Font Manager](../font-manager/) 대화 상자 하단의 **.ttf 글꼴 파일 추가**를 클릭합니다.
 2. 시스템 선택 창에서 `.ttf` 파일을 선택합니다. TrueType 폰트만 지원됩니다 — `.otf` 및 `.woff`/`.woff2`는 지원되지 않습니다.
 
 파일 선택 창이 열리는 즉시 명령어가 종료됩니다 — 이후 별도의 클릭이나 터미널 입력은 없습니다. 파일을 선택하는 즉시 폰트가 등록되어 **User** 그룹에 나타납니다.
@@ -31,5 +31,5 @@ FontAdd에는 자체적인 키보드 조작이 없습니다 — 명령어 전체
 
 | 명령어 | 기능 |
 |--------|------|
-| [Font Manager](../font-manager/) | 직접 업로드한 것을 포함해 폰트를 찾아보고, 미리 보고, 선택하고, 제거합니다 |
+| [Font Manager](../font-manager/) | 직접 업로드한 것을 포함해 폰트를 찾아보고, 미리 보고, 제거합니다 |
 | [Text](../text/) | 폰트 선택이 적용되는 텍스트 레이블을 배치합니다 |

@@ -8,7 +8,7 @@ order: 5
 
 # Dimension Aligned
 
-Naglalagay ang `dimaligned` command ng dimension na sumusukat sa **tunay na straight-line distance** sa pagitan ng dalawang punto. Parallel ang dimension line sa linyang kumokonekta sa dalawang punto, kaya puwede itong nasa anumang angle. Ito ang pangunahing pagkakaiba mula sa [Dimension Linear](../dim-linear/), na limitado sa horizontal o vertical.
+Ang `SukatNakahanay` command (alias `dal`) ay naglalagay ng dimension na sumusukat sa **tunay na tuwid na distansya** sa pagitan ng dalawang punto. Parallel ang dimension line sa linyang nagdudugtong sa dalawang punto, kaya puwede itong nasa anumang anggulo. Ito ang pangunahing kaibahan sa [Dimension Linear](../dim-linear/), na limitado sa horizontal o vertical.
 
 ## Anatomiya ng Aligned Dimension
 
@@ -29,7 +29,7 @@ p1
 
 ## Paglalagay ng Aligned Dimension
 
-1. I-type ang `dimaligned` sa terminal o i-click ang **Dimension Aligned** button sa toolbar.
+1. I-type ang `SukatNakahanay` (o `dal`) sa terminal o i-click ang **Sukat nakahanay** toolbar button.
 2. **I-click ang unang extension line origin** (p1), o i-type ang `X,Y` at pindutin ang **Enter** para sa eksaktong coordinate.
 3. **I-click ang ikalawang extension line origin** (p2). Gumagana rin dito ang coordinate entry.
 4. **Igalaw ang cursor** papunta sa isang side para itakda ang perpendicular offset ng dimension line.

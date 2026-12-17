@@ -39,19 +39,19 @@ Kierrettyjen entiteettien elävä haamuesikatselu seuraa kohdistimen kulmaa peru
 
 **Kirjoitettu kulma** — kirjoita numero (asteina) milloin tahansa perustepisteen sijoittamisen jälkeen. Esikatselu tarttuu kirjoitettuun kulmaan, kun jatkat säätämistä ennen Enterin painamista.
 
-**Napsautettu kulma** — jos kirjoitettua arvoa ei ole, napsautus asettaa kulman yhtä suureksi kuin `atan2(cursorY − baseY, cursorX − baseX)` — suunta perustepisteestä napsautukseen, asteina.
+**Napsautettu kulma** — jos kirjoitettua arvoa ei ole, napsautus asettaa kulman yhtä suureksi kuin `atan2(cursorY − baseY, cursorX − baseX)` — suunta perustepisteestä napsautukseen, asteina. Kulmanseurannan suunnan lähellä oleva kohdistin napsahtaa siihen kulmaan.
 
 | Näppäin | Toiminto |
 |-----|--------|
 | `0`–`9`, `.` | Lisää numero kulma-arvoon |
 | `-` | Negatiivinen kulma (vain ensimmäinen merkki) |
-| `K` | Vaihda kopiotila (ennen kuin kirjoitat mitään numeroita) |
+| `K` | Vaihda kopiotila |
 | `Backspace` | Poista viimeksi kirjoitettu merkki |
 | `Enter` | Sovella kierto kirjoitetulle kulmalle |
 
 ## Kopion kierto
 
-Paina **K** kulmakehotteessa — ennen kuin kirjoitat mitään numeroita — vaihtaaksesi **Kopio**-tilan, saman sisäisen vaihtoehtomallin, jota [Polyline](../polyline/)-komennon kaarivaihtoehto käyttää. Kehote näyttää nykyisen tilan muodossa `[Kopio=päällä]` / `[Kopio=pois]`, ja **K**:n painaminen uudelleen vaihtaa sen takaisin.
+Paina **K** kulmakehotteessa , ennen kulman kirjoittamista tai sen jälkeen, vaihtaaksesi **Kopio**-tilan, saman sisäisen vaihtoehtomallin, jota [Polyline](../polyline/)-komennon kaarivaihtoehto käyttää. Kehote näyttää nykyisen tilan muodossa `[Kopio=päällä]` / `[Kopio=pois]`, ja **K**:n painaminen uudelleen vaihtaa sen takaisin.
 
 Kun Kopio on päällä, kierron soveltaminen jättää alkuperäisen valinnan koskemattomaksi paikoilleen ja lisää sen sijaan uusia, kierrettyjä kopioita jokaisesta valitusta entiteetistä. Kun Kopio on pois päältä (oletus), valinta kiertyy paikallaan tavalliseen tapaan.
 
@@ -71,7 +71,7 @@ Yleiset arvot: `90` = neljännesikierros, `180` = puolikierros, `-90` = vastakka
 | `Enter` / `Space` | Vahvista valinta |
 | `0`–`9`, `.`, `-` | Aloita X-koordinaatin syöttö (perustepistevaihe), tai kulma-arvo (kulmavaihe) |
 | `,` | Lukitse X ja siirry Y:n syöttöön (perustepistevaihe) |
-| `K` | Vaihda kopiotila (kulmavaihe, ennen kuin kirjoitat mitään numeroita) |
+| `K` | Vaihda kopiotila (kulmavaihe) |
 | `Backspace` | Poista viimeksi kirjoitettu merkki |
 | `Enter` | Vahvista koordinaatti tai sovella kierto |
 | `Escape` | Peruuta ja nollaa |

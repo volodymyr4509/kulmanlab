@@ -12,14 +12,14 @@ Dwa przyciski przełączania na pasku sterowania pozwalają nakładać siatkę o
 
 | Przycisk | Co robi |
 |----------|---------|
-| **Siatka** | Pokazuje wizualną siatkę kropek lub linii na płótnie |
-| **Przyciąganie** | Blokuje kursor do najbliższego punktu siatki, gdy nie ma bliżej geometrycznego punktu przyciągania |
+| **Siatka** (*Pokaż siatkę*) | Pokazuje siatkę linii na płótnie |
+| **Przyciąganie** (*Przyciąganie do siatki*) | Blokuje kursor do najbliższego punktu siatki, gdy nie działa żadne przyciąganie do geometrii, i pokazuje te punkty jako kropki |
 
-Oba przełączniki są niezależne — możesz pokazać siatkę bez przyciągania, przyciągać bez pokazywania siatki lub używać obu razem.
+Oba przełączniki są niezależne: możesz pokazać siatkę bez przyciągania albo przyciągać przy wyłączonej siatce. Dopóki Przyciąganie jest włączone, jego kropki są widoczne w obu przypadkach.
 
 ## Włączanie siatki i przyciągania
 
-Kliknij **Siatka** lub **Przyciąganie** na pasku narzędzi sterowania. Aktywny stan jest podświetlony. Ustawienia są zachowywane między sesjami. **Siatka** jest na początku włączona, a **Przyciąganie** wyłączone. Oba są też w grupie **Siatka** okna [Ustawienia rysowania](../../commands/object-snap-settings/), gdzie opisano również przyciąganie do obiektów — w tym przełącznik **Przyciąganie do obiektów**, **F3**.
+Kliknij przycisk **Pokaż siatkę** lub **Przyciąganie do siatki** na pasku sterowania (przyciski to symbole; najedź, aby zobaczyć nazwę). Aktywny stan jest podświetlony. Ustawienia są zachowywane między sesjami. **Siatka** jest na początku włączona, a **Przyciąganie** wyłączone. Oba są też w grupie **Siatka** okna [Ustawienia rysowania](../../commands/object-snap-settings/), gdzie opisano również przyciąganie do obiektów — w tym przełącznik **Przyciąganie do obiektów**, **F3**.
 
 Gdy **Przyciąganie** jest włączone, siatka automatycznie przełącza swój wyświetlacz z linii na **kropki** — kropki oznaczają dokładne punkty, do których będzie przyciągał się kursor.
 
@@ -45,8 +45,8 @@ Oznacza to, że możesz rysować z włączonym przyciąganiem do siatki i nadal 
 ## Tryb układu
 
 - **Przestrzeń modelu** — kropki lub linie wypełniają cały widoczny obszar płótna.
-- **Przestrzeń układu (papieru)** — kropki są przycinane do prostokąta papieru i nie rozciągają się poza niego.
-- **Wewnątrz okna widoku** — siatka podąża za układem współrzędnych modelu przy skali okna widoku, więc kropki wyrównują się z tymi samymi jednostkami modelu niezależnie od powiększenia okna widoku.
+- **Przestrzeń układu (papieru)** — przy włączonym Przyciąganiu kropki pokrywają prostokąt papieru, rozmieszczone i przyciągane w jednostkach papieru. Gdy włączona jest tylko Siatka, sam papier nie ma siatki.
+- **Rzutnie** — przy włączonej Siatce i wyłączonym Przyciąganiu każda rzutnia pokazuje linie siatki we współrzędnych modelu przy swojej skali.
 
 ## Typowy przepływ pracy
 

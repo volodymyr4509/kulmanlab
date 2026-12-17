@@ -22,7 +22,6 @@ Velkommen til **KulmanLab CAD**s kommandoreferanse. [KulmanLab CAD](https://kulm
 | [Arc](./commands/arc/) | Tegn en bue gjennom tre punkter, eller fra start, sentrum, slutt, vinkel, lengde, retning eller radius |
 | [Ellipse](./commands/ellipse/) | Tegn en ellipse med senter og to akser |
 | [Hatch](./commands/hatch/) | Fyll området rundt et klikket punkt med et mønster |
-| [Text](./commands/text/) | Plasser en tekstetikett på lerretet |
 | [Spline CV](./commands/spline-cv/) | Tegn en spline ved å plassere kontrollpunkter |
 | [Spline Fit](./commands/spline-fit/) | Tegn en spline som går gjennom klikkede punkter |
 | [Point](./commands/point/) | Plasser punkter på klikkede eller innskrevne posisjoner |
@@ -40,8 +39,6 @@ Velkommen til **KulmanLab CAD**s kommandoreferanse. [KulmanLab CAD](https://kulm
 | [Scale](./commands/scale/) | Skaler markerte entiteter rundt et basispunkt |
 | [Align](./commands/align/) | Flytt, roter og eventuelt skaler entiteter ved hjelp av punktpar |
 | [Stretch](./commands/stretch/) | Flytt punktene innenfor markeringsvinduet og la resten stå |
-| [Array Grid](./commands/array-grid/) | Lag et rutenett av kopier fra markerte entiteter |
-| [Array Polar](./commands/array-polar/) | Gjenta objekter rundt et sentrum |
 | [Delete](./commands/delete/) | Fjern markerte entiteter fra tegningen |
 | [Trim](./commands/trim/) | Trim en linje, bue, sirkel, ellipse, polylinje eller spline ved skjæringspunktene |
 | [Extend](./commands/extend/) | Forleng en linje, bue, ellipse eller åpen polylinje til nærmeste grense |
@@ -53,11 +50,14 @@ Velkommen til **KulmanLab CAD**s kommandoreferanse. [KulmanLab CAD](https://kulm
 | [Clipboard Paste](./commands/clipboard-paste/) | Lim inn entiteter fra systemets utklippstavle |
 | [Undo](./commands/undo/) | Angre siste handling |
 | [Redo](./commands/redo/) | Gjenta siste angrede handling |
+| [Array Grid](./commands/array-grid/) | Lag et rutenett av kopier fra markerte entiteter |
+| [Array Polar](./commands/array-polar/) | Gjenta objekter rundt et sentrum |
 
 ## Merknader
 
 | Kommando | Hva den gjør |
 |---------|-------------|
+| [Text](./commands/text/) | Plasser en tekstetikett på lerretet |
 | [Leader](./commands/leader/) | Tegn en multileader-annotasjon med pilspiss og tekst |
 | [LeaderAdd](./commands/leader-add/) | Legg til en ekstra arm på en eksisterende multileader |
 | [LeaderRemove](./commands/leader-remove/) | Fjern en arm fra en eksisterende multileader |
@@ -65,7 +65,7 @@ Velkommen til **KulmanLab CAD**s kommandoreferanse. [KulmanLab CAD](https://kulm
 | [Dimension Aligned](./commands/dim-aligned/) | Legg til et mål justert mot to punkter |
 | [Dimension Continue](./commands/dim-continue/) | Kjed et nytt mål fra det forrige |
 | [Dimension Radius](./commands/dim-radius/) | Legg til et radiusmål på en sirkel eller bue |
-| [Dimension Diameter](./commands/dim-diameter/) | Legg til et diametermål på en sirkel |
+| [Dimension Diameter](./commands/dim-diameter/) | Legg til et diametermål på en sirkel eller bue |
 | [Dimension Angular](./commands/dim-angular/) | Legg til et vinkelmål på to linjer, en bue eller en sirkel |
 
 ## Lag
@@ -77,6 +77,9 @@ Velkommen til **KulmanLab CAD**s kommandoreferanse. [KulmanLab CAD](https://kulm
 | [LayerMatch](./commands/layer-match/) | Tildel markerte entiteter på nytt til laget for en kildeentitet |
 | [LayerIsolate](./commands/layer-isolate/) | Frys alle lag unntatt de markerte entitetenes |
 | [LayerUnfreezeAll](./commands/layer-unfreeze-all/) | Fjern frysing av alle lag i ett steg |
+| [Isolate](./commands/isolate/) | Skjul alt unntatt objektene du velger |
+| [Hide](./commands/hide/) | Skjul objektene du velger |
+| [Unisolate](./commands/unisolate/) | Vis alt som Isolate og Hide har lagt bort |
 
 ## Layouter
 
@@ -103,6 +106,7 @@ Velkommen til **KulmanLab CAD**s kommandoreferanse. [KulmanLab CAD](https://kulm
 | [Fit](./commands/fit/) | Tilpass alle entiteter til viewporten |
 | [Object Snap Settings](./commands/object-snap-settings/) | Tegneinnstillinger: objektfest, sporing, rutenett og inndata i ett vindu |
 | [Alternativer](./commands/options/) | Tema, aksentfarge, språk og DXF-enhet |
+| [Help](./commands/help/) | Kontaktadresse og de tekniske detaljene en feilrapport trenger |
 
 ## Mål
 
@@ -145,7 +149,7 @@ Hvis appen krasjer ved hver oppstart (for eksempel etter å ha jobbet med ekstre
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Dette sletter alt fra nettleserens lokale database og starter en ny, tom tegning. Parameteren `?resetKulmanLocalStorage` fjerner seg selv fra URL-en automatisk. Bruk dette som en siste utvei når [WipeStorage](./commands/wipestorage/) er utilgjengelig fordi appen ikke laster i det hele tatt.
+Dette sletter alt fra nettleserens lokale database og åpner eksempeltegningen appen starter med. Parameteren `?resetKulmanLocalStorage` fjerner seg selv fra URL-en automatisk. Bruk dette som en siste utvei når [WipeStorage](./commands/wipestorage/) er utilgjengelig fordi appen ikke laster i det hele tatt.
 
 ## Slik fungerer kommandoer
 
@@ -162,8 +166,8 @@ Inntastede kommandoer godtar også de vanlige korte aliasene, som `L` for Line, 
 Flere redigeringskommandoer (Move, Copy, Rotate, Mirror, Scale, Delete) deler samme markeringsatferd:
 
 - **Klikk** på en entitet for å velge eller fjerne valget.
-- **Dra til høyre** (venstre til høyre) for streng markering — bare entiteter helt inni boksen blir valgt.
-- **Dra til venstre** (høyre til venstre) for krysningsmarkering — enhver entitet som krysser boksen blir valgt.
+- **Boks til høyre** (klikk på et tomt sted, flytt fra venstre til høyre og klikk igjen) for streng markering — bare entiteter helt inni boksen blir valgt.
+- **Boks til venstre** (høyre til venstre) for krysningsmarkering — enhver entitet som krysser boksen blir valgt.
 - Trykk **Enter** eller **Space** for å bekrefte markeringen og gå videre til neste steg.
 
 Når ingen kommando kjører, kan du også velge med **lasso**: trykk på et tomt sted og dra rundt det du vil ha. Tegnet med klokken tar det bare med det som ligger helt inni; mot klokken tar det også med det det berører. Det er av som standard: slå det på med bryteren **Lasso** i kontrollinjen.

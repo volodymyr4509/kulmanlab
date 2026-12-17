@@ -29,12 +29,12 @@ Longueurs et angles sont écrits comme les écrit le [DimensionStyle](../dimensi
 
 Un clic dans une zone fermée la remplit et place son aire et son périmètre dans l’invite et l’historique. La région se trouve comme avec [Hatch](../hatch/) : des lignes séparées qui se rejoignent bout à bout ferment une zone comme une polyligne, et tout ce qui est fermé à l’intérieur est laissé de côté comme un îlot — son bord compte dans le périmètre et son aire est retranchée.
 
-L’aire est un simple nombre d’unités de dessin au carré — les pieds et pouces ne savent pas écrire une aire — tandis que le périmètre suit le format d’unités. Cliquez dans une autre zone pour la mesurer. Si rien de fermé n’entoure le point, le terminal en donne la raison avec les mêmes messages que Hatch : no boundary found, point is not enclosed ou boundary is open.
+L’aire est un simple nombre d’unités de dessin au carré — les pieds et pouces ne savent pas écrire une aire — tandis que le périmètre suit le format d’unités. Cliquez dans une autre zone pour la mesurer. Si rien de fermé n’entoure le point, le terminal en donne la raison avec les mêmes messages que Hatch : no boundary found, point is not enclosed, boundary is open ou boundary too complex.
 
 ## Bon à savoir
 
-- Elle mesure par rapport aux lignes, arcs, cercles, ellipses, polylignes et splines ; longueurs et aires sont exactes, y compris pour les ellipses et les splines.
-- Les objets des calques gelés sont ignorés ; ceux des calques verrouillés sont mesurés.
+- Elle mesure par rapport aux lignes, arcs, cercles, ellipses, polylignes et splines, y compris ceux à l'intérieur des références de bloc ; longueurs et aires sont exactes, y compris pour les ellipses et les splines.
+- Les objets des calques gelés et ceux masqués avec [Isoler](../isolate/) ou [Masquer](../hide/) sont ignorés ; ceux des calques verrouillés sont mesurés.
 - Dans un grand dessin, elle ne regarde que ce qui est proche du curseur et reste donc réactive.
 
 ---

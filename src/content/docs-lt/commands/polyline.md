@@ -95,11 +95,11 @@ Pasirinkta polilinija rodo du rankenėlių tipus:
 | Rankenėlė | Padėtis | Ką daro |
 |-----------|---------|---------|
 | **Vertex** | Kiekviename padėtame taške | Tempkite, kad perkeltumėte tą viršūnę; visos sujungtos atkarpos išsitempia ją sekdamos |
-| **Segment midpoint** | Kiekvienos atkarpos vidurys | Tempkite, kad perkeltumėte **abu** tos atkarpos galus kartu, išlaikant atkarpos ilgį ir kampą |
+| **Segment midpoint** | Kiekvienos atkarpos vidurys | Tiesioje atkarpoje tempkite, kad perkeltumėte **abu** galus kartu, išlaikant atkarpos ilgį ir kampą; lanko atkarpoje tempkite, kad ją išlenktumėte |
 
-Atkarpos vidurio rankenėlė unikali polilinijoms — ji leidžia pastumti atskirą atkarpą į šoną nekeičiant jos ilgio. Ant [Line](../line/) vidurio rankenėlė vietoj to aktyvuoja Move komandą visam objektui.
+Atkarpos vidurio rankenėlė leidžia pastumti atskirą tiesią atkarpą į šoną nekeičiant jos ilgio. Ant [Line](../line/) vidurio rankenėlė vietoj to aktyvuoja Move komandą visam objektui.
 
-**Lanko atkarpa** čiuopiama taip pat kaip tiesi — tempiant bet kurią galinę viršūnę ar atkarpos vidurio rankenėlę pakeičiama lanko forma, išlaikant jo išlinkį (apimamą kampą) pastovų ir perkonstruojant per naują padėtį, tas pats prisitaikymas, kurį naudoja atskiro [Arc](../arc/) objekto rankenėlės.
+**Lanko atkarpoje** tempiant bet kurią galinę viršūnę lanko forma pakeičiama išlaikant jo išlinkį (apimamą kampą) pastovų ir perkonstruojant per naują padėtį. Tempiant jos vidurio rankenėlę lankas išlenkiamas: abi galinės viršūnės lieka vietoje, o lankas eina per nutemptą tašką.
 
 Vienos rankenėlės „perkelti visą poliliniją" nėra. Visam keliui perkelti naudokite komandą [Move](../move/).
 
@@ -108,7 +108,7 @@ Vienos rankenėlės „perkelti visą poliliniją" nėra. Visam keliui perkelti 
 | Metodas | Elgsena |
 |---------|---------|
 | **Spustelėjimas** | Pasirenka poliliniją, jei spustelėjimas patenka į aptikimo atstumą nuo bet kurios atkarpos |
-| **Tempimas į dešinę** (griežtas) | Visos viršūnės turi patekti į rėmelį |
+| **Tempimas į dešinę** (griežtas) | Visas kelias, įskaitant lankus, turi patekti į rėmelį |
 | **Tempimas į kairę** (kertantis) | Bet kuri atkarpa, kertanti rėmelio ribą, pasirenka visą poliliniją |
 
 Kadangi polilinija yra vienas objektas, kertantis pasirinkimas, kuris paliečia bet kurią atkarpą, pasirenka visas atkarpas.
@@ -146,14 +146,13 @@ Kai polilinija pasirinkta, savybių skydelis rodo:
 | Layer | `0` | Sluoksnio priskyrimas |
 | Linetype | ByLayer | Įvardytas linijos tipo raštas |
 | Linetype Scale | 1 | Linijos tipo rašto mastelio daugiklis |
-| Thickness | 0 | Ištempimo storis |
+| Lineweight | ByLayer | Linijos storis ekrane ir spausdinant |
 
 **Geometrija**
 
 | Savybė | Reikšmė |
 |--------|---------|
 | Closed | Ar paskutinė viršūnė jungiasi atgal su pirma |
-| Vertex Count | Bendras viršūnių skaičius |
 | Vertices | Visų viršūnių koordinačių sąrašas |
 
 ## Polyline ir Line — kada kurią naudoti
@@ -169,7 +168,7 @@ Kai polilinija pasirinkta, savybių skydelis rodo:
 
 ## DXF — LWPOLYLINE objektas
 
-Polilinijos DXF faile saugomos kaip `LWPOLYLINE` objektai. Visos savybės — viršūnių koordinatės, uždarymo vėliavėlė, spalva, sluoksnis, linijos tipas, linijos tipo mastelis ir storis — keliauja be praradimų. Stačiakampiai, nubraižyti [Rectangle](../rectangle/) komanda, taip pat saugomi kaip `LWPOLYLINE` (uždara, keturios viršūnės) ir DXF lygyje nuo jų neatskiriami.
+Polilinijos DXF faile saugomos kaip `LWPOLYLINE` objektai. Visos savybės — viršūnių koordinatės, uždarymo vėliavėlė, spalva, sluoksnis, linijos tipas, linijos tipo mastelis ir linijos storis — keliauja be praradimų. Stačiakampiai, nubraižyti [Rectangle](../rectangle/) komanda, taip pat saugomi kaip `LWPOLYLINE` (uždara, keturios viršūnės) ir DXF lygyje nuo jų neatskiriami.
 
 Kiekviena viršūnė taip pat neša **išlinkį (bulge)** (DXF grupės kodas 42) — 0 tiesiai atkarpai iki kitos viršūnės arba ženklinė ketvirčio kampo tangento išlinkio reikšmė lenktai (teigiamas išlinkis sukasi prieš laikrodžio rodyklę, neigiamas — pagal). Išlinkiai keliauja be praradimų, todėl polilinija su lankų atkarpomis, importuota iš kitos CAD programos DXF, atvaizduojama, pasirenkama, redaguojama rankenėlėmis, apkarpoma, pratęsiama ir brūkšniuojama lygiai kaip nubraižyta čia su parinktimi Lankas.
 

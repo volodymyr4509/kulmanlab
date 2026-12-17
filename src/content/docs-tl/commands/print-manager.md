@@ -8,11 +8,11 @@ order: 4
 
 # Print Manager
 
-Binubuksan ng `TagapamahalaNgPrint` command ang **Print Manager** — isang dedikadong export window na may live preview canvas, format selector (PNG / JPEG / WebP / PDF), isang Style selector (Default / Monochrome / Blueprint), at opsyonal na area crop. Walang ipinapadala sa physical printer; ang output ay ida-download bilang isang file.
+Binubuksan ng `TagapamahalaNgPrint` command ang **Print Manager** — isang dedikadong export window na may live preview canvas, format selector (PNG / JPEG / WebP / PDF), isang Style selector (Default / Monochrome / Blueprint), at opsyonal na area crop. Walang ipinapadala sa physical printer; ang output ay ida-download bilang isang file. Hindi ini-print ang mga object na itinago ng [Isolate](../isolate/) o [Hide](../hide/), at hindi sila isinasama ng fit-all area ng window, kaya pinupuno ng nakahiwalay na bahagi ang pahina.
 
 ## Pagbukas ng Print Manager
 
-I-click ang **Print** toolbar button o i-type ang `TagapamahalaNgPrint` sa terminal. Agad na magbubukas ang Print Manager na nagpapakita ng preview ng kasalukuyang viewport.
+I-click ang **Tagapamahala ng print** toolbar button, i-type ang `TagapamahalaNgPrint` sa terminal, o pindutin ang `Ctrl`+`P` (`Cmd`+`P` sa macOS). Agad na bumubukas ang Print Manager na may preview ng [export area](#selecting-a-custom-export-area).
 
 Ang preview ay nire-render sa eksaktong parehong code path, sa eksaktong parehong pixel resolution, gaya ng file na sa huli ay i-e-export mo — ang pagbabago ng Quality, Style, o export area ay agad na nagre-render ulit ng preview, kaya ang nakikita mo ay ang mismong ida-download, hindi lang tantiya nito.
 
@@ -20,7 +20,7 @@ Ang preview ay nire-render sa eksaktong parehong code path, sa eksaktong parehon
 
 Ang window ay may dalawang panel:
 - **Left sidebar** — lahat ng export controls.
-- **Right panel** — live preview canvas na nag-a-update habang binabago mo ang mga setting.
+- **Kanang panel** — live preview canvas na nag-a-update habang binabago mo ang mga setting. Mag-scroll dito para mag-zoom at mag-drag para mag-pan; preview lang ang binabago nito, hindi ang export.
 
 ### Sidebar controls
 
@@ -31,6 +31,7 @@ Ang window ay may dalawang panel:
 | **Style** dropdown | Default, Monochrome, o Blueprint — tingnan ang *Mga print style* sa ibaba. Monochrome bilang default para sa malinis na print output |
 | **Format** dropdown | PNG, JPEG, WebP, o PDF |
 | **Export** button | Buuin at i-download ang file |
+| Button na **Kanselahin** | Isara ang Print Manager |
 
 ## Mga print style
 
@@ -57,7 +58,7 @@ Itinatakda ng **Quality** dropdown ang DPI kung saan ire-render ang export:
 
 Sa malaking papel, ibinababa ang DPI nang sapat lang para magkasya ang sheet sa iisang canvas ng browser, kaya hindi kailanman lumalabas na blangko ang plot: ang A1 sa Max ay pina-plot sa 568 DPI at ang A0 sa 401. Ang DPI na ipinapakita sa tabi ng Quality dropdown ang talagang ginagamit, at mula rito kinukuwenta ang kapal ng linya at ang laki ng pahina ng PDF.
 
-Ang mas mataas na Quality ay gumagawa ng mas malaki, mas malinaw na larawan sa parehong physical size — ang linewidth ay sumusunod sa scale ng resolution, kaya ang linya ay nananatiling parehong *physical* thickness sa papel kahit anong Quality setting, sa halip na tila manipis habang tumataas ang DPI. Ang tanging exception ay ang hairline (linewidth `0`), na karaniwang tinutukoy bilang "ang pinakamanipis na linya na kayang iguhit ng output device" — nananatili itong fixed na 1-pixel width sa bawat antas ng Quality, eksaktong tulad ng kilos nito sa live canvas.
+Ang mas mataas na Kalidad ay gumagawa ng mas malaki at mas matalas na larawan sa parehong pisikal na laki — sabay na lumalaki ang kapal ng linya sa resolution, kaya pareho ang *pisikal* na kapal ng linya sa papel sa anumang Kalidad sa halip na magmukhang mas manipis habang tumataas ang DPI. Ganoon din ang scaling ng mga hairline (lineweight `0`) at mga linyang Default ang lineweight. Kapag naka-off ang **Ipakita ang kapal ng linya** sa control bar, iginuguhit ang mga linya sa nakapirming manipis na lapad ng pixel na hindi sumasabay sa Kalidad.
 
 Ang pagbabago ng Quality ay agad na nagre-render ulit ng preview, kaya makikita mo ang aktwal na kalinawan (at ang trade-off sa laki ng file) bago mag-export.
 
@@ -73,7 +74,7 @@ Pindutin ang `Escape` habang nasa area selection para kanselahin at ibalik ang n
 
 Dynamic na nag-a-adjust ng size ang preview canvas para tumugma sa **eksaktong aspect ratio** ng napiling area, kaya pixel-accurate ang preview.
 
-Ang piniling area ay hiwalay na naaalala para sa Model space at para sa bawat layout hanggang mag-reload ka ng pahina.
+Hiwalay na naaalala ang piniling area para sa Model space at bawat layout hanggang magbukas ka ng ibang drawing o i-reload ang pahina.
 
 ## Mga format ng export
 
@@ -88,10 +89,10 @@ Ang na-export na file ay pinangalanang `kulman-<numero>.<ext>` — ang numero ay
 
 ## Export resolution at background
 
-- **Model space / viewport export**: may limitasyong 2000 × 2000 pixels sa default na Normal (150 DPI) Quality, naka-scale nang proporsyonal sa napiling area; sumusunod din sa Quality ang limitasyon — mas mababa sa Draft, mas mataas sa Presentation at Max (hanggang 8000 × 8000 sa Max/600 DPI).
-- **Layout (paper space) export**: sinusukat direkta mula sa paper dimensions ng layout sa napiling DPI — hal. ang A4 sheet (210 × 297 mm) sa Normal quality ay na-e-export sa humigit-kumulang 1240 × 1754 px — kaya hindi ito sakop ng 2000 px na limitasyon ng viewport.
+- **Export ng Model space**: 2000 pixel ang mas mahabang gilid ng piniling area sa default na Normal (150 DPI) na Kalidad, at sumusunod sa proporsyon ang kabila. Sumasabay ito sa Kalidad — 960 sa Draft, 4000 sa Presentation, 8000 sa Max.
+- **Export ng layout (paper space)**: direktang mula sa sukat ng papel ng layout sa piniling DPI — hal. ang A4 sheet (210 × 297 mm) sa Normal na kalidad ay humigit-kumulang 1240 × 1754 px — kaya hindi naaangkop ang laki ng pixel ng Model space.
 - Sumusunod ang background sa napiling print na **Style** — puti para sa Default at Monochrome, malalim na Prussian-blue para sa Blueprint (tingnan ang *Mga print style* sa itaas).
-- Ang mga layer na naka-mark bilang **non-plotting** ay hindi kasama sa export.
+- Hindi kasama sa export ang mga layer na **non-plotting**, maliban sa mga model object na nakikita sa viewport ng layout.
 
 ## Keyboard reference
 

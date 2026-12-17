@@ -8,23 +8,23 @@ order: 8
 
 # Dimension Diameter
 
-La commande `dimdiameter` place une cote de diamètre sur un arc ou un cercle. La ligne de cote couvre le diamètre complet — passant par le centre entre deux points diamétralement opposés de l'arc — et est étiquetée `⌀ <valeur>`. Pour annoter seulement le rayon du centre au bord, utilisez [Dimension Radius](../dim-radius/).
+La commande `CoteDiamètre` (alias `ddi`) place une cote de diamètre sur un arc ou un cercle. Quand le curseur est à l'intérieur du cercle, la ligne de cote couvre le diamètre complet — passant par le centre entre deux points diamétralement opposés de l'arc. Quand il est à l'extérieur, elle devient une ligne de repère allant du point proche de l'arc à l'étiquette. L'étiquette indique `⌀<valeur>`. Pour annoter seulement le rayon du centre au bord, utilisez [Dimension Radius](../dim-radius/).
 
 ## Anatomie d'une cote de diamètre
 
 ```
-  ●──────────── ⌀ 10.00 ────────────●
+  ●──────────── ⌀10.00 ─────────────●
   (point de l'arc éloigné)              (point de l'arc proche / côté texte)
 ```
 
-- **Ligne de cote** — couvre le diamètre complet, avec des pointes de flèche aux deux points d'intersection de l'arc.
+- **Ligne de cote** — avec l'étiquette à l'intérieur, couvre le diamètre complet avec des pointes de flèche aux deux points de l'arc ; avec l'étiquette à l'extérieur, une ligne de repère avec une seule pointe de flèche au point proche de l'arc.
 - **Point de l'arc proche** — le point de la circonférence du côté du curseur (où l'étiquette de texte est placée).
 - **Point de l'arc éloigné** — le point diamétralement opposé.
 - **Étiquette** — `⌀` suivi de la valeur du diamètre.
 
 ## Placer une cote de diamètre
 
-1. Tapez `dimdiameter` dans le terminal ou cliquez sur **Dimension Diameter** dans la barre d'outils.
+1. Tapez `CoteDiamètre` (ou `ddi`) dans le terminal ou cliquez sur **Dimension Diameter** dans la barre d'outils.
 2. **Cliquez sur un arc ou un cercle** pour le sélectionner.
 3. **Déplacez le curseur** pour faire pivoter la ligne de cote à l'angle souhaité.
 4. **Cliquez** pour placer la cote.
@@ -42,14 +42,14 @@ Seules les entités **Arc** et **Circle** peuvent être sélectionnées.
 | | Dimension Diameter | Dimension Radius |
 |---|-------------------|-----------------|
 | Mesure | Diamètre complet (2 × rayon) | Rayon (centre au bord) |
-| Ligne de cote | Bord → bord en passant par le centre | Centre → point de l'arc |
+| Ligne de cote | Bord → bord en passant par le centre, ou une ligne de repère partant de l'arc quand l'étiquette est à l'extérieur | Ligne de repère radiale de l'arc à l'étiquette |
 | Préfixe de l'étiquette | `⌀` | `R` |
-| Pointes de flèche | Deux (sur les deux points de l'arc) | Une (sur le point de l'arc) |
+| Pointes de flèche | Deux avec l'étiquette à l'intérieur, une avec l'étiquette à l'extérieur | Une (sur le point de l'arc) |
 | Idéal pour | Dimensions de trous ou axes circulaires complets | Annoter un côté d'un élément courbe |
 
 ## Modifier le libellé — simple mode
 
-**Double-cliquez** sur une cote de diamètre placée pour ouvrir l'éditeur de texte en **simple** mode. L'éditeur est prérempli avec la valeur rendue actuelle (p. ex. `⌀ 10.00`) pour que vous puissiez positionner le curseur et la modifier directement.
+**Double-cliquez** sur une cote de diamètre placée pour ouvrir l'éditeur de texte en **simple** mode. L'éditeur est prérempli avec la valeur rendue actuelle (p. ex. `⌀10.00`) pour que vous puissiez positionner le curseur et la modifier directement.
 
 | Feature | Comportement |
 |---------|-------------|

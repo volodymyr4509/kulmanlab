@@ -18,18 +18,18 @@ Deux façons de l'exécuter, le même schéma que [Delete](../delete/) :
 
 **Sélectionner d'abord, puis exploser** — le chemin le plus rapide :
 
-1. Sélectionnez une ou plusieurs polylignes sur le canevas.
+1. Sélectionnez une ou plusieurs polylignes ou références de bloc sur le canevas.
 2. Tapez `Décomposer` dans le terminal ou choisissez **Explode** dans le menu déroulant du panneau Edit.
 
-Les polylignes sélectionnées sont explosées instantanément — pas d'étape de confirmation séparée, puisque quelque chose est déjà sélectionné.
+Les polylignes et références de bloc sélectionnées sont explosées instantanément — pas d'étape de confirmation séparée, puisque quelque chose est déjà sélectionné.
 
 **Activer, puis sélectionner** :
 
 1. Tapez `Décomposer` ou choisissez **Explode** dans le menu déroulant sans rien de sélectionné.
 2. **Sélectionnez des polylignes ou des références de bloc** — cliquez pour basculer, ou faites glisser pour sélectionner par zone.
-3. Appuyez sur **Entrée** ou **Espace** pour confirmer et exploser les polylignes sélectionnées.
+3. Appuyez sur **Entrée** ou **Espace** pour confirmer et exploser la sélection.
 
-Seules les polylignes et les références de bloc sont prises en compte pendant la sélection — cliquer sur une Line, un Circle ou toute autre entité ne fait rien, et un glissement de zone ignore tout le reste à l’intérieur ou en travers.
+Seules les polylignes et les références de bloc sont prises en compte pendant la sélection — cliquer sur une Line, un Circle ou toute autre entité affiche seulement `Cannot explode this object`, et un glissement de zone ignore tout le reste à l’intérieur ou en travers.
 
 ## Ce qui en ressort
 
@@ -48,7 +48,7 @@ L'explosion s'annule en une seule étape avec [Undo](../undo/), comme toute autr
 
 | Méthode | Comportement |
 |---------|--------------|
-| **Clic** | Ajoute ou retire de la sélection la polyligne ou la référence de bloc sous le curseur ; cliquer sur une autre entité ne fait rien |
+| **Clic** | Ajoute ou retire de la sélection la polyligne ou la référence de bloc sous le curseur ; cliquer sur une autre entité ne sélectionne rien |
 | **Glisser vers la droite** (strict) | Sélectionne seulement les polylignes et références de bloc entièrement dans le cadre |
 | **Glisser vers la gauche** (traversant) | Sélectionne les polylignes et références de bloc qui coupent le bord du cadre |
 | **Entrée** / **Espace** | Confirme et décompose la sélection |

@@ -21,6 +21,8 @@ Der Befehl `Schwenken` aktiviert einen dauerhaften Ziehen-zum-Scrollen-Modus —
 
 Der schnellste Weg zum Verschieben: **Mittlere Maustaste gedrückt halten und ziehen** — jederzeit, auch während ein anderer Befehl aktiv ist. Keine Befehlsaktivierung nötig. Das Loslassen der mittleren Maustaste kehrt in den vorherigen Zustand zurück.
 
+In einem Layout verschiebt ein Ziehen mit der mittleren Taste, das in einem ausgewählten, nicht gesperrten Ansichtsfenster beginnt, das Modell in diesem Ansichtsfenster statt des Blatts.
+
 ## Der Rand des Zeichenraums
 
 Die Ansicht kann sich in keiner Richtung weiter als 10.000.000.000 (10¹⁰) Zeicheneinheiten vom Ursprung entfernen. Wenn Sie beim Verschieben oder Zoomen an diesen Rand stoßen, hält die Ansicht an und entlang der angestoßenen Seite erscheint eine rote Linie, die zwei Sekunden nach dem letzten Anstoßen ausblendet.

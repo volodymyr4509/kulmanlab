@@ -72,7 +72,7 @@ Después de establecer el punto base, el comando busca el paso de rastreo de án
 
 ## Activar Move desde un agarre
 
-Hacer clic en el **agarre de punto medio** de una [Line](../line/) seleccionada lanza Move automáticamente, con el punto medio ya establecido como punto base y la fase de movimiento activa. Esta es la forma más rápida de reposicionar una sola línea sin pasar por el paso de selección.
+Hacer clic en el **agarre de desplazamiento** de un objeto seleccionado — el punto medio de una [Line](../line/), el centro de un [Circle](../circle/), [Arc](../arc/) o [Ellipse](../ellipse/), el punto de inserción de un [Text](../text/), un [Point](../point/) o una referencia a bloque, o el centro de un [Hatch](../hatch/) — lanza Move automáticamente, con ese agarre ya establecido como punto base y la fase de movimiento activa. Esta es la forma más rápida de reposicionar un solo objeto sin pasar por el paso de selección.
 
 ## Selección durante el comando
 

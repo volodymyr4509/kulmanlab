@@ -8,7 +8,7 @@ order: 2
 
 # Distance
 
-`Avstånd`-kommandot mäter det raka (euklidiska) avståndet mellan två klickade punkter och skriver ut resultatet i terminalen med 4 decimalers precision. Det är ett av tre mätkommandon — [Angle](../angle/) mäter vinkelöppningen vid en vertex, och [Area](../area/) mäter arean och omkretsen av en polygon.
+`Avstånd`-kommandot mäter det raka (euklidiska) avståndet mellan två klickade punkter och skriver ut resultatet i terminalen med 4 decimalers precision. Förutom [Measure](../measure/), som läser av ritningen utan klickade punkter, finns två till: [Angle](../angle/) mäter vinkelöppningen vid en vertex, och [Area](../area/) mäter arean och omkretsen av en polygon.
 
 ## Anatomi av en avståndsmätning
 
@@ -60,10 +60,10 @@ Istället för att klicka kan du skriva en exakt position för endera punkten:
 
 | Tangent | Åtgärd |
 |-----|--------|
-| `0`–`9`, `.`, `-` | Startar X-koordinatinmatning |
+| `0`–`9`, `.`, `-` | Startar X-koordinatinmatning, eller skriv en längd medan markören är vinkellåst |
 | `,` | Låser X och går vidare till Y-inmatning |
 | `Backspace` | Tar bort senast skrivna tecken |
-| `Enter` | Bekräftar den inskrivna koordinaten |
+| `Enter` / `Space` | Bekräftar den inskrivna koordinaten eller längden |
 | `Escape` | Avbryter och avslutar |
 
 ## Anmärkningar

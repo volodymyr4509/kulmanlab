@@ -95,11 +95,11 @@ Een geselecteerde polylijn toont twee soorten grips:
 | Grip | Positie | Wat het doet |
 |------|----------|--------------|
 | **Hoekpunt** | Op elk geplaatst punt | Sleep om dat hoekpunt te herpositioneren; alle verbonden segmenten rekken mee |
-| **Segmentmiddelpunt** | Midden van elk segment | Sleep om **beide** eindpunten van dat segment samen te verplaatsen, met behoud van segmentlengte en -hoek |
+| **Segmentmiddelpunt** | Midden van elk segment | Bij een recht segment: sleep om **beide** eindpunten samen te verplaatsen, met behoud van lengte en hoek; bij een boogsegment: sleep om het te buigen |
 
-De segmentmiddelpuntgrip is uniek voor polylijnen — hiermee kunt u een individueel segment zijwaarts verschuiven zonder de lengte te wijzigen. Bij een [Line](../line/) activeert de middelpuntgrip in plaats daarvan het Move-commando voor de hele entiteit.
+Met de segmentmiddelpuntgrip schuift u een afzonderlijk recht segment zijwaarts zonder de lengte te wijzigen. Bij een [Line](../line/) activeert de middelpuntgrip in plaats daarvan het Move-commando voor de hele entiteit.
 
-Een **boogsegment** grijpt op dezelfde manier als een recht segment — het slepen van een eindhoekpunt of de segmentmiddelpuntgrip vervormt de boog, waarbij de bulge (ingesloten hoek) constant blijft en de boog opnieuw door de nieuwe positie wordt gepast, hetzelfde gedrag als bij de grips van een [Arc](../arc/)-entiteit.
+Bij een **boogsegment** vervormt het slepen van een eindhoekpunt de boog, waarbij de bulge (ingesloten hoek) constant blijft en de boog opnieuw door de nieuwe positie wordt gepast. Het slepen van de middelpuntgrip buigt de boog juist: beide eindhoekpunten blijven staan en de boog gaat door het gesleepte punt.
 
 Er is geen enkele grip om "de hele polylijn te verplaatsen". Gebruik het [Move](../move/)-commando om het hele pad te verplaatsen.
 
@@ -108,7 +108,7 @@ Er is geen enkele grip om "de hele polylijn te verplaatsen". Gebruik het [Move](
 | Methode | Gedrag |
 |--------|-----------|
 | **Klikken** | Selecteert de polylijn als de klik binnen de hit-testafstand van een segment valt |
-| **Slepen naar rechts** (strikt) | Alle hoekpunten moeten binnen het vak vallen |
+| **Slepen naar rechts** (strikt) | Het hele pad, bogen inbegrepen, moet binnen het vak vallen |
 | **Slepen naar links** (kruisend) | Elk segment dat de vakrand kruist, selecteert de hele polylijn |
 
 Omdat een polylijn één entiteit is, selecteert een kruisende selectie die een willekeurig segment raakt alle segmenten.
@@ -146,14 +146,13 @@ Wanneer een polylijn is geselecteerd, toont het eigenschappenpaneel:
 | Laag | `0` | Laagtoewijzing |
 | Lijntype | ByLayer | Benoemd lijntypepatroon |
 | Lijntypeschaal | 1 | Schaalfactor op het lijntypepatroon |
-| Dikte | 0 | Extrusiedikte |
+| Lineweight | ByLayer | Lijndikte op het scherm en in de afdruk |
 
 **Geometrie**
 
 | Eigenschap | Betekenis |
 |----------|---------|
 | Gesloten | Of het laatste hoekpunt terug verbindt met het eerste |
-| Aantal hoekpunten | Totaal aantal hoekpunten |
 | Hoekpunten | Coördinatenlijst van alle hoekpunten |
 
 ## Polyline versus Line — wanneer welke gebruiken
@@ -169,7 +168,7 @@ Wanneer een polylijn is geselecteerd, toont het eigenschappenpaneel:
 
 ## DXF — LWPOLYLINE-entiteit
 
-Polylijnen worden opgeslagen als `LWPOLYLINE`-entiteiten in het DXF-bestand. Alle eigenschappen — hoekpuntcoördinaten, sluitvlag, kleur, laag, lijntype, lijntypeschaal en dikte — blijven zonder verlies behouden bij de roundtrip. Rechthoeken getekend met het [Rectangle](../rectangle/)-commando worden ook opgeslagen als `LWPOLYLINE` (gesloten, vier hoekpunten) en zijn op DXF-niveau niet te onderscheiden.
+Polylijnen worden opgeslagen als `LWPOLYLINE`-entiteiten in het DXF-bestand. Alle eigenschappen — hoekpuntcoördinaten, sluitvlag, kleur, laag, lijntype, lijntypeschaal en lijndikte — blijven zonder verlies behouden bij de roundtrip. Rechthoeken getekend met het [Rectangle](../rectangle/)-commando worden ook opgeslagen als `LWPOLYLINE` (gesloten, vier hoekpunten) en zijn op DXF-niveau niet te onderscheiden.
 
 Elk hoekpunt draagt ook een **bulge** (DXF-groepscode 42) — 0 voor een recht segment naar het volgende hoekpunt, of de getekende bulgewaarde (tangens van een kwart van de hoek) voor een gebogen segment (positief draait tegen de klok in, negatief met de klok mee). Bulges doorlopen de roundtrip zonder verlies, dus een uit een andere CAD-toepassing geïmporteerde polylijn met boogsegmenten wordt precies zo weergegeven, geselecteerd, met grips bewerkt, getrimd, verlengd en gearceerd als een hier met de boogoptie getekende.
 

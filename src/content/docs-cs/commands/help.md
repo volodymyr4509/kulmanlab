@@ -16,7 +16,7 @@ Klikněte na tlačítko **Help** na panelu nástrojů nebo napište `help` do te
 
 ## Co okno obsahuje
 
-- **Kontakt** — pozvání k zaslání nápadů a hlášení chyb s e-mailovou adresou a tlačítkem **Kopírovat e-mail**.
+- **Kontakt** — pozvání k zaslání nápadů a hlášení chyb s e-mailovou adresou; kliknutím na adresu ji zkopírujete.
 - **Podrobnosti** — co hlášení potřebuje: verze sestavení, prohlížeč a jeho úplná verze, pokud ji prozradí, systém, velikost obrazovky a okna, jazyky, využité úložiště, velikost výkresu a používaná nastavení uchopení.
 - **Kopírovat podrobnosti** — zkopíruje tyto podrobnosti s anglickými názvy, ať je aplikace v jakémkoli jazyce, připravené k vložení do zprávy.
 

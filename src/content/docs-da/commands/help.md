@@ -16,7 +16,7 @@ Klik på knappen **Help** på værktøjslinjen eller skriv `Hjælp` i terminalen
 
 ## Hvad vinduet indeholder
 
-- **Kontakt** — en invitation til at sende idéer og fejlrapporter, med e-mailadressen og en knap **Kopier e-mail**.
+- **Kontakt** — en invitation til at sende idéer og fejlrapporter, med e-mailadressen; klik på adressen for at kopiere den.
 - **Detaljer** — hvad en rapport behøver: build-versionen, browseren og dens fulde version, hvor den oplyser den, system, skærm- og vinduesstørrelse, sprog, brugt lagerplads, tegningens størrelse og de snap-indstillinger, der er i brug.
 - **Kopiér detaljer** — kopierer disse detaljer med engelske navne, uanset hvilket sprog appen er på, klar til at blive indsat i en besked.
 

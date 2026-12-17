@@ -18,7 +18,7 @@ Používá se pro: **Text** (popisky MTEXT) a anotace **Multileader**.
 
 | Funkce | Chování |
 |--------|---------|
-| Bold / Italic / Underline / Strikethrough | Po jednotlivých znacích (použije se na výběr, nebo na celý objekt, není-li žádný výběr) |
+| Bold / Italic / Underline / Strikethrough / Dolní index / Horní index | Po jednotlivých znacích (použije se na výběr, nebo na celý objekt, není-li žádný výběr) |
 | Font a Height | Přepsání po jednotlivých znacích, nebo výchozí hodnota celého objektu |
 | Zarovnání (Left / Center / Right / Justify) | **Pouze Text** — pro Multileader není dostupné |
 | `Enter` | Vloží pevné zalomení řádku |
@@ -28,7 +28,7 @@ Používá se pro: **Text** (popisky MTEXT) a anotace **Multileader**.
 
 ### Jednoduchý režim
 
-Používá se pro: **Dimension Linear**, **Dimension Aligned**, **Dimension Angular**, **Dimension Radius**, **Dimension Diameter**.
+Používá se pro: **Dimension Linear**, **Dimension Aligned**, **Dimension Angular**, **Dimension Radius**, **Dimension Diameter** a atributy bloků. Tabulka níže popisuje kóty; atribut bloku nabízí jen pole výšky.
 
 Editor je předvyplněn aktuálně vykresleným popiskem kóty, takže můžete umístit kurzor a hodnotu přímo upravit.
 
@@ -48,8 +48,9 @@ Editor je předvyplněn aktuálně vykresleným popiskem kóty, takže můžete 
 | Dvojité kliknutí na existující objekt **Text** | Znovu otevře editor v režimu **rich** |
 | Dvojité kliknutí na existující **Multileader** | Otevře editor v režimu **rich** |
 | Dvojité kliknutí na objekt **kóty** | Otevře editor v režimu **simple** |
-| Dvojklik na **referenci bloku** | Upraví atribut pod kurzorem v režimu **simple** na jednom řádku — Enter dokončí; hodnota se změní jen pro tuto referenci |
+| Dvojklik na **referenci bloku** | Upraví atribut pod kurzorem v režimu **simple** na jednom řádku — Enter dokončí; hodnota se změní jen pro tuto referenci. Panel nástrojů má jen pole výšky |
 | `Escape` uvnitř editoru | Zavře editor a zachová všechny změny |
+| Tlačítko **✕**, nebo kliknutí na plátno mimo text (u kóty jakékoli kliknutí na plátno) | Zavře editor a ponechá všechny změny |
 
 ## Panel nástrojů
 
@@ -63,6 +64,10 @@ Panel nástrojů se vznáší nad obalovým obdélníkem textu a zůstává ukot
 | *I* | `Ctrl+I` / `Cmd+I` | Přepne kurzívu |
 | <u>U</u> | `Ctrl+U` / `Cmd+U` | Přepne podtržení |
 | ~~S~~ | `Ctrl+Shift+X` / `Cmd+Shift+X` | Přepne přeškrtnutí |
+| Dolní index | `Ctrl+,` / `Cmd+,` | Zapnout/vypnout dolní index (jen v režimu **rich**) |
+| Horní index | `Ctrl+.` / `Cmd+.` | Zapnout/vypnout horní index (jen v režimu **rich**) |
+
+Dolní a horní index se vylučují: zapnutím jednoho se druhý vypne.
 
 **Jak se přepínání použije:**
 
@@ -74,7 +79,7 @@ Tlačítko se zobrazí zvýrazněné (aktivní), pokud má daný styl nastaven k
 
 ### Font
 
-Rozbalovací nabídka seskupuje dostupná písma do skupin **Default** (vestavěné bezpatkové písmo), **User** (vaše vlastní nahraná písma, pokud nějaká máte), **Free** (sada přibalených Google Fonts) a **System** (běžná systémová písma jako Helvetica, Times New Roman, Georgia, Courier New, Verdana, Tahoma, Trebuchet MS, Lucida Console a Impact).
+Rozbalovací nabídka seskupuje dostupná písma do skupin **Default** (vestavěné bezpatkové písmo), **User** (vaše vlastní nahraná písma, pokud nějaká máte), **Free** (sada přibalených Google Fonts) a **System** (běžná systémová písma jako Helvetica, Times New Roman, Georgia, Courier New, Arial, Verdana, Tahoma, Trebuchet MS, Lucida Console a Impact).
 
 - **S výběrem** — přepíše písmo pouze u vybraných znaků.
 - **Bez výběru** — použije písmo na celý objekt.
@@ -90,7 +95,7 @@ Nejste omezeni vestavěným seznamem — kliknutím na tlačítko **Font Manager
 - **S výběrem** — přepíše výšku u vybraných znaků, nezávisle na základní výšce objektu.
 - **Bez výběru** — změní základní výšku objektu (platí pro všechny znaky, které nemají vlastní přepsání výšky).
 
-Pole odráží výšku znaku vlevo od kurzoru. Ponecháte-li je prázdné, použije se výchozí hodnota objektu.
+Pole odráží výšku znaku vlevo od kurzoru. Je prázdné, když se vybrané znaky liší výškou. Hodnoty pod `0.01` jsou odmítnuty.
 
 ### Zarovnání
 
@@ -108,6 +113,8 @@ Pole odráží výšku znaku vlevo od kurzoru. Ponecháte-li je prázdné, použ
 | `Home` | Skočí na začátek aktuálního pevného řádku |
 | `End` | Skočí na konec aktuálního pevného řádku |
 | `Shift` + `←` / `→` | Rozšíří nebo zúží výběr |
+| Kliknutí, `Shift`+kliknutí nebo tažení v textu | Umístí kurzor nebo vybere (ne u kót) |
+| Dvojklik na slovo | Vybere slovo (ne u kót) |
 | `Backspace` | Smaže znak vlevo (nebo výběr) |
 | `Delete` | Smaže znak vpravo (nebo výběr) |
 | `Enter` | Vloží zalomení řádku |
@@ -132,9 +139,9 @@ V **rozšířeném režimu** se zalomení řádků ve vloženém textu zachovaj�
 
 Když má textový objekt nastavenu **referenční šířku**, dlouhé řádky se zalomí na hranicích slov tak, aby se do této šířky vešly.
 
-Referenční šířku nastavíte nebo změníte při vybraném objektu tažením **úchytů změny velikosti** — tenkých obdélníčků na levém a pravém okraji přerušovaného obalového obdélníku. Obsah se při tažení přeskládává v reálném čase.
+Referenční šířku nastavíte nebo změníte při vybraném objektu tažením **úchytů změny velikosti** — tenkých obdélníčků na levém a pravém okraji přerušovaného obalového obdélníku. Multileader má úchyt jen na straně odvrácené od začátku textu. Obsah se při tažení přeskládává.
 
-Nastavením referenční šířky na nulu (přetažením úchytů k sobě nebo smazáním hodnoty v panelu vlastností) se zalamování slov vypne a řádky mohou volně růst.
+Nastavením referenční šířky na nulu (přetažením úchytů k sobě nebo zadáním `0` do pole **Referenční šířka** — **Šířka textu** u Multileader — v panelu vlastností) se zalamování slov vypne a řádky mohou volně růst.
 
 ## Víceřádkový text
 
@@ -144,4 +151,4 @@ Pevná zalomení řádků a formátování po jednotlivých znacích se ukládaj
 
 ## Kompatibilita s DXF
 
-Textové popisky se v souboru DXF ukládají jako objekty **MTEXT**. Tučné a kurzíva používají vložené kódy přepnutí písma (`\f`), podtržení používá `\L`/`\l`, přeškrtnutí používá `\K`/`\k` a přepsání výšky po jednotlivých znacích používá `\H`. Referenční šířka, řádkování, zarovnání odstavce, otočení a uchycení se také přenášejí. Rámeček textu se exportuje s příznakem rámečku MTEXT a měřítkem okraje.
+Textové popisky se v souboru DXF ukládají jako objekty **MTEXT**. Tučné a kurzíva používají vložené kódy přepnutí písma (`\f`), podtržení používá `\L`/`\l`, přeškrtnutí používá `\K`/`\k` dolní a horní index používají zásobníky `\S` a přepsání výšky po jednotlivých znacích používá `\H`. Referenční šířka, řádkování, zarovnání odstavce, otočení a uchycení se také přenášejí. Rámeček textu se exportuje s příznakem rámečku MTEXT a měřítkem okraje.

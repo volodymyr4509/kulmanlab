@@ -37,9 +37,9 @@ Badala ya kubonyeza, andika nafasi sahihi kwa nukta yoyote ya ulingano:
 | Kitufe | Kitendo |
 |--------|---------|
 | `0`–`9`, `.`, `-` | Anza uingizaji wa kuratibu ya X |
-| `,` | Funga X na nenda kwa uingizaji wa Y |
+| `,` au `Space` | Funga X na uhamie uingizaji wa Y |
 | `Backspace` | Futa herufi ya mwisho iliyoandikwa |
-| `Enter` / `Space` | Thibitisha kuratibu iliyoandikwa (Enter pekee), au maliza spline kama hakuna uingizaji unaoendelea na nukta ≥ 2 zipo |
+| `Enter` / `Space` | Thibitisha kuratibu iliyoandikwa, au maliza spline ikiwa hakuna kinachoingizwa na kuna nukta ≥ 2 |
 | `Escape` | Futa nukta zote na toka |
 
 ## Uhariri wa kushika — kubadilisha kupitia nukta za ulingano
@@ -66,12 +66,12 @@ Hakuna kishiko cha "hamisha spline nzima". Kutafsiri spline nzima, tumia amri ya
 
 | Amri | Kinachotokea kwa spline |
 |------|------------------------|
-| [Move](../move/) | Hutafsiri nukta zote za ulingano na CVs zilizohesabiwa upya kwa msogeo uleule |
+| [Move](../move/) | Huhamisha nukta zote za kupita na CV kwa umbali uleule |
 | [Copy](../copy/) | Huunda spline inayofanana katika nafasi mpya |
 | [Rotate](../rotate/) | Huzungusha nukta zote za ulingano karibu na nukta ya msingi iliyochaguliwa |
 | [Mirror](../mirror/) | Huakisi nukta zote za ulingano kwenye mhimili wa kioo |
 | [Scale](../scale/) | Hupima nukta zote za ulingano kwa usawa kutoka kwa nukta ya msingi |
-| [Trim](../trim/) | Hukata spline kwenye makutano yake — kila kipande ni mkunjo huo huo kwenye sehemu ndogo zaidi |
+| [Trim](../trim/) | Hukata spline kwenye makutano yake — kila kipande ni mkondo uleule juu ya sehemu ndogo yake, na ni spline ya vipeo vya udhibiti isiyo na nukta za kupita |
 | [Offset](../offset/) | Huunda spline kwa umbali uliowekwa kutoka kwa hii |
 | [Delete](../delete/) | Huondoa spline |
 
@@ -87,13 +87,13 @@ Spline zinaunga mkono **Trim** na **Offset**, lakini si **Extend**.
 | Safu | `0` | Ugawaji wa safu |
 | Aina ya mstari | ByLayer | Mfumo wa aina ya mstari uliopewa jina |
 | Kiwango cha Aina ya Mstari | 1 | Kiwango cha kipengele kwenye mfumo wa aina ya mstari |
-| Unene | 0 | Unene wa uchomaji |
+| Lineweight | ByLayer | Upana wa mstari kwenye skrini na kwenye uchapishaji |
 
 **Jiometri**
 
 | Sifa | Maana |
 |------|-------|
-| Daraja | Daraja la polynomial — daima 3 (cubic) |
+| Degree | Digrii ya polinomia — 3 (cubic) kwa spline iliyochorwa kwa amri hii; spline iliyoingizwa hubaki na yake |
 | Nukta za Ulingano | Kuratibu za nukta zote za kupita zilizobonyezwa |
 | Ncha za Udhibiti | CVs zilizohesabiwa ndani zinazotumika kutoa mkunjo |
 
@@ -108,4 +108,4 @@ Spline zinaunga mkono **Trim** na **Offset**, lakini si **Extend**.
 
 ## DXF — kipande cha SPLINE (umbo la nukta za ulingano)
 
-Spline za ulingano huhifadhiwa kama vipande vya `SPLINE` katika faili ya DXF, zikihifadhi kuratibu za nukta za ulingano na ncha za udhibiti zilizohesabiwa. `splineFlag` imewekwa kuwa `8` (spline ya nukta za ulingano) hivyo programu inayopakia upya inajua ni seti gani ya nukta kuonyesha kama vishiko vinavyoweza kuhaririwa. Sifa zote — rangi, safu, aina ya mstari, kiwango cha aina ya mstari, na unene — hufanywa safari ya kwenda na kurudi bila kupoteza. Programu za DXF zinazosaidia spline za nukta za ulingano (LibreCAD, FreeCAD) zitaonyesha nukta za ulingano kama data inayoweza kuhaririwa ya msingi.
+Spline za fit huhifadhiwa kama vipengele vya `SPLINE` katika faili ya DXF, vikihifadhi kuratibu za nukta za kupita na vipeo vya udhibiti vilivyokokotolewa. Nukta za kupita huhifadhiwa zinapopakiwa tena, hivyo hubaki vishiko vinavyoharirika. Sifa zote — rangi, tabaka, aina ya mstari, kipimo cha aina ya mstari na unene wa mstari — hurudi bila kupotea. Programu za DXF zinazounga mkono spline za nukta za kupita (LibreCAD, FreeCAD) zitaonyesha nukta hizo kama data kuu inayoharirika.

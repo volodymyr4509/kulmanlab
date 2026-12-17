@@ -40,7 +40,7 @@ Komut, imleç konumunu üzerine gelinen nesneye yansıtır ve nesnenin diğer ne
 | Line | En fazla iki daha kısa Line nesnesi |
 | Arc | En fazla iki daha kısa Arc nesnesi |
 | Circle | Bir [Arc](../arc/) nesnesi — dairenin kapalı şekli ortadan kalkar, bu yüzden kalan parça bir yay olarak saklanır |
-| Ellipse | Başlangıç ve bitiş açısına sahip bir Ellipse nesnesi — kalan parça bir Ellipse olarak kalır, artık kısmi bir şekilde |
+| Ellipse | Tam elipsten başlangıç ve bitiş açılı tek bir Ellipse nesnesi kalır — yine Ellipse, artık kısmi; eliptik yaydan en fazla iki tane kalır |
 | Polyline (açık) | En fazla iki daha kısa Polyline nesnesi |
 | Polyline (kapalı) / Rectangle | Bir açık Polyline nesnesi — kapalı şekil ortadan kalkar, bu yüzden kalan parça açık olarak saklanır |
 | Spline | En fazla iki kısa Spline nesnesi — her parça kendisinin daha küçük bir bölümü olan aynı eğridir ve kontrol köşeleriyle saklanır (Fit spline'ın uyum noktaları atılır); kapalı bir spline tek bir açık parça bırakır |
@@ -65,7 +65,7 @@ Komut, imleç konumunu üzerine gelinen nesneye yansıtır ve nesnenin diğer ne
 | Spline | Evet — kapalı bir spline 2 veya daha fazla kesişim noktası gerektirir; bir spline kendini kestiği yerde de kesilir |
 | Metin, Ölçü, Gösterge | Hayır |
 
-**Kesim sınırları** olarak kullanılan nesneler Line, Arc, Circle, Ellipse, Polyline veya Spline olabilir. Text, Dimension ve Leader nesneleri hiçbir zaman kesişim kaydetmez, bu yüzden sınır da olamazlar.
+**Kesme sınırı** olarak blok referansı içinde çizilenler dahil Line, Arc, Circle, Ellipse, Polyline veya Spline kullanılabilir. Text, Dimension, Leader, Hatch ve Point nesneleri kesişim oluşturmaz, bu yüzden sınır olamaz; gizlenmiş veya dondurulmuş katmandaki nesneler de olamaz.
 
 Bir Polyline'ın **yay segmentleri** (Arc anahtarıyla çizilmiş veya içe aktarılmış) düz segmentleri gibi tam olarak kırpılır — iki kesişim arasındaki yay kısmının üzerine gelin ve tıklayın. Kırpılan kenar eğriliğini korur; yalnızca uzunluğu değişir.
 
@@ -73,7 +73,7 @@ Bir Polyline'ın **yay segmentleri** (Arc anahtarıyla çizilmiş veya içe akta
 
 | | Trim | Extend |
 |---|------|--------|
-| Ne yapar | Bir nesnenin segmentini kaldırır | Çizgi ucunu bir sınıra uzatır |
+| Ne yapar | Bir nesnenin parçasını kaldırır | Bir uç noktayı sınıra kadar uzatır |
 | Tetikleyici | Kesilecek segmentin üzerine gel | Uzatılacak ucun yakınına gel |
-| Sonuç | Nesne bölünür veya kısalır | Çizgi ucu sınıra taşınır |
+| Sonuç | Nesne bölünür veya kısalır | Uç nokta sınıra taşınır |
 | Desteklenen nesneler | Line, Arc, Circle, Ellipse, Polyline, Spline | Line, Arc, Ellipse, Polyline |

@@ -11,8 +11,8 @@ Lệnh `XóaNhánhChúThích` xóa một cánh tay mũi tên khỏi một đư�
 
 ## Xóa cánh tay
 
-1. Gõ `XóaNhánhChúThích` trong terminal.
-2. **Nhấp một đường dẫn đa** có từ hai cánh tay trở lên. Nếu đường dẫn chỉ có một cánh tay, terminal hiển thị lỗi và chờ lựa chọn hợp lệ.
+1. Gõ `XóaNhánhChúThích` trong terminal hoặc nhấp nút **Leader Remove** trên thanh công cụ.
+2. **Nhấp một đường dẫn đa** có từ hai cánh tay trở lên (bỏ qua bước này nếu đã chọn sẵn đúng một đường như vậy). Nếu đường dẫn chỉ có một cánh tay, terminal hiển thị lỗi và chờ lựa chọn hợp lệ.
 3. **Di chuyển con trỏ gần cánh tay** muốn xóa — cánh tay gần nhất được tô sáng bằng dấu hiệu.
 4. **Nhấp** để xóa cánh tay đó.
 
@@ -29,7 +29,7 @@ Cánh tay bị xóa và lệnh vẫn ở trên cùng đường dẫn đó, nên 
 
 ## Cách xác định cánh tay gần nhất
 
-Lệnh đo khoảng cách vuông góc từ con trỏ đến các đoạn thẳng của từng cánh tay (gồm cả đoạn từ điểm cuối cùng của cánh tay đến đoạn gấp khúc). Cánh tay có khoảng cách nhỏ nhất được tô sáng và sẽ bị xóa khi bạn nhấp.
+Lệnh đo khoảng cách từ con trỏ đến từng cánh tay — các đoạn thẳng từ mũi nhọn đến đoạn gấp khúc. Mũi tên của cánh tay gần nhất được đánh dấu và cánh tay đó sẽ bị xóa khi bạn nhấp.
 
 ## Tham khảo phím tắt
 

@@ -12,7 +12,7 @@ Il comando `ScongelaTuttiLayer` rimuove il flag di congelamento da **ogni livell
 
 ## Utilizzo
 
-Digita `ScongelaTuttiLayer` nel terminale oppure clicca il pulsante **Unfreeze All** nella barra degli strumenti (icona sole). Tutti i livelli congelati diventano immediatamente visibili.
+Digita `ScongelaTuttiLayer` nel terminale oppure clicca il pulsante **Scongela tutti i layer** nella barra degli strumenti (icona sole). Tutti i livelli congelati diventano immediatamente visibili.
 
 ## Quando usarlo
 

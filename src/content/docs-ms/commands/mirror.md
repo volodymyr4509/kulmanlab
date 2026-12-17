@@ -89,6 +89,7 @@ Setiap jenis entiti disokong. Geometri dicerminkan merentasi paksi secara matema
 | Polyline / Rectangle | Setiap bucu dicerminkan |
 | Text | Titik sauh dicerminkan; rentetan teks **tidak** dibalikkan |
 | Spline | Semua bucu kawalan / titik fit dicerminkan |
+| Block reference | Dipantulkan secara keseluruhan, jadi teks yang dilukis oleh blok terbaca terbalik; teks atribut kekal boleh dibaca |
 
 ## Mirror berbanding Copy
 

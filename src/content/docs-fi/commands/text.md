@@ -58,11 +58,12 @@ Napsauttamisen sijaan voit kirjoittaa tarkan sijainnin:
 
 ## Kahvamuokkaus — uudelleensijoittaminen
 
-Valittu tekstimerkintä näyttää yhden kahvan ankkuripisteessä:
+Valittu tekstimerkintä näyttää kahvan ankkuripisteessä sekä kahvat laatikkonsa vasemmalla ja oikealla reunalla (reunakahva, joka osuisi ankkurin päälle, jätetään pois):
 
 | Kahva | Sijainti | Mitä se tekee |
 |------|----------|--------------|
-| **Ankkuri** | Tekstin vasemmassa alakulmassa | Vedä sijoittaaksesi merkinnän uudelleen |
+| **Ankkuri** | Kiinnityspiste — uudessa tekstissä ylävasen | Vedä sijoittaaksesi merkinnän uudelleen |
+| **Vasen / oikea reuna** | Laatikon kummankin sivun keskipiste | Vedä asettaaksesi rivityksen viiteleveyden |
 
 ## Tekstin valitseminen
 
@@ -108,13 +109,22 @@ Kun tekstimerkintä on valittu, ominaisuuspaneeli näyttää:
 
 | Ominaisuus | Merkitys |
 |----------|---------|
-| Content | Tekstijono (MTEXT-sisäänrakennetut koodit säilytetty) |
-| Attachment Point | Tasauskoodi (1 = ylävasen … 9 = alaoikea) |
+| Attachment Point | Mikä tekstilaatikon kohta on sijaintipisteessä: ylävasen … alaoikea |
+| Horizontal Alignment | Vasen, keskitetty, oikea tai tasattu viiteleveyden sisällä |
+| Reference Width | Leveys rivitykselle ja kappaleen tasaukselle; `0` tarkoittaa, ettei leveyttä ole määritetty |
+| Line Spacing | Tekstirivien välisen etäisyyden kerroin |
+| Frame | Piirtää suorakulmaisen kehyksen tekstin ympärille |
 
 Text-entiteetillä ei ole Linetype-, Linetype Scale- tai Thickness-ominaisuuksia.
 
-**Ominaisuudet** sisältää myös vaakatasausen, viiteleveyden, rivivälin ja kehyksen.
 
 ## DXF — MTEXT-entiteetti
 
-Tekstit tallennetaan **MTEXT**-entiteetteinä. Lihavointi ja kursivointi käyttävät `\f`, alleviivaus `\L`/`\l`, yliviivaus `\K`/`\k` ja merkkikohtainen korkeus `\H`. Myös viiteleveys, riviväli, kappaleen tasaus, kierto ja kiinnitys säilyvät. Kehys viedään MTEXT-kehyslipulla ja reunaskaalalla. Katso [Tekstityyli](../text-style/) ja [Fontinhallinta](../font-manager/).
+Tekstit tallennetaan **MTEXT**-entiteetteinä DXF-tiedostoon. Lihavointi ja kursivointi käyttävät `\f`, alleviivaus `\L`/`\l`, yliviivaus `\K`/`\k`, pinotut ala- ja yläindeksit `\S` ja merkkikohtainen korkeus `\H`. Myös viiteleveys, riviväli, kappaleen tasaus, kierto ja kiinnitys säilyvät. Kehys viedään MTEXT-kehyslipulla ja reunaskaalalla.
+
+## Aiheeseen liittyvät komennot
+
+| Komento | Mitä se tekee |
+|---|---|
+| [TextStyle](../text-style/) | Määrittää muotoiluoletukset, jotka uusi teksti kopioi |
+| [FontManager](../font-manager/) | Hallitsee Text- ja TextStyle-komentojen käytettävissä olevia fontteja |

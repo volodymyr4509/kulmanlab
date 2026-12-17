@@ -8,7 +8,7 @@ order: 4
 
 # Area
 
-Il comando `Area` misura l'area racchiusa e il perimetro di un poligono definito da tre o più punti cliccati, e stampa entrambi i risultati nel terminale con 4 decimali. È il terzo comando di misurazione, insieme a [Distance](../distance/) (lunghezza in linea retta) e [Angle](../angle/) (angolo interno in un vertice).
+Il comando `Area` misura l'area racchiusa e il perimetro di un poligono definito da tre o più punti cliccati, e stampa entrambi i risultati nel terminale con 4 decimali. Gli fanno compagnia [Measure](../measure/), [Distance](../distance/) (lunghezza in linea retta) e [Angle](../angle/) (angolo interno in un vertice).
 
 ## Anatomia di una misurazione di area
 
@@ -85,7 +85,7 @@ Invece di cliccare, digita una posizione esatta per qualsiasi vertice:
 | `0`–`9`, `.`, `-` | Avvia l'inserimento della coordinata X, o l'inserimento della lunghezza del lato con blocco angolare attivo |
 | `,` | Blocca X e passa all'inserimento Y |
 | `Backspace` | Elimina l'ultimo carattere digitato |
-| `Invio` / `Spazio` | Conferma una coordinata o lunghezza digitata (solo Invio); con 3 o più vertici e nessun inserimento in sospeso, chiude il poligono |
+| `Invio` / `Spazio` | Conferma una coordinata o lunghezza digitata; con 3 o più vertici e nessun inserimento in sospeso, chiude il poligono |
 | `Escape` | Termina il comando; i vertici posizionati finora vengono scartati |
 
 ## Note

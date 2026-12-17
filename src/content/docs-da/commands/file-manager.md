@@ -33,7 +33,7 @@ Kortet for den fil, der aktuelt er åben i editoren, er markeret med en ring i a
 
 ## Sletning af en fil
 
-Et klik på papirkurvsikonet sletter ikke med det samme — det aktiverer et bekræftelseslag på det pågældende kort ("Delete this file?" med knapperne **Delete** / **Cancel**), da sletning er permanent og ikke kan fortrydes. Klik på **Cancel**, på et andet korts papirkurvsikon, eller andre steder på kortet fjerner den ventende bekræftelse uden at slette noget.
+Et klik på papirkurvsikonet sletter ikke med det samme — det aktiverer et bekræftelseslag på det pågældende kort ("Delete this file?" med knapperne **Delete** / **Cancel**), da sletning er permanent og ikke kan fortrydes. Klik på **Cancel** fjerner bekræftelsen uden at slette noget, og klik på et andet korts papirkurvsikon flytter den til det kort. Mens en bekræftelse vises, åbner et klik på et miniaturebillede ikke noget.
 
 ## Omdøbning af en fil
 
@@ -58,7 +58,7 @@ KulmanLab gemmer tegninger i **IndexedDB**, en database indbygget i din browser:
 
 ## Automatisk filindlæsning ved opstart
 
-Når du åbner KulmanLab CAD, indlæser appen automatisk den **senest ændrede fil** fra lagringen. Du behøver ikke manuelt åbne den fra File Manager hver gang.
+Når du åbner KulmanLab CAD, indlæser appen automatisk den **senest ændrede fil** fra lagringen. Du behøver ikke manuelt åbne den fra File Manager hver gang. Hvis mere end én tegning er gemt, åbnes File Manager-panelet også ved siden af.
 
 ## Administrere lagerplads
 

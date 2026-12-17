@@ -67,6 +67,7 @@ At trykke en tast ved skaleringsspørgsmålet anvender justeringen med det samme
 |-----|--------|
 | `Enter` / `Space` | Bekræft markering og gå videre til S1-fasen |
 | `Enter` / `Space` (ved S2-trinnet) | Spring rotation over — anvend kun flytning med S1 og D1 |
+| `0`–`9`, `.`, `-`, `,` | Indtast en X,Y-koordinat i et af de fire punkttrin |
 | `J` | Anvend justeringen med skalering |
 | `N` / `Enter` (ved skaleringsspørgsmålet) | Anvend justeringen uden skalering |
 | `Escape` | Annullér kommandoen |

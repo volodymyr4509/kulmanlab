@@ -23,8 +23,8 @@ Dialogen åpnes som et flytende panel; ingenting trenger å være markert på fo
 |---------|-------------------|
 | Name | Lagets navn, vist skrivebeskyttet i tabellen (angitt én gang, ved opprettelse) |
 | Freeze | Skjuler lagets entiteter og utelukker dem fra markering til det fjernes frysing |
-| Lock | Hindrer redigering av entiteter på laget, uten å skjule dem |
-| Plot | Om lagets entiteter inkluderes ved utskrift eller PDF-eksport |
+| Lock | Hindrer at entiteter på laget markeres eller redigeres, uten å skjule dem; de tegnes svakere |
+| Plot | Om lagets entiteter tas med i utdata fra [Print Manager](../print-manager/) (PNG, JPEG, WebP eller PDF) |
 | Color | Lagets ACI-farge — klikk på fargeprøven for å åpne fargevelgeren |
 | Lineweight | Lagets linjetykkelse — klikk på chippen for å åpne linjetykkelsevelgeren |
 | Linetype | Lagets strekmønster — klikk på chippen for å åpne linetype-velgeren |
@@ -37,9 +37,9 @@ Dialogen åpnes som et flytende panel; ingenting trenger å være markert på fo
 1. Klikk på **+ Add Layer** nederst i tabellen.
 2. Skriv et navn og trykk **Enter** for å bekrefte, eller **Escape** for å avbryte.
 
-Lagnavn kan inneholde bokstaver, tall, mellomrom og `_`, `-`, `$`. Et navn som er tomt, allerede i bruk, eller inneholder et annet tegn, avvises med en innebygd feilmelding, og raden forblir åpen for et nytt forsøk.
+Lagnavn kan inneholde latinske bokstaver, tall, mellomrom og `_`, `-`, `$`. Et navn som allerede er i bruk eller inneholder et annet tegn, avvises med en innebygd feilmelding, og et tomt navn ignoreres; i begge tilfeller forblir raden åpen for et nytt forsøk.
 
-Nye lag starter som **ufrosne, ulåste, plottbare**, med farge 7 (hvit/svart), linjetykkelse Default og linetype Continuous — de samme standardverdiene som [Import](../import/) tildeler lag `0` i en tom tegning.
+Nye lag starter som **ufrosne, ulåste, plottbare**, med farge 7 (hvit/svart), linjetykkelse Default og linetype Continuous — de samme innstillingene som lag `0` har i en [ny fil](../new-file/).
 
 ## Slette et lag
 
@@ -51,7 +51,7 @@ Hver rad avsluttes med en **✕**-knapp som fjerner laget fra tegningen. Slettin
 | Laget er tilordnet minst én enhet | Deaktivert — *Cannot delete: assigned to at least one entity* |
 | Lag `0` | Ingen knapp i det hele tatt |
 
-**"I bruk" gjelder hele tegningen**, ikke bare det du ser på. En enhet som ligger på en layout (papirrom) teller nøyaktig like mye som en i modellrom, så et lag kan se tomt ut på skjermen og likevel nekte å bli slettet. Frosne lag er ikke annerledes: frysing skjuler enheter, men opphever ikke tilordningen deres, så et frossent lag som holder enheter forblir uslettelig.
+**"I bruk" gjelder hele tegningen**, ikke bare det du ser på. En enhet som ligger på en layout (papirrom) teller nøyaktig like mye som en i modellrom, så et lag kan se tomt ut på skjermen og likevel nekte å bli slettet. Frosne lag er ikke annerledes: frysing skjuler enheter, men opphever ikke tilordningen deres, så et frossent lag som holder enheter forblir uslettelig. Enheter inne i blokkdefinisjoner telles ikke.
 
 Lag `0` kan aldri slettes. Det er reservelaget hver tegning garantert har, så knappen tegnes rett og slett ikke for det i stedet for å vises deaktivert.
 

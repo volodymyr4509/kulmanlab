@@ -97,4 +97,4 @@ Voir [Éditeur de texte — rich mode](../../interface/text-editor/#rich-mode) p
 
 ## Compatibilité DXF
 
-KulmanLab lit et écrit les entités `MLEADER` et leurs enregistrements `MLEADERSTYLE` nommés. Pointes, branches, géométrie du palier, texte, attache, rotation, cadre et style associé sont conservés lorsque DXF les prend en charge. Gérez les valeurs par défaut des nouveaux repères avec [LeaderStyle](../leader-style/).
+KulmanLab lit et écrit les entités `MULTILEADER` et leurs enregistrements `MLEADERSTYLE` nommés. Pointes, branches, géométrie du palier, texte, attache, rotation et cadre sont conservés lorsque DXF les prend en charge. Un repère n'est pas lié à un style nommé : les repères exportés référencent `Standard`. Gérez les valeurs par défaut des nouveaux repères avec [LeaderStyle](../leader-style/).

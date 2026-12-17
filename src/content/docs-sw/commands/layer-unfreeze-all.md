@@ -12,7 +12,7 @@ Amri ya `YeyushaMatabakaYote` inafuta alama ya kuganda kwenye **kila safu** kati
 
 ## Matumizi
 
-Andika `YeyushaMatabakaYote` kwenye terminal au bonyeza kitufe cha **Unfreeze All** kwenye upau wa zana (ikoni ya jua). Safu zote zilizogandwa zinaonekana mara moja.
+Andika `YeyushaMatabakaYote` kwenye terminal au bonyeza kitufe cha **Yeyusha matabaka yote** kwenye upau wa zana (ikoni ya jua). Tabaka zote zilizogandishwa zinaonekana mara moja.
 
 ## Wakati wa kutumia
 

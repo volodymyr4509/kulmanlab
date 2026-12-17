@@ -15,7 +15,7 @@ Fillet fonctionne avec les entités **Line, Arc, Circle et Polyline** — y comp
 ## Utiliser fillet
 
 1. Tapez `Raccord` dans le terminal ou cliquez sur le bouton **Fillet** de la barre d'outils.
-2. **Tapez le rayon du congé** et appuyez sur **Entrée**.
+2. **Tapez le rayon du congé** et appuyez sur **Entrée**. Le dernier rayon est prérempli la fois suivante — appuyez sur **Entrée** pour le reprendre, ou tapez-en un nouveau.
 3. **Cliquez sur la première ligne, arc, cercle ou segment de polyligne** — la portion sur laquelle vous cliquez détermine quel côté de l'intersection est conservé.
 4. **Survolez la deuxième entité** — un aperçu d'arc en pointillés montre le congé résultant. Déplacez le curseur vers le côté que vous souhaitez conserver.
 5. **Cliquez** pour appliquer.
@@ -53,7 +53,7 @@ L'arc inséré ou prolongé hérite des paramètres actuels d'épaisseur de trai
 
 ## Angles sans véritable coin à arrondir
 
-Si les deux segments sélectionnés se rejoignent déjà tangentiellement en un sommet commun — un coin de polyligne droit, ou une ligne se prolongeant en douceur dans un segment d'arc à continuation tangentielle — il n'y a pas de véritable coin qu'un cercle puisse arrondir. Fillet détecte ce cas et refuse avec `cannot fillet: no tangent circle fits there` plutôt que de tracer une boucle indésirable.
+Si les deux segments sélectionnés se rejoignent déjà tangentiellement en un sommet commun — un coin de polyligne droit, ou une ligne se prolongeant en douceur dans un segment d'arc à continuation tangentielle — il n'y a pas de véritable coin qu'un cercle puisse arrondir. Fillet détecte ce cas et refuse avec `Cannot fillet, no tangent circle fits there` plutôt que de tracer une boucle indésirable.
 
 ## Référence clavier
 

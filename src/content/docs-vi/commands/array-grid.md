@@ -77,7 +77,7 @@ Các bản sao mới được thêm vào bản vẽ và lệnh kết thúc — l
 | | Array Grid | Copy |
 |---|-----------|------|
 | Chọn điểm | Không có — hàng, cột và khoảng cách được nhập | Điểm cơ sở và điểm đích được bấm (hoặc nhập) |
-| Bản sao được tạo | Hàng × Cột − 1 | Chính xác 1 cho mỗi lần sao chép |
+| Bản sao được tạo | Hàng × Cột − 1 | Một bộ cho mỗi đích được chọn |
 | Bố cục | Lưới hình chữ nhật đều đặn | Ở bất kỳ đâu, với bất kỳ khoảng offset nào |
 | Tốt nhất cho | Lặp lại một đơn vị theo mẫu đều đặn (lỗ, gạch, phụ kiện) | Một bản sao duy nhất ở vị trí tùy ý |
 

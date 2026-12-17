@@ -8,56 +8,74 @@ order: 6
 
 # TextStyle
 
-Der Befehl `Textstil` öffnet den Textstilmanager. Hier erstellen und bearbeiten Sie benannte Stile und wählen den *aktuellen* Stil. Neuer [Text](../text/) kopiert dessen Einstellungen beim Erstellen.
+Der Befehl `Textstil` öffnet einen Dialog, der alle benannten Textstile der Zeichnung auflistet. Erstellen Sie Stile, bearbeiten Sie ihre Formatierungsvorgaben und wählen Sie den *aktuellen*. Neuer [Text](../text/) kopiert beim Erstellen die Einstellungen des aktuellen Stils.
 
 ## Dialog öffnen
 
-- Geben Sie `Textstil` im Terminal ein, oder
-- klicken Sie im Panel **Beschriften** auf **Textstil**.
+- Geben Sie `Textstil` im Terminal ein, **oder**
+- klicken Sie auf die Beschriftung des Panels **Beschriftung**, um dessen Einstellungen zu öffnen, und dann auf die Schaltfläche **Textstil**.
 
-Links stehen alle sichtbaren Stile, rechts die Eigenschaften des ausgewählten Stils. Ein ✓ kennzeichnet den aktuellen Stil. Doppelklicken Sie eine Zeile, um sie auszuwählen und sofort aktuell zu setzen.
+Der Dialog öffnet sich als schwebendes Fenster: links alle Stile, rechts die Eigenschaften des ausgewählten.
 
-## Eigenschaften bearbeiten
+## Die Stilliste
 
-| Feld | Funktion |
-|------|----------|
-| Umbenennen | Mit dem Stift neben dem Stilnamen direkt in der Liste umbenennen; `Standard` kann nicht umbenannt werden. |
-| Schrift | Schriftart aus derselben Liste wie im [Schriftartenmanager](../font-manager/). |
-| Höhe | Erforderliche positive Texthöhe. Null oder negative Werte werden zu `1`; der Manager akzeptiert nur Werte größer als `0`. |
-| Fett / Kursiv | Unabhängige Formatierungsschalter. |
-| Zeilenabstand | Multiplikator für den Abstand zwischen Textzeilen. |
-| Horizontale Ausrichtung | Standardmäßig Links, Zentriert, Rechts oder Blocksatz. |
-| Rahmen | Zeichnet um neuen Text einen rechteckigen Rahmen. |
+Jede Zeile zeigt den Namen des Stils. Ein Häkchen kennzeichnet den *aktuellen* Stil — den, den neuer Text verwendet.
 
-Die Vorschau zeichnet ein zweizeiliges Pangramm mit demselben Renderer wie die Zeichenfläche. Schrift, Höhe, Fett, Kursiv, Rahmen, Zeilenabstand und Ausrichtung werden sofort aktualisiert; die Zoomanzeige zeigt den Anpassungsmaßstab. Neue Stile sind standardmäßig **linksbündig**.
+| Markierung | Bedeutung |
+|--------|---------|
+| ✓ | Dies ist der *aktuelle* Stil — neuer Text kopiert seine Formatierungsvorgaben |
 
-Aus DXF importierte annotative Stile sind derzeit verborgen, weil die annotative Skalierung noch nicht gerendert wird. Ihre Datensätze bleiben erhalten.
+Klicken Sie auf eine Zeile, um sie zum Bearbeiten auszuwählen; ein Doppelklick wählt sie aus **und** setzt sie in einem Schritt aktuell. Mit dem Stift neben einem Stilnamen benennen Sie ihn direkt in der Liste um. `Standard` kann nicht umbenannt werden.
 
-## Erstellen, löschen und aktuell setzen
+## Einen Stil bearbeiten
 
-- **Neu** dupliziert den ausgewählten Stil als `Style1`, `Style2` usw.
-- **Löschen** entfernt einen Stil nur, wenn er weder `Standard` noch aktuell ist.
-- **Aktuell setzen** verwendet den ausgewählten Stil für künftig erstellten Text. Dieselbe Auswahl gibt es im Dropdown des Beschriften-Panels.
+Ist ein Stil ausgewählt, stehen seine Eigenschaften rechts:
 
-Ein Stil ist nur eine Vorlage beim Erstellen. Spätere Stiländerungen verändern vorhandenen Text nicht.
+| Feld | Was es steuert |
+|-------|-------------------|
+| Schrift | Die Schriftart, aus derselben Liste wie im [FontManager](../font-manager/) — eine dort hochgeladene Schrift erscheint auch hier. |
+| Höhe | Erforderliche positive Texthöhe. Neue und alte Stile mit einer Höhe von null oder weniger verwenden `1`; der Manager akzeptiert Werte größer als `0`. |
+| Fett / Kursiv | Unabhängig umschaltbar; das Beispielfeld oben aktualisiert sich sofort. |
+| Zeilenabstand | Multiplikator für den Abstand zwischen Textzeilen. `1` ist normal; größere Werte rücken die Zeilen weiter auseinander. |
+| Horizontale Ausrichtung | Standard-Absatzausrichtung für neuen Text: Links, Zentriert, Rechts oder Blocksatz. |
+| Rahmen | Zeichnet um neuen, mit dem Stil erstellten Text einen rechteckigen Rahmen. |
 
-## Speichern und Tastatur
+Die Vorschau zeichnet ein zweizeiliges Pangramm mit demselben Renderer wie der Text auf der Zeichenfläche. Schrift, Höhe, Fett, Kursiv, Rahmen, Zeilenabstand und Ausrichtung werden sofort aktualisiert; die Zoomanzeige zeigt den Anpassungsmaßstab. Neue Stile sind standardmäßig **linksbündig**.
 
-**OK** übernimmt alle Änderungen. **Schließen** oder `Escape` verwirft sie.
+Aus DXF importierte annotative Stile sind derzeit verborgen, weil die annotative Skalierung noch nicht gerendert wird. Ihre Datensätze bleiben erhalten, können in diesem Dialog aber nicht ausgewählt oder bearbeitet werden.
+
+Ein leerer, bereits vergebener Name oder einer mit einem Zeichen, das eine DXF-Datei nicht aufnehmen kann (`` < > / \ " : ; ? * | , = ` ``), wird mit einer Inline-Fehlermeldung abgelehnt, und **OK** bleibt deaktiviert, bis alle Stilnamen gültig sind.
+
+## Stile erstellen und löschen
+
+- **Duplizieren** kopiert den ausgewählten Stil — mit allen Formatierungsvorgaben — unter dem nächsten freien Namen (`Style1`, `Style2`, …) und wählt ihn zum Bearbeiten aus.
+- **Löschen** entfernt den ausgewählten Stil, aber nur, wenn er weder `Standard` noch der aktuelle Stil ist; andernfalls ist die Schaltfläche deaktiviert.
+
+## Aktuellen Stil festlegen
+
+**Aktuell setzen** macht den ausgewählten Stil zu dem, mit dem neuer Text erstellt wird, und ist deaktiviert, sobald er bereits aktuell ist. Dasselbe geht ohne den Dialog: Die Auswahlliste neben **Textstil** in den Einstellungen des Panels „Beschriftung“ listet alle sichtbaren Stile.
+
+Ein Stil ist eine *Vorlage im Moment des Erstellens*. Schrift, Höhe, Fett, Kursiv, Zeilenabstand, Ausrichtung und Rahmen werden in das neue Textelement kopiert; das Element bleibt nicht mit dem Stil verknüpft. Spätere Änderungen oder das Löschen des Stils ändern vorhandenen Text nicht.
+
+## Änderungen speichern
+
+Es gibt kein Abbrechen: Änderungen werden während der Arbeit gespeichert — wenn Sie den Stil wechseln, duplizieren, löschen, den aktuellen Stil setzen oder den Dialog schließen. **OK**, die Schaltfläche **✕**, ein Klick auf den Hintergrund und `Escape` schließen ihn alle und behalten die Änderungen. Solange ein Stilname ungültig ist, wird nichts gespeichert; korrigieren Sie ihn also vor dem Schließen.
+
+## Tastaturübersicht
 
 | Taste | Aktion |
-|-------|--------|
-| `↑` / `↓` | Auswahl in der Stilliste verschieben |
-| `Escape` | Änderungen verwerfen und schließen |
-
-## DXF-Kompatibilität
-
-Name, Schriftdateien, Fett, Kursiv und Annotativ-Flag werden in DXF-Textstilen erhalten. KulmanLab schreibt STYLE-Gruppe `40` als `0` (variable Höhe) und die zuletzt verwendete Höhe in Gruppe `42`; dadurch kann eine feste STYLE-Höhe nicht die eigene Texthöhe eines Bemaßungsstils überschreiben. Rahmen, Zeilenabstand und horizontale Ausrichtung sind KulmanLab-Vorgaben pro Text und keine Felder der DXF-STYLE-Tabelle.
+|-----|--------|
+| `↑` / `↓` | Auswahl in der Stilliste nach oben oder unten verschieben |
+| `Escape` | Den Dialog schließen und die Änderungen behalten |
 
 ## Verwandte Befehle
 
-| Befehl | Funktion |
-|--------|----------|
-| [Text](../text/) | Zeichnet Text mit dem aktuellen Stil |
-| [FontManager](../font-manager/) | Verwaltet verfügbare und eigene Schriften |
-| [MatchProperties](../match-properties/) | Überträgt die Texthöhe auf andere Objekte |
+| Befehl | Was er tut |
+|---------|-------------|
+| [Text](../text/) | Zeichnet eine Textbeschriftung — Schrift, Fett und Höhe stammen aus dem aktuellen Textstil |
+| [FontManager](../font-manager/) | Die eigenen Schriften durchsuchen, ansehen und hochladen, aus denen das Schriftfeld eines Textstils schöpft |
+| [MatchProperties](../match-properties/) | Kopiert die Höhe eines Textelements auf andere — nicht Schrift, Fett oder Kursiv |
+
+## DXF-Kompatibilität
+
+Name, Schriftdateien, Fett, Kursiv und Annotativ-Flag gehören zu den DXF-Textstildatensätzen und bleiben bei Import und Export erhalten. KulmanLab schreibt STYLE-Gruppe `40` als `0` (variable Höhe) und speichert die zuletzt verwendete Höhe des Stils in Gruppe `42`; so überschreibt eine feste STYLE-Höhe in anderen CAD-Anwendungen nicht die eigene Texthöhe eines Bemaßungsstils. Rahmen, Zeilenabstand und horizontale Ausrichtung sind in KulmanLab Vorgaben pro Text und keine Felder der DXF-STYLE-Tabelle und werden daher bei einem DXF-Durchlauf nicht im benannten Stil gespeichert.

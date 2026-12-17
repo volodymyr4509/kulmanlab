@@ -20,13 +20,16 @@ Ang isang bagong gawang file ay nagsisimula nang mayroong:
 
 - **Walang entities** sa canvas.
 - **Isang default na layer** na pinangalanang `0` na may kulay na puti at linetype na `Continuous`.
+- **Isang layout tab**, `layout1`, isang A4 sheet na may isang viewport.
 - Isang **generated na pangalan ng file**, `kulman.dxf` — o `kulman (2).dxf`, `kulman (3).dxf`, … kung nagamit na ang pangalang iyon.
+
+Bumabalik sa default ang kasalukuyang layer, kulay, linetype, lineweight at mga estilo, anuman ang ginamit ng huling drawing.
 
 Awtomatikong na-save ang file sa browser storage, lilitaw sa [File Manager](../file-manager/), at maaaring [palitan ang pangalan](../file-manager/#pagpapalit-ng-pangalan-ng-file) anumang oras.
 
-## Babala — natatanggal ang hindi na-save na trabaho
+## Pinananatili ang dating drawing
 
-Ang pag-click sa **New File** ay tinatanggal ang lahat ng entities sa kasalukuyang canvas nang walang babala. Kung gusto mong panatilihin ang kasalukuyang drawing, [i-export](../export-manager/) muna ito.
+Nililinis ng pag-click sa **New File** ang canvas nang hindi nagtatanong, pero walang nawawala: naka-save na sa storage ng browser ang drawing na nakabukas at mabubuksan muli mula sa [File Manager](../file-manager/). Para magtago ng kopya sa labas ng browser, [i-export](../export-manager/) ito.
 
 ## Kailan gagamitin ang New File kumpara sa Import
 

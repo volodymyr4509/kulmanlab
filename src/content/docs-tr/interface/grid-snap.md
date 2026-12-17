@@ -12,14 +12,14 @@ Kontrol çubuğundaki iki geçiş düğmesi, referans ızgara katmanı eklemeniz
 
 | Düğme | Ne yapar |
 |--------|-------------|
-| **Grid** | Tuvalde görsel nokta veya çizgi ızgarası gösterir |
-| **Snap** | Daha yakın bir geometri yakalama noktası olmadığında imleci en yakın ızgara noktasına kilitler |
+| **Grid** (*Izgarayı göster*) | Tuvalde çizgi ızgarası gösterir |
+| **Snap** (*Izgaraya yapış*) | Geometri yakalaması yokken imleci en yakın ızgara noktasına kilitler ve bu noktaları nokta olarak gösterir |
 
-İki geçiş bağımsızdır — ızgarayı yakalamadan gösterebilir, ızgarayı göstermeden yakalama yapabilir veya ikisini birlikte kullanabilirsiniz.
+İki anahtar bağımsızdır: ızgarayı yapışma olmadan gösterebilir veya Grid kapalıyken yapışabilirsiniz. Snap açıkken noktaları her durumda görünür.
 
 ## Izgara ve Yakalamayı Etkinleştirme
 
-Kontrol çubuğu araç çubuğunda **Grid** veya **Snap**'e tıklayın. Etkin durum vurgulanır. Ayarlar oturumlar arasında kalıcı olarak korunur. Başlangıçta **Grid** açık, **Snap** kapalıdır. İkisi de [Çizim ayarları](../../commands/object-snap-settings/) penceresinin **Izgara** grubunda yer alır; nesne yakalamalar — **Nesne yakalama** anahtarı, **F3** dahil — orada da anlatılır.
+Kontrol çubuğundaki **Izgarayı göster** veya **Izgaraya yapış** düğmesine tıklayın (düğmeler işarettir; adını görmek için üzerine gelin). Etkin durum vurgulanır. Ayarlar oturumlar arasında korunur. Başlangıçta **Grid** açık, **Snap** kapalıdır. İkisi de [Drafting Settings](../../commands/object-snap-settings/) penceresinin **Izgara** grubundadır; **Nesne yakalama** anahtarı (**F3**) dahil nesne yakalamalar da orada anlatılır.
 
 **Snap** etkinleştirildiğinde, ızgara ekranını otomatik olarak çizgilerden **noktalara** geçirir — noktalar imlecin yakalanacağı tam noktaları işaretler.
 
@@ -45,8 +45,8 @@ Bu, ızgaraya yakalama etkinken çizim yapabileceğiniz ve imlecin yeterince yak
 ## Yerleşim Modu
 
 - **Model uzayı** — noktalar veya çizgiler görünür tuval alanının tamamını doldurur.
-- **Yerleşim (kağıt) uzayı** — noktalar kağıt dikdörtgenine kırpılır ve dışına çıkmaz.
-- **Görünüm penceresi içinde** — ızgara, görünüm penceresinin ölçeğindeki model koordinat sistemini izler, bu nedenle noktalar görünüm penceresi büyütmesinden bağımsız olarak aynı model birimleriyle hizalanır.
+- **Yerleşim (kağıt) uzayı** — Snap açıkken noktalar kağıt dikdörtgenini kaplar, aralık ve yapışma kağıt birimindedir. Yalnızca Grid açıkken kağıdın kendisinde ızgara yoktur.
+- **Görünüm pencereleri** — Grid açık ve Snap kapalıyken her pencere, kendi ölçeğinde model koordinatlarında ızgara çizgileri gösterir.
 
 ## Tipik İş Akışı
 

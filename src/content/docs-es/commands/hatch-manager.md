@@ -1,6 +1,6 @@
 ---
 title: Comando Hatch Manager — Explorar y subir patrones .pat
-description: El comando Hatch Manager abre un diálogo para explorar patrones de hatch con vista previa en vivo, y para subir tus propios archivos de patrón .pat. Los archivos subidos se guardan en el navegador y sustituyen a los patrones incorporados con el mismo nombre.
+description: El comando Hatch Manager abre un diálogo para explorar patrones de hatch con vista previa en vivo, y para subir tus propios archivos de patrón .pat. Los patrones subidos se guardan en el navegador y sustituyen a los patrones incorporados con el mismo nombre.
 keywords: [hatch manager, patrón de hatch personalizado CAD, subir archivo pat, acad.pat, biblioteca de patrones de hatch, ANSI31, kulmanlab]
 group: style
 order: 4
@@ -12,7 +12,7 @@ El comando `GestorDeSombreados` abre un diálogo para explorar patrones de hatch
 
 ## Abrir el Hatch Manager
 
-Escribe `GestorDeSombreados` en la terminal. Esto es independiente del selector de patrones que se abre al hacer clic en el chip **Pattern** de un hatch — el selector elige un patrón para un hatch concreto, el Hatch Manager es donde añades o quitas archivos `.pat`.
+Escribe `GestorDeSombreados` en la terminal, o haz clic en **Gestor de sombreados** en la parte inferior del selector de patrones. Esto es independiente del selector de patrones que se abre al hacer clic en el chip **Pattern** de un hatch — el selector elige un patrón para un hatch concreto, el Hatch Manager es donde añades o quitas archivos `.pat`.
 
 ## Grupos de patrones
 
@@ -29,7 +29,7 @@ Haz clic en cualquier patrón de la lista (o usa `↑`/`↓`) para verlo en vist
 2. Elige un archivo `.pat` — el formato estándar de patrones de hatch. Un solo archivo suele definir muchos patrones con nombre a la vez; todos aparecen como entradas separadas en el grupo **User**, listados por nombre. El archivo en sí no se conserva.
 3. Los patrones se guardan permanentemente en el navegador (IndexedDB) y se recargan automáticamente la próxima vez que abras KulmanLab CAD.
 
-Subir un archivo que define un patrón con el mismo nombre que uno incorporado **sustituye** al predeterminado — esta es la forma admitida de obtener las definiciones oficiales de patrones de Autodesk: sube un `acad.pat` real, y sus versiones de ANSI31 y los demás nombres estándar toman el relevo de las aproximaciones propias de KulmanLab.
+Subir un archivo que define un patrón con el mismo nombre que uno incorporado **sustituye** al predeterminado — esta es la forma admitida de obtener las definiciones oficiales de patrones: sube un `acad.pat` real, y sus versiones de ANSI31 y los demás nombres estándar toman el relevo de las aproximaciones propias de KulmanLab.
 
 Si un dibujo hace referencia a un nombre de patrón que no está en tu biblioteca — importado de un DXF que usó un patrón de un `acad.pat` que no has subido — el hatch se sigue renderizando, usando `ANSI31` como sustituto, en lugar de recurrir a un relleno plano sin patrón.
 
@@ -46,5 +46,5 @@ Haz clic en la **×** junto a un patrón en el grupo **User** para quitarlo. Cad
 
 ## Comandos relacionados
 
-- [Hatch](../hatch/) — rellena un área pulsada usando el patrón seleccionado actualmente
+- [Hatch](../hatch/) — rellena un área pulsada usando el último patrón que elegiste en el selector de patrones
 - [Font Manager](../font-manager/) — el mismo patrón de subida/exploración, para fuentes personalizadas en lugar de patrones de hatch

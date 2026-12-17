@@ -20,13 +20,16 @@ Un fichier nouvellement créé commence avec :
 
 - **Aucune entité** sur le canevas.
 - **Un calque par défaut** nommé `0` avec une couleur blanche et un type de ligne `Continuous`.
+- **Un onglet de présentation**, `layout1`, une feuille A4 avec une fenêtre.
 - Un **nom de fichier généré**, `kulman.dxf` — ou `kulman (2).dxf`, `kulman (3).dxf`, … si ce nom est déjà pris.
+
+Le calque, la couleur, le type de ligne, l'épaisseur de ligne et les styles courants reviennent à leurs valeurs par défaut, quel qu'ait été le dessin précédent.
 
 Le fichier est automatiquement sauvegardé dans le stockage du navigateur, apparaît dans le [File Manager](../file-manager/), et peut être [renommé](../file-manager/#renommer-un-fichier) à tout moment.
 
-## Avertissement — le travail non enregistré est perdu
+## Le dessin précédent est conservé
 
-Cliquer sur **New File** supprime toutes les entités du canevas actuel sans avertissement. Si vous souhaitez conserver le dessin actuel, [exportez-le](../export-manager/) d'abord.
+Cliquer sur **New File** vide le canevas sans demander, mais rien n'est perdu : le dessin qui était ouvert est déjà enregistré dans le stockage du navigateur et peut être rouvert depuis le [File Manager](../file-manager/). Pour en garder une copie hors du navigateur, [exportez-le](../export-manager/).
 
 ## Quand utiliser New File vs Import
 

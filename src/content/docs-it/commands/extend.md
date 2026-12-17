@@ -34,7 +34,7 @@ Il comando guarda a quale estremità è più vicino il cursore:
 - **Line e Polyline aperta** — cursore più vicino al punto finale estende il punto finale in avanti; cursore più vicino al punto iniziale estende l'inizio all'indietro.
 - **Arc ed Ellipse parziale** — cursore più vicino a una delle estremità angolari fa crescere l'arco in quella direzione, seguendo lo stesso centro e raggio (o la stessa forma dell'ellisse), fino a raggiungere il limite successivo.
 
-Un raggio — o, per Arc ed Ellipse, la circonferenza o curva sottostante propria dell'entità — viene proiettato dall'estremità scelta, e la **prima intersezione** con qualsiasi altra entità (esclusa l'entità stessa e i tipi ignorati) diventa il nuovo punto finale.
+Un raggio — o, per Arc ed Ellipse, la circonferenza o curva sottostante propria dell'entità — viene proiettato dall'estremità scelta, e la **prima intersezione** con un limite diventa il nuovo punto finale (l'estremità di una polilinea aperta può raggiungere anche un altro suo segmento).
 
 Se non viene trovata nessuna intersezione in quella direzione, non appare nessuna anteprima e il clic non fa nulla.
 
@@ -42,10 +42,13 @@ Se non viene trovata nessuna intersezione in quella direzione, non appare nessun
 
 I seguenti tipi di entità vengono ignorati come limiti — un'entità non si estende per incontrarli:
 
-- Text / Mtext
-- Multileader
+- Text
+- Leader
+- Dimension
+- Hatch
+- Point
 
-Tutti gli altri tipi (Line, Arc, Circle, Ellipse, Polyline, Spline, Dimension) servono come limiti validi.
+Line, Arc, Circle, Ellipse, Polyline e Spline servono come limiti validi, anche quando sono disegnati dentro un riferimento a blocco. Gli oggetti nascosti o su un layer congelato no.
 
 Se il primo o l'ultimo segmento di una Polyline è esso stesso un segmento ad arco (disegnato con l'opzione Arc), estenderlo fa crescere l'arco lungo il proprio cerchio — come quando si estende un Arc autonomo — invece di trattarlo come un segmento dritto.
 
@@ -75,4 +78,4 @@ Se il primo o l'ultimo segmento di una Polyline è esso stesso un segmento ad ar
 | Cosa fa | Allunga il punto finale di un'entità fino a un limite | Rimuove un segmento di un'entità |
 | Trigger | Passa il cursore vicino al punto finale da allungare | Passa il cursore sul segmento da tagliare |
 | Risultato | Il punto finale si sposta verso l'esterno | L'entità si divide o si accorcia |
-| Entità supportate | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline |
+| Entità supportate | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline, Spline |

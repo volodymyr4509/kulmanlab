@@ -12,7 +12,7 @@ Der `Winkelbemaßung`-Befehl platziert eine **Winkelbemaßungs-**Bogenannotation
 
 ## So aktivieren Sie den Befehl
 
-Klicken Sie auf die Schaltfläche **Dimension Angular** in der Symbolleiste im Beschriftungsbereich oder geben Sie `Winkelbemaßung` im Terminal ein.
+Klicken Sie auf die Schaltfläche **Dimension Angular** in der Symbolleiste im Beschriftungsbereich oder geben Sie `Winkelbemaßung` (oder `dan`) im Terminal ein.
 
 ## Drei Eingabemodi
 
@@ -46,7 +46,7 @@ Parallele Linien können keine Winkelbemaßung bilden; der Befehl ignoriert den 
 ## Verhaltensdetails
 
 - Der Bemaßungsbogen wird immer auf der Seite des Scheitelpunkts gezeichnet, auf der Sie ihn platzieren — bewegen Sie den Mauszeiger über den Scheitelpunkt, um zum Ergänzungswinkel zu wechseln.
-- Der gemessene Winkel wird in Grad angezeigt und aktualisiert sich live, während Sie den Mauszeiger während der Platzierung bewegen.
+- Der gemessene Winkel wird im Winkeleinheitenformat des aktuellen Stils geschrieben (standardmäßig Dezimalgrad) und aktualisiert sich live, während Sie den Mauszeiger während der Platzierung bewegen.
 - Die resultierende Annotation ist ein vollständiges `Winkelbemaßung`-Element, das auf der aktuellen Ebene gespeichert wird. Seine Darstellungseigenschaften (Pfeilgröße, Texthöhe, Maßhilfslinienlänge) können im Eigenschaften-Panel angepasst werden.
 - Winkelbemaßungen werden sowohl nach JSON als auch nach DXF exportiert, in DXF als normale `DIMENSION`-Elemente.
 

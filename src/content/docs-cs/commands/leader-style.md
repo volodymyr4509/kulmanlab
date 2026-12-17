@@ -13,7 +13,7 @@ Příkaz `LeaderStyle` otevře dialog pro vytváření, úpravu a výběr pojmen
 ## Otevření dialogu Leader Style
 
 - Napište `LeaderStyle` do terminálu, **nebo**
-- klikněte na tlačítko **Leader Style** v panelu Annotate.
+- klikněte na název panelu **Popisy**, čímž otevřete jeho nastavení, a poté na tlačítko **Styl odkazu**.
 
 Seznam vlevo obsahuje každý viditelný styl odkazové čáry. Zaškrtnutí označuje aktuální styl. Kliknutím na styl jej upravíte; tužkou vedle jeho názvu jej přejmenujete.
 
@@ -43,32 +43,32 @@ Náhled používá stejný vykreslovač multileaderu jako plátno a aktualizuje 
 
 ## Vytváření, přejmenování a mazání stylů
 
-- **New** duplikuje vybraný styl pod dalším volným názvem (`Leader1`, `Leader2`, …).
+- **Duplikovat** zkopíruje vybraný styl pod dalším volným názvem (`Leader1`, `Leader2`, …).
 - Tužkou v řádku stylu jej přejmenujete. `Standard` přejmenovat nelze.
-- **Delete** odstraní vybraný styl, pouze pokud to není `Standard` ani aktuální styl.
+- **Smazat** odstraní vybraný styl, pouze pokud to není `Standard` ani aktuální styl.
 
-Názvy musí být neprázdné, jedinečné i mezi skrytými styly a platné pro DXF. Názvy obsahující `< > / \ " : ; ? * | , = \`` se zamítnou a **OK** zůstane zakázáno, dokud nemá každý viditelný styl platný název.
+Názvy musí být neprázdné, jedinečné i mezi skrytými styly a platné pro DXF. Názvy obsahující `` < > / \ " : ; ? * | , = ` `` se zamítnou a **OK** zůstane zakázáno, dokud nemá každý viditelný styl platný název.
 
-Anotativní styly importované z DXF jsou aktuálně skryté, protože anotativní měřítkování se zatím nevykresluje. Jejich záznamy zůstávají ve výkresu a zapisují se zpět beze změny, pokud se viditelná tabulka stylů jinak neukládá.
+Anotativní styly importované z DXF jsou aktuálně skryté, protože anotativní měřítkování se zatím nevykresluje. Jejich záznamy zůstávají ve výkresu a zůstávají zachovány.
 
 ## Nastavení aktuálního stylu
 
-**Set Current** učiní vybraný styl výchozím pro budoucí odkazové čáry. Rozbalovací nabídka vedle **Leader Style** v panelu Annotate nabízí stejnou volbu bez otevření dialogu.
+**Nastavit jako aktuální** učiní vybraný styl výchozím pro budoucí odkazové čáry. Rozbalovací nabídka vedle **Leader Style** v nastavení panelu **Popisy** nabízí stejnou volbu bez otevření dialogu.
 
 Styl odkazové čáry se kopíruje při vytvoření. Existující odkazové čáry nejsou živě propojeny a nemění se, když se styl upraví, přejmenuje nebo smaže.
 
-## Uložení nebo zahození změn
+## Ukládání změn
 
-Všechny úpravy se provádějí na kopiích. **OK** použije přejmenování, přidání, smazání, změny vlastností i volbu aktuálního stylu společně. **Close**, zavírací tlačítko okna, kliknutí na pozadí nebo stisknutí `Escape` je zahodí.
+Zrušit změny nelze: úpravy se ukládají průběžně — když přepnete styl, duplikujete, smažete, nastavíte aktuální styl nebo dialog zavřete. **OK**, tlačítko **✕**, kliknutí na pozadí i `Escape` dialog zavřou a změny ponechají. Dokud je některý název stylu neplatný, nic se neuloží, proto jej před zavřením opravte.
 
 | Klávesa | Akce |
 |---|---|
 | `↑` / `↓` | Pohyb v seznamu stylů, pokud není fokus ve vstupním poli |
-| `Escape` | Zahodí změny a zavře dialog |
+| `Escape` | Zavře dialog a změny ponechá |
 
 ## Kompatibilita s DXF
 
-KulmanLab importuje a exportuje záznamy `MLEADERSTYLE`. Název, šipka, velikost šipky, mezera u zalomení, výška textu, uchycení textu, rámeček a příznak anotativnosti se přenášejí jako pole pojmenovaného stylu. Při exportu ukazuje skupina `342` na TextStyle, jehož písmo, tučné, kurzíva a výška odpovídají LeaderStyle, s návratem na `Standard`, pokud žádný styl neodpovídá. Tento odkaz v DXF nedělá z rychlého předvyplnění v aplikaci živý odkaz. Jediné nastavení Text Attachment se zapisuje do levého i pravého pole uchycení, takže zůstává správné, i když odkazová čára změní stranu.
+KulmanLab importuje a exportuje záznamy `MLEADERSTYLE`. Název, šipka, velikost šipky, mezera u zalomení, výška textu, uchycení textu, rámeček a příznak anotativnosti se přenášejí jako pole pojmenovaného stylu. Při exportu ukazuje skupina `342` na TextStyle, jehož písmo, tučné, kurzíva a výška odpovídají LeaderStyle, s návratem na `Standard`, pokud žádný styl neodpovídá. Tento odkaz v DXF nedělá z rychlého předvyplnění v aplikaci živý odkaz. Text Rotation se v záznamu stylu neukládá. Jediné nastavení Text Attachment se zapisuje do levého i pravého pole uchycení, takže zůstává správné, i když odkazová čára změní stranu.
 
 ## Související příkazy
 

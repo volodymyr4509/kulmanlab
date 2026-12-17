@@ -8,7 +8,7 @@ order: 4
 
 # Area
 
-Lệnh `DiệnTích` đo diện tích khép kín và chu vi của một đa giác được xác định bởi ba điểm bấm trở lên, và in cả hai kết quả trong terminal với 4 chữ số thập phân. Đây là lệnh đo lường thứ ba, cùng với [Distance](../distance/) (độ dài đường thẳng) và [Angle](../angle/) (góc nội tại tại một đỉnh).
+Lệnh `DiệnTích` đo diện tích khép kín và chu vi của một đa giác được xác định bởi ba điểm bấm trở lên, và in cả hai kết quả trong terminal với 4 chữ số thập phân. Các lệnh cùng nhóm là [Measure](../measure/), [Distance](../distance/) (độ dài đường thẳng) và [Angle](../angle/) (góc nội tại tại một đỉnh).
 
 ## Cấu Trúc Phép Đo Diện Tích
 
@@ -85,7 +85,7 @@ Thay vì bấm, nhập vị trí chính xác cho bất kỳ đỉnh nào:
 | `0`–`9`, `.`, `-` | Bắt đầu nhập tọa độ X, hoặc nhập độ dài cạnh khi khóa góc đang hoạt động |
 | `,` | Khóa X và chuyển sang nhập Y |
 | `Backspace` | Xóa ký tự cuối cùng đã nhập |
-| `Enter` / `Space` | Xác nhận tọa độ hoặc độ dài đã nhập (chỉ Enter); với 3+ đỉnh và không có đầu vào đang chờ, khép kín đa giác |
+| `Enter` / `Space` | Xác nhận tọa độ hoặc độ dài đã nhập; với 3+ đỉnh và không có đầu vào đang chờ, khép kín đa giác |
 | `Escape` | Kết thúc lệnh; các đỉnh đã đặt bị bỏ |
 
 ## Lưu Ý

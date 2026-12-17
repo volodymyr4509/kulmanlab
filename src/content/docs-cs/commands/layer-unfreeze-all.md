@@ -12,7 +12,7 @@ Příkaz `LayerUnfreezeAll` okamžitě zruší příznak zmrazení u **každé h
 
 ## Použití
 
-Napište `LayerUnfreezeAll` do terminálu nebo klikněte na tlačítko **Unfreeze All** v panelu nástrojů (ikona slunce). Všechny zmrazené hladiny se okamžitě zviditelní.
+Napište `LayerUnfreezeAll` do terminálu nebo klikněte na tlačítko **Rozmrazit všechny hladiny** v panelu nástrojů (ikona slunce). Všechny zmrazené hladiny se okamžitě zviditelní.
 
 ## Kdy použít
 

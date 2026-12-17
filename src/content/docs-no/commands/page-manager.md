@@ -13,22 +13,24 @@ Kommandoen `Sidebehandler` åpner sideinnstillingsdialogen for et layout, slik a
 ## Åpne Page Manager
 
 - Skriv `Sidebehandler` i terminalen, **eller**
-- Høyreklikk en layout-fane nederst og velg **Page Manager**.
+- Høyreklikk en layout-fane nederst (eller lerretet mens du er på det oppsettet) og velg **Sideoppsett**.
 
 ## Innstillinger
 
 | Innstilling | Beskrivelse |
 |---------|-------------|
 | **Oppsett** | Hvilket layout innstillingene gjelder for |
-| **Papirformat** | Standard arkstørrelse (A4, A3, A2, Letter osv.) |
+| **Sidestørrelse** | Standard arkstørrelse (A4, A3, A2, Letter osv.) |
 | **Orientering** | Stående eller liggende |
 | **Skala** | Hvordan tegneenheter tilordnes papiret: velg fra listen, eller skriv din egen som så mange mm eller tommer = så mange enheter |
 
-Å endre papirstørrelsen eller skalaen skalerer alle eksisterende viewporter i layoutet proporsjonalt slik at posisjonene deres forblir korrekte.
+Klikk **OK** eller trykk `Enter` for å bruke; **Avbryt**, `Escape` eller et klikk utenfor vinduet lukker det uten endringer.
+
+Å endre skalaen skalerer alle eksisterende visningsvinduer i oppsettet proporsjonalt, slik at de blir stående på samme sted på arket. Å endre bare sidestørrelsen lar visningsvinduene være som de er.
 
 ## Merknader
 
-- PageManager gjelder kun papirlayouter. Den er ikke tilgjengelig i modellrommet.
+- PageManager gjelder kun papirlayouter. Kjørt fra modellrommet åpnes den på det første oppsettet; velg et annet i raden **Oppsett**.
 - Å bytte mellom Model og et layout avslutter kommandoen som kjører, slik Escape gjør, fordi punktene dens hører til rommet den startet i.
 - For å legge til et nytt layout, klikk **+**-knappen i fanelinjen nederst.
 - For å gi nytt navn til eller slette et layout, høyreklikk fanen.

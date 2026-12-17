@@ -20,13 +20,16 @@ Un file appena creato inizia con:
 
 - **Nessuna entità** sul canvas.
 - **Un livello predefinito** chiamato `0` con colore bianco e tipo di linea `Continuous`.
+- **Una scheda layout**, `layout1`, un foglio A4 con un viewport.
 - Un **nome file generato**, `kulman.dxf` — oppure `kulman (2).dxf`, `kulman (3).dxf`, … se quel nome è già in uso.
+Layer, colore, tipo di linea, spessore e stili correnti tornano ai valori predefiniti, qualunque cosa usasse l'ultimo disegno.
+
 
 Il file viene salvato automaticamente nell'archivio del browser e appare nel [File Manager](../file-manager/), e può essere [rinominato](../file-manager/#rinominare-un-file) in qualsiasi momento.
 
-## Attenzione — il lavoro non salvato viene eliminato
+## Il disegno precedente viene conservato
 
-Cliccare **New File** elimina tutte le entità sul canvas corrente senza avviso. Se vuoi mantenere il disegno corrente, [esportalo](../export-manager/) prima.
+Cliccare **New File** svuota il canvas senza chiedere conferma, ma non si perde nulla: il disegno che avevi aperto è già salvato nell'archivio del browser e si può riaprire dal [File Manager](../file-manager/). Per conservarne una copia fuori dal browser, [esportalo](../export-manager/).
 
 ## Quando usare New File vs Importa
 

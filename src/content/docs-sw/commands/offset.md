@@ -41,7 +41,7 @@ Baada ya kila uwekaji amri inarudi hatua ya 3 kwa **umbali uleule**, tayari kwa 
 | **Circle** | Duara linalofanana katikati; bonyeza nje → radius kubwa, ndani → radius ndogo |
 | **Arc** | Upinde unaofanana katikati kwa radius mpya; upeo uleule wa pembe unahifadhiwa |
 | **Ellipse** | Mihimili yote miwili imeongezwa au kupunguzwa kwa umbali sawa |
-| **Polyline** | Kila sehemu imeoffset kwa kujitegemea; sehemu za offset zilizo karibu zinaunganishwa kwenye pembe |
+| **Polyline** | Kila sehemu husogezwa kivyake; sehemu jirani zilizosogezwa huunganishwa kwa kona. Pale polyline ni nyembamba kuliko umbali, matokeo yanaweza kutoka vipande kadhaa, au yasitoke kabisa |
 | **Spline** | Mkunjo unaokwenda sambamba na asili kwa umbali wa offset |
 
 Kwa **Circle**, **Arc**, na **Ellipse**: kama offset ya ndani ingepunguza radius yoyote au mihimili hadi sifuri au chini, offset haitekelezwi.

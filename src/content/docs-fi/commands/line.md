@@ -111,6 +111,8 @@ Viivat toimivat [Trim](../trim/)- ja [Extend](../extend/)-komentojen sekä kaikk
 | [Offset](../offset/) | Luo rinnakkaisen viivan kiinteällä kohtisuoralla etäisyydellä |
 | [Trim](../trim/) | Leikkaa viivan leikkauspisteistä |
 | [Extend](../extend/) | Venyttää lähimmän päätepisteen ulottumaan rajaan |
+| [Fillet](../fillet/) | Liittää viivan toiseen objektiin tangentiaalisella kaarella tai terävällä kulmalla |
+| [Chamfer](../chamfer/) | Viistää kulman toisen viivan tai polylinjan kanssa |
 | [Delete](../delete/) | Poistaa viivan piirustuksesta |
 
 ## Ominaisuudet
@@ -125,7 +127,7 @@ Kun viiva on valittu, ominaisuuspaneeli näyttää jokaisen kentän, jonka DXF `
 | Taso | `0` | Tason kohdistus |
 | Linetype | ByLayer | Nimetty viivakuvio |
 | Linetype Scale | 1 | Viivakuvion skaalauskerroin |
-| Thickness | 0 | Suulakepuristuksen paksuus |
+| Lineweight | ByLayer | Viivan leveys näytöllä ja tulosteessa |
 
 **Geometria**
 
@@ -148,6 +150,6 @@ Kaikkia kenttiä voidaan muokata suoraan paneelissa ajamatta komentoa uudelleen.
 
 ## DXF — LINE-entiteetti
 
-Viivat tallennetaan `LINE`-entiteetteinä DXF-tiedostossa. Jokainen ominaisuus — alku-/loppukoordinaatit, väri, taso, linetype, linetype-mittakaava ja paksuus — säilyy edestakaisessa matkassa ilman häviötä. Kun avaat DXF:n, joka sisältää `LINE`-entiteettejä, niistä tulee täysin muokattavia `Line`-objekteja editorissa.
+Viivat tallennetaan `LINE`-entiteetteinä DXF-tiedostossa. Jokainen ominaisuus — alku-/loppukoordinaatit, väri, taso, linetype, linetype-mittakaava ja viivanpaksuus — säilyy edestakaisessa matkassa ilman häviötä. Kun avaat DXF:n, joka sisältää `LINE`-entiteettejä, niistä tulee täysin muokattavia `Line`-objekteja editorissa.
 
 Editorissa piirretyt viivat kirjoitetaan myös `LINE`-entiteetteinä tallennettaessa, joten ne ovat luettavissa LibreCADissa, FreeCADissa ja muissa DXF-yhteensopivissa sovelluksissa.

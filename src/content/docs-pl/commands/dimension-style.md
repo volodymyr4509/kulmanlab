@@ -1,52 +1,76 @@
 ---
-title: "Polecenie StylWymiaru — zarządzanie stylami wymiarów"
-description: "Twórz i zarządzaj stylami wymiarów CAD: strzałkami, liniami pomocniczymi, znacznikami środka, tekstem, precyzją i DXF DIMSTYLE."
-keywords: [DimensionStyle, DIMSTYLE, CAD, DXF, KulmanLab]
+title: "Polecenie DimensionStyle — tworzenie i zarządzanie nazwanymi stylami wymiarów"
+description: "Twórz i zarządzaj nazwanymi stylami wymiarów CAD: strzałki, linie pomocnicze, znaczniki środka, tekst, dokładność, wyrównanie i zgodność z DXF DIMSTYLE."
+keywords: [styl wymiarów CAD, DIMSTYLE, menedżer wymiarów CAD, strzałki wymiarowe, dokładność wymiarów, znaczniki środka, styl wymiarów DXF, kulmanlab]
 group: style
 order: 8
 ---
 
-# StylWymiaru
+# DimensionStyle
 
-Polecenie otwiera okno tworzenia, edycji, podglądu i wyboru nazwanych stylów wymiarów. Nowe wymiary liniowe, wyrównane, promieniowe, średnicowe i kątowe kopiują styl bieżący przy utworzeniu; istniejące wymiary nie pozostają połączone.
+Polecenie `StylWymiaru` otwiera okno do tworzenia, edytowania, podglądu i wybierania nazwanych stylów wymiarowania. Każdy nowy wymiar liniowy, dopasowany, promienia, średnicy lub kątowy kopiuje w chwili utworzenia styl *bieżący*. Istniejące wymiary nie są na bieżąco powiązane ze stylem.
 
-## Otwieranie okna
+## Otwieranie okna stylu wymiarowania
 
-Wpisz zlokalizowane polecenie w terminalu lub kliknij **Styl wymiaru** w panelu **Opisywanie**. Lista po lewej pokazuje widoczne style; znacznik wskazuje bieżący, a ołówek pozwala zmienić nazwę.
+- Wpisz `StylWymiaru` w terminalu **lub**
+- Kliknij etykietę panelu **Opisy**, aby otworzyć jego ustawienia, a następnie przycisk **Styl wymiarowania**.
+
+Lista po lewej zawiera wszystkie widoczne style wymiarowania. Znacznik wyboru wskazuje styl bieżący. Kliknij styl, aby go edytować; użyj ołówka obok nazwy, aby ją zmienić.
 
 ## Linie i strzałki
 
-**Strzałka 1 / Strzałka 2 · Rozmiar strzałki · Odsunięcie linii pomocniczej · Wysunięcie linii pomocniczej · Znacznik środka · Rozmiar znacznika środka**
-
-Ustaw osobno oba groty, rozmiar strzałki, odsunięcie i przedłużenie linii pomocniczych oraz typ i rozmiar znacznika środka (`Brak`, `Znacznik` lub `Linie`).
+| Pole | Za co odpowiada |
+|---|---|
+| Strzałka 1 / Strzałka 2 | Dwa symbole grotów. Można je wybierać niezależnie. |
+| Rozmiar strzałki | Rozmiar grota w jednostkach rysunku. |
+| Odsunięcie linii pomocniczej | Odstęp między mierzoną geometrią a początkiem każdej linii pomocniczej. |
+| Wysunięcie linii pomocniczej | Jak daleko każda linia pomocnicza wystaje poza linię wymiarową. |
+| Znacznik środka / Rozmiar znacznika środka | `Brak`, centralny `Znacznik` lub `Linie` środka dla wymiarów promienia i średnicy, oraz ich rozmiar. |
 
 ## Tekst
 
-**Styl tekstu · Czcionka · Wysokość tekstu · Tekst w ramce · Odstęp tekstu · Przyleganie tekstu · Tekst wyrównany · Dokładność · Dokładność kąta**
+| Pole | Za co odpowiada |
+|---|---|
+| Styl tekstu | Jednorazowe szybkie wypełnienie pól Czcionka, Wysokość tekstu, Pogrubienie, Kursywa i Tekst w ramce z nazwanego [stylu tekstu](../text-style/). |
+| Czcionka / Wysokość tekstu | Krój pisma i wysokość etykiety nowych wymiarów. |
+| Pogrubienie / Kursywa / Tekst w ramce | Formatowanie etykiety i opcjonalna prostokątna ramka. |
+| Odstęp tekstu | Odstęp między linią wymiarową a etykietą. |
+| Wyrównanie tekstu | Jedna z dziewięciu pozycji wokół linii wymiarowej. |
+| Tekst wyrównany | Obraca etykietę wraz z linią wymiarową, zamiast trzymać ją poziomo. |
+| Format jednostek | Sposób zapisu długości: Naukowy, Dziesiętny, Inżynierski, Architektoniczny, Ułamkowy lub Systemowy. |
+| Dokładność | Dokładność wartości liniowych, dopasowanych, promienia i średnicy, odczytywana tak, jak zapisuje ją format jednostek długości. |
+| Format jednostek kąta | Sposób zapisu kątów: Stopnie dziesiętne, Stopnie/minuty/sekundy, Grady lub Radiany. |
+| Dokładność kąta | Dokładność wartości kątowych, odczytywana tak, jak zapisuje ją format jednostek kąta. |
 
-Sekcja tekstu steruje szybkim wypełnieniem ze stylu tekstu, czcionką, wysokością, pogrubieniem, kursywą, ramką, odstępem, jedną z dziewięciu pozycji zaczepienia, wyrównaniem do linii wymiarowej oraz precyzją liniową i kątową. Styl tekstu kopiuje wartości jednorazowo, bez aktywnego połączenia.
+Styl tekstu to szybkie wypełnienie, a nie stałe powiązanie. Zmiana skopiowanego pola nie zmienia źródłowego stylu tekstu, a późniejsze edycje stylu tekstu nie aktualizują stylu wymiarowania.
 
-Podgląd używa tych samych mechanizmów co obszar rysunku. Przełączaj próbki liniową, promieniową, średnicową i kątową, aby sprawdzić strzałki, środki, położenie tekstu, precyzję i ramki.
+Podgląd korzysta z tych samych mechanizmów rysowania co płótno. Przełączaj między próbkami liniową, promienia, średnicy i kątową, aby przed zapisem sprawdzić strzałki, znaczniki środka, położenie tekstu, dokładność i ramki.
 
-**Unit Format** i **Angular Unit Format** ustalają, jak styl zapisuje długości (Scientific, Decimal, Engineering, Architectural, Fractional, System) i kąty (Decimal Degrees, Deg/Min/Sec, Gradians, Radians). Każdy z nich znajduje się tuż nad dokładnością, do której należy, a obie listy dokładności czyta się tak, jak zapisuje je ich format. Nowy wymiar kopiuje oba ze stylu.
+## Tworzenie, zmiana nazwy i usuwanie stylów
 
-## Tworzenie i zarządzanie stylami
+- **Duplikuj** kopiuje wybrany styl pod następną wolną nazwą (`DimStyle1`, `DimStyle2`, …).
+- Aby zmienić nazwę, użyj ołówka w wierszu stylu. Nazwy `Standard` nie można zmienić.
+- **Usuń** usuwa wybrany styl tylko wtedy, gdy nie jest ani `Standard`, ani stylem bieżącym.
 
-**Nowy** powiela wybrany styl. `Standard` nie można zmienić nazwy ani usunąć; stylu bieżącego również nie można usunąć. Nazwy muszą być unikalne, niepuste i poprawne dla DXF. Importowane style opisowe są ukryte, lecz zachowane.
+Nazwy nie mogą być puste, muszą być unikalne nawet wśród ukrytych stylów i poprawne dla DXF. Nazwy zawierające `` < > / \ " : ; ? * | , = ` `` są odrzucane, a **OK** pozostaje nieaktywne, dopóki każdy widoczny styl nie ma poprawnej nazwy.
+
+Style opisowe (annotative) zaimportowane z DXF są ukryte, ponieważ skalowanie opisowe nie jest jeszcze rysowane. Ich rekordy pozostają w rysunku i są zachowywane przy eksporcie.
 
 ## Ustawianie stylu bieżącego
 
-**Ustaw bieżący** czyni wybrany styl szablonem nowych wymiarów; lista panelu Opisywanie daje ten sam wybór. Wartości są kopiowane przy tworzeniu. Dimension Continue dziedziczy pełny wygląd wymiaru bazowego.
+**Ustaw bieżący** sprawia, że wybrany styl staje się domyślny dla kolejnych wymiarów. Lista rozwijana obok **Styl wymiarowania** w ustawieniach panelu Opisy daje ten sam wybór bez otwierania okna.
 
-## Zapisywanie lub odrzucanie
+Styl wymiarowania jest kopiowany w chwili tworzenia. Istniejące wymiary nie zmieniają się, gdy styl źródłowy jest edytowany, przemianowany lub usunięty. [Dimension Continue](../dim-continue/) kopiuje natomiast większość wyglądu z wymiaru bazowego.
 
-**OK** stosuje razem zmiany nazw, dodatki, usunięcia, właściwości i wybór stylu bieżącego. **Zamknij**, kliknięcie tła lub `Escape` odrzuca zmiany.
+## Zapisywanie zmian
+
+Nie ma anulowania: zmiany są zapisywane na bieżąco — przy przełączaniu stylów, duplikowaniu, usuwaniu, ustawianiu stylu bieżącego lub zamykaniu okna. **OK**, przycisk **✕**, kliknięcie tła i `Escape` zamykają okno i zachowują zmiany. Dopóki któraś nazwa stylu jest niepoprawna, nic nie jest zapisywane, więc popraw ją przed zamknięciem.
 
 ## Zgodność z DXF
 
-KulmanLab importuje i eksportuje nazwane rekordy `DIMSTYLE`, w tym oddzielne strzałki, linie pomocnicze, tekst, precyzję, znaczniki środka, ramkę, odwołanie do stylu tekstu i flagę opisową. Przy imporcie pierwszeństwo mają nadpisania `DSTYLE` konkretnego obiektu.
+KulmanLab importuje i eksportuje nazwane rekordy tabeli `DIMSTYLE`, w tym oddzielne groty, rozmiar strzałki, odsunięcie i wysunięcie linii pomocniczych, wysokość i odstęp tekstu, przyleganie i wyrównanie tekstu, format i dokładność jednostek długości i kąta, typ i rozmiar znacznika środka, ramki, odwołania do stylów tekstu oraz flagę opisową. Przy imporcie DXF nadpisania `DSTYLE` poszczególnych elementów mają pierwszeństwo przed stylem nazwanym. Czcionka, pogrubienie i kursywa nie są polami `DIMSTYLE`: wracają tylko przez przywołany styl tekstu inny niż `Standard`, który do nich pasuje.
 
-Przy eksporcie wskazany `STYLE` używa wysokości zmiennej (`40 = 0`) i zapisuje ostatnią wysokość w grupie `42`. Stała wysokość stylu tekstu nie zastępuje więc wysokości własnej stylu wymiaru.
+Przy eksporcie przywoływane rekordy `STYLE` używają zmiennej wysokości (`40 = 0`) i przechowują ostatnio użytą wysokość w grupie `42`. Dzięki temu stała wysokość stylu tekstu w innych aplikacjach CAD nie nadpisuje własnej wysokości tekstu stylu wymiarowania.
 
 ## Powiązane polecenia
 
@@ -56,4 +80,4 @@ Przy eksporcie wskazany `STYLE` używa wysokości zmiennej (`40 = 0`) i zapisuje
 - [Dimension Radius](../dim-radius/)
 - [Dimension Diameter](../dim-diameter/)
 - [Dimension Angular](../dim-angular/)
-- [TextStyle](../text-style/)
+- [StylTekstu](../text-style/)

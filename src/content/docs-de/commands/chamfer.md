@@ -48,8 +48,8 @@ Ein Bogensegment einer Polylinie wird beim Chamfern nie ausgewählt — nur gera
 
 ## Was der Befehl erstellt
 
-- Der Endpunkt des ersten Elements (oder Polylinienscheitelpunkt) nächstgelegen zum Schnittpunkt wird auf den Punkt **T1** verschoben, der d1 entlang des ersten Elements vom Schnittpunkt liegt.
-- Der Endpunkt des zweiten Elements (oder Polylinienscheitelpunkt) nächstgelegen zum Schnittpunkt wird auf den Punkt **T2** verschoben, der d2 entlang des zweiten Elements vom Schnittpunkt liegt.
+- Der Endpunkt des ersten Elements (oder Polylinienscheitelpunkt) auf der Ihrem Klick abgewandten Seite des Schnittpunkts — der nähere, wenn sich die Elemente nicht kreuzen — wird auf den Punkt **T1** verschoben, der d1 entlang des ersten Elements vom Schnittpunkt liegt.
+- Der auf dieselbe Weise gewählte Endpunkt des zweiten Elements (oder Polylinienscheitelpunkt) wird auf den Punkt **T2** verschoben, der d2 entlang des zweiten Elements vom Schnittpunkt liegt.
 - Ein neues Line-Element wird von **T1** nach **T2** eingefügt.
 
 Die eingefügte Linie übernimmt die aktuellen Einstellungen für Linienstärke, Farbe, Ebene und Linientyp.
@@ -60,7 +60,7 @@ Die eingefügte Linie übernimmt die aktuellen Einstellungen für Linienstärke,
 |-------|--------|
 | `0`–`9`, `.` | Ziffer zum aktuellen Abstandswert hinzufügen |
 | `Backspace` | Zuletzt eingegebenes Zeichen löschen |
-| `Enter` | Eingegebenen Abstand bestätigen und fortfahren |
+| `Enter` / `Space` | Eingegebenen Abstand bestätigen und fortfahren |
 | `Escape` | Abbrechen und zurücksetzen |
 
 ## Unterstützte Elemente

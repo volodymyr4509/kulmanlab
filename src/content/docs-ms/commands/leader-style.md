@@ -8,27 +8,73 @@ order: 7
 
 # LeaderStyle
 
-Perintah `GayaPetunjuk` membuka pengurus gaya garis petunjuk bernama. Setiap [Penunjuk](../leader/) baharu menyalin tetapan gaya *semasa* ketika dicipta.
+Arahan `GayaPetunjuk` membuka dialog untuk mencipta, mengedit dan memilih gaya garis petunjuk bernama. Setiap [Penunjuk](../leader/) baharu menyalin tetapan penunjuk dan teks gaya *semasa* ketika dicipta.
 
-## Mengedit gaya
+## Membuka dialog Gaya Garis Petunjuk
 
-Taip `GayaPetunjuk` atau klik **Gaya Garis Petunjuk** dalam panel anotasi. ✓ menandakan gaya semasa; gunakan pensel di sebelah nama untuk menamakannya semula. Pratonton dikemas kini serta-merta dengan pemapar yang sama seperti lukisan.
+- Taip `GayaPetunjuk` dalam terminal, **atau**
+- Klik label panel **Anotasi** untuk membuka tetapannya, kemudian butang **Gaya Garis Petunjuk**.
 
-| Medan | Fungsi |
+Senarai di sebelah kiri mengandungi setiap gaya yang kelihatan. Tanda semak menunjukkan gaya semasa. Klik gaya untuk mengeditnya; gunakan pensel di sebelah namanya untuk menamakannya semula.
+
+## Tetapan penunjuk
+
+| Medan | Apa yang dikawal |
 |---|---|
-| Lekatan Teks | Atas, Tengah, Bawah atau Garis Bawah |
-| Mata / Saiz Anak Panah | Simbol dan saiz pada hujung setiap lengan |
-| Jurang Pendaratan | Ruang antara pendaratan dengan teks |
-| Putaran Teks | Sudut label dalam darjah |
-| Gaya teks | Menyalin sekali fon, tinggi, tebal dan condong daripada [TextStyle](../text-style/) |
-| Fon / Tinggi Teks | Rupa taip dan tinggi label |
-| Tebal / Condong | Pemformatan teks berasingan |
-| Teks Berbingkai | Bingkai segi empat tepat di sekeliling label |
+| Lekatan Teks | Tempat pendaratan bertemu label: Atas, Tengah, Bawah atau Garis Bawah |
+| Mata Anak Panah | Simbol pada hujung setiap lengan, dipilih daripada pemilih visual |
+| Saiz Anak Panah | Saiz kepala anak panah dalam unit lukisan |
+| Jurang Pendaratan | Ruang antara titik akhir pendaratan dan teks |
+| Putaran Teks | Putaran label dalam darjah; mengosongkan medan menetapkannya semula kepada `0` |
 
-**Baharu** menggandakan gaya yang dipilih. `Standard` tidak boleh dinamakan semula atau dipadam; gaya semasa juga tidak boleh dipadam. **Jadikan semasa** hanya mempengaruhi penunjuk yang dicipta selepas itu — objek sedia ada tidak berubah. Nama kosong, berulang atau tidak sah untuk DXF akan menyahaktifkan **OK**. Gaya anotatif yang diimport disembunyikan tetapi dikekalkan.
+## Tetapan teks
 
-## Menyimpan dan DXF
+| Medan | Apa yang dikawal |
+|---|---|
+| Gaya teks | Mengisi pantas Fon, Tinggi Teks, Tebal dan Condong daripada [TextStyle](../text-style/) bernama |
+| Fon | Rupa taip label penunjuk baharu |
+| Tinggi Teks | Tinggi label dalam unit lukisan |
+| Tebal / Condong | Lalai pemformatan berasingan |
+| Teks Berbingkai | Melukis bingkai segi empat tepat di sekeliling label |
 
-KulmanLab mengimport dan mengeksport rekod `MLEADERSTYLE`. Nama, kepala dan saiz anak panah, jarak pendaratan, tinggi, lampiran teks, bingkai dan bendera anotatif dikekalkan sebagai medan gaya. Semasa eksport, kumpulan `342` menunjuk kepada GayaTeks dengan fon, tebal, condong dan tinggi yang sepadan; jika tiada padanan, `Standard` digunakan. Rujukan DXF ini tidak menjadikan salinan sekali dalam aplikasi sebagai pautan langsung. Satu nilai lampiran ditulis pada kedua-dua medan DXF kiri dan kanan.
+Gaya teks ialah isian pantas sekali sahaja, bukan pautan langsung. Mengedit nilai yang disalin tidak mengubah gaya teks sumber, dan perubahan kemudian pada gaya teks itu tidak mengemas kini gaya penunjuk.
 
-Lihat juga [Leader](../leader/), [LeaderAdd](../leader-add/) dan [LeaderRemove](../leader-remove/).
+Pratonton menggunakan pemapar multileader yang sama seperti kanvas dan dikemas kini serta-merta. Nilai zumnya menunjukkan skala yang digunakan untuk memuatkan anak panah, pendaratan dan teks ke dalam pratonton.
+
+## Mencipta, menamakan semula dan memadam gaya
+
+- **Duplikat** menyalin gaya dipilih dengan nama bebas seterusnya (`Leader1`, `Leader2`, …).
+- Gunakan pensel pada baris gaya untuk menamakannya semula. `Standard` tidak boleh dinamakan semula.
+- **Padam** membuang gaya dipilih hanya apabila ia bukan `Standard` dan bukan gaya semasa.
+
+Nama mesti tidak kosong, unik walaupun dalam kalangan gaya tersembunyi, dan sah untuk DXF. Nama yang mengandungi `` < > / \ " : ; ? * | , = ` `` ditolak, dan **OK** kekal dinyahdayakan sehingga setiap gaya yang kelihatan mempunyai nama yang sah.
+
+Gaya anotatif yang diimport daripada DXF kini disembunyikan kerana penskalaan anotatif belum dipaparkan. Rekodnya kekal dalam lukisan dan dipelihara.
+
+## Menetapkan gaya semasa
+
+**Jadikan semasa** menjadikan gaya dipilih lalai untuk penunjuk akan datang. Senarai juntai bawah di sebelah **Gaya Garis Petunjuk** dalam tetapan panel Anotasi memberikan pilihan yang sama tanpa membuka dialog.
+
+Gaya penunjuk disalin semasa penciptaan. Penunjuk sedia ada tidak terpaut secara langsung dan tidak berubah apabila gaya diedit, dinamakan semula atau dipadam.
+
+## Menyimpan perubahan
+
+Tiada batal: suntingan disimpan semasa anda bekerja — apabila anda menukar gaya, menduplikasi, memadam, menetapkan gaya semasa atau menutup dialog. **OK**, butang **✕**, klik pada latar belakang dan `Escape` semuanya menutupnya dan mengekalkan perubahan. Tiada apa disimpan selagi ada nama gaya yang tidak sah, jadi betulkannya sebelum menutup.
+
+| Kekunci | Tindakan |
+|---|---|
+| `↑` / `↓` | Bergerak dalam senarai gaya apabila fokus bukan pada input |
+| `Escape` | Tutup dialog, mengekalkan perubahan |
+
+## Keserasian DXF
+
+KulmanLab mengimport dan mengeksport rekod `MLEADERSTYLE`. Nama, kepala anak panah, saiz anak panah, jurang pendaratan, tinggi teks, lekatan teks, bingkai dan bendera anotatif dikekalkan sebagai medan gaya bernama. Semasa eksport, kumpulan `342` menunjuk kepada TextStyle yang fon, tebal, condong dan tingginya sepadan dengan LeaderStyle, atau `Standard` jika tiada gaya sepadan. Rujukan DXF ini tidak menjadikan isian pantas dalam aplikasi sebagai pautan langsung. Putaran Teks tidak disimpan dalam rekod gaya. Satu tetapan Lekatan Teks ditulis ke kedua-dua medan lekatan kiri dan kanan supaya kekal betul apabila penunjuk bertukar sisi.
+
+## Perintah berkaitan
+
+| Arahan | Fungsinya |
+|---|---|
+| [Leader](../leader/) | Melukis multileader menggunakan gaya penunjuk semasa |
+| [LeaderAdd](../leader-add/) | Menambah lengan anak panah pada penunjuk sedia ada |
+| [LeaderRemove](../leader-remove/) | Membuang lengan daripada penunjuk berbilang lengan |
+| [TextStyle](../text-style/) | Membekalkan tetapan teks melalui pemilih isian pantas |

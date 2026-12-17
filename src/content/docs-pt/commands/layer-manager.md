@@ -23,8 +23,8 @@ O diálogo abre como um painel flutuante; nada precisa estar selecionado antes.
 |--------|------------------|
 | Name | O nome da camada, exibido apenas para leitura na tabela (definido uma vez, na criação) |
 | Freeze | Oculta as entidades da camada e as exclui da seleção até ser descongelada |
-| Lock | Impede a edição de entidades na camada, sem ocultá-las |
-| Plot | Se as entidades da camada são incluídas ao imprimir ou exportar para PDF |
+| Lock | Impede a seleção ou edição de entidades na camada, sem ocultá-las; elas são desenhadas esmaecidas |
+| Plot | Se as entidades da camada são incluídas na saída do [Gerenciador de impressão](../print-manager/) (PNG, JPEG, WebP ou PDF) |
 | Color | A cor ACI da camada — clique na amostra para abrir o seletor de cores |
 | Lineweight | A espessura de linha da camada — clique no chip para abrir o seletor de espessura |
 | Linetype | O padrão de traços da camada — clique no chip para abrir o seletor de tipo de linha |
@@ -37,9 +37,9 @@ Alternar Freeze, Lock ou Plot tem efeito imediato — não há uma etapa de salv
 1. Clique em **+ Add Layer** na parte inferior da tabela.
 2. Digite um nome e pressione **Enter** para confirmar, ou **Escape** para cancelar.
 
-Nomes de camada podem conter letras, números, espaços e `_`, `-`, `$`. Um nome vazio, já em uso, ou que contenha qualquer outro caractere é rejeitado com um erro em linha, e a linha permanece aberta para outra tentativa.
+Nomes de camada podem conter letras latinas, números, espaços e `_`, `-`, `$`. Um nome já em uso ou que contenha qualquer outro caractere é rejeitado com um erro em linha, e um nome vazio é ignorado; em ambos os casos a linha permanece aberta para outra tentativa.
 
-Novas camadas começam **descongeladas, desbloqueadas, imprimíveis**, com cor 7 (branco/preto), espessura de linha Default e tipo de linha Continuous — os mesmos padrões que [Import](../import/) atribui à camada `0` em um desenho em branco.
+Novas camadas começam **descongeladas, desbloqueadas, imprimíveis**, com cor 7 (branco/preto), espessura de linha Default e tipo de linha Continuous — as mesmas configurações que a camada `0` tem num [novo arquivo](../new-file/).
 
 ## Excluindo uma camada
 
@@ -51,7 +51,7 @@ Cada linha termina com um botão **✕** que remove a camada do desenho. A exclu
 | A camada está atribuída a pelo menos uma entidade | Desativado — *Cannot delete: assigned to at least one entity* |
 | Camada `0` | Nenhum botão |
 
-**"Em uso" abrange o desenho inteiro**, não apenas o que você está vendo. Uma entidade em um layout (espaço papel) conta exatamente como uma do espaço modelo, então uma camada pode parecer vazia na tela e ainda assim se recusar a ser excluída. Camadas congeladas não são diferentes: congelar oculta as entidades mas não desfaz a atribuição, de modo que uma camada congelada com entidades continua não excluível.
+**"Em uso" abrange o desenho inteiro**, não apenas o que você está vendo. Uma entidade em um layout (espaço papel) conta exatamente como uma do espaço modelo, então uma camada pode parecer vazia na tela e ainda assim se recusar a ser excluída. Camadas congeladas não são diferentes: congelar oculta as entidades mas não desfaz a atribuição, de modo que uma camada congelada com entidades continua não excluível. Entidades dentro de definições de bloco não são contadas.
 
 A camada `0` nunca pode ser excluída. É a camada de reserva que todo desenho tem garantida, então o botão nem chega a ser desenhado para ela, em vez de aparecer desativado.
 

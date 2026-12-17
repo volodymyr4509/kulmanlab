@@ -11,7 +11,7 @@ Lệnh `KíchThướcGóc` đặt một **chú thích kích thước góc** dạ
 
 ## Cách kích hoạt
 
-Nhấp nút **Dimension Angular** trên thanh công cụ trong bảng Chú thích, hoặc gõ `KíchThướcGóc` trong terminal.
+Nhấp nút **Dimension Angular** trên thanh công cụ trong bảng Chú thích, hoặc gõ `KíchThướcGóc` (hoặc `dan`) trong terminal.
 
 ## Ba chế độ nhập
 
@@ -45,7 +45,7 @@ Các đường song song không thể tạo kích thước góc.
 ## Chi tiết hành vi
 
 - Cung kích thước luôn được vẽ ở phía đỉnh nơi bạn đặt nó — di chuyển con trỏ qua đỉnh để chuyển sang góc bù.
-- Góc đo hiển thị bằng độ và cập nhật trực tiếp khi bạn di chuyển con trỏ.
+- Góc đo được ghi theo định dạng đơn vị góc của kiểu hiện hành (mặc định là độ thập phân) và cập nhật trực tiếp khi bạn di chuyển con trỏ.
 - Kết quả là thực thể `KíchThướcGóc` đầy đủ được lưu trên lớp hiện tại.
 - Kích thước góc được xuất sang cả JSON lẫn DXF, và trong DXF được ghi dưới dạng đối tượng `DIMENSION` chuẩn.
 
@@ -68,7 +68,6 @@ Xem [Trình Soạn Thảo Văn Bản — chế độ đơn giản](../../interfa
 - [Dimension Aligned](../dim-aligned/) — kích thước căn chỉnh theo hai điểm
 - [Dimension Radius](../dim-radius/) — kích thước bán kính cho cung và hình tròn
 - [Dimension Diameter](../dim-diameter/) — kích thước đường kính cho hình tròn
-
 
 ## Định dạng đơn vị và độ chính xác
 

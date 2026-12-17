@@ -1,52 +1,76 @@
 ---
 title: "Příkaz KótovacíStyl — správa pojmenovaných kótovacích stylů"
-description: "Vytvářejte styly kót CAD pro šipky, vynášecí čáry, středové značky, text, přesnost, zarovnání a DXF DIMSTYLE."
-keywords: [DimensionStyle, DIMSTYLE, CAD, DXF, KulmanLab]
+description: "Vytvářejte a spravujte pojmenované kótovací styly CAD pro šipky, vynášecí čáry, středové značky, text, přesnost, zarovnání a kompatibilitu s DXF DIMSTYLE."
+keywords: [kótovací styl CAD, DIMSTYLE, správce kót CAD, kótovací šipky, přesnost kót, středové značky, kótovací styl DXF, kulmanlab]
 group: style
 order: 8
 ---
 
 # KótovacíStyl
 
-Příkaz otevře dialog pro vytváření, úpravu, náhled a výběr pojmenovaných kótovacích stylů. Nové lineární, zarovnané, poloměrové, průměrové a úhlové kóty při vytvoření zkopírují aktuální styl; existující kóty s ním nezůstávají živě propojené.
+Příkaz `KótovacíStyl` otevře dialog pro vytváření, úpravu, náhled a výběr pojmenovaných kótovacích stylů. Každá nová lineární, zarovnaná, poloměrová, průměrová nebo úhlová kóta při vytvoření zkopíruje *aktuální* styl. Existující kóty nejsou se stylem živě propojeny.
 
-## Otevření dialogu
+## Otevření dialogu Kótovací styl
 
-Zadejte lokalizovaný příkaz do terminálu nebo klikněte na **Kótovací styl** v panelu **Anotace**. Vlevo jsou viditelné styly; zaškrtnutí označuje aktuální a tužka umožňuje přejmenování.
+- Napište `KótovacíStyl` do terminálu, **nebo**
+- klikněte na název panelu **Popisy**, čímž otevřete jeho nastavení, a poté na tlačítko **Kótovací styl**.
+
+Seznam vlevo obsahuje všechny viditelné kótovací styly. Zaškrtnutí označuje aktuální styl. Kliknutím styl upravíte; tužkou u názvu jej přejmenujete.
 
 ## Čáry a šipky
 
-**Šipka 1 / Šipka 2 · Velikost šipky · Odsazení vynášecí čáry · Přesah vynášecí čáry · Značka středu · Velikost značky středu**
-
-Nastavte samostatně obě šipky, velikost šipky, odsazení a prodloužení vynášecích čar a typ i velikost středové značky (`Žádná`, `Značka` nebo `Čáry`).
+| Pole | Co ovládá |
+|---|---|
+| Šipka 1 / Šipka 2 | Dva symboly šipek. Lze je vybrat nezávisle. |
+| Velikost šipky | Velikost šipky v jednotkách výkresu. |
+| Odsazení vynášecí čáry | Mezera mezi měřenou geometrií a začátkem každé vynášecí čáry. |
+| Přesah vynášecí čáry | O kolik každá vynášecí čára pokračuje za kótovací čáru. |
+| Značka středu / Velikost značky středu | `Žádná`, středová `Značka`, nebo středové `Osy` u kót poloměru a průměru a jejich velikost. |
 
 ## Text
 
-**Styl textu · Písmo · Výška textu · Text v rámečku · Mezera textu · Připojení textu · Text rovnoběžně s kótou · Přesnost · Přesnost úhlů**
+| Pole | Co ovládá |
+|---|---|
+| Styl textu | Jednorázové rychlé vyplnění Písma, Výšky textu, Tučného, Kurzívy a Textu v rámečku z pojmenovaného [StylTextu](../text-style/). |
+| Písmo / Výška textu | Písmo a výška popisku nových kót. |
+| Tučné / Kurzíva / Text v rámečku | Formátování popisku a volitelný obdélníkový rámeček. |
+| Mezera textu | Vzdálenost mezi kótovací čárou a popiskem. |
+| Zarovnání textu | Jedna z devíti poloh kolem kótovací čáry. |
+| Text rovnoběžně s kótou | Otáčí popisek s kótovací čárou místo ponechání vodorovně. |
+| Formát jednotek | Jak se zapisují délky: Vědecký, Desetinný, Inženýrský, Architektonický, Zlomkový nebo Systémový. |
+| Přesnost | Přesnost lineárních, zarovnaných, poloměrových a průměrových hodnot, čtená tak, jak ji zapisuje formát délkových jednotek. |
+| Formát úhlových jednotek | Jak se zapisují úhly: Desetinné stupně, Stupně/minuty/vteřiny, Grady nebo Radiány. |
+| Přesnost úhlu | Přesnost úhlových hodnot, čtená tak, jak ji zapisuje formát úhlových jednotek. |
 
-Část textu ovládá rychlé vyplnění ze stylu textu, písmo, výšku, tučné, kurzívu, rámeček, mezeru, jednu z devíti poloh připojení, zarovnání s kótovací čarou a lineární i úhlovou přesnost. Styl textu zkopíruje hodnoty jednou, nejde o živý odkaz.
+Styl textu je rychlé vyplnění, ne živé propojení. Změna zkopírovaného pole nemění zdrojový styl textu a pozdější úpravy stylu textu neaktualizují kótovací styl.
 
-Náhled používá stejné vykreslovače jako plátno. Přepínejte lineární, poloměrový, průměrový a úhlový vzorek a kontrolujte šipky, střed, umístění textu, přesnost a rámečky.
+Náhled používá stejné vykreslování jako plátno. Před uložením přepínejte mezi lineárním, poloměrovým, průměrovým a úhlovým vzorkem a zkontrolujte šipky, středové značky, umístění textu, přesnost a rámečky.
 
-**Unit Format** a **Angular Unit Format** určují, jak styl zapisuje délky (Scientific, Decimal, Engineering, Architectural, Fractional, System) a úhly (Decimal Degrees, Deg/Min/Sec, Gradians, Radians). Každý stojí přímo nad přesností, ke které patří, a oba seznamy přesností se čtou tak, jak je zapisuje jejich formát. Nová kóta oboje zkopíruje ze stylu.
+## Vytváření, přejmenování a mazání stylů
 
-## Vytváření a správa stylů
+- **Duplikovat** zkopíruje vybraný styl pod dalším volným názvem (`DimStyle1`, `DimStyle2`, …).
+- Styl přejmenujete tužkou v jeho řádku. `Standard` přejmenovat nelze.
+- **Smazat** odstraní vybraný styl jen tehdy, když to není `Standard` ani aktuální styl.
 
-**Nový** duplikuje vybraný styl. `Standard` nelze přejmenovat ani odstranit a aktuální styl také nelze odstranit. Názvy musí být jedinečné, neprázdné a platné pro DXF. Importované anotativní styly jsou skryté, ale zachované.
+Názvy musí být neprázdné, jedinečné i mezi skrytými styly a platné pro DXF. Názvy obsahující `` < > / \ " : ; ? * | , = ` `` se zamítnou a **OK** zůstane zakázáno, dokud nemá každý viditelný styl platný název.
+
+Anotativní styly importované z DXF jsou skryté, protože anotativní měřítkování se zatím nevykresluje. Jejich záznamy zůstávají ve výkresu a při exportu se zachovávají.
 
 ## Nastavení aktuálního stylu
 
-**Nastavit aktuální** použije vybraný styl jako šablonu nových kót; seznam v panelu Anotace nabízí stejnou volbu. Hodnoty se kopírují při vytvoření. Dimension Continue dědí celý vzhled základní kóty.
+**Nastavit jako aktuální** učiní vybraný styl výchozím pro budoucí kóty. Rozbalovací nabídka vedle **Kótovací styl** v nastavení panelu **Popisy** nabízí stejnou volbu bez otevření dialogu.
 
-## Uložení nebo zahození
+Kótovací styl se kopíruje při vytvoření. Existující kóty se nemění, když je zdrojový styl upraven, přejmenován nebo smazán. [Dimension Continue](../dim-continue/) místo toho kopíruje většinu vzhledu ze své základní kóty.
 
-**OK** společně použije přejmenování, přidání, odstranění, vlastnosti a volbu aktuálního stylu. **Zavřít**, kliknutí na pozadí nebo `Escape` změny zahodí.
+## Ukládání změn
+
+Zrušit změny nelze: úpravy se ukládají průběžně — když přepnete styl, duplikujete, smažete, nastavíte aktuální styl nebo dialog zavřete. **OK**, tlačítko **✕**, kliknutí na pozadí i `Escape` dialog zavřou a změny ponechají. Dokud je některý název stylu neplatný, nic se neuloží, proto jej před zavřením opravte.
 
 ## Kompatibilita s DXF
 
-KulmanLab importuje a exportuje pojmenované záznamy `DIMSTYLE`, včetně samostatných šipek, vynášecích čar, textu, přesnosti, středových značek, rámečku, odkazu na styl textu a anotativního příznaku. Při importu mají přednost přepsání `DSTYLE` konkrétní entity.
+KulmanLab importuje a exportuje pojmenované záznamy tabulky `DIMSTYLE`, včetně samostatných šipek, velikosti šipky, odsazení a přesahu vynášecí čáry, výšky a mezery textu, uchycení a zarovnání textu, formátu a přesnosti délkových i úhlových jednotek, typu a velikosti středové značky, rámečků, odkazů na styl textu a příznaku anotativnosti. Přepsání `DSTYLE` u jednotlivých objektů mají při importu DXF přednost před pojmenovaným stylem. Písmo, tučné a kurzíva nejsou pole `DIMSTYLE`: vracejí se jen prostřednictvím odkazovaného stylu textu jiného než `Standard`, který jim odpovídá.
 
-Při exportu používá odkazovaný `STYLE` proměnnou výšku (`40 = 0`) a ukládá poslední výšku do skupiny `42`. Pevná výška stylu textu tak nepřepíše vlastní výšku textu kótovacího stylu.
+Při exportu používají odkazované záznamy `STYLE` proměnnou výšku (`40 = 0`) a naposledy použitou výšku uchovávají ve skupině `42`. To brání pevné výšce stylu textu přepsat vlastní výšku textu kótovacího stylu v jiných CAD aplikacích.
 
 ## Související příkazy
 

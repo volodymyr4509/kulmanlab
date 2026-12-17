@@ -29,7 +29,7 @@ order: 17
 - Açı ve Kapsam aynı şeyi söylemenin iki yoludur, bu yüzden birini değiştirmek diğerini yeniden ifade eder. Tam turda son öğe ilkinden bir adım önce durur; turun bir kısmında tam dolgu açısına oturur.
 - Bir sayıyı değiştirmek için seçeneğinin harfine basın. İstem, geçerli değerle önceden doldurulur — değiştirmek için yazın, ardından **Enter** veya **Space** tuşuna basın; değişmeden onaylamak diziyi olduğu gibi bırakır.
 - Sayı yalnızca tam sayı alır; Açı ve Kapsam ondalık ve saat yönü için başta `-` alır. 0 açı veya dolgu reddedilir, 180°'yi aşan açı veya 360°'yi aşan dolgu da — terminal nedenini söyler.
-- Tüm öğelerin sığmayacağı kadar küçük bir Açı, yeri olmayanları düşürür ve terminal yeni sayıyı bildirir.
+- Tüm öğelerin sığamayacağı kadar büyük bir Angle, yer kalmayanları atar ve terminal yeni sayıyı bildirir.
 - Her varlık türünde çalışır: her kopya, tıpkı [Rotate](../rotate/) ve [Move](../move/) komutlarının yapacağı gibi, orijinalin merkez etrafında döndürülmüş veya taşınmış halidir.
 
 ## Klavye başvurusu

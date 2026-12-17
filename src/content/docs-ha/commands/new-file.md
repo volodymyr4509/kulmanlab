@@ -20,13 +20,16 @@ Fayil da aka ƙirƙira kwanan nan yana farawa da:
 
 - **Babu abubuwa** a kan canvas.
 - **Layer ɗaya na tsoho** mai suna `0` da launi fari da nauʼin layi `Continuous`.
+- **Shafin layout ɗaya**, `layout1`, takarda A4 mai viewport ɗaya.
 - **Sunan fayil da aka ƙirƙira**, `kulman.dxf` — ko `kulman (2).dxf`, `kulman (3).dxf`, … idan an riga an yi amfani da wannan suna.
+
+Layer, launi, nauʼin layi, kaurin layi da salo na yanzu suna komawa yadda suke a asali, ko da me zanen da ya gabata ya yi amfani da shi.
 
 Ana ajiye fayil zuwa ajiyar burauza kai tsaye kuma yana bayyana a [File Manager](../file-manager/), kuma ana iya [sake masa suna](../file-manager/#sake-wa-fayil-suna) a kowane lokaci.
 
-## Faɗakarwa — aiki da ba a ajiye ba yana ɓacewa
+## Ana riƙe zanen da ya gabata
 
-Dannawa **New File** yana kawar da dukkan abubuwa a kan canvas na yanzu ba tare da faɗakarwa ba. Idan kana son riƙe zanen na yanzu, [fitar](../export-manager/) da shi tukuna.
+Dannawa **New File** yana share canvas ba tare da tambaya ba, amma babu abin da ya ɓace: an riga an ajiye zanen da ka buɗe a ajiyar burauza kuma za a iya sake buɗe shi daga [File Manager](../file-manager/). Don riƙe kwafi a wajen burauza, [fitar](../export-manager/) da shi.
 
 ## Yaushe za a yi amfani da New File a maimakon Import
 

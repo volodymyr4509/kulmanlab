@@ -67,6 +67,7 @@ Att trycka på valfri tangent vid skalningsfrågan tillämpar justeringen omedel
 |-----|--------|
 | `Enter` / `Space` | Bekräftar valet och går vidare till S1-fasen |
 | `Enter` / `Space` (i S2-steget) | Hoppar över rotation — tillämpar en justering med enbart förflyttning med S1 och D1 |
+| `0`–`9`, `.`, `-`, `,` | Skriv en X,Y-koordinat i något av de fyra punktstegen |
 | `J` | Tillämpar justeringen med skalning |
 | `N` / `Enter` (vid skalningsfrågan) | Tillämpar justeringen utan skalning |
 | `Escape` | Avbryter kommandot |

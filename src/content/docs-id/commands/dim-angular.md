@@ -12,7 +12,7 @@ Perintah `DimensiSudut` menempatkan anotasi **dimensi sudut** busur pada gambar.
 
 ## Cara mengaktifkan
 
-Klik tombol toolbar **Dimension Angular** di panel Anotasi, atau ketik `DimensiSudut` di terminal.
+Klik tombol toolbar **Dimension Angular** di panel Anotasi, atau ketik `DimensiSudut` (atau `dan`) di terminal.
 
 ## Tiga mode input
 
@@ -46,7 +46,7 @@ Garis paralel tidak dapat membentuk dimensi sudut; perintah mengabaikan klik ked
 ## Detail perilaku
 
 - Busur dimensi selalu digambar di sisi vertex tempat Anda menempatkannya — gerakkan kursor melintasi vertex untuk beralih ke sudut suplemen.
-- Sudut yang diukur ditampilkan dalam derajat dan diperbarui secara langsung saat Anda menggerakkan kursor selama penempatan.
+- Sudut yang diukur ditulis dalam format satuan sudut gaya aktif (derajat desimal secara default) dan diperbarui secara langsung saat Anda menggerakkan kursor selama penempatan.
 - Anotasi yang dihasilkan adalah entitas `DimensiSudut` penuh yang disimpan pada layer saat ini. Properti tampilannya (ukuran panah, tinggi teks, panjang garis ekstensi) dapat disesuaikan di panel Properti.
 - Dimensi sudut diekspor ke JSON maupun DXF, dan di DXF ditulis sebagai entitas `DIMENSION` standar.
 

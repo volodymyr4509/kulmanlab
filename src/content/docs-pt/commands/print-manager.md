@@ -8,11 +8,11 @@ order: 4
 
 # Print Manager
 
-O comando `GerenciadorImpressão` abre o **Print Manager** — uma janela de exportação dedicada com canvas de prévia ao vivo, seletor de formato (PNG / JPEG / WebP / PDF), um seletor de Style (Default / Monochrome / Blueprint) e recorte de área opcional. Nada é enviado a uma impressora física; a saída é baixada como um arquivo.
+O comando `GerenciadorImpressão` abre o **Print Manager** — uma janela de exportação dedicada com canvas de prévia ao vivo, seletor de formato (PNG / JPEG / WebP / PDF), um seletor de Style (Default / Monochrome / Blueprint) e recorte de área opcional. Nada é enviado a uma impressora física; a saída é baixada como um arquivo. Objetos ocultos com [Isolate](../isolate/) ou [Hide](../hide/) não são impressos, e a área de ajustar tudo da janela deixa-os de fora, portanto uma parte isolada preenche a página.
 
 ## Abrindo o Print Manager
 
-Clique no botão **Print** na barra de ferramentas ou digite `GerenciadorImpressão` no terminal. O Print Manager abre imediatamente mostrando uma prévia do viewport atual.
+Clique no botão **Gerenciador de impressão** na barra de ferramentas, digite `GerenciadorImpressão` no terminal ou pressione `Ctrl`+`P` (`Cmd`+`P` no macOS). O Print Manager abre imediatamente com uma prévia da área de exportação.
 
 A prévia é renderizada exatamente pelo mesmo caminho de código, na mesma resolução de pixels exata, do arquivo que você acabará exportando — alterar Quality, Style ou a área de exportação renderiza a prévia novamente de imediato, então o que você vê é o que é baixado, não uma aproximação disso.
 
@@ -20,7 +20,7 @@ A prévia é renderizada exatamente pelo mesmo caminho de código, na mesma reso
 
 A janela tem dois painéis:
 - **Barra lateral esquerda** — todos os controles de exportação.
-- **Painel direito** — canvas de prévia ao vivo que atualiza ao mudar as configurações.
+- **Painel direito** — canvas de prévia ao vivo que atualiza ao mudar as configurações. Role sobre ele para ampliar e arraste para mover; isso muda apenas a prévia, não a exportação.
 
 ### Controles da barra lateral
 
@@ -31,6 +31,7 @@ A janela tem dois painéis:
 | Menu suspenso **Style** | Default, Monochrome ou Blueprint — veja *Estilos de impressão* abaixo. Monochrome por padrão para uma saída de impressão limpa |
 | **Formato** (menu suspenso) | PNG, JPEG, WebP ou PDF |
 | **Exportar** (botão) | Gera e baixa o arquivo |
+| Botão **Cancelar** | Fecha o Print Manager |
 
 ## Estilos de impressão
 
@@ -57,7 +58,7 @@ O menu suspenso **Quality** define o DPI no qual a exportação é renderizada:
 
 Em papel grande, o DPI é reduzido só o suficiente para a folha caber numa única tela do navegador, então a plotagem nunca sai em branco: A1 em Max é plotado a 568 DPI e A0 a 401. O DPI mostrado ao lado do menu Quality é o realmente usado, e as espessuras de linha e o tamanho da página do PDF são calculados a partir dele.
 
-Uma Qualidade mais alta produz uma imagem maior e mais nítida no mesmo tamanho físico — as espessuras de linha aumentam junto com a resolução, então uma linha mantém a mesma espessura *física* no papel em qualquer configuração de Qualidade, em vez de parecer mais fina conforme o DPI aumenta. A única exceção é uma linha fina (espessura `0`), convencionalmente definida como "a linha mais fina que o dispositivo de saída pode desenhar" — permanece com largura fixa de 1 pixel em qualquer nível de Qualidade, exatamente como se comporta no canvas ao vivo.
+Uma Qualidade mais alta produz uma imagem maior e mais nítida no mesmo tamanho físico — as espessuras de linha aumentam junto com a resolução, então uma linha mantém a mesma espessura *física* no papel em qualquer configuração de Qualidade, em vez de parecer mais fina conforme o DPI aumenta. Linhas finíssimas (espessura `0`) e linhas com a espessura Default escalam da mesma forma. Com **Mostrar espessuras de linha** desligado na barra de controle, as linhas são desenhadas com uma largura fixa e fina em pixels que não escala com a Qualidade.
 
 Alterar a Qualidade renderiza novamente a visualização imediatamente, para que você veja a nitidez real (e o compromisso de tamanho de arquivo) antes de exportar.
 
@@ -73,7 +74,7 @@ Pressione `Escape` durante a seleção de área para cancelar e restaurar a áre
 
 O canvas de prévia redimensiona dinamicamente para corresponder à **proporção exata** da área selecionada, de modo que a prévia é precisa ao pixel.
 
-A área escolhida é lembrada separadamente para o espaço Modelo e para cada layout até você recarregar a página.
+A área escolhida é lembrada separadamente para o espaço Modelo e para cada layout até você abrir outro desenho ou recarregar a página.
 
 ## Formatos de exportação
 
@@ -88,10 +89,10 @@ O arquivo exportado se chama `kulman-<número>.<ext>` — o número é o momento
 
 ## Resolução e fundo de exportação
 
-- **Exportação de espaço de modelo / viewport**: limitada a 2000 × 2000 pixels na qualidade Normal padrão (150 DPI), escalada proporcionalmente à área selecionada; o limite também escala com a Quality — Draft tem um limite menor, Presentation e Max um limite maior (até 8000 × 8000 em Max/600 DPI).
-- **Exportação de layout (espaço de papel)**: dimensionada diretamente a partir das dimensões de papel do layout no DPI selecionado — ex. uma folha A4 (210 × 297 mm) na qualidade Normal exporta a aproximadamente 1240 × 1754 px — portanto não está sujeita ao limite de 2000 px do viewport.
+- **Exportação do espaço Modelo**: o lado mais longo da área selecionada tem 2000 pixels na qualidade Normal padrão (150 DPI), e o outro lado segue as proporções. Isso escala com a Quality — 960 em Draft, 4000 em Presentation, 8000 em Max.
+- **Exportação de layout (espaço de papel)**: dimensionada diretamente a partir das dimensões de papel do layout no DPI selecionado — ex. uma folha A4 (210 × 297 mm) na qualidade Normal exporta a aproximadamente 1240 × 1754 px — portanto o tamanho em pixels do espaço Modelo não se aplica.
 - O fundo segue o **Style** de impressão selecionado — branco para Default e Monochrome, azul da Prússia profundo para Blueprint (veja *Estilos de impressão* acima).
-- Camadas marcadas como **não plotáveis** são excluídas da exportação.
+- Camadas marcadas como **não plotáveis** são excluídas da exportação, exceto para objetos do modelo vistos através da janela de um layout.
 
 ## Referência de teclado
 

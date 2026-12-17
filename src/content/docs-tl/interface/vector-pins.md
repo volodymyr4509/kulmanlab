@@ -1,25 +1,25 @@
 ---
-title: "Vector Pins — Mag-snap sa Reference Line ng Naka-pin na Punto"
-description: "Hinahayaan ka ng Vector Pins na mag-pin ng snap point sa pamamagitan ng pag-hover dito nang kalahating segundo, pagkatapos ay subaybayan ang cursor sa mga dashed na pahalang at patayong reference line na dumadaan sa naka-pin na punto — ihanay ang bagong geometry sa mga umiiral na punto nang walang construction line."
+title: "Pagsubaybay sa pag-snap sa object — Mag-snap sa Reference Line ng Naka-pin na Punto"
+description: "Hinahayaan ka ng pagsubaybay sa pag-snap sa object na mag-pin ng snap point sa pag-hover nang kalahating segundo, pagkatapos ay subaybayan ang cursor sa mga dashed na pahalang at patayong reference line na dumadaan sa naka-pin na punto — ihanay ang bagong geometry sa mga umiiral na punto nang walang construction line."
 keywords: [vector pins, object snap tracking, mga reference line, pagsubaybay ng paghahanay, snap tracking CAD, mga construction line, kulmanlab]
 group: interface
 order: 2
 ---
 
-# Vector Pins
+# Pagsubaybay sa pag-snap sa object
 
-Ang **Vector Pins** ay isang tulong sa pagguhit na nagpapahintulot na ihanay ang bagong geometry sa mga umiiral na punto nang hindi gumuguhit ng construction line. Mag-hover sa isang snap point nang kalahating segundo para *i-pin* ito — ang pin ay magpo-project ng mga hindi nakikitang pahalang at patayong reference line, at ang cursor ay sasapit sa mga ito tuwing lalapit. Ito ang katumbas sa KulmanLab CAD ng object snap tracking sa mga desktop na CAD application.
+Ang **pagsubaybay sa pag-snap sa object** ay tulong sa pagguhit para maihanay ang bagong geometry sa mga umiiral na punto nang hindi gumuguhit ng construction line. Mag-hover sa snap point nang kalahating segundo para *i-pin* ito — magpo-project ang pin ng mga di-nakikitang pahalang at patayong reference line, at sasapit dito ang cursor tuwing lalapit.
 
-Ang tampok ay kinokontrol ng **Pins** toggle sa control bar (katabi ng Grid, Snap, at ANGL). Ito ay **naka-on bilang default**, at ang setting ay nananatili sa pagitan ng mga session. Nakalista rin ito sa ilalim ng **Pagsubaybay** sa window ng [Mga setting ng pagguhit](../../commands/object-snap-settings/).
+Kinokontrol ang feature ng button na **Pagsubaybay sa pag-snap sa object** (`OTRACK`) sa control bar. **Naka-on ito bilang default**, at nananatili ang setting sa mga session. Nakalista rin ito sa ilalim ng **Tracking** sa window ng [Drafting Settings](../../commands/object-snap-settings/).
 
 ## Pag-pin ng punto
 
 1. Magsimula ng command na humihingi ng punto — [Line](../../commands/line/), [Circle](../../commands/circle/), [Move](../../commands/move/), at iba pa.
 2. Ilipat ang cursor sa isang snap point ng umiiral na geometry — isang marker ng endpoint, midpoint, o center.
-3. **Panatilihing nakatigil ang cursor nang 500 ms.** Ang marker ay magiging berdeng **plus** — naka-pin na ang punto.
+3. **Huwag igalaw ang cursor nang 500 ms.** May lumalabas na berdeng **plus** sa marker — naka-pin na ang punto.
 4. Ulitin para mag-pin ng kasindami ng kailangan mo. Bawat pin ay patuloy na nagpo-project ng mga reference line nito.
 
-Gumagana rin ang pag-pin sa labas ng command: ang pag-hover sa isang **grip** ng napiling entity ay nagpi-pin dito sa parehong paraan.
+Gumagana rin ang pag-pin sa labas ng command: ang pag-hover sa **grip** ng napiling entity ay nagpi-pin dito sa parehong paraan. Habang may command, kailangang naka-on ang **Pag-snap sa object**, dahil iyon ang naglalagay ng cursor sa mga snap point.
 
 ## Pagsubaybay sa mga reference line
 
@@ -42,16 +42,16 @@ Ang mga na-snap na coordinate ay kinukuha nang direkta mula sa pin, kaya eksakto
 
 ## Priyoridad ng snap
 
-Ang mga karaniwang geometry snap — endpoint, midpoint, center, intersection at ang iba pang object snap — ay **may priyoridad** kaysa sa mga reference line ng pin. Kung ang cursor ay mas malapit sa isang point snap kaysa sa reference line, mananalo ang point snap. Pinupunan ng pin tracking ang mga puwang sa pagitan ng geometry; hindi nito kailanman hinahadlangan ang pag-snap sa mismong geometry.
+**Nauuna** ang mga snap ng heometriya — endpoint, midpoint, center, interseksyon, tangent at perpendicular — kaysa sa mga reference line ng pin. Kung mas malapit ang cursor sa point snap kaysa sa reference line, ang point snap ang panalo. Pinupunan ng pin tracking ang mga puwang sa pagitan ng heometriya, hindi nito kailanman hinaharangan ang pag-snap sa mismong heometriya.
 
 ## Pagsasama sa angle lock
 
-Ang vector pins ay gumagana kasabay ng angle tracking (ang **ANGL** toggle sa control bar). Kapag ni-lock ng isang command ang cursor sa isang angle-tracking ray:
+Gumagana ang pagsubaybay sa pag-snap sa object kasabay ng angle tracking (toggle na **ANGL** sa control bar). Kapag ikinandado ng command ang cursor sa isang angle-tracking ray:
 
 - Ang cursor ay nananatiling nakatali sa naka-lock na direksyon.
 - Ang pag-snap ng pin ay lumilipat sa pagtutok sa **mga intersection ng naka-lock na ray sa mga reference line ng pin** (sa unahan lamang ng pinagmulan ng ray).
 
-Sinasagot nito ang mga tanong tulad ng *"saan tumatawid ang 45° na direksyon mula sa aking huling punto sa taas ng center ng bilog na iyon?"* — i-lock ang anggulo, at ang cursor ay pupuwesto sa punto ng pagtawid. Gumagana ang ray snapping sa bawat command na may angle locking: Line, Polyline, Arc, Circle, Move, Copy, Area, Leader, at ViewportCopy.
+Sinasagot nito ang mga tanong gaya ng *"saan tumatawid ang direksyong 45° mula sa huli kong punto sa taas ng center ng bilog na iyon?"* — ikandado ang anggulo, at sasapit ang cursor sa tagpuan. Gumagana ang pag-snap sa ray sa mga command na may angle locking, gaya ng Line, Polyline, Arc, Circle, Move, Copy, Area, Leader at ViewportCopy.
 
 ## Siklo ng buhay ng pin
 
@@ -60,8 +60,9 @@ Ang mga pin ay para sa kasalukuyang operasyon, hindi bilang permanenteng marker.
 | Kaganapan | Dahilan |
 |-----------|---------|
 | Isang **bagong command** ang tumakbo | Bawat operasyon ay nagsisimula sa malinis na hanay ng mga reference |
+| **Natapos** ang tumatakbong command | Hindi na kailangan ang mga reference nito |
 | Pinindot ang **Escape** | Karaniwang kanselahin-lahat na gawi |
-| Ang **Pins** toggle ay pinatay | Ang pagpatay sa tampok ay nag-aalis ng estado nito |
+| In-off ang **Pagsubaybay sa pag-snap sa object** | Inaalis ng pag-off sa feature ang state nito |
 | Paglipat sa pagitan ng **model at paper space** | Ang mga coordinate ng pin ay para sa isang space lamang |
 
 Sa loob ng iisang command maaari kang mag-pin, gumuhit, mag-pin ulit, at magpatuloy — nananatili ang mga pin sa bawat pag-click ng multi-point na command tulad ng Polyline.
@@ -78,8 +79,8 @@ Pagguhit ng linyang nagsisimula nang direkta sa ilalim ng center ng isang bilog:
 
 ## Mga Tala
 
-- Ang 500 ms na hover ay gumagana sa anumang snap marker na maaabot ng cursor — kabilang ang mga snap point na lumilitaw sa gitna ng command.
-- Ang pag-hover sa puntong naka-pin na ay walang epekto; walang pag-unpin sa pamamagitan ng hover. Burahin ang mga pin gamit ang **Escape** o sa pagpatay ng **Pins**.
+- Gumagana ang 500 ms na hover sa mga snap point ng heometriya, gaya ng endpoint, midpoint at center — kasama ang iginuhit sa gitna ng command. Hindi nito pinipin ang interseksyon, tangent, perpendicular, nearest o grid snap.
+- Walang nangyayari sa pag-hover sa puntong naka-pin na; walang pag-unpin sa hover. Linisin ang mga pin gamit ang **Escape** o pag-off ng **Pagsubaybay sa pag-snap sa object**.
 - Ang snap distance para sa mga reference line ay parehong 12 screen pixel na ginagamit ng karaniwang point snapping, kaya pare-pareho ang pakiramdam sa anumang zoom level.
-- Ang mga naka-pin na punto ay iginuguhit bilang mga berdeng plus kapalit ng kanilang karaniwang snap marker, kaya nananatiling nakikita ang pin sa halip na matakpan ng solid na parisukat.
+- Minamarkahan ng berdeng plus ang mga naka-pin na punto. Habang nakapatong ang cursor sa isa, lumalabas ang snap square sa paligid ng plus.
 - Kapag naka-on ang **Extension** snap, ang tuwid na linyang nagtatapos sa isang naka-pin na punto ay nagpapatuloy lampas dito bilang may-tuldok na karugtong na masusundan ng cursor.

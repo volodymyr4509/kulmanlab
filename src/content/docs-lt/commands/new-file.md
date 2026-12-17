@@ -20,13 +20,16 @@ Ką tik sukurtas failas prasideda su:
 
 - **Jokių objektų** drobėje.
 - **Vienu numatytuoju sluoksniu** pavadinimu `0` su balta spalva ir linijos tipu `Continuous`.
+- **Vienas maketo skirtukas** `layout1` — A4 lapas su vienu rodinio langu.
 - **Sugeneruotu failo pavadinimu**, `kulman.dxf` — arba `kulman (2).dxf`, `kulman (3).dxf`, …, jei tas pavadinimas jau užimtas.
+
+Dabartinis sluoksnis, spalva, linijos tipas, linijos storis ir stiliai grįžta į numatytuosius, kad ir ką naudojo paskutinis brėžinys.
 
 Failas automatiškai išsaugomas naršyklės saugykloje, pasirodo [File Manager](../file-manager/) ir bet kada gali būti [pervadintas](../file-manager/#failo-pervadinimas).
 
-## Įspėjimas — neišsaugotas darbas atmetamas
+## Ankstesnis brėžinys išsaugomas
 
-Spustelėjus **New File**, visi dabartinės drobės objektai atmetami be įspėjimo. Jei norite išsaugoti dabartinį brėžinį, pirmiausia jį [eksportuokite](../export-manager/).
+Spustelėjus **New File**, drobė išvaloma neklausiant, bet niekas neprarandama: atvertas brėžinys jau išsaugotas naršyklės saugykloje, ir jį galima vėl atverti iš [File Manager](../file-manager/). Kad turėtumėte kopiją už naršyklės ribų, jį [eksportuokite](../export-manager/).
 
 ## Kada naudoti New File, o kada Import
 

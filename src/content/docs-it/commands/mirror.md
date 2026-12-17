@@ -89,6 +89,7 @@ Tutti i tipi di entità sono supportati. La geometria viene riflessa rispetto al
 | Polilinea / Rettangolo | Ogni vertice riflesso |
 | Testo | Punto di ancoraggio riflesso; la stringa di testo **non** viene invertita |
 | Spline | Tutti i vertici di controllo / punti di adattamento riflessi |
+| Riferimento a blocco | Riflesso nel suo insieme, quindi il testo disegnato dal blocco si legge al contrario; il testo degli attributi resta leggibile |
 
 ## Mirror vs Copia
 

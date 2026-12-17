@@ -23,12 +23,12 @@ Kowace kunnawa yana juya aiki ɗaya da aka rikoda. Kunna shi sau da yawa don mat
 | Bayani | Ƙima |
 |--------|-------|
 | Matakai ga kowace fayil | Har zuwa **20** |
-| Ajiya | Burauza (IndexedDB / localStorage), ga kowane sunan fayil |
+| Ajiya | Burauza (IndexedDB), ga kowane sunan fayil |
 | Yana wanzuwa bayan rananan-shafi | Eh — ana mayar da tarihi idan ka sake buɗe fayil |
 | Sabon aiki bayan undo | Yana wanke dukkan shigarwar redo da ke gaba na matsayin yanzu |
 | Shigarwa mafi tsufa idan ya cika | An cire shi don yin sarari ga sabon canjin |
 
-Ana rikoda kowace canjin abu: zana sabbin abubuwa, share abubuwa, gyaran ƙarshe da grip, amfani da Move, Rotate, Scale, Mirror, Trim, Extend, da Offset — duk suna ƙirƙirar shigarwar tarihi.
+Ana rikoda kowace canjin abu: zana sabbin abubuwa, share abubuwa, gyaran ƙarshe da grip, amfani da Move, Rotate, Scale, Mirror, Trim, Extend, da Offset — duk suna ƙirƙirar shigarwar tarihi. Ana kuma rikodin canje-canje ga layouts da viewports ɗinsu; ba a rikodin canje-canje ga layers, nauʼukan layi da salo.
 
 ## Undo da Redo
 

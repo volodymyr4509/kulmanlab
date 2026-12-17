@@ -8,7 +8,7 @@ order: 4
 
 # Dimension Linear
 
-`dimlinear`-kommandot placerar ett horisontellt eller vertikalt mått mellan två hjälplinjeursprung. Måttlinjen går alltid antingen helt horisontellt eller helt vertikalt — den kan inte placeras i en godtycklig vinkel. Använd [Dimension Aligned](../dim-aligned/) när du behöver ett mått parallellt med en diagonal linje.
+`DimensionLinear`-kommandot (alias `dli`) placerar ett horisontellt eller vertikalt mått mellan två hjälplinjeursprung. Måttlinjen går alltid antingen helt horisontellt eller helt vertikalt — den kan inte placeras i en godtycklig vinkel. Använd [Dimension Aligned](../dim-aligned/) när du behöver ett mått parallellt med en diagonal linje.
 
 ## Anatomi av ett linjärt mått
 
@@ -25,7 +25,7 @@ order: 4
 
 ## Placera ett linjärt mått
 
-1. Skriv `dimlinear` i terminalen eller klicka på **Dimension Linear**-knappen i verktygsfältet.
+1. Skriv `DimensionLinear` (eller `dli`) i terminalen eller klicka på **Dimension Linear**-knappen i verktygsfältet.
 2. **Klicka på det första hjälplinjeursprunget** (p1), eller skriv `X,Y` och tryck **Enter** för en exakt koordinat.
 3. **Klicka på det andra hjälplinjeursprunget** (p2). Koordinatinmatning fungerar även här.
 4. **Flytta markören** för att positionera måttlinjen. Orienteringen avgörs automatiskt utifrån markörens position.

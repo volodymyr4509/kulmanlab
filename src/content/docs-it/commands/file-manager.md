@@ -33,7 +33,7 @@ La scheda del file attualmente aperto nell'editor è contrassegnata da un anello
 
 ## Eliminare un file
 
-Cliccare l'icona del cestino non elimina immediatamente — arma un overlay di conferma su quella scheda ("Eliminare questo file?" con i pulsanti **Elimina** / **Annulla**), poiché l'eliminazione è permanente e non può essere annullata. Cliccare **Annulla**, cliccare l'icona del cestino di un'altra scheda, o cliccare altrove sulla scheda fanno tutti cadere la conferma in sospeso senza eliminare nulla.
+Cliccare l'icona del cestino non elimina immediatamente — arma un overlay di conferma su quella scheda ("Eliminare questo file?" con i pulsanti **Elimina** / **Annulla**), poiché l'eliminazione è permanente e non può essere annullata. Cliccare **Annulla** chiude la conferma senza eliminare nulla, e cliccare l'icona del cestino di un'altra scheda la sposta su quella scheda. Mentre è visibile una conferma, cliccare una miniatura non apre nulla.
 
 ## Rinominare un file
 
@@ -58,7 +58,7 @@ KulmanLab salva i disegni in **IndexedDB**, un database integrato nel tuo browse
 
 ## Caricamento automatico dei file all'avvio
 
-Quando apri KulmanLab CAD, l'app carica automaticamente il **file modificato più di recente** dall'archivio. Non devi aprirlo manualmente dal File Manager ogni volta.
+Quando apri KulmanLab CAD, l'app carica automaticamente il **file modificato più di recente** dall'archivio. Non devi aprirlo manualmente dal File Manager ogni volta. Se è salvato più di un disegno, accanto si apre anche il pannello File Manager.
 
 ## Gestione dell'archivio
 

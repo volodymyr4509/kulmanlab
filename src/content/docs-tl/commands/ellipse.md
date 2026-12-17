@@ -8,14 +8,14 @@ order: 6
 
 # Ellipse
 
-Ginuguhit ng `Elipse` command ang ellipse gamit ang tatlong click: center point, endpoint ng una (major) na semi-axis sa anumang angle, at haba ng ikalawang (minor) na semi-axis. Palaging perpendicular sa isa't isa ang dalawang axis — awtomatikong kinukuha ang direksyon ng ikalawang axis mula sa una.
+Gumuguhit ang `Elipse` command ng ellipse gamit ang tatlong click: center point, endpoint ng unang semi-axis sa anumang anggulo, at haba ng ikalawang semi-axis. Alinman sa dalawa ay puwedeng mas mahaba. Palaging perpendicular ang dalawang axis — awtomatikong hinahango ang direksyon ng ikalawa mula sa una.
 
 ## Pagguhit ng Ellipse
 
 1. I-type ang `Elipse` sa terminal o i-click ang **Ellipse** button sa toolbar.
 2. **I-click ang center point**, o i-type ang `X,Y` at pindutin ang **Enter** para sa eksaktong coordinate.
 3. **I-click ang endpoint ng unang axis** — itinatakda ang direksyon at haba ng unang semi-axis. Gumagana rin dito ang coordinate entry.
-4. **Itakda ang haba ng ikalawang axis** — ilipat ang cursor nang perpendicular sa unang axis, pagkatapos ay i-click o i-type ang haba.
+4. **Itakda ang haba ng ikalawang axis** — mag-click (ang haba ay ang layo ng cursor mula sa center) o mag-type ng haba.
 
 ```
                ● ← first axis endpoint (step 3)
@@ -39,7 +39,7 @@ Mailalagay ang ellipse pagkatapos ng hakbang 4 at magsasara ang command.
 |-----|--------|
 | `0`–`9`, `.` | Idagdag ang digit sa axis length (ikalawang axis phase) |
 | `Backspace` | Burahin ang huling na-type na character |
-| `Enter` | Ilagay ang axis endpoint sa na-type na haba |
+| `Enter` / `Space` | Ilagay ang endpoint ng axis sa na-type na haba |
 
 ## Coordinate Entry (Center at Endpoint ng Unang Axis)
 
@@ -55,20 +55,20 @@ Mailalagay ang ellipse pagkatapos ng hakbang 4 at magsasara ang command.
 | `0`–`9`, `.`, `-` | Simulan ang X coordinate entry (center/unang axis na phase), o axis length kapag naka-angle-lock |
 | `,` | I-lock ang X at lumipat sa Y entry |
 | `Backspace` | Burahin ang huling na-type na character |
-| `Enter` | Kumpirmahin ang na-type na coordinate o haba |
+| `Enter` / `Space` | Kumpirmahin ang na-type na coordinate o haba |
 | `Escape` | Kanselahin at i-reset |
 
 ## Grip Editing — Independiyenteng Pag-resize ng Axis
 
-Ipinapakita ng napiling ellipse ang limang grip:
+Ang napiling buong ellipse ay may limang grip:
 
 | Grip | Bilang | Ano ang ginagawa nito |
 |------|-------|--------------|
 | **Center** | 1 | Inililipat ang buong ellipse; hindi nagbabago ang dalawang axis |
-| **Endpoint ng major axis** | 2 (magkasalungat na dulo ng mas mahabang axis) | I-drag para i-resize ang haba ng major semi-axis; nananatiling constant ang absolute size ng minor axis |
-| **Endpoint ng minor axis** | 2 (magkasalungat na dulo ng mas maiksing axis) | I-drag para i-resize ang haba ng minor semi-axis; hindi nagbabago ang major axis |
+| **Mga endpoint ng unang axis** | 2 (magkabilang dulo ng unang axis) | I-drag para baguhin ang unang semi-axis; nananatili ang haba ng ikalawa |
+| **Mga endpoint ng ikalawang axis** | 2 (magkabilang dulo ng ikalawang axis) | I-drag para baguhin ang ikalawang semi-axis; hindi nagbabago ang una |
 
-Independiyente ang major at minor axis grip — puwede mong baguhin ang hugis ng ellipse nang hindi na kailangang ulitin ang command.
+Malaya sa isa't isa ang dalawang axis — mahuhubog mo ang ellipse nang hindi pinatatakbo muli ang command. Ang elliptical arc (mula sa [Trim](../trim/) o na-import na DXF) ay may grip din sa bawat isa sa dalawang dulo, na gumagalaw sa dulong iyon sa kahabaan ng ellipse.
 
 ## Pagpili ng mga Ellipse
 
@@ -88,6 +88,8 @@ Independiyente ang major at minor axis grip — puwede mong baguhin ang hugis ng
 | [Mirror](../mirror/) | Sinasalamin ang center at muling kinakalkula ang direksyon ng major axis sa kabilang panig ng mirror axis |
 | [Scale](../scale/) | Sinu-scale ang posisyon ng center at pinarami ang dalawang haba ng semi-axis sa factor |
 | [Offset](../offset/) | Gumagawa ng concentric na ellipse na naka-offset paloob o palabas sa fixed na distansya |
+| [Trim](../trim/) | Pinuputol ang bahagi ng ellipse sa pagitan ng mga interseksyon, na nag-iiwan ng elliptical arc |
+| [Extend](../extend/) | Pinahahaba ang dulo ng elliptical arc hanggang sa hangganan |
 | [Delete](../delete/) | Tinatanggal ang ellipse |
 
 ## Properties
@@ -100,15 +102,15 @@ Independiyente ang major at minor axis grip — puwede mong baguhin ang hugis ng
 | Layer | `0` | Layer assignment |
 | Linetype | ByLayer | Named linetype pattern |
 | Linetype Scale | 1 | Scale factor ng linetype pattern |
-| Thickness | 0 | Extrusion thickness |
+| Lineweight | ByLayer | Kapal ng stroke sa screen at sa print |
 
 **Geometry**
 
 | Property | Kahulugan |
 |----------|---------|
 | Center X / Center Y | Center ng ellipse |
-| Major Axis X / Major Axis Y | Vector mula sa center papunta sa endpoint ng major axis (encode ang direksyon at haba) |
-| Axis Ratio | Ratio ng minor semi-axis sa major semi-axis (0 < ratio ≤ 1) |
+| Major Axis X / Major Axis Y | Vector mula center hanggang endpoint ng unang axis (naglalaman ng direksyon at haba) |
+| Axis Ratio | Ikalawang semi-axis na hinati sa una; higit sa 1 kapag mas mahaba ang ikalawa |
 | Start Angle / End Angle | Parametric na angle sa degrees; parehong 0°/360° para sa kumpletong ellipse |
 
 ## Ellipse kumpara sa Circle — kailan gagamit ng alin
@@ -123,4 +125,4 @@ Independiyente ang major at minor axis grip — puwede mong baguhin ang hugis ng
 
 ## DXF — ELLIPSE Entity
 
-Nase-save ang mga ellipse bilang `ELLIPSE` entities sa DXF file. Iniimbak ng format ang center point, buong major axis vector (direksyon + haba), at ang axis ratio. Ang rotation, hugis, at lahat ng style properties ay nagra-round-trip nang walang nawawala. Ang circle ay **hindi** nakaimbak bilang degenerate na ellipse — nananatiling distinct ang dalawang entity type sa DXF model.
+Sine-save ang mga ellipse bilang `ELLIPSE` entity sa DXF file. Iniimbak ng format ang center point, ang buong major axis vector (direksyon + haba) at ang axis ratio. Kung mas mahaba ang ikalawang axis, isinusulat ito bilang major axis, gaya ng hinihingi ng DXF. Naibabalik nang walang nawawala ang rotation, hugis at lahat ng style property. Ang bilog ay **hindi** iniimbak bilang ellipse — nananatiling magkaiba ang dalawang uri ng entity sa DXF.

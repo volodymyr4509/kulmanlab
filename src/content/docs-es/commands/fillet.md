@@ -15,7 +15,7 @@ Fillet funciona con entidades **Line, Arc, Circle y Polyline** — incluyendo lo
 ## Usar fillet
 
 1. Escribe `Redondeo` en el terminal o haz clic en el botón **Fillet** de la barra de herramientas.
-2. **Escribe el radio del filete** y presiona **Enter**.
+2. **Escribe el radio del filete** y presiona **Enter**. La próxima vez el último radio viene rellenado — pulsa **Enter** para aceptarlo o escribe otro.
 3. **Haz clic en la primera línea, arco, círculo o segmento de polilínea** — la parte donde haces clic determina qué lado de cualquier intersección se mantiene.
 4. **Pasa el cursor sobre la segunda entidad** — una vista previa de arco discontinuo muestra el filete resultante. Mueve el cursor hacia el lado que quieres mantener.
 5. **Haz clic** para aplicar.
@@ -53,7 +53,7 @@ El arco insertado o extendido hereda el grosor de línea, color, capa y tipo de 
 
 ## Esquinas sin un ángulo real que redondear
 
-Si los dos segmentos elegidos ya se encuentran tangencialmente en un vértice compartido — una esquina de polilínea recta, o una línea que se prolonga suavemente en un segmento de arco de continuación tangencial — no hay una esquina real que un círculo pueda redondear. Fillet detecta esto y se niega con `cannot fillet: no tangent circle fits there` en lugar de trazar un bucle no deseado.
+Si los dos segmentos elegidos ya se encuentran tangencialmente en un vértice compartido — una esquina de polilínea recta, o una línea que se prolonga suavemente en un segmento de arco de continuación tangencial — no hay una esquina real que un círculo pueda redondear. Fillet detecta esto y se niega con `No se puede empalmar, no cabe un círculo tangente` en lugar de trazar un bucle no deseado.
 
 ## Referencia de teclado
 

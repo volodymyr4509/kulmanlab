@@ -18,18 +18,18 @@ Dos formas de ejecutarlo, el mismo patrón que [Delete](../delete/):
 
 **Selecciona primero, luego explota** — el camino más rápido:
 
-1. Selecciona una o más polilíneas en el lienzo.
+1. Selecciona una o más polilíneas o referencias a bloque en el lienzo.
 2. Escribe `Descomponer` en el terminal o elige **Explode** en el desplegable del panel Edit.
 
-Las polilíneas seleccionadas se explotan al instante — sin paso de confirmación separado, ya que algo ya está seleccionado.
+Las polilíneas y referencias a bloque seleccionadas se explotan al instante — sin paso de confirmación separado, ya que algo ya está seleccionado.
 
 **Activa, luego selecciona**:
 
 1. Escribe `Descomponer` o elige **Explode** en el desplegable sin nada seleccionado.
 2. **Selecciona polilíneas o referencias a bloque**: haz clic para alternar o arrastra para seleccionar por área.
-3. Presiona **Enter** o **Espacio** para confirmar y explotar las polilíneas seleccionadas.
+3. Presiona **Enter** o **Espacio** para confirmar y explotar la selección.
 
-Durante la selección solo se recogen polilíneas y referencias a bloque: hacer clic en una Line, un Circle o cualquier otra entidad no hace nada, y un arrastre de área ignora todo lo demás que quede dentro o lo cruce.
+Durante la selección solo se recogen polilíneas y referencias a bloque: hacer clic en una Line, un Circle o cualquier otra entidad solo informa `No se puede descomponer este objeto`, y un arrastre de área ignora todo lo demás que quede dentro o lo cruce.
 
 ## Qué resulta de ello
 
@@ -48,7 +48,7 @@ El explode se puede deshacer como un único paso con [Undo](../undo/), igual que
 
 | Método | Comportamiento |
 |--------|-----------------|
-| **Clic** | Añade o quita de la selección la polilínea o referencia a bloque bajo el cursor; hacer clic en otra entidad no hace nada |
+| **Clic** | Añade o quita de la selección la polilínea o referencia a bloque bajo el cursor; hacer clic en otra entidad no selecciona nada |
 | **Arrastrar a la derecha** (estricto) | Selecciona solo polilíneas y referencias a bloque totalmente dentro del recuadro |
 | **Arrastrar a la izquierda** (cruce) | Selecciona polilíneas y referencias a bloque que cortan el borde del recuadro |
 | **Enter** / **Space** | Confirma y descompone la selección |

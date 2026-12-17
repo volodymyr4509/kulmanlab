@@ -15,7 +15,7 @@ Gumagana ang Fillet sa **Line, Arc, Circle at Polyline** entities — kasama na 
 ## Paggamit ng Fillet
 
 1. I-type ang `Bilugin` sa terminal o i-click ang **Fillet** button sa toolbar.
-2. **I-type ang fillet radius** at pindutin ang **Enter**.
+2. **I-type ang radius ng fillet** at pindutin ang **Enter**. Nakalagay na ang huling radius sa susunod — pindutin ang **Enter** para gamitin ito, o mag-type ng bago.
 3. **I-click ang unang linya, arc, circle, o polyline segment** — ang bahaging kinlik-an mo ang nagtatakda kung aling side ng intersection ang mapapanatili.
 4. **I-hover sa ikalawang entity** — may dashed arc preview na nagpapakita ng resultang fillet. Igalaw ang cursor papunta sa side na gusto mong panatilihin.
 5. **I-click** para i-apply.
@@ -53,7 +53,7 @@ Minamana ng isinisingit o pinahabang arc ang kasalukuyang lineweight, color, lay
 
 ## Mga Sulok na Walang Totoong Angle na Puwedeng I-round
 
-Kung ang dalawang napiling segment ay nagtatagpo na nang tangent sa isang shared vertex — isang straight na polyline corner, o isang linya na maayos na dumadaloy papunta sa isang tangent-continuation arc segment — walang totoong sulok na puwedeng i-round ng anumang circle. Nadidetect ito ng Fillet at tumatanggi gamit ang mensaheng `Hindi mabilog, walang tangent na bilog na umaangkop dito` sa halip na gumuhit ng hindi ninanais na loop.
+Kung tangential nang nagtatagpo ang dalawang napiling segment sa isang shared vertex — tuwid na sulok ng polyline, o linyang maayos na dumadaloy sa tangent na arc segment — walang tunay na sulok na mabibilog ng anumang bilog. Natutukoy ito ng Fillet at tumatanggi gamit ang `Hindi mabilog, walang tangent na bilog na umaangkop dito` sa halip na gumuhit ng ligaw na loop.
 
 ## Keyboard Reference
 

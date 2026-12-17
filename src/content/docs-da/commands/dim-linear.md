@@ -8,7 +8,7 @@ order: 4
 
 # Dimension Linear
 
-Kommandoen `dimlinear` placerer et horisontalt eller vertikalt mål mellem to hjælpelinje-oprindelser. Mållinjen løber altid enten perfekt horisontalt eller perfekt vertikalt — den kan ikke placeres i en vilkårlig vinkel. Brug [Dimension Aligned](../dim-aligned/), når du har brug for et mål parallelt med en diagonal linje.
+Kommandoen `MålLineært` (alias `dli`) placerer et horisontalt eller vertikalt mål mellem to hjælpelinje-oprindelser. Mållinjen løber altid enten perfekt horisontalt eller perfekt vertikalt — den kan ikke placeres i en vilkårlig vinkel. Brug [Dimension Aligned](../dim-aligned/), når du har brug for et mål parallelt med en diagonal linje.
 
 ## Anatomien af et lineært mål
 
@@ -25,7 +25,7 @@ Kommandoen `dimlinear` placerer et horisontalt eller vertikalt mål mellem to hj
 
 ## Placere et lineært mål
 
-1. Skriv `dimlinear` i terminalen eller klik på **Dimension Linear**-knappen i værktøjslinjen.
+1. Skriv `MålLineært` (eller `dli`) i terminalen eller klik på **Dimension Linear**-knappen i værktøjslinjen.
 2. **Klik oprindelsen af den første hjælpelinje** (p1), eller skriv `X,Y` og tryk **Enter** for en eksakt koordinat.
 3. **Klik oprindelsen af den anden hjælpelinje** (p2). Koordinatindtastning fungerer også her.
 4. **Flyt markøren** for at positionere mållinjen. Retningen registreres automatisk fra markørpositionen.

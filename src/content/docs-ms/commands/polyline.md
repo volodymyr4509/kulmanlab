@@ -95,11 +95,11 @@ Poliline yang dipilih menunjukkan dua jenis grip:
 | Grip | Kedudukan | Fungsinya |
 |------|-----------|-----------|
 | **Bucu** | Di setiap titik yang diletakkan | Seret untuk mengubah kedudukan bucu itu; semua segmen yang disambungkan meregang untuk mengikuti |
-| **Titik tengah segmen** | Pusat setiap segmen | Seret untuk menterjemahkan **kedua-dua** titik akhir segmen itu bersama-sama, mengekalkan panjang dan sudut segmen |
+| **Titik tengah segmen** | Pusat setiap segmen | Pada segmen lurus, seret untuk menggerakkan **kedua-dua** titik akhir bersama-sama, mengekalkan panjang dan sudut segmen; pada segmen lengkok, seret untuk membengkokkannya |
 
-Grip titik tengah segmen adalah unik untuk poliline — ia membolehkan anda menggeser segmen individu ke sisi tanpa mengubah panjangnya. Pada [Line](../line/), grip titik tengah sebaliknya mengaktifkan arahan Move untuk keseluruhan entiti.
+Grip titik tengah segmen membolehkan anda menggeser satu segmen lurus ke sisi tanpa mengubah panjangnya. Pada [Line](../line/), grip titik tengah sebaliknya mengaktifkan arahan Move untuk keseluruhan entiti.
 
-Tiada grip tunggal "gerakkan keseluruhan poliline". Untuk menggerakkan keseluruhan laluan gunakan arahan [Move](../move/).
+Pada **segmen lengkok**, menyeret mana-mana bucu hujung membentuk semula lengkok, mengekalkan bulge (sudut terkandung) dan memadankannya semula melalui kedudukan baharu. Menyeret grip titik tengahnya pula membengkokkan lengkok: kedua-dua bucu hujung kekal di tempatnya dan lengkok melalui titik yang diseret.
 
 **Segmen lengkok** digrip dengan cara yang sama seperti yang lurus — menyeret salah satu bucu hujung atau grip titik tengah segmen membentuk semula lengkok, mengekalkan bulge (sudut yang dicakup) dan memuatkannya semula melalui kedudukan baharu, tingkah laku yang sama digunakan grip entiti [Arc](../arc/).
 
@@ -108,7 +108,7 @@ Tiada grip tunggal "gerakkan keseluruhan poliline". Untuk menggerakkan keseluruh
 | Kaedah | Tingkah laku |
 |--------|-------------|
 | **Klik** | Memilih poliline jika klik jatuh dalam jarak ujian hit mana-mana segmen |
-| **Seret kanan** (ketat) | Semua bucu mesti berada di dalam kotak |
+| **Seret kanan** (ketat) | Keseluruhan laluan, termasuk lengkok, mesti berada di dalam kotak |
 | **Seret kiri** (silang) | Mana-mana segmen yang menyilang sempadan kotak memilih keseluruhan poliline |
 
 Kerana poliline adalah satu entiti, pemilihan silang yang menyentuh mana-mana segmen memilih semua segmen.
@@ -146,14 +146,13 @@ Apabila poliline dipilih, panel sifat menunjukkan:
 | Layer | `0` | Tugasan lapisan |
 | Linetype | ByLayer | Corak linetype bernama |
 | Linetype Scale | 1 | Faktor skala pada corak linetype |
-| Thickness | 0 | Ketebalan ekstrusi |
+| Lineweight | ByLayer | Lebar garis pada skrin dan cetakan |
 
 **Geometri**
 
 | Sifat | Maksud |
 |-------|--------|
 | Closed | Sama ada bucu terakhir disambungkan kembali ke yang pertama |
-| Vertex Count | Jumlah bilangan bucu |
 | Vertices | Senarai koordinat semua bucu |
 
 ## Polyline berbanding Line — bila menggunakan yang mana
@@ -169,7 +168,7 @@ Apabila poliline dipilih, panel sifat menunjukkan:
 
 ## DXF — entiti LWPOLYLINE
 
-Poliline disimpan sebagai entiti `LWPOLYLINE` dalam fail DXF. Semua sifat — koordinat bucu, bendera tutup, warna, lapisan, linetype, skala linetype, dan ketebalan — pusingan penuh tanpa kehilangan. Segi empat tepat yang dilukis dengan arahan [Rectangle](../rectangle/) juga disimpan sebagai `LWPOLYLINE` (tertutup, empat bucu) dan tidak dapat dibezakan pada peringkat DXF.
+Poliline disimpan sebagai entiti `LWPOLYLINE` dalam fail DXF. Semua sifat — koordinat bucu, bendera tutup, warna, lapisan, linetype, skala linetype, dan lineweight — pusingan penuh tanpa kehilangan. Segi empat tepat yang dilukis dengan arahan [Rectangle](../rectangle/) juga disimpan sebagai `LWPOLYLINE` (tertutup, empat bucu) dan tidak dapat dibezakan pada peringkat DXF.
 
 Setiap bucu turut membawa **bulge** (kod kumpulan DXF 42) — 0 untuk segmen lurus ke bucu seterusnya, atau nilai bulge bertanda (tangen suku sudut) untuk yang melengkung (positif menyapu lawan arah jam, negatif ikut arah jam). Bulge pergi balik tanpa kehilangan, jadi poliline dengan segmen lengkok yang diimport dari DXF aplikasi CAD lain dipaparkan, dipilih, diedit grip, dipotong, dipanjangkan dan dilorek sama seperti yang dilukis di sini dengan pilihan Arc.
 

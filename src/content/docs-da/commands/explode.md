@@ -18,18 +18,18 @@ To måder at køre det på, samme mønster som [Delete](../delete/):
 
 **Vælg først, opdel derefter** — den hurtigste vej:
 
-1. Vælg en eller flere polylinjer på lærredet.
+1. Vælg en eller flere polylinjer eller blokreferencer på lærredet.
 2. Skriv `Opløs` i terminalen, eller vælg **Explode** i rullemenuen i panelet Edit.
 
-De valgte polylinjer opdeles øjeblikkeligt — intet separat bekræftelsestrin, da noget allerede er valgt.
+De valgte polylinjer og blokreferencer opdeles øjeblikkeligt — intet separat bekræftelsestrin, da noget allerede er valgt.
 
 **Aktivér, vælg derefter**:
 
 1. Skriv `Opløs` eller vælg **Explode** i rullemenuen, mens intet er valgt.
 2. **Vælg polylinjer eller blokreferencer** — klik for at skifte, eller træk for at vælge et område.
-3. Tryk på **Enter** eller **Mellemrum** for at bekræfte og opdele de valgte polylinjer.
+3. Tryk på **Enter** eller **Mellemrum** for at bekræfte og opdele markeringen.
 
-Under valget tages kun polylinjer og blokreferencer med — et klik på en Line, Circle eller anden entitet gør intet, og et områdetræk ignorerer alt andet indeni eller på tværs.
+Under valget tages kun polylinjer og blokreferencer med — et klik på en Line, Circle eller anden entitet melder kun `Kan ikke opløse dette objekt`, og et områdetræk ignorerer alt andet indeni eller på tværs.
 
 ## Hvad der kommer ud
 
@@ -48,7 +48,7 @@ Opdelingen kan fortrydes i ét trin med [Undo](../undo/), ligesom enhver anden r
 
 | Metode | Adfærd |
 |--------|--------|
-| **Klik** | Tilføjer eller fjerner polylinjen eller blokreferencen under markøren fra markeringen; et klik på en anden entitet gør intet |
+| **Klik** | Tilføjer eller fjerner polylinjen eller blokreferencen under markøren fra markeringen; et klik på en anden entitet markerer intet |
 | **Træk til højre** (streng) | Vælger kun polylinjer og blokreferencer helt inde i boksen |
 | **Træk til venstre** (krydsende) | Vælger polylinjer og blokreferencer, der krydser boksens kant |
 | **Enter** / **Space** | Bekræfter og deler markeringen op |

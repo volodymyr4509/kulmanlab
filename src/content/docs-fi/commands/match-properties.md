@@ -21,7 +21,7 @@ Napsauta **Match Properties**-painiketta (maalitelakuvake) Viiva-paneelissa, tai
 1. Kirjoita `KopioiOminaisuudet` tai napsauta työkalurivin painiketta ilman mitään esivalittuna.
 2. **Napsauta lähde-entiteettiä** — sitä, jonka ominaisuudet haluat kopioida.
 3. **Napsauta jokaista kohde-entiteettiä** soveltaaksesi lähteen ominaisuudet. Voit napsauttaa useita entiteettejä yksi kerrallaan.
-4. Soveltaaksesi ryhmään kerralla, **vedä valintalaatikko** kohteiden yli.
+4. Soveltaaksesi ryhmään kerralla, **napsauta valintalaatikon kahta kulmaa** kohteiden ympärille.
 5. Paina **Enter** tai **Escape** viimeistelläksesi.
 
 **Valitse lähde ensin, aktivoi sitten:**
@@ -39,7 +39,7 @@ Se, mitä kopioidaan, riippuu siitä, mitä yhteistä lähteellä ja kohteella o
 | **Väri**, **Taso** | Mitkä tahansa kaksi entiteettiä |
 | **Viivapaksuus**, **Viivatyyppi**, **Viivatyypin mittakaava** | Mitkä tahansa kaksi näistä: viivat, moniviivat, ympyrät, kaaret, ellipsit, splinit, mitat, viitenuolet — niiden ei tarvitse olla samaa tyyppiä |
 
-Kun lähde ja kohde ovat samaa lajia (esimerkiksi molemmat mittoja), myös niiden tyyppikohtaiset ominaisuudet kopioidaan — tekstin korkeus, nuolen koko, apuviiva-asetukset ja vastaavat.
+Kun lähde ja kohde ovat samaa lajia (esimerkiksi molemmat mittoja), myös niiden tyyppikohtaiset ominaisuudet kopioidaan — tekstin korkeus, nuolen koko, apuviiva-asetukset ja vastaavat, tai viivoituksen kuvio, mittakaava ja kulma.
 
 Geometriaan (koordinaatit, säde, pituus jne.) ei koskaan vaikuteta.
 
@@ -47,7 +47,7 @@ Geometriaan (koordinaatit, säde, pituus jne.) ei koskaan vaikuteta.
 
 | Näppäin | Toiminto |
 |-----|--------|
-| `Enter` / `Space` | Vahvista aluevalinta tai viimeistele komento |
+| `Enter` / `Space` | Viimeistele komento (kun lähde on valittu) |
 | `Escape` | Viimeistele soveltaminen (jos lähde on asetettu) tai peruuta |
 
 ## Käyttäytymisen yksityiskohdat

@@ -8,7 +8,7 @@ order: 4
 
 # Area
 
-Polecenie `Pole` mierzy pole powierzchni i obwód wielokąta wyznaczonego przez trzy lub więcej klikniętych punktów i drukuje oba wyniki w terminalu z dokładnością do 4 miejsc po przecinku. Jest to trzecie polecenie pomiarowe, obok [Distance](../distance/) (długość prostoliniowa) i [Angle](../angle/) (kąt wewnętrzny w wierzchołku).
+Polecenie `Pole` mierzy pole powierzchni i obwód wielokąta wyznaczonego przez trzy lub więcej klikniętych punktów i drukuje oba wyniki w terminalu z dokładnością do 4 miejsc po przecinku. Towarzyszą mu [Measure](../measure/), [Distance](../distance/) (długość prostoliniowa) i [Angle](../angle/) (kąt wewnętrzny w wierzchołku).
 
 ## Anatomia pomiaru pola powierzchni
 
@@ -85,7 +85,7 @@ Zamiast klikać, wpisz dokładną pozycję dla dowolnego wierzchołka:
 | `0`–`9`, `.`, `-` | Rozpocznij wprowadzanie współrzędnej X lub długości krawędzi przy aktywnej blokadzie kąta |
 | `,` | Zablokuj X i przejdź do wprowadzania Y |
 | `Backspace` | Usuń ostatnio wpisany znak |
-| `Enter` / `Spacja` | Potwierdź wpisaną współrzędną lub długość (tylko Enter); przy 3+ wierzchołkach i braku oczekującego wejścia zamyka wielokąt |
+| `Enter` / `Spacja` | Potwierdź wpisaną współrzędną lub długość; przy 3+ wierzchołkach i braku oczekującego wejścia zamyka wielokąt |
 | `Escape` | Kończy polecenie; umieszczone dotąd wierzchołki są odrzucane |
 
 ## Uwagi

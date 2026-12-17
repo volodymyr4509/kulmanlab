@@ -15,7 +15,7 @@ Zaokrąglenie działa na elementach **Linia, Łuk, Okrąg i Polilinia** — w ty
 ## Używanie zaokrąglenia
 
 1. Wpisz `Zaokrąglij` w terminalu lub kliknij przycisk **Fillet** na pasku narzędzi.
-2. **Wpisz promień zaokrąglenia** i naciśnij **Enter**.
+2. **Wpisz promień zaokrąglenia** i naciśnij **Enter**. Ostatni promień jest wpisany przy następnym razie — naciśnij **Enter**, aby go przyjąć, lub wpisz nowy.
 3. **Kliknij pierwszą linię, łuk, okrąg lub segment polilinii** — kliknięta część określa, która strona ewentualnego przecięcia zostaje zachowana.
 4. **Najedź kursorem na drugi element** — przerywany podgląd łuku pokazuje wynikowe zaokrąglenie. Przesuń kursor na stronę, którą chcesz zachować.
 5. **Kliknij**, aby zastosować.

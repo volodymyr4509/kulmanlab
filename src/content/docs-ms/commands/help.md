@@ -16,7 +16,7 @@ Klik butang bar alat **Help** atau taip `help` dalam terminal. Tutupnya dengan *
 
 ## Kandungan tetingkap
 
-- **Hubungi** — jemputan untuk menghantar idea dan laporan pepijat, dengan alamat e-mel dan butang **Salin e-mel**.
+- **Hubungi** — jemputan untuk menghantar idea dan laporan pepijat, dengan alamat e-mel; klik alamat itu untuk menyalinnya.
 - **Butiran** — apa yang diperlukan oleh laporan: versi binaan, pelayar dan versi penuhnya jika ada, sistem, saiz skrin dan tetingkap, bahasa, storan digunakan, saiz lukisan dan tetapan snap yang digunakan.
 - **Salin butiran** — menyalin butiran itu dengan nama bahasa Inggeris, apa pun bahasa aplikasi, sedia untuk ditampal ke dalam mesej.
 

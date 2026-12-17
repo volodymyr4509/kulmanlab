@@ -34,7 +34,7 @@ Příkaz `hatch` vyplní oblast obklopující vybraný bod vzorem. Hranice se ne
 
 ## Co může vymezovat oblast
 
-Hranici může tvořit jakákoli kombinace těchto typů objektů, pokud na sebe navazují konec na konec bez mezery:
+Hranici může tvořit jakákoli kombinace těchto typů objektů, pokud se setkávají konec na konec nebo se kříží, bez mezery:
 
 - [Line](../line/)
 - [Arc](../arc/)
@@ -43,11 +43,11 @@ Hranici může tvořit jakákoli kombinace těchto typů objektů, pokud na sebe
 - [Polyline](../polyline/) (otevřená nebo uzavřená) a [Rectangle](../rectangle/)
 - [Spline CV / Spline Fit](../spline-cv/) — každá smyčka splinu, který se kříží sám se sebou, je samostatná oblast
 
-Objekty Text, Multileader a Dimension se za hranice nikdy nepovažují.
+Objekty Text, Multileader, Dimension, Point a jiné šrafy Hatch se za hranice nikdy nepovažují. Geometrie uvnitř referencí bloků se počítá; objekty na zmrazených hladinách nebo skryté příkazy [Isolate](../isolate/) či [Hide](../hide/) nikoli.
 
 ## Ostrovy
 
-Cokoli zcela uzavřeného uvnitř vybrané oblasti — kružnice, uzavřená polyline, hranice jiné šrafy — se stane **ostrovem**: výplň se zastaví u jeho okraje a samotný ostrov zůstane prázdný. Vnoříte-li uzavřený tvar do jiného uzavřeného tvaru, výplň se střídá — díra uvnitř výplně uvnitř díry — podle stejného pravidla uvnitř/vně na každé úrovni.
+Cokoli zcela uzavřeného uvnitř vybrané oblasti — kružnice, uzavřená polyline, úsečky uzavírající smyčku — se stane **ostrovem**: výplň se zastaví u jeho okraje a samotný ostrov zůstane prázdný. Vnoříte-li uzavřený tvar do jiného uzavřeného tvaru, výplň se střídá — díra uvnitř výplně uvnitř díry — podle stejného pravidla uvnitř/vně na každé úrovni.
 
 ## Když se výběr nezdaří
 
@@ -64,7 +64,7 @@ Příkaz zůstává po neúspěšném výběru aktivní — přečtěte si zprá
 
 ## Výběr vzoru
 
-Každá nová šrafa začíná vyplněná vzorem `ANSI31` (nebo tím, který použila *poslední* šrafa, kterou jste upravovali) — před kreslením není žádný výběr vzoru. Chcete-li použít jiný vzor:
+Každá nová šrafa začíná vyplněná vzorem `ANSI31` (nebo tím, který jste *naposledy zvolili* ve výběru vzoru) — před kreslením není žádný výběr vzoru. Chcete-li použít jiný vzor:
 
 1. Vyberte existující šrafu a otevřete její pole **Pattern** v panelu vlastností — otevře se výběr vzoru, mřížka pojmenovaných vzorků seskupených podle toho, odkud každý vzor pochází.
 2. Kliknutím na vzor jej použijete — výplň se okamžitě aktualizuje.
@@ -95,6 +95,7 @@ Vybraná šrafa má úchyty na hranici tak, jak je má Polyline na vrcholech —
 | **Roh** | Přesune daný roh. Přímá hrana ho následuje přesně; oblouk se přizpůsobí tak, aby dál procházel oběma sousedy; hrana elipsy nebo splinu může skončit jen na vlastní křivce, takže roh přiskočí k nejbližšímu bodu na ní |
 | **Střed hrany — úsečka, elipsa nebo spline** | Posune celou hranu; hrany po obou stranách se oříznou nebo prodlouží tak, aby na ni zůstaly napojené |
 | **Střed hrany — oblouk** | **Prohne** oblouk tak, aby procházel kurzorem, místo aby ho posouval — oba konce zůstanou přesně tam, kde byly, a nic jiného na hranici se nehýbe |
+| **Řídicí nebo proložený bod spline** | Ohne danou spline hranu; hrany po obou stranách se přizpůsobí |
 | **Střed** (celé šrafy) | Aktivuje [Move](../move/) pro celou šrafu |
 
 Náhled tažení ukazuje hranici jako přerušovaný obrys místo plné výplně, dokud táhnete — původní výplň zůstává viditelná pod ním až do puštění, protože náhled může kreslit jen přes to, co tam je, nikdy z toho nic odebrat.

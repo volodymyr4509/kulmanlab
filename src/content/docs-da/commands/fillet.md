@@ -15,7 +15,7 @@ Fillet fungerer på **Line-, Arc-, Circle- og Polyline**-entiteter — inklusive
 ## Bruge fillet
 
 1. Skriv `Afrund` i terminalen eller klik på **Fillet**-knappen i værktøjslinjen.
-2. **Indtast fillet-radius** og tryk **Enter**.
+2. **Indtast fillet-radius** og tryk **Enter**. Den seneste radius er udfyldt næste gang — tryk **Enter** for at bruge den, eller indtast en ny.
 3. **Klik den første linje, bue, cirkel eller polylinjesegment** — den del du klikker afgør, hvilken side af et eventuelt skæringspunkt der bevares.
 4. **Hold markøren over den anden entitet** — en stiplet bue-forhåndsvisning viser den resulterende fillet. Flyt markøren til den side, du vil bevare.
 5. **Klik** for at anvende.
@@ -53,7 +53,7 @@ Den indsatte eller forlængede bue arver de aktuelle lineweight-, farve-, lag- o
 
 ## Hjørner uden en reel vinkel at afrunde
 
-Hvis de to valgte segmenter allerede mødes tangentielt i et delt hjørnepunkt — et lige polylinjehjørne, eller en linje der glider blødt over i et tangentielt fortsættelsessegment af en bue — findes der ikke noget reelt hjørne, en cirkel kan afrunde. Fillet opdager dette og nægter med `cannot fillet: no tangent circle fits there` i stedet for at tegne en uønsket løkke.
+Hvis de to valgte segmenter allerede mødes tangentielt i et delt hjørnepunkt — et lige polylinjehjørne, eller en linje der glider blødt over i et tangentielt fortsættelsessegment af en bue — findes der ikke noget reelt hjørne, en cirkel kan afrunde. Fillet opdager dette og nægter med `Kan ikke afrunde, ingen tangentcirkel passer her` i stedet for at tegne en uønsket løkke.
 
 ## Tastaturreference
 

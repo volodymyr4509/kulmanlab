@@ -8,7 +8,7 @@ order: 4
 
 # Area
 
-O comando `Área` mede a área delimitada e o perímetro de um polígono definido por três ou mais pontos clicados, e imprime ambos os resultados no terminal com 4 casas decimais. É o terceiro comando de medição, ao lado de [Distance](../distance/) (comprimento em linha reta) e [Angle](../angle/) (ângulo interior num vértice).
+O comando `Área` mede a área delimitada e o perímetro de um polígono definido por três ou mais pontos clicados, e imprime ambos os resultados no terminal com 4 casas decimais. Seus companheiros são [Measure](../measure/), [Distance](../distance/) (comprimento em linha reta) e [Angle](../angle/) (ângulo interior num vértice).
 
 ## Anatomia de uma medição de área
 
@@ -85,7 +85,7 @@ Em vez de clicar, digite uma posição exata para qualquer vértice:
 | `0`–`9`, `.`, `-` | Inicia entrada de coordenada X, ou entrada de comprimento de aresta com bloqueio de ângulo ativo |
 | `,` | Bloqueia X e passa para entrada Y |
 | `Backspace` | Apaga o último carácter digitado |
-| `Enter` / `Espaço` | Confirma uma coordenada ou comprimento digitado (apenas Enter); com 3 ou mais vértices e sem entrada pendente, fecha o polígono |
+| `Enter` / `Espaço` | Confirma uma coordenada ou comprimento digitado; com 3 ou mais vértices e sem entrada pendente, fecha o polígono |
 | `Escape` | Termina o comando; os vértices já colocados são descartados |
 
 ## Notas

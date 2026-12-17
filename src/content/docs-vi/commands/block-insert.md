@@ -6,7 +6,6 @@ group: blocks
 order: 2
 ---
 
-
 # Block Insert
 
 Lệnh `ChènKhối` mở bảng xem trước mọi khối trong bản vẽ và đặt khối bạn chọn. Tạo khối bằng [Block Create](../block-create/), hoặc mở tệp DXF có chứa khối.
@@ -21,7 +20,7 @@ Lệnh `ChènKhối` mở bảng xem trước mọi khối trong bản vẽ và 
 
 ## Nên biết
 
-- Để xóa một khối, nhấp thùng rác trên ô của nó và xác nhận. Khối có tham chiếu trong bản vẽ không thể xóa: ô của nó ghi **Đang được dùng, không thể xóa**.
+- Để xóa một khối, nhấp thùng rác trên ô của nó và xác nhận. Không thể hoàn tác việc xóa khối. Khối có tham chiếu trong bản vẽ không thể xóa: ô của nó ghi **Đang được dùng, không thể xóa**.
 - Bản vẽ không có khối hiển thị **Bản vẽ này không có khối** trong bảng.
 - **Escape** đóng bảng khi không có gì đang được đặt. Nó là một trong các bảng dính, và bên trái chỉ hiển thị một bảng mỗi lần.
 

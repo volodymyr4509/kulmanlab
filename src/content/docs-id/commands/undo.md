@@ -23,12 +23,12 @@ Setiap pemanggilan membalik satu aksi yang dicatat. Panggil berulang kali untuk 
 | Detail | Nilai |
 |--------|-------|
 | Langkah per file | Hingga **20** |
-| Penyimpanan | Browser (IndexedDB / localStorage), per nama file |
+| Penyimpanan | Browser (IndexedDB), per nama file |
 | Bertahan setelah halaman dimuat ulang | Ya — riwayat dipulihkan saat Anda membuka kembali file |
 | Aksi baru setelah undo | Menghapus semua entri redo di depan posisi saat ini |
 | Entri tertua saat penuh | Dihapus untuk memberi ruang bagi perubahan terbaru |
 
-Setiap mutasi entitas dicatat: menggambar entitas baru, menghapus entitas, mengedit titik akhir melalui grip, menerapkan Move, Rotate, Scale, Mirror, Trim, Extend, dan Offset semuanya membuat entri riwayat.
+Setiap mutasi entitas dicatat: menggambar entitas baru, menghapus entitas, mengedit titik akhir melalui grip, menerapkan Move, Rotate, Scale, Mirror, Trim, Extend, dan Offset semuanya membuat entri riwayat. Perubahan pada layout dan viewport-nya juga direkam; perubahan pada layer, tipe garis, dan gaya tidak.
 
 ## Undo vs Redo
 

@@ -96,4 +96,4 @@ Katso [Tekstieditori — rikas tila](../../interface/text-editor/#rikas-tila) t�
 
 ## DXF-yhteensopivuus
 
-KulmanLab lukee ja kirjoittaa `MLEADER`-entiteettejä ja niiden nimettyjä `MLEADERSTYLE`-tietueita. Nuolenkärjet, haarat, hyllyn geometria, teksti, kiinnitys, kierto, kehys ja liitetty tyyli säilyvät DXF-tuen mukaisesti. Hallitse uusien viitenuolten oletusarvoja [LeaderStyle](../leader-style/)-toiminnolla.
+KulmanLab lukee ja kirjoittaa `MULTILEADER`-entiteettejä ja nimettyjä `MLEADERSTYLE`-tietueita. Nuolenkärjet, haarat, hyllyn geometria, teksti ja sen muotoilu, kiinnitys, kierto ja kehys säilyvät DXF-tuen mukaisesti. Viitenuoli ei ole sidoksissa nimettyyn tyyliin: viedyt viitenuolet viittaavat tyyliin `Standard`.

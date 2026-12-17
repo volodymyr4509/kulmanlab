@@ -8,11 +8,11 @@ order: 4
 
 # Print Manager
 
-Umarnin `SarrafaBugawa` yana buɗe **Print Manager** — taga na fitarwa na musamman tare da canvas na preview mai rai, mai zaɓen tsari (PNG / JPEG / WebP / PDF), mai zaɓen Style (Default / Monochrome / Blueprint), da yankewar yanki na zaɓi. Babu abin da ake aikawa zuwa firinta na jiki; ana sauke fitarwar a matsayin fayil.
+Umarnin `SarrafaBugawa` yana buɗe **Print Manager** — taga na fitarwa na musamman tare da canvas na preview mai rai, mai zaɓen tsari (PNG / JPEG / WebP / PDF), mai zaɓen Style (Default / Monochrome / Blueprint), da yankewar yanki na zaɓi. Babu abin da ake aikawa zuwa firinta na jiki; ana sauke fitarwar a matsayin fayil. Ba a buga abubuwan da aka ɓoye da [Isolate](../isolate/) ko [Hide](../hide/), kuma yankin dacewa-da-duka na taga yana barin su, don haka ɓangaren da aka keɓe yana cika shafi.
 
 ## Buɗe Print Manager
 
-Danna maɓallin kayan aiki na **Print** ko rubuta `SarrafaBugawa` a tashar umarni. Print Manager yana buɗewa nan take yana nuna preview na viewport na yanzu.
+Danna maɓallin kayan aiki na **Sarrafa bugawa**, rubuta `SarrafaBugawa` a tashar umarni, ko latsa `Ctrl`+`P` (`Cmd`+`P` a macOS). Print Manager yana buɗewa nan take yana nuna preview na [yankin fitarwa](#selecting-a-custom-export-area).
 
 Ana bayar da preview ta hanyar hanyar code guda ɗaya daidai, a daidai girman pixel guda, kamar fayil ɗin da za ka fitar a ƙarshe — canza Quality, Style, ko yankin fitarwa yana sake bayar da preview nan take, don haka abin da kake gani shi ne abin da ake sauka, ba kusanci ba ne.
 
@@ -20,7 +20,7 @@ Ana bayar da preview ta hanyar hanyar code guda ɗaya daidai, a daidai girman pi
 
 Taga tana da panels guda biyu:
 - **Sidebar na hagu** — dukkan bakan fitarwa.
-- **Panel na dama** — canvas na preview mai rai wanda ke sabuntawa yayin da kake canza saitunan.
+- **Panel na dama** — canvas na preview mai rai wanda ke sabuntawa yayin da kake canza saitunan. Gungura a kansa don zuƙowa kuma ja don matsarwa; wannan yana canza preview kawai, ba fitarwar ba.
 
 ### Bakan Sidebar
 
@@ -31,6 +31,7 @@ Taga tana da panels guda biyu:
 | Dropdown na **Style** | Default, Monochrome, ko Blueprint — duba *Salon bugawa* a ƙasa. Monochrome kai tsaye don fitarwar bugawa mai tsafta |
 | Dropdown na **Format** | PNG, JPEG, WebP, ko PDF |
 | Maɓallin **Export** | Ƙirƙira da sauke fayil |
+| Maɓallin **Soke** | Yana rufe Print Manager |
 
 ## Salon bugawa
 
@@ -57,7 +58,7 @@ Menu na **Quality** yana saita DPI wanda ake bayarwa dashi:
 
 A kan babbar takarda ana rage DPI daidai gwargwado don takardar ta shiga cikin canvas ɗaya na mai bincike, don haka bugun ba ya fitowa fanko: A1 a Max yana bugawa a 568 DPI, A0 a 401. DPI da ake nunawa kusa da jerin zaɓin Quality shi ne ainihin wanda ake amfani da shi, kuma daga shi ake lissafa kaurin layi da girman shafin PDF.
 
-Inganci mafi girma yana samar da hoto mafi girma da tsabta a girman zahiri iri ɗaya — kaurin layi yana daidaitawa tare da ƙuduri, don haka layi yana ci gaba da kauri *na zahiri* iri ɗaya a takarda a kowane saitin Quality, maimakon ya bayyana siriri yayin da DPI ke ƙaruwa. Kawai togiya ita ce layin gashi (kauri `0`), wanda ake bayyanawa gargajiya a matsayin "layin da ya fi siriri da na'urar fitarwa za ta iya zanawa" — ya ci gaba da faɗi mai tsayayye na pixel 1 a kowane matakin Quality, daidai yadda yake nuna hali a kan canvas mai rai.
+Inganci mafi girma yana samar da hoto mafi girma da tsabta a girman zahiri iri ɗaya — kaurin layi yana daidaitawa tare da ƙuduri, don haka layi yana ci gaba da kauri *na zahiri* iri ɗaya a takarda a kowane saitin Quality, maimakon ya bayyana siriri yayin da DPI ke ƙaruwa. Layukan gashi (kauri `0`) da layuka masu kaurin Default suna daidaitawa haka nan. Idan an kashe **Nuna kaurin layi** a sandar sarrafawa, ana zana layuka da siririn faɗin pixel tsayayye wanda ba ya daidaitawa da Quality.
 
 Canza Quality yana sake bayarwa da preview nan take, don haka kake ganin tsabta ta gaskiya (da daidaita girman fayil) kafin fitarwa.
 
@@ -73,7 +74,7 @@ Danna `Escape` yayin zaɓen yanki don soke da mayar da yankin da ya gabata.
 
 Canvas na preview yana sake girma kai tsaye don ya dace da **adadin girma madaidaici** na yankin da aka zaɓa, don haka preview yana daidaici ga pixel.
 
-Ana tuna yankin da aka zaɓa daban ga sararin Model da kowane shimfida har sai ka sake loda shafin.
+Ana tuna yankin da aka zaɓa daban ga sararin Model da kowane shimfida har sai ka buɗe wani zane ko ka sake loda shafin.
 
 ## Tsarin fitarwa
 
@@ -88,10 +89,10 @@ Ana sa wa fayil ɗin da aka fitar suna `kulman-<lamba>.<ƙari>` — lambar ita c
 
 ## Ƙuduri na fitarwa da bango
 
-- **Fitar da model space / viewport**: an iyakance zuwa pixel 2000 × 2000 a saitin tsoho na Normal (150 DPI), an canza girmarsa daidai gwargwado ga yankin da aka zaɓa; iyakar tana daidaitawa tare da Quality shima — Draft yana da iyaka mafi ƙaranci, Presentation da Max suna da iyaka mafi girma (har zuwa pixel 8000 × 8000 a Max/600 DPI).
-- **Fitar da tsari (sararin takarda)**: an auna girmansa kai tsaye daga ma'aunan takarda na tsari a DPI da aka zaɓa — misali takardar A4 (mm 210 × 297) a Quality na Normal tana fita a kusan pixel 1240 × 1754 — don haka ba ta ƙarƙashin iyakar pixel 2000 na viewport ba.
+- **Fitar da model space**: gefe mafi tsawo na yankin da aka zaɓa pixel 2000 ne a Quality na tsoho Normal (150 DPI), ɗayan gefen kuma yana bin ma'auninsa. Wannan yana daidaitawa da Quality — 960 a Draft, 4000 a Presentation, 8000 a Max.
+- **Fitar da tsari (sararin takarda)**: an auna girmansa kai tsaye daga ma'aunan takarda na tsari a DPI da aka zaɓa — misali takardar A4 (mm 210 × 297) a Quality na Normal tana fita a kusan pixel 1240 × 1754 — don haka girman pixel na Model space bai shafe ta ba.
 - Bango yana bin **Style** na bugawa da aka zaɓa — fari don Default da Monochrome, shuɗi mai zurfi na Prussian don Blueprint (duba *Salon bugawa* a sama).
-- Layers da aka yi wa alama a matsayin **marasa-buga** ana banza da su daga fitarwa.
+- Layers da aka yi wa alama a matsayin **marasa-buga** ana banza da su daga fitarwa, sai dai abubuwan model da ake gani ta viewport na layout.
 
 ## Marfe na maɓallan madannai
 

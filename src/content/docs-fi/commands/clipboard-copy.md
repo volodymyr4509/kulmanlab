@@ -23,7 +23,7 @@ Tässä on ero [Copy](../copy/)-komentoon: Copy monistaa objektit nykyisen piiru
 **Käynnistä ensin, valitse sitten** — aloitus ilman valintaa:
 
 1. Paina `Ctrl+C` tai kirjoita `KopioiLeikepöydälle` valinnan ollessa tyhjä.
-2. Kehote näyttää **pick objects to copy — Enter or Space to confirm**.
+2. Kehote näyttää **Valitse kopioitavat objektit — Enter tai välilyönti vahvistaa**.
 3. **Valitse objektit** — napsauta ottaaksesi yksittäisiä objekteja valintaan tai pois siitä, tai vedä valitaksesi alueella.
 4. Paina **Enter** tai **Space** kopioidaksesi valinnan ja poistuaksesi.
 
@@ -39,6 +39,7 @@ Leikepöydän sisältö kantaa muutakin kuin pelkkää geometriaa, jotta liittä
 | **Viitepiste** | Valinnan yhteenlasketun rajauksen vasen alakulma — se, minkä ClipboardPaste kiinnittää osoittimeen |
 | **Tasot** | Vain ne tasot, joihin kopioidut objektit tosiasiassa viittaavat, nimen perusteella |
 | **Viivatyypit** | Vain ne viivatyypit, joihin kopioidut objektit tosiasiassa viittaavat, nimen perusteella |
+| **Lohkot** | Kopioitujen lohkoviittausten piirtämien lohkojen määritelmät, lisäysten ohella |
 
 Kopion mukana kulkevat vain *viitatut* taulukkomerkinnät — ei lähdepiirustuksen koko taso- ja viivatyyppitaulukoita. Rasterointikuvioita ei pakata mukaan lainkaan, eikä tarvitsekaan: piirustuksen kuviotaulukko on sisäänrakennettu oletusjoukko, ja lataamasi `.pat`-tiedostot ovat käyttäjäkohtaisessa varastossa, joka on jo jaettu välilehtien kesken, joten liitetty rasterointi löytää oman kuvionsa itse.
 
@@ -47,7 +48,7 @@ Kopion mukana kulkevat vain *viitatut* taulukkomerkinnät — ei lähdepiirustuk
 Onnistuessaan pääte ilmoittaa, montako objektia kirjoitettiin:
 
 ```
-3 entities copied to clipboard
+Leikepöydälle kopioituja objekteja: 3 — liitä tähän tai toiseen välilehteen
 ```
 
 Jos selain epää pääsyn leikepöydälle, pääte näyttää **Copy failed: clipboard access denied** eikä mitään kirjoiteta. Kyse on selaimen käyttöoikeuspäätöksestä, ei piirustuksen virheestä — katso [Leikepöydän käyttöoikeudet](#leikepöydän-käyttöoikeudet) alempaa.

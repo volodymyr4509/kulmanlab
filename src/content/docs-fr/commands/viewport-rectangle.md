@@ -13,11 +13,11 @@ La commande `FenêtreRectangulaire` crée une nouvelle fenêtre dans la mise en 
 ## Créer une fenêtre
 
 1. Passez à une mise en page papier en utilisant l'onglet en bas de l'écran.
-2. Tapez `FenêtreRectangulaire` dans le terminal ou cliquez sur le bouton **Viewport Rectangle** dans la barre d'outils.
+2. Tapez `FenêtreRectangulaire` dans le terminal ou cliquez sur le bouton **Nouvelle fenêtre** dans le panneau Fenêtre à gauche.
 3. **Cliquez sur le premier coin**, ou tapez `X,Y` et appuyez sur **Entrée** pour une coordonnée exacte.
 4. **Cliquez sur le coin opposé** — la fenêtre est placée immédiatement. La saisie de coordonnées fonctionne aussi ici.
 
-La nouvelle fenêtre affiche le modèle complet à l'échelle par défaut de la mise en page. Utilisez la molette de la souris dans la fenêtre pour zoomer, ou faites glisser avec le bouton central pour déplacer la vue du modèle.
+La nouvelle fenêtre affiche l'espace objet centré sur son origine (0,0) à l'échelle par défaut de la présentation. Une fois la fenêtre sélectionnée, utilisez la molette à l'intérieur pour zoomer, faites glisser avec le bouton central pour déplacer la vue du modèle, ou lancez [Cadrer](../fit/) pour y faire tenir tout le modèle.
 
 ## Saisie de coordonnées
 
@@ -39,12 +39,13 @@ La nouvelle fenêtre affiche le modèle complet à l'échelle par défaut de la 
 
 ## Modifier une fenêtre
 
-Après avoir placé une fenêtre, cliquez dessus pour la sélectionner :
+Après avoir placé une fenêtre, cliquez sur sa bordure pour la sélectionner :
 
-- **Faites glisser les bords ou coins** pour la redimensionner.
-- **Faites glisser la poignée centrale** pour la déplacer.
+- **Cliquez sur une poignée de bord ou de coin**, déplacez, puis cliquez à nouveau pour redimensionner.
+- **Cliquez sur la poignée centrale**, déplacez, puis cliquez à nouveau pour la déplacer.
+- Appuyez sur **Suppr** ou **Retour arrière** pour la supprimer.
 - Utilisez le **sélecteur d'échelle** dans la barre de contrôle pour définir une échelle exacte (ex. 1:50). Pour saisir une échelle qui n'est pas dans la liste, tapez-la directement dans le champ de saisie en bas du menu déroulant — accepte le format de proportion (`1:200`, `5:1`) ou un décimal simple (`0.005`), puis appuyez sur **Entrée**.
-- Cliquez droit sur une fenêtre et utilisez **Lock** pour éviter les modifications accidentelles.
+- Utilisez le bouton **Verrouiller l'échelle de la fenêtre** dans la barre de contrôle pour éviter les modifications accidentelles : une fenêtre verrouillée ne peut être ni redimensionnée, ni déplacée, ni zoomée, ni panoramiquée, ni supprimée.
 
 ## Notes
 

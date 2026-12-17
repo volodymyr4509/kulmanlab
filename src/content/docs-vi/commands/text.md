@@ -24,6 +24,15 @@ Văn bản mới sao chép phông chữ, chiều cao, đậm, nghiêng, giãn d�
 
 **Nhấp đúp** bất kỳ nhãn văn bản nào trên canvas để mở lại trình soạn thảo cho nhãn đó.
 
+## Nhập tọa độ cho điểm neo
+
+Thay vì nhấp, gõ vị trí chính xác:
+
+1. Gõ giá trị X.
+2. Nhấn `,` — terminal hiển thị `[X], [Y{cursor}]`.
+3. Gõ giá trị Y.
+4. Nhấn **Enter** để đặt điểm neo và mở trình soạn thảo.
+
 ## Tham khảo phím tắt
 
 **Giai đoạn neo**
@@ -42,9 +51,26 @@ Văn bản mới sao chép phông chữ, chiều cao, đậm, nghiêng, giãn d�
 | Bất kỳ ký tự in được | Chèn tại con trỏ |
 | `Backspace` / `Delete` | Xóa ký tự lân cận hoặc lựa chọn |
 | `Enter` | Chèn ngắt dòng |
-| `←` / `→` | Di chuyển dấu gạch nháy |
+| `←` / `→` | Di chuyển dấu nháy |
 | `Home` / `End` | Nhảy đến đầu / cuối dòng cứng |
 | `Escape` | Xác nhận và đóng trình soạn thảo |
+
+## Chỉnh sửa điểm kéo — đổi vị trí
+
+Nhãn được chọn có một điểm kéo tại điểm neo và các điểm kéo trên cạnh trái, phải của hộp (cạnh trùng với điểm neo thì được bỏ qua):
+
+| Điểm kéo | Vị trí | Tác dụng |
+|----------|--------|----------|
+| **Neo** | Điểm gắn — trên-trái với văn bản mới | Kéo để đổi vị trí nhãn |
+| **Cạnh trái / phải** | Giữa mỗi bên của hộp | Kéo để đặt chiều rộng tham chiếu dùng để ngắt từ |
+
+## Chọn văn bản
+
+| Phương pháp | Hành vi |
+|-------------|---------|
+| **Nhấp** | Chọn nếu nhấp trúng trong hộp bao đã xoay của văn bản |
+| **Kéo sang phải** (nghiêm ngặt) | Cả bốn góc của hộp bao phải nằm trong vùng chọn |
+| **Kéo sang trái** (giao cắt) | Chỉ cần hộp bao chồng lên vùng chọn là được chọn |
 
 ## Các lệnh chỉnh sửa được hỗ trợ
 
@@ -57,8 +83,46 @@ Văn bản mới sao chép phông chữ, chiều cao, đậm, nghiêng, giãn d�
 | [Scale](../scale/) | Chia tỉ lệ điểm neo và nhân chiều cao với hệ số |
 | [Delete](../delete/) | Xóa nhãn |
 
-Phần **Thuộc tính** cũng có căn ngang, chiều rộng tham chiếu, giãn dòng và khung.
+Văn bản không hỗ trợ **Offset**, **Trim** hay **Extend**.
+
+## Thuộc tính
+
+Khi chọn nhãn văn bản, bảng thuộc tính hiển thị:
+
+**Chung**
+
+| Thuộc tính | Mặc định | Ý nghĩa |
+|------------|----------|---------|
+| Color | 256 (ByLayer) | Chỉ số màu ACI |
+| Layer | `0` | Lớp được gán |
+
+**Hình học**
+
+| Thuộc tính | Ý nghĩa |
+|------------|---------|
+| Position X / Position Y | Tọa độ điểm neo |
+| Height | Chiều cao chữ cơ sở theo đơn vị bản vẽ, sao chép từ TextStyle hiện hành lúc tạo |
+| Rotation Degree | Góc xoay ngược chiều kim đồng hồ, tính bằng độ |
+
+**Thuộc tính**
+
+| Thuộc tính | Ý nghĩa |
+|------------|---------|
+| Điểm gắn | Điểm nào của hộp văn bản nằm tại vị trí: Top Left … Bottom Right |
+| Căn ngang | Trái, giữa, phải hoặc căn đều trong chiều rộng tham chiếu |
+| Chiều rộng tham chiếu | Chiều rộng dùng để ngắt dòng và căn đoạn; `0` nghĩa là không có chiều rộng cụ thể |
+| Giãn dòng | Hệ số giữa các dòng văn bản |
+| Khung | Vẽ khung chữ nhật quanh văn bản |
+
+Văn bản không có thuộc tính Linetype, Linetype Scale hay Thickness.
 
 ## DXF — thực thể MTEXT
 
-Nhãn được lưu dưới dạng thực thể **MTEXT**. Đậm và nghiêng dùng `\f`, gạch chân dùng `\L`/`\l`, gạch ngang dùng `\K`/`\k`, còn chiều cao từng ký tự dùng `\H`. Chiều rộng tham chiếu, giãn dòng, căn đoạn, xoay và điểm đính kèm cũng được bảo toàn. Khung được xuất bằng cờ khung MTEXT và tỷ lệ viền. Xem [KiểuChữ](../text-style/) và [Trình quản lý phông](../font-manager/).
+Nhãn được lưu dưới dạng thực thể **MTEXT**. Đậm và nghiêng dùng `\f`, gạch chân dùng `\L`/`\l`, gạch ngang dùng `\K`/`\k`, chỉ số dưới và chỉ số trên dùng cụm `\S`, còn chiều cao từng ký tự dùng `\H`. Chiều rộng tham chiếu, giãn dòng, căn đoạn, xoay và điểm đính kèm cũng được bảo toàn. Khung được xuất bằng cờ khung MTEXT và tỷ lệ viền.
+
+## Các lệnh liên quan
+
+| Lệnh | Tác dụng |
+|------|----------|
+| [TextStyle](../text-style/) | Đặt định dạng mặc định được sao chép vào Text mới tạo |
+| [FontManager](../font-manager/) | Quản lý phông chữ dành cho Text và TextStyle |

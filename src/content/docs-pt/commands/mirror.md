@@ -89,6 +89,7 @@ Todos os tipos de entidade são suportados. A geometria é refletida em relaçã
 | Polilinha / Retângulo | Cada vértice refletido |
 | Texto | Ponto de ancoragem refletido; a string de texto **não** é invertida |
 | Spline | Todos os vértices de controle / pontos de ajuste refletidos |
+| Referência de bloco | Refletida como um todo, portanto o texto desenhado pelo bloco lê-se invertido; o texto dos atributos continua legível |
 
 ## Mirror vs Copiar
 

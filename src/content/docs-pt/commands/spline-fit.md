@@ -37,9 +37,9 @@ Em vez de clicar, digite uma posição exata para qualquer ponto de ajuste:
 | Tecla | Ação |
 |-------|------|
 | `0`–`9`, `.`, `-` | Começa a entrada de coordenada X |
-| `,` | Bloqueia X e move para entrada Y |
+| `,` ou `Espaço` | Bloqueia X e move para entrada Y |
 | `Backspace` | Exclui o último caractere digitado |
-| `Enter` / `Espaço` | Confirma a coordenada digitada (apenas Enter), ou termina a spline se nenhuma entrada está em andamento e ≥ 2 pontos existem |
+| `Enter` / `Espaço` | Confirma a coordenada digitada, ou termina a spline se nenhuma entrada está em andamento e ≥ 2 pontos existem |
 | `Escape` | Descarta todos os pontos e sai |
 
 ## Edição com grips — remodelando via pontos de ajuste
@@ -66,12 +66,12 @@ Não há um grip "mover toda a spline". Para transladar a spline inteira, use o 
 
 | Comando | O que acontece com a spline |
 |---------|---------------------------|
-| [Move](../move/) | Translada todos os pontos de ajuste e CVs recalculados pelo mesmo deslocamento |
+| [Move](../move/) | Translada todos os pontos de ajuste e CVs pelo mesmo deslocamento |
 | [Copy](../copy/) | Cria uma spline idêntica em uma nova posição |
 | [Rotate](../rotate/) | Rotaciona todos os pontos de ajuste ao redor do ponto base escolhido |
 | [Mirror](../mirror/) | Reflete todos os pontos de ajuste em relação ao eixo espelho |
 | [Scale](../scale/) | Escala todos os pontos de ajuste uniformemente a partir do ponto base |
-| [Trim](../trim/) | Corta a spline em suas interseções — cada pedaço é a mesma curva sobre um trecho menor |
+| [Trim](../trim/) | Corta a spline em suas interseções — cada pedaço é a mesma curva sobre um trecho menor, e é uma spline por vértices de controle sem pontos de ajuste |
 | [Offset](../offset/) | Cria uma spline a uma distância definida desta |
 | [Delete](../delete/) | Remove a spline |
 
@@ -87,13 +87,13 @@ As splines oferecem suporte a **Trim** e **Offset**, mas não a **Extend**.
 | Camada | `0` | Atribuição de camada |
 | Tipo de linha | ByLayer | Padrão de tipo de linha com nome |
 | Escala do tipo de linha | 1 | Fator de escala no padrão de tipo de linha |
-| Espessura | 0 | Espessura de extrusão |
+| Espessura de linha | ByLayer | Largura do traço na tela e na impressão |
 
 **Geometria**
 
 | Propriedade | Significado |
 |-------------|-------------|
-| Grau | Grau do polinômio — sempre 3 (cúbica) |
+| Grau | Grau do polinômio — 3 (cúbica) para uma spline desenhada com este comando; uma spline importada mantém o seu |
 | Pontos de ajuste | Coordenadas de todos os pontos clicados por onde a curva passa |
 | Vértices de controle | CVs calculados internamente, usados para desenhar a curva |
 
@@ -108,4 +108,4 @@ As splines oferecem suporte a **Trim** e **Offset**, mas não a **Extend**.
 
 ## DXF — entidade SPLINE (forma de pontos de ajuste)
 
-Splines fit são salvas como entidades `SPLINE` no arquivo DXF, armazenando tanto as coordenadas dos pontos de ajuste quanto os vértices de controle calculados. O `splineFlag` é definido como `8` (spline de ponto de ajuste) para que uma aplicação de recarregamento saiba qual conjunto de pontos exibir como grips editáveis. Todas as propriedades — cor, camada, tipo de linha, escala do tipo de linha e espessura — fazem round-trip sem perda.
+Splines fit são salvas como entidades `SPLINE` no arquivo DXF, armazenando tanto as coordenadas dos pontos de ajuste quanto os vértices de controle calculados. Os pontos de ajuste são preservados ao recarregar, por isso continuam sendo os grips editáveis. Todas as propriedades — cor, camada, tipo de linha, escala do tipo de linha e espessura de linha — fazem round-trip sem perda.

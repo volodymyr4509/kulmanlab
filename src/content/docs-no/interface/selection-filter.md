@@ -12,7 +12,7 @@ order: 7
 
 ## Åpne filteret
 
-1. Velg flere entiteter — dra en markeringsboks, tegn et lasso, Shift-klikk eller Ctrl+A.
+1. Velg flere entiteter — sett en boks rundt dem, tegn en lasso, klikk dem én etter én, eller trykk Ctrl+A.
 2. Klikk **filterikonet** (trakten) i egenskapspanelets topptekst.
 3. Under knappen åpnes et vindu med en avkryssingsliste for hver egenskap som faktisk varierer innenfor utvalget.
 
@@ -28,7 +28,7 @@ Vinduet kan vise inntil fem fasetter, hver bygget direkte fra det gjeldende utva
 | **Linjebredde** | Verdien for linjebredde |
 | **Linjetype** | Navnet på linjetypen |
 
-En fasett vises bare hvis utvalget faktisk inneholder mer enn én distinkt verdi for den — å velge ti linjer som alle ligger på samme lag gir ingen Lag-fasett, siden en avkryssing der ikke ville snevre inn noe. Enheter som ikke bærer en gitt egenskap i det hele tatt (Hatch og Text har for eksempel verken linjebredde eller linjetype), telles rett og slett ikke med i den fasetten — og utelukkes aldri av den heller.
+En fasett vises bare hvis utvalget faktisk inneholder mer enn én distinkt verdi for den — å velge ti linjer som alle ligger på samme lag gir ingen Lag-fasett, siden en avkryssing der ikke ville snevre inn noe. Enheter som ikke bærer en gitt egenskap i det hele tatt (Text, Point og blokkreferanser har for eksempel verken linjetykkelse eller linjetype, og Hatch har ingen linjetype), telles rett og slett ikke med i den fasetten — og utelukkes aldri av den heller.
 
 ## Snevre inn utvalget
 
@@ -42,7 +42,7 @@ Bruk vinduets tilbakestillingskontroll for å tømme alle avkryssinger og gå ti
 
 ## Redigere verdier i egenskapspanelet
 
-Hver verdi du skriver i egenskapspanelet kontrolleres først. Det som ikke er et tall avvises med **Skriv inn et tall**, og en verdi som ikke kan brukes — en radius, teksthøyde, linjeavstand, skala eller akseforhold på 0 eller mindre — avvises med grunnen under feltet, for eksempel **Må være større enn 0**. Entiteten beholder den gamle verdien til en gyldig skrives inn.
+Hver verdi du skriver i egenskapspanelet kontrolleres først. Det som ikke er et tall avvises med **Skriv inn et tall**, og en verdi som ikke kan brukes — en radius, teksthøyde, skala eller akseforhold på 0 eller mindre, eller en linjeavstand utenfor 0,25 til 4 — avvises med grunnen under feltet, for eksempel **Må være større enn 0**. Entiteten beholder den gamle verdien til en gyldig skrives inn.
 
 Når flere entiteter er valgt, lister panelet alle feltene de har felles.
 

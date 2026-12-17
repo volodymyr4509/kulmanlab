@@ -1,6 +1,6 @@
 ---
 title: Font Manager — I-upload at Pamahalaan ang Custom TTF Fonts
-description: Binubuksan ng Font Manager command ang isang dialog para mag-browse, mag-preview, at pumili ng fonts, at para mag-upload ng sarili mong .ttf files. Naka-save ang mga na-upload na font sa browser at naka-embed ayon sa pangalan sa mga DXF export.
+description: Binubuksan ng Font Manager command ang dialog para mag-browse at mag-preview ng mga font, at mag-upload ng sarili mong .ttf file. Sine-save sa browser ang mga na-upload na font at inilalagay ayon sa pangalan sa mga DXF export.
 keywords: [font manager, custom font CAD, mag-upload ng ttf, custom na typeface CAD, google fonts CAD, text font CAD, kulmanlab]
 group: style
 order: 2
@@ -8,7 +8,7 @@ order: 2
 
 # Font Manager
 
-Binubuksan ng `TagapamahalaNgFont` command ang isang dialog para mag-browse at pumili ng fonts, at para mag-upload ng sarili mong `.ttf` files na gagamitin sa mga [Text](../text/) at [Multileader](../leader/) entity.
+Binubuksan ng `TagapamahalaNgFont` command ang dialog para mag-browse at mag-preview ng mga font, at mag-upload ng sarili mong `.ttf` file para gamitin sa mga [Text](../text/) at [Multileader](../leader/) entity. Para ilapat ang font, gamitin ang Font dropdown ng [text editor](../../interface/text-editor/) o isang [TextStyle](../text-style/).
 
 ## Pagbukas ng Font Manager
 
@@ -22,13 +22,13 @@ Binubuksan ng `TagapamahalaNgFont` command ang isang dialog para mag-browse at p
 | **Default** | Ang built-in na sans-serif font — laging available |
 | **User** | Ang sarili mong na-upload na `.ttf` fonts (lalabas lang kapag nagdagdag ka na ng isa) |
 | **Free** | 15 bundled na Google Fonts (EB Garamond, Fira Code, Inter, Lato, Merriweather, Montserrat, Nunito, Open Sans, Oswald, Playfair Display, Poppins, Raleway, Roboto, Roboto Condensed, Source Code Pro) |
-| **System** | Karaniwang OS fonts (Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
+| **System** | Mga karaniwang font ng OS (Arial, Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
 
 I-click ang alinmang font sa listahan para i-preview ito sa kanan — pangalan, alphabet sample, isang pangram, at mga digit.
 
 ## Pag-upload ng Custom Font
 
-1. I-click ang **Add Font** sa footer ng dialog (o i-type ang [`MagdagdagFont`](../font-add/) sa terminal para direktang buksan ang file picker).
+1. I-click ang **Magdagdag ng .ttf file** sa footer ng dialog (o i-type ang [`MagdagdagFont`](../font-add/) sa terminal para direktang buksan ang file picker).
 2. Pumili ng `.ttf` file. TrueType fonts lang ang suportado — hindi suportado ang `.otf` at `.woff`/`.woff2`.
 3. Ang pangalan ng file (walang extension) ang magiging pangalan ng font sa grupong **User**. Halimbawa, ang pag-upload ng `MyFont.ttf` ay magdaragdag ng font na pinangalanang `MyFont`.
 

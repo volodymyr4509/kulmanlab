@@ -18,7 +18,7 @@ Digunakan oleh: **Text** (label MTEXT) dan anotasi **Multileader**.
 
 | Ciri | Perilaku |
 |------|---------|
-| Bold / Italic / Underline / Strikethrough | Setiap aksara (berlaku pada pemilihan, atau keseluruhan entiti jika tiada pemilihan) |
+| Bold / Italic / Underline / Strikethrough / Subscript / Superscript | Setiap aksara (berlaku pada pemilihan, atau keseluruhan entiti jika tiada pemilihan) |
 | Font dan Height | Pengatasan setiap aksara, atau lalai keseluruhan entiti |
 | Alignment (Left / Center / Right / Justify) | **Teks sahaja** — tidak tersedia untuk Multileader |
 | `Enter` | Memasukkan pemecahan baris keras |
@@ -28,7 +28,7 @@ Digunakan oleh: **Text** (label MTEXT) dan anotasi **Multileader**.
 
 ### Mod mudah
 
-Digunakan oleh: **Dimension Linear**, **Dimension Aligned**, **Dimension Angular**, **Dimension Radius**, **Dimension Diameter**.
+Digunakan oleh: **Dimension Linear**, **Dimension Aligned**, **Dimension Angular**, **Dimension Radius**, **Dimension Diameter**, serta atribut blok. Jadual di bawah menerangkan dimensi; atribut blok hanya menawarkan medan ketinggian.
 
 Editor diisi terlebih dahulu dengan label yang dirender dari dimensi semasa supaya anda boleh meletakkan kursor dan mengedit nilainya terus.
 
@@ -48,8 +48,9 @@ Editor diisi terlebih dahulu dengan label yang dirender dari dimensi semasa supa
 | Klik dua kali entiti **Text** sedia ada | Membuka semula editor dalam mod **kaya** |
 | Klik dua kali **Multileader** sedia ada | Membuka editor dalam mod **kaya** |
 | Klik dua kali entiti **dimensi** | Membuka editor dalam mod **mudah** |
-| Klik dua kali pada **rujukan blok** | Menyunting atribut di bawah kursor dalam mod **mudah**, pada satu baris — Enter menamatkan; nilai berubah untuk rujukan itu sahaja |
+| Klik dua kali pada **rujukan blok** | Menyunting atribut di bawah kursor dalam mod **mudah**, pada satu baris — Enter menamatkan; nilai berubah untuk rujukan itu sahaja. Bar alat hanya mempunyai medan ketinggian |
 | `Escape` di dalam editor | Menutup editor dan mengekalkan semua perubahan |
+| Butang **✕**, atau klik kanvas di luar teks (bagi dimensi, sebarang klik kanvas) | Menutup editor dan mengekalkan semua perubahan |
 
 ## Bar alat
 
@@ -63,6 +64,10 @@ Bar alat terapung di atas kotak sempadan teks dan kekal berlabuh pada entiti sem
 | *I* | `Ctrl+I` / `Cmd+I` | Togel italik |
 | <u>U</u> | `Ctrl+U` / `Cmd+U` | Togel garis bawah |
 | ~~S~~ | `Ctrl+Shift+X` / `Cmd+Shift+X` | Togel strikethrough |
+| Subskrip | `Ctrl+,` / `Cmd+,` | Togel subskrip (mod **rich** sahaja) |
+| Superskrip | `Ctrl+.` / `Cmd+.` | Togel superskrip (mod **rich** sahaja) |
+
+Subskrip dan superskrip saling eksklusif: menghidupkan satu akan mematikan yang lain.
 
 **Cara togel digunakan:**
 
@@ -74,7 +79,7 @@ Butang kelihatan diserlahkan (aktif) apabila setiap aksara dalam pemilihan semas
 
 ### Fon
 
-Dropdown mengumpulkan fon yang tersedia kepada **Default** (fon sans-serif terbina dalam), **User** (fon anda sendiri yang dimuat naik, jika ada), **Free** (satu set Google Fonts terbina dalam), dan **System** (fon OS biasa seperti Helvetica, Times New Roman, Georgia, Courier New, Verdana, Tahoma, Trebuchet MS, Lucida Console, dan Impact).
+Dropdown mengumpulkan fon yang tersedia kepada **Default** (fon sans-serif terbina dalam), **User** (fon anda sendiri yang dimuat naik, jika ada), **Free** (satu set Google Fonts terbina dalam), dan **System** (fon OS biasa seperti Helvetica, Times New Roman, Georgia, Courier New, Arial, Verdana, Tahoma, Trebuchet MS, Lucida Console, dan Impact).
 
 - **Dengan pemilihan** — mengatasi fon untuk aksara yang dipilih sahaja.
 - **Tiada pemilihan** — menggunakan fon pada keseluruhan entiti.
@@ -90,7 +95,7 @@ Medan nombor menetapkan **ketinggian cap** (ketinggian huruf besar) dalam unit l
 - **Dengan pemilihan** — mengatasi ketinggian untuk aksara yang dipilih, bebas dari ketinggian asas entiti.
 - **Tiada pemilihan** — menukar ketinggian asas entiti (terpakai pada semua aksara yang tidak mempunyai pengatasan ketinggian individu).
 
-Medan mencerminkan ketinggian aksara di sebelah kiri kursor. Biarkan kosong untuk menggunakan lalai entiti.
+Medan mencerminkan ketinggian aksara di sebelah kiri kursor, dan kosong apabila aksara yang dipilih berbeza ketinggian. Nilai di bawah `0.01` ditolak.
 
 ### Penjajaran
 
@@ -108,6 +113,8 @@ Empat butang — **Align Left** (`Ctrl+Shift+L` / `Cmd+Shift+L`), **Align Center
 | `Home` | Lompat ke mula baris keras semasa |
 | `End` | Lompat ke akhir baris keras semasa |
 | `Shift` + `←` / `→` | Panjangkan atau kecilkan pemilihan |
+| Klik, `Shift`+klik, atau seret dalam teks | Letakkan karet atau pilih (bukan pada dimensi) |
+| Klik dua kali pada perkataan | Pilih perkataan (bukan pada dimensi) |
 | `Backspace` | Padam aksara di sebelah kiri (atau pemilihan) |
 | `Delete` | Padam aksara di sebelah kanan (atau pemilihan) |
 | `Enter` | Masukkan pemecahan baris |
@@ -132,9 +139,9 @@ Dalam **Mod kaya**, pemecahan baris dalam teks yang ditampal dikekalkan. Dalam *
 
 Apabila entiti teks mempunyai **lebar rujukan** yang ditetapkan, baris panjang dibungkus secara lembut pada sempadan perkataan agar muat dalam lebar tersebut.
 
-Untuk menetapkan atau menukar lebar rujukan semasa entiti dipilih, seret **grip ubah saiz** — segi empat tepat nipis di tepi kiri dan kanan kotak sempadan bertitik-titik. Kandungan mengalir semula secara masa nyata semasa anda menyeret.
+Untuk menetapkan atau menukar lebar rujukan semasa entiti dipilih, seret **grip ubah saiz** — segi empat tepat nipis di tepi kiri dan kanan kotak sempadan bertitik-titik. Multileader hanya mempunyai grip di sebelah yang bertentangan dengan tempat teksnya bermula. Kandungan mengalir semula semasa anda menyeret.
 
-Menetapkan lebar rujukan ke sifar (seret grip bersama atau padam nilai dalam panel sifat) mengalihkan bungkus perkataan dan membiarkan baris bertumbuh secara bebas.
+Menetapkan lebar rujukan ke sifar (seret grip bersama, atau masukkan `0` untuk **Lebar Rujukan** — **Text Width** pada Multileader — dalam panel sifat) mengalihkan bungkus perkataan dan membiarkan baris bertumbuh secara bebas.
 
 ## Teks berbilang baris
 
@@ -144,4 +151,4 @@ Pemecahan baris keras dan pemformatan setiap aksara disimpan menggunakan format 
 
 ## Keserasian DXF
 
-Label disimpan sebagai entiti **MTEXT**. Tebal dan condong menggunakan `\f`, garis bawah `\L`/`\l`, coret `\K`/`\k`, dan tinggi setiap aksara menggunakan `\H`. Lebar rujukan, jarak baris, penjajaran perenggan, putaran dan lampiran turut dikekalkan. Bingkai dieksport dengan bendera bingkai MTEXT dan skala sempadan. Lihat [GayaTeks](../../commands/text-style/) dan [Pengurus Fon](../../commands/font-manager/).
+Label disimpan sebagai entiti **MTEXT**. Tebal dan condong menggunakan `\f`, garis bawah `\L`/`\l`, coret `\K`/`\k`, subskrip dan superskrip menggunakan tindanan `\S`, dan tinggi setiap aksara menggunakan `\H`. Lebar rujukan, jarak baris, penjajaran perenggan, putaran dan lampiran turut dikekalkan. Bingkai dieksport dengan bendera bingkai MTEXT dan skala sempadan. Lihat [GayaTeks](../../commands/text-style/) dan [Pengurus Fon](../../commands/font-manager/).

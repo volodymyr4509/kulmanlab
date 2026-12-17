@@ -23,7 +23,7 @@ C'est la différence avec [Copy](../copy/) : Copy duplique des entités à l'int
 **Activer, puis sélectionner** — démarrer sans rien de sélectionné :
 
 1. Appuyez sur `Ctrl+C` ou tapez `CopierPressePapiers` avec une sélection vide.
-2. L'invite affiche **pick objects to copy — Enter or Space to confirm**.
+2. L'invite affiche **Choisissez des objets — Entrée ou Espace pour confirmer**.
 3. **Sélectionnez des objets** — cliquez pour basculer des entités individuelles, ou faites glisser pour sélectionner par zone.
 4. Appuyez sur **Enter** ou **Espace** pour copier la sélection et quitter.
 
@@ -39,6 +39,7 @@ Le contenu du presse-papiers transporte plus que la géométrie brute, afin qu'u
 | **Point de référence** | Le coin inférieur gauche de l'étendue combinée de la sélection — ce que ClipboardPaste ancre au curseur |
 | **Calques** | Uniquement les calques réellement référencés par les entités copiées, par nom |
 | **Types de ligne** | Uniquement les types de ligne réellement référencés par les entités copiées, par nom |
+| **Blocs** | Les définitions des blocs dessinés par les références de bloc copiées, blocs imbriqués compris |
 
 Seules les entrées de table *référencées* voyagent avec la copie, et non les tables complètes de calques et de types de ligne du dessin source. Les motifs de hachure ne sont pas embarqués et n'ont pas besoin de l'être : la table de motifs d'un dessin est le jeu par défaut intégré, et les fichiers `.pat` que vous avez téléversés résident dans un stockage propre à l'utilisateur déjà partagé entre onglets — une hachure collée retrouve donc son motif toute seule.
 
@@ -47,7 +48,7 @@ Seules les entrées de table *référencées* voyagent avec la copie, et non les
 En cas de succès, le terminal indique le nombre d'entités écrites :
 
 ```
-3 entities copied to clipboard
+3 entity(s) copied to clipboard — paste here or in another tab
 ```
 
 Si le navigateur refuse l'accès au presse-papiers, le terminal affiche **Copy failed: clipboard access denied** et rien n'est écrit. Il s'agit d'une décision de permission du navigateur, pas d'une erreur de dessin — voir [Permissions du presse-papiers](#permissions-du-presse-papiers) ci-dessous.

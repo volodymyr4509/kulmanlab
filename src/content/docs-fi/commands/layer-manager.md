@@ -23,8 +23,8 @@ Valintaikkuna avautuu kelluvana paneelina; mitään ei tarvitse valita etukätee
 |--------|----------------------|
 | Name | Tason nimi, näytetään taulukossa vain luku -tilassa (asetetaan kerran, luontihetkellä) |
 | Freeze | Piilottaa tason entiteetit ja sulkee ne pois valinnasta, kunnes jäädytys poistetaan |
-| Lock | Estää tason entiteettien muokkaamisen piilottamatta niitä |
-| Plot | Sisällytetäänkö tason entiteetit tulostukseen tai PDF-vientiin |
+| Lock | Estää tason entiteettien valitsemisen ja muokkaamisen piilottamatta niitä; ne piirretään haalistettuina |
+| Plot | Sisällytetäänkö tason entiteetit [Print Managerin](../print-manager/) tulosteeseen (PNG, JPEG, WebP tai PDF) |
 | Color | Tason ACI-väri — napsauta väriruutua avataksesi värivalitsimen |
 | Lineweight | Tason viivanpaksuus — napsauta chipiä avataksesi viivanpaksuusvalitsimen |
 | Linetype | Tason viivakuvio — napsauta chipiä avataksesi viivatyyppivalitsimen |
@@ -37,9 +37,9 @@ Freezen, Lockin tai Plotin vaihtaminen vaikuttaa välittömästi — erillistä 
 1. Napsauta **+ Add Layer** taulukon alareunassa.
 2. Kirjoita nimi ja paina **Enter** vahvistaaksesi, tai **Escape** peruuttaaksesi.
 
-Tason nimet voivat sisältää kirjaimia, numeroita, välilyöntejä sekä merkkejä `_`, `-`, `$`. Tyhjä, jo käytössä oleva tai muita merkkejä sisältävä nimi hylätään rivin sisäisellä virheilmoituksella, ja rivi jää auki uutta yritystä varten.
+Tason nimet voivat sisältää latinalaisia kirjaimia, numeroita, välilyöntejä sekä merkkejä `_`, `-`, `$`. Jo käytössä oleva tai muita merkkejä sisältävä nimi hylätään rivin sisäisellä virheilmoituksella, ja tyhjä nimi ohitetaan; kummassakin tapauksessa rivi jää auki uutta yritystä varten.
 
-Uudet tasot alkavat **jäädyttämättöminä, lukitsemattomina, tulostettavina**, värillä 7 (valkoinen/musta), viivanpaksuudella Default ja viivatyypillä Continuous — samat oletusarvot, jotka [Import](../import/) antaa tasolle `0` tyhjässä piirustuksessa.
+Uudet tasot alkavat **jäädyttämättöminä, lukitsemattomina, tulostettavina**, värillä 7 (valkoinen/musta), viivanpaksuudella Default ja viivatyypillä Continuous — samat asetukset kuin tasolla `0` on [uudessa tiedostossa](../new-file/).
 
 ## Tason poistaminen
 
@@ -51,7 +51,7 @@ Jokainen rivi päättyy **✕**-painikkeeseen, joka poistaa tason piirustuksesta
 | Taso on määritetty vähintään yhdelle objektille | Poissa käytöstä — *Cannot delete: assigned to at least one entity* |
 | Taso `0` | Ei painiketta lainkaan |
 
-**"Käytössä" koskee koko piirustusta**, ei vain sitä mitä katsot. Asettelussa (paperitilassa) sijaitseva objekti lasketaan täsmälleen samoin kuin mallitilan objekti, joten taso voi näyttää näytöllä tyhjältä ja silti kieltäytyä poistumasta. Jäädytetyt tasot eivät ole poikkeus: jäädyttäminen piilottaa objektit mutta ei pura niiden määritystä, joten objekteja sisältävä jäädytetty taso pysyy poistokelvottomana.
+**"Käytössä" koskee koko piirustusta**, ei vain sitä mitä katsot. Asettelussa (paperitilassa) sijaitseva objekti lasketaan täsmälleen samoin kuin mallitilan objekti, joten taso voi näyttää näytöllä tyhjältä ja silti kieltäytyä poistumasta. Jäädytetyt tasot eivät ole poikkeus: jäädyttäminen piilottaa objektit mutta ei pura niiden määritystä, joten objekteja sisältävä jäädytetty taso pysyy poistokelvottomana. Lohkomääritelmien sisäisiä entiteettejä ei lasketa.
 
 Tasoa `0` ei voi koskaan poistaa. Se on varataso, joka jokaisella piirustuksella taatusti on, joten painiketta ei piirretä sille lainkaan sen sijaan että se näytettäisiin poissa käytöstä.
 

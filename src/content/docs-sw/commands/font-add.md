@@ -8,11 +8,11 @@ order: 3
 
 # FontAdd
 
-Amri ya `OngezaFonti` hufungua kichagua faili cha mfumo ili kupakia fonti maalum ya `.ttf`, bila kufungua kwanza mazungumzo ya [Font Manager](../font-manager/). Ni upakiaji uleule ambao kitufe cha **Add Font** katika Font Manager huanzisha — FontAdd ni njia ya moja kwa moja tu ya kufika huko kutoka terminal.
+Amri ya `OngezaFonti` hufungua kichagua faili cha mfumo wako ili kupakia fonti maalum ya `.ttf`, bila kufungua kwanza mazungumzo ya [Font Manager](../font-manager/). Ni upakiaji uleule unaoanzishwa na kitufe cha **Ongeza faili .ttf** cha Font Manager — FontAdd ni njia ya moja kwa moja tu ya kuufikia kutoka terminal.
 
 ## Kupakia fonti
 
-1. Andika `OngezaFonti` kwenye terminal, au bonyeza **Add Font** chini ya mazungumzo ya [Font Manager](../font-manager/).
+1. Andika `OngezaFonti` kwenye terminal, au bonyeza **Ongeza faili .ttf** chini ya mazungumzo ya [Font Manager](../font-manager/).
 2. Chagua faili ya `.ttf` kwenye kichagua cha mfumo. Fonti za TrueType pekee ndizo zinazotumika — `.otf` na `.woff`/`.woff2` hazitumiki.
 
 Amri inamalizika mara tu kichagua faili kinapofunguka — hakuna bonyeza au uingizaji wa terminal unaofuata. Fonti inasajiliwa na kuonekana kwenye kikundi cha **User** mara tu faili inapochaguliwa.
@@ -31,5 +31,5 @@ FontAdd haina mwingiliano wake wa kibodi — amri nzima inajumuisha mazungumzo a
 
 | Amri | Inachofanya |
 |------|------------|
-| [Font Manager](../font-manager/) | Vinjari, hakiki mapema, chagua, na ondoa fonti, ikiwemo zile ulizopakia mwenyewe |
+| [Font Manager](../font-manager/) | Vinjari, hakiki na ondoa fonti, zikiwemo ulizopakia mwenyewe |
 | [Text](../text/) | Huweka lebo za maandishi ambazo uchaguzi wa fonti unahusika nazo |

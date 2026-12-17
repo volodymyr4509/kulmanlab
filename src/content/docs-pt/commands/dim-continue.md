@@ -8,7 +8,7 @@ order: 6
 
 # Dimension Continue
 
-O comando `dimcontinue` encadeia novas cotas a partir da **segunda linha de extensão** de uma cota existente. Cada novo segmento é posicionado ao longo do mesmo eixo de medição e no mesmo deslocamento de linha de cota que a base. Todas as propriedades de estilo — tamanho de setas, altura de texto, comprimentos de linhas de extensão — são copiadas automaticamente da base.
+O comando `DimensionContinue` (alias `dco`) encadeia novas cotas a partir da **segunda linha de extensão** de uma cota existente. Cada novo segmento é posicionado ao longo do mesmo eixo de medição e no mesmo deslocamento de linha de cota que a base. Pontas de seta, tamanhos, comprimentos de linhas de extensão, precisão e formato de unidades são copiados automaticamente da base; fonte, negrito, itálico, moldura e afastamento do texto não.
 
 ## Como ficam as cotas encadeadas
 
@@ -24,9 +24,9 @@ Cada retângulo é uma entidade `DIMENSION` separada. Compartilham a mesma posi�
 
 ## Iniciar uma cadeia
 
-1. Digite `dimcontinue` no terminal ou clique no botão **Dimension Continue** na barra de ferramentas.
+1. Digite `DimensionContinue` (ou `dco`) no terminal ou clique no botão **Dimension Continue** na barra de ferramentas.
 2. **A base é escolhida para você** — a última cota linear ou alinhada do desenho, sem clique.
-3. **Somente se o desenho não tiver nenhuma** é pedido que você clique numa cota base.
+3. **Somente se o desenho não tiver nenhuma** é pedido que você clique numa cota base — posicione primeiro uma cota linear ou alinhada.
 4. **Clique no próximo ponto de extensão** — uma pré-visualização mostra a nova cota enquanto você move o cursor. Ou digite `X,Y` e pressione **Enter** para uma coordenada exata.
 5. Continue clicando (ou digitando) para estender a cadeia. Cada cota posicionada torna-se automaticamente a nova base.
 6. Pressione **Enter**, **Espaço**, ou **Escape** para terminar a cadeia.
@@ -38,10 +38,13 @@ Cada retângulo é uma entidade `DIMENSION` separada. Compartilham a mesma posi�
 | Direção de medição / ângulo | Sim — bloqueada para toda a cadeia |
 | Deslocamento da linha de cota | Sim |
 | Tamanho das setas | Sim |
-| Altura do texto | Sim |
+| Altura do texto | Sim — a altura do estilo da base, não uma alterada nela depois |
 | Deslocamento e extensão das linhas de extensão | Sim |
 | Alinhamento do texto | Sim |
-| Nome do estilo | Sim |
+| Pontas de seta | Sim |
+| Precisão e formato de unidades | Sim |
+| Fonte, negrito, itálico | Não — texto padrão simples |
+| Moldura e afastamento do texto | Não — sem moldura, afastamento padrão |
 | Cor, tipo de linha, espessura de linha | Sim |
 | Camada | Não — usa a camada atual |
 
@@ -72,7 +75,7 @@ Você não pode mudar a direção no meio da cadeia. Inicie uma nova [Dimension 
 | Ponto de partida | Fixo no ext2 da última base | Clique em qualquer lugar |
 | Ângulo | Bloqueado na base | Livre |
 | Deslocamento | Herdado da base | Definido pelo cursor ou digitado |
-| Estilo | Herdado da base | Estilo atual |
+| Estilo | Em grande parte herdado da base | Estilo atual |
 | Ideal para | Medições cumulativas ao longo de uma fila | Primeira cota ou mudança de direção |
 
 ## Editar etiquetas após o posicionamento — simple mode
@@ -95,4 +98,4 @@ Cada segmento da cadeia é armazenado como uma entidade `DIMENSION` independente
 
 ## Estilo de cota
 
-A primeira cota de uma cadeia normalmente copia o [estilo de cota](../dimension-style/) atual. Cada continuação herda então toda a aparência da cota base, mantendo a cadeia uniforme mesmo se o estilo atual mudar.
+A primeira cota de uma cadeia normalmente copia o [estilo de cota](../dimension-style/) atual. Cada continuação copia então as propriedades listadas acima da cota base, e não do estilo atual, mesmo se o estilo atual mudar.

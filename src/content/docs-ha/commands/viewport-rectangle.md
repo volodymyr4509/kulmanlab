@@ -13,11 +13,11 @@ Umarnin `TagarKalloMustatili` yana ƙirƙirar sabon viewport a layout na takarda
 ## Ƙirƙirar viewport
 
 1. Sauya zuwa layout na takarda ta amfani da lasifikar a ƙasan allo.
-2. Rubuta `TagarKalloMustatili` a tashar umarni ko danna maɓallin kayan aiki na **Viewport Rectangle**.
+2. Rubuta `TagarKalloMustatili` a tashar umarni ko danna maɓallin **Sabuwar tagar kallo** a panel ɗin Tagar kallo a hagu.
 3. **Danna kusurwa ta farko**, ko rubuta `X,Y` ka danna **Enter** don daidaitawa madaidaiciya.
 4. **Danna kusurwa mai adawa** — ana sanya viewport nan take. Shigar da daidaitawa yana aiki a nan ma.
 
-Sabon viewport yana nuna cikakken model a girman tsoho na layout. Yi amfani da gilashin gilma a cikin viewport don zoom, ko ja da maɓallin tsakiya don pan kallon model.
+Sabon viewport yana nuna model space a tsakiyar asalinsa (0,0) a sikelin tsoho na layout. Idan an zaɓi viewport, yi amfani da dabaran linzami a cikinsa don zuƙowa, ja da maɓallin tsakiya don matsar da kallon model, ko gudanar da [Fit](../fit/) don dacewa da dukan model a cikinsa.
 
 ## Shigar da daidaitawa
 
@@ -39,12 +39,13 @@ A kowace kusurwa za ka iya rubuta daidaitawa madaidaici:
 
 ## Gyara viewport
 
-Bayan sanya viewport, danna ta don zaɓen ta:
+Bayan sanya viewport, danna iyakarta don zaɓen ta:
 
-- **Ja gefuna ko kusurwoyi** don sake girma.
-- **Ja grip na tsakiya** don matsar da ita.
+- **Danna grip na gefe ko kusurwa**, matsa, sannan ka sake dannawa don sake girma.
+- **Danna grip na tsakiya**, matsa, sannan ka sake dannawa don matsar da ita.
+- Latsa **Delete** ko **Backspace** don share ta.
 - Yi amfani da **mai zaɓen girma** a control bar don saita girma daidai (misali 1:50). Don shigar da girma wanda ba ya cikin jerin, rubuta shi kai tsaye a filin shigarwa a ƙasan dropdown — yana karɓar tsari na adadi (`1:200`, `5:1`) ko lamba mai raka'a (`0.005`), sannan danna **Enter**.
-- Danna dama a viewport ka yi amfani da **Lock** don hana canje-canje kwatsam.
+- Yi amfani da maɓallin **Kulle sikelin tagar kallo** a sandar sarrafawa don hana canje-canje kwatsam: viewport da aka kulle ba za a iya sake girmansa, matsar da shi, zuƙowa, pan ko share shi ba.
 
 ## Bayanan ƙari
 

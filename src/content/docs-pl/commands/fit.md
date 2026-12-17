@@ -8,7 +8,7 @@ order: 4
 
 # Fit
 
-Polecenie `Wyśrodkuj` oblicza prostokąt ograniczający wszystkich elementów w rysunku i dostosowuje zarówno poziom powiększenia, jak i pozycję panoramowania, aby każdy element był widoczny z niewielkim marginesem. Jest to najszybszy sposób na odzyskanie utraconego widoku lub zorientowanie się po zaimportowaniu pliku DXF.
+Polecenie `Wyśrodkuj` oblicza prostokąt ograniczający wszystkich elementów w rysunku i dostosowuje zarówno poziom powiększenia, jak i pozycję panoramowania, aby każdy element był widoczny z niewielkim marginesem. Jest to najszybszy sposób na odzyskanie utraconego widoku lub zorientowanie się po zaimportowaniu pliku DXF. Obiekty ukryte poleceniem [Isolate](../isolate/) lub [Hide](../hide/) są pomijane, więc wyizolowana część wypełnia widok.
 
 ## Dopasowywanie widoku
 
@@ -16,9 +16,15 @@ Kliknij przycisk **Dopasuj** na pasku narzędzi lub wpisz `Wyśrodkuj` w termina
 
 **Dwukrotne kliknięcie środkowym przyciskiem myszy** wyzwala tę samą operację Dopasuj w dowolnym momencie bez aktywowania żadnego polecenia — najszybszy skrót do resetowania utraconego widoku w trakcie rysowania.
 
+## Co obejmuje Dopasuj
+
+- **Przestrzeń modelu:** wszystkie elementy — albo, jeśli obiekty są zaznaczone, tylko zaznaczenie.
+- **Arkusz:** cała karta.
+- **Arkusz z zaznaczoną rzutnią:** cały model wewnątrz tej rzutni.
+
 ## Jak działa dopasowanie prostokąta ograniczającego
 
-1. Dopasuj znajduje wyrównany do osi prostokąt ograniczający zawierający wszystkie elementy (min X, max X, min Y, max Y).
+1. W przestrzeni modelu Dopasuj znajduje wyrównany do osi prostokąt ograniczający zawierający elementy (min X, max X, min Y, max Y).
 2. Poziom powiększenia jest ustawiany tak, aby wyższy lub szerszy wymiar wypełniał płótno z marginesem.
 3. Widok jest wyśrodkowany na punkcie środkowym prostokąta ograniczającego.
 

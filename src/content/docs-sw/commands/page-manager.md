@@ -13,22 +13,24 @@ Amri ya `KidhibitiKurasa` hufungua mazungumzo ya mipangilio ya ukurasa kwa mpang
 ## Kufungua Kidhibiti cha Ukurasa
 
 - Andika `KidhibitiKurasa` kwenye terminal, **au**
-- Bonyeza kulia kichupo cha mpangilio chini na uchague **Page Manager**.
+- Bonyeza kulia kichupo cha mpangilio chini (au kanvasi ukiwa kwenye mpangilio huo) na uchague **Mipangilio ya ukurasa**.
 
 ## Mipangilio
 
 | Mipangilio | Maelezo |
 |-----------|---------|
 | **Mpangilio** | Mpangilio ambao mipangilio inatumika kwake |
-| **Muundo wa karatasi** | Ukubwa wa karatasi ya kawaida (A4, A3, A2, Letter, n.k.) |
+| **Ukubwa wa ukurasa** | Ukubwa wa kawaida wa karatasi (A4, A3, A2, Letter, n.k.) |
 | **Mwelekeo** | Wima au Mlalo |
 | **Kipimo** | Jinsi vitengo vya mchoro vinavyooanishwa na karatasi: chagua kutoka kwenye orodha, au andika yako mwenyewe kama mm au inchi kadhaa = vitengo kadhaa |
 
-Kubadilisha ukubwa wa karatasi au kiwango hupima tena miradi yote iliyopo katika mpangilio kwa usawa ili nafasi zao zibaki sahihi.
+Bonyeza **OK** au `Enter` kutumia; **Ghairi**, `Escape` au kubonyeza nje ya dirisha hulifunga bila mabadiliko.
+
+Kubadilisha kipimo hupima upya madirisha yote yaliyopo kwenye mpangilio kwa uwiano ili yabaki mahali palepale kwenye karatasi. Kubadilisha ukubwa wa ukurasa tu huyaacha madirisha yalivyo.
 
 ## Maelezo
 
-- PageManager inatumika tu kwa mipangilio ya karatasi. Haipatikani katika nafasi ya mfano.
+- PageManager inahusu mipangilio ya karatasi tu. Ikiendeshwa kutoka nafasi ya Model, hufunguka kwenye mpangilio wa kwanza; chagua mwingine katika safu ya **Mpangilio**.
 - Kubadilisha kati ya Model na mpangilio humaliza amri inayoendelea, kama Escape inavyofanya, kwa sababu pointi zake zinatokana na nafasi ilipoanzia.
 - Kuongeza mpangilio mpya, bonyeza kitufe cha **+** kwenye upau wa vichupo chini.
 - Kubadilisha jina au kufuta mpangilio, bonyeza kulia kichupo chake.

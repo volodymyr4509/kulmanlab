@@ -61,12 +61,12 @@ Bạn cũng có thể chọn cách vẽ từ mũi tên trên nút **Hình tròn*
 
 | Phím | Hành Động |
 |------|-----------|
-| `0`–`9`, `.`, `-` | Bắt đầu nhập tọa độ X (giai đoạn tâm), hoặc chữ số bán kính |
+| `0`–`9`, `.`, `-` | Bắt đầu nhập tọa độ X (khi chọn điểm), hoặc chữ số bán kính (ở lời nhắc bán kính; không có `-`) |
 | `,` | Khóa X và chuyển sang nhập Y (giai đoạn tâm) |
 | `2P`, `3P` | Chuyển sang cách vẽ 2 điểm hoặc 3 điểm (lời nhắc đầu tiên) |
 | `D` | Nhập đường kính thay cho bán kính (lời nhắc bán kính) |
 | `Backspace` | Xóa ký tự cuối cùng đã nhập |
-| `Enter` | Xác nhận tọa độ đã nhập hoặc bán kính |
+| `Enter` / `Space` | Xác nhận tọa độ hoặc bán kính đã nhập |
 | `Escape` | Hủy và đặt lại |
 
 ## Chỉnh Sửa Điểm Kéo — Thay Đổi Kích Thước Bán Kính
@@ -101,6 +101,8 @@ Tất cả bốn điểm kéo hướng chính hoạt động giống nhau — b�
 | [Mirror](../mirror/) | Phản chiếu tâm qua trục đối xứng; bán kính không thay đổi |
 | [Scale](../scale/) | Thay đổi tỉ lệ vị trí tâm và nhân bán kính với hệ số tỉ lệ |
 | [Offset](../offset/) | Tạo hình tròn đồng tâm ở bán kính lớn hơn hoặc nhỏ hơn |
+| [Trim](../trim/) | Cắt bỏ một phần giữa các giao điểm, để lại cung |
+| [Fillet](../fillet/) | Nối đường tròn với thực thể khác bằng một cung tiếp tuyến |
 | [Delete](../delete/) | Xóa hình tròn |
 
 ## Thuộc Tính
@@ -113,7 +115,7 @@ Tất cả bốn điểm kéo hướng chính hoạt động giống nhau — b�
 | Layer | `0` | Gán lớp |
 | Linetype | ByLayer | Kiểu đường nét có tên |
 | Linetype Scale | 1 | Hệ số tỉ lệ trên kiểu đường nét |
-| Thickness | 0 | Độ dày đùn |
+| Lineweight | ByLayer | Độ rộng nét trên màn hình và khi in |
 
 **Hình Học**
 
@@ -130,9 +132,9 @@ Tất cả bốn điểm kéo hướng chính hoạt động giống nhau — b�
 | Cách vẽ | Tâm + bán kính | Ba điểm trên đường cong, hoặc [các cách khác](../arc/) |
 | Giá trị gõ vào | Bán kính hoặc đường kính | Góc, độ dài dây cung, bán kính hoặc hướng, tùy cách vẽ |
 | Điểm kéo thay đổi kích thước | 4 điểm hướng chính | Điểm đầu và cuối |
-| Đo kích thước | Bán kính: [Dim Radius](../dim-radius/) · Đường kính: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
+| Đo kích thước | Bán kính: [Dim Radius](../dim-radius/) · Đường kính: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) · [Dim Diameter](../dim-diameter/) |
 | Tốt nhất cho | Lỗ tròn đầy đủ, đặc điểm tròn | Bo góc, đường cong một phần |
 
 ## DXF — Thực Thể CIRCLE
 
-Hình tròn được lưu dưới dạng thực thể `CIRCLE` trong tệp DXF. Tọa độ tâm, bán kính, màu sắc, lớp, kiểu đường, tỉ lệ kiểu đường và độ dày đều truyền đầy đủ không mất mát.
+Hình tròn được lưu dưới dạng thực thể `CIRCLE` trong tệp DXF. Tọa độ tâm, bán kính, màu sắc, lớp, kiểu đường, tỉ lệ kiểu đường và độ dày nét đều truyền đầy đủ không mất mát.

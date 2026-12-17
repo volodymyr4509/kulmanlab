@@ -8,7 +8,7 @@ order: 5
 
 # Dimension Aligned
 
-`dimaligned` komutu, iki nokta arasındaki **gerçek düz çizgi mesafesini** ölçen bir ölçü yerleştirir. Ölçü çizgisi iki noktayı birleştiren çizgiye paralel uzanır, dolayısıyla herhangi bir açıda olabilir. Bu, yalnızca yatay veya dikeyle sınırlı olan [Dimension Linear](../dim-linear/)'den temel farkıdır.
+`ÖlçüHizalı` komutu (kısaltma `dal`), iki nokta arasındaki **gerçek düz çizgi mesafesini** ölçen bir ölçü yerleştirir. Ölçü çizgisi iki noktayı birleştiren doğruya paraleldir, bu yüzden her açıda olabilir. Yalnızca yatay veya dikey olan [Dimension Linear](../dim-linear/) komutundan temel farkı budur.
 
 ## Hizalı Ölçünün Anatomisi
 
@@ -29,7 +29,7 @@ p1
 
 ## Hizalı Ölçü Yerleştirme
 
-1. Terminale `dimaligned` yazın veya araç çubuğundaki **Dimension Aligned** düğmesine tıklayın.
+1. Terminale `ÖlçüHizalı` (veya `dal`) yazın ya da araç çubuğundaki **Ölçü hizalı** düğmesine tıklayın.
 2. **Birinci uzatma çizgisi başlangıç noktasını tıklayın** (p1) veya tam koordinat için `X,Y` yazıp **Enter** tuşuna basın.
 3. **İkinci uzatma çizgisi başlangıç noktasını tıklayın** (p2). Koordinat girişi burada da çalışır.
 4. **İmleci bir tarafa hareket ettirin** — ölçü çizgisinin dikey kaydırma miktarını ayarlamak için.

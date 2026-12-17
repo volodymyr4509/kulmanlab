@@ -1,41 +1,43 @@
 ---
-title: LayerIsolate Komutu — Seçilenler Dışındaki Tüm Katmanları Dondur
-description: LayerIsolate komutu, seçili nesnelerin bulunduğu katmanlar dışındaki tüm katmanları dondurur. Seçim otomatik olarak temizlenir. Geri yüklemek için LayerUnfreezeAll kullanın.
-keywords: [CAD layer isolate komutu, katmanı izole et CAD, katmanları dondur CAD, yalnızca geçerli katmanı göster, kulmanlab]
+title: LayerIsolate — Seçilenler Dışındaki Tüm Katmanları Dondurun
+description: KatmanıYalıt komutu, seçili nesnelerin kullandıkları dışındaki tüm katmanları dondurur; hiçbir şey silmeden belirli geometriye odaklanmanızı sağlar.
+keywords: [CAD layer isolate komutu, katmanları dondur CAD, katman yalıtma kulmanlab, CAD katman yönetimi]
 group: layer
 order: 4
 ---
 
 # LayerIsolate
 
-`layer isolate` komutu, seçili nesnelerin bulunduğu katmanlar **dışındaki** tüm katmanları dondurur. Bu, diğer tüm katmanları görünmez hale getirerek belirli katmanlara odaklanmanızı sağlar.
+`KatmanıYalıt` komutu, seçili nesnelere ait olanlar **dışındaki** tüm katmanları dondurur. Hiçbir şeyi kalıcı olarak gizlemeden veya silmeden belirli geometriye hızla odaklanmak için kullanın — işiniz bitince [TümKatmanlarıÇöz](../layer-unfreeze-all/) ile çözün.
 
-## İki Başlatma Yöntemi
+## İki başlatma yolu
 
-**Önce seç** — nesneleri seçin, ardından etkinleştirin:
+**Önce seç, sonra yalıt** — önce nesneleri seçin, sonra etkinleştirin:
 
-1. Görünür kalmasını istediğiniz katmanlardaki **bir veya daha fazla nesne seçin**.
-2. `layer isolate` yazın veya **LayerIsolate** düğmesine basın — katmanlar hemen uygulanır.
+1. Tuvalde bir veya daha fazla nesne seçin.
+2. Terminale `KatmanıYalıt` yazın veya araç çubuğundaki **Layer Isolate** düğmesine tıklayın.
+3. Seçili nesnelerin katmanları görünür kalır; diğerlerinin tümü hemen dondurulur.
 
 **Etkinleştir, sonra seç**:
 
-1. `layer isolate` yazın veya düğmeye basın.
-2. **Bir nesneye tıklayın** — o nesnenin katmanı izole edilir ve komut tamamlanır.
+1. `KatmanıYalıt` yazın veya araç çubuğu düğmesine tıklayın.
+2. **Nesneleri seçin** — nesnelere tek tek tıklayın veya alana göre seçmek için bir kutunun iki köşesine tıklayın.
+3. Onaylamak için **Enter** veya **Boşluk** tuşuna basın — yalıtım uygulanır.
 
-## Klavye Referansı
+## Klavye başvurusu
 
 | Tuş | İşlem |
-|-----|-------|
-| `Escape` | Değişiklik yapmadan iptal eder |
+|-----|--------|
+| `Enter` / `Boşluk` | Seçimi onaylar ve yalıtımı uygular |
+| `Escape` | İptal eder ve seçimi temizler |
 
-## Davranış Ayrıntıları
+## Davranış ayrıntıları
 
-| Konu | Davranış |
-|------|---------|
-| Dondurulmamış katmanlar | Dondurulmamış kalır — izolasyon zaten çözülmüş katmanlara dokunmaz |
-| Komut sonrası | Nesne seçimi temizlenir |
-| Komut tamamlanır | Uygulandıktan sonra otomatik |
+- Seçimde temsil **edilmeyen** tüm katmanlar dondurulur.
+- Temsil **edilen** katmanlar, önceden dondurulmuş olsalar bile çözülür.
+- Yalıtım uygulandıktan sonra seçim temizlenir.
+- Komut uygulamadan sonra kendiliğinden biter.
 
-## Çözme
+## Yalıtımı geri alma
 
-Tüm katmanları çözmek ve normal görüntüleme moduna dönmek için [LayerUnfreezeAll](../layer-unfreeze-all/) kullanın.
+Tüm katmanları tek adımda görünür yapmak için [TümKatmanlarıÇöz](../layer-unfreeze-all/) komutunu çalıştırın.

@@ -8,25 +8,25 @@ order: 7
 
 # Dimension Radius
 
-Umarnin `dimradius` yana sanya girma-girma na radius a kan baka ko da'ira. Layin girma-girma yana gudana daga tsakiya zuwa tabo a kan circumference zuwa shugabancin mai nuni, mai alama `R <ƙima>`. Don yin girma-girma na cikakken diameter maimakon haka, yi amfani da [Dimension Diameter](../dim-diameter/).
+Umarnin `MaauninRadiyas` (gajeren suna `dra`) yana sanya girma-girma na radius a kan baka ko da'ira. Kan kibiyar yana zama a kan circumference a shugabancin mai nuni daga tsakiya, kuma layin nuni na radius yana haɗa shi da alamar, a ciki ko wajen da'irar. Alamar tana karanta `R<ƙima>`. Don yin girma-girma na cikakken diameter maimakon haka, yi amfani da [Dimension Diameter](../dim-diameter/).
 
 ## Yanayin girma-girma na radius
 
 ```
   ● (tsakiya)
    \
-    \  R 5.00
+    \  R5.00
      \
       ●────── rubutu (gefen mai nuni)
    (tabon baka)
 ```
 
-- **Layin girma-girma** — daga tsakiya ta tabon baka zuwa mai nuni, tare da kibiya a bakan.
+- **Layin girma-girma** — layin nuni a kan shugabancin radius, daga kan kibiyar a bakan zuwa mai nuni, da gajeren layi a kwance mai ɗauke da alamar.
 - **Alama** — `R` sannan ƙimar radius.
 
 ## Sanya girma-girma na radius
 
-1. Rubuta `dimradius` a tashar umarni ko danna maɓallin kayan aiki na **Dimension Radius**.
+1. Rubuta `MaauninRadiyas` (ko `dra`) a tashar umarni ko danna maɓallin kayan aiki na **Dimension Radius**.
 2. **Danna baka ko da'ira** don zaɓen ta.
 3. **Motsa mai nuni** don juya layin girma-girma — tabon baka yana bin shugabancin mai nuni daga tsakiya.
 4. **Danna** don sanya girma-girma.
@@ -44,14 +44,14 @@ Ana iya zaɓen abubuwan **Arc** da **Circle** kawai. Dannawa kowace irin abu dab
 | | Dimension Radius | Dimension Diameter |
 |---|-----------------|-------------------|
 | Yana aunawa | Radius (tsakiya zuwa gefe) | Diameter (gefe zuwa gefe ta tsakiya) |
-| Layin girma-girma | Tsakiya → tabon baka | Tabon baka → tabon baka (ta tsakiya) |
+| Layin girma-girma | Layin nuni na radius daga bakan zuwa alamar | Ta cikin da'irar ta tsakiya, ko layin nuni daga bakan idan alamar tana waje |
 | Gaban alama | `R` | `⌀` |
-| Kibiyoyi | Ɗaya (a tabon baka) | Biyu (a tabon baka biyu) |
+| Kibiyoyi | Ɗaya (a tabon baka) | Biyu idan alamar tana ciki, ɗaya idan tana waje |
 | Mafi kyau don | Yin alamar gefe ɗaya na fasali mai lanƙwasa | Yin alamar girma-girma na da'irar cikakke |
 
 ## Gyara alamar — simple mode
 
-**Danna sau biyu** girma-girma na radius da aka sanya don buɗe naʼurar gyaran rubutu a **simple** mode. An riga an cika naʼurar da ƙimar da ake nunawa yanzu (misali `R 5.00`) don ka iya sanya mai nuni ka gyara ta kai tsaye.
+**Danna sau biyu** girma-girma na radius da aka sanya don buɗe naʼurar gyaran rubutu a **simple** mode. An riga an cika naʼurar da ƙimar da ake nunawa yanzu (misali `R5.00`) don ka iya sanya mai nuni ka gyara ta kai tsaye.
 
 | Fasali | Hali |
 |---------|-----------|

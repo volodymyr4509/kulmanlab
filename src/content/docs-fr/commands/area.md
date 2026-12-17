@@ -8,7 +8,7 @@ order: 4
 
 # Area
 
-La commande `Aire` mesure l'aire délimitée et le périmètre d'un polygone défini par trois points sélectionnés ou plus, et affiche les deux résultats dans le terminal avec 4 décimales. C'est la troisième commande de mesure, aux côtés de [Distance](../distance/) (longueur en ligne droite) et [Angle](../angle/) (angle intérieur à un sommet).
+La commande `Aire` mesure l'aire délimitée et le périmètre d'un polygone défini par trois points sélectionnés ou plus, et affiche les deux résultats dans le terminal avec 4 décimales. Ses commandes voisines sont [Mesurer](../measure/), [Distance](../distance/) (longueur en ligne droite) et [Angle](../angle/) (angle intérieur à un sommet).
 
 ## Anatomie d'une mesure d'aire
 
@@ -85,7 +85,7 @@ Au lieu de cliquer, tapez une position exacte pour n'importe quel sommet :
 | `0`–`9`, `.`, `-` | Commencer la saisie de coordonnée X, ou la saisie de longueur d'arête en verrouillage d'angle |
 | `,` | Verrouiller X et passer à la saisie Y |
 | `Retour arrière` | Supprimer le dernier caractère saisi |
-| `Entrée` / `Espace` | Confirmer une coordonnée ou une longueur saisie (Entrée uniquement) ; avec 3 sommets ou plus et aucune saisie en attente, ferme le polygone |
+| `Entrée` / `Espace` | Confirmer une coordonnée ou une longueur saisie ; avec 3 sommets ou plus et aucune saisie en attente, ferme le polygone |
 | `Échap` | Terminer la commande ; les sommets déjà placés sont abandonnés |
 
 ## Remarques

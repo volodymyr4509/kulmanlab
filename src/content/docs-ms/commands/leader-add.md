@@ -12,8 +12,8 @@ Arahan `PenunjukTambah` menambah lengan kepala anak panah baharu pada pelbagai p
 
 ## Menambah lengan
 
-1. Taip `PenunjukTambah` dalam terminal.
-2. **Klik pelbagai pemimpin sedia ada** untuk memilihnya.
+1. Taip `PenunjukTambah` dalam terminal atau klik butang bar alat **Tambah Lengan Penunjuk**.
+2. **Klik pelbagai pemimpin sedia ada** untuk memilihnya. Jika tepat satu penunjuk sudah dipilih, langkah ini dilangkau.
 3. **Klik hujung kepala anak panah baharu**, atau taip `X,Y` dan tekan **Enter** untuk koordinat tepat. Garis pratonton menunjukkan dari kursor ke dogleg pemimpin.
 
 Lengan diletakkan dan arahan kekal pada pemimpin yang sama, jadi setiap klik seterusnya menambah satu lagi lengan padanya. Tekan **Enter** atau **Space** untuk selesai setelah sekurang-kurangnya satu lengan ditambah, atau **Escape** pada bila-bila masa. Untuk bekerja pada pemimpin lain, jalankan arahan sekali lagi.
@@ -48,7 +48,7 @@ Daripada mengklik, anda boleh menaip kedudukan tepat:
 
 ## Nota
 
-- Hanya entiti **Multileader** yang boleh dipilih — mengklik mana-mana jenis entiti lain tidak membuat apa-apa.
+- Hanya entiti **Multileader** yang boleh dipilih — mengklik apa-apa yang lain hanya melog bahawa penunjuk tidak ditemui.
 - Lengan baharu bermula dari dogleg sedia ada; anda hanya memilih ke mana hujung kepala anak panah pergi.
 - Tiada had bilangan lengan yang boleh dimiliki pelbagai pemimpin.
 

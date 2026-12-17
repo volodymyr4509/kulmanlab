@@ -58,11 +58,12 @@ Maimakon dannawa, rubuta matsayi madaidaici:
 
 ## Gyaran grip — sake matsayi
 
-Alamar rubutu da aka zaɓa yana nuna grip ɗaya a tabon anchor:
+Alamar rubutu da aka zaɓa yana nuna grip ɗaya a tabon anchor da grips a gefunan hagu da dama na akwatinsa (ana barin grip ɗin gefen da zai zo daidai da anchor):
 
 | Grip | Matsayi | Aikinsa |
 |------|----------|--------------|
-| **Anchor** | Hagu-ƙasa na rubutu | Ja don sake matsayin alama |
+| **Anchor** | Wurin maƙalawa — hagu-sama ga sabon rubutu | Ja don sake matsayin alama |
+| **Gefen hagu / dama** | Tsakiyar kowane gefe na akwatin | Ja don saita faɗin tunani da ake amfani da shi wajen nannaɗe kalmomi |
 
 ## Zaɓen rubutu
 
@@ -108,13 +109,21 @@ Idan alamar rubutu ya zaɓa, panel na abubuwa yana nuna:
 
 | Abu | Ma'ana |
 |----------|---------|
-| Content | Mahrukin rubutu (ana kiyaye kodun MTEXT a ciki) |
-| Attachment Point | Lambar daidaitawa (1 = hagu-sama … 9 = dama-ƙasa) |
+| Attachment Point | Wane wuri na akwatin rubutu yake a matsayin: Top Left … Bottom Right |
+| Horizontal Alignment | Hagu, tsakiya, dama ko Justify cikin faɗin tunani |
+| Reference Width | Faɗin da ake amfani da shi wajen nannaɗewa da daidaita sakin layi; `0` yana nufin babu faɗi takamaimai |
+| Line Spacing | Ninkin da ake amfani da shi tsakanin layukan rubutu |
+| Frame | Yana zana firam murabba'i kewaye da rubutun |
 
 Text ba ta da abubuwan Linetype, Linetype Scale, ko Thickness.
 
-Sashen **Kaddarori** kuma yana nuna daidaitawar kwance, faɗin tunani, tazarar layi da firam.
-
 ## DXF — Abin MTEXT
 
-Ana adana lakabin rubutu a matsayin abubuwan **MTEXT**. Kauri da karkata suna amfani da `\f`, layin ƙasa `\L`/`\l`, layin tsakiya `\K`/`\k`, kuma tsayin kowace alama yana amfani da `\H`. Faɗin tunani, tazarar layi, daidaitawar sakin layi, juyawa da haɗawa ma suna nan. Ana fitar da firam da alamar firam ta MTEXT da ma’aunin iyaka. Duba [SalonRubutu](../text-style/) da [Mai sarrafa font](../font-manager/).
+Ana adana lakabin rubutu a matsayin abubuwan **MTEXT**. Kauri da karkata suna amfani da `\f`, layin ƙasa `\L`/`\l`, layin tsakiya `\K`/`\k`, subscript da superscript suna amfani da tarin `\S`, kuma tsayin kowace alama yana amfani da `\H`. Faɗin tunani, tazarar layi, daidaitawar sakin layi, juyawa da haɗawa ma suna nan. Ana fitar da firam da alamar firam ta MTEXT da ma’aunin iyaka.
+
+## Umarnai masu alaƙa
+
+| Umarni | Abin da yake yi |
+|---|---|
+| [TextStyle](../text-style/) | Yana saita tsoffin ƙimomin tsari da sabon Rubutu yake kwafa |
+| [FontManager](../font-manager/) | Yana sarrafa font ɗin da Rubutu da SalonRubutu suke amfani da su |

@@ -74,6 +74,7 @@ Trục là đường vô hạn qua hai điểm được nhấp. Nó có thể th
 | Đường đa đoạn / Hình chữ nhật | Mỗi đỉnh được phản chiếu |
 | Văn bản | Điểm neo được phản chiếu; chuỗi văn bản **không** bị đảo ngược |
 | Spline | Mọi đỉnh điều khiển / điểm đi qua được phản chiếu |
+| Tham chiếu khối | Được phản chiếu toàn bộ, nên chữ do khối vẽ sẽ đọc ngược; chữ thuộc tính vẫn đọc được |
 
 ## Mirror vs Copy
 

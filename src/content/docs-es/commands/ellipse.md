@@ -8,14 +8,14 @@ order: 6
 
 # Ellipse
 
-El comando `Elipse` dibuja una elipse usando tres clics: un punto central, el extremo del primer semieje (mayor) en cualquier ángulo, y la longitud del segundo semieje (menor). Los dos ejes son siempre perpendiculares entre sí — la dirección del segundo eje se deriva automáticamente del primero.
+El comando `Elipse` dibuja una elipse usando tres clics: un punto central, el extremo del primer semieje en cualquier ángulo, y la longitud del segundo semieje. Cualquiera de los dos puede ser el más largo. Los dos ejes son siempre perpendiculares entre sí — la dirección del segundo eje se deriva automáticamente del primero.
 
 ## Dibujar una elipse
 
 1. Escribe `Elipse` en el terminal o haz clic en el botón **Ellipse** de la barra de herramientas.
 2. **Haz clic en el punto central**, o escribe `X,Y` y presiona **Enter** para una coordenada exacta.
 3. **Haz clic en el extremo del primer eje** — establece tanto la dirección como la longitud del primer semieje. La entrada de coordenadas también funciona aquí.
-4. **Establece la longitud del segundo eje** — mueve el cursor perpendicular al primer eje, luego haz clic o escribe una longitud.
+4. **Establece la longitud del segundo eje** — haz clic (la longitud es la distancia del cursor al centro) o escribe una longitud.
 
 ```
                ● ← extremo del primer eje (paso 3)
@@ -39,7 +39,7 @@ La elipse se coloca después del paso 4 y el comando termina.
 |-------|--------|
 | `0`–`9`, `.` | Agregar dígito a la longitud del eje (fase del segundo eje) |
 | `Backspace` | Eliminar el último carácter escrito |
-| `Enter` | Colocar el extremo del eje a la longitud escrita |
+| `Enter` / `Space` | Colocar el extremo del eje a la longitud escrita |
 
 ## Entrada de coordenadas (centro y extremo del primer eje)
 
@@ -55,20 +55,20 @@ La elipse se coloca después del paso 4 y el comando termina.
 | `0`–`9`, `.`, `-` | Iniciar entrada de coordenada X (fases de centro/primer eje), o longitud del eje cuando el ángulo está bloqueado |
 | `,` | Bloquear X y pasar a la entrada Y |
 | `Backspace` | Eliminar el último carácter escrito |
-| `Enter` | Confirmar coordenada escrita o longitud |
+| `Enter` / `Space` | Confirmar la coordenada o longitud escrita |
 | `Escape` | Cancelar y restablecer |
 
 ## Edición con puntos de control — redimensionado independiente de ejes
 
-Una elipse seleccionada expone cinco puntos de control:
+Una elipse completa seleccionada expone cinco puntos de control:
 
 | Punto de control | Cantidad | Qué hace |
 |------------------|----------|----------|
 | **Centro** | 1 | Mueve toda la elipse; ambos ejes sin cambios |
-| **Extremos del eje mayor** | 2 (extremos opuestos del eje más largo) | Arrastra para redimensionar la longitud del semieje mayor; el tamaño absoluto del eje menor permanece constante |
-| **Extremos del eje menor** | 2 (extremos opuestos del eje más corto) | Arrastra para redimensionar la longitud del semieje menor; el eje mayor sin cambios |
+| **Extremos del primer eje** | 2 (extremos opuestos del primer eje) | Arrastra para redimensionar el primer semieje; el segundo conserva su longitud |
+| **Extremos del segundo eje** | 2 (extremos opuestos del segundo eje) | Arrastra para redimensionar el segundo semieje; el primero no cambia |
 
-Los puntos de control de los ejes mayor y menor son independientes — puedes cambiar la forma de la elipse sin volver a ejecutar el comando.
+Los dos ejes son independientes — puedes cambiar la forma de la elipse sin volver a ejecutar el comando. Un arco elíptico (de [Trim](../trim/) o de un DXF importado) tiene además un punto de control en cada uno de sus dos extremos, que desliza ese extremo a lo largo de la elipse.
 
 ## Seleccionar elipses
 
@@ -88,6 +88,8 @@ Los puntos de control de los ejes mayor y menor son independientes — puedes ca
 | [Mirror](../mirror/) | Refleja el centro y recalcula la dirección del eje mayor respecto al eje de simetría |
 | [Scale](../scale/) | Escala la posición del centro y multiplica ambas longitudes de semiejes por el factor |
 | [Offset](../offset/) | Crea una elipse concéntrica desplazada hacia afuera o hacia adentro a una distancia fija |
+| [Trim](../trim/) | Corta una parte de la elipse entre intersecciones y deja un arco elíptico |
+| [Extend](../extend/) | Alarga un extremo de un arco elíptico hasta un borde |
 | [Delete](../delete/) | Elimina la elipse |
 
 ## Propiedades
@@ -100,15 +102,15 @@ Los puntos de control de los ejes mayor y menor son independientes — puedes ca
 | Capa | `0` | Asignación de capa |
 | Tipo de línea | ByLayer | Patrón de tipo de línea con nombre |
 | Escala de tipo de línea | 1 | Factor de escala del patrón de tipo de línea |
-| Grosor | 0 | Grosor de extrusión |
+| Lineweight | ByLayer | Grosor de línea en pantalla y al imprimir |
 
 **Geometría**
 
 | Propiedad | Significado |
 |-----------|-------------|
 | Centro X / Centro Y | Centro de la elipse |
-| Eje Mayor X / Eje Mayor Y | Vector desde el centro hasta el extremo del eje mayor (codifica tanto la dirección como la longitud) |
-| Relación de ejes | Relación del semieje menor al semieje mayor (0 < relación ≤ 1) |
+| Eje Mayor X / Eje Mayor Y | Vector desde el centro hasta el extremo del primer eje (codifica tanto la dirección como la longitud) |
+| Relación de ejes | El segundo semieje dividido por el primero; mayor que 1 cuando el segundo es el más largo |
 | Ángulo de inicio / Ángulo de fin | Ángulos paramétricos en grados; ambos son 0°/360° para una elipse completa |
 
 ## Ellipse vs Circle — cuándo usar cada uno
@@ -123,4 +125,4 @@ Los puntos de control de los ejes mayor y menor son independientes — puedes ca
 
 ## DXF — entidad ELLIPSE
 
-Las elipses se guardan como entidades `ELLIPSE` en el archivo DXF. El formato almacena el punto central, el vector completo del eje mayor (dirección + longitud) y la relación de ejes. La rotación, la forma y todas las propiedades de estilo se exportan sin pérdida. Un círculo **no** se almacena como una elipse degenerada — los dos tipos de entidades permanecen distintos en el modelo DXF.
+Las elipses se guardan como entidades `ELLIPSE` en el archivo DXF. El formato almacena el punto central, el vector completo del eje mayor (dirección + longitud) y la relación de ejes. Si el segundo eje es el más largo, se escribe como eje mayor, como exige DXF. La rotación, la forma y todas las propiedades de estilo se exportan sin pérdida. Un círculo **no** se almacena como una elipse degenerada — los dos tipos de entidades permanecen distintos en el modelo DXF.

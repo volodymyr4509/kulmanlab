@@ -22,7 +22,6 @@ Välkommen till **KulmanLab CAD**-kommandoreferensen. [KulmanLab CAD](https://ku
 | [Arc](./commands/arc/) | Rita en båge genom tre punkter, eller utifrån start, centrum, slut, vinkel, längd, riktning eller radie |
 | [Ellipse](./commands/ellipse/) | Rita en ellips med centrum och två axlar |
 | [Hatch](./commands/hatch/) | Fyll området runt en klickad punkt med ett mönster |
-| [Text](./commands/text/) | Placera en textetikett på ritytan |
 | [Spline CV](./commands/spline-cv/) | Rita en spline genom att placera kontrollpunkter |
 | [Spline Fit](./commands/spline-fit/) | Rita en spline som går genom klickade punkter |
 | [Point](./commands/point/) | Placera punkter på klickade eller inskrivna positioner |
@@ -58,6 +57,7 @@ Välkommen till **KulmanLab CAD**-kommandoreferensen. [KulmanLab CAD](https://ku
 
 | Kommando | Vad det gör |
 |---------|-------------|
+| [Text](./commands/text/) | Placera en textetikett på ritytan |
 | [Leader](./commands/leader/) | Rita en multileader-annotation med pilhuvud och text |
 | [LeaderAdd](./commands/leader-add/) | Lägg till en extra arm till en befintlig multileader |
 | [LeaderRemove](./commands/leader-remove/) | Ta bort en arm från en befintlig multileader |
@@ -65,7 +65,7 @@ Välkommen till **KulmanLab CAD**-kommandoreferensen. [KulmanLab CAD](https://ku
 | [Dimension Aligned](./commands/dim-aligned/) | Lägg till en måttsättning som är justerad mot två punkter |
 | [Dimension Continue](./commands/dim-continue/) | Kedja en ny måttsättning från den föregående |
 | [Dimension Radius](./commands/dim-radius/) | Lägg till en radiemåttsättning på en cirkel eller båge |
-| [Dimension Diameter](./commands/dim-diameter/) | Lägg till en diametermåttsättning på en cirkel |
+| [Dimension Diameter](./commands/dim-diameter/) | Lägg till en diametermåttsättning på en cirkel eller båge |
 | [Dimension Angular](./commands/dim-angular/) | Lägg till en vinkelmåttsättning på två linjer, en båge eller en cirkel |
 
 ## Lager
@@ -77,6 +77,9 @@ Välkommen till **KulmanLab CAD**-kommandoreferensen. [KulmanLab CAD](https://ku
 | [LayerMatch](./commands/layer-match/) | Omtilldela markerade entiteter till lagret för en källentitet |
 | [LayerIsolate](./commands/layer-isolate/) | Frys alla lager utom de för de markerade entiteterna |
 | [LayerUnfreezeAll](./commands/layer-unfreeze-all/) | Frys upp alla lager i ett steg |
+| [Isolate](./commands/isolate/) | Dölj allt utom de objekt du väljer |
+| [Hide](./commands/hide/) | Dölj de objekt du väljer |
+| [Unisolate](./commands/unisolate/) | Visa allt som Isolate och Hide lagt undan |
 
 ## Layouter
 
@@ -103,6 +106,7 @@ Välkommen till **KulmanLab CAD**-kommandoreferensen. [KulmanLab CAD](https://ku
 | [Fit](./commands/fit/) | Anpassa alla entiteter till viewporten |
 | [Object Snap Settings](./commands/object-snap-settings/) | Ritinställningar: objektfästen, spårning, rutnät och inmatning i ett fönster |
 | [Alternativ](./commands/options/) | Tema, accentfärg, språk och DXF-enhet |
+| [Help](./commands/help/) | Kontaktadress och de tekniska uppgifter en felrapport behöver |
 
 ## Mät
 
@@ -145,7 +149,7 @@ Om appen kraschar vid varje uppstart (till exempel efter att ha arbetat med extr
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Detta raderar allt från webbläsarens lokala databas och startar en ny tom ritning. Parametern `?resetKulmanLocalStorage` tas automatiskt bort från URL:en. Använd detta som en sista utväg när [WipeStorage](./commands/wipestorage/) inte går att nå eftersom appen inte laddas alls.
+Detta raderar allt från webbläsarens lokala databas och öppnar exempelritningen som appen startar med. Parametern `?resetKulmanLocalStorage` tas automatiskt bort från URL:en. Använd detta som en sista utväg när [WipeStorage](./commands/wipestorage/) inte går att nå eftersom appen inte laddas alls.
 
 ## Så här fungerar kommandon
 
@@ -162,8 +166,8 @@ Inskrivna kommandon tar också emot de vanliga korta aliasen, som `L` för Line,
 Flera redigeringskommandon (Move, Copy, Rotate, Mirror, Scale, Delete) delar samma markeringsbeteende:
 
 - **Klicka** på en entitet för att markera eller avmarkera den.
-- **Dra åt höger** (vänster till höger) för strikt markering — endast entiteter helt innanför rutan markeras.
-- **Dra åt vänster** (höger till vänster) för korsande markering — varje entitet som skär rutan markeras.
+- **Ruta åt höger** (klicka på en tom plats, flytta från vänster till höger och klicka igen) för strikt markering — endast entiteter helt innanför rutan markeras.
+- **Ruta åt vänster** (höger till vänster) för korsande markering — varje entitet som skär rutan markeras.
 - Tryck på **Enter** eller **Space** för att bekräfta markeringen och gå vidare till nästa steg.
 
 När inget kommando körs kan du också markera med **lasso**: tryck på en tom plats och dra runt det du vill ha. Ritat medurs tar det bara med det som ligger helt inuti; moturs tar det även med det som det rör vid. Det är avstängt som standard: slå på det med knappen **Lasso** i kontrollfältet.

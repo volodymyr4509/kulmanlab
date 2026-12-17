@@ -11,7 +11,7 @@ Lệnh `RãĐôngTấtCảLớp` xóa cờ đóng băng trên **mọi lớp** tr
 
 ## Sử dụng
 
-Gõ `RãĐôngTấtCảLớp` trong terminal hoặc nhấp nút **Unfreeze All** trên thanh công cụ (biểu tượng mặt trời). Tất cả lớp bị đóng băng trở nên hiển thị ngay lập tức.
+Gõ `RãĐôngTấtCảLớp` trong terminal hoặc nhấp nút **Rã đông tất cả lớp** trên thanh công cụ (biểu tượng mặt trời). Tất cả lớp bị đóng băng trở nên hiển thị ngay lập tức.
 
 ## Khi nào dùng
 

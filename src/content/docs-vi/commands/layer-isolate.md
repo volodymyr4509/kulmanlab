@@ -20,7 +20,7 @@ Lệnh `CôLậpLớp` đóng băng mọi lớp **trừ** những lớp thuộc 
 **Kích hoạt, sau đó chọn**:
 
 1. Gõ `CôLậpLớp` hoặc nhấp nút thanh công cụ.
-2. **Chọn đối tượng** — nhấp từng thực thể hoặc kéo để chọn theo vùng.
+2. **Chọn đối tượng** — nhấp từng thực thể hoặc nhấp hai góc của hộp để chọn theo vùng.
 3. Nhấn **Enter** hoặc **Space** để xác nhận — cô lập được áp dụng.
 
 ## Tham khảo phím tắt

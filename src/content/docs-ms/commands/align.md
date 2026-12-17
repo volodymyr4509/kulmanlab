@@ -67,6 +67,7 @@ Menekan sebarang kekunci pada gesaan skala menggunakan penjajaran serta-merta �
 |---------|---------|
 | `Enter` / `Space` | Sahkan pemilihan dan maju ke fasa S1 |
 | `Enter` / `Space` (pada langkah S2) | Langkau putaran — gunakan penjajaran pergerakan sahaja menggunakan S1 dan D1 |
+| `0`–`9`, `.`, `-`, `,` | Taip koordinat X,Y pada mana-mana daripada empat langkah titik |
 | `Y` | Gunakan penjajaran dengan skala |
 | `T` / `Enter` (pada gesaan skala) | Gunakan penjajaran tanpa skala |
 | `Escape` | Batalkan arahan |

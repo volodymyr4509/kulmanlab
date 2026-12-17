@@ -27,7 +27,7 @@ Oletuksena komento `Kaari` piirtää ympyrän kaaren kolmen napsauttamasi pistee
 
 Viivan esikatselu yhdistää kaksi ensimmäistä napsautusta, kun sijoitat kolmatta. Toisesta napsautuksesta eteenpäin live-kaaren esikatselu seuraa kohdistinta.
 
-> **Kollineaariset pisteet**: jos kaikki kolme pistettä ovat suoralla viivalla, kaarta ei voida laskea eikä mitään entiteettiä sijoiteta. Siirrä toista pistettä pois viivalta ja yritä uudelleen.
+> **Kollineaariset pisteet**: jos kaikki kolme pistettä ovat suoralla viivalla, kaarta ei voida laskea mitään entiteettiä ei sijoiteta ja komento päättyy. Suorita `Kaari` uudelleen niin, että toinen piste ei ole viivalla.
 
 ## Muita tapoja piirtää kaari
 
@@ -64,10 +64,10 @@ Missä tahansa kolmesta vaiheesta voit kirjoittaa tarkan sijainnin napsauttamise
 
 | Näppäin | Toiminto |
 |-----|--------|
-| `0`–`9`, `.`, `-` | Aloita X-koordinaatin syöttö |
+| `0`–`9`, `.`, `-` | Aloita X-koordinaatin syöttö, tai kirjoita luku viimeisessä vaiheessa, joka hyväksyy luvun |
 | `,` | Lukitse X ja siirry Y:n syöttöön |
 | `Backspace` | Poista viimeksi kirjoitettu merkki |
-| `Enter` | Vahvista kirjoitettu koordinaatti |
+| `Enter` / `Space` | Vahvista kirjoitettu koordinaatti tai luku |
 | `K` `L` `P` `S` `D` | Valinnan kytkeminen päälle tai pois: `K` Keskipiste (ensimmäisissä kehotteissa) tai Kulma (myöhemmissä), `L` Loppu, `P` Pituus, `S` Suunta, `D` Säde |
 | `Escape` | Hylkää kaikki sijoitetut pisteet ja poistu |
 
@@ -78,10 +78,10 @@ Valittu kaari näyttää kolme kahvaa:
 | Kahva | Sijainti | Mitä se tekee |
 |------|----------|--------------|
 | **Keskipiste** | Ympäri piirtävän ympyrän geometrinen keskus | Siirtää koko kaarta; säde ja kulmat pysyvät muuttumattomina |
-| **Alku** | Kaaren ensimmäinen päätepiste | Vedä siirtääksesi alkua ympäri piirtävää ympyrää pitkin — muuttaa sekä alkukulmaa että sädettä |
-| **Loppu** | Kaaren viimeinen päätepiste | Vedä siirtääksesi loppua ympäri piirtävää ympyrää pitkin — muuttaa sekä loppukulmaa että sädettä |
+| **Alku** | Päätepiste alkukulmassa | Vedä asettaaksesi uuden alkukulman ja säteen |
+| **Loppu** | Päätepiste loppukulmassa | Vedä asettaaksesi uuden loppukulman ja säteen |
 
-Alku- tai loppukahvan vetäminen sijoittaa sen vetokohtaan ja laskee uudelleen sekä kulman että säteen tästä uudesta sijainnista suhteessa keskipisteeseen. Vastakkainen päätepiste pysyy kiinteänä.
+Alku- tai loppukahvan vetäminen sijoittaa sen vetokohtaan ja laskee uudelleen sekä kulman että säteen tästä uudesta sijainnista suhteessa keskipisteeseen. Keskipiste ja vastakkaisen pään kulma pysyvät ennallaan, joten vastakkainen päätepiste siirtyy sisään- tai ulospäin uuden säteen mukana.
 
 ## Kaarien valitseminen
 
@@ -89,7 +89,7 @@ Alku- tai loppukahvan vetäminen sijoittaa sen vetokohtaan ja laskee uudelleen s
 |--------|-----------|
 | **Napsauta** | Valitsee, jos napsautus osuu lähelle kaaren käyrää (ei jännettä) |
 | **Vedä oikealle** (tiukka) | Kaaren varrelle jaettujen näytepisteiden on kaikkien oltava laatikon sisällä |
-| **Vedä vasemmalle** (risteys) | Mikä tahansa kaaren näytepiste, joka osuu laatikon sisään, valitsee sen |
+| **Vedä vasemmalle** (risteys) | Mikä tahansa kaaren osa, joka on laatikon sisällä tai leikkaa sen, valitsee kaaren |
 
 ## Tuetut muokkauskomennot
 
@@ -101,6 +101,9 @@ Alku- tai loppukahvan vetäminen sijoittaa sen vetokohtaan ja laskee uudelleen s
 | [Mirror](../mirror/) | Peilaa keskipisteen ja kääntää alku-/loppukulmat peiliakselin yli |
 | [Scale](../scale/) | Skaalaa keskipisteen sijainnin ja kertoo säteen skaalauskertoimella |
 | [Offset](../offset/) | Luo samankeskisen kaaren suuremmalla tai pienemmällä säteellä, sama kulmaväli |
+| [Trim](../trim/) | Leikkaa osan kaaresta leikkauspisteiden kohdalta |
+| [Extend](../extend/) | Jatkaa päätä sen ympyrää pitkin rajaan asti |
+| [Fillet](../fillet/) | Liittää kaaren toiseen objektiin tangentiaalisella kaarella |
 | [Delete](../delete/) | Poistaa kaaren |
 
 ## Ominaisuudet
@@ -113,7 +116,7 @@ Alku- tai loppukahvan vetäminen sijoittaa sen vetokohtaan ja laskee uudelleen s
 | Taso | `0` | Tason kohdistus |
 | Linetype | ByLayer | Nimetty viivakuvio |
 | Linetype Scale | 1 | Viivakuvion skaalauskerroin |
-| Thickness | 0 | Suulakepuristuksen paksuus |
+| Lineweight | ByLayer | Viivan leveys näytöllä ja tulosteessa |
 
 **Geometria**
 
@@ -136,4 +139,4 @@ Alku- tai loppukahvan vetäminen sijoittaa sen vetokohtaan ja laskee uudelleen s
 
 ## DXF — ARC-entiteetti
 
-Kaaret tallennetaan `ARC`-entiteetteinä DXF-tiedostossa, tallentaen keskipisteen koordinaatit, säteen, alkukulman ja loppukulman. Kaikki ominaisuudet — mukaan lukien väri, taso, linetype, linetype-mittakaava ja paksuus — säilyvät edestakaisessa matkassa ilman häviötä. Mikä tahansa DXF-yhteensopiva sovellus (LibreCAD, FreeCAD jne.) lukee nämä standardikaarina.
+Kaaret tallennetaan `ARC`-entiteetteinä DXF-tiedostossa, tallentaen keskipisteen koordinaatit, säteen, alkukulman ja loppukulman. Kaikki ominaisuudet — mukaan lukien väri, taso, linetype, linetype-mittakaava ja viivanpaksuus — säilyvät edestakaisessa matkassa ilman häviötä. Mikä tahansa DXF-yhteensopiva sovellus (LibreCAD, FreeCAD jne.) lukee nämä standardikaarina.

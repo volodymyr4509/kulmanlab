@@ -97,4 +97,4 @@ Se [Tekstredigering — rig tilstand](../../interface/text-editor/#rig-tilstand)
 
 ## DXF-kompatibilitet
 
-KulmanLab læser og skriver `MLEADER`-entiteter og deres navngivne `MLEADERSTYLE`-poster. Pilespidser, arme, afsatsgeometri, tekst, fastgørelse, rotation, ramme og tilknyttet stil bevares, hvor DXF understøtter dem.
+KulmanLab læser og skriver `MULTILEADER`-entiteter og navngivne `MLEADERSTYLE`-poster. Pilespidser, arme, afsatsgeometri, tekstindhold og -formatering, fastgørelse, rotation og ramme bevares, hvor DXF understøtter dem. En leder er ikke knyttet til en navngiven stil: eksporterede ledere henviser til `Standard`.

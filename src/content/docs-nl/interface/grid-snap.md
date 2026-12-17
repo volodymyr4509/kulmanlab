@@ -12,14 +12,14 @@ Twee schakelknoppen in de bedieningsbalk laten u een referentieraster tonen en d
 
 | Knop | Functie |
 |--------|-------------|
-| **Raster** | Toont een visueel punt- of lijnraster op het canvas |
-| **Snap** | Vergrendelt de cursor op het dichtstbijzijnde rasterpunt wanneer er geen dichterbij gelegen geometrie-snap is |
+| **Raster** (*Raster tonen*) | Toont een lijnraster op het canvas |
+| **Snap** (*Op raster snappen*) | Vergrendelt de cursor op het dichtstbijzijnde rasterpunt wanneer er geen geometrie-snap van toepassing is, en toont die punten als stippen |
 
-De twee schakelaars zijn onafhankelijk — u kunt het raster tonen zonder te snappen, snappen zonder het raster te tonen, of beide samen gebruiken.
+De twee schakelaars zijn onafhankelijk: u kunt het raster tonen zonder te snappen, of snappen met Raster uit. Zolang Snap aan staat, worden de stippen hoe dan ook getoond.
 
 ## Raster en snap inschakelen
 
-Klik op **Raster** of **Snap** in de bedieningsbalk. De actieve status wordt gemarkeerd. Instellingen worden bewaard tussen sessies. **Raster** staat in het begin aan en **Snap** uit. Beide staan ook in de groep **Raster** van het venster [Tekeninstellingen](../../commands/object-snap-settings/), waar ook de objectsnaps worden behandeld — inclusief de schakelaar **Objectsnap**, **F3**.
+Klik op de knop **Raster tonen** of **Op raster snappen** in de besturingsbalk (de knoppen zijn tekens; houd de muis erboven om de naam te zien). De actieve status wordt gemarkeerd. Instellingen worden bewaard tussen sessies. **Raster** staat in het begin aan en **Snap** uit. Beide staan ook in de groep **Raster** van het venster [Tekeninstellingen](../../commands/object-snap-settings/), waar ook de objectsnaps worden behandeld — inclusief de schakelaar **Objectsnap**, **F3**.
 
 Wanneer **Snap** is ingeschakeld, schakelt het raster automatisch over van lijnen naar **punten** — de punten markeren de exacte posities waarop de cursor zal snappen.
 
@@ -45,8 +45,8 @@ Dit betekent dat u kunt tekenen met snappen-naar-raster ingeschakeld en toch pre
 ## Layoutmodus
 
 - **Modelruimte** — punten of lijnen vullen het volledige zichtbare canvasgebied.
-- **Layout(papier)ruimte** — punten worden begrensd tot de papierrechthoek en reiken er niet buiten.
-- **Binnen een viewport** — het raster volgt het modelcoördinatensysteem op de schaal van de viewport, zodat punten zijn uitgelijnd met dezelfde modeleenheden, ongeacht de vergroting van de viewport.
+- **Layout(papier)ruimte** — met Snap aan bedekken stippen de papierrechthoek, met afstand en snap in papiereenheden. Met alleen Raster aan heeft het papier zelf geen raster.
+- **Vensters** — met Raster aan en Snap uit toont elk venster rasterlijnen in modelcoördinaten op de schaal van het venster.
 
 ## Typische workflow
 

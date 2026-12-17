@@ -22,7 +22,6 @@ order: 1
 | [Arc](./commands/arc/) | Üç noktadan ya da başlangıç, merkez, bitiş, açı, uzunluk, yön veya yarıçaptan yay çizer |
 | [Ellipse](./commands/ellipse/) | Merkez ve iki eksen üzerinden elips çizer |
 | [Hatch](./commands/hatch/) | Tıklanan bir noktayı çevreleyen bölgeyi bir desenle doldurur |
-| [Text](./commands/text/) | Tuvale metin etiketi yerleştirir |
 | [Spline CV](./commands/spline-cv/) | Kontrol noktaları yerleştirerek spline çizer |
 | [Spline Fit](./commands/spline-fit/) | Tıklanan noktalardan geçen spline çizer |
 | [Point](./commands/point/) | Tıklanan veya yazılan konumlara nokta yerleştirir |
@@ -58,6 +57,7 @@ order: 1
 
 | Komut | Ne yapar |
 |-------|----------|
+| [Text](./commands/text/) | Tuvale metin etiketi yerleştirin |
 | [Leader](./commands/leader/) | Ok ve metinle çok segmentli gösterge çizer |
 | [LeaderAdd](./commands/leader-add/) | Mevcut göstergeye ek dal ekler |
 | [LeaderRemove](./commands/leader-remove/) | Mevcut göstergeden dal kaldırır |
@@ -65,7 +65,7 @@ order: 1
 | [Dimension Aligned](./commands/dim-aligned/) | İki noktaya hizalanmış ölçü ekler |
 | [Dimension Continue](./commands/dim-continue/) | Önceki ölçüye zincir ölçü ekler |
 | [Dimension Radius](./commands/dim-radius/) | Daire veya yay için yarıçap ölçüsü ekler |
-| [Dimension Diameter](./commands/dim-diameter/) | Daire için çap ölçüsü ekler |
+| [Dimension Diameter](./commands/dim-diameter/) | Daireye veya yaya çap ölçüsü ekleyin |
 | [Dimension Angular](./commands/dim-angular/) | İki çizgi, yay veya daire için açısal ölçü ekler |
 
 ## Katman
@@ -77,6 +77,9 @@ order: 1
 | [LayerMatch](./commands/layer-match/) | Seçili nesneleri kaynak nesnenin katmanına yeniden atar |
 | [LayerIsolate](./commands/layer-isolate/) | Seçili nesnelerin katmanları dışındaki tüm katmanları dondurur |
 | [LayerUnfreezeAll](./commands/layer-unfreeze-all/) | Tüm katmanları tek adımda çözer |
+| [Isolate](./commands/isolate/) | Seçtiğiniz nesneler dışındaki her şeyi gizler |
+| [Hide](./commands/hide/) | Seçtiğiniz nesneleri gizler |
+| [Unisolate](./commands/unisolate/) | Isolate ve Hide ile gizlenen her şeyi gösterir |
 
 ## Yerleşim
 
@@ -103,6 +106,7 @@ order: 1
 | [Fit](./commands/fit/) | Tüm nesneleri görünüm penceresine sığdırır |
 | [Object Snap Settings](./commands/object-snap-settings/) | Çizim ayarları: nesne yakalama, izleme, ızgara ve giriş tek pencerede |
 | [Options](./commands/options/) | Tema, vurgu rengi, dil ve DXF birimi |
+| [Help](./commands/help/) | İletişim adresi ve hata bildiriminin gerektirdiği teknik ayrıntılar |
 
 ## Ölçüm
 
@@ -121,6 +125,7 @@ order: 1
 | [Font Manager](./commands/font-manager/) | Yazı tiplerine göz atın, seçin ve özel TTF dosyaları yükleyin |
 | [FontAdd](./commands/font-add/) | Terminalden doğrudan özel bir TTF yazı tipi yükleyin |
 | [Hatch Manager](./commands/hatch-manager/) | Hatch desen kitaplığına göz atın ve .pat dosyaları yükleyin |
+| [HatchAdd](./commands/hatch-add/) | Terminalden bir .pat desen dosyası yükleyin |
 | [MetinStili](./commands/text-style/) | Yeni metin için adlandırılmış metin stilleri oluşturun ve yönetin |
 | [LiderStili](./commands/leader-style/) | Adlandırılmış çoklu lider stilleri oluşturun ve yönetin |
 | [ÖlçüStili](./commands/dimension-style/) | Yeni ölçüler için adlandırılmış stiller oluşturur ve yönetir |
@@ -144,7 +149,7 @@ Uygulama her başlatmada çöküyorsa (örneğin çok büyük koordinatlarla ça
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Bu işlem tarayıcının yerel veritabanından her şeyi siler ve yeni boş bir çizim başlatır. `?resetKulmanLocalStorage` parametresi URL'den otomatik olarak kaldırılır. Bunu yalnızca [Wipe Storage](./commands/wipestorage/) kullanılamadığında, yani uygulama hiç yüklenmediğinde son çare olarak kullanın.
+Bu, tarayıcının yerel veritabanındaki her şeyi siler ve uygulamanın başlangıçtaki örnek çizimini açar. `?resetKulmanLocalStorage` parametresi URL'den kendiliğinden kaldırılır. Uygulama hiç yüklenmediği için [WipeStorage](./commands/wipestorage/) erişilemezse son çare olarak kullanın.
 
 ## Komutlar Nasıl Çalışır
 
@@ -161,8 +166,8 @@ Yazılan komutlar standart kısa takma adları da kabul eder; örneğin Line iç
 Birkaç düzenleme komutu (Move, Copy, Rotate, Mirror, Scale, Delete) aynı seçim davranışını paylaşır:
 
 - Seçmek veya seçimi kaldırmak için nesneye **tıklayın**.
-- **Sağa sürükleyin** (soldan sağa) katı seçim için — yalnızca çerçevenin tamamen içindeki nesneler seçilir.
-- **Sola sürükleyin** (sağdan sola) çapraz seçim için — çerçeveyle kesişen herhangi bir nesne seçilir.
+- Katı seçim için **sağa doğru kutu** (boş bir yere tıklayın, soldan sağa hareket edip tekrar tıklayın) — yalnızca tamamen kutunun içindeki nesneler seçilir.
+- Kesen seçim için **sola doğru kutu** (sağdan sola) — kutuyu kesen her nesne seçilir.
 - Seçimi onaylamak ve sonraki adıma geçmek için **Enter** veya **Boşluk** tuşuna basın.
 
 Çalışan bir komut yokken **kement** ile de seçebilirsiniz: boş bir noktaya basıp istediğiniz şeyin çevresinden sürükleyin. Saat yönünde çizildiğinde yalnızca tamamen içinde kalanı, saat yönünün tersine çizildiğinde dokunduğunu da alır. Varsayılan olarak kapalıdır: kontrol çubuğundaki **Lasso** düğmesiyle açın.

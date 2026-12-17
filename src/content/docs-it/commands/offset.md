@@ -41,7 +41,7 @@ Dopo ogni posizionamento il comando torna al passo 3 alla **stessa distanza**, p
 | **Cerchio** | Cerchio concentrico; clic fuori → raggio maggiore, dentro → raggio minore |
 | **Arco** | Arco concentrico a un nuovo raggio; lo stesso arco angolare viene conservato |
 | **Ellisse** | Entrambi i semi-assi aumentati o diminuiti della stessa distanza |
-| **Polilinea** | Ogni segmento scostato indipendentemente; i segmenti offset adiacenti vengono uniti agli angoli |
+| **Polilinea** | Ogni segmento scostato indipendentemente; i segmenti offset adiacenti vengono uniti agli angoli. Dove la polilinea è più stretta della distanza, il risultato può uscire in più parti, o non uscire affatto |
 | **Spline** | Una curva parallela all'originale alla distanza di offset |
 
 Per **Cerchio**, **Arco** ed **Ellisse**: se l'offset verso l'interno ridurrebbe qualsiasi raggio o semi-asse a zero o meno, l'offset non viene applicato.

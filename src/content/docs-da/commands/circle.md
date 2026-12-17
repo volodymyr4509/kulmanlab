@@ -48,7 +48,7 @@ Efter at centrum er placeret, opbygger indtastning straks en radiusværdi:
 | `Backspace` | Slet sidst skrevne tegn |
 | `Enter` | Placér cirklen ved den indtastede radius |
 
-Den akkumulerede værdi vises i terminalprompten (f.eks. `Indtast radius eller [Diameter=fra]: 25`). Forhåndsvisningen opdateres for at vise den indtastede radius, mens markøren styrer retningen af radiuslinjemarkøren.
+Den akkumulerede værdi vises i terminalprompten (efter `Indtast radius eller [Diameter=fra]:`). Forhåndsvisningen opdateres for at vise den indtastede radius, mens markøren styrer retningen af radiuslinjemarkøren.
 
 ## Andre måder at tegne en cirkel på
 
@@ -65,12 +65,12 @@ Du kan også vælge måden fra pilen på **Circle**-knappen eller ved at holde k
 
 | Tast | Handling |
 |-----|--------|
-| `0`–`9`, `.`, `-` | Start X-koordinatindtastning (centerfase), eller radius-ciffer (radiusfase) |
+| `0`–`9`, `.`, `-` | Start X-koordinatindtastning (punktvalg), eller radius-ciffer (radiusprompt; ingen `-`) |
 | `,` | Lås X og gå til Y-indtastning (centerfase) |
 | `2P`, `3P` | Skift til 2- eller 3-punktsmåden (første prompt) |
 | `D` | Angiv en diameter i stedet for en radius (radiusprompten) |
 | `Backspace` | Slet sidst skrevne tegn |
-| `Enter` | Bekræft indtastet koordinat eller radius |
+| `Enter` / `Space` | Bekræft indtastet koordinat eller radius |
 | `Escape` | Annullér og nulstil |
 
 ## Grebredigering — ændre radius
@@ -105,6 +105,8 @@ Alle fire kardinalgreb opfører sig identisk — den nye radius svarer til afsta
 | [Mirror](../mirror/) | Spejler centrum over spejlaksen; radius forbliver uændret |
 | [Scale](../scale/) | Skalerer centerpositionen og multiplicerer radius med skaleringsfaktoren |
 | [Offset](../offset/) | Opretter en koncentrisk cirkel med større eller mindre radius |
+| [Trim](../trim/) | Skærer en del af cirklen væk mellem skæringspunkter og efterlader en bue |
+| [Fillet](../fillet/) | Forbinder cirklen med et andet objekt med en tangentbue |
 | [Delete](../delete/) | Fjerner cirklen |
 
 ## Egenskaber
@@ -117,7 +119,7 @@ Alle fire kardinalgreb opfører sig identisk — den nye radius svarer til afsta
 | Lag | `0` | Lagtilhørsforhold |
 | Linetype | ByLayer | Navngivet stregmønster |
 | Linetype Scale | 1 | Skaleringsfaktor for stregmønsteret |
-| Thickness | 0 | Ekstruderingstykkelse |
+| Lineweight | ByLayer | Stregbredde på skærm og i udskrift |
 
 **Geometri**
 
@@ -134,9 +136,9 @@ Alle fire kardinalgreb opfører sig identisk — den nye radius svarer til afsta
 | Sådan tegner du | Centrum + radius | Tre punkter på kurven eller [andre måder](../arc/) |
 | Indtastet input | Radius eller diameter | Vinkel, kordelængde, radius eller retning, afhængigt af måden |
 | Størrelsesgreb | 4 kardinalpunkter | Start- og slutpunkter (vinkel + radius) |
-| Dimensionering | Radius: [Dim Radius](../dim-radius/) · Diameter: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
+| Dimensionering | Radius: [Dim Radius](../dim-radius/) · Diameter: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) · [Dim Diameter](../dim-diameter/) |
 | Bedst til | Fulde huller, boltcirkler, runde elementer | Afrundinger, delvise kurver, buede baner |
 
 ## DXF — CIRCLE-entitet
 
-Cirkler gemmes som `CIRCLE`-entiteter i DXF-filen. Centerkoordinater, radius, farve, lag, linetype, linetype-skala og tykkelse overlever alle en rundtur uden tab. Enhver DXF-kompatibel applikation læser disse som standardcirkler.
+Cirkler gemmes som `CIRCLE`-entiteter i DXF-filen. Centerkoordinater, radius, farve, lag, linetype, linetype-skala og linjetykkelse overlever alle en rundtur uden tab. Enhver DXF-kompatibel applikation læser disse som standardcirkler.

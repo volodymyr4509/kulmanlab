@@ -27,6 +27,7 @@ Nakasabit ang preview sa **punto ng sanggunian** ng kopya — ang kaliwang ibaba
 | **Paglilipat** | Inilalayo ang mga entity nang cursor − punto ng sanggunian |
 | **Pagsasama ng layer** | Bawat tinutukoy na layer na wala sa patutunguhang guhit ay idinaragdag ayon sa pangalan |
 | **Pagsasama ng linetype** | Bawat tinutukoy na linetype na wala sa patutunguhang guhit ay idinaragdag ayon sa pangalan |
+| **Pagsasama ng block** | Idinaragdag ayon sa pangalan ang anumang depinisyon ng block na wala sa destinasyong drawing; kung mayroon na itong ganoong pangalan, ang sarili nito ang gagamitin |
 | **Pinili** | Nabubura ang naunang pinili at ang mga na-paste na entity ang nagiging pinili |
 
 ### Pagsasama ng mga layer at linetype

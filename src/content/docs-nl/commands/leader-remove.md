@@ -12,8 +12,8 @@ Het `VerwijsarmVerwijderen`-commando verwijdert één pijlarm van een bestaande 
 
 ## Een arm verwijderen
 
-1. Typ `VerwijsarmVerwijderen` in de terminal.
-2. **Klik op een multileader** die twee of meer armen heeft. Als de aangeklikte leader slechts één arm heeft, toont de terminal een foutmelding en wacht op een geldige selectie.
+1. Typ `VerwijsarmVerwijderen` in de terminal of klik op de werkbalkknop **Verwijsarm verwijderen**.
+2. **Klik op een multileader** die twee of meer armen heeft (overgeslagen als er al precies één zo'n leader is geselecteerd). Als de aangeklikte leader slechts één arm heeft, toont de terminal een foutmelding en wacht op een geldige selectie.
 3. **Beweeg de cursor naar de arm** die u wilt verwijderen — de dichtstbijzijnde arm wordt gemarkeerd met een marker.
 4. **Klik** om die arm te verwijderen.
 
@@ -30,7 +30,7 @@ De arm wordt verwijderd en het commando blijft bij dezelfde leader, zodat u meer
 
 ## Hoe de dichtstbijzijnde arm wordt bepaald
 
-Het commando meet de loodrechte afstand van de cursor tot de lijnsegmenten van elke arm (inclusief het segment van het laatste armpunt naar de knik). De arm met de kleinste afstand wordt gemarkeerd en wordt bij een klik verwijderd.
+Het commando meet de afstand van de cursor tot elke arm — het rechte segment van de punt tot de knik. De arm met de kleinste afstand wordt bij zijn punt gemarkeerd en wordt bij een klik verwijderd.
 
 ## Toetsenbordreferentie
 

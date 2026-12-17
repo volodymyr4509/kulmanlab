@@ -41,7 +41,7 @@ Setelah setiap penempatan, perintah kembali ke langkah 3 pada **jarak yang sama*
 | **Circle** | Lingkaran konsentris; klik di luar → radius lebih besar, di dalam → radius lebih kecil |
 | **Arc** | Busur konsentris pada radius baru; rentang sudut yang sama dipertahankan |
 | **Ellipse** | Kedua semi-sumbu ditingkatkan atau dikurangi sebesar jarak yang sama |
-| **Polyline** | Setiap segmen di-offset secara independen; segmen offset yang berdekatan dipertemukan di sudut |
+| **Polyline** | Setiap segmen di-offset secara independen; segmen offset yang berdekatan dipertemukan di sudut. Jika polyline lebih sempit daripada jaraknya, hasilnya bisa berupa beberapa potongan, atau tidak ada sama sekali |
 | **Spline** | Kurva yang berjalan sejajar dengan aslinya pada jarak offset |
 
 Untuk **Circle**, **Arc**, dan **Ellipse**: jika offset ke dalam mengurangi radius atau semi-sumbu apa pun menjadi nol atau di bawahnya, offset tidak diterapkan.

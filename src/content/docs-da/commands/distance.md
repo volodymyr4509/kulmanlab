@@ -8,7 +8,7 @@ order: 2
 
 # Distance
 
-Kommandoen `Afstand` måler den rette (euklidiske) afstand mellem to klikkede punkter og udskriver resultatet i terminalen med 4 decimaler. Det er én af tre målekommandoer — [Angle](../angle/) måler vinkelåbningen ved et toppunkt, og [Area](../area/) måler det omsluttede areal og omkredsen af en polygon.
+Kommandoen `Afstand` måler den rette (euklidiske) afstand mellem to klikkede punkter og udskriver resultatet i terminalen med 4 decimaler. Ud over [Measure](../measure/), som aflæser tegningen uden valgte punkter, findes der to mere: [Angle](../angle/) måler vinkelåbningen ved et toppunkt, og [Area](../area/) måler det omsluttede areal og omkredsen af en polygon.
 
 ## Anatomien af en afstandsmåling
 
@@ -60,10 +60,10 @@ I stedet for at klikke kan du indtaste en eksakt position for et af punkterne:
 
 | Tast | Handling |
 |-----|--------|
-| `0`–`9`, `.`, `-` | Start X-koordinatindtastning |
+| `0`–`9`, `.`, `-` | Start X-koordinatindtastning, eller indtast en længde, mens markøren er vinkellåst |
 | `,` | Lås X og gå til Y-indtastning |
 | `Backspace` | Slet sidst skrevne tegn |
-| `Enter` | Bekræft indtastet koordinat |
+| `Enter` / `Space` | Bekræft indtastet koordinat eller længde |
 | `Escape` | Annullér og afslut |
 
 ## Bemærkninger

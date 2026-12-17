@@ -8,25 +8,25 @@ order: 7
 
 # Dimension Radius
 
-Amri ya `dimradius` huweka kipimo cha radi kwenye mviringo au duara. Mstari wa kipimo huendesha kutoka katikati hadi pointi kwenye mzingo kwa mwelekeo wa mshale, ukiandikwa `R <thamani>`. Ili kupima kipenyo kamili badala yake, tumia [Dimension Diameter](../dim-diameter/).
+Amri ya `KipimoNusukipenyo` (jina fupi `dra`) huweka kipimo cha nusukipenyo kwenye tao au duara. Kichwa cha mshale hukaa kwenye mzingo katika mwelekeo wa kishale kutoka kitovu, na mstari wa kiashiria wa nusukipenyo hukiunganisha na lebo, ndani au nje ya duara. Lebo husomeka `R<thamani>`. Kupima kipenyo chote badala yake, tumia [Dimension Diameter](../dim-diameter/).
 
 ## Muundo wa kipimo cha radi
 
 ```
   ● (center)
    \
-    \  R 5.00
+    \  R5.00
      \
       ●────── text (cursor side)
    (arc point)
 ```
 
-- **Mstari wa kipimo** — kutoka katikati kupitia pointi ya mviringo kuelekea mshale, na kichwa cha mshale kwenye mviringo.
+- **Mstari wa kipimo** — mstari wa kiashiria unaofuata mwelekeo wa nusukipenyo, kutoka kichwa cha mshale kwenye tao hadi kishale, wenye kipande kifupi cha mlalo kinachobeba lebo.
 - **Lebo** — `R` ikifuatiwa na thamani ya radi.
 
 ## Kuweka kipimo cha radi
 
-1. Andika `dimradius` kwenye terminal au bonyeza kitufe cha **Dimension Radius** kwenye upau wa zana.
+1. Andika `KipimoNusukipenyo` (au `dra`) kwenye terminal au bonyeza kitufe cha **Kipimo nusukipenyo** kwenye upau wa zana.
 2. **Bonyeza mviringo au duara** ili uichague.
 3. **Sogeza mshale** ili kupanga mstari wa kipimo — pointi ya mviringo inafuata mwelekeo wa mshale kutoka katikati.
 4. **Bonyeza** kuweka kipimo.
@@ -44,14 +44,14 @@ Ni vipengele vya **Arc** na **Circle** pekee ndivyo vinavyoweza kuchaguliwa. Kub
 | | Dimension Radius | Dimension Diameter |
 |---|-----------------|-------------------|
 | Hupima | Radi (kutoka katikati hadi ukingo) | Kipenyo (kutoka ukingo hadi ukingo kupitia katikati) |
-| Mstari wa kipimo | Katikati → pointi ya mviringo | Pointi ya mviringo → pointi ya mviringo (kupitia katikati) |
+| Mstari wa kipimo | Mstari wa kiashiria wa nusukipenyo kutoka kwenye tao hadi lebo | Kuvuka duara kupitia kitovu, au mstari wa kiashiria kutoka kwenye tao lebo ikiwa nje |
 | Awali ya lebo | `R` | `⌀` |
-| Vichwa vya mshale | Kimoja (kwenye pointi ya mviringo) | Viwili (kwenye pointi zote za mviringo) |
+| Vichwa vya mishale | Kimoja (kwenye nukta ya tao) | Viwili lebo ikiwa ndani, kimoja ikiwa nje |
 | Bora kwa | Kuweka maelezo ya upande mmoja wa kipengele kilichopinda | Kuweka maelezo ya vipimo vya duara kamili |
 
 ## Kuhariri lebo — hali rahisi
 
-**Bonyeza mara mbili** kipimo cha radi kilichowekwa kufungua kihariri cha maandishi katika hali **rahisi**. Kihariri kimejazwa awali na thamani inayoonyeshwa kwa sasa (mfano: `R 5.00`) ili uweze kuweka mshale na kuihariri moja kwa moja.
+**Bonyeza mara mbili** kipimo cha nusukipenyo kilichowekwa ili kufungua kihariri maandishi katika hali **rahisi**. Kihariri hujazwa mapema na thamani inayoonyeshwa sasa (k.m. `R5.00`) ili uweze kuweka kishale na kuihariri moja kwa moja.
 
 | Kipengele | Tabia |
 |----------|-------|

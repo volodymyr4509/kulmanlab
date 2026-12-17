@@ -21,7 +21,7 @@ Clique no botão **Match Properties** na barra de ferramentas (ícone de rolo de
 1. Digite `CopiarPropriedades` ou clique no botão da barra de ferramentas sem nada pré-selecionado.
 2. **Clique na entidade de origem** — aquela cujas propriedades você deseja copiar.
 3. **Clique em cada entidade de destino** para aplicar as propriedades de origem. Você pode clicar em várias entidades uma por uma.
-4. Para aplicar a um grupo de uma vez, **arraste uma caixa de seleção** sobre os destinos.
+4. Para aplicar a um grupo de uma vez, **clique em dois cantos de uma caixa de seleção** em volta dos destinos.
 5. Pressione **Enter** ou **Escape** para terminar.
 
 **Pré-selecione a origem, depois ative:**
@@ -39,7 +39,7 @@ O que é copiado depende do que a origem e o destino têm em comum:
 | **Cor**, **Camada** | Quaisquer duas entidades |
 | **Espessura de linha**, **Tipo de linha**, **Escala do tipo de linha** | Quaisquer duas entre: linhas, polilinhas, círculos, arcos, elipses, splines, cotas, chamadas — não precisam ser do mesmo tipo |
 
-Quando origem e destino são da mesma espécie (ambos cotas, por exemplo), as propriedades específicas do tipo também são copiadas — altura do texto, tamanho da seta, configurações de linhas de extensão e semelhantes.
+Quando origem e destino são da mesma espécie (ambos cotas, por exemplo), as propriedades específicas do tipo também são copiadas — altura do texto, tamanho da seta, configurações de linhas de extensão e semelhantes, ou o padrão, a escala e o ângulo de uma hachura.
 
 A geometria (coordenadas, raio, comprimento, etc.) nunca é afetada.
 
@@ -47,7 +47,7 @@ A geometria (coordenadas, raio, comprimento, etc.) nunca é afetada.
 
 | Tecla | Ação |
 |-------|------|
-| `Enter` / `Espaço` | Confirma a seleção de área ou termina o comando |
+| `Enter` / `Espaço` | Termina o comando (depois de escolhida a origem) |
 | `Escape` | Termina a aplicação (se a origem estiver definida) ou cancela |
 
 ## Detalhes de comportamento

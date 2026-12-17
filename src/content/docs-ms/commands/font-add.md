@@ -8,11 +8,11 @@ order: 3
 
 # FontAdd
 
-Arahan `FonTambah` membuka pemilih fail sistem untuk memuat naik fon `.ttf` kustom, tanpa membuka dialog [Font Manager](../font-manager/) terlebih dahulu. Ini adalah muat naik yang sama dengan yang dicetuskan oleh butang **Add Font** dalam Font Manager — FontAdd hanyalah laluan terus ke sana dari terminal.
+Arahan `FonTambah` membuka pemilih fail sistem untuk memuat naik fon `.ttf` kustom, tanpa membuka dialog [Font Manager](../font-manager/) terlebih dahulu. Ini adalah muat naik yang sama dengan yang dicetuskan oleh butang **Tambah Fail .ttf** dalam Font Manager — FontAdd hanyalah laluan terus ke sana dari terminal.
 
 ## Memuat naik fon
 
-1. Taip `FonTambah` dalam terminal, atau klik **Add Font** pada footer dialog [Font Manager](../font-manager/).
+1. Taip `FonTambah` dalam terminal, atau klik **Tambah Fail .ttf** pada footer dialog [Font Manager](../font-manager/).
 2. Pilih fail `.ttf` dalam pemilih sistem. Hanya fon TrueType disokong — `.otf` dan `.woff`/`.woff2` tidak disokong.
 
 Arahan selesai sebaik sahaja pemilih fail dibuka — tiada klik atau input terminal lanjut selepas itu. Fon didaftarkan dan muncul dalam kumpulan **User** sebaik sahaja fail dipilih.
@@ -31,5 +31,5 @@ FontAdd tidak mempunyai interaksi papan kekunci tersendiri — keseluruhan araha
 
 | Arahan | Fungsinya |
 |--------|-----------|
-| [Font Manager](../font-manager/) | Semak imbas, pratonton, pilih, dan buang fon, termasuk muat naik anda sendiri |
+| [Font Manager](../font-manager/) | Semak imbas, pratonton, dan buang fon, termasuk muat naik anda sendiri |
 | [Text](../text/) | Meletakkan label teks yang menjadi sasaran pilihan fon |

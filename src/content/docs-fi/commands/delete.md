@@ -44,7 +44,7 @@ Napsauta entiteettiä → paina Delete-näppäintä → valmis
 
 ## Poistettujen entiteettien palauttaminen
 
-Poistot voidaan kumota [Undo](../undo/)-komennolla (kirjoita `Kumoa` tai käytä työkalurivin painiketta). Jopa **20 askelta** voidaan peruuttaa tiedostoa kohden, ja historia säilyy sivun uudelleenlatausten yli. Jos olet ylittänyt 20 poistoa tallentamatta, aiempia poistoja ei voida palauttaa.
+Poistot voidaan kumota [Undo](../undo/)-komennolla (kirjoita `Kumoa` tai käytä työkalurivin painiketta). Jopa **20 askelta** voidaan peruuttaa tiedostoa kohden, ja historia säilyy sivun uudelleenlatausten yli. Yli 20 muutosta sitten tehtyä poistoa ei voi enää palauttaa Undo-komennolla.
 
 ## Tuetut entiteetit
 

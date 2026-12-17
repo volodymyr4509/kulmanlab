@@ -41,7 +41,7 @@ Nach jeder Platzierung kehrt der Befehl zu Schritt 3 beim **gleichen Abstand** z
 | **Kreis** | Konzentrischer Kreis; außen klicken → größerer Radius, innen → kleinerer Radius |
 | **Bogen** | Konzentrischer Bogen mit neuem Radius; gleiche Winkelspanne erhalten |
 | **Ellipse** | Beide Halbachsen um denselben Abstand vergrößert oder verkleinert |
-| **Polylinie** | Jedes Segment unabhängig versetzt; benachbarte Versatzsegmente werden an Ecken auf Gehrung geschnitten |
+| **Polylinie** | Jedes Segment unabhängig versetzt; benachbarte Versatzsegmente werden an Ecken auf Gehrung geschnitten. Wo die Polyline schmaler als der Abstand ist, kann das Ergebnis in mehreren Stücken oder gar nicht entstehen |
 | **Spline** | Zum Original parallele Kurve im Versatzabstand |
 
 Bei **Kreis**, **Bogen** und **Ellipse**: Wenn der einwärtige Versatz einen Radius oder eine Halbachse auf null oder darunter reduzieren würde, wird der Versatz nicht angewendet.

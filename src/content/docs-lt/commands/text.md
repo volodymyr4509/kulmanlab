@@ -58,11 +58,12 @@ Užuot spustelėję, įveskite tikslią padėtį:
 
 ## Redagavimas rankenėlėmis — perkėlimas
 
-Pasirinktas teksto užrašas atskleidžia vieną rankenėlę inkaro taške:
+Pasirinktas teksto užrašas atskleidžia rankenėlę inkaro taške ir rankenėles kairiajame bei dešiniajame rėmelio kraštuose (kraštinė rankenėlė, kuri sutaptų su inkaru, praleidžiama):
 
 | Rankenėlė | Padėtis | Ką daro |
 |-----------|---------|---------|
-| **Anchor** | Teksto apatinis kairysis kampas | Tempkite, kad perkeltumėte užrašą |
+| **Anchor** | Prijungimo taškas — naujame tekste viršuje kairėje | Tempkite, kad perkeltumėte užrašą |
+| **Kairysis / dešinysis kraštas** | Kiekvienos rėmelio kraštinės vidurys | Tempkite, kad nustatytumėte referencinį plotį žodžiams laužyti |
 
 ## Teksto pasirinkimas
 
@@ -108,8 +109,7 @@ Kai teksto užrašas pasirinktas, savybių skydelis rodo:
 
 | Savybė | Reikšmė |
 |--------|---------|
-| Content | Teksto eilutė (MTEXT įterptieji kodai išsaugomi) |
-| Attachment Point | Lygiavimo kodas (1 = viršuje kairėje … 9 = apačioje dešinėje) |
+| Attachment Point | Kuris teksto rėmelio taškas yra nurodytoje vietoje: Top Left … Bottom Right |
 | Horizontal Alignment | Left, Center, Right ar Justify referencinio pločio ribose |
 | Reference Width | Plotis, naudojamas lūžiui ir pastraipos lygiavimui; `0` reiškia jokio aiškaus pločio |
 | Line Spacing | Daugiklis, taikomas tarp teksto eilučių |

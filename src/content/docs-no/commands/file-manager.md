@@ -33,7 +33,7 @@ Kortet for filen som for øyeblikket er åpen i editoren, er merket med en aksen
 
 ## Slette en fil
 
-Å klikke søppelbøtteikonet sletter ikke umiddelbart — det åpner et bekreftelsesoverlegg på kortet («Delete this file?» med knappene **Delete** / **Cancel**), siden sletting er permanent og ikke kan angres. Å klikke **Cancel**, klikke søppelbøtteikonet på et annet kort, eller klikke andre steder på kortet avbryter den ventende bekreftelsen uten at noe slettes.
+Å klikke søppelbøtteikonet sletter ikke umiddelbart — det åpner et bekreftelsesoverlegg på kortet («Delete this file?» med knappene **Delete** / **Cancel**), siden sletting er permanent og ikke kan angres. Å klikke **Cancel** avbryter bekreftelsen uten at noe slettes, og å klikke søppelbøtteikonet på et annet kort flytter den til det kortet. Mens en bekreftelse vises, åpner ikke et klikk på et miniatyrbilde noe.
 
 ## Omdøpe en fil
 
@@ -58,7 +58,7 @@ KulmanLab lagrer tegninger i **IndexedDB**, en database innebygd i nettleseren d
 
 ## Automatisk filinnlasting ved oppstart
 
-Når du åpner KulmanLab CAD, laster appen automatisk den **sist endrede filen** fra lagringen. Du trenger ikke å åpne den manuelt fra File Manager hver gang.
+Når du åpner KulmanLab CAD, laster appen automatisk den **sist endrede filen** fra lagringen. Du trenger ikke å åpne den manuelt fra File Manager hver gang. Hvis mer enn én tegning er lagret, åpnes også File Manager-panelet ved siden av.
 
 ## Administrere lagringsplass
 

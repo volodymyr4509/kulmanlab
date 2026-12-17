@@ -13,22 +13,24 @@ O comando `GerenciadorPáginas` abre a caixa de diálogo de configurações de p
 ## Abrindo o Page Manager
 
 - Digite `GerenciadorPáginas` no terminal, **ou**
-- Clique com o botão direito em uma aba de layout na parte inferior e escolha **Page Manager**.
+- Clique com o botão direito em uma aba de layout na parte inferior (ou no canvas enquanto estiver nesse layout) e escolha **Configurar página**.
 
 ## Configurações
 
 | Configuração | Descrição |
 |-------------|-----------|
 | **Layout** | A qual layout as configurações se aplicam |
-| **Formato do papel** | Tamanho de folha padrão (A4, A3, A2, Carta, etc.) |
+| **Tamanho da página** | Tamanho de folha padrão (A4, A3, A2, Carta, etc.) |
 | **Orientação** | Retrato ou Paisagem |
 | **Escala** | Como as unidades de desenho são mapeadas para o papel: escolha na lista ou digite a sua como tantos mm ou polegadas = tantas unidades |
 
-Alterar o tamanho do papel ou a escala redimensiona proporcionalmente todos os viewports existentes no layout para que suas posições permaneçam corretas.
+Clique em **OK** ou pressione `Enter` para aplicar; **Cancelar**, `Escape` ou um clique fora da janela fecha-a sem alterações.
+
+Alterar a escala redimensiona proporcionalmente todas as janelas existentes no layout para que fiquem no mesmo lugar da folha. Alterar apenas o tamanho da página deixa as janelas como estão.
 
 ## Notas
 
-- PageManager aplica-se apenas a layouts de papel. Não está disponível no espaço modelo.
+- PageManager aplica-se apenas a layouts de papel. Executado a partir do espaço Modelo, abre no primeiro layout; escolha outro na linha **Layout**.
 - Alternar entre Model e um layout encerra o comando em execução, como o Escape, porque seus pontos pertencem ao espaço em que ele começou.
 - Para adicionar um novo layout, clique no botão **+** na barra de abas na parte inferior.
 - Para renomear ou excluir um layout, clique com o botão direito em sua aba.

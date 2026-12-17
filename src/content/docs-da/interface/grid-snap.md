@@ -12,14 +12,14 @@ To knapper i kontrollinjen lader dig lægge et referencegitter over lærredet og
 
 | Knap | Hvad den gør |
 |--------|-------------|
-| **Grid** | Viser et visuelt prik- eller linjegitter på lærredet |
-| **Snap** | Låser markøren til nærmeste gitterpunkt, når intet geometrisk snap er tættere |
+| **Grid** (*Vis gitter*) | Viser et linjegitter på lærredet |
+| **Snap** (*Fastgør til gitter*) | Låser markøren til nærmeste gitterpunkt, når intet geometrisk snap gælder, og viser punkterne som prikker |
 
-De to knapper er uafhængige af hinanden — du kan vise gitteret uden at snappe, snappe uden at vise gitteret, eller bruge begge samtidig.
+De to knapper er uafhængige af hinanden: du kan vise gitteret uden at snappe, eller snappe med Grid slået fra. Så længe Snap er til, vises dens prikker i begge tilfælde.
 
 ## Aktivere gitter og snap
 
-Klik på **Grid** eller **Snap** i værktøjslinjen. Aktiv tilstand markeres visuelt. Indstillingerne gemmes på tværs af sessioner. **Grid** er slået til og **Snap** fra som udgangspunkt. Begge findes også i gruppen **Gitter** i vinduet [Tegneindstillinger](../../commands/object-snap-settings/), og objektsnap — herunder kontakten **Objektsnap**, **F3** — er beskrevet dér.
+Klik på knappen **Vis gitter** eller **Fastgør til gitter** i kontrollinjen (knapperne er symboler; hold markøren over en for at se navnet). Aktiv tilstand markeres visuelt. Indstillingerne gemmes på tværs af sessioner. **Grid** er slået til og **Snap** fra som udgangspunkt. Begge findes også i gruppen **Gitter** i vinduet [Tegneindstillinger](../../commands/object-snap-settings/), og objektsnap — herunder kontakten **Objektsnap**, **F3** — er beskrevet dér.
 
 Når **Snap** er aktiveret, skifter gitteret automatisk visning fra linjer til **prikker** — prikkerne markerer de eksakte punkter markøren vil fæstne sig til.
 
@@ -45,8 +45,8 @@ Det betyder, at du kan tegne med snap-til-gitter aktiveret og stadig snappe præ
 ## Layout-tilstand
 
 - **Modelrum** — prikker eller linjer fylder hele det synlige lærredsområde.
-- **Layout (papir)-rum** — prikker beskæres til papirrektanglet og strækker sig ikke udenfor det.
-- **Inde i en viewport** — gitteret følger modelkoordinatsystemet i viewportens skala, så prikkerne stemmer overens med de samme modelenheder uanset viewportens forstørrelse.
+- **Layout (papir)-rum** — med Snap slået til dækker prikkerne papirrektanglet, med afstand og snap i papirenheder. Med kun Grid slået til har selve papiret intet gitter.
+- **Viewports** — med Grid til og Snap fra viser hver viewport gitterlinjer i modelkoordinater i viewportens skala.
 
 ## Typisk arbejdsgang
 

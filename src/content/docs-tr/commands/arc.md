@@ -27,7 +27,7 @@ order: 5
 
 Üçüncüyü konumlandırırken önizleme çizgisi ilk iki tıklamayı birleştirir. İkinci tıklamadan itibaren canlı yay önizlemesi imleci takip eder.
 
-> **Doğrusal noktalar**: Üç nokta da aynı düz çizgi üzerinde yer alıyorsa yay hesaplanamaz ve hiçbir nesne yerleştirilmez. İkinci noktayı çizgiden dışarı taşıyıp tekrar deneyin.
+> **Doğrusal noktalar**: üç nokta da aynı doğru üzerindeyse yay hesaplanamaz, nesne yerleştirilmez ve komut sona erer. İkinci noktayı doğrunun dışına alarak `arc` komutunu yeniden çalıştırın.
 
 ## Yay çizmenin diğer yolları
 
@@ -64,10 +64,10 @@ Varsayılan yöntem üç noktadır. Bazı istemlerde terminal seçenekleri köş
 
 | Tuş | İşlem |
 |-----|-------|
-| `0`–`9`, `.`, `-` | X koordinatı girişini başlatır |
+| `0`–`9`, `.`, `-` | X koordinatı girişini başlatır veya sayı alan son adımda sayıyı yazar |
 | `,` | X'i kilitler ve Y girişine geçer |
 | `Backspace` | Son girilen karakteri siler |
-| `Enter` | Girilen koordinatı onaylar |
+| `Enter` / `Boşluk` | Yazılan koordinatı veya sayıyı onaylar |
 | `M` `B` `A` `U` `Y` `R` | Bir seçeneği açma veya kapatma: `M` Merkez, `B` Bitiş, `A` Açı, `U` Uzunluk, `Y` Yön, `R` Yarıçap |
 | `Escape` | Tüm yerleştirilen noktaları iptal eder ve çıkar |
 
@@ -78,10 +78,10 @@ Seçili yay üç tutamaç gösterir:
 | Tutamaç | Konum | Ne yapar |
 |---------|-------|----------|
 | **Merkez** | Çevrel dairenin geometrik merkezi | Tüm yayı taşır; yarıçap ve açılar değişmez |
-| **Başlangıç** | Yayın birinci uç noktası | Başlangıcı çevrel daire boyunca taşımak için sürükleyin — başlangıç açısını ve yarıçapı değiştirir |
-| **Bitiş** | Yayın son uç noktası | Bitişi çevrel daire boyunca taşımak için sürükleyin — bitiş açısını ve yarıçapı değiştirir |
+| **Başlangıç** | Başlangıç açısındaki uç | Yeni başlangıç açısı ve yarıçap belirlemek için sürükleyin |
+| **Bitiş** | Bitiş açısındaki uç | Yeni bitiş açısı ve yarıçap belirlemek için sürükleyin |
 
-Başlangıç veya bitiş tutamacını sürüklemek onu sürükleme konumuna taşır ve açıyı ve yarıçapı bu yeni konumdan merkeze göre yeniden hesaplar. Karşı uç nokta sabit kalır.
+Başlangıç veya bitiş tutamacını sürüklemek onu sürükleme konumuna taşır ve merkeze göre bu yeni konumdan hem açıyı hem yarıçapı yeniden hesaplar. Merkez ve karşı ucun açısı aynı kalır; bu nedenle karşı uç yeni yarıçapla içeri veya dışarı kayar.
 
 ## Yay Seçimi
 
@@ -89,7 +89,7 @@ Başlangıç veya bitiş tutamacını sürüklemek onu sürükleme konumuna taş
 |--------|----------|
 | **Tıklama** | Tıklama yay eğrisinin (kirişin değil) yakınına denk gelirse seçer |
 | **Sağa sürükleme** (katı) | Yay boyunca örneklenen noktaların tamamı çerçevenin içinde olmalıdır |
-| **Sola sürükleme** (çapraz) | Çerçeve içindeki herhangi bir yay örnek noktası seçer |
+| **Sola doğru kutu** (kesen) | Yayın kutunun içine düşen veya kutuyu kesen herhangi bir parçası onu seçer |
 
 ## Desteklenen Düzenleme Komutları
 
@@ -101,6 +101,9 @@ Başlangıç veya bitiş tutamacını sürüklemek onu sürükleme konumuna taş
 | [Mirror](../mirror/) | Merkezi yansıtır ve başlangıç/bitiş açılarını ayna eksenine göre ters çevirir |
 | [Scale](../scale/) | Merkez konumunu ölçekler ve yarıçapı ölçek faktörüyle çarpar |
 | [Offset](../offset/) | Daha büyük veya daha küçük yarıçaplı, aynı açısal kapsamlı eşmerkezli yay oluşturur |
+| [Trim](../trim/) | Yayın bir kısmını kesişimlerden keser |
+| [Extend](../extend/) | Bir ucu kendi dairesi boyunca sınıra kadar uzatır |
+| [Fillet](../fillet/) | Yayı teğet bir yayla başka bir nesneye bağlar |
 | [Delete](../delete/) | Yayı siler |
 
 ## Özellikler
@@ -113,7 +116,7 @@ Başlangıç veya bitiş tutamacını sürüklemek onu sürükleme konumuna taş
 | Katman | `0` | Katman ataması |
 | Çizgi türü | ByLayer | Adlandırılmış çizgi türü deseni |
 | Çizgi türü ölçeği | 1 | Çizgi türü deseni ölçek faktörü |
-| Kalınlık | 0 | Ekstrüzyon kalınlığı |
+| Lineweight | ByLayer | Ekranda ve baskıda çizgi kalınlığı |
 
 **Geometri**
 
@@ -136,4 +139,4 @@ Başlangıç veya bitiş tutamacını sürüklemek onu sürükleme konumuna taş
 
 ## DXF — ARC Nesnesi
 
-Yaylar DXF dosyasında merkez koordinatları, yarıçap, başlangıç ve bitiş açılarını içeren `ARC` nesneleri olarak saklanır. Renk, katman, çizgi türü, çizgi türü ölçeği ve kalınlık dahil tüm özellikler kayıpsız round-trip yapar. DXF uyumlu herhangi bir uygulama (LibreCAD, FreeCAD vb.) bunları standart yaylar olarak okur.
+Yaylar DXF dosyasında merkez koordinatları, yarıçap, başlangıç açısı ve bitiş açısı saklanarak `ARC` nesnesi olarak kaydedilir. Renk, katman, çizgi türü, çizgi türü ölçeği ve çizgi kalınlığı dahil tüm özellikler kayıpsız gidip gelir. DXF uyumlu her uygulama (LibreCAD, FreeCAD vb.) bunları standart yay olarak okur.

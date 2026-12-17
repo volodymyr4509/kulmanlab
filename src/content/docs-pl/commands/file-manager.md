@@ -33,7 +33,7 @@ Karta pliku, który jest obecnie otwarty w edytorze, jest oznaczona pierścienie
 
 ## Usuwanie pliku
 
-Kliknięcie ikony kosza nie usuwa pliku od razu — uruchamia nakładkę potwierdzenia na danej karcie ("Delete this file?" z przyciskami **Delete** / **Cancel**), ponieważ usunięcie jest trwałe i nie można go cofnąć. Kliknięcie **Cancel**, kliknięcie ikony kosza innej karty lub kliknięcie gdziekolwiek indziej na karcie anuluje oczekujące potwierdzenie bez usuwania czegokolwiek.
+Kliknięcie ikony kosza nie usuwa pliku od razu — uruchamia nakładkę potwierdzenia na danej karcie ("Delete this file?" z przyciskami **Delete** / **Cancel**), ponieważ usunięcie jest trwałe i nie można go cofnąć. Kliknięcie **Cancel** anuluje potwierdzenie bez usuwania czegokolwiek, a kliknięcie ikony kosza innej karty przenosi je na tę kartę. Gdy potwierdzenie jest widoczne, kliknięcie miniatury niczego nie otwiera.
 
 ## Zmiana nazwy pliku
 
@@ -58,7 +58,7 @@ KulmanLab zapisuje rysunki w **IndexedDB**, bazie danych wbudowanej w Twoją prz
 
 ## Automatyczne wczytywanie pliku przy uruchomieniu
 
-Gdy otwierasz KulmanLab CAD, aplikacja automatycznie wczytuje z pamięci **ostatnio zmodyfikowany plik**. Nie musisz za każdym razem otwierać go ręcznie z File Manager.
+Gdy otwierasz KulmanLab CAD, aplikacja automatycznie wczytuje z pamięci **ostatnio zmodyfikowany plik**. Nie musisz za każdym razem otwierać go ręcznie z File Manager. Jeśli zapisano więcej niż jeden rysunek, obok otwiera się też panel File Manager.
 
 ## Zarządzanie pamięcią
 

@@ -8,45 +8,69 @@ order: 8
 
 # GayaDimensi
 
-Perintah ini membuka dialog untuk membuat, mengedit, mempratinjau, dan memilih gaya dimensi bernama. Dimensi linear, sejajar, radius, diameter, dan sudut baru menyalin gaya aktif saat dibuat; dimensi yang sudah ada tidak tetap tertaut.
+Perintah `GayaDimensi` membuka dialog untuk membuat, mengedit, mempratinjau, dan memilih gaya dimensi bernama. Setiap dimensi linear, sejajar, radius, diameter, atau sudut yang baru menyalin gaya *aktif* saat dibuat. Dimensi yang sudah ada tidak tetap tertaut ke gaya.
 
-## Membuka dialog
+## Membuka dialog Gaya Dimensi
 
-Ketik perintah lokal di terminal atau klik tombol **Gaya Dimensi** pada panel **Anotasi**. Daftar kiri memuat gaya yang terlihat; tanda centang menunjukkan gaya aktif dan pensil digunakan untuk mengganti nama.
+- Ketik `GayaDimensi` di terminal, **atau**
+- Klik label panel **Anotasi** untuk membuka pengaturannya, lalu tombol **Gaya Dimensi**.
+
+Daftar di kiri memuat setiap gaya dimensi yang terlihat. Tanda centang menunjukkan gaya aktif. Klik sebuah gaya untuk mengeditnya; gunakan pensil di samping namanya untuk menggantinya.
 
 ## Garis dan panah
 
-**Panah 1 / Panah 2 · Ukuran Panah · Offset Garis Bantu · Perpanjangan Garis Bantu · Tanda Pusat · Ukuran Tanda Pusat**
-
-Atur kedua kepala panah secara terpisah, ukuran panah, offset dan perpanjangan garis ekstensi, serta jenis dan ukuran tanda pusat (`Tidak ada`, `Tanda`, atau `Garis`).
+| Bidang | Yang diatur |
+|---|---|
+| Panah 1 / Panah 2 | Dua simbol kepala panah, yang dapat dipilih terpisah. |
+| Ukuran Panah | Ukuran kepala panah dalam unit gambar. |
+| Offset Garis Bantu | Celah antara geometri yang diukur dan awal setiap garis ekstensi. |
+| Perpanjangan Garis Bantu | Jarak setiap garis ekstensi berlanjut melewati garis dimensi. |
+| Tanda Pusat / Ukuran Tanda Pusat | `Tidak ada`, `Tanda` di tengah, atau `Garis` pusat untuk dimensi radius dan diameter, beserta ukurannya. |
 
 ## Teks
 
-**Gaya teks · Font · Tinggi Teks · Teks Berbingkai · Jarak Teks · Lekat Teks · Teks Sejajar · Presisi · Presisi sudut**
+| Bidang | Yang diatur |
+|---|---|
+| Gaya teks | Sekali mengisi cepat Font, Tinggi Teks, Tebal, Miring, dan Teks Berbingkai dari [GayaTeks](../text-style/) bernama. |
+| Font / Tinggi Teks | Jenis huruf dan tinggi label untuk dimensi baru. |
+| Tebal / Miring / Teks Berbingkai | Pemformatan label dan bingkai persegi panjang opsional. |
+| Jarak Teks | Ruang antara garis dimensi dan label. |
+| Perataan Teks | Satu dari sembilan posisi di sekitar garis dimensi. |
+| Teks Sejajar | Memutar label mengikuti garis dimensi alih-alih tetap horizontal. |
+| Unit Format | Cara panjang ditulis: Scientific, Decimal, Engineering, Architectural, Fractional, atau System. |
+| Presisi | Presisi nilai linear, sejajar, radius, dan diameter, dibaca seperti yang ditulis format satuan panjang. |
+| Angular Unit Format | Cara sudut ditulis: Decimal Degrees, Deg/Min/Sec, Gradians, atau Radians. |
+| Presisi sudut | Presisi nilai sudut, dibaca seperti yang ditulis format satuan sudut. |
 
-Bagian teks mengatur isi cepat dari Gaya Teks, font, tinggi, tebal, miring, bingkai, celah, satu dari sembilan posisi lampiran, perataan mengikuti garis dimensi, serta presisi linear dan sudut. Gaya Teks menyalin nilai satu kali, bukan tautan langsung.
+Gaya teks adalah isian cepat, bukan tautan langsung. Mengubah bidang yang sudah disalin tidak mengubah gaya teks sumber, dan perubahan gaya teks sesudahnya tidak memperbarui gaya dimensi.
 
-Pratinjau memakai renderer yang sama dengan kanvas. Beralihlah antara contoh linear, radius, diameter, dan sudut untuk memeriksa panah, tanda pusat, posisi teks, presisi, dan bingkai.
+Pratinjau memakai perender yang sama dengan kanvas. Beralihlah antara contoh linear, radius, diameter, dan sudut untuk memeriksa panah, tanda pusat, posisi teks, presisi, dan bingkai sebelum menyimpan.
 
-**Unit Format** dan **Angular Unit Format** menetapkan cara sebuah gaya menulis panjang (Scientific, Decimal, Engineering, Architectural, Fractional, System) dan sudut (Decimal Degrees, Deg/Min/Sec, Gradians, Radians). Masing-masing berada tepat di atas presisi yang terkait dengannya, dan kedua daftar presisi terbaca seperti yang ditulis formatnya. Dimensi baru menyalin keduanya dari gaya.
+## Membuat, mengganti nama, dan menghapus gaya
 
-## Membuat dan mengelola gaya
+- **Duplikat** menyalin gaya terpilih dengan nama bebas berikutnya (`DimStyle1`, `DimStyle2`, …).
+- Gunakan pensil pada baris gaya untuk mengganti namanya. `Standard` tidak dapat diganti namanya.
+- **Hapus** menghapus gaya terpilih hanya jika bukan `Standard` dan bukan gaya aktif.
 
-**Baru** menggandakan gaya terpilih. `Standard` tidak dapat diganti nama atau dihapus, dan gaya aktif juga tidak dapat dihapus. Nama harus unik, tidak kosong, dan valid untuk DXF. Gaya anotatif impor tetap tersembunyi tetapi dipertahankan.
+Nama harus tidak kosong, unik bahkan di antara gaya tersembunyi, dan valid untuk DXF. Nama yang berisi `` < > / \ " : ; ? * | , = ` `` ditolak, dan **OK** tetap nonaktif sampai setiap gaya yang terlihat memiliki nama yang valid.
+
+Gaya anotatif yang diimpor dari DXF disembunyikan karena penskalaan anotatif belum dirender. Rekamannya tetap ada di gambar dan dipertahankan saat ekspor.
 
 ## Menetapkan gaya aktif
 
-**Tetapkan Aktif** menjadikan gaya terpilih sebagai templat dimensi baru; daftar panel Anotasi menyediakan pilihan yang sama. Nilai disalin saat pembuatan. Dimension Continue mewarisi seluruh tampilan dimensi dasarnya.
+**Jadikan aktif** menjadikan gaya terpilih sebagai default untuk dimensi berikutnya. Dropdown di samping **Gaya Dimensi** pada pengaturan panel Anotasi menyediakan pilihan yang sama tanpa membuka dialog.
 
-## Menyimpan atau membatalkan
+Gaya dimensi disalin saat pembuatan. Dimensi yang sudah ada tidak berubah ketika gaya sumbernya diedit, diganti nama, atau dihapus. [Dimension Continue](../dim-continue/) justru menyalin sebagian besar tampilannya dari dimensi dasarnya.
 
-**OK** menerapkan penggantian nama, penambahan, penghapusan, properti, dan gaya aktif sekaligus. **Tutup**, klik latar, atau `Escape` membatalkan perubahan.
+## Menyimpan perubahan
+
+Tidak ada pembatalan: perubahan disimpan sambil Anda bekerja — saat Anda berpindah gaya, menduplikasi, menghapus, menetapkan gaya aktif, atau menutup dialog. **OK**, tombol **✕**, klik latar, dan `Escape` semuanya menutup dialog dan mempertahankan perubahan. Tidak ada yang disimpan selama ada nama gaya yang tidak valid, jadi perbaiki dulu sebelum menutup.
 
 ## Kompatibilitas DXF
 
-KulmanLab mengimpor dan mengekspor rekaman `DIMSTYLE` bernama, termasuk panah terpisah, garis ekstensi, teks, presisi, tanda pusat, bingkai, referensi gaya teks, dan penanda anotatif. Saat impor, override `DSTYLE` khusus entitas memiliki prioritas.
+KulmanLab mengimpor dan mengekspor rekaman tabel `DIMSTYLE` bernama, termasuk kepala panah terpisah, ukuran panah, offset dan perpanjangan garis ekstensi, tinggi dan jarak teks, lampiran dan perataan teks, format satuan dan presisi linear serta sudut, jenis dan ukuran tanda pusat, bingkai, referensi gaya teks, dan penanda anotatif. Override `DSTYLE` per entitas lebih diutamakan daripada gaya bernama saat DXF diimpor. Font, tebal, dan miring bukan bidang `DIMSTYLE`: nilainya hanya kembali lewat gaya teks rujukan selain `Standard` yang cocok dengannya.
 
-Saat ekspor, `STYLE` rujukan menggunakan tinggi variabel (`40 = 0`) dan menyimpan tinggi terakhir pada grup `42`. Ini mencegah tinggi gaya teks tetap menimpa tinggi teks milik gaya dimensi.
+Saat ekspor, rekaman `STYLE` rujukan menggunakan tinggi variabel (`40 = 0`) dan menyimpan tinggi terakhir pada grup `42`. Ini mencegah tinggi gaya teks tetap menimpa tinggi teks milik gaya dimensi di aplikasi CAD lain.
 
 ## Perintah terkait
 
@@ -56,4 +80,4 @@ Saat ekspor, `STYLE` rujukan menggunakan tinggi variabel (`40 = 0`) dan menyimpa
 - [Dimension Radius](../dim-radius/)
 - [Dimension Diameter](../dim-diameter/)
 - [Dimension Angular](../dim-angular/)
-- [TextStyle](../text-style/)
+- [GayaTeks](../text-style/)

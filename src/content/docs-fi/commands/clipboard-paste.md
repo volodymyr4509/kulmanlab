@@ -27,6 +27,7 @@ Esikatselu on ankkuroitu kopion **viitepisteeseen** — alkuperäisen valinnan y
 | **Siirto** | Objekteja siirretään verran osoitin − viitepiste |
 | **Tasojen yhdistäminen** | Jokainen viitattu taso, joka puuttuu kohdepiirustuksesta, lisätään nimen perusteella |
 | **Viivatyyppien yhdistäminen** | Jokainen viitattu viivatyyppi, joka puuttuu kohdepiirustuksesta, lisätään nimen perusteella |
+| **Lohkojen yhdistäminen** | Jokainen kohdepiirustuksesta puuttuva lohkomääritelmä lisätään nimen perusteella; jos saman niminen on jo olemassa, käytetään sitä |
 | **Valinta** | Aiempi valinta tyhjennetään ja liitetyistä objekteista tulee valinta |
 
 ### Tasojen ja viivatyyppien yhdistäminen

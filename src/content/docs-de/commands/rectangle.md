@@ -44,7 +44,7 @@ Anstatt eine zweite Ecke anzuklicken, drücken Sie direkt nach der ersten Ecke `
 3. **Mauszeiger bewegen** um die erste Ecke — das Rechteck wird live in dem Quadranten (oben-links, oben-rechts, unten-links, unten-rechts) angezeigt, über dem sich der Mauszeiger gerade befindet.
 4. **Klicken**, um es in dieser Richtung zu platzieren.
 
-Drücken Sie beim Richtungsschritt erneut `M`, um Breite und Höhe erneut einzugeben, vorausgefüllt mit dem zuletzt Eingetippten.
+Drücken Sie beim Richtungsschritt `M`, um die Maßeingabe auszuschalten und wieder die gegenüberliegende Ecke zu wählen; drücken Sie `M` erneut, um Breite und Höhe erneut einzugeben, vorausgefüllt mit dem zuletzt Eingetippten.
 
 Breite und Höhe werden vom letzten bemaßten Rechteck übernommen: An beiden Eingabeaufforderungen erscheint der vorherige Wert vorausgefüllt und kann mit **Enter** bestätigt werden, oder Sie beginnen einfach zu tippen, um ihn durch eine neue Zahl zu ersetzen.
 
@@ -54,8 +54,8 @@ Breite und Höhe werden vom letzten bemaßten Rechteck übernommen: An beiden Ei
 |-------|--------|
 | `0`–`9`, `.`, `-` | X-Koordinateneingabe starten, oder (im Maßeingabe-Modus) das Breite-/Höhe-Feld |
 | `,` | X sperren und zu Y-Eingabe wechseln |
-| `M` | Nach der ersten Ecke: zur Maßeingabe wechseln; im Richtungsschritt: Breite/Höhe erneut eingeben |
-| `Enter` | Eingegebene Koordinate, Breite oder Höhe bestätigen |
+| `M` | Nach der ersten Ecke die Maßeingabe einschalten; erneut drücken, um sie auszuschalten |
+| `Enter` / `Space` | Eingegebene Koordinate, Breite oder Höhe bestätigen |
 | `Escape` | Abbrechen |
 
 Die Seiten sind immer horizontal und vertikal — für den Rectangle-Befehl gibt es keine Winkelsperre.
@@ -69,7 +69,7 @@ Ein ausgewähltes Rechteck zeigt Griffpunkte an jedem Eckpunkt und am Mittelpunk
 | **Ecke** | Jeder der 4 Eckpunkte | Ziehen zum Verschieben dieses Eckpunkts; die beiden angrenzenden Seiten dehnen sich mit — die gegenüberliegende Ecke bleibt fest |
 | **Seitenmittelpunkt** | Mitte jeder der 4 Seiten | Ziehen zum gemeinsamen Verschieben beider Endpunkte dieser Seite, wobei Länge und Winkel der Seite erhalten bleiben |
 
-Das Ziehen eines Ecken-Griffpunkts verwandelt das Rechteck in ein nicht-rechteckiges Viereck. Wenn Sie nur ein Rechteck in einer anderen Größe benötigen, ziehen Sie eine Ecke, während Sie die Seiten annähernd orthogonal halten, oder löschen Sie es und zeichnen Sie ein neues.
+Das Ziehen eines Ecken-Griffpunkts verwandelt das Rechteck in ein nicht-rechteckiges Viereck. Um die Größe eines Rechtecks zu ändern und es rechteckig zu halten, ziehen Sie eine Seitenmitte gerade nach außen oder verwenden Sie [Stretch](../stretch/).
 
 ## Rechtecke auswählen
 
@@ -94,6 +94,9 @@ Alle Polylinie-Bearbeitungsbefehle sind anwendbar. Ein Rechteck ist eine geschlo
 | [Scale](../scale/) | Skaliert alle vier Eckpunkte gleichmäßig vom Basispunkt aus |
 | [Offset](../offset/) | Erstellt ein paralleles (nach innen oder außen versetztes) Rechteck in einem festen Abstand |
 | [Trim](../trim/) | Entfernt einen Abschnitt zwischen zwei Schnittpunkten und hinterlässt eine offene Polylinie |
+| [Fillet](../fillet/) | Rundet eine Ecke mit einem Tangentenbogen ab |
+| [Chamfer](../chamfer/) | Fast eine Ecke ab |
+| [Explode](../explode/) | Zerlegt das Rechteck in vier einzelne Linien |
 | [Delete](../delete/) | Entfernt das Rechteck aus der Zeichnung |
 
 ## Eigenschaften
@@ -108,14 +111,13 @@ Wenn ein Rechteck ausgewählt ist, zeigt das Eigenschaftenpanel dieselben Felder
 | Layer | `0` | Layer-Zuweisung |
 | Linientyp | ByLayer | Benanntes Linientypmusters |
 | Linientyp-Skalierung | 1 | Skalierungsfaktor für das Linienmuster |
-| Stärke | 0 | Extrusionsstärke |
+| Linienstärke | ByLayer | Strichbreite auf dem Bildschirm und im Druck |
 
 **Geometrie**
 
 | Eigenschaft | Bedeutung |
 |-------------|-----------|
-| Geschlossen | Immer `true` für ein Rechteck |
-| Anzahl der Eckpunkte | Immer `4` für ein unverändertes Rechteck |
+| Geschlossen | `true` bei einem neu gezeichneten Rechteck |
 | Eckpunkte | Koordinaten aller vier Ecken |
 
 ## Rectangle vs. Polylinie vs. Line
@@ -130,6 +132,6 @@ Wenn ein Rechteck ausgewählt ist, zeigt das Eigenschaftenpanel dieselben Felder
 
 ## DXF — LWPOLYLINE-Entität
 
-Rechtecke werden als geschlossene `LWPOLYLINE`-Entitäten mit vier Eckpunkten gespeichert. Alle Eigenschaften — Eckpunktkoordinaten, Farbe, Layer, Linientyp, Linientyp-Skalierung und Stärke — werden verlustfrei übertragen.
+Rechtecke werden als geschlossene `LWPOLYLINE`-Entitäten mit vier Eckpunkten gespeichert. Alle Eigenschaften — Eckpunktkoordinaten, Farbe, Layer, Linientyp, Linientyp-Skalierung und Linienstärke — werden verlustfrei übertragen.
 
 Es gibt keinen dedizierten `RECTANGLE`-Typ in DXF. Wenn eine Datei erneut geöffnet wird, erscheint die Form als geschlossene Vier-Eckpunkt-Polylinie statt als Rechteck. Jeder DXF-Viewer oder -Editor, der `LWPOLYLINE` unterstützt (LibreCAD, FreeCAD usw.), zeigt sie korrekt an.

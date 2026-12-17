@@ -23,12 +23,12 @@ Setiap invokasi membalikkan satu tindakan yang direkodkan. Invoke berulang kali 
 | Butiran | Nilai |
 |---------|-------|
 | Langkah setiap fail | Sehingga **20** |
-| Storan | Pelayar (IndexedDB / localStorage), setiap nama fail |
+| Storan | Pelayar (IndexedDB), setiap nama fail |
 | Bertahan muat semula halaman | Ya — sejarah dipulihkan apabila anda membuka semula fail |
 | Tindakan baharu selepas batal | Membersihkan semua entri redo di hadapan kedudukan semasa |
 | Entri tertua apabila penuh | Digugurkan untuk memberi ruang bagi perubahan terbaharu |
 
-Setiap mutasi entiti direkodkan: melukis entiti baharu, memadam entiti, pengeditan grip titik akhir, menggunakan Move, Rotate, Scale, Mirror, Trim, Extend, dan Offset semua mencipta entri sejarah.
+Setiap mutasi entiti direkodkan: melukis entiti baharu, memadam entiti, pengeditan grip titik akhir, menggunakan Move, Rotate, Scale, Mirror, Trim, Extend, dan Offset semua mencipta entri sejarah. Perubahan pada susun atur dan viewportnya turut direkodkan; perubahan pada lapisan, linetype dan gaya tidak.
 
 ## Undo berbanding Redo
 

@@ -8,7 +8,7 @@ order: 5
 
 # Dimension Aligned
 
-Amri ya `dimaligned` huweka kipimo ambacho hupima **umbali wa kweli wa mstari ulionyoofu** kati ya pointi mbili. Mstari wa kipimo hufanana na mstari unaoungana pointi hizo mbili, hivyo unaweza kuwa kwa pembe yoyote. Hii ndiyo tofauti kuu kutoka kwa [Dimension Linear](../dim-linear/), ambayo iko mdogo kwa usawa au wima.
+Amri ya `KipimoKilichopangwa` (jina fupi `dal`) huweka kipimo kinachopima **umbali halisi wa mstari mnyoofu** kati ya nukta mbili. Mstari wa kipimo unakwenda sambamba na mstari unaounganisha nukta hizo mbili, hivyo unaweza kuwa kwa pembe yoyote. Hii ndiyo tofauti kuu na [Dimension Linear](../dim-linear/), ambayo ina kikomo cha usawa au wima.
 
 ## Muundo wa kipimo kilichopangwa
 
@@ -29,7 +29,7 @@ p1
 
 ## Kuweka kipimo kilichopangwa
 
-1. Andika `dimaligned` kwenye terminal au bonyeza kitufe cha **Dimension Aligned** kwenye upau wa zana.
+1. Andika `KipimoKilichopangwa` (au `dal`) kwenye terminal au bonyeza kitufe cha **Kipimo kilichopangwa** kwenye upau wa zana.
 2. **Bonyeza asili ya mstari wa kwanza wa upanuzi** (p1), au andika `X,Y` na bonyeza **Enter** kwa kuratibu sahihi.
 3. **Bonyeza asili ya mstari wa pili wa upanuzi** (p2). Uingizaji wa kuratibu unafanya kazi hapa pia.
 4. **Sogeza mshale** upande mmoja ili kuweka mwelekeo wa mstari wa kipimo.

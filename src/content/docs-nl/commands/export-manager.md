@@ -30,11 +30,12 @@ De lijst **Stijl** heeft drie rijen: tekststijlen, leaderstijlen en maatstijlen.
 - **Eén selectie geldt voor beide formaten.** Wat je uitvinkt, wordt weggelaten, of je nu **JSON exporteren** of **DXF exporteren** klikt.
 - **Het vinkje in de kop van een lijst** vinkt de hele lijst aan of uit.
 - **De aantallen zijn een momentopname.** Ze worden bij het openen genomen. Sluiten en heropenen ververst ze.
+- **De lijst Entity betreft de modelruimte.** Ze telt en filtert alleen entiteiten in de modelruimte. Wat op een lay-out of in een blokdefinitie is getekend, gaat het bestand in, ongeacht wat is aangevinkt.
 - **Er wordt niets verwijderd.** Uitvinken vormt alleen het geëxporteerde bestand; de tekening zelf blijft ongemoeid.
 
 **Linear Dimensions** dekt lineaire, uitgelijnde en doorlopende maatvoering: één entiteitstype dat door drie verschillende commando's wordt gemaakt. Straal, diameter en hoek hebben elk hun eigen rij.
 
-Voor een snijbestand vink je Text, de maatvoeringsrijen, Leaders en Hatches uit en klik je **DXF exporteren** — zie [een DXF voorbereiden voor lasersnijden](/nl/blog/prepare-dxf-for-laser-cutting/).
+Dit maakt een snijbestand eenvoudig. Vink Text, de maatvoeringsrijen, Leaders en Hatches uit, en **DXF exporteren** laat in de modelruimte alleen snijgeometrie over — zie [een DXF voorbereiden voor lasersnijden](/nl/blog/prepare-dxf-for-laser-cutting/).
 
 ## Een formaat kiezen
 
@@ -59,6 +60,7 @@ Elk entiteitstype is inbegrepen:
 - Leaders (multileaders)
 - Hatches, inclusief hun patroon, schaal, hoek en oorsprong
 - Layers en Linetypes
+- Lay-outs met hun vensters, en tekst-, verwijslijn- en maatstijlen
 - Solids en blokverwijzingen, met de blokken die ze tekenen
 
 ### DXF-export

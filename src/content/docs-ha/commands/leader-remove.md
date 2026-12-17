@@ -12,8 +12,8 @@ Umarnin `CireHannuNuni` yana cire hannu na kibiya ɗaya daga multileader da ke a
 
 ## Cire hannu
 
-1. Rubuta `CireHannuNuni` a tashar umarni.
-2. **Danna multileader** wanda yake da hannaye biyu ko fiye. Idan leader ɗin da aka danna yana da hannu ɗaya kaɗai, tashar umarni tana nuna kuskure kuma tana jira zaɓi mai inganci.
+1. Rubuta `CireHannuNuni` a tashar umarni ko danna maɓallin kayan aiki na **Leader Remove**.
+2. **Danna multileader** wanda yake da hannaye biyu ko fiye (ana tsallake wannan idan an riga an zaɓi irin wannan leader guda ɗaya daidai). Idan leader ɗin da aka danna yana da hannu ɗaya kaɗai, tashar umarni tana nuna kuskure kuma tana jira zaɓi mai inganci.
 3. **Motsa mai nuni kusa da hannun** da kake son cirewa — hannu mafi kusa an haskaka shi da alama.
 4. **Danna** don cire wannan hannun.
 
@@ -30,7 +30,7 @@ Ana cire hannun kuma umarnin yana ci gaba da zama a kan leader ɗin nan, don hak
 
 ## Yadda ake tantance hannu mafi kusa
 
-Umarnin yana auna nisan ta hankalta daga mai nuni zuwa sassan layin kowace hannu (ciki har da sashen daga tabon hannu na ƙarshe zuwa dogleg). Hannun da yake da mafi ƙaramin nisa an haskaka shi kuma za a cire shi a dannawa.
+Umarnin yana auna nisa daga mai nuni zuwa kowace hannu — sashi madaidaici daga kanta zuwa dogleg. Ana yi wa hannun da ya fi kusa alama a kanta kuma za a cire shi a dannawa.
 
 ## Marfe na maɓallan madannai
 

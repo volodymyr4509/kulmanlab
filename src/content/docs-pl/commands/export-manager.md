@@ -30,11 +30,12 @@ Lista **Styl** ma trzy wiersze: style tekstu, style odnośników i style wymiar�
 - **Jeden wybór służy obu formatom.** To, co odznaczysz, zostaje pominięte zarówno po kliknięciu **Eksportuj JSON**, jak i **Eksportuj DXF**.
 - **Pole wyboru w nagłówku listy** zaznacza lub odznacza całą listę.
 - **Liczby to migawka.** Powstają przy otwarciu okna. Zamknij i otwórz ponownie, aby je odświeżyć.
+- **Lista Entity obejmuje przestrzeń modelu.** Liczy i filtruje tylko elementy przestrzeni modelu. Wszystko, co narysowano na arkuszu lub wewnątrz definicji bloku, trafia do pliku niezależnie od zaznaczeń.
 - **Nic nie jest usuwane.** Odznaczanie kształtuje wyłącznie plik wynikowy; sam rysunek pozostaje nietknięty.
 
 **Linear Dimensions** obejmuje wymiary liniowe, wyrównane i ciągłe: jeden typ obiektu tworzony przez trzy różne polecenia. Promień, średnica i kąt mają własne wiersze.
 
-Dzięki temu łatwo przygotować plik do cięcia. Odznacz Text, wiersze wymiarów, Leaders i Hatches, a **Eksportuj DXF** da geometrię cięcia i nic więcej — zobacz [przygotowanie DXF do cięcia laserem](/pl/blog/prepare-dxf-for-laser-cutting/).
+Dzięki temu łatwo przygotować plik do cięcia. Odznacz Text, wiersze wymiarów, Leaders i Hatches, a **Eksportuj DXF** pozostawi w przestrzeni modelu tylko geometrię cięcia — zobacz [przygotowanie DXF do cięcia laserem](/pl/blog/prepare-dxf-for-laser-cutting/).
 
 ## Wybór formatu
 
@@ -59,6 +60,7 @@ Uwzględniony jest każdy typ elementu:
 - Leaders (multileadery)
 - Hatches, wraz z ich wzorem, skalą, kątem i punktem początkowym
 - Layers i Linetypes
+- Arkusze z ich rzutniami oraz style tekstu, linii odniesienia i wymiarowania
 - Bryły i odniesienia do bloków wraz z blokami, które rysują
 
 ### Eksport DXF

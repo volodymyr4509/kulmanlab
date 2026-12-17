@@ -72,7 +72,7 @@ Efter at basispunktet er sat, holder kommandoen øje med vinkelsporingstrinnet i
 
 ## Aktivere Move fra et greb
 
-At klikke **midtpunktgrebet** på en markeret [Line](../line/) starter Move automatisk, med midtpunktet allerede sat som basispunkt og flyttefasen aktiv. Dette er den hurtigste måde at omplacere en enkelt linje på uden at gå gennem markeringstrinnet.
+At klikke **flyttegrebet** på et markeret objekt — midtpunktet på en [Line](../line/), centrum af en [Circle](../circle/), [Arc](../arc/) eller [Ellipse](../ellipse/), indsættelsespunktet for [Text](../text/), et [Point](../point/) eller en blokreference, eller midten af en [Hatch](../hatch/) — starter Move automatisk, med det greb allerede sat som basispunkt og flyttefasen aktiv. Dette er den hurtigste måde at omplacere et objekt på uden at gå gennem markeringstrinnet.
 
 ## Markering under kommandoen
 

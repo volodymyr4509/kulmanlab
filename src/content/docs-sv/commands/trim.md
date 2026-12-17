@@ -40,7 +40,7 @@ Kommandot projicerar markörens position på den entitet markören befinner sig 
 | Line | Upp till två kortare Line-entiteter |
 | Arc | Upp till två kortare Arc-entiteter |
 | Circle | En [Arc](../arc/)-entitet — cirkelns slutna form försvinner, så den kvarvarande delen lagras som en båge |
-| Ellipse | En Ellipse-entitet med start- och slutvinkel — den kvarvarande delen förblir en Ellipse, nu partiell |
+| Ellipse | En hel ellips lämnar en Ellipse-entitet med start- och slutvinkel — fortfarande en Ellipse, nu partiell; en elliptisk båge lämnar upp till två |
 | Polyline (öppen) | Upp till två kortare Polyline-entiteter |
 | Polyline (stängd) / Rectangle | En öppen Polyline-entitet — den stängda formen försvinner, så den kvarvarande delen lagras öppen |
 | Spline | Upp till två kortare Spline-objekt — varje bit är samma kurva över en mindre del av sig själv, lagrad som kontrollpunkter (passpunkterna hos en Fit-spline tas bort); en sluten spline lämnar en öppen bit |
@@ -65,7 +65,7 @@ Kommandot projicerar markörens position på den entitet markören befinner sig 
 | Spline | Ja — en sluten spline kräver 2 eller fler skärningspunkter; en spline klipps också där den korsar sig själv |
 | Text, Dimension, Leader | Nej |
 
-Objekten som används som **skärgränser** kan vara Line, Arc, Circle, Ellipse, Polyline eller Spline. Text-, Dimension- och Leader-objekt registrerar aldrig skärningar, så de kan inte heller fungera som gränser.
+Objekten som används som **skärgränser** kan vara Line, Arc, Circle, Ellipse, Polyline eller Spline, även sådana som ritats inuti en blockreferens. Text-, Dimension-, Leader-, Hatch- och Point-objekt registrerar aldrig skärningar, så de kan inte fungera som gränser, och det kan inte heller objekt som är dolda eller ligger på ett fryst lager.
 
 En Polylines **bågsegment** (ritade med Arc-växeln, eller importerade) klipps precis som dess raka segment — håll muspekaren över bågdelen mellan två skärningar och klicka. Den klippta kanten behåller sin krökning; bara längden ändras.
 
@@ -73,7 +73,7 @@ En Polylines **bågsegment** (ritade med Arc-växeln, eller importerade) klipps 
 
 | | Trim | Extend |
 |---|------|--------|
-| Vad det gör | Tar bort ett segment av en entitet | Sträcker en linjeändpunkt till en gräns |
+| Vad det gör | Tar bort ett segment av en entitet | Sträcker en ändpunkt till en gräns |
 | Utlösare | Håll markören över segmentet som ska klippas | Håll markören nära ändpunkten som ska förlängas |
-| Resultat | Entiteten delas eller kortas av | Linjens ändpunkt flyttas till gränsen |
+| Resultat | Entiteten delas eller kortas av | Ändpunkten flyttas till gränsen |
 | Entiteter som stöds | Line, Arc, Circle, Ellipse, Polyline, Spline | Line, Arc, Ellipse, Polyline |

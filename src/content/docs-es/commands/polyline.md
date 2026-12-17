@@ -85,9 +85,11 @@ Una polilínea seleccionada muestra dos tipos de agarres:
 | Agarre | Posición | Qué hace |
 |------|----------|--------------|
 | **Vértice** | En cada punto colocado | Arrastra para reposicionar ese vértice; todos los segmentos conectados se estiran para seguirlo |
-| **Punto medio del segmento** | Centro de cada segmento | Arrastra para trasladar **ambos** puntos finales de ese segmento juntos, manteniendo la longitud y el ángulo del segmento intactos |
+| **Punto medio del segmento** | Centro de cada segmento | En un segmento recto, arrastra para trasladar **ambos** puntos finales juntos, manteniendo la longitud y el ángulo; en un segmento de arco, arrastra para curvarlo |
 
-El agarre de punto medio del segmento es único de las polilíneas — permite deslizar un segmento individual lateralmente sin cambiar su longitud. En una [Line](../line/), el agarre de punto medio activa en cambio el comando Move para toda la entidad.
+El agarre de punto medio del segmento permite deslizar un segmento recto individual lateralmente sin cambiar su longitud. En una [Line](../line/), el agarre de punto medio activa en cambio el comando Move para toda la entidad.
+
+En un **segmento de arco**, arrastrar uno de los vértices extremos remodela el arco, manteniendo el bulge (ángulo incluido) y ajustándolo a la nueva posición. Arrastrar el agarre de punto medio, en cambio, curva el arco: los dos vértices extremos no se mueven y el arco pasa por el punto al que arrastras.
 
 No hay un agarre de "mover toda la polilínea". Para mover toda la trayectoria usa el comando [Move](../move/).
 
@@ -96,7 +98,7 @@ No hay un agarre de "mover toda la polilínea". Para mover toda la trayectoria u
 | Método | Comportamiento |
 |--------|-----------|
 | **Clic** | Selecciona la polilínea si el clic cae dentro de la distancia de prueba de impacto de cualquier segmento |
-| **Arrastrar a la derecha** (estricto) | Todos los vértices deben caer dentro del cuadro |
+| **Arrastrar a la derecha** (estricto) | Todo el recorrido, arcos incluidos, debe caer dentro del cuadro |
 | **Arrastrar a la izquierda** (cruzado) | Cualquier segmento que cruce el límite del cuadro selecciona toda la polilínea |
 
 Dado que una polilínea es una sola entidad, una selección cruzada que toca cualquier segmento selecciona todos los segmentos.
@@ -134,14 +136,13 @@ Cuando se selecciona una polilínea, el panel de propiedades muestra:
 | Layer | `0` | Asignación de capa |
 | Linetype | ByLayer | Patrón de tipo de línea con nombre |
 | Linetype Scale | 1 | Factor de escala en el patrón de tipo de línea |
-| Thickness | 0 | Grosor de extrusión |
+| Lineweight | ByLayer | Grosor de línea en pantalla y al imprimir |
 
 **Geometría**
 
 | Propiedad | Significado |
 |----------|---------|
 | Closed | Si el último vértice se conecta de vuelta al primero |
-| Vertex Count | Número total de vértices |
 | Vertices | Lista de coordenadas de todos los vértices |
 
 ## Polyline vs Line — cuándo usar cada uno
@@ -157,6 +158,6 @@ Cuando se selecciona una polilínea, el panel de propiedades muestra:
 
 ## DXF — entidad LWPOLYLINE
 
-Las polilíneas se guardan como entidades `LWPOLYLINE` en el archivo DXF. Todas las propiedades — coordenadas de vértices, indicador de cierre, color, capa, tipo de línea, escala de tipo de línea y grosor — hacen el viaje de ida y vuelta sin pérdida. Los rectángulos dibujados con el comando [Rectangle](../rectangle/) también se guardan como `LWPOLYLINE` (cerrado, cuatro vértices) y son indistinguibles a nivel DXF.
+Las polilíneas se guardan como entidades `LWPOLYLINE` en el archivo DXF. Todas las propiedades — coordenadas de vértices, indicador de cierre, color, capa, tipo de línea, escala de tipo de línea y grosor de línea — hacen el viaje de ida y vuelta sin pérdida. Los rectángulos dibujados con el comando [Rectangle](../rectangle/) también se guardan como `LWPOLYLINE` (cerrado, cuatro vértices) y son indistinguibles a nivel DXF.
 
 Las entidades `LWPOLYLINE` de cualquier aplicación compatible con DXF (LibreCAD, FreeCAD, etc.) se leen de vuelta como polilíneas totalmente editables en el editor.

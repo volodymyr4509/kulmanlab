@@ -48,7 +48,7 @@ Padėjus centrą, iškart renkant kaupiama spindulio reikšmė:
 | `Backspace` | Ištrina paskutinį įvestą simbolį |
 | `Enter` | Padeda apskritimą įvestu spinduliu |
 
-Sukaupta reikšmė rodoma terminalo raginime (pvz., `enter radius of circle: 25`). Peržiūra atsinaujina rodydama įvestą spindulį, o žymeklis valdo spindulio linijos žymeklio kryptį.
+Sukaupta reikšmė rodoma terminalo raginime (po `Įveskite spindulį arba [Skersmuo (D)=išjungta]:`). Peržiūra atsinaujina rodydama įvestą spindulį, o žymeklis valdo spindulio linijos žymeklio kryptį.
 
 ## Kiti būdai nubraižyti apskritimą
 
@@ -65,12 +65,12 @@ Būdą galima pasirinkti ir per rodyklę ant mygtuko **Circle** arba nuspaudus i
 
 | Klavišas | Veiksmas |
 |----------|----------|
-| `0`–`9`, `.`, `-` | Pradeda X koordinatės įvedimą (centro fazė) arba spindulio skaitmenį (spindulio fazė) |
+| `0`–`9`, `.`, `-` | Pradeda X koordinatės įvedimą (taškų nurodymas) arba spindulio skaitmenį (spindulio raginimas; be `-`) |
 | `,` | Užrakina X ir pereina prie Y įvedimo (centro fazė) |
 | `2P`, `3P` | Perjungia į 2 ar 3 taškų braižymo būdą (pirmas raginimas) |
 | `D` | Leidžia nurodyti skersmenį vietoj spindulio (spindulio raginimas) |
 | `Backspace` | Ištrina paskutinį įvestą simbolį |
-| `Enter` | Patvirtina įvestą koordinatę ar spindulį |
+| `Enter` / `Space` | Patvirtina įvestą koordinatę ar spindulį |
 | `Escape` | Atšaukia ir atstato |
 
 ## Redagavimas rankenėlėmis — spindulio keitimas
@@ -105,6 +105,8 @@ Visos keturios pagrindinės rankenėlės elgiasi vienodai — naujas spindulys l
 | [Mirror](../mirror/) | Atspindi centrą per atspindžio ašį; spindulys nekinta |
 | [Scale](../scale/) | Keičia centro padėties mastelį ir padaugina spindulį iš mastelio koeficiento |
 | [Offset](../offset/) | Sukuria koncentrinį apskritimą didesniu ar mažesniu spinduliu |
+| [Trim](../trim/) | Iškerpa apskritimo dalį tarp sankirtų ir palieka lanką |
+| [Fillet](../fillet/) | Sujungia apskritimą su kitu objektu liestiniu lanku |
 | [Delete](../delete/) | Pašalina apskritimą |
 
 ## Savybės
@@ -117,7 +119,7 @@ Visos keturios pagrindinės rankenėlės elgiasi vienodai — naujas spindulys l
 | Layer | `0` | Sluoksnio priskyrimas |
 | Linetype | ByLayer | Įvardytas linijos tipo raštas |
 | Linetype Scale | 1 | Linijos tipo rašto mastelio daugiklis |
-| Thickness | 0 | Ištempimo storis |
+| Lineweight | ByLayer | Linijos storis ekrane ir spausdinant |
 
 **Geometrija**
 
@@ -134,9 +136,9 @@ Visos keturios pagrindinės rankenėlės elgiasi vienodai — naujas spindulys l
 | Kaip braižyti | Centras + spindulys | Trys taškai ant kreivės arba [kiti būdai](../arc/) |
 | Įvedimas klaviatūra | Spindulys arba skersmuo | Kampas, stygos ilgis, spindulys ar kryptis, priklausomai nuo būdo |
 | Dydžio keitimo rankenėlė | 4 pagrindiniai taškai | Pradžios ir galo taškai (kampas + spindulys) |
-| Matmenų žymėjimas | Spindulys: [Dim Radius](../dim-radius/) · Skersmuo: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
+| Matmenų žymėjimas | Spindulys: [Dim Radius](../dim-radius/) · Skersmuo: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) · [Dim Diameter](../dim-diameter/) |
 | Geriausiai tinka | Pilnoms skylėms, varžtų apskritimams, apvaliems elementams | Suapvalinimams, dalinėms kreivėms, lenktiems keliams |
 
 ## DXF — CIRCLE objektas
 
-Apskritimai DXF faile saugomi kaip `CIRCLE` objektai. Centro koordinatės, spindulys, spalva, sluoksnis, linijos tipas, linijos tipo mastelis ir storis keliauja tam ir atgal be praradimų. Bet kuri su DXF suderinama programa juos skaito kaip standartinius apskritimus.
+Apskritimai DXF faile saugomi kaip `CIRCLE` objektai. Centro koordinatės, spindulys, spalva, sluoksnis, linijos tipas, linijos tipo mastelis ir linijos storis keliauja tam ir atgal be praradimų. Bet kuri su DXF suderinama programa juos skaito kaip standartinius apskritimus.

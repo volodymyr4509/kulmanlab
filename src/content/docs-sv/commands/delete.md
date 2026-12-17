@@ -44,7 +44,7 @@ Klicka på entitet → tryck på Delete-tangenten → klart
 
 ## Återställa borttagna entiteter
 
-Borttagningar kan ångras med [Undo](../undo/)-kommandot (skriv `Ångra` eller använd knappen i verktygsfältet). Upp till **20 steg** kan återställas per fil, och historiken bevaras mellan sidladdningar. Om du har överskridit 20 borttagningar utan att spara kan tidigare borttagningar inte återställas.
+Borttagningar kan ångras med [Undo](../undo/)-kommandot (skriv `Ångra` eller använd knappen i verktygsfältet). Upp till **20 steg** kan återställas per fil, och historiken bevaras mellan sidladdningar. En borttagning som ligger mer än 20 ändringar bakåt kan inte återställas med Undo.
 
 ## Entiteter som stöds
 

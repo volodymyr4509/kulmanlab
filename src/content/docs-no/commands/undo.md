@@ -23,12 +23,12 @@ Hver kalling reverserer én registrert handling. Kall den gjentatte ganger for �
 | Detalj | Verdi |
 |--------|-------|
 | Steg per fil | Opptil **20** |
-| Lagring | Nettleser (IndexedDB / localStorage), per filnavn |
+| Lagring | Nettleser (IndexedDB), per filnavn |
 | Overlever sideinnlasting | Ja — historikken gjenopprettes når du åpner filen på nytt |
 | Ny handling etter angring | Tømmer alle redo-oppføringer foran gjeldende posisjon |
 | Eldste oppføring når full | Fjernes for å gi plass til den nyeste endringen |
 
-Hver entitetsendring registreres: å tegne nye entiteter, slette entiteter, grep-redigere endepunkter, bruke Move, Rotate, Scale, Mirror, Trim, Extend og Offset oppretter alle historikkoppføringer.
+Hver entitetsendring registreres: å tegne nye entiteter, slette entiteter, grep-redigere endepunkter, bruke Move, Rotate, Scale, Mirror, Trim, Extend og Offset oppretter alle historikkoppføringer. Endringer i oppsett og visningsvinduene deres registreres også; endringer i lag, linetyper og stiler gjør ikke det.
 
 ## Undo vs Redo
 

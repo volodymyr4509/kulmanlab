@@ -67,6 +67,7 @@ Das Drücken einer Taste bei der Skalierungsabfrage wendet die Ausrichtung sofor
 |-------|--------|
 | `Enter` / `Space` | Auswahl bestätigen und zur S1-Phase wechseln |
 | `Enter` / `Space` (im S2-Schritt) | Drehung überspringen — reine Verschiebung mit S1 und D1 anwenden |
+| `0`–`9`, `.`, `-`, `,` | Eine X,Y-Koordinate bei einem der vier Punktschritte eingeben |
 | `J` | Ausrichtung mit Skalierung anwenden |
 | `N` / `Enter` (bei der Skalierungsabfrage) | Ausrichtung ohne Skalierung anwenden |
 | `Escape` | Den Befehl abbrechen |

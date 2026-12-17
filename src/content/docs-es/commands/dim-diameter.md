@@ -8,23 +8,23 @@ order: 8
 
 # Dimension Diameter
 
-El comando `dimdiameter` coloca una cota de diámetro en un arco o círculo. La línea de cota abarca el diámetro completo — pasando por el centro entre dos puntos diametralmente opuestos del arco — y se etiqueta `⌀ <valor>`. Para anotar solo el radio desde el centro hasta un borde, usa [Dimension Radius](../dim-radius/).
+El comando `CotaDeDiámetro` (atajo `ddi`) coloca una cota de diámetro en un arco o círculo. Con el cursor dentro del círculo, la línea de cota abarca el diámetro completo — pasando por el centro entre dos puntos diametralmente opuestos del arco. Con el cursor fuera, se convierte en una directriz desde el punto más cercano del arco hasta la etiqueta. La etiqueta es `⌀<valor>`. Para anotar solo el radio desde el centro hasta un borde, usa [Dimension Radius](../dim-radius/).
 
 ## Anatomía de una cota de diámetro
 
 ```
-  ●──────────── ⌀ 10.00 ────────────●
+  ●──────────── ⌀10.00 ─────────────●
   (punto del arco lejano)              (punto del arco cercano / lado del texto)
 ```
 
-- **Línea de cota** — abarca el diámetro completo, con puntas de flecha en ambos puntos de intersección del arco.
+- **Línea de cota** — con la etiqueta dentro, abarca el diámetro completo con puntas de flecha en ambos puntos del arco; con la etiqueta fuera, es una directriz con una sola punta de flecha en el punto más cercano del arco.
 - **Punto del arco cercano** — el punto de la circunferencia en el lado del cursor (donde se coloca la etiqueta de texto).
 - **Punto del arco lejano** — el punto diametralmente opuesto.
 - **Etiqueta** — `⌀` seguido del valor del diámetro.
 
 ## Colocar una cota de diámetro
 
-1. Escribe `dimdiameter` en el terminal o haz clic en el botón **Dimension Diameter** de la barra de herramientas.
+1. Escribe `CotaDeDiámetro` (o `ddi`) en el terminal o haz clic en el botón **Dimension Diameter** de la barra de herramientas.
 2. **Haz clic en un arco o círculo** para seleccionarlo.
 3. **Mueve el cursor** para rotar la línea de cota al ángulo deseado.
 4. **Haz clic** para colocar la cota.
@@ -42,14 +42,14 @@ Solo se pueden seleccionar entidades **Arc** y **Circle**.
 | | Dimension Diameter | Dimension Radius |
 |---|-------------------|-----------------|
 | Mide | Diámetro completo (2 × radio) | Radio (centro al borde) |
-| Línea de cota | Borde → borde pasando por el centro | Centro → punto del arco |
+| Línea de cota | Borde → borde pasando por el centro, o una directriz desde el arco cuando la etiqueta está fuera | Directriz radial desde el arco hasta la etiqueta |
 | Prefijo de etiqueta | `⌀` | `R` |
-| Puntas de flecha | Dos (en ambos puntos del arco) | Una (en el punto del arco) |
+| Puntas de flecha | Dos con la etiqueta dentro, una con la etiqueta fuera | Una (en el punto del arco) |
 | Mejor para | Dimensiones de agujeros o ejes circulares completos | Anotar un lado de un elemento curvo |
 
 ## Editar la etiqueta — simple mode
 
-**Haz doble clic** en una cota de diámetro colocada para abrir el editor de texto en **simple** mode. El editor se precarga con el valor renderizado actual (p. ej. `⌀ 10.00`) para que puedas posicionar el cursor y editarlo directamente.
+**Haz doble clic** en una cota de diámetro colocada para abrir el editor de texto en **simple** mode. El editor se precarga con el valor renderizado actual (p. ej. `⌀10.00`) para que puedas posicionar el cursor y editarlo directamente.
 
 | Feature | Comportamiento |
 |---------|---------------|

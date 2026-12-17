@@ -48,7 +48,7 @@ Kun keskipiste on sijoitettu, kirjoittaminen rakentaa välittömästi säteen ar
 | `Backspace` | Poista viimeksi kirjoitettu merkki |
 | `Enter` | Sijoita ympyrä kirjoitetulla säteellä |
 
-Kertynyt arvo näytetään terminaalin kehotteessa (esim. `Syötä säde tai [Halkaisija (D)=pois]: 25`). Esikatselu päivittyy näyttämään kirjoitetun säteen, kun kohdistin ohjaa säteen viivan merkin suuntaa.
+Kertynyt arvo näytetään terminaalin kehotteessa (kehotteen `Syötä säde tai [Halkaisija (D)=pois]:` jälkeen). Esikatselu päivittyy näyttämään kirjoitetun säteen, kun kohdistin ohjaa säteen viivan merkin suuntaa.
 
 ## Muita tapoja piirtää ympyrä
 
@@ -65,12 +65,12 @@ Tavan voi valita myös **Ympyrä**-painikkeen nuolesta tai pitämällä painiket
 
 | Näppäin | Toiminto |
 |-----|--------|
-| `0`–`9`, `.`, `-` | Aloita X-koordinaatin syöttö (keskipistevaihe), tai säteen numero (sädevaihe) |
+| `0`–`9`, `.`, `-` | Aloita X-koordinaatin syöttö (pisteiden poiminta), tai säteen numero (sädekehote; ei `-`) |
 | `,` | Lukitse X ja siirry Y:n syöttöön (keskipistevaihe) |
 | `2P`, `3P` | Vaihda 2 tai 3 pisteen piirtotapaan (ensimmäinen kehote) |
 | `D` | Anna säteen sijaan halkaisija (sädekehote) |
 | `Backspace` | Poista viimeksi kirjoitettu merkki |
-| `Enter` | Vahvista kirjoitettu koordinaatti tai säde |
+| `Enter` / `Space` | Vahvista kirjoitettu koordinaatti tai säde |
 | `Escape` | Peruuta ja nollaa |
 
 ## Kahvamuokkaus — säteen koon muuttaminen
@@ -105,6 +105,8 @@ Kaikki neljä pääsuunnan kahvaa käyttäytyvät identtisesti — uusi säde va
 | [Mirror](../mirror/) | Peilaa keskipisteen peiliakselin yli; säde pysyy muuttumattomana |
 | [Scale](../scale/) | Skaalaa keskipisteen sijainnin ja kertoo säteen skaalauskertoimella |
 | [Offset](../offset/) | Luo samankeskisen ympyrän suuremmalla tai pienemmällä säteellä |
+| [Trim](../trim/) | Leikkaa osan ympyrästä leikkauspisteiden väliltä, jäljelle jää kaari |
+| [Fillet](../fillet/) | Liittää ympyrän toiseen objektiin tangentiaalisella kaarella |
 | [Delete](../delete/) | Poistaa ympyrän |
 
 ## Ominaisuudet
@@ -117,7 +119,7 @@ Kaikki neljä pääsuunnan kahvaa käyttäytyvät identtisesti — uusi säde va
 | Taso | `0` | Tason kohdistus |
 | Linetype | ByLayer | Nimetty viivakuvio |
 | Linetype Scale | 1 | Viivakuvion skaalauskerroin |
-| Thickness | 0 | Suulakepuristuksen paksuus |
+| Lineweight | ByLayer | Viivan leveys näytöllä ja tulosteessa |
 
 **Geometria**
 
@@ -134,9 +136,9 @@ Kaikki neljä pääsuunnan kahvaa käyttäytyvät identtisesti — uusi säde va
 | Piirtotapa | Keskipiste + säde | Kolme pistettä käyrällä tai [muita tapoja](../arc/) |
 | Kirjoitettu syöte | Säde tai halkaisija | Kulma, jänteen pituus, säde tai suunta tavasta riippuen |
 | Koon muutoskahva | 4 pääsuunnan pistettä | Alku- ja loppupisteet (kulma + säde) |
-| Mitoitus | Säde: [Dim Radius](../dim-radius/) · Halkaisija: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
+| Mitoitus | Säde: [Dim Radius](../dim-radius/) · Halkaisija: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) · [Dim Diameter](../dim-diameter/) |
 | Paras käyttö | Täydet reiät, pulttiympyrät, pyöreät ominaisuudet | Pyöristykset, osittaiset käyrät, kaarevat polut |
 
 ## DXF — CIRCLE-entiteetti
 
-Ympyrät tallennetaan `CIRCLE`-entiteetteinä DXF-tiedostossa. Keskipisteen koordinaatit, säde, väri, taso, linetype, linetype-mittakaava ja paksuus säilyvät kaikki edestakaisessa matkassa ilman häviötä. Mikä tahansa DXF-yhteensopiva sovellus lukee nämä standardiympyröinä.
+Ympyrät tallennetaan `CIRCLE`-entiteetteinä DXF-tiedostossa. Keskipisteen koordinaatit, säde, väri, taso, linetype, linetype-mittakaava ja viivanpaksuus säilyvät kaikki edestakaisessa matkassa ilman häviötä. Mikä tahansa DXF-yhteensopiva sovellus lukee nämä standardiympyröinä.

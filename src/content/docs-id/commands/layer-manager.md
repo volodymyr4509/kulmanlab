@@ -23,8 +23,8 @@ Dialog terbuka sebagai panel mengambang; tidak ada yang perlu dipilih terlebih d
 |-------|----------------------|
 | Name | Nama layer, ditampilkan hanya-baca di tabel (diatur sekali, saat pembuatan) |
 | Freeze | Menyembunyikan entitas layer dan mengecualikannya dari seleksi hingga dicairkan |
-| Lock | Mencegah pengeditan entitas pada layer, tanpa menyembunyikannya |
-| Plot | Apakah entitas layer disertakan saat mencetak atau mengekspor ke PDF |
+| Lock | Mencegah entitas pada layer dipilih atau diedit, tanpa menyembunyikannya; entitas digambar pudar |
+| Plot | Apakah entitas layer disertakan dalam output [Print Manager](../print-manager/) (PNG, JPEG, WebP, atau PDF) |
 | Color | Warna ACI layer — klik contoh warna untuk membuka pemilih warna |
 | Lineweight | Ketebalan garis layer — klik chip untuk membuka pemilih ketebalan |
 | Linetype | Pola garis putus-putus layer — klik chip untuk membuka pemilih tipe garis |
@@ -37,9 +37,9 @@ Mengalihkan Freeze, Lock, atau Plot berlaku segera — tidak ada langkah penyimp
 1. Klik **+ Add Layer** di bagian bawah tabel.
 2. Ketik nama dan tekan **Enter** untuk konfirmasi, atau **Escape** untuk batal.
 
-Nama layer dapat berisi huruf, angka, spasi, dan `_`, `-`, `$`. Nama yang kosong, sudah digunakan, atau berisi karakter lain akan ditolak dengan kesalahan inline, dan baris tetap terbuka untuk percobaan lagi.
+Nama layer dapat berisi huruf Latin, angka, spasi, dan `_`, `-`, `$`. Nama yang sudah digunakan atau berisi karakter lain akan ditolak dengan kesalahan inline, dan nama kosong diabaikan; dalam kedua kasus baris tetap terbuka untuk percobaan lagi.
 
-Layer baru dimulai sebagai **tidak beku, tidak terkunci, dapat diplot**, dengan warna 7 (putih/hitam), ketebalan garis Default, dan tipe garis Continuous — nilai default yang sama yang diberikan [Import](../import/) ke layer `0` dalam gambar kosong.
+Layer baru dimulai sebagai **tidak beku, tidak terkunci, dapat diplot**, dengan warna 7 (putih/hitam), ketebalan garis Default, dan tipe garis Continuous — pengaturan yang sama dengan yang dimiliki layer `0` di [file baru](../new-file/).
 
 ## Menghapus layer
 
@@ -51,7 +51,7 @@ Setiap baris diakhiri tombol **✕** yang membuang layer dari gambar. Penghapusa
 | Layer ditetapkan pada setidaknya satu entitas | Nonaktif — *Cannot delete: assigned to at least one entity* |
 | Layer `0` | Tidak ada tombol sama sekali |
 
-**"Sedang dipakai" mencakup seluruh gambar**, bukan cuma yang sedang Anda lihat. Entitas yang berada di sebuah layout (ruang kertas) dihitung persis seperti entitas di ruang model, jadi sebuah layer bisa tampak kosong di layar dan tetap menolak dihapus. Layer yang dibekukan pun sama: membekukan hanya menyembunyikan entitas, tidak melepas penetapannya, sehingga layer beku yang masih memuat entitas tetap tak bisa dihapus.
+**"Sedang dipakai" mencakup seluruh gambar**, bukan cuma yang sedang Anda lihat. Entitas yang berada di sebuah layout (ruang kertas) dihitung persis seperti entitas di ruang model, jadi sebuah layer bisa tampak kosong di layar dan tetap menolak dihapus. Layer yang dibekukan pun sama: membekukan hanya menyembunyikan entitas, tidak melepas penetapannya, sehingga layer beku yang masih memuat entitas tetap tak bisa dihapus. Entitas di dalam definisi blok tidak dihitung.
 
 Layer `0` tidak pernah bisa dihapus. Ia adalah layer cadangan yang dijamin dimiliki setiap gambar, jadi tombolnya sama sekali tidak digambar untuknya alih-alih ditampilkan nonaktif.
 

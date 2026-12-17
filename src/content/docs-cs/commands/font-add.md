@@ -8,11 +8,11 @@ order: 3
 
 # FontAdd
 
-Příkaz `FontAdd` otevře systémový dialog pro výběr souboru a nahraje vlastní písmo `.ttf`, aniž byste museli nejprve otevírat dialog [Font Manager](../font-manager/). Je to stejné nahrání, jaké spouští tlačítko **Add Font** ve Font Manageru — FontAdd je jen přímá cesta k němu z terminálu.
+Příkaz `FontAdd` otevře systémový dialog pro výběr souboru a nahraje vlastní písmo `.ttf`, aniž byste museli nejprve otevírat dialog [Font Manager](../font-manager/). Je to stejné nahrání, jaké spouští tlačítko **Přidat soubor písma .ttf** ve Font Manageru — FontAdd je jen přímá cesta k němu z terminálu.
 
 ## Nahrání písma
 
-1. Napište `FontAdd` do terminálu, nebo klikněte na **Add Font** v patičce dialogu [Font Manager](../font-manager/).
+1. Napište `FontAdd` do terminálu, nebo klikněte na **Přidat soubor písma .ttf** v patičce dialogu [Font Manager](../font-manager/).
 2. V systémovém dialogu vyberte soubor `.ttf`. Podporována jsou pouze písma TrueType — `.otf` a `.woff`/`.woff2` ne.
 
 Příkaz skončí, jakmile se otevře dialog výběru souboru — žádná další výzva, kliknutí ani vstup v terminálu. Písmo se zaregistruje a objeví se ve skupině **User**, jakmile je soubor vybrán.
@@ -31,5 +31,5 @@ FontAdd nemá žádnou vlastní klávesovou interakci — celým příkazem je n
 
 | Příkaz | Co dělá |
 |--------|---------|
-| [Font Manager](../font-manager/) | Procházení, náhled, výběr a odstraňování písem, včetně vlastních nahraných |
+| [Font Manager](../font-manager/) | Procházení, náhled a odstraňování písem, včetně vlastních nahraných |
 | [Text](../text/) | Umísťuje textové popisky, na které se volba písma vztahuje |

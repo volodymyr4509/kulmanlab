@@ -15,7 +15,7 @@ Fillet fungerar på **Line-, Arc-, Circle- och Polyline**-entiteter — inklusiv
 ## Använda fillet
 
 1. Skriv `Avrunda` i terminalen eller klicka på **Fillet**-knappen i verktygsfältet.
-2. **Skriv in fillet-radien** och tryck på **Enter**.
+2. **Skriv in fillet-radien** och tryck på **Enter**. Den senaste radien är ifylld nästa gång — tryck **Enter** för att behålla den, eller skriv en ny.
 3. **Klicka på den första linjen, bågen, cirkeln eller polylinjesegmentet** — den del du klickar på avgör vilken sida av en eventuell skärning som behålls.
 4. **Hovra över den andra entiteten** — en streckad bågförhandsgranskning visar den resulterande filleten. Flytta markören till den sida du vill behålla.
 5. **Klicka** för att verkställa.
@@ -53,7 +53,7 @@ Den infogade eller förlängda bågen ärver de aktuella inställningarna för l
 
 ## Hörn utan en verklig vinkel att runda
 
-Om de två valda segmenten redan möts tangentiellt vid en delad vertex — ett rakt polylinjehörn, eller en linje som mjukt övergår i ett tangentiellt fortsättningssegment av en båge — finns det inget verkligt hörn som en cirkel kan runda. Fillet upptäcker detta och vägrar med `cannot fillet: no tangent circle fits there` istället för att rita en oönskad slinga.
+Om de två valda segmenten redan möts tangentiellt vid en delad vertex — ett rakt polylinjehörn, eller en linje som mjukt övergår i ett tangentiellt fortsättningssegment av en båge — finns det inget verkligt hörn som en cirkel kan runda. Fillet upptäcker detta och vägrar med `Kan inte avrunda, ingen tangentcirkel får plats här` istället för att rita en oönskad slinga.
 
 ## Tangentbordsreferens
 

@@ -21,6 +21,8 @@ Kommandoen `Panorer` går ind i en vedvarende træk-for-at-panorere-tilstand —
 
 Den hurtigste måde at panorere på: **hold den midterste museknap nede og træk** når som helst, selv mens en anden kommando er aktiv. Ingen kommandoaktivering nødvendig. At slippe den midterste knap vender tilbage til uanset hvilken tilstand du var i.
 
+På et layout panorerer et midterklik-træk, der starter inde i et markeret, ulåst visningsvindue, modellen inde i vinduet i stedet for arket.
+
 ## Kanten af tegneområdet
 
 Visningen kan ikke komme længere end 10.000.000.000 (10¹⁰) tegneenheder fra origo i nogen retning. Panorering eller zoom mod den kant stopper visningen og viser en rød linje langs den side, der blev skubbet, som toner ud to sekunder efter det sidste skub.

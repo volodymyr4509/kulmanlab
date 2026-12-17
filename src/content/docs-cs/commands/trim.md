@@ -40,7 +40,7 @@ Příkaz promítne polohu kurzoru na objekt pod ním a najde všechny jeho průs
 | Line | Až dva kratší objekty Line |
 | Arc | Až dva kratší objekty Arc |
 | Circle | Jeden objekt [Arc](../arc/) — uzavřený tvar kružnice je pryč, takže zbývající kus se uloží jako oblouk |
-| Ellipse | Jeden objekt Ellipse s počátečním a koncovým úhlem — zbývající kus zůstává elipsou, nyní částečnou |
+| Ellipse | Z celé elipsy zůstane jeden objekt Ellipse s počátečním a koncovým úhlem — stále Ellipse, nyní částečná; z eliptického oblouku zůstanou až dva |
 | Polyline (otevřená) | Až dvě kratší polyline |
 | Polyline (uzavřená) / Rectangle | Jedna otevřená polyline — uzavřený tvar je pryč, takže zbývající kus se uloží jako otevřený |
 | Spline | Až dva kratší objekty Spline — každý díl je tatáž křivka na menším úseku, uložená pomocí řídicích vrcholů (proložené body splinu Fit se zahodí); uzavřený spline zanechá jeden otevřený díl |
@@ -65,7 +65,7 @@ Příkaz promítne polohu kurzoru na objekt pod ním a najde všechny jeho průs
 | Spline | Ano — uzavřený spline vyžaduje 2 nebo více průsečíků; spline se ořezává i tam, kde se kříží sám se sebou |
 | Text, Dimension, Leader | Ne |
 
-Objekty použité jako **ořezové hranice** mohou být Line, Arc, Circle, Ellipse, Polyline nebo Spline. Objekty Text, Dimension a Leader žádné průsečíky neregistrují, takže nemohou sloužit ani jako hranice.
+Objekty použité jako **ořezové hranice** mohou být Line, Arc, Circle, Ellipse, Polyline nebo Spline, včetně těch nakreslených uvnitř reference bloku. Objekty Text, Dimension, Leader, Hatch a Point žádné průsečíky neregistrují, takže nemohou sloužit jako hranice, stejně jako objekty skryté nebo na zmrazené hladině.
 
 **Obloukové segmenty** [Polyline](../polyline/) (nakreslené pomocí přepínače Arc, nebo importované z jiného CAD nástroje) se ořezávají přesně jako její přímé segmenty — najeďte na obloukovou část mezi dvěma průsečíky a klikněte. Oříznutá hrana si zachová původní zakřivení; mění se jen její délka.
 
@@ -73,7 +73,7 @@ Objekty použité jako **ořezové hranice** mohou být Line, Arc, Circle, Ellip
 
 | | Trim | Extend |
 |---|------|--------|
-| Co dělá | Odstraní segment objektu | Natáhne koncový bod úsečky k hranici |
+| Co dělá | Odstraní segment objektu | Natáhne koncový bod k hranici |
 | Spouštěč | Najetí na segment k odříznutí | Najetí k prodlužovanému koncovému bodu |
-| Výsledek | Objekt se rozdělí nebo zkrátí | Koncový bod úsečky se přesune k hranici |
+| Výsledek | Objekt se rozdělí nebo zkrátí | Koncový bod se přesune k hranici |
 | Podporované objekty | Line, Arc, Circle, Ellipse, Polyline, Spline | Line, Arc, Ellipse, Polyline |

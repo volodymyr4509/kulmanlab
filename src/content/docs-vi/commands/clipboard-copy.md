@@ -23,7 +23,7 @@ Lệnh `SaoChépVàoBộNhớTạm` ghi các đối tượng đã chọn vào **
 **Kích hoạt rồi chọn** — bắt đầu khi chưa chọn gì:
 
 1. Nhấn `Ctrl+C` hoặc gõ `SaoChépVàoBộNhớTạm` khi vùng chọn trống.
-2. Dòng nhắc hiển thị **pick objects to copy — Enter or Space to confirm**.
+2. Dòng nhắc hiển thị **Chọn đối tượng để sao chép — Enter hoặc Space để xác nhận**.
 3. **Chọn đối tượng** — nhấp để thêm hoặc bớt từng đối tượng, hoặc kéo để chọn theo vùng.
 4. Nhấn **Enter** hoặc **Space** để sao chép vùng chọn và thoát.
 
@@ -39,6 +39,7 @@ Dữ liệu trên bộ nhớ tạm mang theo nhiều hơn hình học thuần t�
 | **Điểm tham chiếu** | Góc dưới trái của khung bao gộp của vùng chọn — thứ mà ClipboardPaste neo vào con trỏ |
 | **Lớp** | Chỉ những lớp mà các đối tượng đã sao chép thực sự tham chiếu, theo tên |
 | **Kiểu đường** | Chỉ những kiểu đường mà các đối tượng đã sao chép thực sự tham chiếu, theo tên |
+| **Khối** | Định nghĩa của các khối mà tham chiếu khối đã sao chép vẽ ra, kể cả khối lồng bên trong |
 
 Chỉ những mục bảng *được tham chiếu* mới đi theo bản sao, không phải toàn bộ bảng lớp và kiểu đường của bản vẽ nguồn. Mẫu mặt cắt không hề được gói kèm và cũng không cần: bảng mẫu của một bản vẽ chính là bộ mặc định tích hợp, còn các tệp `.pat` bạn đã tải lên nằm trong kho lưu theo người dùng vốn đã dùng chung giữa các thẻ, nên mặt cắt được dán tự tìm ra mẫu của nó.
 
@@ -47,7 +48,7 @@ Chỉ những mục bảng *được tham chiếu* mới đi theo bản sao, kh�
 Khi thành công, dòng lệnh báo số đối tượng đã ghi:
 
 ```
-3 entities copied to clipboard
+Số đối tượng đã sao chép vào bộ nhớ tạm: 3 — dán vào đây hoặc thẻ khác
 ```
 
 Nếu trình duyệt từ chối quyền truy cập bộ nhớ tạm, dòng lệnh hiển thị **Copy failed: clipboard access denied** và không ghi gì cả. Đây là quyết định về quyền của trình duyệt, không phải lỗi bản vẽ — xem [Quyền truy cập bộ nhớ tạm](#quyền-truy-cập-bộ-nhớ-tạm) bên dưới.

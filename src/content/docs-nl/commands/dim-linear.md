@@ -8,7 +8,7 @@ order: 4
 
 # Dimension Linear
 
-Het `dimlinear`-commando plaatst een horizontale of verticale maatvoering tussen twee hulplijnoorsprongen. De maatlijn loopt altijd ofwel perfect horizontaal ofwel perfect verticaal — hij kan niet op een willekeurige hoek worden geplaatst. Gebruik [Dimension Aligned](../dim-aligned/) wanneer u een maatvoering parallel aan een diagonale lijn nodig heeft.
+Het `DimensionLinear`-commando (alias `dli`) plaatst een horizontale of verticale maatvoering tussen twee hulplijnoorsprongen. De maatlijn loopt altijd ofwel perfect horizontaal ofwel perfect verticaal — hij kan niet op een willekeurige hoek worden geplaatst. Gebruik [Dimension Aligned](../dim-aligned/) wanneer u een maatvoering parallel aan een diagonale lijn nodig heeft.
 
 ## Anatomie van een lineaire maatvoering
 
@@ -25,7 +25,7 @@ Het `dimlinear`-commando plaatst een horizontale of verticale maatvoering tussen
 
 ## Een lineaire maatvoering plaatsen
 
-1. Typ `dimlinear` in de terminal of klik op de **Dimension Linear**-werkbalkknop.
+1. Typ `DimensionLinear` (of `dli`) in de terminal of klik op de **Dimension Linear**-werkbalkknop.
 2. **Klik op de oorsprong van de eerste hulplijn** (p1), of typ `X,Y` en druk op **Enter** voor een exact coördinaat.
 3. **Klik op de oorsprong van de tweede hulplijn** (p2). Coördinaatinvoer werkt hier ook.
 4. **Beweeg de cursor** om de maatlijn te positioneren. De oriëntatie wordt automatisch bepaald op basis van de cursorpositie.

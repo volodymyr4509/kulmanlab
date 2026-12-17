@@ -8,7 +8,7 @@ order: 6
 
 # Dimension Continue
 
-La commande `dimcontinue` enchaîne de nouvelles cotes depuis la **deuxième ligne d'extension** d'une cote existante. Chaque nouveau segment est placé le long du même axe de mesure et au même décalage de ligne de cote que la base. Toutes les propriétés de style — taille de flèche, hauteur de texte, longueurs des lignes d'extension — sont copiées automatiquement depuis la base.
+La commande `CoteContinue` (alias `dco`) enchaîne de nouvelles cotes depuis la **deuxième ligne d'extension** d'une cote existante. Chaque nouveau segment est placé le long du même axe de mesure et au même décalage de ligne de cote que la base. Les pointes de flèche, les tailles, les longueurs des lignes d'extension, la précision et le format d'unité sont copiés automatiquement depuis la base ; la police, le gras, l'italique, le cadre et l'écart du texte ne le sont pas.
 
 ## Aspect des cotes enchaînées
 
@@ -24,9 +24,9 @@ Chaque rectangle est une entité `DIMENSION` indépendante. Elles partagent la m
 
 ## Démarrer une chaîne
 
-1. Tapez `dimcontinue` dans le terminal ou cliquez sur **Dimension Continue** dans la barre d'outils.
+1. Tapez `CoteContinue` (ou `dco`) dans le terminal ou cliquez sur **Dimension Continue** dans la barre d'outils.
 2. **La base est choisie pour vous** — la dernière cote linéaire ou alignée du dessin, sans aucun clic.
-3. **Ce n'est que si le dessin n'en a aucune** qu'on vous demande de cliquer une cote de base.
+3. **Ce n'est que si le dessin n'en a aucune** qu'on vous demande de cliquer une cote de base — placez d'abord une cote linéaire ou alignée.
 4. **Cliquez sur l'origine suivante de la ligne d'extension** — un aperçu montre la nouvelle cote pendant que vous déplacez le curseur. Ou tapez `X,Y` et appuyez sur **Entrée** pour une coordonnée exacte.
 5. Continuez à cliquer (ou à taper) pour étendre la chaîne. Chaque cote placée devient automatiquement la nouvelle base.
 6. Appuyez sur **Entrée**, **Espace** ou **Échap** pour terminer la chaîne.
@@ -38,10 +38,13 @@ Chaque rectangle est une entité `DIMENSION` indépendante. Elles partagent la m
 | Direction/angle de mesure | Oui — verrouillé pour toute la chaîne |
 | Décalage de la ligne de cote | Oui |
 | Taille de flèche | Oui |
-| Hauteur de texte | Oui |
+| Hauteur de texte | Oui — celle du style de la base, pas une valeur modifiée ensuite sur elle |
 | Décalage et extension des lignes d'extension | Oui |
 | Alignement du texte | Oui |
-| Nom du style | Oui |
+| Pointes de flèche | Oui |
+| Précision et format d'unité | Oui |
+| Police, gras, italique | Non — texte simple par défaut |
+| Cadre et écart du texte | Non — sans cadre, écart par défaut |
 | Couleur, type de ligne, épaisseur de ligne | Oui |
 | Calque | Non — utilise le calque courant |
 
@@ -72,7 +75,7 @@ Vous ne pouvez pas changer la direction au milieu d'une chaîne. Démarrez une n
 | Point de départ | Fixé à ext2 de la dernière base | Cliquez n'importe où |
 | Angle | Verrouillé à la base | Libre |
 | Décalage | Hérité de la base | Défini par curseur ou saisi |
-| Style | Hérité de la base | Style courant |
+| Style | En grande partie hérité de la base | Style courant |
 | Idéal pour | Mesures accumulées le long d'une rangée | Première cote ou changement de direction |
 
 ## Modifier les libellés après le placement — simple mode
@@ -95,4 +98,4 @@ Chaque segment de la chaîne est stocké comme une entité `DIMENSION` indépend
 
 ## Style de cote
 
-La première cote d’une chaîne copie normalement le [style de cote](../dimension-style/) courant. Chaque continuation hérite ensuite de l’apparence complète de sa cote de base, de sorte que la chaîne reste cohérente même si le style courant change.
+La première cote d’une chaîne copie normalement le [style de cote](../dimension-style/) courant. Chaque continuation copie ensuite de sa cote de base, et non du style courant, les propriétés listées ci-dessus, même si le style courant change pendant que vous travaillez.

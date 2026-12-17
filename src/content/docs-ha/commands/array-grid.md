@@ -77,7 +77,7 @@ Ana ƙara sabbin kwafin zuwa zanen kuma umarnin yana fita — ana wanke zaɓin a
 | | Array Grid | Copy |
 |---|-----------|------|
 | Zaɓen tabo | Babu — ana rubuta layuka, ginshiƙai, da tazara | Ana danna (ko rubuta) tabon tushe da manufa |
-| Kwafin da aka ƙirƙira | Layuka × Ginshiƙai − 1 | Daidai 1 ga kowane aikin kwafi |
+| Kwafin da aka ƙirƙira | Layuka × Ginshiƙai − 1 | Rukuni ɗaya ga kowane wurin isa da aka zaɓa |
 | Tsari | Grid mai kusurwa huɗu na yau da kullum | Ko'ina, a kowane nisa |
 | Mafi kyau don | Maimaita naúra ɗaya a cikin tsari na yau da kullum (ramuka, tayal, na'urorin haɗi) | Kwafi ɗaya kaɗai a matsayi na bazata |
 

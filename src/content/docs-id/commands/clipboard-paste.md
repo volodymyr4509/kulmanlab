@@ -27,6 +27,7 @@ Pratinjau ditambatkan oleh **titik acuan** salinan — sudut kiri bawah batas ga
 | **Pergeseran** | Entitas digeser sebesar kursor − titik acuan |
 | **Penggabungan layer** | Setiap layer yang dirujuk tetapi belum ada di gambar tujuan ditambahkan berdasarkan nama |
 | **Penggabungan tipe garis** | Setiap tipe garis yang dirujuk tetapi belum ada di gambar tujuan ditambahkan berdasarkan nama |
+| **Penggabungan blok** | Definisi blok yang belum ada di gambar tujuan ditambahkan berdasarkan nama; jika sudah ada blok bernama sama, definisi milik tujuan yang dipakai |
 | **Pilihan** | Pilihan sebelumnya dibersihkan dan entitas yang ditempel menjadi pilihan |
 
 ### Penggabungan layer dan tipe garis

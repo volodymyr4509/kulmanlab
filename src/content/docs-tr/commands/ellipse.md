@@ -8,14 +8,14 @@ order: 6
 
 # Ellipse
 
-`Elips` komutu, üç tıklamayla elips çizer: bir merkez noktası, birinci (ana) yarı eksenin herhangi bir açıdaki ucu ve ikinci (yardımcı) yarı eksenin uzunluğu. İki eksen her zaman birbirine diktir — ikinci eksen yönü birinciden otomatik olarak türetilir.
+`Elips` komutu üç tıklamayla elips çizer: merkez noktası, herhangi bir açıda birinci yarı eksenin uç noktası ve ikinci yarı eksenin uzunluğu. İkisinden herhangi biri daha uzun olabilir. İki eksen her zaman birbirine diktir — ikinci eksenin yönü birinciden otomatik türetilir.
 
 ## Elips Çizimi
 
 1. Terminale `Elips` yazın veya araç çubuğundaki **Ellipse** düğmesine tıklayın.
 2. **Merkez noktasını tıklayın** veya tam koordinat için `X,Y` yazıp **Enter** tuşuna basın.
 3. **Birinci eksen ucunu tıklayın** — birinci yarı eksenin hem yönünü hem de uzunluğunu belirler. Koordinat girişi burada da çalışır.
-4. **İkinci eksen uzunluğunu ayarlayın** — imleci birinci eksene dik olarak hareket ettirin, ardından tıklayın veya uzunluk yazın.
+4. **İkinci eksen uzunluğunu belirleyin** — tıklayın (uzunluk, imlecin merkeze uzaklığıdır) veya bir uzunluk yazın.
 
 ```
                ● ← birinci eksen ucu (adım 3)
@@ -39,7 +39,7 @@ Elips adım 4 sonrasında yerleştirilir ve komut çıkar.
 |-----|--------|
 | `0`–`9`, `.` | Eksen uzunluğuna rakam ekler (ikinci eksen aşaması) |
 | `Backspace` | Son girilen karakteri siler |
-| `Enter` | Eksen ucunu yazılan uzunluğa yerleştirir |
+| `Enter` / `Boşluk` | Eksen uç noktasını yazılan uzunlukta yerleştirir |
 
 ## Koordinat Girişi (merkez ve birinci eksen ucu)
 
@@ -55,20 +55,20 @@ Elips adım 4 sonrasında yerleştirilir ve komut çıkar.
 | `0`–`9`, `.`, `-` | X koordinatı girişini başlatır (merkez/birinci eksen aşamaları) veya açı kilitliyken eksen uzunluğu |
 | `,` | X'i kilitler ve Y girişine geçer |
 | `Backspace` | Son girilen karakteri siler |
-| `Enter` | Yazılan koordinatı veya uzunluğu onaylar |
+| `Enter` / `Boşluk` | Yazılan koordinatı veya uzunluğu onaylar |
 | `Escape` | İptal eder ve sıfırlar |
 
 ## Tutamaç Düzenleme — Bağımsız Eksen Yeniden Boyutlandırma
 
-Seçili bir elips beş tutamaç gösterir:
+Seçili tam bir elips beş tutamaç gösterir:
 
 | Tutamaç | Sayı | Ne yapar |
 |------|-------|--------------|
 | **Merkez** | 1 | Tüm elipsi taşır; her iki eksen değişmez |
-| **Ana eksen uçları** | 2 (uzun eksenin karşıt uçları) | Sürükleyerek ana yarı eksen uzunluğunu yeniden boyutlandırır; yardımcı eksenin mutlak boyutu sabit kalır |
-| **Yardımcı eksen uçları** | 2 (kısa eksenin karşıt uçları) | Sürükleyerek yardımcı yarı eksen uzunluğunu yeniden boyutlandırır; ana eksen değişmez |
+| **Birinci eksen uçları** | 2 (birinci eksenin karşılıklı uçları) | Birinci yarı ekseni boyutlandırmak için sürükleyin; ikincisi uzunluğunu korur |
+| **İkinci eksen uçları** | 2 (ikinci eksenin karşılıklı uçları) | İkinci yarı ekseni boyutlandırmak için sürükleyin; birincisi değişmez |
 
-Ana ve yardımcı eksen tutamaçları bağımsızdır — komutu yeniden çalıştırmadan elipsin şeklini değiştirebilirsiniz.
+İki eksen bağımsızdır — komutu yeniden çalıştırmadan elipsi yeniden şekillendirebilirsiniz. Eliptik yayın ([Trim](../trim/) veya içe aktarılan DXF) iki ucunda da, o ucu elips boyunca taşıyan birer tutamaç vardır.
 
 ## Elips Seçimi
 
@@ -88,6 +88,8 @@ Ana ve yardımcı eksen tutamaçları bağımsızdır — komutu yeniden çalı�
 | [Mirror](../mirror/) | Merkezi yansıtır ve ana eksen yönünü yansıtma ekseni üzerinden yeniden hesaplar |
 | [Scale](../scale/) | Merkez konumunu ölçekler ve her iki yarı eksen uzunluğunu katsayıyla çarpar |
 | [Offset](../offset/) | Sabit bir mesafe kadar dışa veya içe kaydırılmış eşmerkezli elips oluşturur |
+| [Trim](../trim/) | Elipsin kesişimler arasındaki kısmını keser ve eliptik yay bırakır |
+| [Extend](../extend/) | Eliptik yayın bir ucunu sınıra kadar uzatır |
 | [Delete](../delete/) | Elipsi kaldırır |
 
 ## Özellikler
@@ -100,15 +102,15 @@ Ana ve yardımcı eksen tutamaçları bağımsızdır — komutu yeniden çalı�
 | Katman | `0` | Katman ataması |
 | Çizgi türü | Katmana Göre | Adlandırılmış çizgi türü deseni |
 | Çizgi türü ölçeği | 1 | Çizgi türü desenindeki ölçek faktörü |
-| Kalınlık | 0 | Ekstrüzyon kalınlığı |
+| Lineweight | ByLayer | Ekranda ve baskıda çizgi kalınlığı |
 
 **Geometri**
 
 | Özellik | Anlam |
 |----------|---------|
 | Merkez X / Merkez Y | Elipsin merkezi |
-| Ana Eksen X / Ana Eksen Y | Merkezden ana eksen ucuna vektör (hem yönü hem uzunluğu kodlar) |
-| Eksen Oranı | Yardımcı yarı eksenin ana yarı eksene oranı (0 < oran ≤ 1) |
+| Major Axis X / Major Axis Y | Merkezden birinci eksen ucuna vektör (hem yönü hem uzunluğu içerir) |
+| Axis Ratio | İkinci yarı eksenin birinciye oranı; ikincisi uzunsa 1'den büyüktür |
 | Başlangıç Açısı / Bitiş Açısı | Derece cinsinden parametrik açılar; tam elips için her ikisi de 0°/360° |
 
 ## Elips - Daire Karşılaştırması — Hangisini Kullanmalı
@@ -123,4 +125,4 @@ Ana ve yardımcı eksen tutamaçları bağımsızdır — komutu yeniden çalı�
 
 ## DXF — ELLIPSE nesnesi
 
-Elipsler DXF dosyasında `ELLIPSE` nesnesi olarak kaydedilir. Format, merkez noktasını, tam ana eksen vektörünü (yön + uzunluk) ve eksen oranını saklar. Döndürme, şekil ve tüm stil özellikleri kayıpsız round-trip yapar. Daire, dejenere bir elips olarak **saklanmaz** — DXF modelinde iki nesne türü ayrı kalır.
+Elipsler DXF dosyasında `ELLIPSE` nesnesi olarak kaydedilir. Biçim, merkez noktasını, tam ana eksen vektörünü (yön + uzunluk) ve eksen oranını saklar. İkinci eksen daha uzunsa DXF'in gerektirdiği gibi ana eksen olarak yazılır. Dönüş, şekil ve tüm stil özellikleri kayıpsız gidip gelir. Daire, dejenere bir elips olarak **saklanmaz** — iki nesne türü DXF modelinde ayrı kalır.

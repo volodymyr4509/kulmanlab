@@ -8,7 +8,7 @@ order: 4
 
 # Area
 
-Amri ya `Eneo` hupima eneo lililofungwa na mzunguko wa poligoni inayofafanuliwa na pointi tatu au zaidi zilizobonyezwa, na kuchapisha matokeo yote mawili kwenye terminal hadi tarakimu 4 za desimali. Ni amri ya tatu ya kipimo, pamoja na [Distance](../distance/) (urefu wa mstari mnyoofu) na [Angle](../angle/) (pembe ya ndani kwenye kilele).
+Amri ya `Eneo` hupima eneo lililofungwa na mzunguko wa poligoni inayofafanuliwa na nukta tatu au zaidi zilizobonyezwa, na kuchapisha matokeo yote mawili kwenye terminal hadi tarakimu 4 za desimali. Wenzake ni [Measure](../measure/), [Distance](../distance/) (urefu wa mstari mnyoofu) na [Angle](../angle/) (pembe ya ndani kwenye kilele).
 
 ## Muundo wa kipimo cha eneo
 
@@ -85,7 +85,7 @@ Badala ya kubonyeza, andika nafasi sahihi kwa kipeo chochote:
 | `0`–`9`, `.`, `-` | Anza uingizaji wa uratibu wa X, au uingizaji wa urefu wa ukingo wakati kufunga pembe kumewashwa |
 | `,` | Linda X na endelea na uingizaji wa Y |
 | `Backspace` | Futa herufi ya mwisho iliyochapishwa |
-| `Enter` / `Space` | Thibitisha uratibu au urefu ulioandikwa (Enter pekee); ikiwa kuna vipeo 3+ na hakuna uingizaji unaosubiri, hufunga poligoni |
+| `Enter` / `Space` | Thibitisha kuratibu au urefu ulioandikwa; kukiwa na vipeo 3+ na hakuna kinachosubiri kuingizwa, hufunga poligoni |
 | `Escape` | Maliza amri; vipeo vilivyowekwa hadi sasa vinatupwa |
 
 ## Maelezo

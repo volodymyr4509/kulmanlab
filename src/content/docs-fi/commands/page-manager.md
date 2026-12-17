@@ -13,7 +13,7 @@ Komento `Sivujenhallinta` avaa asettelun sivuasetusten valintaikkunan, jonka avu
 ## Page Managerin avaaminen
 
 - Kirjoita `Sivujenhallinta` terminaaliin, **tai**
-- Napsauta hiiren oikealla painikkeella asettelun välilehteä alareunassa ja valitse **Page Manager**.
+- Napsauta hiiren oikealla painikkeella asettelun välilehteä alareunassa (tai piirtoalueella, kun olet kyseisessä asettelussa) ja valitse **Sivun asetukset**.
 
 ## Asetukset
 
@@ -24,11 +24,13 @@ Komento `Sivujenhallinta` avaa asettelun sivuasetusten valintaikkunan, jonka avu
 | **Suunta** | Pysty- vai vaakasuunta |
 | **Mittakaava** | Miten piirustusyksiköt vastaavat paperia: valitse luettelosta tai kirjoita oma muodossa näin monta mm tai tuumaa = näin monta yksikköä |
 
-Paperikoon tai mittakaavan muuttaminen skaalaa kaikkia asettelun olemassa olevia näkymäikkunoita suhteessa niin, että niiden sijainnit pysyvät oikeina.
+Ota käyttöön napsauttamalla **OK** tai painamalla `Enter`; **Peruuta**, `Escape` tai napsautus ikkunan ulkopuolelle sulkee ikkunan muuttamatta mitään.
+
+Mittakaavan muuttaminen skaalaa kaikkia asettelun näkymäikkunoita suhteessa niin, että ne pysyvät samassa kohdassa arkilla. Pelkän paperikoon muuttaminen jättää näkymäikkunat ennalleen.
 
 ## Huomautuksia
 
-- PageManager koskee vain paperiasetteluja. Sitä ei voi käyttää mallitilassa.
+- PageManager koskee vain paperiasetteluja. Mallitilasta suoritettuna se avautuu ensimmäiseen asetteluun; valitse toinen **Layout**-riviltä.
 - Siirtyminen Modelin ja asettelun välillä päättää käynnissä olevan komennon, kuten Escape, koska sen pisteet kuuluvat tilaan, jossa se alkoi.
 - Lisätäksesi uuden asettelun, napsauta **+**-painiketta välilehtipalkissa alareunassa.
 - Nimetäksesi uudelleen tai poistaaksesi asettelun, napsauta hiiren oikealla painikkeella sen välilehteä.

@@ -21,7 +21,7 @@ Kommandoen `LagIsoler` fryser hvert lag **unntatt** de som tilhører de markerte
 **Aktiver, marker deretter**:
 
 1. Skriv `LagIsoler` eller klikk på verktøylinjeknappen.
-2. **Velg objekter** — klikk enkeltentiteter eller dra for å markere etter område.
+2. **Velg objekter** — klikk enkeltentiteter eller klikk to hjørner av en boks for å markere etter område.
 3. Trykk **Enter** eller **Space** for å bekrefte — isolering brukes.
 
 ## Tastaturreferanse

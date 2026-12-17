@@ -23,7 +23,7 @@ Det är skillnaden mot [Copy](../copy/): Copy duplicerar entiteter inuti den akt
 **Aktivera först, markera sedan** — börja utan markering:
 
 1. Tryck `Ctrl+C` eller skriv `KopieraTillUrklipp` med tom markering.
-2. Prompten visar **pick objects to copy — Enter or Space to confirm**.
+2. Prompten visar **Välj objekt att kopiera — Enter eller Blanksteg för att bekräfta**.
 3. **Markera objekt** — klicka för att växla enskilda entiteter in i eller ut ur markeringen, eller dra för att markera efter område.
 4. Tryck **Enter** eller **Space** för att kopiera markeringen och avsluta.
 
@@ -39,6 +39,7 @@ Urklippets innehåll bär mer än ren geometri, så att en inklistring i en frä
 | **Referenspunkt** | Nedre vänstra hörnet av markeringens sammanlagda utsträckning — det ClipboardPaste förankrar vid markören |
 | **Lager** | Endast de lager som de kopierade entiteterna faktiskt refererar till, per namn |
 | **Linjetyper** | Endast de linjetyper som de kopierade entiteterna faktiskt refererar till, per namn |
+| **Block** | Definitionerna av de block som de kopierade blockreferenserna ritar, även kapslade |
 
 Bara *refererade* tabellposter följer med kopian — inte källritningens hela lager- och linjetypstabeller. Skrafferingsmönster paketeras inte alls och behöver inte göra det: en ritnings mönstertabell är den inbyggda standarduppsättningen, och de `.pat`-filer du har laddat upp ligger i ett användarlager som redan delas mellan flikar, så en inklistrad skraffering hittar sitt eget mönster.
 
@@ -47,7 +48,7 @@ Bara *refererade* tabellposter följer med kopian — inte källritningens hela 
 Vid lyckad kopiering rapporterar terminalen hur många entiteter som skrevs:
 
 ```
-3 entities copied to clipboard
+Objekt kopierade till urklipp: 3 — klistra in här eller i en annan flik
 ```
 
 Om webbläsaren nekar åtkomst till urklippet visar terminalen **Copy failed: clipboard access denied** och inget skrivs. Det är ett behörighetsbeslut från webbläsaren, inte ett ritningsfel — se [Urklippsbehörigheter](#urklippsbehörigheter) nedan.

@@ -12,14 +12,14 @@ Vitufe viwili vya kubadilisha kwenye upau wa udhibiti hukuruhusu kuweka mwongozo
 
 | Kitufe | Kinachofanya |
 |--------|-------------|
-| **Grid** | Huonyesha gridi ya picha ya nukta au mstari kwenye kanvasi |
-| **Snap** | Hufunga kishale kwenye nukta ya karibu ya gridi wakati hakuna kufunga jiometri kulioko karibu zaidi |
+| **Grid** (*Onyesha gridi*) | Huonyesha gridi ya mistari kwenye kanvasi |
+| **Snap** (*Nata kwenye gridi*) | Hufunga kishale kwenye nukta ya gridi iliyo karibu zaidi pale hakuna kunasa kwa jiometri kunakohusika, na huonyesha nukta hizo kama vitone |
 
-Vitufe viwili vya kubadilisha ni huru — unaweza kuonyesha gridi bila kufunga, kufunga bila kuonyesha gridi, au kutumia vyote pamoja.
+Swichi hizo mbili zinajitegemea: unaweza kuonyesha gridi bila kunata, au kunata Grid ikiwa imezimwa. Snap ikiwa imewashwa, vitone vyake huonyeshwa kwa vyovyote.
 
 ## Kuwasha gridi na kufunga
 
-Bonyeza **Grid** au **Snap** kwenye upau wa udhibiti. Hali inayofanya kazi imewekwa alama. Mipangilio huhifadhiwa katika vikao. **Grid** imewashwa na **Snap** imezimwa mwanzoni. Vyote viwili pia viko katika kikundi cha **Gridi** cha dirisha la [Mipangilio ya kuchora](../../commands/object-snap-settings/), na kunasa vitu — ikijumuisha swichi ya **Kunasa vitu**, **F3** — pia kumeelezwa huko.
+Bonyeza kitufe cha **Onyesha gridi** au **Nata kwenye gridi** kwenye upau wa udhibiti (vitufe ni alama; elea juu ya kimoja kuona jina lake). Hali hai huangaziwa. Mipangilio hubaki kati ya vikao. **Grid** imewashwa na **Snap** imezimwa mwanzoni. Zote mbili pia ziko katika kundi la **Gridi** la dirisha la [Drafting Settings](../../commands/object-snap-settings/), na kunasa vitu — ikiwemo swichi ya **Kunasa kwa vitu**, **F3** — pia kunaelezwa huko.
 
 **Snap** ikiwashwa, gridi hubadilisha maonyesho yake kutoka mistari hadi **nukta** — nukta zinaonyesha hasa nukta ambazo kishale kitafunga.
 
@@ -45,8 +45,8 @@ Hii inamaanisha unaweza kuchora na kufunga-kwenye-gridi kuwashwa na bado kufunga
 ## Hali ya mpangilio
 
 - **Nafasi ya mfano** — nukta au mistari hujaza eneo lote la kanvasi linaloonekana.
-- **Nafasi ya mpangilio (karatasi)** — nukta zimepunguzwa hadi mstatili wa karatasi na haziendi nje yake.
-- **Ndani ya mwonekano** — gridi inafuata mfumo wa kuratibu wa mfano kwa kiwango cha mwonekano, hivyo nukta zinapanganishwa na vitengo vya mfano vilivyofanana bila kujali ukuzaji wa mwonekano.
+- **Nafasi ya mpangilio (karatasi)** — Snap ikiwa imewashwa, vitone hufunika mstatili wa karatasi, vikiwa vimepangwa na kunatwa kwa vipimo vya karatasi. Grid peke yake ikiwa imewashwa, karatasi yenyewe haina gridi.
+- **Madirisha** — Grid ikiwa imewashwa na Snap imezimwa, kila dirisha huonyesha mistari ya gridi katika kuratibu za model kwa kipimo cha dirisha.
 
 ## Mtiririko wa kawaida wa kazi
 

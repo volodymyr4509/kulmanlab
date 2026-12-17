@@ -1,6 +1,6 @@
 ---
 title: "Commande ObjectSnapSettings — Les paramètres de dessin dans une seule fenêtre"
-description: "La commande ObjectSnapSettings ouvre la fenêtre Paramètres de dessin — accrochages aux objets, repérage angulaire, épingles, grille, saisie, lasso et affichage —, chacun expliqué à côté de la liste par un petit dessin."
+description: "La commande ObjectSnapSettings ouvre la fenêtre Paramètres de dessin — accrochages aux objets, repérage angulaire, repérage par accrochage aux objets, grille, saisie, lasso et affichage —, chacun expliqué à côté de la liste par un petit dessin."
 keywords: ["réglages d’accrochage aux objets CAO", "accrochage tangent CAO", "accrochage perpendiculaire CAO", "paramètres de dessin", "object snap", "kulmanlab"]
 group: interface
 order: 9
@@ -9,7 +9,7 @@ order: 9
 
 # Object Snap Settings
 
-La commande `ParamètresAccrochage` ouvre la fenêtre **Paramètres de dessin**, qui réunit tous les réglages de la barre de contrôle. Chaque réglage est expliqué à côté de la liste, avec un petit dessin tracé comme le trace le canevas. Ouvrez-la avec le bouton en forme d’engrenage de la barre de contrôle, ou tapez `ParamètresAccrochage`. Modifier un réglage ici revient à basculer son bouton dans la barre.
+La commande `ParamètresAccrochage` ouvre la fenêtre **Paramètres de dessin**, qui réunit les réglages de dessin de la barre de contrôle. Chaque réglage est expliqué à côté de la liste, avec un petit dessin tracé comme le trace le canevas. Ouvrez-la avec le bouton en forme d’engrenage de la barre de contrôle, ou tapez `ParamètresAccrochage`. Modifier un réglage ici revient à basculer son bouton dans la barre, et prend effet aussitôt ; **OK** conserve les changements, tandis que **Annuler** ou la fermeture de la fenêtre rétablit ce qu'il y avait.
 
 ## Les réglages
 
@@ -19,7 +19,7 @@ La fenêtre compte quatre groupes. Sous **Accrochages aux objets**, chaque accro
 
 | Réglage | Ce qu’il fait |
 |---|---|
-| `OSNAP` | Active ou désactive d’un coup tous les accrochages au dessin : points, intersections, tangentes, perpendiculaires, parallèles, prolongements et points les plus proches. Chacun garde son propre réglage. L’accrochage à la grille, les épingles et le repérage angulaire ne sont pas concernés. Basculé aussi avec **F3**. Activé par défaut. |
+| `OSNAP` | Active ou désactive d’un coup tous les accrochages au dessin : points, intersections, tangentes, perpendiculaires, parallèles, prolongements et points les plus proches. Chacun garde son propre réglage. L’accrochage à la grille, le repérage par accrochage aux objets et le repérage angulaire ne sont pas concernés. Basculé aussi avec **F3**. Activé par défaut. |
 | `INT` | Le curseur s’accroche là où deux lignes, arcs, cercles ou autres formes se croisent. Tant que le curseur est tenu sur un angle, il s’accroche aussi là où cette direction croise quelque chose de dessiné. Activé par défaut. |
 | `TANG` | Pendant qu’une ligne part d’un point, approchez le curseur de l’endroit où elle toucherait tout juste un cercle, un arc, une ellipse ou une spline : il s’y accroche. Fonctionne dans Ligne, Polyligne et d’autres commandes, et en déplaçant l’extrémité d’une ligne ou d’une polyligne. Désactivé par défaut. |
 | `PERP` | Pendant qu’une ligne part d’un point, approchez le curseur d’une ligne, d’un arc, d’un cercle, d’une ellipse, d’une spline ou d’une polyligne : il s’accroche là où la nouvelle ligne la rencontre à angle droit, ce que marque un angle droit vert. Fonctionne dans Ligne, Polyligne et d’autres commandes, en déplaçant l’extrémité d’une ligne ou d’une polyligne, et à travers les fenêtres de présentation. Désactivé par défaut. |
@@ -36,8 +36,7 @@ Ces accrochages se font concurrence selon la distance : le plus proche du curseu
 | Réglage | Ce qu’il fait |
 |---|---|
 | `ANGL` | Quand le curseur approche d’un de ces angles depuis le dernier point, il se verrouille dans cette direction, montrée par un rayon pointillé. Tant qu’il est verrouillé, tapez une longueur et appuyez sur Entrée pour placer le point à cette distance. Quand plusieurs rayons sont à portée — un pas d’angle, une ligne marquée, un prolongement —, le plus proche du curseur l’emporte. |
-| `PINS` | Laissez le curseur un instant sur un point d’accrochage pour l’épingler, ce que marque un plus vert. Un point épinglé émet des lignes guides horizontales et verticales ; le curseur s’y accroche ainsi qu’à leurs croisements. |
-| `DIST` | Sous `PINS`, et estompé tant que les épingles sont désactivées. Le dernier point épinglé sert de point de départ : quand le curseur se verrouille sur un angle depuis l’épingle, tapez une longueur et appuyez sur Entrée pour placer le point à cette distance. |
+| `OTRACK` | **Repérage par accrochage aux objets.** Laissez le curseur un instant sur un point d’accrochage pour l’épingler, ce que marque un plus vert. Un point épinglé émet des lignes guides horizontales et verticales ; le curseur s’y accroche ainsi qu’à leurs croisements. Le dernier point épinglé peut aussi servir de point de départ : quand le curseur se verrouille sur un angle depuis celui-ci, tapez une longueur et appuyez sur Entrée pour placer le point à cette distance. |
 
 ### Grille
 
@@ -58,10 +57,10 @@ Ces accrochages se font concurrence selon la distance : le plus proche du curseu
 
 ## Dans la barre de contrôle
 
-`LWT`, `GRID`, `SNAP`, `ANGL`, `PINS`, `DIST`, `REL`, `LASSO` et `LOCK` sont des boutons de la barre, dessinés comme des signes plutôt que des mots : gris tant qu’ils sont désactivés, de la couleur d’accent tant qu’ils sont activés. Survolez-en un pour voir son nom et, pour `ANGL`, l’angle utilisé. Les étiquettes de cette fenêtre désignent les mêmes boutons. Les accrochages aux objets se trouvent dans une liste derrière le bouton portant un carré et une petite poignée à son coin, à côté de l’engrenage ; il est allumé tant que l’accrochage aux objets est activé. Chaque ligne de la liste montre le repère que le canevas utilise pour lui, son nom et une coche. Un séparateur isole **Accrochage aux objets**, et les lignes en dessous s’estompent tant qu’il est désactivé. Une ligne simplement décochée ne s’estompe pas ; seules s’estompent les lignes dont l’interrupteur situé au-dessus est désactivé. Appuyez sur **F3** à tout moment, même en pleine commande ou pendant une saisie, pour activer ou désactiver l’accrochage aux objets.
+`LWT`, `GRID`, `SNAP`, `ANGL`, `REL`, `LASSO` et `OTRACK` sont des boutons de la barre, dessinés comme des signes plutôt que des mots : gris tant qu’ils sont désactivés, de la couleur d’accent tant qu’ils sont activés. Survolez-en un pour voir son nom et, pour `ANGL`, l’angle utilisé. Les étiquettes de cette fenêtre désignent les mêmes boutons. Dans une présentation avec une fenêtre sélectionnée, le verrou et l’échelle de la fenêtre viennent en premier sur la barre. Les accrochages aux objets se trouvent dans une liste derrière le bouton portant un carré et une petite poignée à son coin, avant le bouton d’isolement des objets et l’engrenage ; il est allumé tant que l’accrochage aux objets est activé. Chaque ligne de la liste montre le repère que le canevas utilise pour lui, son nom et une coche. Un séparateur isole **Accrochage aux objets**, et les lignes en dessous s’estompent tant qu’il est désactivé. Une ligne simplement décochée ne s’estompe pas ; seules s’estompent les lignes dont l’interrupteur situé au-dessus est désactivé. Appuyez sur **F3** à tout moment, même en pleine commande ou pendant une saisie, pour activer ou désactiver l’accrochage aux objets.
 
-Par défaut : l’accrochage aux objets, l’intersection, l’affichage de la grille, les épingles, le repérage de distance et les épaisseurs de ligne sont activés ; le repérage angulaire démarre à 45°. L’accrochage à la grille, la tangente, la perpendiculaire, le parallèle, le prolongement, le plus proche, la saisie relative et le lasso sont désactivés. **Rétablir les valeurs par défaut** remet tous les réglages dans leur état initial.
+Par défaut : l’accrochage aux objets, l’intersection, l’affichage de la grille, le repérage par accrochage aux objets et les épaisseurs de ligne sont activés ; le repérage angulaire démarre à 45°. L’accrochage à la grille, la tangente, la perpendiculaire, le parallèle, le prolongement, le plus proche, la saisie relative et le lasso sont désactivés. **Rétablir les valeurs par défaut** remet tous les réglages dans leur état initial.
 
 ---
 
-*Voir aussi : [Vector Pins](../../interface/vector-pins/), [Suivi de distance](../../interface/distance-tracking/), [Grille et Accrochage](../../interface/grid-snap/), [Saisie de coordonnées](../../interface/coordinate-entry/)*
+*Voir aussi : [Repérage par accrochage aux objets](../../interface/vector-pins/), [Suivi de distance](../../interface/distance-tracking/), [Grille et Accrochage](../../interface/grid-snap/), [Saisie de coordonnées](../../interface/coordinate-entry/)*

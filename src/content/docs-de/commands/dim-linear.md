@@ -8,7 +8,7 @@ order: 4
 
 # Dimension Linear
 
-Der `dimlinear`-Befehl platziert eine horizontale oder vertikale Bemaßung zwischen zwei Maßhilfslinien-Ursprüngen. Die Bemaßungslinie verläuft immer entweder vollkommen horizontal oder vollkommen vertikal — sie kann nicht in einem beliebigen Winkel platziert werden. Verwenden Sie [Dimension Aligned](../dim-aligned/), wenn Sie eine Bemaßung parallel zu einer diagonalen Linie benötigen.
+Der Befehl `LineareBemaßung` (Alias `dli`) platziert eine horizontale oder vertikale Bemaßung zwischen zwei Maßhilfslinien-Ursprüngen. Die Bemaßungslinie verläuft immer entweder vollkommen horizontal oder vollkommen vertikal — sie kann nicht in einem beliebigen Winkel platziert werden. Verwenden Sie [Dimension Aligned](../dim-aligned/), wenn Sie eine Bemaßung parallel zu einer diagonalen Linie benötigen.
 
 ## Aufbau einer linearen Bemaßung
 
@@ -25,7 +25,7 @@ Der `dimlinear`-Befehl platziert eine horizontale oder vertikale Bemaßung zwisc
 
 ## Eine lineare Bemaßung platzieren
 
-1. Geben Sie `dimlinear` im Terminal ein oder klicken Sie auf die Schaltfläche **Dimension Linear** in der Symbolleiste.
+1. Geben Sie `LineareBemaßung` (oder `dli`) im Terminal ein oder klicken Sie auf die Schaltfläche **Dimension Linear** in der Symbolleiste.
 2. **Ursprung der ersten Maßhilfslinie klicken** (p1), oder geben Sie `X,Y` ein und drücken Sie **Enter** für eine genaue Koordinate.
 3. **Ursprung der zweiten Maßhilfslinie klicken** (p2). Koordinateneingabe funktioniert hier ebenfalls.
 4. **Mauszeiger bewegen**, um die Bemaßungslinie zu positionieren. Die Ausrichtung wird automatisch anhand der Mauszeiger-Position erkannt.

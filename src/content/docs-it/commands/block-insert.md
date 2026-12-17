@@ -21,7 +21,7 @@ Il comando `InserisciBlocco` apre una tavolozza con le anteprime di tutti i bloc
 
 ## Da sapere
 
-- Per eliminare un blocco, fai clic sul cestino della sua tessera e conferma. Un blocco con riferimenti nel disegno non si può eliminare: la sua tessera dice **In uso, non può essere eliminato**.
+- Per eliminare un blocco, fai clic sul cestino della sua tessera e conferma. L'eliminazione di un blocco non si può annullare. Un blocco con riferimenti nel disegno non si può eliminare: la sua tessera dice **In uso, non può essere eliminato**.
 - Un disegno senza blocchi mostra **Il disegno non contiene blocchi** nella tavolozza.
 - **Esc** chiude la tavolozza quando non si sta posizionando nulla. È uno dei pannelli ancorati, che a sinistra si mostrano uno alla volta.
 

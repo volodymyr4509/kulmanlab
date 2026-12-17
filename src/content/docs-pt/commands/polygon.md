@@ -8,11 +8,11 @@ order: 10
 
 # Polygon
 
-O comando `Polígono` desenha um polígono regular — todos os lados e ângulos iguais — de 3 a 1024 lados. Digite `Polígono` no terminal. O resultado é uma **`LWPOLYLINE` fechada**, portanto, depois de colocada, comporta-se como qualquer outra [Polyline](../polyline/) e todas as edições de polilinha se aplicam.
+O comando `Polígono` desenha um polígono regular — todos os lados e ângulos iguais — de 3 a 1024 lados. Digite `Polígono` no terminal ou clique em **Polígono** no painel Formas. O resultado é uma **`LWPOLYLINE` fechada**, portanto, depois de colocada, comporta-se como qualquer outra [Polyline](../polyline/) e todas as edições de polilinha se aplicam.
 
 ## Desenhar um polígono
 
-1. Digite `Polígono` no terminal e informe o **número de lados** — um inteiro de 3 a 1024 — e pressione **Enter** ou **Space**. O prompt vem preenchido com o último número usado (4 na primeira vez); comece a digitar para substituí-lo. Qualquer outra coisa é recusada e permanece no prompt para correção.
+1. Inicie `Polígono` e informe o **número de lados** — um inteiro de 3 a 1024 — e pressione **Enter** ou **Space**. O prompt vem preenchido com o último número usado (4 na primeira vez); comece a digitar para substituí-lo. Qualquer outra coisa é recusada e permanece no prompt para correção.
 2. **Clique no centro**, ou digite `X,Y` e pressione **Enter** para uma coordenada exata. Pressione `L` antes para partir de um lado (veja abaixo).
 3. **Clique no raio** — o polígono é pré-visualizado ao vivo — ou digite o raio e pressione **Enter** ou **Space**.
 4. O polígono é colocado e o comando termina.

@@ -21,7 +21,7 @@ Kommandot `InfogaBlock` öppnar en palett med förhandsvisningar av alla block i
 
 ## Bra att veta
 
-- För att ta bort ett block, klicka på papperskorgen på dess bricka och bekräfta. Ett block som har referenser i ritningen kan inte tas bort: dess bricka säger **Används, kan inte tas bort**.
+- För att ta bort ett block, klicka på papperskorgen på dess bricka och bekräfta. Borttagning av ett block går inte att ångra. Ett block som har referenser i ritningen kan inte tas bort: dess bricka säger **Används, kan inte tas bort**.
 - En ritning utan block visar **Ritningen har inga block** i paletten.
 - **Escape** stänger paletten när inget placeras. Den är en av de dockade panelerna, av vilka bara en visas åt gången till vänster.
 

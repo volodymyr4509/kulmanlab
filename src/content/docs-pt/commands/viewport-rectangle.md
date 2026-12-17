@@ -13,11 +13,11 @@ O comando `JanelaRetangular` cria uma nova viewport no layout papel ativo seleci
 ## Criando uma viewport
 
 1. Mude para um layout papel usando a aba na parte inferior da tela.
-2. Digite `JanelaRetangular` no terminal ou clique no botão **Viewport Rectangle** na barra de ferramentas.
+2. Digite `JanelaRetangular` no terminal ou clique no botão **Nova janela** no painel Janela à esquerda.
 3. **Clique no primeiro canto**, ou digite `X,Y` e pressione **Enter** para uma coordenada exata.
 4. **Clique no canto oposto** — a viewport é posicionada imediatamente. A entrada de coordenadas também funciona aqui.
 
-A nova viewport mostra o modelo completo na escala padrão do layout. Use a roda de rolagem dentro da viewport para dar zoom, ou o arraste com o botão do meio para mover a vista do modelo.
+A nova viewport mostra o espaço do modelo centrado na sua origem (0,0) na escala padrão do layout. Com a viewport selecionada, use a roda de rolagem dentro dela para dar zoom, arraste com o botão do meio para mover a vista do modelo, ou execute [Fit](../fit/) para enquadrar o modelo inteiro nela.
 
 ## Entrada de coordenadas
 
@@ -39,12 +39,13 @@ Em qualquer etapa dos cantos você pode digitar uma coordenada exata:
 
 ## Editando uma viewport
 
-Após posicionar uma viewport, clique nela para selecioná-la:
+Após posicionar uma viewport, clique na borda dela para selecioná-la:
 
-- **Arraste as bordas ou cantos** para redimensionar.
-- **Arraste o grip central** para movê-la.
+- **Clique num grip de borda ou canto**, mova e clique de novo para redimensionar.
+- **Clique no grip central**, mova e clique de novo para movê-la.
+- Pressione **Delete** ou **Backspace** para excluí-la.
 - Use o **seletor de escala** na barra de controle para definir uma escala exata (ex.: 1:50). Para inserir uma escala que não está na lista, digite-a diretamente no campo de entrada na parte inferior do menu suspenso — aceita formato de proporção (`1:200`, `5:1`) ou um decimal puro (`0.005`), depois pressione **Enter**.
-- Clique com o botão direito em uma viewport e use **Bloquear** para evitar alterações acidentais.
+- Use o botão **Travar escala da janela** na barra de controle para evitar alterações acidentais: uma janela travada não pode ser redimensionada, movida, ampliada, deslocada nem excluída.
 
 ## Notas
 

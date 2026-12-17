@@ -8,7 +8,7 @@ order: 8
 
 # Coördinaatinvoer
 
-Waar een opdracht om een punt vraagt — het begin van een [Line](../../commands/line/), een hoek van een [Rectangle](../../commands/rectangle/), het basispunt van een [Move](../../commands/move/) of een grip die u sleept — kunt u het typen in plaats van klikken. Begin een getal te typen en de terminal toont wat u typt; druk op **Enter** of **Space** om het punt te plaatsen.
+Bij de meeste opdrachten die om een punt vragen — het begin van een [Line](../../commands/line/), een hoek van een [Rectangle](../../commands/rectangle/), het basispunt van een [Move](../../commands/move/) of een grip die u sleept — kunt u het typen in plaats van klikken. Enkele accepteren alleen een klik, waaronder [Clipboard Paste](../../commands/clipboard-paste/), [Hatch](../../commands/hatch/) en het plaatsen van hoek-, straal- en diametermaten. Begin een getal te typen en de terminal toont wat u typt; druk op **Enter** of **Space** om het punt te plaatsen.
 
 ## Vier manieren om een punt te schrijven
 
@@ -49,4 +49,4 @@ Als de cursor aan een straal van hoektracering vastzit, geeft een getypt getal e
 
 ---
 
-*Gerelateerd: [Afstandsvolging](../distance-tracking/) om een lengte langs een vastgezette richting te typen, en [Vector Pins](../vector-pins/) om vanaf een vastgepind punt te meten.*
+*Gerelateerd: [Afstandsvolging](../distance-tracking/) om een lengte langs een vastgezette richting te typen, en [Objectsnap volgen](../vector-pins/) om vanaf een vastgepind punt te meten.*

@@ -22,7 +22,7 @@ La commande `AppliquerCalqueSource` réassigne le calque des entités sélection
 **Activer puis sélectionner** :
 
 1. Tapez `AppliquerCalqueSource` ou cliquez sur le bouton de la barre d'outils sans rien de sélectionné.
-2. **Choisissez les objets cibles** — cliquez pour basculer les entités individuelles ou faites glisser pour sélectionner par zone.
+2. **Choisissez les objets cibles** — cliquez pour basculer les entités individuelles ou cliquez sur deux coins d'un cadre pour sélectionner par zone.
 3. Appuyez sur **Entrée** ou **Espace** pour confirmer la sélection.
 4. **Cliquez sur l'objet source** — son calque est appliqué à toutes les cibles.
 

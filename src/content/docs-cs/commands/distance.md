@@ -8,7 +8,7 @@ order: 2
 
 # Distance
 
-Příkaz `distance` měří přímou (euklidovskou) vzdálenost mezi dvěma kliknutými body a vypíše výsledek do terminálu na 4 desetinná místa. Je jedním ze tří měřicích příkazů — [Angle](../angle/) měří úhlové rozevření ve vrcholu a [Area](../area/) měří uzavřenou plochu a obvod mnohoúhelníku.
+Příkaz `distance` měří přímou (euklidovskou) vzdálenost mezi dvěma kliknutými body a vypíše výsledek do terminálu na 4 desetinná místa. Vedle příkazu [Measure](../measure/), který čte výkres bez klikání bodů, existují ještě dva: [Angle](../angle/) měří úhlové rozevření ve vrcholu a [Area](../area/) měří uzavřenou plochu a obvod mnohoúhelníku.
 
 ## Anatomie měření vzdálenosti
 
@@ -60,10 +60,10 @@ Místo klikání můžete napsat přesnou polohu kteréhokoli bodu:
 
 | Klávesa | Akce |
 |---------|------|
-| `0`–`9`, `.`, `-` | Zahájí zadávání souřadnice X |
+| `0`–`9`, `.`, `-` | Zahájí zadávání souřadnice X, nebo zadání délky, když je kurzor uzamčen na úhel |
 | `,` | Zamkne X a přejde na zadávání Y |
 | `Backspace` | Smaže poslední zadaný znak |
-| `Enter` | Potvrdí zadanou souřadnici |
+| `Enter` / `Space` | Potvrdí zadanou souřadnici nebo délku |
 | `Escape` | Zruší a ukončí příkaz |
 
 ## Poznámky

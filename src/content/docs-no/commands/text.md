@@ -8,82 +8,83 @@ order: 0
 
 # Text
 
-Kommandoen `Tekst` plasserer en flerlinjes tekstetikett. Etter at du klikker en posisjon på lerretet, åpnes en popup-editor i **rik** modus — du kan skrive innhold, bruke fet/kursiv/gjennomstreking per tegn, endre skrifter og høyder, og sette inn linjeskift. Trykk **Escape** for å bekrefte og lukke editoren.
+Kommandoen `Tekst` plasserer en tekstetikett over flere linjer. Etter at du har klikket en posisjon på lerretet, åpnes et redigeringsvindu i **rik** modus — du kan skrive innhold, bruke fet/kursiv/understreking/gjennomstreking per tegn, endre skrifttype og høyde og sette inn linjeskift. Trykk **Escape** for å bekrefte og lukke redigeringen.
 
-Se [Tekstredigering](../../interface/text-editor/)-siden for den fullstendige editorreferansen, inkludert en sammenligning av **rik** og **enkel** modus.
+Se siden [Tekstredigering](../../interface/text-editor/) for full referanse, inkludert en sammenligning av **rik** og **enkel** modus.
 
 ## Plassere en tekstetikett
 
-1. Skriv `Tekst` i terminalen eller klikk på **Text**-knappen i verktøylinjen.
-2. **Klikk ankerposisjonen** på lerretet. Eller skriv `X,Y` og trykk **Enter** for en eksakt koordinat.
-3. **Teksteditor-popupen** åpnes over den nye etiketten. Skriv innholdet ditt.
-4. Trykk **Escape** for å bekrefte etiketten og lukke editoren.
+1. Skriv `Tekst` i terminalen eller klikk på **Tekst**-knappen i verktøylinjen.
+2. **Klikk ankerposisjonen** på lerretet. Eller skriv `X,Y` og trykk **Enter** for en nøyaktig koordinat.
+3. **Tekstredigeringen** åpnes over den nye etiketten. Skriv innholdet.
+4. Trykk **Escape** for å bekrefte etiketten og lukke redigeringen.
 
-Ny tekst kopierer skrifttype, høyde, fet, kursiv, linjeavstand, vannrett justering og ramme fra gjeldende [Tekststil](../text-style/). Den innebygde stilen `Standard` bruker høyde **1 tegneenhet** og venstrejustering.
+Ny Tekst kopierer skrifttype, høyde, fet, kursiv, linjeavstand, horisontal justering og ramme fra gjeldende [TextStyle](../text-style/). Den innebygde stilen `Standard` bruker en høyde på **1 tegneenhet** og venstrejustering.
 
 ## Redigere en eksisterende etikett
 
-**Dobbeltklikk** en hvilken som helst tekstetikett på lerretet for å åpne editoren for den etiketten på nytt.
+**Dobbeltklikk** på en tekstetikett på lerretet for å åpne redigeringen for den igjen.
 
 ## Koordinatinntasting for ankeret
 
-I stedet for å klikke kan du skrive inn en eksakt posisjon:
+I stedet for å klikke kan du skrive en nøyaktig posisjon:
 
 1. Skriv X-verdien.
-2. Trykk `,` — terminalen viser `[X], [Y{markør}]`.
+2. Trykk `,` — terminalen viser `[X], [Y{cursor}]`.
 3. Skriv Y-verdien.
-4. Trykk **Enter** for å plassere ankeret og åpne editoren.
+4. Trykk **Enter** for å plassere ankeret og åpne redigeringen.
 
 ## Tastaturreferanse
 
-**Ankerfase**
+**Ankerfasen**
 
 | Tast | Handling |
-|-----|--------|
-| `0`–`9`, `.`, `-` | Start X-koordinatinntasting |
+|---|---|
+| `0`–`9`, `.`, `-` | Start inntasting av X-koordinaten |
 | `,` | Lås X og gå til Y-inntasting |
 | `Backspace` | Slett sist skrevne tegn |
 | `Enter` | Bekreft inntastet koordinat |
 
-**Teksteditor-fase** (se [Tekstredigering](../../interface/text-editor/) for den fullstendige referansen)
+**Redigeringsfasen** (se [Tekstredigering](../../interface/text-editor/) for full referanse)
 
 | Tast | Handling |
-|-----|--------|
-| Ethvert utskrivbart tegn | Sett inn ved markøren |
-| `Backspace` / `Delete` | Slett tilstøtende tegn eller markering |
+|---|---|
+| Et hvilket som helst skrivbart tegn | Sett inn ved markøren |
+| `Backspace` / `Delete` | Slett tegnet ved siden av eller markeringen |
 | `Enter` | Sett inn et linjeskift |
 | `←` / `→` | Flytt markøren |
-| `Home` / `End` | Hopp til start / slutt av harde linjen |
-| `Escape` | Bekreft og lukk editoren |
+| `Home` / `End` | Hopp til starten / slutten av den harde linjen |
+| `Escape` | Bekreft og lukk redigeringen |
 
-## Grep-redigering — omplassering
+## Grep-redigering — flytting
 
-En markert tekstetikett viser ett grep ved ankerpunktet:
+En markert tekstetikett viser et grep i ankerpunktet og grep på venstre og høyre kant av boksen (et kantgrep som ville falt sammen med ankeret, utelates):
 
-| Grep | Posisjon | Hva den gjør |
-|------|----------|--------------|
-| **Anker** | Nederst til venstre for teksten | Dra for å omplassere etiketten |
+| Grep | Posisjon | Hva det gjør |
+|---|---|---|
+| **Anchor** | Festepunktet — øverst til venstre på ny tekst | Dra for å flytte etiketten |
+| **Venstre / høyre kant** | Midten av hver side av boksen | Dra for å angi referansebredden for tekstbryting |
 
 ## Markere tekst
 
 | Metode | Oppførsel |
-|--------|-----------|
-| **Klikk** | Markerer hvis klikket lander innenfor tekstens roterte avgrensningsboks |
-| **Dra til høyre** (streng) | Alle fire hjørner av avgrensningsboksen må ligge inni markeringsområdet |
-| **Dra til venstre** (krysning) | Enhver overlapping mellom tekstens avgrensningsboks og markeringsområdet markerer den |
+|---|---|
+| **Klikk** | Markerer hvis klikket treffer innenfor tekstens roterte avgrensningsboks |
+| **Dra til høyre** (streng) | Alle fire hjørnene i avgrensningsboksen må ligge inne i markeringsområdet |
+| **Dra til venstre** (kryssende) | Enhver overlapping mellom tekstens avgrensningsboks og markeringsområdet markerer den |
 
 ## Støttede redigeringskommandoer
 
 | Kommando | Hva som skjer med teksten |
-|---------|--------------------------|
+|---|---|
 | [Move](../move/) | Flytter ankerpunktet |
-| [Copy](../copy/) | Oppretter en identisk etikett på en ny posisjon |
-| [Rotate](../rotate/) | Roterer ankerposisjonen og legger vinkelen til Rotation Degree |
-| [Mirror](../mirror/) | Speilvender ankerpunktet over speilaksen (tekststrengen snus ikke) |
-| [Scale](../scale/) | Skalerer ankerposisjonen og multipliserer høyden med skaleringsfaktoren |
+| [Copy](../copy/) | Lager en identisk etikett på en ny posisjon |
+| [Rotate](../rotate/) | Roterer ankerposisjonen og legger vinkelen til Rotasjon (grader) |
+| [Mirror](../mirror/) | Speiler ankerpunktet over speilaksen (teksten snus ikke) |
+| [Scale](../scale/) | Skalerer ankerposisjonen og multipliserer høyden med skalafaktoren |
 | [Delete](../delete/) | Fjerner etiketten |
 
-Text støtter ikke **Offset**, **Trim** eller **Extend**.
+Tekst støtter ikke **Offset**, **Trim** eller **Extend**.
 
 ## Egenskaper
 
@@ -92,29 +93,37 @@ Når en tekstetikett er markert, viser egenskapspanelet:
 **Generelt**
 
 | Egenskap | Standard | Betydning |
-|----------|---------|---------|
+|---|---|---|
 | Farge | 256 (ByLayer) | ACI-fargeindeks |
-| Lag | `0` | Lagtilhørighet |
+| Lag | `0` | Lagtilordning |
 
 **Geometri**
 
 | Egenskap | Betydning |
-|----------|---------|
-| Position X / Position Y | Koordinater for ankerpunktet |
-| Height | Grunnhøyde i tegneenheter, kopiert fra gjeldende Tekststil ved oppretting |
-| Rotation Degree | Rotasjon mot klokken i grader |
+|---|---|
+| Posisjon X / Posisjon Y | Koordinatene til ankerpunktet |
+| Høyde | Grunnteksthøyde i tegneenheter, kopiert fra gjeldende TextStyle ved opprettelse |
+| Rotasjon (grader) | Rotasjon mot klokken i grader |
 
 **Egenskaper**
 
 | Egenskap | Betydning |
-|----------|---------|
-| Content | Tekststrengen (MTEXT-innebygde koder bevart) |
-| Attachment Point | Justeringskode (1 = øverst til venstre … 9 = nederst til høyre) |
+|---|---|
+| Festepunkt | Hvilket punkt i tekstboksen som ligger på posisjonen: Top Left … Bottom Right |
+| Horisontal justering | Venstre, Midtstilt, Høyre eller Blokkjustert innenfor referansebredden |
+| Referansebredde | Bredde for bryting og avsnittsjustering; `0` betyr ingen eksplisitt bredde |
+| Linjeavstand | Multiplikator mellom tekstlinjene |
+| Ramme | Tegner en rektangulær ramme rundt teksten |
 
-Text har ikke Linetype-, Linetype Scale- eller Thickness-egenskaper.
-
-Under **Egenskaper** vises også vannrett justering, referansebredde, linjeavstand og ramme.
+Tekst har ikke egenskapene Linjetype, Linjetypeskala eller lineweight.
 
 ## DXF — MTEXT-entitet
 
-Tekstetiketter lagres som **MTEXT**. Fet og kursiv bruker `\f`, understreking `\L`/`\l`, gjennomstreking `\K`/`\k` og tegnvise høyder `\H`. Referansebredde, linjeavstand, avsnittsjustering, rotasjon og tilknytning bevares også. Ramme eksporteres med MTEXT-rammeflagget og en kantskala. Se [Tekststil](../text-style/) og [Skriftbehandling](../font-manager/).
+Tekstetiketter lagres som **MTEXT**-entiteter i DXF-filen. Fet og kursiv bruker innebygde skriftbyttekoder (`\f`), understreking bruker `\L`/`\l`, gjennomstreking `\K`/`\k`, senket og hevet skrift `\S`-stabler, og høyde per tegn `\H`. Referansebredde, linjeavstand, avsnittsjustering, rotasjon og feste bevares også. En tekstramme eksporteres med MTEXT-rammeflagget og en kantskala.
+
+## Relaterte kommandoer
+
+| Kommando | Hva den gjør |
+|---|---|
+| [TextStyle](../text-style/) | Angir standardformateringen som nyopprettet Tekst kopierer |
+| [FontManager](../font-manager/) | Håndterer skriftene som er tilgjengelige for Tekst og TextStyle |

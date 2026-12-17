@@ -15,7 +15,7 @@ Fillet yana aiki akan abubuwan **Line, Arc, Circle da Polyline** — har da sass
 ## Amfani da fillet
 
 1. Rubuta `Zagaye` a tashar umarni ko danna maɓallin kayan aiki na **Fillet**.
-2. **Rubuta radius ɗin fillet** ka danna **Enter**.
+2. **Rubuta radius ɗin fillet** ka danna **Enter**. Ana cike radius na ƙarshe a gaba — danna **Enter** don ɗaukarsa, ko rubuta sabo.
 3. **Danna layi na farko, baka, da'ira, ko sashin polyline** — sashen da ka danna yana bayyana wace gefen kowace mahaɗa ake ci gaba da shi.
 4. **Riƙe mai nuni a kan abu na biyu** — preview na baka mai ɗigo-ɗigo yana nuna fillet ɗin da za a samu. Motsa mai nuni zuwa gefen da kake son ci gaba da shi.
 5. **Danna** don aiwatarwa.
@@ -53,7 +53,7 @@ Bakan da aka sanya ko wanda aka faɗaɗa yana gado nauyin layi, launi, layer, da
 
 ## Kusurwoyi marasa kusurwa ta gaskiya don zagayawa
 
-Idan sassa biyu da aka zaɓa sun riga sun haɗu ta hanyar taɓawa a tudu guda ɗaya — kusurwar polyline madaidaiciya, ko layi wanda ya canza sannu a hankali zuwa sashin baka mai ci gaba na taɓawa — babu kusurwa ta gaskiya wanda kowace da'ira za ta iya zagayawa. Fillet yana gano wannan yanayin kuma yana ƙi maimakon ƙirƙirar madauki mara kyau, yana nuna saƙon `cannot fillet: no tangent circle fits there`.
+Idan sassa biyu da aka zaɓa sun riga sun haɗu ta hanyar taɓawa a tudu guda ɗaya — kusurwar polyline madaidaiciya, ko layi wanda ya canza sannu a hankali zuwa sashin baka mai ci gaba na taɓawa — babu kusurwa ta gaskiya wanda kowace da'ira za ta iya zagayawa. Fillet yana gano wannan yanayin kuma yana ƙi maimakon ƙirƙirar madauki mara kyau, yana nuna saƙon `Cannot fillet, no tangent circle fits there`.
 
 ## Marfe na maɓallan madannai
 

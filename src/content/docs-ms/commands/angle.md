@@ -8,7 +8,7 @@ order: 3
 
 # Angle
 
-Arahan `Sudut` mengukur sudut dalam di bucu yang dibentuk oleh dua segmen garis melalui tiga titik yang diklik. Hasilnya — sentiasa antara 0° dan 180° — dipaparkan dalam terminal kepada 4 titik perpuluhan. Ia adalah salah satu daripada tiga arahan pengukuran — [Distance](../distance/) mengukur panjang garis lurus, dan [Area](../area/) mengukur luas dan perimeter poligon tertutup.
+Arahan `Sudut` mengukur sudut dalam di bucu yang dibentuk oleh dua segmen garis melalui tiga titik yang diklik. Hasilnya — sentiasa antara 0° dan 180° — dipaparkan dalam terminal kepada 4 titik perpuluhan. Selain [Measure](../measure/), yang membaca lukisan tanpa titik yang dipilih, terdapat dua lagi: [Distance](../distance/) mengukur panjang garis lurus, dan [Area](../area/) mengukur luas dan perimeter poligon tertutup.
 
 ## Anatomi pengukuran sudut
 
@@ -71,10 +71,10 @@ Daripada mengklik, taip kedudukan tepat untuk mana-mana tiga titik:
 
 | Kekunci | Tindakan |
 |---------|---------|
-| `0`–`9`, `.`, `-` | Mula kemasukan koordinat X |
+| `0`–`9`, `.`, `-` | Mula kemasukan koordinat X, atau taip panjang semasa kursor dikunci pada sudut |
 | `,` | Kunci X dan beralih ke kemasukan Y |
 | `Backspace` | Padam aksara terakhir yang ditaip |
-| `Enter` | Sahkan koordinat yang ditaip |
+| `Enter` / `Space` | Sahkan koordinat atau panjang yang ditaip |
 | `Escape` | Batal dan keluar |
 
 ## Nota

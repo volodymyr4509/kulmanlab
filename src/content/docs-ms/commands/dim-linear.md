@@ -8,7 +8,7 @@ order: 4
 
 # Dimension Linear
 
-Arahan `dimlinear` meletakkan dimensi mendatar atau menegak antara dua asal garis sambungan. Garis dimensi sentiasa berjalan sama ada mendatar atau menegak sepenuhnya — ia tidak boleh diletakkan pada sudut sewenang-wenangnya. Gunakan [Dimension Aligned](../dim-aligned/) apabila anda memerlukan dimensi selari dengan garis pepenjuru.
+Arahan `DimensionLinear` (alias `dli`) meletakkan dimensi mendatar atau menegak antara dua asal garis sambungan. Garis dimensi sentiasa berjalan sama ada mendatar atau menegak sepenuhnya — ia tidak boleh diletakkan pada sudut sewenang-wenangnya. Gunakan [Dimension Aligned](../dim-aligned/) apabila anda memerlukan dimensi selari dengan garis pepenjuru.
 
 ## Anatomi dimensi linear
 
@@ -25,7 +25,7 @@ Arahan `dimlinear` meletakkan dimensi mendatar atau menegak antara dua asal gari
 
 ## Meletakkan dimensi linear
 
-1. Taip `dimlinear` dalam terminal atau klik butang bar alat **Dimension Linear**.
+1. Taip `DimensionLinear` (atau `dli`) dalam terminal atau klik butang bar alat **Dimension Linear**.
 2. **Klik asal garis sambungan pertama** (p1), atau taip `X,Y` dan tekan **Enter** untuk koordinat tepat.
 3. **Klik asal garis sambungan kedua** (p2). Kemasukan koordinat juga berfungsi di sini.
 4. **Gerakkan kursor** untuk meletakkan garis dimensi. Orientasi dikesan secara automatik dari kedudukan kursor.

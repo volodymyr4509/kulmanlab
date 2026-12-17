@@ -34,7 +34,7 @@ Arahan `Lorek` mengisi rantau yang mengelilingi titik yang diklik dengan corak. 
 
 ## Apa yang Boleh Membentuk Sempadan
 
-Sebarang gabungan jenis entiti ini boleh membentuk sempadan, dalam apa jua gabungan, selagi ia bersambung hujung ke hujung tanpa sebarang jurang:
+Sebarang gabungan jenis entiti ini boleh membentuk sempadan, dalam apa jua gabungan, selagi ia bertemu hujung ke hujung atau bersilang, tanpa sebarang jurang:
 
 - [Line](../line/)
 - [Arc](../arc/)
@@ -43,11 +43,11 @@ Sebarang gabungan jenis entiti ini boleh membentuk sempadan, dalam apa jua gabun
 - [Polyline](../polyline/) (terbuka atau tertutup) dan [Rectangle](../rectangle/)
 - [Spline CV / Spline Fit](../spline-cv/) — setiap gelung spline yang bersilang dengan dirinya sendiri ialah kawasan tersendiri
 
-Entiti Text, Multileader, dan Dimension tidak pernah dianggap sebagai sempadan.
+Entiti Text, Multileader, Dimension, Point dan Hatch lain tidak pernah dianggap sebagai sempadan. Geometri di dalam rujukan blok dikira; objek pada lapisan beku atau yang disembunyikan dengan [Isolate](../isolate/) atau [Hide](../hide/) tidak.
 
 ## Pulau
 
-Apa sahaja yang tertutup sepenuhnya di dalam rantau yang anda klik — bulatan, poliline tertutup, sempadan hatch lain — menjadi **pulau**: isian berhenti di tepinya dan pulau itu sendiri kekal kosong. Letakkan bentuk tertutup di dalam bentuk tertutup lain dan isian berselang-seli, lubang di dalam isian di dalam lubang, mengikuti peraturan dalam/luar yang sama pada setiap tahap.
+Apa sahaja yang tertutup sepenuhnya di dalam rantau yang anda klik — bulatan, poliline tertutup, garisan yang menutup satu gelung — menjadi **pulau**: isian berhenti di tepinya dan pulau itu sendiri kekal kosong. Letakkan bentuk tertutup di dalam bentuk tertutup lain dan isian berselang-seli, lubang di dalam isian di dalam lubang, mengikuti peraturan dalam/luar yang sama pada setiap tahap.
 
 ## Apabila Pilihan Gagal
 
@@ -64,7 +64,7 @@ Arahan kekal aktif selepas pilihan gagal — baca mesej, betulkan lukisan atau k
 
 ## Memilih Corak
 
-Setiap hatch baharu bermula diisi dengan `ANSI31` (atau corak apa sahaja yang digunakan oleh hatch *terakhir* yang anda edit) — tiada pemilih corak sebelum melukis. Untuk menggunakan corak yang berbeza:
+Setiap hatch baharu bermula diisi dengan `ANSI31` (atau corak yang *terakhir anda pilih* dalam pemilih corak) — tiada pemilih corak sebelum melukis. Untuk menggunakan corak yang berbeza:
 
 1. Pilih hatch sedia ada dan buka medan **Pattern**-nya dalam panel sifat — ini membuka pemilih corak, grid swatch bernama yang dikumpulkan mengikut asal setiap corak.
 2. Klik corak untuk menggunakannya — isian dikemas kini serta-merta.
@@ -95,6 +95,7 @@ Hatch yang dipilih memegang sempadannya dengan cara yang sama seperti Polyline m
 | **Sudut** | Menggerakkan sudut itu. Tepi lurus mengikut dengan tepat; lengkok menyesuaikan semula untuk terus melalui kedua-dua jirannya; tepi elips atau spline hanya boleh mendarat di suatu tempat pada lengkungnya sendiri, jadi sudut melekat pada titik terdekat di atasnya |
 | **Tengah tepi — tepi garis, elips, atau spline** | Menggelongsorkan keseluruhan tepi; tepi pada kedua-dua belah dipangkas atau dipanjangkan untuk kekal bersambung dengannya |
 | **Tengah tepi — tepi lengkok** | **Melengkokkan** lengkok melalui kursor bukannya menggelongsorkannya — kedua-dua hujung kekal tepat di tempat asalnya, dan tiada apa-apa lagi dalam sempadan bergerak |
+| **Titik kawalan atau titik suai spline** | Membengkokkan tepi spline itu; tepi di kedua-dua sisi turut dibawa bersama |
 | **Pusat** (keseluruhan hatch) | Mengaktifkan [Move](../move/) untuk keseluruhan hatch |
 
 Pratonton seret memaparkan sempadan sebagai garis putus-putus bukannya isian pejal semasa anda menyeret — isian asal kekal kelihatan di bawah sehingga anda lepaskan, kerana pratonton hanya boleh mengecat di atas apa yang sudah ada, tidak pernah membuang apa-apa daripadanya.

@@ -34,7 +34,7 @@ Lệnh xem đầu nào gần con trỏ hơn:
 - **Line và Polyline mở** — con trỏ gần điểm cuối hơn kéo dài điểm cuối về phía trước; con trỏ gần điểm đầu hơn kéo dài điểm đầu về phía sau.
 - **Arc và Ellipse một phần** — con trỏ gần một trong hai đầu góc hơn làm cung phát triển theo hướng đó, quanh cùng tâm và bán kính (hoặc cùng hình dạng elip), cho đến khi chạm ranh giới tiếp theo.
 
-Một tia — hoặc, đối với Arc và Ellipse, đường tròn hoặc đường cong cơ bản của chính thực thể — được chiếu từ đầu đã chọn, và **giao điểm gần nhất** với bất kỳ thực thể nào khác (không tính bản thân thực thể và các loại bị bỏ qua) trở thành điểm cuối mới.
+Một tia — hoặc, đối với Arc và Ellipse, đường tròn hoặc đường cong cơ bản của chính thực thể — được chiếu từ đầu đã chọn, và **giao điểm gần nhất** với một ranh giới trở thành điểm cuối mới (đầu của polyline hở cũng có thể chạm tới một đoạn khác của chính nó).
 
 Nếu không tìm thấy giao điểm nào theo hướng đó, không có bản xem trước nào xuất hiện và nhấp chuột không làm gì cả.
 
@@ -42,10 +42,13 @@ Nếu không tìm thấy giao điểm nào theo hướng đó, không có bản 
 
 Các loại thực thể sau bị bỏ qua là ranh giới — một thực thể không kéo dài để gặp chúng:
 
-- Văn bản / Mtext
+- Văn bản
 - Đa đường dẫn
+- Kích thước
+- Hatch
+- Điểm
 
-Tất cả các loại khác (Line, Arc, Circle, Ellipse, Polyline, Spline, Kích thước) đều là ranh giới hợp lệ.
+Line, Arc, Circle, Ellipse, Polyline và Spline là ranh giới hợp lệ, kể cả khi vẽ bên trong tham chiếu khối. Đối tượng trên lớp bị ẩn hoặc đóng băng thì không.
 
 Nếu đoạn đầu tiên hoặc cuối cùng của một Polyline tự nó là một đoạn cung (vẽ bằng công tắc Arc), việc kéo dài nó sẽ làm cung phát triển dọc theo đường tròn của chính nó — giống hệt cách kéo dài một Arc độc lập — thay vì coi nó như một đoạn thẳng.
 
@@ -75,4 +78,4 @@ Nếu đoạn đầu tiên hoặc cuối cùng của một Polyline tự nó là
 | Tác dụng | Kéo dài điểm cuối của thực thể đến ranh giới | Xóa đoạn của thực thể |
 | Kích hoạt | Di chuyển gần điểm cuối để kéo dài | Di chuyển qua đoạn để cắt |
 | Kết quả | Điểm cuối di chuyển ra ngoài | Thực thể chia hoặc rút ngắn |
-| Thực thể được hỗ trợ | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline |
+| Thực thể được hỗ trợ | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline, Spline |

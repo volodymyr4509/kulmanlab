@@ -8,7 +8,7 @@ order: 3
 
 # Angle
 
-Příkaz `angle` měří vnitřní úhel ve vrcholu vytvořeném dvěma úsečkami procházejícími třemi kliknutými body. Výsledek — vždy mezi 0° a 180° — se zobrazí v terminálu na 4 desetinná místa. Je jedním ze tří měřicích příkazů — [Distance](../distance/) měří délku přímé spojnice a [Area](../area/) měří uzavřenou plochu a obvod mnohoúhelníku.
+Příkaz `angle` měří vnitřní úhel ve vrcholu vytvořeném dvěma úsečkami procházejícími třemi kliknutými body. Výsledek — vždy mezi 0° a 180° — se zobrazí v terminálu na 4 desetinná místa. Vedle příkazu [Measure](../measure/), který čte výkres bez klikání bodů, existují ještě dva: [Distance](../distance/) měří délku přímé spojnice a [Area](../area/) měří uzavřenou plochu a obvod mnohoúhelníku.
 
 ## Anatomie měření úhlu
 
@@ -71,10 +71,10 @@ Místo klikání můžete napsat přesnou polohu kteréhokoli ze tří bodů:
 
 | Klávesa | Akce |
 |---------|------|
-| `0`–`9`, `.`, `-` | Zahájí zadávání souřadnice X |
+| `0`–`9`, `.`, `-` | Zahájí zadávání souřadnice X, nebo zadání délky, když je kurzor uzamčen na úhel |
 | `,` | Zamkne X a přejde na zadávání Y |
 | `Backspace` | Smaže poslední zadaný znak |
-| `Enter` | Potvrdí zadanou souřadnici |
+| `Enter` / `Space` | Potvrdí zadanou souřadnici nebo délku |
 | `Escape` | Zruší a ukončí příkaz |
 
 ## Poznámky

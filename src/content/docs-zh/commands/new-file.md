@@ -20,13 +20,15 @@ order: 2
 
 - 画布上**没有图元**。
 - **一个默认图层**，名称为 `0`，颜色为白色，线型为 `Continuous`（连续）。
+- **一个布局选项卡** `layout1`，为带一个视口的 A4 图纸。
 - **自动生成的文件名** `kulman.dxf` — 如果该名称已被占用，则为 `kulman (2).dxf`、`kulman (3).dxf`，……
 
+当前图层、颜色、线型、线宽和样式恢复为默认值，与上一张图纸使用过什么无关。
 文件自动保存到浏览器存储，出现在 [File Manager](../file-manager/) 中，并可随时[重命名](../file-manager/#重命名文件)。
 
-## 警告 — 未保存的工作将被丢弃
+## 上一张图纸会保留
 
-单击**New File**会在无警告的情况下丢弃当前画布上的所有图元。如果要保留当前图形，请先[Export Manager](../export-manager/)。
+**New File** 会直接清空画布而不询问，但不会丢失任何内容：打开中的图纸已保存在浏览器存储中，可从 [File Manager](../file-manager/) 重新打开。如需在浏览器之外保留副本，请[导出](../export-manager/)。
 
 ## 何时使用 New File vs Import
 

@@ -12,7 +12,7 @@ Der `SplineKontrollpunkte`-Befehl zeichnet einen **kubischen B-Spline** durch Pl
 
 ## Einen Spline durch Kontrollpunkte zeichnen
 
-1. Geben Sie `SplineKontrollpunkte` im Terminal ein oder klicken Sie auf die **Spline CV**-Schaltfläche in der Werkzeugleiste.
+1. Geben Sie `SplineKontrollpunkte` im Terminal ein oder klicken Sie auf die Schaltfläche **Spline über Kontrollpunkte** in der Werkzeugleiste.
 2. **Klicken Sie zum Platzieren von Kontrollpunkten** — jeder Klick fügt einen Punkt hinzu. Oder geben Sie `X,Y` ein und drücken Sie **Enter** für eine exakte Koordinate.
 3. Drücken Sie **Enter** oder **Space** zum Fertigstellen (mindestens 2 Punkte erforderlich).
 
@@ -40,9 +40,9 @@ Statt zu klicken, geben Sie eine exakte Position für jeden Kontrollpunkt ein:
 | Taste | Aktion |
 |-------|--------|
 | `0`–`9`, `.`, `-` | X-Koordinateneingabe starten |
-| `,` | X sperren und zu Y-Eingabe wechseln |
+| `,` oder `Space` | X sperren und zu Y-Eingabe wechseln |
 | `Backspace` | Letztes eingegebenes Zeichen löschen |
-| `Enter` / `Space` | Eingegebene Koordinate bestätigen (nur Enter), oder den Spline fertigstellen, wenn keine Eingabe aktiv ist und ≥ 2 Punkte vorhanden sind |
+| `Enter` / `Space` | Eingegebene Koordinate bestätigen, oder den Spline fertigstellen, wenn keine Eingabe aktiv ist und ≥ 2 Punkte vorhanden sind |
 | `Escape` | Alle Punkte verwerfen und beenden |
 
 ## Griffpunkt-Bearbeitung — Umformen über Kontrollpunkte
@@ -88,13 +88,13 @@ Splines unterstützen **Trim** und **Offset**, aber nicht **Extend**.
 | Layer | `0` | Layer-Zuweisung |
 | Linientyp | ByLayer | Benanntes Linienmuster |
 | Linientyp-Skalierung | 1 | Skalierungsfaktor für das Linienmuster |
-| Stärke | 0 | Extrusionsstärke |
+| Linienstärke | ByLayer | Strichbreite auf dem Bildschirm und im Druck |
 
 **Geometrie**
 
 | Eigenschaft | Bedeutung |
 |-------------|-----------|
-| Grad | Polynomgrad — immer 3 (kubisch) |
+| Grad | Polynomgrad — 3 (kubisch) bei einem mit diesem Befehl gezeichneten Spline; ein importierter Spline behält seinen eigenen |
 | Kontrollpunkte | Koordinaten aller CVs |
 | Fit-Punkte | Leer bei CV-Splines; nur bei Fit-Punkt-Splines befüllt |
 
@@ -109,4 +109,4 @@ Splines unterstützen **Trim** und **Offset**, aber nicht **Extend**.
 
 ## DXF — SPLINE-Entität (Kontrollpunktform)
 
-CV-Splines werden als `SPLINE`-Entitäten in der DXF-Datei gespeichert, wobei Grad, Knotenvektor und alle Kontrollpunktkoordinaten gespeichert werden. Alle Eigenschaften — Farbe, Layer, Linientyp, Linientyp-Skalierung und Stärke — werden verlustfrei übertragen. Der `splineFlag` wird auf `9` (CV-Spline) gesetzt, sodass die Form beim Neuladen erhalten bleibt. Jede DXF-Anwendung, die `SPLINE`-Entitäten mit CV-Daten unterstützt, liest diese korrekt.
+CV-Splines werden als `SPLINE`-Entitäten in der DXF-Datei gespeichert, wobei Grad, Knotenvektor und alle Kontrollpunktkoordinaten gespeichert werden. Alle Eigenschaften — Farbe, Layer, Linientyp, Linientyp-Skalierung und Linienstärke — werden verlustfrei übertragen. Die Form bleibt beim Neuladen erhalten, weil ein CV-Spline keine Fit-Punkte mitführt. Jede DXF-Anwendung, die `SPLINE`-Entitäten mit CV-Daten unterstützt, liest diese korrekt.

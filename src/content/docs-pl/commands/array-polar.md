@@ -29,7 +29,7 @@ Polecenie `ArrayPolar` tworzy kopie wybranych obiektów wokół punktu środkowe
 - Angle i Fill to dwa sposoby powiedzenia tego samego, więc zmiana jednego przelicza drugie. Przy pełnym obrocie ostatni element zatrzymuje się o krok przed pierwszym; przy części obrotu ląduje dokładnie na kącie wypełnienia.
 - Aby zmienić liczbę, naciśnij literę jej opcji. Monit jest wstępnie wypełniony bieżącą wartością — wpisz, aby ją zastąpić, i naciśnij **Enter** lub **Space**; zatwierdzenie bez zmian zostawia szyk bez zmian.
 - Items przyjmuje tylko liczby całkowite; Angle i Fill przyjmują ułamki i początkowy `-` dla ruchu zgodnego ze wskazówkami zegara. Kąt lub wypełnienie 0 jest odrzucane, podobnie kąt powyżej 180° lub wypełnienie powyżej 360° — terminal podaje powód.
-- Zbyt mały Angle, w którym nie mieszczą się wszystkie elementy, pomija te bez miejsca, a terminal podaje nową liczbę.
+- Zbyt duży Angle, w którym nie mieszczą się wszystkie elementy, pomija te bez miejsca, a terminal podaje nową liczbę.
 - Działa na każdym typie obiektu: każda kopia to oryginał obrócony wokół środka lub przesunięty, dokładnie tak, jak zrobiłyby to [Rotate](../rotate/) i [Move](../move/).
 
 ## Skróty klawiszowe

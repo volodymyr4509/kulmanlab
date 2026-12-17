@@ -11,14 +11,14 @@ Hai nút bật/tắt trong thanh điều khiển cho phép bạn phủ lưới t
 
 | Nút | Tác dụng |
 |-----|---------|
-| **Lưới** | Hiển thị lưới chấm hoặc đường trực quan trên canvas |
-| **Bắt Điểm** | Khóa con trỏ vào điểm lưới gần nhất khi không có bắt điểm hình học nào gần hơn |
+| **Grid** (*Hiện lưới*) | Hiển thị lưới đường trên canvas |
+| **Snap** (*Bắt dính lưới*) | Khóa con trỏ vào điểm lưới gần nhất khi không có bắt điểm hình học nào, và hiện các điểm đó dưới dạng chấm |
 
-Hai nút bật/tắt này độc lập với nhau — bạn có thể hiển thị lưới mà không bắt điểm, bắt điểm mà không hiển thị lưới, hoặc dùng cả hai cùng nhau.
+Hai nút độc lập: bạn có thể hiện lưới mà không bắt, hoặc bắt khi Grid tắt. Khi Snap bật, các chấm của nó luôn hiện.
 
 ## Bật lưới và bắt điểm
 
-Nhấp **Lưới** hoặc **Bắt Điểm** trong thanh công cụ thanh điều khiển. Trạng thái hoạt động được tô sáng. Cài đặt được duy trì qua các phiên. Ban đầu **Lưới** bật và **Bắt Điểm** tắt. Cả hai cũng nằm trong nhóm **Lưới** của cửa sổ [Cài đặt vẽ](../../commands/object-snap-settings/), và các bắt điểm đối tượng — gồm công tắc **Bắt dính đối tượng**, **F3** — cũng được trình bày ở đó.
+Nhấp nút **Hiện lưới** hoặc **Bắt dính lưới** trên thanh điều khiển (nút là ký hiệu; rê chuột để xem tên). Trạng thái hoạt động được tô sáng. Cài đặt được duy trì qua các phiên. Ban đầu **Lưới** bật và **Bắt Điểm** tắt. Cả hai cũng nằm trong nhóm **Lưới** của cửa sổ [Cài đặt vẽ](../../commands/object-snap-settings/), và các bắt điểm đối tượng — gồm công tắc **Bắt dính đối tượng**, **F3** — cũng được trình bày ở đó.
 
 Khi **Bắt Điểm** được bật, lưới tự động chuyển hiển thị từ đường sang **chấm** — các chấm đánh dấu chính xác các điểm mà con trỏ sẽ bắt vào.
 
@@ -40,8 +40,8 @@ Khoảng cách lưới tự động điều chỉnh khi bạn phóng to để c�
 ## Chế độ bố cục
 
 - **Không gian mô hình** — chấm hoặc đường lấp đầy toàn bộ vùng canvas hiển thị.
-- **Không gian bố cục (giấy)** — chấm được cắt theo hình chữ nhật giấy.
-- **Bên trong khung nhìn** — lưới theo hệ tọa độ mô hình theo tỉ lệ của khung nhìn.
+- **Không gian bố cục (giấy)** — khi Snap bật, các chấm phủ hình chữ nhật giấy và khoảng cách, bắt điểm tính theo đơn vị giấy. Khi chỉ bật Grid, bản thân giấy không có lưới.
+- **Khung nhìn** — khi Grid bật và Snap tắt, mỗi khung nhìn hiện đường lưới theo tọa độ mô hình ở tỉ lệ của nó.
 
 ## Quy trình làm việc điển hình
 

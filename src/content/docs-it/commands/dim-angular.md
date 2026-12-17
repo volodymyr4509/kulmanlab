@@ -12,7 +12,7 @@ Il comando `QuotaAngolare` posiziona una **quota angolare** ad arco sul disegno.
 
 ## Come attivare
 
-Clicca il pulsante **Dimension Angular** nella barra degli strumenti nel pannello Annotazione, oppure digita `QuotaAngolare` nel terminale.
+Clicca il pulsante **Dimension Angular** nella barra degli strumenti nel pannello Annotazione, oppure digita `QuotaAngolare` (o `dan`) nel terminale.
 
 ## Tre modalità di input
 
@@ -46,7 +46,7 @@ Le linee parallele non possono formare una quota angolare; il comando ignora il 
 ## Dettagli di comportamento
 
 - L'arco di quota viene sempre tracciato sul lato del vertice dove lo posizioni — sposta il cursore attraverso il vertice per passare all'angolo supplementare.
-- L'angolo misurato viene mostrato in gradi e si aggiorna in tempo reale mentre sposti il cursore durante il posizionamento.
+- L'angolo misurato è scritto nel formato di unità angolare dello stile corrente (gradi decimali per impostazione predefinita) e si aggiorna in tempo reale mentre sposti il cursore durante il posizionamento.
 - L'annotazione risultante è un'entità `QuotaAngolare` completa memorizzata sul layer corrente. Le proprietà di aspetto (dimensione freccia, altezza testo, lunghezza linea di estensione) possono essere regolate nel pannello Proprietà.
 - Le quote angolari si esportano sia in JSON sia in DXF, e in DXF vengono scritte come normali entità `DIMENSION`.
 

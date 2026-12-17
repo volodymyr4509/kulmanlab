@@ -48,7 +48,7 @@ Después de colocar el centro, escribir inmediatamente acumula un valor de radio
 | `Backspace` | Eliminar el último carácter escrito |
 | `Enter` | Colocar el círculo con el radio escrito |
 
-El valor acumulado se muestra en el indicador del terminal (p. ej. `enter radius of circle: 25`). La vista previa se actualiza para mostrar el radio escrito mientras el cursor controla la dirección del marcador de la línea de radio.
+El valor acumulado se muestra en el indicador del terminal (después de `Introduce el radio o [Diámetro=desactivado]:`). La vista previa se actualiza para mostrar el radio escrito mientras el cursor controla la dirección del marcador de la línea de radio.
 
 ## Otras formas de dibujar un círculo
 
@@ -65,12 +65,12 @@ También puedes elegir la forma desde la flecha del botón **Circle**, o manteni
 
 | Tecla | Acción |
 |-------|--------|
-| `0`–`9`, `.`, `-` | Iniciar entrada de coordenada X (fase de centro), o dígito de radio (fase de radio) |
+| `0`–`9`, `.`, `-` | Iniciar entrada de coordenada X (puntos), o dígito del radio (solicitud de radio; sin `-`) |
 | `,` | Bloquear X y pasar a la entrada Y (fase de centro) |
 | `2P`, `3P` | Cambiar a la forma de 2 puntos o 3 puntos (primera solicitud) |
 | `D` | Dar un diámetro en lugar de un radio (solicitud del radio) |
 | `Backspace` | Eliminar el último carácter escrito |
-| `Enter` | Confirmar coordenada escrita o radio |
+| `Enter` / `Space` | Confirmar la coordenada o el radio escrito |
 | `Escape` | Cancelar y restablecer |
 
 ## Edición con puntos de control — redimensionar el radio
@@ -105,6 +105,8 @@ Los cuatro puntos de control cardinales se comportan de manera idéntica — el 
 | [Mirror](../mirror/) | Refleja el centro respecto al eje de simetría; el radio no cambia |
 | [Scale](../scale/) | Escala la posición del centro y multiplica el radio por el factor de escala |
 | [Offset](../offset/) | Crea un círculo concéntrico con un radio mayor o menor |
+| [Trim](../trim/) | Corta una parte del círculo entre intersecciones y deja un arco |
+| [Fillet](../fillet/) | Une el círculo a otro objeto con un arco tangente |
 | [Delete](../delete/) | Elimina el círculo |
 
 ## Propiedades
@@ -117,7 +119,7 @@ Los cuatro puntos de control cardinales se comportan de manera idéntica — el 
 | Capa | `0` | Asignación de capa |
 | Tipo de línea | ByLayer | Patrón de tipo de línea con nombre |
 | Escala de tipo de línea | 1 | Factor de escala del patrón de tipo de línea |
-| Grosor | 0 | Grosor de extrusión |
+| Lineweight | ByLayer | Grosor de línea en pantalla y al imprimir |
 
 **Geometría**
 
@@ -134,9 +136,9 @@ Los cuatro puntos de control cardinales se comportan de manera idéntica — el 
 | Cómo dibujar | Centro + radio | Tres puntos en la curva, u [otras formas](../arc/) |
 | Entrada escrita | Radio o diámetro | Ángulo, longitud de cuerda, radio o dirección, según la forma |
 | Punto de control de redimensionado | 4 puntos cardinales | Puntos de inicio y fin (ángulo + radio) |
-| Acotación | Radio: [Dim Radius](../dim-radius/) · Diámetro: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
+| Acotación | Radio: [Dim Radius](../dim-radius/) · Diámetro: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) · [Dim Diameter](../dim-diameter/) |
 | Mejor para | Agujeros completos, círculos de pernos, elementos redondos | Filetes, curvas parciales, caminos arqueados |
 
 ## DXF — entidad CIRCLE
 
-Los círculos se guardan como entidades `CIRCLE` en el archivo DXF. Las coordenadas del centro, el radio, el color, la capa, el tipo de línea, la escala de tipo de línea y el grosor se exportan sin pérdida. Cualquier aplicación compatible con DXF los lee como círculos estándar.
+Los círculos se guardan como entidades `CIRCLE` en el archivo DXF. Las coordenadas del centro, el radio, el color, la capa, el tipo de línea, la escala de tipo de línea y el grosor de línea se exportan sin pérdida. Cualquier aplicación compatible con DXF los lee como círculos estándar.

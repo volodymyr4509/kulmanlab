@@ -37,9 +37,9 @@ Maimakon dannawa, rubuta madaidaicin matsayi ga kowace fit point:
 | Maɓalli | Aiki |
 |-----|--------|
 | `0`–`9`, `.`, `-` | Fara shigar da daidaitawar X |
-| `,` | Kulle X ka koma shigar da Y |
+| `,` ko `Space` | Kulle X ka koma shigar da Y |
 | `Backspace` | Share tsohon harafi na ƙarshe da aka rubuta |
-| `Enter` / `Space` | Tabbatar da daidaitawar da aka rubuta (Enter kawai), ko kammala spline idan babu shigarwa a tsari kuma ≥ tabo 2 sun kasance |
+| `Enter` / `Space` | Tabbatar da daidaitawar da aka rubuta, ko kammala spline idan babu shigarwa a tsari kuma ≥ tabo 2 sun kasance |
 | `Escape` | Kawar da dukkan tabo ka fita |
 
 ## Gyaran grip — sake tsarawa ta fit points
@@ -66,12 +66,12 @@ Babu grip na "motsa dukkan spline". Don matsar da dukkan spline, yi amfani da um
 
 | Umarni | Abin da ke faruwa da spline |
 |---------|---------------------------|
-| [Move](../move/) | Yana motsa dukkan fit points da CVs da aka sake lissafa da motsi iri ɗaya |
+| [Move](../move/) | Yana motsa dukkan fit points da CVs da motsi iri ɗaya |
 | [Copy](../copy/) | Yana ƙirƙirar spline iri ɗaya a sabon matsayi |
 | [Rotate](../rotate/) | Yana juya dukkan fit points a kewayen tabon tushe da aka zaɓa |
 | [Mirror](../mirror/) | Yana yin madubi na dukkan fit points a kan axis na madubi |
 | [Scale](../scale/) | Yana canza girman dukkan fit points iri ɗaya daga tabon tushe |
-| [Trim](../trim/) | Yana yanke spline a wuraren gicciyensa — kowane yanki shi ne lanƙwasa ɗaya a ƙaramin ɓangare |
+| [Trim](../trim/) | Yana yanke spline a wuraren gicciyensa — kowane yanki shi ne lanƙwasa ɗaya a ƙaramin ɓangare, kuma spline ne na control vertex ba tare da fit points ba |
 | [Offset](../offset/) | Yana ƙirƙirar spline a nisan da aka saita daga wannan |
 | [Delete](../delete/) | Yana cire spline |
 
@@ -87,13 +87,13 @@ Spline suna goyon bayan **Trim** da **Offset**, amma ba **Extend** ba.
 | Layer | `0` | Sanya layer |
 | Nauʼin layi | ByLayer | Tsarin nauʼin layi mai suna |
 | Girman nauʼin layi | 1 | Abin da aka canza girman tsarin nauʼin layi |
-| Kauri | 0 | Kaurin extrusion |
+| Kaurin layi | ByLayer | Faɗin layi a allo da wajen bugawa |
 
 **Geometry**
 
 | Abu | Ma'ana |
 |----------|---------|
-| Degree | Digiri na polynomial — koyaushe 3 (cubic) |
+| Degree | Digiri na polynomial — 3 (cubic) ga spline da aka zana da wannan umarni; spline da aka shigo da shi yana riƙe nasa |
 | Fit Points | Daidaitawar dukkan tabon wucewa da aka danna |
 | Control Vertices | CVs da aka lissafa a ciki don rinda curve |
 
@@ -108,4 +108,4 @@ Spline suna goyon bayan **Trim** da **Offset**, amma ba **Extend** ba.
 
 ## DXF — Abin SPLINE (siffar fit-point)
 
-Splines na fit ana ajiye su a matsayin abubuwan `SPLINE` a fayil ɗin DXF, suna ajiye duka daidaitawar fit point da control vertices da aka lissafa. Ana saita `splineFlag` zuwa `8` (fit-point spline) don haka manhaja da take sake loda ta san wace jerin tabo za a nuna a matsayin grips masu gyarawa. Dukkan abubuwan — launi, layer, nauʼin layi, girman nauʼin layi, da kauri — suna juyawa ba tare da asara ba. Manhajojin DXF da ke goyon bayan fit-point splines (LibreCAD, FreeCAD) za su nuna fit points a matsayin bayanan gyarawa na farko.
+Splines na fit ana ajiye su a matsayin abubuwan `SPLINE` a fayil ɗin DXF, suna ajiye duka daidaitawar fit point da control vertices da aka lissafa. Ana kiyaye fit points a sake loda, don haka suna nan a matsayin grips masu gyarawa. Dukkan abubuwan — launi, layer, nauʼin layi, girman nauʼin layi, da kaurin layi —  suna juyawa ba tare da asara ba. Manhajojin DXF da ke goyon bayan fit-point splines (LibreCAD, FreeCAD) za su nuna fit points a matsayin bayanan gyarawa na farko.

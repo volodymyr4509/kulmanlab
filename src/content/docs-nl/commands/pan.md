@@ -21,6 +21,8 @@ Het `Pannen`-commando activeert een aanhoudende sleep-om-te-scrollen modus — k
 
 De snelste manier om te pannen: **houd de middelste muisknop ingedrukt en sleep** op elk moment, zelfs terwijl een ander commando actief is. Geen activering van een commando nodig. Het loslaten van de middelste knop keert terug naar de vorige status.
 
+Op een lay-out verschuift slepen met de middelste muisknop dat binnen een geselecteerd, niet-vergrendeld venster begint het model in dat venster in plaats van het blad.
+
 ## De rand van de tekenruimte
 
 Het beeld kan in geen enkele richting verder dan 10.000.000.000 (10¹⁰) tekeneenheden van de oorsprong komen. Verschuiven of zoomen tegen die rand stopt het beeld en toont een rode lijn langs de kant die werd aangeduwd, die twee seconden na de laatste duw vervaagt.

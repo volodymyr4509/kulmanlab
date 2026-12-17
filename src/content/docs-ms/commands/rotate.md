@@ -39,19 +39,19 @@ Pratonton hantu langsung entiti yang diputar mengikuti sudut kursor selepas titi
 
 **Sudut bertaip** — taip nombor (dalam darjah) pada bila-bila masa selepas titik asas diletakkan. Pratonton snap ke sudut yang ditaip semasa anda terus melaraskan sebelum menekan Enter.
 
-**Sudut klik** — jika tiada nilai yang ditaip, mengklik menetapkan sudut bersamaan `atan2(cursorY − baseY, cursorX − baseX)` — arah dari titik asas ke klik, dalam darjah.
+**Sudut klik** — jika tiada nilai yang ditaip, mengklik menetapkan sudut bersamaan `atan2(cursorY − baseY, cursorX − baseX)` — arah dari titik asas ke klik, dalam darjah. Kursor yang hampir dengan arah penjejakan sudut akan snap ke sudut itu.
 
 | Kekunci | Tindakan |
 |---------|---------|
 | `0`–`9`, `.` | Tambah digit pada nilai sudut |
 | `-` | Sudut negatif (aksara pertama sahaja) |
-| `S` | Togol mod Copy (sebelum menaip sebarang digit) |
+| `S` | Togol mod Copy |
 | `Backspace` | Padam aksara terakhir yang ditaip |
 | `Enter` | Gunakan putaran pada sudut yang ditaip |
 
 ## Memutar salinan
 
-Tekan **S** pada gesaan sudut — sebelum menaip sebarang digit — untuk togol mod **Copy**, corak pilihan sebaris yang sama yang digunakan oleh togol Arc [Polyline](../polyline/). Gesaan menunjukkan keadaan semasa sebagai `[Salin=aktif]` / `[Salin=tidak aktif]`, dan menekan **S** sekali lagi menukarnya semula.
+Tekan **S** pada gesaan sudut — sebelum atau selepas menaip sudut — untuk togol mod **Copy**, corak pilihan sebaris yang sama yang digunakan oleh togol Arc [Polyline](../polyline/). Gesaan menunjukkan keadaan semasa sebagai `[Salin=aktif]` / `[Salin=tidak aktif]`, dan menekan **S** sekali lagi menukarnya semula.
 
 Dengan Copy dihidupkan, mengaplikasikan putaran membiarkan pemilihan asal tidak disentuh di tempatnya dan sebaliknya menambah salinan baharu yang diputar bagi setiap entiti yang dipilih. Dengan Copy dimatikan (lalai), pemilihan berputar di tempatnya seperti biasa.
 
@@ -71,7 +71,7 @@ Nilai biasa: `90` = suku pusingan, `180` = separuh pusingan, `-90` = suku pusing
 | `Enter` / `Space` | Sahkan pemilihan |
 | `0`–`9`, `.`, `-` | Mula kemasukan koordinat X (fasa titik asas), atau nilai sudut (fasa sudut) |
 | `,` | Kunci X dan beralih ke kemasukan Y (fasa titik asas) |
-| `S` | Togol mod Copy (fasa sudut, sebelum menaip sebarang digit) |
+| `S` | Togol mod Copy (fasa sudut) |
 | `Backspace` | Padam aksara terakhir yang ditaip |
 | `Enter` | Sahkan koordinat atau gunakan putaran |
 | `Escape` | Batal dan tetapkan semula |

@@ -8,7 +8,7 @@ order: 6
 
 # Dimension Continue
 
-Kommandoen `MålFortsæt` kæder nye mål fra **den anden hjælpelinje** til et eksisterende mål. Hvert nye segment placeres langs samme måleakse og med samme mållinjeforskydning som basen. Alle stilegenskaber — pilstørrelse, teksthøjde, hjælpelinjelængder — kopieres automatisk fra basen.
+Kommandoen `MålFortsæt` (alias `dco`) kæder nye mål fra **den anden hjælpelinje** til et eksisterende mål. Hvert nye segment placeres langs samme måleakse og med samme mållinjeforskydning som basen. Pilespidser, størrelser, hjælpelinjelængder, præcision og enhedsformat kopieres automatisk fra basen; skrifttype, fed, kursiv, ramme og tekstafstand gør ikke.
 
 ## Sådan ser kædede mål ud
 
@@ -24,9 +24,9 @@ Hvert rektangel er en separat `DIMENSION`-entitet. De deler samme mållinjeposit
 
 ## Starte en kæde
 
-1. Skriv `MålFortsæt` i terminalen eller klik på **Dimension Continue**-knappen i værktøjslinjen.
+1. Skriv `MålFortsæt` (eller `dco`) i terminalen eller klik på **Dimension Continue**-knappen i værktøjslinjen.
 2. **Basen vælges for dig** — det sidste lineære eller parallelle mål i tegningen, uden at du behøver klikke.
-3. **Kun hvis tegningen ikke har noget**, bliver du bedt om at klikke et basismål.
+3. **Kun hvis tegningen ikke har noget**, bliver du bedt om at klikke et basismål — placer først et lineært eller parallelt mål.
 4. **Klik oprindelsen af den næste hjælpelinje** — en forhåndsvisning viser det nye mål, mens du flytter markøren. Eller skriv `X,Y` og tryk **Enter** for en eksakt koordinat.
 5. Fortsæt med at klikke (eller skrive) for at forlænge kæden. Hvert placeret mål bliver automatisk den nye base.
 6. Tryk **Enter**, **Space** eller **Escape** for at afslutte kæden.
@@ -38,10 +38,13 @@ Hvert rektangel er en separat `DIMENSION`-entitet. De deler samme mållinjeposit
 | Måleretning / vinkel | Ja — låst for hele kæden |
 | Mållinjeforskydning (afstand fra målte punkter) | Ja |
 | Pilstørrelse | Ja |
-| Teksthøjde | Ja |
+| Teksthøjde | Ja — basens stilhøjde, ikke en der er ændret på det bagefter |
 | Hjælpelinjeforskydning og -forlængelse | Ja |
 | Tekstjustering | Ja |
-| Stilnavn | Ja |
+| Pilespidser | Ja |
+| Præcision og enhedsformat | Ja |
+| Skrifttype, fed, kursiv | Nej — almindelig standardtekst |
+| Ramme og tekstafstand | Nej — ingen ramme, standardafstand |
 | Farve, linjetype, linjetykkelse | Ja |
 | Lag | Nej — bruger det aktuelle lag |
 
@@ -72,7 +75,7 @@ Du kan ikke ændre retningen midt i kæden. Start et nyt [Dimension Linear](../d
 | Startpunkt | Fast ved sidste bases hjælp2 | Klik hvor som helst |
 | Vinkel | Låst til basen | Fri |
 | Forskydning | Arvet fra basen | Sat af markør eller indtastet |
-| Stil | Arvet fra basen | Aktuel stil |
+| Stil | Mest arvet fra basen | Aktuel stil |
 | Bedst til | Kumulative målinger langs en række | Første mål eller ændring af retning |
 
 ## Redigere etiketter efter placering — simpel tilstand
@@ -95,4 +98,4 @@ Hvert segment i kæden gemmes som en uafhængig `DIMENSION`-entitet i DXF-filen.
 
 ## Målstil
 
-Det første mål i en kæde kopierer normalt den aktuelle [målstil](../dimension-style/). Hver fortsættelse arver derefter hele udseendet fra grundmålet, så kæden forbliver ensartet, selv om den aktuelle typografi ændres.
+Det første mål i en kæde kopierer normalt den aktuelle [målstil](../dimension-style/). Hver fortsættelse kopierer derefter de egenskaber, der er nævnt ovenfor, fra sit grundmål og ikke fra den aktuelle stil, selv om den aktuelle stil ændres undervejs.

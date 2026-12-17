@@ -8,11 +8,11 @@ order: 4
 
 # Print Manager
 
-Příkaz `PrintManager` otevře **Print Manager** — samostatné exportní okno se živým náhledovým plátnem, výběrem formátu (PNG / JPEG / WebP / PDF), výběrem stylu tisku Style (Default / Monochrome / Blueprint) a volitelným ořezem oblasti. Nic se neodesílá na fyzickou tiskárnu; výstup se stáhne jako soubor.
+Příkaz `PrintManager` otevře **Print Manager** — samostatné exportní okno se živým náhledovým plátnem, výběrem formátu (PNG / JPEG / WebP / PDF), výběrem stylu tisku Style (Default / Monochrome / Blueprint) a volitelným ořezem oblasti. Nic se neodesílá na fyzickou tiskárnu; výstup se stáhne jako soubor. Objekty skryté příkazem [Isolate](../isolate/) nebo [Hide](../hide/) se netisknou a oblast „vše“ v okně je vynechává, takže izolovaná část vyplní stránku.
 
 ## Otevření Print Manageru
 
-Klikněte na tlačítko **Print** v panelu nástrojů nebo napište `PrintManager` do terminálu. Print Manager se okamžitě otevře s náhledem aktuálního okna.
+Klikněte na tlačítko **Správce tisku** v panelu nástrojů, napište `PrintManager` do terminálu nebo stiskněte `Ctrl`+`P` (na macOS `Cmd`+`P`). Print Manager se okamžitě otevře s náhledem [exportované oblasti](#selecting-a-custom-export-area).
 
 Náhled se vykresluje stejným kódem a ve stejném rozlišení v pixelech jako soubor, který nakonec exportujete — změna Quality, Style nebo exportované oblasti okamžitě znovu vykreslí náhled, takže to, co vidíte, je to, co se stáhne, nikoli jeho přiblížení.
 
@@ -20,7 +20,7 @@ Náhled se vykresluje stejným kódem a ve stejném rozlišení v pixelech jako 
 
 Okno má dva panely:
 - **Levý postranní panel** — všechny exportní ovládací prvky.
-- **Pravý panel** — živé náhledové plátno, které se aktualizuje při změně nastavení.
+- **Pravý panel** — živé náhledové plátno, které se aktualizuje při změně nastavení. Kolečkem myši nad ním přibližujete a tažením posouváte; mění se jen náhled, ne export.
 
 ### Ovládací prvky postranního panelu
 
@@ -31,6 +31,7 @@ Okno má dva panely:
 | Rozbalovací nabídka **Style** | Default, Monochrome nebo Blueprint — viz *Styly tisku* níže. Ve výchozím stavu Monochrome pro čistý tištěný výstup |
 | Rozbalovací nabídka **Format** | PNG, JPEG, WebP nebo PDF |
 | Tlačítko **Export** | Vygeneruje a stáhne soubor |
+| Tlačítko **Zrušit** | Zavře Správce tisku |
 
 ## Styly tisku
 
@@ -57,7 +58,7 @@ Rozbalovací nabídka **Quality** nastavuje DPI, ve kterém se export vykresluje
 
 U velkého papíru se DPI sníží právě tolik, aby se list vešel do jednoho plátna prohlížeče, takže tisk nikdy nevyjde prázdný: A1 v kvalitě Max se tiskne v 568 DPI a A0 ve 401. DPI zobrazené vedle nabídky Quality je to skutečně použité a počítají se z něj tloušťky čar i velikost stránky PDF.
 
-Vyšší Quality vytváří větší, ostřejší obrázek při stejné fyzické velikosti — tloušťky čar rostou spolu s rozlišením, takže čára si na papíře zachovává stejnou *fyzickou* tloušťku při jakémkoli nastavení Quality, místo aby s rostoucím DPI vypadala tenčeji. Jedinou výjimkou je vlásečnice (tloušťka čáry `0`), konvenčně definovaná jako „nejtenčí čára, jakou výstupní zařízení dokáže nakreslit" — zůstává při každé úrovni Quality pevnou šířkou 1 pixel místo měnění měřítka, stejně jako se chová na živém plátně.
+Vyšší Quality vytváří větší, ostřejší obrázek při stejné fyzické velikosti — tloušťky čar rostou spolu s rozlišením, takže čára si na papíře zachovává stejnou *fyzickou* tloušťku při jakémkoli nastavení Quality, místo aby s rostoucím DPI vypadala tenčeji. Vlásečnice (tloušťka čáry `0`) i čáry s tloušťkou Default se škálují stejně. Je-li v ovládací liště vypnuto **Zobrazit tloušťky čar**, čáry se místo toho kreslí pevnou tenkou šířkou v pixelech, která se s Quality nemění.
 
 Změna Quality okamžitě znovu vykreslí náhled, takže před exportem vidíte skutečnou ostrost (a kompromis ve velikosti souboru).
 
@@ -75,7 +76,7 @@ Stisknutím `Escape` během výběru oblasti zrušíte a obnovíte předchozí o
 
 Náhledové plátno se dynamicky přizpůsobuje **přesnému poměru stran** vybrané oblasti, takže náhled je přesný na pixel.
 
-Zvolená oblast se pamatuje zvlášť pro modelový prostor a pro každé rozvržení až do opětovného načtení stránky.
+Zvolená oblast se pamatuje zvlášť pro modelový prostor a pro každé rozvržení až do otevření jiného výkresu nebo opětovného načtení stránky.
 
 ## Exportní formáty
 
@@ -90,10 +91,10 @@ Exportovaný soubor se jmenuje `kulman-<číslo>.<přípona>` — číslo je ča
 
 ## Rozlišení exportu a pozadí
 
-- **Export modelového prostoru / výřezu**: omezen na 2000 × 2000 pixelů při výchozí kvalitě Normal (150 DPI), proporcionálně škálováno podle vybrané oblasti; limit se mění i s Quality — Draft omezuje níže, Presentation a Max výše (až 8000 × 8000 při Max/600 DPI).
-- **Export rozvržení (papírový prostor)**: dimenzován přímo podle rozměrů papíru rozvržení při zvoleném DPI — např. list A4 (210 × 297 mm) při kvalitě Normal se exportuje zhruba v 1240 × 1754 px — takže se na něj limit 2000 px pro výřez nevztahuje.
+- **Export modelového prostoru**: delší strana vybrané oblasti má při výchozí kvalitě Normal (150 DPI) 2000 pixelů a druhá strana se řídí jejími proporcemi. Mění se to s Quality — 960 u Draft, 4000 u Presentation, 8000 u Max.
+- **Export rozvržení (papírový prostor)**: dimenzován přímo podle rozměrů papíru rozvržení při zvoleném DPI — např. list A4 (210 × 297 mm) při kvalitě Normal se exportuje zhruba v 1240 × 1754 px — takže pixelová velikost modelového prostoru se na něj nevztahuje.
 - Pozadí se řídí zvoleným **Style** tisku — bílé pro Default a Monochrome, tmavá pruská modř pro Blueprint (viz *Styly tisku* výše).
-- Hladiny označené jako **netisknuté** se z exportu vylučují.
+- Hladiny označené jako **netisknuté** se z exportu vylučují, kromě objektů modelu viděných výřezem rozvržení.
 
 ## Přehled kláves
 

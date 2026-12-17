@@ -72,7 +72,7 @@ Temel noktayı ayarladıktan sonra komut **ANGL** ile ayarlanan açı izleme ad�
 
 ## Tutamaç Üzerinden Move Etkinleştirme
 
-Seçili [Çizgi](../line/)'nin **orta nokta tutamacına** tıklamak, orta nokta temel nokta olarak ve taşıma aşaması aktif olarak Move'u otomatik başlatır. Bu, seçim adımı olmadan tek bir çizgiyi yeniden konumlandırmanın en hızlı yoludur.
+Seçili bir nesnenin **taşıma tutamacına** tıklamak — [Line](../line/) orta noktası, [Circle](../circle/), [Arc](../arc/) veya [Ellipse](../ellipse/) merkezi, [Text](../text/), [Point](../point/) veya blok referansının ekleme noktası ya da [Hatch](../hatch/) ortası — o tutamaç temel nokta olarak ayarlanmış ve taşıma aşaması etkin şekilde Move komutunu otomatik başlatır. Seçim adımından geçmeden bir nesneyi taşımanın en hızlı yoludur.
 
 ## Komut Sırasında Nesne Seçimi
 

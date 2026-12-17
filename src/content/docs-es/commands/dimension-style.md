@@ -1,52 +1,76 @@
 ---
 title: "Comando EstiloCota — crear y administrar estilos de cota con nombre"
-description: "Cree y administre estilos de cota CAD para flechas, líneas de referencia, marcas de centro, texto, precisión, alineación y compatibilidad DXF DIMSTYLE."
-keywords: [DimensionStyle, DIMSTYLE, CAD, DXF, KulmanLab]
+description: "Crea y administra estilos de cota CAD con nombre: flechas, líneas de extensión, marcas de centro, texto, precisión, alineación y compatibilidad DXF DIMSTYLE."
+keywords: [DimensionStyle, DIMSTYLE, estilo de cota CAD, DXF, kulmanlab]
 group: style
 order: 8
 ---
 
-# EstiloCota
+# DimensionStyle
 
-El comando abre un cuadro de diálogo para crear, editar, previsualizar y seleccionar estilos de cota con nombre. Las cotas lineales, alineadas, radiales, diametrales y angulares nuevas copian el estilo actual al crearse; las cotas existentes no quedan vinculadas.
+El comando `EstiloCota` abre un diálogo para crear, editar, previsualizar y seleccionar estilos de cota con nombre. Cada cota nueva lineal, alineada, de radio, de diámetro o angular copia el estilo *actual* al crearse. Las cotas existentes no quedan vinculadas al estilo.
 
-## Abrir el cuadro de diálogo
+## Abrir el diálogo de estilo de cota
 
-Escriba el comando localizado en el terminal o pulse el botón **Estilo de cota** del panel **Anotar**. La lista izquierda muestra los estilos visibles; una marca indica el actual y el lápiz permite cambiar el nombre.
+- Escribe `EstiloCota` en el terminal, **o**
+- haz clic en la etiqueta del panel **Anotación** para abrir sus ajustes y luego en el botón **Estilo de cota**.
+
+La lista de la izquierda contiene todos los estilos de cota visibles. Una marca de verificación señala el estilo actual. Haz clic en un estilo para editarlo; usa el lápiz junto a su nombre para renombrarlo.
 
 ## Líneas y flechas
 
-**Flecha 1 / Flecha 2 · Tamaño de flecha · Desfase de línea auxiliar · Extensión de línea auxiliar · Marca de centro · Tamaño de marca de centro**
-
-Configure por separado las dos puntas de flecha, el tamaño, el desfase y la prolongación de las líneas de referencia, y el tipo y tamaño de marca de centro (`Ninguna`, `Marca` o `Líneas`).
+| Campo | Qué controla |
+|---|---|
+| Flecha 1 / Flecha 2 | Los dos símbolos de punta de flecha. Se eligen por separado. |
+| Tamaño de flecha | Tamaño de las puntas en unidades de dibujo. |
+| Desfase de línea de extensión | Separación entre la geometría medida y el comienzo de cada línea de extensión. |
+| Prolongación de línea de extensión | Cuánto continúa cada línea de extensión más allá de la línea de cota. |
+| Marca de centro / Tamaño | `Ninguna`, `Marca` central o `Líneas` de centro para cotas de radio y diámetro, y su tamaño. |
 
 ## Texto
 
-**Estilo de texto · Fuente · Altura de texto · Texto enmarcado · Separación de texto · Anclaje de texto · Texto alineado · Precisión · Precisión angular**
+| Campo | Qué controla |
+|---|---|
+| Estilo de texto | Rellena una sola vez fuente, altura, negrita, cursiva y marco desde un [TextStyle](../text-style/) con nombre. |
+| Fuente / Altura de texto | Fuente y altura de la etiqueta para cotas nuevas. |
+| Negrita / Cursiva / Marco del texto | Formato de la etiqueta y marco rectangular opcional. |
+| Separación del texto | Distancia entre la línea de cota y la etiqueta. |
+| Alineación de texto | Una de nueve posiciones alrededor de la línea de cota. |
+| Texto alineado | Gira la etiqueta con la línea de cota en lugar de mantenerla horizontal. |
+| Formato de unidades | Cómo se escriben las longitudes: Scientific, Decimal, Engineering, Architectural, Fractional o System. |
+| Precisión | Precisión de los valores lineales, alineados, de radio y de diámetro, escrita como la escribe el formato de unidades. |
+| Formato de unidades angulares | Cómo se escriben los ángulos: Decimal Degrees, Deg/Min/Sec, Gradians o Radians. |
+| Precisión angular | Precisión de los valores angulares, escrita como la escribe el formato angular. |
 
-La sección de texto controla el relleno rápido desde Estilo de texto, fuente, altura, negrita, cursiva, marco, separación, una de nueve posiciones de enlace, alineación con la línea de cota y precisión lineal y angular. Estilo de texto copia valores una sola vez; no es un vínculo activo.
+El estilo de texto es un relleno único, no un vínculo. Cambiar un campo copiado no modifica el estilo de texto de origen, y los cambios posteriores en este no actualizan el estilo de cota.
 
-La vista previa usa los mismos renderizadores que el lienzo. Alterne entre muestras lineales, radiales, diametrales y angulares para revisar flechas, marcas de centro, posición del texto, precisión y marcos.
+La vista previa usa los mismos renderizadores que el lienzo. Cambia entre las muestras lineal, de radio, de diámetro y angular para comprobar flechas, marcas de centro, posición del texto, precisión y marcos antes de guardar.
 
-**Unit Format** y **Angular Unit Format** fijan cómo escribe un estilo las longitudes (Scientific, Decimal, Engineering, Architectural, Fractional, System) y los ángulos (Decimal Degrees, Deg/Min/Sec, Gradians, Radians). Cada uno está justo encima de la precisión a la que corresponde, y ambas listas de precisión se leen como las escribe su formato. Una cota nueva copia ambos del estilo.
+## Crear, renombrar y eliminar estilos
 
-## Crear y administrar estilos
+- **Duplicar** copia el estilo seleccionado con el siguiente nombre libre (`DimStyle1`, `DimStyle2`, …).
+- Renómbralo con el lápiz de su fila. `Standard` no se puede renombrar.
+- **Eliminar** quita el estilo seleccionado solo cuando no es `Standard` ni el actual.
 
-**Nuevo** duplica el estilo seleccionado. `Standard` no puede renombrarse ni eliminarse, y tampoco puede eliminarse el estilo actual. Los nombres deben ser únicos, no vacíos y válidos para DXF. Los estilos anotativos importados permanecen ocultos, pero se conservan.
+Los nombres no pueden estar vacíos, deben ser únicos incluso entre los estilos ocultos y válidos para DXF. Se rechazan los que contienen `` < > / \ " : ; ? * | , = ` ``, y **OK** permanece desactivado hasta que todos los estilos visibles tengan un nombre válido.
+
+Los estilos anotativos importados de DXF se ocultan porque el escalado anotativo aún no se representa. Sus registros permanecen en el dibujo y se conservan al exportar.
 
 ## Establecer el estilo actual
 
-**Establecer actual** convierte el estilo elegido en plantilla para las cotas nuevas; el desplegable del panel Anotar ofrece la misma selección. Los valores se copian al crear. Dimension Continue hereda en cambio todo el aspecto de su cota base.
+**Establecer actual** convierte el estilo seleccionado en el predeterminado para las cotas futuras. La lista desplegable junto a **Estilo de cota** en los ajustes del panel Anotación hace la misma selección sin abrir el diálogo.
 
-## Guardar o descartar cambios
+El estilo de cota se copia al crear. Las cotas existentes no cambian cuando el estilo de origen se edita, renombra o elimina. [Dimension Continue](../dim-continue/) copia, en cambio, la mayor parte de su aspecto de la cota base.
 
-**Aceptar** aplica conjuntamente nombres, adiciones, eliminaciones, propiedades y estilo actual. **Cerrar**, pulsar el fondo o `Escape` descarta los cambios.
+## Guardar los cambios
+
+No hay cancelación: las ediciones se guardan sobre la marcha — al cambiar de estilo, duplicar, eliminar, establecer el estilo actual o cerrar el diálogo. **OK**, el botón **✕**, un clic en el fondo y `Escape` lo cierran y conservan los cambios. No se guarda nada mientras algún nombre de estilo no sea válido, así que corrígelo antes de cerrar.
 
 ## Compatibilidad DXF
 
-KulmanLab importa y exporta registros `DIMSTYLE` con nombre, incluidas flechas independientes, líneas de referencia, texto, precisión, marcas de centro, marco, referencia de estilo de texto y marca anotativa. Al importar, las modificaciones `DSTYLE` propias de cada entidad tienen prioridad.
+KulmanLab importa y exporta registros con nombre de la tabla `DIMSTYLE`, incluidos las puntas por separado, el tamaño de flecha, el desfase y la prolongación de las líneas de extensión, la altura y separación del texto, el anclaje y la alineación del texto, el formato de unidades y la precisión de longitudes y ángulos, el tipo y tamaño de la marca de centro, los marcos, las referencias a estilos de texto y el indicador anotativo. Al importar un DXF, las sustituciones `DSTYLE` por entidad tienen prioridad sobre el estilo con nombre. La fuente, la negrita y la cursiva no son campos de `DIMSTYLE`: solo se recuperan mediante un estilo de texto referenciado, distinto de `Standard`, que coincida.
 
-Al exportar, el `STYLE` referenciado usa altura variable (`40 = 0`) y guarda la última altura usada en el grupo `42`. Así una altura fija de texto no sustituye la altura propia del estilo de cota.
+Al exportar, los registros `STYLE` referenciados usan altura variable (`40 = 0`) y guardan la última altura en el grupo `42`. Así, una altura fija del estilo de texto no sustituye en otras aplicaciones CAD la altura de texto del estilo de cota.
 
 ## Comandos relacionados
 

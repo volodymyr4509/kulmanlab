@@ -7,7 +7,7 @@ order: 4
 
 # Fit
 
-Lệnh `VừaKhung` tính hộp bao của tất cả thực thể trong bản vẽ và điều chỉnh cả mức phóng to và vị trí di chuyển để mọi thực thể hiển thị với một khoảng lề nhỏ. Đây là cách nhanh nhất để khôi phục khung nhìn bị mất hoặc định hướng sau khi nhập tệp DXF.
+Lệnh `VừaKhung` tính hộp bao của tất cả thực thể trong bản vẽ và điều chỉnh cả mức phóng to và vị trí di chuyển để mọi thực thể hiển thị với một khoảng lề nhỏ. Đối tượng bị ẩn bằng [Isolate](../isolate/) hoặc [Hide](../hide/) không được tính, nên phần được cô lập lấp đầy khung nhìn. Đây là cách nhanh nhất để khôi phục khung nhìn bị mất hoặc định hướng sau khi nhập tệp DXF.
 
 ## Vừa khung nhìn
 
@@ -15,7 +15,17 @@ Nhấp nút **Fit** trên thanh công cụ hoặc gõ `VừaKhung` trong termina
 
 **Nhấp đúp nút chuột giữa** kích hoạt cùng thao tác Fit bất kỳ lúc nào mà không cần kích hoạt lệnh.
 
+## Fit đóng khung cái gì
+
+- **Không gian mô hình:** mọi thực thể — hoặc nếu đang chọn đối tượng thì chỉ vùng chọn.
+- **Một layout:** toàn bộ tờ giấy.
+- **Layout có viewport được chọn:** toàn bộ mô hình, bên trong viewport đó.
+
 ## Cách hoạt động của hộp bao
+
+1. Trong không gian mô hình, Fit tìm hộp bao song song trục chứa các thực thể (min X, max X, min Y, max Y).
+2. Mức phóng to được đặt sao cho chiều cao hơn hoặc rộng hơn lấp đầy canvas, chừa lề.
+3. Khung nhìn được đặt vào tâm của hộp bao.
 
 | Trạng thái bản vẽ | Kết quả |
 |-------------------|---------|
@@ -31,6 +41,10 @@ Nhấp nút **Fit** trên thanh công cụ hoặc gõ `VừaKhung` trong termina
 | Tâm | Tất cả thực thể | Giữa khung nhìn | Con trỏ |
 | Bước | Tự động (một lần) | 1.5× mỗi bước | ~1.03× mỗi nấc với chuột thông thường |
 | Tốt nhất cho | Khôi phục khung nhìn bị mất, sau khi nhập | Bước vào/ra từ trung tâm | Phóng to chính xác hướng con trỏ |
+
+## Tham khảo phím tắt
+
+Lệnh này không có phím tắt. Hãy dùng **nhấp đúp nút chuột giữa** thay thế.
 
 ## Các lệnh khung nhìn liên quan
 

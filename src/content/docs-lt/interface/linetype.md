@@ -1,6 +1,6 @@
 ---
 title: "Linijos tipo pasirinkiklis — brūkšnių raštų valdymas"
-description: Linijos tipo pasirinkiklis KulmanLab CAD įrankių juostoje nustato brūkšnių raštą, taikomą visiems naujai nubraižytiems objektams. Palaiko visus linijų tipus, įkeltus iš dabartinio DXF failo, plius įtaisytąsias ByLayer, ByBlock ir Continuous parinktis.
+description: Linijos tipo pasirinkiklis KulmanLab CAD įrankių juostoje nustato brūkšnių raštą, taikomą visiems naujai nubraižytiems objektams. Palaiko visus linijų tipus, įkeltus iš dabartinio DXF failo, plius įtaisytuosius linijų tipus, From Layer (ByLayer) ir Continuous.
 keywords: [CAD linijos tipas, brūkšnių raštas, brūkšninė linija, DXF linijos tipas, ByLayer linijos tipas, kulmanlab]
 group: interface
 order: 4
@@ -15,9 +15,8 @@ order: 4
 | Reikšmė | Reikšmė |
 |---------|---------|
 | **From Layer** | Objektas paveldi linijos tipą, apibrėžtą jo sluoksnyje. DXF rodoma kaip `ByLayer`. |
-| **ByBlock** | Objektas paveldi bloko, kuriam priklauso, linijos tipą. Už bloko ribų regimo poveikio neturi. |
 | **Continuous** | Vientisa nepertraukiama linija — be brūkšnių rašto. |
-| **Įvardyti linijų tipai** | Bet kuris linijos tipas, įkeltas iš dabartinio DXF failo (pvz., `DASHED`, `CENTER`, `HIDDEN`, `PHANTOM`, …). Išskleidžiamajame meniu rodoma kiekvieno rašto gyva peržiūra ir jo apibrėžimo eilutė. |
+| **Įvardyti linijų tipai** | Bet kuris brūkšninis brėžinio linijos tipas (pvz., `DASHED`, `CENTER`, `HIDDEN`, `PHANTOM`, …). Išskleidžiamajame meniu rodoma kiekvieno rašto gyva peržiūra ir jo apibrėžimo eilutė. |
 
 ## Kaip taikoma
 
@@ -31,10 +30,10 @@ Kiekvienas objektas taip pat turi savybę **Linetype Scale** (numatytoji `1`). B
 
 ## Prieinami linijų tipai
 
-Išskleidžiamajame meniu išvardyti tik linijų tipai, esantys šiuo metu įkeltame DXF faile. Ką tik sukurtame faile yra tik `ByLayer`, `ByBlock` ir `Continuous`. Kai importuojate DXF, visi failo `$LTYPE` lentelėje apibrėžti linijų tipai tampa prieinami.
+Išskleidžiamajame meniu išvardyti dabartinio brėžinio linijų tipai. Naujame brėžinyje jau yra standartinis rinkinys — nuo `ACAD_ISO02W100` iki `ACAD_ISO15W100`, taip pat `BORDER`, `CENTER`, `DASHDOT`, `DASHED`, `DIVIDE`, `DOT`, `HIDDEN` ir `PHANTOM` su `2` ir `X2` dydžiais. Importavus DXF, pirmiausia rodomi jo `LTYPE` lentelės linijų tipai, po jų — standartiniai, kurių faile nėra.
 
-Jei jums reikia konkretaus linijos tipo (pvz., `DASHED2`), kurio nėra sąraše, importuokite DXF failą, kuriame jis yra — tada linijos tipas pasirodys pasirinkiklyje dabartinei sesijai.
+Jei reikia linijos tipo, kurio nėra sąraše, importuokite DXF failą, kuriame jis yra — tada jis atsiras to brėžinio pasirinkiklyje.
 
 ## DXF suderinamumas
 
-Linijų tipų pavadinimai saugomi kaip eilutės objektų įrašuose. `ByLayer` ir `ByBlock` yra standartinės DXF vietos rezervavimo reikšmės. Visi įvardyti linijų tipai ir jų brūkšnių raštai eksportuojant išsaugomi tiksliai ir keliauja be praradimų LibreCAD, FreeCAD ir kitose su DXF suderinamose programose.
+Linijų tipų pavadinimai saugomi kaip eilutės objektų įrašuose. `ByLayer` ir `ByBlock` yra standartinės DXF vietos rezervavimo reikšmės. Įvardyti linijų tipai ir jų brūkšnių, tarpų bei taškų raštai eksportuojant išsaugomi. Į sudėtinį linijos tipą įterptos figūros ar tekstas neišsaugomi.

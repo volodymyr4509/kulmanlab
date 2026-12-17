@@ -16,7 +16,7 @@ Spustelėkite įrankių juostos mygtuką **Help** arba terminale įveskite `help
 
 ## Kas yra lange
 
-- **Kontaktai** — kvietimas siųsti idėjas ir pranešimus apie klaidas, su el. pašto adresu ir mygtuku **Kopijuoti el. pašto adresą**.
+- **Kontaktai** — kvietimas siųsti idėjas ir pranešimus apie klaidas, su el. pašto adresu; spustelėkite adresą, kad jį nukopijuotumėte.
 - **Išsami informacija** — tai, ko reikia pranešimui: versija, naršyklė ir, kur ji pasako, pilna jos versija, sistema, ekrano ir lango dydis, kalbos, užimta saugykla, brėžinio dydis ir naudojami pritraukimo nustatymai.
 - **Kopijuoti informaciją** — nukopijuoja tą informaciją angliškais pavadinimais, kad ir kokia kalba būtų programa, paruoštą įklijuoti į žinutę.
 

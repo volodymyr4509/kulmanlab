@@ -48,7 +48,7 @@ Merkezi yerleştirdikten sonra giriş hemen yarıçap değerini oluşturur:
 | `Backspace` | Son girilen karakteri siler |
 | `Enter` | Dairey girilen yarıçapla yerleştirir |
 
-Biriktirilen değer terminal isteminde görüntülenir (örneğin `Yarıçap girin veya [Çap (D)=kapalı]: 25`). Yarıçap çizgisi işaretçisinin yönünü kontrol ederken önizleme girilen yarıçapı gösterecek şekilde güncellenir.
+Biriken değer terminal isteminde gösterilir (`Yarıçap girin veya [Çap (D)=kapalı]:` sonrasında). Önizleme yazılan yarıçapı gösterecek şekilde güncellenir; imleç yarıçap çizgisi işaretinin yönünü belirler.
 
 ## Daire çizmenin diğer yolları
 
@@ -65,12 +65,12 @@ Yolu **Circle** düğmesindeki oktan veya düğmeyi basılı tutarak da seçebil
 
 | Tuş | İşlem |
 |-----|-------|
-| `0`–`9`, `.`, `-` | X koordinatı girişini başlatır (merkez aşaması) veya yarıçap rakamı (yarıçap aşaması) |
+| `0`–`9`, `.`, `-` | X koordinatı girişini başlatır (nokta seçimi) veya yarıçap rakamı (yarıçap istemi; `-` yok) |
 | `,` | X'i kilitler ve Y girişine geçer (merkez aşaması) |
 | `2P`, `3P` | 2 nokta veya 3 nokta çizim yoluna geçer (ilk istem) |
 | `D` | Yarıçap yerine çap verir (yarıçap istemi) |
 | `Backspace` | Son girilen karakteri siler |
-| `Enter` | Girilen koordinatı veya yarıçapı onaylar |
+| `Enter` / `Boşluk` | Yazılan koordinatı veya yarıçapı onaylar |
 | `Escape` | İptal eder ve sıfırlar |
 
 ## Tutamaç Düzenleme — Yarıçapı Değiştirme
@@ -105,6 +105,8 @@ Dört kardinal tutamacın tamamı aynı şekilde davranır — yeni yarıçap, m
 | [Mirror](../mirror/) | Merkezi ayna ekseni boyunca yansıtır; yarıçap değişmez |
 | [Scale](../scale/) | Merkez konumunu ölçekler ve yarıçapı ölçek faktörüyle çarpar |
 | [Offset](../offset/) | Daha büyük veya daha küçük yarıçaplı eşmerkezli daire oluşturur |
+| [Trim](../trim/) | Dairenin kesişimler arasındaki kısmını keser ve geriye yay bırakır |
+| [Fillet](../fillet/) | Daireyi teğet bir yayla başka bir nesneye bağlar |
 | [Delete](../delete/) | Daireyi siler |
 
 ## Özellikler
@@ -117,7 +119,7 @@ Dört kardinal tutamacın tamamı aynı şekilde davranır — yeni yarıçap, m
 | Katman | `0` | Katman ataması |
 | Çizgi türü | ByLayer | Adlandırılmış çizgi türü deseni |
 | Çizgi türü ölçeği | 1 | Çizgi türü deseni ölçek faktörü |
-| Kalınlık | 0 | Ekstrüzyon kalınlığı |
+| Lineweight | ByLayer | Ekranda ve baskıda çizgi kalınlığı |
 
 **Geometri**
 
@@ -134,9 +136,9 @@ Dört kardinal tutamacın tamamı aynı şekilde davranır — yeni yarıçap, m
 | Nasıl çizilir | Merkez + yarıçap | Eğri üzerinde üç nokta veya [diğer yollar](../arc/) |
 | Klavye girişi | Yarıçap veya çap | Yönteme göre açı, kiriş uzunluğu, yarıçap veya yön |
 | Yeniden boyutlandırma tutamacı | 4 kardinal nokta | Başlangıç ve bitiş noktaları (açı + yarıçap) |
-| Ölçüler | Yarıçap: [Dim Radius](../dim-radius/) · Çap: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
+| Ölçülendirme | Yarıçap: [Dim Radius](../dim-radius/) · Çap: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) · [Dim Diameter](../dim-diameter/) |
 | En iyi | Tam delikler, cıvata delikleri, dairesel özellikler | Yuvarlamalar, kısmi eğriler, yay yolları |
 
 ## DXF — CIRCLE Nesnesi
 
-Daireler DXF dosyasında `CIRCLE` nesneleri olarak saklanır. Merkez koordinatları, yarıçap, renk, katman, çizgi türü, çizgi türü ölçeği ve kalınlık — hepsi kayıpsız round-trip yapar. DXF uyumlu herhangi bir uygulama bunları standart daireler olarak okur.
+Daireler DXF dosyasında `CIRCLE` nesnesi olarak kaydedilir. Merkez koordinatları, yarıçap, renk, katman, çizgi türü, çizgi türü ölçeği ve çizgi kalınlığı kayıpsız gidip gelir. DXF uyumlu her uygulama bunları standart daire olarak okur.

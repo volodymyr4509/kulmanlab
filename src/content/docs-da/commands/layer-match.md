@@ -22,7 +22,7 @@ Kommandoen `LagSomKilde` tildeler laget for markerede entiteter på ny til at ma
 **Aktivér, markér derefter**:
 
 1. Skriv `LagSomKilde` eller klik på værktøjslinjeknappen med intet markeret.
-2. **Vælg målobjekter** — klik for at slå enkeltentiteter til/fra eller træk for at markere efter område.
+2. **Vælg målobjekter** — klik for at slå enkeltentiteter til/fra eller klik to hjørner af en boks for at markere efter område.
 3. Tryk **Enter** eller **Space** for at bekræfte markeringen.
 4. **Klik kildeobjektet** — dets lag anvendes på alle mål.
 

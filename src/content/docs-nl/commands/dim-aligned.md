@@ -8,7 +8,7 @@ order: 5
 
 # Dimension Aligned
 
-Het `dimaligned`-commando plaatst een maatvoering die de **ware rechte-lijnafstand** tussen twee punten meet. De maatlijn loopt parallel aan de lijn die de twee punten verbindt, zodat deze op elke hoek kan staan. Dit is het belangrijkste verschil met [Dimension Linear](../dim-linear/), dat beperkt is tot horizontaal of verticaal.
+Het `DimensionAligned`-commando (alias `dal`) plaatst een maatvoering die de **ware rechte-lijnafstand** tussen twee punten meet. De maatlijn loopt parallel aan de lijn die de twee punten verbindt, zodat deze op elke hoek kan staan. Dit is het belangrijkste verschil met [Dimension Linear](../dim-linear/), dat beperkt is tot horizontaal of verticaal.
 
 ## Anatomie van een uitgelijnde maatvoering
 
@@ -29,7 +29,7 @@ p1
 
 ## Een uitgelijnde maatvoering plaatsen
 
-1. Typ `dimaligned` in de terminal of klik op de **Dimension Aligned**-werkbalkknop.
+1. Typ `DimensionAligned` (of `dal`) in de terminal of klik op de **Dimension Aligned**-werkbalkknop.
 2. **Klik op de oorsprong van de eerste hulplijn** (p1), of typ `X,Y` en druk op **Enter** voor een exact coördinaat.
 3. **Klik op de oorsprong van de tweede hulplijn** (p2). Coördinaatinvoer werkt hier ook.
 4. **Beweeg de cursor** naar één kant om de loodrechte verschuiving van de maatlijn in te stellen.

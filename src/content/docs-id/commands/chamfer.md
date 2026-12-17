@@ -48,8 +48,8 @@ Segmen busur polyline tidak pernah dipilih untuk chamfer — hanya segmen lurus 
 
 ## Apa yang dibuat perintah
 
-- Titik akhir (atau vertex polyline) entitas pertama yang paling dekat ke perpotongan dipindahkan ke titik **T1**, terletak d1 sepanjang entitas pertama dari perpotongan.
-- Titik akhir (atau vertex polyline) entitas kedua yang paling dekat ke perpotongan dipindahkan ke titik **T2**, terletak d2 sepanjang entitas kedua dari perpotongan.
+- Titik akhir (atau vertex polyline) entitas pertama di sisi perpotongan yang berlawanan dengan klik Anda — yang lebih dekat jika kedua entitas tidak berpotongan — dipindahkan ke titik **T1**, terletak d1 sepanjang entitas pertama dari perpotongan.
+- Titik akhir (atau vertex polyline) entitas kedua, dipilih dengan cara yang sama, dipindahkan ke titik **T2**, terletak d2 sepanjang entitas kedua dari perpotongan.
 - Entitas Line baru disisipkan dari **T1** ke **T2**.
 
 Garis yang disisipkan mewarisi pengaturan ketebalan garis, warna, layer, dan tipe garis saat ini.
@@ -60,7 +60,7 @@ Garis yang disisipkan mewarisi pengaturan ketebalan garis, warna, layer, dan tip
 |-----|--------|
 | `0`–`9`, `.` | Tambahkan digit ke nilai jarak saat ini |
 | `Backspace` | Hapus karakter terakhir yang diketik |
-| `Enter` | Konfirmasi jarak yang diketik dan maju |
+| `Enter` / `Space` | Konfirmasi jarak yang diketik dan maju |
 | `Escape` | Batal dan reset |
 
 ## Entitas yang didukung

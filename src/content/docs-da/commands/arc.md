@@ -27,7 +27,7 @@ Som standard tegner kommandoen `Bue` en cirkelbue gennem tre punkter, du klikker
 
 En linjeforhåndsvisning forbinder de to første klik, mens du positionerer det tredje. Fra det andet klik og fremad følger en levende bueforhåndsvisning markøren.
 
-> **Kollineære punkter**: hvis alle tre punkter ligger på en lige linje, kan buen ikke beregnes, og ingen entitet placeres. Flyt det andet punkt væk fra linjen og prøv igen.
+> **Kollineære punkter**: hvis alle tre punkter ligger på en lige linje, kan buen ikke beregnes, ingen entitet placeres, og kommandoen afsluttes. Kør `arc` igen med et andet punkt væk fra linjen.
 
 ## Andre måder at tegne en bue på
 
@@ -64,10 +64,10 @@ Ved hvert af de tre trin kan du indtaste en eksakt position i stedet for at klik
 
 | Tast | Handling |
 |-----|--------|
-| `0`–`9`, `.`, `-` | Start X-koordinatindtastning |
+| `0`–`9`, `.`, `-` | Start X-koordinatindtastning, eller indtast tallet i et sidste trin, der tager et |
 | `,` | Lås X og gå til Y-indtastning |
 | `Backspace` | Slet sidst skrevne tegn |
-| `Enter` | Bekræft indtastet koordinat |
+| `Enter` / `Space` | Bekræft indtastet koordinat eller tal |
 | `C` `S` `V` `L` `R` `A` | Slå et valg til eller fra: `C` Center, `S` Slut, `V` Vinkel, `L` Længde, `R` Retning, `A` Radius |
 | `Escape` | Kassér alle placerede punkter og afslut |
 
@@ -78,10 +78,10 @@ En markeret bue viser tre greb:
 | Greb | Position | Hvad den gør |
 |------|----------|--------------|
 | **Center** | Geometrisk centrum af den omskrevne cirkel | Flytter hele buen; radius og vinkler forbliver uændrede |
-| **Start** | Første endepunkt på buen | Træk for at flytte starten langs den omskrevne cirkel — ændrer både startvinkel og radius |
-| **Slut** | Sidste endepunkt på buen | Træk for at flytte slutningen langs den omskrevne cirkel — ændrer både slutvinkel og radius |
+| **Start** | Endepunktet ved startvinklen | Træk for at angive en ny startvinkel og radius |
+| **Slut** | Endepunktet ved slutvinklen | Træk for at angive en ny slutvinkel og radius |
 
-At trække et start- eller slutgreb genplacerer det til trækpositionen og genberegner både vinklen og radius fra den nye position i forhold til centrum. Det modsatte endepunkt forbliver fast.
+At trække et start- eller slutgreb genplacerer det til trækpositionen og genberegner både vinklen og radius fra den nye position i forhold til centrum. Centrum og den modsatte endes vinkel forbliver uændrede, så det modsatte endepunkt flytter ind eller ud med den nye radius.
 
 ## Markere buer
 
@@ -89,7 +89,7 @@ At trække et start- eller slutgreb genplacerer det til trækpositionen og genbe
 |--------|-----------|
 | **Klik** | Markerer, hvis klikket lander tæt på buekurven (ikke korden) |
 | **Træk mod højre** (streng) | Prøvepunkter fordelt langs buen skal alle ligge inde i boksen |
-| **Træk mod venstre** (krydsning) | Ethvert prøvepunkt på buen, der falder inde i boksen, markerer den |
+| **Træk mod venstre** (krydsning) | Enhver del af buen, der ligger inde i boksen eller krydser den, markerer den |
 
 ## Understøttede redigeringskommandoer
 
@@ -101,6 +101,9 @@ At trække et start- eller slutgreb genplacerer det til trækpositionen og genbe
 | [Mirror](../mirror/) | Spejler centrum og inverterer start-/slutvinkler over spejlaksen |
 | [Scale](../scale/) | Skalerer centerpositionen og multiplicerer radius med skaleringsfaktoren |
 | [Offset](../offset/) | Opretter en koncentrisk bue med større eller mindre radius, samme vinkelspænd |
+| [Trim](../trim/) | Skærer en del af buen væk ved skæringspunkter |
+| [Extend](../extend/) | Forlænger en ende langs dens cirkel til en grænse |
+| [Fillet](../fillet/) | Forbinder buen med et andet objekt med en tangentbue |
 | [Delete](../delete/) | Fjerner buen |
 
 ## Egenskaber
@@ -113,7 +116,7 @@ At trække et start- eller slutgreb genplacerer det til trækpositionen og genbe
 | Lag | `0` | Lagtilhørsforhold |
 | Linetype | ByLayer | Navngivet stregmønster |
 | Linetype Scale | 1 | Skaleringsfaktor for stregmønsteret |
-| Thickness | 0 | Ekstruderingstykkelse |
+| Lineweight | ByLayer | Stregbredde på skærm og i udskrift |
 
 **Geometri**
 
@@ -136,4 +139,4 @@ At trække et start- eller slutgreb genplacerer det til trækpositionen og genbe
 
 ## DXF — ARC-entitet
 
-Buer gemmes som `ARC`-entiteter i DXF-filen, og gemmer centerkoordinater, radius, startvinkel og slutvinkel. Alle egenskaber — inklusive farve, lag, linetype, linetype-skala og tykkelse — overlever en rundtur uden tab. Enhver DXF-kompatibel applikation (LibreCAD, FreeCAD osv.) læser disse som standardbuer.
+Buer gemmes som `ARC`-entiteter i DXF-filen, og gemmer centerkoordinater, radius, startvinkel og slutvinkel. Alle egenskaber — inklusive farve, lag, linetype, linetype-skala og linjetykkelse — overlever en rundtur uden tab. Enhver DXF-kompatibel applikation (LibreCAD, FreeCAD osv.) læser disse som standardbuer.

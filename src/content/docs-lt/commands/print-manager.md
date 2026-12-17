@@ -8,11 +8,11 @@ order: 4
 
 # Print Manager
 
-Komanda `PrintManager` atveria **Print Manager** — atskirą eksporto langą su gyva peržiūros drobe, formato pasirinkikliu (PNG / JPEG / WebP / PDF), spausdinimo Style pasirinkikliu (Default / Monochrome / Blueprint) ir pasirinktiniu srities apkirpimu. Nieko nesiunčiama į fizinį spausdintuvą; išvestis atsisiunčiama kaip failas.
+Komanda `PrintManager` atveria **Print Manager** — atskirą eksporto langą su gyva peržiūros drobe, formato pasirinkikliu (PNG / JPEG / WebP / PDF), spausdinimo Style pasirinkikliu (Default / Monochrome / Blueprint) ir pasirinktiniu srities apkirpimu. Nieko nesiunčiama į fizinį spausdintuvą; išvestis atsisiunčiama kaip failas. Su [Isolate](../isolate/) ar [Hide](../hide/) paslėpti objektai nespausdinami, o lango „talpinti viską“ sritis jų neįtraukia, todėl izoliuota dalis užpildo puslapį.
 
 ## Print Manager atvėrimas
 
-Spustelėkite įrankių juostos mygtuką **Print** arba terminale įveskite `PrintManager`. Print Manager atsidaro iškart, rodydamas dabartinio vaizdo peržiūrą.
+Spustelėkite įrankių juostos mygtuką **Spausdinimo tvarkytuvė**, terminale įveskite `PrintManager` arba paspauskite `Ctrl`+`P` (`Cmd`+`P` macOS). Print Manager atsidaro iškart, rodydamas [eksporto srities](#pasirinktinės-eksporto-srities-pasirinkimas) peržiūrą.
 
 Peržiūra atvaizduojama tuo pačiu kodu ir tokiu pat pikselių skyra kaip failas, kurį galiausiai eksportuosite — Quality, Style ar eksporto srities pakeitimas iškart perpiešia peržiūrą, todėl tai, ką matote, yra tai, kas atsisiunčiama, o ne apytikslis vaizdas.
 
@@ -20,7 +20,7 @@ Peržiūra atvaizduojama tuo pačiu kodu ir tokiu pat pikselių skyra kaip faila
 
 Lange yra du skydeliai:
 - **Kairioji šoninė juosta** — visi eksporto valdikliai.
-- **Dešinysis skydelis** — gyva peržiūros drobė, atsinaujinanti keičiant nustatymus.
+- **Dešinysis skydelis** — gyva peržiūros drobė, atsinaujinanti keičiant nustatymus. Slinkite virš jos, kad keistumėte mastelį, ir tempkite, kad paslinktumėte; tai keičia tik peržiūrą, ne eksportą.
 
 ### Šoninės juostos valdikliai
 
@@ -31,6 +31,7 @@ Lange yra du skydeliai:
 | **Style** išskleidžiamasis meniu | Default, Monochrome arba Blueprint — žr. *Spausdinimo stiliai* žemiau. Pagal numatytuosius nustatymus Monochrome švariai spaudai |
 | **Format** išskleidžiamasis meniu | PNG, JPEG, WebP arba PDF |
 | **Export** mygtukas | Sugeneruoja ir atsisiunčia failą |
+| Mygtukas **Cancel** | Uždaro Print Manager |
 
 ## Spausdinimo stiliai
 
@@ -57,7 +58,7 @@ Blueprint atkuria tradicinės ciantipinės architektūrinės spaudos išvaizdą 
 
 Dideliame popieriuje DPI sumažinamas tik tiek, kad lapas tilptų į vieną naršyklės drobę, todėl spaudinys niekada neišeina tuščias: A1 kokybe Max spausdinamas 568 DPI, A0 — 401. Šalia Quality sąrašo rodomas DPI yra tikrai naudojamas, ir iš jo skaičiuojami linijų storiai bei PDF puslapio dydis.
 
-Aukštesnė Quality sukuria didesnį, ryškesnį vaizdą tokio paties fizinio dydžio — linijų storiai auga kartu su skyra, todėl linija popieriuje išlaiko tą patį *fizinį* storį bet kokiu Quality nustatymu, o ne atrodo plonesnė didėjant DPI. Vienintelė išimtis — plaukelis (linijos storis `0`), įprastai apibrėžiamas kaip „ploniausia linija, kurią gali nubrėžti išvesties įrenginys" — jis kiekviename Quality lygyje lieka fiksuoto 1 pikselio pločio, užuot keitęsis, kaip ir gyvoje drobėje.
+Aukštesnė Quality sukuria didesnį, ryškesnį vaizdą tokio paties fizinio dydžio — linijų storiai auga kartu su skyra, todėl linija popieriuje išlaiko tą patį *fizinį* storį bet kokiu Quality nustatymu, o ne atrodo plonesnė didėjant DPI. Plaukeliai (linijos storis `0`) ir Default storio linijos keičiasi taip pat. Kai valdymo juostoje **Rodyti linijų storius** išjungta, linijos braižomos fiksuotu plonu pikselių pločiu, kuris nesikeičia su Quality.
 
 Quality pakeitimas iškart perpiešia peržiūrą, todėl prieš eksportuodami matote tikrą ryškumą (ir failo dydžio kompromisą).
 
@@ -75,7 +76,7 @@ Paspauskite `Escape` renkant sritį, kad atšauktumėte ir atkurtumėte ankstesn
 
 Peržiūros drobė dinamiškai keičia dydį, kad atitiktų pasirinktos srities **tikslų kraštinių santykį**, todėl peržiūra tiksli iki pikselio.
 
-Pasirinkta sritis pamenama atskirai modelio erdvei ir kiekvienam maketui, kol perkrausite puslapį.
+Pasirinkta sritis pamenama atskirai modelio erdvei ir kiekvienam maketui, kol atversite kitą brėžinį arba perkrausite puslapį.
 
 ## Eksporto formatai
 
@@ -90,10 +91,10 @@ Eksportuotas failas vadinasi `kulman-<skaičius>.<plėtinys>` — skaičius yra 
 
 ## Eksporto skiriamoji geba ir fonas
 
-- **Modelio erdvės / vaizdo lango eksportas**: apribotas iki 2000 × 2000 pikselių numatytosios Normal (150 DPI) Quality, proporcingai keičiamas pagal pasirinktą sritį; riba keičiasi ir su Quality — Draft riboja žemiau, Presentation ir Max aukščiau (iki 8000 × 8000 esant Max/600 DPI).
-- **Maketo (popieriaus erdvės) eksportas**: dydinamas tiesiai pagal maketo popieriaus matmenis pasirinktu DPI — pvz., A4 lapas (210 × 297 mm) esant Normal kokybei eksportuojamas maždaug 1240 × 1754 px — todėl jam netaikoma 2000 px vaizdo lango riba.
+- **Modelio erdvės eksportas**: ilgesnioji pasirinktos srities kraštinė yra 2000 pikselių numatytosios Normal (150 DPI) Quality, o kita atitinka proporcijas. Tai keičiasi su Quality — 960 esant Draft, 4000 esant Presentation, 8000 esant Max.
+- **Maketo (popieriaus erdvės) eksportas**: dydinamas tiesiai pagal maketo popieriaus matmenis pasirinktu DPI — pvz., A4 lapas (210 × 297 mm) esant Normal kokybei eksportuojamas maždaug 1240 × 1754 px — todėl modelio erdvės pikselių dydis netaikomas.
 - Fonas seka pasirinktą spausdinimo **Style** — baltas Default ir Monochrome, sodri Prūsijos mėlyna Blueprint (žr. *Spausdinimo stiliai* aukščiau).
-- Sluoksniai, pažymėti kaip **nespausdinami**, iš eksporto išskiriami.
+- Sluoksniai, pažymėti kaip **nespausdinami**, iš eksporto išskiriami, išskyrus modelio objektus, matomus per maketo rodinio langą.
 
 ## Klavišų nuoroda
 

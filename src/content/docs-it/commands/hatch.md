@@ -34,7 +34,7 @@ Il comando `Tratteggio` riempie la regione che circonda un punto cliccato con un
 
 ## Cosa può formare un contorno
 
-Qualsiasi combinazione di questi tipi di entità può formare un contorno, in qualsiasi combinazione, purché si connettano estremità con estremità senza alcuna interruzione:
+Qualsiasi combinazione di questi tipi di entità può formare un contorno, in qualsiasi combinazione, purché si incontrino estremità con estremità o si incrocino, senza interruzioni:
 
 - [Line](../line/)
 - [Arc](../arc/)
@@ -43,11 +43,11 @@ Qualsiasi combinazione di questi tipi di entità può formare un contorno, in qu
 - [Polyline](../polyline/) (aperta o chiusa) e [Rectangle](../rectangle/)
 - [Spline CV / Spline Fit](../spline-cv/) — ogni anello di una spline che si incrocia da sola è una regione a sé
 
-Le entità Text, Multileader e Dimension non sono mai trattate come contorni.
+Le entità Text, Multileader, Dimension, Point e gli altri Hatch non sono mai trattate come contorni. La geometria dentro i riferimenti a blocco conta; gli oggetti su layer congelati o nascosti con [Isolate](../isolate/) o [Hide](../hide/) no.
 
 ## Isole
 
-Tutto ciò che è completamente chiuso all'interno della regione cliccata — un cerchio, una polilinea chiusa, il contorno di un altro hatch — diventa un'**isola**: il riempimento si ferma al suo bordo e l'isola stessa resta vuota. Metti una forma chiusa dentro un'altra forma chiusa e il riempimento si alterna, buco dentro un riempimento dentro un buco, seguendo la stessa regola dentro/fuori a ogni livello.
+Tutto ciò che è completamente chiuso all'interno della regione cliccata — un cerchio, una polilinea chiusa, linee che chiudono un anello — diventa un'**isola**: il riempimento si ferma al suo bordo e l'isola stessa resta vuota. Metti una forma chiusa dentro un'altra forma chiusa e il riempimento si alterna, buco dentro un riempimento dentro un buco, seguendo la stessa regola dentro/fuori a ogni livello.
 
 ## Quando una selezione fallisce
 
@@ -64,7 +64,7 @@ Il comando rimane attivo dopo una selezione fallita — leggi il messaggio, corr
 
 ## Scegliere un motivo
 
-Ogni nuovo hatch inizia riempito con `ANSI31` (o qualsiasi motivo usato dall'*ultimo* hatch che hai modificato) — non c'è un selettore di motivi prima di disegnare. Per usare un motivo diverso:
+Ogni nuovo hatch inizia riempito con `ANSI31` (o qualsiasi motivo tu abbia *scelto per ultimo* nel selettore di motivi) — non c'è un selettore di motivi prima di disegnare. Per usare un motivo diverso:
 
 1. Seleziona un hatch esistente e apri il suo campo **Pattern** nel pannello proprietà — questo apre il selettore di motivi, una griglia di campioni con nome raggruppati in base alla provenienza di ciascun motivo.
 2. Clicca su un motivo per applicarlo — il riempimento si aggiorna immediatamente.
@@ -95,6 +95,7 @@ Un hatch selezionato afferra il proprio contorno allo stesso modo in cui una Pol
 | **Angolo** | Sposta quell'angolo. Un bordo dritto segue esattamente; un arco si riadatta per continuare a passare per entrambi i vicini; un bordo di ellisse o spline può atterrare solo da qualche parte sulla propria curva, quindi l'angolo si aggancia al punto più vicino su di essa |
 | **Centro bordo — bordo linea, ellisse o spline** | Fa scorrere l'intero bordo; i bordi su entrambi i lati vengono tagliati o estesi per restare uniti ad esso |
 | **Centro bordo — bordo arco** | **Curva** l'arco attraverso il cursore invece di farlo scorrere — entrambe le estremità restano esattamente dove erano, e nient'altro nel contorno si muove |
+| **Punto di controllo o di adattamento di una spline** | Piega quel bordo spline; i bordi ai due lati lo seguono |
 | **Centro** (intero hatch) | Attiva [Move](../move/) per l'intero hatch |
 
 Un'anteprima di trascinamento mostra il contorno come una linea tratteggiata invece di un riempimento solido mentre trascini — il riempimento originale resta visibile sotto finché non rilasci, poiché un'anteprima può solo dipingere sopra ciò che c'è già, mai rimuovere nulla da esso.

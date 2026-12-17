@@ -44,7 +44,7 @@ Klik entitas → tekan tombol Delete → selesai
 
 ## Memulihkan entitas yang dihapus
 
-Penghapusan dapat dibatalkan dengan perintah [Undo](../undo/) (ketik `BatalkanAksi` atau gunakan tombol toolbar). Hingga **20 langkah** dapat dibalik per file, dan riwayat bertahan setelah halaman dimuat ulang. Jika Anda telah melebihi 20 penghapusan tanpa menyimpan, penghapusan sebelumnya tidak dapat dipulihkan.
+Penghapusan dapat dibatalkan dengan perintah [Undo](../undo/) (ketik `BatalkanAksi` atau gunakan tombol toolbar). Hingga **20 langkah** dapat dibalik per file, dan riwayat bertahan setelah halaman dimuat ulang. Penghapusan yang sudah lebih dari 20 perubahan lalu tidak dapat dipulihkan dengan Undo.
 
 ## Entitas yang didukung
 

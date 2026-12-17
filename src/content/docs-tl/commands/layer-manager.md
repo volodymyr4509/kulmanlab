@@ -23,8 +23,8 @@ Bubukas ang dialog bilang lumulutang na panel; walang kailangang piliin muna.
 |--------|-----------------------------|
 | Name | Ang pangalan ng layer, ipinapakita bilang read-only sa table (itinatakda isang beses, sa paglikha) |
 | Freeze | Itinatago ang mga entity ng layer at hindi isinasama sa selection hanggang ma-unfreeze |
-| Lock | Pinipigilan ang pag-edit ng mga entity sa layer, nang hindi ito itinatago |
-| Plot | Kung isasama ang mga entity ng layer kapag nagprint o nag-export sa PDF |
+| Lock | Pinipigilang mapili o ma-edit ang mga entity sa layer, nang hindi itinatago; iginuguhit nang kupas |
+| Plot | Kung kasama ang mga entity ng layer sa output ng [Print Manager](../print-manager/) (PNG, JPEG, WebP o PDF) |
 | Color | Ang ACI color ng layer — i-click ang swatch para buksan ang color picker |
 | Lineweight | Ang lineweight ng layer — i-click ang chip para buksan ang lineweight picker |
 | Linetype | Ang dash pattern ng layer — i-click ang chip para buksan ang linetype picker |
@@ -37,9 +37,9 @@ Agad na may epekto ang pag-toggle ng Freeze, Lock, o Plot — walang hiwalay na 
 1. I-click ang **+ Add Layer** sa ibaba ng table.
 2. Mag-type ng pangalan at pindutin ang **Enter** para kumpirmahin, o **Escape** para kanselahin.
 
-Maaaring maglaman ng mga letra, numero, espasyo, at `_`, `-`, `$` ang pangalan ng layer. Tatanggihan ang pangalang blangko, ginagamit na, o may ibang character, kasama ang inline error, at mananatiling bukas ang row para sa isa pang pagsubok.
+Puwedeng maglaman ang pangalan ng layer ng mga letrang Latin, numero, espasyo, at `_`, `-`, `$`. Tinatanggihan na may inline na error ang pangalang ginagamit na o may ibang karakter, at binabalewala ang walang laman; sa alinmang kaso nananatiling bukas ang hanay para sumubok muli.
 
-Ang mga bagong layer ay nagsisimula na **hindi naka-freeze, hindi naka-lock, plottable**, na may kulay 7 (puti/itim), lineweight na Default, at linetype na Continuous — ang parehong default na itinatakda ng [Import](../import/) sa layer `0` sa isang blangkong drawing.
+Nagsisimula ang mga bagong layer na **hindi frozen, hindi locked, at plottable**, na may kulay 7 (puti/itim), lineweight na Default at linetype na Continuous — ang parehong setting ng layer `0` sa [bagong file](../new-file/).
 
 ## Pagbura ng layer
 
@@ -51,7 +51,7 @@ Nagtatapos ang bawat hilera sa pindutang **✕** na nag-aalis ng layer sa guhit.
 | Nakatalaga ang layer sa kahit isang entity | Hindi aktibo — *Cannot delete: assigned to at least one entity* |
 | Layer `0` | Wala talagang pindutan |
 
-**Saklaw ng "ginagamit" ang buong guhit**, hindi lamang ang nakikita mo. Ang entity na nasa isang layout (paper space) ay kasingbigat ng bilang ng isang nasa model space, kaya maaaring mukhang walang laman ang isang layer sa screen at tumanggi pa ring maburá. Walang pinagkaiba ang mga naka-freeze na layer: itinatago lamang ng freeze ang mga entity ngunit hindi inaalis ang pagkakatalaga, kaya ang naka-freeze na layer na may lamang entity ay nananatiling hindi mabubura.
+**Saklaw ng "ginagamit" ang buong drawing**, hindi lang ang tinitingnan mo. Ang entity sa isang layout (paper space) ay binibilang gaya ng nasa model space, kaya maaaring mukhang walang laman ang layer sa screen pero ayaw pa ring mabura. Ganoon din ang mga frozen na layer: itinatago ng freeze ang mga entity pero hindi inaalis sa layer, kaya hindi mabubura ang frozen na layer na may entity. Hindi binibilang ang mga entity sa loob ng depinisyon ng block.
 
 Hindi kailanman mabubura ang layer `0`. Ito ang panghaliling layer na garantisadong taglay ng bawat guhit, kaya hindi na ito nilalagyan ng pindutan sa halip na ipakitang hindi aktibo.
 

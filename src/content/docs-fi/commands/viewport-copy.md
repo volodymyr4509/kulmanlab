@@ -13,9 +13,9 @@ Komento `KopioiNäkymäikkuna` kopioi näkymäikkunan uuteen sijaintiin, säilyt
 ## Näkymäikkunan kopioiminen
 
 1. Vaihda paperiasettelun välilehteen.
-2. Napsauta valinnaisesti näkymäikkunaa esivalitaksesi sen.
-3. Kirjoita `KopioiNäkymäikkuna` terminaaliin tai napsauta **Viewport Copy**-painiketta työkalurivillä.
-4. Jos näkymäikkunaa ei esivalittu, **napsauta kopioitavaa näkymäikkunaa**.
+2. Napsauta valinnaisesti näkymäikkunan reunaviivaa esivalitaksesi sen.
+3. Kirjoita `KopioiNäkymäikkuna` terminaaliin tai napsauta **Kopioi näkymäikkuna** -painiketta vasemman reunan Viewport-paneelissa.
+4. Jos näkymäikkunaa ei esivalittu, **napsauta kopioitavan näkymäikkunan reunaviivaa**.
 5. **Napsauta perustepistettä** — siirtymän referenssi. Tai kirjoita `X,Y` ja paina **Enter** tarkkaa koordinaattia varten.
 6. **Napsauta kohdetta** — näkymäikkuna sijoitetaan perusta→kohde-siirtymälle. Tai käytä koordinaattien syöttöä / kulmalukitusta.
 

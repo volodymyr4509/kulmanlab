@@ -67,6 +67,7 @@ Dannawa maɓalli a tambayar canza girma yana amfani da daidaitawar nan take — 
 |-----|--------|
 | `Enter` / `Space` | Tabbatar da zaɓi ka ci gaba zuwa mataki na S1 |
 | `Enter` / `Space` (a mataki na S2) | Tsallake juyawa — yi daidaitawa ta motsawa-kaɗai ta amfani da S1 da D1 |
+| `0`–`9`, `.`, `-`, `,` | Rubuta daidaitawar X,Y a kowane ɗayan matakan wuri huɗu |
 | `E` | Yi daidaitawar tare da canza girma |
 | `A` / `Enter` (a tambayar canza girma) | Yi daidaitawar ba tare da canza girma ba |
 | `Escape` | Soke umarnin |

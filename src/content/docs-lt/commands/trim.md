@@ -40,7 +40,7 @@ Komanda projektuoja žymeklio padėtį ant užvesto objekto ir randa visus jo sa
 | Line | Iki dviejų trumpesnių Line objektų |
 | Arc | Iki dviejų trumpesnių Arc objektų |
 | Circle | Vienas [Arc](../arc/) objektas — apskritimo uždara forma dingo, todėl likęs gabalas saugomas kaip lankas |
-| Ellipse | Vienas Ellipse objektas su pradžios ir galo kampu — likęs gabalas lieka elipse, dabar daline |
+| Ellipse | Iš pilnos elipsės lieka vienas Ellipse objektas su pradžios ir galo kampu — vis dar elipsė, dabar dalinė; iš elipsės lanko lieka iki dviejų |
 | Polyline (atvira) | Iki dviejų trumpesnių Polyline objektų |
 | Polyline (uždara) / Rectangle | Vienas atviras Polyline objektas — uždara forma dingo, todėl likęs gabalas saugomas atviras |
 | Spline | Iki dviejų trumpesnių Spline objektų — kiekvienas gabalas yra ta pati kreivė mažesniame ruože, saugoma valdymo viršūnėmis (Fit splaino apibrėžiantys taškai atmetami); uždaras splainas palieka vieną atvirą gabalą |
@@ -65,7 +65,7 @@ Komanda projektuoja žymeklio padėtį ant užvesto objekto ir randa visus jo sa
 | Spline | Taip — uždaram splainui reikia 2 ar daugiau sankirtos taškų; splainas taip pat apkerpamas ten, kur jis kertasi pats su savimi |
 | Text, Dimension, Leader | Ne |
 
-Objektai, naudojami kaip **pjovimo ribos**, gali būti Line, Arc, Circle, Ellipse, Polyline arba Spline. Text, Dimension ir Leader objektai niekada neužregistruoja sankirtų, todėl jie taip pat negali būti ribomis.
+Objektai, naudojami kaip **pjovimo ribos**, gali būti Line, Arc, Circle, Ellipse, Polyline arba Spline, įskaitant nubraižytus blokų nuorodose. Text, Dimension, Leader, Hatch ir Point objektai niekada neužregistruoja sankirtų, todėl negali būti ribomis, kaip ir paslėpti ar užšaldytame sluoksnyje esantys objektai.
 
 [Polyline](../polyline/) **lankų atkarpos** (nubraižytos su Lankas jungikliu arba importuotos iš kito CAD įrankio) apkarpomos lygiai kaip jos tiesios atkarpos — užveskite ant lankinės dalies tarp dviejų sankirtų ir spustelėkite. Apkirpta briauna išlaiko pradinį kreivumą; keičiasi tik jos ilgis.
 
@@ -73,7 +73,7 @@ Objektai, naudojami kaip **pjovimo ribos**, gali būti Line, Arc, Circle, Ellips
 
 | | Trim | Extend |
 |---|------|--------|
-| Ką daro | Pašalina objekto atkarpą | Ištempia linijos galą iki ribos |
+| Ką daro | Pašalina objekto atkarpą | Ištempia galą iki ribos |
 | Aktyvatorius | Užvedimas ant nupjaunamos atkarpos | Užvedimas šalia pratęsiamo galo |
-| Rezultatas | Objektas dalijasi arba sutrumpėja | Linijos galas juda iki ribos |
+| Rezultatas | Objektas dalijasi arba sutrumpėja | Galas juda iki ribos |
 | Palaikomi objektai | Line, Arc, Circle, Ellipse, Polyline, Spline | Line, Arc, Ellipse, Polyline |

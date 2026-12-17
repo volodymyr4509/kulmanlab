@@ -23,12 +23,12 @@ Cada invocação reverte uma ação registrada. Invoque repetidamente para volta
 | Detalhe | Valor |
 |---------|-------|
 | Etapas por arquivo | Até **20** |
-| Armazenamento | Navegador (IndexedDB / localStorage), por nome de arquivo |
+| Armazenamento | Navegador (IndexedDB), por nome de arquivo |
 | Sobrevive ao recarregamento de página | Sim — o histórico é restaurado quando você reabre o arquivo |
 | Nova ação após undo | Apaga todas as entradas de redo à frente da posição atual |
 | Entrada mais antiga quando cheio | Descartada para dar espaço à alteração mais recente |
 
-Cada mutação de entidade é registrada: desenhar novas entidades, excluir entidades, editar endpoints com grips, aplicar Move, Rotate, Scale, Mirror, Trim, Extend e Offset criam entradas de histórico.
+Cada mutação de entidade é registrada: desenhar novas entidades, excluir entidades, editar endpoints com grips, aplicar Move, Rotate, Scale, Mirror, Trim, Extend e Offset criam entradas de histórico. Alterações em layouts e nas suas janelas também são registradas; alterações em camadas, tipos de linha e estilos não.
 
 ## Undo vs Redo
 

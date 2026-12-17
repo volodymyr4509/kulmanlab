@@ -1,25 +1,25 @@
 ---
-title: Vector Pins — Lekap Sepanjang Garisan Rujukan Titik Disemat
-description: Vector Pins membolehkan anda menyemat titik lekapan dengan menuding kursor padanya selama setengah saat, kemudian menjejaki kursor di sepanjang garisan rujukan mendatar dan menegak bergaris putus yang melalui titik yang disemat — jajarkan geometri baharu dengan titik sedia ada tanpa garisan binaan.
+title: Penjejakan snap objek — Lekap Sepanjang Garisan Rujukan Titik Disemat
+description: Penjejakan snap objek membolehkan anda menyemat titik lekapan dengan menuding kursor padanya selama setengah saat, kemudian menjejaki kursor di sepanjang garisan rujukan mendatar dan menegak bergaris putus yang melalui titik yang disemat — jajarkan geometri baharu dengan titik sedia ada tanpa garisan binaan.
 keywords: [vector pins, penjejakan lekapan objek, garisan rujukan, penjejakan penjajaran, penjejakan lekapan CAD, garisan binaan, kulmanlab]
 group: interface
 order: 2
 ---
 
-# Vector Pins
+# Penjejakan snap objek
 
-**Vector Pins** ialah bantuan lukisan yang membolehkan anda menjajarkan geometri baharu dengan titik sedia ada tanpa melukis garisan binaan. Tuding kursor pada titik lekapan selama setengah saat untuk *menyematnya* — pin kemudian mengunjurkan garisan rujukan mendatar dan menegak yang tidak kelihatan, dan kursor melekap padanya setiap kali menghampiri. Ia adalah padanan KulmanLab CAD kepada penjejakan lekapan objek dalam aplikasi CAD desktop.
+**Penjejakan snap objek** ialah bantuan lukisan yang membolehkan anda menjajarkan geometri baharu dengan titik sedia ada tanpa melukis garisan binaan. Tuding pada titik snap selama setengah saat untuk *menyematnya* — pin kemudian mengunjurkan garisan rujukan mendatar dan menegak yang tidak kelihatan, dan kursor melekap padanya setiap kali menghampiri.
 
-Ciri ini dikawal oleh togol **Pins** dalam bar kawalan (di sebelah Grid, Snap dan ANGL). Ia **aktif secara lalai**, dan tetapan kekal antara sesi. Ia juga disenaraikan di bawah **Penjejakan** dalam tetingkap [Tetapan lukisan](../../commands/object-snap-settings/).
+Ciri ini dikawal oleh butang **Penjejakan snap objek** (`OTRACK`) dalam bar kawalan. Ia **hidup secara lalai**, dan tetapan kekal antara sesi. Ia juga disenaraikan di bawah **Penjejakan** dalam tetingkap [Tetapan lukisan](../../commands/object-snap-settings/).
 
 ## Menyemat titik
 
 1. Mulakan arahan yang meminta titik — [Line](../../commands/line/), [Circle](../../commands/circle/), [Move](../../commands/move/) dan sebagainya.
 2. Gerakkan kursor ke atas titik lekapan geometri sedia ada — penanda titik hujung, titik tengah atau pusat.
-3. **Tahan kursor pegun selama 500 ms.** Penanda bertukar menjadi **tanda tambah** hijau — titik kini disemat.
+3. **Tahan kursor pegun selama 500 ms.** **Tanda tambah** hijau muncul pada penanda — titik kini disemat.
 4. Ulangi untuk menyemat seberapa banyak titik yang diperlukan. Setiap pin terus mengunjurkan garisan rujukannya.
 
-Penyematan juga berfungsi di luar arahan: menuding pada **grip** entiti yang dipilih menyematnya dengan cara yang sama.
+Penyematan juga berfungsi di luar arahan: menuding pada **grip** entiti yang dipilih menyematnya dengan cara yang sama. Semasa perintah, penyematan memerlukan **Snap objek** dihidupkan, kerana itulah yang meletakkan kursor pada titik snap.
 
 ## Penjejakan di sepanjang garisan rujukan
 
@@ -42,16 +42,16 @@ Koordinat yang dilekap diambil terus daripada pin, jadi penjajaran adalah tepat 
 
 ## Keutamaan lekapan
 
-Lekapan geometri biasa — titik hujung, titik tengah, pusat, persilangan dan snap objek lain — **diutamakan** berbanding garisan rujukan pin. Jika kursor lebih dekat dengan lekapan titik daripada garisan rujukan, lekapan titik menang. Penjejakan pin mengisi ruang antara geometri; ia tidak pernah menghalang lekapan pada geometri itu sendiri.
+Snap geometri — titik hujung, titik tengah, pusat, persilangan, tangen dan serenjang — **diutamakan** berbanding garisan rujukan pin. Jika kursor lebih dekat dengan snap titik daripada garisan rujukan, snap titik menang. Penjejakan pin mengisi ruang antara geometri; ia tidak pernah menghalang snap pada geometri itu sendiri.
 
 ## Menggabungkan dengan kunci sudut
 
-Vector pins berfungsi bersama penjejakan sudut (togol **ANGL** dalam bar kawalan). Apabila arahan telah mengunci kursor pada sinar penjejakan sudut:
+Penjejakan snap objek berfungsi bersama penjejakan sudut (togol **ANGL** dalam bar kawalan). Apabila arahan telah mengunci kursor pada sinar penjejakan sudut:
 
 - Kursor kekal terikat pada arah yang dikunci.
 - Lekapan pin beralih kepada menyasarkan **persilangan sinar yang dikunci dengan garisan rujukan pin** (hanya di hadapan asalan sinar).
 
-Ini menjawab soalan seperti *"di manakah arah 45° dari titik terakhir saya menyilang ketinggian pusat bulatan itu?"* — kunci sudut, dan kursor terkunci pada titik persilangan. Lekapan sinar berfungsi dalam setiap arahan dengan kunci sudut: Line, Polyline, Arc, Circle, Move, Copy, Area, Leader dan ViewportCopy.
+Ini menjawab soalan seperti *"di manakah arah 45° dari titik terakhir saya menyilang ketinggian pusat bulatan itu?"* — kunci sudut, dan kursor terkunci pada titik persilangan. Lekapan sinar berfungsi dalam arahan dengan kunci sudut, seperti Line, Polyline, Arc, Circle, Move, Copy, Area, Leader dan ViewportCopy.
 
 ## Kitaran hayat pin
 
@@ -60,8 +60,9 @@ Pin dimaksudkan untuk operasi semasa, bukan sebagai penanda kekal. Semua pin dip
 | Peristiwa | Sebab |
 |-----------|-------|
 | **Arahan baharu** dilancarkan | Setiap operasi bermula dengan set rujukan yang bersih |
+| Arahan yang berjalan **selesai** | Rujukannya tidak lagi diperlukan |
 | **Escape** ditekan | Tingkah laku batal-semua yang standard |
-| Togol **Pins** dimatikan | Mematikan ciri mengalih keluar keadaannya |
+| **Penjejakan snap objek** dimatikan | Mematikan ciri mengalih keluar keadaannya |
 | Bertukar antara **ruang model dan kertas** | Koordinat pin khusus untuk satu ruang |
 
 Dalam satu arahan anda boleh menyemat, melukis, menyemat lagi dan terus bekerja — pin kekal melepasi setiap klik arahan berbilang titik seperti Polyline.
@@ -78,8 +79,8 @@ Melukis garisan yang bermula tepat di bawah pusat bulatan:
 
 ## Nota
 
-- Tudingan 500 ms berfungsi pada mana-mana penanda lekapan yang boleh dicapai kursor — termasuk titik lekapan yang muncul di tengah arahan.
-- Menuding pada titik yang sudah disemat tidak melakukan apa-apa; tiada nyah-semat melalui tudingan. Padamkan pin dengan **Escape** atau dengan mematikan **Pins**.
+- Tudingan 500 ms berfungsi pada titik snap geometri, seperti titik hujung, titik tengah dan pusat — termasuk yang dilukis di tengah arahan. Ia tidak menyemat snap persilangan, tangen, serenjang, terdekat atau grid.
+- Menuding pada titik yang sudah disemat tidak melakukan apa-apa; tiada nyah-semat melalui tudingan. Padamkan pin dengan **Escape** atau dengan mematikan **Penjejakan snap objek**.
 - Jarak lekapan untuk garisan rujukan ialah 12 piksel skrin yang sama seperti lekapan titik biasa, jadi rasanya konsisten pada mana-mana tahap zum.
-- Titik yang disemat dilukis sebagai tanda tambah hijau menggantikan penanda lekapan biasanya, jadi pin kekal kelihatan dan tidak ditutup oleh segi empat sama penuh.
+- Titik yang disemat ditandai dengan tanda tambah hijau. Semasa kursor berada padanya, segi empat sama snap muncul di sekeliling tanda tambah.
 - Dengan snap **Lanjutan** dihidupkan, garisan lurus yang berakhir di titik yang disemat bersambung melepasinya sebagai lanjutan bertitik yang boleh diikuti kursor.

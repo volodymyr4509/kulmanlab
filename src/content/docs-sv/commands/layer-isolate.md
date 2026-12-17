@@ -21,7 +21,7 @@ order: 4
 **Aktivera, markera sedan**:
 
 1. Skriv `IsoleraLager` eller klicka på verktygsfältsknappen.
-2. **Välj objekt** — klicka på enskilda entiteter eller dra för att markera efter område.
+2. **Välj objekt** — klicka på enskilda entiteter eller klicka på två hörn av en ruta för att markera efter område.
 3. Tryck **Enter** eller **Space** för att bekräfta — isoleringen tillämpas.
 
 ## Snabbreferens tangentbord

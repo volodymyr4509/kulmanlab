@@ -48,7 +48,7 @@ Selepas pusat diletakkan, menaip serta-merta membina nilai jejari:
 | `Backspace` | Padam aksara terakhir yang ditaip |
 | `Enter` | Letakkan bulatan pada jejari yang ditaip |
 
-Nilai yang terkumpul ditunjukkan dalam gesaan terminal (cth. `Taip jejari atau [Diameter=tidak aktif]: 25`). Pratonton dikemas kini untuk menunjukkan jejari yang ditaip semasa kursor mengawal arah penanda garis jejari.
+Nilai yang terkumpul ditunjukkan dalam gesaan terminal (selepas `Taip jejari atau [Diameter=tidak aktif]:`). Pratonton dikemas kini untuk menunjukkan jejari yang ditaip semasa kursor mengawal arah penanda garis jejari.
 
 ## Cara lain melukis bulatan
 
@@ -65,12 +65,12 @@ Anda juga boleh memilih cara daripada anak panah pada butang **Circle**, atau de
 
 | Kekunci | Tindakan |
 |---------|---------|
-| `0`–`9`, `.`, `-` | Mula kemasukan koordinat X (fasa pusat), atau digit jejari (fasa jejari) |
+| `0`–`9`, `.`, `-` | Mula kemasukan koordinat X (pemilihan titik), atau digit jejari (gesaan jejari; tiada `-`) |
 | `,` | Kunci X dan beralih ke kemasukan Y (fasa pusat) |
 | `2P`, `3P` | Tukar ke cara 2 titik atau 3 titik (gesaan pertama) |
 | `D` | Berikan diameter dan bukannya jejari (gesaan jejari) |
 | `Backspace` | Padam aksara terakhir yang ditaip |
-| `Enter` | Sahkan koordinat atau jejari yang ditaip |
+| `Enter` / `Space` | Sahkan koordinat atau jejari yang ditaip |
 | `Escape` | Batal dan tetapkan semula |
 
 ## Pengeditan grip — mengubah saiz jejari
@@ -105,6 +105,8 @@ Keempat-empat grip kardinal berkelakuan sama — jejari baru bersamaan jarak dar
 | [Mirror](../mirror/) | Mencerminkan pusat merentasi paksi cermin; jejari tidak berubah |
 | [Scale](../scale/) | Mengskala kedudukan pusat dan mendarab jejari dengan faktor skala |
 | [Offset](../offset/) | Mencipta bulatan konsentrik pada jejari lebih besar atau lebih kecil |
+| [Trim](../trim/) | Memotong sebahagian bulatan antara persilangan, meninggalkan lengkok |
+| [Fillet](../fillet/) | Menyambung bulatan kepada objek lain dengan lengkok tangen |
 | [Delete](../delete/) | Membuang bulatan |
 
 ## Sifat
@@ -117,7 +119,7 @@ Keempat-empat grip kardinal berkelakuan sama — jejari baru bersamaan jarak dar
 | Layer | `0` | Tugasan lapisan |
 | Linetype | ByLayer | Corak linetype bernama |
 | Linetype Scale | 1 | Faktor skala pada corak linetype |
-| Thickness | 0 | Ketebalan ekstrusi |
+| Lineweight | ByLayer | Lebar garis pada skrin dan cetakan |
 
 **Geometri**
 
@@ -134,9 +136,9 @@ Keempat-empat grip kardinal berkelakuan sama — jejari baru bersamaan jarak dar
 | Cara melukis | Pusat + jejari | Tiga titik pada kelengkungan, atau [cara lain](../arc/) |
 | Input bertaip | Jejari atau diameter | Sudut, panjang perentas, jejari atau arah, bergantung pada cara |
 | Grip ubah saiz | 4 titik kardinal | Titik mula dan akhir (sudut + jejari) |
-| Pendimensian | Jejari: [Dim Radius](../dim-radius/) · Diameter: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
+| Pendimensian | Jejari: [Dim Radius](../dim-radius/) · Diameter: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) · [Dim Diameter](../dim-diameter/) |
 | Terbaik untuk | Lubang penuh, bulatan bolt, ciri bulat | Fillet, lengkung separa, laluan melengkung |
 
 ## DXF — entiti CIRCLE
 
-Bulatan disimpan sebagai entiti `CIRCLE` dalam fail DXF. Koordinat pusat, jejari, warna, lapisan, linetype, skala linetype, dan ketebalan semua pusingan penuh tanpa kehilangan. Mana-mana aplikasi serasi DXF membaca ini sebagai bulatan standard.
+Bulatan disimpan sebagai entiti `CIRCLE` dalam fail DXF. Koordinat pusat, jejari, warna, lapisan, linetype, skala linetype, dan lineweight semua pusingan penuh tanpa kehilangan. Mana-mana aplikasi serasi DXF membaca ini sebagai bulatan standard.

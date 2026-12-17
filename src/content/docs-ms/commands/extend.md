@@ -34,7 +34,7 @@ Arahan melihat hujung mana yang lebih hampir dengan kursor:
 - **Line dan Polyline terbuka** — kursor lebih hampir titik akhir memanjangkan hujung ke hadapan; kursor lebih hampir titik mula memanjangkan mula ke belakang.
 - **Arc dan Ellipse separa** — kursor lebih hampir salah satu hujung sudut menyebabkan lengkok berkembang ke arah itu, mengelilingi pusat dan jejari yang sama (atau bentuk elips yang sama), sehingga mencapai sempadan seterusnya.
 
-Sinaran — atau, untuk Arc dan Ellipse, bulatan atau lengkung asas entiti itu sendiri — dihantar dari hujung yang dipilih, dan **persimpangan terdekat** dengan mana-mana entiti lain (tidak termasuk entiti itu sendiri dan jenis yang diabaikan) menjadi titik akhir baru.
+Sinaran — atau, untuk Arc dan Ellipse, bulatan atau lengkung asas entiti itu sendiri — dihantar dari hujung yang dipilih, dan **persimpangan terdekat** dengan sempadan menjadi titik akhir baru (hujung polyline terbuka juga boleh mencapai segmennya sendiri yang lain).
 
 Jika tiada persimpangan ditemui dalam arah tersebut, tiada pratonton muncul dan mengklik tidak membuat apa-apa.
 
@@ -42,10 +42,13 @@ Jika tiada persimpangan ditemui dalam arah tersebut, tiada pratonton muncul dan 
 
 Jenis entiti berikut diabaikan sebagai sempadan — entiti tidak dilanjutkan untuk bertemu dengannya:
 
-- Text / Mtext
-- Multileader
+- Text
+- Leader
+- Dimension
+- Hatch
+- Point
 
-Semua jenis lain (Line, Arc, Circle, Ellipse, Polyline, Spline, Dimension) berfungsi sebagai sempadan yang sah.
+Line, Arc, Circle, Ellipse, Polyline dan Spline berfungsi sebagai sempadan yang sah, termasuk yang dilukis di dalam rujukan blok. Objek yang disembunyikan atau berada pada lapisan beku tidak.
 
 Jika segmen pertama atau terakhir Polyline itu sendiri adalah segmen lengkok (dilukis dengan suis Arc), memanjangkannya menyebabkan lengkok itu berkembang sepanjang bulatannya sendiri — sama seperti memanjangkan Arc yang berdiri sendiri — dan bukannya dilayan sebagai segmen lurus.
 
@@ -75,4 +78,4 @@ Jika segmen pertama atau terakhir Polyline itu sendiri adalah segmen lengkok (di
 | Fungsinya | Meregangkan titik akhir entiti ke sempadan | Membuang segmen entiti |
 | Pencetus | Tuding berhampiran titik akhir untuk diregangkan | Tuding ke segmen yang ingin dipotong |
 | Hasil | Titik akhir bergerak ke luar | Entiti berpecah atau memendek |
-| Entiti yang disokong | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline |
+| Entiti yang disokong | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline, Spline |

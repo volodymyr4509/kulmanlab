@@ -8,7 +8,7 @@ order: 5
 
 # Dimension Aligned
 
-Il comando `dimaligned` posiziona una quota che misura la **distanza reale in linea retta** tra due punti. La linea di quota è parallela alla linea che collega i due punti, quindi può essere in qualsiasi angolazione. Questa è la differenza fondamentale rispetto a [Dimension Linear](../dim-linear/), che è limitata all'orizzontale o verticale.
+Il comando `QuotaAllineata` (alias `dal`) posiziona una quota che misura la **distanza reale in linea retta** tra due punti. La linea di quota è parallela alla linea che collega i due punti, quindi può essere in qualsiasi angolazione. Questa è la differenza fondamentale rispetto a [Dimension Linear](../dim-linear/), che è limitata all'orizzontale o verticale.
 
 ## Anatomia di una quota allineata
 
@@ -29,7 +29,7 @@ p1
 
 ## Posizionamento di una quota allineata
 
-1. Digita `dimaligned` nel terminale o clicca il pulsante **Dimension Aligned** nella barra degli strumenti.
+1. Digita `QuotaAllineata` (o `dal`) nel terminale o clicca il pulsante **Dimension Aligned** nella barra degli strumenti.
 2. **Clicca il primo punto di estensione** (p1), oppure digita `X,Y` e premi **Invio** per una coordinata esatta.
 3. **Clicca il secondo punto di estensione** (p2). L'inserimento di coordinate funziona anche qui.
 4. **Sposta il cursore** su un lato per impostare lo scostamento perpendicolare della linea di quota.

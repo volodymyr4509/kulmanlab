@@ -8,18 +8,18 @@ order: 0
 
 # Text
 
-Het `Tekst`-commando plaatst een meerregelig tekstlabel. Nadat u een positie op het canvas heeft aangeklikt, opent een pop-up editor in **rijke** modus — u kunt inhoud typen, per teken vet/cursief/onderstrepen/doorhalen toepassen, lettertypen en hoogtes wijzigen, en regelafbrekingen invoegen. Druk op **Escape** om te bevestigen en de editor te sluiten.
+Het `Tekst`-commando plaatst een meerregelig tekstlabel. Nadat u een positie op het canvas heeft aangeklikt, opent een pop-up-editor in **rijke** modus — u kunt inhoud typen, per teken vet/cursief/onderstrepen/doorhalen toepassen, lettertypen en hoogtes wijzigen en regeleinden invoegen. Druk op **Escape** om te bevestigen en de editor te sluiten.
 
-Zie de [Text Editor](../../interface/text-editor/)-pagina voor de volledige editorreferentie, inclusief een vergelijking van de modi **rijk** en **eenvoudig**.
+Zie de pagina [Teksteditor](../../interface/text-editor/) voor de volledige editorreferentie, inclusief een vergelijking van de modi **rijk** en **eenvoudig**.
 
 ## Een tekstlabel plaatsen
 
-1. Typ `Tekst` in de terminal of klik op de **Text**-werkbalkknop.
+1. Typ `Tekst` in de terminal of klik op de werkbalkknop **Tekst**.
 2. **Klik de ankerpositie** aan op het canvas. Of typ `X,Y` en druk op **Enter** voor een exacte coördinaat.
-3. De **tekst-editor pop-up** opent boven het nieuwe label. Typ uw inhoud.
+3. De **teksteditor-pop-up** opent boven het nieuwe label. Typ uw inhoud.
 4. Druk op **Escape** om het label te bevestigen en de editor te sluiten.
 
-Nieuwe tekst kopieert lettertype, hoogte, vet, cursief, regelafstand, horizontale uitlijning en kader van de huidige [Tekststijl](../text-style/). De ingebouwde stijl `Standard` gebruikt een hoogte van **1 tekeneenheid** en links uitlijnen.
+Nieuwe Tekst kopieert lettertype, hoogte, vet, cursief, regelafstand, horizontale uitlijning en kader van de huidige [TextStyle](../text-style/). De ingebouwde stijl `Standard` gebruikt een hoogte van **1 tekeneenheid** en links uitlijnen.
 
 ## Een bestaand label bewerken
 
@@ -39,35 +39,36 @@ In plaats van klikken kunt u een exacte positie typen:
 **Ankerfase**
 
 | Toets | Actie |
-|-----|--------|
-| `0`–`9`, `.`, `-` | Start X-coördinaatinvoer |
+|---|---|
+| `0`–`9`, `.`, `-` | Start de invoer van de X-coördinaat |
 | `,` | Vergrendel X en ga naar Y-invoer |
-| `Backspace` | Verwijder laatst getypte teken |
-| `Enter` | Bevestig getypte coördinaat |
+| `Backspace` | Verwijder het laatst getypte teken |
+| `Enter` | Bevestig de getypte coördinaat |
 
-**Tekst-editorfase** (zie [Text Editor](../../interface/text-editor/) voor de volledige referentie)
+**Teksteditorfase** (zie [Teksteditor](../../interface/text-editor/) voor de volledige referentie)
 
 | Toets | Actie |
-|-----|--------|
-| Elk afdrukbaar teken | Invoegen bij cursor |
+|---|---|
+| Elk afdrukbaar teken | Invoegen bij de cursor |
 | `Backspace` / `Delete` | Verwijder aangrenzend teken of selectie |
-| `Enter` | Voeg een regelafbreking in |
-| `←` / `→` | Verplaats cursor |
-| `Home` / `End` | Spring naar begin / einde van harde regel |
+| `Enter` | Voeg een regeleinde in |
+| `←` / `→` | Verplaats de cursor |
+| `Home` / `End` | Spring naar begin / einde van de harde regel |
 | `Escape` | Bevestig en sluit de editor |
 
 ## Grip-bewerking — herpositioneren
 
-Een geselecteerd tekstlabel toont één grip op het ankerpunt:
+Een geselecteerd tekstlabel toont een grip op het ankerpunt en grips op de linker- en rechterrand van het kader (een randgrip die met het anker zou samenvallen, wordt weggelaten):
 
 | Grip | Positie | Wat het doet |
-|------|----------|--------------|
-| **Anchor** | Linksonder van de tekst | Slepen om het label te herpositioneren |
+|---|---|---|
+| **Anchor** | Het bevestigingspunt — linksboven bij nieuwe tekst | Sleep om het label te verplaatsen |
+| **Linker- / rechterrand** | Midden van elke zijde van het kader | Sleep om de referentiebreedte voor regelterugloop in te stellen |
 
 ## Tekst selecteren
 
 | Methode | Gedrag |
-|--------|-----------|
+|---|---|
 | **Klik** | Selecteert als de klik binnen het geroteerde begrenzingsvak van de tekst valt |
 | **Slepen naar rechts** (strikt) | Alle vier hoeken van het begrenzingsvak moeten binnen het selectiegebied liggen |
 | **Slepen naar links** (kruisend) | Elke overlap tussen het begrenzingsvak van de tekst en het selectiegebied selecteert het |
@@ -75,15 +76,15 @@ Een geselecteerd tekstlabel toont één grip op het ankerpunt:
 ## Ondersteunde bewerkingscommando's
 
 | Commando | Wat er met de tekst gebeurt |
-|---------|--------------------------|
+|---|---|
 | [Move](../move/) | Verplaatst het ankerpunt |
 | [Copy](../copy/) | Maakt een identiek label op een nieuwe positie |
-| [Rotate](../rotate/) | Roteert de ankerpositie en telt de hoek op bij Rotation Degree |
-| [Mirror](../mirror/) | Spiegelt het ankerpunt over de spiegelas (tekststring wordt niet omgedraaid) |
+| [Rotate](../rotate/) | Roteert de ankerpositie en telt de hoek op bij Rotatie (graden) |
+| [Mirror](../mirror/) | Spiegelt het ankerpunt over de spiegelas (de tekst wordt niet omgedraaid) |
 | [Scale](../scale/) | Schaalt de ankerpositie en vermenigvuldigt de hoogte met de schaalfactor |
 | [Delete](../delete/) | Verwijdert het label |
 
-Text ondersteunt geen **Offset**, **Trim** of **Extend**.
+Tekst ondersteunt geen **Offset**, **Trim** of **Extend**.
 
 ## Eigenschappen
 
@@ -92,29 +93,37 @@ Wanneer een tekstlabel is geselecteerd, toont het eigenschappenpaneel:
 **Algemeen**
 
 | Eigenschap | Standaard | Betekenis |
-|----------|---------|---------|
-| Color | 256 (ByLayer) | ACI-kleurindex |
-| Layer | `0` | Laagtoewijzing |
+|---|---|---|
+| Kleur | 256 (ByLayer) | ACI-kleurindex |
+| Laag | `0` | Laagtoewijzing |
 
 **Geometrie**
 
 | Eigenschap | Betekenis |
-|----------|---------|
-| Position X / Position Y | Coördinaten van het ankerpunt |
-| Height | Basishoogte in tekeneenheden, bij het maken gekopieerd van de huidige Tekststijl |
-| Rotation Degree | Rotatie tegen de klok in, in graden |
+|---|---|
+| Positie X / Positie Y | Coördinaten van het ankerpunt |
+| Hoogte | Basisteksthoogte in tekeneenheden, bij het maken gekopieerd van de huidige TextStyle |
+| Rotatie (graden) | Rotatie tegen de klok in, in graden |
 
 **Eigenschappen**
 
 | Eigenschap | Betekenis |
-|----------|---------|
-| Content | De tekststring (MTEXT inline-codes behouden) |
-| Attachment Point | Uitlijningscode (1 = linksboven … 9 = rechtsonder) |
+|---|---|
+| Bevestigingspunt | Welk punt van het tekstkader op de positie ligt: Top Left … Bottom Right |
+| Horizontale uitlijning | Links, Centreren, Rechts of Uitvullen binnen de referentiebreedte |
+| Referentiebreedte | Breedte voor terugloop en alinea-uitlijning; `0` betekent geen expliciete breedte |
+| Regelafstand | Vermenigvuldiger tussen tekstregels |
+| Kader | Tekent een rechthoekig kader rond de tekst |
 
-Text heeft geen eigenschappen Linetype, Linetype Scale of Thickness.
-
-Onder **Eigenschappen** staan ook horizontale uitlijning, referentiebreedte, regelafstand en kader.
+Tekst heeft geen eigenschappen Lijntype, Lijntypeschaal of lijndikte.
 
 ## DXF — MTEXT-entiteit
 
-Tekstlabels worden opgeslagen als **MTEXT**. Vet en cursief gebruiken `\f`, onderstrepen `\L`/`\l`, doorhalen `\K`/`\k` en hoogten per teken `\H`. Referentiebreedte, regelafstand, alinea-uitlijning, rotatie en aanhechting blijven ook behouden. Een kader wordt geëxporteerd met de MTEXT-kadervlag en een randschaal. Zie [Tekststijl](../text-style/) en [Lettertypebeheer](../font-manager/).
+Tekstlabels worden in het DXF-bestand opgeslagen als **MTEXT**-entiteiten. Vet en cursief gebruiken inline lettertypecodes (`\f`), onderstrepen `\L`/`\l`, doorhalen `\K`/`\k`, subscript en superscript `\S`-stapels, en hoogten per teken `\H`. Referentiebreedte, regelafstand, alinea-uitlijning, rotatie en bevestiging blijven ook behouden. Een tekstkader wordt geëxporteerd met de MTEXT-kadervlag en een randschaal.
+
+## Gerelateerde commando's
+
+| Commando | Wat het doet |
+|---|---|
+| [TextStyle](../text-style/) | Stelt de opmaakstandaarden in die nieuw gemaakte Tekst kopieert |
+| [FontManager](../font-manager/) | Beheert de lettertypen die beschikbaar zijn voor Tekst en TextStyle |

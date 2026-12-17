@@ -45,7 +45,7 @@ Baada ya kuweka kona ya kwanza, bonyeza **V** wakati wowote ili kuandika upana n
 3. Sogeza kishale — mstatili sasa umebandikwa kwenye kona ya kwanza na ukubwa uliouandika, ni mwelekeo tu unaobadilika kufuata robo ya kishale.
 4. **Bonyeza** kuweka mstatili katika mwelekeo huo.
 
-Kubonyeza **V** tena katika hatua ya kuchagua mwelekeo kunarudisha upana/urefu uliyoandika ukiwa umejazwa mapema na unaoweza kuhaririwa, ili uweze kurekebisha thamani kabla ya kuchagua mwelekeo.
+Bonyeza `V` katika hatua ya kuchagua mwelekeo kuzima uingizaji wa vipimo na kurudi kuchagua kona ya kinyume; bonyeza `V` tena kuingiza upya upana na urefu, vikiwa vimejazwa mapema na ulichoandika sasa hivi.
 
 Upana na urefu ulioandika **hukumbukwa** na huonekana ukiwa umejazwa mapema wakati ujao unapotumia Dimension entry.
 
@@ -55,8 +55,8 @@ Upana na urefu ulioandika **hukumbukwa** na huonekana ukiwa umejazwa mapema waka
 |--------|---------|
 | `0`–`9`, `.`, `-` | Anza uingizaji wa kuratibu ya X |
 | `,` | Funga X na nenda kwa uingizaji wa Y |
-| `V` | Ingia kwenye hali ya Dimension entry (baada ya kona ya kwanza), au hariri tena thamani ulizoandika katika hatua ya kuchagua mwelekeo |
-| `Enter` | Thibitisha kuratibu iliyoandikwa |
+| `V` | Baada ya kona ya kwanza, washa uingizaji wa vipimo; bonyeza tena kuuzima |
+| `Enter` / `Space` | Thibitisha kuratibu, upana au urefu ulioandikwa |
 | `Escape` | Futa |
 
 Pande daima ni za usawa na wima — hakuna kufunga pembe kwa amri ya rectangle.
@@ -70,7 +70,7 @@ Mstatili uliochaguliwa unaonyesha vishiko katika kila ncha na katika katikati ya
 | **Kona** | Kila moja ya ncha 4 | Buruta kuhamisha ncha hiyo; pande mawili yanayounganika yananyooshwa kufuata — kona iliyo kinyume inabaki |
 | **Katikati ya upande** | Katikati ya kila moja ya pande 4 | Buruta kutafsiri nukta zote mbili za mwisho za upande huo pamoja, ukihifadhi urefu na pembe ya upande |
 
-Kuburuta kishiko cha kona kunabadilisha mstatili kuwa mraba usio wa mstatili. Ukihitaji tu mstatili wenye ukubwa tofauti, buruta kona ukihifadhi pande zinazoonekana kwa usawa, au ufute na uchore mpya.
+Kuburuta kishiko cha kona hugeuza mstatili kuwa pembe nne isiyo mstatili. Kubadilisha ukubwa wa mstatili na kuubakiza mstatili, buruta katikati ya upande moja kwa moja nje, au tumia [Stretch](../stretch/).
 
 ## Kuchagua mstatili
 
@@ -95,6 +95,9 @@ Amri zote za uhariri wa polyline zinatumika. Mstatili ni polyline iliyofungwa, h
 | [Scale](../scale/) | Hupima ncha zote nne kwa usawa kutoka kwa nukta ya msingi |
 | [Offset](../offset/) | Huunda mstatili sambamba (ndani au nje) kwa umbali uliowekwa |
 | [Trim](../trim/) | Huondoa sehemu kati ya makutano mawili, ikiacha polyline wazi |
+| [Fillet](../fillet/) | Huviringisha kona kwa tao tanjenti |
+| [Chamfer](../chamfer/) | Hukata bevel kwenye kona |
+| [Explode](../explode/) | Huvunja mstatili kuwa mistari minne tofauti |
 | [Delete](../delete/) | Huondoa mstatili kutoka kwa mchoro |
 
 ## Sifa
@@ -109,14 +112,13 @@ Mstatili unapochaguliwa paneli ya sifa inaonyesha uga zile zile kama polyline yo
 | Safu | `0` | Ugawaji wa safu |
 | Aina ya mstari | ByLayer | Mfumo wa aina ya mstari uliopewa jina |
 | Kiwango cha Aina ya Mstari | 1 | Kiwango cha kipengele kwenye mfumo wa aina ya mstari |
-| Unene | 0 | Unene wa uchomaji |
+| Lineweight | ByLayer | Upana wa mstari kwenye skrini na kwenye uchapishaji |
 
 **Jiometri**
 
 | Sifa | Maana |
 |------|-------|
-| Imefungwa | Daima `kweli` kwa mstatili |
-| Hesabu ya Ncha | Daima `4` kwa mstatili usiobadilishwa |
+| Imefungwa | `kweli` kwa mstatili uliochorwa sasa hivi |
 | Ncha | Kuratibu za kona zote nne |
 
 ## Mstatili dhidi ya Polyline dhidi ya Line
@@ -131,6 +133,6 @@ Mstatili unapochaguliwa paneli ya sifa inaonyesha uga zile zile kama polyline yo
 
 ## DXF — kipande cha LWPOLYLINE
 
-Mstatili huhifadhiwa kama vipande vya `LWPOLYLINE` vilivyofungwa vyenye ncha nne. Sifa zote — kuratibu za ncha, rangi, safu, aina ya mstari, kiwango cha aina ya mstari, na unene — hufanywa safari ya kwenda na kurudi bila kupoteza.
+Mistatili huhifadhiwa kama vipengele vya `LWPOLYLINE` vilivyofungwa vyenye vipeo vinne. Sifa zote — kuratibu za vipeo, rangi, tabaka, aina ya mstari, kipimo cha aina ya mstari na unene wa mstari — hurudi bila kupotea.
 
 Hakuna aina maalum ya `RECTANGLE` katika DXF. Faili inapofunguliwa tena, umbo linaonekana kama polyline iliyofungwa yenye ncha nne badala ya mstatili. Kiangalia au kihariri chochote cha DXF kinachosaidia `LWPOLYLINE` (LibreCAD, FreeCAD, n.k.) kitaionyesha vizuri.

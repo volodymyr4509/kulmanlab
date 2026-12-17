@@ -13,22 +13,24 @@ Der Befehl `Seitenmanager` öffnet den Seiten-Einstellungsdialog für ein Layout
 ## Den Seitenmanager öffnen
 
 - Geben Sie `Seitenmanager` im Terminal ein, **oder**
-- Klicken Sie mit der rechten Maustaste auf einen Layout-Tab unten und wählen Sie **Page Manager**.
+- Klicken Sie mit der rechten Maustaste auf einen Layout-Tab unten (oder auf die Zeichenfläche, während Sie in diesem Layout sind) und wählen Sie **Seiteneinrichtung**.
 
 ## Einstellungen
 
 | Einstellung | Beschreibung |
 |-------------|-------------|
 | **Layout** | Für welches Layout die Einstellungen gelten |
-| **Papierformat** | Standardblattgröße (A4, A3, A2, Letter usw.) |
+| **Seitengröße** | Standardblattgröße (A4, A3, A2, Letter usw.) |
 | **Ausrichtung** | Hochformat oder Querformat |
 | **Maßstab** | Wie Zeichnungseinheiten auf das Papier abgebildet werden: aus der Liste wählen oder selbst eingeben, als so viele mm oder Zoll = so viele Einheiten |
 
-Das Ändern des Papierformats oder des Maßstabs skaliert alle vorhandenen Ansichtsfenster im Layout proportional um, sodass ihre Positionen korrekt bleiben.
+Klicken Sie auf **OK** oder drücken Sie `Enter`, um zu übernehmen; **Abbrechen**, `Escape` oder ein Klick außerhalb des Fensters schließt es ohne Änderungen.
+
+Das Ändern des Maßstabs skaliert alle vorhandenen Ansichtsfenster im Layout proportional um, sodass sie an derselben Stelle auf dem Blatt bleiben. Das Ändern nur der Seitengröße lässt die Ansichtsfenster unverändert.
 
 ## Hinweise
 
-- PageManager gilt nur für Papier-Layouts. Im Modellraum ist er nicht verfügbar.
+- PageManager gilt nur für Papier-Layouts. Aus dem Modellraum gestartet, öffnet er sich für das erste Layout; wählen Sie in der Zeile **Layout** ein anderes.
 - Das Wechseln zwischen Model und einem Layout beendet den laufenden Befehl, wie Escape es tut, weil seine Punkte zu dem Raum gehören, in dem er begonnen hat.
 - Um ein neues Layout hinzuzufügen, klicken Sie auf die Schaltfläche **+** in der Tab-Leiste unten.
 - Um ein Layout umzubenennen oder zu löschen, klicken Sie mit der rechten Maustaste auf seinen Tab.

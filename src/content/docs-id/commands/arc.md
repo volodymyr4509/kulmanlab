@@ -27,7 +27,7 @@ Secara bawaan perintah `Busur` menggambar busur melingkar melalui tiga titik yan
 
 Pratinjau garis menghubungkan dua klik pertama saat Anda memposisikan yang ketiga. Dari klik kedua dan seterusnya, pratinjau busur langsung mengikuti kursor.
 
-> **Titik segaris**: jika ketiga titik berada pada garis lurus, busur tidak dapat dihitung dan tidak ada entitas yang ditempatkan. Pindahkan titik kedua dari garis dan coba lagi.
+> **Titik segaris**: jika ketiga titik berada pada garis lurus, busur tidak dapat dihitung, tidak ada entitas yang ditempatkan, dan perintah berakhir. Jalankan `Busur` lagi dengan titik kedua di luar garis.
 
 ## Cara lain menggambar busur
 
@@ -64,10 +64,10 @@ Pada salah satu dari tiga langkah, Anda dapat mengetik posisi tepat alih-alih me
 
 | Tombol | Aksi |
 |-----|--------|
-| `0`–`9`, `.`, `-` | Mulai entri koordinat X |
+| `0`–`9`, `.`, `-` | Mulai entri koordinat X, atau ketik angkanya pada langkah terakhir yang menerima angka |
 | `,` | Kunci X dan pindah ke entri Y |
 | `Backspace` | Hapus karakter terakhir yang diketik |
-| `Enter` | Konfirmasi koordinat yang diketik |
+| `Enter` / `Space` | Konfirmasi koordinat atau angka yang diketik |
 | `P` `A` `S` `J` | Nyalakan atau matikan opsi yang ditawarkan prompt saat ini: `P` Pusat atau Panjang, `A` Akhir atau Arah, `S` Sudut, `J` Jari-jari |
 | `Escape` | Buang semua titik yang ditempatkan dan keluar |
 
@@ -78,10 +78,10 @@ Busur yang dipilih memperlihatkan tiga grip:
 | Grip | Posisi | Fungsi |
 |------|----------|--------------|
 | **Center** | Pusat geometri lingkaran luar | Memindahkan seluruh busur; radius dan sudut tidak berubah |
-| **Start** | Titik akhir pertama pada busur | Seret untuk memindahkan awal sepanjang lingkaran luar — mengubah sudut awal dan radius |
-| **End** | Titik akhir terakhir pada busur | Seret untuk memindahkan akhir sepanjang lingkaran luar — mengubah sudut akhir dan radius |
+| **Start** | Titik akhir pada sudut awal | Seret untuk menetapkan sudut awal dan radius baru |
+| **End** | Titik akhir pada sudut akhir | Seret untuk menetapkan sudut akhir dan radius baru |
 
-Menyeret grip awal atau akhir memposisikan ulangnya ke lokasi seret dan menghitung ulang sudut dan radius dari posisi baru tersebut relatif terhadap pusat. Titik akhir yang berlawanan tetap diam.
+Menyeret grip awal atau akhir memposisikan ulangnya ke lokasi seret dan menghitung ulang sudut dan radius dari posisi baru tersebut relatif terhadap pusat. Pusat dan sudut ujung yang berlawanan tetap sama, sehingga titik akhir yang berlawanan bergerak ke dalam atau ke luar mengikuti radius baru.
 
 ## Memilih busur
 
@@ -89,7 +89,7 @@ Menyeret grip awal atau akhir memposisikan ulangnya ke lokasi seret dan menghitu
 |--------|-----------|
 | **Klik** | Memilih jika klik mendarat dekat kurva busur (bukan tali busur) |
 | **Seret ke kanan** (ketat) | Titik sampel yang didistribusikan sepanjang busur semuanya harus berada di dalam kotak |
-| **Seret ke kiri** (persilangan) | Titik sampel mana pun pada busur yang berada di dalam kotak memilihnya |
+| **Seret ke kiri** (persilangan) | Bagian mana pun dari busur yang berada di dalam kotak atau memotongnya akan memilihnya |
 
 ## Perintah edit yang didukung
 
@@ -101,6 +101,9 @@ Menyeret grip awal atau akhir memposisikan ulangnya ke lokasi seret dan menghitu
 | [Mirror](../mirror/) | Memantulkan pusat dan membalik sudut awal/akhir melintasi sumbu cermin |
 | [Scale](../scale/) | Menskalakan posisi pusat dan mengalikan radius dengan faktor skala |
 | [Offset](../offset/) | Membuat busur konsentris pada radius yang lebih besar atau lebih kecil, rentang sudut yang sama |
+| [Trim](../trim/) | Memotong sebagian busur pada perpotongan |
+| [Extend](../extend/) | Memanjangkan satu ujung sepanjang lingkarannya sampai batas |
+| [Fillet](../fillet/) | Menyambungkan busur ke objek lain dengan busur tangen |
 | [Delete](../delete/) | Menghapus busur |
 
 ## Properti
@@ -113,7 +116,7 @@ Menyeret grip awal atau akhir memposisikan ulangnya ke lokasi seret dan menghitu
 | Layer | `0` | Penetapan layer |
 | Linetype | ByLayer | Pola tipe garis bernama |
 | Linetype Scale | 1 | Faktor skala pada pola tipe garis |
-| Thickness | 0 | Ketebalan ekstrusi |
+| Lineweight | ByLayer | Tebal garis di layar dan saat dicetak |
 
 **Geometri**
 
@@ -136,4 +139,4 @@ Menyeret grip awal atau akhir memposisikan ulangnya ke lokasi seret dan menghitu
 
 ## DXF — entitas ARC
 
-Busur disimpan sebagai entitas `ARC` dalam file DXF, menyimpan koordinat pusat, radius, sudut awal, dan sudut akhir. Semua properti — termasuk warna, layer, tipe garis, skala tipe garis, dan ketebalan — dapat dipertukarkan tanpa kehilangan data. Aplikasi yang kompatibel dengan DXF mana pun (LibreCAD, FreeCAD, dll.) membacanya sebagai busur standar.
+Busur disimpan sebagai entitas `ARC` dalam file DXF, menyimpan koordinat pusat, radius, sudut awal, dan sudut akhir. Semua properti — termasuk warna, layer, tipe garis, skala tipe garis, dan tebal garis — dapat dipertukarkan tanpa kehilangan data. Aplikasi yang kompatibel dengan DXF mana pun (LibreCAD, FreeCAD, dll.) membacanya sebagai busur standar.

@@ -21,7 +21,7 @@ Polecenie `WarstwaIzoluj` zamraża każdą warstwę **oprócz** tych należącyc
 **Aktywuj, a następnie zaznacz**:
 
 1. Wpisz `WarstwaIzoluj` lub kliknij przycisk paska narzędzi.
-2. **Wybierz obiekty** — kliknij poszczególne elementy lub przeciągnij, aby zaznaczyć obszarem.
+2. **Wybierz obiekty** — kliknij poszczególne elementy lub kliknij dwa narożniki ramki, aby zaznaczyć obszarem.
 3. Naciśnij **Enter** lub **Spację**, aby potwierdzić — izolacja jest stosowana.
 
 ## Skróty klawiaturowe

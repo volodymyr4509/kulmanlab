@@ -8,7 +8,7 @@ order: 4
 
 # Area
 
-Komento `PintaAla` mittaa kolmen tai useamman napsautetun pisteen määrittelemän monikulmion sisäalueen ja piirin, ja tulostaa molemmat tulokset terminaaliin 4 desimaalin tarkkuudella. Se on kolmas mittauskomento, [Distance](../distance/)- (suoran viivan pituus) ja [Angle](../angle/)-komentojen (sisäkulma kärkipisteessä) rinnalla.
+Komento `PintaAla` mittaa kolmen tai useamman napsautetun pisteen määrittelemän monikulmion sisäalueen ja piirin, ja tulostaa molemmat tulokset terminaaliin 4 desimaalin tarkkuudella. Sen rinnalla ovat [Measure](../measure/), [Distance](../distance/) (suoran viivan pituus) ja [Angle](../angle/) (sisäkulma kärkipisteessä).
 
 ## Alan mittauksen anatomia
 
@@ -85,7 +85,7 @@ Napsauttamisen sijaan voit kirjoittaa tarkan sijainnin mille tahansa kärjelle:
 | `0`–`9`, `.`, `-` | Aloita X-koordinaatin syöttö, tai reunan pituuden syöttö kulmalukittuna |
 | `,` | Lukitse X ja siirry Y:n syöttöön |
 | `Backspace` | Poista viimeksi kirjoitettu merkki |
-| `Enter` / `Space` | Vahvista kirjoitettu koordinaatti tai pituus (vain Enter); 3+ kärjellä ja ilman odottavaa syötettä sulkee monikulmion |
+| `Enter` / `Space` | Vahvista kirjoitettu koordinaatti tai pituus ; 3+ kärjellä ja ilman odottavaa syötettä sulkee monikulmion |
 | `Escape` | Päätä komento; tähän mennessä sijoitetut kärjet hylätään |
 
 ## Huomautuksia

@@ -89,6 +89,7 @@ Tüm nesne türleri desteklenir. Geometri eksene göre matematiksel olarak yans�
 | Çoklu çizgi / Dikdörtgen | Her köşe yansıtılır |
 | Metin | Ekleme noktası yansıtılır; metin dizisi **ters çevrilmez** |
 | Spline | Tüm kontrol köşeleri / uyum noktaları yansıtılır |
+| Blok referansı | Bütün olarak yansıtılır, bu yüzden bloğun çizdiği metin ters okunur; öznitelik metni okunur kalır |
 
 ## Mirror - Copy Karşılaştırması
 

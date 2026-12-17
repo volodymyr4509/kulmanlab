@@ -12,8 +12,8 @@ La commande `SupprimerBrasRepère` supprime un bras de pointe de flèche d'un mu
 
 ## Supprimer un bras
 
-1. Tapez `SupprimerBrasRepère` dans le terminal.
-2. **Cliquez sur un multirépère** qui a deux bras ou plus. Si le répère sur lequel vous avez cliqué n'a qu'un seul bras, le terminal affiche une erreur et attend une sélection valide.
+1. Tapez `SupprimerBrasRepère` dans le terminal ou cliquez sur le bouton **Leader Remove** de la barre d'outils.
+2. **Cliquez sur un multirépère** qui a deux bras ou plus (étape sautée si exactement un tel répère est déjà sélectionné). Si le répère sur lequel vous avez cliqué n'a qu'un seul bras, le terminal affiche une erreur et attend une sélection valide.
 3. **Déplacez le curseur près du bras** que vous souhaitez supprimer — le bras le plus proche est mis en évidence avec un marqueur.
 4. **Cliquez** pour supprimer ce bras.
 
@@ -30,7 +30,7 @@ Le bras est supprimé et la commande reste sur le même repère, vous pouvez don
 
 ## Comment le bras le plus proche est déterminé
 
-La commande mesure la distance perpendiculaire du curseur aux segments de ligne de chaque bras (y compris le segment du dernier point du bras jusqu'à la brisure). Le bras avec la distance la plus petite est mis en évidence et sera supprimé au clic.
+La commande mesure la distance du curseur à chaque bras — le segment droit allant de sa pointe à la brisure. Le bras le plus proche est marqué à sa pointe et sera supprimé au clic.
 
 ## Référence clavier
 

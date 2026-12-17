@@ -34,7 +34,7 @@ Komanda žiūri, kuriam galui žymeklis arčiau:
 - **Line ir atvira Polyline** — žymeklis arčiau galinio taško pratęsia galą pirmyn; žymeklis arčiau pradžios taško pratęsia pradžią atgal.
 - **Arc ir dalinė Ellipse** — žymeklis arčiau vieno kampinio galo praplečia lanką ta kryptimi, sukant aplink tą patį centrą ir spindulį (ar tą pačią elipsės formą), kol pasiekia kitą ribą.
 
-Iš pasirinkto galo paleidžiamas spindulys — Arc ir Ellipse atveju paties objekto pagrindinis apskritimas ar kreivė — ir **artimiausia sankirta** su bet kuriuo kitu objektu (išskyrus patį objektą ir ignoruojamus tipus) tampa nauju galiniu tašku.
+Iš pasirinkto galo paleidžiamas spindulys — Arc ir Ellipse atveju paties objekto pagrindinis apskritimas ar kreivė — ir **artimiausia sankirta** su riba tampa nauju galiniu tašku (atviros polilinijos galas taip pat gali pasiekti kitą savo atkarpą).
 
 Jei ta kryptimi sankirtos nerandama, peržiūra nerodoma, o spustelėjimas nieko nedaro.
 
@@ -42,10 +42,13 @@ Jei ta kryptimi sankirtos nerandama, peržiūra nerodoma, o spustelėjimas nieko
 
 Šie objektų tipai ignoruojami kaip ribos — objektas iki jų nepratęsiamas:
 
-- Text / Mtext
-- Multileader
+- Text
+- Leader
+- Dimension
+- Hatch
+- Point
 
-Visi kiti tipai (Line, Arc, Circle, Ellipse, Polyline, Spline, Dimension) tinka kaip ribos.
+Line, Arc, Circle, Ellipse, Polyline ir Spline tinka kaip ribos, įskaitant nubraižytus blokų nuorodose. Paslėpti arba užšaldytame sluoksnyje esantys objektai – ne.
 
 Jei [Polyline](../polyline/) **pirmoji ar paskutinė atkarpa** pati yra lanko atkarpa (nubraižyta su Lankas jungikliu), ją pratęsiant lankas ilgėja išilgai savo apskritimo — taip pat kaip pratęsiant atskirą [Arc](../arc/) — o ne traktuojamas kaip tiesi atkarpa.
 
@@ -75,4 +78,4 @@ Jei [Polyline](../polyline/) **pirmoji ar paskutinė atkarpa** pati yra lanko at
 | Ką daro | Ištempia objekto galą iki ribos | Pašalina objekto atkarpą |
 | Aktyvatorius | Užvedimas šalia ištempiamo galo | Užvedimas ant nupjaunamos atkarpos |
 | Rezultatas | Galas juda į išorę | Objektas dalijasi arba sutrumpėja |
-| Palaikomi objektai | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline |
+| Palaikomi objektai | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline, Spline |

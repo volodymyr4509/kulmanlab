@@ -44,7 +44,7 @@ Klik na objekt → stisk klávesy Delete → hotovo
 
 ## Obnovení smazaných objektů
 
-Smazání lze vrátit příkazem [Undo](../undo/) (napište `undo` nebo použijte tlačítko v panelu nástrojů). Na jeden soubor lze vrátit až **20 kroků** a historie se zachová i po znovunačtení stránky. Pokud jste bez uložení překročili 20 smazání, dřívější smazání už obnovit nelze.
+Smazání lze vrátit příkazem [Undo](../undo/) (napište `undo` nebo použijte tlačítko v panelu nástrojů). Na jeden soubor lze vrátit až **20 kroků** a historie se zachová i po znovunačtení stránky. Smazání starší než 20 změn už příkazem Undo obnovit nelze.
 
 ## Podporované objekty
 

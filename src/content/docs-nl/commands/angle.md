@@ -8,7 +8,7 @@ order: 3
 
 # Angle
 
-Het commando `Hoek` meet de binnenhoek bij een hoekpunt gevormd door twee lijnsegmenten via drie geklikte punten. Het resultaat — altijd tussen 0° en 180° — wordt in de terminal weergegeven met 4 decimalen. Het is een van de drie meetcommando's — [Distance](../distance/) meet de lengte van een rechte lijn, en [Area](../area/) meet de omsloten oppervlakte en omtrek van een polygoon.
+Het commando `Hoek` meet de binnenhoek bij een hoekpunt gevormd door twee lijnsegmenten via drie geklikte punten. Het resultaat — altijd tussen 0° en 180° — wordt in de terminal weergegeven met 4 decimalen. Naast [Measure](../measure/), dat de tekening leest zonder aangewezen punten, zijn er nog twee: [Distance](../distance/) meet de lengte van een rechte lijn, en [Area](../area/) meet de omsloten oppervlakte en omtrek van een polygoon.
 
 ## Anatomie van een hoekmeting
 
@@ -71,10 +71,10 @@ In plaats van klikken kunt u een exacte positie typen voor elk van de drie punte
 
 | Toets | Actie |
 |-----|--------|
-| `0`–`9`, `.`, `-` | Start X-coördinaatinvoer |
+| `0`–`9`, `.`, `-` | Start X-coördinaatinvoer, of typ een lengte terwijl de cursor op een hoek is vergrendeld |
 | `,` | Vergrendel X en ga naar Y-invoer |
 | `Backspace` | Verwijder laatst getypte teken |
-| `Enter` | Bevestig getypte coördinaat |
+| `Enter` / `Space` | Bevestig getypte coördinaat of lengte |
 | `Escape` | Annuleer en sluit af |
 
 ## Opmerkingen

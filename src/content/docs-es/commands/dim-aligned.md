@@ -8,7 +8,7 @@ order: 5
 
 # Dimension Aligned
 
-El comando `dimaligned` coloca una cota que mide la **distancia real en línea recta** entre dos puntos. La línea de cota corre paralela a la línea que conecta los dos puntos, por lo que puede estar en cualquier ángulo. Esta es la diferencia clave con [Dimension Linear](../dim-linear/), que está restringida a horizontal o vertical.
+El comando `CotaAlineada` (atajo `dal`) coloca una cota que mide la **distancia real en línea recta** entre dos puntos. La línea de cota corre paralela a la línea que conecta los dos puntos, por lo que puede estar en cualquier ángulo. Esta es la diferencia clave con [Dimension Linear](../dim-linear/), que está restringida a horizontal o vertical.
 
 ## Anatomía de una cota alineada
 
@@ -29,7 +29,7 @@ p1
 
 ## Colocar una cota alineada
 
-1. Escribe `dimaligned` en el terminal o haz clic en el botón **Dimension Aligned** de la barra de herramientas.
+1. Escribe `CotaAlineada` (o `dal`) en el terminal o haz clic en el botón **Dimension Aligned** de la barra de herramientas.
 2. **Haz clic en el origen de la primera línea de extensión** (p1), o escribe `X,Y` y presiona **Enter** para una coordenada exacta.
 3. **Haz clic en el origen de la segunda línea de extensión** (p2). La entrada de coordenadas también funciona aquí.
 4. **Mueve el cursor** hacia un lado para establecer el desplazamiento perpendicular de la línea de cota.

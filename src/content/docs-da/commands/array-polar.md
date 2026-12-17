@@ -29,7 +29,7 @@ Kommandoen `Cirkelmønster` laver kopier af de valgte objekter rundt om et centr
 - Vinkel og Fyld er to måder at sige det samme på, så ændres den ene, omformuleres den anden. Over en hel omgang stopper det sidste element ét skridt før det første; over en del af en omgang lander det præcis på fyldvinklen.
 - For at ændre et tal trykker du på valgets bogstav. Prompten er forudfyldt med den nuværende værdi — skriv for at erstatte den, og tryk **Enter** eller **Space**; bekræftes den uændret, forbliver arrayet, som det var.
 - Antal tager kun hele tal; Vinkel og Fyld tager decimaler og et indledende `-` for med uret. En vinkel eller fyld på 0 afvises, ligesom en vinkel over 180° eller et fyld over 360° — terminalen siger hvorfor.
-- En Vinkel, der er for lille til alle elementer, fjerner dem uden plads, og terminalen melder det nye antal.
+- En Vinkel, der er for stor til alle elementer, fjerner dem uden plads, og terminalen melder det nye antal.
 - Virker på alle objekttyper: hver kopi er originalen drejet om centrum eller flyttet, præcis som [Rotate](../rotate/) og [Move](../move/) ville gøre det.
 
 ## Tastaturoversigt

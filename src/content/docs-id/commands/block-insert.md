@@ -21,7 +21,7 @@ Perintah `SisipkanBlok` membuka palet pratinjau setiap blok dalam gambar dan men
 
 ## Perlu diketahui
 
-- Untuk menghapus blok, klik tempat sampah pada ubinnya dan konfirmasi. Blok yang punya referensi di gambar tidak bisa dihapus: ubinnya bertuliskan **Sedang dipakai, tidak bisa dihapus**.
+- Untuk menghapus blok, klik tempat sampah pada ubinnya dan konfirmasi. Penghapusan blok tidak bisa dibatalkan. Blok yang punya referensi di gambar tidak bisa dihapus: ubinnya bertuliskan **Sedang dipakai, tidak bisa dihapus**.
 - Gambar tanpa blok menampilkan **Gambar ini tidak memiliki blok** di palet.
 - **Escape** menutup palet saat tidak ada yang sedang ditempatkan. Palet adalah salah satu panel yang merapat, yang ditampilkan satu per satu di kiri.
 

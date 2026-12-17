@@ -72,7 +72,7 @@ Setelah titik dasar ditetapkan, perintah memantau langkah pelacakan sudut yang d
 
 ## Mengaktifkan Move dari grip
 
-Mengklik **grip titik tengah** dari [Line](../line/) yang dipilih meluncurkan Move secara otomatis, dengan titik tengah sudah ditetapkan sebagai titik dasar dan fase perpindahan aktif. Ini adalah cara tercepat untuk memposisikan ulang satu garis tanpa melalui langkah seleksi.
+Mengklik **grip pemindahan** objek yang dipilih — titik tengah [Line](../line/), pusat [Circle](../circle/), [Arc](../arc/), atau [Ellipse](../ellipse/), titik sisip [Text](../text/), [Point](../point/), atau referensi blok, atau tengah [Hatch](../hatch/) — meluncurkan Move secara otomatis, dengan grip itu sudah ditetapkan sebagai titik dasar dan fase perpindahan aktif. Ini adalah cara tercepat untuk memposisikan ulang objek tanpa melalui langkah seleksi.
 
 ## Seleksi selama perintah
 

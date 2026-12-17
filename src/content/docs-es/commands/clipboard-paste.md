@@ -27,6 +27,7 @@ La vista previa se ancla por el **punto de referencia** de la copia — la esqui
 | **Traslación** | Las entidades se desplazan según cursor − punto de referencia |
 | **Fusión de capas** | Toda capa referenciada que falte en el dibujo de destino se añade por nombre |
 | **Fusión de tipos de línea** | Todo tipo de línea referenciado que falte en el dibujo de destino se añade por nombre |
+| **Fusión de bloques** | Cada definición de bloque que falte en el dibujo de destino se añade por nombre; si ya existe una con ese nombre, se usa la suya |
 | **Selección** | La selección anterior se borra y las entidades pegadas pasan a ser la selección |
 
 ### Fusión de capas y tipos de línea

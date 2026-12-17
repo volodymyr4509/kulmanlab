@@ -17,7 +17,7 @@ order: 11
    Painikkeen nuoli (tai painikkeen pitäminen painettuna) näyttää myös komennot [Point Divide](../point-divide/) ja [Point Interval](../point-interval/). Painike näyttää sen jälkeen valitsemasi komennon ja käynnistää sen napsautuksella, kunnes sivu ladataan uudelleen.
 
 2. **Napsauta** pisteen paikkaa tai kirjoita `X,Y` ja paina **Enter** tarkkaa sijaintia varten. Jokainen valinta sijoittaa pisteen ja terminaali kirjaa sen koordinaatit; komento pysyy aktiivisena seuraavaa varten.
-3. Tai lukitse suunta [vektorineulasta](../../interface/vector-pins/) ja kirjoita etäisyys — piste laskeutuu täsmälleen sen verran sitä pitkin.
+3. Tai lukitse suunta [seuratusta pisteestä](../../interface/vector-pins/) ja kirjoita etäisyys — piste laskeutuu täsmälleen sen verran sitä pitkin.
 4. Lopeta painamalla **Enter**, **Space** tai **Escape**. Enter ja Space lopettavat vain, kun mitään ei kirjoiteta.
 
 ## Miltä piste näyttää
@@ -36,4 +36,4 @@ Pisteet luetaan DXF:stä ja kirjoitetaan sinne `POINT`-entiteetteinä sijainnin,
 
 ---
 
-*Aiheeseen liittyvää: [Line](../line/) samaan koordinaattisyöttöön ja [Vector Pins](../../interface/vector-pins/) pisteen sijoittamiseen tietylle etäisyydelle suuntaa pitkin.*
+*Aiheeseen liittyvää: [Line](../line/) samaan koordinaattisyöttöön ja [Objektikohdistuksen seuranta](../../interface/vector-pins/) pisteen sijoittamiseen tietylle etäisyydelle suuntaa pitkin.*

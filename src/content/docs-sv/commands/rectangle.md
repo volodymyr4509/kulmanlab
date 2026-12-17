@@ -44,7 +44,7 @@ Istället för att klicka på ett andra hörn, tryck på `D` direkt efter det f�
 3. **Flytta markören** runt det första hörnet — rektangeln förhandsvisas live i den kvadrant (uppe till vänster, uppe till höger, nere till vänster, nere till höger) som markören för tillfället befinner sig över.
 4. **Klicka** för att placera den i den riktningen.
 
-Tryck på `D` igen vid riktningsvalssteget för att skriva in bredd och höjd på nytt, förifyllda med det du just skrev.
+Tryck på `D` vid riktningsvalssteget för att stänga av måttinmatningen och gå tillbaka till att välja motsatt hörn; tryck på `D` igen för att skriva in bredd och höjd på nytt, förifyllda med det du just skrev.
 
 Bredden och höjden kommer ihåg från den senaste rektangeln du mått­satte: vid båda uppmaningarna visas det tidigare värdet förifyllt och redo att bekräftas med **Enter**, eller så kan du bara börja skriva för att ersätta det med ett nytt tal.
 
@@ -54,8 +54,8 @@ Bredden och höjden kommer ihåg från den senaste rektangeln du mått­satte: v
 |-----|--------|
 | `0`–`9`, `.`, `-` | Starta X-koordinatinmatning, eller (i måttinmatningsläge) bredd-/höjdfältet |
 | `,` | Lås X och gå till Y-inmatning |
-| `D` | Efter det första hörnet: växla till måttinmatning; vid riktningssteget: skriv in bredd/höjd på nytt |
-| `Enter` | Bekräfta inmatad koordinat, bredd eller höjd |
+| `D` | Efter det första hörnet: slå på måttinmatning; tryck igen för att stänga av den |
+| `Enter` / `Space` | Bekräfta inmatad koordinat, bredd eller höjd |
 | `Escape` | Avbryt |
 
 Sidorna är alltid horisontella och vertikala — det finns ingen vinkellåsning för rectangle-kommandot.
@@ -69,7 +69,7 @@ En vald rektangel visar grepp vid varje hörnpunkt och vid mittpunkten på varje
 | **Hörn** | Var och en av de 4 hörnpunkterna | Dra för att flytta den hörnpunkten; de två angränsande sidorna sträcks ut för att följa med — det motstående hörnet förblir fast |
 | **Sidmittpunkt** | Mitten av var och en av de 4 sidorna | Dra för att flytta båda ändpunkterna på den sidan tillsammans, samtidigt som sidans längd och vinkel bevaras |
 
-Att dra ett hörngrepp gör rektangeln till en icke-rektangulär fyrhörning. Om du bara behöver en rektangel i en annan storlek, dra ett hörn medan du håller sidorna ungefär ortogonala, eller ta bort den och rita en ny.
+Att dra ett hörngrepp gör rektangeln till en icke-rektangulär fyrhörning. För att ändra storlek på en rektangel och behålla den rektangulär, dra en sidas mittpunkt rakt utåt, eller använd [Stretch](../stretch/).
 
 ## Markera rektanglar
 
@@ -94,6 +94,9 @@ Alla polylinjeredigeringskommandon gäller. En rektangel är en sluten polylinje
 | [Scale](../scale/) | Skalar alla fyra hörnpunkter enhetligt från baspunkten |
 | [Offset](../offset/) | Skapar en parallell (inre eller yttre) rektangel på ett fast avstånd |
 | [Trim](../trim/) | Tar bort en sträcka mellan två skärningspunkter och lämnar en öppen polylinje |
+| [Fillet](../fillet/) | Rundar ett hörn med en tangentbåge |
+| [Chamfer](../chamfer/) | Fasar ett hörn |
+| [Explode](../explode/) | Delar upp rektangeln i fyra separata linjer |
 | [Delete](../delete/) | Tar bort rektangeln från ritningen |
 
 ## Egenskaper
@@ -108,14 +111,13 @@ När en rektangel är vald visar egenskapspanelen samma fält som för vilken po
 | Layer | `0` | Lagertilldelning |
 | Linetype | ByLayer | Namngivet linjetypsmönster |
 | Linetype Scale | 1 | Skalfaktor för linjetypsmönstret |
-| Thickness | 0 | Extruderingstjocklek |
+| Linjetjocklek | ByLayer | Streckets bredd på skärmen och i utskrift |
 
 **Geometri**
 
 | Egenskap | Betydelse |
 |----------|---------|
-| Closed | Alltid `true` för en rektangel |
-| Vertex Count | Alltid `4` för en oredigerad rektangel |
+| Closed | `true` för en nyritad rektangel |
 | Vertices | Koordinater för alla fyra hörn |
 
 ## Rectangle vs Polyline vs Line
@@ -130,6 +132,6 @@ När en rektangel är vald visar egenskapspanelen samma fält som för vilken po
 
 ## DXF — LWPOLYLINE-entitet
 
-Rektanglar sparas som slutna `LWPOLYLINE`-entiteter med fyra hörnpunkter. Alla egenskaper — hörnkoordinater, färg, lager, linjetyp, linjetypsskala och tjocklek — bevaras helt vid export och import.
+Rektanglar sparas som slutna `LWPOLYLINE`-entiteter med fyra hörnpunkter. Alla egenskaper — hörnkoordinater, färg, lager, linjetyp, linjetypsskala och linjetjocklek — bevaras helt vid export och import.
 
 Det finns ingen egen `RECTANGLE`-typ i DXF. När en fil öppnas igen visas formen som en sluten fyrpunktspolylinje snarare än en rektangel. Alla DXF-visare eller redigerare som stöder `LWPOLYLINE` (LibreCAD, FreeCAD, osv.) visar den korrekt.

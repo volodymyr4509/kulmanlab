@@ -12,14 +12,14 @@ To bryterknapper i kontrollinjen lar deg legge et referanserutenett over lerrete
 
 | Knapp | Hva den gjør |
 |--------|-------------|
-| **Grid** | Viser et visuelt prikk- eller linjerutenett på lerretet |
-| **Snap** | Låser markøren til nærmeste rutenettpunkt når ingen geometrisk snap er nærmere |
+| **Grid** (*Vis rutenett*) | Viser et linjerutenett på lerretet |
+| **Snap** (*Fest til rutenett*) | Låser markøren til nærmeste rutenettpunkt når ingen geometrisk snap gjelder, og viser punktene som prikker |
 
-De to bryterne er uavhengige av hverandre — du kan vise rutenettet uten å bruke snap, bruke snap uten å vise rutenettet, eller bruke begge samtidig.
+De to bryterne er uavhengige: du kan vise rutenettet uten å bruke snap, eller bruke snap med Grid av. Så lenge Snap er på, vises prikkene uansett.
 
 ## Aktivere rutenett og snap
 
-Klikk på **Grid** eller **Snap** i verktøylinjen. Aktiv tilstand markeres visuelt. Innstillingene lagres på tvers av økter. **Grid** er på og **Snap** av til å begynne med. Begge finnes også i gruppen **Rutenett** i vinduet [Tegneinnstillinger](../../commands/object-snap-settings/), og objektsnappene — inkludert **Objektfest**-bryteren, **F3** — er beskrevet der også.
+Klikk på knappen **Vis rutenett** eller **Fest til rutenett** i kontrollinjen (knappene er tegn; hold pekeren over for å se navnet). Aktiv tilstand markeres visuelt. Innstillingene lagres på tvers av økter. **Grid** er på og **Snap** av til å begynne med. Begge finnes også i gruppen **Rutenett** i vinduet [Tegneinnstillinger](../../commands/object-snap-settings/), og objektsnappene — inkludert **Objektfest**-bryteren, **F3** — er beskrevet der også.
 
 Når **Snap** er aktivert, bytter rutenettet automatisk visning fra linjer til **prikker** — prikkene markerer de eksakte punktene markøren vil feste seg til.
 
@@ -45,8 +45,8 @@ Dette betyr at du kan tegne med snap-til-rutenett aktivert og likevel feste deg 
 ## Layout-modus
 
 - **Modellrom** — prikker eller linjer fyller hele det synlige lerretsområdet.
-- **Layout (papir)-rom** — prikker beskjæres til papirrektangelet og strekker seg ikke utenfor det.
-- **Inne i en viewport** — rutenettet følger modellkoordinatsystemet i viewportens skala, slik at prikkene stemmer med de samme modellenhetene uansett viewportens forstørrelse.
+- **Layout (papir)-rom** — med Snap på dekker prikker papirrektangelet, med avstand og snap i papirenheter. Med bare Grid på har selve papiret ikke noe rutenett.
+- **Visningsvinduer** — med Grid på og Snap av viser hvert visningsvindu rutenettlinjer i modellkoordinater i visningsvinduets skala.
 
 ## Typisk arbeidsflyt
 

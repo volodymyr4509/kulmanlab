@@ -44,7 +44,7 @@ Klik op entiteit → druk op Delete-toets → klaar
 
 ## Verwijderde entiteiten herstellen
 
-Verwijderingen kunnen ongedaan worden gemaakt met het commando [Undo](../undo/) (typ `OngedaanMaken` of gebruik de werkbalkknop). Tot **20 stappen** kunnen per bestand worden teruggedraaid, en de geschiedenis blijft behouden na het herladen van de pagina. Als u meer dan 20 verwijderingen heeft uitgevoerd zonder op te slaan, kunnen eerdere verwijderingen niet meer worden hersteld.
+Verwijderingen kunnen ongedaan worden gemaakt met het commando [Undo](../undo/) (typ `OngedaanMaken` of gebruik de werkbalkknop). Tot **20 stappen** kunnen per bestand worden teruggedraaid, en de geschiedenis blijft behouden na het herladen van de pagina. Een verwijdering van meer dan 20 wijzigingen geleden kan niet meer met Undo worden hersteld.
 
 ## Ondersteunde entiteiten
 

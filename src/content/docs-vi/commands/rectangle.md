@@ -13,7 +13,7 @@ Lệnh `HìnhChữNhật` vẽ một hình chữ nhật căn chỉnh trục đư
 
 1. Gõ `HìnhChữNhật` trong terminal hoặc nhấp nút **Rectangle** trên thanh công cụ.
 2. **Nhấp góc đầu tiên**, hoặc gõ `X,Y` rồi nhấn **Enter** để nhập tọa độ chính xác.
-3. **Nhấp góc đối diện** — hình chữ nhật được đặt ngay lập tức và lệnh kết thúc. Hoặc nhấn `K` để thay vào đó nhập chiều rộng và chiều cao chính xác — xem [Nhập kích thước](#nhập-kích-thước) bên dưới.
+3. **Nhấp góc đối diện** — hình chữ nhật được đặt ngay lập tức và lệnh kết thúc. Ở bước này cũng nhập tọa độ được. Hoặc nhấn `K` để thay vào đó nhập chiều rộng và chiều cao chính xác — xem [Nhập kích thước](#nhập-kích-thước) bên dưới.
 
 ```
   ● (nhấp lần 1)─────────────┐
@@ -27,7 +27,12 @@ Hai lần nhấp có thể là bất kỳ cặp góc đối diện nào; thứ t
 
 ## Nhập tọa độ
 
-Ở một trong hai bước chọn góc, bạn có thể gõ vị trí chính xác: gõ X, nhấn `,`, gõ Y, nhấn **Enter**.
+Ở một trong hai bước chọn góc, bạn có thể gõ vị trí chính xác:
+
+1. Gõ giá trị X.
+2. Nhấn `,` — terminal hiển thị `[X], [Y{cursor}]`.
+3. Gõ giá trị Y.
+4. Nhấn **Enter** để đặt góc.
 
 ## Nhập kích thước
 
@@ -38,18 +43,9 @@ Thay vì nhấp góc thứ hai, nhấn `K` ngay sau góc đầu tiên để chuy
 3. **Di chuyển con trỏ** quanh góc đầu tiên — hình chữ nhật được xem trước trực tiếp tại góc phần tư (trên-trái, trên-phải, dưới-trái, dưới-phải) mà con trỏ đang ở trên.
 4. **Nhấp** để đặt nó theo hướng đó.
 
-Nhấn `K` một lần nữa ở bước chọn hướng để nhập lại chiều rộng và chiều cao, được điền sẵn với giá trị bạn vừa gõ.
+Nhấn `K` ở bước chọn hướng để tắt Nhập kích thước và quay lại chọn góc đối diện; nhấn `K` lần nữa để nhập lại chiều rộng và chiều cao, được điền sẵn giá trị bạn vừa gõ.
 
 Chiều rộng và chiều cao được ghi nhớ từ hình chữ nhật cuối cùng bạn đã nhập kích thước: ở cả hai lời nhắc, giá trị trước đó xuất hiện điền sẵn và sẵn sàng để xác nhận bằng **Enter**, hoặc bạn có thể bắt đầu gõ để thay bằng số mới.
-
-Các cạnh luôn nằm ngang và thẳng đứng — lệnh hình chữ nhật không có khóa góc.
-
-## Chỉnh sửa điểm kéo — định hình lại sau khi tạo
-
-| Điểm kéo | Vị trí | Tác dụng |
-|----------|--------|---------|
-| **Góc** | Mỗi trong 4 đỉnh | Kéo để di chuyển đỉnh đó; hai cạnh liền kề kéo dài theo — góc đối diện vẫn cố định |
-| **Điểm giữa cạnh** | Trung tâm của mỗi trong 4 cạnh | Kéo để dịch chuyển cả hai điểm cuối của cạnh đó cùng nhau |
 
 ## Tham khảo phím tắt
 
@@ -57,13 +53,26 @@ Các cạnh luôn nằm ngang và thẳng đứng — lệnh hình chữ nhật 
 |------|-----------|
 | `0`–`9`, `.`, `-` | Bắt đầu nhập tọa độ X, hoặc (ở chế độ Nhập kích thước) trường chiều rộng/chiều cao |
 | `,` | Khóa X và chuyển sang nhập Y |
-| `K` | Sau góc đầu tiên: chuyển sang Nhập kích thước; ở bước chọn hướng: nhập lại chiều rộng/chiều cao |
-| `Enter` | Xác nhận tọa độ, chiều rộng hoặc chiều cao đã gõ |
+| `K` | Sau góc đầu tiên, bật Nhập kích thước; nhấn lần nữa để tắt |
+| `Enter` / `Space` | Xác nhận tọa độ, chiều rộng hoặc chiều cao đã gõ |
 | `Escape` | Hủy |
 
-Kéo điểm kéo góc sẽ biến hình chữ nhật thành tứ giác không vuông.
+Các cạnh luôn nằm ngang và thẳng đứng — lệnh hình chữ nhật không có khóa góc.
+
+## Chỉnh sửa điểm kéo — định hình lại sau khi tạo
+
+Hình chữ nhật được chọn hiện điểm kéo ở mỗi đỉnh và ở giữa mỗi cạnh:
+
+| Điểm kéo | Vị trí | Tác dụng |
+|----------|--------|---------|
+| **Góc** | Mỗi trong 4 đỉnh | Kéo để di chuyển đỉnh đó; hai cạnh liền kề kéo dài theo — góc đối diện vẫn cố định |
+| **Điểm giữa cạnh** | Trung tâm của mỗi trong 4 cạnh | Kéo để dịch chuyển cả hai điểm cuối của cạnh đó cùng nhau, giữ độ dài và góc của cạnh |
+
+Kéo điểm kéo góc sẽ biến hình chữ nhật thành tứ giác không vuông. Để đổi kích thước mà vẫn giữ hình chữ nhật, kéo điểm giữa cạnh thẳng ra ngoài, hoặc dùng [Stretch](../stretch/).
 
 ## Chọn hình chữ nhật
+
+Vì hình chữ nhật là đa tuyến nên cách chọn giống nhau:
 
 | Phương pháp | Hành vi |
 |-------------|---------|
@@ -84,11 +93,31 @@ Mọi lệnh chỉnh sửa đa tuyến đều áp dụng. Hình chữ nhật là
 | [Scale](../scale/) | Chia tỉ lệ tất cả bốn đỉnh đồng đều |
 | [Offset](../offset/) | Tạo hình chữ nhật song song (thu nhỏ hoặc mở rộng) |
 | [Trim](../trim/) | Bỏ một đoạn giữa hai giao điểm, còn lại đa tuyến hở |
+| [Fillet](../fillet/) | Bo tròn góc bằng cung tiếp tuyến |
+| [Chamfer](../chamfer/) | Vát góc |
+| [Explode](../explode/) | Tách hình chữ nhật thành bốn đường thẳng riêng |
 | [Delete](../delete/) | Xóa hình chữ nhật |
 
 ## Thuộc tính
 
-Khi chọn hình chữ nhật, bảng thuộc tính hiển thị các trường giống mọi đa tuyến: **Chung** (Color, Layer, Linetype, Linetype Scale, Thickness) và **Hình học** (Closed — luôn `true`; Vertex Count — luôn `4` nếu chưa sửa; Vertices — tọa độ bốn góc).
+Khi chọn hình chữ nhật, bảng thuộc tính hiển thị các trường giống mọi đa tuyến:
+
+**Chung**
+
+| Thuộc tính | Mặc định | Ý nghĩa |
+|------------|----------|---------|
+| Color | 256 (ByLayer) | Chỉ số màu ACI |
+| Layer | `0` | Lớp được gán |
+| Linetype | ByLayer | Mẫu kiểu đường có tên |
+| Linetype Scale | 1 | Hệ số tỉ lệ cho mẫu kiểu đường |
+| Lineweight | ByLayer | Độ rộng nét trên màn hình và khi in |
+
+**Hình học**
+
+| Thuộc tính | Ý nghĩa |
+|------------|---------|
+| Closed | `true` với hình chữ nhật mới vẽ |
+| Vertices | Tọa độ bốn góc |
 
 ## Rectangle vs Polyline vs Line
 
@@ -102,4 +131,6 @@ Khi chọn hình chữ nhật, bảng thuộc tính hiển thị các trường 
 
 ## DXF — thực thể LWPOLYLINE
 
-Hình chữ nhật được lưu dưới dạng thực thể `LWPOLYLINE` đóng với bốn đỉnh. Không có loại `RECTANGLE` riêng biệt trong DXF. Tất cả thuộc tính được lưu trữ đầy đủ và không bị mất.
+Hình chữ nhật được lưu dưới dạng thực thể `LWPOLYLINE` đóng với bốn đỉnh. Tất cả thuộc tính — tọa độ đỉnh, màu, lớp, kiểu đường, tỉ lệ kiểu đường và độ dày nét — được bảo toàn đầy đủ.
+
+Không có loại `RECTANGLE` riêng trong DXF. Khi mở lại tệp, hình hiện là đa tuyến khép kín bốn đỉnh chứ không phải hình chữ nhật. Mọi trình xem hoặc soạn thảo DXF hỗ trợ `LWPOLYLINE` (LibreCAD, FreeCAD, v.v.) sẽ hiển thị đúng.

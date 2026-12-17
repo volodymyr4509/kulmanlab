@@ -12,7 +12,7 @@ O comando `DescongelarTodasCamadas` remove o flag de congelamento de **cada cama
 
 ## Uso
 
-Digite `DescongelarTodasCamadas` no terminal ou clique no botão **Unfreeze All** na barra de ferramentas (ícone de sol). Todas as camadas congeladas ficam visíveis imediatamente.
+Digite `DescongelarTodasCamadas` no terminal ou clique no botão **Descongelar todas camadas** na barra de ferramentas (ícone de sol). Todas as camadas congeladas ficam visíveis imediatamente.
 
 ## Quando usar
 

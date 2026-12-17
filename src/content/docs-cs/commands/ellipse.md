@@ -8,14 +8,14 @@ order: 6
 
 # Ellipse
 
-Příkaz `ellipse` nakreslí elipsu na tři kliknutí: střed, koncový bod první (hlavní) poloosy v libovolném úhlu a délku druhé (vedlejší) poloosy. Obě osy jsou vždy navzájem kolmé — směr druhé osy se odvodí automaticky z první.
+Příkaz `ellipse` nakreslí elipsu na tři kliknutí: střed, koncový bod první poloosy v libovolném úhlu a délku druhé poloosy. Delší může být kterákoli z nich. Obě osy jsou vždy navzájem kolmé — směr druhé osy se odvodí automaticky z první.
 
 ## Kreslení elipsy
 
 1. Napište `ellipse` do terminálu nebo klikněte na tlačítko **Ellipse** v panelu nástrojů.
 2. **Klikněte na střed**, nebo napište `X,Y` a stiskněte **Enter** pro přesnou souřadnici.
 3. **Klikněte na koncový bod první osy** — určí směr i délku první poloosy. Zadávání souřadnic funguje i zde.
-4. **Nastavte délku druhé osy** — přesuňte kurzor kolmo k první ose a klikněte, nebo napište délku.
+4. **Nastavte délku druhé osy** — klikněte (délkou je vzdálenost kurzoru od středu), nebo napište délku.
 
 ```
                ● ← koncový bod první osy (krok 3)
@@ -39,7 +39,7 @@ Elipsa se umístí po kroku 4 a příkaz se ukončí.
 |---------|------|
 | `0`–`9`, `.` | Připojí číslici k délce osy (fáze druhé osy) |
 | `Backspace` | Smaže poslední zadaný znak |
-| `Enter` | Umístí koncový bod osy na napsanou délku |
+| `Enter` / `Space` | Umístí koncový bod osy na napsanou délku |
 
 ## Zadávání souřadnic (střed a koncový bod první osy)
 
@@ -55,20 +55,20 @@ Elipsa se umístí po kroku 4 a příkaz se ukončí.
 | `0`–`9`, `.`, `-` | Zahájí zadávání souřadnice X (fáze středu/první osy), nebo délky osy při zamknutém úhlu |
 | `,` | Zamkne X a přejde na zadávání Y |
 | `Backspace` | Smaže poslední zadaný znak |
-| `Enter` | Potvrdí napsanou souřadnici nebo délku |
+| `Enter` / `Space` | Potvrdí napsanou souřadnici nebo délku |
 | `Escape` | Zruší a resetuje |
 
 ## Úprava úchyty — nezávislá změna velikosti os
 
-Vybraná elipsa nabízí pět úchytů:
+Vybraná celá elipsa nabízí pět úchytů:
 
 | Úchyt | Počet | Co dělá |
 |------|-------|---------|
 | **Střed** | 1 | Přesune celou elipsu; obě osy zůstanou beze změny |
-| **Koncové body hlavní osy** | 2 (protilehlé konce delší osy) | Tažením změníte délku hlavní poloosy; absolutní velikost vedlejší osy zůstane stejná |
-| **Koncové body vedlejší osy** | 2 (protilehlé konce kratší osy) | Tažením změníte délku vedlejší poloosy; hlavní osa zůstane beze změny |
+| **Koncové body první osy** | 2 (protilehlé konce první osy) | Tažením změníte délku první poloosy; druhá si zachová délku |
+| **Koncové body druhé osy** | 2 (protilehlé konce druhé osy) | Tažením změníte délku druhé poloosy; první zůstane beze změny |
 
-Úchyty hlavní a vedlejší osy jsou nezávislé — tvar elipsy můžete změnit bez opětovného spuštění příkazu.
+Obě osy jsou nezávislé — tvar elipsy můžete změnit bez opětovného spuštění příkazu. Eliptický oblouk (vzniklý příkazem [Trim](../trim/) nebo z importovaného DXF) má navíc úchyt na každém ze svých dvou konců, který daný konec posouvá po elipse.
 
 ## Výběr elips
 
@@ -88,6 +88,8 @@ Vybraná elipsa nabízí pět úchytů:
 | [Mirror](../mirror/) | Zrcadlí střed a přepočítá směr hlavní osy podle osy zrcadlení |
 | [Scale](../scale/) | Změní měřítko polohy středu a vynásobí obě délky poloos zadaným činitelem |
 | [Offset](../offset/) | Vytvoří soustřednou elipsu odsazenou ven nebo dovnitř o pevnou vzdálenost |
+| [Trim](../trim/) | Odřízne část elipsy mezi průsečíky a zůstane eliptický oblouk |
+| [Extend](../extend/) | Prodlouží konec eliptického oblouku k hranici |
 | [Delete](../delete/) | Odstraní elipsu |
 
 ## Vlastnosti
@@ -100,15 +102,15 @@ Vybraná elipsa nabízí pět úchytů:
 | Layer | `0` | Přiřazení k hladině |
 | Linetype | ByLayer | Pojmenovaný vzor typu čáry |
 | Linetype Scale | 1 | Měřítko vzoru typu čáry |
-| Thickness | 0 | Tloušťka vytažení |
+| Lineweight | ByLayer | Šířka čáry na obrazovce a v tisku |
 
 **Geometrie**
 
 | Vlastnost | Význam |
 |----------|--------|
 | Center X / Center Y | Střed elipsy |
-| Major Axis X / Major Axis Y | Vektor od středu ke koncovému bodu hlavní osy (kóduje směr i délku) |
-| Axis Ratio | Poměr vedlejší poloosy k hlavní poloose (0 < poměr ≤ 1) |
+| Major Axis X / Major Axis Y | Vektor od středu ke koncovému bodu první osy (kóduje směr i délku) |
+| Axis Ratio | Druhá poloosa dělená první; větší než 1, je-li druhá delší |
 | Start Angle / End Angle | Parametrické úhly ve stupních; u celé elipsy jsou 0°/360° |
 
 ## Ellipse vs Circle — kdy použít kterou
@@ -123,4 +125,4 @@ Vybraná elipsa nabízí pět úchytů:
 
 ## DXF — objekt ELLIPSE
 
-Elipsy se v souboru DXF ukládají jako objekty `ELLIPSE`. Formát uchovává střed, celý vektor hlavní osy (směr + délku) a poměr os. Otočení, tvar i všechny vlastnosti stylu se přenášejí beze ztráty. Kružnice se **neukládá** jako degenerovaná elipsa — oba typy objektů zůstávají v modelu DXF odlišné.
+Elipsy se v souboru DXF ukládají jako objekty `ELLIPSE`. Formát uchovává střed, celý vektor hlavní osy (směr + délku) a poměr os. Je-li druhá osa delší, zapíše se jako hlavní osa, jak to DXF vyžaduje. Otočení, tvar i všechny vlastnosti stylu se přenášejí beze ztráty. Kružnice se **neukládá** jako degenerovaná elipsa — oba typy objektů zůstávají v modelu DXF odlišné.

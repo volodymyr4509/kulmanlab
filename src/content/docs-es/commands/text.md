@@ -58,11 +58,12 @@ En lugar de hacer clic, escribe una posición exacta:
 
 ## Edición de agarres — reposicionar
 
-Una etiqueta de texto seleccionada expone un agarre en el punto de anclaje:
+Una etiqueta de texto seleccionada expone un agarre en el punto de anclaje y agarres en los bordes izquierdo y derecho de su cuadro (se omite un agarre de borde que caería sobre el anclaje):
 
 | Agarre | Posición | Qué hace |
 |--------|----------|----------|
-| **Anclaje** | Parte inferior izquierda del texto | Arrastrar para reposicionar la etiqueta |
+| **Anclaje** | El punto de enlace — arriba a la izquierda en un texto nuevo | Arrastrar para reposicionar la etiqueta |
+| **Borde izquierdo / derecho** | Punto medio de cada lado del cuadro | Arrastrar para definir el ancho de referencia del ajuste de línea |
 
 ## Seleccionar texto
 
@@ -108,13 +109,22 @@ Cuando una etiqueta de texto está seleccionada, el panel de propiedades muestra
 
 | Propiedad | Significado |
 |-----------|-------------|
-| Content | La cadena de texto (códigos en línea MTEXT conservados) |
-| Attachment Point | Código de alineación (1 = superior izquierda … 9 = inferior derecha) |
+| Attachment Point | Qué punto del cuadro de texto está en la posición: de Arriba izquierda … a Abajo derecha |
+| Horizontal Alignment | Izquierda, centro, derecha o justificado dentro del ancho de referencia |
+| Reference Width | Ancho para el ajuste de línea y la alineación de párrafo; `0` significa sin ancho explícito |
+| Line Spacing | Multiplicador de la distancia entre líneas de texto |
+| Frame | Dibuja un marco rectangular alrededor del texto |
 
 Text no tiene propiedades Linetype, Linetype Scale ni Thickness.
 
-La sección **Propiedades** también incluye alineación horizontal, anchura de referencia, interlineado y marco.
 
 ## DXF — entidad MTEXT
 
-Las etiquetas se guardan como entidades **MTEXT**. Negrita y cursiva usan `\f`, subrayado `\L`/`\l`, tachado `\K`/`\k` y las alturas por carácter usan `\H`. También se conservan la anchura de referencia, el interlineado, la alineación de párrafo, la rotación y el punto de enlace. El marco se exporta con el indicador de marco MTEXT y una escala de borde. Consulte [EstiloTexto](../text-style/) y [Administrador de fuentes](../font-manager/).
+Las etiquetas se guardan como entidades **MTEXT** en el archivo DXF. Negrita y cursiva usan `\f`, subrayado `\L`/`\l`, tachado `\K`/`\k`, los subíndices y superíndices apilados `\S` y las alturas por carácter `\H`. También se conservan la anchura de referencia, el interlineado, la alineación de párrafo, la rotación y el punto de enlace. El marco se exporta con el indicador de marco MTEXT y una escala de borde.
+
+## Comandos relacionados
+
+| Comando | Qué hace |
+|---|---|
+| [TextStyle](../text-style/) | Define los valores de formato que copia el texto nuevo |
+| [FontManager](../font-manager/) | Gestiona las fuentes disponibles para Text y TextStyle |

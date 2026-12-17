@@ -27,6 +27,7 @@ Náhled je ukotven **referenčním bodem** kopie — levým dolním rohem spole�
 | **Posun** | Objekty se posunou o kurzor − referenční bod |
 | **Sloučení hladin** | Každá odkazovaná hladina, která v cílovém výkresu chybí, se přidá podle názvu |
 | **Sloučení typů čar** | Každý odkazovaný typ čáry, který v cílovém výkresu chybí, se přidá podle názvu |
+| **Sloučení bloků** | Definice bloku, která v cílovém výkresu chybí, se přidá podle názvu; pokud už v něm blok s tímto názvem je, použije se jeho vlastní |
 | **Výběr** | Předchozí výběr se zruší a vložené objekty se stanou výběrem |
 
 ### Sloučení hladin a typů čar

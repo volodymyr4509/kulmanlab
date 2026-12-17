@@ -21,7 +21,7 @@ Lệnh `KhớpLớp` gán lại lớp của các thực thể đã chọn để 
 **Kích hoạt, sau đó chọn**:
 
 1. Gõ `KhớpLớp` hoặc nhấp nút thanh công cụ khi không có gì được chọn.
-2. **Chọn thực thể mục tiêu** — nhấp để bật/tắt từng thực thể hoặc kéo để chọn theo vùng.
+2. **Chọn thực thể mục tiêu** — nhấp để bật/tắt từng thực thể hoặc nhấp hai góc của hộp để chọn theo vùng.
 3. Nhấn **Enter** hoặc **Space** để xác nhận lựa chọn.
 4. **Nhấp đối tượng nguồn** — lớp của nó được áp dụng cho tất cả mục tiêu.
 

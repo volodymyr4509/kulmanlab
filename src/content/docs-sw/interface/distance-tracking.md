@@ -1,55 +1,41 @@
 ---
 title: "Ufuatiliaji wa umbali — urefu kamili kutoka kitone kilichobandikwa"
-description: Kitufe cha Dist huruhusu kitone cha vekta cha karibuni zaidi kuwa nanga ambayo ufuatiliaji wa pembe hupimia, ili uandike urefu kamili na kuweka kitone kwa umbali na pembe kamili kutoka kwenye kitone kilichopo — ikijumuisha kitone cha kwanza cha umbo.
-keywords: [uwekaji umbali CAD, kuandika umbali kamili CAD, kitufe cha Dist, ufuatiliaji wa umbali kutoka vitone, ufuatiliaji wa polar CAD, uwekaji umbali wa moja kwa moja, kulmanlab]
+description: Ufuatiliaji wa kunasa kwa vitu ukiwa umewashwa, nukta iliyobandikwa mwisho inaweza kuwa nanga ambayo ufuatiliaji wa pembe hupimia, ili uweze kuandika urefu kamili na kuweka nukta kwa umbali na pembe sahihi kutoka nukta iliyopo — ikiwemo nukta ya kwanza ya umbo.
+keywords: [ufuatiliaji wa umbali CAD, andika umbali kamili CAD, ufuatiliaji wa kunasa kwa vitu, ufuatiliaji wa umbali kutoka pini, ufuatiliaji wa polar CAD, uingizaji wa urefu kamili, uingizaji wa umbali wa moja kwa moja, kulmanlab]
 group: interface
 order: 3
 ---
 
 # Ufuatiliaji wa umbali
 
-**Ufuatiliaji wa umbali** hukuruhusu kuweka kitone kwa kuandika urefu kamili badala ya kubofya. Unadhibitiwa na kitufe cha **Dist** kwenye upau wa udhibiti, kando ya [Pins](../vector-pins/) na ANGL, na **umewashwa kwa chaguo-msingi**, mpangilio ukibaki kati ya vipindi. Katika dirisha la [Mipangilio ya kuchora](../../commands/object-snap-settings/) umewekwa chini ya **Pins** na hufifia pini zikizimwa.
+**Distance Tracking** hukuruhusu kuweka nukta kwa kuandika urefu kamili badala ya kubonyeza. Haina kitufe chake: ni sehemu ya [Ufuatiliaji wa kunasa kwa vitu](../vector-pins/), ambao **umewashwa kwa chaguo-msingi** na mpangilio wake hubaki kati ya vikao.
 
-Kinachoongeza ni kidogo lakini cha manufaa: huruhusu **kitone cha vekta cha karibuni zaidi** kuwa nanga ambayo ufuatiliaji wa pembe hupimia. Bila hicho, amri inaweza kupima tu kutoka kitone ambacho yenyewe tayari imekusanya — maana yake kitone cha *kwanza* cha umbo hakina chochote cha kupimia.
+Inachoongeza ni kidogo lakini chenye manufaa: **nukta iliyobandikwa mwisho** hutenda kama nanga ambayo ufuatiliaji wa pembe hupimia. Bila hiyo, amri inaweza kupima tu kutoka nukta ambayo yenyewe imekwisha kusanya — maana yake nukta ya *kwanza* ya umbo haina cha kupimia kabisa.
 
-## Vitufe vitatu hufanya kazi pamoja
-
-Ufuatiliaji wa umbali hausimami peke yake. Vitufe vingine viwili lazima viwe katika hali sahihi kabla hujaandika urefu:
+## Swichi mbili hufanya kazi pamoja
 
 | Kitufe | Jukumu |
 |--------|--------|
-| **Pins** | Hutoa kitone cha marejeo. Weka kishale juu ya kitone cha kunasa kwa milisekunde 500 ili kukibandika — angalia [Vector Pins](../vector-pins/). |
-| **ANGL** | Hutoa pembe. Ufuatiliaji wa umbali hupatikana tu pale kishale kinapofungwa kwenye pembe, hivyo ANGL lazima iwe kwenye hatua (10°, 20°, 30°, 45°, 90°, Maalum) na si Off. |
-| **Dist** | Huruhusu kitone kutumika kama nanga badala ya kitone cha amri yenyewe pekee. |
+| **Ufuatiliaji wa kunasa kwa vitu** (`OTRACK`) | Hutoa nukta ya rejea. Elea juu ya nukta ya kunasa kwa ms 500 kuibandika — angalia [Ufuatiliaji wa kunasa kwa vitu](../vector-pins/). |
+| **ANGL** | Hutoa pembe. Unaweza kuandika urefu kishale kikishafungwa kwenye pembe, hivyo weka ANGL kwenye hatua (10°, 20°, 30°, 45°, 90°, au maalum) badala ya Off. |
 
-Ukiwa na Pins na Dist vimewashwa lakini ANGL iko **Off**, hakuna kitakachotokea: hakuna mwelekeo uliofungwa wa kupimia urefu.
-
-## Jinsi Pins na Dist vinavyofungamana
-
-Ufuatiliaji wa umbali hauna maana vitone vikiwa vimezimwa, hivyo vitufe hivyo viwili hubaki sambamba:
-
-- **Kuwasha Pins** huwasha pia **Dist**.
-- **Kuzima Pins** huzima pia **Dist**.
-- **Kuwasha Dist** huwasha **Pins** ikiwa hakikuwa kimewashwa.
-- **Kuzima Dist** huacha **Pins kimewashwa**.
-
-Hivyo Dist hakiwezi kamwe kuwa hai wakati Pins kimezimwa, lakini unaweza kubaki na ufuatiliaji wa vitone kwa ajili ya kupanga na kuzima ufuatiliaji wa umbali — jambo la manufaa unapotaka mistari ya marejeo bila kishale kufungwa kwenye kitone wakati ulilenga kufungwa kwenye kitone chako cha mwisho.
+ANGL ikiwa **Off** hakuna hatua ya pembe ya kujifunga, na hivyo hakuna mwelekeo uliofungwa wa kupimia urefu kutoka kwa pini.
 
 ## Kuweka kitone kwa umbali kamili
 
-1. Washa **Pins** na **Dist**, na weka **ANGL** kwenye hatua ya pembe.
+1. Washa **Ufuatiliaji wa kunasa kwa vitu** na uweke **ANGL** kwenye hatua ya pembe.
 2. Anzisha amri inayoomba kitone — [Line](../../commands/line/), [Circle](../../commands/circle/), [Rectangle](../../commands/rectangle/) na kadhalika.
-3. **Bandika kitone cha marejeo**: weka kishale juu ya kitone cha kunasa kilichopo mpaka alama ibadilike kuwa mraba uliojaa.
+3. **Bandika nukta ya rejea**: elea juu ya nukta ya kunasa iliyopo hadi alama ya kujumlisha ya kijani itokee juu yake.
 4. Sogeza kishale mbali na kitone, takribani kwenye pembe unayotaka. Kinapokaribia mojawapo ya hatua za ANGL, mwelekeo **hufungwa** — kiashiria cha ufuatiliaji huonekana kutoka kwenye kitone.
 5. **Andika urefu** kisha bonyeza **Enter** au **Space**. Kitone huwekwa umbali huo hasa kutoka kwenye kitone kilichobandikwa, kwenye pembe iliyofungwa.
 
 Kidokezo kwenye terminali hukuambia lini unaweza kuandika. Ikiwa imefungwa, husomeka:
 
 ```
-pick start point or enter length: [ ]
+Chagua nukta ya mwanzo au ingiza urefu:
 ```
 
-na thamani unayoandika huonekana ndani ya mabano.
+na thamani unayoandika hutokea baada yake.
 
 ## Kwa nini kitone cha kwanza ni muhimu
 
@@ -60,7 +46,7 @@ Hii ndiyo hali ambayo vinginevyo isingewezekana. Tuseme mstari unatakiwa kuanza 
 3. Sogea kulia mpaka mwelekeo ufungwe kwenye 0°.
 4. Andika `250`, bonyeza **Enter**.
 
-Sasa mstari unaanza kwenye kitone chenye umbali wa vipimo 250 kutoka kona hiyo — bila jiometri ya kusaidia na bila hesabu. Bila Dist, amri ya Line bado haijakusanya kitone chochote, hivyo hakuna cha *kupimia* urefu ulioandikwa — ungeweza tu kubofya kwa kukisia, au kuchora mstari wa kusaidia na kuufuta baadaye.
+Sasa mstari unaanzia nukta iliyo vipimo 250 kutoka kona, bila jiometri ya ujenzi wala hesabu. Bila pini, amri ya Line haijakusanya nukta zozote bado, hivyo hakuna kitu ambacho urefu ulioandikwa ungepimwa *kutoka* kwake — ungeweza tu kubonyeza kwa kukadiria, au kuchora mstari wa ujenzi na kuufuta baadaye.
 
 Kwa kitone cha **pili na kuendelea**, amri tayari ina nanga yake (kitone kilichotangulia), na hiyo ndiyo hutumika kwanza. Kitone kilichobandikwa hurejewa kama mbadala pale tu nanga yako mwenyewe haijafungwa, hivyo kubandika kitu hakunyang'anyi ufungaji ulionao tayari.
 
@@ -82,12 +68,12 @@ Kuandika urefu ni hiari. Mwelekeo ukiwa umefungwa bado unaweza kubofya, na kiton
 
 ## Inapofanya kazi
 
-Ufuatiliaji wa umbali unapatikana katika kila amri inayokuomba kuchagua vitone:
+Ufuatiliaji wa umbali unapatikana katika amri nyingi zinazokuomba uchague nukta, zikiwemo:
 
 [Line](../../commands/line/), [Polyline](../../commands/polyline/), [Arc](../../commands/arc/), [Circle](../../commands/circle/), [Ellipse](../../commands/ellipse/), [Rectangle](../../commands/rectangle/), [Spline Cv](../../commands/spline-cv/), [Spline Fit](../../commands/spline-fit/), [Leader](../../commands/leader/), [Area](../../commands/area/), [Move](../../commands/move/), [Copy](../../commands/copy/) na [ViewportCopy](../../commands/viewport-copy/).
 
 ## Angalia pia
 
-- [Vector Pins](../vector-pins/) — kubandika vitone na kufuatilia kwenye mistari yao ya marejeo
+- [Ufuatiliaji wa kunasa kwa vitu](../vector-pins/) — kubandika nukta na kufuatilia kufuata mistari yake ya rejea
 - [Grid & Snap](../grid-snap/) — visaidizi vingine vya usahihi kwenye upau wa udhibiti
 - [Distance](../../commands/distance/) — kupima umbali uliopo badala ya kuandika mpya

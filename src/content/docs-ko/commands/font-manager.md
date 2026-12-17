@@ -1,6 +1,6 @@
 ---
 title: Font Manager 명령어 — KulmanLab CAD에서 사용자 지정 TTF 폰트 업로드 및 관리
-description: Font Manager 명령어는 폰트를 찾아보고 미리 보고 선택하며, 자신의 .ttf 파일을 업로드할 수 있는 대화 상자를 엽니다. 업로드된 폰트는 브라우저에 저장되며 DXF 내보내기에 이름으로 포함됩니다.
+description: Font Manager 명령어는 폰트를 찾아보고 미리 보며, 자신의 .ttf 파일을 업로드할 수 있는 대화 상자를 엽니다. 업로드된 폰트는 브라우저에 저장되며 DXF 내보내기에 이름으로 포함됩니다.
 keywords: [폰트 관리자, 사용자 지정 폰트 CAD, TTF 업로드, 사용자 지정 서체 CAD, Google Fonts CAD, 텍스트 폰트 CAD, kulmanlab]
 group: style
 order: 2
@@ -8,7 +8,7 @@ order: 2
 
 # Font Manager
 
-`FontManager` 명령어는 폰트를 찾아보고 선택하며, [Text](../text/) 및 [Multileader](../leader/) 객체에 사용할 자신의 `.ttf` 파일을 업로드할 수 있는 대화 상자를 엽니다.
+`FontManager` 명령어는 폰트를 찾아보고 미리 보며, [Text](../text/) 및 [Multileader](../leader/) 객체에 사용할 자신의 `.ttf` 파일을 업로드할 수 있는 대화 상자를 엽니다. 폰트를 적용하려면 [텍스트 편집기](../../interface/text-editor/)의 글꼴 메뉴나 [TextStyle](../text-style/)을 사용하세요.
 
 ## Font Manager 열기
 
@@ -22,13 +22,13 @@ order: 2
 | **Default** | 내장 산세리프 폰트 — 항상 사용 가능 |
 | **User** | 직접 업로드한 `.ttf` 폰트(하나를 추가해야 표시됨) |
 | **Free** | 번들로 제공되는 Google Fonts 15종(EB Garamond, Fira Code, Inter, Lato, Merriweather, Montserrat, Nunito, Open Sans, Oswald, Playfair Display, Poppins, Raleway, Roboto, Roboto Condensed, Source Code Pro) |
-| **System** | 일반적인 OS 폰트(Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
+| **System** | 일반적인 OS 폰트(Arial, Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
 
 목록에서 폰트를 클릭하면 오른쪽에 미리보기가 표시됩니다 — 이름, 알파벳 샘플, 팬그램, 숫자.
 
 ## 사용자 지정 폰트 업로드
 
-1. 대화 상자 하단의 **Add Font**를 클릭합니다(또는 터미널에 [`FontAdd`](../font-add/)를 입력하여 파일 선택 창을 바로 엽니다).
+1. 대화 상자 하단의 **.ttf 글꼴 파일 추가**를 클릭합니다(또는 터미널에 [`FontAdd`](../font-add/)를 입력하여 파일 선택 창을 바로 엽니다).
 2. `.ttf` 파일을 선택합니다. TrueType 폰트만 지원됩니다 — `.otf` 및 `.woff`/`.woff2`는 지원되지 않습니다.
 3. 파일 이름(확장자 제외)이 **User** 그룹에서 폰트 이름이 됩니다. 예를 들어 `MyFont.ttf`를 업로드하면 `MyFont`라는 이름의 폰트가 추가됩니다.
 

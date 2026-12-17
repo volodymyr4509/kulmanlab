@@ -1,25 +1,25 @@
 ---
-title: Vector Pins — Fest deg Langs Referanselinjer i KulmanLab CAD
-description: Med Vector Pins kan du feste et snap-punkt ved å holde markøren over det i et halvt sekund, og deretter følge markøren langs stiplede horisontale og vertikale referanselinjer gjennom det festede punktet — juster ny geometri med eksisterende punkter uten hjelpelinjer.
+title: Objektfestsporing — Fest deg Langs Referanselinjer i KulmanLab CAD
+description: Med objektfestsporing kan du feste et snap-punkt ved å holde markøren over det i et halvt sekund, og deretter følge markøren langs stiplede horisontale og vertikale referanselinjer gjennom det festede punktet — juster ny geometri med eksisterende punkter uten hjelpelinjer.
 keywords: [vector pins, object snap tracking, referanselinjer, justeringssporing, snap tracking CAD, hjelpelinjer, kulmanlab]
 group: interface
 order: 2
 ---
 
-# Vector Pins
+# Objektfestsporing
 
-**Vector Pins** er et tegnehjelpemiddel som lar deg justere ny geometri med eksisterende punkter uten å tegne hjelpelinjer. Hold markøren over et snap-punkt i et halvt sekund for å *feste* det — pinnen projiserer deretter usynlige horisontale og vertikale referanselinjer, og markøren fester seg til dem når den kommer nær. Dette er KulmanLab CADs motstykke til object snap tracking i desktop CAD-programvare.
+**Objektfestsporing** er et tegnehjelpemiddel som lar deg justere ny geometri med eksisterende punkter uten å tegne hjelpelinjer. Hold markøren over et festepunkt i et halvt sekund for å *feste* det — pinnen projiserer deretter usynlige horisontale og vertikale referanselinjer, og markøren fester seg til dem når den kommer nær.
 
-Funksjonen styres av **Pins**-bryteren i kontrollinjen (ved siden av Grid, Snap og ANGL). Den er **påslått som standard**, og innstillingen lagres på tvers av økter. Den står også under **Sporing** i vinduet [Tegneinnstillinger](../../commands/object-snap-settings/).
+Funksjonen styres av knappen **Objektfestsporing** (`OTRACK`) i kontrollinjen. Den er **på som standard**, og innstillingen lagres mellom økter. Den står også under **Sporing** i vinduet [Tegneinnstillinger](../../commands/object-snap-settings/).
 
 ## Feste et punkt
 
 1. Start en kommando som ber om et punkt — [Line](../../commands/line/), [Circle](../../commands/circle/), [Move](../../commands/move/) og så videre.
 2. Beveg markøren over et snap-punkt på eksisterende geometri — et endepunkt, midtpunkt eller sentermarkør.
-3. **Hold markøren stille i 500 ms.** Markøren blir til et grønt **plusstegn** — punktet er nå festet.
+3. **Hold markøren stille i 500 ms.** Et grønt **plusstegn** vises på markøren — punktet er nå festet.
 4. Gjenta for å feste så mange punkter du trenger. Hver pinne fortsetter å projisere referanselinjene sine.
 
-Festing fungerer også utenfor en kommando: å holde markøren over et **grep** på en markert entitet fester det på samme måte.
+Festing fungerer også utenfor en kommando: å holde markøren over et **grep** på en markert entitet fester det på samme måte. Under en kommando må **Objektfest** være på for å feste, siden det er det som setter markøren på festepunkter.
 
 ## Følge langs referanselinjer
 
@@ -42,16 +42,16 @@ Festede koordinater hentes direkte fra pinnen, så justeringen er eksakt — ing
 
 ## Snap-prioritet
 
-Vanlige geometriske snap — endepunkt, midtpunkt, senter, skjæringspunkt og de andre objektsnappene — **har forrang** over pinnenes referanselinjer. Hvis markøren er nærmere et punktsnap enn en referanselinje, vinner punktsnappet. Pin-sporing fyller gapene mellom geometri, den blokkerer aldri snapping til selve geometrien.
+Geometriske snap — endepunkt, midtpunkt, senter, skjæringspunkt, tangent og vinkelrett — **har forrang** over pinnenes referanselinjer. Hvis markøren er nærmere et punktsnap enn en referanselinje, vinner punktsnappet. Pin-sporing fyller gapene mellom geometri og blokkerer aldri snapping til selve geometrien.
 
 ## Kombinere med vinkellås
 
-Vector pins fungerer sammen med vinkelsporing (**ANGL**-bryteren i kontrollinjen). Når en kommando har låst markøren til en vinkelsporingsstråle:
+Objektfestsporing fungerer sammen med vinkelsporing (**ANGL**-bryteren i kontrollinjen). Når en kommando har låst markøren til en vinkelsporingsstråle:
 
 - Markøren forblir begrenset til den låste retningen.
 - Pin-snapping bytter til å målrette **skjæringspunktene mellom den låste strålen og pinnenes referanselinjer** (kun foran strålens origo).
 
-Dette besvarer spørsmål som *"hvor krysser 45°-retningen fra mitt siste punkt høyden til den sirkelens senter?"* — lås vinkelen, og markøren klikker inn i krysningspunktet. Stråle-snapping fungerer i alle kommandoer med vinkellås: Line, Polyline, Arc, Circle, Move, Copy, Area, Leader og ViewportCopy.
+Dette besvarer spørsmål som *"hvor krysser 45°-retningen fra mitt siste punkt høyden til den sirkelens senter?"* — lås vinkelen, og markøren klikker inn i krysningspunktet. Stråle-snapping fungerer i kommandoer med vinkellås, som Line, Polyline, Arc, Circle, Move, Copy, Area, Leader og ViewportCopy.
 
 ## Pinnenes livssyklus
 
@@ -60,8 +60,9 @@ Pinner er ment for oppgaven du holder på med, ikke som permanente markører. Al
 | Hendelse | Hvorfor |
 |-------|-----|
 | En **ny kommando** starter | Hver operasjon starter med et rent sett med referanser |
+| Den kjørende kommandoen **fullføres** | Referansene trengs ikke lenger |
 | **Escape** trykkes | Standard avbryt-alt-oppførsel |
-| **Pins**-bryteren slås av | Å slå av funksjonen fjerner tilstanden dens |
+| **Objektfestsporing** slås av | Å slå av funksjonen fjerner tilstanden dens |
 | Bytte mellom **modell- og papirrom** | Pin-koordinater er spesifikke for ett rom |
 
 Innenfor én enkelt kommando kan du feste, tegne, feste igjen og fortsette — pinner overlever hvert klikk i en flerpunktskommando som Polyline.
@@ -78,8 +79,8 @@ Tegn en linje som starter rett under senteret til en sirkel:
 
 ## Merknader
 
-- 500 ms-hovringen fungerer på enhver snap-markør markøren kan nå — inkludert snap-punkter som dukker opp midt i en kommando.
-- Å holde over et punkt som allerede er festet gjør ingenting; det finnes ingen løsne-ved-hovring. Fjern pinner med **Escape** eller ved å slå av **Pins**.
+- 500 ms-hovringen virker på festepunktene til geometri, som endepunkter, midtpunkter og sentre — også de som tegnes midt i en kommando. Den fester ikke skjærings-, tangent-, vinkelrett-, nærmeste- eller rutenettsnap.
+- Å holde over et punkt som allerede er festet gjør ingenting; det finnes ingen løsne-ved-hovring. Fjern pinner med **Escape** eller ved å slå av **Objektfestsporing**.
 - Snap-avstanden for referanselinjer er de samme 12 skjermpikslene som brukes av vanlig punktsnapping, slik at følelsen er konsistent på ethvert zoomnivå.
-- Festede punkter vises som grønne plusstegn i stedet for sine vanlige snap-markører, slik at en pin forblir synlig i stedet for å bli dekket av et fylt kvadrat.
+- Festede punkter markeres med grønne plusstegn. Mens markøren hviler på et, vises snap-firkanten rundt plusstegnet.
 - Med **Forlengelse**-snappet på fortsetter en rett linje som ender i et festet punkt forbi det som en prikket forlengelse markøren kan følge.

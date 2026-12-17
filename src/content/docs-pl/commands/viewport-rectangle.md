@@ -13,11 +13,11 @@ Polecenie `RzutniaProstokąt` tworzy nowe okno widoku w aktywnym układzie papie
 ## Tworzenie okna widoku
 
 1. Przełącz się na układ papieru za pomocą zakładki na dole ekranu.
-2. Wpisz `RzutniaProstokąt` w terminalu lub kliknij przycisk **Prostokąt widoku** na pasku narzędzi.
+2. Wpisz `RzutniaProstokąt` w terminalu lub kliknij przycisk **Nowa rzutnia** w panelu Rzutnia po lewej.
 3. **Kliknij pierwszy narożnik** lub wpisz `X,Y` i naciśnij **Enter** dla dokładnej współrzędnej.
 4. **Kliknij przeciwny narożnik** — okno widoku jest natychmiast umieszczane. Tutaj również działa wprowadzanie współrzędnych.
 
-Nowe okno widoku pokazuje pełny model przy domyślnej skali układu. Użyj kółka myszy wewnątrz okna widoku, aby powiększyć, lub przeciągnij środkowym przyciskiem, aby panoramować widok modelu.
+Nowa rzutnia pokazuje przestrzeń modelu wyśrodkowaną na jej początku (0,0) przy domyślnej skali arkusza. Gdy rzutnia jest zaznaczona, użyj kółka myszy wewnątrz niej, aby powiększać, przeciągnij środkowym przyciskiem, aby przesuwać widok modelu, albo uruchom [Fit](../fit/), aby zmieścić w niej cały model.
 
 ## Wprowadzanie współrzędnych
 
@@ -39,12 +39,13 @@ Na każdym kroku narożnika możesz wpisać dokładną współrzędną:
 
 ## Edytowanie okna widoku
 
-Po umieszczeniu okna widoku kliknij je, aby je zaznaczyć:
+Po umieszczeniu okna widoku kliknij jego obramowanie, aby je zaznaczyć:
 
-- **Przeciągnij krawędzie lub narożniki**, aby zmienić rozmiar.
-- **Przeciągnij uchwyt środkowy**, aby je przesunąć.
+- **Kliknij uchwyt na krawędzi lub narożniku**, przesuń i kliknij ponownie, aby zmienić rozmiar.
+- **Kliknij uchwyt środkowy**, przesuń i kliknij ponownie, aby ją przenieść.
+- Naciśnij **Delete** lub **Backspace**, aby ją usunąć.
 - Użyj **selektora skali** na pasku sterowania, aby ustawić dokładną skalę (np. 1:50). Aby wprowadzić skalę spoza listy, wpisz ją bezpośrednio w polu wprowadzania na dole listy rozwijanej — akceptuje format proporcji (`1:200`, `5:1`) lub zwykłą liczbę dziesiętną (`0.005`), a następnie naciśnij **Enter**.
-- Kliknij prawym przyciskiem okno widoku i użyj **Zablokuj**, aby zapobiec przypadkowym zmianom.
+- Użyj przycisku **Zablokuj skalę rzutni** na pasku sterowania, aby zapobiec przypadkowym zmianom: zablokowanej rzutni nie można zmienić rozmiaru, przesunąć, powiększyć, przewinąć ani usunąć.
 
 ## Uwagi
 

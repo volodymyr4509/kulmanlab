@@ -21,7 +21,7 @@ Haz clic en el botón **Match Properties** de la barra de herramientas (icono de
 1. Escribe `IgualarPropiedades` o haz clic en el botón de la barra de herramientas sin nada preseleccionado.
 2. **Haz clic en la entidad fuente** — aquella cuyas propiedades quieres copiar.
 3. **Haz clic en cada entidad de destino** para aplicar las propiedades de la fuente. Puedes hacer clic en múltiples entidades una a una.
-4. Para aplicar a un grupo a la vez, **arrastra un cuadro de selección** sobre los destinos.
+4. Para aplicar a un grupo a la vez, **haz clic en dos esquinas de un cuadro de selección** alrededor de los destinos.
 5. Presiona **Enter** o **Escape** para terminar.
 
 **Pre-seleccionar la fuente y luego activar:**
@@ -39,7 +39,7 @@ Lo que se copia depende de lo que tengan en común la fuente y el destino:
 | **Color**, **Layer** | Dos entidades cualesquiera |
 | **Lineweight**, **Linetype**, **Linetype Scale** | Dos cualesquiera de: líneas, polilíneas, círculos, arcos, elipses, splines, cotas, directrices — no tienen que ser del mismo tipo |
 
-Cuando la fuente y el destino son de la misma clase (ambos cotas, por ejemplo), también se copian las propiedades específicas del tipo — altura del texto, tamaño de la flecha, configuración de las líneas de extensión y similares.
+Cuando la fuente y el destino son de la misma clase (ambos cotas, por ejemplo), también se copian las propiedades específicas del tipo — altura del texto, tamaño de la flecha, configuración de las líneas de extensión y similares, o el patrón, la escala y el ángulo de un sombreado.
 
 La geometría (coordenadas, radio, longitud, etc.) nunca se ve afectada.
 
@@ -47,7 +47,7 @@ La geometría (coordenadas, radio, longitud, etc.) nunca se ve afectada.
 
 | Tecla | Acción |
 |-----|--------|
-| `Enter` / `Space` | Confirmar la selección de área o terminar el comando |
+| `Enter` / `Space` | Terminar el comando (una vez elegido el origen) |
 | `Escape` | Terminar de aplicar (si la fuente está establecida) o cancelar |
 
 ## Detalles de comportamiento

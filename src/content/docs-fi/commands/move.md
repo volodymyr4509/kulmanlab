@@ -72,7 +72,7 @@ Kun perustepiste on asetettu, komento tarkkailee **ANGL**-asetuksella valittua k
 
 ## Moven aktivointi kahvasta
 
-Valitun [Line](../line/)-entiteetin **keskipistekahvan** napsauttaminen käynnistää Moven automaattisesti, keskipiste jo asetettuna perustepisteeksi ja siirtovaihe aktiivisena. Tämä on nopein tapa sijoittaa yksittäinen viiva uudelleen ohittaen valintavaiheen.
+Valitun objektin **siirtokahvan** napsauttaminen — [Line](../line/)n keskipiste, [Circle](../circle/)-, [Arc](../arc/)- tai [Ellipse](../ellipse/)-entiteetin keskus, [Text](../text/)-, [Point](../point/)- tai lohkoviittauksen lisäyspiste, tai [Hatch](../hatch/)in keskipiste — käynnistää Moven automaattisesti, kyseinen kahva jo asetettuna perustepisteeksi ja siirtovaihe aktiivisena. Tämä on nopein tapa sijoittaa yksittäinen objekti uudelleen ohittaen valintavaiheen.
 
 ## Valinta komennon aikana
 

@@ -48,8 +48,8 @@ Segment łukowy polilinii nigdy nie jest wybierany do fazowania — liczą się 
 
 ## Co tworzy polecenie
 
-- Punkt końcowy pierwszego elementu (lub wierzchołek polilinii) najbliższy przecięciu jest przesuwany do punktu **T1**, zlokalizowanego d1 wzdłuż pierwszego elementu od przecięcia.
-- Punkt końcowy drugiego elementu (lub wierzchołek polilinii) najbliższy przecięciu jest przesuwany do punktu **T2**, zlokalizowanego d2 wzdłuż drugiego elementu od przecięcia.
+- Punkt końcowy pierwszego elementu (lub wierzchołek polilinii) po przeciwnej stronie przecięcia niż kliknięcie — bliższy, gdy elementy się nie przecinają — jest przesuwany do punktu **T1**, zlokalizowanego d1 wzdłuż pierwszego elementu od przecięcia.
+- Punkt końcowy drugiego elementu (lub wierzchołek polilinii), wybrany w ten sam sposób, jest przesuwany do punktu **T2**, zlokalizowanego d2 wzdłuż drugiego elementu od przecięcia.
 - Nowy element Linia jest wstawiany od **T1** do **T2**.
 
 Wstawiona linia dziedziczy bieżące ustawienia grubości linii, koloru, warstwy i typu linii.
@@ -60,7 +60,7 @@ Wstawiona linia dziedziczy bieżące ustawienia grubości linii, koloru, warstwy
 |---------|-------|
 | `0`–`9`, `.` | Dodaj cyfrę do bieżącej wartości odległości |
 | `Backspace` | Usuń ostatnio wpisany znak |
-| `Enter` | Potwierdź wpisaną odległość i przejdź dalej |
+| `Enter` / `Spacja` | Potwierdź wpisaną odległość i przejdź dalej |
 | `Escape` | Anuluj i zresetuj |
 
 ## Obsługiwane elementy

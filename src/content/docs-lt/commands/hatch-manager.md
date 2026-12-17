@@ -1,6 +1,6 @@
 ---
 title: Hatch Manager komanda — .pat raštų naršymas ir įkėlimas
-description: Hatch Manager komanda atveria dialogą brūkšniuotės raštams naršyti su gyva pavyzdžio peržiūra ir nuosavų .pat raštų failų įkėlimui. Įkelti failai išsaugomi naršyklėje ir uždengia to paties pavadinimo įtaisytuosius raštus.
+description: Hatch Manager komanda atveria dialogą brūkšniuotės raštams naršyti su gyva pavyzdžio peržiūra ir nuosavų .pat raštų failų įkėlimui. Įkelti raštai išsaugomi naršyklėje ir uždengia to paties pavadinimo įtaisytuosius raštus.
 keywords: [brūkšniuočių tvarkytuvė, nuosavas brūkšniuotės raštas CAD, pat failo įkėlimas, acad.pat, brūkšniuotės raštų biblioteka, ANSI31, kulmanlab]
 group: style
 order: 4
@@ -12,7 +12,7 @@ Komanda `HatchManager` atveria dialogą brūkšniuotės raštams naršyti su gyv
 
 ## Hatch Manager atvėrimas
 
-Terminale įveskite `HatchManager`. Tai atskira nuo raštų pasirinkiklio, kuris atsidaro spustelėjus brūkšniuotės lauką **Pattern** — pasirinkiklis parenka raštą vienai brūkšniuotei, o Hatch Manager yra vieta, kur pridedate ar šalinate `.pat` failus.
+Terminale įveskite `HatchManager` arba spustelėkite **Brūkšniuočių tvarkytuvė** raštų pasirinkiklio apačioje. Tai atskira nuo raštų pasirinkiklio, kuris atsidaro spustelėjus brūkšniuotės lauką **Pattern** — pasirinkiklis parenka raštą vienai brūkšniuotei, o Hatch Manager yra vieta, kur pridedate ar šalinate `.pat` failus.
 
 ## Raštų grupės
 
@@ -29,7 +29,7 @@ Spustelėkite bet kurį sąrašo raštą (arba naudokite `↑`/`↓`), kad perž
 2. Pasirinkite `.pat` failą — standartinį brūkšniuotės raštų formatą. Vienas failas paprastai apibrėžia daug įvardytų raštų vienu metu; visi jie pasirodo kaip atskiri įrašai grupėje **User**, išvardyti pagal pavadinimą. Pats failas nesaugomas.
 3. Raštai išsaugomi naršyklėje visam laikui (IndexedDB) ir automatiškai įkeliami kitą kartą atvėrus KulmanLab CAD.
 
-Įkėlus failą, apibrėžiantį raštą tuo pačiu pavadinimu kaip įtaisytasis, numatytasis **uždengiamas** — tai palaikomas būdas gauti autoritetingus Autodesk raštų apibrėžimus: įkelkite tikrą `acad.pat` ir jo ANSI31 bei kitų standartinių pavadinimų versijos perima iš KulmanLab aproksimacijų.
+Įkėlus failą, apibrėžiantį raštą tuo pačiu pavadinimu kaip įtaisytasis, numatytasis **uždengiamas** — tai palaikomas būdas gauti autoritetingus raštų apibrėžimus: įkelkite tikrą `acad.pat` ir jo ANSI31 bei kitų standartinių pavadinimų versijos perima iš KulmanLab aproksimacijų.
 
 Jei brėžinys nurodo rašto pavadinimą, kurio nėra jūsų bibliotekoje — importuotą iš DXF, naudojusio raštą iš `acad.pat`, kurio neįkėlėte — brūkšniuotė vis tiek atvaizduojama, naudojant `ANSI31` kaip pakaitą, užuot grįžusi prie plokščio užpildo be rašto.
 
@@ -46,5 +46,5 @@ Spustelėkite **×** šalia rašto grupėje **User**, kad jį pašalintumėte. K
 
 ## Susijusios komandos
 
-- [Hatch](../hatch/) — užpildo pasirinktą sritį šiuo metu pasirinktu raštu
+- [Hatch](../hatch/) — užpildo pasirinktą sritį raštu, paskutinį kartą pasirinktu raštų pasirinkiklyje
 - [Font Manager](../font-manager/) — tas pats įkėlimo/naršymo principas, tik nuosavų šriftų, o ne brūkšniuotės raštų

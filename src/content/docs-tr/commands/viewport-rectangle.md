@@ -1,52 +1,53 @@
 ---
 title: ViewportRectangle — Kağıt Yerleşiminde Görünüm Penceresi Oluştur
-description: ViewportRectangle komutu, aktif kağıt yerleşiminde iki karşıt köşeyi tıklayarak dikdörtgen görünüm penceresi oluşturur. Koordinat girişini destekler. Oluşturduktan sonra tutamaçlarla düzenleyin — köşeler, kenarlar, merkez, ölçek ve kilit.
-keywords: [CAD viewport rectangle komutu, yerleşim görünüm penceresi CAD, kağıt yerleşimi CAD, kulmanlab]
+description: GörünümPenceresiDikdörtgen komutu, kağıt yerleşiminde iki karşıt köşe seçerek görünüm penceresi oluşturur. Pencere model uzayı nesnelerini yerleşimin varsayılan ölçeğinde gösterir.
+keywords: [CAD viewport rectangle komutu, görünüm penceresi oluşturma, yerleşim görünüm penceresi CAD, kağıt uzayı görünüm penceresi, kulmanlab]
 group: layouts
 order: 1
 ---
 
 # ViewportRectangle
 
-`viewport rectangle` komutu, aktif kağıt yerleşiminde iki karşıt köşeyi tıklayarak dikdörtgen görünüm penceresi oluşturur.
+`GörünümPenceresiDikdörtgen` komutu, iki karşıt köşe seçerek etkin kağıt yerleşiminde yeni bir görünüm penceresi oluşturur. Yalnızca yerleşim uzayında kullanılabilir.
 
-> **Not:** ViewportRectangle yalnızca **sayfa uzayında (Layout)** kullanılabilir. Komut model uzayında hata gösteriyorsa sayfa sekmesine geçmeyi deneyin.
+## Görünüm penceresi oluşturma
 
-## Görünüm Penceresi Oluşturma
+1. Ekranın altındaki sekmeden bir kağıt yerleşimine geçin.
+2. Terminale `GörünümPenceresiDikdörtgen` yazın veya soldaki Viewport panelinde **Yeni görünüm penceresi** düğmesine tıklayın.
+3. **Birinci köşeye tıklayın** veya kesin koordinat için `X,Y` yazıp **Enter** tuşuna basın.
+4. **Karşıt köşeye tıklayın** — pencere hemen yerleştirilir. Burada da koordinat girişi çalışır.
 
-1. **Layout** (kağıt uzayı) sekmesine geçin.
-2. `viewport rectangle` yazın veya **ViewportRectangle** düğmesine basın.
-3. **Birinci köşeyi tıklayın** veya `X,Y` yazıp **Enter** tuşuna basın.
-4. **Karşıt köşeyi tıklayın** — görünüm penceresi oluşturulur ve model uzayını görüntüler.
+Yeni görünüm penceresi, yerleşimin varsayılan ölçeğinde model uzayını başlangıç noktası (0,0) ortada olacak şekilde gösterir. Pencere seçiliyken yakınlaştırmak için içinde fare tekerleğini kullanın, model görünümünü kaydırmak için orta tuşla sürükleyin veya modelin tamamını sığdırmak için [Sığdır](../fit/) çalıştırın.
 
-## Koordinat Girişi
+## Koordinat girişi
 
-1. X yazın, `,` tuşuna basın, Y yazın, **Enter** tuşuna basın.
+Her iki köşe adımında da kesin koordinat yazabilirsiniz:
 
-## Klavye Referansı
+1. X değerini yazın.
+2. `,` tuşuna basın — terminal `[X], [Y{imleç}]` gösterir.
+3. Y değerini yazın.
+4. Noktayı yerleştirmek için **Enter** tuşuna basın.
+
+## Klavye başvurusu
 
 | Tuş | İşlem |
-|-----|-------|
+|-----|--------|
 | `0`–`9`, `.`, `-` | X koordinatı girişini başlatır |
 | `,` | X'i kilitler ve Y girişine geçer |
-| `Backspace` | Son girilen karakteri siler |
-| `Enter` | Koordinatı onaylar |
+| `Enter` | Yazılan koordinatı onaylar |
 | `Escape` | İptal eder |
 
-## Oluşturduktan Sonra Görünüm Penceresini Düzenleme
+## Görünüm penceresini düzenleme
 
-| İşlem | Sonuç |
-|-------|-------|
-| **Köşeyi sürükle** | Yeniden boyutlandırır (büyütür/küçültür) |
-| **Kenarları sürükle** (köşe değil) | Tek eksen boyunca yeniden boyutlandırır |
-| **Merkez tutamacını sürükle** | Tüm viewport'u taşır |
-| **Ölçek seçimini aç** | Listeden seçin veya özel oran girin (örneğin `1:50`) |
-| **Sağ tık → Lock** | Görünüm ölçeğini ve konumunu kilitler/açar |
+Pencereyi yerleştirdikten sonra seçmek için kenarlığına tıklayın:
 
-## ViewportRectangle - ViewportCopy Karşılaştırması
+- Boyutlandırmak için **bir kenar veya köşe tutamacına tıklayın**, hareket ettirin ve tekrar tıklayın.
+- Taşımak için **orta tutamaca tıklayın**, hareket ettirin ve tekrar tıklayın.
+- Silmek için **Delete** veya **Backspace** tuşuna basın.
+- Kesin bir ölçek (örn. 1:50) ayarlamak için kontrol çubuğundaki **ölçek seçiciyi** kullanın. Listede olmayan bir ölçeği açılır listenin altındaki alana doğrudan yazın — oran biçimi (`1:200`, `5:1`) veya ondalık (`0.005`) kabul edilir — ve **Enter** tuşuna basın.
+- Yanlışlıkla değişikliği önlemek için kontrol çubuğundaki **Görünüm penceresi ölçeğini kilitle** düğmesini kullanın: kilitli pencere boyutlandırılamaz, taşınamaz, yakınlaştırılamaz, kaydırılamaz veya silinemez.
 
-| | ViewportRectangle | ViewportCopy |
-|---|------------------|-------------|
-| Ne yapar | Yeni görünüm penceresi oluşturur | Mevcut görünüm penceresini kopyalar |
-| Giriş | Yeni dikdörtgenin iki köşesi | Mevcut seçim + hedef nokta |
-| Sonuç | Yeni bağımsız pencere | Aynı ayarlarla kopya |
+## Notlar
+
+- ViewportRectangle yalnızca bir kağıt yerleşimi sekmesi etkinken kullanılabilir. Model uzayında çalıştırmak hata mesajı gösterir ve komuttan çıkar.
+- Mevcut bir görünüm penceresini kopyalamak için [GörünümPenceresiKopyala](../viewport-copy/) kullanın.

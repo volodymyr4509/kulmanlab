@@ -8,14 +8,14 @@ order: 6
 
 # Ellipse
 
-Kommandoen `Ellipse` tegner en ellipse med tre klikk: et senterpunkt, endepunktet for den første (store) halvaksen i en hvilken som helst vinkel, og lengden på den andre (lille) halvaksen. De to aksene er alltid vinkelrette på hverandre — retningen til den andre aksen utledes automatisk fra den første.
+Kommandoen `Ellipse` tegner en ellipse med tre klikk: et senterpunkt, endepunktet for den første halvaksen i en hvilken som helst vinkel, og lengden på den andre halvaksen. Hvilken som helst av dem kan være den lengste. De to aksene er alltid vinkelrette på hverandre — retningen til den andre aksen utledes automatisk fra den første.
 
 ## Tegne en ellipse
 
 1. Skriv `Ellipse` i terminalen eller klikk på **Ellipse**-knappen i verktøylinjen.
 2. **Klikk senterpunktet**, eller skriv `X,Y` og trykk **Enter** for en eksakt koordinat.
 3. **Klikk endepunktet for den første aksen** — setter både retningen og lengden på den første halvaksen. Koordinatinntasting fungerer også her.
-4. **Sett lengden på den andre aksen** — flytt markøren vinkelrett på den første aksen, klikk deretter eller skriv inn en lengde.
+4. **Sett lengden på den andre aksen** — klikk (lengden er markørens avstand fra senteret) eller skriv en lengde.
 
 ```
                ● ← endepunkt for første akse (steg 3)
@@ -39,7 +39,7 @@ Ellipsen plasseres etter steg 4 og kommandoen avsluttes.
 |-----|--------|
 | `0`–`9`, `.` | Legg til siffer i akselengden (andre akse-fase) |
 | `Backspace` | Slett sist skrevne tegn |
-| `Enter` | Plasser akseendepunktet ved den inntastede lengden |
+| `Enter` / `Space` | Plasser akseendepunktet ved den inntastede lengden |
 
 ## Koordinatinntasting (senter og endepunkt for første akse)
 
@@ -55,20 +55,20 @@ Ellipsen plasseres etter steg 4 og kommandoen avsluttes.
 | `0`–`9`, `.`, `-` | Start X-koordinatinntasting (senter-/første akse-fasene), eller akselengde mens vinkellåst |
 | `,` | Lås X og gå til Y-inntasting |
 | `Backspace` | Slett sist skrevne tegn |
-| `Enter` | Bekreft inntastet koordinat eller lengde |
+| `Enter` / `Space` | Bekreft inntastet koordinat eller lengde |
 | `Escape` | Avbryt og tilbakestill |
 
 ## Grep-redigering — uavhengig størrelsesendring på aksene
 
-En markert ellipse viser fem grep:
+En markert hel ellipse viser fem grep:
 
 | Grep | Antall | Hva den gjør |
 |------|-------|--------------|
 | **Senter** | 1 | Flytter hele ellipsen; begge aksene forblir uendret |
-| **Hovedakse-endepunkter** | 2 (motsatte ender av den lengste aksen) | Dra for å endre lengden på hovedhalvaksen; den lille aksens absolutte størrelse forblir konstant |
-| **Biakse-endepunkter** | 2 (motsatte ender av den korteste aksen) | Dra for å endre lengden på bihalvaksen; hovedaksen forblir uendret |
+| **Endepunkter på første akse** | 2 (motsatte ender av den første aksen) | Dra for å endre den første halvaksen; den andre beholder lengden |
+| **Endepunkter på andre akse** | 2 (motsatte ender av den andre aksen) | Dra for å endre den andre halvaksen; den første er uendret |
 
-Hoved- og biakse-grepene er uavhengige — du kan omforme ellipsen uten å kjøre kommandoen på nytt.
+De to aksene er uavhengige — du kan omforme ellipsen uten å kjøre kommandoen på nytt. En elliptisk bue (fra [Trim](../trim/) eller en importert DXF) har også et grep i hver av de to endene, som flytter den enden langs ellipsen.
 
 ## Markere ellipser
 
@@ -88,6 +88,8 @@ Hoved- og biakse-grepene er uavhengige — du kan omforme ellipsen uten å kjør
 | [Mirror](../mirror/) | Speilvender senteret og beregner hovedakseretningen på nytt over speilaksen |
 | [Scale](../scale/) | Skalerer senterposisjonen og multipliserer begge halvakselengder med faktoren |
 | [Offset](../offset/) | Oppretter en konsentrisk ellipse forskjøvet utover eller innover med en fast avstand |
+| [Trim](../trim/) | Skjærer bort en del av ellipsen mellom skjæringspunkter, slik at en elliptisk bue blir igjen |
+| [Extend](../extend/) | Forlenger en ende av en elliptisk bue til en grense |
 | [Delete](../delete/) | Fjerner ellipsen |
 
 ## Egenskaper
@@ -100,15 +102,15 @@ Hoved- og biakse-grepene er uavhengige — du kan omforme ellipsen uten å kjør
 | Lag | `0` | Lagtilhørighet |
 | Linetype | ByLayer | Navngitt strekmønster |
 | Linetype Scale | 1 | Skaleringsfaktor for strekmønsteret |
-| Thickness | 0 | Ekstruderingstykkelse |
+| Lineweight | ByLayer | Strekbredde på skjermen og i utskrift |
 
 **Geometri**
 
 | Egenskap | Betydning |
 |----------|---------|
 | Center X / Center Y | Senter av ellipsen |
-| Major Axis X / Major Axis Y | Vektor fra senteret til hovedakseendepunktet (koder både retning og lengde) |
-| Axis Ratio | Forholdet mellom liten halvakse og stor halvakse (0 < forhold ≤ 1) |
+| Major Axis X / Major Axis Y | Vektor fra senteret til endepunktet på første akse (koder både retning og lengde) |
+| Axis Ratio | Andre halvakse delt på den første; over 1 når den andre er den lengste |
 | Start Angle / End Angle | Parametriske vinkler i grader; begge er 0°/360° for en full ellipse |
 
 ## Ellipse vs Circle — hva du bør bruke
@@ -123,4 +125,4 @@ Hoved- og biakse-grepene er uavhengige — du kan omforme ellipsen uten å kjør
 
 ## DXF — ELLIPSE-entitet
 
-Ellipser lagres som `ELLIPSE`-entiteter i DXF-filen. Formatet lagrer senterpunktet, den fullstendige hovedaksevektoren (retning + lengde) og akseforholdet. Rotasjon, form og alle stilegenskaper overlever en rundtur uten tap. En sirkel lagres **ikke** som en degenerert ellipse — de to entitetstypene forblir distinkte i DXF-modellen.
+Ellipser lagres som `ELLIPSE`-entiteter i DXF-filen. Formatet lagrer senterpunktet, den fullstendige hovedaksevektoren (retning + lengde) og akseforholdet. Hvis den andre aksen er den lengste, skrives den som hovedaksen, slik DXF krever. Rotasjon, form og alle stilegenskaper overlever en rundtur uten tap. En sirkel lagres **ikke** som en degenerert ellipse — de to entitetstypene forblir distinkte i DXF-modellen.

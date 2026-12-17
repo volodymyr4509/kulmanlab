@@ -33,7 +33,7 @@ Die Karte der Datei, die gerade im Editor geöffnet ist, ist mit einem Ring in d
 
 ## Eine Datei löschen
 
-Ein Klick auf das Papierkorbsymbol löscht nicht sofort — er blendet auf dieser Karte eine Bestätigungsebene ein („Delete this file?" mit den Schaltflächen **Delete** / **Cancel**), da das Löschen dauerhaft ist und nicht rückgängig gemacht werden kann. Ein Klick auf **Cancel**, auf das Papierkorbsymbol einer anderen Karte oder an eine andere Stelle der Karte verwirft die ausstehende Bestätigung, ohne etwas zu löschen.
+Ein Klick auf das Papierkorbsymbol löscht nicht sofort — er blendet auf dieser Karte eine Bestätigungsebene ein („Delete this file?" mit den Schaltflächen **Delete** / **Cancel**), da das Löschen dauerhaft ist und nicht rückgängig gemacht werden kann. Ein Klick auf **Cancel** verwirft die Bestätigung, ohne etwas zu löschen, und ein Klick auf das Papierkorbsymbol einer anderen Karte verschiebt sie auf diese Karte. Solange eine Bestätigung angezeigt wird, öffnet ein Klick auf ein Vorschaubild nichts.
 
 ## Eine Datei umbenennen
 
@@ -58,7 +58,7 @@ KulmanLab speichert Zeichnungen in **IndexedDB**, einer in Ihren Browser eingeba
 
 ## Automatisches Laden von Dateien beim Start
 
-Wenn Sie KulmanLab CAD öffnen, lädt die App automatisch die **zuletzt geänderte Datei** aus dem Speicher. Sie müssen sie nicht jedes Mal manuell aus dem File Manager öffnen.
+Wenn Sie KulmanLab CAD öffnen, lädt die App automatisch die **zuletzt geänderte Datei** aus dem Speicher. Sie müssen sie nicht jedes Mal manuell aus dem File Manager öffnen. Ist mehr als eine Zeichnung gespeichert, öffnet sich zusätzlich das File-Manager-Panel daneben.
 
 ## Speicher verwalten
 

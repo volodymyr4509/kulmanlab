@@ -23,12 +23,12 @@ Hver kaldelse reverserer én registreret handling. Kald den gentagne gange for a
 | Detalje | Værdi |
 |--------|-------|
 | Trin pr. fil | Op til **20** |
-| Lagring | Browser (IndexedDB / localStorage), pr. filnavn |
+| Lagring | Browser (IndexedDB), pr. filnavn |
 | Overlever sideindlæsning | Ja — historikken gendannes, når du genåbner filen |
 | Ny handling efter fortrydelse | Rydder alle gør om-poster foran den aktuelle position |
 | Ældste post når fuld | Fjernes for at give plads til den nyeste ændring |
 
-Hver entitetsændring registreres: at tegne nye entiteter, slette entiteter, grebredigere endepunkter, anvende Move, Rotate, Scale, Mirror, Trim, Extend og Offset opretter alle historikposter.
+Hver entitetsændring registreres: at tegne nye entiteter, slette entiteter, grebredigere endepunkter, anvende Move, Rotate, Scale, Mirror, Trim, Extend og Offset opretter alle historikposter. Ændringer af layouts og deres visningsvinduer registreres også; ændringer af lag, linetyper og stile gør ikke.
 
 ## Undo vs Redo
 

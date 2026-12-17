@@ -40,7 +40,7 @@ Polecenie rzutuje pozycję kursora na wskazywany element i znajduje wszystkie pu
 | Line | Do dwóch krótszych elementów Line |
 | Arc | Do dwóch krótszych elementów Arc |
 | Circle | Jeden element [Arc](../arc/) — zamknięty kształt okręgu znika, więc pozostała część jest przechowywana jako łuk |
-| Ellipse | Jeden element Ellipse z kątem początkowym i końcowym — pozostała część pozostaje elementem Ellipse, teraz częściowym |
+| Ellipse | Pełna elipsa zostawia jeden element Ellipse z kątem początkowym i końcowym — nadal Ellipse, teraz częściową; łuk eliptyczny zostawia do dwóch |
 | Polyline (otwarta) | Do dwóch krótszych elementów Polyline |
 | Polyline (zamknięta) / Rectangle | Jeden otwarty element Polyline — zamknięty kształt znika, więc pozostała część jest przechowywana jako otwarta |
 | Splajn | Do dwóch krótszych obiektów Spline — każdy kawałek to ta sama krzywa na mniejszym odcinku, przechowywana za pomocą wierzchołków kontrolnych (punkty dopasowania splajnu Fit są odrzucane); splajn zamknięty pozostawia jeden otwarty kawałek |
@@ -65,7 +65,7 @@ Polecenie rzutuje pozycję kursora na wskazywany element i znajduje wszystkie pu
 | Splajn | Tak — splajn zamknięty wymaga 2 lub więcej punktów przecięcia; splajn jest też przycinany tam, gdzie przecina sam siebie |
 | Tekst, Wymiar, Linia prowadząca | Nie |
 
-Obiekty użyte jako **granice cięcia** mogą być typu Line, Arc, Circle, Ellipse, Polyline lub Spline. Obiekty Text, Dimension i Leader nigdy nie rejestrują przecięć, więc również nie mogą być granicami.
+Obiekty użyte jako **granice cięcia** mogą być typu Line, Arc, Circle, Ellipse, Polyline lub Spline, także te narysowane wewnątrz odniesienia do bloku. Obiekty Text, Dimension, Leader, Hatch i Point nigdy nie rejestrują przecięć, więc nie mogą być granicami, podobnie jak obiekty ukryte lub na zamrożonej warstwie.
 
 **Segmenty łukowe** Polyline (narysowane przełącznikiem Arc lub zaimportowane) są przycinane dokładnie tak samo jak segmenty proste — najedź kursorem na fragment łuku między dwoma przecięciami i kliknij. Przycięta krawędź zachowuje swoją krzywiznę; zmienia się tylko długość.
 
@@ -73,7 +73,7 @@ Obiekty użyte jako **granice cięcia** mogą być typu Line, Arc, Circle, Ellip
 
 | | Przytnij | Przedłuż |
 |---|------|--------|
-| Co robi | Usuwa segment elementu | Rozciąga punkt końcowy linii do granicy |
+| Co robi | Usuwa segment elementu | Rozciąga punkt końcowy do granicy |
 | Wyzwalacz | Najedź kursorem na segment do wycięcia | Najedź kursorem blisko punktu końcowego do rozciągnięcia |
-| Wynik | Element dzieli się lub skraca | Punkt końcowy linii przesuwa się do granicy |
+| Wynik | Element dzieli się lub skraca | Punkt końcowy przesuwa się do granicy |
 | Obsługiwane elementy | Line, Arc, Circle, Ellipse, Polyline, Splajn | Line, Arc, Ellipse, Polyline |

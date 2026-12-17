@@ -35,7 +35,7 @@ KulmanLab zpracovává následující typy objektů DXF:
 | Circle | `CIRCLE` | |
 | Arc | `ARC` | |
 | Ellipse | `ELLIPSE` | |
-| Polyline | `LWPOLYLINE` | |
+| Polyline | `LWPOLYLINE`, `POLYLINE` | Polygonové a polyface sítě se přeskakují |
 | Spline | `SPLINE` | |
 | Bod | `POINT` | |
 | Text | `TEXT`, `MTEXT` | |
@@ -46,7 +46,7 @@ KulmanLab zpracovává následující typy objektů DXF:
 | Block Reference | `INSERT` | Kreslí se tak, jak ji soubor uložil: hodnoty atributů zobrazeny, entity skryté stavem dynamického bloku vynechány |
 | Solid | `SOLID` | Plochá výplň se třemi nebo čtyřmi rohy, jako černé úseky grafického měřítka |
 
-Definice hladin a tabulky typů čar se z souboru DXF rovněž importují, pokud jsou přítomny.
+Ze souboru DXF se rovněž importují definice hladin, tabulky typů čar a styly textu, odkazů a kót, pokud jsou přítomny.
 
 Načtou se i rozvržení, každé s vlastní velikostí papíru, výřezy a objekty, a jejich záložky se otevřou v pořadí ze souboru. Co je nakresleno v rozvržení — rohové razítko, rámeček, poznámky — zůstane v tom rozvržení a nepřesune se do modelového prostoru.
 
@@ -60,7 +60,7 @@ Výkres se po importu automaticky uloží do úložiště prohlížeče (Indexed
 
 ## Co se stane s aktuálním výkresem
 
-Import nahradí aktuální plátno. Neexistuje slučování ani připojování. Pokud máte neuložené změny, nejprve aktuální výkres [exportujte](../export-manager/).
+Import nahradí aktuální plátno. Neexistuje slučování ani připojování. Výkres, který jste měli otevřený, je už uložen v úložišti prohlížeče a lze ho znovu otevřít z [File Manageru](../file-manager/).
 
 ## Při spuštění
 

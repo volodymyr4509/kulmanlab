@@ -41,7 +41,7 @@ Selepas setiap peletakan, arahan kembali ke langkah 3 pada **jarak yang sama**, 
 | **Circle** | Bulatan konsentrik; klik di luar → jejari lebih besar, dalam → jejari lebih kecil |
 | **Arc** | Lengkok konsentrik pada jejari baru; rentang sudut yang sama dipelihara |
 | **Ellipse** | Kedua-dua semi-paksi ditambah atau dikurangkan dengan jarak yang sama |
-| **Polyline** | Setiap segmen diimbangi secara bebas; segmen offset bersebelahan dimimet di sudut |
+| **Polyline** | Setiap segmen diimbangi secara bebas; segmen offset bersebelahan dimimet di sudut. Di bahagian polyline yang lebih sempit daripada jarak, hasilnya boleh keluar dalam beberapa bahagian, atau tidak langsung |
 | **Spline** | Lengkung yang selari dengan asal pada jarak offset |
 
 Untuk **Circle**, **Arc**, dan **Ellipse**: jika offset ke dalam akan mengurangkan mana-mana jejari atau semi-paksi ke sifar atau di bawah, offset tidak digunakan.

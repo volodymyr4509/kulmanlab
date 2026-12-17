@@ -22,7 +22,7 @@ Arahan `LapisanSamakan` menugaskan semula lapisan entiti yang dipilih agar sepad
 **Aktifkan, kemudian pilih**:
 
 1. Taip `LapisanSamakan` atau klik butang bar alat tanpa apa-apa yang dipilih.
-2. **Pilih entiti sasaran** — klik untuk togel entiti individu atau seret untuk memilih mengikut kawasan.
+2. **Pilih entiti sasaran** — klik untuk togel entiti individu atau klik dua bucu kotak untuk memilih mengikut kawasan.
 3. Tekan **Enter** atau **Space** untuk mengesahkan pemilihan.
 4. **Klik objek sumber** — lapisannya digunakan pada semua sasaran.
 

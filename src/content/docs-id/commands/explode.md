@@ -18,18 +18,18 @@ Dua cara untuk menjalankannya, pola yang sama seperti [Delete](../delete/):
 
 **Pilih dulu, lalu explode** — jalan tercepat:
 
-1. Pilih satu atau lebih polyline di kanvas.
+1. Pilih satu atau lebih polyline atau referensi blok di kanvas.
 2. Ketik `Uraikan` di terminal, atau pilih **Explode** dari dropdown di panel Edit.
 
-Polyline yang dipilih langsung di-explode — tanpa langkah konfirmasi terpisah, karena sesuatu sudah dipilih.
+Polyline dan referensi blok yang dipilih langsung di-explode — tanpa langkah konfirmasi terpisah, karena sesuatu sudah dipilih.
 
 **Aktifkan, lalu pilih**:
 
 1. Ketik `Uraikan` atau pilih **Explode** dari dropdown tanpa ada yang dipilih.
 2. **Pilih polyline atau referensi blok** — klik untuk beralih, atau seret untuk memilih per area.
-3. Tekan **Enter** atau **Spasi** untuk mengonfirmasi dan meng-explode polyline yang dipilih.
+3. Tekan **Enter** atau **Spasi** untuk mengonfirmasi dan meng-explode pilihan tersebut.
 
-Selama pemilihan hanya polyline dan referensi blok yang diambil — mengklik Line, Circle, atau entitas lain tidak berbuat apa-apa, dan seret area mengabaikan semua yang lain di dalam atau yang memotongnya.
+Selama pemilihan hanya polyline dan referensi blok yang diambil — mengklik Line, Circle, atau entitas lain hanya melaporkan `Tidak bisa menguraikan objek ini`, dan seret area mengabaikan semua yang lain di dalam atau yang memotongnya.
 
 ## Apa yang dihasilkan
 
@@ -48,7 +48,7 @@ Explode dapat dibatalkan dalam satu langkah dengan [Undo](../undo/), seperti pen
 
 | Metode | Perilaku |
 |--------|----------|
-| **Klik** | Memasukkan atau mengeluarkan polyline atau referensi blok di bawah kursor dari pilihan; mengklik entitas lain tidak berbuat apa-apa |
+| **Klik** | Memasukkan atau mengeluarkan polyline atau referensi blok di bawah kursor dari pilihan; mengklik entitas lain tidak memilih apa pun |
 | **Seret ke kanan** (ketat) | Hanya memilih polyline dan referensi blok yang sepenuhnya di dalam kotak |
 | **Seret ke kiri** (crossing) | Memilih polyline dan referensi blok yang memotong batas kotak |
 | **Enter** / **Space** | Mengonfirmasi dan memecah pilihan |

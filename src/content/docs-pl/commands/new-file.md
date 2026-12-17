@@ -20,13 +20,16 @@ Kliknij przycisk **Nowy plik** na pasku narzędzi (ikona nowej strony) w panelu 
 
 - **Brak elementów** na płótnie.
 - **Jedna domyślna warstwa** o nazwie `0` z białym kolorem i typem linii `Ciągła`.
+- **Jedna zakładka arkusza**, `layout1`, arkusz A4 z jedną rzutnią.
 - **Wygenerowana nazwa pliku**, `kulman.dxf` — lub `kulman (2).dxf`, `kulman (3).dxf`, … jeśli ta nazwa jest już zajęta.
+
+Bieżąca warstwa, kolor, typ linii, grubość linii i style wracają do ustawień domyślnych, niezależnie od tego, czego używał poprzedni rysunek.
 
 Plik jest automatycznie zapisywany w pamięci przeglądarki, pojawia się w [File Manager](../file-manager/) i można [zmienić jego nazwę](../file-manager/#zmiana-nazwy-pliku) w dowolnym momencie.
 
-## Ostrzeżenie — niezapisana praca zostanie odrzucona
+## Poprzedni rysunek zostaje zachowany
 
-Kliknięcie **Nowy plik** odrzuca wszystkie elementy na bieżącym płótnie bez ostrzeżenia. Jeśli chcesz zachować bieżący rysunek, najpierw [Export Manager](../export-manager/) go.
+Kliknięcie **Nowy plik** czyści płótno bez pytania, ale nic nie przepada: otwarty wcześniej rysunek jest już zapisany w pamięci przeglądarki i można go ponownie otworzyć z [File Manager](../file-manager/). Aby zachować kopię poza przeglądarką, [wyeksportuj](../export-manager/) go.
 
 ## Kiedy używać Nowego pliku a Importu
 

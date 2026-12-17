@@ -44,7 +44,7 @@ Clique na entidade → pressione Delete → pronto
 
 ## Recuperar entidades excluídas
 
-As exclusões são desfazíveis com o comando [Undo](../undo/) (digite `Desfazer` ou use o botão da barra de ferramentas). Até **20 passos** podem ser revertidos por arquivo, e o histórico persiste entre recarregamentos de página. Se você excedeu 20 exclusões sem salvar, exclusões anteriores não podem ser recuperadas.
+As exclusões são desfazíveis com o comando [Undo](../undo/) (digite `Desfazer` ou use o botão da barra de ferramentas). Até **20 passos** podem ser revertidos por arquivo, e o histórico persiste entre recarregamentos de página. Uma exclusão feita há mais de 20 alterações não pode ser recuperada com o Undo.
 
 ## Entidades suportadas
 

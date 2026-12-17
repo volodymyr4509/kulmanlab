@@ -95,11 +95,11 @@ Uma polilinha selecionada mostra dois tipos de grips:
 | Grip | Posição | O que faz |
 |------|---------|----------|
 | **Vértice** | Em cada ponto posicionado | Arraste para reposicionar esse vértice; todos os segmentos conectados se esticam para seguir |
-| **Ponto médio do segmento** | Centro de cada segmento | Arraste para transladar **ambos** os endpoints desse segmento juntos, mantendo comprimento e ângulo intactos |
+| **Ponto médio do segmento** | Centro de cada segmento | Num segmento reto, arraste para transladar **ambos** os endpoints juntos, mantendo comprimento e ângulo intactos; num segmento de arco, arraste para curvá-lo |
 
-O grip de ponto médio do segmento é exclusivo das polilinhas — permite deslizar um segmento individual lateralmente sem alterar seu comprimento. Em uma [Linha](../line/), o grip de ponto médio ativa o comando Move para toda a entidade.
+O grip de ponto médio do segmento permite deslizar um segmento reto individual lateralmente sem alterar seu comprimento. Em uma [Linha](../line/), o grip de ponto médio ativa o comando Move para toda a entidade.
 
-Um **segmento de arco** tem grips como um reto — arrastar qualquer um dos vértices das pontas ou o grip de ponto médio do segmento remodela o arco, mantendo constante seu bulge (ângulo incluído) e reajustando-o pela nova posição, o mesmo comportamento dos grips de uma entidade [Arc](../arc/).
+Num **segmento de arco**, arrastar qualquer um dos vértices das pontas remodela o arco, mantendo constante seu bulge (ângulo incluído) e reajustando-o pela nova posição. Arrastar o grip de ponto médio curva o arco: os dois vértices das pontas ficam no lugar e o arco passa pelo ponto arrastado.
 
 Não há um grip "mover toda a polilinha". Para mover todo o caminho use o comando [Move](../move/).
 
@@ -108,7 +108,7 @@ Não há um grip "mover toda a polilinha". Para mover todo o caminho use o coman
 | Método | Comportamento |
 |--------|--------------|
 | **Clique** | Seleciona a polilinha se o clique cair dentro da distância de hit-test de qualquer segmento |
-| **Arrastar direita** (estrita) | Todos os vértices devem estar dentro da caixa |
+| **Arrastar direita** (estrita) | O caminho inteiro, arcos incluídos, deve estar dentro da caixa |
 | **Arrastar esquerda** (cruzada) | Qualquer segmento que toque a borda da caixa seleciona toda a polilinha |
 
 Como uma polilinha é uma entidade, uma seleção cruzada que toca qualquer segmento seleciona todos os segmentos.
@@ -146,14 +146,13 @@ Quando uma polilinha é selecionada, o painel de propriedades mostra:
 | Camada | `0` | Atribuição de camada |
 | Tipo de linha | ByLayer | Padrão de tipo de linha com nome |
 | Escala do tipo de linha | 1 | Fator de escala no padrão de tipo de linha |
-| Espessura | 0 | Espessura de extrusão |
+| Espessura de linha | ByLayer | Largura do traço na tela e na impressão |
 
 **Geometria**
 
 | Propriedade | Significado |
 |-------------|-------------|
 | Fechada | Se o último vértice se liga de volta ao primeiro |
-| Número de vértices | Total de vértices |
 | Vértices | Lista de coordenadas de todos os vértices |
 
 ## Polyline vs Linha — quando usar qual
@@ -169,7 +168,7 @@ Quando uma polilinha é selecionada, o painel de propriedades mostra:
 
 ## DXF — entidade LWPOLYLINE
 
-Polilinhas são salvas como entidades `LWPOLYLINE` no arquivo DXF. Todas as propriedades — coordenadas dos vértices, flag de fechamento, cor, camada, tipo de linha, escala do tipo de linha e espessura — fazem round-trip sem perda. Retângulos desenhados com o comando [Retângulo](../rectangle/) também são salvos como `LWPOLYLINE` (fechado, quatro vértices) e são indistinguíveis no nível DXF.
+Polilinhas são salvas como entidades `LWPOLYLINE` no arquivo DXF. Todas as propriedades — coordenadas dos vértices, flag de fechamento, cor, camada, tipo de linha, escala do tipo de linha e espessura de linha — fazem round-trip sem perda. Retângulos desenhados com o comando [Retângulo](../rectangle/) também são salvos como `LWPOLYLINE` (fechado, quatro vértices) e são indistinguíveis no nível DXF.
 
 Cada vértice também leva um **bulge** (código de grupo DXF 42) — 0 para um segmento reto até o próximo vértice, ou o valor com sinal da tangente de um quarto do ângulo para um curvo (bulge positivo varre no sentido anti-horário, negativo no horário). Os bulges vão e voltam sem perda, então uma polilinha com segmentos de arco importada do DXF de outra aplicação CAD é desenhada, selecionada, editada por grips, aparada, estendida e hachurada exatamente como uma desenhada aqui com a opção Arc.
 

@@ -27,6 +27,7 @@ Het voorbeeld is verankerd aan het **referentiepunt** van de kopie — de linker
 | **Verplaatsing** | Entiteiten worden verschoven met cursor − referentiepunt |
 | **Lagen samenvoegen** | Elke verwezen laag die de doeltekening mist, wordt op naam toegevoegd |
 | **Lijntypen samenvoegen** | Elk verwezen lijntype dat de doeltekening mist, wordt op naam toegevoegd |
+| **Blokken samenvoegen** | Elke blokdefinitie die in de doeltekening ontbreekt, wordt op naam toegevoegd; bestaat die naam al, dan wordt de eigen definitie gebruikt |
 | **Selectie** | De vorige selectie wordt gewist en de geplakte entiteiten worden de selectie |
 
 ### Lagen en lijntypen samenvoegen

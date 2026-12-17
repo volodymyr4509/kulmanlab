@@ -22,7 +22,6 @@ Willkommen bei der **KulmanLab CAD** Befehlsreferenz. [KulmanLab CAD](https://ku
 | [Arc](./commands/arc/) | Bogen durch drei Punkte oder aus Startpunkt, Mittelpunkt, Endpunkt, Winkel, Länge, Richtung oder Radius zeichnen |
 | [Ellipse](./commands/ellipse/) | Ellipse durch Mittelpunkt und zwei Achsen zeichnen |
 | [Hatch](./commands/hatch/) | Den Bereich um einen angeklickten Punkt mit einem Muster füllen |
-| [Text](./commands/text/) | Textbeschriftung auf der Zeichenfläche platzieren |
 | [Spline CV](./commands/spline-cv/) | Spline durch Platzieren von Kontrollpunkten zeichnen |
 | [Spline Fit](./commands/spline-fit/) | Spline zeichnen, der durch geklickte Punkte verläuft |
 | [Point](./commands/point/) | Punkte an geklickten oder eingegebenen Positionen setzen |
@@ -58,6 +57,7 @@ Willkommen bei der **KulmanLab CAD** Befehlsreferenz. [KulmanLab CAD](https://ku
 
 | Befehl | Funktion |
 |--------|----------|
+| [Text](./commands/text/) | Textbeschriftung auf der Zeichenfläche platzieren |
 | [Leader](./commands/leader/) | Mehrfach-Hinweislinie mit Pfeilspitze und Text zeichnen |
 | [LeaderAdd](./commands/leader-add/) | Zusätzlichen Arm zu einer vorhandenen Mehrfach-Hinweislinie hinzufügen |
 | [LeaderRemove](./commands/leader-remove/) | Arm von einer vorhandenen Mehrfach-Hinweislinie entfernen |
@@ -65,7 +65,7 @@ Willkommen bei der **KulmanLab CAD** Befehlsreferenz. [KulmanLab CAD](https://ku
 | [Dimension Aligned](./commands/dim-aligned/) | An zwei Punkte ausgerichtete Bemaßung hinzufügen |
 | [Dimension Continue](./commands/dim-continue/) | Neue Bemaßung an die letzte anschließen |
 | [Dimension Radius](./commands/dim-radius/) | Radiusbemaßung für einen Kreis oder Bogen hinzufügen |
-| [Dimension Diameter](./commands/dim-diameter/) | Durchmesserbemaßung für einen Kreis hinzufügen |
+| [Dimension Diameter](./commands/dim-diameter/) | Durchmesserbemaßung für einen Kreis oder Bogen hinzufügen |
 | [Dimension Angular](./commands/dim-angular/) | Winkelbemaßung für zwei Linien, einen Bogen oder einen Kreis hinzufügen |
 
 ## Ebene
@@ -77,6 +77,9 @@ Willkommen bei der **KulmanLab CAD** Befehlsreferenz. [KulmanLab CAD](https://ku
 | [LayerMatch](./commands/layer-match/) | Ausgewählte Elemente der Ebene eines Quellelements zuweisen |
 | [LayerIsolate](./commands/layer-isolate/) | Alle Ebenen außer denen der ausgewählten Elemente einfrieren |
 | [LayerUnfreezeAll](./commands/layer-unfreeze-all/) | Alle Ebenen in einem Schritt auftauen |
+| [Isolate](./commands/isolate/) | Alles außer den gewählten Objekten ausblenden |
+| [Hide](./commands/hide/) | Die gewählten Objekte ausblenden |
+| [Unisolate](./commands/unisolate/) | Alles wieder anzeigen, was Isolate und Hide ausgeblendet haben |
 
 ## Layouts
 
@@ -103,6 +106,7 @@ Willkommen bei der **KulmanLab CAD** Befehlsreferenz. [KulmanLab CAD](https://ku
 | [Fit](./commands/fit/) | Alle Elemente in das Ansichtsfenster einpassen |
 | [Object Snap Settings](./commands/object-snap-settings/) | Zeichnungseinstellungen: Objektfang, Spurverfolgung, Raster und Eingabe in einem Fenster |
 | [Options](./commands/options/) | Design, Akzentfarbe, Sprache und DXF-Einheit |
+| [Help](./commands/help/) | Kontaktadresse und die technischen Angaben, die ein Fehlerbericht braucht |
 
 ## Messen
 
@@ -145,7 +149,7 @@ Wenn die App bei jedem Start abstürzt (zum Beispiel nach der Arbeit mit extrem 
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Dies löscht alles aus der lokalen Browser-Datenbank und beginnt eine neue leere Zeichnung. Der Parameter `?resetKulmanLocalStorage` entfernt sich automatisch aus der URL. Verwenden Sie dies als letztes Mittel, wenn [WipeStorage](./commands/wipestorage/) nicht erreichbar ist, weil die App gar nicht lädt.
+Dies löscht alles aus der lokalen Browser-Datenbank und öffnet die Beispielzeichnung, mit der die App startet. Der Parameter `?resetKulmanLocalStorage` entfernt sich automatisch aus der URL. Verwenden Sie dies als letztes Mittel, wenn [WipeStorage](./commands/wipestorage/) nicht erreichbar ist, weil die App gar nicht lädt.
 
 ## So funktionieren Befehle
 
@@ -162,8 +166,8 @@ Getippte Befehle akzeptieren auch die üblichen Kurzaliasse, etwa `L` für Line,
 Mehrere Bearbeitungsbefehle (Move, Copy, Rotate, Mirror, Scale, Delete) verwenden dasselbe Auswahlverhalten:
 
 - **Klicken** Sie auf ein Element, um es auszuwählen oder die Auswahl aufzuheben.
-- **Nach rechts ziehen** (von links nach rechts) für strenge Auswahl — nur Elemente, die vollständig im Rahmen liegen, werden ausgewählt.
-- **Nach links ziehen** (von rechts nach links) für Kreuzauswahl — jedes Element, das den Rahmen schneidet, wird ausgewählt.
+- **Rahmen nach rechts** (auf eine leere Stelle klicken, von links nach rechts bewegen und erneut klicken) für strenge Auswahl — nur Elemente, die vollständig im Rahmen liegen, werden ausgewählt.
+- **Rahmen nach links** (von rechts nach links) für Kreuzauswahl — jedes Element, das den Rahmen schneidet, wird ausgewählt.
 - Drücken Sie **Enter** oder **Space**, um die Auswahl zu bestätigen und zum nächsten Schritt fortzufahren.
 
 Wenn kein Befehl läuft, können Sie auch per **Lasso** auswählen: Drücken Sie auf eine leere Stelle und ziehen Sie um das Gewünschte herum. Im Uhrzeigersinn gezogen erfasst es nur, was ganz innen liegt; gegen den Uhrzeigersinn auch, was es berührt. Standardmäßig ist es aus: Schalten Sie es mit dem Schalter **Lasso** in der Steuerleiste ein.

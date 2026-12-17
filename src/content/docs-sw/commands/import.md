@@ -35,7 +35,7 @@ KulmanLab huchambua aina zifuatazo za viumbe vya DXF:
 | Mduara | `CIRCLE` | |
 | Upinde | `ARC` | |
 | Duaradufu | `ELLIPSE` | |
-| Polyline | `LWPOLYLINE` | |
+| Polyline | `LWPOLYLINE`, `POLYLINE` | Wavu wa poligoni na wa nyuso nyingi hurukwa |
 | Spline | `SPLINE` | |
 | Nukta | `POINT` | |
 | Maandishi | `TEXT`, `MTEXT` | |
@@ -46,7 +46,7 @@ KulmanLab huchambua aina zifuatazo za viumbe vya DXF:
 | Block Reference | `INSERT` | Huchorwa kama faili lilivyolihifadhi: thamani za sifa huonyeshwa, vitu vilivyofichwa na hali ya kizuizi badilifu huachwa |
 | Solid | `SOLID` | Kujaza bapa kwa pembe tatu au nne, kama sehemu nyeusi za upau wa kipimo |
 
-Ufafanuzi wa safu na jedwali la aina za mstari pia huingizwa kutoka kwa faili ya DXF inapokuwepo.
+Fafanuzi za tabaka, majedwali ya aina za mistari, na mitindo ya maandishi, viashiria na vipimo pia huingizwa kutoka faili ya DXF inapokuwa navyo.
 
 Mipangilio pia huletwa, kila mmoja na ukubwa wake wa karatasi, viewports na vitu vyake, na vichupo vyake hufunguka kwa mpangilio wa faili lenyewe. Chochote kilichochorwa kwenye mpangilio — kizuizi cha kichwa, mpaka, maelezo — hubaki kwenye mpangilio huo badala ya kuingia model space.
 
@@ -60,7 +60,7 @@ Mchoro huhifadhiwa kiotomatiki kwenye hifadhi ya kivinjari (IndexedDB) baada ya 
 
 ## Kinachotokea kwa mchoro wa sasa
 
-Kuingiza hubadilisha turubai ya sasa. Hakuna kuunganisha au kuongeza. Ikiwa una mabadiliko ambayo hayajahifadhiwa, [hamisha](../export-manager/) mchoro wa sasa kwanza.
+Kuingiza hubadilisha kanvasi ya sasa. Hakuna kuunganisha wala kuongezea. Mchoro uliokuwa umefungua tayari umehifadhiwa kwenye hifadhi ya kivinjari na unaweza kufunguliwa tena kutoka [File Manager](../file-manager/).
 
 ## Wakati wa kuanza
 

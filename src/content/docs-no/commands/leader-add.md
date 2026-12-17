@@ -12,8 +12,8 @@ Kommandoen `HenvisningLeggTil` legger til en ny pilspissarm på en eksisterende 
 
 ## Legge til en arm
 
-1. Skriv `HenvisningLeggTil` i terminalen.
-2. **Klikk en eksisterende multileader** for å velge den.
+1. Skriv `HenvisningLeggTil` i terminalen eller klikk på **Legg til henvisningsarm**-knappen i verktøylinjen.
+2. **Klikk en eksisterende multileader** for å velge den. Hvis nøyaktig én multileader allerede er markert, hoppes dette trinnet over.
 3. **Klikk den nye pilspissen**, eller skriv `X,Y` og trykk **Enter** for en eksakt koordinat. En forhåndsvisningslinje vises fra markøren til lederens dogleg.
 
 Armen plasseres og kommandoen blir stående på samme leder, så hvert nye klikk legger til enda en arm på den. Trykk **Enter** eller **Space** for å avslutte når minst én arm er lagt til, eller **Escape** når som helst. For å jobbe med en annen leder kjører du kommandoen på nytt.
@@ -48,7 +48,7 @@ I stedet for å klikke kan du skrive inn en eksakt posisjon:
 
 ## Merknader
 
-- Kun **Multileader**-entiteter kan markeres — å klikke enhver annen entitetstype gjør ingenting.
+- Kun **Multileader**-entiteter kan markeres — å klikke noe annet logger bare at ingen henvisning ble funnet.
 - Den nye armen starter ved den eksisterende doglegen; du velger kun hvor pilspissen skal gå.
 - Det er ingen grense for hvor mange armer en multileader kan ha.
 

@@ -13,22 +13,24 @@ Polecenie `MenedżerStron` otwiera okno dialogowe ustawień strony dla układu, 
 ## Otwieranie Menedżera stron
 
 - Wpisz `MenedżerStron` w terminalu, **lub**
-- Kliknij prawym przyciskiem myszy na zakładkę układu na dole i wybierz **Menedżer stron**.
+- Kliknij prawym przyciskiem myszy zakładkę arkusza na dole (lub płótno, będąc na tym arkuszu) i wybierz **Ustawienia strony**.
 
 ## Ustawienia
 
 | Ustawienie | Opis |
 |------------|------|
 | **Arkusz** | Układ, którego dotyczą ustawienia |
-| **Format papieru** | Standardowy rozmiar arkusza (A4, A3, A2, Letter itp.) |
+| **Rozmiar strony** | Standardowy rozmiar arkusza (A4, A3, A2, Letter itp.) |
 | **Orientacja** | Pionowa lub pozioma |
 | **Skala** | Jak jednostki rysunkowe przekładają się na papier: wybierz z listy albo wpisz własną jako tyle mm lub cali = tyle jednostek |
 
-Zmiana rozmiaru papieru lub skali proporcjonalnie przeskalowuje wszystkie istniejące okna widoku w układzie, aby ich pozycje pozostały poprawne.
+Kliknij **OK** lub naciśnij `Enter`, aby zastosować; **Anuluj**, `Escape` lub kliknięcie poza oknem zamyka je bez zmian.
+
+Zmiana skali proporcjonalnie przeskalowuje wszystkie istniejące rzutnie w arkuszu, aby pozostały w tym samym miejscu na karcie. Zmiana samego rozmiaru strony zostawia rzutnie bez zmian.
 
 ## Uwagi
 
-- MenedżerStron dotyczy tylko układów papierowych. Nie jest dostępny w przestrzeni modelu.
+- MenedżerStron dotyczy tylko układów papierowych. Uruchomiony z przestrzeni modelu otwiera się na pierwszym arkuszu; inny wybierz w wierszu **Arkusz**.
 - Przełączenie między Model a układem kończy działające polecenie, tak jak Escape, ponieważ jego punkty należą do przestrzeni, w której się zaczęło.
 - Aby dodać nowy układ, kliknij przycisk **+** na pasku zakładek u dołu.
 - Aby zmienić nazwę lub usunąć układ, kliknij prawym przyciskiem myszy jego zakładkę.

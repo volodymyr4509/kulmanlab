@@ -34,7 +34,7 @@ Komanda `scale` vienodai keičia pasirinktų objektų dydį aplink bazinį tašk
 
 ## Mastelio koeficiento įvedimas
 
-Padėjus bazinį tašką, terminalas rodo `enter scale factor:` ir laukia įvedimo klaviatūra:
+Padėjus bazinį tašką, terminalas rodo `Įveskite mastelio koeficientą arba [Kopija=išjungta]:` ir laukia įvedimo klaviatūra:
 
 | Klavišas | Veiksmas |
 |----------|----------|

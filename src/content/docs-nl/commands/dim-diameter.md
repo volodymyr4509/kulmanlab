@@ -8,23 +8,23 @@ order: 8
 
 # Dimension Diameter
 
-Het `dimdiameter`-commando plaatst een diametermaatvoering op een boog of cirkel. De maatlijn overspant de volledige diameter — lopend door het middelpunt tussen twee diametraal tegenover elkaar liggende boogpunten — en wordt gelabeld met `⌀ <waarde>`. Om alleen de straal van middelpunt tot één rand te annoteren, gebruikt u [Dimension Radius](../dim-radius/).
+Het `DimensionDiameter`-commando (alias `ddi`) plaatst een diametermaatvoering op een boog of cirkel. Met de cursor binnen de cirkel overspant de maatlijn de volledige diameter — door het middelpunt tussen twee diametraal tegenover elkaar liggende boogpunten. Met de cursor erbuiten wordt het een verwijslijn van het nabije boogpunt naar het label. Het label luidt `⌀<waarde>`. Om alleen de straal van middelpunt tot één rand te annoteren, gebruikt u [Dimension Radius](../dim-radius/).
 
 ## Anatomie van een diametermaatvoering
 
 ```
-  ●──────────── ⌀ 10.00 ────────────●
+  ●──────────── ⌀10.00 ─────────────●
   (ver boogpunt)              (nabij boogpunt / tekstzijde)
 ```
 
-- **Maatlijn** — overspant de volledige diameter, met pijlpunten op beide boogsnijpunten.
+- **Maatlijn** — met het label binnen overspant hij de volledige diameter met pijlpunten op beide boogpunten; met het label buiten is het een verwijslijn met één pijlpunt op het nabije boogpunt.
 - **Nabij boogpunt** — het omtrekpunt aan de cursorzijde (waar het tekstlabel staat).
 - **Ver boogpunt** — het diametraal tegenoverliggende punt.
 - **Label** — `⌀` gevolgd door de diameterwaarde.
 
 ## Een diametermaatvoering plaatsen
 
-1. Typ `dimdiameter` in de terminal of klik op de **Dimension Diameter**-werkbalkknop.
+1. Typ `DimensionDiameter` (of `ddi`) in de terminal of klik op de **Dimension Diameter**-werkbalkknop.
 2. **Klik op een boog of cirkel** om deze te selecteren.
 3. **Beweeg de cursor** om de maatlijn naar de gewenste hoek te draaien.
 4. **Klik** om de maatvoering te plaatsen.
@@ -42,14 +42,14 @@ Alleen **Arc**- en **Circle**-entiteiten kunnen worden geselecteerd.
 | | Dimension Diameter | Dimension Radius |
 |---|-------------------|-----------------|
 | Meet | Volledige diameter (2 × straal) | Straal (middelpunt naar rand) |
-| Maatlijn | Rand → rand door middelpunt | Middelpunt → rand |
+| Maatlijn | Rand → rand door middelpunt, of een verwijslijn vanaf de boog als het label buiten staat | Radiale verwijslijn van de boog naar het label |
 | Labelvoorvoegsel | `⌀` | `R` |
-| Pijlpunten | Twee (op beide boogpunten) | Eén (op boogpunt) |
+| Pijlpunten | Twee met het label binnen, één met het label buiten | Eén (op boogpunt) |
 | Ideaal voor | Volledige cirkelvormige gat- of asmaatvoering | Eén kant van een gebogen element annoteren |
 
 ## Het label bewerken — simple-modus
 
-**Dubbelklik** op een geplaatste diametermaatvoering om de tekstverwerker in **simple**-modus te openen. De editor wordt vooraf gevuld met de huidige gerenderde waarde (bijv. `⌀ 10.00`), zodat u de cursor kunt positioneren en deze direct kunt bewerken.
+**Dubbelklik** op een geplaatste diametermaatvoering om de tekstverwerker in **simple**-modus te openen. De editor wordt vooraf gevuld met de huidige gerenderde waarde (bijv. `⌀10.00`), zodat u de cursor kunt positioneren en deze direct kunt bewerken.
 
 | Functie | Gedrag |
 |---------|-----------|

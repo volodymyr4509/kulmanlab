@@ -1,25 +1,25 @@
 ---
-title: Vector Pins — Sabitlenmiş Noktalardan Geçen Referans Çizgilerine
-description: Vector Pins, bir yakalama noktasının üzerinde yarım saniye durarak onu sabitlemenizi, ardından imleci sabitlenmiş noktadan geçen kesikli yatay ve dikey referans çizgileri boyunca izlemenizi sağlar — yapım çizgileri olmadan yeni geometriyi mevcut noktalarla hizalayın.
+title: Nesne yakalama izleme — İğnelenmiş Noktalardan Geçen Referans Çizgileri
+description: Nesne yakalama izleme, bir yakalama noktasının üzerinde yarım saniye durarak onu iğnelemenizi, ardından imleci o noktadan geçen kesikli yatay ve dikey referans çizgileri boyunca izlemenizi sağlar — yapım çizgileri olmadan yeni geometriyi mevcut noktalarla hizalayın.
 keywords: [vector pins, nesne yakalama izleme, referans çizgileri, hizalama izleme, yakalama izleme CAD, yapım çizgileri, kulmanlab]
 group: interface
 order: 2
 ---
 
-# Vector Pins
+# Nesne yakalama izleme
 
-**Vector Pins**, yapım çizgileri çizmeden yeni geometriyi mevcut noktalarla hizalamanızı sağlayan bir çizim yardımcısıdır. Bir yakalama noktasının üzerinde yarım saniye durarak onu *sabitleyin* — pin, ardından görünmez yatay ve dikey referans çizgileri yansıtır ve imleç yaklaştığında bu çizgilere yakalanır. Masaüstü CAD uygulamalarındaki nesne yakalama izlemenin KulmanLab CAD karşılığıdır.
+**Nesne yakalama izleme**, yapım çizgisi çizmeden yeni geometriyi mevcut noktalarla hizalamanızı sağlayan bir çizim yardımcısıdır. Bir yakalama noktasının üzerinde yarım saniye durarak onu *iğneleyin* — iğne görünmez yatay ve dikey referans çizgileri yansıtır ve imleç yaklaştığında bunlara yakalanır.
 
-Özellik, kontrol çubuğundaki **Pins** düğmesiyle (Grid, Snap ve ANGL'nin yanında) kontrol edilir. **Varsayılan olarak açıktır** ve ayar oturumlar arasında korunur. Ayrıca [Çizim ayarları](../../commands/object-snap-settings/) penceresinde **İzleme** altında listelenir.
+Özellik, kontrol çubuğundaki **Nesne yakalama izleme** (`OTRACK`) düğmesiyle yönetilir. **Varsayılan olarak açıktır** ve ayar oturumlar arasında korunur. [Drafting Settings](../../commands/object-snap-settings/) penceresinde **Tracking** altında da listelenir.
 
 ## Bir noktayı sabitleme
 
 1. Nokta isteyen bir komut başlatın — [Line](../../commands/line/), [Circle](../../commands/circle/), [Move](../../commands/move/) vb.
 2. İmleci mevcut geometrinin bir yakalama noktasının üzerine getirin — uç nokta, orta nokta veya merkez işareti.
-3. **İmleci 500 ms boyunca sabit tutun.** İşaret, yeşil bir **artıya** dönüşür — nokta artık sabitlenmiştir.
+3. **İmleci 500 ms kımıldatmadan tutun.** İşaretin üzerinde yeşil bir **artı** belirir — nokta iğnelenmiştir.
 4. İhtiyacınız kadar noktayı sabitlemek için tekrarlayın. Her pin, referans çizgilerini yansıtmaya devam eder.
 
-Sabitleme komut dışında da çalışır: seçili bir nesnenin **tutamacının** üzerinde durmak onu aynı şekilde sabitler.
+İğneleme komut dışında da çalışır: seçili bir nesnenin **tutamacı** üzerinde beklemek onu aynı şekilde iğneler. Komut sırasında iğneleme için **Nesne yakalama** açık olmalıdır, çünkü imleci yakalama noktalarına götüren odur.
 
 ## Referans çizgileri boyunca izleme
 
@@ -42,16 +42,16 @@ Yakalanan koordinatlar doğrudan pinden alınır, bu nedenle hizalama tamdır �
 
 ## Yakalama önceliği
 
-Normal geometri yakalamaları — uç nokta, orta nokta, merkez ve kesişim — pin referans çizgilerine göre **önceliklidir**. İmleç bir nokta yakalamasına referans çizgisinden daha yakınsa, nokta yakalaması kazanır. Pin izleme, geometriler arasındaki boşlukları doldurur; geometrinin kendisine yakalanmayı asla engellemez.
+Geometri yakalamaları — uç, orta nokta, merkez, kesişim, teğet ve dik — iğne referans çizgilerinden **önceliklidir**. İmleç bir nokta yakalamasına referans çizgisinden daha yakınsa nokta yakalaması kazanır. İğne izleme geometri arasındaki boşlukları doldurur, geometrinin kendisine yakalanmayı asla engellemez.
 
 ## Açı kilidiyle birleştirme
 
-Vector pins, açı izlemeyle (kontrol çubuğundaki **ANGL** düğmesi) birlikte çalışır. Bir komut imleci açı izleme ışınına kilitlediğinde:
+Nesne yakalama izleme, açı izlemeyle (kontrol çubuğundaki **ANGL** anahtarı) birlikte çalışır. Bir komut imleci açı izleme ışınına kilitlediğinde:
 
 - İmleç kilitli yönle sınırlı kalır.
 - Pin yakalama, **kilitli ışının pin referans çizgileriyle kesişimlerini** hedeflemeye geçer (yalnızca ışın başlangıcının önünde).
 
-Bu, *"son noktamdan 45° yönü, şu dairenin merkezinin yüksekliğini nerede keser?"* gibi soruları yanıtlar — açıyı kilitleyin, imleç kesişim noktasına oturur. Işın yakalama, açı kilidi olan her komutta çalışır: Line, Polyline, Arc, Circle, Move, Copy, Area, Leader ve ViewportCopy.
+Bu, *"son noktamdan 45° yönü şu dairenin merkez yüksekliğini nerede keser?"* gibi soruları yanıtlar — açıyı kilitleyin, imleç kesişime oturur. Işın yakalama, Line, Polyline, Arc, Circle, Move, Copy, Area, Leader ve ViewportCopy gibi açı kilitleyen komutlarda çalışır.
 
 ## Pin yaşam döngüsü
 
@@ -60,8 +60,9 @@ Pinler kalıcı işaretler için değil, eldeki işlem için tasarlanmıştır. 
 | Olay | Neden |
 |------|-------|
 | **Yeni bir komut** başlatıldığında | Her işlem temiz bir referans kümesiyle başlar |
+| Çalışan komut **biter** | Referanslarına artık gerek yoktur |
 | **Escape** tuşuna basıldığında | Standart her-şeyi-iptal-et davranışı |
-| **Pins** düğmesi kapatıldığında | Özelliği kapatmak durumunu da kaldırır |
+| **Nesne yakalama izleme** kapatılır | Özelliği kapatmak durumunu siler |
 | **Model ve kağıt alanı** arasında geçişte | Pin koordinatları tek bir alana özgüdür |
 
 Tek bir komut içinde sabitleyebilir, çizebilir, tekrar sabitleyebilir ve devam edebilirsiniz — pinler, Polyline gibi çok noktalı bir komutun her tıklamasında hayatta kalır.
@@ -78,8 +79,8 @@ Bir dairenin merkezinin tam altından başlayan bir çizgi çizmek:
 
 ## Notlar
 
-- 500 ms bekleme, imlecin ulaşabildiği her yakalama işaretinde çalışır — komut ortasında beliren yakalama noktaları dahil.
-- Zaten sabitlenmiş bir noktanın üzerinde durmak hiçbir şey yapmaz; üzerinde durarak sabitliği kaldırma yoktur. Pinleri **Escape** ile veya **Pins**'i kapatarak temizleyin.
+- 500 ms bekleme, komut sırasında çizilenler dahil uç, orta nokta ve merkez gibi geometri yakalama noktalarında çalışır. Kesişim, teğet, dik, en yakın veya ızgara yakalamalarını iğnelemez.
+- Zaten iğnelenmiş bir noktada beklemek hiçbir şey yapmaz; bekleyerek iğne kaldırılmaz. İğneleri **Escape** ile veya **Nesne yakalama izlemeyi** kapatarak temizleyin.
 - Referans çizgileri için yakalama mesafesi, normal nokta yakalamanın kullandığı aynı 12 ekran pikselidir; bu nedenle his her yakınlaştırma düzeyinde tutarlıdır.
-- Sabitlenmiş noktalar, normal yakalama işaretleri yerine yeşil artılar olarak çizilir; böylece iğne dolu bir karenin altında kalmaz, görünür kalır.
+- İğnelenen noktalar yeşil artılarla işaretlenir. İmleç birinin üzerinde durduğunda artının çevresinde yakalama karesi görünür.
 - **Uzantı** yakalaması açıkken, sabitlenmiş bir noktada biten düz bir çizgi, imlecin izleyebileceği noktalı bir uzantı olarak o noktanın ötesine devam eder.

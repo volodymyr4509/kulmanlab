@@ -111,6 +111,8 @@ Layuka suna aiki da [Trim](../trim/), [Extend](../extend/) da dukkan umarnin can
 | [Offset](../offset/) | Yana ƙirƙirar layi mai daidaici a nisa ta hankalta kwaɓe |
 | [Trim](../trim/) | Yana yanke layin a mahaɗa |
 | [Extend](../extend/) | Yana tsawaita ƙarshen mafi kusa zuwa iyaka |
+| [Zagaye](../fillet/) | Yana haɗa layin da wani abu ta baka mai taɓawa ko kusurwa mai kaifi |
+| [Sassaƙa](../chamfer/) | Yana sassaƙa kusurwar da wani layi ko polyline |
 | [Delete](../delete/) | Yana cire layin daga zanen |
 
 ## Abubuwan
@@ -125,7 +127,7 @@ Idan layi ya zaɓa, panel na abubuwa yana nuna kowace filin da rikodin `LINE` na
 | Layer | `0` | Sanya layer |
 | Nauʼin layi | ByLayer | Tsarin nauʼin layi mai suna |
 | Girman nauʼin layi | 1 | Abin da aka canza girman tsarin nauʼin layi |
-| Kauri | 0 | Kaurin extrusion |
+| Kaurin layi | ByLayer | Faɗin layi a allo da wajen bugawa |
 
 **Geometry**
 
@@ -148,6 +150,6 @@ Dukkan filayen ana iya gyara su kai tsaye a panel ba tare da sake gudanar da uma
 
 ## DXF — Abin LINE
 
-Ana ajiye layuka a matsayin abubuwan `LINE` a fayil ɗin DXF. Kowane abu — daidaitawar farawa/ƙarshe, launi, layer, nauʼin layi, girman nauʼin layi, da kauri — suna juyawa ba tare da asara ba. Idan ka buɗe DXF wanda ke ɗauke da abubuwan `LINE`, suna zama abubuwan `Line` da za a iya gyarawa cikakke a editan.
+Ana ajiye layuka a matsayin abubuwan `LINE` a fayil ɗin DXF. Kowane abu — daidaitawar farawa/ƙarshe, launi, layer, nauʼin layi, girman nauʼin layi, da kaurin layi —  suna juyawa ba tare da asara ba. Idan ka buɗe DXF wanda ke ɗauke da abubuwan `LINE`, suna zama abubuwan `Line` da za a iya gyarawa cikakke a editan.
 
 Layukan da aka zana a editan ana kuma rubuta su a matsayin abubuwan `LINE` a ajiyewa, don haka ana iya karanta su ta LibreCAD, FreeCAD, da kowace manhaja mai dacewa da DXF.

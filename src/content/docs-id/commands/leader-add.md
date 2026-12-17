@@ -12,8 +12,8 @@ Perintah `PenunjukTambah` menambahkan lengan kepala panah baru ke multileader ya
 
 ## Menambahkan lengan
 
-1. Ketik `PenunjukTambah` di terminal.
-2. **Klik multileader yang ada** untuk memilihnya.
+1. Ketik `PenunjukTambah` di terminal atau klik tombol toolbar **Tambah Lengan Penunjuk**.
+2. **Klik multileader yang ada** untuk memilihnya. Jika tepat satu multileader sudah dipilih, langkah ini dilewati.
 3. **Klik ujung kepala panah baru**, atau ketik `X,Y` dan tekan **Enter** untuk koordinat tepat. Garis pratinjau ditampilkan dari kursor ke dogleg leader.
 
 Lengan ditempatkan dan perintah tetap pada leader yang sama, sehingga setiap klik berikutnya menambahkan lengan lagi padanya. Tekan **Enter** atau **Space** untuk selesai setelah setidaknya satu lengan ditambahkan, atau **Escape** kapan saja. Untuk mengerjakan leader lain, jalankan perintah lagi.
@@ -48,7 +48,7 @@ Alih-alih mengklik, Anda dapat mengetik posisi tepat:
 
 ## Catatan
 
-- Hanya entitas **Multileader** yang dapat dipilih — mengklik tipe entitas lain tidak melakukan apa-apa.
+- Hanya entitas **Multileader** yang dapat dipilih — mengklik yang lain hanya mencatat bahwa tidak ada penunjuk yang ditemukan.
 - Lengan baru berasal dari dogleg yang ada; Anda hanya memilih ke mana ujung kepala panah pergi.
 - Tidak ada batas jumlah lengan yang dapat dimiliki multileader.
 

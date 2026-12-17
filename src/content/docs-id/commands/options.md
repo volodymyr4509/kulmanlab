@@ -15,7 +15,7 @@ Perintah `Opsi` (atau `op`) membuka jendela kecil berisi preferensi aplikasi sen
 | Baris | Fungsinya |
 |---|---|
 | **Tema** | Gelap atau Terang, dipilih dari daftar. |
-| **Warna aksen** | Warna seleksi, tombol aktif, dan sorotan. Contohnya menampilkan warna saat ini; **Pilih warna…** membuka pemilih dengan sepuluh aksen yang disarankan dan terbaca di kedua tema, atau pilih warna apa pun yang Anda suka. |
+| **Warna aksen** | Warna seleksi, tombol aktif, dan sorotan. Contohnya menampilkan warna saat ini; **Pilih warna…** membuka pemilih dengan sembilan aksen yang disarankan dan terbaca di kedua tema, atau pilih warna apa pun yang Anda suka. Defaultnya biru baja; warna yang sudah Anda pilih tetap dipakai. |
 | **Bahasa** | Bahasa antarmuka, masing-masing ditampilkan dengan namanya sendiri. |
 | **Satuan** | Satuan yang dinyatakan ekspor DXF untuk gambar: milimeter, sentimeter, meter, inci, kaki, atau tanpa satuan. [Export Manager](../export-manager/) memulai dari sini setiap kali terbuka. |
 

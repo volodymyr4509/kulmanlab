@@ -1,6 +1,6 @@
 ---
 title: Font Manager — Ladda upp och hantera anpassade TTF-typsnitt
-description: Font Manager-kommandot öppnar en dialogruta för att bläddra bland, förhandsgranska och välja typsnitt, samt för att ladda upp dina egna .ttf-filer. Uppladdade typsnitt sparas i webbläsaren och bäddas in med namn i DXF-exporter.
+description: Font Manager-kommandot öppnar en dialogruta för att bläddra bland, förhandsgranska typsnitt, samt för att ladda upp dina egna .ttf-filer. Uppladdade typsnitt sparas i webbläsaren och bäddas in med namn i DXF-exporter.
 keywords: [font manager, anpassat typsnitt CAD, ladda upp ttf, anpassad fontfamilj CAD, google fonts CAD, typsnitt för text CAD, kulmanlab]
 group: style
 order: 2
@@ -8,7 +8,7 @@ order: 2
 
 # Font Manager
 
-`Teckensnittshanterare`-kommandot öppnar en dialogruta för att bläddra bland och välja typsnitt, samt för att ladda upp dina egna `.ttf`-filer för användning i [Text](../text/)- och [Multileader](../leader/)-entiteter.
+`Teckensnittshanterare`-kommandot öppnar en dialogruta för att bläddra bland och förhandsgranska typsnitt, samt för att ladda upp dina egna `.ttf`-filer för användning i [Text](../text/)- och [Multileader](../leader/)-entiteter. För att använda ett typsnitt, använd Font-listan i [textredigeraren](../../interface/text-editor/) eller en [TextStyle](../text-style/).
 
 ## Öppna Font Manager
 
@@ -22,13 +22,13 @@ order: 2
 | **Default** | Det inbyggda sans-serif-typsnittet — alltid tillgängligt |
 | **User** | Dina egna uppladdade `.ttf`-typsnitt (visas endast när du har lagt till ett) |
 | **Free** | 15 medföljande Google Fonts (EB Garamond, Fira Code, Inter, Lato, Merriweather, Montserrat, Nunito, Open Sans, Oswald, Playfair Display, Poppins, Raleway, Roboto, Roboto Condensed, Source Code Pro) |
-| **System** | Vanliga OS-typsnitt (Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
+| **System** | Vanliga OS-typsnitt (Arial, Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
 
 Klicka på valfritt typsnitt i listan för att förhandsgranska det till höger — namn, alfabetprov, ett pangram och siffror.
 
 ## Ladda upp ett anpassat typsnitt
 
-1. Klicka på **Add Font** i dialogrutans sidfot (eller skriv [`LäggTillTeckensnitt`](../font-add/) i terminalen för att öppna filväljaren direkt).
+1. Klicka på **Lägg till .ttf-fil** i dialogrutans sidfot (eller skriv [`LäggTillTeckensnitt`](../font-add/) i terminalen för att öppna filväljaren direkt).
 2. Välj en `.ttf`-fil. Endast TrueType-typsnitt stöds — `.otf` och `.woff`/`.woff2` stöds inte.
 3. Filnamnet (utan filändelsen) blir typsnittets namn i gruppen **User**. Att till exempel ladda upp `MyFont.ttf` lägger till ett typsnitt med namnet `MyFont`.
 

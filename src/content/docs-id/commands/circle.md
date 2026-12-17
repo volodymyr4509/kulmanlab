@@ -48,7 +48,7 @@ Setelah pusat ditempatkan, mengetik segera membangun nilai radius:
 | `Backspace` | Hapus karakter terakhir yang diketik |
 | `Enter` | Tempatkan lingkaran pada radius yang diketik |
 
-Nilai yang terakumulasi ditampilkan di prompt terminal (mis. `Ketik jari-jari atau [Diameter=nonaktif]: 25`). Pratinjau memperbarui untuk menampilkan radius yang diketik sementara kursor mengontrol arah penanda garis radius.
+Nilai yang terakumulasi ditampilkan di prompt terminal (setelah `Ketik jari-jari atau [Diameter=nonaktif]:`). Pratinjau memperbarui untuk menampilkan radius yang diketik sementara kursor mengontrol arah penanda garis radius.
 
 ## Cara lain menggambar lingkaran
 
@@ -65,12 +65,12 @@ Anda juga bisa memilih caranya dari panah pada tombol **Circle**, atau dengan me
 
 | Tombol | Aksi |
 |-----|--------|
-| `0`–`9`, `.`, `-` | Mulai entri koordinat X (fase pusat), atau digit radius (fase radius) |
+| `0`–`9`, `.`, `-` | Mulai entri koordinat X (saat memilih titik), atau digit radius (prompt radius; tanpa `-`) |
 | `,` | Kunci X dan pindah ke entri Y (fase pusat) |
 | `2P`, `3P` | Beralih ke cara menggambar 2 titik atau 3 titik (prompt pertama) |
 | `D` | Beri diameter alih-alih radius (prompt radius) |
 | `Backspace` | Hapus karakter terakhir yang diketik |
-| `Enter` | Konfirmasi koordinat atau radius yang diketik |
+| `Enter` / `Space` | Konfirmasi koordinat atau radius yang diketik |
 | `Escape` | Batal dan reset |
 
 ## Pengeditan grip — mengubah ukuran radius
@@ -105,6 +105,8 @@ Keempat grip kardinal berperilaku identik — radius baru sama dengan jarak dari
 | [Mirror](../mirror/) | Memantulkan pusat melintasi sumbu cermin; radius tidak berubah |
 | [Scale](../scale/) | Menskalakan posisi pusat dan mengalikan radius dengan faktor skala |
 | [Offset](../offset/) | Membuat lingkaran konsentris pada radius yang lebih besar atau lebih kecil |
+| [Trim](../trim/) | Memotong sebagian lingkaran di antara perpotongan, menyisakan busur |
+| [Fillet](../fillet/) | Menyambungkan lingkaran ke objek lain dengan busur tangen |
 | [Delete](../delete/) | Menghapus lingkaran |
 
 ## Properti
@@ -117,7 +119,7 @@ Keempat grip kardinal berperilaku identik — radius baru sama dengan jarak dari
 | Layer | `0` | Penetapan layer |
 | Linetype | ByLayer | Pola tipe garis bernama |
 | Linetype Scale | 1 | Faktor skala pada pola tipe garis |
-| Thickness | 0 | Ketebalan ekstrusi |
+| Lineweight | ByLayer | Tebal garis di layar dan saat dicetak |
 
 **Geometri**
 
@@ -134,9 +136,9 @@ Keempat grip kardinal berperilaku identik — radius baru sama dengan jarak dari
 | Cara menggambar | Pusat + radius | Tiga titik pada kurva, atau [cara lain](../arc/) |
 | Input yang diketik | Radius atau diameter | Sudut, panjang tali busur, radius, atau arah, tergantung caranya |
 | Grip ubah ukuran | 4 titik kardinal | Titik awal dan akhir (sudut + radius) |
-| Dimensi | Radius: [Dim Radius](../dim-radius/) · Diameter: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
+| Dimensi | Radius: [Dim Radius](../dim-radius/) · Diameter: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) · [Dim Diameter](../dim-diameter/) |
 | Terbaik untuk | Lubang penuh, lingkaran baut, fitur bulat | Fillet, kurva sebagian, jalur melengkung |
 
 ## DXF — entitas CIRCLE
 
-Lingkaran disimpan sebagai entitas `CIRCLE` dalam file DXF. Koordinat pusat, radius, warna, layer, tipe garis, skala tipe garis, dan ketebalan semuanya dapat dipertukarkan tanpa kehilangan data. Aplikasi yang kompatibel dengan DXF mana pun membacanya sebagai lingkaran standar.
+Lingkaran disimpan sebagai entitas `CIRCLE` dalam file DXF. Koordinat pusat, radius, warna, layer, tipe garis, skala tipe garis, dan tebal garis semuanya dapat dipertukarkan tanpa kehilangan data. Aplikasi yang kompatibel dengan DXF mana pun membacanya sebagai lingkaran standar.

@@ -87,11 +87,11 @@ Polyline da aka zaɓa yana nuna nauʼukan grip guda biyu:
 | Grip | Matsayi | Aikinsa |
 |------|----------|--------------|
 | **Vertex** | A kowace tabo da aka sanya | Ja don sake matsayin wannan vertex; dukkan sassan da aka haɗa suna miƙewa don bi |
-| **Tsakiyar sashi** | Tsakiyar kowace sashi | Ja don motsa **ƙarshe biyun** na wannan sashi tare, tare da kiyaye tsawo da kusurwar sashi |
+| **Tsakiyar sashi** | Tsakiyar kowace sashi | A kan madaidaicin sashi, ja don motsa **ƙarshe biyun** na wannan sashi tare, tare da kiyaye tsawo da kusurwar sashi; a kan sashin baka, ja don lanƙwasa shi |
 
-Grip na tsakiyar-sashi na musamman ne ga polylines — yana barka ka jawo sashi guda ɗaya a gefe ba tare da canza tsawonsa ba. A kan [Line](../line/), grip na tsakiya yana kunna umarnin Move ga dukkan abin maimakon.
+Grip na tsakiyar-sashi yana barka ka jawo madaidaicin sashi guda ɗaya a gefe ba tare da canza tsawonsa ba. A kan [Line](../line/), grip na tsakiya yana kunna umarnin Move ga dukkan abin maimakon.
 
-**Sashin baka** yana da grips kamar madaidaici — jan kowane vertex na ƙarshe ko grip na tsakiyar-sashi yana sake tsara bakan, yana riƙe bulge (kusurwar da ya ƙunsa) ya sake daidaita shi ta sabon matsayi, kamar yadda grips na abin [Arc](../arc/) ke yi.
+A kan **sashin baka**, jan kowane vertex na ƙarshe yana sake tsara bakan, yana riƙe bulge (kusurwar da ya ƙunsa) ya sake daidaita shi ta sabon matsayi. Jan grip ɗin tsakiyarsa yana lanƙwasa bakan a maimakon haka: vertex biyun ƙarshe suna nan inda suke kuma bakan yana wucewa ta ɗigon da aka ja.
 
 Babu grip guda ɗaya na "motsa dukkan polyline". Don motsa dukkan hanya, yi amfani da umarnin [Move](../move/).
 
@@ -100,7 +100,7 @@ Babu grip guda ɗaya na "motsa dukkan polyline". Don motsa dukkan hanya, yi amfa
 | Hanya | Hali |
 |--------|-----------|
 | **Danna** | Yana zaɓen polyline idan dannawa ta kasance cikin nisa na gwajin-buga daga kowace sashi |
-| **Ja dama** (mai tsauri) | Dukkan vertices dole ne su faɗi cikin akwatin |
+| **Ja dama** (mai tsauri) | Dukkan hanyar, har da baka, dole ne ta faɗi cikin akwatin |
 | **Ja hagu** (mai haɗuwa) | Kowace sashi da ta taɓa gefen akwatin yana zaɓen dukkan polyline |
 
 Domin polyline abu ɗaya ne, zaɓi mai haɗuwa da ke taɓa kowace sashi yana zaɓen dukkan sassan.
@@ -138,14 +138,13 @@ Idan polyline ya zaɓa, panel na abubuwa yana nuna:
 | Layer | `0` | Sanya layer |
 | Nauʼin layi | ByLayer | Tsarin nauʼin layi mai suna |
 | Girman nauʼin layi | 1 | Abin da aka canza girman tsarin nauʼin layi |
-| Kauri | 0 | Kaurin extrusion |
+| Kaurin layi | ByLayer | Faɗin layi a allo da wajen bugawa |
 
 **Geometry**
 
 | Abu | Ma'ana |
 |----------|---------|
 | Closed | Ko vertex na ƙarshe ya haɗu komawa zuwa na farko |
-| Vertex Count | Adadin dukkan vertices |
 | Vertices | Jerin daidaitawa na dukkan vertices |
 
 ## Polyline da Line — yaushe za a yi amfani da wanne
@@ -161,7 +160,7 @@ Idan polyline ya zaɓa, panel na abubuwa yana nuna:
 
 ## DXF — Abin LWPOLYLINE
 
-Ana ajiye polylines a matsayin abubuwan `LWPOLYLINE` a fayil ɗin DXF. Dukkan abubuwan — daidaitawar vertex, tutar rufewa, launi, layer, nauʼin layi, girman nauʼin layi, da kauri — suna juyawa ba tare da asara ba. Rectangles da aka zana da umarnin [Rectangle](../rectangle/) suma ana ajiye su a matsayin `LWPOLYLINE` (rufe, vertices huɗu) kuma ba za a iya banbanta su a matakin DXF ba.
+Ana ajiye polylines a matsayin abubuwan `LWPOLYLINE` a fayil ɗin DXF. Dukkan abubuwan — daidaitawar vertex, tutar rufewa, launi, layer, nauʼin layi, girman nauʼin layi, da kaurin layi —  suna juyawa ba tare da asara ba. Rectangles da aka zana da umarnin [Rectangle](../rectangle/) suma ana ajiye su a matsayin `LWPOLYLINE` (rufe, vertices huɗu) kuma ba za a iya banbanta su a matakin DXF ba.
 
 Kowace vertex kuma tana ɗauke da **bulge** (DXF group code 42) — 0 ga sashi madaidaici zuwa vertex na gaba, ko ƙimar bulge mai alama (tangent na kwata kusurwa) ga mai lanƙwasa (bulge mai kyau yana tafiya gaba da agogo, mara kyau yana bin agogo). Bulges suna juyawa ba tare da asara ba, don haka polyline mai sassan baka da aka shigo da shi daga DXF na wata manhajar CAD yana bayyana, ana zaɓarsa, gyara grip, yankewa, tsawaitawa da cikawa daidai kamar wanda aka zana a nan da zaɓin Arc.
 

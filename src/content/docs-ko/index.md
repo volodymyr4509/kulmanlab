@@ -22,7 +22,6 @@ order: 1
 | [Arc](./commands/arc/) | 세 점을 통과하거나 시작점, 중심, 끝점, 각도, 길이, 방향, 반지름으로 호 그리기 |
 | [Ellipse](./commands/ellipse/) | 중심점과 두 축으로 타원 그리기 |
 | [Hatch](./commands/hatch/) | 클릭한 점을 둘러싼 영역을 패턴으로 채우기 |
-| [Text](./commands/text/) | 캔버스에 텍스트 레이블 배치 |
 | [Spline CV](./commands/spline-cv/) | 제어 꼭짓점을 배치하여 스플라인 그리기 |
 | [Spline Fit](./commands/spline-fit/) | 클릭한 점을 통과하는 스플라인 그리기 |
 | [Point](./commands/point/) | 클릭하거나 입력한 위치에 점을 배치 |
@@ -58,6 +57,7 @@ order: 1
 
 | 명령어 | 기능 |
 |--------|------|
+| [Text](./commands/text/) | 캔버스에 텍스트 레이블 배치 |
 | [Leader](./commands/leader/) | 화살표와 텍스트가 있는 다중 지시선 주석 그리기 |
 | [LeaderAdd](./commands/leader-add/) | 기존 다중 지시선에 화살표 팔 추가 |
 | [LeaderRemove](./commands/leader-remove/) | 기존 다중 지시선에서 팔 제거 |
@@ -65,7 +65,7 @@ order: 1
 | [Dimension Aligned](./commands/dim-aligned/) | 두 점에 정렬된 치수 추가 |
 | [Dimension Continue](./commands/dim-continue/) | 마지막 치수에서 새 치수를 연속으로 추가 |
 | [Dimension Radius](./commands/dim-radius/) | 원 또는 호에 반지름 치수 추가 |
-| [Dimension Diameter](./commands/dim-diameter/) | 원에 지름 치수 추가 |
+| [Dimension Diameter](./commands/dim-diameter/) | 원 또는 호에 지름 치수 추가 |
 | [Dimension Angular](./commands/dim-angular/) | 두 선, 호 또는 원에 각도 치수 추가 |
 
 ## 레이어
@@ -77,6 +77,9 @@ order: 1
 | [LayerMatch](./commands/layer-match/) | 선택한 객체의 레이어를 원본 객체의 레이어에 맞게 재지정 |
 | [LayerIsolate](./commands/layer-isolate/) | 선택한 객체의 레이어를 제외한 모든 레이어 동결 |
 | [LayerUnfreezeAll](./commands/layer-unfreeze-all/) | 한 번에 모든 레이어 동결 해제 |
+| [Isolate](./commands/isolate/) | 고른 객체를 제외한 모든 것을 숨기기 |
+| [Hide](./commands/hide/) | 고른 객체 숨기기 |
+| [Unisolate](./commands/unisolate/) | Isolate와 Hide로 숨긴 것을 모두 표시 |
 
 ## 레이아웃
 
@@ -103,6 +106,7 @@ order: 1
 | [Fit](./commands/fit/) | 모든 객체가 뷰포트에 맞게 조정 |
 | [Object Snap Settings](./commands/object-snap-settings/) | 제도 설정: 객체 스냅, 추적, 그리드, 입력을 한 창에서 |
 | [Options](./commands/options/) | 테마, 강조 색상, 언어, DXF 단위 |
+| [Help](./commands/help/) | 연락처 주소와 버그 제보에 필요한 기술 정보 |
 
 ## 측정
 
@@ -145,7 +149,7 @@ order: 1
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-이 명령은 브라우저의 로컬 데이터베이스에서 모든 것을 삭제하고 새 빈 도면으로 시작합니다. `?resetKulmanLocalStorage` 매개변수는 URL에서 자동으로 제거됩니다. 앱이 전혀 로드되지 않아 [Wipe Storage](./commands/wipestorage/)에 접근할 수 없을 때 최후의 수단으로 사용하세요.
+이 명령은 브라우저의 로컬 데이터베이스에서 모든 것을 삭제하고 앱이 처음 시작할 때 여는 예제 도면을 엽니다. `?resetKulmanLocalStorage` 매개변수는 URL에서 자동으로 제거됩니다. 앱이 전혀 로드되지 않아 [Wipe Storage](./commands/wipestorage/)에 접근할 수 없을 때 최후의 수단으로 사용하세요.
 
 ## 명령어 작동 방식
 
@@ -162,8 +166,8 @@ https://kulmanlab.com/?resetKulmanLocalStorage
 여러 편집 명령어(Move, Copy, Rotate, Mirror, Scale, Delete)는 동일한 선택 동작을 공유합니다:
 
 - **클릭** — 객체를 선택하거나 선택 해제합니다.
-- **오른쪽으로 드래그** (엄격 선택) — 박스 내부에 완전히 포함된 객체만 선택됩니다.
-- **왼쪽으로 드래그** (교차 선택) — 박스 경계와 교차하는 모든 객체가 선택됩니다.
+- **오른쪽 방향 상자**(빈 곳을 클릭하고 왼쪽에서 오른쪽으로 이동해 다시 클릭)는 엄격 선택 — 박스 내부에 완전히 포함된 객체만 선택됩니다.
+- **왼쪽 방향 상자**(오른쪽에서 왼쪽)는 교차 선택 — 박스와 교차하는 모든 객체가 선택됩니다.
 - **Enter** 또는 **Space**를 눌러 선택을 확인하고 다음 단계로 진행합니다.
 
 실행 중인 명령이 없으면 **올가미**로도 선택할 수 있습니다. 빈 곳을 누르고 원하는 것 주위를 드래그합니다. 시계 방향으로 그리면 완전히 안에 있는 것만, 반시계 방향으로 그리면 닿는 것까지 선택합니다. 기본값은 꺼짐이며, 컨트롤 바의 **Lasso** 토글로 켭니다.

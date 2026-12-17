@@ -20,13 +20,16 @@ Klikněte na tlačítko **New File** (ikona nové stránky) v panelu souborů. P
 
 - **Žádnými objekty** na plátně.
 - **Jednou výchozí hladinou** s názvem `0`, s bílou barvou a typem čáry `Continuous`.
+- **Jednu záložku rozvržení** `layout1`, list A4 s jedním výřezem.
 - **Vygenerovaným názvem souboru**, `kulman.dxf` — nebo `kulman (2).dxf`, `kulman (3).dxf`, …, pokud je tento název už obsazený.
+
+Aktuální hladina, barva, typ čáry, tloušťka čáry a styly se vrátí na výchozí hodnoty bez ohledu na to, co používal předchozí výkres.
 
 Soubor se automaticky uloží do úložiště prohlížeče, objeví se ve [File Manageru](../file-manager/) a lze jej kdykoli [přejmenovat](../file-manager/#přejmenování-souboru).
 
-## Varování — neuložená práce se zahodí
+## Předchozí výkres zůstane zachován
 
-Kliknutí na **New File** zahodí všechny objekty na aktuálním plátně bez varování. Chcete-li aktuální výkres zachovat, nejprve jej [exportujte](../export-manager/).
+Kliknutí na **New File** vymaže plátno bez dotazu, ale nic se neztratí: výkres, který jste měli otevřený, je už uložen v úložišti prohlížeče a lze ho znovu otevřít z [File Manageru](../file-manager/). Chcete-li kopii mimo prohlížeč, [exportujte](../export-manager/) ho.
 
 ## Kdy použít New File a kdy Import
 

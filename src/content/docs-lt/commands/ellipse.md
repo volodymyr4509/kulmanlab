@@ -8,14 +8,14 @@ order: 6
 
 # Ellipse
 
-Komanda `ellipse` nubrėžia elipsę trimis spustelėjimais: centro tašku, pirmosios (didžiosios) pusašės galu bet kokiu kampu ir antrosios (mažosios) pusašės ilgiu. Abi ašys visada statmenos viena kitai — antrosios ašies kryptis išvedama automatiškai iš pirmosios.
+Komanda `ellipse` nubrėžia elipsę trimis spustelėjimais: centro tašku, pirmosios pusašės galu bet kokiu kampu ir antrosios pusašės ilgiu. Bet kuri iš jų gali būti ilgesnė. Abi ašys visada statmenos viena kitai — antrosios ašies kryptis išvedama automatiškai iš pirmosios.
 
 ## Elipsės braižymas
 
 1. Terminale įveskite `ellipse` arba spustelėkite įrankių juostos mygtuką **Ellipse**.
 2. **Spustelėkite centro tašką** arba įveskite `X,Y` ir paspauskite **Enter**, kad gautumėte tikslią koordinatę.
 3. **Spustelėkite pirmosios ašies galą** — nustato ir pirmosios pusašės kryptį, ir ilgį. Koordinačių įvedimas veikia ir čia.
-4. **Nustatykite antrosios ašies ilgį** — perkelkite žymeklį statmenai pirmajai ašiai, tada spustelėkite arba įveskite ilgį.
+4. **Nustatykite antrosios ašies ilgį** — spustelėkite (ilgis yra žymeklio atstumas nuo centro) arba įveskite ilgį.
 
 ```
                ● ← pirmosios ašies galas (3 žingsnis)
@@ -39,7 +39,7 @@ Elipsė padedama po 4 žingsnio ir komanda išeina.
 |----------|----------|
 | `0`–`9`, `.` | Prideda skaitmenį prie ašies ilgio (antrosios ašies fazė) |
 | `Backspace` | Ištrina paskutinį įvestą simbolį |
-| `Enter` | Padeda ašies galą įvestu ilgiu |
+| `Enter` / `Space` | Padeda ašies galą įvestu ilgiu |
 
 ## Koordinačių įvedimas (centras ir pirmosios ašies galas)
 
@@ -55,20 +55,20 @@ Elipsė padedama po 4 žingsnio ir komanda išeina.
 | `0`–`9`, `.`, `-` | Pradeda X koordinatės įvedimą (centro/pirmosios ašies fazės) arba ašies ilgį, kai kampas užrakintas |
 | `,` | Užrakina X ir pereina prie Y įvedimo |
 | `Backspace` | Ištrina paskutinį įvestą simbolį |
-| `Enter` | Patvirtina įvestą koordinatę ar ilgį |
+| `Enter` / `Space` | Patvirtina įvestą koordinatę ar ilgį |
 | `Escape` | Atšaukia ir atstato |
 
 ## Redagavimas rankenėlėmis — nepriklausomas ašių dydžio keitimas
 
-Pasirinkta elipsė atskleidžia penkias rankenėles:
+Pasirinkta pilna elipsė atskleidžia penkias rankenėles:
 
 | Rankenėlė | Kiekis | Ką daro |
 |-----------|--------|---------|
 | **Center** | 1 | Perkelia visą elipsę; abi ašys nekinta |
-| **Major axis endpoints** | 2 (priešingi ilgesnės ašies galai) | Tempkite, kad pakeistumėte didžiosios pusašės ilgį; mažosios ašies absoliutus dydis išlieka pastovus |
-| **Minor axis endpoints** | 2 (priešingi trumpesnės ašies galai) | Tempkite, kad pakeistumėte mažosios pusašės ilgį; didžioji ašis nekinta |
+| **Pirmosios ašies galai** | 2 (priešingi pirmosios ašies galai) | Tempkite, kad pakeistumėte pirmąją pusašę; antroji išlaiko savo ilgį |
+| **Antrosios ašies galai** | 2 (priešingi antrosios ašies galai) | Tempkite, kad pakeistumėte antrąją pusašę; pirmoji nekinta |
 
-Didžiosios ir mažosios ašių rankenėlės nepriklausomos — elipsės formą galite pakeisti neperleisdami komandos iš naujo.
+Abi ašys nepriklausomos — elipsės formą galite pakeisti neperleisdami komandos iš naujo. Elipsės lankas (gautas su [Trim](../trim/) arba importuotas iš DXF) taip pat turi po rankenėlę abiejuose galuose, kuri perkelia tą galą išilgai elipsės.
 
 ## Elipsių pasirinkimas
 
@@ -88,6 +88,8 @@ Didžiosios ir mažosios ašių rankenėlės nepriklausomos — elipsės formą 
 | [Mirror](../mirror/) | Atspindi centrą ir perskaičiuoja didžiosios ašies kryptį per atspindžio ašį |
 | [Scale](../scale/) | Keičia centro padėties mastelį ir abiejų pusašių ilgius padaugina iš koeficiento |
 | [Offset](../offset/) | Sukuria koncentrinę elipsę, nustumtą į išorę ar vidų fiksuotu atstumu |
+| [Trim](../trim/) | Iškerpa elipsės dalį tarp sankirtų ir palieka elipsės lanką |
+| [Extend](../extend/) | Pratęsia elipsės lanko galą iki ribos |
 | [Delete](../delete/) | Pašalina elipsę |
 
 ## Savybės
@@ -100,15 +102,15 @@ Didžiosios ir mažosios ašių rankenėlės nepriklausomos — elipsės formą 
 | Layer | `0` | Sluoksnio priskyrimas |
 | Linetype | ByLayer | Įvardytas linijos tipo raštas |
 | Linetype Scale | 1 | Linijos tipo rašto mastelio daugiklis |
-| Thickness | 0 | Ištempimo storis |
+| Lineweight | ByLayer | Linijos storis ekrane ir spausdinant |
 
 **Geometrija**
 
 | Savybė | Reikšmė |
 |--------|---------|
 | Center X / Center Y | Elipsės centras |
-| Major Axis X / Major Axis Y | Vektorius nuo centro iki didžiosios ašies galo (koduoja ir kryptį, ir ilgį) |
-| Axis Ratio | Mažosios pusašės ir didžiosios pusašės santykis (0 < santykis ≤ 1) |
+| Major Axis X / Major Axis Y | Vektorius nuo centro iki pirmosios ašies galo (koduoja ir kryptį, ir ilgį) |
+| Axis Ratio | Antroji pusašė, padalyta iš pirmosios; didesnis už 1, kai antroji yra ilgesnė |
 | Start Angle / End Angle | Parametriniai kampai laipsniais; pilnai elipsei abu yra 0°/360° |
 
 ## Ellipse ir Circle — kada kurią naudoti
@@ -123,4 +125,4 @@ Didžiosios ir mažosios ašių rankenėlės nepriklausomos — elipsės formą 
 
 ## DXF — ELLIPSE objektas
 
-Elipsės DXF faile saugomos kaip `ELLIPSE` objektai. Formatas išsaugo centro tašką, visą didžiosios ašies vektorių (kryptis + ilgis) ir ašių santykį. Pasukimas, forma ir visos stiliaus savybės keliauja be praradimų. Apskritimas **nesaugomas** kaip išsigimusi elipsė — abu objektų tipai DXF modelyje išlieka atskiri.
+Elipsės DXF faile saugomos kaip `ELLIPSE` objektai. Formatas išsaugo centro tašką, visą didžiosios ašies vektorių (kryptis + ilgis) ir ašių santykį. Jei antroji ašis ilgesnė, ji įrašoma kaip didžioji ašis, kaip reikalauja DXF. Pasukimas, forma ir visos stiliaus savybės keliauja be praradimų. Apskritimas **nesaugomas** kaip išsigimusi elipsė — abu objektų tipai DXF modelyje išlieka atskiri.

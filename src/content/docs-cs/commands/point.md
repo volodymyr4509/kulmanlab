@@ -17,7 +17,7 @@ Příkaz `Bod` umístí bod při každém výběru a zůstává aktivní, dokud 
    Šipka na tomto tlačítku (nebo jeho podržení) nabízí také [Point Divide](../point-divide/) a [Point Interval](../point-interval/). Tlačítko pak zobrazuje zvolený příkaz a kliknutím ho spustí, dokud stránku znovu nenačtete.
 
 2. **Klikněte** tam, kam bod patří, nebo napište `X,Y` a stiskněte **Enter** pro přesnou polohu. Každý výběr umístí bod a terminál zapíše jeho souřadnice; příkaz zůstane aktivní pro další.
-3. Nebo zamkněte směr z [vektorového špendlíku](../../interface/vector-pins/) a napište vzdálenost — bod dopadne přesně tak daleko po něm.
+3. Nebo zamkněte směr z [sledovaného bodu](../../interface/vector-pins/) a napište vzdálenost — bod dopadne přesně tak daleko po něm.
 4. Ukončíte stisknutím **Enter**, **Space** nebo **Escape**. Enter a Space ukončují jen tehdy, když se nic nepíše.
 
 ## Jak bod vypadá
@@ -36,4 +36,4 @@ Body se do DXF čtou a zapisují jako entity `POINT` s polohou, barvou a hladino
 
 ---
 
-*Související: [Line](../line/) pro stejné zadávání souřadnic a [Vector Pins](../../interface/vector-pins/) pro umístění bodu v dané vzdálenosti po směru.*
+*Související: [Line](../line/) pro stejné zadávání souřadnic a [Sledování uchopení objektů](../../interface/vector-pins/) pro umístění bodu v dané vzdálenosti po směru.*

@@ -12,7 +12,7 @@ Komento `SpliniOhjauspisteet` piirtää **kuutiollisen B-splinen** sijoittamalla
 
 ## Splinen piirtäminen ohjauspisteillä
 
-1. Kirjoita `SpliniOhjauspisteet` terminaaliin tai napsauta **Spline CV**-painiketta työkalurivillä.
+1. Kirjoita `SpliniOhjauspisteet` terminaaliin tai napsauta **Splini ohjauspisteillä** -painiketta työkalurivillä.
 2. **Napsauta sijoittaaksesi ohjauspisteitä** — jokainen napsautus lisää kärjen. Tai kirjoita `X,Y` ja paina **Enter** tarkkaa koordinaattia varten.
 3. Paina **Enter** tai **Space** viimeistelläksesi (vähintään 2 kärkeä vaaditaan).
 
@@ -40,9 +40,9 @@ Napsauttamisen sijaan voit kirjoittaa tarkan sijainnin mille tahansa ohjauspiste
 | Näppäin | Toiminto |
 |-----|--------|
 | `0`–`9`, `.`, `-` | Aloita X-koordinaatin syöttö |
-| `,` | Lukitse X ja siirry Y:n syöttöön |
+| `,` tai `Space` | Lukitse X ja siirry Y:n syöttöön |
 | `Backspace` | Poista viimeksi kirjoitettu merkki |
-| `Enter` / `Space` | Vahvista kirjoitettu koordinaatti (vain Enter), tai viimeistele spline jos syöte ei ole käynnissä ja ≥ 2 kärkeä on olemassa |
+| `Enter` / `Space` | Vahvista kirjoitettu koordinaatti , tai viimeistele spline jos syöte ei ole käynnissä ja ≥ 2 kärkeä on olemassa |
 | `Escape` | Hylkää kaikki kärjet ja poistu |
 
 ## Kahvamuokkaus — muotoilu uudelleen ohjauspisteiden kautta
@@ -88,13 +88,13 @@ Splinet tukevat **Trim**- ja **Offset**-komentoja, mutta eivät **Extend**-komen
 | Taso | `0` | Tason kohdistus |
 | Linetype | ByLayer | Nimetty viivakuvio |
 | Linetype Scale | 1 | Viivakuvion skaalauskerroin |
-| Thickness | 0 | Suulakepuristuksen paksuus |
+| Lineweight | ByLayer | Viivan leveys näytöllä ja tulosteessa |
 
 **Geometria**
 
 | Ominaisuus | Merkitys |
 |----------|---------|
-| Degree | Polynomin aste — aina 3 (kuutiollinen) |
+| Degree | Polynomin aste — 3 (kuutiollinen) tällä komennolla piirretylle splinelle; tuotu spline säilyttää omansa |
 | Control Vertices | Kaikkien CV:iden koordinaatit |
 | Fit Points | Tyhjä CV-splineille; täytetty vain sovituspiste-splineille |
 
@@ -109,4 +109,4 @@ Splinet tukevat **Trim**- ja **Offset**-komentoja, mutta eivät **Extend**-komen
 
 ## DXF — SPLINE-entiteetti (ohjauspistemuoto)
 
-CV-splinet tallennetaan `SPLINE`-entiteetteinä DXF-tiedostossa, tallentaen asteen, solmuvektorin ja kaikkien ohjauspisteiden koordinaatit. Kaikki ominaisuudet — väri, taso, linetype, linetype-mittakaava ja paksuus — säilyvät edestakaisessa matkassa ilman häviötä. `splineFlag` asetetaan arvoon `9` (CV-spline), jotta muoto säilyy uudelleenlatauksessa. Mikä tahansa DXF-sovellus, joka tukee `SPLINE`-entiteettejä CV-datalla, lukee nämä oikein.
+CV-splinet tallennetaan `SPLINE`-entiteetteinä DXF-tiedostossa, tallentaen asteen, solmuvektorin ja kaikkien ohjauspisteiden koordinaatit. Kaikki ominaisuudet — väri, taso, linetype, linetype-mittakaava ja viivanpaksuus — säilyvät edestakaisessa matkassa ilman häviötä. Muoto säilyy uudelleenlatauksessa, koska CV-splinellä ei ole sovituspisteitä. Mikä tahansa DXF-sovellus, joka tukee `SPLINE`-entiteettejä CV-datalla, lukee nämä oikein.

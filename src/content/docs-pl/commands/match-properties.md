@@ -21,7 +21,7 @@ Kliknij przycisk **Match Properties** na pasku narzędzi (ikona wałka malarskie
 1. Wpisz `KopiujWłaściwości` lub kliknij przycisk paska narzędzi bez wstępnego zaznaczenia.
 2. **Kliknij element źródłowy** — ten, którego właściwości chcesz skopiować.
 3. **Kliknij każdy element docelowy**, aby zastosować właściwości źródłowe. Możesz klikać wiele elementów jeden po drugim.
-4. Aby jednocześnie zastosować do grupy, **przeciągnij ramkę zaznaczenia** nad elementami docelowymi.
+4. Aby jednocześnie zastosować do grupy, **kliknij dwa narożniki ramki zaznaczenia** wokół elementów docelowych.
 5. Naciśnij **Enter** lub **Escape**, aby zakończyć.
 
 **Wstępne zaznaczenie źródła, następnie aktywuj:**
@@ -39,7 +39,7 @@ To, co zostanie skopiowane, zależy od tego, co łączy źródło i cel:
 | **Kolor**, **Warstwa** | Dowolnymi dwoma elementami |
 | **Grubość linii**, **Typ linii**, **Skala typu linii** | Dowolnymi dwoma spośród: linii, polilinii, okręgów, łuków, elips, splajnów, wymiarów, odnośników — nie muszą być tego samego typu |
 
-Gdy źródło i cel są tego samego rodzaju (np. oba to wymiary), kopiowane są też właściwości specyficzne dla typu — wysokość tekstu, rozmiar strzałki, ustawienia linii przedłużenia i podobne.
+Gdy źródło i cel są tego samego rodzaju (np. oba to wymiary), kopiowane są też właściwości specyficzne dla typu — wysokość tekstu, rozmiar strzałki, ustawienia linii przedłużenia i podobne albo wzór, skala i kąt kreskowania.
 
 Geometria (współrzędne, promień, długość itp.) nigdy nie jest dotknięta.
 
@@ -47,7 +47,7 @@ Geometria (współrzędne, promień, długość itp.) nigdy nie jest dotknięta.
 
 | Klawisz | Akcja |
 |---------|-------|
-| `Enter` / `Spacja` | Potwierdź zaznaczenie obszarowe lub zakończ polecenie |
+| `Enter` / `Spacja` | Zakończ polecenie (po wskazaniu źródła) |
 | `Escape` | Zakończ stosowanie (jeśli źródło jest ustawione) lub anuluj |
 
 ## Szczegóły zachowania

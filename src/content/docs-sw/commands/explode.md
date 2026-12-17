@@ -18,18 +18,18 @@ Njia mbili za kuiendesha, muundo uleule kama [Delete](../delete/):
 
 **Chagua kwanza, kisha explode** — njia ya haraka zaidi:
 
-1. Chagua polyline moja au zaidi kwenye kanvasi.
+1. Chagua polyline au marejeo ya bloku moja au zaidi kwenye kanvasi.
 2. Andika `Vunja` kwenye terminal, au chagua **Explode** kutoka menyu kunjuzi kwenye paneli ya Edit.
 
-Polyline zilizochaguliwa zinavunjwa papo hapo — hakuna hatua ya uthibitisho tofauti, kwa sababu kitu tayari kimechaguliwa.
+Polyline na marejeo ya bloku yaliyochaguliwa huvunjwa papo hapo — hakuna hatua tofauti ya kuthibitisha, kwa kuwa kitu tayari kimechaguliwa.
 
 **Washa amri, kisha chagua**:
 
 1. Andika `Vunja` au chagua **Explode** kutoka menyu kunjuzi bila kitu kilichochaguliwa.
 2. **Chagua polyline au marejeleo ya vizuizi** — bofya kubadilisha, au buruta kuchagua kwa eneo.
-3. Bonyeza **Enter** au **Nafasi** ili kuthibitisha na kuvunja polyline zilizochaguliwa.
+3. Bonyeza **Enter** au **Space** kuthibitisha na kuvunja uchaguzi.
 
-Wakati wa kuchagua, polyline na marejeleo ya vizuizi pekee huchukuliwa — kubofya Line, Circle au kitu kingine hakufanyi chochote, na kuburuta eneo hupuuza kila kitu kingine ndani au kinachovuka.
+Ni polyline na marejeo ya bloku tu yanayochukuliwa wakati wa kuchagua — kubonyeza Line, Circle au kitu kingine chochote huripoti tu `Haiwezekani kuvunja kitu hiki`, na kuburuta eneo hupuuza kila kitu kingine kilicho ndani yake au kinachokikata.
 
 ## Kinachotokea
 
@@ -48,7 +48,7 @@ Kuvunjwa kunaweza kutenduliwa kama hatua moja kwa [Undo](../undo/), kama uhariri
 
 | Njia | Tabia |
 |------|-------|
-| **Bofya** | Huweka au kuondoa polyline au rejeleo la kizuizi chini ya kishale kwenye uteuzi; kubofya kitu kingine hakufanyi chochote |
+| **Bonyeza** | Huweka au huondoa polyline au rejeo la bloku lililo chini ya kishale kwenye uchaguzi; kubonyeza kitu kingine hakichagui chochote |
 | **Buruta kulia** (kali) | Huchagua polyline na marejeleo ya vizuizi yaliyo ndani ya kisanduku kabisa pekee |
 | **Buruta kushoto** (kuvuka) | Huchagua polyline na marejeleo ya vizuizi yanayokata mpaka wa kisanduku |
 | **Enter** / **Space** | Huthibitisha na kuvunja uteuzi |

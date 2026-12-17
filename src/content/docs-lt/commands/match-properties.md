@@ -21,7 +21,7 @@ Spustelėkite įrankių juostos mygtuką **Match Properties** (dažų volelio pi
 1. Įveskite `MatchProperties` arba spustelėkite įrankių juostos mygtuką, kai nieko iš anksto nepasirinkta.
 2. **Spustelėkite šaltinio objektą** — tą, kurio savybes norite nukopijuoti.
 3. **Spustelėkite kiekvieną tikslinį objektą**, kad pritaikytumėte šaltinio savybes. Galite spustelėti kelis objektus po vieną.
-4. Norėdami pritaikyti grupei iš karto, **nutempkite pasirinkimo rėmelį** ant tikslų.
+4. Norėdami pritaikyti grupei iš karto, **spustelėkite du pasirinkimo rėmelio kampus** aplink tikslus.
 5. Paspauskite **Enter** arba **Escape**, kad užbaigtumėte.
 
 **Iš anksto pasirinkti šaltinį, tada aktyvuoti:**
@@ -39,7 +39,7 @@ Kas kopijuojama, priklauso nuo to, ką bendro turi šaltinis ir tikslas:
 | **Color**, **Layer** | Bet kurių dviejų objektų |
 | **Lineweight**, **Linetype**, **Linetype Scale** | Bet kurių dviejų iš: linijų, polilinijų, apskritimų, lankų, elipsių, splainų, matmenų, išnašų — jie nebūtinai to paties tipo |
 
-Kai šaltinis ir tikslas yra tos pačios rūšies (pavyzdžiui, abu matmenys), nukopijuojamos ir jų tipui būdingos savybės — teksto aukštis, rodyklės dydis, pratęsimo linijų nustatymai ir panašiai.
+Kai šaltinis ir tikslas yra tos pačios rūšies (pavyzdžiui, abu matmenys), nukopijuojamos ir jų tipui būdingos savybės — teksto aukštis, rodyklės dydis, pratęsimo linijų nustatymai ir panašiai, arba brūkšniuotės raštas, mastelis ir kampas.
 
 Geometrija (koordinatės, spindulys, ilgis ir t. t.) niekada neveikiama.
 
@@ -47,7 +47,7 @@ Geometrija (koordinatės, spindulys, ilgis ir t. t.) niekada neveikiama.
 
 | Klavišas | Veiksmas |
 |----------|----------|
-| `Enter` / `Space` | Patvirtina srities pasirinkimą arba užbaigia komandą |
+| `Enter` / `Space` | Užbaigia komandą (kai šaltinis jau pasirinktas) |
 | `Escape` | Užbaigia taikymą (jei šaltinis nustatytas) arba atšaukia |
 
 ## Elgsenos detalės

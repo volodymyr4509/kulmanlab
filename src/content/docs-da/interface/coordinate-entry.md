@@ -8,7 +8,7 @@ order: 8
 
 # Koordinatindtastning
 
-Hvor en kommando beder om et punkt — starten på en [Line](../../commands/line/), et hjørne af en [Rectangle](../../commands/rectangle/), basispunktet for en [Move](../../commands/move/) eller et greb, du trækker — kan du skrive det i stedet for at klikke. Begynd at skrive et tal, så viser terminalen, hvad du skriver; tryk **Enter** eller **Space** for at placere punktet.
+De fleste kommandoer, der beder om et punkt — starten på en [Line](../../commands/line/), et hjørne af en [Rectangle](../../commands/rectangle/), basispunktet for en [Move](../../commands/move/) eller et greb, du trækker — lader dig skrive det i stedet for at klikke. Nogle få tager kun et klik, blandt dem [Clipboard Paste](../../commands/clipboard-paste/), [Hatch](../../commands/hatch/) og placeringen af vinkel-, radius- og diametermål. Begynd at skrive et tal, så viser terminalen, hvad du skriver; tryk **Enter** eller **Space** for at placere punktet.
 
 ## Fire måder at skrive et punkt på
 
@@ -49,4 +49,4 @@ Når markøren er låst til en vinkelsporingsstråle, giver et indtastet tal en 
 
 ---
 
-*Relateret: [Afstandssporing](../distance-tracking/) til at skrive en længde langs en låst retning, og [Vector Pins](../vector-pins/) til at måle fra et fastgjort punkt.*
+*Relateret: [Afstandssporing](../distance-tracking/) til at skrive en længde langs en låst retning, og [Objektsnapsporing](../vector-pins/) til at måle fra et fastgjort punkt.*

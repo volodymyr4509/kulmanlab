@@ -27,7 +27,7 @@ Mặc định, lệnh `CungTròn` vẽ cung tròn qua ba điểm bạn bấm. Cu
 
 Xem trước đường thẳng kết nối hai lần bấm đầu tiên trong khi bạn định vị lần thứ ba. Từ lần bấm thứ hai trở đi, xem trước cung trực tiếp theo dõi con trỏ.
 
-> **Điểm thẳng hàng**: nếu cả ba điểm nằm trên một đường thẳng, cung không thể được tính toán và không có thực thể nào được đặt. Di chuyển điểm thứ hai ra khỏi đường và thử lại.
+> **Điểm thẳng hàng**: nếu cả ba điểm nằm trên một đường thẳng, cung không thể được tính toán không có thực thể nào được đặt và lệnh kết thúc. Chạy lại `arc` với điểm thứ hai nằm ngoài đường thẳng.
 
 ## Các cách khác để vẽ cung
 
@@ -64,10 +64,10 @@ Tại bất kỳ trong ba bước nào, bạn có thể nhập vị trí chính 
 
 | Phím | Hành Động |
 |------|-----------|
-| `0`–`9`, `.`, `-` | Bắt đầu nhập tọa độ X |
+| `0`–`9`, `.`, `-` | Bắt đầu nhập tọa độ X, hoặc gõ một số khi bước cuối cần một số |
 | `,` | Khóa X và chuyển sang nhập Y |
 | `Backspace` | Xóa ký tự cuối cùng đã nhập |
-| `Enter` | Xác nhận tọa độ đã nhập |
+| `Enter` / `Space` | Xác nhận tọa độ hoặc số đã nhập |
 | `T` `C` `G` `D` `H` `B` | Bật hoặc tắt tùy chọn: `T` Tâm, `C` Cuối, `G` Góc, `D` Độ dài, `H` Hướng, `B` Bán kính |
 | `Escape` | Bỏ tất cả điểm đã đặt và thoát |
 
@@ -78,8 +78,10 @@ Cung được chọn có ba điểm kéo:
 | Điểm Kéo | Vị Trí | Chức Năng |
 |----------|--------|-----------|
 | **Tâm** | Tâm hình học của circumcircle | Di chuyển toàn bộ cung; bán kính và góc không thay đổi |
-| **Đầu** | Điểm cuối đầu tiên trên cung | Kéo để di chuyển điểm bắt đầu dọc theo circumcircle — thay đổi cả góc bắt đầu và bán kính |
-| **Cuối** | Điểm cuối cuối cùng trên cung | Kéo để di chuyển điểm kết thúc dọc theo circumcircle — thay đổi cả góc kết thúc và bán kính |
+| **Start** | Điểm cuối tại góc bắt đầu | Kéo để đặt góc bắt đầu và bán kính mới |
+| **End** | Điểm cuối tại góc kết thúc | Kéo để đặt góc kết thúc và bán kính mới |
+
+Tâm và góc của đầu đối diện được giữ nguyên, nên đầu đối diện trượt vào hoặc ra theo bán kính mới.
 
 ## Chọn Cung
 
@@ -87,7 +89,7 @@ Cung được chọn có ba điểm kéo:
 |-------------|---------|
 | **Bấm** | Chọn nếu bấm gần đường cong của cung |
 | **Kéo phải** (nghiêm ngặt) | Các điểm mẫu phân bố dọc theo cung phải nằm trong hộp |
-| **Kéo trái** (cắt ngang) | Bất kỳ điểm mẫu nào trên cung nằm trong hộp đều chọn nó |
+| **Kéo trái** (cắt ngang) | Bất kỳ phần nào của cung nằm trong hộp hoặc cắt qua hộp đều chọn nó |
 
 ## Lệnh Chỉnh Sửa Được Hỗ Trợ
 
@@ -99,6 +101,9 @@ Cung được chọn có ba điểm kéo:
 | [Mirror](../mirror/) | Phản chiếu tâm và đảo ngược góc bắt đầu/kết thúc qua trục đối xứng |
 | [Scale](../scale/) | Thay đổi tỉ lệ vị trí tâm và nhân bán kính với hệ số tỉ lệ |
 | [Offset](../offset/) | Tạo cung đồng tâm ở bán kính lớn hơn hoặc nhỏ hơn, cùng khoảng góc |
+| [Trim](../trim/) | Cắt bỏ một phần cung tại các giao điểm |
+| [Extend](../extend/) | Kéo dài một đầu theo đường tròn của nó đến ranh giới |
+| [Fillet](../fillet/) | Nối cung với thực thể khác bằng một cung tiếp tuyến |
 | [Delete](../delete/) | Xóa cung |
 
 ## Thuộc Tính
@@ -111,7 +116,7 @@ Cung được chọn có ba điểm kéo:
 | Layer | `0` | Gán lớp |
 | Linetype | ByLayer | Kiểu đường nét có tên |
 | Linetype Scale | 1 | Hệ số tỉ lệ trên kiểu đường nét |
-| Thickness | 0 | Độ dày đùn |
+| Lineweight | ByLayer | Độ rộng nét trên màn hình và khi in |
 
 **Hình Học**
 
@@ -134,4 +139,4 @@ Cung được chọn có ba điểm kéo:
 
 ## DXF — Thực Thể ARC
 
-Cung được lưu dưới dạng thực thể `ARC` trong tệp DXF, lưu trữ tọa độ tâm, bán kính, góc bắt đầu và góc kết thúc. Tất cả thuộc tính — màu sắc, lớp, kiểu đường, tỉ lệ kiểu đường và độ dày — truyền đầy đủ không mất mát.
+Cung được lưu dưới dạng thực thể `ARC` trong tệp DXF, lưu trữ tọa độ tâm, bán kính, góc bắt đầu và góc kết thúc. Tất cả thuộc tính — màu sắc, lớp, kiểu đường, tỉ lệ kiểu đường và độ dày nét — truyền đầy đủ không mất mát.

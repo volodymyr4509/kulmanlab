@@ -12,7 +12,7 @@ Sélectionner beaucoup d'entités à la fois ouvre le panneau des propriétés d
 
 ## Ouvrir le filtre
 
-1. Sélectionnez plusieurs entités — faites glisser un cadre de sélection, tracez un lasso, Maj-clic ou Ctrl+A.
+1. Sélectionnez plusieurs entités — encadrez-les, tracez un lasso, cliquez-les une par une ou appuyez sur Ctrl+A.
 2. Cliquez sur l'**icône de filtre** (entonnoir) dans l'en-tête du panneau des propriétés.
 3. Une fenêtre s'ouvre sous le bouton, avec une liste à cocher pour chaque propriété qui varie réellement dans la sélection.
 
@@ -28,7 +28,7 @@ La fenêtre peut afficher jusqu'à cinq facettes, chacune construite en direct �
 | **Épaisseur de ligne** | Valeur d'épaisseur de ligne |
 | **Type de ligne** | Nom du type de ligne |
 
-Une facette n'apparaît que si la sélection contient effectivement plus d'une valeur distincte pour elle — sélectionner dix lignes toutes sur le même calque n'affichera pas de facette Calque, puisque la cocher ne restreindrait rien. Les entités qui ne portent pas une propriété donnée (Hatch et Text n'ont ni épaisseur ni type de ligne, par exemple) ne sont simplement pas comptées dans cette facette — et elles n'en sont jamais exclues non plus.
+Une facette n'apparaît que si la sélection contient effectivement plus d'une valeur distincte pour elle — sélectionner dix lignes toutes sur le même calque n'affichera pas de facette Calque, puisque la cocher ne restreindrait rien. Les entités qui ne portent pas une propriété donnée (Text, Point et les références de bloc n'ont ni épaisseur ni type de ligne, et Hatch n'a pas de type de ligne, par exemple) ne sont simplement pas comptées dans cette facette — et elles n'en sont jamais exclues non plus.
 
 ## Restreindre la sélection
 
@@ -42,7 +42,7 @@ Utilisez la commande de réinitialisation de la fenêtre pour décocher toutes l
 
 ## Modifier des valeurs dans le panneau de propriétés
 
-Chaque valeur tapée dans le panneau de propriétés est d’abord vérifiée. Ce qui n’est pas un nombre est refusé avec **Saisissez un nombre**, et une valeur inutilisable — un rayon, une hauteur de texte, un interligne, une échelle ou un rapport d’axes de 0 ou moins — est refusée avec la raison affichée sous le champ, par exemple **La valeur doit être supérieure à 0**. L’entité garde son ancienne valeur jusqu’à ce qu’une valeur valide soit saisie.
+Chaque valeur tapée dans le panneau de propriétés est d’abord vérifiée. Ce qui n’est pas un nombre est refusé avec **Saisissez un nombre**, et une valeur inutilisable — un rayon, une hauteur de texte, une échelle ou un rapport d’axes de 0 ou moins, ou un interligne hors de 0,25 à 4 —  est refusée avec la raison affichée sous le champ, par exemple **La valeur doit être supérieure à 0**. L’entité garde son ancienne valeur jusqu’à ce qu’une valeur valide soit saisie.
 
 Avec plusieurs entités sélectionnées, le panneau liste tous les champs qu’elles ont en commun.
 

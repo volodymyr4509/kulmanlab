@@ -1,6 +1,6 @@
 ---
 title: Font Manager Command — Upload and Manage Custom TTF Fonts
-description: "Amri ya Font Manager hufungua mazungumzo ya kuvinjari, kuhakiki mapema, na kuchagua fonti, na kwa kupakia faili zako mwenyewe za .ttf. Fonti zilizopakiwa huhifadhiwa kwenye kivinjari na kuwekwa ndani kwa jina katika usafirishaji wa DXF."
+description: Amri ya Font Manager hufungua mazungumzo ya kuvinjari na kuhakiki fonti, na kupakia faili zako za .ttf. Fonti zilizopakiwa huhifadhiwa kwenye kivinjari na kupachikwa kwa jina katika usafirishaji wa DXF.
 keywords: [font manager, fonti maalum CAD, pakia ttf, aina ya herufi maalum CAD, google fonts CAD, fonti ya maandishi CAD, kulmanlab]
 group: style
 order: 2
@@ -8,7 +8,7 @@ order: 2
 
 # Font Manager
 
-Amri ya `KidhibitiFonti` hufungua mazungumzo ya kuvinjari na kuchagua fonti, na kwa kupakia faili zako mwenyewe za `.ttf` kwa matumizi katika vipengele vya [Text](../text/) na [Multileader](../leader/).
+Amri ya `KidhibitiFonti` hufungua mazungumzo ya kuvinjari na kuhakiki fonti, na kupakia faili zako za `.ttf` kwa matumizi katika vitu vya [Text](../text/) na [Multileader](../leader/). Ili kutumia fonti, tumia menyu ya Font ya [kihariri maandishi](../../interface/text-editor/) au [TextStyle](../text-style/).
 
 ## Kufungua Font Manager
 
@@ -22,13 +22,13 @@ Amri ya `KidhibitiFonti` hufungua mazungumzo ya kuvinjari na kuchagua fonti, na 
 | **Default** | Fonti ya sans-serif iliyojengwa ndani — inapatikana kila wakati |
 | **User** | Fonti zako mwenyewe za `.ttf` ulizopakia (huonyeshwa tu baada ya kuongeza moja) |
 | **Free** | Google Fonts 15 zilizojumuishwa (EB Garamond, Fira Code, Inter, Lato, Merriweather, Montserrat, Nunito, Open Sans, Oswald, Playfair Display, Poppins, Raleway, Roboto, Roboto Condensed, Source Code Pro) |
-| **System** | Fonti za kawaida za OS (Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
+| **Mfumo** | Fonti za kawaida za mfumo wa uendeshaji (Arial, Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
 
 Bonyeza fonti yoyote kwenye orodha ili kuiona kwa hakiki upande wa kulia — jina, sampuli ya alfabeti, pangramu, na tarakimu.
 
 ## Kupakia fonti maalum
 
-1. Bonyeza **Add Font** chini ya mazungumzo (au andika [`OngezaFonti`](../font-add/) kwenye terminal ili kufungua kichagua faili moja kwa moja).
+1. Bonyeza **Ongeza faili .ttf** chini ya mazungumzo (au andika [`OngezaFonti`](../font-add/) kwenye terminal ili kufungua kichagua faili moja kwa moja).
 2. Chagua faili ya `.ttf`. Fonti za TrueType pekee ndizo zinazotumika — `.otf` na `.woff`/`.woff2` hazitumiki.
 3. Jina la faili (bila kiambishi) linakuwa jina la fonti kwenye kikundi cha **User**. Kwa mfano, kupakia `MyFont.ttf` huongeza fonti iitwayo `MyFont`.
 

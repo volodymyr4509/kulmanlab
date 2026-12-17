@@ -12,7 +12,7 @@ order: 9
 
 ## Nasıl Etkinleştirilir
 
-Açıklama panelindeki **Dimension Angular** araç çubuğu düğmesine tıklayın veya terminale `ÖlçüAçı` yazın.
+Açıklama panelindeki **Ölçü açı** araç çubuğu düğmesine tıklayın veya terminale `ÖlçüAçı` (veya `dan`) yazın.
 
 ## Üç Giriş Modu
 
@@ -46,7 +46,7 @@ Paralel çizgiler açısal ölçü oluşturamaz; çizgiler kesişmiyorsa komut i
 ## Davranış Ayrıntıları
 
 - Ölçü yayı her zaman yerleştirdiğiniz köşenin tarafında çizilir — imleci köşe üzerinden geçirerek tamamlayıcı açıya geçin.
-- Ölçülen açı derece cinsinden gösterilir ve yerleştirme sırasında imleci hareket ettirdikçe canlı olarak güncellenir.
+- Ölçülen açı, geçerli stilin açı birimi biçiminde yazılır (varsayılan ondalık derece) ve yerleştirme sırasında imleci hareket ettirdikçe canlı güncellenir.
 - Elde edilen ek açıklama, mevcut katmanda saklanan tam bir `ÖlçüAçı` nesnesidir. Görünüm özellikleri (ok boyutu, metin yüksekliği, uzatma çizgisi uzunluğu) Özellikler panelinden ayarlanabilir.
 - Açısal ölçüler hem JSON'a hem DXF'e aktarılır ve DXF'te standart `DIMENSION` varlıkları olarak yazılır.
 

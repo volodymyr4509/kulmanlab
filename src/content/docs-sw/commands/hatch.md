@@ -34,7 +34,7 @@ Amri ya `Ujazaji` hujaza eneo linalozunguka nukta iliyobofya kwa muundo. Mpaka h
 
 ## Kinachoweza Kuunda Mpaka
 
-Mchanganyiko wowote wa aina hizi za viumbe unaweza kuunda mpaka, katika mchanganyiko wowote, ilimradi wanaunganishwa ncha kwa ncha bila pengo lolote:
+Mchanganyiko wowote wa aina hizi za vitu unaweza kuunda mpaka, kwa mpangilio wowote, mradi vinakutana ncha kwa ncha au vinakatana, bila pengo:
 
 - [Line](../line/)
 - [Arc](../arc/)
@@ -43,11 +43,11 @@ Mchanganyiko wowote wa aina hizi za viumbe unaweza kuunda mpaka, katika mchangan
 - [Polyline](../polyline/) (wazi au iliyofungwa) na [Rectangle](../rectangle/)
 - [Spline CV / Spline Fit](../spline-cv/) — kila kitanzi cha spline inayojikata yenyewe ni eneo lake lenyewe
 
-Viumbe vya Text, Multileader, na Dimension havichukuliwi kamwe kama mipaka.
+Vitu vya Text, Multileader, Dimension, Point na Hatch nyingine kamwe havichukuliwi kama mipaka. Jiometri iliyo ndani ya marejeo ya bloku huhesabiwa; vitu vilivyo kwenye tabaka zilizogandishwa au vilivyofichwa kwa [Isolate](../isolate/) au [Hide](../hide/) havihesabiwi.
 
 ## Visiwa
 
-Chochote kilichofungwa kikamilifu ndani ya eneo ulilobofya — duara, polyline iliyofungwa, mpaka wa hatch nyingine — hugeuka kuwa **kisiwa**: ujazaji husimama kwenye ukingo wake na kisiwa chenyewe hubaki tupu. Weka umbo lililofungwa ndani ya umbo lingine lililofungwa na ujazaji hubadilika, shimo ndani ya ujazaji ndani ya shimo, ukifuata sheria ile ile ya ndani/nje katika kila ngazi.
+Chochote kilichofungwa kikamilifu kilicho ndani ya eneo ulilochagua — duara, polyline iliyofungwa, mistari inayofunga kitanzi — huwa **kisiwa**: ujazo husimama kwenye ukingo wake na kisiwa chenyewe huachwa wazi. Weka umbo lililofungwa ndani ya umbo lingine lililofungwa na ujazo hupishana, shimo ndani ya ujazo ndani ya shimo, ukifuata sheria ileile ya ndani/nje katika kila ngazi.
 
 ## Wakati Uchaguzi Unaposhindwa
 
@@ -64,7 +64,7 @@ Amri inabaki hai baada ya uchaguzi kushindwa — soma ujumbe, rekebisha mchoro a
 
 ## Kuchagua Muundo
 
-Kila hatch mpya huanza ikiwa imejazwa kwa `ANSI31` (au muundo wowote ambao hatch ya *mwisho* uliyoihariri ilitumia) — hakuna kichaguzi cha muundo kabla ya kuchora. Kutumia muundo tofauti:
+Kila hatch mpya huanza ikiwa imejazwa kwa `ANSI31` (au muundo wowote **uliochagua mwisho** katika kichaguzi cha muundo) — hakuna kichaguzi cha muundo kabla ya kuchora. Ili kutumia muundo tofauti:
 
 1. Chagua hatch iliyopo na fungua uwanja wake wa **Pattern** kwenye paneli ya sifa — hii hufungua kichaguzi cha muundo, gridi ya sampuli zenye majina zilizopangwa kulingana na chanzo cha kila muundo.
 2. Bofya muundo kuutumia — ujazaji husasishwa mara moja.
@@ -95,6 +95,7 @@ Hatch iliyochaguliwa hushika mpaka wake kwa njia ile ile ambayo Polyline inavyos
 | **Kona** | Husogeza kona hiyo. Ukingo wa moja kwa moja hufuata kwa usahihi; archi hujirekebisha upya ili kuendelea kupita kwenye majirani wake wote wawili; ukingo wa duaradufu au spline unaweza tu kutua mahali fulani kwenye mkunjo wake mwenyewe, hivyo kona hushikamana na nukta iliyo karibu zaidi juu yake |
 | **Katikati ya ukingo — ukingo wa mstari, duaradufu, au spline** | Huteleza ukingo mzima; kingo za pande zote mbili hukatwa au kurefushwa ili kubaki zimeunganishwa nayo |
 | **Katikati ya ukingo — ukingo wa archi** | **Hupinda** archi kupitia kishale badala ya kuiteleza — ncha zote mbili hubaki mahali zilipokuwa hasa, na hakuna kingine kwenye mpaka kinachosogea |
+| **Nukta ya udhibiti au ya kupita ya spline** | Hupinda ukingo huo wa spline; kingo za pande zote mbili huletwa pamoja nao |
 | **Katikati** (hatch nzima) | Huwasha [Move](../move/) kwa hatch nzima |
 
 Muhtasari wa kuvuta huonyesha mpaka kama mstari uliokatika badala ya ujazaji thabiti wakati unavyovuta — ujazaji wa awali hubaki ukionekana chini hadi utakapoacha, kwani muhtasari unaweza tu kupaka rangi juu ya kilichopo tayari, kamwe kuondoa chochote kutoka kwake.

@@ -1,6 +1,6 @@
 ---
 title: Bộ Chọn Kiểu Đường Trên Thanh Công Cụ — Kiểm Soát Mẫu Nét Đứt
-description: Bộ chọn kiểu đường trong thanh công cụ KulmanLab CAD đặt mẫu nét đứt áp dụng cho tất cả thực thể mới được vẽ. Hỗ trợ tất cả kiểu đường được tải từ tệp DXF hiện tại cộng với các tùy chọn ByLayer, ByBlock và Continuous có sẵn.
+description: Bộ chọn kiểu đường trong thanh công cụ KulmanLab CAD đặt mẫu nét đứt áp dụng cho tất cả thực thể mới được vẽ. Hỗ trợ tất cả kiểu đường được tải từ tệp DXF hiện tại cộng với các tùy chọn From Layer (ByLayer) và Continuous có sẵn.
 group: interface
 order: 4
 ---
@@ -14,9 +14,8 @@ Chip **kiểu đường** trong thanh công cụ kiểm soát mẫu nét đứt 
 | Giá trị | Ý nghĩa |
 |---------|---------|
 | **From Layer** | Thực thể kế thừa kiểu đường được định nghĩa trên lớp của nó. Hiển thị là `ByLayer` trong DXF. |
-| **ByBlock** | Thực thể kế thừa kiểu đường của khối mà nó thuộc về. |
 | **Continuous** | Đường liền không gián đoạn — không có mẫu nét đứt. |
-| **Kiểu đường có tên** | Bất kỳ kiểu đường nào được tải từ tệp DXF hiện tại (ví dụ: `DASHED`, `CENTER`, `HIDDEN`, `PHANTOM`, …). Dropdown hiển thị bản xem trước trực tiếp của mỗi mẫu. |
+| **Kiểu đường có tên** | Bất kỳ kiểu đường nét đứt nào của bản vẽ (ví dụ: `DASHED`, `CENTER`, `HIDDEN`, `PHANTOM`, …). Dropdown hiển thị bản xem trước trực tiếp và chuỗi định nghĩa của mỗi mẫu. |
 
 ## Cách áp dụng
 
@@ -30,8 +29,8 @@ Mỗi thực thể cũng có thuộc tính **Linetype Scale** (mặc định `1`
 
 ## Kiểu đường có sẵn
 
-Dropdown chỉ liệt kê các kiểu đường có trong tệp DXF đang được tải. Tệp mới tạo chỉ chứa `ByLayer`, `ByBlock` và `Continuous`. Khi bạn nhập tệp DXF, tất cả kiểu đường được định nghĩa trong bảng `$LTYPE` của tệp đều trở nên khả dụng.
+Dropdown liệt kê kiểu đường của bản vẽ hiện tại. Bản vẽ mới đã có bộ tiêu chuẩn — `ACAD_ISO02W100` đến `ACAD_ISO15W100`, cùng `BORDER`, `CENTER`, `DASHDOT`, `DASHED`, `DIVIDE`, `DOT`, `HIDDEN` và `PHANTOM` với các cỡ `2` và `X2`. Khi nhập DXF, kiểu đường trong bảng `LTYPE` của tệp đứng trước, sau đó là các kiểu tiêu chuẩn mà tệp không nêu tên.
 
 ## Tương thích DXF
 
-Tên kiểu đường được lưu dưới dạng chuỗi trong các bản ghi thực thể. `ByLayer` và `ByBlock` là các giá trị sentinel DXF tiêu chuẩn. Tất cả kiểu đường có tên và mẫu nét đứt của chúng được bảo toàn chính xác khi xuất và không bị mất khi xuất nhập trong LibreCAD, FreeCAD và các ứng dụng tương thích DXF khác.
+Tên kiểu đường được lưu dưới dạng chuỗi trong các bản ghi thực thể. `ByLayer` và `ByBlock` là các giá trị sentinel DXF tiêu chuẩn. Kiểu đường có tên và mẫu nét, khoảng trống, chấm của chúng được bảo toàn khi xuất. Hình dạng hoặc chữ nhúng trong kiểu đường phức thì không được giữ.

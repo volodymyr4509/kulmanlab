@@ -1,6 +1,6 @@
 ---
 title: "Perintah ObjectSnapSettings — Pengaturan gambar dalam satu jendela"
-description: "Perintah ObjectSnapSettings membuka jendela Pengaturan gambar — snap objek, pelacakan sudut, pin, grid, input ketikan, laso, dan tampilan — masing-masing dijelaskan di samping daftar dengan gambar kecil."
+description: "Perintah ObjectSnapSettings membuka jendela Pengaturan gambar — snap objek, pelacakan sudut, pelacakan snap objek, grid, input ketikan, laso, dan tampilan — masing-masing dijelaskan di samping daftar dengan gambar kecil."
 keywords: ["pengaturan snap objek CAD", "snap tangen CAD", "snap tegak lurus CAD", "pengaturan gambar", "object snap", "kulmanlab"]
 group: interface
 order: 9
@@ -9,7 +9,7 @@ order: 9
 
 # Object Snap Settings
 
-Perintah `PengaturanSnap` membuka jendela **Pengaturan gambar** yang memuat semua pengaturan bilah kontrol. Setiap pengaturan dijelaskan di samping daftar, dengan gambar kecil yang digambar seperti kanvas menggambarnya. Buka dengan tombol roda gigi di bilah kontrol, atau ketik `PengaturanSnap`. Mengubah pengaturan di sini sama dengan menekan tombolnya di bilah.
+Perintah `PengaturanSnap` membuka jendela **Pengaturan gambar** yang memuat pengaturan menggambar dari bilah kontrol. Setiap pengaturan dijelaskan di samping daftar, dengan gambar kecil yang digambar seperti kanvas menggambarnya. Buka dengan tombol roda gigi di bilah kontrol, atau ketik `PengaturanSnap`. Mengubah pengaturan di sini sama dengan menekan tombolnya di bilah, dan langsung terlihat; **OK** menyimpan perubahan, sedangkan **Batal** atau menutup jendela mengembalikan keadaan sebelumnya.
 
 ## Pengaturan
 
@@ -19,7 +19,7 @@ Jendela ini punya empat grup. Di bawah **Snap objek**, setiap snap menjorok di b
 
 | Pengaturan | Fungsinya |
 |---|---|
-| `OSNAP` | Menyalakan atau mematikan sekaligus semua snap ke gambar: titik, perpotongan, garis singgung, tegak lurus, sejajar, perpanjangan, dan titik terdekat. Masing-masing menyimpan pengaturannya sendiri. Snap ke grid, pin, dan pelacakan sudut tidak terpengaruh. Juga dialihkan dengan **F3**. Aktif secara default. |
+| `OSNAP` | Menyalakan atau mematikan sekaligus semua snap ke gambar: titik, perpotongan, garis singgung, tegak lurus, sejajar, perpanjangan, dan titik terdekat. Masing-masing menyimpan pengaturannya sendiri. Snap ke grid, pelacakan snap objek, dan pelacakan sudut tidak terpengaruh. Juga dialihkan dengan **F3**. Aktif secara default. |
 | `INT` | Kursor menempel di tempat dua garis, busur, lingkaran, atau bentuk lain berpotongan. Saat kursor ditahan pada suatu sudut, kursor juga menempel di tempat arah itu memotong sesuatu yang digambar. Aktif secara default. |
 | `TANG` | Saat garis digambar dari sebuah titik, bawa kursor ke dekat tempat garis itu tepat menyentuh lingkaran, busur, elips, atau spline, dan kursor akan snap di sana. Berlaku di Garis, Polilin, dan perintah lain, serta saat menyeret ujung garis atau polilin. Mati secara default. |
 | `PERP` | Saat garis digambar dari sebuah titik, dekatkan kursor ke garis, busur, lingkaran, elips, spline, atau polilin, dan kursor akan menempel di tempat garis baru bertemu dengannya secara tegak lurus, ditandai dengan siku-siku hijau. Berfungsi di Garis, Polilin, dan perintah lain, saat menyeret ujung garis atau polilin, dan melalui viewport tata letak. Mati secara default. |
@@ -36,8 +36,7 @@ Snap-snap ini bersaing berdasarkan jarak: yang paling dekat dengan kursor menang
 | Pengaturan | Fungsinya |
 |---|---|
 | `ANGL` | Saat kursor mendekati salah satu sudut ini dari titik terakhir, kursor terkunci ke arah itu, ditunjukkan dengan sinar putus-putus. Selama terkunci, ketik panjang lalu tekan Enter untuk menaruh titik sejauh itu. Bila beberapa sinar terjangkau — langkah sudut, garis yang ditandai, perpanjangan — yang terdekat dengan kursor menang. |
-| `PINS` | Diamkan kursor sejenak di atas titik snap untuk menyematkannya, ditandai dengan plus hijau. Titik yang disematkan memancarkan garis panduan horizontal dan vertikal, dan kursor snap ke garis itu dan ke titik silangnya. |
-| `DIST` | Di bawah `PINS`, dan memudar saat pin mati. Titik yang terakhir disematkan menjadi titik awal: saat kursor terkunci pada sudut dari pin, ketik panjang lalu tekan Enter untuk menaruh titik sejauh itu darinya. |
+| `OTRACK` | **Pelacakan snap objek.** Diamkan kursor sejenak di atas titik snap untuk menyematkannya, ditandai dengan plus hijau. Titik yang disematkan memancarkan garis panduan horizontal dan vertikal, dan kursor snap ke garis itu dan ke titik silangnya. Titik yang terakhir disematkan juga bisa menjadi titik awal: saat kursor terkunci pada sudut darinya, ketik panjang lalu tekan Enter untuk menaruh titik sejauh itu darinya. |
 
 ### Grid
 
@@ -58,10 +57,10 @@ Snap-snap ini bersaing berdasarkan jarak: yang paling dekat dengan kursor menang
 
 ## Di bilah kontrol
 
-`LWT`, `GRID`, `SNAP`, `ANGL`, `PINS`, `DIST`, `REL`, `LASSO`, dan `LOCK` adalah tombol di bilah, digambar sebagai tanda, bukan kata: abu-abu saat mati, berwarna aksen saat aktif. Arahkan kursor ke salah satunya untuk melihat namanya, dan untuk `ANGL` sudut yang dipakai. Label di jendela ini menamai tombol yang sama. Snap objek berada di daftar di balik tombol dengan persegi dan grip kecil di sudutnya, di samping roda gigi; tombol itu menyala saat snap objek aktif. Setiap baris daftar menampilkan tanda yang dipakai kanvas untuknya, namanya, dan sebuah centang. Pembatas memisahkan **Snap objek**, dan baris di bawahnya memudar saat snap objek mati. Baris yang hanya tidak dicentang tidak memudar; hanya baris yang sakelar di atasnya mati yang memudar. Tekan **F3** kapan saja, bahkan di tengah perintah atau saat mengetik, untuk menyalakan dan mematikan snap objek.
+`LWT`, `GRID`, `SNAP`, `ANGL`, `REL`, `LASSO`, dan `OTRACK` adalah tombol di bilah, digambar sebagai tanda, bukan kata: abu-abu saat mati, berwarna aksen saat aktif. Arahkan kursor ke salah satunya untuk melihat namanya, dan untuk `ANGL` sudut yang dipakai. Label di jendela ini menamai tombol yang sama. Di layout dengan viewport terpilih, kunci dan skala viewport muncul paling depan di bilah. Snap objek berada di daftar di balik tombol dengan persegi dan grip kecil di sudutnya, sebelum tombol isolasi objek dan roda gigi; tombol itu menyala saat snap objek aktif. Setiap baris daftar menampilkan tanda yang dipakai kanvas untuknya, namanya, dan sebuah centang. Pembatas memisahkan **Snap objek**, dan baris di bawahnya memudar saat snap objek mati. Baris yang hanya tidak dicentang tidak memudar; hanya baris yang sakelar di atasnya mati yang memudar. Tekan **F3** kapan saja, bahkan di tengah perintah atau saat mengetik, untuk menyalakan dan mematikan snap objek.
 
-Pengaturan bawaan: snap objek, perpotongan, tampilan grid, pin, pelacakan jarak, dan ketebalan garis aktif; pelacakan sudut dimulai pada 45°. Snap ke grid, tangen, tegak lurus, sejajar, perpanjangan, terdekat, input relatif, dan laso mati. **Kembalikan ke bawaan** mengembalikan setiap pengaturan ke keadaan awalnya.
+Pengaturan bawaan: snap objek, perpotongan, tampilan grid, pelacakan snap objek, dan ketebalan garis aktif; pelacakan sudut dimulai pada 45°. Snap ke grid, tangen, tegak lurus, sejajar, perpanjangan, terdekat, input relatif, dan laso mati. **Kembalikan ke bawaan** mengembalikan setiap pengaturan ke keadaan awalnya.
 
 ---
 
-*Terkait: [Vector Pins](../../interface/vector-pins/), [Pelacakan jarak](../../interface/distance-tracking/), [Grid & Snap](../../interface/grid-snap/), [Entri koordinat](../../interface/coordinate-entry/)*
+*Terkait: [Pelacakan snap objek](../../interface/vector-pins/), [Pelacakan jarak](../../interface/distance-tracking/), [Grid & Snap](../../interface/grid-snap/), [Entri koordinat](../../interface/coordinate-entry/)*

@@ -8,7 +8,7 @@ order: 4
 
 # Area
 
-Arahan `Luas` mengukur luas tertutup dan perimeter poligon yang ditakrifkan oleh tiga titik yang diklik atau lebih, dan mencetak kedua-dua hasil dalam terminal kepada 4 titik perpuluhan. Ia adalah arahan pengukuran ketiga, bersama [Distance](../distance/) (panjang garis lurus) dan [Angle](../angle/) (sudut dalam di bucu).
+Arahan `Luas` mengukur luas tertutup dan perimeter poligon yang ditakrifkan oleh tiga titik yang diklik atau lebih, dan mencetak kedua-dua hasil dalam terminal kepada 4 titik perpuluhan. Arahan seiring dengannya ialah [Measure](../measure/), [Distance](../distance/) (panjang garis lurus) dan [Angle](../angle/) (sudut dalam di bucu).
 
 ## Anatomi pengukuran luas
 
@@ -85,7 +85,7 @@ Daripada mengklik, taip kedudukan tepat untuk mana-mana bucu:
 | `0`–`9`, `.`, `-` | Mula kemasukan koordinat X, atau kemasukan panjang tepi semasa kunci sudut aktif |
 | `,` | Kunci X dan beralih ke kemasukan Y |
 | `Backspace` | Padam aksara terakhir yang ditaip |
-| `Enter` / `Space` | Sahkan koordinat atau panjang yang ditaip (Enter sahaja); dengan 3+ bucu dan tiada kemasukan tertangguh, menutup poligon |
+| `Enter` / `Space` | Sahkan koordinat atau panjang yang ditaip; dengan 3+ bucu dan tiada kemasukan tertangguh, menutup poligon |
 | `Escape` | Tamatkan arahan; bucu yang telah diletakkan dibuang |
 
 ## Nota

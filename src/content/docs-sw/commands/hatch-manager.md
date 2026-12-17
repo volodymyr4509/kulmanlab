@@ -1,6 +1,6 @@
 ---
 title: Amri ya Hatch Manager — Vinjari na Pakia Muundo za .pat
-description: Amri ya Hatch Manager hufungua kisanduku cha mazungumzo cha kuvinjari muundo za hatch kwa muhtasari wa sampuli wa moja kwa moja, na kupakia faili zako mwenyewe za muundo za .pat. Faili zilizopakiwa huhifadhiwa kwenye kivinjari na kufunika muundo zilizojengwa ndani zenye jina lile lile.
+description: Amri ya Hatch Manager hufungua mazungumzo ya kuvinjari miundo ya hatch kwa hakikisho hai la sampuli, na kupakia faili zako za .pat. Miundo iliyopakiwa huhifadhiwa kwenye kivinjari na kufunika miundo iliyojengewa ndani yenye jina lilelile.
 keywords: [hatch manager, muundo wa hatch maalum CAD, pakia faili ya pat, acad.pat, maktaba ya muundo wa hatch, ANSI31, kulmanlab]
 group: style
 order: 4
@@ -12,7 +12,7 @@ Amri ya `KidhibitiMiundo` hufungua kisanduku cha mazungumzo cha kuvinjari muundo
 
 ## Kufungua Hatch Manager
 
-Andika `KidhibitiMiundo` kwenye terminal. Hii ni tofauti na kichaguzi cha muundo kinachofunguka unapobofya chip ya **Pattern** ya hatch — kichaguzi huchagua muundo kwa hatch moja, Hatch Manager ni mahali unapoongeza au kuondoa faili za `.pat`.
+Andika `KidhibitiMiundo` kwenye terminal, au bonyeza **Kidhibiti miundo** chini ya kichaguzi cha muundo. Hii ni tofauti na kichaguzi cha muundo kinachofunguka unapobonyeza chip ya **Muundo** ya hatch — kichaguzi huchagua muundo kwa hatch moja, Hatch Manager ndiko unakoongeza au kuondoa faili za `.pat`.
 
 ## Vikundi vya Muundo
 
@@ -29,7 +29,7 @@ Bofya muundo wowote kwenye orodha (au tumia `↑`/`↓`) kuiona kwenye muhtasari
 2. Chagua faili ya `.pat` — muundo wa kawaida wa muundo wa hatch. Faili moja mara nyingi hufafanua muundo mingi yenye majina kwa wakati mmoja; zote huonekana kama viingilio tofauti katika kundi la **User**, vilivyoorodheshwa kwa jina. Faili yenyewe haihifadhiwi.
 3. Muundo huhifadhiwa kudumu kwenye kivinjari (IndexedDB) na hupakiwa upya kiotomatiki wakati ujao utakapofungua KulmanLab CAD.
 
-Kupakia faili inayofafanua muundo wenye jina lile lile na ule uliojengwa ndani **hufunika** chaguo-msingi — hii ndiyo njia inayoungwa mkono ya kupata ufafanuzi rasmi wa muundo wa Autodesk: pakia `acad.pat` halisi, na matoleo yake ya ANSI31 na majina mengine ya kawaida huchukua nafasi ya makadirio ya KulmanLab yenyewe.
+Kupakia faili inayofafanua muundo wenye jina sawa na uliojengewa ndani **huufunika** ule wa chaguo-msingi — hii ndiyo njia inayoungwa mkono ya kupata fafanuzi za muundo zenye mamlaka: pakia `acad.pat` halisi na matoleo yake ya ANSI31 na majina mengine ya kawaida yatachukua nafasi ya makadirio ya KulmanLab yenyewe.
 
 Ikiwa mchoro unarejelea jina la muundo lisilo kwenye maktaba yako — lililoingizwa kutoka DXF iliyotumia muundo kutoka `acad.pat` ambayo hujapakia — hatch bado huonyeshwa, ikitumia `ANSI31` kama mbadala, badala ya kurudi kwenye ujazaji tambarare, usio na muundo.
 
@@ -46,5 +46,5 @@ Bofya **×** karibu na muundo kwenye kikundi cha **User** kuuondoa. Kila muundo 
 
 ## Amri Zinazohusiana
 
-- [Hatch](../hatch/) — hujaza eneo lililobofya kwa kutumia muundo uliochaguliwa kwa sasa
+- [Hatch](../hatch/) — hujaza eneo lililochaguliwa kwa muundo uliochaguliwa mwisho katika kichaguzi cha muundo
 - [Font Manager](../font-manager/) — muundo ule ule wa kupakia/kuvinjari, kwa fonti maalum badala ya muundo za hatch

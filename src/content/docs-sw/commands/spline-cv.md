@@ -12,7 +12,7 @@ Amri ya `SplineVipeo` inachora **B-spline ya cubic** kwa kuweka ncha za udhibiti
 
 ## Kuchora spline kwa ncha za udhibiti
 
-1. Andika `SplineVipeo` kwenye terminal au bonyeza kitufe cha **Spline CV** kwenye upau wa zana.
+1. Andika `SplineVipeo` kwenye terminal au bonyeza kitufe cha **Spline kwa vipeo vya udhibiti** kwenye upau wa zana.
 2. **Bonyeza kuweka ncha za udhibiti** — kila bonyeza inaongeza ncha. Au andika `X,Y` na ubonyeze **Enter** kwa kuratibu sahihi.
 3. Bonyeza **Enter** au **Space** kumaliza (inahitaji angalau ncha 2).
 
@@ -40,9 +40,9 @@ Badala ya kubonyeza, andika nafasi sahihi kwa ncha yoyote ya udhibiti:
 | Kitufe | Kitendo |
 |--------|---------|
 | `0`–`9`, `.`, `-` | Anza uingizaji wa kuratibu ya X |
-| `,` | Funga X na nenda kwa uingizaji wa Y |
+| `,` au `Space` | Funga X na uhamie uingizaji wa Y |
 | `Backspace` | Futa herufi ya mwisho iliyoandikwa |
-| `Enter` / `Space` | Thibitisha kuratibu iliyoandikwa (Enter pekee), au maliza spline kama hakuna uingizaji unaoendelea na ncha ≥ 2 zipo |
+| `Enter` / `Space` | Thibitisha kuratibu iliyoandikwa, au maliza spline ikiwa hakuna kinachoingizwa na kuna vipeo ≥ 2 |
 | `Escape` | Futa ncha zote na toka |
 
 ## Uhariri wa kushika — kubadilisha kupitia ncha za udhibiti
@@ -88,13 +88,13 @@ Spline zinaunga mkono **Trim** na **Offset**, lakini si **Extend**.
 | Safu | `0` | Ugawaji wa safu |
 | Aina ya mstari | ByLayer | Mfumo wa aina ya mstari uliopewa jina |
 | Kiwango cha Aina ya Mstari | 1 | Kiwango cha kipengele kwenye mfumo wa aina ya mstari |
-| Unene | 0 | Unene wa uchomaji |
+| Lineweight | ByLayer | Upana wa mstari kwenye skrini na kwenye uchapishaji |
 
 **Jiometri**
 
 | Sifa | Maana |
 |------|-------|
-| Daraja | Daraja la polynomial — daima 3 (cubic) |
+| Degree | Digrii ya polinomia — 3 (cubic) kwa spline iliyochorwa kwa amri hii; spline iliyoingizwa hubaki na yake |
 | Ncha za Udhibiti | Kuratibu za CVs zote |
 | Nukta za Ulingano | Tupu kwa spline za CV; imejazwa tu kwa spline za nukta za ulingano |
 
@@ -109,4 +109,4 @@ Spline zinaunga mkono **Trim** na **Offset**, lakini si **Extend**.
 
 ## DXF — kipande cha SPLINE (umbo la ncha za udhibiti)
 
-Spline za CV huhifadhiwa kama vipande vya `SPLINE` katika faili ya DXF, zikihifadhi daraja, vekta ya vifundo, na kuratibu zote za ncha za udhibiti. Sifa zote — rangi, safu, aina ya mstari, kiwango cha aina ya mstari, na unene — hufanywa safari ya kwenda na kurudi bila kupoteza. `splineFlag` imewekwa kuwa `9` (spline ya CV) hivyo umbo linahifadhiwa wakati wa kupakia upya. Programu yoyote ya DXF inayosaidia vipande vya `SPLINE` na data ya CV husoma hizi kwa usahihi.
+Spline za CV huhifadhiwa kama vipengele vya `SPLINE` katika faili ya DXF, vikihifadhi digrii, vekta ya knot na kuratibu za vipeo vyote vya udhibiti. Sifa zote — rangi, tabaka, aina ya mstari, kipimo cha aina ya mstari na unene wa mstari — hurudi bila kupotea. Umbo hili huhifadhiwa linapopakiwa tena, kwa sababu spline ya CV haibebi nukta za kupita. Programu yoyote ya DXF inayounga mkono vipengele vya `SPLINE` vyenye data ya CV huvisoma kwa usahihi.

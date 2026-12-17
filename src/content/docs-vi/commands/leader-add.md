@@ -11,8 +11,8 @@ Lệnh `ThêmNhánhChúThích` thêm một cánh tay mũi tên mới vào một 
 
 ## Thêm cánh tay
 
-1. Gõ `ThêmNhánhChúThích` trong terminal.
-2. **Nhấp một đường dẫn đa hiện có** để chọn nó.
+1. Gõ `ThêmNhánhChúThích` trong terminal hoặc nhấp nút **Leader Add** trên thanh công cụ.
+2. **Nhấp một đường dẫn đa hiện có** để chọn nó. Nếu đã chọn sẵn đúng một đường dẫn đa, bước này được bỏ qua.
 3. **Nhấp đầu mũi tên mới**, hoặc gõ `X,Y` rồi nhấn **Enter** để nhập tọa độ chính xác. Đường xem trước hiển thị từ con trỏ đến đoạn gấp khúc của đường dẫn.
 
 Cánh tay được đặt và lệnh vẫn ở trên cùng đường dẫn đó, nên mỗi lần chọn tiếp theo thêm một cánh tay nữa. Nhấn **Enter** hoặc **Space** để kết thúc sau khi đã thêm ít nhất một cánh tay, hoặc **Escape** bất kỳ lúc nào. Muốn làm việc với đường dẫn khác, hãy chạy lại lệnh.
@@ -47,7 +47,7 @@ Thay vì nhấp, bạn có thể gõ vị trí chính xác:
 
 ## Ghi chú
 
-- Chỉ có thể chọn thực thể **Leader** — nhấp vào bất kỳ loại thực thể nào khác sẽ không có hiệu lực.
+- Chỉ có thể chọn thực thể **Leader** — nhấp vào bất kỳ loại thực thể nào khác chỉ báo rằng không tìm thấy đường chú thích.
 - Cánh tay mới bắt đầu từ đoạn gấp khúc hiện có; bạn chỉ chọn vị trí đầu mũi tên.
 - Không có giới hạn số lượng cánh tay mà một đường dẫn đa có thể có.
 

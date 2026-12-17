@@ -16,7 +16,7 @@ Araç çubuğundaki **Help** düğmesine tıklayın ya da terminale `help` yazı
 
 ## Penceredekiler
 
-- **İletişim** — fikir ve hata bildirimi göndermeye davet, e-posta adresi ve bir **E-postayı kopyala** düğmesi.
+- **İletişim** — fikir ve hata bildirimi göndermeye davet ve e-posta adresi; kopyalamak için adrese tıklayın.
 - **Ayrıntılar** — bir bildirimin ihtiyaç duyduğu şeyler: derleme sürümü, tarayıcı ve bildirdiği yerde tam sürümü, sistem, ekran ve pencere boyutu, diller, kullanılan depolama, çizimin boyutu ve kullanımdaki yakalama ayarları.
 - **Ayrıntıları kopyala** — uygulama hangi dilde olursa olsun bu ayrıntıları İngilizce adlarla kopyalar, bir mesaja yapıştırmaya hazır.
 

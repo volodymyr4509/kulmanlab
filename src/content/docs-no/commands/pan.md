@@ -21,6 +21,8 @@ Kommandoen `Panorer` går inn i en vedvarende dra-for-å-panorere-modus — klik
 
 Den raskeste måten å panorere på: **hold nede midtre museknapp og dra** når som helst, selv mens en annen kommando er aktiv. Ingen kommandoaktivering nødvendig. Å slippe midtknappen returnerer til uansett hvilken tilstand du var i.
 
+I et oppsett vil en midtknappdraing som starter inne i et markert, ulåst visningsvindu, panorere modellen i det vinduet i stedet for arket.
+
 ## Kanten av tegneområdet
 
 Visningen kan ikke gå lenger enn 10 000 000 000 (10¹⁰) tegneenheter fra origo i noen retning. Hvis du panorerer eller zoomer mot den kanten, stopper visningen, og en rød linje vises langs siden som ble presset. Den toner ut to sekunder etter siste dytt.

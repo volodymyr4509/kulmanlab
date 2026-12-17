@@ -16,7 +16,7 @@ I-click ang **Help** toolbar button o i-type ang `help` sa terminal. Isara ito g
 
 ## Ano ang nasa window
 
-- **Kontak** — imbitasyong magpadala ng mga ideya at bug report, kasama ang email address at isang **Kopyahin ang email** button.
+- **Contact** — paanyayang magpadala ng mga ideya at ulat ng bug, kasama ang email address; i-click ang address para kopyahin.
 - **Mga detalye** — ang kailangan ng ulat: bersyon ng build, browser at buong bersyon nito kung saan ito sinasabi, sistema, laki ng screen at window, mga wika, nagamit na storage, laki ng drawing at ang mga snap na ginagamit.
 - **Kopyahin ang mga detalye** — kinokopya ang mga detalyeng iyon sa mga pangalang Ingles, anuman ang wika ng app, handang i-paste sa mensahe.
 

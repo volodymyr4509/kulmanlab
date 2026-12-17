@@ -72,7 +72,7 @@ Po nastavení základního bodu příkaz sleduje krok sledování úhlu nastaven
 
 ## Spuštění Move z úchytu
 
-Kliknutí na **středový úchyt** vybrané [Line](../line/) automaticky spustí Move, přičemž střed je už nastaven jako základní bod a fáze posunu je aktivní. Je to nejrychlejší způsob přemístění jedné úsečky bez kroku výběru.
+Kliknutí na **úchyt pro přesun** vybraného objektu — střed [Line](../line/), střed [Circle](../circle/), [Arc](../arc/) nebo [Ellipse](../ellipse/), bod vložení [Text](../text/), [Point](../point/) nebo reference bloku, či prostředek [Hatch](../hatch/) — automaticky spustí Move, přičemž tento úchyt je už nastaven jako základní bod a fáze posunu je aktivní. Je to nejrychlejší způsob přemístění objektu bez kroku výběru.
 
 ## Výběr během příkazu
 

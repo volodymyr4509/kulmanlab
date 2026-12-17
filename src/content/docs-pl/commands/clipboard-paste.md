@@ -27,6 +27,7 @@ Podgląd jest zaczepiony w **punkcie odniesienia** kopii — lewym dolnym naroż
 | **Przesunięcie** | Obiekty są przesuwane o kursor − punkt odniesienia |
 | **Scalanie warstw** | Każda przywoływana warstwa, której brakuje w rysunku docelowym, zostaje dodana po nazwie |
 | **Scalanie rodzajów linii** | Każdy przywoływany rodzaj linii, którego brakuje w rysunku docelowym, zostaje dodany po nazwie |
+| **Scalanie bloków** | Każda definicja bloku, której brakuje w rysunku docelowym, jest dodawana według nazwy; jeśli ma on już blok o tej nazwie, używany jest jego własny |
 | **Zaznaczenie** | Poprzednie zaznaczenie zostaje wyczyszczone, a wklejone obiekty stają się zaznaczeniem |
 
 ### Scalanie warstw i rodzajów linii

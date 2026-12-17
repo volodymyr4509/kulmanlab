@@ -8,7 +8,7 @@ order: 4
 
 # Area
 
-Sinusukat ng `Lawak` command ang saklaw na area at perimeter ng isang polygon na tinutukoy ng tatlo o higit pang na-click na punto, at ini-print ang parehong resulta sa terminal hanggang 4 decimal places. Ito ang ikatlong measurement command, kasama ng [Distance](../distance/) (straight-line na haba) at [Angle](../angle/) (interior angle sa isang vertex).
+Sinusukat ng `Lawak` command ang saklaw na area at perimeter ng isang polygon na tinutukoy ng tatlo o higit pang na-click na punto, at ini-print ang parehong resulta sa terminal hanggang 4 na decimal place. Kasama nito ang [Measure](../measure/), [Distance](../distance/) (haba ng tuwid na linya) at [Angle](../angle/) (interior angle sa isang vertex).
 
 ## Anatomiya ng Area Measurement
 
@@ -85,7 +85,7 @@ Sa halip na mag-click, i-type ang eksaktong posisyon para sa anumang vertex:
 | `0`–`9`, `.`, `-` | Simulan ang X coordinate entry, o ang edge length entry habang aktibo ang angle lock |
 | `,` | I-lock ang X at lumipat sa Y entry |
 | `Backspace` | Tanggalin ang huling na-type na character |
-| `Enter` / `Space` | Kumpirmahin ang na-type na coordinate o haba (Enter lang); kapag 3+ na vertex at walang nakabinbing entry, isinasara ang polygon |
+| `Enter` / `Space` | Kumpirmahin ang na-type na coordinate o haba; kapag may 3+ vertex at walang nakabinbing entry, isinasara ang polygon |
 | `Escape` | Tapusin ang command; itinatapon ang mga nailagay nang vertex |
 
 ## Mga Tala

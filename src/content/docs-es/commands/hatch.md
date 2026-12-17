@@ -34,7 +34,7 @@ El comando `Sombreado` rellena la región que rodea a un punto pulsado con un pa
 
 ## Qué puede formar un contorno
 
-Cualquier combinación de estos tipos de entidad puede formar un contorno, en cualquier combinación, siempre que conecten extremo con extremo sin ningún hueco:
+Cualquier combinación de estos tipos de entidad puede formar un contorno, en cualquier combinación, siempre que se toquen extremo con extremo o se crucen, sin ningún hueco:
 
 - [Line](../line/)
 - [Arc](../arc/)
@@ -43,11 +43,11 @@ Cualquier combinación de estos tipos de entidad puede formar un contorno, en cu
 - [Polyline](../polyline/) (abierta o cerrada) y [Rectangle](../rectangle/)
 - [Spline CV / Spline Fit](../spline-cv/) — cada lazo de un spline que se cruza consigo mismo es una región propia
 
-Las entidades Text, Multileader y Dimension nunca se tratan como contornos.
+Las entidades Text, Multileader, Dimension, Point y otros sombreados nunca se tratan como contornos. La geometría dentro de referencias a bloque sí cuenta; los objetos en capas congeladas u ocultos con [Isolate](../isolate/) o [Hide](../hide/) no.
 
 ## Islas
 
-Todo lo que esté completamente cerrado dentro de la región que pulsaste — un círculo, una polilínea cerrada, el contorno de otro hatch — se convierte en una **isla**: el relleno se detiene en su borde y la isla misma queda vacía. Coloca una forma cerrada dentro de otra forma cerrada y el relleno alterna, agujero dentro de un relleno dentro de un agujero, siguiendo la misma regla de dentro/fuera en cada nivel.
+Todo lo que esté completamente cerrado dentro de la región que pulsaste — un círculo, una polilínea cerrada, líneas que cierran un bucle — se convierte en una **isla**: el relleno se detiene en su borde y la isla misma queda vacía. Coloca una forma cerrada dentro de otra forma cerrada y el relleno alterna, agujero dentro de un relleno dentro de un agujero, siguiendo la misma regla de dentro/fuera en cada nivel.
 
 ## Cuando falla una selección
 
@@ -64,7 +64,7 @@ El comando permanece activo tras una selección fallida — lee el mensaje, corr
 
 ## Elegir un patrón
 
-Cada hatch nuevo empieza relleno con `ANSI31` (o el patrón que usó el *último* hatch que editaste) — no hay selector de patrón antes de dibujar. Para usar un patrón distinto:
+Cada hatch nuevo empieza relleno con `ANSI31` (o el patrón que *elegiste por última vez* en el selector de patrones) — no hay selector de patrón antes de dibujar. Para usar un patrón distinto:
 
 1. Selecciona un hatch existente y abre su campo **Pattern** en el panel de propiedades — esto abre el selector de patrones, una cuadrícula de muestras con nombre agrupadas según su procedencia.
 2. Haz clic en un patrón para aplicarlo — el relleno se actualiza al instante.
@@ -95,6 +95,7 @@ Un hatch seleccionado agarra su contorno de la misma forma en que una Polyline a
 | **Esquina** | Mueve esa esquina. Una arista recta sigue exactamente; un arco se reajusta para seguir pasando por ambos vecinos; una arista de elipse o spline solo puede terminar en algún punto de su propia curva, así que la esquina se ajusta al punto más cercano sobre ella |
 | **Punto medio de arista — línea, elipse o spline** | Desliza toda la arista; las aristas de ambos lados se recortan o extienden para seguir unidas a ella |
 | **Punto medio de arista — arco** | **Curva** el arco a través del cursor en lugar de deslizarlo — ambos extremos permanecen exactamente donde estaban, y nada más en el contorno se mueve |
+| **Punto de control o de ajuste de una spline** | Curva el borde spline; los bordes de ambos lados le siguen |
 | **Centro** (todo el hatch) | Activa [Move](../move/) para todo el hatch |
 
 Una vista previa de arrastre muestra el contorno como un contorno discontinuo en lugar de un relleno sólido mientras arrastras — el relleno original sigue visible debajo hasta que sueltas, ya que una vista previa solo puede pintar sobre lo que ya hay, nunca quitar nada de ello.

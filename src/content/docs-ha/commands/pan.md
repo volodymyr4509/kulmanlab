@@ -21,6 +21,8 @@ Umarnin `Gungura` yana shiga yanayin ja-zuwa-scroll mai dorewa — danna ka ja a
 
 Hanya mafi sauri ta pan: **riƙe maɓallin tsakiya na linzamin kwamfuta ka ja** a kowane lokaci, ko da wani umarni yana aiki. Babu bukatar kunna umarni. Sakin maɓallin tsakiya yana komawa zuwa yanayin da kake ciki.
 
+A kan layout, jan maɓallin tsakiya da ya fara a cikin viewport da aka zaɓa wanda ba a kulle ba yana matsar da model a cikin viewport ɗin maimakon takardar.
+
 ## Gefen filin zane
 
 Kallon ba zai iya wuce raka'o'in zane 10,000,000,000 (10¹⁰) daga asalin ba, ta kowace hanya. Motsa kallo ko zoom zuwa wannan gefe yana tsayar da kallon kuma yana nuna layi ja a gefen da aka tura, wanda yake dusashewa daƙiƙa biyu bayan turawa ta ƙarshe.

@@ -23,8 +23,8 @@ order: 1
 |-------|----------------------|
 | Name | Katmanın adı, tabloda salt okunur gösterilir (yalnızca oluşturulurken bir kez ayarlanır) |
 | Freeze | Katmanın nesnelerini gizler ve çözülene kadar seçimden hariç tutar |
-| Lock | Katmandaki nesnelerin gizlenmeden düzenlenmesini engeller |
-| Plot | Katmanın nesnelerinin yazdırma veya PDF dışa aktarmaya dahil edilip edilmeyeceği |
+| Lock | Katmandaki nesnelerin seçilmesini veya düzenlenmesini gizlemeden engeller; soluk çizilirler |
+| Plot | Katmanın nesnelerinin [Print Manager](../print-manager/) çıktısına (PNG, JPEG, WebP veya PDF) dahil edilip edilmeyeceği |
 | Color | Katmanın ACI rengi — renk seçiciyi açmak için örneğe tıklayın |
 | Lineweight | Katmanın çizgi kalınlığı — kalınlık seçiciyi açmak için çipe tıklayın |
 | Linetype | Katmanın çizgi deseni — çizgi türü seçiciyi açmak için çipe tıklayın |
@@ -37,9 +37,9 @@ Freeze, Lock veya Plot'u değiştirmek anında etkili olur — ayrı bir kaydetm
 1. Tablonun altındaki **+ Add Layer**'a tıklayın.
 2. Bir ad yazın ve onaylamak için **Enter**'a, iptal etmek için **Escape**'e basın.
 
-Katman adları harf, rakam, boşluk ve `_`, `-`, `$` içerebilir. Boş, zaten kullanımda olan veya başka bir karakter içeren bir ad, satır içi bir hatayla reddedilir ve satır yeni bir deneme için açık kalır.
+Katman adları Latin harfleri, rakam, boşluk ve `_`, `-`, `$` içerebilir. Zaten kullanılan veya başka bir karakter içeren ad satır içi hatayla reddedilir, boş ad yok sayılır; her iki durumda da satır yeni deneme için açık kalır.
 
-Yeni katmanlar **çözülmüş, kilitlenmemiş, yazdırılabilir** olarak başlar; renk 7 (beyaz/siyah), çizgi kalınlığı Default ve çizgi türü Continuous ile — [Import](../import/)'un boş bir çizimde `0` katmanına atadığı varsayılanlarla aynıdır.
+Yeni katmanlar **çözülmüş, kilitsiz, yazdırılabilir**, renk 7 (beyaz/siyah), Varsayılan çizgi kalınlığı ve Continuous çizgi türüyle başlar — `0` katmanının [yeni dosyadaki](../new-file/) ayarlarıyla aynı.
 
 ## Katman silme
 
@@ -51,7 +51,7 @@ Her satır, katmanı çizimden kaldıran bir **✕** düğmesiyle biter. Silme a
 | Katman en az bir nesneye atanmış | Devre dışı — *Cannot delete: assigned to at least one entity* |
 | Katman `0` | Düğme hiç yok |
 
-**"Kullanımda" ifadesi çizimin tamamını kapsar**, yalnızca baktığınız yeri değil. Bir yerleşimde (kâğıt alanında) duran bir nesne, model alanındaki bir nesneyle tamamen aynı şekilde sayılır; dolayısıyla bir katman ekranda boş görünüp yine de silinmeyi reddedebilir. Dondurulmuş katmanlar farklı değildir: dondurmak nesneleri gizler ama atamalarını kaldırmaz, bu yüzden nesne barındıran dondurulmuş bir katman silinemez olarak kalır.
+**"Kullanımda" tüm çizimi kapsar**, yalnızca baktığınızı değil. Bir yerleşimdeki (kağıt uzayı) nesne model uzayındaki kadar sayılır; bu yüzden katman ekranda boş görünüp yine de silinemeyebilir. Dondurulmuş katmanlar da farklı değildir: dondurma nesneleri gizler ama katmandan ayırmaz, bu yüzden nesne içeren dondurulmuş katman silinemez. Blok tanımlarının içindeki nesneler sayılmaz.
 
 Katman `0` asla silinemez. Her çizimin sahip olması güvence altına alınmış yedek katman olduğundan, düğme onun için devre dışı gösterilmek yerine hiç çizilmez.
 

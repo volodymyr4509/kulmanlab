@@ -21,7 +21,7 @@ Umarnin `SakaBulo` yana buɗe palette na hotunan kowane block a zane kuma yana s
 
 ## Abin da ya dace a sani
 
-- Don share block, danna kwandon shara a tile ɗinsa ka tabbatar. Ba za a iya share block mai reference a zane ba: tile ɗinsa yana cewa **Ana amfani da shi, ba za a iya share shi ba**.
+- Don share block, danna kwandon shara a tile ɗinsa ka tabbatar. Ba za a iya soke share block ba. Ba za a iya share block mai  reference a zane ba: tile ɗinsa yana cewa **Ana amfani da shi, ba za a iya share shi ba**.
 - Zane marar blocks yana nuna **Babu bulo a wannan zane** a palette.
 - **Escape** yana rufe palette idan babu abin da ake sawa. Yana ɗaya daga cikin paneli da aka manne, waɗanda ake nuna ɗaya a lokaci guda a hagu.
 

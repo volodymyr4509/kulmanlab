@@ -12,14 +12,14 @@ Deux boutons de bascule dans la barre de contrôle permettent de superposer une 
 
 | Bouton | Ce qu'il fait |
 |--------|---------------|
-| **Grid** | Affiche une grille visuelle de points ou lignes sur le canevas |
-| **Snap** | Verrouille le curseur sur le point de grille le plus proche quand aucun accrochage de géométrie n'est plus proche |
+| **Grid** (*Afficher la grille*) | Affiche une grille de lignes sur le canevas |
+| **Snap** (*Accrocher à la grille*) | Verrouille le curseur sur le point de grille le plus proche quand aucun accrochage de géométrie ne s'applique, et montre ces points sous forme de pointillés |
 
-Les deux contrôles sont indépendants — vous pouvez afficher la grille sans accrochage, accrocher sans afficher la grille, ou utiliser les deux ensemble.
+Les deux boutons sont indépendants : vous pouvez afficher la grille sans accrochage, ou accrocher avec Grid désactivé. Tant que Snap est activé, ses points sont affichés dans les deux cas.
 
 ## Activer la grille et l'accrochage
 
-Cliquez sur **Grid** ou **Snap** dans la barre d'outils du panneau de contrôle. L'état actif apparaît en surbrillance. Les paramètres sont conservés entre les sessions. **Grid** est activée et **Snap** désactivé au départ. Les deux se trouvent aussi dans le groupe **Grille** de la fenêtre [Paramètres de dessin](../../commands/object-snap-settings/), où sont également décrits les accrochages aux objets, y compris l'interrupteur **Accrochage aux objets** (**F3**).
+Cliquez sur le bouton **Afficher la grille** ou **Accrocher à la grille** dans la barre de contrôle (les boutons sont des signes ; survolez-en un pour voir son nom). L'état actif apparaît en surbrillance. Les paramètres sont conservés entre les sessions. **Grid** est activée et **Snap** désactivé au départ. Les deux se trouvent aussi dans le groupe **Grille** de la fenêtre [Paramètres de dessin](../../commands/object-snap-settings/), où sont également décrits les accrochages aux objets, y compris l'interrupteur **Accrochage aux objets** (**F3**).
 
 Quand **Snap** est activé, la grille change automatiquement son affichage de lignes en **points** — les points marquent les points exacts auxquels le curseur s'accrochera.
 
@@ -45,8 +45,8 @@ Cela signifie que vous pouvez dessiner avec l'accrochage à la grille activé et
 ## Mode de mise en page
 
 - **Espace modèle** — les points ou lignes remplissent toute la zone de canevas visible.
-- **Espace de mise en page (papier)** — les points sont découpés au rectangle du papier et ne s'étendent pas au-delà.
-- **Dans une fenêtre** — la grille suit le système de coordonnées du modèle à l'échelle de la fenêtre, de sorte que les points s'alignent sur les mêmes unités du modèle quelle que soit l'amplification de la fenêtre.
+- **Espace de présentation (papier)** — avec Snap activé, les points couvrent le rectangle du papier, espacés et accrochés en unités papier. Avec Grid seul, le papier lui-même n'a pas de grille.
+- **Fenêtres** — avec Grid activé et Snap désactivé, chaque fenêtre montre des lignes de grille en coordonnées du modèle à l'échelle de la fenêtre.
 
 ## Flux de travail typique
 

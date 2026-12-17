@@ -27,7 +27,7 @@ A tsoho, umarnin `Baka` yana zana baka mai zagaye ta tabo uku da ka danna. Ana l
 
 Preview na layi yana haɗa dannawa biyun farko yayin da kake matsar da ta uku. Daga dannawa ta biyu gaba, preview na baka mai rai yana bin mai nuni.
 
-> **Tabo masu haɗuwa a layi ɗaya**: idan dukkan tabo uku suna a layi madaidaici ba za a iya lissafa bakan ba kuma babu abin da za a sanya. Motsa tabo na biyu daga layin ka sake gwadawa.
+> **Tabo masu haɗuwa a layi ɗaya**: idan dukkan tabo uku suna a layi madaidaici ba za a iya lissafa bakan ba babu abin da za a sanya kuma umarnin zai ƙare. Sake gudanar da `Baka` da tabo na biyu daga layin.
 
 ## Wasu hanyoyin zana arc
 
@@ -64,10 +64,10 @@ A kowane ɗaya daga cikin matakai uku za ka iya rubuta madaidaicin matsayi maima
 
 | Maɓalli | Aiki |
 |-----|--------|
-| `0`–`9`, `.`, `-` | Fara shigar da daidaitawar X |
+| `0`–`9`, `.`, `-` | Fara shigar da daidaitawar X, ko rubuta lambar a matakin ƙarshe da ke karɓarta |
 | `,` | Kulle X ka koma shigar da Y |
 | `Backspace` | Share tsohon harafi na ƙarshe da aka rubuta |
-| `Enter` | Tabbatar da daidaitawar da aka rubuta |
+| `Enter` / `Space` | Tabbatar da daidaitawa ko lambar da aka rubuta |
 | `T` `K` `H` `R` | Kunna ko kashe zaɓi, bisa ga umarnin da ake nunawa: `T` Tsakiya ko Tsawo, `K` Ƙarshe ko Kusurwa, `H` Hanya, `R` Radiyas |
 | `Escape` | Kawar da dukkan tabon da aka sanya ka fita |
 
@@ -78,10 +78,10 @@ Baka da aka zaɓa yana nuna grips guda uku:
 | Grip | Matsayi | Aikinsa |
 |------|----------|--------------|
 | **Tsakiya** | Tsakiyar geometric na circumcircle | Yana motsa dukkan bakan; radius da kusurwa ba su canza ba |
-| **Farko** | Ƙarshe na farko a kan bakan | Ja don motsa farko a kan circumcircle — yana canza duka kusurwar farko da radius |
-| **Ƙarshe** | Ƙarshe na ƙarshe a kan bakan | Ja don motsa ƙarshe a kan circumcircle — yana canza duka kusurwar ƙarshe da radius |
+| **Farko** | Ƙarshe a kusurwar farko | Ja don saita sabuwar kusurwar farko da radius |
+| **Ƙarshe** | Ƙarshe a kusurwar ƙarshe | Ja don saita sabuwar kusurwar ƙarshe da radius |
 
-Jan grip na farko ko ƙarshe yana sake matsayinsa zuwa wurin jan kuma yana sake lissafa duka kusurwar da radius daga wannan sabon matsayin dangane da tsakiya. Ƙarshen dayan yana ci gaba da zama a tsaye.
+Jan grip na farko ko ƙarshe yana sake matsayinsa zuwa wurin jan kuma yana sake lissafa duka kusurwar da radius daga wannan sabon matsayin dangane da tsakiya. Tsakiya da kusurwar ɗayan ƙarshen ba sa canzawa, don haka ɗayan ƙarshen yana matsawa ciki ko waje da sabon radius.
 
 ## Zaɓen baka
 
@@ -89,7 +89,7 @@ Jan grip na farko ko ƙarshe yana sake matsayinsa zuwa wurin jan kuma yana sake 
 |--------|-----------|
 | **Danna** | Yana zaɓe idan dannawa ta sauka kusa da curve ɗin bakan (ba chord ba) |
 | **Ja dama** (mai tsauri) | Tabon dubawa da aka rarraba a kan bakan dole ne dukkansu su kasance cikin akwatin |
-| **Ja hagu** (mai haɗuwa) | Kowane tabo na dubawa a kan bakan da ya faɗi cikin akwatin yana zaɓen sa |
+| **Ja hagu** (mai haɗuwa) | Kowane ɓangare na bakan da ya faɗi cikin akwatin ko ya ratsa shi yana zaɓen sa |
 
 ## Umarnin gyara da ake goyon baya
 
@@ -101,6 +101,9 @@ Jan grip na farko ko ƙarshe yana sake matsayinsa zuwa wurin jan kuma yana sake 
 | [Mirror](../mirror/) | Yana yin madubi na tsakiya kuma yana juya kusurwar farko/ƙarshe a kan axis na madubi |
 | [Scale](../scale/) | Yana canza girman matsayin tsakiya kuma yana ninka radius da abin da aka canza girmarsa |
 | [Offset](../offset/) | Yana ƙirƙirar bakan concentric a babban ko ƙaramin radius, iri ɗaya na kusurwar |
+| [Yanke](../trim/) | Yana yanke wani ɓangare na bakan a mahaɗa |
+| [Tsawaita](../extend/) | Yana tsawaita wani ƙarshe a kan da'irarsa zuwa iyaka |
+| [Zagaye](../fillet/) | Yana haɗa bakan da wani abu ta baka mai taɓawa |
 | [Delete](../delete/) | Yana cire bakan |
 
 ## Abubuwan
@@ -113,7 +116,7 @@ Jan grip na farko ko ƙarshe yana sake matsayinsa zuwa wurin jan kuma yana sake 
 | Layer | `0` | Sanya layer |
 | Nauʼin layi | ByLayer | Tsarin nauʼin layi mai suna |
 | Girman nauʼin layi | 1 | Abin da aka canza girman tsarin nauʼin layi |
-| Kauri | 0 | Kaurin extrusion |
+| Kaurin layi | ByLayer | Faɗin layi a allo da wajen bugawa |
 
 **Geometry**
 
@@ -136,4 +139,4 @@ Jan grip na farko ko ƙarshe yana sake matsayinsa zuwa wurin jan kuma yana sake 
 
 ## DXF — Abin ARC
 
-Ana ajiye baka a matsayin abubuwan `ARC` a fayil ɗin DXF, suna ajiye daidaitawar tsakiya, radius, kusurwar farko, da kusurwar ƙarshe. Dukkan abubuwan — ciki har da launi, layer, nauʼin layi, girman nauʼin layi, da kauri — suna juyawa ba tare da asara ba. Kowace manhaja mai dacewa da DXF (LibreCAD, FreeCAD, da sauransu) tana karanta waɗannan a matsayin baka na yau da kullum.
+Ana ajiye baka a matsayin abubuwan `ARC` a fayil ɗin DXF, suna ajiye daidaitawar tsakiya, radius, kusurwar farko, da kusurwar ƙarshe. Dukkan abubuwan — ciki har da launi, layer, nauʼin layi, girman nauʼin layi, da kaurin layi —  suna juyawa ba tare da asara ba. Kowace manhaja mai dacewa da DXF (LibreCAD, FreeCAD, da sauransu) tana karanta waɗannan a matsayin baka na yau da kullum.

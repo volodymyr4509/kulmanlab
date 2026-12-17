@@ -23,12 +23,12 @@ Jede Ausführung macht eine aufgezeichnete Aktion rückgängig. Führen Sie den 
 | Detail | Wert |
 |--------|------|
 | Schritte pro Datei | Bis zu **20** |
-| Speicherung | Browser (IndexedDB / localStorage), pro Dateiname |
+| Speicherung | Browser (IndexedDB), pro Dateiname |
 | Überlebt Seitenneulad | Ja — der Verlauf wird beim erneuten Öffnen der Datei wiederhergestellt |
 | Neue Aktion nach Undo | Löscht alle Redo-Einträge vor der aktuellen Position |
 | Ältester Eintrag bei vollem Stapel | Wird gelöscht, um Platz für die neueste Änderung zu machen |
 
-Jede Entitätsmutation wird aufgezeichnet: Neue Entitäten zeichnen, Entitäten löschen, Griffpunkte bearbeiten, Move, Rotate, Scale, Mirror, Trim, Extend und Offset anwenden — alle erstellen Verlaufseinträge.
+Jede Entitätsmutation wird aufgezeichnet: Neue Entitäten zeichnen, Entitäten löschen, Griffpunkte bearbeiten, Move, Rotate, Scale, Mirror, Trim, Extend und Offset anwenden — alle erstellen Verlaufseinträge. Änderungen an Layouts und ihren Ansichtsfenstern werden ebenfalls aufgezeichnet; Änderungen an Layern, Linientypen und Stilen nicht.
 
 ## Undo vs. Redo
 

@@ -18,18 +18,18 @@ Explode, **Polyline** nesneleri ve **blok referansları** ile çalışır.
 
 **Önce seç, sonra patlat** — en hızlı yol:
 
-1. Tuval üzerinde bir veya daha fazla polyline seçin.
+1. Tuvalde bir veya daha fazla çoklu çizgi ya da blok referansı seçin.
 2. Terminale `Patlat` yazın veya Edit panelinin açılır menüsünden **Explode**'u seçin.
 
-Seçili polyline'lar anında patlatılır — zaten bir şey seçili olduğundan ayrı bir onay adımı yoktur.
+Seçili çoklu çizgiler ve blok referansları anında patlatılır — bir şey zaten seçili olduğundan ayrı bir onay adımı yoktur.
 
 **Etkinleştir, sonra seç**:
 
 1. Hiçbir şey seçili değilken `Patlat` yazın veya açılır menüden **Explode**'u seçin.
 2. **Polyline'ları veya blok referanslarını seçin** — tıklayarak ekleyip çıkarın ya da alan seçmek için sürükleyin.
-3. Seçili polyline'ları onaylamak ve patlatmak için **Enter** veya **Boşluk** tuşuna basın.
+3. Seçimi onaylayıp patlatmak için **Enter** veya **Boşluk** tuşuna basın.
 
-Seçim sırasında yalnızca polyline'lar ve blok referansları alınır — bir Line, Circle veya başka bir nesneye tıklamak hiçbir şey yapmaz ve alan sürüklemesi içindeki ya da kesişen diğer her şeyi yok sayar.
+Seçim sırasında yalnızca çoklu çizgiler ve blok referansları alınır — Line, Circle veya başka bir nesneye tıklamak yalnızca `Bu nesne patlatılamıyor` bildirir ve alan seçimi içindeki veya onu kesen diğer her şeyi yok sayar.
 
 ## Ortaya ne çıkar
 
@@ -48,7 +48,7 @@ Patlatma, diğer her düzenleme gibi [Undo](../undo/) ile tek adımda geri alın
 
 | Yöntem | Davranış |
 |--------|----------|
-| **Tıklama** | İmlecin altındaki polyline'ı veya blok referansını seçime ekler ya da çıkarır; başka bir nesneye tıklamak hiçbir şey yapmaz |
+| **Tıklama** | İmlecin altındaki çoklu çizgiyi veya blok referansını seçime ekler/çıkarır; başka nesneye tıklamak hiçbir şey seçmez |
 | **Sağa sürükleme** (katı) | Yalnızca tamamen kutunun içindeki polyline'ları ve blok referanslarını seçer |
 | **Sola sürükleme** (kesişen) | Kutunun sınırını kesen polyline'ları ve blok referanslarını seçer |
 | **Enter** / **Space** | Onaylar ve seçimi ayırır |

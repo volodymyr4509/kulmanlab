@@ -30,11 +30,12 @@ Listen **Stil** har tre rækker: teksttypografier, ledelinjetypografier og målt
 - **Ét valg gælder begge formater.** Det, du fjerner fluebenet ved, udelades, uanset om du klikker **Eksporter JSON** eller **Eksporter DXF**.
 - **Afkrydsningsfeltet i en listes overskrift** sætter eller fjerner flueben i hele listen.
 - **Tallene er et øjebliksbillede.** De tages, når popuppen åbner. Luk og åbn igen for at forny dem.
+- **Entity-listen dækker modelrummet.** Den tæller og filtrerer kun entiteter i modelrummet. Alt, der er tegnet på et layout eller inde i en blokdefinition, kommer med i filen, uanset hvad der er afkrydset.
 - **Intet slettes.** Fluebenene former kun den eksporterede fil; selve tegningen røres ikke.
 
 **Linear Dimensions** dækker lineære, tilpassede og fortsatte mål: én elementtype skabt af tre forskellige kommandoer. Radius, diameter og vinkel har hver sin række.
 
-Det gør en skærefil ligetil. Fjern fluebenet ved Text, målrækkerne, Leaders og Hatches, og **Eksporter DXF** giver dig skæregeometri og intet andet — se [at forberede en DXF til laserskæring](/da/blog/prepare-dxf-for-laser-cutting/).
+Det gør en skærefil ligetil. Fjern fluebenet ved Text, målrækkerne, Leaders og Hatches, og **Eksporter DXF** efterlader kun skæregeometri i modelrummet — se [at forberede en DXF til laserskæring](/da/blog/prepare-dxf-for-laser-cutting/).
 
 ## Valg af format
 
@@ -59,6 +60,7 @@ Alle entitetstyper er inkluderet:
 - Leaders (multiledelinjer)
 - Hatches, inklusive deres mønster, skalering, vinkel og origin
 - Layers og Linetypes
+- Layouts med deres visningsvinduer samt tekst-, ledelinje- og målstile
 - Solider og blokreferencer, med de blokke de tegner
 
 ### DXF-eksport

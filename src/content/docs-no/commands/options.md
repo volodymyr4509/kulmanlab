@@ -15,7 +15,7 @@ Kommandoen `Alternativer` åpner et lite vindu med appens egne innstillinger. Å
 | Rad | Hva den gjør |
 |---|---|
 | **Tema** | Mørkt eller Lyst, valgt fra en liste. |
-| **Aksentfarge** | Fargen på markeringer, aktive knapper og utheving. Prøven viser den gjeldende; **Velg farge…** åpner en velger med ti foreslåtte aksenter som er lesbare på begge temaene, eller velg hvilken farge du vil. |
+| **Aksentfarge** | Fargen på markeringer, aktive knapper og utheving. Prøven viser den gjeldende; **Velg farge…** åpner en velger med ti foreslåtte aksenter som er lesbare på begge temaene, eller velg hvilken farge du vil. Standard er stålblå; en farge du allerede har valgt, beholdes. |
 | **Språk** | Språket i grensesnittet, hvert vist under sitt eget navn. |
 | **Enheter** | Enheten en DXF-eksport oppgir for tegningen: millimeter, centimeter, meter, tommer, fot eller uten enhet. [Eksportbehandler](../export-manager/) starter fra den hver gang den åpnes. |
 

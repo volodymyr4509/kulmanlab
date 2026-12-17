@@ -18,18 +18,18 @@ Hanyoyi biyu don gudanar da ita, tsari iri ɗaya da [Delete](../delete/):
 
 **Zaɓi da farko, sannan explode** — hanya mafi sauri:
 
-1. Zaɓi polyline ɗaya ko fiye a kan canvas.
+1. Zaɓi polyline ko block reference ɗaya ko fiye a kan canvas.
 2. Rubuta `Wargaza` a tashar umarni, ko zaɓi **Explode** daga jerin zaɓin kwamitin Edit.
 
-Ana fashe polyline ɗin da aka zaɓa nan take — babu wani mataki na tabbatarwa daban, tunda an riga an zaɓi wani abu.
+Ana fashe polyline da block reference ɗin da aka zaɓa nan take — babu wani mataki na tabbatarwa daban, tunda an riga an zaɓi wani abu.
 
 **Kunna umarnin, sannan zaɓi**:
 
 1. Rubuta `Wargaza` ko zaɓi **Explode** daga jerin zaɓi ba tare da an zaɓi komai ba.
 2. **Zaɓi polylines ko block references** — danna don sauyawa, ko ja don zaɓar ta yanki.
-3. Danna **Enter** ko **Space** don tabbatarwa da fashe polylines da aka zaɓa.
+3. Danna **Enter** ko **Space** don tabbatarwa da fashe abin da aka zaɓa.
 
-Yayin zaɓe, polylines da block references kaɗai ake ɗauka — danna Line, Circle ko wani abu daban ba ya yin komai, kuma jan yanki yana watsi da duk sauran abin da ke ciki ko ya ratsa shi.
+Yayin zaɓe, polylines da block references kaɗai ake ɗauka — danna Line, Circle ko wani abu daban yana nuna `Cannot explode this object` kawai, kuma jan yanki yana watsi da duk sauran abin da ke ciki ko ya ratsa shi.
 
 ## Abin da ke fitowa
 
@@ -48,7 +48,7 @@ Ana iya soke fashewar a matsayi ɗaya tare da [Undo](../undo/), kamar kowane gya
 
 | Hanya | Hali |
 |-------|------|
-| **Danna** | Yana sa ko cire polyline ko block reference da ke ƙarƙashin kibiya a zaɓin; danna wani abu daban ba ya yin komai |
+| **Danna** | Yana sa ko cire polyline ko block reference da ke ƙarƙashin kibiya a zaɓin; danna wani abu daban ba ya zaɓen komai |
 | **Ja zuwa dama** (tsattsauran) | Yana zaɓar polylines da block references da ke cikin akwatin gaba ɗaya kaɗai |
 | **Ja zuwa hagu** (ratsawa) | Yana zaɓar polylines da block references da ke yanke iyakar akwatin |
 | **Enter** / **Space** | Yana tabbatarwa kuma yana raba zaɓin |

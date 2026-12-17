@@ -34,7 +34,7 @@ Der Befehl `Schraffur` füllt den Bereich um einen angeklickten Punkt mit einem 
 
 ## Was eine Randkontur bilden kann
 
-Jede Kombination der folgenden Elementtypen kann eine Randkontur bilden, in beliebiger Zusammensetzung, solange sie ohne Lücke Ende an Ende verbunden sind:
+Jede Kombination der folgenden Elementtypen kann eine Randkontur bilden, in beliebiger Zusammensetzung, solange sie ohne Lücke sich Ende an Ende treffen oder kreuzen:
 
 - [Line](../line/)
 - [Arc](../arc/)
@@ -43,11 +43,11 @@ Jede Kombination der folgenden Elementtypen kann eine Randkontur bilden, in beli
 - [Polyline](../polyline/) (offen oder geschlossen) und [Rectangle](../rectangle/)
 - [Spline CV / Spline Fit](../spline-cv/) — jede Schleife eines Splines, der sich selbst kreuzt, ist ein eigener Bereich
 
-Text-, Multileader- und Bemaßungselemente werden niemals als Randkontur behandelt.
+Text-, Multileader-, Bemaßungs-, Punkt- und andere Schraffurelemente werden niemals als Randkontur behandelt. Die Geometrie innerhalb von Blockreferenzen zählt; Objekte auf eingefrorenen Layern oder mit [Isolate](../isolate/) bzw. [Hide](../hide/) ausgeblendete Objekte nicht.
 
 ## Inseln
 
-Alles, was vollständig innerhalb des von Ihnen angeklickten Bereichs geschlossen ist — ein Kreis, eine geschlossene Polyline, die Randkontur eines anderen Hatch — wird zu einer **Insel**: Die Füllung endet an ihrer Kante, und die Insel selbst bleibt leer. Setzen Sie eine geschlossene Form in eine andere geschlossene Form, und die Füllung wechselt sich ab, Loch in Füllung in Loch, nach derselben Innen-/Außen-Regel auf jeder Ebene.
+Alles, was vollständig innerhalb des von Ihnen angeklickten Bereichs geschlossen ist — ein Kreis, eine geschlossene Polyline, Linien, die eine Schleife schließen — wird zu einer **Insel**: Die Füllung endet an ihrer Kante, und die Insel selbst bleibt leer. Setzen Sie eine geschlossene Form in eine andere geschlossene Form, und die Füllung wechselt sich ab, Loch in Füllung in Loch, nach derselben Innen-/Außen-Regel auf jeder Ebene.
 
 ## Wenn ein Klick fehlschlägt
 
@@ -64,7 +64,7 @@ Der Befehl bleibt nach einem fehlgeschlagenen Klick aktiv — lesen Sie die Meld
 
 ## Ein Muster wählen
 
-Jeder neue Hatch startet gefüllt mit `ANSI31` (oder dem Muster, das der *zuletzt* bearbeitete Hatch verwendet hat) — es gibt keine Musterauswahl vor dem Zeichnen. Um ein anderes Muster zu verwenden:
+Jeder neue Hatch startet gefüllt mit `ANSI31` (oder dem Muster, das Sie *zuletzt* in der Musterauswahl gewählt haben) — es gibt keine Musterauswahl vor dem Zeichnen. Um ein anderes Muster zu verwenden:
 
 1. Wählen Sie einen vorhandenen Hatch aus und öffnen Sie dessen Feld **Pattern** im Eigenschaftenfenster — dies öffnet die Musterauswahl, ein Raster benannter Muster-Vorschauen, gruppiert danach, woher jedes Muster stammt.
 2. Klicken Sie auf ein Muster, um es anzuwenden — die Füllung wird sofort aktualisiert.
@@ -95,6 +95,7 @@ Ein ausgewählter Hatch greift seine Randkontur so, wie eine Polyline ihre Eckpu
 | **Ecke** | Verschiebt diese Ecke. Eine gerade Kante folgt exakt; ein Bogen passt sich neu an, um weiterhin durch beide Nachbarn zu verlaufen; eine Ellipsen- oder Spline-Kante kann nur irgendwo auf ihrer eigenen Kurve landen, sodass die Ecke am nächstgelegenen Punkt darauf einrastet |
 | **Kantenmitte — Linien-, Ellipsen- oder Spline-Kante** | Verschiebt die gesamte Kante; die Kanten auf beiden Seiten werden gekürzt oder verlängert, um mit ihr verbunden zu bleiben |
 | **Kantenmitte — Bogenkante** | **Wölbt** den Bogen durch den Cursor, statt ihn zu verschieben — beide Enden bleiben genau dort, wo sie waren, und sonst bewegt sich nichts in der Randkontur |
+| **Spline-Kontroll- oder Anpasspunkt** | Verbiegt diese Splinekante; die Kanten auf beiden Seiten werden mitgeführt |
 | **Mittelpunkt** (gesamter Hatch) | Aktiviert [Move](../move/) für den gesamten Hatch |
 
 Eine Zieh-Vorschau zeigt die Randkontur als gestrichelte Umrisslinie statt als durchgehende Füllung, während Sie ziehen — die ursprüngliche Füllung bleibt darunter sichtbar, bis Sie loslassen, da eine Vorschau nur über dem malen kann, was bereits vorhanden ist, niemals etwas davon entfernen kann.

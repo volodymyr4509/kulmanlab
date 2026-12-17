@@ -21,7 +21,7 @@ Příkaz `LayerIsolate` zmrazí každou hladinu **kromě** těch, do kterých pa
 **Nejdřív aktivovat, pak vybrat**:
 
 1. Napište `LayerIsolate` nebo klikněte na tlačítko v panelu nástrojů.
-2. **Vyberte objekty** — klikejte na jednotlivé objekty nebo tažením vyberte oblastí.
+2. **Vyberte objekty** — klikejte na jednotlivé objekty nebo kliknutím na dva rohy rámečku vyberte oblastí.
 3. Stiskněte **Enter** nebo **Space** pro potvrzení — izolace se použije.
 
 ## Přehled kláves

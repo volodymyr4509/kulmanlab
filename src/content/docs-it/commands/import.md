@@ -35,7 +35,7 @@ KulmanLab analizza i seguenti tipi di entità DXF:
 | Circle | `CIRCLE` | |
 | Arc | `ARC` | |
 | Ellipse | `ELLIPSE` | |
-| Polyline | `LWPOLYLINE` | |
+| Polyline | `LWPOLYLINE`, `POLYLINE` | Le mesh poligonali e polyface vengono saltate |
 | Spline | `SPLINE` | |
 | Punto | `POINT` | |
 | Text | `TEXT`, `MTEXT` | |
@@ -46,7 +46,7 @@ KulmanLab analizza i seguenti tipi di entità DXF:
 | Block Reference | `INSERT` | Disegnato come il file l’ha salvato: valori degli attributi visibili, entità nascoste dallo stato di un blocco dinamico tralasciate |
 | Solid | `SOLID` | Riempimento pieno a tre o quattro vertici, come i tratti neri di una barra di scala |
 
-Le definizioni dei layer e le tabelle dei tipi di linea vengono importate dal file DXF quando presenti.
+Le definizioni dei layer, le tabelle dei tipi di linea e gli stili di testo, direttrice e quota vengono importati dal file DXF quando presenti.
 
 Vengono importati anche i layout, ciascuno con il proprio formato carta, le proprie finestre e le proprie entità, e le loro schede si aprono nell’ordine del file. Ciò che è disegnato su un layout — un cartiglio, una cornice, delle note — resta su quel layout invece di finire nello spazio modello.
 
@@ -60,7 +60,7 @@ Il disegno viene automaticamente salvato nell'archivio del browser (IndexedDB) d
 
 ## Cosa succede al disegno corrente
 
-L'importazione sostituisce il canvas corrente. Non c'è unione o aggiunta. Se hai modifiche non salvate, [esporta](../export-manager/) il disegno corrente prima.
+L'importazione sostituisce il canvas corrente. Non c'è unione o aggiunta. Il disegno che avevi aperto è già salvato nell'archivio del browser e si può riaprire dal [File Manager](../file-manager/).
 
 ## All'avvio
 

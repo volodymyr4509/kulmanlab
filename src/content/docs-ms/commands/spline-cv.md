@@ -12,7 +12,7 @@ Arahan `SplineKawalan` melukis **B-spline kubik** dengan meletakkan bucu kawalan
 
 ## Melukis spline mengikut bucu kawalan
 
-1. Taip `SplineKawalan` dalam terminal atau klik butang bar alat **Spline CV**.
+1. Taip `SplineKawalan` dalam terminal atau klik butang bar alat **Spline Bucu Kawalan**.
 2. **Klik untuk meletakkan bucu kawalan** — setiap klik menambah bucu. Atau taip `X,Y` dan tekan **Enter** untuk koordinat tepat.
 3. Tekan **Enter** atau **Space** untuk selesai (sekurang-kurangnya 2 bucu diperlukan).
 
@@ -40,9 +40,9 @@ Daripada mengklik, taip kedudukan tepat untuk mana-mana bucu kawalan:
 | Kekunci | Tindakan |
 |---------|---------|
 | `0`–`9`, `.`, `-` | Mula kemasukan koordinat X |
-| `,` | Kunci X dan beralih ke kemasukan Y |
+| `,` atau `Space` | Kunci X dan beralih ke kemasukan Y |
 | `Backspace` | Padam aksara terakhir yang ditaip |
-| `Enter` / `Space` | Sahkan koordinat yang ditaip (Enter sahaja), atau selesaikan spline jika tiada input sedang berjalan dan ≥ 2 bucu wujud |
+| `Enter` / `Space` | Sahkan koordinat yang ditaip, atau selesaikan spline jika tiada input sedang berjalan dan ≥ 2 bucu wujud |
 | `Escape` | Buang semua bucu dan keluar |
 
 ## Pengeditan grip — membentuk semula melalui bucu kawalan
@@ -88,13 +88,13 @@ Spline menyokong **Trim** dan **Offset**, tetapi tidak menyokong **Extend**.
 | Layer | `0` | Tugasan lapisan |
 | Linetype | ByLayer | Corak linetype bernama |
 | Linetype Scale | 1 | Faktor skala pada corak linetype |
-| Thickness | 0 | Ketebalan ekstrusi |
+| Lineweight | ByLayer | Lebar garis pada skrin dan cetakan |
 
 **Geometri**
 
 | Sifat | Maksud |
 |-------|--------|
-| Degree | Darjah polinomial — sentiasa 3 (kubik) |
+| Degree | Darjah polinomial — 3 (kubik) untuk spline yang dilukis dengan arahan ini; spline yang diimport mengekalkan darjahnya sendiri |
 | Control Vertices | Koordinat semua CV |
 | Fit Points | Kosong untuk CV spline; hanya diisi untuk spline titik fit |
 
@@ -109,4 +109,4 @@ Spline menyokong **Trim** dan **Offset**, tetapi tidak menyokong **Extend**.
 
 ## DXF — entiti SPLINE (bentuk bucu kawalan)
 
-CV spline disimpan sebagai entiti `SPLINE` dalam fail DXF, menyimpan darjah, vektor simpul, dan semua koordinat bucu kawalan. Semua sifat — warna, lapisan, linetype, skala linetype, dan ketebalan — pusingan penuh tanpa kehilangan. `splineFlag` ditetapkan ke `9` (CV spline) supaya bentuk dipelihara semasa dimuat semula. Mana-mana aplikasi DXF yang menyokong entiti `SPLINE` dengan data CV membaca ini dengan betul.
+CV spline disimpan sebagai entiti `SPLINE` dalam fail DXF, menyimpan darjah, vektor simpul, dan semua koordinat bucu kawalan. Semua sifat — warna, lapisan, linetype, skala linetype, dan lineweight — pusingan penuh tanpa kehilangan. Bentuk dikekalkan semasa dimuat semula, kerana spline CV tidak membawa titik fit. Mana-mana aplikasi DXF yang menyokong entiti `SPLINE` dengan data CV membaca ini dengan betul.

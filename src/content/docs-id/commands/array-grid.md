@@ -77,7 +77,7 @@ Salinan baru ditambahkan ke gambar dan perintah keluar — seleksi asli dihapus.
 | | Array Grid | Copy |
 |---|-----------|------|
 | Pemilihan titik | Tidak ada — baris, kolom, dan jarak diketik | Titik dasar dan tujuan diklik (atau diketik) |
-| Salinan yang dibuat | Baris × Kolom − 1 | Tepat 1 per operasi salin |
+| Salinan yang dibuat | Baris × Kolom − 1 | Satu set per tujuan yang dipilih |
 | Tata letak | Kisi persegi panjang teratur | Di mana saja, dengan offset apa pun |
 | Terbaik untuk | Mengulang satu unit dalam pola teratur (lubang, ubin, pengencang) | Satu duplikat tunggal di posisi sembarang |
 

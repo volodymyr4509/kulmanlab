@@ -15,7 +15,7 @@ Fillet, **Çizgi, Yay, Daire ve Çoklu Çizgi** nesneleri üzerinde çalışır 
 ## Fillet Nasıl Kullanılır
 
 1. Terminale `Yuvarla` yazın veya araç çubuğundaki **Fillet** düğmesine basın.
-2. **Fillet yarıçapını girin** ve **Enter** tuşuna basın.
+2. **Yuvarlama yarıçapını yazın** ve **Enter** tuşuna basın. Sonraki seferde son yarıçap doldurulmuş gelir — kullanmak için **Enter** tuşuna basın veya yenisini yazın.
 3. **Birinci çizgi, yay veya çoklu çizgi segmentini tıklayın** — tıkladığınız kısım, herhangi bir kesişimin hangi tarafının korunacağını belirler.
 4. **İkinci nesnenin üzerine gelin** — kesik çizgili yay önizlemesi ortaya çıkacak filleti gösterir. İmleci korumak istediğiniz tarafa doğru hareket ettirin.
 5. **Tıklayın** — uygulanır.
@@ -53,7 +53,7 @@ Eklenen veya uzatılan yay, mevcut çizgi kalınlığı, renk, katman ve çizgi 
 
 ## Yuvarlanacak Gerçek Açısı Olmayan Köşeler
 
-Seçilen iki segment paylaşılan bir köşe noktasında zaten teğetsel olarak birleşiyorsa — düz bir çoklu çizgi köşesi, veya teğetsel devam eden bir yay segmentine yumuşakça geçen bir çizgi — bir dairenin yuvarlayabileceği gerçek bir köşe yoktur. Fillet bunu algılar ve istenmeyen bir döngü çizmek yerine `Yuvarlanamıyor, buraya teğet daire sığmıyor` mesajıyla reddeder.
+Seçilen iki parça ortak bir köşede zaten teğet birleşiyorsa — düz bir çoklu çizgi köşesi veya teğet devam eden bir yay parçasına akan çizgi — herhangi bir dairenin yuvarlayacağı gerçek bir köşe yoktur. Fillet bunu algılar ve gereksiz bir döngü çizmek yerine `Yuvarlanamıyor, buraya teğet daire sığmıyor` mesajıyla reddeder.
 
 ## Klavye Referansı
 

@@ -22,7 +22,6 @@ Bienvenido a la referencia de comandos de **KulmanLab CAD**. [KulmanLab CAD](htt
 | [Arc](./commands/arc/) | Dibuja un arco por tres puntos, o a partir de su inicio, centro, final, ángulo, longitud, dirección o radio |
 | [Ellipse](./commands/ellipse/) | Dibuja una elipse por centro y dos ejes |
 | [Hatch](./commands/hatch/) | Rellena la región que rodea a un punto pulsado con un patrón |
-| [Text](./commands/text/) | Coloca una etiqueta de texto en el lienzo |
 | [Spline CV](./commands/spline-cv/) | Dibuja una spline colocando vértices de control |
 | [Spline Fit](./commands/spline-fit/) | Dibuja una spline que pasa por los puntos donde se hace clic |
 | [Point](./commands/point/) | Coloca puntos en posiciones clicadas o escritas |
@@ -58,6 +57,7 @@ Bienvenido a la referencia de comandos de **KulmanLab CAD**. [KulmanLab CAD](htt
 
 | Comando | Qué hace |
 |---------|----------|
+| [Text](./commands/text/) | Coloca una etiqueta de texto en el lienzo |
 | [Leader](./commands/leader/) | Dibuja una anotación de multidirector con punta de flecha y texto |
 | [LeaderAdd](./commands/leader-add/) | Agrega un brazo adicional a un multidirector existente |
 | [LeaderRemove](./commands/leader-remove/) | Elimina un brazo de un multidirector existente |
@@ -65,7 +65,7 @@ Bienvenido a la referencia de comandos de **KulmanLab CAD**. [KulmanLab CAD](htt
 | [Dimension Aligned](./commands/dim-aligned/) | Agrega una cota alineada a dos puntos |
 | [Dimension Continue](./commands/dim-continue/) | Encadena una nueva cota a partir de la última |
 | [Dimension Radius](./commands/dim-radius/) | Agrega una cota de radio a un círculo o arco |
-| [Dimension Diameter](./commands/dim-diameter/) | Agrega una cota de diámetro a un círculo |
+| [Dimension Diameter](./commands/dim-diameter/) | Agrega una cota de diámetro a un círculo o arco |
 | [Dimension Angular](./commands/dim-angular/) | Agrega una cota angular a dos líneas, un arco o un círculo |
 
 ## Capas
@@ -77,6 +77,9 @@ Bienvenido a la referencia de comandos de **KulmanLab CAD**. [KulmanLab CAD](htt
 | [LayerMatch](./commands/layer-match/) | Reasigna las entidades seleccionadas para que coincidan con la capa de una entidad origen |
 | [LayerIsolate](./commands/layer-isolate/) | Congela todas las capas excepto las de las entidades seleccionadas |
 | [LayerUnfreezeAll](./commands/layer-unfreeze-all/) | Descongela todas las capas en un solo paso |
+| [Isolate](./commands/isolate/) | Oculta todo excepto los objetos que eliges |
+| [Hide](./commands/hide/) | Oculta los objetos que eliges |
+| [Unisolate](./commands/unisolate/) | Muestra todo lo que ocultaron Isolate y Hide |
 
 ## Composiciones
 
@@ -103,6 +106,7 @@ Bienvenido a la referencia de comandos de **KulmanLab CAD**. [KulmanLab CAD](htt
 | [Fit](./commands/fit/) | Ajusta todas las entidades a la ventana gráfica |
 | [Object Snap Settings](./commands/object-snap-settings/) | Parámetros de dibujo: referencias a objetos, rastreo, rejilla y entrada en una sola ventana |
 | [Options](./commands/options/) | Tema, color de acento, idioma y unidad DXF |
+| [Help](./commands/help/) | Dirección de contacto y los datos técnicos que necesita un informe de errores |
 
 ## Medir
 
@@ -145,7 +149,7 @@ Si la aplicación falla en cada inicio (por ejemplo, después de trabajar con co
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Esto elimina todo de la base de datos local del navegador e inicia un dibujo en blanco nuevo. El parámetro `?resetKulmanLocalStorage` se elimina automáticamente de la URL. Usa esto como último recurso cuando [WipeStorage](./commands/wipestorage/) no sea accesible porque la aplicación no carga.
+Esto elimina todo de la base de datos local del navegador e abre el dibujo de ejemplo con el que arranca la aplicación. El parámetro `?resetKulmanLocalStorage` se elimina automáticamente de la URL. Usa esto como último recurso cuando [WipeStorage](./commands/wipestorage/) no sea accesible porque la aplicación no carga.
 
 ## Cómo funcionan los comandos
 
@@ -162,8 +166,8 @@ Los comandos escritos también aceptan los alias cortos habituales, como `L` par
 Varios comandos de edición (Move, Copy, Rotate, Mirror, Scale, Delete) comparten el mismo comportamiento de selección:
 
 - **Clic** en una entidad para seleccionarla o deseleccionarla.
-- **Arrastra a la derecha** (de izquierda a derecha) para selección estricta — solo se seleccionan las entidades completamente dentro del recuadro.
-- **Arrastra a la izquierda** (de derecha a izquierda) para selección cruzada — se selecciona cualquier entidad que cruce el recuadro.
+- **Recuadro hacia la derecha** (clic en un punto vacío, mover de izquierda a derecha y volver a hacer clic) para selección estricta — solo se seleccionan las entidades completamente dentro del recuadro.
+- **Recuadro hacia la izquierda** (de derecha a izquierda) para selección cruzada — se selecciona cualquier entidad que cruce el recuadro.
 - Presiona **Enter** o **Space** para confirmar la selección y pasar al siguiente paso.
 
 Sin ningún comando en marcha, también puedes seleccionar con **lazo**: pulsa en un punto vacío y arrastra alrededor de lo que quieras. Trazado en sentido horario toma solo lo que queda totalmente dentro; en sentido antihorario, también lo que toca. Está desactivado por defecto: actívalo con el interruptor **Lasso** de la barra de control.

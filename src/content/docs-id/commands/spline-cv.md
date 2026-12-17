@@ -12,7 +12,7 @@ Perintah `SplineKontrol` menggambar **B-spline kubik** dengan menempatkan contro
 
 ## Menggambar spline dengan control vertex
 
-1. Ketik `SplineKontrol` di terminal atau klik tombol toolbar **Spline CV**.
+1. Ketik `SplineKontrol` di terminal atau klik tombol toolbar **Spline Titik Kontrol**.
 2. **Klik untuk menempatkan control vertex** — setiap klik menambah vertex. Atau ketik `X,Y` dan tekan **Enter** untuk koordinat tepat.
 3. Tekan **Enter** atau **Space** untuk selesai (setidaknya 2 vertex diperlukan).
 
@@ -40,9 +40,9 @@ Alih-alih mengklik, ketik posisi tepat untuk control vertex mana saja:
 | Tombol | Aksi |
 |-----|--------|
 | `0`–`9`, `.`, `-` | Mulai entri koordinat X |
-| `,` | Kunci X dan pindah ke entri Y |
+| `,` atau `Space` | Kunci X dan pindah ke entri Y |
 | `Backspace` | Hapus karakter terakhir yang diketik |
-| `Enter` / `Space` | Konfirmasi koordinat yang diketik (hanya Enter), atau selesaikan spline jika tidak ada input yang sedang berlangsung dan ≥ 2 vertex ada |
+| `Enter` / `Space` | Konfirmasi koordinat yang diketik, atau selesaikan spline jika tidak ada input yang sedang berlangsung dan ≥ 2 vertex ada |
 | `Escape` | Buang semua vertex dan keluar |
 
 ## Pengeditan grip — membentuk ulang melalui control vertex
@@ -88,13 +88,13 @@ Spline mendukung **Trim** dan **Offset**, tetapi tidak mendukung **Extend**.
 | Layer | `0` | Penetapan layer |
 | Linetype | ByLayer | Pola tipe garis bernama |
 | Linetype Scale | 1 | Faktor skala pada pola tipe garis |
-| Thickness | 0 | Ketebalan ekstrusi |
+| Lineweight | ByLayer | Tebal garis di layar dan saat dicetak |
 
 **Geometri**
 
 | Properti | Arti |
 |----------|---------|
-| Degree | Derajat polinomial — selalu 3 (kubik) |
+| Degree | Derajat polinomial — 3 (kubik) untuk spline yang digambar dengan perintah ini; spline impor mempertahankan derajatnya sendiri |
 | Control Vertices | Koordinat semua CV |
 | Fit Points | Kosong untuk spline CV; diisi hanya untuk spline titik fit |
 
@@ -109,4 +109,4 @@ Spline mendukung **Trim** dan **Offset**, tetapi tidak mendukung **Extend**.
 
 ## DXF — entitas SPLINE (bentuk control-vertex)
 
-Spline CV disimpan sebagai entitas `SPLINE` dalam file DXF, menyimpan derajat, vektor knot, dan semua koordinat control vertex. Semua properti — warna, layer, tipe garis, skala tipe garis, dan ketebalan — dapat dipertukarkan tanpa kehilangan data. `splineFlag` diatur ke `9` (spline CV) sehingga bentuknya dipertahankan saat dimuat ulang. Aplikasi DXF mana pun yang mendukung entitas `SPLINE` dengan data CV membacanya dengan benar.
+Spline CV disimpan sebagai entitas `SPLINE` dalam file DXF, menyimpan derajat, vektor knot, dan semua koordinat control vertex. Semua properti — warna, layer, tipe garis, skala tipe garis, dan tebal garis — dapat dipertukarkan tanpa kehilangan data. Bentuknya dipertahankan saat dimuat ulang, karena spline CV tidak membawa titik fit. Aplikasi DXF mana pun yang mendukung entitas `SPLINE` dengan data CV membacanya dengan benar.

@@ -1,6 +1,6 @@
 ---
 title: Selektor typów linii — Kontrolowanie wzorców przerywanych
-description: Selektor typów linii na pasku narzędzi KulmanLab CAD ustawia wzorzec przerywany stosowany do wszystkich nowo rysowanych elementów. Obsługuje wszystkie typy linii załadowane z bieżącego pliku DXF oraz wbudowane opcje ByLayer, ByBlock i Ciągły.
+description: "Selektor typów linii na pasku narzędzi KulmanLab CAD ustawia wzorzec przerywany stosowany do wszystkich nowo rysowanych elementów. Obsługuje wszystkie typy linii załadowane z bieżącego pliku DXF oraz wbudowane typy linii: Jak warstwa (ByLayer) i Ciągły."
 keywords: [typ linii CAD, wzorzec przerywany, linia przerywana, typ linii DXF, typ linii ByLayer, kulmanlab]
 group: interface
 order: 4
@@ -15,9 +15,8 @@ Chip **typ linii** na pasku narzędzi kontroluje wzorzec przerywany przypisany d
 | Wartość | Znaczenie |
 |---------|-----------|
 | **Z warstwy** | Element dziedziczy typ linii zdefiniowany na swojej warstwie. Wyświetlany jako `ByLayer` w DXF. |
-| **ByBlock** | Element dziedziczy typ linii bloku, do którego należy. Nie ma widocznego efektu poza blokiem. |
 | **Ciągły** | Ciągła nieprzerwana linia — bez wzorca przerywanego. |
-| **Nazwane typy linii** | Dowolny typ linii załadowany z bieżącego pliku DXF (np. `DASHED`, `CENTER`, `HIDDEN`, `PHANTOM`, ...). Lista rozwijana pokazuje podgląd na żywo każdego wzorca i jego ciąg definicji. |
+| **Nazwane typy linii** | Dowolny przerywany typ linii z rysunku (np. `DASHED`, `CENTER`, `HIDDEN`, `PHANTOM`, ...). Lista rozwijana pokazuje podgląd na żywo każdego wzorca i jego ciąg definicji. |
 
 ## Jak ma zastosowanie
 
@@ -31,10 +30,10 @@ Każdy element ma również właściwość **Skala typu linii** (domyślna `1`).
 
 ## Dostępne typy linii
 
-Lista rozwijana zawiera tylko typy linii obecne w aktualnie załadowanym pliku DXF. Świeżo utworzony plik zawiera tylko `ByLayer`, `ByBlock` i `Ciągły`. Po zaimportowaniu DXF, wszystkie typy linii zdefiniowane w tabeli `$LTYPE` pliku stają się dostępne.
+Lista rozwijana zawiera typy linii bieżącego rysunku. Nowy rysunek ma już standardowy zestaw — od `ACAD_ISO02W100` do `ACAD_ISO15W100` oraz `BORDER`, `CENTER`, `DASHDOT`, `DASHED`, `DIVIDE`, `DOT`, `HIDDEN` i `PHANTOM` wraz z ich rozmiarami `2` i `X2`. Po zaimportowaniu DXF najpierw pojawiają się typy linii z jego tabeli `LTYPE`, a po nich standardowe, których plik nie nazywa.
 
-Jeśli potrzebujesz określonego typu linii (np. `DASHED2`), którego nie ma na liście, zaimportuj plik DXF, który go zawiera — typ linii pojawi się wtedy w selektorze dla bieżącej sesji.
+Jeśli potrzebujesz typu linii, którego nie ma na liście, zaimportuj plik DXF, który go zawiera — typ linii pojawi się w selektorze dla tego rysunku.
 
 ## Zgodność z DXF
 
-Nazwy typów linii są przechowywane jako ciągi w rekordach elementów. `ByLayer` i `ByBlock` to standardowe wartości strażnicze DXF. Wszystkie nazwane typy linii i ich wzorce przerywane są zachowywane dokładnie przy eksporcie i zachowują pełną wierność przy zapisie i odczycie w LibreCAD, FreeCAD i innych aplikacjach zgodnych z DXF.
+Nazwy typów linii są przechowywane jako ciągi w rekordach elementów. `ByLayer` i `ByBlock` to standardowe wartości strażnicze DXF. Nazwane typy linii oraz ich wzorce kresek, przerw i kropek są zachowywane przy eksporcie. Kształty i tekst osadzone w złożonym typie linii nie są zachowywane.

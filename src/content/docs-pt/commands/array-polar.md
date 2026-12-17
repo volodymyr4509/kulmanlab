@@ -29,7 +29,7 @@ O comando `ArrayPolar` cria cópias dos objetos selecionados em torno de um pont
 - Angle e Fill são duas formas de dizer a mesma coisa, então alterar uma reformula a outra. Numa volta completa o último item para um passo antes do primeiro; numa parte da volta ele cai exatamente no ângulo de preenchimento.
 - Para alterar um número, pressione a letra da sua opção. O prompt vem preenchido com o valor atual — digite para substituí-lo e pressione **Enter** ou **Space**; confirmá-lo sem mudança deixa a matriz como estava.
 - Items aceita apenas números inteiros; Angle e Fill aceitam decimais e um `-` inicial para o sentido horário. Um ângulo ou preenchimento de 0 é recusado, assim como um ângulo acima de 180° ou um preenchimento acima de 360° — o terminal diz o motivo.
-- Um Angle pequeno demais para caber todos os itens descarta os que não têm espaço, e o terminal informa a nova contagem.
+- Um Angle grande demais para caber todos os itens descarta os que não têm espaço, e o terminal informa a nova contagem.
 - Funciona com todos os tipos de entidade: cada cópia é o original girado em torno do centro, ou deslocado, exatamente como [Rotate](../rotate/) e [Move](../move/) fariam.
 
 ## Referência de teclado

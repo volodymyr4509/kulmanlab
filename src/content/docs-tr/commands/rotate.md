@@ -39,19 +39,19 @@ Temel noktayı ayarladıktan sonra döndürülen nesnelerin canlı önizleme hay
 
 **Girilen açı** — temel noktayı ayarladıktan sonra istediğiniz zaman bir sayı (derece cinsinden) girin. Önizleme, Enter'a basmadan önce ayarlamaya devam ederken girilen açıya yapışır.
 
-**Tıklamayla açı** — girilen değer yoksa, tıklama açıyı `atan2(imleçY − temelY, imleçX − temelX)` olarak ayarlar — temel noktadan tıklamaya doğru yön, derece cinsinden.
+**Tıklamayla açı** — yazılı değer yoksa tıklama açıyı `atan2(imleçY − temelY, imleçX − temelX)` olarak ayarlar — temel noktadan tıklamaya doğru yön, derece cinsinden. Açı izleme yönüne yakın imleç o açıya yakalanır.
 
 | Tuş | İşlem |
 |-----|-------|
 | `0`–`9`, `.` | Açı değerine rakam ekler |
 | `-` | Negatif açı (yalnızca ilk karakter) |
-| `K` | Kopya modunu değiştirir (herhangi bir rakam yazmadan önce) |
+| `K` | Kopya modunu değiştirir |
 | `Backspace` | Son girilen karakteri siler |
 | `Enter` | Girilen açıda döndürmeyi uygular |
 
 ## Bir kopyayı döndürme
 
-**Kopya** modunu değiştirmek için açı isteminde — herhangi bir rakam yazmadan önce — **K** tuşuna basın; bu, [Polyline](../polyline/)'ın Yay seçeneğinin kullandığı aynı satır içi seçenek desenidir. İstem geçerli durumu `[Kopya=açık]` / `[Kopya=kapalı]` olarak gösterir ve **K** tuşuna tekrar basmak onu geri çevirir.
+**Kopya** modunu değiştirmek için açıyı yazmadan önce veya yazdıktan sonra açı isteminde **K** tuşuna basın; bu, [Polyline](../polyline/) komutunun `Arc` seçeneğiyle aynı satır içi seçenek düzenidir. İstem geçerli durumu `[Kopya=açık]` / `[Kopya=kapalı]` olarak gösterir; **K** tuşuna tekrar basmak geri çevirir.
 
 Kopya açıkken, döndürmeyi uygulamak orijinal seçimi olduğu yerde değiştirmeden bırakır ve bunun yerine seçilen her nesnenin döndürülmüş yeni kopyalarını ekler. Kopya kapalıyken (varsayılan), seçim her zamanki gibi yerinde döner.
 
@@ -71,7 +71,7 @@ Yaygın değerler: `90` = çeyrek dönüş, `180` = yarım dönüş, `-90` = ter
 | `Enter` / `Boşluk` | Seçimi onaylar |
 | `0`–`9`, `.`, `-` | Temel nokta aşamasında X koordinatı veya açı aşamasında açı değeri girişini başlatır |
 | `,` | X'i kilitler ve Y girişine geçer (temel nokta aşaması) |
-| `K` | Kopya modunu değiştirir (açı aşaması, herhangi bir rakam yazmadan önce) |
+| `K` | Kopya modunu değiştirir (açı aşaması) |
 | `Backspace` | Son girilen karakteri siler |
 | `Enter` | Koordinatı onaylar veya döndürmeyi uygular |
 | `Escape` | İptal eder ve sıfırlar |

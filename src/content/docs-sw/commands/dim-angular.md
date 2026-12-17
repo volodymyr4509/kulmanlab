@@ -12,7 +12,7 @@ Amri ya `KipimoPembe` huweka maelezo ya **kipimo cha pembe** cha mviringo kwenye
 
 ## Jinsi ya kuamsha
 
-Bonyeza kitufe cha **Dimension Angular** kwenye upau wa zana wa Maelezo, au andika `KipimoPembe` kwenye terminal.
+Bonyeza kitufe cha **Kipimo pembe** kwenye paneli ya Maelezo, au andika `KipimoPembe` (au `dan`) kwenye terminal.
 
 ## Hali tatu za uingizaji
 
@@ -46,7 +46,7 @@ Mistari inayofanana haiwezi kuunda kipimo cha pembe; amri inapuuza bonyezo la pi
 ## Maelezo ya mwenendo
 
 - Mviringo wa kipimo daima huchorwa upande wa kilele ambapo unakuweka — sogeza mshale kwenye kilele ili kugeuza kwenda pembe inayosaidia.
-- Pembe iliyopimwa inaonyeshwa kwa digrii na inasasishwa moja kwa moja unapasogeza mshale wakati wa uwekaji.
+- Pembe iliyopimwa huandikwa kwa umbizo la kitengo cha pembe la mtindo wa sasa (digrii za desimali kwa chaguo-msingi) na husasishwa moja kwa moja unaposogeza kishale wakati wa kuweka.
 - Maelezo yanayotokana ni kipengele kamili cha `KipimoPembe` kilichohifadhiwa kwenye safu ya sasa. Sifa zake za mwonekano (ukubwa wa mshale, urefu wa maandishi, urefu wa mstari wa upanuzi) zinaweza kurekebishwa kwenye paneli ya Sifa.
 - Vipimo vya pembe huhamishwa kwenda JSON na DXF vyote viwili, na katika DXF huandikwa kama vitu vya kawaida vya `DIMENSION`.
 

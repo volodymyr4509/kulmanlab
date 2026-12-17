@@ -13,22 +13,24 @@ order: 3
 ## Sayfa Yöneticisini Açma
 
 - Terminale `SayfaYöneticisi` yazın, **veya**
-- Alttaki bir yerleşim sekmesine sağ tıklayıp **Sayfa yöneticisi**'ni seçin.
+- Alttaki bir yerleşim sekmesine (veya o yerleşimdeyken tuvale) sağ tıklayıp **Sayfa ayarları** seçeneğini seçin.
 
 ## Ayarlar
 
 | Ayar | Açıklama |
 |------|----------|
 | **Yerleşim** | Ayarların uygulanacağı yerleşim |
-| **Sayfa boyutu** | Standart kâğıt boyutu (A4, A3, A2, Letter vb.) |
+| **Sayfa boyutu** | Standart sayfa boyutu (A4, A3, A2, Letter vb.) |
 | **Yönlendirme** | Dikey veya Yatay |
 | **Ölçek** | Çizim birimlerinin kâğıda nasıl eşlendiği: listeden seçin ya da şu kadar mm veya inç = şu kadar birim biçiminde kendiniz yazın |
 
-Kâğıt boyutunu veya ölçeği değiştirmek, konumları doğru kalsın diye yerleşimdeki tüm mevcut görünüm pencerelerini orantılı olarak yeniden ölçekler.
+Uygulamak için **OK**'e tıklayın veya `Enter` tuşuna basın; **İptal**, `Escape` veya pencerenin dışına tıklamak değişiklik yapmadan kapatır.
+
+Ölçeği değiştirmek, yerleşimdeki tüm görünüm pencerelerini sayfada aynı yerde kalacak şekilde orantılı olarak yeniden ölçekler. Yalnızca sayfa boyutunu değiştirmek pencereleri olduğu gibi bırakır.
 
 ## Notlar
 
-- PageManager yalnızca kâğıt yerleşimlerine uygulanır. Model uzayında kullanılamaz.
+- PageManager yalnızca kağıt yerleşimleri için geçerlidir. Model uzayından çalıştırılınca ilk yerleşimle açılır; **Yerleşim** satırından başkasını seçin.
 - Model ile bir yerleşim arasında geçiş yapmak, çalışan komutu Escape gibi sonlandırır; çünkü noktaları başladığı uzaya aittir.
 - Yeni bir yerleşim eklemek için alttaki sekme çubuğunda **+** düğmesine tıklayın.
 - Bir yerleşimi yeniden adlandırmak veya silmek için sekmesine sağ tıklayın.

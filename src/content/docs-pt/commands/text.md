@@ -58,11 +58,12 @@ Em vez de clicar, digite uma posição exata:
 
 ## Edição com grips — reposicionamento
 
-Uma etiqueta de texto selecionada expõe um grip no ponto de ancoragem:
+Uma etiqueta de texto selecionada expõe um grip no ponto de ancoragem e grips nas bordas esquerda e direita da sua caixa (um grip de borda que coincidiria com a âncora é omitido):
 
 | Grip | Posição | O que faz |
 |------|---------|----------|
-| **Âncora** | Inferior-esquerdo do texto | Arraste para reposicionar a etiqueta |
+| **Âncora** | O ponto de fixação — superior esquerdo num texto novo | Arraste para reposicionar a etiqueta |
+| **Borda esquerda / direita** | Meio de cada lado da caixa | Arraste para definir a largura de referência usada na quebra de linha |
 
 ## Selecionando texto
 
@@ -85,8 +86,44 @@ Uma etiqueta de texto selecionada expõe um grip no ponto de ancoragem:
 
 Texto não suporta **Offset**, **Trim** ou **Extend**.
 
-A seção **Propriedades** também inclui alinhamento horizontal, largura de referência, espaçamento entre linhas e moldura.
+## Propriedades
+
+Quando uma etiqueta de texto está selecionada, o painel de propriedades mostra:
+
+**Geral**
+
+| Propriedade | Padrão | Significado |
+|----------|---------|---------|
+| Cor | 256 (ByLayer) | Índice de cor ACI |
+| Camada | `0` | Atribuição de camada |
+
+**Geometria**
+
+| Propriedade | Significado |
+|----------|---------|
+| Posição X / Posição Y | Coordenadas do ponto de ancoragem |
+| Altura | Altura base do texto em unidades de desenho, copiada do EstiloTexto atual na criação |
+| Grau de Rotação | Rotação anti-horária em graus |
+
+**Propriedades**
+
+| Propriedade | Significado |
+|----------|---------|
+| Ponto de fixação | Qual ponto da caixa de texto fica na posição: Superior esquerdo … Inferior direito |
+| Alinhamento horizontal | Esquerda, Centro, Direita ou Justificado dentro da largura de referência |
+| Largura de referência | Largura usada para quebra e alinhamento de parágrafo; `0` significa sem largura explícita |
+| Espaçamento entre linhas | Multiplicador aplicado entre as linhas de texto |
+| Moldura | Desenha uma moldura retangular ao redor do texto |
+
+Texto não tem as propriedades Tipo de linha, Escala do tipo de linha ou Espessura.
 
 ## DXF — entidade MTEXT
 
-Os rótulos são gravados como entidades **MTEXT**. Negrito e itálico usam `\f`, sublinhado `\L`/`\l`, tachado `\K`/`\k` e alturas por caractere usam `\H`. Largura de referência, espaçamento, alinhamento de parágrafo, rotação e fixação também são preservados. A moldura é exportada com o sinalizador MTEXT e escala de borda. Veja [EstiloTexto](../text-style/) e [FontManager](../font-manager/).
+Os rótulos são gravados como entidades **MTEXT**. Negrito e itálico usam `\f`, sublinhado `\L`/`\l`, tachado `\K`/`\k`, subscrito e sobrescrito usam pilhas `\S`, e alturas por caractere usam `\H`. Largura de referência, espaçamento, alinhamento de parágrafo, rotação e fixação também são preservados. A moldura é exportada com o sinalizador MTEXT e escala de borda.
+
+## Comandos relacionados
+
+| Comando | O que faz |
+|---|---|
+| [EstiloTexto](../text-style/) | Define os padrões de formatação copiados pelo texto recém-criado |
+| [FontManager](../font-manager/) | Gerencia as fontes disponíveis para Text e EstiloTexto |

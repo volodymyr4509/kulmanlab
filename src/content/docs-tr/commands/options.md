@@ -15,7 +15,7 @@ order: 3
 | Satır | Ne yapar |
 |---|---|
 | **Tema** | Koyu veya Açık, bir listeden seçilir. |
-| **Vurgu rengi** | Seçimlerin, etkin düğmelerin ve vurguların rengi. Örnek mevcut rengi gösterir; **Renk seç…** her iki temada da okunan on önerilen vurgu içeren bir seçici açar, ya da istediğiniz herhangi bir rengi seçin. |
+| **Vurgu rengi** | Seçimlerin, etkin düğmelerin ve vurguların rengi. Örnek geçerli rengi gösterir; **Renk seç…** her iki temada okunan dokuz önerilen vurgu içeren bir seçici açar ya da istediğiniz rengi seçin. Varsayılan çelik mavisidir; önceden seçtiğiniz renk kalır. |
 | **Dil** | Arayüzün dili; her biri kendi adıyla gösterilir. |
 | **Birimler** | Bir DXF dışa aktarımının çizimin hangi birimde olduğunu söylediği birim: milimetre, santimetre, metre, inç, fit veya birimsiz. [Export Manager](../export-manager/) her açılışında bundan başlar. |
 

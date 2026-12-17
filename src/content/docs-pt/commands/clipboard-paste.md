@@ -27,6 +27,7 @@ A prévia é ancorada pelo **ponto de referência** da cópia — o canto inferi
 | **Translação** | As entidades são deslocadas por cursor − ponto de referência |
 | **Mesclagem de camadas** | Toda camada referenciada que falte no desenho de destino é adicionada pelo nome |
 | **Mesclagem de tipos de linha** | Todo tipo de linha referenciado que falte no desenho de destino é adicionado pelo nome |
+| **Mesclagem de blocos** | Qualquer definição de bloco que falte no desenho de destino é adicionada pelo nome; onde ele já tem uma com esse nome, a dele é usada |
 | **Seleção** | A seleção anterior é limpa e as entidades coladas passam a ser a seleção |
 
 ### Mesclagem de camadas e tipos de linha

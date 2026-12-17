@@ -72,7 +72,7 @@ Kapag naitakda na ang base point, sinusubaybayan ng command ang hakbang ng angle
 
 ## Pag-activate ng Move mula sa grip
 
-Ang pag-click sa **midpoint grip** ng napiling [Line](../line/) ay awtomatikong naglulunsad ng Move, kasama na ang midpoint bilang base point at aktibo na ang move phase. Ito ang pinakamabilis na paraan para muling i-position ang isang linya nang hindi na dumadaan sa selection step.
+Ang pag-click sa **move grip** ng napiling object — midpoint ng [Line](../line/), center ng [Circle](../circle/), [Arc](../arc/) o [Ellipse](../ellipse/), insertion point ng [Text](../text/), [Point](../point/) o block reference, o gitna ng [Hatch](../hatch/) — ay awtomatikong nagpapatakbo ng Move, na ang grip na iyon na ang base point at aktibo na ang move phase. Ito ang pinakamabilis na paraan para ilipat ang object nang hindi dumadaan sa pagpili.
 
 ## Seleksyon habang tumatakbo ang command
 

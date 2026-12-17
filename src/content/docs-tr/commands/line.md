@@ -111,6 +111,8 @@ Bir uç noktayı uzatmak hiçbir zaman diğerini etkilemez. Bu, [Polyline](../po
 | [Offset](../offset/) | Sabit dik mesafede paralel çizgi oluşturur |
 | [Trim](../trim/) | Çizgiyi kesişimlerde kırpar |
 | [Extend](../extend/) | En yakın uç noktayı sınıra uzatır |
+| [Fillet](../fillet/) | Çizgiyi teğet bir yay veya keskin köşeyle başka bir nesneye bağlar |
+| [Chamfer](../chamfer/) | Başka bir çizgi veya çoklu çizgiyle köşeye pah kırar |
 | [Delete](../delete/) | Çizgiyi çizimden siler |
 
 ## Özellikler
@@ -125,7 +127,7 @@ Bir uç noktayı uzatmak hiçbir zaman diğerini etkilemez. Bu, [Polyline](../po
 | Katman | `0` | Katman ataması |
 | Çizgi türü | ByLayer | Adlandırılmış çizgi türü deseni |
 | Çizgi türü ölçeği | 1 | Çizgi türü deseni ölçek faktörü |
-| Kalınlık | 0 | Ekstrüzyon kalınlığı |
+| Lineweight | ByLayer | Ekranda ve baskıda çizgi kalınlığı |
 
 **Geometri**
 
@@ -148,6 +150,6 @@ Tüm alanlar komutu yeniden başlatmadan panelde doğrudan düzenlenebilir.
 
 ## DXF — LINE Nesnesi
 
-Çizgiler DXF dosyasında `LINE` nesneleri olarak saklanır. Başlangıç/bitiş koordinatları, renk, katman, çizgi türü, çizgi türü ölçeği ve kalınlık dahil her özellik kayıpsız round-trip yapar. `LINE` nesneleri içeren bir DXF açtığınızda, bunlar düzenleyicide tam olarak düzenlenebilir `Line` nesnelerine dönüşür.
+Çizgiler DXF dosyasında `LINE` nesnesi olarak kaydedilir. Her özellik — başlangıç/bitiş koordinatları, renk, katman, çizgi türü, çizgi türü ölçeği ve çizgi kalınlığı — kayıpsız gidip gelir. `LINE` nesneleri içeren bir DXF açtığınızda düzenleyicide tamamen düzenlenebilir `Line` nesneleri olurlar.
 
 Düzenleyicide çizilen çizgiler kaydedildiğinde de `LINE` nesneleri olarak yazılır, dolayısıyla LibreCAD, FreeCAD ve DXF uyumlu diğer uygulamalar tarafından okunabilir.

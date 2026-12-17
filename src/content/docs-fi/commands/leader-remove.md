@@ -12,8 +12,8 @@ Komento `PoistaViitenuolenHaara` poistaa yhden nuolenkärkihaaran olemassa oleva
 
 ## Haaran poistaminen
 
-1. Kirjoita `PoistaViitenuolenHaara` terminaaliin.
-2. **Napsauta multileaderia**, jossa on kaksi tai useampi haara. Jos napsautetulla johtimella on vain yksi haara, terminaali näyttää virheen ja odottaa kelvollista valintaa.
+1. Kirjoita `PoistaViitenuolenHaara` terminaaliin tai napsauta **Poista viitenuolen haara** -painiketta.
+2. **Napsauta multileaderia**, jossa on kaksi tai useampi haara (ohitetaan, jos täsmälleen yksi tällainen on jo valittuna). Jos napsautetulla johtimella on vain yksi haara, terminaali näyttää virheen ja odottaa kelvollista valintaa.
 3. **Siirrä kohdistin lähelle haaraa**, jonka haluat poistaa — lähin haara korostuu merkillä.
 4. **Napsauta** poistaaksesi kyseisen haaran.
 
@@ -30,7 +30,7 @@ Haara poistetaan ja komento pysyy samassa viitenuolessa, joten voit poistaa silt
 
 ## Miten lähin haara määritetään
 
-Komento mittaa kohtisuoran etäisyyden kohdistimesta jokaisen haaran viivasegmentteihin (mukaan lukien segmentti viimeisestä haarapisteestä doglegiin). Pienimmän etäisyyden omaava haara korostuu ja poistetaan napsautettaessa.
+Komento mittaa etäisyyden kohdistimesta kuhunkin haaraan — suoraan osuuteen sen kärjestä doglegiin. Pienimmän etäisyyden haara merkitään kärjestään ja poistetaan napsautettaessa.
 
 ## Näppäinreferenssi
 

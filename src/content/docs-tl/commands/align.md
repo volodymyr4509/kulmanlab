@@ -67,6 +67,7 @@ Ang pagpindot ng anumang key sa scale prompt ay agad na naglalapat ng alignment 
 |-----|--------|
 | `Enter` / `Space` | Kumpirmahin ang seleksyon at magpatuloy sa S1 phase |
 | `Enter` / `Space` (sa hakbang ng S2) | Laktawan ang rotation — ilapat ang translate-only na alignment gamit ang S1 at D1 |
+| `0`–`9`, `.`, `-`, `,` | Mag-type ng X,Y coordinate sa alinman sa apat na hakbang ng pagpili ng punto |
 | `O` | Ilapat ang alignment na may scale |
 | `H` / `Enter` (sa scale prompt) | Ilapat ang alignment nang walang scale |
 | `Escape` | Kanselahin ang command |

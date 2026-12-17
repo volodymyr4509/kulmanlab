@@ -39,19 +39,19 @@ Un'anteprima fantasma live delle entità ruotate segue l'angolo del cursore dopo
 
 **Angolo digitato** — digita un numero (in gradi) in qualsiasi momento dopo che il punto base è posizionato. L'anteprima si aggancia all'angolo digitato mentre continui ad aggiustare prima di premere Invio.
 
-**Angolo cliccato** — se nessun valore digitato è presente, cliccare imposta l'angolo uguale a `atan2(cursoreY − baseY, cursoreX − baseX)` — la direzione dal punto base al clic, in gradi.
+**Angolo cliccato** — se nessun valore digitato è presente, cliccare imposta l'angolo uguale a `atan2(cursoreY − baseY, cursoreX − baseX)` — la direzione dal punto base al clic, in gradi. Un cursore vicino a una direzione di tracciamento angolare si aggancia a quell'angolo.
 
 | Tasto | Azione |
 |-------|--------|
 | `0`–`9`, `.` | Aggiunge cifra al valore dell'angolo |
 | `-` | Angolo negativo (solo primo carattere) |
-| `C` | Attiva/disattiva la modalità Copy (prima di digitare qualsiasi cifra) |
+| `C` | Attiva/disattiva la modalità Copy |
 | `Canc ←` | Elimina l'ultimo carattere digitato |
 | `Invio` | Applica la rotazione all'angolo digitato |
 
 ## Ruotare una copia
 
-Premi **C** al prompt dell'angolo — prima di digitare qualsiasi cifra — per attivare/disattivare la modalità **Copy**, lo stesso modello di opzione inline usato dall'opzione `Arc` di [Polyline](../polyline/). Il prompt mostra lo stato attuale come `[Copia=attivato]` / `[Copia=disattivato]`, e premere di nuovo **C** lo inverte.
+Premi **C** al prompt dell'angolo, prima o dopo aver digitato l'angolo, per attivare/disattivare la modalità **Copy**, lo stesso modello di opzione inline usato dall'opzione `Arc` di [Polyline](../polyline/). Il prompt mostra lo stato attuale come `[Copia=attivato]` / `[Copia=disattivato]`, e premere di nuovo **C** lo inverte.
 
 Con Copy attivo, applicare la rotazione lascia la selezione originale intatta al suo posto e aggiunge invece nuove copie ruotate di ogni entità selezionata. Con Copy disattivo (predefinito), la selezione ruota sul posto come al solito.
 
@@ -71,7 +71,7 @@ Valori comuni: `90` = quarto di giro, `180` = mezzo giro, `-90` = quarto di giro
 | `Invio` / `Spazio` | Conferma la selezione |
 | `0`–`9`, `.`, `-` | Inizia l'inserimento coordinata X (fase punto base), o valore angolo (fase angolo) |
 | `,` | Blocca X e passa all'inserimento Y (fase punto base) |
-| `C` | Attiva/disattiva la modalità Copy (fase angolo, prima di digitare qualsiasi cifra) |
+| `C` | Attiva/disattiva la modalità Copy (fase angolo) |
 | `Canc ←` | Elimina l'ultimo carattere digitato |
 | `Invio` | Conferma la coordinata o applica la rotazione |
 | `Esc` | Annulla e ripristina |

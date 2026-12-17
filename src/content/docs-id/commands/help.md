@@ -16,7 +16,7 @@ Klik tombol toolbar **Help** atau ketik `Bantuan` di terminal. Tutup dengan **Me
 
 ## Isi jendela
 
-- **Kontak** — ajakan untuk mengirim ide dan laporan bug, lengkap dengan alamat email dan tombol **Salin email**.
+- **Kontak** — ajakan untuk mengirim ide dan laporan bug, lengkap dengan alamat email; klik alamat itu untuk menyalinnya.
 - **Detail** — yang dibutuhkan sebuah laporan: versi build, browser beserta versi lengkapnya bila disebutkan, sistem, ukuran layar dan jendela, bahasa, penyimpanan terpakai, ukuran gambar, dan pengaturan snap yang dipakai.
 - **Salin detail** — menyalin detail itu dengan nama berbahasa Inggris, apa pun bahasa aplikasinya, siap ditempel ke pesan.
 

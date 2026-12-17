@@ -27,6 +27,7 @@ Forhåndsvisningen er forankret i kopiens **referencepunkt** — nederste venstr
 | **Forskydning** | Entiteterne forskydes med markør − referencepunkt |
 | **Sammenlægning af lag** | Hvert refereret lag, der mangler i måltegningen, tilføjes efter navn |
 | **Sammenlægning af linjetyper** | Hver refereret linjetype, der mangler i måltegningen, tilføjes efter navn |
+| **Blokfletning** | Enhver blokdefinition, som måltegningen mangler, tilføjes efter navn; har den allerede en med det navn, bruges dens egen |
 | **Markering** | Den tidligere markering ryddes, og de indsatte entiteter bliver markeringen |
 
 ### Sammenlægning af lag og linjetyper

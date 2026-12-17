@@ -1,6 +1,6 @@
 ---
 title: "Příkaz ObjectSnapSettings — nastavení kreslení v jednom okně"
-description: "Příkaz ObjectSnapSettings otevře okno Nastavení kreslení — uchopení objektů, sledování úhlu, špendlíky, mřížku, psaný vstup, laso a zobrazení — každé vysvětlené vedle seznamu malým obrázkem."
+description: "Příkaz ObjectSnapSettings otevře okno Nastavení kreslení — uchopení objektů, sledování úhlu, sledování uchopení objektů, mřížku, psaný vstup, laso a zobrazení — každé vysvětlené vedle seznamu malým obrázkem."
 keywords: ["nastavení uchopení objektů CAD", "uchopení tečny CAD", "uchopení kolmice CAD", "nastavení kreslení", "object snap", "kulmanlab"]
 group: interface
 order: 9
@@ -9,7 +9,7 @@ order: 9
 
 # Object Snap Settings
 
-Příkaz `NastaveníPřichycení` otevře okno **Nastavení kreslení**, které shromažďuje všechna nastavení ovládací lišty. Každé nastavení je vysvětleno vedle seznamu malým obrázkem, nakresleným tak, jak ho kreslí plátno. Otevřete ho tlačítkem ozubeného kola v ovládací liště nebo napište `NastaveníPřichycení`. Změna nastavení zde je totéž jako přepnutí jeho tlačítka v liště.
+Příkaz `NastaveníPřichycení` otevře okno **Nastavení kreslení**, které shromažďuje nastavení kreslení z ovládací lišty. Každé nastavení je vysvětleno vedle seznamu malým obrázkem, nakresleným tak, jak ho kreslí plátno. Otevřete ho tlačítkem ozubeného kola v ovládací liště nebo napište `NastaveníPřichycení`. Změna nastavení zde je totéž jako přepnutí jeho tlačítka v liště a projeví se ihned; **OK** změny ponechá, kdežto **Zrušit** nebo zavření okna vrátí původní stav.
 
 ## Nastavení
 
@@ -19,7 +19,7 @@ Okno má čtyři skupiny. Ve skupině **Uchopení objektů** je každé uchopen�
 
 | Nastavení | Co dělá |
 |---|---|
-| `OSNAP` | Zapne nebo vypne najednou všechna uchopení výkresu: body, průsečíky, tečny, kolmice, rovnoběžky, prodloužení a nejbližší body. Každé si ponechá své nastavení. Uchopení mřížky, špendlíky a sledování úhlu to neovlivní. Přepíná se také klávesou **F3**. Ve výchozím stavu zapnuto. |
+| `OSNAP` | Zapne nebo vypne najednou všechna uchopení výkresu: body, průsečíky, tečny, kolmice, rovnoběžky, prodloužení a nejbližší body. Každé si ponechá své nastavení. Uchopení mřížky, sledování uchopení objektů a sledování úhlu to neovlivní. Přepíná se také klávesou **F3**. Ve výchozím stavu zapnuto. |
 | `INT` | Kurzor se přichytí tam, kde se kříží dvě čáry, oblouky, kružnice či jiné tvary. Když je kurzor držen na úhlu, přichytí se i tam, kde tento směr protne něco nakresleného. Ve výchozím stavu zapnuto. |
 | `TANG` | Když se kreslí čára z bodu, přiveďte kurzor tam, kde by se právě dotkla kružnice, oblouku, elipsy nebo splajnu, a přichytí se tam. Funguje v Úsečce, Křivce a dalších příkazech a při tažení konce úsečky nebo křivky. Ve výchozím stavu vypnuto. |
 | `PERP` | Při kreslení čáry z bodu přiblížte kurzor k čáře, oblouku, kružnici, elipse, splajnu nebo křivce a přichytí se tam, kde ji nová čára protne v pravém úhlu, označeném zeleným pravým úhlem. Funguje v příkazech Úsečka, Křivka a dalších, při tažení konce čáry nebo křivky i skrz výřezy rozvržení. Ve výchozím stavu vypnuto. |
@@ -36,8 +36,7 @@ Tato uchopení soutěží vzdáleností: vyhrává to nejblíže kurzoru. Kolmý
 | Nastavení | Co dělá |
 |---|---|
 | `ANGL` | Když se kurzor přiblíží k jednomu z těchto úhlů od posledního bodu, zamkne se v tom směru, zobrazeném jako čárkovaný paprsek. Zatímco je zamčený, zadejte délku a stiskněte Enter pro umístění bodu v té vzdálenosti. Když je v dosahu několik paprsků — krok úhlu, označená čára, prodloužení — vyhrává ten nejblíže kurzoru. |
-| `PINS` | Nechte kurzor chvíli na bodu přichycení, abyste ho připíchli; označí se zeleným křížkem. Připíchnutý bod vysílá vodorovná a svislá vodítka a kurzor se přichytí k nim i k jejich průsečíkům. |
-| `DIST` | Pod `PINS`, a když jsou špendlíky vypnuté, je zesvětlené. Poslední připíchnutý bod slouží jako počáteční bod: když se kurzor zamkne na úhlu od špendlíku, zadejte délku a stiskněte Enter pro umístění bodu v té vzdálenosti. |
+| `OTRACK` | **Sledování uchopení objektů.** Nechte kurzor chvíli na bodu přichycení, abyste ho připíchli; označí se zeleným křížkem. Připíchnutý bod vysílá vodorovná a svislá vodítka a kurzor se přichytí k nim i k jejich průsečíkům. Poslední připíchnutý bod může sloužit i jako počáteční bod: když se kurzor zamkne na úhlu od něj, zadejte délku a stiskněte Enter pro umístění bodu v té vzdálenosti. |
 
 ### Mřížka
 
@@ -58,10 +57,10 @@ Tato uchopení soutěží vzdáleností: vyhrává to nejblíže kurzoru. Kolmý
 
 ## V ovládací liště
 
-`LWT`, `GRID`, `SNAP`, `ANGL`, `PINS`, `DIST`, `REL`, `LASSO` a `LOCK` jsou tlačítka v liště, kreslená jako značky, ne slova: šedá, když jsou vypnutá, a v barvě zvýraznění, když jsou zapnutá. Najetím myší zobrazíte název a u `ANGL` i použitý úhel. Štítky v tomto okně pojmenovávají tytéž tlačítka. Uchopení objektů jsou v seznamu za tlačítkem se čtvercem a malým uzlem v rohu, vedle ozubeného kola; svítí, když je uchopení objektů zapnuté. Každý řádek seznamu ukazuje značku, kterou pro něj používá plátno, jeho název a zaškrtnutí. Dělicí čára odděluje **Uchopení objektů** a řádky pod ní zesvětlí, když je vypnuté. Řádek, který je jen nezaškrtnutý, nesvětlá; světlají jen řádky, jejichž přepínač nad nimi je vypnutý. Stiskem **F3** kdykoli, i uprostřed příkazu nebo při psaní, uchopení objektů zapnete a vypnete.
+`LWT`, `GRID`, `SNAP`, `ANGL`, `REL`, `LASSO` a `OTRACK` jsou tlačítka v liště, kreslená jako značky, ne slova: šedá, když jsou vypnutá, a v barvě zvýraznění, když jsou zapnutá. Najetím myší zobrazíte název a u `ANGL` i použitý úhel. Štítky v tomto okně pojmenovávají tytéž tlačítka. V rozvržení s vybraným výřezem jsou na liště nejdřív zámek a měřítko výřezu. Uchopení objektů jsou v seznamu za tlačítkem se čtvercem a malým uzlem v rohu, před tlačítkem izolace objektů a ozubeným kolem; svítí, když je uchopení objektů zapnuté. Každý řádek seznamu ukazuje značku, kterou pro něj používá plátno, jeho název a zaškrtnutí. Dělicí čára odděluje **Uchopení objektů** a řádky pod ní zesvětlí, když je vypnuté. Řádek, který je jen nezaškrtnutý, nesvětlá; světlají jen řádky, jejichž přepínač nad nimi je vypnutý. Stiskem **F3** kdykoli, i uprostřed příkazu nebo při psaní, uchopení objektů zapnete a vypnete.
 
-Výchozí stav: uchopení objektů, průsečík, zobrazení mřížky, špendlíky, sledování vzdálenosti a tloušťky čar jsou zapnuté; sledování úhlu začíná na 45°. Uchopení mřížky, tečna, kolmice, rovnoběžka, prodloužení, nejbližší, relativní vstup a laso jsou vypnuté. **Obnovit výchozí** vrátí všechna nastavení do počátečního stavu.
+Výchozí stav: uchopení objektů, průsečík, zobrazení mřížky, sledování uchopení objektů a tloušťky čar jsou zapnuté; sledování úhlu začíná na 45°. Uchopení mřížky, tečna, kolmice, rovnoběžka, prodloužení, nejbližší, relativní vstup a laso jsou vypnuté. **Obnovit výchozí** vrátí všechna nastavení do počátečního stavu.
 
 ---
 
-*Související: [Vector Pins](../../interface/vector-pins/), [Distance Tracking](../../interface/distance-tracking/), [Grid & Snap](../../interface/grid-snap/), [Zadávání souřadnic](../../interface/coordinate-entry/)*
+*Související: [Sledování uchopení objektů](../../interface/vector-pins/), [Distance Tracking](../../interface/distance-tracking/), [Grid & Snap](../../interface/grid-snap/), [Zadávání souřadnic](../../interface/coordinate-entry/)*

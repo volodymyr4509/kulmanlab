@@ -1,6 +1,6 @@
 ---
 title: Font Manager — העלאה וניהול גופני TTF מותאמים אישית
-description: פקודת Font Manager פותחת דיאלוג לעיון, תצוגה מקדימה ובחירה של גופנים, ולהעלאת קבצי .ttf משלכם. גופנים שהועלו נשמרים בדפדפן ומוטמעים לפי שם בייצוא DXF.
+description: פקודת Font Manager פותחת דיאלוג לעיון ותצוגה מקדימה של גופנים, ולהעלאת קבצי .ttf משלכם. גופנים שהועלו נשמרים בדפדפן ומוטמעים לפי שם בייצוא DXF.
 keywords: [font manager, גופן מותאם אישית CAD, העלאת ttf, גופן מותאם אישית CAD, google fonts CAD, גופן טקסט CAD, kulmanlab]
 group: style
 order: 2
@@ -8,7 +8,7 @@ order: 2
 
 # Font Manager
 
-הפקודה `מנהלגופנים` פותחת דיאלוג לעיון ובחירה של גופנים, ולהעלאת קבצי `.ttf` משלכם לשימוש בישויות [Text](../text/) ו-[Multileader](../leader/).
+הפקודה `מנהלגופנים` פותחת דיאלוג לעיון ותצוגה מקדימה של גופנים, ולהעלאת קבצי `.ttf` משלכם לשימוש בישויות [Text](../text/) ו-[Multileader](../leader/). כדי להחיל גופן, השתמשו בתפריט Font של [עורך הטקסט](../../interface/text-editor/) או ב-[TextStyle](../text-style/).
 
 ## פתיחת Font Manager
 
@@ -22,13 +22,13 @@ order: 2
 | **Default** | הגופן הסאנס-סריף המובנה — זמין תמיד |
 | **User** | הגופנים `.ttf` שהעליתם בעצמכם (מוצג רק לאחר שהוספתם אחד) |
 | **Free** | 15 גופני Google Fonts מובנים (EB Garamond, Fira Code, Inter, Lato, Merriweather, Montserrat, Nunito, Open Sans, Oswald, Playfair Display, Poppins, Raleway, Roboto, Roboto Condensed, Source Code Pro) |
-| **System** | גופני מערכת הפעלה נפוצים (Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
+| **System** | גופני מערכת הפעלה נפוצים (Arial, Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
 
 לחצו על כל גופן ברשימה כדי לצפות בתצוגה מקדימה שלו מימין — שם, דוגמת אלפבית, פנגרם וספרות.
 
 ## העלאת גופן מותאם אישית
 
-1. לחצו **Add Font** בכותרת התחתונה של הדיאלוג (או הקלידו [`הוספתגופן`](../font-add/) במסוף כדי לפתוח את בורר הקבצים ישירות).
+1. לחצו **הוספת גופן .ttf** בכותרת התחתונה של הדיאלוג (או הקלידו [`הוספתגופן`](../font-add/) במסוף כדי לפתוח את בורר הקבצים ישירות).
 2. בחרו קובץ `.ttf`. רק גופני TrueType נתמכים — `.otf` ו-`.woff`/`.woff2` אינם נתמכים.
 3. שם הקובץ (ללא הסיומת) הופך לשם הגופן בקבוצת **User**. לדוגמה, העלאת `MyFont.ttf` מוסיפה גופן בשם `MyFont`.
 

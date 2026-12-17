@@ -33,7 +33,7 @@ Kadi ya faili ambayo kwa sasa iko wazi kwenye kihariri imewekwa alama kwa pete y
 
 ## Kufuta faili
 
-Kubofya ikoni ya pipa la taka hakufuti mara moja — inawasha safu ya uthibitisho kwenye kadi hiyo ("Delete this file?" ikiwa na vitufe vya **Delete** / **Cancel**), kwa sababu kufuta ni kwa kudumu na haiwezi kutenduliwa. Kubofya **Cancel**, kubofya ikoni ya pipa la taka la kadi nyingine, au kubofya mahali pengine kwenye kadi — vyote hufuta uthibitisho unaosubiri bila kufuta chochote.
+Kubonyeza ikoni ya pipa hakufuti papo hapo — huweka safu ya uthibitisho juu ya kadi hiyo ("Futa faili hili?" pamoja na vitufe vya **Futa** / **Ghairi**), kwa kuwa ufutaji ni wa kudumu na hauwezi kutenduliwa. Kubonyeza **Ghairi** huondoa uthibitisho bila kufuta chochote, na kubonyeza ikoni ya pipa ya kadi nyingine huuhamishia kwenye kadi hiyo. Uthibitisho unapoonyeshwa, kubonyeza picha ndogo hakufungui chochote.
 
 ## Kubadilisha jina la faili
 
@@ -58,7 +58,7 @@ KulmanLab inahifadhi michoro kwenye **IndexedDB**, hifadhidata iliyojengwa ndani
 
 ## Upakiaji wa faili kiotomatiki wakati wa kuanza
 
-Unapofungua KulmanLab CAD, programu hupakia kiotomatiki **faili iliyobadilishwa hivi karibuni zaidi** kutoka kwa hifadhi. Huhitaji kuifungua kwa mkono kutoka kwa File Manager kila wakati.
+Unapofungua KulmanLab CAD, programu hupakia moja kwa moja **faili iliyorekebishwa hivi karibuni zaidi** kutoka hifadhi. Huhitaji kuifungua mwenyewe kutoka File Manager kila mara. Ikiwa michoro zaidi ya mmoja imehifadhiwa, paneli ya File Manager pia hufunguka kando yake.
 
 ## Kusimamia hifadhi
 

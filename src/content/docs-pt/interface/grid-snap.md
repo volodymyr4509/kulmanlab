@@ -12,14 +12,14 @@ Dois botões de alternância na barra de controle permitem sobrepor uma grade de
 
 | Botão | O que faz |
 |-------|-----------|
-| **Grade** | Mostra uma grade visual de pontos ou linhas no canvas |
-| **Snap** | Trava o cursor no ponto da grade mais próximo quando nenhum snap geométrico está mais próximo |
+| **Grade** (*Mostrar grade*) | Mostra uma grade de linhas no canvas |
+| **Snap** (*Ajustar à grade*) | Trava o cursor no ponto da grade mais próximo quando nenhum snap geométrico se aplica, e mostra esses pontos como bolinhas |
 
-Os dois botões são independentes — você pode mostrar a grade sem snap, fazer snap sem mostrar a grade, ou usar ambos juntos.
+Os dois botões são independentes: você pode mostrar a grade sem snap, ou fazer snap com a Grade desligada. Enquanto o Snap está ligado, suas bolinhas aparecem de qualquer forma.
 
 ## Ativando grade e snap
 
-Clique em **Grade** ou **Snap** na barra de controle. O estado ativo fica destacado. As configurações persistem entre sessões. **Grade** começa ativada e **Snap** desativado. Ambos também estão no grupo **Grade** da janela [Configurações de desenho](../../commands/object-snap-settings/), onde também são tratados os snaps de objeto — incluindo a chave **Snap de objeto**, **F3**.
+Clique no botão **Mostrar grade** ou **Ajustar à grade** na barra de controle (os botões são símbolos; passe o cursor para ver o nome). O estado ativo fica destacado. As configurações persistem entre sessões. **Grade** começa ativada e **Snap** desativado. Ambos também estão no grupo **Grade** da janela [Configurações de desenho](../../commands/object-snap-settings/), onde também são tratados os snaps de objeto — incluindo a chave **Snap de objeto**, **F3**.
 
 Quando o **Snap** está ativo, a grade muda automaticamente sua exibição de linhas para **pontos** — os pontos marcam os pontos exatos aos quais o cursor vai encaixar.
 
@@ -45,8 +45,8 @@ Isso significa que você pode desenhar com snap à grade ativo e ainda encaixar 
 ## Modo layout
 
 - **Espaço de modelo** — pontos ou linhas preenchem toda a área do canvas visível.
-- **Espaço de layout (papel)** — os pontos são recortados ao retângulo de papel e não se estendem para fora.
-- **Dentro de uma viewport** — a grade segue o sistema de coordenadas do modelo na escala da viewport, então os pontos se alinham às mesmas unidades de modelo independentemente da ampliação da viewport.
+- **Espaço de layout (papel)** — com o Snap ligado, as bolinhas cobrem o retângulo de papel, espaçadas e ajustadas em unidades de papel. Com apenas a Grade ligada, o papel em si não tem grade.
+- **Janelas** — com a Grade ligada e o Snap desligado, cada janela mostra linhas de grade em coordenadas do modelo na escala dela.
 
 ## Fluxo de trabalho típico
 

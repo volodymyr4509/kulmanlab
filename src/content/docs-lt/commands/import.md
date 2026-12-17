@@ -35,7 +35,7 @@ KulmanLab apdoroja šiuos DXF objektų tipus:
 | Circle | `CIRCLE` | |
 | Arc | `ARC` | |
 | Ellipse | `ELLIPSE` | |
-| Polyline | `LWPOLYLINE` | |
+| Polyline | `LWPOLYLINE`, `POLYLINE` | Daugiakampių ir daugiasienių tinklai praleidžiami |
 | Spline | `SPLINE` | |
 | Taškas | `POINT` | |
 | Text | `TEXT`, `MTEXT` | |
@@ -46,7 +46,7 @@ KulmanLab apdoroja šiuos DXF objektų tipus:
 | Block Reference | `INSERT` | Braižoma taip, kaip ją išsaugojo failas: rodomos atributų reikšmės, praleidžiami dinaminio bloko būsenos paslėpti objektai |
 | Solid | `SOLID` | Plokščias užpildas su trimis ar keturiais kampais, kaip juodi mastelio juostos segmentai |
 
-Sluoksnių apibrėžimai ir linijų tipų lentelės taip pat importuojamos iš DXF failo, kai jos yra.
+Sluoksnių apibrėžimai, linijų tipų lentelės ir teksto, išnašų bei matmenų stiliai taip pat importuojami iš DXF failo, kai jos yra.
 
 Importuojami ir išdėstymai, kiekvienas su savo popieriaus dydžiu, peržiūros langais ir objektais, o jų skirtukai atsidaro failo tvarka. Kas nubraižyta išdėstyme — antraštės lentelė, rėmelis, pastabos — lieka tame išdėstyme, o ne atsiduria modelio erdvėje.
 
@@ -60,7 +60,7 @@ Brėžinys po importo automatiškai išsaugomas naršyklės saugykloje (IndexedD
 
 ## Kas nutinka dabartiniam brėžiniui
 
-Importas pakeičia dabartinę drobę. Sujungimo ar pridėjimo nėra. Jei turite neišsaugotų pakeitimų, pirmiausia [eksportuokite](../export-manager/) dabartinį brėžinį.
+Importas pakeičia dabartinę drobę. Sujungimo ar pridėjimo nėra. Atvertas brėžinys jau išsaugotas naršyklės saugykloje, ir jį galima vėl atverti iš [File Manager](../file-manager/).
 
 ## Paleidžiant
 

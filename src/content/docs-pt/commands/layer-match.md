@@ -22,7 +22,7 @@ O comando `IgualarCamada` reatribui a camada das entidades selecionadas para cor
 **Ativar, depois selecionar**:
 
 1. Digite `IgualarCamada` ou clique no botão da barra de ferramentas sem nada selecionado.
-2. **Selecione as entidades alvo** — clique para alternar entidades individuais ou arraste para selecionar por área.
+2. **Selecione as entidades alvo** — clique para alternar entidades individuais ou clique em dois cantos de um retângulo para selecionar por área.
 3. Pressione **Enter** ou **Espaço** para confirmar a seleção.
 4. **Clique no objeto fonte** — sua camada é aplicada a todos os alvos.
 

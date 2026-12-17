@@ -15,7 +15,7 @@ Fillet veikia su **Line, Arc, Circle ir Polyline** objektais — įskaitant pati
 ## Fillet naudojimas
 
 1. Terminale įveskite `fillet` arba spustelėkite įrankių juostos mygtuką **Fillet**.
-2. **Įveskite suapvalinimo spindulį** ir paspauskite **Enter**.
+2. **Įveskite suapvalinimo spindulį** ir paspauskite **Enter**. Kitą kartą paskutinis spindulys jau būna įrašytas — paspauskite **Enter**, kad jį paimtumėte, arba įveskite naują.
 3. **Spustelėkite pirmą liniją, lanką, apskritimą ar polilinijos atkarpą** — dalis, ant kurios spustelėjate, nustato, kuri bet kokios sankirtos pusė paliekama.
 4. **Užveskite žymeklį ant antro objekto** — brūkšninė lanko peržiūra rodo gautą suapvalinimą. Perkelkite žymeklį į pusę, kurią norite palikti.
 5. **Spustelėkite**, kad pritaikytumėte.
@@ -53,7 +53,7 @@ Rezultatas priklauso nuo to, ką pasirinkote:
 
 ## Kampai be tikro apvalinamo kampo
 
-Jei dvi pasirinktos atkarpos jau susitinka liestiniu būdu bendroje viršūnėje — tiesus polilinijos kampas arba linija, sklandžiai pereinanti į liestinę lanko atkarpą — nėra tikro kampo, kurį apvalintų kuris nors apskritimas. Fillet tai aptinka ir atsisako su `cannot fillet: no tangent circle fits there`, užuot nubrėžęs paklydusią kilpą.
+Jei dvi pasirinktos atkarpos jau susitinka liestiniu būdu bendroje viršūnėje — tiesus polilinijos kampas arba linija, sklandžiai pereinanti į liestinę lanko atkarpą — nėra tikro kampo, kurį apvalintų kuris nors apskritimas. Fillet tai aptinka ir atsisako su `Negalima suapvalinti, čia netelpa joks liestinis apskritimas`, užuot nubrėžęs paklydusią kilpą.
 
 ## Klavišų nuoroda
 

@@ -12,7 +12,7 @@ At markere mange entiteter på én gang åbner egenskabspanelet i dets flermarke
 
 ## Åbning af filteret
 
-1. Vælg flere entiteter — træk en markeringsboks, tegn en lasso, Shift-klik eller Ctrl+A.
+1. Vælg flere entiteter — sæt en boks om dem, tegn en lasso, klik på dem én ad gangen, eller tryk Ctrl+A.
 2. Klik på **filterikonet** (tragten) i egenskabspanelets overskrift.
 3. Under knappen åbnes et vindue med en afkrydsningsliste for hver egenskab, der rent faktisk varierer inden for markeringen.
 
@@ -28,7 +28,7 @@ Vinduet kan vise op til fem facetter, hver bygget direkte ud fra den aktuelle ma
 | **Linjetykkelse** | Værdien for linjetykkelse |
 | **Linjetype** | Linjetypens navn |
 
-En facet vises kun, hvis markeringen faktisk indeholder mere end én særskilt værdi for den — at markere ti linjer, der alle ligger på samme lag, giver ingen Lag-facet, da en afkrydsning dér ikke ville indsnævre noget. Entiteter, der slet ikke bærer en given egenskab (Hatch og Text har for eksempel hverken linjetykkelse eller linjetype), tælles ganske enkelt ikke med i den facet — og udelukkes heller aldrig af den.
+En facet vises kun, hvis markeringen faktisk indeholder mere end én særskilt værdi for den — at markere ti linjer, der alle ligger på samme lag, giver ingen Lag-facet, da en afkrydsning dér ikke ville indsnævre noget. Entiteter, der slet ikke bærer en given egenskab (Text, Point og blokreferencer har for eksempel hverken linjetykkelse eller linjetype, og Hatch har ingen linjetype), tælles ganske enkelt ikke med i den facet — og udelukkes heller aldrig af den.
 
 ## Indsnævring af markeringen
 
@@ -42,7 +42,7 @@ Brug vinduets nulstillingskontrol til at tømme alle felter og vende tilbage til
 
 ## Redigér værdier i egenskabspanelet
 
-Hver værdi, du skriver i egenskabspanelet, kontrolleres først. Det, der ikke er et tal, afvises med **Indtast et tal**, og en værdi, der ikke kan bruges — en radius, teksthøjde, linjeafstand, skala eller akseforhold på 0 eller mindre — afvises med årsagen under feltet, for eksempel **Skal være større end 0**. Entiteten beholder sin gamle værdi, indtil en gyldig indtastes.
+Hver værdi, du skriver i egenskabspanelet, kontrolleres først. Det, der ikke er et tal, afvises med **Indtast et tal**, og en værdi, der ikke kan bruges — en radius, teksthøjde, skala eller akseforhold på 0 eller mindre, eller en linjeafstand uden for 0,25 til 4 — afvises med årsagen under feltet, for eksempel **Skal være større end 0**. Entiteten beholder sin gamle værdi, indtil en gyldig indtastes.
 
 Når flere entiteter er valgt, viser panelet alle de felter, de har til fælles.
 

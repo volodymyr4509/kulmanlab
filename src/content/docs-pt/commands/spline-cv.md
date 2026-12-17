@@ -12,7 +12,7 @@ O comando `SplineVértices` desenha uma **B-spline cúbica** posicionando vérti
 
 ## Desenhando uma spline por vértices de controle
 
-1. Digite `SplineVértices` no terminal ou clique no botão **Spline CV** na barra de ferramentas.
+1. Digite `SplineVértices` no terminal ou clique no botão **Spline por vértices de controle** na barra de ferramentas.
 2. **Clique para posicionar vértices de controle** — cada clique adiciona um vértice. Ou digite `X,Y` e pressione **Enter** para uma coordenada exata.
 3. Pressione **Enter** ou **Espaço** para terminar (mínimo 2 vértices necessários).
 
@@ -40,9 +40,9 @@ Em vez de clicar, digite uma posição exata para qualquer vértice de controle:
 | Tecla | Ação |
 |-------|------|
 | `0`–`9`, `.`, `-` | Começa a entrada de coordenada X |
-| `,` | Bloqueia X e move para entrada Y |
+| `,` ou `Espaço` | Bloqueia X e move para entrada Y |
 | `Backspace` | Exclui o último caractere digitado |
-| `Enter` / `Espaço` | Confirma a coordenada digitada (apenas Enter), ou termina a spline se nenhuma entrada está em andamento e ≥ 2 vértices existem |
+| `Enter` / `Espaço` | Confirma a coordenada digitada, ou termina a spline se nenhuma entrada está em andamento e ≥ 2 vértices existem |
 | `Escape` | Descarta todos os vértices e sai |
 
 ## Edição com grips — remodelando via vértices de controle
@@ -88,13 +88,13 @@ As splines oferecem suporte a **Trim** e **Offset**, mas não a **Extend**.
 | Camada | `0` | Atribuição de camada |
 | Tipo de linha | ByLayer | Padrão de tipo de linha com nome |
 | Escala do tipo de linha | 1 | Fator de escala no padrão de tipo de linha |
-| Espessura | 0 | Espessura de extrusão |
+| Espessura de linha | ByLayer | Largura do traço na tela e na impressão |
 
 **Geometria**
 
 | Propriedade | Significado |
 |-------------|-------------|
-| Grau | Grau do polinômio — sempre 3 (cúbica) |
+| Grau | Grau do polinômio — 3 (cúbica) para uma spline desenhada com este comando; uma spline importada mantém o seu |
 | Vértices de controle | Coordenadas de todos os CVs |
 | Pontos de ajuste | Vazio em splines CV; preenchido apenas em splines por pontos de ajuste |
 
@@ -109,4 +109,4 @@ As splines oferecem suporte a **Trim** e **Offset**, mas não a **Extend**.
 
 ## DXF — entidade SPLINE (forma de vértices de controle)
 
-Splines CV são salvas como entidades `SPLINE` no arquivo DXF, armazenando o grau, o vetor de nós e todas as coordenadas dos vértices de controle. Todas as propriedades — cor, camada, tipo de linha, escala do tipo de linha e espessura — fazem round-trip sem perda. O `splineFlag` é definido como `9` (spline CV) para que a forma seja preservada ao recarregar. Qualquer aplicação DXF que suporte entidades `SPLINE` com dados CV as lê corretamente.
+Splines CV são salvas como entidades `SPLINE` no arquivo DXF, armazenando o grau, o vetor de nós e todas as coordenadas dos vértices de controle. Todas as propriedades — cor, camada, tipo de linha, escala do tipo de linha e espessura de linha — fazem round-trip sem perda. A forma é preservada ao recarregar, porque uma spline CV não tem pontos de ajuste. Qualquer aplicação DXF que suporte entidades `SPLINE` com dados CV as lê corretamente.

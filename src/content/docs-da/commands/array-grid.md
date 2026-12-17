@@ -77,7 +77,7 @@ De nye kopier tilføjes til tegningen, og kommandoen afsluttes — den oprindeli
 | | Array Grid | Copy |
 |---|-----------|------|
 | Punktklikning | Ingen — rækker, kolonner og afstand indtastes | Basispunkt og mål klikkes (eller indtastes) |
-| Oprettede kopier | Rækker × kolonner − 1 | Nøjagtigt 1 pr. kopieringsoperation |
+| Oprettede kopier | Rækker × kolonner − 1 | Ét sæt pr. valgt destination |
 | Layout | Regelmæssigt rektangulært gitter | Hvor som helst, i enhver afstand |
 | Bedst til | Gentagelse af en enhed i et regelmæssigt mønster (huller, fliser, fastgørelseselementer) | En enkelt duplikat på en vilkårlig position |
 

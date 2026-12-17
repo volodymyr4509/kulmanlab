@@ -8,11 +8,11 @@ order: 4
 
 # Print Manager
 
-Kommandoen `Utskriftsbehandler` åpner **Print Manager** — et dedikert eksportvindu med et levende forhåndsvisningslerret, formatvelger (PNG / JPEG / WebP / PDF), en Style-velger (Default / Monochrome / Blueprint) og valgfri områdebeskjæring. Ingenting sendes til en fysisk skriver — utdataen lastes ned som en fil.
+Kommandoen `Utskriftsbehandler` åpner **Print Manager** — et dedikert eksportvindu med et levende forhåndsvisningslerret, formatvelger (PNG / JPEG / WebP / PDF), en Style-velger (Default / Monochrome / Blueprint) og valgfri områdebeskjæring. Ingenting sendes til en fysisk skriver — utdataen lastes ned som en fil. Objekter skjult med [Isolate](../isolate/) eller [Hide](../hide/) skrives ikke ut, og vinduets tilpass alt-område utelater dem, slik at en isolert del fyller siden.
 
 ## Åpne Print Manager
 
-Klikk på **Print**-knappen i verktøylinjen eller skriv `Utskriftsbehandler` i terminalen. Print Manager åpnes umiddelbart og viser en forhåndsvisning av gjeldende viewport.
+Klikk på **Utskriftsbehandler**-knappen i verktøylinjen, skriv `Utskriftsbehandler` i terminalen, eller trykk `Ctrl`+`P` (`Cmd`+`P` på macOS). Print Manager åpnes umiddelbart med en forhåndsvisning av [eksportområdet](#velge-et-egendefinert-eksportområde).
 
 Forhåndsvisningen rendres gjennom nøyaktig samme kodesti, i nøyaktig samme pikseloppløsning, som filen du til slutt eksporterer — å endre Quality, Style eller eksportområdet rendrer forhåndsvisningen umiddelbart på nytt, slik at det du ser, er det som lastes ned, ikke en tilnærming.
 
@@ -20,7 +20,7 @@ Forhåndsvisningen rendres gjennom nøyaktig samme kodesti, i nøyaktig samme pi
 
 Vinduet har to paneler:
 - **Venstre sidefelt** — alle eksportkontroller.
-- **Høyre panel** — levende forhåndsvisningslerret som oppdateres etter hvert som du endrer innstillinger.
+- **Høyre panel** — levende forhåndsvisningslerret som oppdateres etter hvert som du endrer innstillinger. Rull over det for å zoome og dra for å panorere; dette endrer bare forhåndsvisningen, ikke eksporten.
 
 ### Kontroller i sidefeltet
 
@@ -31,6 +31,7 @@ Vinduet har to paneler:
 | **Style**-nedtrekksmeny | Default, Monochrome eller Blueprint — se *Utskriftsstiler* nedenfor. Monochrome som standard for ren utskrift |
 | **Format**-nedtrekksmeny | PNG, JPEG, WebP eller PDF |
 | **Export**-knapp | Generer og last ned filen |
+| **Cancel**-knapp | Lukk Print Manager |
 
 ## Utskriftsstiler
 
@@ -57,7 +58,7 @@ Nedtrekksmenyen **Quality** angir DPI-en eksporten rendres med:
 
 På stort papir senkes DPI akkurat nok til at arket får plass i ett nettleserlerret, så plottet aldri blir tomt: A1 på Max plottes med 568 DPI og A0 med 401. DPI-en som vises ved siden av Quality-nedtrekksmenyen, er den som faktisk brukes, og linjetykkelser og PDF-sidestørrelsen regnes ut fra den.
 
-Høyere Quality gir et større, skarpere bilde i samme fysiske størrelse — linjetykkelser skaleres sammen med oppløsningen, slik at en linje beholder samme *fysiske* tykkelse på papir uansett Quality-innstilling, i stedet for å se tynnere ut ved økende DPI. Det ene unntaket er en hårlinje (linjetykkelse `0`), som tradisjonelt defineres som "den tynneste linjen utdataenheten kan tegne" — den forblir en fast bredde på 1 piksel på ethvert Quality-nivå, akkurat som den oppfører seg på det levende lerretet.
+Høyere Quality gir et større, skarpere bilde i samme fysiske størrelse — linjetykkelser skaleres sammen med oppløsningen, slik at en linje beholder samme *fysiske* tykkelse på papir uansett Quality-innstilling, i stedet for å se tynnere ut ved økende DPI. Hårlinjer (linjetykkelse `0`) og linjer med linjetykkelsen Default skaleres på samme måte. Med **Vis linjetykkelser** slått av i kontrollinjen tegnes linjene i stedet med en fast, tynn pikselbredde som ikke skaleres med Quality.
 
 Å endre Quality rendrer forhåndsvisningen på nytt umiddelbart, slik at du ser den faktiske skarpheten (og avveiningen i filstørrelse) før eksport.
 
@@ -73,7 +74,7 @@ Trykk `Escape` under områdevalg for å avbryte og gjenopprette det forrige omr�
 
 Forhåndsvisningslerretet endrer størrelse dynamisk for å samsvare med det **eksakte størrelsesforholdet** til det valgte området, slik at forhåndsvisningen er pikselnøyaktig.
 
-Det valgte området huskes separat for modellrommet og for hver layout til du laster siden på nytt.
+Det valgte området huskes separat for modellrommet og for hver layout til du åpner en annen tegning eller laster siden på nytt.
 
 ## Eksportformater
 
@@ -88,10 +89,10 @@ Den eksporterte filen heter `kulman-<tall>.<etternavn>` — tallet er eksporttid
 
 ## Eksportoppløsning og bakgrunn
 
-- **Model space-/viewport-eksport**: begrenset til 2000 × 2000 piksler ved standard Normal-kvalitet (150 DPI), skalert proporsjonalt til det valgte området; grensen skaleres også med Quality — Draft har en lavere grense, Presentation og Max en høyere (opptil 8000 × 8000 ved Max/600 DPI).
-- **Layout-eksport (papirområde)**: dimensjonert direkte ut fra layoutets papirmål ved valgt DPI — f.eks. eksporteres et A4-ark (210 × 297 mm) ved Normal-kvalitet i ca. 1240 × 1754 px — og er dermed ikke underlagt viewportens 2000 px-grense.
+- **Eksport av modellområdet**: den lengste siden av det valgte området er 2000 piksler ved standard Normal-kvalitet (150 DPI), og den andre siden følger proporsjonene. Dette skaleres med Quality — 960 ved Draft, 4000 ved Presentation, 8000 ved Max.
+- **Layout-eksport (papirområde)**: dimensjonert direkte ut fra layoutets papirmål ved valgt DPI — f.eks. eksporteres et A4-ark (210 × 297 mm) ved Normal-kvalitet i ca. 1240 × 1754 px — så pikselstørrelsen for modellområdet gjelder ikke.
 - Bakgrunnen følger den valgte utskrifts-**Style** — hvit for Default og Monochrome, dyp preussisk blå for Blueprint (se *Utskriftsstiler* ovenfor).
-- Lag merket som **ikke-plottbare** ekskluderes fra eksporten.
+- Lag merket som **ikke-plottbare** ekskluderes fra eksporten, unntatt for modellobjekter som ses gjennom et visningsvindu i et oppsett.
 
 ## Tastaturreferanse
 

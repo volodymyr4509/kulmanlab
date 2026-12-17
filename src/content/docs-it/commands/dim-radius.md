@@ -8,25 +8,25 @@ order: 7
 
 # Dimension Radius
 
-Il comando `dimradius` posiziona una quota raggio su un arco o cerchio. La linea di quota va dal centro a un punto sulla circonferenza nella direzione del cursore, etichettata `R <valore>`. Per quotare un diametro completo invece, usa [Dimension Diameter](../dim-diameter/).
+Il comando `QuotaRaggio` (alias `dra`) posiziona una quota raggio su un arco o cerchio. La punta di freccia sta sulla circonferenza nella direzione del cursore rispetto al centro, e una direttrice radiale la unisce all'etichetta, dentro o fuori dal cerchio. L'etichetta riporta `R<valore>`. Per quotare un diametro completo invece, usa [Dimension Diameter](../dim-diameter/).
 
 ## Anatomia di una quota raggio
 
 ```
   ● (centro)
    \
-    \  R 5.00
+    \  R5.00
      \
       ●────── testo (lato cursore)
    (punto arco)
 ```
 
-- **Linea di quota** — dal centro attraverso un punto dell'arco verso il cursore, con punta di freccia nell'arco.
+- **Linea di quota** — una direttrice lungo la direzione radiale, dalla punta di freccia sull'arco fino al cursore, con un breve tratto orizzontale che porta l'etichetta.
 - **Etichetta** — `R` seguito dal valore del raggio.
 
 ## Posizionamento di una quota raggio
 
-1. Digita `dimradius` nel terminale o clicca il pulsante **Dimension Radius** nella barra degli strumenti.
+1. Digita `QuotaRaggio` (o `dra`) nel terminale o clicca il pulsante **Dimension Radius** nella barra degli strumenti.
 2. **Clicca un arco o cerchio** per selezionarlo.
 3. **Sposta il cursore** per orientare la linea di quota — il punto dell'arco segue la direzione del cursore dal centro.
 4. **Clicca** per posizionare la quota.
@@ -44,14 +44,14 @@ Solo le entità **Arc** e **Circle** possono essere selezionate. Cliccare qualsi
 | | Dimension Radius | Dimension Diameter |
 |---|-----------------|-------------------|
 | Misura | Raggio (centro al bordo) | Diametro (bordo a bordo attraverso il centro) |
-| Linea di quota | Centro → punto arco | Punto arco → punto arco (attraverso il centro) |
+| Linea di quota | Direttrice radiale dall'arco all'etichetta | Attraverso il cerchio passando per il centro, o una direttrice dall'arco quando l'etichetta è all'esterno |
 | Prefisso etichetta | `R` | `⌀` |
-| Punte di freccia | Una (nel punto dell'arco) | Due (in entrambi i punti dell'arco) |
+| Punte di freccia | Una (nel punto dell'arco) | Due con l'etichetta all'interno, una con l'etichetta all'esterno |
 | Ideale per | Annotare un lato di un elemento curvo | Annotare quote circolari complete |
 
 ## Modifica dell'etichetta — simple mode
 
-**Doppio clic** su una quota raggio posizionata per aprire l'editor di testo in **simple** mode. L'editor è precompilato con il valore visualizzato corrente (es. `R 5.00`) in modo da poter posizionare il cursore e modificarlo direttamente.
+**Doppio clic** su una quota raggio posizionata per aprire l'editor di testo in **simple** mode. L'editor è precompilato con il valore visualizzato corrente (es. `R5.00`) in modo da poter posizionare il cursore e modificarlo direttamente.
 
 | Feature | Comportamento |
 |---------|--------------|

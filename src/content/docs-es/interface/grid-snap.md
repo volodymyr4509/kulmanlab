@@ -12,14 +12,14 @@ Dos botones de alternancia en la barra de control permiten superponer una cuadr�
 
 | Botón | Qué hace |
 |-------|----------|
-| **Grid** | Muestra una cuadrícula visual de puntos o líneas en el lienzo |
-| **Snap** | Bloquea el cursor al punto de cuadrícula más cercano cuando no hay ningún ajuste de geometría más cercano |
+| **Grid** (*Mostrar rejilla*) | Muestra una cuadrícula de líneas en el lienzo |
+| **Snap** (*Forzar a la rejilla*) | Bloquea el cursor al punto de cuadrícula más cercano cuando no hay ningún ajuste de geometría, y muestra esos puntos como marcas |
 
-Los dos controles son independientes — puedes mostrar la cuadrícula sin ajuste, ajustar sin mostrar la cuadrícula, o usar ambos juntos.
+Los dos botones son independientes: puedes mostrar la cuadrícula sin ajuste, o ajustar con Grid desactivado. Mientras Snap está activado, sus puntos se muestran en cualquier caso.
 
 ## Activar cuadrícula y ajuste
 
-Haz clic en **Grid** o **Snap** en la barra de herramientas del panel de control. El estado activo aparece resaltado. Los ajustes se conservan entre sesiones. **Grid** está activado y **Snap** desactivado al principio. Ambos están también en el grupo **Rejilla** de la ventana [Parámetros de dibujo](../../commands/object-snap-settings/), donde además se explican las referencias a objetos, incluido el interruptor **Referencia a objetos**, **F3**.
+Haz clic en el botón **Mostrar rejilla** o **Forzar a la rejilla** de la barra de control (los botones son signos; pasa el cursor para ver el nombre). El estado activo aparece resaltado. Los ajustes se conservan entre sesiones. **Grid** está activado y **Snap** desactivado al principio. Ambos están también en el grupo **Rejilla** de la ventana [Parámetros de dibujo](../../commands/object-snap-settings/), donde además se explican las referencias a objetos, incluido el interruptor **Referencia a objetos**, **F3**.
 
 Cuando **Snap** está activado, la cuadrícula cambia automáticamente su visualización de líneas a **puntos** — los puntos marcan los puntos exactos a los que se ajustará el cursor.
 
@@ -45,8 +45,8 @@ Esto significa que puedes dibujar con el ajuste a cuadrícula activado y aún as
 ## Modo de diseño
 
 - **Espacio modelo** — los puntos o líneas llenan toda el área del lienzo visible.
-- **Espacio de diseño (papel)** — los puntos están recortados al rectángulo del papel y no se extienden fuera de él.
-- **Dentro de una ventana gráfica** — la cuadrícula sigue el sistema de coordenadas del modelo a la escala de la ventana gráfica, de modo que los puntos se alinean con las mismas unidades del modelo independientemente de la ampliación de la ventana gráfica.
+- **Espacio de diseño (papel)** — con Snap activado, los puntos cubren el rectángulo del papel, separados y con ajuste en unidades de papel. Solo con Grid, el papel no tiene cuadrícula.
+- **Ventanas gráficas** — con Grid activado y Snap desactivado, cada ventana muestra líneas de cuadrícula en coordenadas del modelo a la escala de la ventana.
 
 ## Flujo de trabajo típico
 

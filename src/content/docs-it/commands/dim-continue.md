@@ -8,7 +8,7 @@ order: 6
 
 # Dimension Continue
 
-Il comando `dimcontinue` concatena nuove quote dalla **seconda linea di estensione** di una quota esistente. Ogni nuovo segmento viene posizionato lungo lo stesso asse di misurazione e allo stesso scostamento della linea di quota della base. Tutte le proprietà di stile — dimensione frecce, altezza testo, lunghezze linee di estensione — vengono copiate automaticamente dalla base.
+Il comando `QuotaContinua` (alias `dco`) concatena nuove quote dalla **seconda linea di estensione** di una quota esistente. Ogni nuovo segmento viene posizionato lungo lo stesso asse di misurazione e allo stesso scostamento della linea di quota della base. Punte di freccia, dimensioni, lunghezze delle linee di estensione, precisione e formato delle unità vengono copiati automaticamente dalla base; font, grassetto, corsivo, cornice e distanza del testo no.
 
 ## Come appaiono le quote concatenate
 
@@ -24,9 +24,9 @@ Ogni rettangolo è un'entità `DIMENSION` separata. Condividono la stessa posizi
 
 ## Avviare una catena
 
-1. Digita `dimcontinue` nel terminale o clicca il pulsante **Dimension Continue** nella barra degli strumenti.
+1. Digita `QuotaContinua` (o `dco`) nel terminale o clicca il pulsante **Dimension Continue** nella barra degli strumenti.
 2. **La base viene scelta per te** — l'ultima quota lineare o allineata del disegno, senza alcun clic.
-3. **Solo se il disegno non ne ha nessuna** ti viene chiesto di cliccare una quota base.
+3. **Solo se il disegno non ne ha nessuna** ti viene chiesto di cliccare una quota base — posiziona prima una quota lineare o allineata.
 4. **Clicca il prossimo punto di estensione** — un'anteprima mostra la nuova quota mentre sposti il cursore. Oppure digita `X,Y` e premi **Invio** per una coordinata esatta.
 5. Continua a cliccare (o digitare) per estendere la catena. Ogni quota posizionata diventa automaticamente la nuova base.
 6. Premi **Invio**, **Spazio**, o **Escape** per terminare la catena.
@@ -38,10 +38,13 @@ Ogni rettangolo è un'entità `DIMENSION` separata. Condividono la stessa posizi
 | Direzione di misurazione / angolo | Sì — bloccata per l'intera catena |
 | Scostamento linea di quota | Sì |
 | Dimensione frecce | Sì |
-| Altezza testo | Sì |
+| Altezza testo | Sì — l'altezza dello stile della base, non una modificata sulla base in seguito |
 | Scostamento ed estensione linee di estensione | Sì |
 | Allineamento testo | Sì |
-| Nome stile | Sì |
+| Punte di freccia | Sì |
+| Precisione e formato delle unità | Sì |
+| Font, grassetto, corsivo | No — testo semplice predefinito |
+| Cornice e distanza del testo | No — nessuna cornice, distanza predefinita |
 | Colore, tipo di linea, spessore linea | Sì |
 | Layer | No — usa il layer corrente |
 
@@ -72,7 +75,7 @@ Non è possibile cambiare direzione a metà catena. Avvia una nuova [Dimension L
 | Punto di partenza | Fisso all'ext2 dell'ultima base | Clicca ovunque |
 | Angolo | Bloccato alla base | Libero |
 | Scostamento | Ereditato dalla base | Impostato dal cursore o digitato |
-| Stile | Ereditato dalla base | Stile corrente |
+| Stile | In gran parte ereditato dalla base | Stile corrente |
 | Ideale per | Misurazioni cumulative lungo una fila | Prima quota o cambiamento direzione |
 
 ## Modifica delle etichette dopo il posizionamento — simple mode
@@ -95,4 +98,4 @@ Ogni segmento della catena viene memorizzato come entità `DIMENSION` indipenden
 
 ## Stile di quota
 
-La prima quota di una catena copia normalmente lo [stile di quota](../dimension-style/) corrente. Ogni continuazione eredita poi l’intero aspetto della quota di base, mantenendo uniforme la catena anche se cambia lo stile corrente.
+La prima quota di una catena copia normalmente lo [stile di quota](../dimension-style/) corrente. Ogni continuazione copia poi le proprietà elencate sopra dalla quota di base anziché dallo stile corrente, anche se lo stile corrente cambia.

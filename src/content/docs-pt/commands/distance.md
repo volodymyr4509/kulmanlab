@@ -8,7 +8,7 @@ order: 2
 
 # Distance
 
-O comando `Distância` mede a distância em linha reta (euclidiana) entre dois pontos clicados e imprime o resultado no terminal com 4 casas decimais. É um dos três comandos de medição — [Angle](../angle/) mede o ângulo de abertura num vértice, e [Area](../area/) mede a área delimitada e o perímetro de um polígono.
+O comando `Distância` mede a distância em linha reta (euclidiana) entre dois pontos clicados e imprime o resultado no terminal com 4 casas decimais. Além de [Measure](../measure/), que lê o desenho sem pontos clicados, há mais dois: [Angle](../angle/) mede o ângulo de abertura num vértice, e [Area](../area/) mede a área delimitada e o perímetro de um polígono.
 
 ## Anatomia de uma medição de distância
 
@@ -60,10 +60,10 @@ Em vez de clicar, digite uma posição exata para qualquer um dos pontos:
 
 | Tecla | Ação |
 |-------|------|
-| `0`–`9`, `.`, `-` | Inicia entrada de coordenada X |
+| `0`–`9`, `.`, `-` | Inicia entrada de coordenada X, ou digita um comprimento enquanto o cursor está travado num ângulo |
 | `,` | Bloqueia X e passa para entrada Y |
 | `Backspace` | Apaga o último caractere digitado |
-| `Enter` | Confirma a coordenada digitada |
+| `Enter` / `Espaço` | Confirma a coordenada ou o comprimento digitado |
 | `Escape` | Cancela e sai |
 
 ## Notas

@@ -39,19 +39,19 @@ Gyva pasuktų objektų šešėlinė peržiūra seka žymeklio kampą, kai nustat
 
 **Įvestas kampas** — įveskite skaičių (laipsniais) bet kada po bazinio taško padėjimo. Peržiūra prisitraukia prie įvesto kampo, o prieš paspaudžiant Enter galite toliau koreguoti.
 
-**Kampas spustelėjimu** — jei įvestos reikšmės nėra, spustelėjimas nustato kampą, lygų `atan2(cursorY − baseY, cursorX − baseX)` — krypčiai nuo bazinio taško iki spustelėjimo, laipsniais.
+**Kampas spustelėjimu** — jei įvestos reikšmės nėra, spustelėjimas nustato kampą, lygų `atan2(cursorY − baseY, cursorX − baseX)` — krypčiai nuo bazinio taško iki spustelėjimo, laipsniais. Žymeklis, esantis arti kampo sekimo krypties, prisitraukia prie to kampo.
 
 | Klavišas | Veiksmas |
 |----------|----------|
 | `0`–`9`, `.` | Prideda skaitmenį prie kampo reikšmės |
 | `-` | Neigiamas kampas (tik pirmas simbolis) |
-| `K` | Perjungia Kopijos režimą (prieš renkant bet kokius skaitmenis) |
+| `K` | Perjungia Kopijos režimą |
 | `Backspace` | Ištrina paskutinį įvestą simbolį |
 | `Enter` | Pritaiko pasukimą įvestu kampu |
 
 ## Kopijos pasukimas
 
-Paspauskite **K** kampo raginime — prieš renkant bet kokius skaitmenis — kad perjungtumėte **Kopija** režimą, tas pats įterptosios parinkties principas, kurį naudoja [Polyline](../polyline/) `Lankas` jungiklis. Raginimas rodo dabartinę būseną kaip `[Kopija=įjungta]` / `[Kopija=išjungta]`, o dar kartą paspaudus **K** ji grąžinama atgal.
+Paspauskite **K** kampo raginime — prieš įvedant kampą arba po to — kad perjungtumėte **Kopija** režimą, tas pats įterptosios parinkties principas, kurį naudoja [Polyline](../polyline/) `Lankas` jungiklis. Raginimas rodo dabartinę būseną kaip `[Kopija=įjungta]` / `[Kopija=išjungta]`, o dar kartą paspaudus **K** ji grąžinama atgal.
 
 Įjungus Kopiją, pritaikius pasukimą, pradinis pasirinkimas paliekamas nepaliestas vietoje, o vietoj to pridedamos **naujos, pasuktos kiekvieno pasirinkto objekto kopijos**. Išjungus Kopiją (numatytoji), pasirinkimas pasukamas vietoje kaip įprasta.
 
@@ -71,7 +71,7 @@ Kampai laikosi **DXF konvencijos**:
 | `Enter` / `Space` | Patvirtina pasirinkimą |
 | `0`–`9`, `.`, `-` | Pradeda X koordinatės įvedimą (bazinio taško fazė) arba kampo reikšmę (kampo fazė) |
 | `,` | Užrakina X ir pereina prie Y įvedimo (bazinio taško fazė) |
-| `K` | Perjungia Kopijos režimą (kampo fazė, prieš renkant bet kokius skaitmenis) |
+| `K` | Perjungia Kopijos režimą (kampo fazė) |
 | `Backspace` | Ištrina paskutinį įvestą simbolį |
 | `Enter` | Patvirtina koordinatę arba pritaiko pasukimą |
 | `Escape` | Atšaukia ir atstato |

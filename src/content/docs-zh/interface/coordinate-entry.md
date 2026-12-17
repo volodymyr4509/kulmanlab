@@ -8,7 +8,7 @@ order: 8
 
 # 坐标输入
 
-命令要求指定点时——[Line](../../commands/line/) 的起点、[Rectangle](../../commands/rectangle/) 的一角、[Move](../../commands/move/) 的基点，或正在拖动的夹点——都可以输入而不必单击。开始输入数字，命令行会显示所输入的内容；按 **Enter** 或 **Space** 放置该点。
+大多数要求指定点的命令——[Line](../../commands/line/) 的起点、[Rectangle](../../commands/rectangle/) 的一角、[Move](../../commands/move/) 的基点，或正在拖动的夹点——都可以输入而不必单击。少数只接受单击，例如 [Clipboard Paste](../../commands/clipboard-paste/)、[Hatch](../../commands/hatch/) 以及放置角度、半径和直径标注。开始输入数字，命令行会显示所输入的内容；按 **Enter** 或 **Space** 放置该点。
 
 ## 书写点的四种方式
 
@@ -49,4 +49,4 @@ order: 8
 
 ---
 
-*相关：沿锁定方向输入长度见 [距离追踪](../distance-tracking/)，从固定点测量见 [Vector Pins](../vector-pins/)。*
+*相关：沿锁定方向输入长度见 [距离追踪](../distance-tracking/)，从固定点测量见 [对象捕捉追踪](../vector-pins/)。*

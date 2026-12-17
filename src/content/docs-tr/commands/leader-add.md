@@ -12,8 +12,8 @@ order: 2
 
 ## Kol Ekleme
 
-1. Terminale `KılavuzKoluEkle` yazın.
-2. Seçmek için **mevcut çok segmentli göstergeye tıklayın**.
+1. Terminale `KılavuzKoluEkle` yazın veya araç çubuğundaki **Kılavuz kolu ekle** düğmesine tıklayın.
+2. Seçmek için **mevcut bir multileader'a tıklayın**. Tam olarak bir multileader zaten seçiliyse bu adım atlanır.
 3. **Yeni ok ucunu tıklayın** veya kesin koordinat için `X,Y` yazıp **Enter** tuşuna basın. Önizleme çizgisi imleçten göstergenin geçiş bölgesine uzanır.
 
 Kol yerleştirilir ve komut aynı kılavuzda kalır; böylece her yeni seçim ona bir kol daha ekler. En az bir kol eklendikten sonra bitirmek için **Enter** veya **Boşluk**, istediğiniz zaman da **Escape** tuşuna basın. Başka bir kılavuz üzerinde çalışmak için komutu yeniden çalıştırın.
@@ -48,7 +48,7 @@ Tıklamak yerine kesin konum girebilirsiniz:
 
 ## Notlar
 
-- Yalnızca **Çok Segmentli Gösterge** nesneleri seçilebilir — başka herhangi bir nesne türüne tıklamak hiçbir şey yapmaz.
+- Yalnızca **Multileader** nesneleri seçilebilir — başka bir şeye tıklamak yalnızca kılavuz bulunamadığını kaydeder.
 - Yeni kol mevcut geçiş bölgesinden başlar; yalnızca ok ucunun nereye yerleşeceğini tanımlarsınız.
 - Çok segmentli göstergenin kol sayısında sınır yoktur.
 

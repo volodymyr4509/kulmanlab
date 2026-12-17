@@ -89,6 +89,7 @@ Sinusuportahan ang bawat entity type. Mathematically na-reflect ang geometry sa 
 | Polyline / Rectangle | Na-reflect ang bawat vertex |
 | Text | Na-reflect ang anchor point; **hindi** binabaligtad ang text string |
 | Spline | Na-reflect ang lahat ng control vertex / fit point |
+| Block reference | Nire-reflect nang buo, kaya pabaligtad ang basa ng tekstong iginuguhit ng block; nababasa pa rin ang attribute text |
 
 ## Mirror vs Copy
 

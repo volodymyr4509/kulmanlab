@@ -23,8 +23,8 @@ El diálogo se abre como un panel flotante; no es necesario seleccionar nada ant
 |---------|---------------|
 | Name | El nombre de la capa, mostrado de solo lectura en la tabla (se establece una vez, al crearla) |
 | Freeze | Oculta las entidades de la capa y las excluye de la selección hasta que se descongele |
-| Lock | Impide editar las entidades de la capa, sin ocultarlas |
-| Plot | Si las entidades de la capa se incluyen al imprimir o exportar a PDF |
+| Lock | Impide seleccionar y editar las entidades de la capa sin ocultarlas; se dibujan atenuadas |
+| Plot | Si las entidades de la capa se incluyen en la salida del [Print Manager](../print-manager/) (PNG, JPEG, WebP o PDF) |
 | Color | El color ACI de la capa — haz clic en la muestra para abrir el selector de color |
 | Lineweight | El grosor de línea de la capa — haz clic en el chip para abrir el selector de grosor |
 | Linetype | El patrón de trazos de la capa — haz clic en el chip para abrir el selector de tipo de línea |
@@ -37,9 +37,9 @@ Activar o desactivar Freeze, Lock o Plot tiene efecto inmediato — no hay un pa
 1. Haz clic en **+ Add Layer** al final de la tabla.
 2. Escribe un nombre y pulsa **Enter** para confirmar, o **Escape** para cancelar.
 
-Los nombres de capa pueden contener letras, números, espacios y `_`, `-`, `$`. Un nombre vacío, ya en uso, o con cualquier otro carácter se rechaza con un error en línea, y la fila permanece abierta para otro intento.
+Los nombres de capa pueden contener letras latinas, números, espacios y `_`, `-`, `$`. Un nombre ya en uso o con cualquier otro carácter se rechaza con un error en línea, y un nombre vacío se ignora; en ambos casos la fila permanece abierta para otro intento.
 
-Las capas nuevas empiezan **descongeladas, desbloqueadas, trazables**, con color 7 (blanco/negro), grosor de línea Default y tipo de línea Continuous — los mismos valores que [Import](../import/) asigna a la capa `0` en un dibujo en blanco.
+Las capas nuevas empiezan **descongeladas, desbloqueadas, trazables**, con color 7 (blanco/negro), grosor de línea Default y tipo de línea Continuous — los mismos ajustes que tiene la capa `0` en un [archivo nuevo](../new-file/).
 
 ## Eliminar una capa
 
@@ -51,7 +51,7 @@ Cada fila termina con un botón **✕** que quita la capa del dibujo. La elimina
 | La capa está asignada al menos a una entidad | Desactivado — *Cannot delete: assigned to at least one entity* |
 | Capa `0` | Sin botón alguno |
 
-**«En uso» abarca todo el dibujo**, no solo lo que tienes a la vista. Una entidad situada en una presentación (espacio papel) cuenta exactamente igual que una del espacio modelo, así que una capa puede parecer vacía en pantalla y aun así negarse a desaparecer. Las capas congeladas no son distintas: congelar oculta las entidades pero no les quita la asignación, de modo que una capa congelada con entidades sigue sin poder eliminarse.
+**«En uso» abarca todo el dibujo**, no solo lo que tienes a la vista. Una entidad situada en una presentación (espacio papel) cuenta exactamente igual que una del espacio modelo, así que una capa puede parecer vacía en pantalla y aun así negarse a desaparecer. Las capas congeladas no son distintas: congelar oculta las entidades pero no les quita la asignación, de modo que una capa congelada con entidades sigue sin poder eliminarse. Las entidades dentro de definiciones de bloque no se cuentan.
 
 La capa `0` no puede eliminarse nunca. Es la capa de reserva que todo dibujo tiene garantizada, así que el botón ni siquiera se dibuja para ella en lugar de mostrarse desactivado.
 

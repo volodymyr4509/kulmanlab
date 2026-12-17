@@ -27,7 +27,7 @@ Por padrão, o comando `Arco` desenha um arco circular através de três pontos 
 
 Uma pré-visualização em linha conecta os dois primeiros cliques enquanto você posiciona o terceiro. A partir do segundo clique uma pré-visualização ao vivo do arco acompanha o cursor.
 
-> **Pontos colineares**: se os três pontos estiverem numa linha reta o arco não pode ser calculado e nenhuma entidade é posicionada. Mova o segundo ponto para fora da linha e tente novamente.
+> **Pontos colineares**: se os três pontos estiverem numa linha reta o arco não pode ser calculado, nenhuma entidade é posicionada e o comando termina. Execute `arc` de novo com o segundo ponto fora da linha.
 
 ## Outras formas de desenhar um arco
 
@@ -63,10 +63,10 @@ Em qualquer um dos três passos você pode digitar uma posição exata em vez de
 
 | Tecla | Ação |
 |-------|------|
-| `0`–`9`, `.`, `-` | Inicia entrada de coordenada X |
+| `0`–`9`, `.`, `-` | Inicia entrada de coordenada X, ou digita o número num último passo que o aceite |
 | `,` | Bloqueia X e passa para entrada Y |
 | `Backspace` | Apaga o último caractere digitado |
-| `Enter` | Confirma a coordenada digitada |
+| `Enter` / `Espaço` | Confirma a coordenada ou o número digitado |
 | `C` `F` `A` `C` `D` `R` | Ativar ou desativar uma opção: `C` Center, `F` End, `A` Angle, `C` Length, `D` Direction, `R` Radius |
 | `Escape` | Descarta todos os pontos posicionados e sai |
 
@@ -77,10 +77,10 @@ Um arco selecionado expõe três grips:
 | Grip | Posição | Função |
 |------|---------|--------|
 | **Centro** | Centro geométrico da circunferência | Move o arco inteiro; raio e ângulos inalterados |
-| **Início** | Primeiro ponto final do arco | Arraste para mover o início ao longo da circunferência — altera ângulo inicial e raio |
-| **Fim** | Último ponto final do arco | Arraste para mover o fim ao longo da circunferência — altera ângulo final e raio |
+| **Início** | Ponto final no ângulo inicial | Arraste para definir um novo ângulo inicial e raio |
+| **Fim** | Ponto final no ângulo final | Arraste para definir um novo ângulo final e raio |
 
-Arrastar um grip de início ou fim reposiciona-o no local de arraste e recalcula o ângulo e o raio a partir dessa nova posição em relação ao centro. O ponto final oposto permanece fixo.
+Arrastar um grip de início ou fim reposiciona-o no local de arraste e recalcula o ângulo e o raio a partir dessa nova posição em relação ao centro. O centro e o ângulo da extremidade oposta permanecem iguais, portanto o ponto final oposto move-se para dentro ou para fora com o novo raio.
 
 ## Selecionar arcos
 
@@ -88,7 +88,7 @@ Arrastar um grip de início ou fim reposiciona-o no local de arraste e recalcula
 |--------|--------------|
 | **Clique** | Seleciona se o clique estiver próximo da curva do arco (não da corda) |
 | **Arrastar à direita** (estrito) | Pontos de amostra distribuídos ao longo do arco devem estar todos dentro do retângulo |
-| **Arrastar à esquerda** (cruzamento) | Qualquer ponto de amostra no arco que caia dentro do retângulo seleciona-o |
+| **Arrastar à esquerda** (cruzamento) | Qualquer parte do arco que caia dentro do retângulo ou o cruze seleciona-o |
 
 ## Comandos de edição suportados
 
@@ -100,6 +100,9 @@ Arrastar um grip de início ou fim reposiciona-o no local de arraste e recalcula
 | [Mirror](../mirror/) | Reflete o centro e inverte os ângulos de início/fim em relação ao eixo especular |
 | [Scale](../scale/) | Escala a posição do centro e multiplica o raio pelo fator de escala |
 | [Offset](../offset/) | Cria um arco concêntrico a raio maior ou menor, mesmo intervalo angular |
+| [Trim](../trim/) | Corta parte do arco nas interseções |
+| [Extend](../extend/) | Prolonga uma extremidade ao longo do seu círculo até um limite |
+| [Fillet](../fillet/) | Une o arco a outro objeto com um arco tangente |
 | [Delete](../delete/) | Remove o arco |
 
 ## Propriedades
@@ -112,7 +115,7 @@ Arrastar um grip de início ou fim reposiciona-o no local de arraste e recalcula
 | Camada | `0` | Atribuição de camada |
 | Tipo de linha | ByLayer | Padrão de tipo de linha com nome |
 | Escala do tipo de linha | 1 | Fator de escala no padrão de tipo de linha |
-| Espessura | 0 | Espessura de extrusão |
+| Espessura de linha | ByLayer | Largura do traço na tela e na impressão |
 
 **Geometria**
 
@@ -135,4 +138,4 @@ Arrastar um grip de início ou fim reposiciona-o no local de arraste e recalcula
 
 ## DXF — entidade ARC
 
-Os arcos são salvos como entidades `ARC` no arquivo DXF, armazenando coordenadas do centro, raio, ângulo inicial e ângulo final. Todas as propriedades — incluindo cor, camada, tipo de linha, escala do tipo de linha e espessura — são mantidas sem perda. Qualquer aplicação compatível com DXF (LibreCAD, FreeCAD, etc.) os lê como arcos padrão.
+Os arcos são salvos como entidades `ARC` no arquivo DXF, armazenando coordenadas do centro, raio, ângulo inicial e ângulo final. Todas as propriedades — incluindo cor, camada, tipo de linha, escala do tipo de linha e espessura de linha — são mantidas sem perda. Qualquer aplicação compatível com DXF (LibreCAD, FreeCAD, etc.) os lê como arcos padrão.

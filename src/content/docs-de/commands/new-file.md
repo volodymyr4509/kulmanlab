@@ -20,13 +20,16 @@ Eine neu erstellte Datei beginnt mit:
 
 - **Keinen Entitäten** auf der Zeichenfläche.
 - **Einem Standard-Layer** namens `0` mit weißer Farbe und Linientyp `Continuous`.
+- **Ein Layout-Tab**, `layout1`, ein A4-Blatt mit einem Ansichtsfenster.
 - Einem **generierten Dateinamen**, `kulman.dxf` — oder `kulman (2).dxf`, `kulman (3).dxf`, … falls dieser Name bereits vergeben ist.
+
+Aktueller Layer, Farbe, Linientyp, Linienstärke und Stile werden auf ihre Standardwerte zurückgesetzt, egal was die letzte Zeichnung verwendet hat.
 
 Die Datei wird automatisch im Browser-Speicher gespeichert und erscheint im [File Manager](../file-manager/) und kann jederzeit [umbenannt](../file-manager/#eine-datei-umbenennen) werden.
 
-## Warnung — nicht gespeicherte Arbeit wird verworfen
+## Die vorherige Zeichnung bleibt erhalten
 
-Das Klicken auf **New File** verwirft alle Entitäten auf der aktuellen Zeichenfläche ohne Warnung. Wenn Sie die aktuelle Zeichnung behalten möchten, [exportieren](../export-manager/) Sie sie zuerst.
+Das Klicken auf **New File** leert die Zeichenfläche ohne Rückfrage, aber nichts geht verloren: Die zuvor geöffnete Zeichnung ist bereits im Browser-Speicher gesichert und kann über den [File Manager](../file-manager/) wieder geöffnet werden. Um eine Kopie außerhalb des Browsers aufzubewahren, [exportieren](../export-manager/) Sie sie.
 
 ## Wann New File vs. Import verwenden
 

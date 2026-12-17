@@ -29,12 +29,12 @@ Längen und Winkel werden so geschrieben, wie der aktuelle [DimensionStyle](../d
 
 Ein Klick in einen geschlossenen Bereich füllt ihn und schreibt Fläche und Umfang in die Abfrage und den Verlauf. Der Bereich wird so gefunden wie bei [Hatch](../hatch/): einzelne Linien, die Ende an Ende aufeinandertreffen, schließen einen Bereich wie eine Polylinie, und alles Geschlossene darin bleibt als Insel ausgespart — seine Kante zählt zum Umfang, seine Fläche wird abgezogen.
 
-Die Fläche ist eine einfache Zahl in Quadrat-Zeicheneinheiten — Fuß und Zoll können keine Fläche schreiben —, der Umfang folgt dem Einheitenformat. Klicken Sie in einen weiteren Bereich, um ihn zu messen. Umgibt den Punkt nichts Geschlossenes, nennt das Terminal den Grund mit denselben Meldungen wie Hatch: no boundary found, point is not enclosed oder boundary is open.
+Die Fläche ist eine einfache Zahl in Quadrat-Zeicheneinheiten — Fuß und Zoll können keine Fläche schreiben —, der Umfang folgt dem Einheitenformat. Klicken Sie in einen weiteren Bereich, um ihn zu messen. Umgibt den Punkt nichts Geschlossenes, nennt das Terminal den Grund mit denselben Meldungen wie Hatch: Keine Umgrenzung gefunden, Punkt liegt in keinem geschlossenen Bereich, Umgrenzung ist offen oder Umgrenzung zu komplex.
 
 ## Gut zu wissen
 
-- Gemessen wird gegen Linien, Bögen, Kreise, Ellipsen, Polylinien und Splines; Längen und Flächen sind exakt, auch bei Ellipsen und Splines.
-- Objekte auf eingefrorenen Layern werden ignoriert; Objekte auf gesperrten Layern werden gemessen.
+- Gemessen wird gegen Linien, Bögen, Kreise, Ellipsen, Polylinien und Splines, auch solche innerhalb von Blockreferenzen; Längen und Flächen sind exakt, auch bei Ellipsen und Splines.
+- Objekte auf eingefrorenen Layern und mit [Isolate](../isolate/) oder [Hide](../hide/) ausgeblendete Objekte werden ignoriert; Objekte auf gesperrten Layern werden gemessen.
 - In einer großen Zeichnung betrachtet er nur, was nahe am Cursor liegt, und bleibt so reaktionsschnell.
 
 ---

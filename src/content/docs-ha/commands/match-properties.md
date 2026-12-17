@@ -21,7 +21,7 @@ Danna maɓallin kayan aiki na **Match Properties** (alamar rolar fenti) a panel 
 1. Rubuta `KwafaHalaye` ko danna maɓallin kayan aiki ba tare da zaɓi mai riga ba.
 2. **Danna abin tushe** — wanda kake son kwafin abubuwansa.
 3. **Danna kowane abin manufa** don yin amfani da abubuwan tushe. Za ka iya danna abubuwa masu yawa ɗaya bayan wani.
-4. Don yin amfani da ƙungiya lokaci ɗaya, **ja akwatin zaɓi** a kan manufofin.
+4. Don yin amfani da ƙungiya lokaci ɗaya, **danna kusurwoyi biyu na akwatin zaɓi** kewaye da manufofin.
 5. Danna **Enter** ko **Escape** don kammalawa.
 
 **Zaɓi tushe tukuna, sannan kunna:**
@@ -39,7 +39,7 @@ Abin da ake kwafi ya dogara da abin da tushe da manufa suka yi tarayya a kai:
 | **Launi**, **Layer** | Kowane abu biyu |
 | **Kaurin layi**, **Nauʼin layi**, **Girman nauʼin layi** | Kowane biyu daga: layuka, polylines, da'irori, baka, ellipses, splines, girma-girma, leaders — ba sai nauʼinsu ya zama ɗaya ba |
 
-Idan tushe da manufa iri ɗaya ne (misali dukkansu girma-girma ne), ana kuma kwafin abubuwan na musamman ga nauʼinsu — tsayin rubutu, girman kibiya, saitunan layin extension da makamantansu.
+Idan tushe da manufa iri ɗaya ne (misali dukkansu girma-girma ne), ana kuma kwafin abubuwan na musamman ga nauʼinsu — tsayin rubutu, girman kibiya, saitunan layin extension da makamantansu, ko salon, sikeli da kusurwar hatch.
 
 Geometry (daidaitawa, radius, tsawo, da sauransu) ba ta taɓa shafarwa ba.
 
@@ -47,7 +47,7 @@ Geometry (daidaitawa, radius, tsawo, da sauransu) ba ta taɓa shafarwa ba.
 
 | Maɓalli | Aiki |
 |-----|--------|
-| `Enter` / `Space` | Tabbatar da zaɓen yanki ko kammala umarnin |
+| `Enter` / `Space` | Kammala umarnin (bayan an zaɓi tushe) |
 | `Escape` | Kammala amfani da (idan tushe an saita) ko soke |
 
 ## Bayanan hali

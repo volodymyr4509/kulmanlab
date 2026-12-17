@@ -21,7 +21,7 @@ El comando `InsertarBloque` abre una paleta con vistas previas de todos los bloq
 
 ## Conviene saber
 
-- Para eliminar un bloque, haz clic en la papelera de su tarjeta y confirma. Un bloque con referencias en el dibujo no se puede eliminar: su tarjeta dice **En uso, no se puede eliminar**.
+- Para eliminar un bloque, haz clic en la papelera de su tarjeta y confirma. Eliminar un bloque no se puede deshacer. Un bloque con referencias en el dibujo no se puede eliminar: su tarjeta dice **En uso, no se puede eliminar**.
 - Un dibujo sin bloques muestra **Este dibujo no tiene bloques** en la paleta.
 - **Escape** cierra la paleta cuando no se está colocando nada. Es uno de los paneles acoplados, que se muestran de uno en uno a la izquierda.
 

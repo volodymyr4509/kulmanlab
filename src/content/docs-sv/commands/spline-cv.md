@@ -12,7 +12,7 @@ order: 8
 
 ## Rita en spline med styrpunkter
 
-1. Skriv `SplineKontrollpunkter` i terminalen eller klicka på **Spline CV**-knappen i verktygsfältet.
+1. Skriv `SplineKontrollpunkter` i terminalen eller klicka på **Spline via kontrollpunkter**-knappen i verktygsfältet.
 2. **Klicka för att placera styrpunkter** — varje klick lägger till en styrpunkt. Eller skriv `X,Y` och tryck **Enter** för en exakt koordinat.
 3. Tryck på **Enter** eller **Space** för att avsluta (minst 2 styrpunkter krävs).
 
@@ -40,9 +40,9 @@ Istället för att klicka kan du skriva en exakt position för valfri styrpunkt:
 | Tangent | Åtgärd |
 |-----|--------|
 | `0`–`9`, `.`, `-` | Starta X-koordinatinmatning |
-| `,` | Lås X och gå till Y-inmatning |
+| `,` eller `Space` | Lås X och gå till Y-inmatning |
 | `Backspace` | Ta bort senast skrivna tecken |
-| `Enter` / `Space` | Bekräfta inmatad koordinat (endast Enter), eller avsluta splinen om ingen inmatning pågår och ≥ 2 styrpunkter finns |
+| `Enter` / `Space` | Bekräfta inmatad koordinat, eller avsluta splinen om ingen inmatning pågår och ≥ 2 styrpunkter finns |
 | `Escape` | Kasta alla styrpunkter och avsluta |
 
 ## Redigera med grepp — omforma via styrpunkter
@@ -88,13 +88,13 @@ Splines stöder **Trim** och **Offset**, men inte **Extend**.
 | Layer | `0` | Lagertilldelning |
 | Linetype | ByLayer | Namngivet linjetypsmönster |
 | Linetype Scale | 1 | Skalfaktor för linjetypsmönstret |
-| Thickness | 0 | Extruderingstjocklek |
+| Linjetjocklek | ByLayer | Streckets bredd på skärmen och i utskrift |
 
 **Geometri**
 
 | Egenskap | Betydelse |
 |----------|---------|
-| Degree | Polynomgrad — alltid 3 (kubisk) |
+| Degree | Polynomgrad — 3 (kubisk) för en spline ritad med detta kommando; en importerad spline behåller sin egen |
 | Control Vertices | Koordinater för alla styrpunkter |
 | Fit Points | Tomt för CV-splines; fylls endast för fitpunktssplines |
 
@@ -109,4 +109,4 @@ Splines stöder **Trim** och **Offset**, men inte **Extend**.
 
 ## DXF — SPLINE-entitet (styrpunktsform)
 
-CV-splines sparas som `SPLINE`-entiteter i DXF-filen, med lagring av graden, knutvektorn och alla styrpunktskoordinater. Alla egenskaper — färg, lager, linjetyp, linjetypsskala och tjocklek — bevaras helt vid export och import. `splineFlag` sätts till `9` (CV-spline) så att formen bevaras vid omladdning. Alla DXF-program som stöder `SPLINE`-entiteter med CV-data läser dessa korrekt.
+CV-splines sparas som `SPLINE`-entiteter i DXF-filen, med lagring av graden, knutvektorn och alla styrpunktskoordinater. Alla egenskaper — färg, lager, linjetyp, linjetypsskala och linjetjocklek — bevaras helt vid export och import. Formen bevaras vid omladdning, eftersom en CV-spline saknar fitpunkter. Alla DXF-program som stöder `SPLINE`-entiteter med CV-data läser dessa korrekt.

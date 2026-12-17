@@ -8,7 +8,7 @@ order: 3
 
 # Angle
 
-Komento `Kulma` mittaa sisäkulman kärkipisteessä, jonka muodostavat kaksi viivasegmenttiä kolmen napsautetun pisteen kautta. Tulos — aina 0° ja 180° välillä — näytetään terminaalissa 4 desimaalin tarkkuudella. Se on yksi kolmesta mittauskomennosta — [Distance](../distance/) mittaa suoran viivan pituuden, ja [Area](../area/) mittaa monikulmion sisäalueen ja piirin.
+Komento `Kulma` mittaa sisäkulman kärkipisteessä, jonka muodostavat kaksi viivasegmenttiä kolmen napsautetun pisteen kautta. Tulos — aina 0° ja 180° välillä — näytetään terminaalissa 4 desimaalin tarkkuudella. Komennon [Measure](../measure/) lisäksi, joka lukee piirustusta ilman napsautettavia pisteitä, mittauskomentoja on kaksi muuta: [Distance](../distance/) mittaa suoran viivan pituuden, ja [Area](../area/) mittaa monikulmion sisäalueen ja piirin.
 
 ## Kulman mittauksen anatomia
 
@@ -71,10 +71,10 @@ Napsauttamisen sijaan voit kirjoittaa tarkan sijainnin jollekin kolmesta pistees
 
 | Näppäin | Toiminto |
 |-----|--------|
-| `0`–`9`, `.`, `-` | Aloita X-koordinaatin syöttö |
+| `0`–`9`, `.`, `-` | Aloita X-koordinaatin syöttö, tai kirjoita pituus, kun kohdistin on lukittu kulmaan |
 | `,` | Lukitse X ja siirry Y:n syöttöön |
 | `Backspace` | Poista viimeksi kirjoitettu merkki |
-| `Enter` | Vahvista kirjoitettu koordinaatti |
+| `Enter` / `Space` | Vahvista kirjoitettu koordinaatti tai pituus |
 | `Escape` | Peruuta ja poistu |
 
 ## Huomautuksia

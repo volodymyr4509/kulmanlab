@@ -12,7 +12,7 @@ La commande `LibérerTousCalques` supprime l'indicateur de gel sur **tous les ca
 
 ## Utilisation
 
-Tapez `LibérerTousCalques` dans le terminal ou cliquez sur le bouton **Unfreeze All** de la barre d'outils (icône soleil). Tous les calques gelés deviennent visibles immédiatement.
+Tapez `LibérerTousCalques` dans le terminal ou cliquez sur le bouton **Libérer tous les calques** de la barre d'outils (icône soleil). Tous les calques gelés deviennent visibles immédiatement.
 
 ## Quand l'utiliser
 

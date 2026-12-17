@@ -45,7 +45,7 @@ En lugar de hacer clic en una segunda esquina, presiona `M` justo después de la
 3. **Mueve el cursor** alrededor de la primera esquina — el rectángulo se previsualiza en vivo en el cuadrante (arriba-izquierda, arriba-derecha, abajo-izquierda, abajo-derecha) sobre el que se encuentra el cursor.
 4. **Haz clic** para colocarlo en esa dirección.
 
-Presiona `M` de nuevo en el paso de elegir dirección para volver a escribir el ancho y el alto, precargados con lo que acabas de escribir.
+Pulsa `M` en el paso de elegir dirección para desactivar la Entrada de dimensiones y volver a elegir la esquina opuesta; pulsa `M` otra vez para introducir de nuevo el ancho y el alto, precargados con lo que acabas de escribir.
 
 El ancho y el alto se recuerdan del último rectángulo que dimensionaste: en cualquiera de los dos indicadores, el valor anterior aparece precargado y listo para confirmarse con **Enter**, o simplemente puedes empezar a escribir para reemplazarlo con un nuevo número.
 
@@ -55,8 +55,8 @@ El ancho y el alto se recuerdan del último rectángulo que dimensionaste: en cu
 |-------|--------|
 | `0`–`9`, `.`, `-` | Comenzar entrada de coordenada X, o (en modo Entrada de dimensiones) el campo de ancho/alto |
 | `,` | Fijar X y pasar a entrada Y |
-| `M` | Después de la primera esquina, cambiar a Entrada de dimensiones; en el paso de dirección, volver a escribir ancho/alto |
-| `Enter` | Confirmar la coordenada, ancho o alto escrito |
+| `M` | Después de la primera esquina: activar la Entrada de dimensiones; púlsala otra vez para desactivarla |
+| `Enter` / `Space` | Confirmar la coordenada, el ancho o el alto escrito |
 | `Escape` | Cancelar |
 
 Los lados son siempre horizontales y verticales — no hay bloqueo de ángulo para el comando rectangle.
@@ -70,7 +70,7 @@ Un rectángulo seleccionado muestra agarres en cada vértice y en el punto medio
 | **Esquina** | Cada uno de los 4 vértices | Arrastrar para mover ese vértice; los dos lados adyacentes se estiran para seguirlo — la esquina opuesta permanece fija |
 | **Punto medio del lado** | Centro de cada uno de los 4 lados | Arrastrar para trasladar ambos extremos de ese lado juntos, manteniendo la longitud y el ángulo del lado |
 
-Arrastrar un agarre de esquina convierte el rectángulo en un cuadrilátero no rectangular. Si solo necesitas un rectángulo de tamaño diferente, arrastra una esquina manteniendo los lados aproximadamente ortogonales, o elimínalo y dibuja uno nuevo.
+Arrastrar un agarre de esquina convierte el rectángulo en un cuadrilátero no rectangular. Para cambiar el tamaño manteniendo un rectángulo, arrastra el punto medio de un lado hacia fuera en línea recta, o usa [Stretch](../stretch/).
 
 ## Seleccionar rectángulos
 
@@ -95,6 +95,9 @@ Se aplican todos los comandos de edición de polilíneas. Un rectángulo es una 
 | [Scale](../scale/) | Escala los cuatro vértices uniformemente desde el punto base |
 | [Offset](../offset/) | Crea un rectángulo paralelo (interior o exterior) a una distancia fija |
 | [Trim](../trim/) | Elimina un tramo entre dos intersecciones y deja una polilínea abierta |
+| [Fillet](../fillet/) | Redondea una esquina con un arco tangente |
+| [Chamfer](../chamfer/) | Achaflana una esquina |
+| [Explode](../explode/) | Descompone el rectángulo en cuatro líneas independientes |
 | [Delete](../delete/) | Elimina el rectángulo del dibujo |
 
 ## Propiedades
@@ -109,14 +112,13 @@ Cuando un rectángulo está seleccionado, el panel de propiedades muestra los mi
 | Capa | `0` | Asignación de capa |
 | Linetype | ByLayer | Patrón de tipo de línea con nombre |
 | Linetype Scale | 1 | Factor de escala del patrón de tipo de línea |
-| Thickness | 0 | Grosor de extrusión |
+| Lineweight | ByLayer | Grosor de línea en pantalla y al imprimir |
 
 **Geometría**
 
 | Propiedad | Significado |
 |-----------|-------------|
-| Closed | Siempre `true` para un rectángulo |
-| Vertex Count | Siempre `4` para un rectángulo sin modificar |
+| Closed | `true` para un rectángulo recién dibujado |
 | Vertices | Coordenadas de las cuatro esquinas |
 
 ## Rectangle vs Polyline vs Line
@@ -131,6 +133,6 @@ Cuando un rectángulo está seleccionado, el panel de propiedades muestra los mi
 
 ## DXF — entidad LWPOLYLINE
 
-Los rectángulos se guardan como entidades `LWPOLYLINE` cerradas con cuatro vértices. Todas las propiedades — coordenadas de vértices, color, capa, tipo de línea, escala de tipo de línea y grosor — se conservan sin pérdida.
+Los rectángulos se guardan como entidades `LWPOLYLINE` cerradas con cuatro vértices. Todas las propiedades — coordenadas de vértices, color, capa, tipo de línea, escala de tipo de línea y grosor de línea — se conservan sin pérdida.
 
 No existe un tipo `RECTANGLE` dedicado en DXF. Cuando se vuelve a abrir un archivo, la forma aparece como una polilínea cerrada de cuatro vértices en lugar de un rectángulo. Cualquier visor o editor DXF que admita `LWPOLYLINE` (LibreCAD, FreeCAD, etc.) la mostrará correctamente.

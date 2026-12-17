@@ -8,7 +8,7 @@ order: 2
 
 # Distance
 
-Amri ya `Umbali` hupima umbali wa mstari mnyoofu (Euclidean) kati ya pointi mbili zilizobonyezwa na kuchapisha matokeo kwenye terminal hadi tarakimu 4 za desimali. Ni moja ya amri tatu za kipimo — [Angle](../angle/) hupima ufunguzi wa pembe kwenye kilele, na [Area](../area/) hupima eneo na mzunguko wa poligoni iliyofungwa.
+Amri ya `Umbali` hupima umbali wa mstari mnyoofu (Euclidean) kati ya nukta mbili zilizobonyezwa na kuchapisha matokeo kwenye terminal hadi tarakimu 4 za desimali. Pamoja na [Measure](../measure/), inayosoma mchoro bila nukta za kuchagua, kuna nyingine mbili: [Angle](../angle/) hupima upana wa pembe kwenye kilele, na [Area](../area/) hupima eneo lililofungwa na mzunguko wa poligoni.
 
 ## Muundo wa kipimo cha umbali
 
@@ -60,10 +60,10 @@ Badala ya kubonyeza, andika nafasi sahihi kwa pointi yoyote:
 
 | Kitufe | Kitendo |
 |-----|--------|
-| `0`–`9`, `.`, `-` | Anza uingizaji wa uratibu wa X |
+| `0`–`9`, `.`, `-` | Anza kuingiza kuratibu X, au andika urefu kishale kikiwa kimefungwa kwenye pembe |
 | `,` | Linda X na endelea na uingizaji wa Y |
 | `Backspace` | Futa herufi ya mwisho iliyochapishwa |
-| `Enter` | Thibitisha uratibu uliochapishwa |
+| `Enter` / `Space` | Thibitisha kuratibu au urefu ulioandikwa |
 | `Escape` | Ghairi na uondoke |
 
 ## Maelezo

@@ -29,12 +29,12 @@ Isinusulat ang mga haba at anggulo ayon sa pagsulat ng kasalukuyang [DimensionSt
 
 Ang pag-click sa loob ng saradong lugar ay pinupuno ito at inilalagay ang lawak at perimeter nito sa prompt at history. Hinahanap ang rehiyon gaya ng paghahanap ng [Hatch](../hatch/): ang magkakahiwalay na linyang nagtatagpo dulo sa dulo ay nagsasara ng lugar gaya ng polyline, at anumang nakasara sa loob nito ay iniiwan bilang isla — kasama ang gilid nito sa perimeter at binabawas ang lawak nito.
 
-Ang lawak ay simpleng numero sa parisukat na drawing unit — walang paraan ang talampakan at pulgada para isulat ito — habang sumusunod sa unit format ang perimeter. Mag-click sa loob ng ibang lugar para sukatin ito. Kung walang saradong pumapalibot sa punto, sinasabi ng terminal kung bakit gamit ang parehong mensahe ng Hatch: no boundary found, point is not enclosed o boundary is open.
+Ang lawak ay simpleng bilang ng kuwadradong drawing unit — walang paraan ang feet at inches para isulat ito — habang sumusunod sa unit format ang perimeter. Mag-click sa loob ng ibang lugar para sukatin ito. Kung walang saradong nakapaligid sa punto, sinasabi ng terminal kung bakit, gamit ang parehong mga mensahe ng Hatch: walang nakitang hangganan, hindi nakapaloob ang punto, bukas ang hangganan, o labis na masalimuot ang hangganan.
 
 ## Mabuting malaman
 
-- Sumusukat ito laban sa mga linya, arko, bilog, ellipse, polyline at spline; eksakto ang haba at lawak, pati sa ellipse at spline.
-- Hindi pinapansin ang mga bagay sa frozen na layer; sinusukat ang mga bagay sa naka-lock na layer.
+- Sumusukat ito laban sa mga linya, arc, bilog, ellipse, polyline at spline, kasama ang nasa loob ng block reference; eksakto ang mga haba at lawak, pati sa ellipse at spline.
+- Binabalewala ang mga object sa frozen na layer at mga object na itinago ng [Isolate](../isolate/) o [Hide](../hide/); sinusukat ang mga object sa naka-lock na layer.
 - Sa malaking guhit, ang malapit lang sa cursor ang tinitingnan nito, kaya nananatili itong mabilis.
 
 ---

@@ -8,7 +8,7 @@ order: 4
 
 # Fit
 
-Komanda `fit` apskaičiuoja visų brėžinio objektų apribojantį stačiakampį ir sureguliuoja tiek mastelį, tiek slinkimo padėtį, kad visi objektai matytųsi su nedideliu užlaida. Tai greičiausias būdas atgauti pamestą vaizdą ar susiorientuoti importavus DXF failą.
+Komanda `fit` apskaičiuoja visų brėžinio objektų apribojantį stačiakampį ir sureguliuoja tiek mastelį, tiek slinkimo padėtį, kad visi objektai matytųsi su nedideliu užlaida. Objektai, paslėpti su [Isolate](../isolate/) ar [Hide](../hide/), neįtraukiami, todėl izoliuota dalis užpildo vaizdą. Tai greičiausias būdas atgauti pamestą vaizdą ar susiorientuoti importavus DXF failą.
 
 ## Vaizdo pritaikymas
 
@@ -16,9 +16,15 @@ Spustelėkite įrankių juostos mygtuką **Fit** arba terminale įveskite `fit`.
 
 **Dukart spustelėjus vidurinį pelės klavišą** kiekvienu metu paleidžiama ta pati Fit operacija neaktyvuojant jokios komandos — greičiausias spartusis klavišas atkurti pamestą vaizdą braižymo viduryje.
 
+## Ką apima Fit
+
+- **Modelio erdvė:** visus objektus — arba, jei objektai pažymėti, tik pažymėtus.
+- **Maketas:** visą lapą.
+- **Maketas su pažymėtu rodinio langu:** visą modelį tame rodinio lange.
+
 ## Kaip veikia pritaikymas apribojančiam stačiakampiui
 
-1. Fit suranda ašims lygiagretų apribojantį stačiakampį, apimantį visus objektus (min X, maks X, min Y, maks Y).
+1. Modelio erdvėje Fit suranda ašims lygiagretų apribojantį stačiakampį, apimantį visus objektus (min X, maks X, min Y, maks Y).
 2. Mastelis nustatomas taip, kad aukštesnis ar platesnis matmuo užpildytų drobę su užlaida.
 3. Vaizdas centruojamas pagal apribojančio stačiakampio vidurio tašką.
 

@@ -20,13 +20,16 @@ Vasta luotu tiedosto alkaa seuraavilla:
 
 - **Ei entiteettejä** piirtoalueella.
 - **Yksi oletustaso** nimeltä `0` valkoisella värillä ja linetyypillä `Continuous`.
+- **Yksi asetteluvälilehti**, `layout1`, A4-arkki, jossa on yksi näkymäikkuna.
 - **Luotu tiedostonimi**, `kulman.dxf` — tai `kulman (2).dxf`, `kulman (3).dxf`, … jos nimi on jo käytössä.
+
+Nykyinen taso, väri, viivatyyppi, viivanpaksuus ja tyylit palaavat oletuksiin riippumatta siitä, mitä edellinen piirustus käytti.
 
 Tiedosto tallennetaan automaattisesti selaimen tallennustilaan ja näkyy [File Managerissa](../file-manager/), ja sen voi [nimetä uudelleen](../file-manager/#tiedoston-uudelleennimeäminen) milloin tahansa.
 
-## Varoitus — tallentamaton työ hylätään
+## Edellinen piirustus säilyy
 
-**New File**-painikkeen napsauttaminen hylkää kaikki nykyisen piirtoalueen entiteetit ilman varoitusta. Jos haluat säilyttää nykyisen piirustuksen, [vie](../export-manager/) se ensin.
+**New File**-painikkeen napsauttaminen tyhjentää piirtoalueen kysymättä, mutta mitään ei häviä: avoinna ollut piirustus on jo tallennettu selaimen tallennustilaan, ja sen voi avata uudelleen [File Managerista](../file-manager/). Säilyttääksesi kopion selaimen ulkopuolella [vie](../export-manager/) se.
 
 ## Milloin käyttää New Filea vs Importia
 

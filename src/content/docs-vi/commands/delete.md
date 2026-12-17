@@ -44,7 +44,7 @@ Bấm đối tượng → nhấn phím Delete → xong
 
 ## Phục Hồi Đối Tượng Đã Xóa
 
-Việc xóa có thể hoàn tác bằng lệnh [Undo](../undo/) (nhập `HoànTác` hoặc dùng nút thanh công cụ). Tối đa **20 bước** có thể đảo ngược mỗi tệp, và lịch sử duy trì qua các lần tải lại trang. Nếu bạn đã xóa hơn 20 lần mà không lưu, các lần xóa trước đó không thể phục hồi.
+Việc xóa có thể hoàn tác bằng lệnh [Undo](../undo/) (nhập `HoànTác` hoặc dùng nút thanh công cụ). Tối đa **20 bước** có thể đảo ngược mỗi tệp, và lịch sử duy trì qua các lần tải lại trang. Lần xóa đã cách hơn 20 thay đổi thì không thể hoàn tác.
 
 ## Thực Thể Được Hỗ Trợ
 

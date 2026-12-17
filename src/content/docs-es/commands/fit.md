@@ -8,7 +8,7 @@ order: 4
 
 # Fit
 
-El comando `Ajustar` calcula el cuadro delimitador de todas las entidades del dibujo y ajusta tanto el nivel de zoom como la posición de desplazamiento para que todas las entidades sean visibles con un pequeño margen. Es la forma más rápida de recuperar una vista perdida u orientarse después de importar un archivo DXF.
+El comando `Ajustar` calcula el cuadro delimitador de todas las entidades del dibujo y ajusta tanto el nivel de zoom como la posición de desplazamiento para que todas las entidades sean visibles con un pequeño margen. Los objetos ocultos con [Isolate](../isolate/) o [Hide](../hide/) quedan fuera, de modo que una parte aislada llena la vista. Es la forma más rápida de recuperar una vista perdida u orientarse después de importar un archivo DXF.
 
 ## Ajustar la vista
 
@@ -16,9 +16,15 @@ Haz clic en el botón **Fit** de la barra de herramientas o escribe `Ajustar` en
 
 **Hacer doble clic con el botón central del ratón** activa la misma operación Fit en cualquier momento sin activar ningún comando — el atajo más rápido para restablecer una vista perdida a mitad de un dibujo.
 
+## Qué encuadra Fit
+
+- **Espacio modelo:** todas las entidades — o, si hay objetos seleccionados, solo la selección.
+- **Presentación:** la hoja de papel completa.
+- **Presentación con una ventana seleccionada:** todo el modelo, dentro de esa ventana.
+
 ## Cómo funciona el ajuste del cuadro delimitador
 
-1. Fit encuentra el cuadro delimitador alineado con los ejes que encierra todas las entidades (X mín, X máx, Y mín, Y máx).
+1. En el espacio modelo, Fit encuentra el cuadro delimitador alineado con los ejes que encierra las entidades (X mín, X máx, Y mín, Y máx).
 2. El nivel de zoom se establece para que la dimensión más alta o más ancha llene el lienzo con un margen.
 3. La vista se centra en el punto medio del cuadro delimitador.
 

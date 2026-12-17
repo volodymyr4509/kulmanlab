@@ -39,19 +39,19 @@ Een live spookpreview van de geroteerde entiteiten volgt de cursorhoek nadat het
 
 **Getypte hoek** — typ op elk moment nadat het basispunt is geplaatst een getal (in graden). De preview springt naar de getypte hoek terwijl u nog kunt bijstellen voordat u op Enter drukt.
 
-**Kliekhoek** — als er geen getypte waarde aanwezig is, stelt klikken de hoek in op `atan2(cursorY − baseY, cursorX − baseX)` — de richting van basispunt naar klik, in graden.
+**Kliekhoek** — als er geen getypte waarde aanwezig is, stelt klikken de hoek in op `atan2(cursorY − baseY, cursorX − baseX)` — de richting van basispunt naar klik, in graden. Een cursor dicht bij een hoekvolgrichting snapt naar die hoek.
 
 | Toets | Actie |
 |-----|--------|
 | `0`–`9`, `.` | Voeg cijfer toe aan de hoekwaarde |
 | `-` | Negatieve hoek (alleen als eerste teken) |
-| `K` | Kopie-modus schakelen (voordat u cijfers typt) |
+| `K` | Kopie-modus schakelen |
 | `Backspace` | Verwijder het laatst getypte teken |
 | `Enter` | Pas rotatie toe met de getypte hoek |
 
 ## Een kopie roteren
 
-Druk op **K** bij de hoekprompt — voordat u cijfers typt — om de **Kopie**-modus te schakelen, hetzelfde inline-optiepatroon dat de `Boog`-optie van [Polyline](../polyline/) gebruikt. De prompt toont de huidige status als `[Kopie=aan]` / `[Kopie=uit]`, en nogmaals op **K** drukken schakelt het terug.
+Druk op **K** bij de hoekprompt — vóór of na het typen van de hoek — om de **Kopie**-modus te schakelen, hetzelfde inline-optiepatroon dat de `Boog`-optie van [Polyline](../polyline/) gebruikt. De prompt toont de huidige status als `[Kopie=aan]` / `[Kopie=uit]`, en nogmaals op **K** drukken schakelt het terug.
 
 Met Kopie aan blijft de oorspronkelijke selectie ongewijzigd op zijn plaats staan bij het toepassen van de rotatie, en worden er in plaats daarvan nieuwe, geroteerde kopieën van elke geselecteerde entiteit toegevoegd. Met Kopie uit (standaard) roteert de selectie zoals gebruikelijk op zijn plaats.
 
@@ -71,7 +71,7 @@ Veelgebruikte waarden: `90` = kwartslag, `180` = halve slag, `-90` = tegenoverge
 | `Enter` / `Space` | Bevestig selectie |
 | `0`–`9`, `.`, `-` | Start X-coördinaatinvoer (basispuntfase), of hoekwaarde (hoekfase) |
 | `,` | Vergrendel X en ga naar Y-invoer (basispuntfase) |
-| `K` | Kopie-modus schakelen (hoekfase, voordat u cijfers typt) |
+| `K` | Kopie-modus schakelen (hoekfase) |
 | `Backspace` | Verwijder laatst getypte teken |
 | `Enter` | Bevestig coördinaat of pas rotatie toe |
 | `Escape` | Annuleren en resetten |

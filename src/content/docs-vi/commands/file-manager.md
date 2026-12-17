@@ -33,7 +33,7 @@ Thẻ của tệp hiện đang mở trong trình soạn thảo được đánh d
 
 ## Xóa một tệp
 
-Nhấp biểu tượng thùng rác không xóa ngay lập tức — nó kích hoạt một lớp phủ xác nhận trên thẻ đó ("Delete this file?" cùng các nút **Delete** / **Cancel**), vì việc xóa là vĩnh viễn và không thể hoàn tác. Nhấp **Cancel**, nhấp biểu tượng thùng rác của một thẻ khác, hoặc nhấp vào nơi khác trên thẻ đều hủy bỏ xác nhận đang chờ mà không xóa gì cả.
+Nhấp biểu tượng thùng rác không xóa ngay lập tức — nó kích hoạt một lớp phủ xác nhận trên thẻ đó ("Delete this file?" cùng các nút **Delete** / **Cancel**), vì việc xóa là vĩnh viễn và không thể hoàn tác. **Cancel** hủy xác nhận mà không xóa gì, và nhấp biểu tượng thùng rác của thẻ khác sẽ chuyển xác nhận sang thẻ đó. Khi xác nhận đang hiện, nhấp hình thu nhỏ không mở gì cả.
 
 ## Đổi tên một tệp
 
@@ -58,7 +58,7 @@ KulmanLab lưu bản vẽ vào **IndexedDB**, một cơ sở dữ liệu đượ
 
 ## Tự động tải tệp khi khởi động
 
-Khi bạn mở KulmanLab CAD, ứng dụng tự động tải **tệp được sửa đổi gần đây nhất** từ bộ lưu trữ. Bạn không cần phải mở nó thủ công từ File Manager mỗi lần.
+Khi bạn mở KulmanLab CAD, ứng dụng tự động tải **tệp được sửa đổi gần đây nhất** từ bộ lưu trữ. Bạn không cần phải mở nó thủ công từ File Manager mỗi lần. Khi có hơn một bản vẽ được lưu, bảng File Manager cũng mở kèm theo.
 
 ## Quản lý bộ lưu trữ
 

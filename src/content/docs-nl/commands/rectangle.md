@@ -44,7 +44,7 @@ In plaats van een tweede hoek aan te klikken, drukt u direct na de eerste hoek o
 3. **Beweeg de cursor** rond de eerste hoek — de rechthoek wordt live in het kwadrant getoond (linksboven, rechtsboven, linksonder, rechtsonder) waar de cursor zich boven bevindt.
 4. **Klik** om hem in die richting te plaatsen.
 
-Druk bij de richtingsstap opnieuw op `A` om de breedte en hoogte opnieuw in te voeren, vooraf ingevuld met wat u zojuist heeft getypt.
+Druk bij de richtingsstap op `A` om Afmetingeninvoer uit te zetten en weer de tegenoverliggende hoek aan te wijzen; druk opnieuw op `A` om de breedte en hoogte opnieuw in te voeren, vooraf ingevuld met wat u zojuist heeft getypt.
 
 De breedte en hoogte worden onthouden van de laatst bemaatte rechthoek: bij beide prompts verschijnt de vorige waarde vooraf ingevuld en klaar om te bevestigen met **Enter**, of u kunt gewoon beginnen met typen om deze door een nieuw getal te vervangen.
 
@@ -54,8 +54,8 @@ De breedte en hoogte worden onthouden van de laatst bemaatte rechthoek: bij beid
 |-----|--------|
 | `0`–`9`, `.`, `-` | Start X-coördinaatinvoer, of (in Afmetingeninvoer-modus) het breedte-/hoogteveld |
 | `,` | Vergrendel X en ga naar Y-invoer |
-| `A` | Na de eerste hoek: schakel naar Afmetingeninvoer; bij de richtingsstap: breedte/hoogte opnieuw invoeren |
-| `Enter` | Bevestig getypte coördinaat, breedte of hoogte |
+| `A` | Na de eerste hoek: Afmetingeninvoer aanzetten; nogmaals drukken zet het uit |
+| `Enter` / `Space` | Bevestig getypte coördinaat, breedte of hoogte |
 | `Escape` | Annuleren |
 
 De zijden zijn altijd horizontaal en verticaal — er is geen hoekvergrendeling voor het rectangle-commando.
@@ -69,7 +69,7 @@ Een geselecteerde rechthoek toont grips op elk hoekpunt en op het middelpunt van
 | **Hoek** | Elk van de 4 hoekpunten | Slepen verplaatst dat hoekpunt; de twee aangrenzende zijden rekken mee — de tegenoverliggende hoek blijft vast |
 | **Zijmiddelpunt** | Midden van elk van de 4 zijden | Slepen verplaatst beide eindpunten van die zijde samen, met behoud van lengte en hoek van de zijde |
 
-Het slepen van een hoekgrip maakt van de rechthoek een niet-rechthoekige vierhoek. Als u alleen een rechthoek van een andere grootte nodig heeft, sleep dan een hoek terwijl u de zijden ongeveer orthogonaal houdt, of verwijder de rechthoek en teken een nieuwe.
+Het slepen van een hoekgrip maakt van de rechthoek een niet-rechthoekige vierhoek. Om een rechthoek te vergroten of verkleinen en hem rechthoekig te houden, sleept u een zijmiddelpunt recht naar buiten, of gebruikt u [Stretch](../stretch/).
 
 ## Rechthoeken selecteren
 
@@ -94,6 +94,9 @@ Alle polylijn-bewerkingscommando's zijn van toepassing. Een rechthoek is een ges
 | [Scale](../scale/) | Schaalt alle vier hoekpunten uniform vanaf het basispunt |
 | [Offset](../offset/) | Maakt een parallelle (naar binnen of buiten verschoven) rechthoek op een vaste afstand |
 | [Trim](../trim/) | Verwijdert een stuk tussen twee snijpunten, waarna een open polylijn overblijft |
+| [Fillet](../fillet/) | Rondt een hoek af met een rakende boog |
+| [Chamfer](../chamfer/) | Schuint een hoek af |
+| [Explode](../explode/) | Deelt de rechthoek op in vier losse lijnen |
 | [Delete](../delete/) | Verwijdert de rechthoek uit de tekening |
 
 ## Eigenschappen
@@ -108,14 +111,13 @@ Wanneer een rechthoek is geselecteerd, toont het eigenschappenpaneel dezelfde ve
 | Layer | `0` | Laagtoewijzing |
 | Linetype | ByLayer | Naam van het lijntypepatroon |
 | Linetype Scale | 1 | Schaalfactor op het lijntypepatroon |
-| Thickness | 0 | Extrusiedikte |
+| Lineweight | ByLayer | Lijndikte op het scherm en in de afdruk |
 
 **Geometrie**
 
 | Eigenschap | Betekenis |
 |----------|---------|
-| Closed | Altijd `true` voor een rechthoek |
-| Vertex Count | Altijd `4` voor een onbewerkte rechthoek |
+| Closed | `true` voor een nieuw getekende rechthoek |
 | Vertices | Coördinaten van alle vier hoeken |
 
 ## Rectangle vs Polyline vs Line
@@ -130,6 +132,6 @@ Wanneer een rechthoek is geselecteerd, toont het eigenschappenpaneel dezelfde ve
 
 ## DXF — LWPOLYLINE-entiteit
 
-Rechthoeken worden opgeslagen als gesloten `LWPOLYLINE`-entiteiten met vier hoekpunten. Alle eigenschappen — hoekpuntcoördinaten, kleur, laag, lijntype, lijntypeschaal en dikte — behouden hun waarde bij export en import.
+Rechthoeken worden opgeslagen als gesloten `LWPOLYLINE`-entiteiten met vier hoekpunten. Alle eigenschappen — hoekpuntcoördinaten, kleur, laag, lijntype, lijntypeschaal en lijndikte — behouden hun waarde bij export en import.
 
 Er bestaat geen apart `RECTANGLE`-type in DXF. Bij het opnieuw openen van een bestand verschijnt de vorm als een gesloten polylijn met vier hoekpunten in plaats van als rechthoek. Elke DXF-viewer of -editor die `LWPOLYLINE` ondersteunt (LibreCAD, FreeCAD, enz.) toont deze correct.

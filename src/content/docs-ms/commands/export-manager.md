@@ -30,11 +30,12 @@ Senarai **Style** mempunyai tiga baris: gaya teks, gaya leader dan gaya dimensi.
 - **Satu pilihan untuk kedua-dua format.** Apa yang anda nyahtanda ditinggalkan sama ada anda klik **Export JSON** atau **Export DXF**.
 - **Kotak tanda pada pengepala senarai** menanda atau menyahtanda seluruh senarai.
 - **Kiraan itu satu petikan waktu.** Ia diambil ketika tetingkap dibuka. Tutup dan buka semula untuk menyegarkannya.
+- **Senarai Entity meliputi ruang model.** Ia mengira dan menapis entiti ruang model sahaja. Apa sahaja yang dilukis pada susun atur, atau dalam definisi blok, masuk ke dalam fail walau apa pun yang ditandakan.
 - **Tiada apa dipadam.** Menyahtanda hanya membentuk fail yang dieksport; lukisan itu sendiri tidak disentuh.
 
 **Linear Dimensions** merangkumi dimensi linear, sejajar dan berterusan: satu jenis entiti yang dicipta oleh tiga perintah berbeza. Jejari, diameter dan sudut masing-masing ada barisnya.
 
-Ini memudahkan penyediaan fail potong. Nyahtanda Text, baris dimensi, Leaders dan Hatches, dan **Export DXF** memberi anda geometri potong sahaja — lihat [menyediakan DXF untuk pemotongan laser](/ms/blog/prepare-dxf-for-laser-cutting/).
+Ini memudahkan penyediaan fail potong. Nyahtanda Text, baris dimensi, Leaders dan Hatches, dan **Export DXF** hanya meninggalkan geometri potong dalam ruang model — lihat [menyediakan DXF untuk pemotongan laser](/ms/blog/prepare-dxf-for-laser-cutting/).
 
 ## Memilih format
 
@@ -59,6 +60,7 @@ Setiap jenis entiti disertakan:
 - Leaders (multileader)
 - Hatches, termasuk corak, skala, sudut, dan asalnya
 - Layers dan Linetypes
+- Susun atur dengan viewportnya, serta gaya teks, penunjuk dan dimensi
 - Solid dan rujukan blok, bersama blok yang dilukisnya
 
 ### Eksport DXF

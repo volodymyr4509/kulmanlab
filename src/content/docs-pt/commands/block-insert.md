@@ -21,7 +21,7 @@ O comando `InserirBloco` abre uma paleta com pré-visualizações de todos os bl
 
 ## Bom saber
 
-- Para excluir um bloco, clique na lixeira do seu item e confirme. Um bloco com referências no desenho não pode ser excluído: o item mostra **Em uso, não pode ser excluído**.
+- Para excluir um bloco, clique na lixeira do seu item e confirme. A exclusão de um bloco não pode ser desfeita. Um bloco com referências no desenho não pode ser excluído: o item mostra **Em uso, não pode ser excluído**.
 - Um desenho sem blocos mostra **Este desenho não tem blocos** na paleta.
 - **Esc** fecha a paleta quando nada está sendo colocado. Ela é um dos painéis acoplados, que aparecem um de cada vez à esquerda.
 

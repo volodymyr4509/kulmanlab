@@ -23,12 +23,12 @@ Każde wywołanie odwraca jedną zarejestrowaną akcję. Wywołuj wielokrotnie, 
 | Szczegół | Wartość |
 |---------|-------|
 | Kroki na plik | Do **20** |
-| Przechowywanie | Przeglądarka (IndexedDB / localStorage), per nazwa pliku |
+| Przechowywanie | Przeglądarka (IndexedDB), per nazwa pliku |
 | Przeżywa przeładowanie strony | Tak — historia jest przywracana przy ponownym otwarciu pliku |
 | Nowa akcja po cofnięciu | Czyści wszystkie wpisy ponów przed bieżącą pozycją |
 | Najstarszy wpis przy zapełnieniu | Usuwany, aby zrobić miejsce dla najnowszej zmiany |
 
-Każda mutacja elementu jest zapisywana: rysowanie nowych elementów, usuwanie elementów, edycja uchwytu punktów końcowych, stosowanie Przesuń, Obróć, Skaluj, Odbij, Przytnij, Przedłuż i Odsunięcie — wszystkie tworzą wpisy historii.
+Każda mutacja elementu jest zapisywana: rysowanie nowych elementów, usuwanie elementów, edycja uchwytu punktów końcowych, stosowanie Przesuń, Obróć, Skaluj, Odbij, Przytnij, Przedłuż i Odsunięcie — wszystkie tworzą wpisy historii. Zapisywane są też zmiany arkuszy i ich rzutni; zmiany warstw, typów linii i stylów — nie.
 
 ## Cofnij a Ponów
 

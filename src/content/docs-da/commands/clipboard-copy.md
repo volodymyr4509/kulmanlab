@@ -23,7 +23,7 @@ Det er forskellen fra [Copy](../copy/): Copy duplikerer entiteter inde i den akt
 **Aktivér først, markér så** — begynd uden markering:
 
 1. Tryk `Ctrl+C` eller skriv `KopierTilUdklipsholder` med tom markering.
-2. Prompten viser **pick objects to copy — Enter or Space to confirm**.
+2. Prompten viser **Vælg objekter at kopiere — Enter eller Mellemrum for at bekræfte**.
 3. **Markér objekter** — klik for at tage enkelte entiteter ind i eller ud af markeringen, eller træk for at markere efter område.
 4. Tryk **Enter** eller **Space** for at kopiere markeringen og afslutte.
 
@@ -39,6 +39,7 @@ Indholdet i udklipsholderen bærer mere end ren geometri, så en indsættelse i 
 | **Referencepunkt** | Nederste venstre hjørne af markeringens samlede udstrækning — det, ClipboardPaste forankrer til markøren |
 | **Lag** | Kun de lag, de kopierede entiteter faktisk refererer til, efter navn |
 | **Linjetyper** | Kun de linjetyper, de kopierede entiteter faktisk refererer til, efter navn |
+| **Blokke** | Definitionerne af de blokke, de kopierede blokreferencer tegner, inklusive indlejrede |
 
 Kun *refererede* tabelposter følger med kopien — ikke kildetegningens fulde lag- og linjetypetabeller. Skraveringsmønstre pakkes slet ikke med og behøver det ikke: en tegnings mønstertabel er det indbyggede standardsæt, og de `.pat`-filer, du har uploadet, ligger i et lager pr. bruger, som allerede deles mellem faner, så en indsat skravering finder selv sit mønster.
 
@@ -47,7 +48,7 @@ Kun *refererede* tabelposter følger med kopien — ikke kildetegningens fulde l
 Ved vellykket kopiering melder terminalen, hvor mange entiteter der blev skrevet:
 
 ```
-3 entities copied to clipboard
+Objekter kopieret til udklipsholderen: 3 — indsæt her eller i en anden fane
 ```
 
 Nægter browseren adgang til udklipsholderen, viser terminalen **Copy failed: clipboard access denied**, og intet skrives. Det er en tilladelsesbeslutning fra browseren, ikke en tegningsfejl — se [Udklipsholdertilladelser](#udklipsholdertilladelser) nedenfor.

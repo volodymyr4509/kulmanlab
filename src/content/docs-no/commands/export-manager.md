@@ -30,11 +30,12 @@ Listen **Stil** har tre rader: tekststiler, ledelinjestiler og målstiler. Fjern
 - **Ett valg gjelder begge formatene.** Det du fjerner haken ved, utelates enten du klikker **Eksporter JSON** eller **Eksporter DXF**.
 - **Avkryssingsboksen i overskriften til en liste** huker av eller fjerner haken for hele listen.
 - **Tallene er et øyeblikksbilde.** De tas når vinduet åpnes. Lukk og åpne på nytt for å friske dem opp.
+- **Entity-listen dekker modellområdet.** Den teller og filtrerer bare entiteter i modellområdet. Det som er tegnet på et oppsett eller inne i en blokkdefinisjon, havner i filen uansett hva som er krysset av.
 - **Ingenting slettes.** Avkryssingen former bare den eksporterte filen; selve tegningen røres ikke.
 
 **MålLineært** dekker lineære, justerte og fortsatte mål: én entitetstype laget av tre ulike kommandoer. Radius, diameter og vinkel har hver sin rad.
 
-Dette gjør en skjærefil enkel. Fjern haken ved Tekst, målradene, Henvisning og Skravering, så gir **Eksporter DXF** deg skjæregeometri og ingenting annet — se [å forberede en DXF for laserskjæring](/no/blog/prepare-dxf-for-laser-cutting/).
+Dette gjør en skjærefil enkel. Fjern haken ved Tekst, målradene, Henvisning og Skravering, så etterlater **Eksporter DXF** bare skjæregeometri i modellområdet — se [å forberede en DXF for laserskjæring](/no/blog/prepare-dxf-for-laser-cutting/).
 
 ## Velge et format
 
@@ -59,6 +60,7 @@ Alle entitetstyper er inkludert:
 - Leaders (multi-ledelinjer)
 - Hatches, inkludert mønster, skalering, vinkel og origo
 - Layers og Linetypes
+- Oppsett med visningsvinduene sine, og tekst-, henvisnings- og målstiler
 - Solider og blokkreferanser, med blokkene de tegner
 
 ### DXF-eksport

@@ -37,9 +37,9 @@ Au lieu de cliquer, tapez une position exacte pour tout point d'interpolation :
 | Touche | Action |
 |--------|--------|
 | `0`–`9`, `.`, `-` | Démarrer la saisie de coordonnée X |
-| `,` | Verrouiller X et passer à la saisie Y |
+| `,` ou `Espace` | Verrouiller X et passer à la saisie Y |
 | `Retour arrière` | Supprimer le dernier caractère saisi |
-| `Entrée` / `Espace` | Confirmer la coordonnée saisie (Entrée uniquement), ou terminer la spline si aucune saisie n'est en cours et ≥ 2 points existent |
+| `Entrée` / `Espace` | Confirmer la coordonnée saisie, ou terminer la spline si aucune saisie n'est en cours et ≥ 2 points existent |
 | `Échap` | Abandonner tous les points et quitter |
 
 ## Édition par poignées — remodeler via les points d'interpolation
@@ -66,12 +66,12 @@ Il n'y a pas de poignée "déplacer toute la spline". Pour translater toute la s
 
 | Commande | Ce qui arrive à la spline |
 |----------|-----------------------------|
-| [Move](../move/) | Translate tous les points d'interpolation et SC recalculés du même déplacement |
+| [Move](../move/) | Translate tous les points d'interpolation et les SC du même déplacement |
 | [Copy](../copy/) | Crée une spline identique à une nouvelle position |
 | [Rotate](../rotate/) | Fait pivoter tous les points d'interpolation autour du point de base choisi |
 | [Mirror](../mirror/) | Symétrise tous les points d'interpolation par rapport à l'axe de symétrie |
 | [Scale](../scale/) | Met à l'échelle tous les points d'interpolation uniformément depuis le point de base |
-| [Trim](../trim/) | Coupe la spline à ses intersections — chaque morceau est la même courbe sur une portion d'elle-même |
+| [Trim](../trim/) | Coupe la spline à ses intersections — chaque morceau est la même courbe sur une portion d'elle-même, et c'est une spline à sommets de contrôle sans points d'interpolation |
 | [Offset](../offset/) | Crée une spline à une distance fixée de celle-ci |
 | [Delete](../delete/) | Supprime la spline |
 
@@ -87,13 +87,13 @@ Les splines prennent en charge **Trim** et **Offset**, mais pas **Extend**.
 | Layer | `0` | Attribution de calque |
 | Linetype | ByLayer | Motif de type de ligne nommé |
 | Linetype Scale | 1 | Facteur d'échelle sur le motif de type de ligne |
-| Thickness | 0 | Épaisseur d'extrusion |
+| Épaisseur de ligne | ByLayer | Épaisseur du trait à l'écran et à l'impression |
 
 **Géométrie**
 
 | Propriété | Signification |
 |-----------|---------------|
-| Degree | Degré polynomial — toujours 3 (cubique) |
+| Degree | Degré polynomial — 3 (cubique) pour une spline tracée avec cette commande ; une spline importée conserve le sien |
 | Fit Points | Coordonnées de tous les points cliqués passant à travers |
 | Control Vertices | SC calculés en interne utilisés pour rendre la courbe |
 
@@ -108,4 +108,4 @@ Les splines prennent en charge **Trim** et **Offset**, mais pas **Extend**.
 
 ## DXF — entité SPLINE (forme points d'interpolation)
 
-Les splines fit sont enregistrées comme entités `SPLINE` dans le fichier DXF, stockant à la fois les coordonnées des points d'interpolation et les sommets de contrôle calculés. Le `splineFlag` est défini à `8` (spline par points d'interpolation) pour qu'une application de rechargement sache quel ensemble de points afficher comme poignées éditables. Toutes les propriétés — couleur, calque, type de ligne, échelle de type de ligne et épaisseur — font l'aller-retour sans perte. Les applications DXF qui supportent les splines par points d'interpolation (LibreCAD, FreeCAD) afficheront les points d'interpolation comme données éditables principales.
+Les splines fit sont enregistrées comme entités `SPLINE` dans le fichier DXF, stockant à la fois les coordonnées des points d'interpolation et les sommets de contrôle calculés. Les points d'interpolation sont préservés au rechargement, ils restent donc les poignées éditables. Toutes les propriétés — couleur, calque, type de ligne, échelle de type de ligne et épaisseur de ligne — font l'aller-retour sans perte. Les applications DXF qui supportent les splines par points d'interpolation (LibreCAD, FreeCAD) afficheront les points d'interpolation comme données éditables principales.

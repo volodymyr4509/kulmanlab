@@ -12,7 +12,7 @@ Kommandoen `LagTinAlle` fjerner det frosne flagget på **hvert lag** i tegningen
 
 ## Bruk
 
-Skriv `LagTinAlle` i terminalen eller klikk på **Unfreeze All**-knappen i verktøylinjen (solikon). Alle frosne lag blir synlige umiddelbart.
+Skriv `LagTinAlle` i terminalen eller klikk på **Tin alle lag**-knappen i verktøylinjen (solikon). Alle frosne lag blir synlige umiddelbart.
 
 ## Når du bør bruke den
 

@@ -27,7 +27,7 @@ Bilang default, ginuguhit ng `Arko` command ang circular arc sa pamamagitan ng t
 
 May line preview na kumokonekta sa unang dalawang click habang inaayos mo ang ikatlo. Mula sa ikalawang click pasulong, sinusubaybayan ng live arc preview ang cursor.
 
-> **Collinear na Puntos**: kung ang lahat ng tatlong punto ay nasa isang straight line, hindi makakalkula ang arc at walang malalagay na entity. Ilipat ang ikalawang punto palayo sa linya at subukan ulit.
+> **Mga punto sa iisang linya**: kung nasa iisang tuwid na linya ang tatlong punto, hindi makakalkula ang arc, walang entity na inilalagay at natatapos ang command. Patakbuhin muli ang `arc` na ang ikalawang punto ay wala sa linya.
 
 ## Iba pang paraan ng pagguhit ng arc
 
@@ -64,10 +64,10 @@ Sa alinman sa tatlong hakbang, puwede kang mag-type ng eksaktong posisyon sa hal
 
 | Key | Aksyon |
 |-----|--------|
-| `0`–`9`, `.`, `-` | Simulan ang X coordinate entry |
+| `0`–`9`, `.`, `-` | Simulan ang pagpasok ng X coordinate, o i-type ang numero sa huling hakbang na tumatanggap nito |
 | `,` | I-lock ang X at lumipat sa Y entry |
 | `Backspace` | Burahin ang huling na-type na character |
-| `Enter` | Kumpirmahin ang na-type na coordinate |
+| `Enter` / `Space` | Kumpirmahin ang na-type na coordinate o numero |
 | `S` `D` `A` `H` `R` | I-on o i-off ang opsyon: `S` Sentro, `D` Dulo (sa gitnang punto) o Direksyon (pagkatapos ng Dulo), `A` Anggulo, `H` Haba, `R` Radyus |
 | `Escape` | Itapon ang lahat ng nailagay na punto at magsara |
 
@@ -78,10 +78,10 @@ Ipinapakita ng napiling arc ang tatlong grip:
 | Grip | Posisyon | Ano ang ginagawa nito |
 |------|----------|--------------|
 | **Center** | Geometric na center ng circumcircle | Inililipat ang buong arc; hindi nagbabago ang radius at angles |
-| **Start** | Unang endpoint sa arc | I-drag para ilipat ang start sa kahabaan ng circumcircle — binabago ang start angle at radius |
-| **End** | Huling endpoint sa arc | I-drag para ilipat ang end sa kahabaan ng circumcircle — binabago ang end angle at radius |
+| **Simula** | Dulo sa start angle | I-drag para magtakda ng bagong start angle at radius |
+| **Dulo** | Dulo sa end angle | I-drag para magtakda ng bagong end angle at radius |
 
-Kapag ni-drag ang start o end grip, inilalagay ito sa posisyon ng drag at muling kinakalkula ang angle at radius mula sa bagong posisyong iyon relatibo sa center. Nananatiling nakapirmi ang kasalungat na endpoint.
+Ang pag-drag sa start o end grip ay inililipat ito sa lugar ng drag at muling kinakalkula ang anggulo at radius mula sa bagong posisyong iyon kaugnay ng center. Nananatili ang center at ang anggulo ng kabilang dulo, kaya gumagalaw papasok o palabas ang kabilang dulo kasabay ng bagong radius.
 
 ## Pagpili ng mga Arc
 
@@ -89,7 +89,7 @@ Kapag ni-drag ang start o end grip, inilalagay ito sa posisyon ng drag at muling
 |--------|-----------|
 | **Click** | Napipili kung tumama ang click malapit sa arc curve (hindi sa chord) |
 | **Drag right** (strict) | Dapat nasa loob ng box ang lahat ng sample point na naka-distribute sa kahabaan ng arc |
-| **Drag left** (crossing) | Anumang sample point sa arc na nasa loob ng box ang pumipili nito |
+| **I-drag pakaliwa** (crossing) | Pinipili ito ng alinmang bahagi ng arc na nasa loob ng kahon o tumatawid dito |
 
 ## Suportadong Edit Command
 
@@ -101,6 +101,9 @@ Kapag ni-drag ang start o end grip, inilalagay ito sa posisyon ng drag at muling
 | [Mirror](../mirror/) | Sinasalamin ang center at binabaliktad ang start/end angle sa kabilang panig ng mirror axis |
 | [Scale](../scale/) | Sinu-scale ang posisyon ng center at pinarami ang radius sa scale factor |
 | [Offset](../offset/) | Gumagawa ng concentric na arc sa mas malaki o mas maliit na radius, parehong angle span |
+| [Trim](../trim/) | Pinuputol ang bahagi ng arc sa mga interseksyon |
+| [Extend](../extend/) | Pinahahaba ang isang dulo kasunod ng bilog nito hanggang sa hangganan |
+| [Fillet](../fillet/) | Idinudugtong ang arc sa ibang object gamit ang tangent na arc |
 | [Delete](../delete/) | Tinatanggal ang arc |
 
 ## Properties
@@ -113,7 +116,7 @@ Kapag ni-drag ang start o end grip, inilalagay ito sa posisyon ng drag at muling
 | Layer | `0` | Layer assignment |
 | Linetype | ByLayer | Named linetype pattern |
 | Linetype Scale | 1 | Scale factor ng linetype pattern |
-| Thickness | 0 | Extrusion thickness |
+| Lineweight | ByLayer | Kapal ng stroke sa screen at sa print |
 
 **Geometry**
 
@@ -136,4 +139,4 @@ Kapag ni-drag ang start o end grip, inilalagay ito sa posisyon ng drag at muling
 
 ## DXF — ARC Entity
 
-Nase-save ang mga arc bilang `ARC` entities sa DXF file, na nag-iimbak ng center coordinates, radius, start angle, at end angle. Lahat ng properties — kasama ang color, layer, linetype, linetype scale, at thickness — nagra-round-trip nang walang nawawala. Anumang DXF-compatible na application (LibreCAD, FreeCAD, atbp.) ay babasahin ito bilang standard na arc.
+Sine-save ang mga arc bilang `ARC` entity sa DXF file, na nag-iimbak ng coordinates ng center, radius, start angle at end angle. Lahat ng property — kasama ang kulay, layer, linetype, linetype scale at lineweight — ay naibabalik nang walang nawawala. Binabasa ito ng alinmang DXF-compatible na application (LibreCAD, FreeCAD, atbp.) bilang karaniwang arc.

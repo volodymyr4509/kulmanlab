@@ -29,7 +29,7 @@ Perintah `ArrayPolar` membuat salinan objek terpilih mengelilingi titik pusat, t
 - Sudut dan Isi adalah dua cara menyatakan hal yang sama, jadi mengubah salah satunya menyatakan ulang yang lain. Pada putaran penuh, item terakhir berhenti satu langkah sebelum yang pertama; pada sebagian putaran, ia jatuh tepat di sudut isian.
 - Untuk mengubah angka, tekan huruf opsinya. Prompt terisi otomatis dengan nilai saat ini — ketik untuk menggantinya, lalu tekan **Enter** atau **Space**; konfirmasi tanpa perubahan membiarkan array seperti semula.
 - Jumlah hanya menerima bilangan bulat; Sudut dan Isi menerima desimal dan `-` di awal untuk searah jarum jam. Sudut atau isian 0 ditolak, begitu pula sudut di atas 180° atau isian di atas 360° — terminal menjelaskan alasannya.
-- Sudut yang terlalu kecil untuk memuat semua item menjatuhkan item yang tidak kebagian tempat, dan terminal melaporkan jumlah barunya.
+- Sudut yang terlalu besar untuk memuat semua item menjatuhkan item yang tidak kebagian tempat, dan terminal melaporkan jumlah barunya.
 - Berfungsi pada semua tipe entitas: setiap salinan adalah objek asli yang diputar terhadap pusat, atau dipindahkan, persis seperti yang dilakukan [Rotate](../rotate/) dan [Move](../move/).
 
 ## Referensi keyboard

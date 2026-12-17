@@ -8,25 +8,25 @@ order: 7
 
 # Dimension Radius
 
-Polecenie `dimradius` umieszcza wymiar promienia na łuku lub okręgu. Linia wymiarowa biegnie od środka do punktu na obwodzie w kierunku kursora, oznaczona `R <wartość>`. Aby zamiast tego wymiarować pełną średnicę, użyj [Dimension Diameter](../dim-diameter/).
+Polecenie `DimensionRadius` (alias `dra`) umieszcza wymiar promienia na łuku lub okręgu. Grot strzałki leży na obwodzie w kierunku kursora od środka, a promieniowa linia odniesienia łączy go z etykietą, wewnątrz lub na zewnątrz okręgu. Etykieta ma postać `R<wartość>`. Aby zamiast tego wymiarować pełną średnicę, użyj [Dimension Diameter](../dim-diameter/).
 
 ## Anatomia wymiaru promienia
 
 ```
   ● (środek)
    \
-    \  R 5.00
+    \  R5.00
      \
       ●────── tekst (strona kursora)
    (punkt łuku)
 ```
 
-- **Linia wymiarowa** — od środka przez punkt łuku w kierunku kursora, z grotem strzałki przy łuku.
+- **Linia wymiarowa** — linia odniesienia wzdłuż kierunku promieniowego, od grotu na łuku do kursora, z krótkim poziomym odcinkiem niosącym etykietę.
 - **Etykieta** — `R` po której następuje wartość promienia.
 
 ## Umieszczanie wymiaru promienia
 
-1. Wpisz `dimradius` w terminalu lub kliknij przycisk **Wymiar promienia** na pasku narzędzi.
+1. Wpisz `DimensionRadius` (lub `dra`) w terminalu lub kliknij przycisk **Wymiar promienia** na pasku narzędzi.
 2. **Kliknij łuk lub okrąg**, aby go zaznaczyć.
 3. **Przesuń kursor**, aby ustawić orientację linii wymiarowej — punkt łuku podąża za kierunkiem kursora od środka.
 4. **Kliknij**, aby umieścić wymiar.
@@ -44,14 +44,14 @@ Można zaznaczać tylko elementy **Łuk** i **Okrąg**. Kliknięcie jakiegokolwi
 | | Wymiar promienia | Wymiar średnicy |
 |---|-----------------|-------------------|
 | Mierzy | Promień (od środka do krawędzi) | Średnica (od krawędzi do krawędzi przez środek) |
-| Linia wymiarowa | Środek → punkt łuku | Punkt łuku → punkt łuku (przez środek) |
+| Linia wymiarowa | Promieniowa linia odniesienia od łuku do etykiety | Przez okrąg i środek lub linia odniesienia od łuku, gdy etykieta jest na zewnątrz |
 | Prefiks etykiety | `R` | `⌀` |
-| Groty strzałek | Jeden (przy punkcie łuku) | Dwa (przy obu punktach łuku) |
+| Groty strzałek | Jeden (przy punkcie łuku) | Dwa z etykietą wewnątrz, jeden z etykietą na zewnątrz |
 | Najlepsze do | Opisywanie jednej strony zakrzywionej cechy | Opisywanie pełnych wymiarów kołowych |
 
 ## Edytowanie etykiety — tryb simple
 
-**Dwukrotnie kliknij** umieszczony wymiar promienia, aby otworzyć edytor tekstu w trybie **simple**. Edytor jest wstępnie wypełniony bieżącą wyrenderowaną wartością (np. `R 5.00`), dzięki czemu możesz ustawić kursor i edytować ją bezpośrednio.
+**Dwukrotnie kliknij** umieszczony wymiar promienia, aby otworzyć edytor tekstu w trybie **simple**. Edytor jest wstępnie wypełniony bieżącą wyrenderowaną wartością (np. `R5.00`), dzięki czemu możesz ustawić kursor i edytować ją bezpośrednio.
 
 | Funkcja | Zachowanie |
 |---------|-----------|

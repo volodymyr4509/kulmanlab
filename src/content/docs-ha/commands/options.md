@@ -15,7 +15,7 @@ Umarnin `Zaɓuɓɓuka` (ko `op`) yana buɗe ƙaramar taga mai abubuwan da manhaj
 | Layi | Abin da yake yi |
 |---|---|
 | **Jigo** | Duhu ko Haske, ana zaɓa daga jeri. |
-| **Launin haske** | Launin zaɓuka, maɓallan da ke aiki da abubuwan da aka haskaka. Samfurin yana nuna na yanzu; **Zaɓi launi…** yana buɗe mai zaɓa mai launuka goma da aka ba da shawara waɗanda ake gani a jigogin biyu, ko ka zaɓi duk launin da kake so. |
+| **Launin haske** | Launin zaɓuka, maɓallan da ke aiki da abubuwan da aka haskaka. Samfurin yana nuna na yanzu; **Zaɓi launi…** yana buɗe mai zaɓa mai launuka tara da aka ba da shawara waɗanda ake gani a jigogin biyu, ko ka zaɓi duk launin da kake so. Na asali shi ne shuɗin ƙarfe; launin da ka riga ka zaɓa yana nan. |
 | **Harshe** | Harshen mahaɗa, kowanne an nuna shi da sunansa. |
 | **Raka’a** | Raka’ar da fitarwar DXF take cewa zanen yana ciki: milimita, santimita, mita, inci, ƙafa ko babu ma’auni. [Export Manager](../export-manager/) yana farawa daga ita duk lokacin da ya buɗe. |
 

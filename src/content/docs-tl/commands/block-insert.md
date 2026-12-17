@@ -21,7 +21,7 @@ Binubuksan ng `IpasokAngBlock` command ang isang palette ng mga preview ng bawat
 
 ## Mabuting malaman
 
-- Para magtanggal ng block, i-click ang basurahan sa tile nito at kumpirmahin. Hindi matatanggal ang block na may mga reference sa drawing: sinasabi ng tile nito ang **Ginagamit, hindi mabubura**.
+- Para burahin ang isang block, i-click ang basurahan sa tile nito at kumpirmahin. Hindi maa-undo ang pagbura ng block. Hindi mabubura ang block na may mga reference sa drawing: nakasulat sa tile nito ang **Ginagamit, hindi mabubura**.
 - Ang drawing na walang block ay nagpapakita ng **Walang block ang drawing na ito** sa palette.
 - Isinasara ng **Escape** ang palette kapag walang inilalagay. Isa ito sa mga naka-dock na panel, na isa lang ang ipinapakita sa kaliwa sa bawat pagkakataon.
 

@@ -58,11 +58,12 @@ Sa halip na mag-click, mag-type ng eksaktong posisyon:
 
 ## Grip Editing — Muling Paglalagay
 
-Ipinapakita ng napiling text label ang isang grip sa anchor point:
+Ang napiling text label ay may grip sa anchor point nito at mga grip sa kaliwa at kanang gilid ng kahon nito (hindi isinasama ang edge grip na papatong sa anchor):
 
 | Grip | Posisyon | Ano ang ginagawa nito |
 |------|----------|--------------|
-| **Anchor** | Bottom-left ng text | I-drag para muling ilagay ang label |
+| **Anchor** | Ang attachment point — kaliwang-itaas sa bagong teksto | I-drag para ilipat ang label |
+| **Kaliwa / kanang gilid** | Gitna ng bawat panig ng kahon | I-drag para itakda ang reference width na gamit sa word wrap |
 
 ## Pagpili ng Text
 
@@ -108,13 +109,21 @@ Kapag napili ang text label, ipinapakita ng properties panel:
 
 | Property | Kahulugan |
 |----------|---------|
-| Content | Ang text string (napapanatili ang MTEXT inline codes) |
-| Attachment Point | Alignment code (1 = top-left … 9 = bottom-right) |
+| Attachment Point | Aling punto ng text box ang nasa posisyon: Kaliwang-itaas … Kanang-ibaba |
+| Pahalang na hanay | Kaliwa, Gitna, Kanan o Justify sa loob ng reference width |
+| Sangguniang lapad | Lapad na gamit sa pag-wrap at pagkakahanay ng talata; `0` ay walang tiyak na lapad |
+| Pagitan ng linya | Multiplier sa pagitan ng mga hanay ng teksto |
+| Kuwadro | Gumuguhit ng parihabang kuwadro sa paligid ng teksto |
 
 Walang Linetype, Linetype Scale, o Thickness properties ang Text.
 
-Makikita rin sa **Properties** ang pahalang na hanay, reference width, pagitan ng linya at kuwadro.
-
 ## DXF — MTEXT Entity
 
-Sine-save ang mga label bilang **MTEXT** entity. Gumagamit ang makapal at pahilig ng `\f`, salungguhit ng `\L`/`\l`, strikethrough ng `\K`/`\k`, at taas bawat character ng `\H`. Nananatili rin ang reference width, pagitan ng linya, paragraph alignment, rotation at attachment. Ine-export ang kuwadro gamit ang MTEXT frame flag at border scale. Tingnan din ang [EstiloNgTeksto](../text-style/) at [FontManager](../font-manager/).
+Sine-save ang mga text label bilang **MTEXT** entity sa DXF file. Gumagamit ang makapal at pahilig ng inline na font-switch code (`\f`), salungguhit ng `\L`/`\l`, strikethrough ng `\K`/`\k`, subscript at superscript ng mga `\S` stack, at taas bawat character ng `\H`. Nananatili rin ang reference width, pagitan ng linya, paragraph alignment, rotation at attachment. Ine-export ang kuwadro ng Text gamit ang MTEXT frame flag at border scale.
+
+## Mga kaugnay na command
+
+| Command | Ano ang ginagawa nito |
+|---|---|
+| [EstiloNgTeksto](../text-style/) | Nagtatakda ng mga default na format na kinokopya ng bagong Text |
+| [TagapamahalaNgFont](../font-manager/) | Namamahala sa mga font na magagamit ng Text at EstiloNgTeksto |

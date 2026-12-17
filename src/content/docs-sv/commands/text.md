@@ -58,11 +58,12 @@ Istället för att klicka kan du skriva en exakt position:
 
 ## Redigera med grepp — ompositionering
 
-En vald textetikett visar ett grepp vid ankarpunkten:
+En vald textetikett visar ett grepp vid ankarpunkten och grepp på vänster och höger kant av sin ruta (ett kantgrepp som skulle sammanfalla med ankaret utelämnas):
 
 | Grepp | Position | Vad det gör |
 |------|----------|--------------|
-| **Anchor** | Nedre vänstra hörnet av texten | Dra för att ompositionera etiketten |
+| **Anchor** | Fästpunkten — uppe till vänster på ny text | Dra för att ompositionera etiketten |
+| **Vänster / höger kant** | Mitten av varje sida av rutan | Dra för att ange referensbredden som används för radbrytning |
 
 ## Markera text
 
@@ -108,13 +109,21 @@ När en textetikett är vald visar egenskapspanelen:
 
 | Egenskap | Betydelse |
 |----------|---------|
-| Content | Textsträngen (MTEXT-inline-koder bevaras) |
-| Attachment Point | Justeringskod (1 = övre vänster … 9 = nedre höger) |
+| Fästpunkt | Vilken punkt i textrutan som ligger på positionen: Uppe till vänster … Nere till höger |
+| Horisontell justering | Vänster, Mitten, Höger eller Marginaljusterad inom referensbredden |
+| Referensbredd | Bredden som används för radbrytning och styckejustering; `0` betyder ingen angiven bredd |
+| Radavstånd | Multiplikator mellan textraderna |
+| Ram | Ritar en rektangulär ram runt texten |
 
 Text har inte egenskaperna Linetype, Linetype Scale eller Thickness.
 
-Under **Egenskaper** visas även vågrät justering, referensbredd, radavstånd och ram.
-
 ## DXF — MTEXT-entitet
 
-Textetiketter lagras som **MTEXT**. Fetstil och kursiv använder `\f`, understrykning `\L`/`\l`, genomstrykning `\K`/`\k` och teckenvisa höjder `\H`. Referensbredd, radavstånd, styckejustering, rotation och fästpunkt bevaras också. Ram exporteras med MTEXT-ramflaggan och en kantskala. Se [Textstil](../text-style/) och [Teckensnittshanteraren](../font-manager/).
+Textetiketter lagras som **MTEXT**. Fetstil och kursiv använder `\f`, understrykning `\L`/`\l`, genomstrykning `\K`/`\k`, nedsänkt och upphöjd text `\S`-staplar och teckenvisa höjder `\H`. Referensbredd, radavstånd, styckejustering, rotation och fästpunkt bevaras också. Ram exporteras med MTEXT-ramflaggan och en kantskala.
+
+## Relaterade kommandon
+
+| Kommando | Vad det gör |
+|---|---|
+| [Textstil](../text-style/) | Anger standardformateringen som nyskapad text kopierar |
+| [Teckensnittshanteraren](../font-manager/) | Hanterar typsnitten som Text och Textstil kan använda |

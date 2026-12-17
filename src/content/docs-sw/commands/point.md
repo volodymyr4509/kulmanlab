@@ -17,7 +17,7 @@ Amri ya `Nukta` huweka nukta kwa kila uteuzi na hubaki hai hadi ubonyeze Enter, 
    Mshale kwenye kitufe hicho (au kukishikilia) pia huorodhesha [Point Divide](../point-divide/) na [Point Interval](../point-interval/). Kisha kitufe huonyesha uliyochagua na kuianzisha kwa kubofya, hadi ukurasa upakiwe upya.
 
 2. **Bofya** mahali nukta inapoenda, au andika `X,Y` na ubonyeze **Enter** kwa mahali halisi. Kila uteuzi huweka nukta na terminal huandika viwianishi vyake; amri hubaki hai kwa inayofuata.
-3. Au funga mwelekeo kutoka kwa [pini ya vekta](../../interface/vector-pins/) na uandike umbali — nukta hutua hasa umbali huo kando yake.
+3. Au funga mwelekeo kutoka [nukta inayofuatiliwa](../../interface/vector-pins/) na uandike umbali — nukta inatua umbali huohuo kufuata mwelekeo huo.
 4. Bonyeza **Enter**, **Space** au **Escape** kumaliza. Enter na Space humaliza tu wakati hakuna kinachoandikwa.
 
 ## Nukta inavyoonekana
@@ -36,4 +36,4 @@ Nukta husomwa kutoka na kuandikwa kwenye DXF kama viumbe vya `POINT` vyenye maha
 
 ---
 
-*Yanayohusiana: [Line](../line/) kwa uingizaji ule ule wa viwianishi, na [Vector Pins](../../interface/vector-pins/) kwa kuweka nukta kwa umbali uliowekwa kando ya mwelekeo.*
+*Zinazohusiana: [Line](../line/) kwa uingizaji uleule wa kuratibu, na [Ufuatiliaji wa kunasa kwa vitu](../../interface/vector-pins/) kwa kuweka nukta umbali uliowekwa kufuata mwelekeo.*

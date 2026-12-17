@@ -21,7 +21,7 @@ La commande `IsolerCalque` gèle tous les calques **sauf** ceux qui appartiennen
 **Activer puis sélectionner** :
 
 1. Tapez `IsolerCalque` ou cliquez sur le bouton de la barre d'outils.
-2. **Choisissez des objets** — cliquez sur des entités individuelles ou faites glisser pour sélectionner par zone.
+2. **Choisissez des objets** — cliquez sur des entités individuelles ou cliquez sur deux coins d'un cadre pour sélectionner par zone.
 3. Appuyez sur **Entrée** ou **Espace** pour confirmer — l'isolation est appliquée.
 
 ## Référence clavier

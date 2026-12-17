@@ -13,22 +13,24 @@ Binubuksan ng `TagapamahalaNgPahina` command ang page settings dialog para sa is
 ## Pagbukas ng Page Manager
 
 - I-type ang `TagapamahalaNgPahina` sa terminal, **o**
-- I-right-click ang layout tab sa ibaba at piliin ang **Page Manager**.
+- I-right-click ang layout tab sa ibaba (o ang canvas habang nasa layout na iyon) at piliin ang **Setup ng pahina**.
 
 ## Mga Setting
 
 | Setting | Paglalarawan |
 |---------|-------------|
 | **Layout** | Kung sa aling layout ilalapat ang mga setting |
-| **Paper format** | Standard sheet size (A4, A3, A2, Letter, atbp.) |
+| **Laki ng pahina** | Karaniwang sukat ng sheet (A4, A3, A2, Letter, atbp.) |
 | **Orientation** | Portrait o Landscape |
 | **Scale** | Paano nagma-map ang drawing units sa papel: pumili sa listahan, o mag-type ng sarili mo bilang ganito karaming mm o pulgada = ganito karaming yunit |
 
-Ang pagbabago ng paper size o scale ay proporsyonal na nagre-rescale sa lahat ng existing viewports sa layout para manatiling tama ang posisyon nila.
+I-click ang **OK** o pindutin ang `Enter` para ilapat; isinasara ito ng **Kanselahin**, `Escape` o pag-click sa labas ng window nang walang pagbabago.
+
+Ang pagpapalit ng scale ay proporsyonal na nire-rescale ang lahat ng viewport sa layout para manatili sa parehong lugar sa sheet. Hindi ginagalaw ang mga viewport kapag laki ng pahina lang ang binago.
 
 ## Mga Tala
 
-- Naaaplay lang ang PageManager sa paper layouts. Hindi ito available sa model space.
+- Sa mga paper layout lang naaangkop ang PageManager. Kapag pinatakbo mula sa Model space, bumubukas ito sa unang layout; pumili ng iba sa hanay na **Layout**.
 - Ang paglipat sa pagitan ng Model at ng isang layout ay tinatapos ang tumatakbong command, gaya ng Escape, dahil ang mga punto nito ay kabilang sa space kung saan ito nagsimula.
 - Para magdagdag ng bagong layout, i-click ang **+** button sa tab bar sa ibaba.
 - Para palitan ang pangalan o tanggalin ang isang layout, i-right-click ang tab nito.

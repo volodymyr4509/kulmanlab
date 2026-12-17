@@ -12,7 +12,7 @@ Vienu metu pasirinkus daug objektų, savybių skydelis atsidaro savo daugybinio 
 
 ## Filtro atvėrimas
 
-1. Pažymėkite kelis objektus — vilkite žymėjimo rėmelį, nubrėžkite lasą, Shift+spustelėjimas arba Ctrl+A.
+1. Pažymėkite kelis objektus — apveskite juos rėmeliu, nubrėžkite lasą, spustelėkite po vieną arba paspauskite Ctrl+A.
 2. Spustelėkite **filtro piktogramą** (piltuvėlį) savybių skydelio antraštėje.
 3. Po mygtuku atsidaro langas su sąrašu kiekvienai savybei, kuri iš tikrųjų skiriasi visame pasirinkime.
 
@@ -28,7 +28,7 @@ Lange gali būti rodoma iki penkių fasetų, kiekvienas sudarytas gyvai iš daba
 | **Lineweight** | Linijos storio reikšmė |
 | **Linetype** | Linijos tipo pavadinimas |
 
-Fasetas pasirodo tik jei pasirinkime iš tikrųjų yra daugiau nei viena skirtinga tos savybės reikšmė — dešimties linijų pasirinkimas tame pačiame sluoksnyje nerodys Layer faseto, nes jo pažymėjimas nieko negalėtų susiaurinti. Objektai, kurie tos savybės išvis neturi (Hatch ir Text, pavyzdžiui, neturi linijos storio ar linijos tipo), tiesiog neįskaičiuojami į tą fasetą — ir niekada nėra juo išskiriami.
+Fasetas pasirodo tik jei pasirinkime iš tikrųjų yra daugiau nei viena skirtinga tos savybės reikšmė — dešimties linijų pasirinkimas tame pačiame sluoksnyje nerodys Layer faseto, nes jo pažymėjimas nieko negalėtų susiaurinti. Objektai, kurie tos savybės išvis neturi (pavyzdžiui, Text, Point ir blokų nuorodos neturi linijos storio ar linijos tipo, o Hatch neturi linijos tipo), tiesiog neįskaičiuojami į tą fasetą — ir niekada nėra juo išskiriami.
 
 ## Pasirinkimo susiaurinimas
 
@@ -42,7 +42,7 @@ Naudokite lango atstatymo valdiklį, kad išvalytumėte visus pažymėtus langel
 
 ## Reikšmių redagavimas savybių skydelyje
 
-Kiekviena savybių skydelyje įvesta reikšmė pirmiausia patikrinama. Kas nėra skaičius, atmetama su **Įveskite skaičių**, o netinkama reikšmė — spindulys, teksto aukštis, eilučių tarpas, mastelis ar ašių santykis, lygus 0 arba mažesnis — atmetama nurodant priežastį po lauku, pavyzdžiui, **Reikšmė turi būti didesnė už 0**. Objektas išlaiko senąją reikšmę, kol įvedama tinkama.
+Kiekviena savybių skydelyje įvesta reikšmė pirmiausia patikrinama. Kas nėra skaičius, atmetama su **Įveskite skaičių**, o netinkama reikšmė — spindulys, teksto aukštis, mastelis ar ašių santykis, lygus 0 arba mažesnis, arba eilučių tarpas už 0,25–4 ribų — atmetama nurodant priežastį po lauku, pavyzdžiui, **Reikšmė turi būti didesnė už 0**. Objektas išlaiko senąją reikšmę, kol įvedama tinkama.
 
 Kai pažymėti keli objektai, skydelis išvardija visus jų bendrus laukus.
 

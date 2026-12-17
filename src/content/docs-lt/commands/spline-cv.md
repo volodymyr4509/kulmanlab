@@ -12,7 +12,7 @@ Komanda `splinecv` nubrėžia **kubinį B-splainą** dedant valdymo viršūnes (
 
 ## Splaino braižymas valdymo viršūnėmis
 
-1. Terminale įveskite `splinecv` arba spustelėkite įrankių juostos mygtuką **Spline CV**.
+1. Terminale įveskite `splinecv` arba spustelėkite įrankių juostos mygtuką **Splainas pagal valdymo taškus**.
 2. **Spustelėkite, kad padėtumėte valdymo viršūnes** — kiekvienas spustelėjimas prideda viršūnę. Arba įveskite `X,Y` ir paspauskite **Enter**, kad gautumėte tikslią koordinatę.
 3. Paspauskite **Enter** arba **Space**, kad užbaigtumėte (reikia bent 2 viršūnių).
 
@@ -40,9 +40,9 @@ Užuot spustelėję, įveskite tikslią bet kurios valdymo viršūnės padėtį:
 | Klavišas | Veiksmas |
 |----------|----------|
 | `0`–`9`, `.`, `-` | Pradeda X koordinatės įvedimą |
-| `,` | Užrakina X ir pereina prie Y įvedimo |
+| `,` arba `Space` | Užrakina X ir pereina prie Y įvedimo |
 | `Backspace` | Ištrina paskutinį įvestą simbolį |
-| `Enter` / `Space` | Patvirtina įvestą koordinatę (tik Enter) arba užbaigia splainą, jei nevyksta joks įvedimas ir yra ≥ 2 viršūnės |
+| `Enter` / `Space` | Patvirtina įvestą koordinatę arba užbaigia splainą, jei nevyksta joks įvedimas ir yra ≥ 2 viršūnės |
 | `Escape` | Atmeta visas viršūnes ir išeina |
 
 ## Redagavimas rankenėlėmis — formos keitimas per valdymo viršūnes
@@ -88,13 +88,13 @@ Splainai palaiko **Trim** ir **Offset**, bet nepalaiko **Extend**.
 | Layer | `0` | Sluoksnio priskyrimas |
 | Linetype | ByLayer | Įvardytas linijos tipo raštas |
 | Linetype Scale | 1 | Linijos tipo rašto mastelio daugiklis |
-| Thickness | 0 | Ištempimo storis |
+| Lineweight | ByLayer | Linijos storis ekrane ir spausdinant |
 
 **Geometrija**
 
 | Savybė | Reikšmė |
 |--------|---------|
-| Degree | Polinomo laipsnis — visada 3 (kubinis) |
+| Degree | Polinomo laipsnis — 3 (kubinis) splainui, nubraižytam šia komanda; importuotas splainas išlaiko savąjį |
 | Control Vertices | Visų CV koordinatės |
 | Fit Points | CV splainams tuščia; užpildoma tik splainams su apibrėžiančiais taškais |
 
@@ -109,4 +109,4 @@ Splainai palaiko **Trim** ir **Offset**, bet nepalaiko **Extend**.
 
 ## DXF — SPLINE objektas (valdymo viršūnių forma)
 
-CV splainai DXF faile saugomi kaip `SPLINE` objektai, išsaugant laipsnį, mazgų vektorių ir visų valdymo viršūnių koordinates. Visos savybės — spalva, sluoksnis, linijos tipas, linijos tipo mastelis ir storis — keliauja be praradimų. `splineFlag` nustatomas į `9` (CV splainas), todėl forma išsaugoma perkraunant. Bet kuri DXF programa, palaikanti `SPLINE` objektus su CV duomenimis, juos skaito teisingai.
+CV splainai DXF faile saugomi kaip `SPLINE` objektai, išsaugant laipsnį, mazgų vektorių ir visų valdymo viršūnių koordinates. Visos savybės — spalva, sluoksnis, linijos tipas, linijos tipo mastelis ir linijos storis — keliauja be praradimų. Forma išsaugoma perkraunant, nes CV splainas neturi apibrėžiančių taškų. Bet kuri DXF programa, palaikanti `SPLINE` objektus su CV duomenimis, juos skaito teisingai.

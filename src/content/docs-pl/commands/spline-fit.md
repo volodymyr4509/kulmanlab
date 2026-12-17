@@ -37,9 +37,9 @@ Zamiast klikać, wpisz dokładną pozycję dla dowolnego punktu dopasowania:
 | Klawisz | Akcja |
 |---------|-------|
 | `0`–`9`, `.`, `-` | Rozpocznij wprowadzanie współrzędnej X |
-| `,` | Zablokuj X i przejdź do wprowadzania Y |
+| `,` lub `Spacja` | Zablokuj X i przejdź do wprowadzania Y |
 | `Backspace` | Usuń ostatnio wpisany znak |
-| `Enter` / `Spacja` | Potwierdź wpisaną współrzędną (tylko Enter) lub zakończ splajn jeśli nie ma aktywnego wejścia i istnieje ≥ 2 punkty |
+| `Enter` / `Spacja` | Potwierdź wpisaną współrzędną lub zakończ splajn jeśli nie ma aktywnego wejścia i istnieje ≥ 2 punkty |
 | `Escape` | Odrzuć wszystkie punkty i wyjdź |
 
 ## Edycja uchwytów — przekształcanie przez punkty dopasowania
@@ -66,12 +66,12 @@ Nie ma uchwytu "przesuń cały splajn". Aby translować cały splajn, użyj pole
 
 | Polecenie | Co dzieje się ze splajnem |
 |-----------|---------------------------|
-| [Move](../move/) | Translacja wszystkich punktów dopasowania i przeliczonych CV o to samo przesunięcie |
+| [Move](../move/) | Translacja wszystkich punktów dopasowania i CV o to samo przesunięcie |
 | [Copy](../copy/) | Tworzy identyczny splajn w nowej pozycji |
 | [Rotate](../rotate/) | Obraca wszystkie punkty dopasowania wokół wybranego punktu bazowego |
 | [Mirror](../mirror/) | Odbija wszystkie punkty dopasowania przez oś odbicia |
 | [Scale](../scale/) | Skaluje wszystkie punkty dopasowania równomiernie od punktu bazowego |
-| [Trim](../trim/) | Przycina splajn w jego przecięciach — każdy kawałek to ta sama krzywa na mniejszym odcinku |
+| [Trim](../trim/) | Przycina splajn w jego przecięciach — każdy kawałek to ta sama krzywa na mniejszym odcinku i jest splajnem z wierzchołków kontrolnych bez punktów dopasowania |
 | [Offset](../offset/) | Tworzy splajn w zadanej odległości od tego |
 | [Delete](../delete/) | Usuwa splajn |
 
@@ -87,13 +87,13 @@ Splajny obsługują **Trim** i **Offset**, ale nie **Extend**.
 | Warstwa | `0` | Przypisanie warstwy |
 | Typ linii | ByLayer | Wzór nazwanego typu linii |
 | Skala typu linii | 1 | Współczynnik skali wzoru typu linii |
-| Grubość | 0 | Grubość wyciągnięcia |
+| Grubość linii | ByLayer | Szerokość kreski na ekranie i na wydruku |
 
 **Geometria**
 
 | Właściwość | Znaczenie |
 |------------|-----------|
-| Stopień | Stopień wielomianu — zawsze 3 (sześcienny) |
+| Stopień | Stopień wielomianu — 3 (sześcienny) dla splajnu narysowanego tym poleceniem; importowany splajn zachowuje własny |
 | Punkty dopasowania | Współrzędne wszystkich klikniętych punktów przelotowych |
 | Wierzchołki kontrolne | Wewnętrznie obliczone CV używane do renderowania krzywej |
 
@@ -108,4 +108,4 @@ Splajny obsługują **Trim** i **Offset**, ale nie **Extend**.
 
 ## DXF — element SPLINE (forma punktów dopasowania)
 
-Splajny fit zapisywane są jako elementy `SPLINE` w pliku DXF, przechowując zarówno współrzędne punktów dopasowania, jak i obliczone wierzchołki kontrolne. Flaga `splineFlag` jest ustawiona na `8` (splajn przez punkty dopasowania), więc aplikacja ładująca wie, który zestaw punktów wyświetlić jako edytowalne uchwyty. Wszystkie właściwości — kolor, warstwa, typ linii, skala typu linii i grubość — zachowywane są bez utraty danych. Aplikacje DXF obsługujące splajny przez punkty dopasowania (LibreCAD, FreeCAD) wyświetlą punkty dopasowania jako podstawowe edytowalne dane.
+Splajny fit zapisywane są jako elementy `SPLINE` w pliku DXF, przechowując zarówno współrzędne punktów dopasowania, jak i obliczone wierzchołki kontrolne. Punkty dopasowania są zachowywane po ponownym załadowaniu, więc pozostają edytowalnymi uchwytami. Wszystkie właściwości — kolor, warstwa, typ linii, skala typu linii i grubość linii — zachowywane są bez utraty danych. Aplikacje DXF obsługujące splajny przez punkty dopasowania (LibreCAD, FreeCAD) wyświetlą punkty dopasowania jako podstawowe edytowalne dane.

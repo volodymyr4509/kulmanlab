@@ -22,7 +22,6 @@ Chào mừng bạn đến với tài liệu tham khảo lệnh **KulmanLab CAD**
 | [Arc](./commands/arc/) | Vẽ cung qua ba điểm, hoặc từ điểm đầu, tâm, điểm cuối, góc, độ dài, hướng hoặc bán kính |
 | [Ellipse](./commands/ellipse/) | Vẽ hình elip theo tâm và hai trục |
 | [Hatch](./commands/hatch/) | Tô đầy vùng bao quanh điểm đã nhấp bằng một mẫu |
-| [Text](./commands/text/) | Đặt nhãn văn bản lên canvas |
 | [Spline CV](./commands/spline-cv/) | Vẽ spline bằng cách đặt các điểm kiểm soát |
 | [Spline Fit](./commands/spline-fit/) | Vẽ spline đi qua các điểm được bấm |
 | [Point](./commands/point/) | Đặt điểm tại vị trí đã nhấp hoặc đã gõ |
@@ -58,6 +57,7 @@ Chào mừng bạn đến với tài liệu tham khảo lệnh **KulmanLab CAD**
 
 | Lệnh | Chức năng |
 |------|-----------|
+| [Text](./commands/text/) | Đặt nhãn văn bản lên canvas |
 | [Leader](./commands/leader/) | Vẽ chú thích đa đầu mũi tên với đầu mũi và văn bản |
 | [LeaderAdd](./commands/leader-add/) | Thêm một cánh tay vào chú thích đa đầu mũi tên hiện có |
 | [LeaderRemove](./commands/leader-remove/) | Xóa một cánh tay khỏi chú thích đa đầu mũi tên |
@@ -65,7 +65,7 @@ Chào mừng bạn đến với tài liệu tham khảo lệnh **KulmanLab CAD**
 | [Dimension Aligned](./commands/dim-aligned/) | Thêm kích thước căn chỉnh theo hai điểm |
 | [Dimension Continue](./commands/dim-continue/) | Tiếp nối kích thước mới từ kích thước cuối |
 | [Dimension Radius](./commands/dim-radius/) | Thêm kích thước bán kính cho hình tròn hoặc cung |
-| [Dimension Diameter](./commands/dim-diameter/) | Thêm kích thước đường kính cho hình tròn |
+| [Dimension Diameter](./commands/dim-diameter/) | Thêm kích thước đường kính cho hình tròn hoặc cung |
 | [Dimension Angular](./commands/dim-angular/) | Thêm kích thước góc cho hai đường thẳng, cung, hoặc hình tròn |
 
 ## Lớp
@@ -77,6 +77,9 @@ Chào mừng bạn đến với tài liệu tham khảo lệnh **KulmanLab CAD**
 | [LayerMatch](./commands/layer-match/) | Gán lại các đối tượng được chọn về lớp của đối tượng nguồn |
 | [LayerIsolate](./commands/layer-isolate/) | Đóng băng tất cả các lớp trừ những lớp của đối tượng được chọn |
 | [LayerUnfreezeAll](./commands/layer-unfreeze-all/) | Bỏ đóng băng tất cả các lớp trong một bước |
+| [Isolate](./commands/isolate/) | Ẩn mọi thứ trừ các đối tượng bạn chọn |
+| [Hide](./commands/hide/) | Ẩn các đối tượng bạn chọn |
+| [Unisolate](./commands/unisolate/) | Hiện mọi thứ đã bị Isolate và Hide ẩn |
 
 ## Bố Cục
 
@@ -103,6 +106,7 @@ Chào mừng bạn đến với tài liệu tham khảo lệnh **KulmanLab CAD**
 | [Fit](./commands/fit/) | Vừa khít tất cả đối tượng vào khung nhìn |
 | [Object Snap Settings](./commands/object-snap-settings/) | Cài đặt vẽ: bắt điểm đối tượng, theo dõi, lưới và nhập liệu trong một cửa sổ |
 | [Options](./commands/options/) | Giao diện, màu nhấn, ngôn ngữ và đơn vị DXF |
+| [Help](./commands/help/) | Địa chỉ liên hệ và thông tin kỹ thuật cần cho báo lỗi |
 
 ## Đo Lường
 
@@ -145,7 +149,7 @@ Nếu ứng dụng bị lỗi khi khởi động (ví dụ: sau khi làm việc 
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Thao tác này xóa mọi thứ khỏi cơ sở dữ liệu cục bộ của trình duyệt và bắt đầu bản vẽ trống mới. Tham số `?resetKulmanLocalStorage` tự xóa khỏi URL sau đó. Chỉ sử dụng tính năng này như biện pháp cuối cùng khi [WipeStorage](./commands/wipestorage/) không thể truy cập do ứng dụng không tải được.
+Thao tác này xóa mọi thứ khỏi cơ sở dữ liệu cục bộ của trình duyệt và mở bản vẽ mẫu mà ứng dụng khởi đầu. Tham số `?resetKulmanLocalStorage` tự xóa khỏi URL sau đó. Chỉ sử dụng tính năng này như biện pháp cuối cùng khi [WipeStorage](./commands/wipestorage/) không thể truy cập do ứng dụng không tải được.
 
 ## Cách Các Lệnh Hoạt Động
 
@@ -162,8 +166,8 @@ Lệnh gõ vào cũng nhận các bí danh ngắn tiêu chuẩn, như `L` cho Li
 Một số lệnh chỉnh sửa (Move, Copy, Rotate, Mirror, Scale, Delete) có cùng cách chọn đối tượng:
 
 - **Bấm** vào đối tượng để chọn hoặc bỏ chọn.
-- **Kéo sang phải** (trái sang phải) để chọn nghiêm ngặt — chỉ chọn các đối tượng hoàn toàn nằm trong hộp.
-- **Kéo sang trái** (phải sang trái) để chọn cắt ngang — chọn bất kỳ đối tượng nào giao với hộp.
+- **Hộp sang phải** (nhấp vào chỗ trống, di chuyển từ trái sang phải rồi nhấp lại) để chọn nghiêm ngặt — chỉ chọn các đối tượng hoàn toàn nằm trong hộp.
+- **Hộp sang trái** (phải sang trái) để chọn cắt ngang — chọn bất kỳ đối tượng nào chạm vào hộp.
 - Nhấn **Enter** hoặc **Space** để xác nhận chọn và tiến hành bước tiếp theo.
 
 Khi không có lệnh nào đang chạy, bạn cũng có thể chọn bằng **lasso**: nhấn vào một chỗ trống rồi kéo quanh những gì muốn chọn. Vẽ theo chiều kim đồng hồ thì chỉ lấy những gì nằm hoàn toàn bên trong; ngược chiều thì lấy cả những gì nó chạm vào. Mặc định tính năng này tắt: bật nó bằng nút **Lasso** trên thanh điều khiển.

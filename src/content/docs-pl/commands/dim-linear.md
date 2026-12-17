@@ -8,7 +8,7 @@ order: 4
 
 # Dimension Linear
 
-Polecenie `dimlinear` umieszcza wymiar poziomy lub pionowy między dwoma punktami początku linii przedłużenia. Linia wymiarowa przebiega zawsze idealnie poziomo lub idealnie pionowo — nie można jej umieścić pod dowolnym kątem. Użyj [Dimension Aligned](../dim-aligned/), gdy potrzebujesz wymiaru równoległego do ukośnej linii.
+Polecenie `DimensionLinear` (alias `dli`) umieszcza wymiar poziomy lub pionowy między dwoma punktami początku linii przedłużenia. Linia wymiarowa przebiega zawsze idealnie poziomo lub idealnie pionowo — nie można jej umieścić pod dowolnym kątem. Użyj [Dimension Aligned](../dim-aligned/), gdy potrzebujesz wymiaru równoległego do ukośnej linii.
 
 ## Anatomia wymiaru liniowego
 
@@ -25,7 +25,7 @@ Polecenie `dimlinear` umieszcza wymiar poziomy lub pionowy między dwoma punktam
 
 ## Umieszczanie wymiaru liniowego
 
-1. Wpisz `dimlinear` w terminalu lub kliknij przycisk **Wymiar liniowy** na pasku narzędzi.
+1. Wpisz `DimensionLinear` (lub `dli`) w terminalu lub kliknij przycisk **Wymiar liniowy** na pasku narzędzi.
 2. **Kliknij pierwszy punkt linii przedłużenia** (p1) lub wpisz `X,Y` i naciśnij **Enter** dla dokładnej współrzędnej.
 3. **Kliknij drugi punkt linii przedłużenia** (p2). Tutaj również działa wprowadzanie współrzędnych.
 4. **Przesuń kursor**, aby ustawić linię wymiarową. Orientacja jest wykrywana automatycznie na podstawie pozycji kursora.

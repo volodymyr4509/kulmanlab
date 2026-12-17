@@ -29,12 +29,12 @@ Délky a úhly se píší tak, jak je píše aktuální [DimensionStyle](../dime
 
 Kliknutí uvnitř uzavřené oblasti ji vyplní a plochu s obvodem uvede ve výzvě a v historii. Oblast se hledá stejně jako u [Hatch](../hatch/): samostatné čáry navazující konec na konec uzavřou oblast stejně jako polylinie a vše uzavřené uvnitř se vynechá jako ostrov — jeho hrana se počítá do obvodu a jeho plocha se odečte.
 
-Plocha je prosté číslo ve čtverečních jednotkách výkresu — stopy a palce ji zapsat neumějí — zatímco obvod se řídí formátem jednotek. Kliknutím do jiné oblasti ji změříte. Pokud bod nic uzavřeného neobklopuje, terminál řekne proč stejnými hláškami jako Hatch: no boundary found, point is not enclosed nebo boundary is open.
+Plocha je prosté číslo ve čtverečních jednotkách výkresu — stopy a palce ji zapsat neumějí — zatímco obvod se řídí formátem jednotek. Kliknutím do jiné oblasti ji změříte. Pokud bod nic uzavřeného neobklopuje, terminál řekne proč stejnými hláškami jako Hatch: Nenalezena žádná hranice, Bod neleží v uzavřené oblasti, Hranice není uzavřená nebo Hranice je příliš složitá.
 
 ## Dobré vědět
 
-- Měří vůči úsečkám, obloukům, kružnicím, elipsám, polyliniím a splinům; délky a plochy jsou přesné, i u elips a splinů.
-- Objekty na zmrazených hladinách se ignorují; objekty na zamčených hladinách se měří.
+- Měří vůči úsečkám, obloukům, kružnicím, elipsám, polyliniím a splinům, včetně těch uvnitř referencí bloků; délky a plochy jsou přesné, i u elips a splinů.
+- Objekty na zmrazených hladinách a objekty skryté příkazy [Isolate](../isolate/) nebo [Hide](../hide/) se ignorují; objekty na zamčených hladinách se měří.
 - Ve velkém výkresu se dívá jen na to, co je blízko kurzoru, takže zůstává svižný.
 
 ---

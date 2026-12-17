@@ -48,8 +48,8 @@ Segmen lengkok Polyline tidak pernah dipilih untuk chamfer — hanya segmen luru
 
 ## Apa yang arahan cipta
 
-- Titik akhir entiti pertama (atau bucu poliline) yang paling hampir dengan persimpangan digerakkan ke titik **T1**, terletak d1 sepanjang entiti pertama dari persimpangan.
-- Titik akhir entiti kedua (atau bucu poliline) yang paling hampir dengan persimpangan digerakkan ke titik **T2**, terletak d2 sepanjang entiti kedua dari persimpangan.
+- Titik akhir entiti pertama (atau bucu poliline) di sebelah persimpangan yang bertentangan dengan klik anda — atau yang lebih dekat apabila entiti tidak bersilang — digerakkan ke titik **T1**, terletak d1 sepanjang entiti pertama dari persimpangan.
+- Titik akhir entiti kedua (atau bucu poliline), dipilih dengan cara yang sama, digerakkan ke titik **T2**, terletak d2 sepanjang entiti kedua dari persimpangan.
 - Entiti Line baharu dimasukkan dari **T1** ke **T2**.
 
 Garis yang dimasukkan mewarisi tetapan lineweight, warna, lapisan, dan linetype semasa.
@@ -60,7 +60,7 @@ Garis yang dimasukkan mewarisi tetapan lineweight, warna, lapisan, dan linetype 
 |---------|---------|
 | `0`–`9`, `.` | Tambah digit pada nilai jarak semasa |
 | `Backspace` | Padam aksara terakhir yang ditaip |
-| `Enter` | Sahkan jarak yang ditaip dan maju |
+| `Enter` / `Space` | Sahkan jarak yang ditaip dan maju |
 | `Escape` | Batal dan tetapkan semula |
 
 ## Entiti yang disokong

@@ -89,6 +89,7 @@ Kaikki entiteettityypit tuetaan. Geometria heijastetaan matemaattisesti akselin 
 | Polyline / Rectangle | Jokainen kärki heijastetaan |
 | Text | Ankkuripiste heijastetaan; tekstijonoa **ei** käännetä |
 | Spline | Kaikki ohjauspisteet / sovituspisteet heijastetaan |
+| Lohkoviittaus | Peilataan kokonaisuutena, joten lohkon piirtämä teksti näkyy nurinpäin; attribuuttiteksti pysyy luettavana |
 
 ## Mirror vs Copy
 

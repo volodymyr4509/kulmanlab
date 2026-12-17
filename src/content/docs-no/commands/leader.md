@@ -97,4 +97,4 @@ Se [Tekstredigering — rik modus](../../interface/text-editor/#rik-modus) for d
 
 ## DXF-kompatibilitet
 
-KulmanLab leser og skriver `MLEADER`-entiteter og deres navngitte `MLEADERSTYLE`-oppføringer. Pilspisser, armer, anslagsgeometri, tekst, feste, rotasjon, ramme og tilknyttet stil bevares der DXF støtter dem. Administrer standardverdier for nye henvisninger med [LeaderStyle](../leader-style/).
+KulmanLab leser og skriver `MULTILEADER`-entiteter og navngitte `MLEADERSTYLE`-oppføringer. Pilspisser, armer, anslagsgeometri, tekstinnhold og formatering, feste, rotasjon og ramme bevares der DXF støtter dem. En henvisning er ikke koblet til en navngitt stil: eksporterte henvisninger viser til `Standard`. Administrer standardverdier for nye henvisninger med [LeaderStyle](../leader-style/).

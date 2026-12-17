@@ -12,7 +12,7 @@ Kommandoen `LagGjørGjeldende` setter **gjeldende tegnelag** til uansett hvilket
 
 ## Bruk
 
-1. Skriv `LagGjørGjeldende` i terminalen eller klikk på **Make Current**-knappen i verktøylinjen (pipetteikon).
+1. Skriv `LagGjørGjeldende` i terminalen eller klikk på knappen **Gjør lag gjeldende** (ikon med lagstabel med hake) i Layer-panelet.
 2. **Klikk en hvilken som helst entitet** på lerretet.
 3. Gjeldende lag oppdateres til å samsvare med den entitetens lag. Kommandoen avsluttes umiddelbart.
 
@@ -20,6 +20,6 @@ Hvis du allerede har markert objekter og alle ligger på ett lag, gjør kommando
 
 ## Oppførselsdetaljer
 
-- Hvis du klikker på et tomt lerret (ingen entitet treffes), viser terminalen `no object found`, og kommandoen forblir aktiv slik at du kan prøve igjen.
+- Hvis du klikker på et tomt lerret (ingen entitet treffes), viser terminalen `Fant ikke noe objekt`, og kommandoen forblir aktiv slik at du kan prøve igjen.
 - Kun gjeldende lag-innstillingen endres — ingen entiteter endres.
 - Det oppdaterte laget gjenspeiles i lagvelgeren i verktøylinjen.

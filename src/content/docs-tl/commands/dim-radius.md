@@ -8,25 +8,25 @@ order: 7
 
 # Dimension Radius
 
-Naglalagay ang `dimradius` command ng radius dimension sa isang arc o circle. Ang dimension line ay tumatakbo mula sa center papunta sa isang punto sa circumference sa direksyon ng cursor, na may label na `R <value>`. Para mag-dimension ng buong diameter sa halip, gamitin ang [Dimension Diameter](../dim-diameter/).
+Ang `SukatRadyus` command (alias `dra`) ay naglalagay ng radius dimension sa arc o bilog. Nasa circumference ang arrowhead sa direksyon ng cursor mula sa center, at idinudugtong ito ng radial na leader sa label, sa loob o labas ng bilog. Ang label ay `R<value>`. Para sukatin ang buong diameter, gamitin ang [Dimension Diameter](../dim-diameter/).
 
 ## Anatomiya ng Radius Dimension
 
 ```
   ● (center)
    \
-    \  R 5.00
+    \  R5.00
      \
       ●────── text (cursor side)
    (arc point)
 ```
 
-- **Dimension line** — mula sa center papunta sa isang arc point patungo sa cursor, na may arrowhead sa arc.
+- **Dimension line** — leader sa direksyong radial, mula sa arrowhead sa arc hanggang sa cursor, na may maikling pahalang na stub na may dala ng label.
 - **Label** — `R` na sinusundan ng radius value.
 
 ## Paglalagay ng Radius Dimension
 
-1. I-type ang `dimradius` sa terminal o i-click ang **Dimension Radius** button sa toolbar.
+1. I-type ang `SukatRadyus` (o `dra`) sa terminal o i-click ang **Sukat radyus** toolbar button.
 2. **I-click ang isang arc o circle** para piliin ito.
 3. **Igalaw ang cursor** para i-orient ang dimension line — sinusundan ng arc-point ang direksyon ng cursor mula sa center.
 4. **I-click** para ilagay ang dimension.
@@ -44,14 +44,14 @@ Tanging **Arc** at **Circle** entities lang ang puwedeng piliin. Walang mangyaya
 | | Dimension Radius | Dimension Diameter |
 |---|-----------------|-------------------|
 | Sinusukat | Radius (center papunta sa edge) | Diameter (edge papunta sa edge sa pamamagitan ng center) |
-| Dimension line | Center → arc point | Arc point → arc point (sa pamamagitan ng center) |
+| Dimension line | Radial na leader mula sa arc papunta sa label | Patawid sa bilog sa gitna ng center, o leader mula sa arc kapag nasa labas ang label |
 | Label prefix | `R` | `⌀` |
-| Arrowheads | Isa (sa arc point) | Dalawa (sa dalawang arc points) |
+| Mga arrowhead | Isa (sa punto ng arc) | Dalawa kapag nasa loob ang label, isa kapag nasa labas |
 | Pinakamainam para sa | Pagmamarka ng isang panig ng curved feature | Pagmamarka ng buong circular dimensions |
 
 ## Pag-edit ng Label — simple mode
 
-**I-double-click** ang nailagay na radius dimension para buksan ang text editor sa **simple** mode. Naka-preload na ang editor ng kasalukuyang rendered value (hal. `R 5.00`) para direktang mailagay ang cursor at ma-edit ito.
+**I-double-click** ang nailagay na radius dimension para buksan ang text editor sa **simple** mode. Paunang nakalagay sa editor ang kasalukuyang ipinapakitang value (hal. `R5.00`) para mailagay mo ang cursor at direktang i-edit ito.
 
 | Feature | Kilos |
 |---------|-----------|

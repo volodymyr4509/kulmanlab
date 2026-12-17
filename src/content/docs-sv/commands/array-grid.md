@@ -77,7 +77,7 @@ De nya kopiorna läggs till i ritningen och kommandot avslutas — det ursprungl
 | | Array Grid | Copy |
 |---|-----------|------|
 | Punktval | Inget — rader, kolumner och avstånd skrivs in | Basspunkt och destination klickas (eller skrivs in) |
-| Skapade kopior | Rader × Kolumner − 1 | Exakt 1 per kopieringsåtgärd |
+| Skapade kopior | Rader × Kolumner − 1 | En uppsättning per vald destination |
 | Layout | Regelbundet rektangulärt rutnät | Var som helst, med valfri förskjutning |
 | Bäst för | Upprepa en enhet i ett regelbundet mönster (hål, plattor, fästelement) | En enda dubblett på en godtycklig position |
 

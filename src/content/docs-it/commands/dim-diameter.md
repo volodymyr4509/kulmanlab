@@ -8,23 +8,23 @@ order: 8
 
 # Dimension Diameter
 
-Il comando `dimdiameter` posiziona una quota diametro su un arco o cerchio. La linea di quota attraversa il diametro completo — passando per il centro tra due punti diametralmente opposti dell'arco — ed è etichettata `⌀ <valore>`. Per annotare solo il raggio dal centro a un bordo, usa [Dimension Radius](../dim-radius/).
+Il comando `QuotaDiametro` (alias `ddi`) posiziona una quota diametro su un arco o cerchio. Con il cursore dentro il cerchio, la linea di quota attraversa il diametro completo — passando per il centro tra due punti diametralmente opposti dell'arco. Con il cursore fuori, diventa una direttrice dal punto vicino dell'arco all'etichetta. L'etichetta riporta `⌀<valore>`. Per annotare solo il raggio dal centro a un bordo, usa [Dimension Radius](../dim-radius/).
 
 ## Anatomia di una quota diametro
 
 ```
-  ●──────────── ⌀ 10.00 ────────────●
+  ●──────────── ⌀10.00 ─────────────●
   (punto arco lontano)         (punto arco vicino / lato testo)
 ```
 
-- **Linea di quota** — attraversa il diametro completo, con punte di freccia in entrambi i punti di intersezione dell'arco.
+- **Linea di quota** — con l'etichetta all'interno, attraversa il diametro completo con punte di freccia in entrambi i punti dell'arco; con l'etichetta all'esterno, è una direttrice con una sola punta di freccia nel punto vicino dell'arco.
 - **Punto arco vicino** — il punto della circonferenza sul lato del cursore (dove si trova l'etichetta testo).
 - **Punto arco lontano** — il punto diametralmente opposto.
 - **Etichetta** — `⌀` seguito dal valore del diametro.
 
 ## Posizionamento di una quota diametro
 
-1. Digita `dimdiameter` nel terminale o clicca il pulsante **Dimension Diameter** nella barra degli strumenti.
+1. Digita `QuotaDiametro` (o `ddi`) nel terminale o clicca il pulsante **Dimension Diameter** nella barra degli strumenti.
 2. **Clicca un arco o cerchio** per selezionarlo.
 3. **Sposta il cursore** per ruotare la linea di quota all'angolazione desiderata.
 4. **Clicca** per posizionare la quota.
@@ -42,14 +42,14 @@ Solo le entità **Arc** e **Circle** possono essere selezionate.
 | | Dimension Diameter | Dimension Radius |
 |---|-------------------|-----------------|
 | Misura | Diametro completo (2 × raggio) | Raggio (centro al bordo) |
-| Linea di quota | Bordo → bordo attraverso il centro | Centro → bordo |
+| Linea di quota | Bordo → bordo attraverso il centro, o una direttrice dall'arco quando l'etichetta è all'esterno | Direttrice radiale dall'arco all'etichetta |
 | Prefisso etichetta | `⌀` | `R` |
-| Punte di freccia | Due (in entrambi i punti dell'arco) | Una (nel punto dell'arco) |
+| Punte di freccia | Due con l'etichetta all'interno, una con l'etichetta all'esterno | Una (nel punto dell'arco) |
 | Ideale per | Quote foro circolare o albero completo | Annotare un lato di un elemento curvo |
 
 ## Modifica dell'etichetta — simple mode
 
-**Doppio clic** su una quota diametro posizionata per aprire l'editor di testo in **simple** mode. L'editor è precompilato con il valore visualizzato corrente (es. `⌀ 10.00`) in modo da poter posizionare il cursore e modificarlo direttamente.
+**Doppio clic** su una quota diametro posizionata per aprire l'editor di testo in **simple** mode. L'editor è precompilato con il valore visualizzato corrente (es. `⌀10.00`) in modo da poter posizionare il cursore e modificarlo direttamente.
 
 | Feature | Comportamento |
 |---------|--------------|

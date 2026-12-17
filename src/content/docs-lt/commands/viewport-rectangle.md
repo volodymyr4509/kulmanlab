@@ -13,11 +13,11 @@ Komanda `ViewportRectangle` sukuria naują vaizdo langą aktyviame popieriaus ma
 ## Vaizdo lango sukūrimas
 
 1. Persijunkite į popieriaus maketą naudodami skirtuką ekrano apačioje.
-2. Terminale įveskite `ViewportRectangle` arba spustelėkite įrankių juostos mygtuką **Viewport Rectangle**.
+2. Terminale įveskite `ViewportRectangle` arba spustelėkite mygtuką **Naujas rodinio langas** kairėje esančiame rodinio langų skydelyje.
 3. **Spustelėkite pirmą kampą** arba įveskite `X,Y` ir paspauskite **Enter**, kad gautumėte tikslią koordinatę.
 4. **Spustelėkite priešingą kampą** — vaizdo langas padedamas iškart. Koordinačių įvedimas veikia ir čia.
 
-Naujas vaizdo langas rodo visą modelį numatytuoju maketo masteliu. Naudokite pelės ratuką vaizdo lango viduje, kad priartintumėte, arba tempkite vidurinį klavišą, kad slinktumėte modelio vaizdą.
+Naujas rodinio langas rodo modelio erdvę, centruotą ties jos pradžios tašku (0,0), numatytuoju maketo masteliu. Pažymėję rodinio langą, naudokite pelės ratuką jo viduje, kad keistumėte mastelį, tempkite viduriniu mygtuku, kad slinktumėte modelio vaizdą, arba paleiskite [Fit](../fit/), kad į jį tilptų visas modelis.
 
 ## Koordinačių įvedimas
 
@@ -39,12 +39,13 @@ Bet kuriame kampo žingsnyje galite įvesti tikslią koordinatę:
 
 ## Vaizdo lango redagavimas
 
-Padėję vaizdo langą, spustelėkite jį, kad pasirinktumėte:
+Padėję rodinio langą, spustelėkite jo kraštą, kad jį pažymėtumėte:
 
-- **Tempkite kraštus ar kampus**, kad pakeistumėte dydį.
-- **Tempkite centrinę rankenėlę**, kad jį perkeltumėte.
+- **Spustelėkite krašto ar kampo rankenėlę**, perkelkite žymeklį ir spustelėkite dar kartą, kad pakeistumėte dydį.
+- **Spustelėkite centrinę rankenėlę**, perkelkite žymeklį ir spustelėkite dar kartą, kad jį perkeltumėte.
+- Paspauskite **Delete** arba **Backspace**, kad jį ištrintumėte.
 - Naudokite **mastelio pasirinkiklį** valdymo juostoje, kad nustatytumėte tikslų mastelį (pvz., 1:50). Norėdami įvesti mastelį, kurio sąraše nėra, įveskite jį tiesiai į įvesties lauką išskleidžiamojo meniu apačioje — priima santykio formatą (`1:200`, `5:1`) arba paprastą dešimtainį skaičių (`0.005`), tada paspauskite **Enter**.
-- Spustelėkite vaizdo langą dešiniuoju klavišu ir naudokite **Lock**, kad išvengtumėte netyčinių pakeitimų.
+- Naudokite mygtuką **Užrakinti rodinio lango mastelį** valdymo juostoje, kad išvengtumėte netyčinių pakeitimų: užrakinto rodinio lango negalima keisti dydžio, perkelti, artinti, slinkti ar ištrinti.
 
 ## Pastabos
 

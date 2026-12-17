@@ -18,7 +18,7 @@ Naudojamas: **Text** (MTEXT užrašai) ir **Multileader** anotacijoms.
 
 | Funkcija | Elgsena |
 |----------|---------|
-| Bold / Italic / Underline / Strikethrough | Pagal simbolį (taikoma pasirinkimui arba visam objektui, jei pasirinkimo nėra) |
+| Bold / Italic / Underline / Strikethrough / Subscript / Superscript | Pagal simbolį (taikoma pasirinkimui arba visam objektui, jei pasirinkimo nėra) |
 | Font ir Height | Pakeitimas pagal simbolį arba viso objekto numatytoji reikšmė |
 | Lygiavimas (Left / Center / Right / Justify) | **Tik Text** — Multileader nepasiekiama |
 | `Enter` | Įterpia kietą eilutės lūžį |
@@ -28,7 +28,7 @@ Naudojamas: **Text** (MTEXT užrašai) ir **Multileader** anotacijoms.
 
 ### Paprastasis režimas
 
-Naudojamas: **Dimension Linear**, **Dimension Aligned**, **Dimension Angular**, **Dimension Radius**, **Dimension Diameter**.
+Naudojamas: **Dimension Linear**, **Dimension Aligned**, **Dimension Angular**, **Dimension Radius**, **Dimension Diameter** ir blokų atributai. Toliau pateikta lentelė aprašo matmenis; bloko atributas siūlo tik aukščio lauką.
 
 Redaktorius iš anksto užpildomas dabartiniu matmens atvaizduotu užrašu, todėl galite padėti žymeklį ir reikšmę tiesiogiai redaguoti.
 
@@ -48,8 +48,9 @@ Redaktorius iš anksto užpildomas dabartiniu matmens atvaizduotu užrašu, tod�
 | Dukart spustelėti esamą **Text** objektą | Vėl atveria redaktorių **rich** režimu |
 | Dukart spustelėti esamą **Multileader** | Atveria redaktorių **rich** režimu |
 | Dukart spustelėti **matmens** objektą | Atveria redaktorių **simple** režimu |
-| Dukart spustelėti **bloko nuorodą** | Redaguoja atributą po žymekliu **simple** režimu, vienoje eilutėje — Enter baigia; reikšmė keičiasi tik tai nuorodai |
+| Dukart spustelėti **bloko nuorodą** | Redaguoja atributą po žymekliu **simple** režimu, vienoje eilutėje — Enter baigia; reikšmė keičiasi tik tai nuorodai. Įrankių juostoje yra tik aukščio laukas |
 | `Escape` redaktoriaus viduje | Uždaro redaktorių ir išsaugo visus pakeitimus |
+| Mygtukas **✕** arba spustelėjimas drobėje už teksto (matmeniui – bet koks spustelėjimas drobėje) | Uždaro redaktorių ir išsaugo visus pakeitimus |
 
 ## Įrankių juosta
 
@@ -63,6 +64,10 @@ Redaktorius iš anksto užpildomas dabartiniu matmens atvaizduotu užrašu, tod�
 | *I* | `Ctrl+I` / `Cmd+I` | Perjungia kursyvą |
 | <u>U</u> | `Ctrl+U` / `Cmd+U` | Perjungia pabraukimą |
 | ~~S~~ | `Ctrl+Shift+X` / `Cmd+Shift+X` | Perjungia perbraukimą |
+| Apatinis indeksas | `Ctrl+,` / `Cmd+,` | Perjungia apatinį indeksą (tik **rich** režime) |
+| Viršutinis indeksas | `Ctrl+.` / `Cmd+.` | Perjungia viršutinį indeksą (tik **rich** režime) |
+
+Apatinis ir viršutinis indeksai vienas kitą pašalina: įjungus vieną, kitas išsijungia.
 
 **Kaip taikomas perjungimas:**
 
@@ -74,7 +79,7 @@ Mygtukas atrodo paryškintas (aktyvus), kai kiekvienas simbolis dabartiniame pas
 
 ### Font
 
-Išskleidžiamasis meniu sugrupuoja prieinamus šrifto tipus į **Default** (įtaisytasis be užraitų šriftas), **User** (jūsų pačių įkelti šriftai, jei tokių yra), **Free** (pridėtų Google Fonts rinkinys) ir **System** (įprasti OS šriftai, pavyzdžiui, Helvetica, Times New Roman, Georgia, Courier New, Verdana, Tahoma, Trebuchet MS, Lucida Console ir Impact).
+Išskleidžiamasis meniu sugrupuoja prieinamus šrifto tipus į **Default** (įtaisytasis be užraitų šriftas), **User** (jūsų pačių įkelti šriftai, jei tokių yra), **Free** (pridėtų Google Fonts rinkinys) ir **System** (įprasti OS šriftai, pavyzdžiui, Helvetica, Times New Roman, Georgia, Courier New, Arial, Verdana, Tahoma, Trebuchet MS, Lucida Console ir Impact).
 
 - **Su pasirinkimu** — pakeičia šriftą tik pasirinktiems simboliams.
 - **Be pasirinkimo** — pritaiko šriftą visam objektui.
@@ -90,7 +95,7 @@ Skaičiaus laukas nustato **didžiosios raidės aukštį** (didžiosios raidės 
 - **Su pasirinkimu** — pakeičia aukštį pasirinktiems simboliams nepriklausomai nuo objekto bazinio aukščio.
 - **Be pasirinkimo** — keičia objekto bazinį aukštį (taikoma visiems simboliams, neturintiems atskiro aukščio pakeitimo).
 
-Laukas atspindi simbolio, esančio kairėje nuo žymeklio, aukštį. Palikite jį tuščią, kad būtų naudojama objekto numatytoji reikšmė.
+Laukas atspindi simbolio, esančio kairėje nuo žymeklio, aukštį ir yra tuščias, kai pažymėtų simbolių aukščiai skiriasi. Reikšmės, mažesnės nei `0.01`, atmetamos.
 
 ### Lygiavimas
 
@@ -108,6 +113,8 @@ Keturi mygtukai — **Align Left** (`Ctrl+Shift+L` / `Cmd+Shift+L`), **Align Cen
 | `Home` | Peršoka į dabartinės kietos eilutės pradžią |
 | `End` | Peršoka į dabartinės kietos eilutės pabaigą |
 | `Shift` + `←` / `→` | Pratęsia arba sutrumpina pasirinkimą |
+| Spustelėjimas, `Shift`+spustelėjimas arba tempimas tekste | Padeda žymeklį arba pažymi (ne matmenyse) |
+| Dukart spustelėti žodį | Pažymi žodį (ne matmenyse) |
 | `Backspace` | Ištrina simbolį kairėje (arba pasirinkimą) |
 | `Delete` | Ištrina simbolį dešinėje (arba pasirinkimą) |
 | `Enter` | Įterpia eilutės lūžį |
@@ -132,9 +139,9 @@ Kopijavimui ir iškirpimui reikia aktyvaus teksto pasirinkimo. Įklijuotas tekst
 
 Kai teksto objektas turi nustatytą **referencinį plotį**, ilgos eilutės minkštai lūžta ties žodžių ribomis, kad tilptų į tą plotį.
 
-Norėdami nustatyti ar pakeisti referencinį plotį, kol objektas pasirinktas, tempkite **dydžio keitimo rankenėles** — plonus stačiakampėlius kairiajame ir dešiniajame brūkšninio apribojančio stačiakampio kraštuose. Turinys persitvarko realiuoju laiku tempiant.
+Norėdami nustatyti ar pakeisti referencinį plotį, kol objektas pasirinktas, tempkite **dydžio keitimo rankenėles** — plonus stačiakampėlius kairiajame ir dešiniajame brūkšninio apribojančio stačiakampio kraštuose. Multileader rankenėlę turi tik priešingoje pusėje nei prasideda jo tekstas. Turinys persitvarko tempiant.
 
-Nustačius referencinį plotį į nulį (suvedus rankenėles kartu arba ištrynus reikšmę savybių skydelyje), žodžių lūžis pašalinamas ir eilutės gali augti laisvai.
+Nustačius referencinį plotį į nulį (suvedus rankenėles kartu arba savybių skydelyje įvedus `0` lauke **Atskaitos plotis**, o Multileader atveju – **Text Width**), žodžių lūžis pašalinamas ir eilutės gali augti laisvai.
 
 ## Daugiaeilis tekstas
 
@@ -144,4 +151,4 @@ Kieti eilučių lūžiai ir formatavimas pagal simbolius saugomi naudojant MTEXT
 
 ## DXF suderinamumas
 
-Teksto užrašai DXF faile saugomi kaip **MTEXT** objektai. Pusjuodis ir kursyvas naudoja įterptuosius šrifto perjungimo kodus (`\f`), pabraukimas naudoja `\L`/`\l`, perbraukimas naudoja `\K`/`\k`, o atskirų simbolių aukščio pakeitimai naudoja `\H`. Referencinis plotis, eilučių tarpas, pastraipos lygiavimas, pasukimas ir prijungimas taip pat keliauja. Teksto rėmelis eksportuojamas su MTEXT rėmelio vėliavėle ir krašto masteliu.
+Teksto užrašai DXF faile saugomi kaip **MTEXT** objektai. Pusjuodis ir kursyvas naudoja įterptuosius šrifto perjungimo kodus (`\f`), pabraukimas naudoja `\L`/`\l`, perbraukimas naudoja `\K`/`\k`, apatiniai ir viršutiniai indeksai naudoja `\S` sudėtis, o atskirų simbolių aukščio pakeitimai naudoja `\H`. Referencinis plotis, eilučių tarpas, pastraipos lygiavimas, pasukimas ir prijungimas taip pat keliauja. Teksto rėmelis eksportuojamas su MTEXT rėmelio vėliavėle ir krašto masteliu.

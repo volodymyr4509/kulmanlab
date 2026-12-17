@@ -12,7 +12,7 @@ Kuteua vitu vingi kwa mara moja hufungua paneli ya sifa katika mwonekano wake wa
 
 ## Kufungua kichujio
 
-1. Chagua vitu kadhaa — buruta kisanduku cha uteuzi, chora lasso, Shift-bofya au Ctrl+A.
+1. Chagua vitu kadhaa — viweke kwenye sanduku, chora lasso, vibonyeze kimoja kimoja, au bonyeza Ctrl+A.
 2. Bofya **aikoni ya kichujio** (faneli) kwenye kichwa cha paneli ya sifa.
 3. Kidirisha hufunguka chini ya kitufe, kikiwa na orodha ya kutia alama kwa kila sifa ambayo kweli inatofautiana ndani ya uteuzi.
 
@@ -28,7 +28,7 @@ Kidirisha kinaweza kuonyesha hadi sura tano, kila moja ikijengwa papo hapo kutok
 | **Unene wa mstari** | Thamani ya unene wa mstari |
 | **Aina ya mstari** | Jina la aina ya mstari |
 
-Sura huonekana tu ikiwa uteuzi kweli una zaidi ya thamani moja tofauti kwa ajili yake — kuteua mistari kumi yote iliyo kwenye tabaka moja hakutaonyesha sura ya Tabaka, kwa kuwa kuitia alama kusingepunguza chochote. Vitu visivyobeba sifa fulani kabisa (kwa mfano Hatch na Text havina unene wala aina ya mstari) havihesabiwi tu katika sura hiyo — wala haviondolewi nayo kamwe.
+Kigezo huonekana tu ikiwa uchaguzi una zaidi ya thamani moja tofauti kwake — kuchagua mistari kumi yote kwenye tabaka moja hakutaonyesha kigezo cha Tabaka, kwa kuwa kukitia tiki kusingepunguza chochote. Vitu visivyobeba sifa fulani kabisa (Text, Point na marejeo ya bloku hayana unene wala aina ya mstari, na Hatch haina aina ya mstari, kwa mfano) havihesabiwi tu katika kigezo hicho — wala havitengwi nacho.
 
 ## Kupunguza uteuzi
 
@@ -42,7 +42,7 @@ Tumia kidhibiti cha kuweka upya kwenye kidirisha ili kuondoa alama zote na kurud
 
 ## Kuhariri thamani kwenye paneli ya sifa
 
-Kila thamani unayoandika kwenye paneli ya sifa hukaguliwa kwanza. Kisicho nambari hukataliwa kwa **Ingiza nambari**, na thamani isiyotumika — kipenyo, urefu wa maandishi, nafasi ya mistari, kipimo au uwiano wa mhimili wa 0 au chini — hukataliwa kwa sababu chini ya sehemu, kama **Lazima iwe zaidi ya 0**. Kitu hubaki na thamani yake ya zamani hadi ya halali iingizwe.
+Kila thamani unayoandika kwenye paneli ya sifa hukaguliwa kwanza. Kisicho nambari hukataliwa kwa **Ingiza nambari**, na thamani isiyoweza kutumika — nusukipenyo, urefu wa maandishi, kipimo au uwiano wa mihimili wa 0 au chini, au nafasi ya mistari nje ya 0.25 hadi 4 — hukataliwa sababu ikionyeshwa chini ya uga, kama **Lazima iwe zaidi ya 0**. Kitu hubaki na thamani yake ya zamani hadi iingizwe halali.
 
 Vitu kadhaa vikichaguliwa, paneli huorodhesha kila sehemu wanayoshiriki.
 

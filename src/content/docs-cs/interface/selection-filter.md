@@ -12,7 +12,7 @@ Výběr mnoha objektů najednou otevře panel vlastností v zobrazení vícenás
 
 ## Otevření filtru
 
-1. Vyberte několik entit — táhněte výběrový rámeček, nakreslete laso, Shift+klik nebo Ctrl+A.
+1. Vyberte několik entit — ohraničte je rámečkem, nakreslete laso, klikejte na ně jednu po druhé, nebo stiskněte Ctrl+A.
 2. Klikněte na **ikonu filtru** (nálevka) v záhlaví panelu vlastností.
 3. Pod tlačítkem se otevře vyskakovací okno se seznamem pro každou vlastnost, která se napříč výběrem skutečně liší.
 
@@ -28,7 +28,7 @@ Vyskakovací okno může zobrazit až pět fazet, každou sestavenou živě z ak
 | **Lineweight** | Hodnota tloušťky čáry |
 | **Linetype** | Název typu čáry |
 
-Fazeta se objeví, jen pokud výběr skutečně obsahuje pro danou vlastnost více než jednu odlišnou hodnotu — výběr deseti úseček na téže hladině nezobrazí fazetu Layer, protože její zaškrtnutí by nemohlo nic zúžit. Objekty, které danou vlastnost vůbec nenesou (Hatch a Text například nemají tloušťku čáry ani typ čáry), se do této fazety prostě nepočítají — a nikdy nejsou jí ani vyloučeny.
+Fazeta se objeví, jen pokud výběr skutečně obsahuje pro danou vlastnost více než jednu odlišnou hodnotu — výběr deseti úseček na téže hladině nezobrazí fazetu Layer, protože její zaškrtnutí by nemohlo nic zúžit. Objekty, které danou vlastnost vůbec nenesou (Text, Point a reference bloků například nemají tloušťku čáry ani typ čáry a Hatch nemá typ čáry), se do této fazety prostě nepočítají — a nikdy nejsou jí ani vyloučeny.
 
 ## Zúžení výběru
 
@@ -42,7 +42,7 @@ Použijte ovládací prvek reset ve vyskakovacím okně, čímž vymažete všec
 
 ## Úprava hodnot v panelu vlastností
 
-Každá hodnota, kterou napíšete v panelu vlastností, se nejdřív zkontroluje. Co není číslo, je odmítnuto zprávou **Zadejte číslo**, a nepoužitelná hodnota — poloměr, výška textu, řádkování, měřítko nebo poměr os 0 či méně — je odmítnuta s důvodem pod polem, například **Hodnota musí být větší než 0**. Entita si ponechá starou hodnotu, dokud není zadána platná.
+Každá hodnota, kterou napíšete v panelu vlastností, se nejdřív zkontroluje. Co není číslo, je odmítnuto zprávou **Zadejte číslo**, a nepoužitelná hodnota — poloměr, výška textu, měřítko nebo poměr os 0 či méně, anebo řádkování mimo rozsah 0,25 až 4 — je odmítnuta s důvodem pod polem, například **Hodnota musí být větší než 0**. Entita si ponechá starou hodnotu, dokud není zadána platná.
 
 Je-li vybráno více entit, panel vypíše všechna pole, která mají společná.
 

@@ -67,6 +67,7 @@ Nhấn bất kỳ phím nào tại câu hỏi thu phóng sẽ áp dụng phép c
 |------|-----------|
 | `Enter` / `Space` | Xác nhận lựa chọn và chuyển sang giai đoạn S1 |
 | `Enter` / `Space` (ở bước S2) | Bỏ qua xoay — áp dụng căn chỉnh chỉ dịch chuyển bằng S1 và D1 |
+| `0`–`9`, `.`, `-`, `,` | Gõ tọa độ X,Y ở bất kỳ bước nào trong bốn bước chọn điểm |
 | `C` | Áp dụng căn chỉnh kèm thu phóng |
 | `K` / `Enter` (tại câu hỏi thu phóng) | Áp dụng căn chỉnh không thu phóng |
 | `Escape` | Hủy lệnh |

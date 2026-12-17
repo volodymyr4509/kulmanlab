@@ -34,7 +34,7 @@ order: 7
 
 ## Mikä voi muodostaa rajan
 
-Mikä tahansa näiden entiteettityyppien yhdistelmä voi muodostaa rajan, missä tahansa yhdistelmässä, kunhan ne yhdistyvät päästä päähän ilman aukkoa:
+Mikä tahansa näiden entiteettityyppien yhdistelmä voi muodostaa rajan, missä tahansa yhdistelmässä, kunhan ne kohtaavat päästä päähän tai leikkaavat toisensa ilman aukkoa:
 
 - [Line](../line/)
 - [Arc](../arc/)
@@ -43,11 +43,11 @@ Mikä tahansa näiden entiteettityyppien yhdistelmä voi muodostaa rajan, missä
 - [Polyline](../polyline/) (avoin tai suljettu) ja [Rectangle](../rectangle/)
 - [Spline CV / Spline Fit](../spline-cv/) — jokainen itsensä leikkaavan splinen silmukka on oma alueensa
 
-Text-, Multileader- ja Dimension-entiteettejä ei koskaan käsitellä rajoina.
+Text-, Multileader-, Dimension- ja Point-entiteettejä sekä muita viivoituksia ei koskaan käsitellä rajoina. Lohkoviittausten sisäinen geometria lasketaan mukaan; jäädytettyjen tasojen objektit ja [Isolate](../isolate/)- tai [Hide](../hide/)-komennolla piilotetut eivät.
 
 ## Saaret
 
-Mikä tahansa täysin suljettu asia napsauttamasi alueen sisällä — ympyrä, suljettu polyline, toisen hatchin raja — muuttuu **saareksi**: täyttö pysähtyy sen reunaan, ja saari itse jää tyhjäksi. Aseta suljettu muoto toisen suljetun muodon sisään, ja täyttö vuorottelee, reikä täytön sisällä reiän sisällä, noudattaen samaa sisä-/ulkopuoli-sääntöä joka tasolla.
+Mikä tahansa täysin suljettu asia napsauttamasi alueen sisällä — ympyrä, suljettu polyline, silmukan sulkevat viivat — muuttuu **saareksi**: täyttö pysähtyy sen reunaan, ja saari itse jää tyhjäksi. Aseta suljettu muoto toisen suljetun muodon sisään, ja täyttö vuorottelee, reikä täytön sisällä reiän sisällä, noudattaen samaa sisä-/ulkopuoli-sääntöä joka tasolla.
 
 ## Kun napsautus epäonnistuu
 
@@ -64,7 +64,7 @@ Komento pysyy aktiivisena epäonnistuneen napsautuksen jälkeen — lue viesti, 
 
 ## Kuvion valitseminen
 
-Jokainen uusi hatch alkaa täytettynä `ANSI31`-kuviolla (tai millä kuviolla tahansa, jota *viimeksi* muokkaamasi hatch käytti) — kuvion valitsinta ei ole ennen piirtämistä. Käyttääksesi toista kuviota:
+Jokainen uusi hatch alkaa täytettynä `ANSI31`-kuviolla (tai kuviolla, jonka *viimeksi valitsit* kuvionvalitsimessa) — kuvion valitsinta ei ole ennen piirtämistä. Käyttääksesi toista kuviota:
 
 1. Valitse olemassa oleva hatch ja avaa sen **Pattern**-kenttä ominaisuuspaneelissa — tämä avaa kuvionvalitsimen, ruudukon nimettyjä näytteitä ryhmiteltynä sen mukaan, mistä kukin kuvio on peräisin.
 2. Napsauta kuviota ottaaksesi sen käyttöön — täyttö päivittyy heti.
@@ -95,6 +95,7 @@ Valittu hatch tarttuu rajaansa samalla tavalla kuin Polyline tarttuu kärkipiste
 | **Kulma** | Siirtää tuota kulmaa. Suora reuna seuraa tarkasti; kaari sovitetaan uudelleen jatkaakseen kulkuaan molempien naapuriensa kautta; ellipsi- tai spline-reuna voi laskeutua vain jonnekin omalle käyrälleen, joten kulma napsahtaa sen lähimpään pisteeseen |
 | **Reunan keskikohta — viiva-, ellipsi- tai spline-reuna** | Liu'uttaa koko reunan; molemmin puolin olevat reunat leikataan tai jatketaan pysymään yhdistettyinä siihen |
 | **Reunan keskikohta — kaarireuna** | **Taivuttaa** kaaren kursorin läpi sen liu'uttamisen sijaan — molemmat päät pysyvät tarkalleen paikoillaan, eikä mikään muu rajassa liiku |
+| **Splinin ohjaus- tai sovituspiste** | Taivuttaa splinireunaa; molemmin puolin olevat reunat seuraavat |
 | **Keskipiste** (koko hatch) | Aktivoi [Move](../move/)-komennon koko hatchille |
 
 Vetoesikatselu näyttää rajan katkoviivakonttuurina täytön sijaan kun vedät — alkuperäinen täyttö pysyy näkyvissä alla, kunnes päästät irti, koska esikatselu voi vain maalata sen päälle, mitä jo on, ei koskaan poistaa siitä mitään.

@@ -29,12 +29,12 @@ Urefu na pembe huandikwa kama [DimensionStyle](../dimension-style/) ya sasa inav
 
 Kubofya ndani ya eneo lililofungwa hulijaza na kuweka eneo na mzingo wake kwenye kiashiria na historia. Eneo hupatikana jinsi [Hatch](../hatch/) inavyolipata: mistari tofauti inayokutana ncha kwa ncha hufunga eneo kama polyline, na chochote kilichofungwa ndani yake huachwa kama kisiwa — ukingo wake huhesabiwa kwenye mzingo na eneo lake huondolewa.
 
-Eneo ni nambari ya kawaida ya vipimo vya mchoro vya mraba — futi na inchi hazina njia ya kuliandika — wakati mzingo unafuata muundo wa vipimo. Bofya ndani ya eneo jingine kulipima. Ikiwa hakuna kilichofungwa kinachozunguka nukta, terminal inaeleza sababu kwa ujumbe ule ule wa Hatch: no boundary found, point is not enclosed au boundary is open.
+Eneo ni nambari tupu ya vipimo mraba vya mchoro — futi na inchi hazina njia ya kuliandika — huku mzunguko ukifuata umbizo la kitengo. Bonyeza ndani ya eneo lingine kulipima. Ikiwa hakuna kilichofungwa kinachozunguka nukta, terminal inaeleza sababu, kwa ujumbe uleule kama wa Hatch: hakuna mpaka uliopatikana, nukta haijazingirwa, mpaka uko wazi, au mpaka ni tata mno.
 
 ## Vizuri kujua
 
-- Hupima dhidi ya mistari, tao, duara, elipsi, polyline na splines; urefu na maeneo ni sahihi, pamoja na kwa elipsi na splines.
-- Vitu kwenye safu zilizogandishwa hupuuzwa; vitu kwenye safu zilizofungwa hupimwa.
+- Hupima dhidi ya mistari, matao, maduara, duaradufu, polyline na spline, zikiwemo zilizo ndani ya marejeo ya bloku; urefu na maeneo ni sahihi kabisa, hata kwa duaradufu na spline.
+- Vitu vilivyo kwenye tabaka zilizogandishwa na vitu vilivyofichwa kwa [Isolate](../isolate/) au [Hide](../hide/) hupuuzwa; vitu vilivyo kwenye tabaka zilizofungwa hupimwa.
 - Kwenye mchoro mkubwa huangalia tu kilicho karibu na kielekezi, kwa hivyo hubaki na kasi.
 
 ---

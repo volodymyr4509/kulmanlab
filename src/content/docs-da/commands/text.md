@@ -58,11 +58,12 @@ I stedet for at klikke kan du indtaste en eksakt position:
 
 ## Grebredigering — omplacering
 
-En markeret tekstetiket viser ét greb ved ankerpunktet:
+En markeret tekstetiket viser et greb ved ankerpunktet og greb på venstre og højre kant af sin boks (et kantgreb, der ville falde sammen med ankeret, udelades):
 
 | Greb | Position | Hvad den gør |
 |------|----------|--------------|
-| **Anker** | Nederst til venstre for teksten | Træk for at omplacere etiketten |
+| **Anker** | Tilknytningspunktet — øverst til venstre på ny tekst | Træk for at omplacere etiketten |
+| **Venstre / højre kant** | Midten af hver side af boksen | Træk for at angive referencebredden til ombrydning |
 
 ## Markere tekst
 
@@ -108,13 +109,21 @@ Når en tekstetiket er markeret, viser egenskabspanelet:
 
 | Egenskab | Betydning |
 |----------|---------|
-| Content | Tekststrengen (MTEXT-indbyggede koder bevaret) |
-| Attachment Point | Justeringskode (1 = øverst til venstre … 9 = nederst til højre) |
+| Attachment Point | Hvilket punkt af tekstboksen der ligger på positionen: Top Left … Bottom Right |
+| Horizontal Alignment | Venstre, Centreret, Højre eller Lige margener inden for referencebredden |
+| Reference Width | Bredde til ombrydning og afsnitsjustering; `0` betyder ingen eksplicit bredde |
+| Line Spacing | Faktor mellem tekstlinjerne |
+| Frame | Tegner en rektangulær ramme om teksten |
 
 Text har ikke Linetype-, Linetype Scale- eller Thickness-egenskaber.
 
-Under **Egenskaber** vises også vandret justering, referencebredde, linjeafstand og ramme.
-
 ## DXF — MTEXT-entitet
 
-Tekstetiketter gemmes som **MTEXT**. Fed og kursiv bruger `\f`, understregning `\L`/`\l`, gennemstregning `\K`/`\k` og tegnvise højder `\H`. Referencebredde, linjeafstand, afsnitsjustering, rotation og tilknytning bevares også. Ramme eksporteres med MTEXT-rammeflaget og en kantskala. Se [Tekststil](../text-style/) og [Skrifttypehåndtering](../font-manager/).
+Tekstetiketter gemmes som **MTEXT**. Fed og kursiv bruger `\f`, understregning `\L`/`\l`, gennemstregning `\K`/`\k`, sænket og hævet skrift `\S`-stakke og tegnvise højder `\H`. Referencebredde, linjeafstand, afsnitsjustering, rotation og tilknytning bevares også. Ramme eksporteres med MTEXT-rammeflaget og en kantskala. Se [Tekststil](../text-style/) og [Skrifttypehåndtering](../font-manager/).
+
+## Relaterede kommandoer
+
+| Kommando | Hvad den gør |
+|---|---|
+| [TextStyle](../text-style/) | Angiver de formateringsstandarder, ny tekst kopierer |
+| [FontManager](../font-manager/) | Administrerer de skrifttyper, Text og TextStyle kan bruge |

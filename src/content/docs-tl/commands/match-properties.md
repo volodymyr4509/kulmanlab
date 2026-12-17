@@ -21,7 +21,7 @@ I-click ang **Match Properties** toolbar button (paint roller icon) sa Guhit pan
 1. I-type ang `ItugmaKatangian` o i-click ang toolbar button nang walang naka-pre-select.
 2. **I-click ang source entity** — ang entity na ang properties nito ang gusto mong kopyahin.
 3. **I-click ang bawat target entity** para i-apply ang source properties. Puwede kang mag-click ng maraming entity nang paisa-isa.
-4. Para i-apply sa isang grupo nang sabay-sabay, **mag-drag ng selection box** sa mga target.
+4. Para ilapat sa isang grupo nang sabay, **i-click ang dalawang sulok ng selection box** sa paligid ng mga target.
 5. Pindutin ang **Enter** o **Escape** para tapusin.
 
 **Pre-select muna ang source, pagkatapos i-activate:**
@@ -39,7 +39,7 @@ Nakadepende ang kinokopya sa kung ano ang pagkakapareho ng source at target:
 | **Color**, **Layer** | Alinmang dalawang entity |
 | **Lineweight**, **Linetype**, **Linetype Scale** | Alinmang dalawa sa: line, polyline, circle, arc, ellipse, spline, dimension, leader — hindi kailangang magkapareho ang uri |
 
-Kapag magkauri ang source at target (halimbawa, parehong dimension), kinokopya rin ang mga property na partikular sa uri nila — text height, arrow size, extension line settings at iba pa.
+Kapag magkauri ang source at target (parehong dimension, halimbawa), kinokopya rin ang mga property na partikular sa uri — taas ng teksto, laki ng arrow, setting ng extension line at iba pa, o ang pattern, scale at angle ng hatch.
 
 Hindi kailanman naaapektuhan ang geometry (coordinates, radius, length, atbp.).
 
@@ -47,7 +47,7 @@ Hindi kailanman naaapektuhan ang geometry (coordinates, radius, length, atbp.).
 
 | Key | Aksyon |
 |-----|--------|
-| `Enter` / `Space` | Kumpirmahin ang area selection o tapusin ang command |
+| `Enter` / `Space` | Tapusin ang command (kapag may source na) |
 | `Escape` | Tapusin ang pag-apply (kung naka-set na ang source) o kanselahin |
 
 ## Detalye ng Behaviour

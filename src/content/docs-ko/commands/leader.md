@@ -97,4 +97,4 @@ order: 1
 
 ## DXF 호환성
 
-KulmanLab은 `MLEADER` 객체와 이름이 있는 `MLEADERSTYLE` 레코드를 읽고 씁니다. DXF가 지원하는 화살촉, 팔, 연결부 형상, 문자, 부착 위치, 회전, 프레임, 연결된 스타일이 보존됩니다. 새 지시선의 기본값은 [LeaderStyle](../leader-style/)에서 관리합니다.
+KulmanLab은 `MULTILEADER` 객체와 이름이 있는 `MLEADERSTYLE` 레코드를 읽고 씁니다. DXF가 지원하는 범위에서 화살촉, 팔, 연결부 형상, 문자와 서식, 부착 위치, 회전, 프레임이 보존됩니다. 지시선은 이름 있는 스타일에 연결되지 않으며, 내보낸 지시선은 `Standard`를 참조합니다.

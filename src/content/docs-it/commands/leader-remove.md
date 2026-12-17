@@ -12,8 +12,8 @@ Il comando `RimuoviBraccioDirettrice` rimuove un braccio con freccia da un multi
 
 ## Rimozione di un braccio
 
-1. Digita `RimuoviBraccioDirettrice` nel terminale.
-2. **Clicca un multileader** con due o più bracci. Se il leader cliccato ha un solo braccio, il terminale mostra un errore e attende una selezione valida.
+1. Digita `RimuoviBraccioDirettrice` nel terminale o clicca il pulsante **Rimuovi braccio direttrice** nella barra degli strumenti.
+2. **Clicca un multileader** con due o più bracci (passaggio saltato se ne è già selezionato esattamente uno). Se il leader cliccato ha un solo braccio, il terminale mostra un errore e attende una selezione valida.
 3. **Sposta il cursore vicino al braccio** che vuoi rimuovere — il braccio più vicino viene evidenziato con un indicatore.
 4. **Clicca** per rimuovere quel braccio.
 
@@ -30,7 +30,7 @@ Il braccio viene rimosso e il comando resta sulla stessa linea di richiamo, quin
 
 ## Come viene determinato il braccio più vicino
 
-Il comando misura la distanza perpendicolare dal cursore ai segmenti di linea di ogni braccio (incluso il segmento dall'ultimo punto del braccio al dogleg). Il braccio con la distanza minore viene evidenziato e sarà rimosso al clic.
+Il comando misura la distanza dal cursore a ogni braccio — il segmento dritto dalla sua punta al dogleg. Il braccio con la distanza minore viene contrassegnato sulla punta e sarà rimosso al clic.
 
 ## Riferimento tastiera
 

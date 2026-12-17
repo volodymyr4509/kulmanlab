@@ -20,13 +20,16 @@ Fail yang baru dicipta bermula dengan:
 
 - **Tiada entiti** pada kanvas.
 - **Satu lapisan lalai** bernama `0` dengan warna putih dan linetype `Continuous`.
+- **Satu tab susun atur**, `layout1`, helaian A4 dengan satu viewport.
 - **Nama fail yang dijana**, `kulman.dxf` — atau `kulman (2).dxf`, `kulman (3).dxf`, … jika nama itu sudah digunakan.
+
+Lapisan, warna, linetype, lineweight dan gaya semasa kembali kepada lalai, walau apa pun yang digunakan oleh lukisan terakhir.
 
 Fail disimpan ke storan pelayar secara automatik dan muncul dalam [File Manager](../file-manager/), dan boleh [dinamakan semula](../file-manager/#menamakan-semula-fail) pada bila-bila masa.
 
-## Amaran — kerja yang tidak disimpan dibuang
+## Lukisan sebelumnya disimpan
 
-Mengklik **New File** membuang semua entiti pada kanvas semasa tanpa amaran. Jika anda ingin menyimpan lukisan semasa, [eksport](../export-manager/) dahulu.
+Mengklik **New File** mengosongkan kanvas tanpa bertanya, tetapi tiada apa yang hilang: lukisan yang anda buka telah pun disimpan dalam storan pelayar dan boleh dibuka semula dari [File Manager](../file-manager/). Untuk menyimpan salinan di luar pelayar, [eksport](../export-manager/) lukisan itu.
 
 ## Bila menggunakan New File berbanding Import
 

@@ -30,11 +30,12 @@ Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text �
 - **Yksi valinta koskee molempia muotoja.** Se, minkä rastin poistat, jää pois napsautitpa **Vie JSON** tai **Vie DXF**.
 - **Luettelon otsikon valintaruutu** rastittaa koko luettelon tai poistaa kaikki sen rastit.
 - **Lukumäärät ovat tilannekuva.** Ne otetaan ikkunan avautuessa. Päivitä sulkemalla ja avaamalla uudelleen.
+- **Entiteettiluettelo koskee mallitilaa.** Se laskee ja suodattaa vain mallitilan entiteettejä. Asettelussa tai lohkomääritelmän sisällä piirretty menee tiedostoon rasteista riippumatta.
 - **Mitään ei poisteta.** Rastin poisto muovaa vain vietyä tiedostoa; itse piirustukseen ei kosketa.
 
 **Linear Dimensions** kattaa lineaariset, kohdistetut ja jatketut mitat: yksi objektityyppi, jonka kolme eri komentoa luo. Säteellä, halkaisijalla ja kulmalla on kullakin oma rivinsä.
 
-Leikkaustiedostoa varten poista rastit kohdista Text, mittarivit, Leaders ja Hatches ja napsauta **Vie DXF** — jolloin saat vain leikkausgeometrian; katso [DXF:n valmistelu laserleikkaukseen](/fi/blog/prepare-dxf-for-laser-cutting/).
+Leikkaustiedostoa varten poista rastit kohdista Text, mittarivit, Leaders ja Hatches ja napsauta **Vie DXF** — jolloin mallitilaan jää vain leikkausgeometria; katso [DXF:n valmistelu laserleikkaukseen](/fi/blog/prepare-dxf-for-laser-cutting/).
 
 ## Muodon valitseminen
 
@@ -59,6 +60,7 @@ Jokainen entiteettityyppi sisältyy:
 - Leaders (multileaderit)
 - Hatchit, mukaan lukien niiden kuvio, mittakaava, kulma ja origo
 - Layers ja Linetypes
+- Asettelut näkymäikkunoineen sekä teksti-, viitenuoli- ja mittatyylit
 - Solidit ja lohkoviittaukset sekä lohkot, joita ne piirtävät
 
 ### DXF-vienti

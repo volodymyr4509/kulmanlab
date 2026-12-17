@@ -37,9 +37,9 @@ Místo klikání napište přesnou polohu libovolného proloženého bodu:
 | Klávesa | Akce |
 |---------|------|
 | `0`–`9`, `.`, `-` | Zahájí zadávání souřadnice X |
-| `,` | Zamkne X a přejde na zadávání Y |
+| `,` nebo `Space` | Zamkne X a přejde na zadávání Y |
 | `Backspace` | Smaže poslední zadaný znak |
-| `Enter` / `Space` | Potvrdí napsanou souřadnici (pouze Enter), nebo dokončí spline, pokud neprobíhá žádné zadávání a existují ≥ 2 body |
+| `Enter` / `Space` | Potvrdí napsanou souřadnici, nebo dokončí spline, pokud neprobíhá žádné zadávání a existují ≥ 2 body |
 | `Escape` | Zahodí všechny body a ukončí |
 
 ## Úprava úchyty — změna tvaru pomocí proložených bodů
@@ -66,12 +66,12 @@ Neexistuje úchyt „přesunout celý spline". K posunu celého splinu použijte
 
 | Příkaz | Co se se splinem stane |
 |--------|------------------------|
-| [Move](../move/) | Posune všechny proložené body i přepočtené CV o stejné posunutí |
+| [Move](../move/) | Posune všechny proložené body i CV o stejné posunutí |
 | [Copy](../copy/) | Vytvoří shodný spline na nové pozici |
 | [Rotate](../rotate/) | Otočí všechny proložené body kolem zvoleného základního bodu |
 | [Mirror](../mirror/) | Zrcadlí všechny proložené body podle osy zrcadlení |
 | [Scale](../scale/) | Rovnoměrně změní měřítko všech proložených bodů od základního bodu |
-| [Trim](../trim/) | Ořízne spline v jeho průsečících — každý díl je tatáž křivka na menším úseku |
+| [Trim](../trim/) | Ořízne spline v jeho průsečících — každý díl je tatáž křivka na menším úseku a je to spline z řídicích vrcholů bez proložených bodů |
 | [Offset](../offset/) | Vytvoří spline v zadané vzdálenosti od tohoto |
 | [Delete](../delete/) | Odstraní spline |
 
@@ -87,13 +87,13 @@ Spliny podporují **Trim** a **Offset**, ale ne **Extend**.
 | Layer | `0` | Přiřazení k hladině |
 | Linetype | ByLayer | Pojmenovaný vzor typu čáry |
 | Linetype Scale | 1 | Měřítko vzoru typu čáry |
-| Thickness | 0 | Tloušťka vytažení |
+| Lineweight | ByLayer | Šířka čáry na obrazovce a v tisku |
 
 **Geometrie**
 
 | Vlastnost | Význam |
 |----------|--------|
-| Degree | Stupeň polynomu — vždy 3 (kubický) |
+| Degree | Stupeň polynomu — 3 (kubický) u splinu nakresleného tímto příkazem; importovaný spline si ponechá svůj |
 | Fit Points | Souřadnice všech kliknutých bodů, jimiž křivka prochází |
 | Control Vertices | Interně vypočtené CV používané k vykreslení křivky |
 
@@ -108,4 +108,4 @@ Spliny podporují **Trim** a **Offset**, ale ne **Extend**.
 
 ## DXF — objekt SPLINE (forma s proloženými body)
 
-Spliny Fit se v souboru DXF ukládají jako objekty `SPLINE` s uloženými souřadnicemi proložených bodů i vypočtenými řídicími vrcholy. Příznak `splineFlag` je nastaven na `8` (spline s proloženými body), takže aplikace při opětovném načtení ví, kterou sadu bodů zobrazit jako upravitelné úchyty. Všechny vlastnosti — barva, hladina, typ čáry, měřítko typu čáry a tloušťka — se přenášejí beze ztráty. Aplikace DXF, které podporují spliny s proloženými body (LibreCAD, FreeCAD), zobrazí proložené body jako primární upravitelná data.
+Spliny Fit se v souboru DXF ukládají jako objekty `SPLINE` s uloženými souřadnicemi proložených bodů i vypočtenými řídicími vrcholy. Proložené body se při opětovném načtení zachovají, takže zůstávají upravitelnými úchyty. Všechny vlastnosti — barva, hladina, typ čáry, měřítko typu čáry a tloušťka čáry — se přenášejí beze ztráty. Aplikace DXF, které podporují spliny s proloženými body (LibreCAD, FreeCAD), zobrazí proložené body jako primární upravitelná data.

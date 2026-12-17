@@ -34,7 +34,7 @@ Perintah melihat ujung mana yang lebih dekat dengan kursor:
 - **Line dan Polyline terbuka** — kursor lebih dekat ke titik akhir memperpanjang ujung ke depan; kursor lebih dekat ke titik awal memperpanjang awal ke belakang.
 - **Arc dan Ellipse parsial** — kursor lebih dekat ke salah satu ujung sudut membuat busur tumbuh ke arah tersebut, mengelilingi pusat dan radius yang sama (atau bentuk elips yang sama) hingga mencapai batas berikutnya.
 
-Sinar — atau, untuk Arc dan Ellipse, lingkaran atau kurva dasar entitas itu sendiri — dikirimkan dari ujung yang dipilih, dan **perpotongan terdekat** dengan entitas lain (kecuali entitas itu sendiri dan tipe yang diabaikan) menjadi titik akhir baru.
+Sinar — atau, untuk Arc dan Ellipse, lingkaran atau kurva dasar entitas itu sendiri — dikirimkan dari ujung yang dipilih, dan **perpotongan terdekat** dengan sebuah batas menjadi titik akhir baru (ujung polyline terbuka juga bisa mencapai segmen lainnya sendiri).
 
 Jika tidak ditemukan perpotongan dalam arah tersebut, tidak ada pratinjau yang muncul dan mengklik tidak melakukan apa-apa.
 
@@ -42,10 +42,13 @@ Jika tidak ditemukan perpotongan dalam arah tersebut, tidak ada pratinjau yang m
 
 Tipe entitas berikut diabaikan sebagai batas — entitas tidak diperpanjang untuk bertemu dengannya:
 
-- Text / Mtext
-- Multileader
+- Text
+- Leader
+- Dimension
+- Hatch
+- Point
 
-Semua tipe lain (Line, Arc, Circle, Ellipse, Polyline, Spline, Dimension) berfungsi sebagai batas yang valid.
+Line, Arc, Circle, Ellipse, Polyline, dan Spline berfungsi sebagai batas yang valid, termasuk yang digambar di dalam referensi blok. Objek yang disembunyikan atau berada di layer yang dibekukan tidak.
 
 Jika segmen pertama atau terakhir dari sebuah Polyline itu sendiri adalah segmen busur (digambar dengan sakelar Arc), memperpanjangnya membuat busur tumbuh di sepanjang lingkarannya sendiri — sama seperti memperpanjang Arc mandiri — bukan memperlakukannya sebagai segmen lurus.
 
@@ -75,4 +78,4 @@ Jika segmen pertama atau terakhir dari sebuah Polyline itu sendiri adalah segmen
 | Fungsi | Meregangkan titik akhir entitas ke batas | Menghapus segmen entitas |
 | Pemicu | Arahkan kursor dekat titik akhir yang akan diregangkan | Arahkan kursor ke segmen yang akan dipotong |
 | Hasil | Titik akhir berpindah ke luar | Entitas terpecah atau memendek |
-| Entitas yang didukung | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline |
+| Entitas yang didukung | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline, Spline |

@@ -21,7 +21,7 @@ Komanda `LayerIsolate` užšaldo kiekvieną sluoksnį **išskyrus** tuos, kuriem
 **Pirmiausia aktyvuoti, tada pasirinkti**:
 
 1. Įveskite `LayerIsolate` arba spustelėkite įrankių juostos mygtuką.
-2. **Pasirinkite objektus** — spustelėkite atskirus objektus arba tempkite, kad pasirinktumėte sritimi.
+2. **Pasirinkite objektus** — spustelėkite atskirus objektus arba spustelėkite du rėmelio kampus, kad pasirinktumėte sritimi.
 3. Paspauskite **Enter** arba **Space**, kad patvirtintumėte — pritaikomas izoliavimas.
 
 ## Klavišų nuoroda

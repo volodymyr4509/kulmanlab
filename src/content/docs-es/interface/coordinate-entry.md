@@ -1,6 +1,6 @@
 ---
 title: "Entrada de coordenadas — escribir puntos exactos, relativos y polares"
-description: "Siempre que un comando pida un punto, escríbelo en lugar de hacer clic: X,Y para una posición exacta, @X,Y para medir desde el último punto y distancia<ángulo para un punto polar. El interruptor Rel hace relativo cada punto escrito."
+description: "Cuando un comando pida un punto, escríbelo en lugar de hacer clic: X,Y para una posición exacta, @X,Y para medir desde el último punto y distancia<ángulo para un punto polar. El interruptor Rel hace relativo cada punto escrito."
 keywords: ["entrada de coordenadas CAD", "coordenadas relativas CAD", "coordenadas polares CAD", "coordinate entry", "kulmanlab"]
 group: interface
 order: 8
@@ -8,7 +8,7 @@ order: 8
 
 # Entrada de coordenadas
 
-Siempre que un comando pida un punto —el inicio de una [Line](../../commands/line/), una esquina de un [Rectangle](../../commands/rectangle/), el punto base de un [Move](../../commands/move/) o un pinzamiento que arrastras—, puedes escribirlo en lugar de hacer clic. Empieza a escribir un número y el terminal muestra lo que escribes; pulsa **Enter** o **Space** para colocar el punto.
+La mayoría de los comandos que piden un punto — el inicio de una [Line](../../commands/line/), una esquina de un [Rectangle](../../commands/rectangle/), el punto base de un [Move](../../commands/move/) o un pinzamiento que arrastras — te permiten escribirlo en lugar de hacer clic. Algunos solo admiten clics, como [Clipboard Paste](../../commands/clipboard-paste/), [Hatch](../../commands/hatch/) y la colocación de cotas angulares, de radio y de diámetro. Empieza a escribir un número y el terminal muestra lo que escribes; pulsa **Enter** o **Space** para colocar el punto.
 
 ## Cuatro formas de escribir un punto
 
@@ -49,4 +49,4 @@ Cuando el cursor está fijado a un rayo de rastreo de ángulo, escribir un núme
 
 ---
 
-*Relacionado: [Seguimiento de distancia](../distance-tracking/) para escribir una longitud en una dirección fijada, y [Vector Pins](../vector-pins/) para medir desde un punto fijado.*
+*Relacionado: [Seguimiento de distancia](../distance-tracking/) para escribir una longitud en una dirección fijada, y [Rastreo de referencia a objetos](../vector-pins/) para medir desde un punto fijado.*

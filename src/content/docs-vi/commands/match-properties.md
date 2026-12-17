@@ -37,7 +37,7 @@ Những gì được sao chép tùy vào điểm chung giữa nguồn và mục 
 | **Color**, **Layer** | Hai thực thể bất kỳ |
 | **Lineweight**, **Linetype**, **Linetype Scale** | Hai thực thể bất kỳ trong số: đường thẳng, đa tuyến, đường tròn, cung, elip, spline, kích thước, đường dẫn — không cần cùng loại |
 
-Khi nguồn và mục tiêu cùng loại (ví dụ đều là kích thước), các thuộc tính riêng của loại đó cũng được sao chép — chiều cao chữ, cỡ mũi tên, thiết lập đường gióng và tương tự.
+Khi nguồn và mục tiêu cùng loại (ví dụ đều là kích thước), các thuộc tính riêng của loại đó cũng được sao chép — chiều cao chữ, cỡ mũi tên, thiết lập đường gióng và tương tự, hoặc mẫu, tỉ lệ và góc của hatch.
 
 Hình học (tọa độ, bán kính, chiều dài, v.v.) không bao giờ bị ảnh hưởng.
 
@@ -45,7 +45,7 @@ Hình học (tọa độ, bán kính, chiều dài, v.v.) không bao giờ bị 
 
 | Phím | Hành động |
 |------|-----------|
-| `Enter` / `Space` | Xác nhận lựa chọn vùng hoặc kết thúc lệnh |
+| `Enter` / `Space` | Kết thúc lệnh (sau khi đã chọn nguồn) |
 | `Escape` | Kết thúc áp dụng (nếu nguồn đã đặt) hoặc hủy |
 
 ## Chi tiết hành vi

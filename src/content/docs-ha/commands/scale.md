@@ -34,7 +34,7 @@ Umarnin `Sikeli` yana canza girman abubuwan da aka zaɓa iri ɗaya a kewayen tab
 
 ## Rubuta abin girma
 
-Bayan an sanya tabon tushe tashar umarni tana nuna `enter scale factor:` kuma tana jira shigarwa ta madannai:
+Bayan an sanya tabon tushe tashar umarni tana nuna `Shigar da ma'aunin sikeli ko [Kwafi=kashe]:` kuma tana jira shigarwa ta madannai:
 
 | Maɓalli | Aiki |
 |-----|--------|

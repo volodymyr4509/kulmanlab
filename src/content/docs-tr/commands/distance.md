@@ -8,7 +8,7 @@ order: 2
 
 # Distance
 
-`Mesafe` komutu, iki tıklanan nokta arasındaki düz çizgi (Öklid) mesafesini ölçer ve sonucu terminalde 4 ondalık basamak hassasiyetle yazdırır. Bu komut üç ölçüm komutundan biridir — [Angle](../angle/) köşedeki açısal açılımı ölçer, [Area](../area/) ise bir çokgenin alanını ve çevresini ölçer.
+`Mesafe` komutu, tıklanan iki nokta arasındaki düz çizgi (Öklid) mesafesini ölçer ve sonucu terminalde 4 ondalık basamakla yazdırır. Nokta seçmeden çizimi okuyan [Measure](../measure/) yanında iki komut daha vardır: [Angle](../angle/) bir köşedeki açıklığı, [Area](../area/) ise bir çokgenin kapalı alanını ve çevresini ölçer.
 
 ## Mesafe Ölçümünün Anatomisi
 
@@ -60,10 +60,10 @@ Tıklamak yerine her iki nokta için de tam konumu yazın:
 
 | Tuş | İşlem |
 |-----|--------|
-| `0`–`9`, `.`, `-` | X koordinatı girişini başlatır |
+| `0`–`9`, `.`, `-` | X koordinatı girişini başlatır veya imleç açıya kilitliyken uzunluk yazar |
 | `,` | X'i kilitler ve Y girişine geçer |
 | `Backspace` | Son girilen karakteri siler |
-| `Enter` | Yazılan koordinatı onaylar |
+| `Enter` / `Boşluk` | Yazılan koordinatı veya uzunluğu onaylar |
 | `Escape` | İptal eder ve çıkar |
 
 ## Notlar

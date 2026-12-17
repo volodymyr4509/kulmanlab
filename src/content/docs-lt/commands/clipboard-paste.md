@@ -27,6 +27,7 @@ Peržiūra prijungiama prie kopijos **atskaitos taško** — pradinio pasirinkim
 | **Perkėlimas** | Objektai perkeliami žymeklio − atskaitos taško poslinkiu |
 | **Sluoksnių sujungimas** | Bet koks nurodytas sluoksnis, kurio paskirties brėžinyje nėra, pridedamas pagal pavadinimą |
 | **Linijų tipų sujungimas** | Bet koks nurodytas linijos tipas, kurio paskirties brėžinyje nėra, pridedamas pagal pavadinimą |
+| **Blokų suliejimas** | Kiekvienas blokų apibrėžimas, kurio trūksta paskirties brėžinyje, pridedamas pagal pavadinimą; jei toks pavadinimas jau yra, naudojamas paskirties brėžinio apibrėžimas |
 | **Pasirinkimas** | Ankstesnis pasirinkimas išvalomas, o įklijuoti objektai tampa pasirinkimu |
 
 ### Sluoksnių ir linijų tipų sujungimas

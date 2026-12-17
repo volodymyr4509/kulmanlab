@@ -34,7 +34,7 @@ order: 7
 
 ## Hvad der kan danne en grænse
 
-Enhver kombination af disse entitetstyper kan danne en grænse, i vilkårlig sammensætning, så længe de forbindes ende til ende uden mellemrum:
+Enhver kombination af disse entitetstyper kan danne en grænse, i vilkårlig sammensætning, så længe de mødes ende til ende eller krydser, uden mellemrum:
 
 - [Linje](../line/)
 - [Bue](../arc/)
@@ -43,11 +43,11 @@ Enhver kombination af disse entitetstyper kan danne en grænse, i vilkårlig sam
 - [Polylinje](../polyline/) (åben eller lukket) og [Rektangel](../rectangle/)
 - [Spline CV / Spline Fit](../spline-cv/) — hver sløjfe af en spline, der krydser sig selv, er et eget område
 
-Tekst-, multileader- og målsætningsentiteter behandles aldrig som grænser.
+Tekst-, multileader-, målsætnings-, punkt- og andre hatch-entiteter behandles aldrig som grænser. Geometrien inde i blokreferencer tæller med; objekter på frosne lag eller skjult med [Isolate](../isolate/) eller [Hide](../hide/) gør ikke.
 
 ## Øer
 
-Alt, der er fuldstændig lukket inde i det område, du klikkede på — en cirkel, en lukket polylinje, en anden hatchs grænse — bliver til en **ø**: udfyldningen stopper ved dens kant, og øen selv efterlades tom. Placér en lukket form inde i en anden lukket form, og udfyldningen skifter, hul i en udfyldning i et hul, efter samme inde/ude-regel på hvert niveau.
+Alt, der er fuldstændig lukket inde i det område, du klikkede på — en cirkel, en lukket polylinje, linjer, der lukker en sløjfe — bliver til en **ø**: udfyldningen stopper ved dens kant, og øen selv efterlades tom. Placér en lukket form inde i en anden lukket form, og udfyldningen skifter, hul i en udfyldning i et hul, efter samme inde/ude-regel på hvert niveau.
 
 ## Når et klik mislykkes
 
@@ -64,7 +64,7 @@ Kommandoen forbliver aktiv efter et mislykket klik — læs beskeden, ret tegnin
 
 ## Vælge et mønster
 
-Hver ny hatch starter udfyldt med `ANSI31` (eller hvilket mønster den *sidste* hatch, du redigerede, brugte) — der er ingen mønstervælger, før du tegner. For at bruge et andet mønster:
+Hver ny hatch starter udfyldt med `ANSI31` (eller det mønster, du *sidst valgte* i mønstervælgeren) — der er ingen mønstervælger, før du tegner. For at bruge et andet mønster:
 
 1. Vælg en eksisterende hatch, og åbn dens **Pattern**-felt i egenskabspanelet — dette åbner mønstervælgeren, et gitter af navngivne swatches grupperet efter, hvor hvert mønster kom fra.
 2. Klik på et mønster for at anvende det — udfyldningen opdateres straks.
@@ -95,6 +95,7 @@ En valgt hatch griber sin grænse på samme måde, som en polylinje griber sine 
 | **Hjørne** | Flytter det hjørne. En lige kant følger præcist; en bue tilpasses igen for fortsat at gå gennem begge naboer; en ellipse- eller spline-kant kan kun lande et sted på sin egen kurve, så hjørnet snapper til det nærmeste punkt på den |
 | **Kantmidte — linje-, ellipse- eller spline-kant** | Skubber hele kanten; kanterne på begge sider beskæres eller forlænges for at forblive forbundet til den |
 | **Kantmidte — buekant** | **Bøjer** buen gennem markøren i stedet for at skubbe den — begge ender forbliver præcis, hvor de var, og intet andet i grænsen bevæger sig |
+| **Spline-kontrol- eller tilpasningspunkt** | Bøjer den spline-kant; kanterne på begge sider følger med |
 | **Centrum** (hele hatchen) | Aktiverer [Move](../move/) for hele hatchen |
 
 En trækvisning viser grænsen som en stiplet kontur i stedet for en solid udfyldning, mens du trækker — den oprindelige udfyldning forbliver synlig nedenunder, indtil du slipper, da en visning kun kan male oven på det, der allerede er der, aldrig fjerne noget fra det.

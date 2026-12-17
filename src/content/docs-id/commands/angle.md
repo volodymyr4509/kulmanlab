@@ -8,7 +8,7 @@ order: 3
 
 # Angle
 
-Perintah `Sudut` mengukur sudut interior pada vertex yang dibentuk oleh dua segmen garis melalui tiga titik yang diklik. Hasilnya — selalu antara 0° dan 180° — ditampilkan di terminal hingga 4 desimal. Ini adalah salah satu dari tiga perintah pengukuran — [Distance](../distance/) mengukur panjang garis lurus, dan [Area](../area/) mengukur luas serta keliling poligon tertutup.
+Perintah `Sudut` mengukur sudut interior pada vertex yang dibentuk oleh dua segmen garis melalui tiga titik yang diklik. Hasilnya — selalu antara 0° dan 180° — ditampilkan di terminal hingga 4 desimal. Selain [Measure](../measure/), yang membaca gambar tanpa titik yang dipilih, ada dua lagi: [Distance](../distance/) mengukur panjang garis lurus, dan [Area](../area/) mengukur luas serta keliling poligon tertutup.
 
 ## Anatomi pengukuran sudut
 
@@ -71,10 +71,10 @@ Alih-alih mengklik, ketik posisi tepat untuk salah satu dari tiga titik:
 
 | Tombol | Aksi |
 |-----|--------|
-| `0`–`9`, `.`, `-` | Mulai entri koordinat X |
+| `0`–`9`, `.`, `-` | Mulai entri koordinat X, atau ketik panjang saat kursor terkunci pada sudut |
 | `,` | Kunci X dan pindah ke entri Y |
 | `Backspace` | Hapus karakter terakhir yang diketik |
-| `Enter` | Konfirmasi koordinat yang diketik |
+| `Enter` / `Space` | Konfirmasi koordinat atau panjang yang diketik |
 | `Escape` | Batal dan keluar |
 
 ## Catatan

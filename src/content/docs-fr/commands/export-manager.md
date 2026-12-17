@@ -30,11 +30,12 @@ La liste **Style** a trois lignes : styles de texte, styles de repère et styles
 - **Une seule sélection sert les deux formats.** Ce que vous décochez est exclu, que vous cliquiez sur **Exporter en JSON** ou sur **Exporter en DXF**.
 - **La case dans l'en-tête d'une liste** coche ou décoche toute la liste.
 - **Les décomptes sont un instantané.** Ils sont pris à l'ouverture de la fenêtre. Fermez et rouvrez pour les rafraîchir.
+- **La liste Entity couvre l'espace objet.** Elle compte et filtre uniquement les entités de l'espace objet. Ce qui est dessiné sur une présentation, ou dans une définition de bloc, va dans le fichier quoi qu'on ait coché.
 - **Rien n'est supprimé.** Décocher ne façonne que le fichier exporté ; le dessin lui-même reste intact.
 
 **Cotes linéaires** couvre les cotations linéaires, alignées et continues : un seul type d'entité créé par trois commandes différentes. Rayon, diamètre et angle ont chacun leur ligne.
 
-Pour un fichier de découpe, décochez les textes, les lignes de cotation, les lignes de repère et les hachures, puis cliquez sur **Exporter en DXF** : vous obtenez la géométrie de découpe et rien d'autre — voir [préparer un DXF pour la découpe laser](/fr/blog/prepare-dxf-for-laser-cutting/).
+Pour un fichier de découpe, décochez les textes, les lignes de cotation, les lignes de repère et les hachures, puis cliquez sur **Exporter en DXF** : il ne reste dans l'espace objet que la géométrie de découpe — voir [préparer un DXF pour la découpe laser](/fr/blog/prepare-dxf-for-laser-cutting/).
 
 ## Choisir un format
 
@@ -59,6 +60,7 @@ Chaque type d'entité est inclus :
 - Leaders (multileaders)
 - Hatches, y compris leur motif, échelle, angle et origine
 - Layers et Linetypes
+- Les présentations avec leurs fenêtres, et les styles de texte, de ligne de repère et de cote
 - Solides et références de bloc, avec les blocs qu’elles dessinent
 
 ### Export DXF

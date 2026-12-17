@@ -8,23 +8,23 @@ order: 8
 
 # Dimension Diameter
 
-Amri ya `dimdiameter` huweka kipimo cha kipenyo kwenye mviringo au duara. Mstari wa kipimo unapita kipenyo chote — kupita katikati kati ya pointi mbili zinazopingana za mviringo — na umewekwa lebo `⌀ <thamani>`. Ili kuweka maelezo ya radi pekee kutoka katikati hadi ukingo mmoja, tumia [Dimension Radius](../dim-radius/).
+Amri ya `KipimoKipenyo` (jina fupi `ddi`) huweka kipimo cha kipenyo kwenye tao au duara. Kishale kikiwa ndani ya duara mstari wa kipimo hupita kipenyo chote — kupitia kitovu kati ya nukta mbili za tao zinazotazamana. Kishale kikiwa nje, unakuwa mstari wa kiashiria kutoka nukta ya karibu ya tao hadi lebo. Lebo husomeka `⌀<thamani>`. Kuweka maelezo ya nusukipenyo tu kutoka kitovu hadi ukingo mmoja, tumia [Dimension Radius](../dim-radius/).
 
 ## Muundo wa kipimo cha kipenyo
 
 ```
-  ●──────────── ⌀ 10.00 ────────────●
+  ●──────────── ⌀10.00 ─────────────●
   (far arc point)              (near arc point / text side)
 ```
 
-- **Mstari wa kipimo** — unaenea kipenyo chote, na vichwa vya mshale kwenye pointi zote mbili za makutano ya mviringo.
+- **Mstari wa kipimo** — lebo ikiwa ndani, hupita kipenyo chote ukiwa na vichwa vya mishale kwenye nukta zote mbili za tao; lebo ikiwa nje, ni mstari wa kiashiria wenye kichwa kimoja cha mshale kwenye nukta ya karibu ya tao.
 - **Pointi ya karibu ya mviringo** — pointi ya mzingo upande wa mshale (ambapo lebo ya maandishi inakaa).
 - **Pointi ya mbali ya mviringo** — pointi inayopingana kipenyo.
 - **Lebo** — `⌀` ikifuatiwa na thamani ya kipenyo.
 
 ## Kuweka kipimo cha kipenyo
 
-1. Andika `dimdiameter` kwenye terminal au bonyeza kitufe cha **Dimension Diameter** kwenye upau wa zana.
+1. Andika `KipimoKipenyo` (au `ddi`) kwenye terminal au bonyeza kitufe cha **Kipimo kipenyo** kwenye upau wa zana.
 2. **Bonyeza mviringo au duara** ili uichague.
 3. **Sogeza mshale** ili kuzungusha mstari wa kipimo kwenye pembe inayotakiwa.
 4. **Bonyeza** kuweka kipimo.
@@ -42,14 +42,14 @@ Ni vipengele vya **Arc** na **Circle** pekee ndivyo vinavyoweza kuchaguliwa.
 | | Dimension Diameter | Dimension Radius |
 |---|-------------------|-----------------|
 | Hupima | Kipenyo kamili (2 × radi) | Radi (kutoka katikati hadi ukingo) |
-| Mstari wa kipimo | Ukingo → ukingo kupitia katikati | Katikati → ukingo |
+| Mstari wa kipimo | Ukingo → ukingo kupitia kitovu, au mstari wa kiashiria kutoka kwenye tao lebo ikiwa nje | Mstari wa kiashiria wa nusukipenyo kutoka kwenye tao hadi lebo |
 | Awali ya lebo | `⌀` | `R` |
-| Vichwa vya mshale | Viwili (kwenye pointi zote za mviringo) | Kimoja (kwenye pointi ya mviringo) |
+| Vichwa vya mishale | Viwili lebo ikiwa ndani, kimoja ikiwa nje | Kimoja (kwenye nukta ya tao) |
 | Bora kwa | Vipimo vya tundu kamili la duara au shimbo | Kuweka maelezo ya upande mmoja wa kipengele kilichopinda |
 
 ## Kuhariri lebo — hali rahisi
 
-**Bonyeza mara mbili** kipimo cha kipenyo kilichowekwa kufungua kihariri cha maandishi katika hali **rahisi**. Kihariri kimejazwa awali na thamani inayoonyeshwa kwa sasa (mfano: `⌀ 10.00`) ili uweze kuweka mshale na kuihariri moja kwa moja.
+**Bonyeza mara mbili** kipimo cha kipenyo kilichowekwa ili kufungua kihariri maandishi katika hali **rahisi**. Kihariri hujazwa mapema na thamani inayoonyeshwa sasa (k.m. `⌀10.00`) ili uweze kuweka kishale na kuihariri moja kwa moja.
 
 | Kipengele | Tabia |
 |----------|-------|

@@ -12,8 +12,8 @@ Příkaz `LeaderRemove` odebere jedno rameno se šipkou z existující vícenás
 
 ## Odebrání ramene
 
-1. Napište `LeaderRemove` do terminálu.
-2. **Klikněte na multileader**, který má dvě nebo více ramen. Pokud má vybraná odkazová čára jen jedno rameno, terminál zobrazí chybu a čeká na platný výběr.
+1. Napište `LeaderRemove` do terminálu nebo klikněte na tlačítko **Odebrat rameno odkazu** v panelu nástrojů.
+2. **Klikněte na multileader**, který má dvě nebo více ramen (krok se přeskočí, je-li už vybrán právě jeden takový odkaz). Pokud má vybraná odkazová čára jen jedno rameno, terminál zobrazí chybu a čeká na platný výběr.
 3. **Přesuňte kurzor k ramenu**, které chcete odebrat — nejbližší rameno se zvýrazní značkou.
 4. **Kliknutím** toto rameno odeberete.
 
@@ -30,7 +30,7 @@ Rameno se odebere a příkaz zůstane u téže odkazové čáry, takže můžete
 
 ## Jak se určuje nejbližší rameno
 
-Příkaz měří kolmou vzdálenost od kurzoru ke každému úseku čar ramene (včetně úseku od posledního bodu ramene k zalomení). Rameno s nejmenší vzdáleností se zvýrazní a po kliknutí se odebere.
+Příkaz měří vzdálenost od kurzoru ke každému rameni — k přímé úsečce od jeho hrotu k zalomení. Rameno s nejmenší vzdáleností se označí na hrotu a po kliknutí se odebere.
 
 ## Přehled kláves
 

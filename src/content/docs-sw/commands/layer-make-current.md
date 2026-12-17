@@ -12,7 +12,7 @@ Amri ya `FanyaTabakaLaSasa` inaweka **safu ya kuchora ya sasa** iwe safu yoyote 
 
 ## Matumizi
 
-1. Andika `FanyaTabakaLaSasa` kwenye terminal au bonyeza kitufe cha **Make Current** kwenye upau wa zana (ikoni ya dropper ya rangi).
+1. Andika `FanyaTabakaLaSasa` kwenye terminal au bonyeza kitufe cha **Fanya tabaka la sasa** (ikoni ya rundo la tabaka lenye tiki) katika paneli ya Tabaka.
 2. **Bonyeza kitu chochote** kwenye turubai.
 3. Safu ya sasa inasasishwa ilingane na safu ya kitu hicho. Amri inamaliza mara moja.
 
@@ -20,6 +20,6 @@ Ikiwa tayari umechagua vitu na vyote viko kwenye safu moja, kuendesha amri kunai
 
 ## Maelezo ya tabia
 
-- Ukibonyeza turubai tupu (hakuna kitu kilichopatikana), terminal inaonyesha `no object found` na amri inabaki hai ili uweze jaribu tena.
+- Ukibonyeza kanvasi tupu (hakuna kitu kilichoguswa), terminal inaonyesha `Hakuna kitu kilichopatikana` na amri hubaki hai ili ujaribu tena.
 - Mipangilio ya safu ya sasa pekee ndiyo inabadilishwa — hakuna vitu vinavyobadilishwa.
 - Safu iliyosasishwa inaonekana kwenye kichaguzi cha safu kwenye upau wa zana.

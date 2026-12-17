@@ -1,6 +1,6 @@
 ---
 title: Hatch Manager -komento — Selaa ja lataa .pat-kuvioita
-description: Hatch Manager -komento avaa valintaikkunan hatch-kuvioiden selaamiseen suoralla näyteesikatselulla, ja omien .pat-kuviotiedostojen lataamiseen. Ladatut kuviot tallennetaan selaimeen ja ne peittävät samannimiset sisäänrakennetut kuviot.
+description: Hatch Manager -komento avaa valintaikkunan hatch-kuvioiden selaamiseen suoralla näyteesikatselulla, ja omien .pat-kuviotiedostojen lataamiseen. Ladatut mallit tallennetaan selaimeen ja ne peittävät samannimiset sisäänrakennetut kuviot.
 keywords: [hatch manager, mukautettu hatch-kuvio CAD, lataa pat-tiedosto, acad.pat, hatch-kuviokirjasto, ANSI31, kulmanlab]
 group: style
 order: 4
@@ -12,7 +12,7 @@ order: 4
 
 ## Hatch Managerin avaaminen
 
-Kirjoita `Viivoitustenhallinta` päätteeseen. Tämä on eri asia kuin kuvionvalitsin, joka avautuu, kun napsautat hatchin **Pattern**-sirua — valitsin valitsee kuvion yhdelle hatchille, Hatch Manager on paikka, jossa lisäät tai poistat `.pat`-tiedostoja.
+Kirjoita `Viivoitustenhallinta` päätteeseen tai napsauta **Viivoitustenhallinta** kuvionvalitsimen alareunassa. Tämä on eri asia kuin kuvionvalitsin, joka avautuu, kun napsautat hatchin **Pattern**-sirua — valitsin valitsee kuvion yhdelle hatchille, Hatch Manager on paikka, jossa lisäät tai poistat `.pat`-tiedostoja.
 
 ## Kuvioryhmät
 
@@ -29,7 +29,7 @@ Napsauta mitä tahansa kuviota luettelossa (tai käytä `↑`/`↓`) esikatsella
 2. Valitse `.pat`-tiedosto — tavallinen hatch-kuviomuoto. Yksi tiedosto määrittää usein monta nimettyä kuviota kerralla; ne kaikki näkyvät erillisinä merkintöinä **User**-ryhmässä nimen mukaan lueteltuina. Itse tiedostoa ei säilytetä.
 3. Kuviot tallennetaan pysyvästi selaimeen (IndexedDB), ja ne ladataan automaattisesti uudelleen seuraavalla kerralla, kun avaat KulmanLab CAD:n.
 
-Tiedoston lataaminen, joka määrittää saman nimisen kuvion kuin sisäänrakennettu, **peittää** oletuksen — tämä on tuettu tapa saada Autodeskin viralliset kuviomääritykset: lataa oikea `acad.pat`, ja sen versiot ANSI31:stä ja muista vakionimistä ottavat paikan KulmanLabin omilta likiarvoilta.
+Tiedoston lataaminen, joka määrittää saman nimisen kuvion kuin sisäänrakennettu, **peittää** oletuksen — tämä on tuettu tapa saada viralliset kuviomääritykset: lataa oikea `acad.pat`, ja sen versiot ANSI31:stä ja muista vakionimistä ottavat paikan KulmanLabin omilta likiarvoilta.
 
 Jos piirustus viittaa kuvion nimeen, jota ei ole kirjastossasi — tuotu DXF:stä, joka käytti kuviota `acad.pat`-tiedostosta, jota et ole ladannut — hatch renderöityy silti, käyttäen `ANSI31`-kuviota sijaisena, sen sijaan että palautuisi litteään, kuviottomaan täyttöön.
 
@@ -46,5 +46,5 @@ Napsauta **×**-merkkiä kuvion vieressä **User**-ryhmässä poistaaksesi sen. 
 
 ## Liittyvät komennot
 
-- [Hatch](../hatch/) — täyttää napsautetun alueen käyttäen tällä hetkellä valittua kuviota
+- [Hatch](../hatch/) — täyttää napsautetun alueen käyttäen kuvionvalitsimessa viimeksi valitsemaasi kuviota
 - [Font Manager](../font-manager/) — sama lataus-/selauskuvio, mukautetuille fonteille hatch-kuvioiden sijaan

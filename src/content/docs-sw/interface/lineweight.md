@@ -15,7 +15,7 @@ Chipu ya **uzito wa mstari** kwenye upau wa zana inadhibiti upana wa mstari ulio
 | Thamani | Maana |
 |---------|-------|
 | **From Layer** | Kipande hurith uzito wa mstari uliofafanuliwa kwenye safu yake. Upana halisi unaoonyeshwa unategemea mipangilio ya safu. |
-| **Default** | Hutumia upana wa chaguo-msingi wa programu — hutolewa kama mstari mwembamba (px 1). Haibatilishi mipangilio ya safu katika DXF. |
+| **Chaguo-msingi** | Hutumia upana wa chaguo-msingi wa programu — huchorwa kama mstari mwembamba (px 1). Unene wa mstari wa tabaka hautumiki. |
 | **0.00 mm – 2.11 mm** | Upana maalum uliowekwa. Kipande kinabeba thamani hii bila kujali uzito wa mstari wa safu yake. |
 
 Thamani za kawaida za uzito wa mstari wa DXF zinapatikana: 0.00, 0.05, 0.09, 0.13, 0.15, 0.18, 0.20, 0.25, 0.30, 0.35, 0.40, 0.50, 0.53, 0.60, 0.70, 0.80, 0.90, 1.00, 1.06, 1.20, 1.40, 1.58, 2.00, na 2.11 mm.
@@ -28,8 +28,8 @@ Kubadilisha uzito wa mstari wa vipande vilivyopo, vichague na uhariri uga wa **L
 
 ## Kutolewa
 
-Uzito wa mstari hutolewa kwa kiwango cha **px 3.78 kwa mm** (dpi 96). Mstari wa 0.25 mm una upana wa takriban px 1 kwenye skrini; mstari wa 1.00 mm una takriban px 4. Thamani nyembamba sana (0.00 mm na hasi) daima hutolewa kama px 0.5 angalau ili zibaki zinazoonekana katika kiwango chochote cha zoom.
+Unene wa mistari huchorwa kwa kipimo cha **3.78 px kwa mm** (96 dpi). Mstari wa 0.25 mm una upana wa takriban px 1 kwenye skrini; wa 1.00 mm takriban px 4. Mstari wa 0.00 mm huchorwa kama mstari mwembamba mno wa 0.5 px, na **Chaguo-msingi** kama px 1. **Onyesha unene wa mistari** (`LWT`) ikiwa imezimwa kwenye upau wa udhibiti, kila mstari huchorwa mwembamba.
 
 ## Uoanifu wa DXF
 
-Thamani za uzito wa mstari huhifadhiwa kama nambari kamili katika sehemu mia za milimita (mfano 25 = 0.25 mm) katika rekodi za vipande vya DXF `LWPOLYLINE`, `LINE`, `CIRCLE`, na nyingine. **From Layer** huhifadhiwa kama `-1` na **Default** kama `-3`, kulingana na maelezo ya DXF. Faili hufanywa safari ya kwenda na kurudi bila kupoteza katika programu yoyote inayooana na DXF.
+Thamani za unene wa mstari huhifadhiwa kama nambari kamili katika mia za milimita (k.m. 25 = 0.25 mm) katika rekodi za `LWPOLYLINE`, `LINE`, `CIRCLE` na vitu vingine vya DXF. Kitu cha **Kutoka tabaka** huandikwa bila msimbo wa unene wa mstari, ambao DXF husoma kama ByLayer, na **Chaguo-msingi** huandikwa kama `-3`. Faili hurudi bila kupotea katika programu yoyote inayoendana na DXF.

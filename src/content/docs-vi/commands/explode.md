@@ -18,18 +18,18 @@ Hai cách để chạy lệnh này, cùng mẫu với [Delete](../delete/):
 
 **Chọn trước, rồi explode** — cách nhanh nhất:
 
-1. Chọn một hoặc nhiều polyline trên canvas.
+1. Chọn một hoặc nhiều polyline hoặc tham chiếu khối trên canvas.
 2. Gõ `PhânRã` trong terminal, hoặc chọn **Explode** từ menu thả xuống trong bảng Edit.
 
-Các polyline đã chọn được tách ngay lập tức — không có bước xác nhận riêng, vì đã có thứ được chọn sẵn.
+Các polyline và tham chiếu khối đã chọn được tách ngay lập tức — không có bước xác nhận riêng, vì đã có thứ được chọn sẵn.
 
 **Kích hoạt, rồi chọn**:
 
 1. Gõ `PhânRã` hoặc chọn **Explode** từ menu thả xuống khi chưa chọn gì.
 2. **Chọn polyline hoặc tham chiếu khối** — nhấp để bật/tắt, hoặc kéo để chọn theo vùng.
-3. Nhấn **Enter** hoặc **Phím cách** để xác nhận và tách các polyline đã chọn.
+3. Nhấn **Enter** hoặc **Phím cách** để xác nhận và phân rã vùng chọn.
 
-Khi chọn, chỉ polyline và tham chiếu khối được lấy — nhấp vào Line, Circle hay thực thể khác không có tác dụng, và kéo vùng bỏ qua mọi thứ khác nằm trong hoặc cắt qua.
+Khi chọn, chỉ polyline và tham chiếu khối được lấy — nhấp vào Line, Circle hay thực thể khác chỉ báo `Không thể phân rã đối tượng này`, và kéo vùng bỏ qua mọi thứ khác nằm trong hoặc cắt qua.
 
 ## Kết quả nhận được
 
@@ -48,7 +48,7 @@ Thao tác explode có thể hoàn tác trong một bước bằng [Undo](../undo
 
 | Phương thức | Hành vi |
 |-------------|---------|
-| **Nhấp** | Thêm hoặc bỏ polyline hay tham chiếu khối dưới con trỏ khỏi vùng chọn; nhấp vào thực thể khác không có tác dụng |
+| **Nhấp** | Thêm hoặc bỏ polyline hay tham chiếu khối dưới con trỏ khỏi vùng chọn; nhấp vào thực thể khác không chọn gì |
 | **Kéo sang phải** (chặt) | Chỉ chọn polyline và tham chiếu khối nằm hoàn toàn trong hộp |
 | **Kéo sang trái** (cắt qua) | Chọn polyline và tham chiếu khối cắt biên hộp |
 | **Enter** / **Space** | Xác nhận và tách vùng chọn |

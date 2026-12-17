@@ -27,7 +27,7 @@ Som standard ritar `Båge`-kommandot en cirkelbåge genom tre punkter du klickar
 
 En linjeförhandsvisning ansluter de två första klicken medan du positionerar det tredje. Från det andra klicket och framåt följer en levande bågförhandsvisning markören.
 
-> **Kolinjära punkter**: om alla tre punkter ligger på en rät linje kan bågen inte beräknas och ingen entitet placeras. Flytta den andra punkten bort från linjen och försök igen.
+> **Kolinjära punkter**: om alla tre punkter ligger på en rät linje kan bågen inte beräknas, ingen entitet placeras och kommandot avslutas. Kör `arc` igen med den andra punkten utanför linjen.
 
 ## Andra sätt att rita en båge
 
@@ -64,10 +64,10 @@ Vid vilket som helst av de tre stegen kan du skriva en exakt position istället 
 
 | Tangent | Åtgärd |
 |-----|--------|
-| `0`–`9`, `.`, `-` | Starta X-koordinatinmatning |
+| `0`–`9`, `.`, `-` | Starta X-koordinatinmatning, eller skriv talet i ett sista steg som tar emot ett |
 | `,` | Lås X och gå till Y-inmatning |
 | `Backspace` | Ta bort senast skrivna tecken |
-| `Enter` | Bekräfta inmatad koordinat |
+| `Enter` / `Space` | Bekräfta inmatad koordinat eller inmatat tal |
 | `C` `S` `V` `L` `R` `A` | Slå på eller av ett alternativ: `C` Centrum, `S` Slut, `V` Vinkel, `L` Längd, `R` Riktning, `A` Radie |
 | `Escape` | Kasta alla placerade punkter och avsluta |
 
@@ -78,10 +78,10 @@ En vald båge visar tre grepp:
 | Grepp | Position | Vad det gör |
 |------|----------|--------------|
 | **Center** | Geometriskt centrum för circumcirkeln | Flyttar hela bågen; radie och vinklar oförändrade |
-| **Start** | Första ändpunkten på bågen | Dra för att flytta starten längs circumcirkeln — ändrar både startvinkel och radie |
-| **End** | Sista ändpunkten på bågen | Dra för att flytta slutet längs circumcirkeln — ändrar både slutvinkel och radie |
+| **Start** | Ändpunkten vid startvinkeln | Dra för att ange en ny startvinkel och radie |
+| **End** | Ändpunkten vid slutvinkeln | Dra för att ange en ny slutvinkel och radie |
 
-Att dra ett start- eller slutgrepp flyttar det till dragpositionen och räknar om både vinkeln och radien från den nya positionen i förhållande till centrum. Den motstående ändpunkten förblir fast.
+Att dra ett start- eller slutgrepp flyttar det till dragpositionen och räknar om både vinkeln och radien från den nya positionen i förhållande till centrum. Centrum och den motstående ändens vinkel är oförändrade, så den motstående ändpunkten flyttas inåt eller utåt med den nya radien.
 
 ## Markera bågar
 
@@ -89,7 +89,7 @@ Att dra ett start- eller slutgrepp flyttar det till dragpositionen och räknar o
 |--------|-----------|
 | **Klick** | Markerar om klicket landar nära bågkurvan (inte kordan) |
 | **Dra höger** (strikt) | Samplingspunkter fördelade längs bågen måste alla ligga inom rutan |
-| **Dra vänster** (korsande) | Varje samplingspunkt på bågen som faller inom rutan markerar den |
+| **Dra vänster** (korsande) | Varje del av bågen som faller inom eller korsar rutan markerar den |
 
 ## Kompatibla redigeringskommandon
 
@@ -101,6 +101,9 @@ Att dra ett start- eller slutgrepp flyttar det till dragpositionen och räknar o
 | [Mirror](../mirror/) | Speglar centrum och inverterar start-/slutvinklar över spegelaxeln |
 | [Scale](../scale/) | Skalar centrumpositionen och multiplicerar radien med skalfaktorn |
 | [Offset](../offset/) | Skapar en koncentrisk båge med en större eller mindre radie, samma vinkelspann |
+| [Trim](../trim/) | Klipper bort en del av bågen vid skärningar |
+| [Extend](../extend/) | Förlänger en ände längs dess cirkel till en gräns |
+| [Fillet](../fillet/) | Förbinder bågen med ett annat objekt med en tangentbåge |
 | [Delete](../delete/) | Tar bort bågen |
 
 ## Egenskaper
@@ -113,7 +116,7 @@ Att dra ett start- eller slutgrepp flyttar det till dragpositionen och räknar o
 | Layer | `0` | Lagertilldelning |
 | Linetype | ByLayer | Namngivet linjetypsmönster |
 | Linetype Scale | 1 | Skalfaktor för linjetypsmönstret |
-| Thickness | 0 | Extruderingstjocklek |
+| Linjetjocklek | ByLayer | Streckets bredd på skärmen och i utskrift |
 
 **Geometri**
 
@@ -136,4 +139,4 @@ Att dra ett start- eller slutgrepp flyttar det till dragpositionen och räknar o
 
 ## DXF — ARC-entitet
 
-Bågar sparas som `ARC`-entiteter i DXF-filen, med lagring av centrumkoordinater, radie, startvinkel och slutvinkel. Alla egenskaper — inklusive färg, lager, linjetyp, linjetypsskala och tjocklek — bevaras helt vid export och import. Alla DXF-kompatibla program (LibreCAD, FreeCAD, osv.) läser dessa som vanliga bågar.
+Bågar sparas som `ARC`-entiteter i DXF-filen, med lagring av centrumkoordinater, radie, startvinkel och slutvinkel. Alla egenskaper — inklusive färg, lager, linjetyp, linjetypsskala och linjetjocklek — bevaras helt vid export och import. Alla DXF-kompatibla program (LibreCAD, FreeCAD, osv.) läser dessa som vanliga bågar.

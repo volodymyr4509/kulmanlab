@@ -34,7 +34,7 @@ Kommandoen `Skravering` fyller området rundt et klikket punkt med et mønster. 
 
 ## Hva som kan danne en grense
 
-Enhver kombinasjon av disse entitetstypene kan danne en grense, i hvilken som helst sammensetning, så lenge de kobles ende til ende uten noe mellomrom:
+Enhver kombinasjon av disse entitetstypene kan danne en grense, i hvilken som helst sammensetning, så lenge de møtes ende til ende eller krysser hverandre, uten noe mellomrom:
 
 - [Line](../line/)
 - [Arc](../arc/)
@@ -43,11 +43,11 @@ Enhver kombinasjon av disse entitetstypene kan danne en grense, i hvilken som he
 - [Polyline](../polyline/) (åpen eller lukket) og [Rectangle](../rectangle/)
 - [Spline CV / Spline Fit](../spline-cv/) — hver sløyfe av en spline som krysser seg selv er et eget område
 
-Tekst-, multileader- og målsettingsentiteter behandles aldri som grenser.
+Tekst-, multileader-, målsettings-, punkt- og andre skraveringsentiteter behandles aldri som grenser. Geometrien inne i blokkreferanser teller med; objekter på frosne lag eller skjult med [Isolate](../isolate/) eller [Hide](../hide/) gjør det ikke.
 
 ## Øyer
 
-Alt som er fullstendig lukket inne i området du klikket på — en sirkel, en lukket polylinje, grensen til en annen hatch — blir en **øy**: fyllingen stopper ved kanten, og øya selv forblir tom. Plasser en lukket form inne i en annen lukket form, og fyllingen veksler, hull i en fylling i et hull, etter samme inne/ute-regel på hvert nivå.
+Alt som er fullstendig lukket inne i området du klikket på — en sirkel, en lukket polylinje, linjer som lukker en sløyfe — blir en **øy**: fyllingen stopper ved kanten, og øya selv forblir tom. Plasser en lukket form inne i en annen lukket form, og fyllingen veksler, hull i en fylling i et hull, etter samme inne/ute-regel på hvert nivå.
 
 ## Når et klikk mislykkes
 
@@ -64,7 +64,7 @@ Kommandoen forblir aktiv etter et mislykket klikk — les meldingen, korriger te
 
 ## Velge et mønster
 
-Hver nye hatch starter fylt med `ANSI31` (eller hvilket mønster den *sist* redigerte hatchen brukte) — det finnes ingen mønstervelger før du tegner. For å bruke et annet mønster:
+Hver nye hatch starter fylt med `ANSI31` (eller mønsteret du *sist valgte* i mønstervelgeren) — det finnes ingen mønstervelger før du tegner. For å bruke et annet mønster:
 
 1. Velg en eksisterende hatch og åpne **Pattern**-feltet i egenskapspanelet — dette åpner mønstervelgeren, et rutenett av navngitte swatcher gruppert etter hvor hvert mønster kom fra.
 2. Klikk på et mønster for å bruke det — fyllingen oppdateres umiddelbart.
@@ -95,6 +95,7 @@ En valgt hatch griper grensen sin på samme måte som en Polyline griper hjørne
 | **Hjørne** | Flytter det hjørnet. En rett kant følger nøyaktig; en bue tilpasser seg på nytt for å fortsette å gå gjennom begge naboene; en ellipse- eller spline-kant kan bare lande et sted på sin egen kurve, så hjørnet fester seg til nærmeste punkt på den |
 | **Kantmidtpunkt — linje-, ellipse- eller spline-kant** | Skyver hele kanten; kantene på begge sider beskjæres eller forlenges for å forbli koblet til den |
 | **Kantmidtpunkt — buekant** | **Bøyer** buen gjennom markøren i stedet for å skyve den — begge endene forblir nøyaktig der de var, og ingenting annet i grensen beveger seg |
+| **Kontroll- eller tilpasningspunkt på spline** | Bøyer den splinekanten; kantene på hver side følger med |
 | **Senter** (hele hatchen) | Aktiverer [Move](../move/) for hele hatchen |
 
 En dra-forhåndsvisning viser grensen som et stiplet omriss i stedet for en solid fylling mens du drar — den opprinnelige fyllingen forblir synlig under til du slipper, siden en forhåndsvisning bare kan male oppå det som allerede er der, aldri fjerne noe fra det.

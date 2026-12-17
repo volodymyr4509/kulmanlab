@@ -23,7 +23,7 @@ Das ist der Unterschied zu [Copy](../copy/): Copy dupliziert Elemente in einem Z
 **Aktivieren, dann auswählen** — ohne Auswahl starten:
 
 1. `Strg+C` drücken oder `InZwischenablageKopieren` bei leerer Auswahl eingeben.
-2. Die Eingabeaufforderung lautet **pick objects to copy — Enter or Space to confirm**.
+2. Die Eingabeaufforderung lautet **Objekte zum Kopieren wählen — Enter oder Leertaste zum Bestätigen**.
 3. **Objekte auswählen** — klicken Sie zum Ein-/Ausschalten einzelner Elemente oder ziehen Sie zur Flächenauswahl.
 4. **Enter** oder **Space** drücken, um die Auswahl zu kopieren und zu beenden.
 
@@ -39,6 +39,7 @@ Die Zwischenablage-Nutzlast enthält mehr als reine Geometrie, damit ein Einfüg
 | **Referenzpunkt** | Die linke untere Ecke der kombinierten Ausdehnung der Auswahl — daran richtet ClipboardPaste den Mauszeiger aus |
 | **Layer** | Nur die Layer, auf die die kopierten Elemente tatsächlich verweisen, per Name |
 | **Linientypen** | Nur die Linientypen, auf die die kopierten Elemente tatsächlich verweisen, per Name |
+| **Blöcke** | Die Definitionen der Blöcke, die die kopierten Blockreferenzen zeichnen, verschachtelte eingeschlossen |
 
 Nur *referenzierte* Tabelleneinträge wandern mit — nicht die vollständigen Layer- und Linientyp-Tabellen der Quellzeichnung. Schraffurmuster werden gar nicht mitgegeben und müssen es auch nicht: Die Mustertabelle einer Zeichnung ist der eingebaute Standardsatz, und alle von Ihnen hochgeladenen `.pat`-Dateien liegen in einem benutzerbezogenen Speicher, der ohnehin über Tabs hinweg geteilt wird — eine eingefügte Schraffur findet ihr Muster also selbst.
 
@@ -47,7 +48,7 @@ Nur *referenzierte* Tabelleneinträge wandern mit — nicht die vollständigen L
 Bei Erfolg meldet das Terminal, wie viele Elemente geschrieben wurden:
 
 ```
-3 entities copied to clipboard
+Objekte in die Zwischenablage kopiert: 3 — hier oder in einem anderen Tab einfügen
 ```
 
 Verweigert der Browser den Zugriff auf die Zwischenablage, zeigt das Terminal **Copy failed: clipboard access denied** und es wird nichts geschrieben. Das ist eine Browser-Berechtigungsentscheidung, kein Zeichnungsfehler — siehe [Zwischenablage-Berechtigungen](#zwischenablage-berechtigungen) unten.

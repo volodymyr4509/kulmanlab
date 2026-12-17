@@ -27,7 +27,7 @@ Pagal numatytuosius nustatymus komanda `arc` nubrėžia apskritimo lanką per tr
 
 Linijos peržiūra jungia pirmus du spustelėjimus, kol dedate trečią. Nuo antro spustelėjimo gyva lanko peržiūra seka žymeklį.
 
-> **Kolinearūs taškai**: jei visi trys taškai guli ant vienos tiesės, lanko apskaičiuoti neįmanoma ir objektas nepadedamas. Perkelkite antrą tašką nuo linijos ir bandykite dar kartą.
+> **Kolinearūs taškai**: jei visi trys taškai guli ant vienos tiesės, lanko apskaičiuoti neįmanoma ir objektas nepadedamas, o komanda baigiasi. Paleiskite `arc` iš naujo su antruoju tašku ne ant tiesės.
 
 ## Kiti būdai nubraižyti lanką
 
@@ -64,10 +64,10 @@ Bet kuriame iš trijų žingsnių vietoj spustelėjimo galite įvesti tikslią p
 
 | Klavišas | Veiksmas |
 |----------|----------|
-| `0`–`9`, `.`, `-` | Pradeda X koordinatės įvedimą |
+| `0`–`9`, `.`, `-` | Pradeda X koordinatės įvedimą arba įveda skaičių paskutiniame žingsnyje, kuris jo prašo |
 | `,` | Užrakina X ir pereina prie Y įvedimo |
 | `Backspace` | Ištrina paskutinį įvestą simbolį |
-| `Enter` | Patvirtina įvestą koordinatę |
+| `Enter` / `Space` | Patvirtina įvestą koordinatę ar skaičių |
 | `C` `P` `K` `I` `S` | Parinkties įjungimas ar išjungimas: `C` Centras, `P` Pabaiga, `K` Kampas arba Kryptis, `I` Ilgis, `S` Spindulys |
 | `Escape` | Atmeta visus padėtus taškus ir išeina |
 
@@ -78,10 +78,10 @@ Pasirinktas lankas atskleidžia tris rankenėles:
 | Rankenėlė | Padėtis | Ką daro |
 |-----------|---------|---------|
 | **Center** | Apibrėžtinio apskritimo geometrinis centras | Perkelia visą lanką; spindulys ir kampai nekinta |
-| **Start** | Pirmas lanko galas | Tempkite, kad perkeltumėte pradžią išilgai apibrėžtinio apskritimo — keičia ir pradžios kampą, ir spindulį |
-| **End** | Paskutinis lanko galas | Tempkite, kad perkeltumėte galą išilgai apibrėžtinio apskritimo — keičia ir galo kampą, ir spindulį |
+| **Start** | Galas ties pradžios kampu | Tempkite, kad nustatytumėte naują pradžios kampą ir spindulį |
+| **End** | Galas ties pabaigos kampu | Tempkite, kad nustatytumėte naują pabaigos kampą ir spindulį |
 
-Tempiant pradžios ar galo rankenėlę, ji perkeliama į tempimo vietą ir iš naujos padėties centro atžvilgiu perskaičiuojamas ir kampas, ir spindulys. Priešingas galas lieka nekintamas.
+Tempiant pradžios ar galo rankenėlę, ji perkeliama į tempimo vietą ir iš naujos padėties centro atžvilgiu perskaičiuojamas ir kampas, ir spindulys. Centras ir priešingo galo kampas nesikeičia, todėl priešingas galas pasislenka į vidų arba išorę pagal naują spindulį.
 
 ## Lankų pasirinkimas
 
@@ -89,7 +89,7 @@ Tempiant pradžios ar galo rankenėlę, ji perkeliama į tempimo vietą ir iš n
 |---------|---------|
 | **Spustelėjimas** | Pasirenka, jei spustelėjimas patenka šalia lanko kreivės (ne stygos) |
 | **Tempimas į dešinę** (griežtas) | Visi išilgai lanko paskirstyti mėginių taškai turi būti rėmelio viduje |
-| **Tempimas į kairę** (kertantis) | Pasirenka, jei bet kuris lanko mėginio taškas patenka į rėmelį |
+| **Tempimas į kairę** (kertantis) | Pasirenka, jei bet kuri lanko dalis patenka į rėmelį arba jį kerta |
 
 ## Palaikomos redagavimo komandos
 
@@ -101,6 +101,9 @@ Tempiant pradžios ar galo rankenėlę, ji perkeliama į tempimo vietą ir iš n
 | [Mirror](../mirror/) | Atspindi centrą ir apverčia pradžios/galo kampus per atspindžio ašį |
 | [Scale](../scale/) | Keičia centro padėties mastelį ir padaugina spindulį iš mastelio koeficiento |
 | [Offset](../offset/) | Sukuria koncentrinį lanką didesniu ar mažesniu spinduliu, tas pats kampinis plotis |
+| [Trim](../trim/) | Iškerpa lanko dalį ties sankirtomis |
+| [Extend](../extend/) | Pratęsia galą išilgai jo apskritimo iki ribos |
+| [Fillet](../fillet/) | Sujungia lanką su kitu objektu liestiniu lanku |
 | [Delete](../delete/) | Pašalina lanką |
 
 ## Savybės
@@ -113,7 +116,7 @@ Tempiant pradžios ar galo rankenėlę, ji perkeliama į tempimo vietą ir iš n
 | Layer | `0` | Sluoksnio priskyrimas |
 | Linetype | ByLayer | Įvardytas linijos tipo raštas |
 | Linetype Scale | 1 | Linijos tipo rašto mastelio daugiklis |
-| Thickness | 0 | Ištempimo storis |
+| Lineweight | ByLayer | Linijos storis ekrane ir spausdinant |
 
 **Geometrija**
 
@@ -136,4 +139,4 @@ Tempiant pradžios ar galo rankenėlę, ji perkeliama į tempimo vietą ir iš n
 
 ## DXF — ARC objektas
 
-Lankai DXF faile saugomi kaip `ARC` objektai, išsaugant centro koordinates, spindulį, pradžios kampą ir galo kampą. Visos savybės — įskaitant spalvą, sluoksnį, linijos tipą, linijos tipo mastelį ir storį — keliauja tam ir atgal be praradimų. Bet kuri su DXF suderinama programa (LibreCAD, FreeCAD ir kt.) juos skaito kaip standartinius lankus.
+Lankai DXF faile saugomi kaip `ARC` objektai, išsaugant centro koordinates, spindulį, pradžios kampą ir galo kampą. Visos savybės — įskaitant spalvą, sluoksnį, linijos tipą, linijos tipo mastelį ir linijos storį — keliauja tam ir atgal be praradimų. Bet kuri su DXF suderinama programa (LibreCAD, FreeCAD ir kt.) juos skaito kaip standartinius lankus.

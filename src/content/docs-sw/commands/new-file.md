@@ -20,13 +20,16 @@ Faili iliyoundwa upya huanza na:
 
 - **Hakuna vipengele** kwenye turubai.
 - **Safu moja ya chaguo-msingi** iitwayo `0` yenye rangi nyeupe na aina ya mstari `Continuous`.
+- **Kichupo kimoja cha mpangilio**, `layout1`, karatasi ya A4 yenye dirisha moja.
 - **Jina la faili lililozalishwa**, `kulman.dxf` — au `kulman (2).dxf`, `kulman (3).dxf`, … ikiwa jina hilo tayari linatumika.
+
+Tabaka la sasa, rangi, aina ya mstari, unene wa mstari na mitindo hurudi kwenye chaguo-msingi, bila kujali mchoro uliopita ulitumia nini.
 
 Faili huhifadhiwa kwenye hifadhi ya kivinjari kiotomatiki, inaonekana katika [File Manager](../file-manager/), na inaweza [kubadilishwa jina](../file-manager/#kubadilisha-jina-la-faili) wakati wowote.
 
-## Onyo — kazi ambayo haijahifadhiwa itapotea
+## Mchoro uliopita unahifadhiwa
 
-Kubonyeza **New File** hutupilia mbali vipengele vyote kwenye turubai ya sasa bila onyo. Kama unataka kuhifadhi mchoro wa sasa, [hamisha](../export-manager/) kwanza.
+Kubonyeza **New File** husafisha kanvasi bila kuuliza, lakini hakuna kinachopotea: mchoro uliokuwa umefungua tayari umehifadhiwa kwenye hifadhi ya kivinjari na unaweza kufunguliwa tena kutoka [File Manager](../file-manager/). Ili kuweka nakala nje ya kivinjari, [usafirishe](../export-manager/).
 
 ## Lini kutumia New File dhidi ya Import
 

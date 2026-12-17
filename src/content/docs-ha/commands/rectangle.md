@@ -44,7 +44,7 @@ Bayan sanya kusurwa ta farko, danna **G** a kowane lokaci don rubuta faɗi da ts
 3. Motsa mai nuni — murabbaʼi yanzu an daure shi zuwa kusurwa ta farko a girman da aka rubuta, sai dai shugabancin da yake miƙewa zuwa ga kwatar mai nuni ne kaɗai yake canzawa.
 4. **Danna** don sanya murabbaʼi a wannan shugabanci.
 
-Sake danna **G** a mataki na zaɓen shugabanci yana mayar da faɗi/tsayin da aka rubuta a matsayin ƙima da aka riga aka sanya kuma za a iya gyarawa, don haka za a iya gyara ƙimomin kafin zaɓen shugabanci.
+Danna `G` a mataki na zaɓen shugabanci don kashe shigar da girma ka koma zaɓen kusurwar kishiya; sake danna `G` don sake shigar da faɗi da tsayi, an riga an cika su da abin da ka rubuta.
 
 Ana **tunawa da** faɗi da tsayin da aka rubuta kuma suna bayyana a matsayin ƙima da aka riga aka sanya a karo na gaba da za a yi amfani da Dimension entry.
 
@@ -54,8 +54,8 @@ Ana **tunawa da** faɗi da tsayin da aka rubuta kuma suna bayyana a matsayin ƙi
 |-----|--------|
 | `0`–`9`, `.`, `-` | Fara shigar da daidaitawar X |
 | `,` | Kulle X ka koma shigar da Y |
-| `G` | Shiga yanayin Dimension entry (bayan sanya kusurwa ta farko), ko sake gyara ƙimomin da aka rubuta a mataki na zaɓen shugabanci |
-| `Enter` | Tabbatar da daidaitawar da aka rubuta |
+| `G` | Bayan kusurwa ta farko, kunna shigar da girma; sake dannawa don kashewa |
+| `Enter` / `Space` | Tabbatar da daidaitawa, faɗi ko tsayin da aka rubuta |
 | `Escape` | Soke |
 
 Gefunan koyaushe a kwance da a tsaye ne — babu kulle-kusurwa ga umarnin rectangle.
@@ -69,7 +69,7 @@ Rectangle da aka zaɓa yana nuna grips a kowace vertex kuma a tsakiyar kowace ge
 | **Kusurwa** | Kowace ɗaya daga cikin vertices 4 | Ja don motsa wannan vertex; gefuna biyu makwabta suna miƙewa don bi — kusurwar mai adawa yana ci gaba da tsaye |
 | **Tsakiyar gefe** | Tsakiyar kowace ɗaya daga cikin gefuna 4 | Ja don motsa ƙarshe biyun na wannan gefe tare, tare da kiyaye tsawo da kusurwar gefen |
 
-Jan grip na kusurwa yana mayar da rectangle zuwa mahauba mai kusurwa huɗu wanda ba murabbaʼi ba ne. Idan kana bukatar murabbaʼi kawai mai girman daban, ja kusurwa yayin kiyaye gefuna kusan orthogonal, ko share shi ka zana sabon.
+Jan grip na kusurwa yana mayar da rectangle zuwa mahauba mai kusurwa huɗu wanda ba murabbaʼi ba ne. Don canza girman murabbaʼi kuma ya ci gaba da zama murabbaʼi, ja tsakiyar gefe kai tsaye waje, ko yi amfani da [Stretch](../stretch/).
 
 ## Zaɓen murabbaʼai
 
@@ -94,6 +94,9 @@ Dukkan umarnin gyara na polyline suna aiki. Murabbaʼi polyline ne rufe, don hak
 | [Scale](../scale/) | Yana canza girman dukkan vertices huɗu iri ɗaya daga tabon tushe |
 | [Offset](../offset/) | Yana ƙirƙirar murabbaʼi mai daidaici (ciki ko waje) a nisa kwaɓe |
 | [Trim](../trim/) | Yana cire sashe tsakanin mahaɗai biyu, ya bar polyline buɗaɗɗiya |
+| [Zagaye](../fillet/) | Yana zagaye kusurwa da baka mai taɓawa |
+| [Sassaƙa](../chamfer/) | Yana sassaƙa kusurwa |
+| [Wargaza](../explode/) | Yana raba murabbaʼin zuwa layuka huɗu daban |
 | [Delete](../delete/) | Yana cire murabbaʼi daga zanen |
 
 ## Abubuwan
@@ -108,14 +111,13 @@ Idan murabbaʼi ya zaɓa, panel na abubuwa yana nuna filayen iri ɗaya kamar kow
 | Layer | `0` | Sanya layer |
 | Nauʼin layi | ByLayer | Tsarin nauʼin layi mai suna |
 | Girman nauʼin layi | 1 | Abin da aka canza girman tsarin nauʼin layi |
-| Kauri | 0 | Kaurin extrusion |
+| Kaurin layi | ByLayer | Faɗin layi a allo da wajen bugawa |
 
 **Geometry**
 
 | Abu | Ma'ana |
 |----------|---------|
-| Closed | Koyaushe `true` ga murabbaʼi |
-| Vertex Count | Koyaushe `4` ga murabbaʼi wanda ba a canza shi ba |
+| Closed | `true` ga sabon murabbaʼi da aka zana |
 | Vertices | Daidaitawar dukkan kusurwoyi huɗu |
 
 ## Rectangle da Polyline da Line
@@ -130,6 +132,6 @@ Idan murabbaʼi ya zaɓa, panel na abubuwa yana nuna filayen iri ɗaya kamar kow
 
 ## DXF — Abin LWPOLYLINE
 
-Ana ajiye murabbaʼai a matsayin abubuwan `LWPOLYLINE` rufe tare da vertices huɗu. Dukkan abubuwan — daidaitawar vertex, launi, layer, nauʼin layi, girman nauʼin layi, da kauri — suna juyawa ba tare da asara ba.
+Ana ajiye murabbaʼai a matsayin abubuwan `LWPOLYLINE` rufe tare da vertices huɗu. Dukkan abubuwan — daidaitawar vertex, launi, layer, nauʼin layi, girman nauʼin layi, da kaurin layi —  suna juyawa ba tare da asara ba.
 
 Babu wani nauʼin `RECTANGLE` na musamman a DXF. Idan an sake buɗe fayil, sifar tana bayyana a matsayin polyline rufe mai vertices huɗu maimakon murabbaʼi. Kowane mai kallon DXF ko editan da ke goyon bayan `LWPOLYLINE` (LibreCAD, FreeCAD, da sauransu) zai nuna shi daidai.

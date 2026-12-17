@@ -16,7 +16,7 @@ Bonyeza kitufe cha **Help** kwenye upau wa zana au andika `help` kwenye terminal
 
 ## Yaliyomo kwenye dirisha
 
-- **Mawasiliano** — mwaliko wa kutuma mawazo na ripoti za hitilafu, pamoja na anwani ya barua pepe na kitufe cha **Nakili barua pepe**.
+- **Mawasiliano** — mwaliko wa kutuma mawazo na ripoti za hitilafu, pamoja na anwani ya barua pepe; bonyeza anwani kuinakili.
 - **Maelezo** — kile ambacho ripoti inahitaji: toleo la ujenzi, kivinjari na toleo lake kamili pale kinapolitaja, mfumo, ukubwa wa skrini na dirisha, lugha, hifadhi iliyotumika, ukubwa wa mchoro na mipangilio ya kunasa inayotumika.
 - **Nakili maelezo** — hunakili maelezo hayo kwa majina ya Kiingereza, programu ikiwa katika lugha yoyote, tayari kubandikwa kwenye ujumbe.
 

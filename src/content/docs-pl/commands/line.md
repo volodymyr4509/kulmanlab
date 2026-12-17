@@ -111,6 +111,8 @@ Linie działają z [Trim](../trim/), [Extend](../extend/) i wszystkimi standardo
 | [Offset](../offset/) | Tworzy równoległą linię w stałej prostopadłej odległości |
 | [Trim](../trim/) | Tnie linię na przecięciach |
 | [Extend](../extend/) | Rozciąga najbliższy punkt końcowy, aby dotrzeć do granicy |
+| [Fillet](../fillet/) | Łączy linię z innym obiektem łukiem stycznym lub ostrym narożnikiem |
+| [Chamfer](../chamfer/) | Fazuje narożnik z inną linią lub polilinią |
 | [Delete](../delete/) | Usuwa linię z rysunku |
 
 ## Właściwości
@@ -125,7 +127,7 @@ Gdy linia jest zaznaczona, panel właściwości pokazuje każde pole, które nie
 | Warstwa | `0` | Przypisanie warstwy |
 | Typ linii | ByLayer | Wzór nazwanego typu linii |
 | Skala typu linii | 1 | Współczynnik skali wzoru typu linii |
-| Grubość | 0 | Grubość wyciągnięcia |
+| Grubość linii | ByLayer | Szerokość kreski na ekranie i na wydruku |
 
 **Geometria**
 
@@ -148,6 +150,6 @@ Wszystkie pola są edytowalne bezpośrednio w panelu bez ponownego uruchamiania 
 
 ## DXF — element LINE
 
-Linie zapisywane są jako elementy `LINE` w pliku DXF. Każda właściwość — współrzędne początku/końca, kolor, warstwa, typ linii, skala typu linii i grubość — zachowywana jest bez utraty danych. Gdy otwierasz DXF zawierający elementy `LINE`, stają się one w pełni edytowalnymi obiektami `Line` w edytorze.
+Linie zapisywane są jako elementy `LINE` w pliku DXF. Każda właściwość — współrzędne początku/końca, kolor, warstwa, typ linii, skala typu linii i grubość linii — zachowywana jest bez utraty danych. Gdy otwierasz DXF zawierający elementy `LINE`, stają się one w pełni edytowalnymi obiektami `Line` w edytorze.
 
 Linie narysowane w edytorze są również zapisywane jako elementy `LINE` przy zapisywaniu, więc są czytelne przez LibreCAD, FreeCAD i każdą inną aplikację zgodną z DXF.

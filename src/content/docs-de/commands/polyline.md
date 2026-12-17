@@ -85,9 +85,11 @@ Eine ausgewählte Polylinie zeigt zwei Arten von Griffpunkten:
 | Griffpunkt | Position | Funktion |
 |------------|----------|----------|
 | **Scheitelpunkt** | An jedem platzierten Punkt | Ziehen zum Neupositionieren dieses Scheitelpunkts; alle verbundenen Segmente strecken sich mit |
-| **Segment-Mittelpunkt** | Mitte jedes Segments | Ziehen zum Verschieben **beider** Endpunkte dieses Segments zusammen, wobei Segmentlänge und Winkel erhalten bleiben |
+| **Segment-Mittelpunkt** | Mitte jedes Segments | Bei einem geraden Segment ziehen, um **beide** Endpunkte zusammen zu verschieben, wobei Segmentlänge und Winkel erhalten bleiben; bei einem Bogensegment ziehen, um es zu biegen |
 
-Der Segment-Mittelpunkt-Griffpunkt ist einzigartig für Polylinien — er ermöglicht das seitliche Verschieben eines einzelnen Segments ohne Längenänderung. Bei einer [Linie](../line/) aktiviert der Mittelpunkt-Griffpunkt stattdessen den Move-Befehl für die gesamte Entität.
+Der Segment-Mittelpunkt-Griffpunkt ermöglicht das seitliche Verschieben eines einzelnen geraden Segments ohne Längenänderung. Bei einer [Linie](../line/) aktiviert der Mittelpunkt-Griffpunkt stattdessen den Move-Befehl für die gesamte Entität.
+
+Bei einem **Bogensegment** formt das Ziehen eines der beiden Endpunkt-Scheitelpunkte den Bogen um: sein Bulge (eingeschlossener Winkel) bleibt konstant, und er wird durch die neue Position neu eingepasst. Das Ziehen seines Mittelpunkt-Griffpunkts biegt stattdessen den Bogen: beide Endpunkte bleiben an ihrem Platz, und der Bogen verläuft durch den gezogenen Punkt.
 
 Es gibt keinen einzelnen Griffpunkt zum „Verschieben der gesamten Polylinie". Um den gesamten Pfad zu verschieben, verwenden Sie den Befehl [Move](../move/).
 
@@ -96,7 +98,7 @@ Es gibt keinen einzelnen Griffpunkt zum „Verschieben der gesamten Polylinie". 
 | Methode | Verhalten |
 |---------|-----------|
 | **Klicken** | Wählt die Polylinie aus, wenn der Klick innerhalb des Trefferbereichs eines Segments liegt |
-| **Rechts ziehen** (streng) | Alle Scheitelpunkte müssen innerhalb des Rahmens liegen |
+| **Rechts ziehen** (streng) | Der gesamte Pfad, Bögen eingeschlossen, muss innerhalb des Rahmens liegen |
 | **Links ziehen** (schneidend) | Jedes Segment, das die Rahmengrenze schneidet, wählt die gesamte Polylinie aus |
 
 Da eine Polylinie eine Entität ist, wählt eine schneidende Auswahl, die ein beliebiges Segment berührt, alle Segmente aus.
@@ -134,14 +136,13 @@ Wenn eine Polylinie ausgewählt ist, zeigt das Eigenschaftenpanel:
 | Layer | `0` | Layer-Zuweisung |
 | Linientyp | ByLayer | Benanntes Linientypenmuster |
 | Linientypskala | 1 | Skalierungsfaktor des Linientypmusters |
-| Dicke | 0 | Extrusionsdicke |
+| Linienstärke | ByLayer | Strichbreite auf dem Bildschirm und im Druck |
 
 **Geometrie**
 
 | Eigenschaft | Bedeutung |
 |-------------|-----------|
 | Geschlossen | Ob der letzte Scheitelpunkt mit dem ersten verbindet |
-| Scheitelpunktanzahl | Gesamtzahl der Scheitelpunkte |
 | Scheitelpunkte | Koordinatenliste aller Scheitelpunkte |
 
 ## Polylinie vs. Linie — wann welche verwenden
@@ -157,6 +158,6 @@ Wenn eine Polylinie ausgewählt ist, zeigt das Eigenschaftenpanel:
 
 ## DXF — LWPOLYLINE-Entität
 
-Polylinien werden als `LWPOLYLINE`-Entitäten in der DXF-Datei gespeichert. Alle Eigenschaften — Scheitelpunktkoordinaten, Schließen-Flag, Farbe, Layer, Linientyp, Linientypskala und Dicke — machen den Roundtrip verlustfrei. Mit dem Befehl [Rectangle](../rectangle/) gezeichnete Rechtecke werden ebenfalls als `LWPOLYLINE` (geschlossen, vier Scheitelpunkte) gespeichert und sind auf DXF-Ebene nicht zu unterscheiden.
+Polylinien werden als `LWPOLYLINE`-Entitäten in der DXF-Datei gespeichert. Alle Eigenschaften — Scheitelpunktkoordinaten, Schließen-Flag, Farbe, Layer, Linientyp, Linientypskala und Linienstärke — machen den Roundtrip verlustfrei. Mit dem Befehl [Rectangle](../rectangle/) gezeichnete Rechtecke werden ebenfalls als `LWPOLYLINE` (geschlossen, vier Scheitelpunkte) gespeichert und sind auf DXF-Ebene nicht zu unterscheiden.
 
 `LWPOLYLINE`-Entitäten aus jeder DXF-kompatiblen Anwendung (LibreCAD, FreeCAD usw.) werden als vollständig bearbeitbare Polylinien im Editor eingelesen.

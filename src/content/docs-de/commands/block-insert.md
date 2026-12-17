@@ -21,7 +21,7 @@ Der Befehl `BlockEinfügen` öffnet eine Palette mit Vorschauen aller Blöcke de
 
 ## Gut zu wissen
 
-- Um einen Block zu löschen, klicken Sie auf den Papierkorb in seiner Kachel und bestätigen. Ein Block mit Referenzen in der Zeichnung lässt sich nicht löschen: Seine Kachel zeigt **In Verwendung, kann nicht gelöscht werden**.
+- Um einen Block zu löschen, klicken Sie auf den Papierkorb in seiner Kachel und bestätigen. Das Löschen eines Blocks kann nicht rückgängig gemacht werden. Ein Block mit Referenzen in der Zeichnung lässt sich nicht löschen: Seine Kachel zeigt **In Verwendung, kann nicht gelöscht werden**.
 - Eine Zeichnung ohne Blöcke zeigt in der Palette **Diese Zeichnung enthält keine Blöcke**.
 - **Escape** schließt die Palette, wenn nichts platziert wird. Sie ist eines der angedockten Panels, von denen links jeweils nur eines sichtbar ist.
 

@@ -23,7 +23,7 @@ Esta es la diferencia con [Copy](../copy/): Copy duplica entidades dentro del di
 **Activar y luego seleccionar** — empezar sin nada seleccionado:
 
 1. Pulse `Ctrl+C` o escriba `CopiarAlPortapapeles` con la selección vacía.
-2. El indicador muestra **pick objects to copy — Enter or Space to confirm**.
+2. El indicador muestra **Indica los objetos que copiar — Enter o Espacio para confirmar**.
 3. **Seleccione objetos** — haga clic para alternar entidades individuales, o arrastre para seleccionar por área.
 4. Pulse **Enter** o **Space** para copiar la selección y salir.
 
@@ -39,6 +39,7 @@ La carga del portapapeles lleva más que geometría en bruto, para que un pegado
 | **Punto de referencia** | La esquina inferior izquierda de los límites combinados de la selección — lo que ClipboardPaste ancla al cursor |
 | **Capas** | Solo las capas a las que realmente hacen referencia las entidades copiadas, por nombre |
 | **Tipos de línea** | Solo los tipos de línea a los que realmente hacen referencia las entidades copiadas, por nombre |
+| **Bloques** | Las definiciones de los bloques que dibujan las referencias a bloque copiadas, junto con los inserts |
 
 Solo viajan las entradas de tabla *referenciadas*, no las tablas completas de capas y tipos de línea del dibujo de origen. Los patrones de sombreado no se incluyen y no hace falta: la tabla de patrones de un dibujo es el conjunto predeterminado incorporado, y los archivos `.pat` que haya subido viven en un almacén por usuario que ya se comparte entre pestañas, de modo que un sombreado pegado resuelve su patrón por sí solo.
 
@@ -47,7 +48,7 @@ Solo viajan las entradas de tabla *referenciadas*, no las tablas completas de ca
 Si tiene éxito, la terminal informa de cuántas entidades se escribieron:
 
 ```
-3 entities copied to clipboard
+Objetos copiados al portapapeles: 3 — pégalos aquí o en otra pestaña
 ```
 
 Si el navegador deniega el acceso al portapapeles, la terminal muestra **Copy failed: clipboard access denied** y no se escribe nada. Es una decisión de permisos del navegador, no un error del dibujo — vea [Permisos del portapapeles](#permisos-del-portapapeles) más abajo.

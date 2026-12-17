@@ -8,23 +8,23 @@ order: 8
 
 # Dimension Diameter
 
-Příkaz `dimdiameter` umístí kótu průměru na oblouk nebo kružnici. Kótovací čára zabírá celý průměr — prochází středem mezi dvěma protilehlými body oblouku — a je označena `⌀ <hodnota>`. Chcete-li kótovat jen poloměr od středu k jednomu okraji, použijte [Dimension Radius](../dim-radius/).
+Příkaz `DimensionDiameter` (alias `ddi`) umístí kótu průměru na oblouk nebo kružnici. Je-li kurzor uvnitř kružnice, kótovací čára zabírá celý průměr — prochází středem mezi dvěma protilehlými body oblouku. Je-li kurzor vně, stane se z ní odkaz od bližšího bodu oblouku k popisu. Popis zní `⌀<hodnota>`. Chcete-li kótovat jen poloměr od středu k jednomu okraji, použijte [Dimension Radius](../dim-radius/).
 
 ## Anatomie kóty průměru
 
 ```
-  ●──────────── ⌀ 10.00 ────────────●
+  ●──────────── ⌀10.00 ─────────────●
   (vzdálený bod oblouku)      (blízký bod oblouku / strana textu)
 ```
 
-- **Kótovací čára** — zabírá celý průměr, se šipkami v obou průsečících s obloukem.
+- **Kótovací čára** — s popisem uvnitř zabírá celý průměr se šipkami v obou bodech oblouku; s popisem vně je to odkaz s jedinou šipkou v bližším bodě oblouku.
 - **Blízký bod oblouku** — bod na obvodu na straně kurzoru (kde sedí textový popisek).
 - **Vzdálený bod oblouku** — diametrálně protilehlý bod.
 - **Popisek** — `⌀` následovaný hodnotou průměru.
 
 ## Umístění kóty průměru
 
-1. Napište `dimdiameter` do terminálu nebo klikněte na tlačítko **Dimension Diameter** v panelu nástrojů.
+1. Napište `DimensionDiameter` (nebo `ddi`) do terminálu nebo klikněte na tlačítko **Dimension Diameter** v panelu nástrojů.
 2. **Kliknutím na oblouk nebo kružnici** ji vyberte.
 3. **Přesuňte kurzor** a otočte kótovací čáru do požadovaného úhlu.
 4. **Kliknutím** kótu umístěte.
@@ -42,14 +42,14 @@ Vybrat lze pouze objekty **Arc** a **Circle**.
 | | Dimension Diameter | Dimension Radius |
 |---|-------------------|-----------------|
 | Měří | Celý průměr (2 × poloměr) | Poloměr (od středu k okraji) |
-| Kótovací čára | Okraj → okraj přes střed | Střed → okraj |
+| Kótovací čára | Okraj → okraj přes střed, nebo odkaz od oblouku, je-li popis vně | Radiální odkaz od oblouku k popisu |
 | Předpona popisku | `⌀` | `R` |
-| Šipky | Dvě (v obou bodech oblouku) | Jedna (v bodě oblouku) |
+| Šipky | Dvě s popisem uvnitř, jedna s popisem vně | Jedna (v bodě oblouku) |
 | Nejvhodnější pro | Kóty celých kruhových otvorů nebo hřídelí | Kótování jedné strany zakřiveného prvku |
 
 ## Úprava popisku — jednoduchý režim
 
-**Dvojitým kliknutím** na umístěnou kótu průměru otevřete textový editor v **jednoduchém** režimu. Editor je předvyplněn aktuální vykreslenou hodnotou (např. `⌀ 10.00`), takže kurzor umístíte a hodnotu upravíte přímo.
+**Dvojitým kliknutím** na umístěnou kótu průměru otevřete textový editor v **jednoduchém** režimu. Editor je předvyplněn aktuální vykreslenou hodnotou (např. `⌀10.00`), takže kurzor umístíte a hodnotu upravíte přímo.
 
 | Funkce | Chování |
 |--------|---------|

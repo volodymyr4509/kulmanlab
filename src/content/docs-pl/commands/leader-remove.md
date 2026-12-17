@@ -12,8 +12,8 @@ Polecenie `OdnośnikUsuń` usuwa jedno ramię z grotem z istniejącej linii wiel
 
 ## Usuwanie ramienia
 
-1. Wpisz `OdnośnikUsuń` w terminalu.
-2. **Kliknij linię wielokierunkową** mającą dwa lub więcej ramion. Jeśli kliknięta linia prowadząca ma tylko jedno ramię, terminal pokazuje błąd i czeka na prawidłowe zaznaczenie.
+1. Wpisz `OdnośnikUsuń` w terminalu lub kliknij przycisk **Usuń ramię odnośnika** na pasku narzędzi.
+2. **Kliknij linię wielokierunkową** mającą dwa lub więcej ramion (krok pomijany, jeśli zaznaczona jest już dokładnie jedna taka linia). Jeśli kliknięta linia prowadząca ma tylko jedno ramię, terminal pokazuje błąd i czeka na prawidłowe zaznaczenie.
 3. **Przesuń kursor blisko ramienia**, które chcesz usunąć — najbliższe ramię jest podświetlane znacznikiem.
 4. **Kliknij**, aby usunąć to ramię.
 
@@ -30,7 +30,7 @@ Ramię zostaje usunięte, a polecenie pozostaje przy tym samym odnośniku, więc
 
 ## Jak jest określane najbliższe ramię
 
-Polecenie mierzy prostopadłą odległość od kursora do segmentów linii każdego ramienia (w tym segmentu od ostatniego punktu ramienia do doglegs). Ramię z najmniejszą odległością jest podświetlane i zostanie usunięte po kliknięciu.
+Polecenie mierzy odległość od kursora do każdego ramienia — prostego odcinka od jego grotu do doglega. Ramię z najmniejszą odległością jest oznaczane przy grocie i zostanie usunięte po kliknięciu.
 
 ## Skróty klawiaturowe
 

@@ -22,7 +22,7 @@ Amri ya `LinganishaTabaka` inagawanya upya safu ya vitu vilivyochaguliwa ili ili
 **Washa kwanza, kisha chagua**:
 
 1. Andika `LinganishaTabaka` au bonyeza kitufe cha upau wa zana bila chochote kilichochaguliwa.
-2. **Chagua vitu vya lengo** — bonyeza ili kubadilisha vitu mmoja mmoja au buruta ili kuchagua kwa eneo.
+2. **Chagua vitu lengwa** — bonyeza kuweka au kuondoa kitu kimoja kimoja, au bonyeza kona mbili za sanduku kuchagua kwa eneo.
 3. Bonyeza **Enter** au **Space** kuthibitisha uteuzi.
 4. **Bonyeza kitu chanzo** — safu yake inatekelezwa kwa vitu vyote vya lengo.
 

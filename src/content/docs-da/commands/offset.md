@@ -41,7 +41,7 @@ Efter hver placering vender kommandoen tilbage til trin 3 ved **samme afstand**,
 | **Circle** | Koncentrisk cirkel; klik udenfor → større radius, indenfor → mindre radius |
 | **Arc** | Koncentrisk bue med ny radius; samme vinkelspænd bevares |
 | **Ellipse** | Begge halvakser øges eller reduceres med samme afstand |
-| **Polyline** | Hvert segment forskydes uafhængigt; tilstødende offset-segmenter smiges i hjørnerne |
+| **Polyline** | Hvert segment forskydes uafhængigt; tilstødende offset-segmenter smiges i hjørnerne. Hvor polylinjen er smallere end afstanden, kan resultatet komme i flere stykker eller slet ikke |
 | **Spline** | En kurve, der løber parallelt med originalen i forskydningsafstanden |
 
 For **Circle**, **Arc** og **Ellipse**: hvis en indadgående offset ville reducere en radius eller halvakse til nul eller derunder, anvendes offset ikke.

@@ -1,55 +1,41 @@
 ---
 title: Mesafe takibi — Sabitlenmiş bir noktadan tam uzunluk yazma
-description: Dist düğmesi, en son vektör iğnesinin açı takibinin ölçüm yaptığı çıpa olmasını sağlar; böylece tam bir uzunluk yazıp mevcut bir noktadan kesin mesafe ve açıda bir nokta yerleştirirsiniz — bir şeklin ilk noktası dahil.
-keywords: [mesafe girişi CAD, tam uzunluk yazma CAD, Dist düğmesi, iğnelerden mesafe takibi, kutupsal takip CAD, doğrudan mesafe girişi, kulmanlab]
+description: Nesne yakalama izleme açıkken en son iğnelenen nokta, açı izlemenin ölçtüğü çıpa olabilir; böylece kesin bir uzunluk yazıp mevcut bir noktadan kesin mesafe ve açıda nokta yerleştirebilirsiniz — şeklin ilk noktası dahil.
+keywords: [mesafe izleme CAD, kesin mesafe yazma CAD, nesne yakalama izleme, iğneden mesafe izleme, kutupsal izleme CAD, kesin uzunluk girişi, doğrudan mesafe girişi, kulmanlab]
 group: interface
 order: 3
 ---
 
 # Mesafe takibi
 
-**Mesafe takibi**, tıklamak yerine tam bir uzunluk yazarak nokta yerleştirmenizi sağlar. Kontrol çubuğundaki, [Pins](../vector-pins/) ve ANGL'nin yanındaki **Dist** düğmesiyle denetlenir; **varsayılan olarak açıktır** ve ayar oturumlar arasında korunur. [Çizim ayarları](../../commands/object-snap-settings/) penceresinde **Pins** altında yer alır ve iğneler kapalıyken soluklaşır.
+**Distance Tracking**, tıklamak yerine kesin bir uzunluk yazarak nokta yerleştirmenizi sağlar. Kendi düğmesi yoktur: **varsayılan olarak açık** olan ve ayarı oturumlar arasında korunan [Nesne yakalama izleme](../vector-pins/) özelliğinin parçasıdır.
 
-Kattığı şey dar ama işe yarar: **en son vektör iğnesinin**, açı takibinin ölçüm yaptığı çıpa olmasına izin verir. Bu olmadan bir komut yalnızca kendisinin daha önce topladığı bir noktadan ölçebilir — yani bir şeklin *ilk* noktasının ölçüm yapacağı hiçbir şey yoktur.
+Eklediği şey küçük ama yararlıdır: **en son iğnelenen nokta**, açı izlemenin ölçtüğü çıpa olur. O olmadan komut yalnızca kendi topladığı bir noktadan ölçebilir — yani şeklin *ilk* noktasının ölçüleceği hiçbir şey yoktur.
 
-## Üç düğme birlikte çalışır
-
-Mesafe takibi kendi başına yetmez. Bir uzunluk yazabilmeniz için diğer iki düğmenin de doğru durumda olması gerekir:
+## İki anahtar birlikte çalışır
 
 | Düğme | Görevi |
 |-------|--------|
-| **Pins** | Referans noktasını sağlar. Bir yakalama noktasının üzerinde 500 ms bekleyerek iğneleyin — bkz. [Vector Pins](../vector-pins/). |
-| **ANGL** | Açıyı sağlar. Mesafe takibi ancak imleç açıya kilitlendiğinde kullanılabilir hâle gelir; bu yüzden ANGL, Off yerine bir adıma (10°, 20°, 30°, 45°, 90°, Özel) ayarlanmış olmalıdır. |
-| **Dist** | İğnenin, yalnızca komutun kendi noktası yerine çıpa olarak kullanılmasına izin verir. |
+| **Nesne yakalama izleme** (`OTRACK`) | Referans noktasını sağlar. İğnelemek için bir yakalama noktasında 500 ms bekleyin — bkz. [Nesne yakalama izleme](../vector-pins/). |
+| **ANGL** | Açıyı sağlar. İmleç açıya kilitlendikten sonra uzunluk yazabilirsiniz; bu yüzden ANGL'yi Off yerine bir adıma (10°, 20°, 30°, 45°, 90° veya özel) ayarlayın. |
 
-Pins ve Dist açık ama ANGL **Off** durumundaysa hiçbir şey olmaz: uzunluğun ölçüleceği kilitli bir yön yoktur.
-
-## Pins ile Dist nasıl bağlıdır
-
-İğneler kapalıyken mesafe takibinin anlamı kalmaz, bu yüzden iki düğme birlikte hareket eder:
-
-- **Pins'i açmak** **Dist'i de açar**.
-- **Pins'i kapatmak** **Dist'i de kapatır**.
-- **Dist'i açmak**, henüz açık değilse **Pins'i açar**.
-- **Dist'i kapatmak** **Pins'i açık bırakır**.
-
-Yani Dist, Pins kapalıyken hiçbir zaman etkin olamaz; ama hizalama için iğne takibini koruyup mesafe takibini kapatabilirsiniz — kendi son noktanıza kilitlenmek isterken imlecin bir iğneye kilitlenmesini istemeden referans çizgileri istiyorsanız kullanışlıdır.
+ANGL **Off** iken kilitlenecek açı adımı yoktur, dolayısıyla iğneden uzunluk ölçülecek kilitli bir yön de yoktur.
 
 ## Tam mesafede bir nokta yerleştirme
 
-1. **Pins** ve **Dist**'i açın, **ANGL**'yi bir açı adımına ayarlayın.
+1. **Nesne yakalama izlemeyi** açın ve **ANGL**'yi bir açı adımına ayarlayın.
 2. Nokta isteyen bir komut başlatın — [Line](../../commands/line/), [Circle](../../commands/circle/), [Rectangle](../../commands/rectangle/) ve benzeri.
-3. **Bir referans noktası iğneleyin**: imleci mevcut bir yakalama noktasının üzerinde, işaret dolu bir kareye dönüşene kadar bekletin.
+3. **Referans noktası iğneleyin**: üzerinde yeşil bir artı görünene kadar mevcut bir yakalama noktasında bekleyin.
 4. İmleci iğneden, kabaca istediğiniz açıda uzaklaştırın. ANGL adımlarından birine yaklaştığında yön **kilitlenir** — iğneden bir takip göstergesi belirir.
 5. **Uzunluğu yazın** ve **Enter** ya da **Space** tuşuna basın. Nokta, kilitli açı boyunca iğneden tam o kadar uzağa yerleştirilir.
 
 Terminaldeki istem, ne zaman yazabileceğinizi söyler. Kilitliyken şöyle görünür:
 
 ```
-pick start point or enter length: [ ]
+Başlangıç noktasını seçin veya uzunluk girin:
 ```
 
-ve yazdığınız değer köşeli parantezlerin içinde belirir.
+ve yazdığınız değer ardından görünür.
 
 ## İlk nokta neden önemli
 
@@ -60,7 +46,7 @@ Aksi hâlde imkânsız olacak durum budur. Diyelim ki bir çizginin, mevcut bir 
 3. Yön 0°'de kilitlenene kadar sağa doğru ilerleyin.
 4. `250` yazıp **Enter** tuşuna basın.
 
-Çizgi artık köşeden 250 birim uzakta bir noktadan başlıyor — yardımcı geometri yok, hesap yok. Dist olmadan Line komutu henüz hiçbir nokta toplamamıştır, dolayısıyla yazılan uzunluğun ölçüleceği bir *dayanak* yoktur; yalnızca yaklaşık tıklayabilir ya da bir yardımcı çizgi çizip sonra silebilirdiniz.
+Çizgi artık köşeden 250 birim uzaktaki bir noktada başlar; yapım geometrisi de hesap da gerekmez. İğne olmadan Line komutu henüz nokta toplamamıştır, bu yüzden yazılan uzunluğun ölçüleceği bir yer yoktur — ancak yaklaşık tıklayabilir veya bir yapım çizgisi çizip sonra silebilirdiniz.
 
 **İkinci ve sonraki** noktalarda komutun zaten kendi çıpası (önceki nokta) vardır ve önce o kullanılır. İğneye yalnızca kendi çıpanız kilitli değilken bir seçenek olarak başvurulur; yani bir şeyi iğnelemek, hâlihazırda sahip olduğunuz kilidi gasp etmez.
 
@@ -82,12 +68,12 @@ Uzunluk yazmak isteğe bağlıdır. Yön kilitliyken yine de tıklayabilirsiniz;
 
 ## Nerede çalışır
 
-Mesafe takibi, nokta seçmenizi isteyen her komutta kullanılabilir:
+Mesafe izleme, nokta seçmenizi isteyen komutların çoğunda kullanılabilir; bunlar arasında:
 
 [Line](../../commands/line/), [Polyline](../../commands/polyline/), [Arc](../../commands/arc/), [Circle](../../commands/circle/), [Ellipse](../../commands/ellipse/), [Rectangle](../../commands/rectangle/), [Spline Cv](../../commands/spline-cv/), [Spline Fit](../../commands/spline-fit/), [Leader](../../commands/leader/), [Area](../../commands/area/), [Move](../../commands/move/), [Copy](../../commands/copy/) ve [ViewportCopy](../../commands/viewport-copy/).
 
 ## Ayrıca bakınız
 
-- [Vector Pins](../vector-pins/) — noktaları iğneleme ve referans çizgileri boyunca takip
+- [Nesne yakalama izleme](../vector-pins/) — noktaları iğneleme ve referans çizgileri boyunca izleme
 - [Grid & Snap](../grid-snap/) — kontrol çubuğundaki diğer hassasiyet yardımcıları
 - [Distance](../../commands/distance/) — yeni bir uzunluk yazmak yerine mevcut bir mesafeyi ölçme

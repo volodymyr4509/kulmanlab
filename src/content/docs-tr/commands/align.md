@@ -67,6 +67,7 @@ S2 ve D2'nin ikisi de yerleştirildiğinde:
 |-----|-------|
 | `Enter` / `Boşluk` | Seçimi onaylar ve S1 aşamasına geçer |
 | `Enter` / `Boşluk` (S2 adımında) | Döndürmeyi atlar — S1 ve D1 kullanarak yalnızca taşıma içeren bir hizalama uygular |
+| `0`–`9`, `.`, `-`, `,` | Dört nokta adımının herhangi birinde X,Y koordinatı yazın |
 | `E` | Hizalamayı ölçeklemeyle uygular |
 | `H` / `Enter` (ölçekleme isteminde) | Hizalamayı ölçeklemeden uygular |
 | `Escape` | Komutu iptal eder |

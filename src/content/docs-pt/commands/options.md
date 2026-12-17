@@ -15,7 +15,7 @@ O comando `Opções` abre uma pequena janela com as preferências do próprio ap
 | Linha | O que faz |
 |---|---|
 | **Tema** | Escuro ou Claro, escolhido em uma lista. |
-| **Cor de destaque** | A cor das seleções, dos botões ativos e dos destaques. A amostra mostra a atual; **Escolher cor…** abre um seletor com dez destaques sugeridos que se leem bem nos dois temas, ou escolha qualquer cor que quiser. |
+| **Cor de destaque** | A cor das seleções, dos botões ativos e dos destaques. A amostra mostra a atual; **Escolher cor…** abre um seletor com nove destaques sugeridos que se leem bem nos dois temas, ou escolha qualquer cor que quiser. O padrão é o azul-aço; uma cor que você já escolheu permanece. |
 | **Idioma** | O idioma da interface, cada um exibido com seu próprio nome. |
 | **Unidades** | A unidade que uma exportação DXF declara para o desenho: milímetros, centímetros, metros, polegadas, pés ou sem unidade. O [Export Manager](../export-manager/) parte dela toda vez que abre. |
 

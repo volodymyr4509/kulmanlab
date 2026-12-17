@@ -58,11 +58,12 @@ Au lieu de cliquer, tapez une position exacte :
 
 ## Édition par poignées — repositionnement
 
-Un label de texte sélectionné expose une poignée au point d'ancrage :
+Un label de texte sélectionné expose une poignée à son point d'ancrage et des poignées sur les bords gauche et droit de son cadre (une poignée de bord qui coïnciderait avec l'ancrage est omise) :
 
 | Poignée | Position | Ce qu'elle fait |
 |---------|----------|----------------|
-| **Ancrage** | En bas à gauche du texte | Faites glisser pour repositionner le label |
+| **Ancrage** | Le point d'attache — en haut à gauche pour un nouveau texte | Faites glisser pour repositionner le label |
+| **Bord gauche / droit** | Milieu de chaque côté du cadre | Faites glisser pour définir la largeur de référence utilisée pour le retour à la ligne |
 
 ## Sélectionner du texte
 
@@ -108,13 +109,21 @@ Quand un label de texte est sélectionné, le panneau des propriétés affiche :
 
 | Propriété | Signification |
 |-----------|---------------|
-| Content | La chaîne de texte (codes inline MTEXT préservés) |
-| Attachment Point | Code d'alignement (1 = haut-gauche … 9 = bas-droite) |
+| Attachment Point | Quel point du cadre de texte se trouve à la position : Top Left … Bottom Right |
+| Horizontal Alignment | Gauche, Centre, Droite ou Justifié dans la largeur de référence |
+| Reference Width | Largeur utilisée pour le retour à la ligne et l'alignement des paragraphes ; `0` signifie aucune largeur explicite |
+| Line Spacing | Multiplicateur appliqué entre les lignes de texte |
+| Frame | Trace un cadre rectangulaire autour du texte |
 
 Le texte n'a pas de propriétés Linetype, Linetype Scale, ni Thickness.
 
-La section **Propriétés** contient aussi l’alignement horizontal, la largeur de référence, l’interligne et le cadre.
-
 ## DXF — entité MTEXT
 
-Les libellés sont stockés sous forme d’entités **MTEXT**. Gras et italique utilisent `\f`, le soulignement `\L`/`\l`, le barré `\K`/`\k` et les hauteurs par caractère `\H`. Largeur de référence, interligne, alignement de paragraphe, rotation et attache sont également conservés. Le cadre est exporté avec l’indicateur MTEXT et une échelle de bord. Voir [StyleTexte](../text-style/) et [Gestionnaire de polices](../font-manager/).
+Les libellés sont stockés sous forme d’entités **MTEXT**. Gras et italique utilisent `\f`, le soulignement `\L`/`\l`, le barré `\K`/`\k`, l'indice et l'exposant des empilements `\S`, et les hauteurs par caractère `\H`. Largeur de référence, interligne, alignement de paragraphe, rotation et attache sont également conservés. Le cadre est exporté avec l’indicateur MTEXT et une échelle de bord. Voir [StyleTexte](../text-style/) et [Gestionnaire de polices](../font-manager/).
+
+## Commandes associées
+
+| Commande | Ce qu'elle fait |
+|---|---|
+| [StyleTexte](../text-style/) | Définit la mise en forme par défaut copiée par le nouveau texte |
+| [FontManager](../font-manager/) | Gère les polices disponibles pour Texte et StyleTexte |

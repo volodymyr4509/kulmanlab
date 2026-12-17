@@ -22,7 +22,7 @@ order: 3
 **Etkinleştir, sonra seç**:
 
 1. Hiçbir şey seçili değilken `KatmanıEşleştir` yazın veya araç çubuğu düğmesine tıklayın.
-2. **Hedef nesneleri seçin** — tek tek nesneleri tıklayarak değiştirin veya alan seçimi için sürükleyin.
+2. **Hedef nesneleri seçin** — tek tek eklemek/çıkarmak için tıklayın veya alana göre seçmek için bir kutunun iki köşesine tıklayın.
 3. Seçimi onaylamak için **Enter** veya **Boşluk** tuşuna basın.
 4. **Kaynak nesneye tıklayın** — katmanı tüm hedeflere uygulanır.
 

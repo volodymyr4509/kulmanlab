@@ -18,18 +18,18 @@ Zwei Wege, dasselbe Muster wie bei [Delete](../delete/):
 
 **Vorauswahl, dann explodieren** — der schnellste Weg:
 
-1. Eine oder mehrere Polylinien auf der Zeichenfläche auswählen.
+1. Eine oder mehrere Polylinien oder Blockreferenzen auf der Zeichenfläche auswählen.
 2. Geben Sie `Zerlegen` im Terminal ein oder wählen Sie **Explode** im Dropdown des Edit-Panels.
 
-Die ausgewählten Polylinien werden sofort explodiert — kein separater Bestätigungsschritt, da bereits etwas ausgewählt ist.
+Die ausgewählten Polylinien und Blockreferenzen werden sofort explodiert — kein separater Bestätigungsschritt, da bereits etwas ausgewählt ist.
 
 **Aktivieren, dann auswählen**:
 
 1. Geben Sie `Zerlegen` ein oder wählen Sie **Explode** im Dropdown, ohne dass etwas ausgewählt ist.
 2. **Polylinien oder Blockreferenzen auswählen** — Klicken schaltet um, Ziehen wählt nach Bereich.
-3. **Enter** oder **Space** drücken, um die ausgewählten Polylinien zu bestätigen und zu explodieren.
+3. **Enter** oder **Space** drücken, um die Auswahl zu bestätigen und zu zerlegen.
 
-Bei der Auswahl werden nur Polylinien und Blockreferenzen erfasst — ein Klick auf eine Line, einen Circle oder eine andere Entität bewirkt nichts, und ein Bereichsziehen ignoriert alles andere darin oder daran.
+Bei der Auswahl werden nur Polylinien und Blockreferenzen erfasst — ein Klick auf eine Line, einen Circle oder eine andere Entität meldet nur `Dieses Objekt kann nicht zerlegt werden`, und ein Bereichsziehen ignoriert alles andere darin oder daran.
 
 ## Was dabei entsteht
 
@@ -48,7 +48,7 @@ Das Explodieren ist wie jede andere Bearbeitung mit einem einzigen [Undo](../und
 
 | Methode | Verhalten |
 |---------|-----------|
-| **Klick** | Schaltet die Polylinie oder Blockreferenz unter dem Cursor in die Auswahl bzw. heraus; ein Klick auf eine andere Entität bewirkt nichts |
+| **Klick** | Schaltet die Polylinie oder Blockreferenz unter dem Cursor in die Auswahl bzw. heraus; ein Klick auf eine andere Entität wählt nichts aus |
 | **Nach rechts ziehen** (streng) | Wählt nur Polylinien und Blockreferenzen, die ganz im Rahmen liegen |
 | **Nach links ziehen** (kreuzend) | Wählt Polylinien und Blockreferenzen, die den Rahmen schneiden |
 | **Enter** / **Space** | Bestätigt und zerlegt die Auswahl |

@@ -23,12 +23,12 @@ Chaque invocation inverse une action enregistrée. Invoquez-la à plusieurs repr
 | Détail | Valeur |
 |--------|--------|
 | Étapes par fichier | Jusqu'à **20** |
-| Stockage | Navigateur (IndexedDB / localStorage), par nom de fichier |
+| Stockage | Navigateur (IndexedDB), par nom de fichier |
 | Survit au rechargement de page | Oui — l'historique est restauré quand vous rouvrez le fichier |
 | Nouvelle action après annulation | Efface toutes les entrées de rétablissement avant la position actuelle |
 | Entrée la plus ancienne quand plein | Supprimée pour faire place au changement le plus récent |
 
-Chaque mutation d'entité est enregistrée : dessiner de nouvelles entités, supprimer des entités, éditer des points finaux par poignée, appliquer Move, Rotate, Scale, Mirror, Trim, Extend et Offset — tous créent des entrées d'historique.
+Chaque mutation d'entité est enregistrée : dessiner de nouvelles entités, supprimer des entités, éditer des points finaux par poignée, appliquer Move, Rotate, Scale, Mirror, Trim, Extend et Offset — tous créent des entrées d'historique. Les modifications des présentations et de leurs fenêtres sont aussi enregistrées ; celles des calques, des types de ligne et des styles ne le sont pas.
 
 ## Undo vs Redo
 

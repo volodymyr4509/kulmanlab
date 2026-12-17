@@ -15,7 +15,7 @@ Araç çubuğundaki **çizgi kalınlığı** çipi, çizdiğiniz her yeni nesney
 | Değer | Anlam |
 |-------|---------|
 | **Katmandan** | Nesne, katmanında tanımlanan çizgi kalınlığını devralır. Gösterilen gerçek genişlik, katman ayarına bağlıdır. |
-| **Varsayılan** | Uygulama varsayılan genişliğini kullanır — ince çizgi (1 px) olarak oluşturulur. DXF'de katman ayarını geçersiz kılmaz. |
+| **Varsayılan** | Uygulamanın varsayılan genişliğini kullanır — ince çizgi (1 px). Katmanın çizgi kalınlığı kullanılmaz. |
 | **0,00 mm – 2,11 mm** | Açık sabit genişlik. Nesne, katmanının çizgi kalınlığından bağımsız olarak bu değeri taşır. |
 
 Standart DXF çizgi kalınlığı değerleri mevcuttur: 0,00, 0,05, 0,09, 0,13, 0,15, 0,18, 0,20, 0,25, 0,30, 0,35, 0,40, 0,50, 0,53, 0,60, 0,70, 0,80, 0,90, 1,00, 1,06, 1,20, 1,40, 1,58, 2,00 ve 2,11 mm.
@@ -28,8 +28,8 @@ Mevcut nesnelerin çizgi kalınlığını değiştirmek için onları seçin ve 
 
 ## Oluşturma
 
-Çizgi kalınlıkları **mm başına 3,78 px** ölçeğinde oluşturulur (96 dpi). 0,25 mm'lik çizgi ekranda yaklaşık 1 px genişliğindedir; 1,00 mm'lik çizgi yaklaşık 4 px'dir. Çok ince değerler (0,00 mm ve negatifler) herhangi bir yakınlaştırma seviyesinde görünür kalmalarını sağlamak için her zaman en az 0,5 px olarak oluşturulur.
+Çizgi kalınlıkları **mm başına 3,78 px** (96 dpi) ölçeğinde çizilir. 0,25 mm çizgi ekranda yaklaşık 1 px, 1,00 mm çizgi yaklaşık 4 px'tir. 0,00 mm çizgi 0,5 px kıl çizgi, **Varsayılan** ise 1 px çizilir. Kontrol çubuğunda **Çizgi kalınlıklarını göster** (`LWT`) kapalıyken her çizgi ince çizilir.
 
 ## DXF Uyumluluğu
 
-Çizgi kalınlığı değerleri DXF `LWPOLYLINE`, `LINE`, `CIRCLE` ve diğer nesne kayıtlarında milimetrenin yüzde biri cinsinden tamsayılar olarak saklanır (örneğin 25 = 0,25 mm). **Katmandan** `-1` olarak, **Varsayılan** ise `-3` olarak saklanır; bu, DXF spesifikasyonuyla eşleşir. Dosyalar herhangi bir DXF uyumlu uygulamada kayıpsız round-trip yapar.
+Çizgi kalınlığı değerleri DXF `LWPOLYLINE`, `LINE`, `CIRCLE` ve diğer kayıtlarda milimetrenin yüzde biri cinsinden tam sayı olarak saklanır (örn. 25 = 0,25 mm). **Katmandan** ayarlı nesne kalınlık kodu olmadan yazılır ve DXF bunu ByLayer olarak okur; **Varsayılan** `-3` yazılır. Dosyalar DXF uyumlu her uygulamada kayıpsız gidip gelir.

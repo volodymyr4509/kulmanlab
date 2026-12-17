@@ -40,7 +40,7 @@ Komento projisoi kohdistimen sijainnin entiteetille, jonka päällä se on, ja l
 | Line | Enintään kaksi lyhyempää Line-entiteettiä |
 | Arc | Enintään kaksi lyhyempää Arc-entiteettiä |
 | Circle | Yksi [Arc](../arc/)-entiteetti — ympyrän suljettu muoto katoaa, joten jäljelle jäävä osa tallennetaan kaarena |
-| Ellipse | Yksi Ellipse-entiteetti, jolla on alku- ja loppukulma — jäljelle jäävä osa pysyy Ellipse-entiteettinä, nyt osittaisena |
+| Ellipse | Kokonaisesta ellipsistä jää yksi Ellipse-entiteetti, jolla on alku- ja loppukulma — se pysyy Ellipse-entiteettinä, nyt osittaisena; elliptisestä kaaresta jää enintään kaksi |
 | Polyline (avoin) | Enintään kaksi lyhyempää Polyline-entiteettiä |
 | Polyline (suljettu) / Rectangle | Yksi avoin Polyline-entiteetti — suljettu muoto katoaa, joten jäljelle jäävä osa tallennetaan avoimena |
 | Spline | Enintään kaksi lyhyempää Spline-objektia — kukin pala on sama käyrä pienemmällä osuudella, tallennettuna ohjauspisteinä (Fit-splinen sovituspisteet hylätään); suljettu spline jättää yhden avoimen palan |
@@ -65,7 +65,7 @@ Komento projisoi kohdistimen sijainnin entiteetille, jonka päällä se on, ja l
 | Spline | Kyllä — suljettu spline vaatii vähintään 2 leikkauspistettä; spline leikataan myös kohdasta, jossa se leikkaa itsensä |
 | Text, Dimension, Leader | Ei |
 
-**Leikkausrajoina** käytettävät objektit voivat olla Line, Arc, Circle, Ellipse, Polyline tai Spline. Text-, Dimension- ja Leader-objektit eivät koskaan rekisteröi leikkauspisteitä, joten ne eivät voi toimia rajoinakaan.
+**Leikkausrajoina** käytettävät objektit voivat olla Line, Arc, Circle, Ellipse, Polyline tai Spline. Myös lohkoviittauksen sisään piirretyt lasketaan. Text-, Dimension-, Leader-, Hatch- ja Point-objektit eivät koskaan rekisteröi leikkauspisteitä, joten ne eivät voi toimia rajoina, eivätkä piilotetut tai jäädytetyllä tasolla olevat.
 
 Polylinen **kaarisegmentit** (piirretty Arc-kytkimellä tai tuotu) leikataan täsmälleen kuten sen suorat segmentit — vie kohdistin kaariosan päälle kahden leikkauspisteen välissä ja napsauta. Leikattu reuna säilyttää kaarevuutensa; vain sen pituus muuttuu.
 
@@ -73,7 +73,7 @@ Polylinen **kaarisegmentit** (piirretty Arc-kytkimellä tai tuotu) leikataan tä
 
 | | Trim | Extend |
 |---|------|--------|
-| Mitä se tekee | Poistaa entiteetin segmentin | Venyttää viivan päätepisteen rajaan |
+| Mitä se tekee | Poistaa entiteetin segmentin | Venyttää päätepisteen rajaan |
 | Laukaisin | Pidä kohdistinta segmentin päällä leikataksesi | Pidä kohdistinta lähellä päätepistettä jatkaaksesi |
-| Tulos | Entiteetti jakautuu tai lyhenee | Viivan päätepiste siirtyy rajaan |
+| Tulos | Entiteetti jakautuu tai lyhenee | Päätepiste siirtyy rajaan |
 | Tuetut entiteetit | Line, Arc, Circle, Ellipse, Polyline, Spline | Line, Arc, Ellipse, Polyline |

@@ -30,11 +30,12 @@ Orodha ya **Mtindo** ina safu tatu: mitindo ya maandishi, mitindo ya leader na m
 - **Chaguo moja linahudumia miundo yote miwili.** Unachoondoa alama huachwa iwe unabofya **Hamisha nje JSON** au **Hamisha nje DXF**.
 - **Kisanduku kwenye kichwa cha orodha** hutia au kuondoa alama kwenye orodha nzima.
 - **Idadi ni picha ya wakati mmoja.** Huchukuliwa dirisha linapofunguka. Funga na ufungue tena ili kuzihuisha.
+- **Orodha ya Entity inahusu nafasi ya Model.** Huhesabu na kuchuja vitu vya nafasi ya Model tu. Chochote kilichochorwa kwenye mpangilio, au ndani ya ufafanuzi wa bloku, huingia kwenye faili bila kujali ulichotia tiki.
 - **Hakuna kinachofutwa.** Kuondoa alama huathiri faili inayohamishwa tu; mchoro wenyewe haubadiliki.
 
 **Linear Dimensions** hujumuisha vipimo vya mstari, vilivyopangwa na vinavyoendelea: aina moja ya kitu inayoundwa na amri tatu tofauti. Nusukipenyo, kipenyo na pembe kila kimoja kina safu yake.
 
-Hivi ndivyo faili ya kukata inavyokuwa rahisi. Ondoa alama za Text, safu za vipimo, Leaders na Hatches, kisha **Hamisha nje DXF** hukupa jiometri ya kukata pekee — ona [kuandaa DXF kwa ukataji wa leza](/sw/blog/prepare-dxf-for-laser-cutting/).
+Hivi ndivyo faili ya kukata inavyokuwa rahisi. Ondoa tiki kwenye Text, safu za vipimo, Leaders na Hatches, na **Hamisha nje DXF** huacha jiometri ya kukata peke yake katika nafasi ya Model — angalia [kuandaa DXF kwa ukataji wa leza](/blog/prepare-dxf-for-laser-cutting/).
 
 ## Kuchagua muundo
 
@@ -59,6 +60,7 @@ Kila aina ya entiti imejumuishwa:
 - Leaders (multileaders)
 - Hatches, ikiwa ni pamoja na pattern, scale, angle, na origin yake
 - Layers na Linetypes
+- Mipangilio pamoja na madirisha yake, na mitindo ya maandishi, viashiria na vipimo
 - Solidi na marejeleo ya vizuizi, pamoja na vizuizi wanavyovichora
 
 ### Uhamishaji wa DXF

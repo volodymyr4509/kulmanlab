@@ -29,7 +29,7 @@ Der Befehl `ArrayPolar` erstellt Kopien der gewählten Objekte um einen Mittelpu
 - Angle und Fill sind zwei Arten, dasselbe auszudrücken; ändert man eines, wird das andere neu formuliert. Über einen vollen Umlauf endet das letzte Element einen Schritt vor dem ersten; über einen Teilumlauf liegt es genau am Füllwinkel.
 - Um eine Zahl zu ändern, drücken Sie den Buchstaben ihrer Option. Die Abfrage ist mit dem aktuellen Wert vorbelegt — tippen Sie, um ihn zu ersetzen, und drücken Sie **Enter** oder **Space**; unverändert bestätigt bleibt das Array, wie es war.
 - Items nimmt nur ganze Zahlen; Angle und Fill nehmen Dezimalzahlen und ein führendes `-` für den Uhrzeigersinn. Ein Winkel oder eine Füllung von 0 wird abgelehnt, ebenso ein Winkel über 180° oder eine Füllung über 360° — das Terminal nennt den Grund.
-- Ein zu kleiner Angle, in den nicht alle Elemente passen, lässt die ohne Platz weg; das Terminal meldet die neue Anzahl.
+- Ein zu großer Angle, in den nicht alle Elemente passen, lässt die ohne Platz weg; das Terminal meldet die neue Anzahl.
 - Funktioniert mit jedem Entitätstyp: Jede Kopie ist das um den Mittelpunkt gedrehte oder verschobene Original, genau wie [Rotate](../rotate/) und [Move](../move/) es täten.
 
 ## Tastaturübersicht

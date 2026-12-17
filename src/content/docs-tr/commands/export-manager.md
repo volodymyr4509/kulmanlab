@@ -30,11 +30,12 @@ Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text �
 - **Tek seçim iki biçime de uygulanır.** İşaretini kaldırdığınız şey, ister **Export JSON** ister **Export DXF** düğmesine tıklayın, dışarıda bırakılır.
 - **Listenin başlığındaki onay kutusu** tüm listeyi işaretler veya işaretini kaldırır.
 - **Sayılar anlık bir görüntüdür.** Pencere açıldığında alınır. Yenilemek için kapatıp yeniden açın.
+- **Entity listesi model uzayını kapsar.** Yalnızca model uzayındaki nesneleri sayar ve süzer. Bir yerleşime ya da blok tanımının içine çizilen her şey, işaretlere bakılmaksızın dosyaya girer.
 - **Hiçbir şey silinmez.** İşaretin kaldırılması yalnızca dışa aktarılan dosyayı biçimlendirir; çizimin kendisine dokunulmaz.
 
 **Linear Dimensions**, doğrusal, hizalanmış ve sürdürülmüş ölçüleri kapsar: üç farklı komutun ürettiği tek bir nesne türü. Yarıçap, çap ve açı ölçüleri ise ayrı satırlara sahiptir.
 
-Kesim dosyası işini kolaylaştıran budur. Text, ölçü satırları, Leaders ve Hatches işaretlerini kaldırın; **Export DXF** size yalnızca kesim geometrisini verir — bkz. [lazer kesim için DXF hazırlama](/tr/blog/prepare-dxf-for-laser-cutting/).
+Kesim dosyası hazırlamayı kolaylaştıran budur. Text, ölçü satırları, Leaders ve Hatches işaretlerini kaldırın; **DXF olarak dışa aktar** model uzayında yalnızca kesim geometrisini bırakır — bkz. [lazer kesim için DXF hazırlama](/blog/prepare-dxf-for-laser-cutting/).
 
 ## Format seçimi
 
@@ -59,6 +60,7 @@ Her varlık türü dahildir:
 - Leaders (multileader'lar)
 - Hatches, deseni, ölçeği, açısı ve başlangıç noktasıyla birlikte
 - Layers ve Linetypes
+- Görünüm pencereleriyle yerleşimler ve metin, kılavuz ve ölçü stilleri
 - Dolgulu katılar ve blok referansları, çizdikleri bloklarla birlikte
 
 ### DXF dışa aktarma

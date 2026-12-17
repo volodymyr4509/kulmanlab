@@ -8,7 +8,7 @@ order: 3
 
 # Angle
 
-`Vinkel`-kommandot mäter den inre vinkeln vid en vertex som bildas av två linjesegment genom tre klickade punkter. Resultatet — alltid mellan 0° och 180° — visas i terminalen med 4 decimaler. Det är ett av tre mätkommandon — [Distance](../distance/) mäter rak linjelängd, och [Area](../area/) mäter arean och omkretsen av en polygon.
+`Vinkel`-kommandot mäter den inre vinkeln vid en vertex som bildas av två linjesegment genom tre klickade punkter. Resultatet — alltid mellan 0° och 180° — visas i terminalen med 4 decimaler. Förutom [Measure](../measure/), som läser av ritningen utan klickade punkter, finns två till: [Distance](../distance/) mäter rak linjelängd, och [Area](../area/) mäter arean och omkretsen av en polygon.
 
 ## Anatomin hos en vinkelmätning
 
@@ -71,10 +71,10 @@ Istället för att klicka kan du skriva en exakt position för någon av de tre 
 
 | Tangent | Åtgärd |
 |-----|--------|
-| `0`–`9`, `.`, `-` | Starta X-koordinatinmatning |
+| `0`–`9`, `.`, `-` | Starta X-koordinatinmatning, eller skriv en längd medan markören är vinkellåst |
 | `,` | Lås X och gå vidare till Y-inmatning |
 | `Backspace` | Ta bort senast skrivna tecken |
-| `Enter` | Bekräfta den inskrivna koordinaten |
+| `Enter` / `Space` | Bekräfta den inskrivna koordinaten eller längden |
 | `Escape` | Avbryt och avsluta |
 
 ## Anteckningar

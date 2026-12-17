@@ -12,8 +12,8 @@ Der Befehl `FührungsarmHinzufügen` fügt einer vorhandenen Mehrfachführungsli
 
 ## Einen Arm hinzufügen
 
-1. Geben Sie `FührungsarmHinzufügen` im Terminal ein.
-2. **Klicken Sie auf eine vorhandene Mehrfachführungslinie**, um sie auszuwählen.
+1. Geben Sie `FührungsarmHinzufügen` im Terminal ein oder klicken Sie auf die Schaltfläche **Führungsarm hinzufügen**.
+2. **Klicken Sie auf eine vorhandene Mehrfachführungslinie**, um sie auszuwählen. Ist bereits genau eine Mehrfachführungslinie ausgewählt, entfällt dieser Schritt.
 3. **Klicken Sie auf die neue Pfeilspitze** oder geben Sie `X,Y` ein und drücken Sie **Enter** für eine genaue Koordinate. Eine Vorschaulinie zeigt vom Cursor zum Knickpunkt der Führungslinie.
 
 Der Arm wird platziert und der Befehl bleibt bei derselben Führungslinie, sodass jede weitere Auswahl ihr einen Arm hinzufügt. Drücken Sie **Enter** oder **Space** zum Beenden, sobald mindestens ein Arm hinzugefügt wurde, oder jederzeit **Escape**. Für eine andere Führungslinie rufen Sie den Befehl erneut auf.
@@ -48,7 +48,7 @@ Anstelle eines Klicks können Sie eine genaue Position eingeben:
 
 ## Hinweise
 
-- Nur **Mehrfachführungslinie**-Entitäten können ausgewählt werden — das Anklicken anderer Entitätstypen hat keine Wirkung.
+- Nur **Mehrfachführungslinie**-Entitäten können ausgewählt werden — das Anklicken anderer Entitätstypen protokolliert nur, dass keine Führungslinie gefunden wurde.
 - Der neue Arm beginnt am vorhandenen Knickpunkt; Sie wählen nur, wohin die Pfeilspitze zeigt.
 - Es gibt keine Begrenzung für die Anzahl der Arme einer Mehrfachführungslinie.
 

@@ -97,4 +97,4 @@ Zie [Teksteditor — rijke modus](../../interface/text-editor/#rich-mode) voor d
 
 ## DXF-compatibiliteit
 
-KulmanLab leest en schrijft `MLEADER`-entiteiten en hun benoemde `MLEADERSTYLE`-records. Pijlpunten, armen, aanlandingsgeometrie, tekst, bevestiging, rotatie, kader en gekoppelde stijl blijven behouden waar DXF ze ondersteunt.
+KulmanLab leest en schrijft `MULTILEADER`-entiteiten en benoemde `MLEADERSTYLE`-records. Pijlpunten, armen, aanlandingsgeometrie, tekstinhoud en opmaak, bevestiging, rotatie en kader blijven behouden waar DXF ze ondersteunt. Een leader is niet gekoppeld aan een benoemde stijl: geëxporteerde leaders verwijzen naar `Standard`.

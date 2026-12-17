@@ -44,7 +44,7 @@ Danna abu → danna maɓallin Delete → an gama
 
 ## Dawo da abubuwan da aka share
 
-Ana iya soke sharewa da umarnin [Undo](../undo/) (rubuta `Soke` ko yi amfani da maɓallin kayan aiki). Ana iya soke har zuwa **matakai 20** ga kowane fayil, kuma tarihin yana ci gaba da wanzuwa a rananan-shafi. Idan ka wuce sharewa 20 ba tare da ajiyewa ba, sharewa na farko ba za a iya dawo da su ba.
+Ana iya soke sharewa da umarnin [Undo](../undo/) (rubuta `Soke` ko yi amfani da maɓallin kayan aiki). Ana iya soke har zuwa **matakai 20** ga kowane fayil, kuma tarihin yana ci gaba da wanzuwa a rananan-shafi. Sharewar da ta wuce canje-canje 20 baya ba za a iya dawo da ita da Soke ba.
 
 ## Abubuwan da ake goyon baya
 

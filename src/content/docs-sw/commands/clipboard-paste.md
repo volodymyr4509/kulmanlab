@@ -27,6 +27,7 @@ Muhtasari huo hushikiliwa na **kipimo cha marejeo** cha nakala — kona ya chini
 | **Kuhamisha** | Vitu husogezwa kwa kiasi cha kishale − kipimo cha marejeo |
 | **Kuunganisha tabaka** | Kila tabaka lililorejelewa lakini halipo kwenye mchoro lengwa huongezwa kwa jina |
 | **Kuunganisha aina za mistari** | Kila aina ya mstari iliyorejelewa lakini haipo kwenye mchoro lengwa huongezwa kwa jina |
+| **Kuunganisha bloku** | Ufafanuzi wowote wa bloku ambao mchoro lengwa hauna huongezwa kwa jina; pale ambapo tayari una wenye jina hilo, wake ndio unaotumika |
 | **Uteuzi** | Uteuzi wa awali husafishwa na vitu vilivyobandikwa huwa uteuzi |
 
 ### Kuunganisha tabaka na aina za mistari

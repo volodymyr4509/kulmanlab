@@ -1,6 +1,6 @@
 ---
 title: Hatch Manager 命令 —— 浏览并上传 .pat 图案
-description: Hatch Manager 命令会打开一个对话框，用于浏览带有实时样本预览的 hatch 图案，以及上传你自己的 .pat 图案文件。上传的文件会保存在浏览器中，并覆盖同名的内置图案。
+description: Hatch Manager 命令会打开一个对话框，用于浏览带有实时样本预览的 hatch 图案，以及上传你自己的 .pat 图案文件。上传的图案会保存在浏览器中，并覆盖同名的内置图案。
 keywords: [hatch manager, 自定义 hatch 图案 CAD, 上传 pat 文件, acad.pat, hatch 图案库, ANSI31, kulmanlab]
 group: style
 order: 4
@@ -12,7 +12,7 @@ order: 4
 
 ## 打开 Hatch Manager
 
-在终端输入 `HatchManager`。这与点击 hatch 的 **Pattern** 芯片时打开的图案选择器不同 —— 选择器为单个 hatch 选择图案，而 Hatch Manager 是你添加或移除 `.pat` 文件的地方。
+在终端输入 `HatchManager`，或单击图案选择器底部的**图案管理器**。这与点击 hatch 的 **Pattern** 芯片时打开的图案选择器不同 —— 选择器为单个 hatch 选择图案，而 Hatch Manager 是你添加或移除 `.pat` 文件的地方。
 
 ## 图案分组
 
@@ -29,7 +29,7 @@ order: 4
 2. 选择一个 `.pat` 文件 —— 标准的 hatch 图案格式。单个文件通常会一次定义许多具名图案；它们都会作为独立条目出现在 **User** 分组中，按名称列出。文件本身不会被保留。
 3. 图案会永久保存在浏览器中（IndexedDB），并在你下次打开 KulmanLab CAD 时自动重新加载。
 
-上传定义了与某个内置图案同名图案的文件会**覆盖**默认值 —— 这是获取 Autodesk 官方图案定义的受支持方式：上传真正的 `acad.pat`，其中 ANSI31 及其他标准名称的版本就会取代 KulmanLab 自身的近似实现。
+上传定义了与某个内置图案同名图案的文件会**覆盖**默认值 —— 这是获取权威图案定义的受支持方式：上传真正的 `acad.pat`，其中 ANSI31 及其他标准名称的版本就会取代 KulmanLab 自身的近似实现。
 
 如果某个图形引用了一个你的图案库中没有的图案名称 —— 例如从使用了你尚未上传的 `acad.pat` 中某个图案的 DXF 导入而来 —— hatch 仍会渲染，使用 `ANSI31` 作为替代，而不是回退为平面、无图案的填充。
 
@@ -46,5 +46,5 @@ order: 4
 
 ## 相关命令
 
-- [Hatch](../hatch/) —— 使用当前选定的图案填充点击的区域
+- [Hatch](../hatch/) —— 使用图案选择器中最近一次选取的图案填充点击的区域
 - [Font Manager](../font-manager/) —— 相同的上传/浏览模式，用于自定义字体而非 hatch 图案

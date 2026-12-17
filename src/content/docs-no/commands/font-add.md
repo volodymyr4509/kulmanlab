@@ -8,11 +8,11 @@ order: 3
 
 # FontAdd
 
-Kommandoen `SkriftLeggTil` åpner systemets filvelger for å laste opp en egendefinert `.ttf`-skrift, uten å først åpne [Font Manager](../font-manager/)-dialogen. Det er den samme opplastingen som knappen **Add Font** i Font Manager utløser — FontAdd er bare en direkte vei dit fra terminalen.
+Kommandoen `SkriftLeggTil` åpner systemets filvelger for å laste opp en egendefinert `.ttf`-skrift, uten å først åpne [Font Manager](../font-manager/)-dialogen. Det er den samme opplastingen som knappen **Legg til .ttf-fil** i Font Manager utløser — FontAdd er bare en direkte vei dit fra terminalen.
 
 ## Laste opp en skrift
 
-1. Skriv `SkriftLeggTil` i terminalen, eller klikk **Add Font** i bunnteksten på [Font Manager](../font-manager/)-dialogen.
+1. Skriv `SkriftLeggTil` i terminalen, eller klikk **Legg til .ttf-fil** i bunnteksten på [Font Manager](../font-manager/)-dialogen.
 2. Velg en `.ttf`-fil i systemets filvelger. Kun TrueType-skrifter støttes — `.otf` og `.woff`/`.woff2` støttes ikke.
 
 Kommandoen avsluttes så snart filvelgeren åpnes — det følger ikke noe videre klikk eller terminalinntasting. Skriften registreres og vises i **User**-gruppen så snart filen er valgt.
@@ -31,5 +31,5 @@ FontAdd har ingen egen tastaturinteraksjon — hele kommandoen består av nettle
 
 | Kommando | Hva den gjør |
 |---------|-------------|
-| [Font Manager](../font-manager/) | Bla gjennom, forhåndsvis, velg og fjern skrifter, inkludert dine egne opplastinger |
+| [Font Manager](../font-manager/) | Bla gjennom, forhåndsvis og fjern skrifter, inkludert dine egne opplastinger |
 | [Text](../text/) | Plasserer tekstetikettene som skriftvalgene gjelder for |

@@ -13,11 +13,11 @@ Het `VensterRechthoek`-commando maakt een nieuwe viewport in de actieve papierla
 ## Een viewport maken
 
 1. Schakel over naar een papierlayout via het tabblad onderaan het scherm.
-2. Typ `VensterRechthoek` in de terminal of klik op de werkbalkknop **Viewport Rectangle**.
+2. Typ `VensterRechthoek` in de terminal of klik op de knop **Nieuw venster** in het vensterspaneel links.
 3. **Klik op de eerste hoek**, of typ `X,Y` en druk op **Enter** voor een exacte coördinaat.
 4. **Klik op de tegenoverliggende hoek** — de viewport wordt onmiddellijk geplaatst. Coördinateninvoer werkt hier ook.
 
-De nieuwe viewport toont het volledige model op de standaardschaal van de layout. Gebruik het scrollwiel binnen de viewport om te zoomen, of sleep met de middelste muisknop om het modelbeeld te verschuiven.
+Het nieuwe venster toont de modelruimte gecentreerd op de oorsprong (0,0) op de standaardschaal van de lay-out. Gebruik met het venster geselecteerd het scrollwiel erbinnen om te zoomen, sleep met de middelste muisknop om het modelbeeld te verschuiven, of voer [Fit](../fit/) uit om het hele model erin te passen.
 
 ## Coördinateninvoer
 
@@ -39,12 +39,13 @@ Bij beide hoekstappen kunt u een exacte coördinaat typen:
 
 ## Een viewport bewerken
 
-Klik na het plaatsen van een viewport erop om deze te selecteren:
+Klik na het plaatsen van een venster op de rand ervan om het te selecteren:
 
-- **Sleep de randen of hoeken** om het formaat te wijzigen.
-- **Sleep de middelste grip** om deze te verplaatsen.
+- **Klik op een rand- of hoekgrip**, beweeg en klik opnieuw om het formaat te wijzigen.
+- **Klik op de middelste grip**, beweeg en klik opnieuw om het te verplaatsen.
+- Druk op **Delete** of **Backspace** om het te verwijderen.
 - Gebruik de **schaalkiezer** in de bedieningsbalk om een exacte schaal in te stellen (bijv. 1:50). Om een schaal in te voeren die niet in de lijst staat, typt u deze rechtstreeks in het invoerveld onderaan de vervolgkeuzelijst — dit accepteert verhoudingsformaat (`1:200`, `5:1`) of een gewoon decimaal getal (`0.005`); druk vervolgens op **Enter**.
-- Rechtsklik op een viewport en gebruik **Lock** om onbedoelde wijzigingen te voorkomen.
+- Gebruik de knop **Vensterschaal vergrendelen** in de besturingsbalk om onbedoelde wijzigingen te voorkomen: een vergrendeld venster kan niet worden vergroot of verkleind, verplaatst, gezoomd, verschoven of verwijderd.
 
 ## Opmerkingen
 

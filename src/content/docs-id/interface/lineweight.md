@@ -15,7 +15,7 @@ Chip **lineweight** di toolbar mengontrol lebar goresan yang ditetapkan ke setia
 | Nilai | Arti |
 |-------|---------|
 | **From Layer** | Entitas mewarisi ketebalan garis yang ditentukan pada layer-nya. Lebar aktual yang ditampilkan bergantung pada pengaturan layer. |
-| **Default** | Menggunakan lebar default aplikasi — dirender sebagai garis tipis (1 px). Tidak menggantikan pengaturan ketebalan garis layer dalam DXF. |
+| **Default** | Menggunakan lebar default aplikasi — dirender sebagai garis tipis (1 px). Ketebalan garis layer tidak dipakai. |
 | **0.00 mm – 2.11 mm** | Lebar tetap yang eksplisit. Entitas membawa nilai ini terlepas dari ketebalan garis layer-nya. |
 
 Nilai ketebalan garis DXF standar tersedia: 0.00, 0.05, 0.09, 0.13, 0.15, 0.18, 0.20, 0.25, 0.30, 0.35, 0.40, 0.50, 0.53, 0.60, 0.70, 0.80, 0.90, 1.00, 1.06, 1.20, 1.40, 1.58, 2.00, dan 2.11 mm.
@@ -28,8 +28,8 @@ Untuk mengubah ketebalan garis entitas yang ada, pilih mereka dan edit field **L
 
 ## Rendering
 
-Ketebalan garis dirender pada skala **3.78 px per mm** (96 dpi). Garis 0.25 mm kira-kira 1 px lebar di layar; garis 1.00 mm kira-kira 4 px. Nilai yang sangat tipis (0.00 mm dan negatif) selalu dirender setidaknya 0.5 px sehingga tetap terlihat pada tingkat zoom mana pun.
+Ketebalan garis dirender pada skala **3.78 px per mm** (96 dpi). Garis 0.25 mm kira-kira 1 px lebar di layar; garis 1.00 mm kira-kira 4 px. Garis 0.00 mm digambar sebagai garis rambut 0.5 px, dan **Default** sebagai 1 px. Jika **Tampilkan tebal garis** (`LWT`) dimatikan di bilah kontrol, semua garis digambar tipis.
 
 ## Kompatibilitas DXF
 
-Nilai ketebalan garis disimpan sebagai bilangan bulat dalam seperseratus milimeter (mis. 25 = 0.25 mm) dalam rekaman entitas DXF `LWPOLYLINE`, `LINE`, `CIRCLE`, dan lainnya. **From Layer** disimpan sebagai `-1` dan **Default** sebagai `-3`, sesuai dengan spesifikasi DXF. File dapat dipertukarkan tanpa kehilangan data di aplikasi yang kompatibel dengan DXF mana pun.
+Nilai ketebalan garis disimpan sebagai bilangan bulat dalam seperseratus milimeter (mis. 25 = 0.25 mm) dalam rekaman entitas DXF `LWPOLYLINE`, `LINE`, `CIRCLE`, dan lainnya. Entitas **From Layer** ditulis tanpa kode ketebalan garis, yang dibaca DXF sebagai ByLayer, dan **Default** ditulis sebagai `-3`. File dapat dipertukarkan tanpa kehilangan data di aplikasi yang kompatibel dengan DXF mana pun.

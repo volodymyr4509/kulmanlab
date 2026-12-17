@@ -8,7 +8,7 @@ order: 5
 
 # Dimension Aligned
 
-Der `dimaligned`-Befehl platziert eine Bemaßung, die den **tatsächlichen geradlinigen Abstand** zwischen zwei Punkten misst. Die Bemaßungslinie verläuft parallel zur die beiden Punkte verbindenden Linie, sodass sie in beliebigem Winkel stehen kann. Dies ist der wesentliche Unterschied zu [Dimension Linear](../dim-linear/), das auf horizontal oder vertikal beschränkt ist.
+Der Befehl `AusgerichteteBemaßung` (Alias `dal`) platziert eine Bemaßung, die den **tatsächlichen geradlinigen Abstand** zwischen zwei Punkten misst. Die Bemaßungslinie verläuft parallel zur die beiden Punkte verbindenden Linie, sodass sie in beliebigem Winkel stehen kann. Dies ist der wesentliche Unterschied zu [Dimension Linear](../dim-linear/), das auf horizontal oder vertikal beschränkt ist.
 
 ## Aufbau einer ausgerichteten Bemaßung
 
@@ -29,7 +29,7 @@ p1
 
 ## Eine ausgerichtete Bemaßung platzieren
 
-1. Geben Sie `dimaligned` im Terminal ein oder klicken Sie auf die Schaltfläche **Dimension Aligned** in der Symbolleiste.
+1. Geben Sie `AusgerichteteBemaßung` (oder `dal`) im Terminal ein oder klicken Sie auf die Schaltfläche **Dimension Aligned** in der Symbolleiste.
 2. **Ursprung der ersten Maßhilfslinie klicken** (p1), oder geben Sie `X,Y` ein und drücken Sie **Enter** für eine genaue Koordinate.
 3. **Ursprung der zweiten Maßhilfslinie klicken** (p2). Koordinateneingabe funktioniert hier ebenfalls.
 4. **Mauszeiger bewegen**, um den senkrechten Versatz der Bemaßungslinie festzulegen.

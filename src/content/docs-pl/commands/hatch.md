@@ -34,7 +34,7 @@ Polecenie `Kreskowanie` wypełnia obszar otaczający kliknięty punkt wzorem. Ko
 
 ## Co może utworzyć kontur
 
-Dowolna kombinacja tych typów elementów może utworzyć kontur, w dowolnym zestawieniu, o ile łączą się końcami bez żadnej przerwy:
+Dowolna kombinacja tych typów elementów może utworzyć kontur, w dowolnym zestawieniu, o ile stykają się końcami lub przecinają, bez żadnej przerwy:
 
 - [Line](../line/)
 - [Arc](../arc/)
@@ -43,11 +43,11 @@ Dowolna kombinacja tych typów elementów może utworzyć kontur, w dowolnym zes
 - [Polyline](../polyline/) (otwarta lub zamknięta) i [Rectangle](../rectangle/)
 - [Spline CV / Spline Fit](../spline-cv/) — każda pętla splajnu przecinającego sam siebie jest osobnym obszarem
 
-Elementy Text, Multileader i Dimension nigdy nie są traktowane jako kontury.
+Elementy Text, Multileader, Dimension, Point i inne Hatch nigdy nie są traktowane jako kontury. Geometria wewnątrz odniesień do bloków się liczy; obiekty na zamrożonych warstwach lub ukryte poleceniem [Isolate](../isolate/) lub [Hide](../hide/) — nie.
 
 ## Wyspy
 
-Wszystko, co jest całkowicie zamknięte wewnątrz klikniętego obszaru — okrąg, zamknięta polilinia, kontur innego hatch — staje się **wyspą**: wypełnienie zatrzymuje się na jej krawędzi, a sama wyspa pozostaje pusta. Umieść zamknięty kształt wewnątrz innego zamkniętego kształtu, a wypełnienie zmienia się na przemian, dziura w wypełnieniu w dziurze, według tej samej zasady wewnątrz/na zewnątrz na każdym poziomie.
+Wszystko, co jest całkowicie zamknięte wewnątrz klikniętego obszaru — okrąg, zamknięta polilinia, linie zamykające pętlę — staje się **wyspą**: wypełnienie zatrzymuje się na jej krawędzi, a sama wyspa pozostaje pusta. Umieść zamknięty kształt wewnątrz innego zamkniętego kształtu, a wypełnienie zmienia się na przemian, dziura w wypełnieniu w dziurze, według tej samej zasady wewnątrz/na zewnątrz na każdym poziomie.
 
 ## Gdy wybór się nie powiedzie
 
@@ -64,7 +64,7 @@ Polecenie pozostaje aktywne po nieudanym wyborze — przeczytaj komunikat, popra
 
 ## Wybieranie wzoru
 
-Każdy nowy hatch zaczyna się wypełniony wzorem `ANSI31` (lub jakimkolwiek wzorem, którego użył *ostatnio* edytowany hatch) — przed rysowaniem nie ma selektora wzorów. Aby użyć innego wzoru:
+Każdy nowy hatch zaczyna się wypełniony wzorem `ANSI31` (lub wzorem *ostatnio wybranym* w selektorze wzorów) — przed rysowaniem nie ma selektora wzorów. Aby użyć innego wzoru:
 
 1. Wybierz istniejący hatch i otwórz jego pole **Pattern** w panelu właściwości — otwiera to selektor wzorów, siatkę nazwanych próbek pogrupowanych według pochodzenia każdego wzoru.
 2. Kliknij wzór, aby go zastosować — wypełnienie aktualizuje się natychmiast.
@@ -95,6 +95,7 @@ Wybrany hatch chwyta swój kontur w taki sam sposób, w jaki Polyline chwyta swo
 | **Róg** | Przesuwa ten róg. Prosta krawędź podąża dokładnie; łuk dopasowuje się ponownie, aby nadal przechodzić przez oba sąsiednie elementy; krawędź elipsy lub splajnu może wylądować tylko gdzieś na własnej krzywej, więc róg przyczepia się do najbliższego na niej punktu |
 | **Środek krawędzi — krawędź linii, elipsy lub splajnu** | Przesuwa całą krawędź; krawędzie po obu stronach są przycinane lub wydłużane, aby pozostać z nią połączone |
 | **Środek krawędzi — krawędź łuku** | **Wygina** łuk przez kursor zamiast go przesuwać — oba końce pozostają dokładnie tam, gdzie były, a nic innego w konturze się nie porusza |
+| **Punkt kontrolny lub dopasowania splajnu** | Wygina tę krawędź splajnu; sąsiednie krawędzie są dociągane |
 | **Środek** (cały hatch) | Aktywuje [Move](../move/) dla całego hatch |
 
 Podgląd przeciągania pokazuje kontur jako przerywany zarys zamiast pełnego wypełnienia podczas przeciągania — oryginalne wypełnienie pozostaje widoczne pod spodem, dopóki nie puścisz, ponieważ podgląd może jedynie malować na tym, co już istnieje, nigdy niczego z tego nie usuwać.

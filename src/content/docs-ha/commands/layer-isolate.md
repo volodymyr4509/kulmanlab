@@ -21,7 +21,7 @@ Umarnin `KeɓeMataki` yana daskare kowace layer **sai** waɗanda suke na abubuwa
 **Kunna, sannan zaɓi**:
 
 1. Rubuta `KeɓeMataki` ko danna maɓallin kayan aiki.
-2. **Zaɓi abubuwa** — danna abubuwa daban-daban ko ja don zaɓi ta yanki.
+2. **Zaɓi abubuwa** — danna abubuwa daban-daban ko danna kusurwoyi biyu na akwati don zaɓi ta yanki.
 3. Danna **Enter** ko **Space** don tabbatarwa — ana amfani da keɓancewa.
 
 ## Marfe na maɓallan madannai

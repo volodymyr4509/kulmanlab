@@ -41,7 +41,7 @@ Jokaisen sijoituksen jälkeen komento palaa vaiheeseen 3 **samalla etäisyydell�
 | **Circle** | Samankeskinen ympyrä; napsauta ulkopuolelta → suurempi säde, sisäpuolelta → pienempi säde |
 | **Arc** | Samankeskinen kaari uudella säteellä; sama kulmaväli säilyy |
 | **Ellipse** | Molempia puoliakseleja kasvatetaan tai pienennetään samalla etäisyydellä |
-| **Polyline** | Jokainen segmentti siirretään itsenäisesti; vierekkäiset offset-segmentit viistetään kulmissa |
+| **Polyline** | Jokainen segmentti siirretään itsenäisesti; vierekkäiset offset-segmentit viistetään kulmissa. Kun polylinja on etäisyyttä kapeampi, tulos voi syntyä useana palana tai jäädä kokonaan syntymättä |
 | **Spline** | Käyrä, joka kulkee alkuperäisen suuntaisena siirtymän etäisyydellä |
 
 **Circle-, Arc- ja Ellipse**-entiteeteille: jos sisäänpäin suuntautuva offset pienentäisi minkä tahansa säteen tai puoliakselin nollaan tai alle, offsetia ei sovelleta.

@@ -12,8 +12,8 @@ Perintah `PenunjukHapus` menghapus satu lengan kepala panah dari multileader yan
 
 ## Menghapus lengan
 
-1. Ketik `PenunjukHapus` di terminal.
-2. **Klik multileader** yang memiliki dua atau lebih lengan. Jika leader yang diklik hanya memiliki satu lengan, terminal menampilkan error dan menunggu seleksi yang valid.
+1. Ketik `PenunjukHapus` di terminal atau klik tombol toolbar **Hapus Lengan Penunjuk**.
+2. **Klik multileader** yang memiliki dua atau lebih lengan (dilewati jika tepat satu penunjuk seperti itu sudah dipilih). Jika leader yang diklik hanya memiliki satu lengan, terminal menampilkan error dan menunggu seleksi yang valid.
 3. **Gerakkan kursor dekat lengan** yang ingin dihapus — lengan terdekat disorot dengan penanda.
 4. **Klik** untuk menghapus lengan tersebut.
 
@@ -30,7 +30,7 @@ Lengan dihapus dan perintah tetap pada leader yang sama, sehingga Anda bisa meng
 
 ## Cara lengan terdekat ditentukan
 
-Perintah mengukur jarak tegak lurus dari kursor ke segmen garis setiap lengan (termasuk segmen dari titik lengan terakhir ke dogleg). Lengan dengan jarak terkecil disorot dan akan dihapus saat diklik.
+Perintah mengukur jarak dari kursor ke setiap lengan — segmen lurus dari ujungnya ke dogleg. Lengan dengan jarak terkecil ditandai pada ujungnya dan akan dihapus saat diklik.
 
 ## Referensi keyboard
 

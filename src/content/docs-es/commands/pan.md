@@ -21,6 +21,8 @@ El comando `Encuadre` entra en un modo persistente de arrastre para desplazar la
 
 La forma más rápida de desplazar: **mantén presionado el botón central del ratón y arrastra** en cualquier momento, incluso mientras otro comando está activo. No se necesita activar ningún comando. Soltar el botón central regresa al estado en que estabas.
 
+En una presentación, un arrastre con el botón central que empieza dentro de una ventana seleccionada y desbloqueada desplaza el modelo dentro de ella en lugar de la hoja.
+
 ## El borde del espacio de dibujo
 
 La vista no puede alejarse más de 10.000.000.000 (10¹⁰) unidades de dibujo del origen en ninguna dirección. Al desplazar o hacer zoom contra ese borde, la vista se detiene y aparece una línea roja a lo largo del lado empujado, que se desvanece dos segundos después del último empujón.

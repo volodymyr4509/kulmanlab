@@ -67,6 +67,7 @@ Pressionar uma tecla no pedido de escala aplica o alinhamento imediatamente — 
 |-------|------|
 | `Enter` / `Espaço` | Confirma a seleção e avança para a fase S1 |
 | `Enter` / `Espaço` (no passo S2) | Salta a rotação — aplica um alinhamento apenas de translação usando S1 e D1 |
+| `0`–`9`, `.`, `-`, `,` | Digita uma coordenada X,Y em qualquer um dos quatro passos de ponto |
 | `S` | Aplica o alinhamento com escala |
 | `N` / `Enter` (no pedido de escala) | Aplica o alinhamento sem escala |
 | `Escape` | Cancela o comando |

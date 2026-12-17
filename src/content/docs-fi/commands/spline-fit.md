@@ -37,9 +37,9 @@ Napsauttamisen sijaan voit kirjoittaa tarkan sijainnin mille tahansa sovituspist
 | Näppäin | Toiminto |
 |-----|--------|
 | `0`–`9`, `.`, `-` | Aloita X-koordinaatin syöttö |
-| `,` | Lukitse X ja siirry Y:n syöttöön |
+| `,` tai `Space` | Lukitse X ja siirry Y:n syöttöön |
 | `Backspace` | Poista viimeksi kirjoitettu merkki |
-| `Enter` / `Space` | Vahvista kirjoitettu koordinaatti (vain Enter), tai viimeistele spline jos syöte ei ole käynnissä ja ≥ 2 pistettä on olemassa |
+| `Enter` / `Space` | Vahvista kirjoitettu koordinaatti , tai viimeistele spline jos syöte ei ole käynnissä ja ≥ 2 pistettä on olemassa |
 | `Escape` | Hylkää kaikki pisteet ja poistu |
 
 ## Kahvamuokkaus — muotoilu uudelleen sovituspisteiden kautta
@@ -66,12 +66,12 @@ Yhtä "siirrä koko spline" -kahvaa ei ole. Siirtääksesi koko splinen, käytä
 
 | Komento | Mitä splinelle tapahtuu |
 |---------|---------------------------|
-| [Move](../move/) | Siirtää kaikkia sovituspisteitä ja uudelleen laskettuja CV:tä samalla siirtymällä |
+| [Move](../move/) | Siirtää kaikkia sovituspisteitä ja CV:itä samalla siirtymällä |
 | [Copy](../copy/) | Luo identtisen splinen uuteen sijaintiin |
 | [Rotate](../rotate/) | Kiertää kaikkia sovituspisteitä valitun perustepisteen ympäri |
 | [Mirror](../mirror/) | Peilaa kaikki sovituspisteet peiliakselin yli |
 | [Scale](../scale/) | Skaalaa kaikkia sovituspisteitä yhtenäisesti perustepisteestä |
-| [Trim](../trim/) | Leikkaa splinen sen leikkauspisteistä — kukin pala on sama käyrä pienemmällä osuudella |
+| [Trim](../trim/) | Leikkaa splinen sen leikkauspisteistä — kukin pala on sama käyrä pienemmällä osuudella, ja se on ohjauspistespline ilman sovituspisteitä |
 | [Offset](../offset/) | Luo splinen asetetulle etäisyydelle tästä |
 | [Delete](../delete/) | Poistaa splinen |
 
@@ -87,13 +87,13 @@ Splinet tukevat **Trim**- ja **Offset**-komentoja, mutta eivät **Extend**-komen
 | Taso | `0` | Tason kohdistus |
 | Linetype | ByLayer | Nimetty viivakuvio |
 | Linetype Scale | 1 | Viivakuvion skaalauskerroin |
-| Thickness | 0 | Suulakepuristuksen paksuus |
+| Lineweight | ByLayer | Viivan leveys näytöllä ja tulosteessa |
 
 **Geometria**
 
 | Ominaisuus | Merkitys |
 |----------|---------|
-| Degree | Polynomin aste — aina 3 (kuutiollinen) |
+| Degree | Polynomin aste — 3 (kuutiollinen) tällä komennolla piirretylle splinelle; tuotu spline säilyttää omansa |
 | Fit Points | Kaikkien napsautettujen läpikulkupisteiden koordinaatit |
 | Control Vertices | Sisäisesti lasketut CV:t joita käytetään käyrän renderöintiin |
 
@@ -108,4 +108,4 @@ Splinet tukevat **Trim**- ja **Offset**-komentoja, mutta eivät **Extend**-komen
 
 ## DXF — SPLINE-entiteetti (sovituspistemuoto)
 
-Sovitussplinet tallennetaan `SPLINE`-entiteetteinä DXF-tiedostossa, tallentaen sekä sovituspisteiden koordinaatit että lasketut ohjauspisteet. `splineFlag` asetetaan arvoon `8` (fit-point-spline), jotta uudelleenlataava sovellus tietää, mikä pistejoukko näytetään muokattavina kahvoina. Kaikki ominaisuudet — väri, taso, linetype, linetype-mittakaava ja paksuus — säilyvät edestakaisessa matkassa ilman häviötä. DXF-sovellukset, jotka tukevat sovituspiste-splinejä (LibreCAD, FreeCAD), näyttävät sovituspisteet ensisijaisena muokattavana datana.
+Sovitussplinet tallennetaan `SPLINE`-entiteetteinä DXF-tiedostossa, tallentaen sekä sovituspisteiden koordinaatit että lasketut ohjauspisteet. Sovituspisteet säilyvät uudelleenlatauksessa, joten ne pysyvät muokattavina kahvoina. Kaikki ominaisuudet — väri, taso, linetype, linetype-mittakaava ja viivanpaksuus — säilyvät edestakaisessa matkassa ilman häviötä. DXF-sovellukset, jotka tukevat sovituspiste-splinejä (LibreCAD, FreeCAD), näyttävät sovituspisteet ensisijaisena muokattavana datana.

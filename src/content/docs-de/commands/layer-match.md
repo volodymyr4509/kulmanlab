@@ -22,7 +22,7 @@ Der Befehl `LayerWieQuelle` weist den Layer ausgewählter Entitäten neu zu, sod
 **Aktivieren, dann auswählen**:
 
 1. Geben Sie `LayerWieQuelle` ein oder klicken Sie auf die Schaltfläche in der Symbolleiste, ohne etwas ausgewählt zu haben.
-2. **Zielobjekte auswählen** — klicken Sie, um einzelne Entitäten umzuschalten, oder ziehen Sie, um flächig auszuwählen.
+2. **Zielobjekte auswählen** — klicken Sie, um einzelne Entitäten umzuschalten, oder klicken Sie zwei Ecken eines Rahmens an, um flächig auszuwählen.
 3. Drücken Sie **Enter** oder **Space**, um die Auswahl zu bestätigen.
 4. **Klicken Sie auf das Quellobjekt** — dessen Layer wird auf alle Ziele angewendet.
 

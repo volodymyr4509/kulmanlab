@@ -13,11 +13,11 @@ Amri ya `DirishaMstatili` huunda mwonekano mpya katika mpangilio wa karatasi una
 ## Kuunda mwonekano
 
 1. Badilisha kwenye mpangilio wa karatasi ukitumia kichupo chini ya skrini.
-2. Andika `DirishaMstatili` kwenye terminal au bonyeza kitufe cha **Viewport Rectangle** kwenye upau wa zana.
+2. Andika `DirishaMstatili` kwenye terminal au bonyeza kitufe cha **Dirisha jipya** katika paneli ya Viewport upande wa kushoto.
 3. **Bonyeza kona ya kwanza**, au andika `X,Y` na ubonyeze **Enter** kwa kuratibu sahihi.
 4. **Bonyeza kona iliyo kinyume** — mwonekano huwekwa mara moja. Uingizaji wa kuratibu unafanya kazi hapa pia.
 
-Mwonekano mpya unaonyesha mfano wote kwa kiwango cha chaguo-msingi cha mpangilio. Tumia gurudumu la skrolini ndani ya mwonekano kupanua, au kokota kati kuhamisha mwonekano wa mfano.
+Dirisha jipya huonyesha nafasi ya Model ikiwa katikati ya asili yake (0,0) kwa kipimo cha chaguo-msingi cha mpangilio. Dirisha likiwa limechaguliwa, tumia gurudumu ndani yake kukuza, buruta kwa kitufe cha kati kusogeza mwonekano wa model, au endesha [Fit](../fit/) kutosheleza model nzima ndani yake.
 
 ## Uingizaji wa kuratibu
 
@@ -39,12 +39,13 @@ Katika hatua yoyote ya kona unaweza kuandika kuratibu sahihi:
 
 ## Kuhariri mwonekano
 
-Baada ya kuweka mwonekano, bonyeza kuuchagua:
+Baada ya kuweka dirisha, bonyeza mpaka wake kulichagua:
 
-- **Kokota kingo au kona** kubadilisha ukubwa.
-- **Kokota kishiko cha katikati** kuihamisha.
+- **Bonyeza kishiko cha ukingo au kona**, sogeza, na ubonyeze tena kubadilisha ukubwa.
+- **Bonyeza kishiko cha katikati**, sogeza, na ubonyeze tena kulihamisha.
+- Bonyeza **Delete** au **Backspace** kulifuta.
 - Tumia **kichaguo cha kiwango** kwenye upau wa udhibiti kuweka kiwango sahihi (mfano 1:50). Kuingiza kiwango ambacho hakiko kwenye orodha, kiandike moja kwa moja kwenye uga wa uingizaji chini ya menyu — inakubali muundo wa uwiano (`1:200`, `5:1`) au desimali ya kawaida (`0.005`), kisha ubonyeze **Enter**.
-- Bonyeza kulia mwonekano na utumie **Lock** kuzuia mabadiliko yasiyokusudiwa.
+- Tumia kitufe cha **Funga kipimo cha dirisha** kwenye upau wa udhibiti kuzuia mabadiliko yasiyokusudiwa: dirisha lililofungwa haliwezi kubadilishwa ukubwa, kuhamishwa, kukuzwa, kusogezwa wala kufutwa.
 
 ## Maelezo
 

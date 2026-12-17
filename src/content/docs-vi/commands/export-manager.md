@@ -30,11 +30,12 @@ Danh sách **Kiểu** có ba hàng: kiểu chữ, kiểu đường dẫn và ki�
 - **Một lựa chọn dùng cho cả hai định dạng.** Những gì bạn bỏ tích sẽ bị loại ra dù bạn bấm **Xuất JSON** hay **Xuất DXF**.
 - **Ô tích ở tiêu đề danh sách** tích hoặc bỏ tích toàn bộ danh sách.
 - **Các con số là ảnh chụp tại thời điểm đó.** Chúng được lấy khi cửa sổ mở. Đóng rồi mở lại để làm mới.
+- **Danh sách Entity chỉ tính model space.** Nó đếm và lọc các đối tượng model space. Mọi thứ vẽ trên layout hoặc bên trong định nghĩa khối đều được ghi vào tệp bất kể các ô đánh dấu.
 - **Không có gì bị xóa.** Việc bỏ tích chỉ định hình tệp xuất ra; bản thân bản vẽ vẫn nguyên vẹn.
 
 **Linear Dimensions** bao gồm kích thước thẳng, canh theo phương và nối tiếp: cùng một loại đối tượng do ba lệnh khác nhau tạo ra. Bán kính, đường kính và góc mỗi thứ có hàng riêng.
 
-Để làm tệp cắt, bỏ tích Text, các hàng kích thước, Leaders và Hatches rồi bấm **Xuất DXF** — bạn chỉ nhận được hình học để cắt, xem [chuẩn bị DXF cho cắt laser](/vi/blog/prepare-dxf-for-laser-cutting/).
+Để làm tệp cắt, bỏ tích Text, các hàng kích thước, Leaders và Hatches rồi bấm **Xuất DXF** — model space chỉ còn hình học để cắt, xem [chuẩn bị DXF cho cắt laser](/vi/blog/prepare-dxf-for-laser-cutting/).
 
 ## Chọn định dạng
 
@@ -59,6 +60,7 @@ Mỗi loại thực thể đều được bao gồm:
 - Leaders (multileader)
 - Hatches, bao gồm mẫu, tỷ lệ, góc và điểm gốc của chúng
 - Layers và Linetypes
+- Layout cùng viewport, và các kiểu chữ, kiểu đường dẫn, kiểu kích thước
 - Solid và tham chiếu khối, cùng các khối mà chúng vẽ
 
 ### Xuất DXF

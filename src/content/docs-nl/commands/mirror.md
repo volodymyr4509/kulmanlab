@@ -89,6 +89,7 @@ Elk entiteitstype wordt ondersteund. Geometrie wordt wiskundig gereflecteerd ove
 | Polylijn / Rechthoek | Elk hoekpunt gespiegeld |
 | Tekst | Ankerpunt gespiegeld; tekststring wordt **niet** omgekeerd |
 | Spline | Alle controlepunten / fit-punten gespiegeld |
+| Block reference | Als geheel gespiegeld, dus door het blok getekende tekst leest omgekeerd; attribuuttekst blijft leesbaar |
 
 ## Mirror versus Copy
 

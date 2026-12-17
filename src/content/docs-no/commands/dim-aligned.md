@@ -8,7 +8,7 @@ order: 5
 
 # Dimension Aligned
 
-Kommandoen `dimaligned` plasserer et mål som måler den **sanne rettlinjede avstanden** mellom to punkter. Mållinjen går parallelt med linjen som forbinder de to punktene, så den kan være i en hvilken som helst vinkel. Dette er den sentrale forskjellen fra [Dimension Linear](../dim-linear/), som er begrenset til horisontalt eller vertikalt.
+Kommandoen `DimensionAligned` (alias `dal`) plasserer et mål som måler den **sanne rettlinjede avstanden** mellom to punkter. Mållinjen går parallelt med linjen som forbinder de to punktene, så den kan være i en hvilken som helst vinkel. Dette er den sentrale forskjellen fra [Dimension Linear](../dim-linear/), som er begrenset til horisontalt eller vertikalt.
 
 ## Anatomien til et justert mål
 
@@ -29,7 +29,7 @@ p1
 
 ## Plassere et justert mål
 
-1. Skriv `dimaligned` i terminalen eller klikk på **Dimension Aligned**-knappen i verktøylinjen.
+1. Skriv `DimensionAligned` (eller `dal`) i terminalen eller klikk på **Dimension Aligned**-knappen i verktøylinjen.
 2. **Klikk opprinnelsen til den første hjelpelinjen** (p1), eller skriv `X,Y` og trykk **Enter** for en eksakt koordinat.
 3. **Klikk opprinnelsen til den andre hjelpelinjen** (p2). Koordinatinntasting fungerer også her.
 4. **Flytt markøren** til én side for å sette den vinkelrette forskyvningen av mållinjen.

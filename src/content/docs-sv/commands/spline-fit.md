@@ -37,9 +37,9 @@ Istället för att klicka kan du skriva en exakt position för valfri fitpunkt:
 | Tangent | Åtgärd |
 |-----|--------|
 | `0`–`9`, `.`, `-` | Starta X-koordinatinmatning |
-| `,` | Lås X och gå till Y-inmatning |
+| `,` eller `Space` | Lås X och gå till Y-inmatning |
 | `Backspace` | Ta bort senast skrivna tecken |
-| `Enter` / `Space` | Bekräfta inmatad koordinat (endast Enter), eller avsluta splinen om ingen inmatning pågår och ≥ 2 punkter finns |
+| `Enter` / `Space` | Bekräfta inmatad koordinat, eller avsluta splinen om ingen inmatning pågår och ≥ 2 punkter finns |
 | `Escape` | Kasta alla punkter och avsluta |
 
 ## Redigera med grepp — omforma via fitpunkter
@@ -66,12 +66,12 @@ Det finns inget "flytta hela splinen"-grepp. Använd [Move](../move/)-kommandot 
 
 | Kommando | Vad som händer med splinen |
 |---------|---------------------------|
-| [Move](../move/) | Flyttar alla fitpunkter och omräknade styrpunkter med samma förskjutning |
+| [Move](../move/) | Flyttar alla fitpunkter och styrpunkter med samma förskjutning |
 | [Copy](../copy/) | Skapar en identisk spline på en ny position |
 | [Rotate](../rotate/) | Roterar alla fitpunkter kring den valda baspunkten |
 | [Mirror](../mirror/) | Speglar alla fitpunkter över spegelaxeln |
 | [Scale](../scale/) | Skalar alla fitpunkter enhetligt från baspunkten |
-| [Trim](../trim/) | Klipper splinen vid dess skärningspunkter — varje bit är samma kurva över en mindre del av sig själv |
+| [Trim](../trim/) | Klipper splinen vid dess skärningspunkter — varje bit är samma kurva över en mindre del av sig själv, och är en kontrollpunktsspline utan fitpunkter |
 | [Offset](../offset/) | Skapar en spline på ett inställt avstånd från den här |
 | [Delete](../delete/) | Tar bort splinen |
 
@@ -87,13 +87,13 @@ Splines stöder **Trim** och **Offset**, men inte **Extend**.
 | Layer | `0` | Lagertilldelning |
 | Linetype | ByLayer | Namngivet linjetypsmönster |
 | Linetype Scale | 1 | Skalfaktor för linjetypsmönstret |
-| Thickness | 0 | Extruderingstjocklek |
+| Linjetjocklek | ByLayer | Streckets bredd på skärmen och i utskrift |
 
 **Geometri**
 
 | Egenskap | Betydelse |
 |----------|---------|
-| Degree | Polynomgrad — alltid 3 (kubisk) |
+| Degree | Polynomgrad — 3 (kubisk) för en spline ritad med detta kommando; en importerad spline behåller sin egen |
 | Fit Points | Koordinater för alla klickade genompasseringspunkter |
 | Control Vertices | Internt beräknade styrpunkter som används för att rendera kurvan |
 
@@ -108,4 +108,4 @@ Splines stöder **Trim** och **Offset**, men inte **Extend**.
 
 ## DXF — SPLINE-entitet (fitpunktsform)
 
-Fitsplines sparas som `SPLINE`-entiteter i DXF-filen, med lagring av både fitpunktskoordinaterna och de beräknade styrpunkterna. `splineFlag` sätts till `8` (fitpunktsspline) så att ett program som laddar om filen vet vilken uppsättning punkter som ska visas som redigerbara grepp. Alla egenskaper — färg, lager, linjetyp, linjetypsskala och tjocklek — bevaras helt vid export och import. DXF-program som stöder fitpunktssplines (LibreCAD, FreeCAD) visar fitpunkterna som den primära redigerbara datan.
+Fitsplines sparas som `SPLINE`-entiteter i DXF-filen, med lagring av både fitpunktskoordinaterna och de beräknade styrpunkterna. Fitpunkterna bevaras vid omladdning, så de förblir de redigerbara greppen. Alla egenskaper — färg, lager, linjetyp, linjetypsskala och linjetjocklek — bevaras helt vid export och import. DXF-program som stöder fitpunktssplines (LibreCAD, FreeCAD) visar fitpunkterna som den primära redigerbara datan.

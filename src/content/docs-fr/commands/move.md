@@ -72,7 +72,7 @@ Une fois le point de base défini, la commande surveille le pas de repérage ang
 
 ## Activer Move depuis une poignée
 
-Cliquer sur la **poignée de point médian** d'une [Line](../line/) sélectionnée lance Move automatiquement, avec le point médian déjà défini comme point de base et la phase de déplacement active. C'est le moyen le plus rapide de repositionner une seule ligne sans passer par l'étape de sélection.
+Cliquer sur la **poignée de déplacement** d'un objet sélectionné — le point médian d'une [Line](../line/), le centre d'un [Circle](../circle/), d'un [Arc](../arc/) ou d'une [Ellipse](../ellipse/), le point d'insertion d'un [Text](../text/), d'un [Point](../point/) ou d'une référence de bloc, ou le milieu d'un [Hatch](../hatch/) — lance Move automatiquement, avec cette poignée déjà définie comme point de base et la phase de déplacement active. C'est le moyen le plus rapide de repositionner un objet sans passer par l'étape de sélection.
 
 ## Sélection pendant la commande
 

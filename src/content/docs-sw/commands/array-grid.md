@@ -77,7 +77,7 @@ Nakala mpya zinaongezwa kwenye mchoro na amri inamaliza — uchaguzi wa asili un
 | | Array Grid | Copy |
 |---|-----------|------|
 | Uchaguzi wa pointi | Hakuna — safu mlalo, safu wima, na nafasi vinaandikwa | Pointi ya msingi na lengwa vinabonyezwa (au kuandikwa) |
-| Nakala zilizoundwa | Safu mlalo × Safu wima − 1 | Hasa 1 kwa kila operesheni ya kunakili |
+| Nakala zinazoundwa | Safu × safu wima − 1 | Seti moja kwa kila mahali palipochaguliwa |
 | Mpangilio | Gridi ya mstatili ya kawaida | Popote, kwa offset yoyote |
 | Bora kwa | Kurudia kipengele kimoja katika muundo wa kawaida (mashimo, vigae, vifungashio) | Nakala moja katika nafasi yoyote |
 

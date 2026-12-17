@@ -21,7 +21,7 @@ Klicken Sie auf die Schaltfläche **Match Properties** in der Symbolleiste (Farb
 1. Geben Sie `EigenschaftenÜbertragen` ein oder klicken Sie auf die Schaltfläche in der Symbolleiste, ohne vorher etwas ausgewählt zu haben.
 2. **Klicken Sie auf die Quellentität** — diejenige, deren Eigenschaften Sie kopieren möchten.
 3. **Klicken Sie auf jede Zielentität**, um die Quelleigenschaften anzuwenden. Sie können mehrere Entitäten nacheinander anklicken.
-4. Um die Eigenschaften auf eine Gruppe gleichzeitig anzuwenden, **ziehen Sie einen Auswahlrahmen** über die Ziele.
+4. Um die Eigenschaften auf eine Gruppe gleichzeitig anzuwenden, **klicken Sie zwei Ecken eines Auswahlrahmens** um die Ziele an.
 5. Drücken Sie **Enter** oder **Escape** zum Beenden.
 
 **Zuerst Quelle auswählen, dann aktivieren:**
@@ -39,7 +39,7 @@ Was kopiert wird, hängt davon ab, was Quelle und Ziel gemeinsam haben:
 | **Farbe**, **Layer** | beliebigen zwei Entitäten |
 | **Linienstärke**, **Linientyp**, **Linientypfaktor** | je zwei von: Linien, Polylinien, Kreisen, Bögen, Ellipsen, Splines, Bemaßungen, Führungslinien — sie müssen nicht vom selben Typ sein |
 
-Sind Quelle und Ziel von derselben Art (z. B. beide Bemaßungen), werden auch ihre typspezifischen Eigenschaften kopiert — Texthöhe, Pfeilspitzengröße, Einstellungen für Hilfslinien und Ähnliches.
+Sind Quelle und Ziel von derselben Art (z. B. beide Bemaßungen), werden auch ihre typspezifischen Eigenschaften kopiert — Texthöhe, Pfeilspitzengröße, Einstellungen für Hilfslinien und Ähnliches oder Muster, Maßstab und Winkel einer Schraffur.
 
 Geometrie (Koordinaten, Radius, Länge usw.) wird nie beeinflusst.
 
@@ -47,7 +47,7 @@ Geometrie (Koordinaten, Radius, Länge usw.) wird nie beeinflusst.
 
 | Taste | Aktion |
 |-------|--------|
-| `Enter` / `Space` | Flächenauswahl bestätigen oder Befehl beenden |
+| `Enter` / `Space` | Befehl beenden (sobald eine Quelle gewählt ist) |
 | `Escape` | Anwenden beenden (wenn Quelle gesetzt) oder abbrechen |
 
 ## Verhaltensdetails

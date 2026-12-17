@@ -12,8 +12,8 @@ O comando `RemoverBraçoChamada` remove um braço com seta de um multileader exi
 
 ## Removendo um braço
 
-1. Digite `RemoverBraçoChamada` no terminal.
-2. **Clique em um multileader** com dois ou mais braços. Se o leader clicado tiver apenas um braço, o terminal mostra um erro e aguarda uma seleção válida.
+1. Digite `RemoverBraçoChamada` no terminal ou clique no botão **Remover braço chamada** na barra de ferramentas.
+2. **Clique em um multileader** com dois ou mais braços (ignorado se exatamente um leader assim já estiver selecionado). Se o leader clicado tiver apenas um braço, o terminal mostra um erro e aguarda uma seleção válida.
 3. **Mova o cursor próximo ao braço** que deseja remover — o braço mais próximo é destacado com um marcador.
 4. **Clique** para remover esse braço.
 
@@ -30,7 +30,7 @@ O braço é removido e o comando permanece na mesma chamada, para que você poss
 
 ## Como o braço mais próximo é determinado
 
-O comando mede a distância perpendicular do cursor aos segmentos de linha de cada braço (incluindo o segmento do último ponto do braço ao dogleg). O braço com a menor distância é destacado e será removido ao clicar.
+O comando mede a distância do cursor a cada braço — o segmento reto da sua ponta até o dogleg. O braço com a menor distância é marcado na ponta e será removido ao clicar.
 
 ## Referência de teclado
 

@@ -1,6 +1,6 @@
 ---
 title: "ObjectSnapSettings-kommando — Ritinställningar i ett fönster"
-description: "ObjectSnapSettings-kommandot öppnar fönstret Ritinställningar — objektfästen, vinkelspårning, nålar, rutnät, inskriven inmatning, lasso och visning — var och en förklarad bredvid listan med en liten teckning."
+description: "ObjectSnapSettings-kommandot öppnar fönstret Ritinställningar — objektfästen, vinkelspårning, objektsnäppspårning, rutnät, inskriven inmatning, lasso och visning — var och en förklarad bredvid listan med en liten teckning."
 keywords: ["inställningar för objektfästning CAD", "tangentfästning CAD", "vinkelrät fästning CAD", "ritinställningar", "object snap", "kulmanlab"]
 group: interface
 order: 9
@@ -9,7 +9,7 @@ order: 9
 
 # Object Snap Settings
 
-Kommandot `Fästinställningar` öppnar fönstret **Ritinställningar**, som samlar alla kontrollfältets inställningar. Varje inställning förklaras bredvid listan, med en liten teckning som är ritad så som arbetsytan ritar den. Öppna det med kugghjulsknappen i kontrollfältet, eller skriv `Fästinställningar`. Att ändra en inställning här är detsamma som att växla dess knapp i fältet.
+Kommandot `Fästinställningar` öppnar fönstret **Ritinställningar**, som samlar kontrollfältets ritinställningar. Varje inställning förklaras bredvid listan, med en liten teckning som är ritad så som arbetsytan ritar den. Öppna det med kugghjulsknappen i kontrollfältet, eller skriv `Fästinställningar`. Att ändra en inställning här är detsamma som att växla dess knapp i fältet, och syns direkt; **OK** behåller ändringarna, medan **Avbryt** eller att stänga fönstret återställer det som fanns.
 
 ## Inställningarna
 
@@ -19,7 +19,7 @@ Fönstret har fyra grupper. Under **Objektfäst** sitter varje fäste indraget u
 
 | Inställning | Vad den gör |
 |---|---|
-| `OSNAP` | Slår på eller av all snäppning till ritningen på en gång: punkter, skärningar, tangenter, vinkelräta, parallella, förlängningar och närmaste punkter. Var och en behåller sin inställning. Snäpp till rutnät, nålar och vinkelspårning påverkas inte. Växlas också med **F3**. På som standard. |
+| `OSNAP` | Slår på eller av all snäppning till ritningen på en gång: punkter, skärningar, tangenter, vinkelräta, parallella, förlängningar och närmaste punkter. Var och en behåller sin inställning. Snäpp till rutnät, objektsnäppspårning och vinkelspårning påverkas inte. Växlas också med **F3**. På som standard. |
 | `INT` | Markören snäpper dit två linjer, bågar, cirklar eller andra former korsar varandra. När markören hålls på en vinkel snäpper den också dit den riktningen korsar något ritat. På som standard. |
 | `TANG` | Medan en linje ritas från en punkt, för markören dit där den precis skulle nudda en cirkel, båge, ellips eller spline så fäster den där. Fungerar i Linje, Polylinje och andra kommandon och när änden på en linje eller polylinje dras. Av som standard. |
 | `PERP` | Medan en linje ritas från en punkt, för markören nära en linje, båge, cirkel, ellips, spline eller polylinje så snäpper den dit den nya linjen möter den i rät vinkel, markerad med en grön rät vinkel. Fungerar i Linje, Polylinje och andra kommandon, när du drar i änden av en linje eller polylinje och genom layoutvyer. Av som standard. |
@@ -36,8 +36,7 @@ Dessa fästen konkurrerar på avstånd: det som är närmast markören vinner. E
 | Inställning | Vad den gör |
 |---|---|
 | `ANGL` | När markören kommer nära en av dessa vinklar från senaste punkten låses den i den riktningen, visad som en streckad stråle. Medan den är låst, skriv en längd och tryck Enter för att placera punkten så långt bort. När flera strålar är inom räckhåll — ett vinkelsteg, en markerad linje, en förlängning — vinner den som är närmast markören. |
-| `PINS` | Låt markören vila ett ögonblick på en fästpunkt för att nåla fast den, markerad med ett grönt plus. En fastnålad punkt skickar ut vågräta och lodräta hjälplinjer, och markören fäster mot dem och där de korsas. |
-| `DIST` | Under `PINS`, och tonas ned medan nålar är av. Den senast fastnålade punkten blir startpunkt: när markören låses på en vinkel från nålen, skriv en längd och tryck Enter för att placera punkten så långt från den. |
+| `OTRACK` | **Objektsnäppspårning.** Låt markören vila ett ögonblick på en fästpunkt för att nåla fast den, markerad med ett grönt plus. En fastnålad punkt skickar ut vågräta och lodräta hjälplinjer, och markören fäster mot dem och där de korsas. Den senast fastnålade punkten kan också vara startpunkt: när markören låses på en vinkel från den, skriv en längd och tryck Enter för att placera punkten så långt från den. |
 
 ### Rutnät
 
@@ -58,10 +57,10 @@ Dessa fästen konkurrerar på avstånd: det som är närmast markören vinner. E
 
 ## I kontrollfältet
 
-`LWT`, `GRID`, `SNAP`, `ANGL`, `PINS`, `DIST`, `REL`, `LASSO` och `LOCK` är knappar i fältet, ritade som tecken i stället för ord: grå när de är av, i accentfärgen när de är på. Håll muspekaren över en knapp för att se namnet, och för `ANGL` vinkeln som används. Etiketterna i det här fönstret namnger samma knappar. Objektfästena finns i en lista bakom knappen med en kvadrat och ett litet handtag i hörnet, bredvid kugghjulet; den lyser medan objektfäste är på. Varje rad i listan visar märket arbetsytan använder för det, dess namn och en bock. En avdelare ställer **Objektfäst** för sig, och raderna under tonas ned medan det är av. En rad som bara är obockad tonas inte ned; bara rader vars brytare ovanför är av gör det. Tryck **F3** när som helst, även mitt i ett kommando eller medan du skriver, för att slå objektfäste på och av.
+`LWT`, `GRID`, `SNAP`, `ANGL`, `REL`, `LASSO` och `OTRACK` är knappar i fältet, ritade som tecken i stället för ord: grå när de är av, i accentfärgen när de är på. Håll muspekaren över en knapp för att se namnet, och för `ANGL` vinkeln som används. Etiketterna i det här fönstret namnger samma knappar. I en layout med ett visningsfönster markerat kommer fönstrets lås och skala först i fältet. Objektfästena finns i en lista bakom knappen med en kvadrat och ett litet handtag i hörnet, före objektisoleringsknappen och kugghjulet; den lyser medan objektfäste är på. Varje rad i listan visar märket arbetsytan använder för det, dess namn och en bock. En avdelare ställer **Objektfäst** för sig, och raderna under tonas ned medan det är av. En rad som bara är obockad tonas inte ned; bara rader vars brytare ovanför är av gör det. Tryck **F3** när som helst, även mitt i ett kommando eller medan du skriver, för att slå objektfäste på och av.
 
-Standard: objektfäste, skärning, rutnätsvisning, nålar, avståndsspårning och linjetjocklekar är på; vinkelspårning börjar på 45°. Snäpp till rutnät, tangent, vinkelrät, parallell, förlängning, närmaste, relativ inmatning och lasso är av. **Återställ standard** återställer alla inställningar till startläget.
+Standard: objektfäste, skärning, rutnätsvisning, objektsnäppspårning och linjetjocklekar är på; vinkelspårning börjar på 45°. Snäpp till rutnät, tangent, vinkelrät, parallell, förlängning, närmaste, relativ inmatning och lasso är av. **Återställ standard** återställer alla inställningar till startläget.
 
 ---
 
-*Relaterat: [Vector Pins](../../interface/vector-pins/), [Avståndsspårning](../../interface/distance-tracking/), [Rutnät & Snap](../../interface/grid-snap/), [Koordinatinmatning](../../interface/coordinate-entry/)*
+*Relaterat: [Objektsnäppspårning](../../interface/vector-pins/), [Avståndsspårning](../../interface/distance-tracking/), [Rutnät & Snap](../../interface/grid-snap/), [Koordinatinmatning](../../interface/coordinate-entry/)*

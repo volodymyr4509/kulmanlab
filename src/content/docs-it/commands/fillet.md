@@ -15,7 +15,7 @@ Fillet funziona con entità **Line, Arc, Circle e Polyline** — inclusi i segme
 ## Usare fillet
 
 1. Digita `Raccorda` nel terminale o clicca il pulsante **Fillet** nella barra degli strumenti.
-2. **Digita il raggio di raccordo** e premi **Invio**.
+2. **Digita il raggio di raccordo** e premi **Invio**. La volta successiva l'ultimo raggio è già compilato — premi **Invio** per usarlo, o digitane uno nuovo.
 3. **Clicca la prima linea, arco, cerchio o segmento di polilinea** — la porzione che clicchi determina quale lato dell'intersezione viene mantenuto.
 4. **Passa il cursore sulla seconda entità** — un'anteprima ad arco tratteggiata mostra il raccordo risultante. Sposta il cursore sul lato che vuoi mantenere.
 5. **Clicca** per applicare.
@@ -53,7 +53,7 @@ L'arco inserito o esteso eredita le impostazioni correnti di peso linea, colore,
 
 ## Angoli senza un vero angolo da arrotondare
 
-Se i due segmenti scelti si incontrano già tangenzialmente in un vertice condiviso — un angolo di polilinea dritto, o una linea che sfocia dolcemente in un segmento ad arco a continuazione tangente — non c'è un vero angolo che un cerchio possa arrotondare. Fillet lo rileva e rifiuta con `cannot fillet: no tangent circle fits there` invece di tracciare un anello indesiderato.
+Se i due segmenti scelti si incontrano già tangenzialmente in un vertice condiviso — un angolo di polilinea dritto, o una linea che sfocia dolcemente in un segmento ad arco a continuazione tangente — non c'è un vero angolo che un cerchio possa arrotondare. Fillet lo rileva e rifiuta con `Impossibile raccordare, nessun cerchio tangente entra qui` invece di tracciare un anello indesiderato.
 
 ## Riferimento tastiera
 

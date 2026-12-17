@@ -8,25 +8,25 @@ order: 7
 
 # Dimension Radius
 
-Het `dimradius`-commando plaatst een radiusmaatvoering op een boog of cirkel. De maatlijn loopt van het middelpunt naar een punt op de omtrek in de richting van de cursor, gelabeld met `R <waarde>`. Om in plaats daarvan een volledige diameter te maten, gebruikt u [Dimension Diameter](../dim-diameter/).
+Het `DimensionRadius`-commando (alias `dra`) plaatst een radiusmaatvoering op een boog of cirkel. De pijlpunt zit op de omtrek in de richting van de cursor vanaf het middelpunt, en een radiale verwijslijn verbindt hem met het label, binnen of buiten de cirkel. Het label luidt `R<waarde>`. Om in plaats daarvan een volledige diameter te maten, gebruikt u [Dimension Diameter](../dim-diameter/).
 
 ## Anatomie van een radiusmaatvoering
 
 ```
   ● (middelpunt)
    \
-    \  R 5.00
+    \  R5.00
      \
       ●────── tekst (cursorzijde)
    (boogpunt)
 ```
 
-- **Maatlijn** — van middelpunt door een boogpunt richting de cursor, met een pijlpunt op de boog.
+- **Maatlijn** — een verwijslijn in radiale richting, van de pijlpunt op de boog naar de cursor, met een kort horizontaal stukje dat het label draagt.
 - **Label** — `R` gevolgd door de radiuswaarde.
 
 ## Een radiusmaatvoering plaatsen
 
-1. Typ `dimradius` in de terminal of klik op de **Dimension Radius**-werkbalkknop.
+1. Typ `DimensionRadius` (of `dra`) in de terminal of klik op de **Dimension Radius**-werkbalkknop.
 2. **Klik op een boog of cirkel** om deze te selecteren.
 3. **Beweeg de cursor** om de maatlijn te oriënteren — het boogpunt volgt de cursorrichting vanaf het middelpunt.
 4. **Klik** om de maatvoering te plaatsen.
@@ -44,14 +44,14 @@ Alleen **Arc**- en **Circle**-entiteiten kunnen worden geselecteerd. Klikken op 
 | | Dimension Radius | Dimension Diameter |
 |---|-----------------|-------------------|
 | Meet | Straal (middelpunt naar rand) | Diameter (rand tot rand door middelpunt) |
-| Maatlijn | Middelpunt → boogpunt | Boogpunt → boogpunt (door middelpunt) |
+| Maatlijn | Radiale verwijslijn van de boog naar het label | Dwars over de cirkel door het middelpunt, of een verwijslijn vanaf de boog als het label buiten staat |
 | Labelvoorvoegsel | `R` | `⌀` |
-| Pijlpunten | Eén (op boogpunt) | Twee (op beide boogpunten) |
+| Pijlpunten | Eén (op boogpunt) | Twee met het label binnen, één met het label buiten |
 | Ideaal voor | Eén kant van een gebogen element annoteren | Volledige cirkelvormige maatvoering annoteren |
 
 ## Het label bewerken — simple-modus
 
-**Dubbelklik** op een geplaatste radiusmaatvoering om de tekstverwerker in **simple**-modus te openen. De editor wordt vooraf gevuld met de huidige gerenderde waarde (bijv. `R 5.00`), zodat u de cursor kunt positioneren en deze direct kunt bewerken.
+**Dubbelklik** op een geplaatste radiusmaatvoering om de tekstverwerker in **simple**-modus te openen. De editor wordt vooraf gevuld met de huidige gerenderde waarde (bijv. `R5.00`), zodat u de cursor kunt positioneren en deze direct kunt bewerken.
 
 | Functie | Gedrag |
 |---------|-----------|

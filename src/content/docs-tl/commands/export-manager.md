@@ -30,11 +30,12 @@ May tatlong hanay ang listahang **Estilo**: mga text style, leader style at dime
 - **Iisang pagpili para sa parehong pormat.** Ang inalisan mo ng tsek ay iiwan, **I-export ang JSON** man o **I-export ang DXF** ang i-click mo.
 - **Ang checkbox sa header ng listahan** ay nagtsetsek o nag-aalis ng tsek sa buong listahan.
 - **Snapshot ang mga bilang.** Kinukuha ang mga ito pagbukas ng popup. Isara at buksang muli para mag-refresh.
+- **Model space ang saklaw ng listahang Entity.** Mga entity lang sa model space ang binibilang at sinasala nito. Ang anumang nakaguhit sa layout, o nasa loob ng depinisyon ng block, ay napupunta sa file anuman ang naka-tsek.
 - **Walang binubura.** Ang pag-alis ng tsek ay humuhubog lamang sa na-export na file; hindi nagagalaw ang guhit mismo.
 
 Saklaw ng **Linear Dimensions** ang linear, aligned at continued na sukat: iisang uri ng entity na likha ng tatlong magkaibang utos. May sariling hanay ang radius, diameter at anggulo.
 
-Dahil dito, madali ang paggawa ng cut file. Alisan ng tsek ang Text, ang mga hanay ng sukat, Leaders at Hatches, at heometriyang pamputol lang ang ibibigay ng **I-export ang DXF** — tingnan ang [paghahanda ng DXF para sa laser cutting](/tl/blog/prepare-dxf-for-laser-cutting/).
+Dahil dito, madali ang paggawa ng cut file. Alisan ng tsek ang Text, ang mga hanay ng sukat, Leaders at Hatches, at heometriyang pamputol lang ang maiiwan ng **I-export ang DXF** sa model space — tingnan ang [paghahanda ng DXF para sa laser cutting](/blog/prepare-dxf-for-laser-cutting/).
 
 ## Pagpili ng format
 
@@ -59,6 +60,7 @@ Kasama ang bawat entity type:
 - Leaders (multileaders)
 - Hatches, kasama ang pattern, scale, angle, at origin nito
 - Layers at Linetypes
+- Mga layout kasama ang mga viewport nila, at mga estilo ng teksto, leader at dimension
 - Mga solid at block reference, kasama ang mga block na iginuguhit nila
 
 ### DXF export

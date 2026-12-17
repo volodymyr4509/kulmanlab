@@ -23,7 +23,7 @@ Tuo ji skiriasi nuo [Copy](../copy/): Copy dubliuoja objektus dabartiniame brė�
 **Pirmiausia aktyvuoti, tada pasirinkti** — pradėkite nieko nepasirinkę:
 
 1. Paspauskite `Ctrl+C` arba įveskite `ClipboardCopy` su tuščiu pasirinkimu.
-2. Raginimas skelbia **pick objects to copy — Enter or Space to confirm**.
+2. Raginimas skelbia **Pasirinkite objektus kopijuoti — patvirtinkite Enter arba tarpo klavišu**.
 3. **Pasirinkite objektus** — spustelėkite, kad perjungtumėte atskirus objektus, arba tempkite, kad pasirinktumėte sritimi.
 4. Paspauskite **Enter** arba **Space**, kad nukopijuotumėte pasirinkimą ir išeitumėte.
 
@@ -39,6 +39,7 @@ Iškarpinės turinys neša daugiau nei gryną geometriją, todėl įklijavimas �
 | **Reference point** | Pasirinkimo bendrų ribų apatinis kairysis kampas — tai, ką ClipboardPaste prijungia prie žymeklio |
 | **Layers** | Tik sluoksniai, į kuriuos nukopijuoti objektai iš tikrųjų nurodo, pagal pavadinimą |
 | **Linetypes** | Tik linijų tipai, į kuriuos nukopijuoti objektai iš tikrųjų nurodo, pagal pavadinimą |
+| **Blokai** | Blokų, kuriuos brėžia nukopijuotos blokų nuorodos, apibrėžimai, įskaitant įdėtuosius |
 
 Kartu su kopija keliauja tik *nurodyti* lentelių įrašai — ne visos šaltinio brėžinio sluoksnių ir linijų tipų lentelės. Brūkšniuočių raštai visai nepridedami ir nereikalingi: brėžinio raštų lentelė yra įtaisytasis numatytasis rinkinys, o visi jūsų įkelti `.pat` failai gyvena naudotojo saugykloje, kuri jau bendra tarp skirtukų, todėl įklijuota brūkšniuotė pati išsprendžia savo raštą.
 
@@ -47,7 +48,7 @@ Kartu su kopija keliauja tik *nurodyti* lentelių įrašai — ne visos šaltini
 Sėkmės atveju terminalas praneša, kiek objektų įrašyta:
 
 ```
-3 entities copied to clipboard
+Nukopijuota objektų į iškarpinę: 3 — įklijuokite čia arba kitame skirtuke
 ```
 
 Jei naršyklė atsisako suteikti prieigą prie iškarpinės, terminalas parodo **Copy failed: clipboard access denied** ir nieko neįrašoma. Tai naršyklės leidimo sprendimas, o ne brėžinio klaida — žr. [Iškarpinės leidimai](#iškarpinės-leidimai) žemiau.

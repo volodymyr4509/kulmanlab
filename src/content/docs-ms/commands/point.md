@@ -17,7 +17,7 @@ Perintah `Titik` meletakkan titik pada setiap pilihan dan kekal aktif sehingga a
    Anak panah pada butang itu (atau menekannya lama) turut menyenaraikan [Point Divide](../point-divide/) dan [Point Interval](../point-interval/). Butang kemudian memaparkan pilihan anda dan memulakannya apabila diklik, sehingga halaman dimuat semula.
 
 2. **Klik** di tempat titik akan berada, atau taip `X,Y` dan tekan **Enter** untuk kedudukan tepat. Setiap pilihan meletakkan titik dan terminal merekodkan koordinatnya; perintah kekal aktif untuk yang seterusnya.
-3. Atau kunci arah daripada [pin vektor](../../interface/vector-pins/) dan taip jarak — titik jatuh tepat sejauh itu di sepanjangnya.
+3. Atau kunci arah daripada [titik yang dijejak](../../interface/vector-pins/) dan taip jarak — titik jatuh tepat sejauh itu di sepanjangnya.
 4. Tekan **Enter**, **Space** atau **Escape** untuk tamat. Enter dan Space hanya menamatkan apabila tiada apa-apa sedang ditaip.
 
 ## Rupa titik
@@ -36,4 +36,4 @@ Titik dibaca daripada dan ditulis ke DXF sebagai entiti `POINT` dengan kedudukan
 
 ---
 
-*Berkaitan: [Line](../line/) untuk input koordinat yang sama, dan [Vector Pins](../../interface/vector-pins/) untuk meletakkan titik pada jarak tertentu di sepanjang arah.*
+*Berkaitan: [Line](../line/) untuk input koordinat yang sama, dan [Penjejakan snap objek](../../interface/vector-pins/) untuk meletakkan titik pada jarak tertentu di sepanjang arah.*

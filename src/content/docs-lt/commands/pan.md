@@ -21,6 +21,8 @@ Komanda `pan` įjungia nuolatinį slinkimo tempimu režimą — spustelėkite ir
 
 Greičiausias būdas slinkti: **laikykite nuspaudę vidurinį pelės klavišą ir tempkite** bet kada, net kai aktyvi kita komanda. Aktyvuoti jokios komandos nereikia. Atleidus vidurinį klavišą grįžtama į būseną, kurioje buvote.
 
+Makete vidurinio mygtuko vilkimas, pradėtas pažymėtame neužrakintame rodinio lange, slenka modelį tame lange, o ne lapą.
+
 ## Braižymo erdvės kraštas
 
 Vaizdas negali nutolti daugiau nei 10 000 000 000 (10¹⁰) braižymo vienetų nuo pradžios taško jokia kryptimi. Perstumiant ar keičiant mastelį prie to krašto vaizdas sustoja ir prie paspaustos pusės parodoma raudona linija, kuri išblėsta praėjus dviem sekundėms po paskutinio spaudimo.

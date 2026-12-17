@@ -21,7 +21,7 @@ Kommandoen `IndsætBlok` åbner en palet med forhåndsvisninger af alle blokke i
 
 ## Godt at vide
 
-- For at slette en blok klikker du på papirkurven på dens flise og bekræfter. En blok, der har referencer i tegningen, kan ikke slettes: dens flise siger **I brug, kan ikke slettes**.
+- For at slette en blok klikker du på papirkurven på dens flise og bekræfter. Sletning af en blok kan ikke fortrydes. En blok, der har referencer i tegningen, kan ikke slettes: dens flise siger **I brug, kan ikke slettes**.
 - En tegning uden blokke viser **Tegningen har ingen blokke** i paletten.
 - **Escape** lukker paletten, når intet placeres. Den er et af de dokkede paneler, hvoraf kun ét vises ad gangen til venstre.
 

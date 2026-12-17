@@ -39,19 +39,19 @@ En levende spøkelsesforhåndsvisning av de roterte entitetene følger markørvi
 
 **Inntastet vinkel** — skriv et tall (i grader) når som helst etter at basispunktet er plassert. Forhåndsvisningen festes til den inntastede vinkelen mens du fortsetter å justere før du trykker Enter.
 
-**Klikkvinkel** — hvis ingen inntastet verdi finnes, setter et klikk vinkelen lik `atan2(cursorY − baseY, cursorX − baseX)` — retningen fra basispunktet til klikket, i grader.
+**Klikkvinkel** — hvis ingen inntastet verdi finnes, setter et klikk vinkelen lik `atan2(cursorY − baseY, cursorX − baseX)` — retningen fra basispunktet til klikket, i grader. En markør nær en vinkelsporingsretning festes til den vinkelen.
 
 | Tast | Handling |
 |-----|--------|
 | `0`–`9`, `.` | Legg til siffer i vinkelverdien |
 | `-` | Negativ vinkel (kun første tegn) |
-| `K` | Veksle Kopi-modus (før du skriver inn noen sifre) |
+| `K` | Veksle Kopi-modus |
 | `Backspace` | Slett sist skrevne tegn |
 | `Enter` | Bruk rotasjonen ved den inntastede vinkelen |
 
 ## Rotere en kopi
 
-Trykk **K** ved vinkelspørringen — før du skriver inn noen sifre — for å veksle **Kopi**-modus, det samme inline-alternativmønsteret som bue-alternativet i [Polyline](../polyline/) bruker. Ledeteksten viser gjeldende tilstand som `[Kopi=på]` / `[Kopi=av]`, og trykker du **K** igjen, bytter den tilbake.
+Trykk **K** ved vinkelspørringen — før eller etter at du har skrevet vinkelen — for å veksle **Kopi**-modus, det samme inline-alternativmønsteret som bue-alternativet i [Polyline](../polyline/) bruker. Ledeteksten viser gjeldende tilstand som `[Kopi=på]` / `[Kopi=av]`, og trykker du **K** igjen, bytter den tilbake.
 
 Med Kopi på lar det å bruke rotasjonen det opprinnelige utvalget stå uendret på plass, og legger i stedet til nye, roterte kopier av hver valgte entitet. Med Kopi av (standard) roterer utvalget på plass som vanlig.
 
@@ -71,7 +71,7 @@ Vanlige verdier: `90` = kvart omdreining, `180` = halv omdreining, `-90` = motsa
 | `Enter` / `Space` | Bekreft markering |
 | `0`–`9`, `.`, `-` | Start X-koordinatinntasting (basispunkt-fasen), eller vinkelverdi (vinkelfasen) |
 | `,` | Lås X og gå til Y-inntasting (basispunkt-fasen) |
-| `K` | Veksle Kopi-modus (vinkelfasen, før du skriver inn noen sifre) |
+| `K` | Veksle Kopi-modus (vinkelfasen) |
 | `Backspace` | Slett sist skrevne tegn |
 | `Enter` | Bekreft koordinat eller bruk rotasjon |
 | `Escape` | Avbryt og tilbakestill |

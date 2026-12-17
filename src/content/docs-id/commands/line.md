@@ -111,6 +111,8 @@ Garis bekerja dengan [Trim](../trim/), [Extend](../extend/), dan semua perintah 
 | [Offset](../offset/) | Membuat garis paralel pada jarak tegak lurus yang tetap |
 | [Trim](../trim/) | Memotong garis pada perpotongan |
 | [Extend](../extend/) | Meregangkan titik akhir terdekat untuk mencapai batas |
+| [Fillet](../fillet/) | Menyambungkan garis ke objek lain dengan busur tangen atau sudut tajam |
+| [Chamfer](../chamfer/) | Memotong miring sudut dengan garis atau polyline lain |
 | [Delete](../delete/) | Menghapus garis dari gambar |
 
 ## Properti
@@ -125,7 +127,7 @@ Ketika garis dipilih, panel properti menampilkan setiap field yang dibawa oleh r
 | Layer | `0` | Penetapan layer |
 | Linetype | ByLayer | Pola tipe garis bernama |
 | Linetype Scale | 1 | Faktor skala pada pola tipe garis |
-| Thickness | 0 | Ketebalan ekstrusi |
+| Lineweight | ByLayer | Tebal garis di layar dan saat dicetak |
 
 **Geometri**
 
@@ -148,6 +150,6 @@ Semua field dapat diedit langsung di panel tanpa menjalankan ulang perintah.
 
 ## DXF — entitas LINE
 
-Garis disimpan sebagai entitas `LINE` dalam file DXF. Setiap properti — koordinat awal/akhir, warna, layer, tipe garis, skala tipe garis, dan ketebalan — dapat dipertukarkan tanpa kehilangan data. Ketika Anda membuka DXF yang berisi entitas `LINE`, mereka menjadi objek `Line` yang sepenuhnya dapat diedit di editor.
+Garis disimpan sebagai entitas `LINE` dalam file DXF. Setiap properti — koordinat awal/akhir, warna, layer, tipe garis, skala tipe garis, dan tebal garis — dapat dipertukarkan tanpa kehilangan data. Ketika Anda membuka DXF yang berisi entitas `LINE`, mereka menjadi objek `Line` yang sepenuhnya dapat diedit di editor.
 
 Garis yang digambar di editor juga ditulis sebagai entitas `LINE` saat disimpan, sehingga dapat dibaca oleh LibreCAD, FreeCAD, dan aplikasi lain yang kompatibel dengan DXF.

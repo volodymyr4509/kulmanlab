@@ -23,7 +23,7 @@ Det er forskjellen fra [Copy](../copy/): Copy dupliserer enheter inne i den gjel
 **Aktiver først, velg så** — start uten noe valgt:
 
 1. Trykk `Ctrl+C` eller skriv `KopierTilUtklippstavle` med tomt utvalg.
-2. Ledeteksten viser **pick objects to copy — Enter or Space to confirm**.
+2. Ledeteksten viser **Velg objekter å kopiere — Enter eller Mellomrom for å bekrefte**.
 3. **Velg objekter** — klikk for å ta enkeltenheter inn i eller ut av utvalget, eller dra for å velge etter område.
 4. Trykk **Enter** eller **Space** for å kopiere utvalget og avslutte.
 
@@ -39,6 +39,7 @@ Innholdet på utklippstavlen bærer mer enn ren geometri, slik at en innliming i
 | **Referansepunkt** | Nedre venstre hjørne av utvalgets samlede utstrekning — det ClipboardPaste forankrer til markøren |
 | **Lag** | Bare de lagene de kopierte enhetene faktisk refererer til, etter navn |
 | **Linjetyper** | Bare de linjetypene de kopierte enhetene faktisk refererer til, etter navn |
+| **Blokker** | Definisjonene av blokkene de kopierte blokkreferansene tegner, også nøstede |
 
 Bare *refererte* tabelloppføringer følger med kopien — ikke kildetegningens fullstendige lag- og linjetypetabeller. Skraveringsmønstre pakkes ikke med i det hele tatt, og trenger det ikke: en tegnings mønstertabell er det innebygde standardsettet, og `.pat`-filene du har lastet opp ligger i et lager per bruker som allerede deles mellom faner, så en innlimt skravering finner sitt eget mønster.
 
@@ -47,7 +48,7 @@ Bare *refererte* tabelloppføringer følger med kopien — ikke kildetegningens 
 Ved vellykket kopiering melder terminalen hvor mange enheter som ble skrevet:
 
 ```
-3 entities copied to clipboard
+Objekter kopiert til utklippstavlen: 3 — lim inn her eller i en annen fane
 ```
 
 Hvis nettleseren nekter tilgang til utklippstavlen, viser terminalen **Copy failed: clipboard access denied**, og ingenting skrives. Det er en tillatelsesavgjørelse fra nettleseren, ikke en tegningsfeil — se [Tillatelser for utklippstavlen](#tillatelser-for-utklippstavlen) nedenfor.

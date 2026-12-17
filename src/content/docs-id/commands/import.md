@@ -35,7 +35,7 @@ KulmanLab mengurai tipe entitas DXF berikut:
 | Circle | `CIRCLE` | |
 | Arc | `ARC` | |
 | Ellipse | `ELLIPSE` | |
-| Polyline | `LWPOLYLINE` | |
+| Polyline | `LWPOLYLINE`, `POLYLINE` | Mesh poligon dan polyface dilewati |
 | Spline | `SPLINE` | |
 | Titik | `POINT` | |
 | Text | `TEXT`, `MTEXT` | |
@@ -46,7 +46,7 @@ KulmanLab mengurai tipe entitas DXF berikut:
 | Block Reference | `INSERT` | Digambar seperti yang disimpan file: nilai atribut ditampilkan, entitas yang disembunyikan keadaan blok dinamis ditinggalkan |
 | Solid | `SOLID` | Isian datar dengan tiga atau empat sudut, seperti ruas hitam pada skala batang |
 
-Definisi layer dan tabel tipe garis juga diimpor dari file DXF jika ada.
+Definisi layer, tabel tipe garis, serta gaya teks, penunjuk, dan dimensi juga diimpor dari file DXF jika ada.
 
 Layout ikut diimpor, masing-masing dengan ukuran kertas, viewport, dan entitasnya sendiri, dan tabnya terbuka sesuai urutan di file. Apa pun yang digambar di layout — blok judul, bingkai, catatan — tetap di layout itu alih-alih masuk ke model space.
 
@@ -60,7 +60,7 @@ Gambar secara otomatis disimpan ke penyimpanan browser (IndexedDB) setelah diimp
 
 ## Apa yang terjadi pada gambar saat ini
 
-Mengimpor menggantikan kanvas saat ini. Tidak ada penggabungan atau penambahan. Jika Anda memiliki perubahan yang belum disimpan, [ekspor](../export-manager/) gambar saat ini terlebih dahulu.
+Mengimpor menggantikan kanvas saat ini. Tidak ada penggabungan atau penambahan. Gambar yang tadinya terbuka sudah tersimpan di penyimpanan browser dan bisa dibuka lagi dari [File Manager](../file-manager/).
 
 ## Saat startup
 

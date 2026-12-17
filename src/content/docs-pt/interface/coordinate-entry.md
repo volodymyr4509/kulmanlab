@@ -49,4 +49,4 @@ Quando o cursor está travado num raio de rastreamento de ângulo, digitar um n�
 
 ---
 
-*Relacionado: [Rastreamento de distância](../distance-tracking/) para digitar um comprimento numa direção travada, e [Vector Pins](../vector-pins/) para medir a partir de um ponto fixado.*
+*Relacionado: [Rastreamento de distância](../distance-tracking/) para digitar um comprimento numa direção travada, e [Rastreamento de snap de objeto](../vector-pins/) para medir a partir de um ponto fixado.*

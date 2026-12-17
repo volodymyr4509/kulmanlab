@@ -67,6 +67,7 @@ Presionar una tecla en la pregunta de escala aplica la alineación de inmediato 
 |-----|--------|
 | `Enter` / `Space` | Confirmar selección y avanzar a la fase S1 |
 | `Enter` / `Space` (en el paso S2) | Omitir la rotación — aplicar una alineación de solo traslación usando S1 y D1 |
+| `0`–`9`, `.`, `-`, `,` | Escribir una coordenada X,Y en cualquiera de los cuatro pasos de puntos |
 | `S` | Aplicar la alineación con escala |
 | `N` / `Enter` (en la pregunta de escala) | Aplicar la alineación sin escala |
 | `Escape` | Cancelar el comando |

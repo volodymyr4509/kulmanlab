@@ -34,7 +34,7 @@ Ini-resize ng `Iskala` command ang napiling entity nang uniform paikot sa isang 
 
 ## Pag-type ng scale factor
 
-Kapag nailagay na ang base point, ipapakita ng terminal ang `Ilagay ang scale factor o [Kopya=sarado]:` at maghihintay ng keyboard input:
+Kapag nailagay na ang base point, ipinapakita ng terminal ang `Ilagay ang scale factor o [Kopya=sarado]:` at naghihintay ng keyboard input:
 
 | Key | Aksyon |
 |-----|--------|

@@ -8,7 +8,7 @@ order: 4
 
 # Fit
 
-Příkaz `fit` vypočítá obalový obdélník všech objektů ve výkresu a upraví úroveň zvětšení i polohu posunu tak, aby byly všechny objekty vidět s malým okrajem. Je to nejrychlejší způsob, jak najít ztracený pohled nebo se zorientovat po importu souboru DXF.
+Příkaz `fit` vypočítá obalový obdélník všech objektů ve výkresu a upraví úroveň zvětšení i polohu posunu tak, aby byly všechny objekty vidět s malým okrajem. Objekty skryté příkazem [Isolate](../isolate/) nebo [Hide](../hide/) se vynechávají, takže izolovaná část vyplní pohled. Je to nejrychlejší způsob, jak najít ztracený pohled nebo se zorientovat po importu souboru DXF.
 
 ## Přizpůsobení pohledu
 
@@ -16,9 +16,15 @@ Klikněte na tlačítko **Fit** v panelu nástrojů nebo napište `fit` do termi
 
 **Dvojité kliknutí prostředním tlačítkem myši** spustí stejnou operaci Fit kdykoli bez aktivace jakéhokoli příkazu — nejrychlejší zkratka, jak uprostřed kreslení obnovit ztracený pohled.
 
+## Co Fit zabírá
+
+- **Modelový prostor:** všechny objekty — nebo, jsou-li objekty vybrané, jen výběr.
+- **Rozvržení:** celý list.
+- **Rozvržení s vybraným výřezem:** celý model uvnitř toho výřezu.
+
 ## Jak funguje přizpůsobení obalovému obdélníku
 
-1. Fit najde obalový obdélník zarovnaný s osami, který zahrnuje všechny objekty (min X, max X, min Y, max Y).
+1. V modelovém prostoru najde Fit obalový obdélník zarovnaný s osami, který zahrnuje objekty (min X, max X, min Y, max Y).
 2. Úroveň zvětšení se nastaví tak, aby vyšší nebo širší rozměr vyplnil plátno s okrajem.
 3. Pohled se vycentruje na střed obalového obdélníku.
 

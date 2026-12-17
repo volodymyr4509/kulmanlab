@@ -16,7 +16,7 @@ Cliquez sur le bouton **Help** dans la barre d'outils ou tapez `Aide` dans le te
 
 ## Ce que contient la fenêtre
 
-- **Contact** — une invitation à envoyer idées et rapports de bugs, avec l’adresse e-mail et un bouton **Copier l'e-mail**.
+- **Contact** — une invitation à envoyer idées et rapports de bugs, avec l’adresse e-mail ; cliquez sur l’adresse pour la copier.
 - **Détails** — ce dont un rapport a besoin : la version de la build, le navigateur et sa version complète quand il l’indique, le système, la taille de l’écran et de la fenêtre, les langues, le stockage utilisé, la taille du dessin et les réglages d’accrochage en cours.
 - **Copier les détails** — copie ces détails avec des noms en anglais, quelle que soit la langue de l’application, prêts à coller dans un message.
 

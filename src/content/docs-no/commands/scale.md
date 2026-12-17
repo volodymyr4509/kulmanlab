@@ -34,7 +34,7 @@ Kommandoen `Skaler` endrer størrelsen på markerte entiteter jevnt rundt et bas
 
 ## Skrive inn skaleringsfaktoren
 
-Etter at basispunktet er plassert, viser terminalen `enter scale factor:` og venter på tastaturinntasting:
+Etter at basispunktet er plassert, viser terminalen `Skriv inn skalafaktor eller [Kopi=av]:` og venter på tastaturinntasting:
 
 | Tast | Handling |
 |-----|--------|

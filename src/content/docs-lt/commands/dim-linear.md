@@ -8,7 +8,7 @@ order: 4
 
 # Dimension Linear
 
-Komanda `dimlinear` deda horizontalų ar vertikalų matmenį tarp dviejų pratęsimo linijų pradžių. Matmens linija visada eina tobulai horizontaliai arba tobulai vertikaliai — jos negalima padėti savavališku kampu. Jei reikia matmens, lygiagretaus įstrižai linijai, naudokite [Dimension Aligned](../dim-aligned/).
+Komanda `DimensionLinear` (trumpinys `dli`) deda horizontalų ar vertikalų matmenį tarp dviejų pratęsimo linijų pradžių. Matmens linija visada eina tobulai horizontaliai arba tobulai vertikaliai — jos negalima padėti savavališku kampu. Jei reikia matmens, lygiagretaus įstrižai linijai, naudokite [Dimension Aligned](../dim-aligned/).
 
 ## Linijinio matmens anatomija
 
@@ -25,7 +25,7 @@ Komanda `dimlinear` deda horizontalų ar vertikalų matmenį tarp dviejų pratę
 
 ## Linijinio matmens padėjimas
 
-1. Terminale įveskite `dimlinear` arba spustelėkite įrankių juostos mygtuką **Dimension Linear**.
+1. Terminale įveskite `DimensionLinear` (arba `dli`) arba spustelėkite įrankių juostos mygtuką **Dimension Linear**.
 2. **Spustelėkite pirmosios pratęsimo linijos pradžią** (p1) arba įveskite `X,Y` ir paspauskite **Enter**, kad gautumėte tikslią koordinatę.
 3. **Spustelėkite antrosios pratęsimo linijos pradžią** (p2). Koordinačių įvedimas veikia ir čia.
 4. **Perkelkite žymeklį**, kad padėtumėte matmens liniją. Orientacija nustatoma automatiškai pagal žymeklio padėtį.

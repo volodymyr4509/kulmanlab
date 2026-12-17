@@ -16,7 +16,7 @@ Haz clic en el botón **Help** de la barra de herramientas o escribe `Ayuda` en 
 
 ## Qué contiene la ventana
 
-- **Contacto** — una invitación a enviar ideas e informes de errores, con la dirección de correo y un botón **Copiar correo**.
+- **Contacto** — una invitación a enviar ideas e informes de errores, con la dirección de correo; haz clic en la dirección para copiarla.
 - **Detalles** — lo que necesita un informe: la versión de la compilación, el navegador y su versión completa donde la indique, el sistema, el tamaño de pantalla y de ventana, los idiomas, el almacenamiento usado, el tamaño del dibujo y los ajustes de referencias en uso.
 - **Copiar detalles** — copia esos detalles con nombres en inglés, sea cual sea el idioma de la aplicación, listos para pegar en un mensaje.
 

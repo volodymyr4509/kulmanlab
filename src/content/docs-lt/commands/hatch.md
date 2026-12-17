@@ -34,7 +34,7 @@ Komanda `hatch` užpildo sritį, supančią pasirinktą tašką, raštu. Riba i�
 
 ## Kas gali apriboti sritį
 
-Ribą gali sudaryti bet koks šių objektų tipų derinys, jei jie jungiasi galas į galą be tarpo:
+Ribą gali sudaryti bet koks šių objektų tipų derinys, jei jie susitinka galais arba kertasi be tarpo:
 
 - [Line](../line/)
 - [Arc](../arc/)
@@ -43,11 +43,11 @@ Ribą gali sudaryti bet koks šių objektų tipų derinys, jei jie jungiasi gala
 - [Polyline](../polyline/) (atvira ar uždara) ir [Rectangle](../rectangle/)
 - [Spline CV / Spline Fit](../spline-cv/) — kiekviena splaino, kertančio patį save, kilpa yra atskira sritis
 
-Text, Multileader ir Dimension objektai niekada nelaikomi ribomis.
+Text, Multileader, Dimension, Point ir kiti Hatch objektai niekada nelaikomi ribomis. Geometrija blokų nuorodų viduje skaičiuojama; objektai užšaldytuose sluoksniuose arba paslėpti su [Isolate](../isolate/) ar [Hide](../hide/) – ne.
 
 ## Salos
 
-Bet kas visiškai uždara, esantis pasirinktos srities viduje — apskritimas, uždara polilinija, kitos brūkšniuotės riba — tampa **sala**: užpildas sustoja prie jos krašto, o pati sala lieka tuščia. Įdėjus uždarą figūrą į kitą uždarą figūrą, užpildas kaitaliojasi — skylė užpildo viduje skylės viduje — laikantis tos pačios vidus/išorė taisyklės kiekviename lygyje.
+Bet kas visiškai uždara, esantis pasirinktos srities viduje — apskritimas, uždara polilinija, kontūrą uždarančios linijos — tampa **sala**: užpildas sustoja prie jos krašto, o pati sala lieka tuščia. Įdėjus uždarą figūrą į kitą uždarą figūrą, užpildas kaitaliojasi — skylė užpildo viduje skylės viduje — laikantis tos pačios vidus/išorė taisyklės kiekviename lygyje.
 
 ## Kai pasirinkimas nepavyksta
 
@@ -64,7 +64,7 @@ Komanda po nepavykusio pasirinkimo lieka aktyvi — perskaitykite pranešimą, p
 
 ## Rašto pasirinkimas
 
-Kiekviena nauja brūkšniuotė pradeda užpildyta `ANSI31` (arba tuo raštu, kurį naudojo *paskutinė* jūsų redaguota brūkšniuotė) — prieš braižant rašto pasirinkiklio nėra. Norėdami naudoti kitą raštą:
+Kiekviena nauja brūkšniuotė pradeda užpildyta `ANSI31` (arba tuo raštu, kurį *paskutinį kartą pasirinkote* raštų pasirinkiklyje) — prieš braižant rašto pasirinkiklio nėra. Norėdami naudoti kitą raštą:
 
 1. Pasirinkite esamą brūkšniuotę ir atverkite jos lauką **Pattern** savybių skydelyje — atsidaro raštų pasirinkiklis, pavadintų pavyzdžių tinklelis, sugrupuotas pagal tai, iš kur kiekvienas raštas kilo.
 2. Spustelėkite raštą, kad jį pritaikytumėte — užpildas atsinaujina iškart.
@@ -95,6 +95,7 @@ Pasirinkta brūkšniuotė turi rankenėles ties savo riba taip, kaip Polyline tu
 | **Kampas** | Perkelia tą kampą. Tiesus kraštas seka tiksliai; lankas prisitaiko taip, kad toliau eitų per abu kaimynus; elipsės ar splaino kraštas gali nusileisti tik ant savo paties kreivės, todėl kampas prisitraukia prie artimiausio taško ant jos |
 | **Krašto vidurys — linija, elipsė ar splainas** | Slenka visą kraštą; kraštai abiejose pusėse apkarpomi ar pratęsiami, kad liktų prie jo prijungti |
 | **Krašto vidurys — lankas** | **Išlenkia** lanką per žymeklį, užuot jį stūmęs — abu galai lieka tiksliai ten, kur buvo, ir nieko kito ribose nejuda |
+| **Splaino valdymo ar atitikimo taškas** | Išlenkia tą splaino kraštinę; gretimos kraštinės patraukiamos kartu |
 | **Center** (visos brūkšniuotės) | Aktyvuoja [Move](../move/) visai brūkšniuotei |
 
 Tempimo peržiūra rodo ribą kaip brūkšninį kontūrą, o ne ištisinį užpildą, kol tempiate — pradinis užpildas lieka matomas po juo iki atleidimo, nes peržiūra gali piešti tik ant esamo, niekada nieko iš jo nepašalindama.

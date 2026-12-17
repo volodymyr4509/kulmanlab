@@ -20,13 +20,16 @@ Yeni oluşturulan bir dosya şunlarla başlar:
 
 - Tuvalde **nesne yok**.
 - Rengi beyaz ve çizgi türü `Continuous` olan `0` adında **bir varsayılan katman**.
+- A4 sayfa ve bir görünüm penceresi içeren **bir yerleşim sekmesi**, `layout1`.
 - **Oluşturulmuş bir dosya adı**, `kulman.dxf` — veya bu ad zaten kullanılıyorsa `kulman (2).dxf`, `kulman (3).dxf`, …
+
+Geçerli katman, renk, çizgi türü, çizgi kalınlığı ve stiller, son çizim ne kullanmış olursa olsun varsayılanlarına döner.
 
 Dosya tarayıcı deposuna otomatik olarak kaydedilir, [File Manager](../file-manager/)'da görünür ve istediğiniz zaman [yeniden adlandırılabilir](../file-manager/#bir-dosyayı-yeniden-adlandırma).
 
-## Uyarı — Kaydedilmemiş Çalışma Silinir
+## Önceki çizim korunur
 
-**New File**'a tıklamak, geçerli tuvaldeki tüm nesneleri uyarı vermeden atar. Geçerli çizimi saklamak istiyorsanız, önce [dışa aktarın](../export-manager/).
+**New File** düğmesine tıklamak tuvali sormadan temizler, ama hiçbir şey kaybolmaz: açık olan çizim tarayıcı depolamasında zaten kayıtlıdır ve [File Manager](../file-manager/) üzerinden yeniden açılabilir. Tarayıcı dışında bir kopya saklamak için onu [dışa aktarın](../export-manager/).
 
 ## New File - Import Karşılaştırması
 

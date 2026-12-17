@@ -8,23 +8,23 @@ order: 8
 
 # Dimension Diameter
 
-Kommandoen `dimdiameter` plasserer et diametermål på en bue eller sirkel. Mållinjen spenner over hele diameteren — går gjennom senteret mellom to diametralt motsatte buepunkter — og merkes `⌀ <verdi>`. For å merke kun radiusen fra senter til én kant, bruk [Dimension Radius](../dim-radius/).
+Kommandoen `DimensionDiameter` (alias `ddi`) plasserer et diametermål på en bue eller sirkel. Med markøren inne i sirkelen spenner mållinjen over hele diameteren — gjennom senteret mellom to diametralt motsatte buepunkter. Med markøren utenfor blir den en henvisningslinje fra det nære buepunktet til teksten. Teksten lyder `⌀<verdi>`. For å merke kun radiusen fra senter til én kant, bruk [Dimension Radius](../dim-radius/).
 
 ## Anatomien til et diametermål
 
 ```
-  ●──────────── ⌀ 10.00 ────────────●
+  ●──────────── ⌀10.00 ─────────────●
   (fjernt buepunkt)              (nært buepunkt / tekstside)
 ```
 
-- **Mållinje** — spenner over hele diameteren, med pilspisser ved begge buekryssingspunkter.
+- **Mållinje** — med teksten innenfor spenner den over hele diameteren med pilspisser ved begge buepunkter; med teksten utenfor er den en henvisningslinje med én pilspiss ved det nære buepunktet.
 - **Nært buepunkt** — omkretspunktet på markørsiden (der teksten plasseres).
 - **Fjernt buepunkt** — det diametralt motsatte punktet.
 - **Etikett** — `⌀` etterfulgt av diameterverdien.
 
 ## Plassere et diametermål
 
-1. Skriv `dimdiameter` i terminalen eller klikk på **Dimension Diameter**-knappen i verktøylinjen.
+1. Skriv `DimensionDiameter` (eller `ddi`) i terminalen eller klikk på **Dimension Diameter**-knappen i verktøylinjen.
 2. **Klikk en bue eller sirkel** for å velge den.
 3. **Flytt markøren** for å rotere mållinjen til ønsket vinkel.
 4. **Klikk** for å plassere målet.
@@ -42,14 +42,14 @@ Kun **Arc**- og **Circle**-entiteter kan markeres.
 | | Dimension Diameter | Dimension Radius |
 |---|-------------------|-----------------|
 | Måler | Full diameter (2 × radius) | Radius (senter til kant) |
-| Mållinje | Kant → kant gjennom senteret | Senter → kant |
+| Mållinje | Kant → kant gjennom senteret, eller en henvisningslinje fra buen når teksten er utenfor | Radial henvisningslinje fra buen til teksten |
 | Etikettprefiks | `⌀` | `R` |
-| Pilspisser | To (ved begge buepunkter) | Én (ved buepunktet) |
+| Pilspisser | To med teksten innenfor, én med den utenfor | Én (ved buepunktet) |
 | Best til | Fulle sirkulære hull- eller akselmål | Merking av én side av et buet element |
 
 ## Redigere etiketten — enkel modus
 
-**Dobbeltklikk** på et plassert diametermål for å åpne teksteditoren i **enkel** modus. Editoren er forhåndsutfylt med gjeldende gjengitte verdi (f.eks. `⌀ 10.00`), slik at du kan plassere markøren og redigere den direkte.
+**Dobbeltklikk** på et plassert diametermål for å åpne teksteditoren i **enkel** modus. Editoren er forhåndsutfylt med gjeldende gjengitte verdi (f.eks. `⌀10.00`), slik at du kan plassere markøren og redigere den direkte.
 
 | Funksjon | Oppførsel |
 |---------|-----------|

@@ -27,7 +27,7 @@ Domyślnie polecenie `Łuk` rysuje łuk kołowy przez trzy kliknięte punkty. Ta
 
 Podgląd linii łączy dwa pierwsze kliknięcia podczas pozycjonowania trzeciego. Od drugiego kliknięcia podgląd na żywo śledzi kursor.
 
-> **Punkty współliniowe**: jeśli wszystkie trzy punkty leżą na prostej, łuku nie można obliczyć i żaden element nie zostaje umieszczony. Przesuń drugi punkt poza prostą i spróbuj ponownie.
+> **Punkty współliniowe**: jeśli wszystkie trzy punkty leżą na prostej, łuku nie można obliczyć, żaden element nie zostaje umieszczony, a polecenie się kończy. Uruchom `arc` ponownie, umieszczając drugi punkt poza prostą.
 
 ## Inne sposoby rysowania łuku
 
@@ -63,10 +63,10 @@ Na każdym z trzech kroków możesz wpisać dokładną pozycję zamiast klikać:
 
 | Klawisz | Akcja |
 |---------|-------|
-| `0`–`9`, `.`, `-` | Rozpocznij wprowadzanie współrzędnej X |
+| `0`–`9`, `.`, `-` | Rozpocznij wprowadzanie współrzędnej X lub wpisz liczbę w ostatnim kroku, który ją przyjmuje |
 | `,` | Zablokuj X i przejdź do wprowadzania Y |
 | `Backspace` | Usuń ostatnio wpisany znak |
-| `Enter` | Potwierdź wpisaną współrzędną |
+| `Enter` / `Spacja` | Potwierdź wpisaną współrzędną lub liczbę |
 | `S` `K` `K` `D` `K` `P` | Włączanie lub wyłączanie opcji: `S` Center, `K` End, `K` Angle, `D` Length, `K` Direction, `P` Radius |
 | `Escape` | Odrzuć wszystkie umieszczone punkty i wyjdź |
 
@@ -77,16 +77,16 @@ Zaznaczony łuk eksponuje trzy uchwyty:
 | Uchwyt | Pozycja | Co robi |
 |--------|---------|---------|
 | **Środek** | Geometryczny środek okręgu opisanego | Przesuwa cały łuk; promień i kąty bez zmian |
-| **Początek** | Pierwszy punkt końcowy na łuku | Przeciągnij, aby przesunąć początek wzdłuż okręgu opisanego — zmienia kąt początku i promień |
-| **Koniec** | Ostatni punkt końcowy na łuku | Przeciągnij, aby przesunąć koniec wzdłuż okręgu opisanego — zmienia kąt końca i promień |
+| **Początek** | Punkt końcowy przy kącie początkowym | Przeciągnij, aby ustawić nowy kąt początku i promień |
+| **Koniec** | Punkt końcowy przy kącie końcowym | Przeciągnij, aby ustawić nowy kąt końca i promień |
 
 ## Zaznaczanie łuków
-
+Przeciągnięcie uchwytu początku lub końca przenosi go w miejsce przeciągnięcia i przelicza zarówno kąt, jak i promień na podstawie nowej pozycji względem środka. Środek i kąt przeciwległego końca pozostają bez zmian, więc przeciwległy punkt końcowy przesuwa się do środka lub na zewnątrz wraz z nowym promieniem.
 | Metoda | Zachowanie |
 |--------|-----------|
 | **Kliknięcie** | Zaznacza, jeśli kliknięcie trafia blisko krzywej łuku (nie cięciwy) |
 | **Przeciągnij w prawo** (ścisłe) | Przykładowe punkty rozłożone wzdłuż łuku muszą wszystkie leżeć wewnątrz ramki |
-| **Przeciągnij w lewo** (przecinające) | Dowolny punkt próbkowania na łuku, który mieści się wewnątrz ramki, zaznacza go |
+| **Przeciągnij w lewo** (przecinające) | Dowolna część łuku, która mieści się w ramce lub ją przecina, zaznacza go |
 
 ## Obsługiwane polecenia edycji
 
@@ -98,6 +98,9 @@ Zaznaczony łuk eksponuje trzy uchwyty:
 | [Mirror](../mirror/) | Odbija środek i odwraca kąty początku/końca względem osi odbicia |
 | [Scale](../scale/) | Skaluje pozycję środka i mnoży promień przez współczynnik skali |
 | [Offset](../offset/) | Tworzy współśrodkowy łuk przy większym lub mniejszym promieniu, zachowując ten sam zakres kąta |
+| [Trim](../trim/) | Odcina część łuku na przecięciach |
+| [Extend](../extend/) | Wydłuża koniec wzdłuż jego okręgu do granicy |
+| [Fillet](../fillet/) | Łączy łuk z innym obiektem łukiem stycznym |
 | [Delete](../delete/) | Usuwa łuk |
 
 ## Właściwości
@@ -110,7 +113,7 @@ Zaznaczony łuk eksponuje trzy uchwyty:
 | Warstwa | `0` | Przypisanie warstwy |
 | Typ linii | ByLayer | Wzór nazwanego typu linii |
 | Skala typu linii | 1 | Współczynnik skali wzoru typu linii |
-| Grubość | 0 | Grubość wyciągnięcia |
+| Grubość linii | ByLayer | Szerokość kreski na ekranie i na wydruku |
 
 **Geometria**
 
@@ -133,4 +136,4 @@ Zaznaczony łuk eksponuje trzy uchwyty:
 
 ## DXF — element ARC
 
-Łuki zapisywane są jako elementy `ARC` w pliku DXF, przechowując współrzędne środka, promień, kąt początku i kąt końca. Wszystkie właściwości — w tym kolor, warstwa, typ linii, skala typu linii i grubość — zachowywane są bez utraty danych. Każda aplikacja zgodna z DXF (LibreCAD, FreeCAD itd.) odczytuje je jako standardowe łuki.
+Łuki zapisywane są jako elementy `ARC` w pliku DXF, przechowując współrzędne środka, promień, kąt początku i kąt końca. Wszystkie właściwości — w tym kolor, warstwa, typ linii, skala typu linii i grubość linii — zachowywane są bez utraty danych. Każda aplikacja zgodna z DXF (LibreCAD, FreeCAD itd.) odczytuje je jako standardowe łuki.

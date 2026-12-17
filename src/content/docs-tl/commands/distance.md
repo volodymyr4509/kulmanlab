@@ -8,7 +8,7 @@ order: 2
 
 # Distance
 
-Sinusukat ng `Distansya` command ang straight-line (Euclidean) distance sa pagitan ng dalawang na-click na punto at ini-print ang resulta sa terminal hanggang 4 decimal places. Isa ito sa tatlong measurement command — sinusukat ng [Angle](../angle/) ang angular opening sa isang vertex, at sinusukat ng [Area](../area/) ang saklaw na area at perimeter ng isang polygon.
+Sinusukat ng `Distansya` command ang tuwid na (Euclidean) distansya sa pagitan ng dalawang na-click na punto at ini-print ang resulta sa terminal hanggang 4 na decimal place. Bukod sa [Measure](../measure/), na bumabasa sa drawing nang walang pinipiling punto, may dalawa pa: sinusukat ng [Angle](../angle/) ang buka ng anggulo sa isang vertex, at sinusukat ng [Area](../area/) ang saklaw na lawak at perimeter ng isang polygon.
 
 ## Anatomiya ng Distance Measurement
 
@@ -60,10 +60,10 @@ Sa halip na mag-click, i-type ang eksaktong posisyon para sa alinman sa dalawang
 
 | Key | Aksyon |
 |-----|--------|
-| `0`–`9`, `.`, `-` | Simulan ang X coordinate entry |
+| `0`–`9`, `.`, `-` | Simulan ang pagpasok ng X coordinate, o mag-type ng haba habang naka-angle-lock ang cursor |
 | `,` | I-lock ang X at lumipat sa Y entry |
 | `Backspace` | Tanggalin ang huling na-type na character |
-| `Enter` | Kumpirmahin ang na-type na coordinate |
+| `Enter` / `Space` | Kumpirmahin ang na-type na coordinate o haba |
 | `Escape` | Kanselahin at lumabas |
 
 ## Mga Tala

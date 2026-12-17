@@ -8,14 +8,14 @@ order: 6
 
 # Ellipse
 
-La commande `Ellipse` trace une ellipse en trois clics : un point central, l'extrémité du premier (grand) demi-axe à n'importe quel angle, et la longueur du second (petit) demi-axe. Les deux axes sont toujours perpendiculaires entre eux — la direction du second axe est dérivée automatiquement du premier.
+La commande `Ellipse` trace une ellipse en trois clics : un point central, l'extrémité du premier demi-axe à n'importe quel angle, et la longueur du second demi-axe. L'un ou l'autre peut être le plus long. Les deux axes sont toujours perpendiculaires entre eux — la direction du second axe est dérivée automatiquement du premier.
 
 ## Tracer une ellipse
 
 1. Tapez `Ellipse` dans le terminal ou cliquez sur le bouton **Ellipse** de la barre d'outils.
 2. **Cliquez sur le point central**, ou tapez `X,Y` et appuyez sur **Entrée** pour une coordonnée exacte.
 3. **Cliquez sur l'extrémité du premier axe** — définit à la fois la direction et la longueur du premier demi-axe. La saisie de coordonnées fonctionne ici aussi.
-4. **Définissez la longueur du second axe** — déplacez le curseur perpendiculairement au premier axe, puis cliquez ou tapez une longueur.
+4. **Définissez la longueur du second axe** — cliquez (la longueur est la distance du curseur au centre) ou tapez une longueur.
 
 ```
                ● ← extrémité du premier axe (étape 3)
@@ -39,7 +39,7 @@ L'ellipse est placée après l'étape 4 et la commande se termine.
 |--------|--------|
 | `0`–`9`, `.` | Ajouter un chiffre à la longueur de l'axe (phase du second axe) |
 | `Retour arrière` | Supprimer le dernier caractère saisi |
-| `Entrée` | Placer l'extrémité de l'axe à la longueur saisie |
+| `Entrée` / `Espace` | Placer l'extrémité de l'axe à la longueur saisie |
 
 ## Saisie de coordonnées (centre et extrémité du premier axe)
 
@@ -55,20 +55,20 @@ L'ellipse est placée après l'étape 4 et la commande se termine.
 | `0`–`9`, `.`, `-` | Démarrer la saisie de coordonnée X (phases centre/premier axe), ou longueur d'axe quand l'angle est verrouillé |
 | `,` | Verrouiller X et passer à la saisie Y |
 | `Retour arrière` | Supprimer le dernier caractère saisi |
-| `Entrée` | Confirmer la coordonnée ou la longueur saisie |
+| `Entrée` / `Espace` | Confirmer la coordonnée ou la longueur saisie |
 | `Échap` | Annuler et réinitialiser |
 
 ## Édition par poignées — redimensionnement indépendant des axes
 
-Une ellipse sélectionnée expose cinq poignées :
+Une ellipse complète sélectionnée expose cinq poignées :
 
 | Poignée | Nombre | Ce qu'elle fait |
 |---------|--------|----------------|
 | **Centre** | 1 | Déplace toute l'ellipse ; les deux axes inchangés |
-| **Extrémités de l'axe principal** | 2 (extrémités opposées du grand axe) | Faites glisser pour redimensionner la longueur du demi-axe principal ; la taille absolue du petit axe reste constante |
-| **Extrémités de l'axe secondaire** | 2 (extrémités opposées du petit axe) | Faites glisser pour redimensionner la longueur du demi-axe secondaire ; l'axe principal inchangé |
+| **Extrémités du premier axe** | 2 (extrémités opposées du premier axe) | Faites glisser pour redimensionner le premier demi-axe ; le second garde sa longueur |
+| **Extrémités du second axe** | 2 (extrémités opposées du second axe) | Faites glisser pour redimensionner le second demi-axe ; le premier est inchangé |
 
-Les poignées des axes principal et secondaire sont indépendantes — vous pouvez remodeler l'ellipse sans relancer la commande.
+Les deux axes sont indépendants — vous pouvez remodeler l'ellipse sans relancer la commande. Un arc elliptique (issu de [Ajuster](../trim/) ou d'un DXF importé) a aussi une poignée à chacune de ses deux extrémités, qui déplace cette extrémité le long de l'ellipse.
 
 ## Sélectionner des ellipses
 
@@ -88,6 +88,8 @@ Les poignées des axes principal et secondaire sont indépendantes — vous pouv
 | [Mirror](../mirror/) | Symétrise le centre et recalcule la direction de l'axe principal par rapport à l'axe de symétrie |
 | [Scale](../scale/) | Met à l'échelle la position du centre et multiplie les deux demi-axes par le facteur |
 | [Offset](../offset/) | Crée une ellipse concentrique décalée vers l'extérieur ou l'intérieur d'une distance fixe |
+| [Ajuster](../trim/) | Coupe une partie de l'ellipse entre des intersections, en laissant un arc elliptique |
+| [Prolonger](../extend/) | Allonge une extrémité d'un arc elliptique jusqu'à une limite |
 | [Delete](../delete/) | Supprime l'ellipse |
 
 ## Propriétés
@@ -100,15 +102,15 @@ Les poignées des axes principal et secondaire sont indépendantes — vous pouv
 | Layer | `0` | Attribution de calque |
 | Linetype | ByLayer | Motif de type de ligne nommé |
 | Linetype Scale | 1 | Facteur d'échelle sur le motif de type de ligne |
-| Thickness | 0 | Épaisseur d'extrusion |
+| Épaisseur de ligne | ByLayer | Épaisseur du trait à l'écran et à l'impression |
 
 **Géométrie**
 
 | Propriété | Signification |
 |-----------|---------------|
 | Centre X / Centre Y | Centre de l'ellipse |
-| Axe principal X / Axe principal Y | Vecteur du centre à l'extrémité de l'axe principal (encode à la fois la direction et la longueur) |
-| Rapport d'axes | Rapport du demi-axe secondaire au demi-axe principal (0 < rapport ≤ 1) |
+| Axe principal X / Axe principal Y | Vecteur du centre à l'extrémité du premier axe (encode à la fois la direction et la longueur) |
+| Rapport d'axes | Second demi-axe divisé par le premier ; supérieur à 1 quand le second est le plus long |
 | Angle de départ / Angle de fin | Angles paramétriques en degrés ; les deux sont 0°/360° pour une ellipse complète |
 
 ## Ellipse vs Circle — quand utiliser laquelle
@@ -123,4 +125,4 @@ Les poignées des axes principal et secondaire sont indépendantes — vous pouv
 
 ## DXF — entité ELLIPSE
 
-Les ellipses sont enregistrées comme entités `ELLIPSE` dans le fichier DXF. Le format stocke le point central, le vecteur complet de l'axe principal (direction + longueur), et le rapport d'axes. La rotation, la forme et toutes les propriétés de style font l'aller-retour sans perte. Un cercle n'est **pas** stocké comme une ellipse dégénérée — les deux types d'entités restent distincts dans le modèle DXF.
+Les ellipses sont enregistrées comme entités `ELLIPSE` dans le fichier DXF. Le format stocke le point central, le vecteur complet de l'axe principal (direction + longueur), et le rapport d'axes. Si le second axe est le plus long, il est écrit comme axe principal, comme l'exige DXF. La rotation, la forme et toutes les propriétés de style font l'aller-retour sans perte. Un cercle n'est **pas** stocké comme une ellipse dégénérée — les deux types d'entités restent distincts dans le modèle DXF.

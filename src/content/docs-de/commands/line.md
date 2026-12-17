@@ -111,6 +111,8 @@ Linien funktionieren mit [Trim](../trim/), [Extend](../extend/) und allen standa
 | [Offset](../offset/) | Erstellt eine parallele Linie in einem festen senkrechten Abstand |
 | [Trim](../trim/) | Schneidet die Linie an Schnittpunkten |
 | [Extend](../extend/) | Streckt den nächstgelegenen Endpunkt bis zu einer Grenze |
+| [Fillet](../fillet/) | Verbindet die Linie mit einem Tangentenbogen oder einer scharfen Ecke mit einem anderen Objekt |
+| [Chamfer](../chamfer/) | Fast die Ecke mit einer anderen Linie oder Polyline ab |
 | [Delete](../delete/) | Entfernt die Linie aus der Zeichnung |
 
 ## Eigenschaften
@@ -125,7 +127,7 @@ Wenn eine Linie ausgewählt ist, zeigt das Eigenschaftenpanel alle Felder des DX
 | Layer | `0` | Layer-Zuweisung |
 | Linientyp | ByLayer | Benanntes Linientypenmuster |
 | Linientypskala | 1 | Skalierungsfaktor des Linientypmusters |
-| Dicke | 0 | Extrusionsdicke |
+| Linienstärke | ByLayer | Strichbreite auf dem Bildschirm und im Druck |
 
 **Geometrie**
 
@@ -148,6 +150,6 @@ Alle Felder können direkt im Panel bearbeitet werden, ohne den Befehl erneut au
 
 ## DXF — LINE-Entität
 
-Linien werden als `LINE`-Entitäten in der DXF-Datei gespeichert. Jede Eigenschaft — Start-/Endkoordinaten, Farbe, Layer, Linientyp, Linientypskala und Dicke — macht den Roundtrip verlustfrei. Wenn Sie eine DXF-Datei mit `LINE`-Entitäten öffnen, werden diese zu vollständig bearbeitbaren `Line`-Objekten im Editor.
+Linien werden als `LINE`-Entitäten in der DXF-Datei gespeichert. Jede Eigenschaft — Start-/Endkoordinaten, Farbe, Layer, Linientyp, Linientypskala und Linienstärke — macht den Roundtrip verlustfrei. Wenn Sie eine DXF-Datei mit `LINE`-Entitäten öffnen, werden diese zu vollständig bearbeitbaren `Line`-Objekten im Editor.
 
 Im Editor gezeichnete Linien werden beim Speichern ebenfalls als `LINE`-Entitäten geschrieben und sind damit von LibreCAD, FreeCAD und anderen DXF-kompatiblen Anwendungen lesbar.

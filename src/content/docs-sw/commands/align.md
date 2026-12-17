@@ -67,6 +67,7 @@ Kubonyeza kitufe chochote kwenye swali la kupima hutumia upatanisho papo hapo �
 |--------|---------|
 | `Enter` / `Space` | Thibitisha uchaguzi na uendelee kwenye hatua ya S1 |
 | `Enter` / `Space` (kwenye hatua ya S2) | Ruka mzunguko — tumia upatanisho wa kuhamisha tu ukitumia S1 na D1 |
+| `0`–`9`, `.`, `-`, `,` | Andika kuratibu X,Y katika hatua yoyote kati ya nne za nukta |
 | `N` | Tumia upatanisho pamoja na kupima |
 | `H` / `Enter` (kwenye swali la kupima) | Tumia upatanisho bila kupima |
 | `Escape` | Ghairi amri |

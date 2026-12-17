@@ -67,6 +67,7 @@ Stisknutí klávesy u dotazu na měřítko použije zarovnání okamžitě — p
 |---------|------|
 | `Enter` / `Space` | Potvrdí výběr a přejde do fáze S1 |
 | `Enter` / `Space` (v kroku S2) | Přeskočí otočení — použije zarovnání pouze s přesunem pomocí S1 a D1 |
+| `0`–`9`, `.`, `-`, `,` | Zadání souřadnice X,Y v kterémkoli ze čtyř kroků s body |
 | `A` | Použije zarovnání se změnou měřítka |
 | `N` / `Enter` (u dotazu na měřítko) | Použije zarovnání bez změny měřítka |
 | `Escape` | Zruší příkaz |

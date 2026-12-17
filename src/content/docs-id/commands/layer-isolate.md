@@ -21,7 +21,7 @@ Perintah `LapisanIsolasi` membekukan setiap layer **kecuali** yang dimiliki oleh
 **Aktifkan, lalu pilih**:
 
 1. Ketik `LapisanIsolasi` atau klik tombol toolbar.
-2. **Pilih objek** — klik entitas individual atau seret untuk memilih berdasarkan area.
+2. **Pilih objek** — klik entitas individual atau klik dua sudut kotak untuk memilih berdasarkan area.
 3. Tekan **Enter** atau **Space** untuk mengonfirmasi — isolasi diterapkan.
 
 ## Referensi keyboard

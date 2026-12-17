@@ -12,7 +12,7 @@ Kommandoen `LagOptøAlle` fjerner det frosne flag på **hvert lag** i tegningen 
 
 ## Brug
 
-Skriv `LagOptøAlle` i terminalen eller klik på **Unfreeze All**-knappen i værktøjslinjen (solikon). Alle frosne lag bliver synlige med det samme.
+Skriv `LagOptøAlle` i terminalen eller klik på **Optø alle lag**-knappen i værktøjslinjen (solikon). Alle frosne lag bliver synlige med det samme.
 
 ## Hvornår du bør bruge den
 

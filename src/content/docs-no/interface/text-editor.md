@@ -18,7 +18,7 @@ Brukes av: **Text** (MTEXT-etiketter) og **Multileader**-annotasjoner.
 
 | Funksjon | Oppførsel |
 |---------|-----------|
-| Fet / Kursiv / Understreking / Gjennomstreking | Per tegn (gjelder markering, eller hele entiteten hvis ingen markering) |
+| Fet / Kursiv / Understreking / Gjennomstreking / Senket skrift / Hevet skrift | Per tegn (gjelder markering, eller hele entiteten hvis ingen markering) |
 | Skrift og Høyde | Per-tegn overstyring, eller standard for hele entiteten |
 | Justering (Venstre / Midtstilt / Høyre / Blokkjustert) | **Kun Text** — ikke tilgjengelig for Multileader |
 | `Enter` | Setter inn et hardt linjeskift |
@@ -28,7 +28,7 @@ Brukes av: **Text** (MTEXT-etiketter) og **Multileader**-annotasjoner.
 
 ### Enkel modus
 
-Brukes av: **Dimension Linear**, **Dimension Aligned**, **Dimension Angular**, **Dimension Radius**, **Dimension Diameter**.
+Brukes av: **Dimension Linear**, **Dimension Aligned**, **Dimension Angular**, **Dimension Radius**, **Dimension Diameter**, og blokkattributter. Tabellen nedenfor beskriver mål; et blokkattributt har bare høydefeltet.
 
 Editoren er forhåndsutfylt med målets gjengitte etikett, slik at du kan plassere markøren og redigere verdien direkte.
 
@@ -48,8 +48,9 @@ Editoren er forhåndsutfylt med målets gjengitte etikett, slik at du kan plasse
 | Dobbeltklikk på en eksisterende **Text**-entitet | Åpner editoren igjen i **rik** modus |
 | Dobbeltklikk på en eksisterende **Multileader** | Åpner editoren i **rik** modus |
 | Dobbeltklikk på en **mål**-entitet | Åpner editoren i **enkel** modus |
-| Dobbeltklikk på en **blokkreferanse** | Redigerer attributtet under markøren i **enkel**-modus, på én linje — Enter avslutter; verdien endres bare for den referansen |
+| Dobbeltklikk på en **blokkreferanse** | Redigerer attributtet under markøren i **enkel**-modus, på én linje — Enter avslutter; verdien endres bare for den referansen. Verktøylinjen har bare høydefeltet |
 | `Escape` inne i editoren | Lukker editoren og beholder alle endringer |
+| **✕**-knappen, eller et klikk på lerretet utenfor teksten (for et mål: et hvilket som helst klikk på lerretet) | Lukker editoren og beholder alle endringer |
 
 ## Verktøylinje
 
@@ -63,6 +64,10 @@ Verktøylinjen svever over tekstens avgrensningsboks og forblir forankret til en
 | *I* | `Ctrl+I` / `Cmd+I` | Slå kursiv på/av |
 | <u>U</u> | `Ctrl+U` / `Cmd+U` | Slå understreking på/av |
 | ~~S~~ | `Ctrl+Shift+X` / `Cmd+Shift+X` | Slå gjennomstreking på/av |
+| Senket skrift | `Ctrl+,` / `Cmd+,` | Slå senket skrift på/av (bare **rik** modus) |
+| Hevet skrift | `Ctrl+.` / `Cmd+.` | Slå hevet skrift på/av (bare **rik** modus) |
+
+Senket og hevet skrift utelukker hverandre: slår du på den ene, slås den andre av.
 
 **Slik virker det:**
 
@@ -74,7 +79,7 @@ Knappen vises uthevet (aktiv) når hvert tegn i gjeldende markering — eller te
 
 ### Skrift
 
-Nedtrekksmenyen grupperer tilgjengelige skrifttyper i **Default** (den innebygde grotesk-skriften), **User** (dine egne opplastede skrifter, hvis noen), **Free** (et sett med medfølgende Google Fonts) og **System** (vanlige OS-skrifter som Helvetica, Times New Roman, Georgia, Courier New, Verdana, Tahoma, Trebuchet MS, Lucida Console og Impact).
+Nedtrekksmenyen grupperer tilgjengelige skrifttyper i **Default** (den innebygde grotesk-skriften), **User** (dine egne opplastede skrifter, hvis noen), **Free** (et sett med medfølgende Google Fonts) og **System** (vanlige OS-skrifter som Helvetica, Times New Roman, Georgia, Courier New, Arial, Verdana, Tahoma, Trebuchet MS, Lucida Console og Impact).
 
 - **Med en markering** — overstyrer skriften kun for markerte tegn.
 - **Ingen markering** — bruker skriften på hele entiteten.
@@ -90,7 +95,7 @@ Tallfeltet setter **versalhøyden** (høyden på en stor bokstav) i tegneenheter
 - **Med en markering** — overstyrer høyden for markerte tegn, uavhengig av entitetens basishøyde.
 - **Ingen markering** — endrer entitetens basishøyde (gjelder alle tegn som ikke har en individuell høyde-overstyring).
 
-Feltet gjenspeiler høyden til tegnet til venstre for markøren. La det stå tomt for å bruke entitetens standard.
+Feltet gjenspeiler høyden til tegnet til venstre for markøren, og er tomt når de markerte tegnene har ulik høyde. Verdier under `0.01` avvises.
 
 ### Justering
 
@@ -108,6 +113,8 @@ Fire knapper — **Align Left** (`Ctrl+Shift+L` / `Cmd+Shift+L`), **Align Center
 | `Home` | Hopp til starten av gjeldende harde linje |
 | `End` | Hopp til slutten av gjeldende harde linje |
 | `Shift` + `←` / `→` | Utvid eller krymp markeringen |
+| Klikk, `Shift`+klikk eller dra i teksten | Plasser markøren eller marker (ikke på mål) |
+| Dobbeltklikk på et ord | Marker ordet (ikke på mål) |
 | `Backspace` | Slett tegnet til venstre (eller markeringen) |
 | `Delete` | Slett tegnet til høyre (eller markeringen) |
 | `Enter` | Sett inn et linjeskift |
@@ -132,9 +139,9 @@ I **rik modus** bevares linjeskift i den innlimte teksten. I **enkel modus** fje
 
 Når en tekstentitet har en **referansebredde** satt, brytes lange linjer mykt ved ordgrenser for å passe innenfor den bredden.
 
-For å sette eller endre referansebredden mens entiteten er markert, dra i **endringsgrepene** — de tynne rektanglene på venstre og høyre kant av den stiplede avgrensningsboksen. Innholdet flyter om i sanntid mens du drar.
+For å sette eller endre referansebredden mens entiteten er markert, dra i **endringsgrepene** — de tynne rektanglene på venstre og høyre kant av den stiplede avgrensningsboksen. En Multileader har grepet bare på siden motsatt av der teksten starter. Innholdet flyter om mens du drar.
 
-Å sette referansebredden til null (dra grepene sammen eller slett verdien i egenskapspanelet) fjerner tekstbrytingen og lar linjene vokse fritt.
+Å sette referansebredden til null (dra grepene sammen, eller skriv `0` for **Referansebredde** — **Text Width** på en Multileader — i egenskapspanelet) fjerner tekstbrytingen og lar linjene vokse fritt.
 
 ## Flerlinjetekst
 
@@ -144,4 +151,4 @@ Harde linjeskift og per-tegn formatering lagres ved hjelp av MTEXT-formatet og o
 
 ## DXF-kompatibilitet
 
-Tekstetiketter lagres som **MTEXT**. Fet og kursiv bruker `\f`, understreking `\L`/`\l`, gjennomstreking `\K`/`\k` og tegnvise høyder `\H`. Referansebredde, linjeavstand, avsnittsjustering, rotasjon og tilknytning bevares også. Ramme eksporteres med MTEXT-rammeflagget og en kantskala. Se [Tekststil](../../commands/text-style/) og [Skriftbehandling](../../commands/font-manager/).
+Tekstetiketter lagres som **MTEXT**. Fet og kursiv bruker `\f`, understreking `\L`/`\l`, gjennomstreking `\K`/`\k` senket og hevet skrift bruker `\S`-stabler, og tegnvise høyder `\H`. Referansebredde, linjeavstand, avsnittsjustering, rotasjon og tilknytning bevares også. Ramme eksporteres med MTEXT-rammeflagget og en kantskala. Se [Tekststil](../../commands/text-style/) og [Skriftbehandling](../../commands/font-manager/).

@@ -12,7 +12,7 @@ Att markera många entiteter samtidigt öppnar egenskapspanelen i dess flervalsv
 
 ## Öppna filtret
 
-1. Markera flera entiteter — dra en markeringsruta, rita ett lasso, Skift-klicka eller Ctrl+A.
+1. Markera flera entiteter — rama in dem, rita ett lasso, klicka på dem en i taget eller tryck Ctrl+A.
 2. Klicka på **filterikonen** (tratten) i egenskapspanelens rubrik.
 3. Under knappen öppnas ett fönster med en kryssrutelista för varje egenskap som faktiskt varierar inom markeringen.
 
@@ -28,7 +28,7 @@ Fönstret kan visa upp till fem fasetter, var och en byggd i realtid från den a
 | **Linjebredd** | Linjebreddens värde |
 | **Linjetyp** | Linjetypens namn |
 
-En fasett visas bara om markeringen verkligen innehåller mer än ett distinkt värde för den — att markera tio linjer som alla ligger på samma lager ger ingen Lager-fasett, eftersom en kryssning där inte skulle begränsa något. Entiteter som inte alls bär en viss egenskap (Hatch och Text har till exempel varken linjebredd eller linjetyp) räknas helt enkelt inte in i den fasetten — och utesluts aldrig heller av den.
+En fasett visas bara om markeringen verkligen innehåller mer än ett distinkt värde för den — att markera tio linjer som alla ligger på samma lager ger ingen Lager-fasett, eftersom en kryssning där inte skulle begränsa något. Entiteter som inte alls bär en viss egenskap (Text, Point och blockreferenser har till exempel varken linjebredd eller linjetyp, och Hatch har ingen linjetyp) räknas helt enkelt inte in i den fasetten — och utesluts aldrig heller av den.
 
 ## Begränsa markeringen
 
@@ -42,7 +42,7 @@ Använd fönstrets återställningskontroll för att tömma alla rutor och åter
 
 ## Redigera värden i egenskapspanelen
 
-Varje värde du skriver i egenskapspanelen kontrolleras först. Det som inte är ett tal avvisas med **Skriv ett tal**, och ett värde som inte går att använda — en radie, texthöjd, radavstånd, skala eller axelkvot på 0 eller mindre — avvisas med skälet under fältet, till exempel **Måste vara större än 0**. Entiteten behåller sitt gamla värde tills ett giltigt skrivs in.
+Varje värde du skriver i egenskapspanelen kontrolleras först. Det som inte är ett tal avvisas med **Skriv ett tal**, och ett värde som inte går att använda — en radie, texthöjd, skala eller axelkvot på 0 eller mindre, eller ett radavstånd utanför 0,25 till 4 — avvisas med skälet under fältet, till exempel **Måste vara större än 0**. Entiteten behåller sitt gamla värde tills ett giltigt skrivs in.
 
 När flera entiteter är markerade listar panelen alla fält de har gemensamt.
 

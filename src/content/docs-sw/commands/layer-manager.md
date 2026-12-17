@@ -23,8 +23,8 @@ Kidirisha hufunguka kama paneli inayoelea; hakuna kinachohitaji kuchaguliwa kwan
 |--------|-------------------|
 | Name | Jina la safu, linaloonyeshwa kwa kusoma tu katika jedwali (huwekwa mara moja, wakati wa kuunda) |
 | Freeze | Huficha vitu vya safu na kuviondoa kwenye uteuzi hadi vitakapofunguliwa |
-| Lock | Huzuia vitu vilivyo kwenye safu kuhaririwa, bila kuvificha |
-| Plot | Kama vitu vya safu vinajumuishwa wakati wa kuchapisha au kuhamisha kwenda PDF |
+| Lock | Huzuia vitu kwenye tabaka kuchaguliwa au kuhaririwa, bila kuvificha; huchorwa kwa rangi iliyofifia |
+| Plot | Iwapo vitu vya tabaka vinajumuishwa katika matokeo ya [Print Manager](../print-manager/) (PNG, JPEG, WebP au PDF) |
 | Color | Rangi ya ACI ya safu — bofya kisanduku cha rangi kufungua kiteua rangi |
 | Lineweight | Unene wa mstari wa safu — bofya chipu kufungua kiteua uzito wa mstari |
 | Linetype | Mchoro wa vistari wa safu — bofya chipu kufungua kiteua aina ya mstari |
@@ -37,9 +37,9 @@ Kubadilisha Freeze, Lock au Plot kunaanza kutumika mara moja — hakuna hatua to
 1. Bofya **+ Add Layer** chini ya jedwali.
 2. Andika jina kisha bonyeza **Enter** kuthibitisha, au **Escape** kughairi.
 
-Majina ya safu yanaweza kuwa na herufi, tarakimu, nafasi na `_`, `-`, `$`. Jina ambalo ni tupu, tayari linatumika, au lina herufi nyingine yoyote linakataliwa kwa hitilafu ya papo hapo, na safu mlalo inabaki wazi kwa jaribio lingine.
+Majina ya tabaka yanaweza kuwa na herufi za Kilatini, nambari, nafasi, na `_`, `-`, `$`. Jina ambalo tayari linatumika au lenye herufi nyingine yoyote hukataliwa kwa hitilafu kwenye mstari, na jina tupu hupuuzwa; kwa vyovyote safu hubaki wazi kwa jaribio jingine.
 
-Safu mpya huanza zikiwa **hazijagandishwa, hazijafungwa, zinaweza kuchapishwa**, zikiwa na rangi 7 (nyeupe/nyeusi), Lineweight ya Default na Linetype ya Continuous — chaguo-msingi zile zile ambazo [Import](../import/) huweka kwa safu `0` katika mchoro tupu.
+Tabaka jipya huanza likiwa **halijagandishwa, halijafungwa, linachapishwa**, lenye rangi 7 (nyeupe/nyeusi), unene wa mstari Chaguo-msingi, na aina ya mstari Continuous — mipangilio ileile ambayo tabaka `0` inayo katika [faili mpya](../new-file/).
 
 ## Kufuta tabaka
 
@@ -51,7 +51,7 @@ Kila safu huishia na kitufe cha **✕** kinachoondoa tabaka kwenye mchoro. Kufut
 | Tabaka limepewa angalau kitu kimoja | Limezimwa — *Cannot delete: assigned to at least one entity* |
 | Tabaka `0` | Hakuna kitufe kabisa |
 
-**"Linatumika" hugusa mchoro mzima**, si tu kile unachokiona. Kitu kilichoko kwenye mpangilio (nafasi ya karatasi) huhesabiwa sawasawa na kile cha nafasi ya modeli, hivyo tabaka linaweza kuonekana tupu kwenye skrini na bado likakataa kufutwa. Tabaka zilizogandishwa si tofauti: kugandisha huficha vitu lakini haliondoi upangaji wao, hivyo tabaka lililogandishwa lenye vitu hubaki lisiloweza kufutwa.
+**"Inatumika" inahusu mchoro mzima**, si tu unachokiangalia. Kitu kilicho kwenye mpangilio (nafasi ya karatasi) kinahesabiwa sawasawa na kilicho katika nafasi ya Model, hivyo tabaka linaweza kuonekana tupu kwenye skrini na bado likakataa kufutwa. Tabaka zilizogandishwa si tofauti: kugandisha huficha vitu lakini hakuviondoi kwenye tabaka, hivyo tabaka lililogandishwa lenye vitu haliwezi kufutwa. Vitu vilivyo ndani ya fafanuzi za bloku havihesabiwi.
 
 Tabaka `0` haliwezi kufutwa kamwe. Ndilo tabaka la akiba ambalo kila mchoro huhakikishiwa kuwa nalo, hivyo kitufe hakichorwi kabisa kwa ajili yake badala ya kuonyeshwa kimezimwa.
 

@@ -8,14 +8,14 @@ order: 6
 
 # Ellipse
 
-Arahan `Elips` melukis elips menggunakan tiga klik: titik pusat, titik akhir semi-paksi pertama (major) pada mana-mana sudut, dan panjang semi-paksi kedua (minor). Kedua-dua paksi sentiasa berserenjang antara satu sama lain — arah paksi kedua diperoleh secara automatik dari yang pertama.
+Arahan `Elips` melukis elips menggunakan tiga klik: titik pusat, titik akhir semi-paksi pertama pada mana-mana sudut, dan panjang semi-paksi kedua. Mana-mana satu boleh menjadi yang lebih panjang. Kedua-dua paksi sentiasa berserenjang antara satu sama lain — arah paksi kedua diperoleh secara automatik dari yang pertama.
 
 ## Melukis elips
 
 1. Taip `Elips` dalam terminal atau klik butang bar alat **Ellipse**.
 2. **Klik titik pusat**, atau taip `X,Y` dan tekan **Enter** untuk koordinat tepat.
 3. **Klik titik akhir paksi pertama** — menetapkan arah dan panjang semi-paksi pertama. Kemasukan koordinat juga berfungsi di sini.
-4. **Tetapkan panjang paksi kedua** — gerakkan kursor serenjang dengan paksi pertama, kemudian klik atau taip panjang.
+4. **Tetapkan panjang paksi kedua** — klik (panjangnya ialah jarak kursor dari pusat) atau taip panjang.
 
 ```
                ● ← titik akhir paksi pertama (langkah 3)
@@ -39,7 +39,7 @@ Elips diletakkan selepas langkah 4 dan arahan keluar.
 |---------|---------|
 | `0`–`9`, `.` | Tambah digit pada panjang paksi (fasa paksi kedua) |
 | `Backspace` | Padam aksara terakhir yang ditaip |
-| `Enter` | Letakkan titik akhir paksi pada panjang yang ditaip |
+| `Enter` / `Space` | Letakkan titik akhir paksi pada panjang yang ditaip |
 
 ## Kemasukan koordinat (pusat dan titik akhir paksi pertama)
 
@@ -55,20 +55,20 @@ Elips diletakkan selepas langkah 4 dan arahan keluar.
 | `0`–`9`, `.`, `-` | Mula kemasukan koordinat X (fasa pusat/paksi pertama), atau panjang paksi apabila sudut dikunci |
 | `,` | Kunci X dan beralih ke kemasukan Y |
 | `Backspace` | Padam aksara terakhir yang ditaip |
-| `Enter` | Sahkan koordinat atau panjang yang ditaip |
+| `Enter` / `Space` | Sahkan koordinat atau panjang yang ditaip |
 | `Escape` | Batal dan tetapkan semula |
 
 ## Pengeditan grip — pengubahan saiz paksi bebas
 
-Elips yang dipilih mendedahkan lima grip:
+Elips penuh yang dipilih mendedahkan lima grip:
 
 | Grip | Bilangan | Fungsinya |
 |------|---------|-----------|
 | **Pusat** | 1 | Menggerakkan keseluruhan elips; kedua-dua paksi tidak berubah |
-| **Titik akhir paksi major** | 2 (hujung bertentangan paksi lebih panjang) | Seret untuk mengubah saiz panjang semi-paksi major; saiz mutlak paksi minor kekal malar |
-| **Titik akhir paksi minor** | 2 (hujung bertentangan paksi lebih pendek) | Seret untuk mengubah saiz panjang semi-paksi minor; paksi major tidak berubah |
+| **Titik akhir paksi pertama** | 2 (hujung bertentangan paksi pertama) | Seret untuk mengubah saiz semi-paksi pertama; yang kedua mengekalkan panjangnya |
+| **Titik akhir paksi kedua** | 2 (hujung bertentangan paksi kedua) | Seret untuk mengubah saiz semi-paksi kedua; yang pertama tidak berubah |
 
-Grip paksi major dan minor adalah bebas — anda boleh membentuk semula elips tanpa menjalankan semula arahan.
+Kedua-dua paksi adalah bebas — anda boleh membentuk semula elips tanpa menjalankan semula arahan. Lengkok elips (daripada [Trim](../trim/) atau DXF yang diimport) juga mempunyai grip pada setiap satu daripada dua hujungnya, yang menggerakkan hujung itu sepanjang elips.
 
 ## Memilih elips
 
@@ -88,6 +88,8 @@ Grip paksi major dan minor adalah bebas — anda boleh membentuk semula elips ta
 | [Mirror](../mirror/) | Mencerminkan pusat dan mengira semula arah paksi major merentasi paksi cermin |
 | [Scale](../scale/) | Mengskala kedudukan pusat dan mendarab kedua-dua panjang semi-paksi dengan faktor |
 | [Offset](../offset/) | Mencipta elips konsentrik diimbangi ke luar atau ke dalam dengan jarak tetap |
+| [Trim](../trim/) | Memotong sebahagian elips antara persilangan, meninggalkan lengkok elips |
+| [Extend](../extend/) | Memanjangkan hujung lengkok elips ke sempadan |
 | [Delete](../delete/) | Membuang elips |
 
 ## Sifat
@@ -100,15 +102,15 @@ Grip paksi major dan minor adalah bebas — anda boleh membentuk semula elips ta
 | Layer | `0` | Tugasan lapisan |
 | Linetype | ByLayer | Corak linetype bernama |
 | Linetype Scale | 1 | Faktor skala pada corak linetype |
-| Thickness | 0 | Ketebalan ekstrusi |
+| Lineweight | ByLayer | Lebar garis pada skrin dan cetakan |
 
 **Geometri**
 
 | Sifat | Maksud |
 |-------|--------|
 | Center X / Center Y | Pusat elips |
-| Major Axis X / Major Axis Y | Vektor dari pusat ke titik akhir paksi major (mengekod arah dan panjang) |
-| Axis Ratio | Nisbah semi-paksi minor kepada semi-paksi major (0 < nisbah ≤ 1) |
+| Major Axis X / Major Axis Y | Vektor dari pusat ke titik akhir paksi pertama (mengekod arah dan panjang) |
+| Axis Ratio | Semi-paksi kedua dibahagi dengan yang pertama; melebihi 1 apabila yang kedua lebih panjang |
 | Start Angle / End Angle | Sudut parametrik dalam darjah; kedua-duanya 0°/360° untuk elips penuh |
 
 ## Ellipse berbanding Circle — bila menggunakan yang mana
@@ -123,4 +125,4 @@ Grip paksi major dan minor adalah bebas — anda boleh membentuk semula elips ta
 
 ## DXF — entiti ELLIPSE
 
-Elips disimpan sebagai entiti `ELLIPSE` dalam fail DXF. Format menyimpan titik pusat, vektor paksi major penuh (arah + panjang), dan nisbah paksi. Putaran, bentuk, dan semua sifat gaya pusingan penuh tanpa kehilangan. Bulatan **tidak** disimpan sebagai elips terdegenerasi — kedua-dua jenis entiti kekal berbeza dalam model DXF.
+Elips disimpan sebagai entiti `ELLIPSE` dalam fail DXF. Format menyimpan titik pusat, vektor paksi major penuh (arah + panjang), dan nisbah paksi. Jika paksi kedua lebih panjang, ia ditulis sebagai paksi major, seperti yang dikehendaki DXF. Putaran, bentuk, dan semua sifat gaya pusingan penuh tanpa kehilangan. Bulatan **tidak** disimpan sebagai elips terdegenerasi — kedua-dua jenis entiti kekal berbeza dalam model DXF.

@@ -21,7 +21,7 @@ Kommandoen `SettInnBlokk` åpner en palett med forhåndsvisninger av alle blokke
 
 ## Greit å vite
 
-- For å slette en blokk klikker du på søppelkassen på flisen og bekrefter. En blokk som har referanser i tegningen kan ikke slettes: flisen sier **I bruk, kan ikke slettes**.
+- For å slette en blokk klikker du på søppelkassen på flisen og bekrefter. Sletting av en blokk kan ikke angres. En blokk som har referanser i tegningen kan ikke slettes: flisen sier **I bruk, kan ikke slettes**.
 - En tegning uten blokker viser **Tegningen har ingen blokker** i paletten.
 - **Escape** lukker paletten når ingenting plasseres. Den er et av de dokkede panelene, som bare vises ett om gangen til venstre.
 

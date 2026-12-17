@@ -21,7 +21,7 @@ order: 2
 
 ## Bilmekte yarar var
 
-- Bir bloğu silmek için karosundaki çöp kutusuna tıklayın ve onaylayın. Çizimde referansı olan bir blok silinemez: karosunda **Kullanımda, silinemez** yazar.
+- Bir bloğu silmek için kutucuğundaki çöp kutusuna tıklayıp onaylayın. Blok silme geri alınamaz. Çizimde referansı olan blok silinemez: kutucuğunda **Kullanımda, silinemez** yazar.
 - Hiç bloğu olmayan bir çizim, palette **Bu çizimde blok yok** gösterir.
 - Hiçbir şey yerleştirilmiyorken **Escape** paleti kapatır. Soldaki sabitlenmiş panellerden biridir ve bunlardan aynı anda yalnızca biri gösterilir.
 

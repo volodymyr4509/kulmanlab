@@ -34,7 +34,7 @@ El comando observa de qué extremo está más cerca el cursor:
 - **Line y Polyline abierta** — cursor más cerca del punto final extiende el final hacia adelante; cursor más cerca del punto inicial extiende el inicio hacia atrás.
 - **Arc y Ellipse parcial** — cursor más cerca de uno de los extremos angulares hace crecer el arco en esa dirección, recorriendo el mismo centro y radio (o la misma forma de elipse) hasta alcanzar el siguiente límite.
 
-Se lanza un rayo — o, en el caso de Arc y Ellipse, la propia circunferencia o curva subyacente de la entidad — desde el extremo elegido, y la **intersección más cercana** con cualquier otra entidad (excluyendo la propia entidad y los tipos ignorados) se convierte en el nuevo extremo.
+Se lanza un rayo — o, en el caso de Arc y Ellipse, la propia circunferencia o curva subyacente de la entidad — desde el extremo elegido, y la **intersección más cercana** con un borde se convierte en el nuevo extremo (el extremo de una polilínea abierta también puede llegar a otro segmento propio).
 
 Si no se encuentra ninguna intersección en esa dirección, no aparece ninguna vista previa y hacer clic no hace nada.
 
@@ -44,8 +44,11 @@ Los siguientes tipos de entidades se ignoran como límites — una entidad no se
 
 - Text / Mtext
 - Multileader
+- Dimension
+- Hatch
+- Point
 
-Todos los demás tipos (Line, Arc, Circle, Ellipse, Polyline, Spline, Dimension) sirven como límites válidos.
+Line, Arc, Circle, Ellipse, Polyline y Spline sirven como límites válidos, incluidos los dibujados dentro de una referencia a bloque. Los objetos ocultos o en una capa congelada no.
 
 Si el primer o último segmento de una Polyline es en sí un segmento de arco (dibujado con el interruptor Arc), extenderlo hace crecer el arco a lo largo de su propio círculo — igual que al extender un Arc independiente — en lugar de tratarlo como un segmento recto.
 
@@ -75,4 +78,4 @@ Si el primer o último segmento de una Polyline es en sí un segmento de arco (d
 | Qué hace | Estira el extremo de una entidad hasta un límite | Elimina un segmento de una entidad |
 | Activación | Pasar el cursor cerca del extremo a estirar | Pasar el cursor sobre el segmento a cortar |
 | Resultado | El extremo se mueve hacia afuera | La entidad se divide o acorta |
-| Entidades compatibles | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline |
+| Entidades compatibles | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline, Spline |

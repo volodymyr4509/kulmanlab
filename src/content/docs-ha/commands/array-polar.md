@@ -29,7 +29,7 @@ Umarnin `ArrayPolar` yana yin kwafin abubuwan da aka zaɓa a kewayen wurin tsaki
 - Kusurwa da Cika hanyoyi biyu ne na faɗin abu ɗaya, don haka canja ɗaya yana sake bayyana ɗayan. A kan cikakken juyi abu na ƙarshe yana tsayawa mataki ɗaya kafin na farko; a kan ɓangaren juyi yana sauka daidai a kusurwar cikawa.
 - Don canja lamba, danna harafin zaɓinta. Umarnin yana zuwa da ƙimar yanzu — rubuta don maye gurbinta, sannan ka danna **Enter** ko **Space**; tabbatar da ita ba tare da canji ba yana bar array kamar yadda yake.
 - Adadi yana ɗaukar cikakkun lambobi kawai; Kusurwa da Cika suna ɗaukar adadin ƙima da `-` a farko don bin agogo. Ana ƙin kusurwa ko cikawa 0, haka ma kusurwa fiye da 180° ko cikawa fiye da 360° — tashar umarni tana faɗa dalili.
-- Kusurwa da ta yi ƙanƙanta ba zai ɗauki duk abubuwa ba yana jefar da waɗanda ba su da wuri, kuma tashar umarni tana ba da sabon adadi.
+- Kusurwa da ta yi girma ba zai ɗauki duk abubuwa ba yana jefar da waɗanda ba su da wuri, kuma tashar umarni tana ba da sabon adadi.
 - Yana aiki a kan kowane nau'in abu: kowane kwafi shi ne na asali da aka juya a kewayen tsakiya, ko aka matsar, daidai yadda [Rotate](../rotate/) da [Move](../move/) za su yi.
 
 ## Jagorar madannai

@@ -41,7 +41,7 @@ Po kiekvieno padėjimo komanda grįžta į 3 žingsnį **tuo pačiu atstumu**, p
 | **Circle** | Koncentrinis apskritimas; spustelėjus išorėje → didesnis spindulys, viduje → mažesnis spindulys |
 | **Arc** | Koncentrinis lankas naujo spindulio; išlaikomas tas pats kampinis plotis |
 | **Ellipse** | Abi pusašės padidinamos ar sumažinamos tuo pačiu atstumu |
-| **Polyline** | Kiekviena atkarpa nustumiama atskirai; gretimos nustumtos atkarpos kampuose sujungiamos įstrižai |
+| **Polyline** | Kiekviena atkarpa nustumiama atskirai; gretimos nustumtos atkarpos kampuose sujungiamos įstrižai. Kur polilinija siauresnė už atstumą, rezultatas gali išeiti keliomis dalimis arba visai neatsirasti |
 | **Spline** | Kreivė, einanti lygiagrečiai originalui poslinkio atstumu |
 
 **Circle**, **Arc** ir **Ellipse** atveju: jei poslinkis į vidų sumažintų bet kurį spindulį ar pusašę iki nulio ar mažiau, poslinkis netaikomas.

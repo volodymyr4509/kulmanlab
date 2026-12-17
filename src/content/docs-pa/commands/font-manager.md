@@ -1,6 +1,6 @@
 ---
 title: Font Manager ਕਮਾਂਡ — ਕਸਟਮ TTF ਫੌਂਟ ਅੱਪਲੋਡ ਅਤੇ ਪ੍ਰਬੰਧਿਤ ਕਰੋ
-description: Font Manager ਕਮਾਂਡ ਫੌਂਟਾਂ ਨੂੰ ਬ੍ਰਾਊਜ਼ ਕਰਨ, ਪ੍ਰੀਵਿਊ ਕਰਨ ਅਤੇ ਚੁਣਨ ਲਈ, ਅਤੇ ਆਪਣੀਆਂ .ttf ਫਾਈਲਾਂ ਅੱਪਲੋਡ ਕਰਨ ਲਈ ਇੱਕ ਡਾਇਲਾਗ ਖੋਲ੍ਹਦੀ ਹੈ। ਅੱਪਲੋਡ ਕੀਤੇ ਫੌਂਟ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਸੇਵ ਹੁੰਦੇ ਹਨ ਅਤੇ DXF ਐਕਸਪੋਰਟਾਂ ਵਿੱਚ ਨਾਮ ਅਨੁਸਾਰ ਸ਼ਾਮਲ ਹੁੰਦੇ ਹਨ।
+description: Font Manager ਕਮਾਂਡ ਫੌਂਟਾਂ ਨੂੰ ਬ੍ਰਾਊਜ਼ ਕਰਨ, ਪ੍ਰੀਵਿਊ ਕਰਨ ਲਈ, ਅਤੇ ਆਪਣੀਆਂ .ttf ਫਾਈਲਾਂ ਅੱਪਲੋਡ ਕਰਨ ਲਈ ਇੱਕ ਡਾਇਲਾਗ ਖੋਲ੍ਹਦੀ ਹੈ। ਅੱਪਲੋਡ ਕੀਤੇ ਫੌਂਟ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਸੇਵ ਹੁੰਦੇ ਹਨ ਅਤੇ DXF ਐਕਸਪੋਰਟਾਂ ਵਿੱਚ ਨਾਮ ਅਨੁਸਾਰ ਸ਼ਾਮਲ ਹੁੰਦੇ ਹਨ।
 keywords: [font manager, ਕਸਟਮ ਫੌਂਟ CAD, TTF ਅੱਪਲੋਡ ਕਰੋ, ਕਸਟਮ ਟਾਈਪਫੇਸ CAD, google fonts CAD, ਟੈਕਸਟ ਫੌਂਟ CAD, kulmanlab]
 group: style
 order: 2
@@ -8,7 +8,7 @@ order: 2
 
 # Font Manager
 
-`FontManager` ਕਮਾਂਡ ਫੌਂਟਾਂ ਨੂੰ ਬ੍ਰਾਊਜ਼ ਕਰਨ ਅਤੇ ਚੁਣਨ ਲਈ, ਅਤੇ [Text](../text/) ਅਤੇ [Multileader](../leader/) ਇਕਾਈਆਂ ਵਿੱਚ ਵਰਤਣ ਲਈ ਆਪਣੀਆਂ `.ttf` ਫਾਈਲਾਂ ਅੱਪਲੋਡ ਕਰਨ ਲਈ ਇੱਕ ਡਾਇਲਾਗ ਖੋਲ੍ਹਦੀ ਹੈ।
+`FontManager` ਕਮਾਂਡ ਫੌਂਟਾਂ ਨੂੰ ਬ੍ਰਾਊਜ਼ ਅਤੇ ਪ੍ਰੀਵਿਊ ਕਰਨ ਲਈ, ਅਤੇ [Text](../text/) ਅਤੇ [Multileader](../leader/) ਇਕਾਈਆਂ ਵਿੱਚ ਵਰਤਣ ਲਈ ਆਪਣੀਆਂ `.ttf` ਫਾਈਲਾਂ ਅੱਪਲੋਡ ਕਰਨ ਲਈ ਇੱਕ ਡਾਇਲਾਗ ਖੋਲ੍ਹਦੀ ਹੈ। ਫੌਂਟ ਲਾਗੂ ਕਰਨ ਲਈ [ਟੈਕਸਟ ਐਡੀਟਰ](../../interface/text-editor/) ਦਾ Font ਡ੍ਰੌਪਡਾਊਨ ਜਾਂ [TextStyle](../text-style/) ਵਰਤੋ।
 
 ## Font Manager ਖੋਲ੍ਹਣਾ
 
@@ -22,13 +22,13 @@ order: 2
 | **Default** | ਬਿਲਟ-ਇਨ ਸੈਂਸ-ਸੈਰਿਫ ਫੌਂਟ — ਹਮੇਸ਼ਾ ਉਪਲਬਧ |
 | **User** | ਤੁਹਾਡੇ ਆਪਣੇ ਅੱਪਲੋਡ ਕੀਤੇ `.ttf` ਫੌਂਟ (ਸਿਰਫ਼ ਇੱਕ ਜੋੜਨ ਤੋਂ ਬਾਅਦ ਦਿਖਾਈ ਦਿੰਦੇ ਹਨ) |
 | **Free** | 15 ਬੰਡਲ ਕੀਤੇ Google Fonts (EB Garamond, Fira Code, Inter, Lato, Merriweather, Montserrat, Nunito, Open Sans, Oswald, Playfair Display, Poppins, Raleway, Roboto, Roboto Condensed, Source Code Pro) |
-| **System** | ਆਮ OS ਫੌਂਟ (Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
+| **System** | ਆਮ OS ਫੌਂਟ (Arial, Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
 
 ਸੂਚੀ ਵਿੱਚ ਕਿਸੇ ਵੀ ਫੌਂਟ 'ਤੇ ਕਲਿੱਕ ਕਰਕੇ ਇਸਨੂੰ ਸੱਜੇ ਪਾਸੇ ਪ੍ਰੀਵਿਊ ਕਰੋ — ਨਾਮ, ਅਲਫਾਬੈੱਟ ਸੈਂਪਲ, ਇੱਕ pangram, ਅਤੇ ਅੰਕ।
 
 ## ਕਸਟਮ ਫੌਂਟ ਅੱਪਲੋਡ ਕਰਨਾ
 
-1. ਡਾਇਲਾਗ ਦੇ ਫੁੱਟਰ ਵਿੱਚ **Add Font** 'ਤੇ ਕਲਿੱਕ ਕਰੋ (ਜਾਂ ਫਾਈਲ ਪਿਕਰ ਨੂੰ ਸਿੱਧਾ ਖੋਲ੍ਹਣ ਲਈ ਟਰਮੀਨਲ ਵਿੱਚ [`FontAdd`](../font-add/) ਟਾਈਪ ਕਰੋ)।
+1. ਡਾਇਲਾਗ ਦੇ ਫੁੱਟਰ ਵਿੱਚ **ਜੋੜੋ .ttf ਫੌਂਟ ਫਾਈਲ** 'ਤੇ ਕਲਿੱਕ ਕਰੋ (ਜਾਂ ਫਾਈਲ ਪਿਕਰ ਨੂੰ ਸਿੱਧਾ ਖੋਲ੍ਹਣ ਲਈ ਟਰਮੀਨਲ ਵਿੱਚ [`FontAdd`](../font-add/) ਟਾਈਪ ਕਰੋ)।
 2. ਇੱਕ `.ttf` ਫਾਈਲ ਚੁਣੋ। ਸਿਰਫ਼ TrueType ਫੌਂਟ ਸਮਰਥਿਤ ਹਨ — `.otf` ਅਤੇ `.woff`/`.woff2` ਨਹੀਂ।
 3. ਫਾਈਲ ਦਾ ਨਾਮ (ਐਕਸਟੈਂਸ਼ਨ ਤੋਂ ਬਿਨਾਂ) **User** ਗਰੁੱਪ ਵਿੱਚ ਫੌਂਟ ਦਾ ਨਾਮ ਬਣ ਜਾਂਦਾ ਹੈ। ਉਦਾਹਰਨ ਲਈ, `MyFont.ttf` ਅੱਪਲੋਡ ਕਰਨ ਨਾਲ `MyFont` ਨਾਮ ਦਾ ਇੱਕ ਫੌਂਟ ਜੁੜ ਜਾਂਦਾ ਹੈ।
 

@@ -8,23 +8,23 @@ order: 8
 
 # Dimension Diameter
 
-Der `dimdiameter`-Befehl platziert eine Durchmesserbemaßung auf einem Bogen oder Kreis. Die Bemaßungslinie erstreckt sich über den gesamten Durchmesser — durch den Mittelpunkt zwischen zwei diametral gegenüberliegenden Bogenpunkten — und ist mit `⌀ <Wert>` beschriftet. Um stattdessen nur den Radius vom Mittelpunkt bis zur Kante zu beschriften, verwenden Sie [Dimension Radius](../dim-radius/).
+Der Befehl `Durchmesserbemaßung` (Alias `ddi`) platziert eine Durchmesserbemaßung auf einem Bogen oder Kreis. Befindet sich der Cursor innerhalb des Kreises, erstreckt sich die Bemaßungslinie über den gesamten Durchmesser — durch den Mittelpunkt zwischen zwei diametral gegenüberliegenden Bogenpunkten. Befindet er sich außerhalb, wird sie zu einer Führungslinie vom nahen Bogenpunkt zur Beschriftung. Die Beschriftung lautet `⌀<Wert>`. Um stattdessen nur den Radius vom Mittelpunkt bis zur Kante zu beschriften, verwenden Sie [Dimension Radius](../dim-radius/).
 
 ## Aufbau einer Durchmesserbemaßung
 
 ```
-  ●──────────── ⌀ 10.00 ────────────●
+  ●──────────── ⌀10.00 ─────────────●
   (entfernter Bogenpunkt)              (naher Bogenpunkt / Textseite)
 ```
 
-- **Bemaßungslinie** — erstreckt sich über den gesamten Durchmesser, mit Pfeilspitzen an beiden Bogen-Schnittpunkten.
+- **Bemaßungslinie** — mit der Beschriftung innen erstreckt sie sich über den gesamten Durchmesser mit Pfeilspitzen an beiden Bogenpunkten; mit der Beschriftung außen ist sie eine Führungslinie mit einer einzigen Pfeilspitze am nahen Bogenpunkt.
 - **Naher Bogenpunkt** — der Umfangspunkt auf der Mauszeiger-Seite (wo die Textbeschriftung sitzt).
 - **Entfernter Bogenpunkt** — der diametral gegenüberliegende Punkt.
 - **Beschriftung** — `⌀` gefolgt vom Durchmesserwert.
 
 ## Eine Durchmesserbemaßung platzieren
 
-1. Geben Sie `dimdiameter` im Terminal ein oder klicken Sie auf die Schaltfläche **Dimension Diameter** in der Symbolleiste.
+1. Geben Sie `Durchmesserbemaßung` (oder `ddi`) im Terminal ein oder klicken Sie auf die Schaltfläche **Dimension Diameter** in der Symbolleiste.
 2. **Bogen oder Kreis klicken**, um ihn auszuwählen.
 3. **Mauszeiger bewegen**, um die Bemaßungslinie in den gewünschten Winkel zu drehen.
 4. **Klicken**, um die Bemaßung zu platzieren.
@@ -42,14 +42,14 @@ Es können nur **Arc**- und **Circle**-Elemente ausgewählt werden.
 | | Dimension Diameter | Dimension Radius |
 |---|-------------------|-----------------|
 | Misst | Vollständigen Durchmesser (2 × Radius) | Radius (Mittelpunkt bis Kante) |
-| Bemaßungslinie | Kante → Kante durch Mittelpunkt | Mittelpunkt → Kante |
+| Bemaßungslinie | Kante → Kante durch den Mittelpunkt, oder eine Führungslinie vom Bogen, wenn die Beschriftung außen liegt | Radiale Führungslinie vom Bogen zur Beschriftung |
 | Beschriftungspräfix | `⌀` | `R` |
-| Pfeilspitzen | Zwei (an beiden Bogenpunkten) | Eine (am Bogenpunkt) |
+| Pfeilspitzen | Zwei mit der Beschriftung innen, eine mit ihr außen | Eine (am Bogenpunkt) |
 | Geeignet für | Vollständige Kreisbohrung oder Wellenbemaßungen | Beschriftung einer Seite eines gekrümmten Merkmals |
 
 ## Beschriftung bearbeiten — simple mode
 
-**Doppelklicken** Sie auf eine platzierte Durchmesserbemaßung, um den Texteditor im **simple** mode zu öffnen. Der Editor ist mit dem aktuellen angezeigten Wert vorbelegt (z. B. `⌀ 10.00`), sodass Sie den Cursor positionieren und ihn direkt bearbeiten können.
+**Doppelklicken** Sie auf eine platzierte Durchmesserbemaßung, um den Texteditor im **simple** mode zu öffnen. Der Editor ist mit dem aktuellen angezeigten Wert vorbelegt (z. B. `⌀10.00`), sodass Sie den Cursor positionieren und ihn direkt bearbeiten können.
 
 | Feature | Verhalten |
 |---------|-----------|

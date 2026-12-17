@@ -15,7 +15,7 @@ Polecenie `Opcje` otwiera małe okno z własnymi preferencjami aplikacji. Otwór
 | Wiersz | Co robi |
 |---|---|
 | **Motyw** | Ciemny lub Jasny, wybierany z listy. |
-| **Kolor akcentu** | Kolor zaznaczeń, aktywnych przycisków i wyróżnień. Próbka pokazuje bieżący; **Wybierz kolor…** otwiera selektor z dziesięcioma proponowanymi akcentami czytelnymi w obu motywach albo wybierz dowolny kolor. |
+| **Kolor akcentu** | Kolor zaznaczeń, aktywnych przycisków i wyróżnień. Próbka pokazuje bieżący; **Wybierz kolor…** otwiera selektor z dziewięcioma proponowanymi akcentami czytelnymi w obu motywach albo wybierz dowolny kolor. Domyślny jest stalowoniebieski; wybrany wcześniej kolor zostaje. |
 | **Język** | Język interfejsu, każdy pokazany pod własną nazwą. |
 | **Jednostki** | Jednostka, którą eksport DXF podaje dla rysunku: milimetry, centymetry, metry, cale, stopy lub bez jednostek. [Menedżer eksportu](../export-manager/) zaczyna od niej za każdym razem, gdy się otwiera. |
 

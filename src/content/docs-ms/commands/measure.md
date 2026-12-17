@@ -29,12 +29,12 @@ Panjang dan sudut ditulis seperti yang ditulis oleh [DimensionStyle](../dimensio
 
 Klik di dalam kawasan tertutup mengisinya dan meletakkan luas serta perimeternya dalam gesaan dan sejarah. Kawasan ditemui seperti [Hatch](../hatch/) menemuinya: garisan berasingan yang bertemu hujung ke hujung menutup kawasan sama seperti polyline, dan apa-apa yang tertutup di dalamnya ditinggalkan sebagai pulau — tepinya dikira dalam perimeter dan luasnya ditolak.
 
-Luas ialah nombor biasa dalam unit lukisan persegi — kaki dan inci tiada cara menulisnya — manakala perimeter mengikut format unit. Klik di dalam kawasan lain untuk mengukurnya. Jika tiada apa-apa yang tertutup mengelilingi titik, terminal menyatakan sebabnya dengan mesej yang sama seperti Hatch: no boundary found, point is not enclosed atau boundary is open.
+Luas ialah nombor biasa dalam unit lukisan persegi — kaki dan inci tiada cara menulisnya — manakala perimeter mengikut format unit. Klik di dalam kawasan lain untuk mengukurnya. Jika tiada apa-apa yang tertutup mengelilingi titik, terminal menyatakan sebabnya dengan mesej yang sama seperti Hatch: no boundary found, point is not enclosed, boundary is open atau boundary too complex.
 
 ## Perlu diketahui
 
-- Ia mengukur terhadap garisan, arka, bulatan, elips, polyline dan splin; panjang dan luas adalah tepat, termasuk untuk elips dan splin.
-- Objek pada lapisan yang dibekukan diabaikan; objek pada lapisan yang dikunci diukur.
+- Ia mengukur terhadap garisan, arka, bulatan, elips, polyline dan splin, termasuk yang berada di dalam rujukan blok; panjang dan luas adalah tepat, termasuk untuk elips dan splin.
+- Objek pada lapisan yang dibekukan dan objek yang disembunyikan dengan [Isolate](../isolate/) atau [Hide](../hide/) diabaikan; objek pada lapisan yang dikunci diukur.
 - Dalam lukisan besar ia hanya melihat apa yang berhampiran kursor, jadi kekal responsif.
 
 ---

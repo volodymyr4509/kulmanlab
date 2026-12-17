@@ -23,8 +23,8 @@ Akwatin yana buɗewa a matsayin panel mai iyo; ba a buƙatar zaɓar komai tukuna
 |--------|-------------------|
 | Name | Sunan layer, ana nuna shi don karantawa kawai a tebur (ana saita shi sau ɗaya, lokacin ƙirƙira) |
 | Freeze | Yana ɓoye abubuwan layer kuma yana cire su daga zaɓi har sai an cire daskarewa |
-| Lock | Yana hana gyara abubuwan da ke kan layer, ba tare da ɓoye su ba |
-| Plot | Ko ana haɗa abubuwan layer lokacin bugawa ko fitarwa zuwa PDF |
+| Lock | Yana hana zaɓa da gyara abubuwan da ke kan layer, ba tare da ɓoye su ba; ana zana su a dushe |
+| Plot | Ko ana haɗa abubuwan layer a fitarwar [Print Manager](../print-manager/) (PNG, JPEG, WebP ko PDF) |
 | Color | Launin ACI na layer — danna samfurin launi don buɗe mai zaɓar launi |
 | Lineweight | Kaurin layin layer — danna chip ɗin don buɗe mai zaɓar kaurin layi |
 | Linetype | Tsarin ɗigo na layer — danna chip ɗin don buɗe mai zaɓar nau'in layi |
@@ -37,9 +37,9 @@ Canza Freeze, Lock ko Plot yana fara aiki nan take — babu wani mataki na ajiye
 1. Danna **+ Add Layer** a ƙasan tebur.
 2. Rubuta suna sannan ka danna **Enter** don tabbatarwa, ko **Escape** don sokewa.
 
-Sunayen layer na iya ƙunsar haruffa, lambobi, sarari da `_`, `-`, `$`. Sunan da babu komai a ciki, wanda ake amfani da shi tuni, ko mai ɗauke da wani harafi dabam ana ƙi shi da kuskure a wurin, kuma jerin yana nan a buɗe don sake gwadawa.
+Sunayen layer na iya ƙunsar haruffan Latin,  lambobi, sarari da `_`, `-`, `$`. Sunan da ake amfani da shi tuni ko mai ɗauke da wani harafi dabam ana ƙi shi da kuskure a wurin, kuma ana watsi da sunan da babu komai; a duka biyun jerin yana nan a buɗe don sake gwadawa.
 
-Sabbin layers suna farawa **ba a daskare su ba, ba a kulle su ba, ana iya buga su**, tare da launi 7 (fari/baƙi), Lineweight na Default da Linetype na Continuous — tsoffin ƙimomi iri ɗaya da [Import](../import/) ke bai wa layer `0` a cikin zane mara komai.
+Sabbin layers suna farawa **ba a daskare su ba, ba a kulle su ba, ana iya buga su**, tare da launi 7 (fari/baƙi), Lineweight na Default da Linetype na Continuous — saituna iri ɗaya da layer `0` yake da su a [sabon fayil](../new-file/).
 
 ## Share yadudduka
 
@@ -51,7 +51,7 @@ Kowane layi yana ƙarewa da maɓallin **✕** wanda yake cire yadudduka daga zan
 | An sanya yadudduka ga aƙalla abu ɗaya | An kashe — *Cannot delete: assigned to at least one entity* |
 | Yadudduka `0` | Babu maɓalli ko kaɗan |
 
-**"Ana amfani da shi" ya shafi dukan zanen**, ba kawai abin da kake gani ba. Abu da yake kan wani shimfiɗa (sararin takarda) ana ƙidaya shi daidai kamar wanda yake sararin samfuri, don haka yadudduka na iya bayyana babu komai a allo amma har yanzu ya ƙi a share shi. Yadudduka da aka daskare ba su bambanta ba: daskarewa tana ɓoye abubuwa amma ba ta cire sanya su ba, don haka yadudduka daskararre mai ɗauke da abubuwa ya kasance ba mai yiwuwar sharewa.
+**"Ana amfani da shi" ya shafi dukan zanen**, ba kawai abin da kake gani ba. Abu da yake kan wani shimfiɗa (sararin takarda) ana ƙidaya shi daidai kamar wanda yake sararin samfuri, don haka yadudduka na iya bayyana babu komai a allo amma har yanzu ya ƙi a share shi. Yadudduka da aka daskare ba su bambanta ba: daskarewa tana ɓoye abubuwa amma ba ta cire sanya su ba, don haka yadudduka daskararre mai ɗauke da abubuwa ya kasance ba mai yiwuwar sharewa. Ba a ƙidaya abubuwan da ke cikin ma'anonin block.
 
 Yadudduka `0` ba za a taɓa share shi ba. Shi ne yadudduka na madadin da kowane zane yake da tabbacin samu, don haka ba a zana masa maɓalli ko kaɗan maimakon a nuna shi a kashe.
 

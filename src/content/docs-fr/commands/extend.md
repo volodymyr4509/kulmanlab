@@ -34,7 +34,7 @@ La commande regarde de quelle extrémité le curseur est le plus proche :
 - **Line et Polyline ouverte** — curseur plus proche du point de fin prolonge la fin vers l'avant ; curseur plus proche du point de départ prolonge le départ vers l'arrière.
 - **Arc et Ellipse partielle** — curseur plus proche d'une des extrémités angulaires fait croître l'arc dans cette direction, en suivant le même centre et rayon (ou la même forme d'ellipse), jusqu'à atteindre la prochaine limite.
 
-Un rayon — ou, pour Arc et Ellipse, le cercle ou la courbe sous-jacente propre de l'entité — est émis depuis l'extrémité choisie, et **l'intersection la plus proche** avec toute autre entité (à l'exclusion de l'entité elle-même et des types ignorés) devient le nouveau point final.
+Un rayon — ou, pour Arc et Ellipse, le cercle ou la courbe sous-jacente propre de l'entité — est émis depuis l'extrémité choisie, et **l'intersection la plus proche** avec une limite devient le nouveau point final (l'extrémité d'une polyligne ouverte peut aussi atteindre un autre de ses propres segments).
 
 Si aucune intersection n'est trouvée dans cette direction, aucun aperçu n'apparaît et le clic ne fait rien.
 
@@ -42,10 +42,13 @@ Si aucune intersection n'est trouvée dans cette direction, aucun aperçu n'appa
 
 Les types d'entités suivants sont ignorés comme limites — une entité ne se prolonge pas pour les rejoindre :
 
-- Text / Mtext
-- Multileader
+- Text
+- Leader
+- Dimension
+- Hatch
+- Point
 
-Tous les autres types (Line, Arc, Circle, Ellipse, Polyline, Spline, Dimension) servent de limites valides.
+Les Lines, Arcs, Circles, Ellipses, Polylines et Splines servent de limites valides, y compris ceux dessinés à l'intérieur d'une référence de bloc. Les objets masqués ou sur un calque gelé n'en sont pas.
 
 Si le premier ou le dernier segment d'une Polyline est lui-même un segment d'arc (dessiné avec le bouton Arc), le prolonger fait croître l'arc le long de son propre cercle — comme pour prolonger un Arc autonome — plutôt que de le traiter comme un segment droit.
 
@@ -75,4 +78,4 @@ Si le premier ou le dernier segment d'une Polyline est lui-même un segment d'ar
 | Ce qu'elle fait | Prolonge le point final d'une entité jusqu'à une limite | Supprime un segment d'une entité |
 | Déclencheur | Survoler près du point final à étirer | Survoler le segment à couper |
 | Résultat | Le point final se déplace vers l'extérieur | L'entité se divise ou se raccourcit |
-| Entités supportées | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline |
+| Entités supportées | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline, Spline |

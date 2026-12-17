@@ -34,7 +34,7 @@ Kommandot `Skraffering` fyller området runt en klickad punkt med ett mönster. 
 
 ## Vad som kan bilda en kontur
 
-Vilken kombination som helst av dessa entitetstyper kan bilda en kontur, i vilken sammansättning som helst, så länge de ansluter ände mot ände utan något mellanrum:
+Vilken kombination som helst av dessa entitetstyper kan bilda en kontur, i vilken sammansättning som helst, så länge de möts ände mot ände eller korsar varandra, utan något mellanrum:
 
 - [Line](../line/)
 - [Arc](../arc/)
@@ -43,11 +43,11 @@ Vilken kombination som helst av dessa entitetstyper kan bilda en kontur, i vilke
 - [Polyline](../polyline/) (öppen eller sluten) och [Rectangle](../rectangle/)
 - [Spline CV / Spline Fit](../spline-cv/) — varje slinga av en spline som korsar sig själv är ett eget område
 
-Text-, Multileader- och Dimension-entiteter behandlas aldrig som konturer.
+Text-, Multileader-, Dimension-, Point- och andra Hatch-entiteter behandlas aldrig som konturer. Geometrin inuti blockreferenser räknas; objekt på frysta lager eller dolda med [Isolate](../isolate/) eller [Hide](../hide/) gör det inte.
 
 ## Öar
 
-Allt som är helt slutet inuti det område du klickade på — en cirkel, en sluten polylinje, konturen på en annan hatch — blir en **ö**: fyllningen stannar vid dess kant och ön själv förblir tom. Placera en sluten form inuti en annan sluten form och fyllningen växlar, hål i en fyllning i ett hål, enligt samma inne/ute-regel på varje nivå.
+Allt som är helt slutet inuti det område du klickade på — en cirkel, en sluten polylinje, linjer som sluter en slinga — blir en **ö**: fyllningen stannar vid dess kant och ön själv förblir tom. Placera en sluten form inuti en annan sluten form och fyllningen växlar, hål i en fyllning i ett hål, enligt samma inne/ute-regel på varje nivå.
 
 ## När ett val misslyckas
 
@@ -64,7 +64,7 @@ Kommandot förblir aktivt efter ett misslyckat val — läs meddelandet, korrige
 
 ## Välja ett mönster
 
-Varje ny hatch börjar fylld med `ANSI31` (eller vilket mönster den *senast* redigerade hatchen använde) — det finns ingen mönsterväljare innan du ritar. För att använda ett annat mönster:
+Varje ny hatch börjar fylld med `ANSI31` (eller det mönster du *senast valde* i mönsterväljaren) — det finns ingen mönsterväljare innan du ritar. För att använda ett annat mönster:
 
 1. Välj en befintlig hatch och öppna dess **Pattern**-fält i egenskapspanelen — detta öppnar mönsterväljaren, ett rutnät av namngivna swatcher grupperade efter varifrån varje mönster kommer.
 2. Klicka på ett mönster för att tillämpa det — fyllningen uppdateras omedelbart.
@@ -95,6 +95,7 @@ En vald hatch griper sin kontur på samma sätt som en Polyline griper sina hör
 | **Hörn** | Flyttar det hörnet. En rak kant följer exakt; en båge anpassar sig på nytt för att fortsätta gå genom båda sina grannar; en ellips- eller splinekant kan bara landa någonstans på sin egen kurva, så hörnet fäster vid närmaste punkt på den |
 | **Kantmitt — linje-, ellips- eller splinekant** | Skjuter hela kanten; kanterna på båda sidor beskärs eller förlängs för att förbli förenade med den |
 | **Kantmitt — bågkant** | **Böjer** bågen genom pekaren i stället för att skjuta den — båda ändarna förblir exakt där de var, och inget annat i konturen rör sig |
+| **Splines kontroll- eller anpassningspunkt** | Böjer den splinekanten; kanterna på båda sidor följer med |
 | **Centrum** (hela hatchen) | Aktiverar [Move](../move/) för hela hatchen |
 
 En dra-förhandsvisning visar konturen som en streckad kontur i stället för en solid fyllning medan du drar — den ursprungliga fyllningen förblir synlig underneath tills du släpper, eftersom en förhandsvisning bara kan måla ovanpå det som redan finns, aldrig ta bort något från det.

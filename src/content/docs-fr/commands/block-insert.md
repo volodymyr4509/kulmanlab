@@ -21,7 +21,7 @@ La commande `InsérerBloc` ouvre une palette d’aperçus de tous les blocs du d
 
 ## Bon à savoir
 
-- Pour supprimer un bloc, cliquez sur la corbeille de sa vignette et confirmez. Un bloc référencé dans le dessin ne peut pas être supprimé : sa vignette indique **Utilisé, impossible de le supprimer**.
+- Pour supprimer un bloc, cliquez sur la corbeille de sa vignette et confirmez. La suppression d'un bloc est irréversible. Un bloc référencé dans le dessin ne peut pas être supprimé : sa vignette indique **Utilisé, impossible de le supprimer**.
 - Un dessin sans bloc affiche **Ce dessin ne contient aucun bloc** dans la palette.
 - **Échap** ferme la palette quand rien n’est en cours de placement. C’est l’un des panneaux ancrés, dont un seul est affiché à la fois à gauche.
 

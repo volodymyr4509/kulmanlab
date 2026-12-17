@@ -12,7 +12,7 @@ Příkaz `splinecv` nakreslí **kubický B-spline** umístěním řídicích vrc
 
 ## Kreslení splinu pomocí řídicích vrcholů
 
-1. Napište `splinecv` do terminálu nebo klikněte na tlačítko **Spline CV** v panelu nástrojů.
+1. Napište `splinecv` do terminálu nebo klikněte na tlačítko **Spline řídicími body** v panelu nástrojů.
 2. **Kliknutím umísťujte řídicí vrcholy** — každé kliknutí přidá vrchol. Nebo napište `X,Y` a stiskněte **Enter** pro přesnou souřadnici.
 3. Dokončíte stisknutím **Enter** nebo **Space** (vyžadují se alespoň 2 vrcholy).
 
@@ -40,9 +40,9 @@ Místo klikání napište přesnou polohu libovolného řídicího vrcholu:
 | Klávesa | Akce |
 |---------|------|
 | `0`–`9`, `.`, `-` | Zahájí zadávání souřadnice X |
-| `,` | Zamkne X a přejde na zadávání Y |
+| `,` nebo `Space` | Zamkne X a přejde na zadávání Y |
 | `Backspace` | Smaže poslední zadaný znak |
-| `Enter` / `Space` | Potvrdí napsanou souřadnici (pouze Enter), nebo dokončí spline, pokud neprobíhá žádné zadávání a existují ≥ 2 vrcholy |
+| `Enter` / `Space` | Potvrdí napsanou souřadnici, nebo dokončí spline, pokud neprobíhá žádné zadávání a existují ≥ 2 vrcholy |
 | `Escape` | Zahodí všechny vrcholy a ukončí |
 
 ## Úprava úchyty — změna tvaru pomocí řídicích vrcholů
@@ -88,13 +88,13 @@ Spliny podporují **Trim** a **Offset**, ale ne **Extend**.
 | Layer | `0` | Přiřazení k hladině |
 | Linetype | ByLayer | Pojmenovaný vzor typu čáry |
 | Linetype Scale | 1 | Měřítko vzoru typu čáry |
-| Thickness | 0 | Tloušťka vytažení |
+| Lineweight | ByLayer | Šířka čáry na obrazovce a v tisku |
 
 **Geometrie**
 
 | Vlastnost | Význam |
 |----------|--------|
-| Degree | Stupeň polynomu — vždy 3 (kubický) |
+| Degree | Stupeň polynomu — 3 (kubický) u splinu nakresleného tímto příkazem; importovaný spline si ponechá svůj |
 | Control Vertices | Souřadnice všech CV |
 | Fit Points | U splinů CV prázdné; vyplněné pouze u splinů s proloženými body |
 
@@ -109,4 +109,4 @@ Spliny podporují **Trim** a **Offset**, ale ne **Extend**.
 
 ## DXF — objekt SPLINE (forma s řídicími vrcholy)
 
-Spliny CV se v souboru DXF ukládají jako objekty `SPLINE` s uloženým stupněm, vektorem uzlů a souřadnicemi všech řídicích vrcholů. Všechny vlastnosti — barva, hladina, typ čáry, měřítko typu čáry a tloušťka — se přenášejí beze ztráty. Příznak `splineFlag` je nastaven na `9` (spline CV), takže se forma při opětovném načtení zachová. Každá aplikace DXF, která podporuje objekty `SPLINE` s daty CV, je čte správně.
+Spliny CV se v souboru DXF ukládají jako objekty `SPLINE` s uloženým stupněm, vektorem uzlů a souřadnicemi všech řídicích vrcholů. Všechny vlastnosti — barva, hladina, typ čáry, měřítko typu čáry a tloušťka čáry — se přenášejí beze ztráty. Forma se při opětovném načtení zachová, protože spline CV nenese žádné proložené body. Každá aplikace DXF, která podporuje objekty `SPLINE` s daty CV, je čte správně.

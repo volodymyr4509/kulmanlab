@@ -30,11 +30,12 @@ Die Liste **Stil** hat drei Zeilen: Textstile, Führungsstile und Bemaßungsstil
 - **Eine Auswahl gilt für beide Formate.** Was Sie abwählen, wird weggelassen, egal ob Sie auf **JSON exportieren** oder **DXF exportieren** klicken.
 - **Das Kontrollkästchen im Kopf einer Liste** hakt die ganze Liste an oder ab.
 - **Die Zahlen sind eine Momentaufnahme.** Sie entstehen beim Öffnen des Popups. Zum Auffrischen schließen und erneut öffnen.
+- **Die Elementliste betrifft den Modellbereich.** Sie zählt und filtert nur Elemente im Modellbereich. Was auf einem Layout oder innerhalb einer Blockdefinition gezeichnet ist, kommt in die Datei, egal was angehakt ist.
 - **Es wird nichts gelöscht.** Das Abwählen formt nur die exportierte Datei; die Zeichnung selbst bleibt unangetastet.
 
 **Lineare Bemaßungen** umfasst lineare, ausgerichtete und fortgesetzte Bemaßungen: ein Elementtyp, erzeugt von drei verschiedenen Befehlen. Radius, Durchmesser und Winkel haben je eine eigene Zeile.
 
-Für eine Schnittdatei nehmen Sie die Haken bei Text, den Bemaßungszeilen, Führungslinien und Schraffuren weg und klicken **DXF exportieren** — siehe [eine DXF fürs Laserschneiden vorbereiten](/de/blog/prepare-dxf-for-laser-cutting/).
+Für eine Schnittdatei nehmen Sie die Haken bei Text, den Bemaßungszeilen, Führungslinien und Schraffuren weg und klicken **DXF exportieren** — im Modellbereich bleibt nur die Schnittgeometrie übrig; siehe [eine DXF fürs Laserschneiden vorbereiten](/de/blog/prepare-dxf-for-laser-cutting/).
 
 ## Format auswählen
 
@@ -59,6 +60,7 @@ Jeder Elementtyp ist enthalten:
 - Leaders (Mehrfach-Hinweislinien)
 - Hatches, einschließlich Muster, Skalierung, Winkel und Ursprung
 - Layers und Linetypes
+- Layouts mit ihren Ansichtsfenstern sowie Text-, Führungslinien- und Bemaßungsstile
 - Solids und Blockreferenzen samt den Blöcken, die sie zeichnen
 
 ### DXF-Export

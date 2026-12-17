@@ -12,7 +12,7 @@ La commande `SplineSommets` trace une **B-spline cubique** en plaçant des somme
 
 ## Tracer une spline par sommets de contrôle
 
-1. Tapez `SplineSommets` dans le terminal ou cliquez sur le bouton **Spline CV** de la barre d'outils.
+1. Tapez `SplineSommets` dans le terminal ou cliquez sur le bouton **Spline par sommets de contrôle** de la barre d'outils.
 2. **Cliquez pour placer des sommets de contrôle** — chaque clic ajoute un sommet. Ou tapez `X,Y` et appuyez sur **Entrée** pour une coordonnée exacte.
 3. Appuyez sur **Entrée** ou **Espace** pour terminer (au moins 2 sommets requis).
 
@@ -40,9 +40,9 @@ Au lieu de cliquer, tapez une position exacte pour tout sommet de contrôle :
 | Touche | Action |
 |--------|--------|
 | `0`–`9`, `.`, `-` | Démarrer la saisie de coordonnée X |
-| `,` | Verrouiller X et passer à la saisie Y |
+| `,` ou `Espace` | Verrouiller X et passer à la saisie Y |
 | `Retour arrière` | Supprimer le dernier caractère saisi |
-| `Entrée` / `Espace` | Confirmer la coordonnée saisie (Entrée uniquement), ou terminer la spline si aucune saisie n'est en cours et ≥ 2 sommets existent |
+| `Entrée` / `Espace` | Confirmer la coordonnée saisie, ou terminer la spline si aucune saisie n'est en cours et ≥ 2 sommets existent |
 | `Échap` | Abandonner tous les sommets et quitter |
 
 ## Édition par poignées — remodeler via les sommets de contrôle
@@ -88,13 +88,13 @@ Les splines prennent en charge **Trim** et **Offset**, mais pas **Extend**.
 | Layer | `0` | Attribution de calque |
 | Linetype | ByLayer | Motif de type de ligne nommé |
 | Linetype Scale | 1 | Facteur d'échelle sur le motif de type de ligne |
-| Thickness | 0 | Épaisseur d'extrusion |
+| Épaisseur de ligne | ByLayer | Épaisseur du trait à l'écran et à l'impression |
 
 **Géométrie**
 
 | Propriété | Signification |
 |-----------|---------------|
-| Degree | Degré polynomial — toujours 3 (cubique) |
+| Degree | Degré polynomial — 3 (cubique) pour une spline tracée avec cette commande ; une spline importée conserve le sien |
 | Control Vertices | Coordonnées de tous les SC |
 | Fit Points | Vide pour les splines SC ; renseigné uniquement pour les splines par points d'interpolation |
 
@@ -109,4 +109,4 @@ Les splines prennent en charge **Trim** et **Offset**, mais pas **Extend**.
 
 ## DXF — entité SPLINE (forme sommets de contrôle)
 
-Les splines SC sont enregistrées comme entités `SPLINE` dans le fichier DXF, stockant le degré, le vecteur de nœuds et les coordonnées de tous les sommets de contrôle. Toutes les propriétés — couleur, calque, type de ligne, échelle de type de ligne et épaisseur — font l'aller-retour sans perte. Le `splineFlag` est défini à `9` (spline SC) pour que la forme soit préservée au rechargement. Toute application DXF qui supporte les entités `SPLINE` avec données SC les lit correctement.
+Les splines SC sont enregistrées comme entités `SPLINE` dans le fichier DXF, stockant le degré, le vecteur de nœuds et les coordonnées de tous les sommets de contrôle. Toutes les propriétés — couleur, calque, type de ligne, échelle de type de ligne et épaisseur de ligne — font l'aller-retour sans perte. La forme est préservée au rechargement, car une spline SC ne porte aucun point d'interpolation. Toute application DXF qui supporte les entités `SPLINE` avec données SC les lit correctement.

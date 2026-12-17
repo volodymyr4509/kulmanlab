@@ -77,7 +77,7 @@ De nieuwe kopieën worden aan de tekening toegevoegd en het commando sluit af �
 | | Array Grid | Copy |
 |---|-----------|------|
 | Puntselectie | Geen — rijen, kolommen en tussenruimte worden getypt | Basispunt en bestemming worden aangeklikt (of getypt) |
-| Gemaakte kopieën | Rijen × Kolommen − 1 | Precies 1 per kopieerbewerking |
+| Gemaakte kopieën | Rijen × Kolommen − 1 | Eén set per gekozen bestemming |
 | Indeling | Regelmatig rechthoekig raster | Overal, bij elke verschuiving |
 | Beste voor | Een eenheid herhalen in een regelmatig patroon (gaten, tegels, bevestigingsmiddelen) | Eén enkel duplicaat op een willekeurige positie |
 

@@ -72,7 +72,7 @@ Após o ponto base ser definido, o comando observa o passo de rastreamento de â
 
 ## Ativando Move a partir de um grip
 
-Clicar no **grip do ponto médio** de uma [Linha](../line/) selecionada ativa Move automaticamente, com o ponto médio já definido como ponto base e a fase de movimento ativa. Esta é a forma mais rápida de reposicionar uma única linha sem passar pela etapa de seleção.
+Clicar no **grip de movimento** de um objeto selecionado — o ponto médio de uma [Linha](../line/), o centro de um [Circle](../circle/), [Arc](../arc/) ou [Ellipse](../ellipse/), o ponto de inserção de um [Text](../text/), [Point](../point/) ou referência de bloco, ou o meio de um [Hatch](../hatch/) — ativa Move automaticamente, com esse grip já definido como ponto base e a fase de movimento ativa. Esta é a forma mais rápida de reposicionar um objeto sem passar pela etapa de seleção.
 
 ## Seleção durante o comando
 

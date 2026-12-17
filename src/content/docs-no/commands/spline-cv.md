@@ -12,7 +12,7 @@ Kommandoen `SplineKontrollpunkter` tegner en **kubisk B-spline** ved å plassere
 
 ## Tegne en spline med kontrollpunkter
 
-1. Skriv `SplineKontrollpunkter` i terminalen eller klikk på **Spline CV**-knappen i verktøylinjen.
+1. Skriv `SplineKontrollpunkter` i terminalen eller klikk på **Spline via kontrollpunkter**-knappen i verktøylinjen.
 2. **Klikk for å plassere kontrollpunkter** — hvert klikk legger til et punkt. Eller skriv `X,Y` og trykk **Enter** for en eksakt koordinat.
 3. Trykk **Enter** eller **Space** for å avslutte (minst 2 punkter kreves).
 
@@ -40,9 +40,9 @@ I stedet for å klikke kan du skrive inn en eksakt posisjon for et hvilket som h
 | Tast | Handling |
 |-----|--------|
 | `0`–`9`, `.`, `-` | Start X-koordinatinntasting |
-| `,` | Lås X og gå til Y-inntasting |
+| `,` eller `Space` | Lås X og gå til Y-inntasting |
 | `Backspace` | Slett sist skrevne tegn |
-| `Enter` / `Space` | Bekreft inntastet koordinat (kun Enter), eller avslutt splinen hvis ingen inntasting pågår og ≥ 2 punkter finnes |
+| `Enter` / `Space` | Bekreft inntastet koordinat, eller avslutt splinen hvis ingen inntasting pågår og ≥ 2 punkter finnes |
 | `Escape` | Forkast alle punkter og gå ut |
 
 ## Grep-redigering — omforme via kontrollpunkter
@@ -88,13 +88,13 @@ Splines støtter **Trim** og **Offset**, men ikke **Extend**.
 | Lag | `0` | Lagtilhørighet |
 | Linetype | ByLayer | Navngitt strekmønster |
 | Linetype Scale | 1 | Skaleringsfaktor for strekmønsteret |
-| Thickness | 0 | Ekstruderingstykkelse |
+| Lineweight | ByLayer | Strekbredde på skjermen og i utskrift |
 
 **Geometri**
 
 | Egenskap | Betydning |
 |----------|---------|
-| Degree | Polynomgrad — alltid 3 (kubisk) |
+| Degree | Polynomgrad — 3 (kubisk) for en spline tegnet med denne kommandoen; en importert spline beholder sin egen |
 | Control Vertices | Koordinater for alle CV-er |
 | Fit Points | Tom for CV-splines; kun fylt for fit-point-splines |
 
@@ -109,4 +109,4 @@ Splines støtter **Trim** og **Offset**, men ikke **Extend**.
 
 ## DXF — SPLINE-entitet (kontrollpunktform)
 
-CV-splines lagres som `SPLINE`-entiteter i DXF-filen, og lagrer graden, knutevektoren og alle kontrollpunktkoordinater. Alle egenskaper — farge, lag, linetype, linetype-skala og tykkelse — overlever en rundtur uten tap. `splineFlag` settes til `9` (CV-spline) slik at formen bevares ved gjeninnlasting. Enhver DXF-applikasjon som støtter `SPLINE`-entiteter med CV-data, leser disse korrekt.
+CV-splines lagres som `SPLINE`-entiteter i DXF-filen, og lagrer graden, knutevektoren og alle kontrollpunktkoordinater. Alle egenskaper — farge, lag, linetype, linetype-skala og lineweight — overlever en rundtur uten tap. Formen bevares ved gjeninnlasting, fordi en CV-spline ikke har tilpasningspunkter. Enhver DXF-applikasjon som støtter `SPLINE`-entiteter med CV-data, leser disse korrekt.

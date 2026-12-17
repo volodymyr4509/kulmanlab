@@ -67,6 +67,7 @@ Premere un tasto alla richiesta di scala applica l'allineamento immediatamente �
 |-------|--------|
 | `Invio` / `Spazio` | Conferma la selezione e avanza alla fase S1 |
 | `Invio` / `Spazio` (al passo S2) | Salta la rotazione — applica un allineamento di sola traslazione usando S1 e D1 |
+| `0`–`9`, `.`, `-`, `,` | Digita una coordinata X,Y in uno qualsiasi dei quattro passaggi di scelta dei punti |
 | `S` | Applica l'allineamento con scala |
 | `N` / `Invio` (alla richiesta di scala) | Applica l'allineamento senza scala |
 | `Esc` | Annulla il comando |

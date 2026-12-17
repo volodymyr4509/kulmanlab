@@ -39,19 +39,19 @@ Sinusundan ng live ghost preview ng na-rotate na entity ang angle ng cursor pagk
 
 **Typed angle** — mag-type ng numero (sa degrees) anumang oras pagkatapos mailagay ang base point. Nag-s-snap ang preview sa na-type na angle habang tinitignan mo pa ito bago pindutin ang Enter.
 
-**Click angle** — kung walang na-type na value, ang pag-click ay nagtatakda ng angle na katumbas ng `atan2(cursorY − baseY, cursorX − baseX)` — ang direksyon mula sa base point papunta sa click, sa degrees.
+**Anggulo sa pag-click** — kung walang na-type na value, itinatakda ng click ang anggulo bilang `atan2(cursorY − baseY, cursorX − baseX)` — ang direksyon mula base point hanggang click, sa degrees. Ang cursor na malapit sa direksyon ng angle tracking ay sumasapit sa anggulong iyon.
 
 | Key | Aksyon |
 |-----|--------|
 | `0`–`9`, `.` | Idagdag ang digit sa angle value |
 | `-` | Negative angle (unang character lang) |
-| `K` | I-toggle ang Kopya mode (bago mag-type ng anumang digit) |
+| `K` | I-toggle ang Kopya mode |
 | `Backspace` | Burahin ang huling na-type na character |
 | `Enter` | Ilapat ang rotation sa na-type na angle |
 
 ## Pag-ikot ng kopya
 
-Pindutin ang **K** sa angle prompt — bago mag-type ng anumang digit — para i-toggle ang **Kopya** mode, ang parehong inline-option pattern na ginagamit ng opsyong `Arko` ng [Polyline](../polyline/). Ipinapakita ng prompt ang kasalukuyang estado bilang `[Kopya=bukas]` / `[Kopya=sarado]`, at ang muling pagpindot ng **K** ay ibinabalik ito.
+Pindutin ang **K** sa angle prompt, bago o pagkatapos i-type ang anggulo, para i-toggle ang **Kopya** mode, ang parehong inline-option pattern na ginagamit ng opsyong `Arc` ng [Polyline](../polyline/). Ipinapakita ng prompt ang kasalukuyang state bilang `[Kopya=bukas]` / `[Kopya=sarado]`, at ibinabalik ito ng pagpindot muli sa **K**.
 
 Kapag naka-on ang Kopya, ang paglalapat ng rotation ay nag-iiwan sa orihinal na seleksyon na hindi nagagalaw sa lugar at sa halip ay nagdaragdag ng bago, umikot na mga kopya ng bawat napiling entity. Kapag naka-off ang Kopya (default), umiikot ang seleksyon sa lugar tulad ng dati.
 
@@ -71,7 +71,7 @@ Karaniwang value: `90` = quarter turn, `180` = half turn, `-90` = kabaligtaran n
 | `Enter` / `Space` | Kumpirmahin ang seleksyon |
 | `0`–`9`, `.`, `-` | Simulan ang X coordinate entry (base-point phase), o angle value (angle phase) |
 | `,` | I-lock ang X at lumipat sa Y entry (base-point phase) |
-| `K` | I-toggle ang Kopya mode (angle phase, bago mag-type ng anumang digit) |
+| `K` | I-toggle ang Kopya mode (angle phase) |
 | `Backspace` | Burahin ang huling na-type na character |
 | `Enter` | Kumpirmahin ang coordinate o ilapat ang rotation |
 | `Escape` | Kanselahin at i-reset |

@@ -20,6 +20,8 @@ Perintah `Geser` memasuki mode seret-untuk-gulir yang persisten — klik dan ser
 ## Seret klik tengah — pan tanpa mengaktifkan perintah
 
 Cara tercepat untuk pan: **tahan tombol mouse tengah dan seret** kapan saja, bahkan saat perintah lain aktif. Tidak diperlukan aktivasi perintah. Melepaskan tombol tengah mengembalikan ke kondisi sebelumnya.
+Di layout, seret tengah yang dimulai di dalam viewport terpilih yang tidak terkunci menggeser model di dalam viewport tersebut, bukan lembarnya.
+
 
 ## Tepi ruang gambar
 

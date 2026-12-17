@@ -15,7 +15,7 @@ Kommandot `Alternativ` öppnar ett litet fönster med appens egna inställningar
 | Rad | Vad den gör |
 |---|---|
 | **Tema** | Mörkt eller Ljust, valt i en lista. |
-| **Accentfärg** | Färgen på markeringar, aktiva knappar och framhävningar. Provet visar den nuvarande; **Välj färg…** öppnar en väljare med tio föreslagna accenter som syns bra i båda temana, eller välj vilken färg du vill. |
+| **Accentfärg** | Färgen på markeringar, aktiva knappar och framhävningar. Provet visar den nuvarande; **Välj färg…** öppnar en väljare med nio föreslagna accenter som syns bra i båda temana, eller välj vilken färg du vill. Standard är stålblå; en färg du redan valt behålls. |
 | **Språk** | Gränssnittets språk, vart och ett visat under sitt eget namn. |
 | **Enheter** | Enheten som en DXF-export anger för ritningen: millimeter, centimeter, meter, tum, fot eller utan enhet. [Exporthanterare](../export-manager/) utgår från den varje gång den öppnas. |
 

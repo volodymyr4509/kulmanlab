@@ -1,6 +1,6 @@
 ---
 title: "座標入力 — 正確な点・相対点・極座標の点を入力する"
-description: "コマンドが点を求めるときは、クリックの代わりに入力できます。X,Y で正確な位置、@X,Y で直前の点からの位置、距離<角度 で極座標の点です。Rel トグルをオンにすると、入力する点はすべて相対で始まります。"
+description: "コマンドが点を求めるとき、クリックの代わりに入力できます。X,Y で正確な位置、@X,Y で直前の点からの位置、距離<角度 で極座標の点です。Rel トグルをオンにすると、入力する点はすべて相対で始まります。"
 keywords: ["CAD 座標入力", "CAD 相対座標", "CAD 極座標", "coordinate entry", "kulmanlab"]
 group: interface
 order: 8
@@ -8,7 +8,7 @@ order: 8
 
 # 座標入力
 
-コマンドが点を求めるとき — [Line](../../commands/line/) の始点、[Rectangle](../../commands/rectangle/) の角、[Move](../../commands/move/) の基点、ドラッグ中のグリップなど — はクリックの代わりに入力できます。数字を打ち始めるとターミナルに入力内容が表示され、**Enter** または **Space** で点が置かれます。
+点を求めるコマンドの多くは — [Line](../../commands/line/) の始点、[Rectangle](../../commands/rectangle/) の角、[Move](../../commands/move/) の基点、ドラッグ中のグリップなど — クリックの代わりに入力できます。クリックしか受け付けないものもあり、[Clipboard Paste](../../commands/clipboard-paste/)、[Hatch](../../commands/hatch/)、角度・半径・直径寸法の配置などがそうです。数字を打ち始めるとターミナルに入力内容が表示され、**Enter** または **Space** で点が置かれます。
 
 ## 点の 4 つの書き方
 
@@ -49,4 +49,4 @@ order: 8
 
 ---
 
-*関連：ロックした方向に沿って長さを入力するには [距離トラッキング](../distance-tracking/)、ピン留めした点から測るには [Vector Pins](../vector-pins/)。*
+*関連：ロックした方向に沿って長さを入力するには [距離トラッキング](../distance-tracking/)、ピン留めした点から測るには [オブジェクト スナップ トラッキング](../vector-pins/)。*

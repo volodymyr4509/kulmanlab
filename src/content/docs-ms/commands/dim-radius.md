@@ -8,25 +8,25 @@ order: 7
 
 # Dimension Radius
 
-Arahan `dimradius` meletakkan dimensi jejari pada lengkok atau bulatan. Garis dimensi berjalan dari pusat ke titik pada lilitan dalam arah kursor, berlabel `R <nilai>`. Untuk mendimensikan diameter penuh sebaliknya, gunakan [Dimension Diameter](../dim-diameter/).
+Arahan `DimensionRadius` (alias `dra`) meletakkan dimensi jejari pada lengkok atau bulatan. Kepala anak panah berada pada lilitan dalam arah kursor dari pusat, dan penunjuk jejarian menyambungkannya ke label, di dalam atau di luar bulatan. Label berbunyi `R<nilai>`. Untuk mendimensikan diameter penuh sebaliknya, gunakan [Dimension Diameter](../dim-diameter/).
 
 ## Anatomi dimensi jejari
 
 ```
   ● (pusat)
    \
-    \  R 5.00
+    \  R5.00
      \
       ●────── teks (sisi kursor)
    (titik lengkok)
 ```
 
-- **Garis dimensi** — dari pusat melalui titik lengkok ke arah kursor, dengan kepala anak panah di lengkok.
+- **Garis dimensi** — penunjuk di sepanjang arah jejarian, dari kepala anak panah pada lengkok ke kursor, dengan puntung mendatar pendek yang membawa label.
 - **Label** — `R` diikuti dengan nilai jejari.
 
 ## Meletakkan dimensi jejari
 
-1. Taip `dimradius` dalam terminal atau klik butang bar alat **Dimension Radius**.
+1. Taip `DimensionRadius` (atau `dra`) dalam terminal atau klik butang bar alat **Dimension Radius**.
 2. **Klik lengkok atau bulatan** untuk memilihnya.
 3. **Gerakkan kursor** untuk mengorientasikan garis dimensi — titik lengkok mengikuti arah kursor dari pusat.
 4. **Klik** untuk meletakkan dimensi.
@@ -44,14 +44,14 @@ Hanya entiti **Arc** dan **Circle** yang boleh dipilih. Mengklik mana-mana jenis
 | | Dimension Radius | Dimension Diameter |
 |---|-----------------|-------------------|
 | Mengukur | Jejari (pusat ke tepi) | Diameter (tepi ke tepi melalui pusat) |
-| Garis dimensi | Pusat → titik lengkok | Titik lengkok → titik lengkok (melalui pusat) |
+| Garis dimensi | Penunjuk jejarian dari lengkok ke label | Merentasi bulatan melalui pusat, atau penunjuk dari lengkok apabila label berada di luar |
 | Prefiks label | `R` | `⌀` |
-| Kepala anak panah | Satu (di titik lengkok) | Dua (di kedua-dua titik lengkok) |
+| Kepala anak panah | Satu (di titik lengkok) | Dua dengan label di dalam, satu dengan label di luar |
 | Terbaik untuk | Menganotasi satu sisi ciri melengkung | Menganotasi dimensi bulatan penuh |
 
 ## Mengedit label — mod mudah
 
-**Klik dua kali** dimensi jejari yang diletakkan untuk membuka editor teks dalam mod **mudah**. Editor diisi terlebih dahulu dengan nilai yang dirender semasa (mis. `R 5.00`) supaya anda boleh meletakkan kursor dan mengeditnya terus.
+**Klik dua kali** dimensi jejari yang diletakkan untuk membuka editor teks dalam mod **mudah**. Editor diisi terlebih dahulu dengan nilai yang dirender semasa (mis. `R5.00`) supaya anda boleh meletakkan kursor dan mengeditnya terus.
 
 | Ciri | Perilaku |
 |------|---------|

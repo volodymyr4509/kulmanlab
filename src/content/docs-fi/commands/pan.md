@@ -21,6 +21,8 @@ Komento `Panoroi` siirtyy pysyvään vedä-vierittääksesi-tilaan — napsauta 
 
 Nopein tapa panoroida: **pidä keskimmäistä hiiripainiketta pohjassa ja vedä** milloin tahansa, jopa toisen komennon ollessa aktiivinen. Komennon aktivointia ei tarvita. Keskipainikkeen vapauttaminen palaa tilaan, jossa olit.
 
+Asettelussa keskipainikkeen veto, joka alkaa valitun, lukitsemattoman näkymäikkunan sisältä, panoroi mallia sen sisällä arkin sijaan.
+
 ## Piirustustilan reuna
 
 Näkymä ei voi mennä mihinkään suuntaan yli 10 000 000 000 (10¹⁰) piirtoyksikön päähän origosta. Kun panoroit tai zoomaat tätä reunaa vasten, näkymä pysähtyy ja työnnetylle sivulle ilmestyy punainen viiva, joka häipyy kahden sekunnin kuluttua viimeisestä työnnöstä.

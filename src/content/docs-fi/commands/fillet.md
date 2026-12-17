@@ -15,7 +15,7 @@ Fillet toimii **Line-, Arc-, Circle- ja Polyline**-entiteeteillä — mukaan luk
 ## Filletin käyttäminen
 
 1. Kirjoita `Pyöristä` terminaaliin tai napsauta **Fillet**-painiketta työkalurivillä.
-2. **Kirjoita fillet-säde** ja paina **Enter**.
+2. **Kirjoita fillet-säde** ja paina **Enter**. Seuraavalla kerralla viimeisin säde on esitäytetty — hyväksy se painamalla **Enter** tai kirjoita uusi.
 3. **Napsauta ensimmäistä viivaa, kaarta, ympyrää tai polylinen segmenttiä** — napsauttamasi osa määrää, kumpi puoli mahdollisesta leikkauspisteestä säilytetään.
 4. **Pidä kohdistin toisen entiteetin päällä** — katkoviivainen kaaren esikatselu näyttää tuloksena olevan filletin. Siirrä kohdistin puolelle, jonka haluat säilyttää.
 5. **Napsauta** soveltaaksesi.
@@ -53,7 +53,7 @@ Lisätty tai jatkettu kaari perii nykyiset lineweight-, väri-, taso- ja linetyp
 
 ## Kulmat ilman todellista kulmaa pyöristettäväksi
 
-Jos kaksi valittua segmenttiä kohtaavat jo tangentiaalisesti jaetussa kärjessä — suora polylinjan kulma, tai viiva joka liukuu sulavasti tangentiaaliseen jatkokaarisegmenttiin — ei ole todellista kulmaa, jonka ympyrä voisi pyöristää. Fillet havaitsee tämän ja kieltäytyy viestillä `cannot fillet: no tangent circle fits there` sen sijaan, että piirtäisi ei-toivotun silmukan.
+Jos kaksi valittua segmenttiä kohtaavat jo tangentiaalisesti jaetussa kärjessä — suora polylinjan kulma, tai viiva joka liukuu sulavasti tangentiaaliseen jatkokaarisegmenttiin — ei ole todellista kulmaa, jonka ympyrä voisi pyöristää. Fillet havaitsee tämän ja kieltäytyy viestillä `Ei voi pyöristää, tangenttiympyrä ei mahdu tähän` sen sijaan, että piirtäisi ei-toivotun silmukan.
 
 ## Näppäinreferenssi
 

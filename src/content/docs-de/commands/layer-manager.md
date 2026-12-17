@@ -23,8 +23,8 @@ Der Dialog öffnet sich als schwebendes Panel; vorher muss nichts ausgewählt we
 |--------|-------------------|
 | Name | Der Name des Layers, in der Tabelle nur lesbar angezeigt (einmalig bei der Erstellung festgelegt) |
 | Freeze | Blendet die Entitäten des Layers aus und schließt sie von der Auswahl aus, bis er wieder aufgetaut wird |
-| Lock | Verhindert die Bearbeitung von Entitäten auf dem Layer, ohne sie auszublenden |
-| Plot | Ob die Entitäten des Layers beim Drucken oder beim PDF-Export enthalten sind |
+| Lock | Verhindert das Auswählen und Bearbeiten von Entitäten auf dem Layer, ohne sie auszublenden; sie werden abgeschwächt dargestellt |
+| Plot | Ob die Entitäten des Layers in der Ausgabe des [Print Managers](../print-manager/) (PNG, JPEG, WebP oder PDF) enthalten sind |
 | Farbe | Die ACI-Farbe des Layers — klicken Sie auf die Farbfläche, um die Farbauswahl zu öffnen |
 | Linienstärke | Die Linienstärke des Layers — klicken Sie auf den Chip, um die Linienstärkenauswahl zu öffnen |
 | Linientyp | Das Strichmuster des Layers — klicken Sie auf den Chip, um die Linientypauswahl zu öffnen |
@@ -37,9 +37,9 @@ Das Umschalten von Freeze, Lock oder Plot wirkt sich sofort aus — es gibt kein
 1. Klicken Sie unten in der Tabelle auf **+ Add Layer**.
 2. Geben Sie einen Namen ein und drücken Sie **Enter** zur Bestätigung, oder **Escape** zum Abbrechen.
 
-Layernamen dürfen Buchstaben, Zahlen, Leerzeichen sowie `_`, `-`, `$` enthalten. Ein leerer, bereits vergebener oder anderweitig ungültiger Name wird mit einer Inline-Fehlermeldung abgelehnt, und die Zeile bleibt für einen weiteren Versuch geöffnet.
+Layernamen dürfen lateinische Buchstaben, Zahlen, Leerzeichen sowie `_`, `-`, `$` enthalten. Ein bereits vergebener Name oder einer mit einem anderen Zeichen wird mit einer Inline-Fehlermeldung abgelehnt, und ein leerer Name wird ignoriert; in beiden Fällen bleibt die Zeile für einen weiteren Versuch geöffnet.
 
-Neue Layer starten **nicht eingefroren, nicht gesperrt, druckbar**, mit Farbe 7 (Weiß/Schwarz), Linienstärke Default und Linientyp Continuous — dieselben Vorgaben, die [Import](../import/) dem Layer `0` in einer leeren Zeichnung zuweist.
+Neue Layer starten **nicht eingefroren, nicht gesperrt, druckbar**, mit Farbe 7 (Weiß/Schwarz), Linienstärke Default und Linientyp Continuous — dieselben Einstellungen, die der Layer `0` in einer [neuen Datei](../new-file/) hat.
 
 ## Einen Layer löschen
 
@@ -51,7 +51,7 @@ Jede Zeile endet mit einer **✕**-Schaltfläche, die den Layer aus der Zeichnun
 | Layer ist mindestens einer Entität zugewiesen | Deaktiviert — *Cannot delete: assigned to at least one entity* |
 | Layer `0` | Gar keine Schaltfläche |
 
-**„In Verwendung" gilt für die gesamte Zeichnung**, nicht nur für das, was Sie gerade sehen. Eine Entität auf einem Layout (Papierbereich) zählt genauso wie eine im Modellbereich, sodass ein Layer auf dem Bildschirm leer wirken und sich dennoch nicht löschen lassen kann. Eingefrorene Layer sind keine Ausnahme: Das Einfrieren blendet Entitäten aus, hebt ihre Zuweisung aber nicht auf — ein eingefrorener Layer mit Entitäten bleibt also unlöschbar.
+**„In Verwendung" gilt für die gesamte Zeichnung**, nicht nur für das, was Sie gerade sehen. Eine Entität auf einem Layout (Papierbereich) zählt genauso wie eine im Modellbereich, sodass ein Layer auf dem Bildschirm leer wirken und sich dennoch nicht löschen lassen kann. Eingefrorene Layer sind keine Ausnahme: Das Einfrieren blendet Entitäten aus, hebt ihre Zuweisung aber nicht auf — ein eingefrorener Layer mit Entitäten bleibt also unlöschbar. Entitäten innerhalb von Blockdefinitionen werden nicht gezählt.
 
 Layer `0` kann nie gelöscht werden. Er ist der Rückfall-Layer, den jede Zeichnung garantiert besitzt, deshalb wird die Schaltfläche für ihn gar nicht erst dargestellt, statt sie deaktiviert zu zeigen.
 

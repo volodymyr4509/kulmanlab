@@ -18,7 +18,7 @@ Käytössä: **Text** (MTEXT-merkinnät) ja **Multileader**-annotaatiot.
 
 | Ominaisuus | Käyttäytyminen |
 |---------|-----------|
-| Lihavointi / Kursivointi / Alleviivaus / Yliviivaus | Merkkikohtainen (koskee valintaa, tai koko entiteettiä jos ei valintaa) |
+| Lihavointi / Kursivointi / Alleviivaus / Yliviivaus / Alaindeksi / Yläindeksi | Merkkikohtainen (koskee valintaa, tai koko entiteettiä jos ei valintaa) |
 | Fontti ja Korkeus | Merkkikohtainen ohitus, tai koko entiteetin oletus |
 | Tasaus (Vasen / Keskitetty / Oikea / Tasattu) | **Vain Text** — ei käytettävissä Multileaderille |
 | `Enter` | Lisää kovan rivinvaihdon |
@@ -28,7 +28,7 @@ Käytössä: **Text** (MTEXT-merkinnät) ja **Multileader**-annotaatiot.
 
 ### Yksinkertainen tila
 
-Käytössä: **Dimension Linear**, **Dimension Aligned**, **Dimension Angular**, **Dimension Radius**, **Dimension Diameter**.
+Käytössä: **Dimension Linear**, **Dimension Aligned**, **Dimension Angular**, **Dimension Radius**, **Dimension Diameter** sekä lohkoattribuutit. Alla oleva taulukko kuvaa mittoja; lohkoattribuutilla on vain korkeuskenttä.
 
 Editori on esitäytetty mitan nykyisellä renderöidyllä merkinnällä, jotta voit sijoittaa kohdistimen ja muokata arvoa suoraan.
 
@@ -48,8 +48,9 @@ Editori on esitäytetty mitan nykyisellä renderöidyllä merkinnällä, jotta v
 | Kaksoisnapsauta olemassa olevaa **Text**-entiteettiä | Avaa editorin uudelleen **rikkaassa** tilassa |
 | Kaksoisnapsauta olemassa olevaa **Multileaderia** | Avaa editorin **rikkaassa** tilassa |
 | Kaksoisnapsauta **mitta**-entiteettiä | Avaa editorin **yksinkertaisessa** tilassa |
-| Kaksoisnapsautus **lohkoviittaukseen** | Muokkaa kohdistimen alla olevaa attribuuttia **yksinkertaisessa**-tilassa yhdellä rivillä — Enter lopettaa; arvo muuttuu vain sille viittaukselle |
+| Kaksoisnapsautus **lohkoviittaukseen** | Muokkaa kohdistimen alla olevaa attribuuttia **yksinkertaisessa**-tilassa yhdellä rivillä — Enter lopettaa; arvo muuttuu vain sille viittaukselle. Työkalurivillä on vain korkeuskenttä |
 | `Escape` editorin sisällä | Sulkee editorin ja säilyttää kaikki muutokset |
+| **✕**-painike tai napsautus piirtoalueelle tekstin ulkopuolelle (mitassa mikä tahansa napsautus piirtoalueelle) | Sulkee editorin ja säilyttää kaikki muutokset |
 
 ## Työkalurivi
 
@@ -63,6 +64,10 @@ Työkalurivi kelluu tekstin rajauslaatikon yläpuolella ja pysyy kiinnitettynä 
 | *I* | `Ctrl+I` / `Cmd+I` | Vaihda kursivointi |
 | <u>U</u> | `Ctrl+U` / `Cmd+U` | Vaihda alleviivaus |
 | ~~S~~ | `Ctrl+Shift+X` / `Cmd+Shift+X` | Vaihda yliviivaus |
+| Alaindeksi | `Ctrl+,` / `Cmd+,` | Vaihda alaindeksi (vain **rich**-tilassa) |
+| Yläindeksi | `Ctrl+.` / `Cmd+.` | Vaihda yläindeksi (vain **rich**-tilassa) |
+
+Alaindeksi ja yläindeksi sulkevat toisensa pois: toisen kytkeminen päälle kytkee toisen pois.
 
 **Miten vaihtaminen toimii:**
 
@@ -74,7 +79,7 @@ Painike näkyy korostettuna (aktiivisena), kun jokaisella nykyisen valinnan merk
 
 ### Fontti
 
-Valikko ryhmittelee käytettävissä olevat fontit ryhmiin **Default** (sisäänrakennettu groteski-fontti), **User** (omat ladatut fonttisi, jos niitä on), **Free** (joukko mukana tulevia Google Fontseja) ja **System** (yleiset käyttöjärjestelmän fontit kuten Helvetica, Times New Roman, Georgia, Courier New, Verdana, Tahoma, Trebuchet MS, Lucida Console ja Impact).
+Valikko ryhmittelee käytettävissä olevat fontit ryhmiin **Default** (sisäänrakennettu groteski-fontti), **User** (omat ladatut fonttisi, jos niitä on), **Free** (joukko mukana tulevia Google Fontseja) ja **System** (yleiset käyttöjärjestelmän fontit kuten Helvetica, Times New Roman, Georgia, Courier New, Arial, Verdana, Tahoma, Trebuchet MS, Lucida Console ja Impact).
 
 - **Valinnan kanssa** — ohittaa fontin vain valituille merkeille.
 - **Ei valintaa** — soveltaa fontin koko entiteettiin.
@@ -90,7 +95,7 @@ Numerokenttä asettaa **versaalikorkeuden** (ison kirjaimen korkeuden) piirustus
 - **Valinnan kanssa** — ohittaa korkeuden valituille merkeille, riippumatta entiteetin peruskorkeudesta.
 - **Ei valintaa** — muuttaa entiteetin peruskorkeutta (koskee kaikkia merkkejä, joilla ei ole yksilöllistä korkeuden ohitusta).
 
-Kenttä heijastaa kohdistimen vasemmalla puolella olevan merkin korkeutta. Jätä tyhjäksi käyttääksesi entiteetin oletusta.
+Kenttä heijastaa kohdistimen vasemmalla puolella olevan merkin korkeutta. Se on tyhjä, kun valituilla merkeillä on eri korkeudet. Alle `0.01`:n arvot hylätään.
 
 ### Tasaus
 
@@ -108,6 +113,8 @@ Neljä painiketta — **Align Left** (`Ctrl+Shift+L` / `Cmd+Shift+L`), **Align C
 | `Home` | Hyppää nykyisen kovan rivin alkuun |
 | `End` | Hyppää nykyisen kovan rivin loppuun |
 | `Shift` + `←` / `→` | Laajenna tai kutista valintaa |
+| Napsautus, `Shift`+napsautus tai veto tekstissä | Sijoita kursori tai valitse (ei mitoissa) |
+| Sanan kaksoisnapsautus | Valitse sana (ei mitoissa) |
 | `Backspace` | Poista vasemmalla oleva merkki (tai valinta) |
 | `Delete` | Poista oikealla oleva merkki (tai valinta) |
 | `Enter` | Lisää rivinvaihto |
@@ -132,9 +139,9 @@ Kopiointi ja leikkaaminen vaativat aktiivisen tekstivalinnan. Liitetty teksti on
 
 Kun tekstientiteetillä on asetettu **referenssileveys**, pitkät rivit rivittyvät pehmeästi sanarajoihin sopiakseen kyseiseen leveyteen.
 
-Asettaaksesi tai muuttaaksesi referenssileveyttä entiteetin ollessa valittuna, vedä **muutoskahvoista** — ohuista suorakulmioista katkoviivaisen rajauslaatikon vasemmalla ja oikealla reunalla. Sisältö rivittyy uudelleen reaaliajassa vetäessäsi.
+Asettaaksesi tai muuttaaksesi referenssileveyttä entiteetin ollessa valittuna, vedä **muutoskahvoista** — ohuista suorakulmioista katkoviivaisen rajauslaatikon vasemmalla ja oikealla reunalla. Viitenuolella on kahva vain sen tekstin alkukohdan vastakkaisella puolella. Sisältö rivittyy uudelleen vetäessäsi.
 
-Referenssileveyden asettaminen nollaksi (vedä kahvat yhteen tai poista arvo ominaisuuspaneelissa) poistaa tekstin rivityksen ja antaa rivien kasvaa vapaasti.
+Referenssileveyden asettaminen nollaksi (vedä kahvat yhteen tai kirjoita ominaisuuspaneelin **Viiteleveys**-kenttään — viitenuolessa **Tekstin leveys** — arvo `0`) poistaa tekstin rivityksen ja antaa rivien kasvaa vapaasti.
 
 ## Monirivinen teksti
 
@@ -144,4 +151,4 @@ Kovat rivinvaihdot ja merkkikohtainen muotoilu tallennetaan MTEXT-muodossa ja s�
 
 ## DXF-yhteensopivuus
 
-Tekstit tallennetaan **MTEXT**-entiteetteinä. Lihavointi ja kursivointi käyttävät `\f`, alleviivaus `\L`/`\l`, yliviivaus `\K`/`\k` ja merkkikohtainen korkeus `\H`. Myös viiteleveys, riviväli, kappaleen tasaus, kierto ja kiinnitys säilyvät. Kehys viedään MTEXT-kehyslipulla ja reunaskaalalla. Katso [Tekstityyli](../../commands/text-style/) ja [Fontinhallinta](../../commands/font-manager/).
+Tekstit tallennetaan **MTEXT**-entiteetteinä. Lihavointi ja kursivointi käyttävät `\f`, alleviivaus `\L`/`\l`, yliviivaus `\K`/`\k`, pinotut ala- ja yläindeksit `\S` ja merkkikohtainen korkeus `\H`. Myös viiteleveys, riviväli, kappaleen tasaus, kierto ja kiinnitys säilyvät. Kehys viedään MTEXT-kehyslipulla ja reunaskaalalla. Katso [Tekstityyli](../../commands/text-style/) ja [Fontinhallinta](../../commands/font-manager/).

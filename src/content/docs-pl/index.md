@@ -22,7 +22,6 @@ Witaj w dokumentacji poleceń **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 | [Arc](./commands/arc/) | Rysuje łuk przez trzy punkty albo z początku, środka, końca, kąta, długości, kierunku lub promienia |
 | [Ellipse](./commands/ellipse/) | Rysuje elipsę przez środek i dwie osie |
 | [Hatch](./commands/hatch/) | Wypełnia obszar otaczający kliknięty punkt wzorem |
-| [Text](./commands/text/) | Umieszcza etykietę tekstową na płótnie |
 | [Spline CV](./commands/spline-cv/) | Rysuje splajn przez umieszczanie wierzchołków kontrolnych |
 | [Spline Fit](./commands/spline-fit/) | Rysuje splajn przechodzący przez klikane punkty |
 | [Point](./commands/point/) | Umieszcza punkty w klikniętych lub wpisanych miejscach |
@@ -58,6 +57,7 @@ Witaj w dokumentacji poleceń **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 
 | Polecenie | Co robi |
 |-----------|---------|
+| [Text](./commands/text/) | Umieszcza etykietę tekstową na płótnie |
 | [Leader](./commands/leader/) | Rysuje adnotację z grotem i tekstem |
 | [LeaderAdd](./commands/leader-add/) | Dodaje dodatkowe ramię do istniejącej linii prowadzącej |
 | [LeaderRemove](./commands/leader-remove/) | Usuwa ramię z istniejącej linii prowadzącej |
@@ -65,7 +65,7 @@ Witaj w dokumentacji poleceń **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 | [Dimension Aligned](./commands/dim-aligned/) | Dodaje wymiar wyrównany do dwóch punktów |
 | [Dimension Continue](./commands/dim-continue/) | Łączy nowy wymiar z poprzednim |
 | [Dimension Radius](./commands/dim-radius/) | Dodaje wymiar promienia do okręgu lub łuku |
-| [Dimension Diameter](./commands/dim-diameter/) | Dodaje wymiar średnicy do okręgu |
+| [Dimension Diameter](./commands/dim-diameter/) | Dodaje wymiar średnicy do okręgu lub łuku |
 | [Dimension Angular](./commands/dim-angular/) | Dodaje wymiar kąta dla dwóch linii, łuku lub okręgu |
 
 ## Warstwy
@@ -77,6 +77,9 @@ Witaj w dokumentacji poleceń **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 | [LayerMatch](./commands/layer-match/) | Przypisuje zaznaczone elementy do warstwy elementu źródłowego |
 | [LayerIsolate](./commands/layer-isolate/) | Zamraża wszystkie warstwy oprócz warstw zaznaczonych elementów |
 | [LayerUnfreezeAll](./commands/layer-unfreeze-all/) | Odmraża wszystkie warstwy w jednym kroku |
+| [Isolate](./commands/isolate/) | Ukryj wszystko oprócz wskazanych obiektów |
+| [Hide](./commands/hide/) | Ukryj wskazane obiekty |
+| [Unisolate](./commands/unisolate/) | Pokaż wszystko, co ukryły Isolate i Hide |
 
 ## Układy
 
@@ -103,6 +106,7 @@ Witaj w dokumentacji poleceń **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 | [Fit](./commands/fit/) | Dopasowuje wszystkie elementy do widoku |
 | [Object Snap Settings](./commands/object-snap-settings/) | Ustawienia rysowania: przyciąganie do obiektów, śledzenie, siatka i wprowadzanie w jednym oknie |
 | [Opcje](./commands/options/) | Motyw, kolor akcentu, język i jednostka DXF |
+| [Help](./commands/help/) | Adres kontaktowy i szczegóły techniczne potrzebne w zgłoszeniu błędu |
 
 ## Pomiary
 
@@ -145,7 +149,7 @@ Jeśli aplikacja zawiesza się przy każdym uruchomieniu (na przykład po pracy 
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Spowoduje to usunięcie wszystkiego z lokalnej bazy danych przeglądarki i otwarcie nowego pustego rysunku. Parametr `?resetKulmanLocalStorage` usuwa się automatycznie z adresu URL. Użyj tej opcji jako ostateczności, gdy [Wipe Storage](./commands/wipestorage/) jest niedostępne, ponieważ aplikacja w ogóle się nie ładuje.
+Spowoduje to usunięcie wszystkiego z lokalnej bazy danych przeglądarki i otwarcie przykładowego rysunku, z którym aplikacja startuje. Parametr `?resetKulmanLocalStorage` usuwa się automatycznie z adresu URL. Użyj tej opcji jako ostateczności, gdy [Wipe Storage](./commands/wipestorage/) jest niedostępne, ponieważ aplikacja w ogóle się nie ładuje.
 
 ## Jak działają polecenia
 
@@ -162,8 +166,8 @@ Wpisywane polecenia przyjmują też standardowe krótkie aliasy, np. `L` dla Lin
 Kilka poleceń edycji (Przesuń, Kopiuj, Obróć, Odbij, Skaluj, Usuń) korzysta z tego samego sposobu zaznaczania:
 
 - **Kliknij** element, aby go zaznaczyć lub odznaczyć.
-- **Przeciągnij w prawo** (od lewej do prawej) — zaznaczenie ścisłe: wybierane są tylko elementy w całości wewnątrz ramki.
-- **Przeciągnij w lewo** (od prawej do lewej) — zaznaczenie przecinające: wybierany jest każdy element przecinający ramkę.
+- **Ramka w prawo** (kliknij puste miejsce, przesuń od lewej do prawej i kliknij ponownie) — zaznaczenie ścisłe: wybierane są tylko elementy w całości wewnątrz ramki.
+- **Ramka w lewo** (od prawej do lewej) — zaznaczenie przecinające: wybierany jest każdy element przecinający ramkę.
 - Naciśnij **Enter** lub **Spację**, aby potwierdzić zaznaczenie i przejść do następnego kroku.
 
 Gdy żadne polecenie nie działa, możesz też zaznaczać **lassem**: naciśnij puste miejsce i przeciągnij wokół tego, co chcesz. Narysowane zgodnie z ruchem wskazówek zegara bierze tylko to, co leży całkowicie w środku; przeciwnie — także to, czego dotyka. Domyślnie jest wyłączone: włącz je przełącznikiem **Lasso** na pasku sterowania.

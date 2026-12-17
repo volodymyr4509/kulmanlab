@@ -33,7 +33,7 @@ La carte du fichier actuellement ouvert dans l'éditeur est signalée par un ann
 
 ## Supprimer un fichier
 
-Cliquer sur l'icône corbeille ne supprime pas immédiatement — cela active une superposition de confirmation sur cette carte ("Delete this file?" avec des boutons **Delete** / **Cancel**), car la suppression est permanente et ne peut pas être annulée. Cliquer sur **Cancel**, cliquer sur l'icône corbeille d'une autre carte, ou cliquer ailleurs sur la carte annule la confirmation en attente sans rien supprimer.
+Cliquer sur l'icône corbeille ne supprime pas immédiatement — cela active une superposition de confirmation sur cette carte ("Delete this file?" avec des boutons **Delete** / **Cancel**), car la suppression est permanente et ne peut pas être annulée. Cliquer sur **Cancel** annule la confirmation sans rien supprimer, et cliquer sur l'icône corbeille d'une autre carte la déplace sur cette carte. Tant qu'une confirmation est affichée, cliquer sur une vignette n'ouvre rien.
 
 ## Renommer un fichier
 
@@ -58,7 +58,7 @@ KulmanLab sauvegarde les dessins dans **IndexedDB**, une base de données intég
 
 ## Chargement automatique du fichier au démarrage
 
-Lors de l'ouverture de KulmanLab CAD, l'application charge automatiquement le **fichier modifié le plus récemment** depuis le stockage. Vous n'avez pas besoin de l'ouvrir manuellement depuis le File Manager à chaque fois.
+Lors de l'ouverture de KulmanLab CAD, l'application charge automatiquement le **fichier modifié le plus récemment** depuis le stockage. Vous n'avez pas besoin de l'ouvrir manuellement depuis le File Manager à chaque fois. Si plus d'un dessin est enregistré, le panneau File Manager s'ouvre aussi à côté.
 
 ## Gérer le stockage
 

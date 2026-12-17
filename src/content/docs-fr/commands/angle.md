@@ -8,7 +8,7 @@ order: 3
 
 # Angle
 
-La commande `Angle` mesure l'angle intérieur à un sommet formé par deux segments de ligne à travers trois points sélectionnés. Le résultat — toujours entre 0° et 180° — s'affiche dans le terminal avec 4 décimales. C'est l'une des trois commandes de mesure — [Distance](../distance/) mesure la longueur en ligne droite, et [Area](../area/) mesure l'aire délimitée et le périmètre d'un polygone.
+La commande `Angle` mesure l'angle intérieur à un sommet formé par deux segments de ligne à travers trois points sélectionnés. Le résultat — toujours entre 0° et 180° — s'affiche dans le terminal avec 4 décimales. Outre [Mesurer](../measure/), qui lit le dessin sans points à désigner, il en existe deux autres :  [Distance](../distance/) mesure la longueur en ligne droite, et [Area](../area/) mesure l'aire délimitée et le périmètre d'un polygone.
 
 ## Anatomie d'une mesure d'angle
 
@@ -71,10 +71,10 @@ Au lieu de cliquer, tapez une position exacte pour l'un des trois points :
 
 | Touche | Action |
 |--------|--------|
-| `0`–`9`, `.`, `-` | Commencer la saisie de coordonnée X |
+| `0`–`9`, `.`, `-` | Commencer la saisie de coordonnée X, ou taper une longueur quand le curseur est verrouillé sur un angle |
 | `,` | Verrouiller X et passer à la saisie Y |
 | `Retour arrière` | Supprimer le dernier caractère saisi |
-| `Entrée` | Confirmer la coordonnée saisie |
+| `Entrée` / `Espace` | Confirmer la coordonnée ou la longueur saisie |
 | `Échap` | Annuler et quitter |
 
 ## Notes

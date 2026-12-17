@@ -89,6 +89,7 @@ Kila aina ya kipengele inasaidiwa. Jiometri huakisiwa kwenye mhimili kihisabati:
 | Polyline / Rectangle | Kila ncha huakisiwa |
 | Maandishi | Nukta ya nanga huakisiwa; mfuatano wa maandishi **haupinduliwi** |
 | Spline | Ncha zote za kudhibiti / nukta za kufaa huakisiwa |
+| Rejeo la bloku | Huakisiwa likiwa zima, hivyo maandishi yanayochorwa na bloku husomeka kinyume; maandishi ya sifa hubaki yanasomeka |
 
 ## Mirror dhidi ya Copy
 

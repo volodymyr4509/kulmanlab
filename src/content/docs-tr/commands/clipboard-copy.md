@@ -23,7 +23,7 @@ order: 21
 **Önce çalıştır, sonra seç** — hiçbir şey seçili değilken başlamak:
 
 1. Seçim boşken `Ctrl+C` tuşlarına basın veya `PanoyaKopyala` yazın.
-2. İstem **pick objects to copy — Enter or Space to confirm** şeklinde görünür.
+2. İstemde **Kopyalanacak nesneleri seçin — onaylamak için Enter veya Boşluk** yazar.
 3. **Nesneleri seçin** — tek tek nesneleri seçime almak veya çıkarmak için tıklayın, alanla seçmek için sürükleyin.
 4. Seçimi kopyalayıp çıkmak için **Enter** veya **Space** tuşuna basın.
 
@@ -39,6 +39,7 @@ Pano içeriği yalın geometriden fazlasını taşır; böylece yabancı bir çi
 | **Referans noktası** | Seçimin birleşik sınırlarının sol alt köşesi — ClipboardPaste'in imlece bağladığı nokta |
 | **Katmanlar** | Yalnızca kopyalanan nesnelerin gerçekten referans verdiği katmanlar, ada göre |
 | **Çizgi tipleri** | Yalnızca kopyalanan nesnelerin gerçekten referans verdiği çizgi tipleri, ada göre |
+| **Bloklar** | Kopyalanan blok referanslarının çizdiği blok tanımları, iç içe olanlar dahil |
 
 Kopyayla birlikte yalnızca *referans verilen* tablo girdileri yolculuk eder; kaynak çizimin tüm katman ve çizgi tipi tabloları değil. Tarama desenleri hiç paketlenmez ve gerek de yoktur: bir çizimin desen tablosu yerleşik varsayılan kümedir, yüklediğiniz `.pat` dosyaları ise sekmeler arasında zaten paylaşılan kullanıcıya özel bir depoda durur; dolayısıyla yapıştırılan bir tarama kendi desenini kendisi bulur.
 
@@ -47,7 +48,7 @@ Kopyayla birlikte yalnızca *referans verilen* tablo girdileri yolculuk eder; ka
 İşlem başarılıysa terminal kaç nesnenin yazıldığını bildirir:
 
 ```
-3 entities copied to clipboard
+Panoya kopyalanan nesneler: 3 — buraya veya başka bir sekmeye yapıştırın
 ```
 
 Tarayıcı pano erişimini reddederse terminal **Copy failed: clipboard access denied** gösterir ve hiçbir şey yazılmaz. Bu bir tarayıcı izin kararıdır, çizim hatası değil — aşağıdaki [Pano izinleri](#pano-izinleri) bölümüne bakın.

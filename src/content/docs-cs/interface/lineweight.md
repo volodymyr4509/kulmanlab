@@ -15,7 +15,7 @@ order: 5
 | Hodnota | Význam |
 |---------|--------|
 | **From Layer** | Objekt zdědí tloušťku čáry definovanou na jeho hladině. Skutečná zobrazená šířka závisí na nastavení hladiny. |
-| **Default** | Používá výchozí šířku aplikace — vykresluje se jako tenká čára (1 px). V DXF nepřepisuje nastavení hladiny. |
+| **Default** | Používá výchozí šířku aplikace — vykresluje se jako tenká čára (1 px). Tloušťka čáry hladiny se nepoužije. |
 | **0.00 mm – 2.11 mm** | Explicitní pevná šířka. Objekt nese tuto hodnotu bez ohledu na tloušťku čáry své hladiny. |
 
 K dispozici jsou standardní hodnoty tloušťky čáry DXF: 0,00, 0,05, 0,09, 0,13, 0,15, 0,18, 0,20, 0,25, 0,30, 0,35, 0,40, 0,50, 0,53, 0,60, 0,70, 0,80, 0,90, 1,00, 1,06, 1,20, 1,40, 1,58, 2,00 a 2,11 mm.
@@ -28,8 +28,8 @@ Chcete-li změnit tloušťku čáry existujících objektů, vyberte je a upravt
 
 ## Vykreslování
 
-Tloušťky čar se vykreslují v měřítku **3,78 px na mm** (96 dpi). Čára 0,25 mm je na obrazovce široká přibližně 1 px; čára 1,00 mm přibližně 4 px. Velmi tenké hodnoty (0,00 mm a záporné) se vždy vykreslují jako alespoň 0,5 px, aby zůstaly viditelné při jakémkoli zvětšení.
+Tloušťky čar se vykreslují v měřítku **3,78 px na mm** (96 dpi). Čára 0,25 mm je na obrazovce široká přibližně 1 px; čára 1,00 mm přibližně 4 px. Čára 0,00 mm se kreslí jako vlásečnice 0,5 px a **Default** jako 1 px. Je-li v ovládací liště vypnuto **Zobrazit tloušťky čar** (`LWT`), všechny čáry se kreslí tence.
 
 ## Kompatibilita s DXF
 
-Hodnoty tloušťky čáry se v záznamech `LWPOLYLINE`, `LINE`, `CIRCLE` a dalších objektů DXF ukládají jako celá čísla v setinách milimetru (např. 25 = 0,25 mm). **From Layer** se ukládá jako `-1` a **Default** jako `-3`, v souladu se specifikací DXF. Soubory se přenášejí beze ztráty v jakékoli aplikaci kompatibilní s DXF.
+Hodnoty tloušťky čáry se v záznamech `LWPOLYLINE`, `LINE`, `CIRCLE` a dalších objektů DXF ukládají jako celá čísla v setinách milimetru (např. 25 = 0,25 mm). Objekt **From Layer** se zapisuje bez kódu tloušťky čáry, což DXF čte jako ByLayer, a **Default** se zapisuje jako `-3`. Soubory se přenášejí beze ztráty v jakékoli aplikaci kompatibilní s DXF.

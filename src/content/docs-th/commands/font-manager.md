@@ -1,6 +1,6 @@
 ---
 title: คำสั่ง Font Manager — อัปโหลดและจัดการฟอนต์ TTF กำหนดเอง
-description: คำสั่ง Font Manager เปิดกล่องโต้ตอบสำหรับเรียกดู แสดงตัวอย่าง และเลือกฟอนต์ รวมถึงอัปโหลดไฟล์ .ttf ของคุณเอง ฟอนต์ที่อัปโหลดจะถูกบันทึกไว้ในเบราว์เซอร์และฝังตามชื่อในไฟล์ที่ส่งออกเป็น DXF
+description: คำสั่ง Font Manager เปิดหน้าต่างสำหรับเรียกดูและดูตัวอย่างแบบอักษร และอัปโหลดไฟล์ .ttf ของคุณเอง แบบอักษรที่อัปโหลดถูกบันทึกในเบราว์เซอร์และฝังตามชื่อในการส่งออก DXF
 keywords: [font manager, ฟอนต์กำหนดเอง CAD, อัปโหลด ttf, แบบอักษรกำหนดเอง CAD, google fonts CAD, ฟอนต์ข้อความ CAD, kulmanlab]
 group: style
 order: 2
@@ -8,7 +8,7 @@ order: 2
 
 # Font Manager
 
-คำสั่ง `FontManager` เปิดกล่องโต้ตอบสำหรับเรียกดูและเลือกฟอนต์ และสำหรับอัปโหลดไฟล์ `.ttf` ของคุณเองเพื่อใช้ในเอนทิตี [Text](../text/) และ [Multileader](../leader/)
+คำสั่ง `FontManager` เปิดหน้าต่างสำหรับเรียกดูและดูตัวอย่างแบบอักษร และอัปโหลดไฟล์ `.ttf` ของคุณเองเพื่อใช้ในเอนทิตี [Text](../text/) และ [Multileader](../leader/) หากต้องการใช้แบบอักษร ให้ใช้ดรอปดาวน์ Font ของ[ตัวแก้ไขข้อความ](../../interface/text-editor/) หรือ [TextStyle](../text-style/)
 
 ## การเปิด Font Manager
 
@@ -22,13 +22,13 @@ order: 2
 | **Default** | ฟอนต์ sans-serif ในตัว — พร้อมใช้งานเสมอ |
 | **User** | ฟอนต์ `.ttf` ที่คุณอัปโหลดเอง (จะแสดงก็ต่อเมื่อคุณเพิ่มฟอนต์อย่างน้อยหนึ่งรายการ) |
 | **Free** | ฟอนต์ Google Fonts ที่มาพร้อมระบบ 15 แบบ (EB Garamond, Fira Code, Inter, Lato, Merriweather, Montserrat, Nunito, Open Sans, Oswald, Playfair Display, Poppins, Raleway, Roboto, Roboto Condensed, Source Code Pro) |
-| **System** | ฟอนต์ทั่วไปของระบบปฏิบัติการ (Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
+| **ระบบ** | แบบอักษรทั่วไปของระบบปฏิบัติการ (Arial, Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
 
 คลิกฟอนต์ใดก็ได้ในรายการเพื่อดูตัวอย่างทางด้านขวา — ชื่อ ตัวอย่างตัวอักษร ประโยคแพนแกรม และตัวเลข
 
 ## การอัปโหลดฟอนต์กำหนดเอง
 
-1. คลิก **Add Font** ที่ส่วนท้ายของกล่องโต้ตอบ (หรือพิมพ์ [`FontAdd`](../font-add/) ในเทอร์มินัลเพื่อเปิดตัวเลือกไฟล์โดยตรง)
+1. คลิก **เพิ่ม .ttf แบบอักษร ไฟล์** ที่ด้านล่างหน้าต่าง (หรือพิมพ์ [`FontAdd`](../font-add/) ในเทอร์มินัลเพื่อเปิดตัวเลือกไฟล์โดยตรง)
 2. เลือกไฟล์ `.ttf` รองรับเฉพาะฟอนต์ TrueType เท่านั้น — ไม่รองรับ `.otf` และ `.woff`/`.woff2`
 3. ชื่อไฟล์ (ไม่รวมนามสกุล) จะกลายเป็นชื่อฟอนต์ในกลุ่ม **User** ตัวอย่างเช่น การอัปโหลด `MyFont.ttf` จะเพิ่มฟอนต์ชื่อ `MyFont`
 

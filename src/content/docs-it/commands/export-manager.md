@@ -30,11 +30,12 @@ L'elenco **Stile** ha tre righe: stili di testo, stili di linea di richiamo e st
 - **Una sola selezione vale per entrambi i formati.** Ciò che deselezioni resta fuori sia che tu clicchi **Esporta JSON** sia **Esporta DXF**.
 - **La casella nell'intestazione di un elenco** spunta o toglie la spunta a tutto l'elenco.
 - **I conteggi sono un'istantanea.** Sono presi all'apertura. Chiudi e riapri per rinfrescarli.
+- **L'elenco Entity riguarda lo spazio modello.** Conta e filtra solo le entità dello spazio modello. Tutto ciò che è disegnato su un layout, o dentro una definizione di blocco, finisce nel file qualunque cosa sia spuntata.
 - **Non viene cancellato nulla.** Togliere la spunta modella solo il file esportato; il disegno resta intatto.
 
 **QuotaLineare** copre quote lineari, allineate e continue: un unico tipo di entità creato da tre comandi diversi. Raggio, diametro e angolo hanno ciascuno la propria riga.
 
-Per un file di taglio, togli la spunta a Testo, alle righe delle quote, a Direttrice e a Tratteggio, e **Esporta DXF** ti dà la sola geometria di taglio — vedi [preparare un DXF per il taglio laser](/it/blog/prepare-dxf-for-laser-cutting/).
+Per un file di taglio, togli la spunta a Testo, alle righe delle quote, a Direttrice e a Tratteggio, e **Esporta DXF** lascia nello spazio modello la sola geometria di taglio — vedi [preparare un DXF per il taglio laser](/it/blog/prepare-dxf-for-laser-cutting/).
 
 ## Scegliere un formato
 
@@ -59,6 +60,7 @@ Ogni tipo di entità è incluso:
 - Leaders (multileader)
 - Hatches, incluso il loro motivo, scala, angolo e origine
 - Layers e Linetypes
+- I layout con i loro viewport, e gli stili di testo, direttrice e quota
 - Solidi e riferimenti a blocco, con i blocchi che disegnano
 
 ### Esportazione DXF

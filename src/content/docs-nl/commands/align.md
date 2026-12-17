@@ -67,6 +67,7 @@ Het indrukken van een toets bij de schaalprompt past de uitlijning direct toe �
 |-----|--------|
 | `Enter` / `Spatie` | Bevestig selectie en ga verder naar de S1-fase |
 | `Enter` / `Space` (bij de S2-stap) | Sla rotatie over — pas een uitlijning toe die alleen verplaatst, met S1 en D1 |
+| `0`–`9`, `.`, `-`, `,` | Typ een X,Y-coördinaat bij elk van de vier puntstappen |
 | `J` | Pas de uitlijning toe met schaling |
 | `N` / `Enter` (bij de schaalprompt) | Pas de uitlijning toe zonder schaling |
 | `Escape` | Annuleer het commando |

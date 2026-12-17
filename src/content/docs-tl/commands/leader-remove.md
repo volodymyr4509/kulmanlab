@@ -12,8 +12,8 @@ Inaalis ng `AlisinBrasoPanuro` command ang isang arrowhead arm mula sa umiiral n
 
 ## Pag-alis ng Arm
 
-1. I-type ang `AlisinBrasoPanuro` sa terminal.
-2. **I-click ang multileader** na may dalawa o higit pang arm. Kung isa lang ang arm ng na-click na leader, magpapakita ang terminal ng error at maghihintay ng valid na seleksyon.
+1. I-type ang `AlisinBrasoPanuro` sa terminal o i-click ang **Alisin braso panuro** toolbar button.
+2. **I-click ang multileader** na may dalawa o higit pang braso (nilalaktawan kung eksaktong isang ganito na ang napili). Kung isa lang ang braso ng na-click, nagpapakita ng error ang terminal at naghihintay ng balidong pagpili.
 3. **Igalaw ang cursor malapit sa arm** na gusto mong alisin — ma-highlight ang pinakamalapit na arm ng isang marker.
 4. **I-click** para alisin ang arm na iyon.
 
@@ -30,7 +30,7 @@ Naaalis ang arm at nananatili ang command sa parehong leader, kaya maaari mo pan
 
 ## Paano Tinutukoy ang Pinakamalapit na Arm
 
-Sinusukat ng command ang perpendicular na distansya mula sa cursor papunta sa line segments ng bawat arm (kasama ang segment mula sa huling punto ng arm papunta sa dogleg). Ang arm na may pinakamaliit na distansya ang ma-highlight at aalisin kapag ni-click.
+Sinusukat ng command ang layo mula sa cursor sa bawat braso — ang tuwid na segment mula dulo nito hanggang dogleg. Ang pinakamalapit na braso ay minamarkahan sa dulo nito at aalisin sa pag-click.
 
 ## Keyboard Reference
 

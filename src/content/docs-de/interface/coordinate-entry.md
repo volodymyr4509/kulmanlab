@@ -1,6 +1,6 @@
 ---
 title: "Koordinateneingabe — exakte, relative und polare Punkte eingeben"
-description: "Wo immer ein Befehl nach einem Punkt fragt, tippen Sie ihn statt zu klicken: X,Y für eine exakte Position, @X,Y vom letzten Punkt aus und Abstand<Winkel für einen polaren Punkt. Der Schalter Rel lässt jeden getippten Punkt relativ beginnen."
+description: "Wo ein Befehl nach einem Punkt fragt, tippen Sie ihn statt zu klicken: X,Y für eine exakte Position, @X,Y vom letzten Punkt aus und Abstand<Winkel für einen polaren Punkt. Der Schalter Rel lässt jeden getippten Punkt relativ beginnen."
 keywords: ["Koordinateneingabe CAD", "relative Koordinaten CAD", "Polarkoordinaten CAD", "coordinate entry", "kulmanlab"]
 group: interface
 order: 8
@@ -8,7 +8,7 @@ order: 8
 
 # Koordinateneingabe
 
-Wo immer ein Befehl nach einem Punkt fragt — der Anfang einer [Line](../../commands/line/), eine Ecke eines [Rectangle](../../commands/rectangle/), der Basispunkt eines [Move](../../commands/move/) oder ein Griff, den Sie ziehen —, können Sie ihn tippen statt zu klicken. Beginnen Sie eine Zahl zu tippen, und das Terminal zeigt die Eingabe; drücken Sie **Enter** oder **Space**, um den Punkt zu setzen.
+Die meisten Befehle, die nach einem Punkt fragen — der Anfang einer [Line](../../commands/line/), eine Ecke eines [Rectangle](../../commands/rectangle/), der Basispunkt eines [Move](../../commands/move/) oder ein Griff, den Sie ziehen —, lassen Sie ihn tippen statt zu klicken. Einige nehmen nur einen Klick an, darunter [Clipboard Paste](../../commands/clipboard-paste/), [Hatch](../../commands/hatch/) und das Platzieren von Winkel-, Radius- und Durchmesserbemaßungen. Beginnen Sie eine Zahl zu tippen, und das Terminal zeigt die Eingabe; drücken Sie **Enter** oder **Space**, um den Punkt zu setzen.
 
 ## Vier Schreibweisen für einen Punkt
 
@@ -49,4 +49,4 @@ Ist der Cursor an einen Strahl der Winkelverfolgung gebunden, ergibt eine getipp
 
 ---
 
-*Verwandt: [Abstandsverfolgung](../distance-tracking/), um eine Länge entlang einer gebundenen Richtung zu tippen, und [Vector Pins](../vector-pins/), um von einem gesetzten Punkt aus zu messen.*
+*Verwandt: [Abstandsverfolgung](../distance-tracking/), um eine Länge entlang einer gebundenen Richtung zu tippen, und [Objektfangspuren](../vector-pins/), um von einem gesetzten Punkt aus zu messen.*

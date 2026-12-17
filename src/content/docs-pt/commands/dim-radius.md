@@ -8,25 +8,25 @@ order: 7
 
 # Dimension Radius
 
-O comando `dimradius` posiciona uma cota de raio num arco ou círculo. A linha de cota vai do centro a um ponto na circunferência na direção do cursor, etiquetada `R <valor>`. Para dimensionar um diâmetro completo, use [Dimension Diameter](../dim-diameter/).
+O comando `DimensionRadius` (alias `dra`) posiciona uma cota de raio num arco ou círculo. A ponta da seta fica na circunferência, na direção do cursor a partir do centro, e uma linha de chamada radial a liga ao rótulo, dentro ou fora do círculo. O rótulo mostra `R<valor>`. Para dimensionar um diâmetro completo, use [Dimension Diameter](../dim-diameter/).
 
 ## Anatomia de uma cota de raio
 
 ```
   ● (centro)
    \
-    \  R 5.00
+    \  R5.00
      \
       ●────── texto (lado do cursor)
    (ponto arco)
 ```
 
-- **Linha de cota** — do centro através de um ponto do arco em direção ao cursor, com ponta de seta no arco.
+- **Linha de cota** — uma linha de chamada na direção radial, da ponta da seta no arco até o cursor, com um curto trecho horizontal que leva o rótulo.
 - **Etiqueta** — `R` seguido do valor do raio.
 
 ## Posicionamento de uma cota de raio
 
-1. Digite `dimradius` no terminal ou clique no botão **Dimension Radius** na barra de ferramentas.
+1. Digite `DimensionRadius` (ou `dra`) no terminal ou clique no botão **Dimension Radius** na barra de ferramentas.
 2. **Clique num arco ou círculo** para selecioná-lo.
 3. **Mova o cursor** para orientar a linha de cota — o ponto do arco acompanha a direção do cursor a partir do centro.
 4. **Clique** para posicionar a cota.
@@ -44,14 +44,14 @@ Apenas entidades **Arc** e **Circle** podem ser selecionadas. Clicar em qualquer
 | | Dimension Radius | Dimension Diameter |
 |---|-----------------|-------------------|
 | Mede | Raio (centro à borda) | Diâmetro (borda a borda pelo centro) |
-| Linha de cota | Centro → ponto arco | Ponto arco → ponto arco (pelo centro) |
+| Linha de cota | Linha de chamada radial do arco até o rótulo | Através do círculo pelo centro, ou uma linha de chamada a partir do arco quando o rótulo está fora |
 | Prefixo da etiqueta | `R` | `⌀` |
-| Pontas de seta | Uma (no ponto do arco) | Duas (em ambos os pontos do arco) |
+| Pontas de seta | Uma (no ponto do arco) | Duas com o rótulo dentro, uma com ele fora |
 | Ideal para | Anotar um lado de um elemento curvo | Anotar cotas circulares completas |
 
 ## Editar a etiqueta — simple mode
 
-**Duplo clique** numa cota de raio posicionada para abrir o editor de texto em **simple** mode. O editor é pré-preenchido com o valor renderizado atual (ex. `R 5.00`) para que você possa posicionar o cursor e editá-lo diretamente.
+**Duplo clique** numa cota de raio posicionada para abrir o editor de texto em **simple** mode. O editor é pré-preenchido com o valor renderizado atual (ex. `R5.00`) para que você possa posicionar o cursor e editá-lo diretamente.
 
 | Feature | Comportamento |
 |---------|--------------|

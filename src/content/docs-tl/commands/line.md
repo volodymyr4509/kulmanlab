@@ -111,6 +111,8 @@ Gumagana ang mga linya sa [Trim](../trim/), [Extend](../extend/) at lahat ng sta
 | [Offset](../offset/) | Gumagawa ng parallel na linya sa fixed na perpendicular distance |
 | [Trim](../trim/) | Pinuputol ang linya sa mga intersection |
 | [Extend](../extend/) | Pinapahaba ang pinakamalapit na endpoint para maabot ang boundary |
+| [Fillet](../fillet/) | Idinudugtong ang linya sa ibang object gamit ang tangent na arc o matalas na sulok |
+| [Chamfer](../chamfer/) | Binebevel ang sulok kasama ang isa pang linya o polyline |
 | [Delete](../delete/) | Inaalis ang linya sa drawing |
 
 ## Properties
@@ -125,7 +127,7 @@ Kapag napili ang isang linya, ipinapakita ng properties panel ang bawat field na
 | Layer | `0` | Layer assignment |
 | Linetype | ByLayer | Named linetype pattern |
 | Linetype Scale | 1 | Scale factor sa linetype pattern |
-| Thickness | 0 | Extrusion thickness |
+| Lineweight | ByLayer | Kapal ng stroke sa screen at sa print |
 
 **Geometry**
 
@@ -148,6 +150,6 @@ Lahat ng field ay direktang na-e-edit sa panel nang hindi na kailangang i-run ul
 
 ## DXF — LINE Entity
 
-Ang mga linya ay naka-save bilang `LINE` entities sa DXF file. Ang bawat property — start/end coordinate, color, layer, linetype, linetype scale, at thickness — ay nagro-round-trip nang walang loss. Kapag nagbukas ka ng DXF na may `LINE` entities, nagiging ganap na na-e-edit na `Line` object ang mga ito sa editor.
+Sine-save ang mga linya bilang `LINE` entity sa DXF file. Lahat ng property — start/end coordinates, kulay, layer, linetype, linetype scale at lineweight — ay naibabalik nang walang nawawala. Kapag nagbukas ka ng DXF na may mga `LINE` entity, nagiging ganap na mae-edit na `Line` object ang mga ito sa editor.
 
 Ang mga linyang iginuhit sa editor ay isinusulat din bilang `LINE` entities kapag na-save, kaya nababasa ito ng LibreCAD, FreeCAD, at anumang iba pang DXF-compatible na application.

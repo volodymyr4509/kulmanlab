@@ -12,7 +12,7 @@ order: 2
 
 ## Kullanım
 
-1. Terminale `KatmanıGeçerliYap` yazın veya araç çubuğundaki **Katmanı geçerli yap** düğmesine (damlalık simgesi) tıklayın.
+1. Terminale `KatmanıGeçerliYap` yazın veya Katman panelindeki **Katmanı geçerli yap** düğmesine (onaylı katman yığını simgesi) tıklayın.
 2. Tuvalde **herhangi bir nesneye tıklayın**.
 3. Geçerli katman o nesnenin katmanına güncellenir. Komut hemen sona erer.
 
@@ -20,6 +20,6 @@ Zaten seçili nesneleriniz varsa ve hepsi tek bir katmandaysa, komutu çalışt�
 
 ## Davranış ayrıntıları
 
-- Tuvalin boş bir yerine tıklarsanız (hiçbir nesneye denk gelmezse) terminal `Nesne bulunamadı` gösterir ve yeniden deneyebilmeniz için komut etkin kalır.
+- Boş tuvale tıklarsanız (hiçbir nesneye denk gelmezse) terminal `Nesne bulunamadı` gösterir ve yeniden deneyebilmeniz için komut etkin kalır.
 - Yalnızca geçerli katman ayarı değişir — hiçbir nesne değiştirilmez.
 - Güncellenen katman araç çubuğundaki katman seçiciye yansır.

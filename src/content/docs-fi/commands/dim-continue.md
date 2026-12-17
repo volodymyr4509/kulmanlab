@@ -8,7 +8,7 @@ order: 6
 
 # Dimension Continue
 
-Komento `dimcontinue` ketjuttaa uusia mittoja olemassa olevan mitan **toisesta apuviivasta**. Jokainen uusi segmentti sijoitetaan samalle mitta-akselille ja samalla mittaviivan siirtymällä kuin perusta. Kaikki tyyliominaisuudet — nuolen koko, tekstin korkeus, apuviivojen pituudet — kopioidaan automaattisesti perustasta.
+Komento `MittaJatkuva` (lyhenne `dco`) ketjuttaa uusia mittoja olemassa olevan mitan **toisesta apuviivasta**. Jokainen uusi segmentti sijoitetaan samalle mitta-akselille ja samalla mittaviivan siirtymällä kuin perusta. Nuolenkärjet, koot, apuviivojen pituudet, tarkkuus ja yksikkömuoto kopioidaan automaattisesti perustasta; fonttia, lihavointia, kursivointia, kehystä ja tekstiväliä ei kopioida.
 
 ## Miltä ketjutetut mitat näyttävät
 
@@ -24,9 +24,9 @@ Jokainen suorakulmio on erillinen `DIMENSION`-entiteetti. Ne jakavat saman mitta
 
 ## Ketjun aloittaminen
 
-1. Kirjoita `dimcontinue` terminaaliin tai napsauta **Dimension Continue**-painiketta työkalurivillä.
+1. Kirjoita `MittaJatkuva` (tai `dco`) terminaaliin tai napsauta **Dimension Continue**-painiketta työkalurivillä.
 2. **Perusta valitaan puolestasi** — piirustuksen viimeisin lineaarinen tai tasattu mitta, ilman napsautusta.
-3. **Vain jos piirustuksessa ei ole yhtään** sinua pyydetään napsauttamaan perusmittaa.
+3. **Vain jos piirustuksessa ei ole yhtään** sinua pyydetään napsauttamaan perusmittaa — sijoita ensin lineaarinen tai tasattu mitta.
 4. **Napsauta seuraavan apuviivan lähtöpistettä** — esikatselu näyttää uuden mitan liikuttaessasi kohdistinta. Tai kirjoita `X,Y` ja paina **Enter** tarkkaa koordinaattia varten.
 5. Jatka napsauttamista (tai kirjoittamista) laajentaaksesi ketjua. Jokaisesta sijoitetusta mitasta tulee automaattisesti uusi perusta.
 6. Paina **Enter**, **Space** tai **Escape** viimeistelläksesi ketjun.
@@ -38,10 +38,13 @@ Jokainen suorakulmio on erillinen `DIMENSION`-entiteetti. Ne jakavat saman mitta
 | Mittaussuunta / kulma | Kyllä — lukittu koko ketjulle |
 | Mittaviivan siirtymä (etäisyys mitatuista pisteistä) | Kyllä |
 | Nuolen koko | Kyllä |
-| Tekstin korkeus | Kyllä |
+| Tekstin korkeus | Kyllä — perustan tyylin korkeus, ei siihen myöhemmin muutettu |
 | Apuviivan siirtymä ja pidennys | Kyllä |
 | Tekstin tasaus | Kyllä |
-| Tyylin nimi | Kyllä |
+| Nuolenkärjet | Kyllä |
+| Tarkkuus ja yksikkömuoto | Kyllä |
+| Fontti, lihavointi, kursivointi | Ei — pelkkä oletusteksti |
+| Tekstin kehys ja väli | Ei — ei kehystä, oletusväli |
 | Väri, viivatyyppi, viivapaksuus | Kyllä |
 | Taso | Ei — käyttää nykyistä tasoa |
 
@@ -72,7 +75,7 @@ Suuntaa ei voi vaihtaa kesken ketjun. Aloita uusi [Dimension Linear](../dim-line
 | Aloituspiste | Kiinnitetty viimeisen perustan apu2:een | Napsauta missä tahansa |
 | Kulma | Lukittu perustaan | Vapaa |
 | Siirtymä | Peritty perustasta | Asetettu kohdistimella tai kirjoitettu |
-| Tyyli | Peritty perustasta | Nykyinen tyyli |
+| Tyyli | Enimmäkseen peritty perustasta | Nykyinen tyyli |
 | Paras käyttö | Kumulatiiviset mittaukset rivillä | Ensimmäinen mitta tai suunnan vaihto |
 
 ## Merkintöjen muokkaaminen sijoituksen jälkeen — yksinkertainen tila
@@ -95,4 +98,4 @@ Jokainen ketjun segmentti tallennetaan itsenäisenä `DIMENSION`-entiteettinä D
 
 ## Mittatyyli
 
-Ketjun ensimmäinen mitta kopioi yleensä nykyisen [mittatyylin](../dimension-style/). Jokainen jatko perii sen jälkeen perusmitan koko ulkoasun, joten ketju pysyy yhtenäisenä, vaikka nykyinen tyyli vaihtuu.
+Ketjun ensimmäinen mitta kopioi yleensä nykyisen [mittatyylin](../dimension-style/). Jokainen jatko kopioi sen jälkeen yllä mainitut ominaisuudet perusmitastaan eikä nykyisestä tyylistä, vaikka nykyinen tyyli muuttuisi työskentelyn aikana.

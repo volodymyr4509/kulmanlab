@@ -17,7 +17,7 @@ Naglalagay ang `Punto` command ng punto sa bawat pagpili at nananatiling aktibo 
    Nakalista rin sa arrow ng button na iyon (o sa pagpindot dito nang matagal) ang [Point Divide](../point-divide/) at [Point Interval](../point-interval/). Ipapakita ng button ang pinili mo at sisimulan ito sa isang click, hanggang i-reload ang page.
 
 2. **Mag-click** kung saan mapupunta ang punto, o mag-type ng `X,Y` at pindutin ang **Enter** para sa eksaktong posisyon. Bawat pagpili ay naglalagay ng punto at nilo-log ng terminal ang mga coordinate nito; nananatiling aktibo ang command para sa susunod.
-3. O i-lock ang direksyon mula sa isang [vector pin](../../interface/vector-pins/) at mag-type ng distansya — eksaktong ganoon kalayo sa kahabaan nito lalapag ang punto.
+3. O ikandado ang direksyon mula sa [sinusubaybayang punto](../../interface/vector-pins/) at mag-type ng distansya — eksaktong ganoon kalayo ang lalapagan ng punto.
 4. Pindutin ang **Enter**, **Space** o **Escape** para tapusin. Natatapos lang ng Enter at Space kapag walang tina-type.
 
 ## Itsura ng punto
@@ -36,4 +36,4 @@ Binabasa ang mga punto mula sa DXF at isinusulat dito bilang `POINT` entity na m
 
 ---
 
-*Kaugnay: [Line](../line/) para sa parehong coordinate entry, at [Vector Pins](../../interface/vector-pins/) para sa paglalagay ng punto sa itinakdang distansya sa kahabaan ng direksyon.*
+*Kaugnay: [Line](../line/) para sa parehong coordinate entry, at [Pagsubaybay sa pag-snap sa object](../../interface/vector-pins/) para maglagay ng punto sa takdang layo sa isang direksyon.*

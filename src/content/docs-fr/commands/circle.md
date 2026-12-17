@@ -48,6 +48,8 @@ Après avoir placé le centre, taper immédiatement accumule une valeur de rayon
 | `Retour arrière` | Supprimer le dernier caractère saisi |
 | `Entrée` | Placer le cercle au rayon saisi |
 
+La valeur accumulée s'affiche dans l'invite du terminal (après `Saisissez le rayon ou [Diamètre=désactivé] :`). L'aperçu se met à jour pour montrer le rayon saisi, tandis que le curseur commande la direction du repère de la ligne de rayon.
+
 ## Autres façons de tracer un cercle
 
 | Façon | Comment | Puis cliquez |
@@ -63,12 +65,12 @@ Vous pouvez aussi choisir la façon avec la flèche du bouton **Circle**, ou par
 
 | Touche | Action |
 |--------|--------|
-| `0`–`9`, `.`, `-` | Démarrer la saisie de coordonnée X (phase centre), ou chiffre de rayon (phase rayon) |
+| `0`–`9`, `.`, `-` | Démarrer la saisie de coordonnée X (désignation de points), ou chiffre de rayon (invite de rayon ; sans `-`) |
 | `,` | Verrouiller X et passer à la saisie Y (phase centre) |
 | `2P`, `3P` | Passer au tracé par 2 ou 3 points (première invite) |
 | `D` | Donner un diamètre au lieu d'un rayon (invite du rayon) |
 | `Retour arrière` | Supprimer le dernier caractère saisi |
-| `Entrée` | Confirmer la coordonnée ou le rayon saisi |
+| `Entrée` / `Espace` | Confirmer la coordonnée ou le rayon saisi |
 | `Échap` | Annuler et réinitialiser |
 
 ## Édition par poignées — redimensionner le rayon
@@ -103,6 +105,8 @@ Les quatre poignées cardinales se comportent de manière identique — le nouve
 | [Mirror](../mirror/) | Symétrise le centre par rapport à l'axe de symétrie ; rayon inchangé |
 | [Scale](../scale/) | Met à l'échelle la position du centre et multiplie le rayon par le facteur d'échelle |
 | [Offset](../offset/) | Crée un cercle concentrique à un rayon plus grand ou plus petit |
+| [Ajuster](../trim/) | Coupe une partie du cercle entre des intersections, en laissant un arc |
+| [Raccord](../fillet/) | Relie le cercle à un autre objet par un arc tangent |
 | [Delete](../delete/) | Supprime le cercle |
 
 ## Propriétés
@@ -115,7 +119,7 @@ Les quatre poignées cardinales se comportent de manière identique — le nouve
 | Calque | `0` | Affectation de calque |
 | Type de ligne | ByLayer | Motif de type de ligne nommé |
 | Échelle type de ligne | 1 | Facteur d'échelle du motif |
-| Épaisseur | 0 | Épaisseur d'extrusion |
+| Épaisseur de ligne | ByLayer | Épaisseur du trait à l'écran et à l'impression |
 
 **Géométrie**
 
@@ -132,9 +136,9 @@ Les quatre poignées cardinales se comportent de manière identique — le nouve
 | Comment tracer | Centre + rayon | Trois points sur la courbe, ou [d'autres façons](../arc/) |
 | Saisie | Rayon ou diamètre | Angle, longueur de corde, rayon ou direction, selon la façon |
 | Poignée de redimensionnement | 4 points cardinaux | Points de début et de fin (angle + rayon) |
-| Cotation | Rayon : [Dim Radius](../dim-radius/) · Diamètre : [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
+| Cotation | Rayon : [Dim Radius](../dim-radius/) · Diamètre : [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) · [Dim Diameter](../dim-diameter/) |
 | Idéal pour | Trous complets, cercles de boulons, éléments ronds | Congés, courbes partielles, chemins arqués |
 
 ## DXF — entité CIRCLE
 
-Les cercles sont enregistrés comme entités `CIRCLE` dans le fichier DXF. Les coordonnées du centre, le rayon, la couleur, le calque, le type de ligne, l'échelle de type de ligne et l'épaisseur font tous l'aller-retour sans perte.
+Les cercles sont enregistrés comme entités `CIRCLE` dans le fichier DXF. Les coordonnées du centre, le rayon, la couleur, le calque, le type de ligne, l'échelle de type de ligne et l'épaisseur de ligne font tous l'aller-retour sans perte.

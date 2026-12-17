@@ -15,7 +15,7 @@ La commande `options` (ou `op`) ouvre une petite fenêtre avec les préférences
 | Ligne | Ce qu’elle fait |
 |---|---|
 | **Thème** | Sombre ou Clair, à choisir dans une liste. |
-| **Couleur d’accent** | La couleur des sélections, des boutons actifs et des surbrillances. L’échantillon montre la couleur actuelle ; **Choisir une couleur…** ouvre un sélecteur avec dix accents suggérés qui se lisent sur les deux thèmes, ou choisissez la couleur de votre choix. |
+| **Couleur d’accent** | La couleur des sélections, des boutons actifs et des surbrillances. L’échantillon montre la couleur actuelle ; **Choisir une couleur…** ouvre un sélecteur avec neuf accents suggérés qui se lisent sur les deux thèmes, ou choisissez la couleur de votre choix. La couleur par défaut est le bleu acier ; une couleur déjà choisie est conservée. |
 | **Langue** | La langue de l’interface, chacune affichée sous son propre nom. |
 | **Unités** | L’unité dans laquelle un export DXF déclare le dessin : millimètres, centimètres, mètres, pouces, pieds ou sans unité. Le [Gestionnaire d'exportation](../export-manager/) en part à chaque ouverture. |
 

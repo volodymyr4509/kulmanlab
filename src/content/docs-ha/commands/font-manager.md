@@ -1,6 +1,6 @@
 ---
 title: Font Manager — Loda da Sarrafa Fonts na TTF na Musamman
-description: Umarnin Font Manager yana buɗe akwatin tattaunawa don bincika, dubawa, da zaɓen fonts, da kuma loda fayilolin .ttf naka. Ana ajiye fonts da aka loda a burauza kuma an haɗa su da suna a fitarwar DXF.
+description: Umarnin Font Manager yana buɗe akwatin tattaunawa don bincika da duba fonts, da kuma loda fayilolin .ttf naka. Ana ajiye fonts da aka loda a burauza kuma an haɗa su da suna a fitarwar DXF.
 keywords: [font manager, font na musamman CAD, loda ttf, font na musamman CAD, google fonts CAD, font na rubutu CAD, kulmanlab]
 group: style
 order: 2
@@ -8,7 +8,7 @@ order: 2
 
 # Font Manager
 
-Umarnin `SarrafaFont` yana buɗe akwatin tattaunawa don bincikawa da zaɓen fonts, da kuma loda fayilolin `.ttf` naka don amfani a abubuwan [Text](../text/) da [Multileader](../leader/).
+Umarnin `SarrafaFont` yana buɗe akwatin tattaunawa don bincikawa da duba fonts, da kuma loda fayilolin `.ttf` naka don amfani a abubuwan [Text](../text/) da [Multileader](../leader/). Don amfani da font, yi amfani da jerin Font na [editan rubutu](../../interface/text-editor/) ko [TextStyle](../text-style/).
 
 ## Buɗe Font Manager
 
@@ -22,13 +22,13 @@ Umarnin `SarrafaFont` yana buɗe akwatin tattaunawa don bincikawa da zaɓen font
 | **Default** | Font ɗin sans-serif da aka gina — koyaushe akwai |
 | **User** | Fonts ɗin `.ttf` da ka loda da kanka (ana nuna su ne kawai bayan ka ƙara ɗaya) |
 | **Free** | Google Fonts guda 15 da aka haɗa (EB Garamond, Fira Code, Inter, Lato, Merriweather, Montserrat, Nunito, Open Sans, Oswald, Playfair Display, Poppins, Raleway, Roboto, Roboto Condensed, Source Code Pro) |
-| **System** | Fonts na OS na yau da kullum (Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
+| **System** | Fonts na OS na yau da kullum (Arial, Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
 
 Danna kowane font a jerin don dubawarsa a dama — suna, misalin haruffa, pangram, da lambobi.
 
 ## Loda font na musamman
 
-1. Danna **Add Font** a ƙasan akwatin tattaunawa (ko rubuta [`ƘaraFont`](../font-add/) a tashar umarni don buɗe mai zaɓen fayil kai tsaye).
+1. Danna **Ƙara fayil .ttf** a ƙasan akwatin tattaunawa (ko rubuta [`ƘaraFont`](../font-add/) a tashar umarni don buɗe mai zaɓen fayil kai tsaye).
 2. Zaɓi fayil na `.ttf`. Fonts na TrueType kaɗai ake goyon baya — `.otf` da `.woff`/`.woff2` ba a goyon baya.
 3. Sunan fayil (ba tare da ƙari ba) ya zama sunan font a ƙungiyar **User**. Misali, loda `MyFont.ttf` yana ƙara font mai suna `MyFont`.
 

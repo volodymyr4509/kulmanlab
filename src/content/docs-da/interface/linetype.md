@@ -1,6 +1,6 @@
 ---
 title: Linetype-vælger — Styr Stregmønstre i KulmanLab CAD
-description: Linetype-vælgeren i KulmanLab CAD-værktøjslinjen sætter stregmønsteret der anvendes på alle nytegnede entiteter. Understøtter alle linetyper indlæst fra den aktuelle DXF-fil plus de indbyggede muligheder ByLayer, ByBlock og Continuous.
+description: Linetype-vælgeren i KulmanLab CAD-værktøjslinjen sætter stregmønsteret der anvendes på alle nytegnede entiteter. Understøtter alle linetyper indlæst fra den aktuelle DXF-fil plus de indbyggede linetyper From Layer (ByLayer) og Continuous.
 keywords: [CAD linetype, stregmønster, stiplet linje, DXF linetype, ByLayer linetype, kulmanlab]
 group: interface
 order: 4
@@ -15,9 +15,8 @@ order: 4
 | Værdi | Betydning |
 |-------|---------|
 | **From Layer** | Entiteten arver linetypen defineret på dens lag. Vises som `ByLayer` i DXF. |
-| **ByBlock** | Entiteten arver linetypen for den blok, den tilhører. Har ingen synlig effekt uden for en blok. |
 | **Continuous** | Massiv, ubrudt linje — intet stregmønster. |
-| **Navngivne linetyper** | Enhver linetype indlæst fra den aktuelle DXF-fil (f.eks. `DASHED`, `CENTER`, `HIDDEN`, `PHANTOM` osv.). Rullemenuen viser en direkte forhåndsvisning af hvert mønster og dets definitionsstreng. |
+| **Navngivne linetyper** | Enhver stiplet linetype i tegningen (f.eks. `DASHED`, `CENTER`, `HIDDEN`, `PHANTOM` osv.). Rullemenuen viser en direkte forhåndsvisning af hvert mønster og dets definitionsstreng. |
 
 ## Hvordan det anvendes
 
@@ -31,10 +30,10 @@ Hver entitet har også en **Linetype Scale**-egenskab (standard `1`). Stregmøns
 
 ## Tilgængelige linetyper
 
-Rullemenuen viser kun linetyper, der findes i den aktuelt indlæste DXF-fil. En nyoprettet fil indeholder kun `ByLayer`, `ByBlock` og `Continuous`. Når du importerer en DXF, bliver alle linetyper defineret i filens `$LTYPE`-tabel tilgængelige.
+Rullemenuen viser linetyperne i den aktuelle tegning. En ny tegning har allerede standardsættet — `ACAD_ISO02W100` til `ACAD_ISO15W100` samt `BORDER`, `CENTER`, `DASHDOT`, `DASHED`, `DIVIDE`, `DOT`, `HIDDEN` og `PHANTOM` med deres `2`- og `X2`-størrelser. Når du importerer en DXF, kommer linetyperne i dens `LTYPE`-tabel først, efterfulgt af de standardtyper, filen ikke nævner.
 
-Hvis du har brug for en specifik linetype (f.eks. `DASHED2`), der ikke er på listen, importér en DXF-fil, der indeholder den — linetypen vil derefter vises i vælgeren for den aktuelle session.
+Hvis du har brug for en linetype, der ikke er på listen, så importér en DXF-fil, der indeholder den — linetypen vises derefter i vælgeren for den tegning.
 
 ## DXF-kompatibilitet
 
-Linetype-navne gemmes som strenge i entitetsposter. `ByLayer` og `ByBlock` er standard DXF-sentinelværdier. Alle navngivne linetyper og deres stregmønstre bevares nøjagtigt ved eksport og overlever en fuld rundtur uden tab i LibreCAD, FreeCAD og andre DXF-kompatible applikationer.
+Linetype-navne gemmes som strenge i entitetsposter. `ByLayer` og `ByBlock` er standard DXF-sentinelværdier. Navngivne linetyper og deres streg-, mellemrums- og prikmønstre bevares ved eksport. Former eller tekst indlejret i en kompleks linetype gør ikke.

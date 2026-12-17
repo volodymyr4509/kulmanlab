@@ -72,7 +72,7 @@ Bayan an saita tabon tushe, umarnin yana kula da matakin bin kusurwa da aka sait
 
 ## Kunna Move daga grip
 
-Dannawa **grip na tsakiya** na [Line](../line/) da aka zaɓa yana kunna Move kai tsaye, tare da tsakiya an riga an saita shi a matsayin tabon tushe kuma mataki na motsi na aiki. Wannan shine hanya mafi sauri don sake matsayin layi ɗaya ba tare da wucewa mataki na zaɓi ba.
+Dannawa **grip na motsi** na abin da aka zaɓa — tsakiyar [Line](../line/), cibiyar [Circle](../circle/), [Arc](../arc/) ko [Ellipse](../ellipse/), wurin sakawa na [Text](../text/), [Point](../point/) ko block reference, ko tsakiyar [Hatch](../hatch/) — yana kunna Move kai tsaye, tare da wannan grip an riga an saita shi a matsayin tabon tushe kuma mataki na motsi yana aiki. Wannan ita ce hanya mafi sauri don sake matsayin abu ba tare da wucewa mataki na zaɓi ba.
 
 ## Zaɓi a lokacin umarnin
 

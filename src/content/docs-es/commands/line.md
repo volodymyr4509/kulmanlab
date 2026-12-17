@@ -111,6 +111,8 @@ Las líneas funcionan con [Trim](../trim/), [Extend](../extend/) y todos los com
 | [Offset](../offset/) | Crea una línea paralela a una distancia perpendicular fija |
 | [Trim](../trim/) | Corta la línea en las intersecciones |
 | [Extend](../extend/) | Estira el punto final más cercano hasta alcanzar un límite |
+| [Fillet](../fillet/) | Une la línea a otro objeto con un arco tangente o una esquina viva |
+| [Chamfer](../chamfer/) | Achaflana la esquina con otra línea o polilínea |
 | [Delete](../delete/) | Elimina la línea del dibujo |
 
 ## Propiedades
@@ -125,7 +127,7 @@ Cuando se selecciona una línea, el panel de propiedades muestra todos los campo
 | Layer | `0` | Asignación de capa |
 | Linetype | ByLayer | Patrón de tipo de línea con nombre |
 | Linetype Scale | 1 | Factor de escala en el patrón de tipo de línea |
-| Thickness | 0 | Grosor de extrusión |
+| Lineweight | ByLayer | Grosor de línea en pantalla y al imprimir |
 
 **Geometría**
 
@@ -148,6 +150,6 @@ Todos los campos son editables directamente en el panel sin volver a ejecutar el
 
 ## DXF — entidad LINE
 
-Las líneas se guardan como entidades `LINE` en el archivo DXF. Cada propiedad — coordenadas de inicio/fin, color, capa, tipo de línea, escala de tipo de línea y grosor — hace el viaje de ida y vuelta sin pérdida. Cuando abres un DXF que contiene entidades `LINE`, se convierten en objetos `Line` totalmente editables en el editor.
+Las líneas se guardan como entidades `LINE` en el archivo DXF. Cada propiedad — coordenadas de inicio/fin, color, capa, tipo de línea, escala de tipo de línea y grosor de línea — hace el viaje de ida y vuelta sin pérdida. Cuando abres un DXF que contiene entidades `LINE`, se convierten en objetos `Line` totalmente editables en el editor.
 
 Las líneas dibujadas en el editor también se escriben como entidades `LINE` al guardar, por lo que son legibles por LibreCAD, FreeCAD y cualquier otra aplicación compatible con DXF.

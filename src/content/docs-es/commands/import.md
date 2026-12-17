@@ -35,7 +35,7 @@ KulmanLab analiza los siguientes tipos de entidades DXF:
 | Círculo | `CIRCLE` | |
 | Arco | `ARC` | |
 | Elipse | `ELLIPSE` | |
-| Polilínea | `LWPOLYLINE` | |
+| Polilínea | `LWPOLYLINE`, `POLYLINE` | Las mallas de polígonos y policaras se omiten |
 | Spline | `SPLINE` | |
 | Punto | `POINT` | |
 | Texto | `TEXT`, `MTEXT` | |
@@ -46,7 +46,7 @@ KulmanLab analiza los siguientes tipos de entidades DXF:
 | Block Reference | `INSERT` | Se dibuja como la guardó el archivo: con los valores de atributo y sin las entidades que oculta el estado de un bloque dinámico |
 | Solid | `SOLID` | Relleno plano de tres o cuatro esquinas, como los tramos negros de una barra de escala |
 
-Las definiciones de capas y las tablas de tipos de línea también se importan del archivo DXF cuando están presentes.
+Las definiciones de capas, las tablas de tipos de línea y los estilos de texto, de directriz y de cota también se importan del archivo DXF cuando están presentes.
 
 También se importan las presentaciones, cada una con su tamaño de papel, sus ventanas gráficas y sus entidades, y sus pestañas se abren en el orden del propio archivo. Lo que está dibujado en una presentación —un cajetín, un marco, notas— se queda en esa presentación en lugar de acabar en el espacio modelo.
 
@@ -60,7 +60,7 @@ El dibujo se guarda automáticamente en el almacenamiento del navegador (Indexed
 
 ## Qué ocurre con el dibujo actual
 
-Importar reemplaza el lienzo actual. No hay fusión ni añadido. Si tienes cambios sin guardar, [exporta](../export-manager/) el dibujo actual primero.
+Importar reemplaza el lienzo actual. No hay fusión ni añadido. El dibujo que tenías abierto ya está guardado en el almacenamiento del navegador y se puede reabrir desde el [File Manager](../file-manager/).
 
 ## Al iniciar
 

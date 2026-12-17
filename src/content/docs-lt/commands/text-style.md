@@ -13,7 +13,7 @@ Komanda `TextStyle` atveria dialogą su visų brėžinio įvardytų teksto stili
 ## Text Style dialogo atvėrimas
 
 - Terminale įveskite `TextStyle`, **arba**
-- spustelėkite mygtuką **Text Style** Annotate skydelyje.
+- spustelėkite **Annotate** skydelio pavadinimą, kad atvertumėte jo nustatymus, tada mygtuką **Text Style**.
 
 Dialogas atsidaro kaip plaukiojantis langas: kairėje išvardyti visi stiliai, dešinėje — pasirinkto savybės.
 
@@ -48,32 +48,32 @@ Pavadinimas, kuris tuščias, jau naudojamas kito stiliaus arba turi simbolį, k
 
 ## Stilių kūrimas ir ištrynimas
 
-- **New** dubliuoja pasirinktą stilių — visas jo formatavimo numatytąsias reikšmes — pagal kitą laisvą pavadinimą (`Style1`, `Style2`, …) ir pasirenka jį redagavimui.
+- **Dubliuoti** dubliuoja pasirinktą stilių — visas jo formatavimo numatytąsias reikšmes — pagal kitą laisvą pavadinimą (`Style1`, `Style2`, …) ir pasirenka jį redagavimui.
 - **Delete** pašalina pasirinktą stilių, bet tik kai jis nėra nei `Standard`, nei dabartinis stilius; kitu atveju mygtukas išjungtas.
 
 ## Dabartinio stiliaus nustatymas
 
-**Set Current** padaro pasirinktą stilių tuo, su kuriuo kuriamas naujas Text, ir yra išjungtas, kai tas stilius jau dabartinis. Tas pats perjungimas prieinamas neatidarant dialogo: išskleidžiamasis meniu šalia **Text Style** Annotate skydelyje išvardija kiekvieną matomą stilių.
+**Padaryti dabartiniu** padaro pasirinktą stilių tuo, su kuriuo kuriamas naujas Text, ir yra išjungtas, kai tas stilius jau dabartinis. Tas pats perjungimas prieinamas neatidarant dialogo: išskleidžiamasis meniu šalia **Text Style** Annotate skydelio nustatymuose išvardija kiekvieną matomą stilių.
 
 Stilius yra *šablonas sukūrimo momentu*. Šriftas, aukštis, pusjuodis, kursyvas, eilučių tarpas, lygiavimas ir rėmelis nukopijuojami ant naujo Text objekto; objektas nėra gyvai susietas su stiliumi. Vėlesnis stiliaus redagavimas ar ištrynimas esamo Text nepakeičia.
 
-## Pakeitimų išsaugojimas ar atmetimas
+## Pakeitimų išsaugojimas
 
-Kiekvienas čia atliktas redagavimas veikia stilių lentelės kopiją. **OK** įrašo kopijas atgal — pervadinimai, nauji stiliai, ištrynimai ir dabartinio stiliaus pasirinkimas įsigalioja kartu — ir uždaro dialogą. **Close** (arba `Escape`) atmeta viską, ar spustelėjote New, Delete, ar žymimąjį langelį, ir palieka brėžinį tiksliai tokį, koks buvo.
+Atšaukimo nėra: pakeitimai išsaugomi dirbant — kai perjungiate stilius, dubliuojate, ištrinate, nustatote dabartinį stilių ar uždarote dialogą. **OK**, mygtukas **✕**, spustelėjimas ant užtemdyto fono ir `Escape` visi jį uždaro ir išsaugo pakeitimus. Kol bent vieno stiliaus pavadinimas netinkamas, niekas neišsaugoma, todėl ištaisykite jį prieš uždarydami.
 
 ## Klavišų nuoroda
 
 | Klavišas | Veiksmas |
 |----------|----------|
 | `↑` / `↓` | Perkelia pasirinkimą aukštyn ar žemyn stilių sąraše |
-| `Escape` | Atmeta pakeitimus ir uždaro dialogą |
+| `Escape` | Uždaro dialogą, išsaugodamas pakeitimus |
 
 ## Susijusios komandos
 
 | Komanda | Ką daro |
 |---------|---------|
 | [Text](../text/) | Braižo teksto užrašą — šriftą, storį ir aukštį ima iš dabartinio teksto stiliaus |
-| [FontManager](../font-manager/) | Naršyti, pasirinkti ir įkelti nuosavus šriftus, iš kurių semiasi teksto stiliaus laukas Font |
+| [FontManager](../font-manager/) | Naršyti, peržiūrėti ir įkelti nuosavus šriftus, iš kurių semiasi teksto stiliaus laukas Font |
 | [MatchProperties](../match-properties/) | Kopijuoja teksto objekto aukštį kitiems — ne šriftą, pusjuodį ar kursyvą |
 
 ## DXF suderinamumas

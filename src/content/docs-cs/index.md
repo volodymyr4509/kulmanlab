@@ -22,7 +22,6 @@ Vítejte v přehledu příkazů **KulmanLab CAD**. [KulmanLab CAD](https://kulma
 | [Arc](./commands/arc/) | Nakreslí oblouk třemi body, nebo ze začátku, středu, konce, úhlu, délky, směru či poloměru |
 | [Ellipse](./commands/ellipse/) | Nakreslí elipsu podle středu a dvou os |
 | [Hatch](./commands/hatch/) | Vyplní oblast obklopující vybraný bod vzorem |
-| [Text](./commands/text/) | Umístí na plátno textový popisek |
 | [Spline CV](./commands/spline-cv/) | Nakreslí spline umístěním řídicích vrcholů |
 | [Spline Fit](./commands/spline-fit/) | Nakreslí spline procházející kliknutými body |
 | [Point](./commands/point/) | Umísťuje body na kliknuté nebo zadané polohy |
@@ -58,6 +57,7 @@ Vítejte v přehledu příkazů **KulmanLab CAD**. [KulmanLab CAD](https://kulma
 
 | Příkaz | Co dělá |
 |--------|---------|
+| [Text](./commands/text/) | Umístí na plátno textový popisek |
 | [Leader](./commands/leader/) | Nakreslí anotaci multileader se šipkou a textem |
 | [LeaderAdd](./commands/leader-add/) | Přidá další rameno k existujícímu multileaderu |
 | [LeaderRemove](./commands/leader-remove/) | Odebere rameno z existujícího multileaderu |
@@ -65,7 +65,7 @@ Vítejte v přehledu příkazů **KulmanLab CAD**. [KulmanLab CAD](https://kulma
 | [Dimension Aligned](./commands/dim-aligned/) | Přidá kótu zarovnanou podle dvou bodů |
 | [Dimension Continue](./commands/dim-continue/) | Naváže novou kótu z poslední |
 | [Dimension Radius](./commands/dim-radius/) | Přidá kótu poloměru ke kružnici nebo oblouku |
-| [Dimension Diameter](./commands/dim-diameter/) | Přidá kótu průměru ke kružnici |
+| [Dimension Diameter](./commands/dim-diameter/) | Přidá kótu průměru ke kružnici nebo oblouku |
 | [Dimension Angular](./commands/dim-angular/) | Přidá úhlovou kótu ke dvěma úsečkám, oblouku nebo kružnici |
 
 ## Layer
@@ -77,6 +77,9 @@ Vítejte v přehledu příkazů **KulmanLab CAD**. [KulmanLab CAD](https://kulma
 | [LayerMatch](./commands/layer-match/) | Přiřadí vybrané objekty ke hladině zdrojového objektu |
 | [LayerIsolate](./commands/layer-isolate/) | Zmrazí všechny hladiny kromě hladin vybraných objektů |
 | [LayerUnfreezeAll](./commands/layer-unfreeze-all/) | Rozmrazí všechny hladiny jedním krokem |
+| [Isolate](./commands/isolate/) | Skryje vše kromě objektů, které vyberete |
+| [Hide](./commands/hide/) | Skryje objekty, které vyberete |
+| [Unisolate](./commands/unisolate/) | Znovu zobrazí vše, co schovaly příkazy Isolate a Hide |
 
 ## Layouts
 
@@ -103,6 +106,7 @@ Vítejte v přehledu příkazů **KulmanLab CAD**. [KulmanLab CAD](https://kulma
 | [Fit](./commands/fit/) | Přizpůsobí okno všem objektům |
 | [Object Snap Settings](./commands/object-snap-settings/) | Nastavení kreslení: uchopení objektů, trasování, mřížka a vstup v jednom okně |
 | [Options](./commands/options/) | Motiv, barva zvýraznění, jazyk a jednotka DXF |
+| [Help](./commands/help/) | Kontaktní adresa a technické údaje potřebné pro hlášení chyby |
 
 ## Measure
 
@@ -145,7 +149,7 @@ Pokud aplikace při každém spuštění havaruje (například po práci s extr�
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Tím se smaže vše z lokální databáze prohlížeče a zahájí se nový prázdný výkres. Parametr `?resetKulmanLocalStorage` se z adresy URL sám automaticky odstraní. Použijte to jako poslední možnost, když je [WipeStorage](./commands/wipestorage/) nedostupný, protože se aplikace vůbec nenačte.
+Tím se smaže vše z lokální databáze prohlížeče a otevře se ukázkový výkres, se kterým aplikace začíná. Parametr `?resetKulmanLocalStorage` se z adresy URL sám automaticky odstraní. Použijte to jako poslední možnost, když je [WipeStorage](./commands/wipestorage/) nedostupný, protože se aplikace vůbec nenačte.
 
 ## Jak příkazy fungují
 
@@ -162,8 +166,8 @@ Psané příkazy přijímají i běžné krátké aliasy, například `L` pro Li
 Několik editačních příkazů (Move, Copy, Rotate, Mirror, Scale, Delete) sdílí stejné chování výběru:
 
 - **Kliknutím** na objekt jej vyberete nebo zrušíte výběr.
-- **Tažení doprava** (zleva doprava) pro přísný výběr — vyberou se pouze objekty zcela uvnitř rámečku.
-- **Tažení doleva** (zprava doleva) pro protínající výběr — vybere se každý objekt, který rámeček protíná.
+- **Rámeček doprava** (klikněte na prázdné místo, posuňte zleva doprava a klikněte znovu) pro přísný výběr — vyberou se pouze objekty zcela uvnitř rámečku.
+- **Rámeček doleva** (zprava doleva) pro protínající výběr — vybere se každý objekt, který rámeček protíná.
 - Stisknutím **Enter** nebo **Space** potvrdíte výběr a přejdete k dalšímu kroku.
 
 Když neběží žádný příkaz, můžete vybírat i **lasem**: stiskněte na prázdném místě a táhněte kolem toho, co chcete. Nakreslené po směru hodinových ručiček vezme jen to, co leží celé uvnitř; proti směru i to, čeho se dotkne. Ve výchozím stavu je vypnuté: zapněte ho přepínačem **Lasso** v ovládací liště.

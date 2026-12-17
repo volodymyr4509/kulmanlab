@@ -22,7 +22,6 @@ order: 1
 | [Arc](./commands/arc/) | 通过三点，或根据起点、圆心、终点、角度、长度、方向或半径绘制圆弧 |
 | [Ellipse](./commands/ellipse/) | 通过圆心和两轴绘制椭圆 |
 | [Hatch](./commands/hatch/) | 用图案填充包围点击点的区域 |
-| [Text](./commands/text/) | 在画布上放置文字标签 |
 | [Spline CV](./commands/spline-cv/) | 通过放置控制顶点绘制样条线 |
 | [Spline Fit](./commands/spline-fit/) | 绘制穿过所有单击点的样条线 |
 | [Point](./commands/point/) | 在单击或输入的位置放置点 |
@@ -58,6 +57,7 @@ order: 1
 
 | 命令 | 功能 |
 |---------|-------------|
+| [Text](./commands/text/) | 在画布上放置文字标签 |
 | [Leader](./commands/leader/) | 绘制带箭头和文字的多重引线标注 |
 | [LeaderAdd](./commands/leader-add/) | 向已有多重引线添加额外的引线臂 |
 | [LeaderRemove](./commands/leader-remove/) | 从已有多重引线中删除一条引线臂 |
@@ -65,7 +65,7 @@ order: 1
 | [Dimension Aligned](./commands/dim-aligned/) | 添加与两点对齐的标注 |
 | [Dimension Continue](./commands/dim-continue/) | 从上一个标注链接新标注 |
 | [Dimension Radius](./commands/dim-radius/) | 为圆或圆弧添加半径标注 |
-| [Dimension Diameter](./commands/dim-diameter/) | 为圆添加直径标注 |
+| [Dimension Diameter](./commands/dim-diameter/) | 为圆或圆弧添加直径标注 |
 | [Dimension Angular](./commands/dim-angular/) | 为两条直线、圆弧或圆添加角度标注 |
 
 ## 图层
@@ -77,6 +77,9 @@ order: 1
 | [LayerMatch](./commands/layer-match/) | 将选中图元的图层重新指定为与源图元相同 |
 | [LayerIsolate](./commands/layer-isolate/) | 冻结除选中图元所在图层以外的所有图层 |
 | [LayerUnfreezeAll](./commands/layer-unfreeze-all/) | 一键解冻所有图层 |
+| [Isolate](./commands/isolate/) | 隐藏所选对象以外的一切 |
+| [Hide](./commands/hide/) | 隐藏所选对象 |
+| [Unisolate](./commands/unisolate/) | 显示被 Isolate 和 Hide 隐藏的一切 |
 
 ## 布局
 
@@ -103,6 +106,7 @@ order: 1
 | [Fit](./commands/fit/) | 将所有图元适应到视口中 |
 | [Object Snap Settings](./commands/object-snap-settings/) | 草图设置：对象捕捉、追踪、栅格和输入集中在一个窗口 |
 | [Options](./commands/options/) | 主题、强调色、语言和 DXF 单位 |
+| [Help](./commands/help/) | 联系方式和提交错误报告所需的技术信息 |
 
 ## 测量
 
@@ -145,7 +149,7 @@ order: 1
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-这将删除浏览器本地数据库中的所有内容并开始一个全新的空白图形。`?resetKulmanLocalStorage` 参数会自动从 URL 中移除。当[Wipe Storage](./commands/wipestorage/)命令因应用无法加载而无法访问时，请使用此方法作为最后手段。
+这将删除浏览器本地数据库中的所有内容并打开应用启动时的示例图纸。`?resetKulmanLocalStorage` 参数会自动从 URL 中移除。当[Wipe Storage](./commands/wipestorage/)命令因应用无法加载而无法访问时，请使用此方法作为最后手段。
 
 ## 命令的工作方式
 
@@ -162,8 +166,8 @@ https://kulmanlab.com/?resetKulmanLocalStorage
 几个编辑命令（Move、Copy、Rotate、Mirror、Scale、Delete）共用相同的选择行为：
 
 - **单击**图元以选择或取消选择。
-- **向右拖动**（从左到右）进行严格选择 — 只有完全在框内的图元才会被选中。
-- **向左拖动**（从右到左）进行交叉选择 — 与选框相交的任何图元都会被选中。
+- **向右框选**（在空白处单击，从左向右移动再单击）进行严格选择 — 只有完全在框内的图元才会被选中。
+- **向左框选**（从右向左）进行交叉选择 — 与选框相接触的任何图元都会被选中。
 - 按 **Enter** 或**空格**确认选择并进入下一步。
 
 在没有运行命令时，也可以用**套索**选择：在空白处按下并围绕所需对象拖动。顺时针绘制只选择完全在内部的对象；逆时针绘制还会选择它碰到的对象。该功能默认关闭：用控制栏中的 **Lasso** 开关将其打开。

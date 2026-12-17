@@ -12,7 +12,7 @@ Polecenie `MenedżerKreskowań` otwiera okno dialogowe do przeglądania wzorów 
 
 ## Otwieranie Hatch Manager
 
-Wpisz `MenedżerKreskowań` w terminalu. Jest to oddzielne od selektora wzorów, który otwiera się po kliknięciu chipa **Pattern** hatch — selektor wybiera wzór dla jednego hatch, Hatch Manager to miejsce, w którym dodajesz lub usuwasz pliki `.pat`.
+Wpisz `MenedżerKreskowań` w terminalu lub kliknij **Menedżer kreskowań** na dole selektora wzorów. Jest to oddzielne od selektora wzorów, który otwiera się po kliknięciu chipa **Pattern** hatch — selektor wybiera wzór dla jednego hatch, Hatch Manager to miejsce, w którym dodajesz lub usuwasz pliki `.pat`.
 
 ## Grupy wzorów
 
@@ -29,7 +29,7 @@ Kliknij dowolny wzór na liście (lub użyj `↑`/`↓`), aby zobaczyć jego pod
 2. Wybierz plik `.pat` — standardowy format wzorów hatch. Pojedynczy plik często definiuje wiele nazwanych wzorów naraz; wszystkie pojawiają się jako osobne pozycje w grupie **User**, wypisane według nazwy. Sam plik nie jest zachowywany.
 3. Wzory są zapisywane trwale w przeglądarce (IndexedDB) i automatycznie wczytywane ponownie przy następnym otwarciu KulmanLab CAD.
 
-Przesłanie pliku definiującego wzór o tej samej nazwie co wbudowany **przesłania** domyślny — to obsługiwany sposób na uzyskanie oficjalnych definicji wzorów Autodesk: prześlij prawdziwy `acad.pat`, a jego wersje ANSI31 i innych standardowych nazw przejmą miejsce własnych przybliżeń KulmanLab.
+Przesłanie pliku definiującego wzór o tej samej nazwie co wbudowany **przesłania** domyślny — to obsługiwany sposób na uzyskanie oficjalnych definicji wzorów: prześlij prawdziwy `acad.pat`, a jego wersje ANSI31 i innych standardowych nazw przejmą miejsce własnych przybliżeń KulmanLab.
 
 Jeśli rysunek odwołuje się do nazwy wzoru, której nie ma w Twojej bibliotece — zaimportowanej z DXF, który używał wzoru z `acad.pat`, którego nie przesłałeś — hatch nadal jest renderowany, używając `ANSI31` jako zastępstwa, zamiast wracać do płaskiego wypełnienia bez wzoru.
 
@@ -46,5 +46,5 @@ Kliknij **×** obok wzoru w grupie **User**, aby go usunąć. Każdy wzór usuwa
 
 ## Powiązane polecenia
 
-- [Hatch](../hatch/) — wypełnia kliknięty obszar aktualnie wybranym wzorem
+- [Hatch](../hatch/) — wypełnia kliknięty obszar wzorem ostatnio wybranym w selektorze wzorów
 - [Font Manager](../font-manager/) — ten sam wzór przesyłania/przeglądania, dla niestandardowych czcionek zamiast wzorów hatch

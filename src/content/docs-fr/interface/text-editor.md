@@ -18,7 +18,7 @@ Utilisé par : **Text** (labels MTEXT) et annotations **Multileader**.
 
 | Feature | Comportement |
 |---------|-------------|
-| Bold / Italic / Underline / Strikethrough | Par caractère (appliqué à la sélection, ou toute l'entité si aucune sélection) |
+| Bold / Italic / Underline / Strikethrough / Subscript / Superscript | Par caractère (appliqué à la sélection, ou toute l'entité si aucune sélection) |
 | Font et Height | Substitution par caractère, ou valeur par défaut de l'entité |
 | Alignment (Left / Center / Right / Justify) | **Texte uniquement** — non disponible pour Multileader |
 | `Enter` | Insère un saut de ligne dur |
@@ -28,7 +28,7 @@ Utilisé par : **Text** (labels MTEXT) et annotations **Multileader**.
 
 ### Simple mode
 
-Utilisé par : **Dimension Linear**, **Dimension Aligned**, **Dimension Angular**, **Dimension Radius**, **Dimension Diameter**.
+Utilisé par : **Dimension Linear**, **Dimension Aligned**, **Dimension Angular**, **Dimension Radius**, **Dimension Diameter**, et les attributs de bloc. Le tableau ci-dessous décrit les cotes ; un attribut de bloc n'offre que le champ de hauteur.
 
 L'éditeur est prérempli avec le libellé rendu actuel de la cote pour que vous puissiez positionner le curseur et modifier la valeur directement.
 
@@ -48,8 +48,9 @@ L'éditeur est prérempli avec le libellé rendu actuel de la cote pour que vous
 | Double-clic sur une entité **Text** existante | Rouvre l'éditeur en **rich** mode |
 | Double-clic sur un **Multileader** existant | Ouvre l'éditeur en **rich** mode |
 | Double-clic sur une entité de **cote** | Ouvre l'éditeur en **simple** mode |
-| Double-cliquer sur une **référence de bloc** | Modifie l’attribut sous le curseur en mode **simple**, sur une ligne — Entrée termine ; la valeur ne change que pour cette référence |
+| Double-cliquer sur une **référence de bloc** | Modifie l’attribut sous le curseur en mode **simple**, sur une ligne — Entrée termine ; la valeur ne change que pour cette référence. La barre d'outils n'a que le champ de hauteur |
 | `Échap` dans l'éditeur | Ferme l'éditeur et sauvegarde tous les changements |
+| Bouton **✕**, ou clic sur le canevas hors du texte (pour une cote, tout clic sur le canevas) | Ferme l'éditeur et conserve toutes les modifications |
 
 ## Barre d'outils
 
@@ -63,6 +64,10 @@ La barre d'outils flotte au-dessus du cadre de délimitation du texte et reste a
 | *I* | `Ctrl+I` / `Cmd+I` | Activer/désactiver l'italique |
 | <u>U</u> | `Ctrl+U` / `Cmd+U` | Activer/désactiver le souligné |
 | ~~S~~ | `Ctrl+Shift+X` / `Cmd+Shift+X` | Activer/désactiver le barré |
+| Indice | `Ctrl+,` / `Cmd+,` | Activer/désactiver l'indice (mode **rich** uniquement) |
+| Exposant | `Ctrl+.` / `Cmd+.` | Activer/désactiver l'exposant (mode **rich** uniquement) |
+
+L'indice et l'exposant s'excluent : activer l'un désactive l'autre.
 
 **Comment la bascule s'applique :**
 
@@ -74,7 +79,7 @@ Le bouton apparaît en surbrillance (actif) quand tous les caractères de la sé
 
 ### Police
 
-Le menu déroulant regroupe les polices disponibles en **Default** (la police sans-serif intégrée), **User** (vos propres polices téléversées, le cas échéant), **Free** (un ensemble de Google Fonts regroupées) et **System** (les polices courantes du système d'exploitation telles que Helvetica, Times New Roman, Georgia, Courier New, Verdana, Tahoma, Trebuchet MS, Lucida Console et Impact).
+Le menu déroulant regroupe les polices disponibles en **Default** (la police sans-serif intégrée), **User** (vos propres polices téléversées, le cas échéant), **Free** (un ensemble de Google Fonts regroupées) et **System** (les polices courantes du système d'exploitation telles que Helvetica, Times New Roman, Georgia, Courier New, Arial, Verdana, Tahoma, Trebuchet MS, Lucida Console et Impact).
 
 - **Avec une sélection** — remplace la police uniquement pour les caractères sélectionnés.
 - **Sans sélection** — applique la police à toute l'entité.
@@ -90,7 +95,7 @@ Le champ numérique définit la **hauteur de boîte** (hauteur d'une lettre maju
 - **Avec une sélection** — remplace la hauteur pour les caractères sélectionnés, indépendamment de la hauteur de base de l'entité.
 - **Sans sélection** — change la hauteur de base de l'entité (s'applique à tous les caractères sans remplacement de hauteur individuel).
 
-Le champ reflète la hauteur du caractère à gauche du curseur. Laissez-le vide pour utiliser la valeur par défaut de l'entité.
+Le champ reflète la hauteur du caractère à gauche du curseur. Il est vide quand les caractères sélectionnés ont des hauteurs différentes. Les valeurs inférieures à `0.01` sont refusées.
 
 ### Alignement
 
@@ -108,6 +113,8 @@ Quatre boutons — **Align Left** (`Ctrl+Shift+L` / `Cmd+Shift+L`), **Align Cent
 | `Début` | Aller au début de la ligne dure actuelle |
 | `Fin` | Aller à la fin de la ligne dure actuelle |
 | `Maj` + `←` / `→` | Étendre ou réduire la sélection |
+| Clic, `Maj`+clic ou glissement dans le texte | Placer le curseur ou sélectionner (pas sur les cotes) |
+| Double-clic sur un mot | Sélectionner le mot (pas sur les cotes) |
 | `Retour arrière` | Supprimer le caractère à gauche (ou la sélection) |
 | `Suppr` | Supprimer le caractère à droite (ou la sélection) |
 | `Entrée` | Insérer un saut de ligne |
@@ -132,9 +139,9 @@ En **Rich mode**, les sauts de ligne dans le texte collé sont préservés. En *
 
 Quand une entité de texte a une **largeur de référence** définie, les lignes longues sont automatiquement renvoyées à la ligne aux limites des mots pour tenir dans cette largeur.
 
-Pour définir ou changer la largeur de référence pendant que l'entité est sélectionnée, faites glisser les **poignées de redimensionnement** — les rectangles fins sur les bords gauche et droit du cadre de délimitation en pointillés. Le contenu est redistribué en temps réel pendant que vous faites glisser.
+Pour définir ou changer la largeur de référence pendant que l'entité est sélectionnée, faites glisser les **poignées de redimensionnement** — les rectangles fins sur les bords gauche et droit du cadre de délimitation en pointillés. Un Multirépère n'a la poignée que du côté opposé à celui où commence son texte. Le contenu se redistribue pendant que vous faites glisser.
 
-Définir la largeur de référence à zéro (faites glisser les poignées ensemble ou supprimez la valeur dans le panneau de propriétés) supprime le retour à la ligne et laisse les lignes s'étendre librement.
+Définir la largeur de référence à zéro (faites glisser les poignées ensemble ou saisissez `0` pour **Largeur de référence** — **Largeur du texte** sur un Multirépère — dans le panneau de propriétés) supprime le retour à la ligne et laisse les lignes s'étendre librement.
 
 ## Texte multiligne
 
@@ -144,4 +151,4 @@ Les sauts de ligne durs et le formatage par caractère sont stockés en utilisan
 
 ## Compatibilité DXF
 
-Les libellés sont stockés sous forme d’entités **MTEXT**. Gras et italique utilisent `\f`, le soulignement `\L`/`\l`, le barré `\K`/`\k` et les hauteurs par caractère `\H`. Largeur de référence, interligne, alignement de paragraphe, rotation et attache sont également conservés. Le cadre est exporté avec l’indicateur MTEXT et une échelle de bord. Voir [StyleTexte](../../commands/text-style/) et [Gestionnaire de polices](../../commands/font-manager/).
+Les libellés sont stockés sous forme d’entités **MTEXT**. Gras et italique utilisent `\f`, le soulignement `\L`/`\l`, le barré `\K`/`\k`, l'indice et l'exposant des empilements `\S`, et les hauteurs par caractère `\H`. Largeur de référence, interligne, alignement de paragraphe, rotation et attache sont également conservés. Le cadre est exporté avec l’indicateur MTEXT et une échelle de bord. Voir [StyleTexte](../../commands/text-style/) et [Gestionnaire de polices](../../commands/font-manager/).

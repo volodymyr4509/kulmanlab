@@ -1,6 +1,6 @@
 ---
 title: Font Manager — Subir y Gestionar Fuentes TTF Personalizadas
-description: El comando Font Manager abre un diálogo para explorar, previsualizar y seleccionar fuentes, y para subir tus propios archivos .ttf. Las fuentes subidas se guardan en el navegador y se incrustan por nombre en las exportaciones DXF.
+description: El comando Font Manager abre un diálogo para explorar, previsualizar fuentes, y para subir tus propios archivos .ttf. Las fuentes subidas se guardan en el navegador y se incrustan por nombre en las exportaciones DXF.
 keywords: [font manager, fuente personalizada CAD, subir ttf, tipografía personalizada CAD, google fonts CAD, fuente de texto CAD, kulmanlab]
 group: style
 order: 2
@@ -8,7 +8,7 @@ order: 2
 
 # Font Manager
 
-El comando `GestorDeFuentes` abre un diálogo para explorar y seleccionar fuentes, y para subir tus propios archivos `.ttf` para usarlos en entidades [Text](../text/) y [Multileader](../leader/).
+El comando `GestorDeFuentes` abre un diálogo para explorar y previsualizar fuentes, y para subir tus propios archivos `.ttf` para usarlos en entidades [Text](../text/) y [Multileader](../leader/). Para aplicar una fuente, usa la lista de fuentes del [editor de texto](../../interface/text-editor/) o un [estilo de texto](../text-style/).
 
 ## Abrir el Font Manager
 
@@ -22,13 +22,13 @@ El comando `GestorDeFuentes` abre un diálogo para explorar y seleccionar fuente
 | **Default** | La fuente sans-serif integrada — siempre disponible |
 | **User** | Tus propias fuentes `.ttf` subidas (solo se muestra una vez que hayas añadido una) |
 | **Free** | 15 Google Fonts incluidas (EB Garamond, Fira Code, Inter, Lato, Merriweather, Montserrat, Nunito, Open Sans, Oswald, Playfair Display, Poppins, Raleway, Roboto, Roboto Condensed, Source Code Pro) |
-| **System** | Fuentes comunes del sistema operativo (Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
+| **System** | Fuentes comunes del sistema operativo (Arial, Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
 
 Haz clic en cualquier fuente de la lista para ver su vista previa a la derecha — nombre, muestra del alfabeto, un pangrama y dígitos.
 
 ## Subir una fuente personalizada
 
-1. Haz clic en **Add Font** en la parte inferior del diálogo (o escribe [`AñadirFuente`](../font-add/) en el terminal para abrir el selector de archivos directamente).
+1. Haz clic en **Añadir archivo .ttf** en la parte inferior del diálogo (o escribe [`AñadirFuente`](../font-add/) en el terminal para abrir el selector de archivos directamente).
 2. Elige un archivo `.ttf`. Solo se admiten fuentes TrueType — `.otf` y `.woff`/`.woff2` no son compatibles.
 3. El nombre del archivo (sin la extensión) se convierte en el nombre de la fuente dentro del grupo **User**. Por ejemplo, al subir `MyFont.ttf` se añade una fuente llamada `MyFont`.
 

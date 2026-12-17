@@ -97,4 +97,4 @@ Angalia [Text Editor — hali tajiri](../../interface/text-editor/#hali-tajiri) 
 
 ## Uoanifu wa DXF
 
-KulmanLab husoma na kuandika vitu vya `MLEADER` pamoja na rekodi zake za `MLEADERSTYLE` zenye majina. Vichwa vya mishale, mikono, jiometria ya kutua, maandishi, kiambatisho, mzunguko, fremu na mtindo husika huhifadhiwa inapowezeshwa na DXF. Simamia chaguo-msingi za viashiria vipya kwa [LeaderStyle](../leader-style/).
+KulmanLab husoma na kuandika vitu vya `MULTILEADER` na rekodi za `MLEADERSTYLE` zenye majina. Vichwa vya mishale, mikono, jiometri ya kutua, maandishi na umbizo lake, kiambatisho, mzunguko na fremu huhifadhiwa pale DXF inapoviunga mkono. Kiashiria hakiunganishwi na mtindo wenye jina: viashiria vinavyosafirishwa hurejelea `Standard`.

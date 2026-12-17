@@ -37,9 +37,9 @@ I stedet for å klikke kan du skrive inn en eksakt posisjon for et hvilket som h
 | Tast | Handling |
 |-----|--------|
 | `0`–`9`, `.`, `-` | Start X-koordinatinntasting |
-| `,` | Lås X og gå til Y-inntasting |
+| `,` eller `Space` | Lås X og gå til Y-inntasting |
 | `Backspace` | Slett sist skrevne tegn |
-| `Enter` / `Space` | Bekreft inntastet koordinat (kun Enter), eller avslutt splinen hvis ingen inntasting pågår og ≥ 2 punkter finnes |
+| `Enter` / `Space` | Bekreft inntastet koordinat, eller avslutt splinen hvis ingen inntasting pågår og ≥ 2 punkter finnes |
 | `Escape` | Forkast alle punkter og gå ut |
 
 ## Grep-redigering — omforme via tilpasningspunkter
@@ -66,12 +66,12 @@ Det finnes ikke noe "flytt hele splinen"-grep. For å flytte hele splinen, bruk 
 
 | Kommando | Hva som skjer med splinen |
 |---------|---------------------------|
-| [Move](../move/) | Flytter alle tilpasningspunkter og gjenberegnede CV-er med samme forskyvning |
+| [Move](../move/) | Flytter alle tilpasningspunkter og CV-er med samme forskyvning |
 | [Copy](../copy/) | Oppretter en identisk spline på en ny posisjon |
 | [Rotate](../rotate/) | Roterer alle tilpasningspunkter rundt det valgte basispunktet |
 | [Mirror](../mirror/) | Speilvender alle tilpasningspunkter over speilaksen |
 | [Scale](../scale/) | Skalerer alle tilpasningspunkter jevnt fra basispunktet |
-| [Trim](../trim/) | Klipper splinen ved skjæringspunktene — hver bit er samme kurve over en mindre del av seg selv |
+| [Trim](../trim/) | Klipper splinen ved skjæringspunktene — hver bit er samme kurve over en mindre del av seg selv, og er en kontrollpunktspline uten tilpasningspunkter |
 | [Offset](../offset/) | Oppretter en spline i en angitt avstand fra denne |
 | [Delete](../delete/) | Fjerner splinen |
 
@@ -87,13 +87,13 @@ Splines støtter **Trim** og **Offset**, men ikke **Extend**.
 | Lag | `0` | Lagtilhørighet |
 | Linetype | ByLayer | Navngitt strekmønster |
 | Linetype Scale | 1 | Skaleringsfaktor for strekmønsteret |
-| Thickness | 0 | Ekstruderingstykkelse |
+| Lineweight | ByLayer | Strekbredde på skjermen og i utskrift |
 
 **Geometri**
 
 | Egenskap | Betydning |
 |----------|---------|
-| Degree | Polynomgrad — alltid 3 (kubisk) |
+| Degree | Polynomgrad — 3 (kubisk) for en spline tegnet med denne kommandoen; en importert spline beholder sin egen |
 | Fit Points | Koordinater for alle klikkede gjennomgangspunkter |
 | Control Vertices | Internt beregnede CV-er brukt til å gjengi kurven |
 
@@ -108,4 +108,4 @@ Splines støtter **Trim** og **Offset**, men ikke **Extend**.
 
 ## DXF — SPLINE-entitet (tilpasningspunktform)
 
-Fit-splines lagres som `SPLINE`-entiteter i DXF-filen, og lagrer både tilpasningspunktkoordinatene og de beregnede kontrollpunktene. `splineFlag` settes til `8` (fit-point-spline) slik at en gjeninnlastende applikasjon vet hvilket sett med punkter som skal vises som redigerbare grep. Alle egenskaper — farge, lag, linetype, linetype-skala og tykkelse — overlever en rundtur uten tap. DXF-applikasjoner som støtter fit-point-splines (LibreCAD, FreeCAD) vil vise tilpasningspunktene som den primære redigerbare dataen.
+Fit-splines lagres som `SPLINE`-entiteter i DXF-filen, og lagrer både tilpasningspunktkoordinatene og de beregnede kontrollpunktene. Tilpasningspunktene bevares ved gjeninnlasting, så de forblir de redigerbare grepene. Alle egenskaper — farge, lag, linetype, linetype-skala og lineweight — overlever en rundtur uten tap. DXF-applikasjoner som støtter fit-point-splines (LibreCAD, FreeCAD) vil vise tilpasningspunktene som den primære redigerbare dataen.

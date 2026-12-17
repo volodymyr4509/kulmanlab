@@ -21,7 +21,7 @@ Klicka på verktygsfältsknappen **Match Properties** (ikon med målarrulle) i L
 1. Skriv `KopieraEgenskaper` eller klicka på verktygsfältsknappen utan att något är förvalt.
 2. **Klicka på källentiteten** — den vars egenskaper du vill kopiera.
 3. **Klicka på varje målentitet** för att applicera källans egenskaper. Du kan klicka på flera entiteter en i taget.
-4. För att applicera på en grupp på en gång, **dra en markeringsruta** över målen.
+4. För att applicera på en grupp på en gång, **klicka på två hörn av en markeringsruta** runt målen.
 5. Tryck **Enter** eller **Escape** för att avsluta.
 
 **Förvälj källan, aktivera sedan:**
@@ -39,7 +39,7 @@ Vad som kopieras beror på vad källan och målet har gemensamt:
 | **Color**, **Layer** | Två valfria entiteter |
 | **Lineweight**, **Linetype**, **Linetype Scale** | Två valfria av: linjer, polylinjer, cirklar, bågar, ellipser, splines, mått, hänvisningar — de behöver inte vara av samma typ |
 
-När källan och målet är av samma slag (till exempel båda mått) kopieras även deras typspecifika egenskaper — texthöjd, pilstorlek, inställningar för förlängningslinjer och liknande.
+När källan och målet är av samma slag (till exempel båda mått) kopieras även deras typspecifika egenskaper — texthöjd, pilstorlek, inställningar för förlängningslinjer och liknande, eller en skrafferings mönster, skala och vinkel.
 
 Geometri (koordinater, radie, längd, etc.) påverkas aldrig.
 
@@ -47,7 +47,7 @@ Geometri (koordinater, radie, längd, etc.) påverkas aldrig.
 
 | Tangent | Åtgärd |
 |-----|--------|
-| `Enter` / `Space` | Bekräfta områdesmarkering eller avsluta kommandot |
+| `Enter` / `Space` | Avsluta kommandot (när en källa är vald) |
 | `Escape` | Avsluta appliceringen (om källa är satt) eller avbryt |
 
 ## Beteendedetaljer

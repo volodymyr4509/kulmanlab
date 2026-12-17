@@ -29,7 +29,7 @@ Amri ya `ArrayPolar` hutengeneza nakala za vitu vilivyochaguliwa kuzunguka nukta
 - Pembe na Jaza ni njia mbili za kusema kitu kile kile, kwa hivyo kubadilisha moja hubadilisha nyingine. Kwenye mzunguko kamili kipengee cha mwisho husimama hatua moja kabla ya cha kwanza; kwenye sehemu ya mzunguko hutua hasa kwenye pembe ya kujaza.
 - Ili kubadilisha nambari, bonyeza herufi ya chaguo lake. Kiashiria hujazwa awali na thamani ya sasa — andika ili kuibadilisha, kisha bonyeza **Enter** au **Space**; kuthibitisha bila mabadiliko huacha array kama ilivyokuwa.
 - Idadi hukubali nambari kamili tu; Pembe na Jaza hukubali desimali na `-` mwanzoni kwa mwelekeo wa saa. Pembe au kujaza 0 hukataliwa, vilevile pembe zaidi ya 180° au kujaza zaidi ya 360° — terminal hueleza sababu.
-- Pembe ndogo mno kutosha vipengee vyote huacha vile visivyo na nafasi, na terminal huripoti idadi mpya.
+- Angle kubwa mno kutosheleza vitu vyote huacha vile visivyopata nafasi, na terminal huripoti idadi mpya.
 - Hufanya kazi kwa kila aina ya kiumbe: kila nakala ni asili iliyozungushwa kuzunguka kituo, au kuhamishwa, hasa kama [Rotate](../rotate/) na [Move](../move/) zingefanya.
 
 ## Marejeo ya kibodi

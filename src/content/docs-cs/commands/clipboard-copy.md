@@ -23,7 +23,7 @@ To je rozdíl oproti [Copy](../copy/): Copy duplikuje objekty uvnitř aktuální
 **Nejdřív spustit, pak vybrat** — začněte bez výběru:
 
 1. Stiskněte `Ctrl+C` nebo napište `ClipboardCopy` s prázdným výběrem.
-2. Výzva zní **pick objects to copy — Enter or Space to confirm**.
+2. Výzva zní **Vyberte objekty ke kopírování — potvrďte klávesou Enter nebo mezerníkem**.
 3. **Vyberte objekty** — kliknutím přepínáte jednotlivé objekty, tažením vybíráte podle oblasti.
 4. Stisknutím **Enter** nebo **Space** výběr zkopírujete a příkaz ukončíte.
 
@@ -39,6 +39,7 @@ Obsah schránky nese víc než holou geometrii, takže vložení do nesouvisejí
 | **Referenční bod** | Levý dolní roh společných hranic výběru — to, co ClipboardPaste ukotví ke kurzoru |
 | **Hladiny** | Pouze hladiny, na které zkopírované objekty skutečně odkazují, podle názvu |
 | **Typy čar** | Pouze typy čar, na které zkopírované objekty skutečně odkazují, podle názvu |
+| **Bloky** | Definice bloků, které zkopírované reference bloků kreslí, včetně vnořených |
 
 S kopií putují pouze *odkazované* položky tabulek — ne celé tabulky hladin a typů čar zdrojového výkresu. Vzorky šrafování se nepřibalují vůbec a nemusejí: tabulka vzorků výkresu je vestavěná výchozí sada a všechny soubory `.pat`, které jste nahráli, žijí v úložišti pro jednotlivého uživatele, které je již sdíleno mezi kartami, takže vložené šrafování si svůj vzorek najde samo.
 
@@ -47,7 +48,7 @@ S kopií putují pouze *odkazované* položky tabulek — ne celé tabulky hladi
 Při úspěchu terminál oznámí, kolik objektů bylo zapsáno:
 
 ```
-3 entities copied to clipboard
+Zkopírováno objektů do schránky: 3 — vložte je sem nebo do jiné karty
 ```
 
 Pokud prohlížeč odmítne přístup ke schránce, terminál zobrazí **Copy failed: clipboard access denied** a nic se nezapíše. Je to rozhodnutí prohlížeče o oprávnění, ne chyba výkresu — viz [Oprávnění schránky](#oprávnění-schránky) níže.

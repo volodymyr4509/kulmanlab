@@ -46,8 +46,8 @@ U Polylinií určuje poloha kliknutí, který **segment** polylinie se účastn�
 
 ## Co příkaz vytváří
 
-- Koncový bod prvního objektu (nebo vrchol polylinie) nejblíže průsečíku se přesune do bodu **T1**, který leží ve vzdálenosti d1 podél prvního objektu od průsečíku.
-- Koncový bod druhého objektu (nebo vrchol polylinie) nejblíže průsečíku se přesune do bodu **T2**, který leží ve vzdálenosti d2 podél druhého objektu od průsečíku.
+- Koncový bod prvního objektu (nebo vrchol polylinie) na opačné straně průsečíku, než kam jste klikli — pokud se objekty nekříží, ten bližší — se přesune do bodu **T1**, který leží ve vzdálenosti d1 podél prvního objektu od průsečíku.
+- Koncový bod druhého objektu (nebo vrchol polylinie), zvolený stejným způsobem, se přesune do bodu **T2**, který leží ve vzdálenosti d2 podél druhého objektu od průsečíku.
 - Vloží se nový objekt Line z **T1** do **T2**.
 
 Vložená úsečka zdědí aktuální nastavení tloušťky čáry, barvy, hladiny a typu čáry.
@@ -58,7 +58,7 @@ Vložená úsečka zdědí aktuální nastavení tloušťky čáry, barvy, hladi
 |---------|------|
 | `0`–`9`, `.` | Připojí číslici k aktuální hodnotě vzdálenosti |
 | `Backspace` | Smaže poslední zadaný znak |
-| `Enter` | Potvrdí zadanou vzdálenost a pokračuje |
+| `Enter` / `Space` | Potvrdí zadanou vzdálenost a pokračuje |
 | `Escape` | Zruší a resetuje |
 
 ## Podporované objekty

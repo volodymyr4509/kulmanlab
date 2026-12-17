@@ -8,7 +8,7 @@ order: 3
 
 # Angle
 
-`Açı` komutu, üç tıklanan nokta aracılığıyla iki çizgi parçasının oluşturduğu köşedeki iç açıyı ölçer. Sonuç — her zaman 0° ile 180° arasında — terminalde 4 ondalık basamak hassasiyetle gösterilir. Bu komut üç ölçüm komutundan biridir; [Distance](../distance/) düz çizgi uzunluğunu ölçer, [Area](../area/) ise bir çokgenin alanını ve çevresini ölçer.
+`Açı` komutu, tıklanan üç nokta üzerinden iki çizgi parçasının oluşturduğu köşedeki iç açıyı ölçer. Sonuç — her zaman 0° ile 180° arasında — terminalde 4 ondalık basamakla gösterilir. Nokta seçmeden çizimi okuyan [Measure](../measure/) yanında iki komut daha vardır: [Distance](../distance/) düz çizgi uzunluğunu, [Area](../area/) ise bir çokgenin kapalı alanını ve çevresini ölçer.
 
 ## Açı Ölçümünün Anatomisi
 
@@ -71,10 +71,10 @@ Tıklamak yerine üç noktanın herhangi biri için tam konumu yazın:
 
 | Tuş | İşlem |
 |-----|--------|
-| `0`–`9`, `.`, `-` | X koordinatı girişini başlatır |
+| `0`–`9`, `.`, `-` | X koordinatı girişini başlatır veya imleç açıya kilitliyken uzunluk yazar |
 | `,` | X'i kilitler ve Y girişine geçer |
 | `Backspace` | Son girilen karakteri siler |
-| `Enter` | Yazılan koordinatı onaylar |
+| `Enter` / `Boşluk` | Yazılan koordinatı veya uzunluğu onaylar |
 | `Escape` | İptal eder ve çıkar |
 
 ## Notlar

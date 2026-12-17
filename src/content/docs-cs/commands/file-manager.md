@@ -33,7 +33,7 @@ Karta souboru, který je právě otevřen v editoru, je označena zvýrazněným
 
 ## Smazání souboru
 
-Kliknutí na ikonu koše nesmaže okamžitě — na dané kartě se zobrazí potvrzovací překrytí („Delete this file?" s tlačítky **Delete** / **Cancel**), protože smazání je trvalé a nelze je vrátit. Kliknutí na **Cancel**, na ikonu koše jiné karty nebo kamkoli jinam na kartě zruší čekající potvrzení bez smazání čehokoli.
+Kliknutí na ikonu koše nesmaže okamžitě — na dané kartě se zobrazí potvrzovací překrytí („Delete this file?" s tlačítky **Delete** / **Cancel**), protože smazání je trvalé a nelze je vrátit. Kliknutí na **Cancel** potvrzení zruší bez smazání čehokoli a kliknutí na ikonu koše jiné karty ho přesune na tu kartu. Dokud se potvrzení zobrazuje, kliknutí na miniaturu nic neotevře.
 
 ## Přejmenování souboru
 
@@ -58,7 +58,7 @@ KulmanLab ukládá výkresy do **IndexedDB**, databáze zabudované ve vašem pr
 
 ## Automatické načtení souboru při spuštění
 
-Když otevřete KulmanLab CAD, aplikace automaticky načte z úložiště **naposledy upravený soubor**. Nemusíte jej pokaždé ručně otevírat z File Manageru.
+Když otevřete KulmanLab CAD, aplikace automaticky načte z úložiště **naposledy upravený soubor**. Nemusíte jej pokaždé ručně otevírat z File Manageru. Je-li uloženo více výkresů, otevře se vedle něj i panel File Manager.
 
 ## Správa úložiště
 

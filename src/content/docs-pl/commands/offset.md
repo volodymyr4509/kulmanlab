@@ -41,7 +41,7 @@ Po każdym umieszczeniu polecenie powraca do kroku 3 przy **tej samej odległoś
 | **Okrąg** | Współśrodkowy okrąg; kliknięcie na zewnątrz → większy promień, wewnątrz → mniejszy promień |
 | **Łuk** | Współśrodkowy łuk przy nowym promieniu; zachowany ten sam zakres kąta |
 | **Elipsa** | Obie półosie zwiększone lub zmniejszone o tę samą odległość |
-| **Polilinia** | Każdy segment odsunięty niezależnie; sąsiednie odśnięte segmenty są uciosywane na rogach |
+| **Polilinia** | Każdy segment odsunięty niezależnie; sąsiednie odśnięte segmenty są uciosywane na rogach. Tam, gdzie polilinia jest węższa niż odległość, wynik może powstać w kilku częściach albo wcale |
 | **Splajn** | Krzywa biegnąca równolegle do oryginału w odległości odsunięcia |
 
 Dla **Okręgu**, **Łuku** i **Elipsy**: jeśli odsunięcie do wewnątrz zmniejszyłoby jakikolwiek promień lub półoś do zera lub poniżej, odsunięcie nie jest stosowane.

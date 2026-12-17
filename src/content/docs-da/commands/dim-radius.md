@@ -8,25 +8,25 @@ order: 7
 
 # Dimension Radius
 
-Kommandoen `dimradius` placerer et radiusmål på en bue eller cirkel. Mållinjen løber fra centrum til et punkt på omkredsen i markørens retning, mærket `R <værdi>`. For at dimensionere en fuld diameter i stedet, brug [Dimension Diameter](../dim-diameter/).
+Kommandoen `MålRadius` (alias `dra`) placerer et radiusmål på en bue eller cirkel. Pilespidsen sidder på omkredsen i markørens retning fra centrum, og en radial henvisningslinje forbinder den med etiketten, inden for eller uden for cirklen. Etiketten lyder `R<værdi>`. For at dimensionere en fuld diameter i stedet, brug [Dimension Diameter](../dim-diameter/).
 
 ## Anatomien af et radiusmål
 
 ```
   ● (centrum)
    \
-    \  R 5.00
+    \  R5.00
      \
       ●────── tekst (markørside)
    (buepunkt)
 ```
 
-- **Mållinje** — fra centrum gennem et buepunkt mod markøren, med en pilespids ved buen.
+- **Mållinje** — en henvisningslinje i radial retning fra pilespidsen på buen til markøren med et kort vandret stykke, der bærer etiketten.
 - **Etiket** — `R` efterfulgt af radiusværdien.
 
 ## Placere et radiusmål
 
-1. Skriv `dimradius` i terminalen eller klik på **Dimension Radius**-knappen i værktøjslinjen.
+1. Skriv `MålRadius` (eller `dra`) i terminalen eller klik på **Dimension Radius**-knappen i værktøjslinjen.
 2. **Klik en bue eller cirkel** for at vælge den.
 3. **Flyt markøren** for at orientere mållinjen — buepunktet følger markørens retning fra centrum.
 4. **Klik** for at placere målet.
@@ -44,14 +44,14 @@ Kun **Arc**- og **Circle**-entiteter kan markeres. At klikke enhver anden entite
 | | Dimension Radius | Dimension Diameter |
 |---|-----------------|-------------------|
 | Måler | Radius (centrum til kant) | Diameter (kant til kant gennem centrum) |
-| Mållinje | Centrum → buepunkt | Buepunkt → buepunkt (gennem centrum) |
+| Mållinje | Radial henvisningslinje fra buen til etiketten | Tværs over cirklen gennem centrum, eller en henvisningslinje fra buen, når etiketten er udenfor |
 | Etiketpræfiks | `R` | `⌀` |
-| Pilespidser | Én (ved buepunktet) | To (ved begge buepunkter) |
+| Pilespidser | Én (ved buepunktet) | To med etiketten indenfor, én med den udenfor |
 | Bedst til | Angivelse af én side af et buet element | Angivelse af fulde cirkulære mål |
 
 ## Redigere etiketten — simpel tilstand
 
-**Dobbeltklik** et placeret radiusmål for at åbne teksteditoren i **simpel** tilstand. Editoren er forudfyldt med den aktuelle gengivne værdi (f.eks. `R 5.00`), så du kan placere markøren og redigere den direkte.
+**Dobbeltklik** et placeret radiusmål for at åbne teksteditoren i **simpel** tilstand. Editoren er forudfyldt med den aktuelle gengivne værdi (f.eks. `R5.00`), så du kan placere markøren og redigere den direkte.
 
 | Funktion | Adfærd |
 |---------|-----------|

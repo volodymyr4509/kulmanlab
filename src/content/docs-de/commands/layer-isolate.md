@@ -21,7 +21,7 @@ Der Befehl `LayerIsolieren` friert alle Layer **außer** denen der ausgewählten
 **Aktivieren, dann auswählen**:
 
 1. Geben Sie `LayerIsolieren` ein oder klicken Sie auf die Schaltfläche in der Symbolleiste.
-2. **Objekte auswählen** — klicken Sie auf einzelne Entitäten oder ziehen Sie, um flächig auszuwählen.
+2. **Objekte auswählen** — klicken Sie auf einzelne Entitäten oder klicken Sie zwei Ecken eines Rahmens an, um flächig auszuwählen.
 3. Drücken Sie **Enter** oder **Space** zur Bestätigung — die Isolierung wird angewendet.
 
 ## Tastaturkürzel

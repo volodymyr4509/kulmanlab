@@ -44,7 +44,7 @@ Alih-alih mengklik sudut kedua, tekan `D` tepat setelah sudut pertama untuk bera
 3. **Gerakkan kursor** di sekitar sudut pertama — persegi panjang dipratinjau secara langsung di kuadran (kiri atas, kanan atas, kiri bawah, kanan bawah) tempat kursor berada saat ini.
 4. **Klik** untuk menempatkannya pada arah tersebut.
 
-Tekan `D` lagi pada langkah pemilihan arah untuk memasukkan ulang lebar dan tinggi, sudah terisi dengan apa yang baru saja Anda ketik.
+Tekan `D` pada langkah pemilihan arah untuk mematikan Entri Dimensi dan kembali memilih sudut berseberangan; tekan `D` lagi untuk memasukkan ulang lebar dan tinggi, sudah terisi dengan apa yang baru saja Anda ketik.
 
 Lebar dan tinggi diingat dari persegi panjang terakhir yang Anda beri dimensi: pada kedua prompt, nilai sebelumnya muncul terisi sebelumnya dan siap dikonfirmasi dengan **Enter**, atau Anda bisa langsung mulai mengetik untuk menggantinya dengan angka baru.
 
@@ -54,8 +54,8 @@ Lebar dan tinggi diingat dari persegi panjang terakhir yang Anda beri dimensi: p
 |-----|--------|
 | `0`–`9`, `.`, `-` | Mulai entri koordinat X, atau (dalam mode Entri Dimensi) field lebar/tinggi |
 | `,` | Kunci X dan pindah ke entri Y |
-| `D` | Setelah sudut pertama: beralih ke Entri Dimensi; pada langkah arah: masukkan ulang lebar/tinggi |
-| `Enter` | Konfirmasi koordinat, lebar, atau tinggi yang diketik |
+| `D` | Setelah sudut pertama, aktifkan Entri Dimensi; tekan lagi untuk mematikannya |
+| `Enter` / `Space` | Konfirmasi koordinat, lebar, atau tinggi yang diketik |
 | `Escape` | Batal |
 
 Sisi selalu horizontal dan vertikal — tidak ada penguncian sudut untuk perintah persegi panjang.
@@ -69,7 +69,7 @@ Persegi panjang yang dipilih menampilkan grip di setiap vertex dan di titik teng
 | **Sudut** | Masing-masing dari 4 vertex | Seret untuk memindahkan vertex tersebut; dua sisi yang berdekatan meregang mengikuti — sudut yang berlawanan tetap diam |
 | **Titik tengah sisi** | Titik tengah masing-masing dari 4 sisi | Seret untuk menerjemahkan kedua titik akhir sisi tersebut bersama-sama, menjaga panjang dan sudut sisi |
 
-Menyeret grip sudut mengubah persegi panjang menjadi segi empat yang tidak persegi. Jika Anda hanya perlu persegi panjang dengan ukuran berbeda, seret sudut sambil menjaga sisi kira-kira ortogonal, atau hapus dan gambar yang baru.
+Menyeret grip sudut mengubah persegi panjang menjadi segi empat yang tidak persegi. Untuk mengubah ukuran persegi panjang dan tetap persegi panjang, seret titik tengah sisi lurus ke luar, atau gunakan [Stretch](../stretch/).
 
 ## Memilih persegi panjang
 
@@ -94,6 +94,9 @@ Semua perintah edit polyline berlaku. Persegi panjang adalah polyline tertutup, 
 | [Scale](../scale/) | Menskalakan keempat vertex secara seragam dari titik dasar |
 | [Offset](../offset/) | Membuat persegi panjang paralel (masuk atau keluar) pada jarak tetap |
 | [Trim](../trim/) | Menghapus satu rentang di antara dua perpotongan, menyisakan polyline terbuka |
+| [Fillet](../fillet/) | Membulatkan sudut dengan busur tangen |
+| [Chamfer](../chamfer/) | Memotong miring sebuah sudut |
+| [Explode](../explode/) | Memecah persegi panjang menjadi empat garis terpisah |
 | [Delete](../delete/) | Menghapus persegi panjang dari gambar |
 
 ## Properti
@@ -108,14 +111,13 @@ Ketika persegi panjang dipilih, panel properti menampilkan field yang sama seper
 | Layer | `0` | Penetapan layer |
 | Linetype | ByLayer | Pola tipe garis bernama |
 | Linetype Scale | 1 | Faktor skala pada pola tipe garis |
-| Thickness | 0 | Ketebalan ekstrusi |
+| Lineweight | ByLayer | Tebal garis di layar dan saat dicetak |
 
 **Geometri**
 
 | Properti | Arti |
 |----------|---------|
-| Closed | Selalu `true` untuk persegi panjang |
-| Vertex Count | Selalu `4` untuk persegi panjang yang tidak dimodifikasi |
+| Closed | `true` untuk persegi panjang yang baru digambar |
 | Vertices | Koordinat keempat sudut |
 
 ## Rectangle vs Polyline vs Line
@@ -130,6 +132,6 @@ Ketika persegi panjang dipilih, panel properti menampilkan field yang sama seper
 
 ## DXF — entitas LWPOLYLINE
 
-Persegi panjang disimpan sebagai entitas `LWPOLYLINE` tertutup dengan empat vertex. Semua properti — koordinat vertex, warna, layer, tipe garis, skala tipe garis, dan ketebalan — dapat dipertukarkan tanpa kehilangan data.
+Persegi panjang disimpan sebagai entitas `LWPOLYLINE` tertutup dengan empat vertex. Semua properti — koordinat vertex, warna, layer, tipe garis, skala tipe garis, dan tebal garis — dapat dipertukarkan tanpa kehilangan data.
 
 Tidak ada tipe `RECTANGLE` khusus dalam DXF. Ketika file dibuka kembali, bentuk muncul sebagai polyline empat vertex tertutup, bukan persegi panjang. Penampil atau editor DXF mana pun yang mendukung `LWPOLYLINE` (LibreCAD, FreeCAD, dll.) akan menampilkannya dengan benar.

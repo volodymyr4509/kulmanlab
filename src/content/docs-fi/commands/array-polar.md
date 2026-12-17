@@ -29,7 +29,7 @@ order: 17
 - Kulma ja Täyttö ovat kaksi tapaa sanoa sama asia, joten toisen muuttaminen muotoilee toisen uudelleen. Täydellä kierroksella viimeinen kohde pysähtyy askelen ennen ensimmäistä; kierroksen osalla se osuu täsmälleen täyttökulmaan.
 - Vaihda lukua painamalla sen valinnan kirjainta. Kehote on esitäytetty nykyisellä arvolla — korvaa se kirjoittamalla ja paina **Enter** tai **Space**; muuttamattomana vahvistettuna ruudukko pysyy ennallaan.
 - Määrä ottaa vain kokonaislukuja; Kulma ja Täyttö ottavat desimaaleja ja alussa `-` myötäpäivään. Kulma tai täyttö 0 hylätään, samoin kulma yli 180° tai täyttö yli 360° — terminaali kertoo syyn.
-- Liian pieni Kulma, johon kaikki kohteet eivät mahdu, pudottaa ne, joille ei ole tilaa, ja terminaali ilmoittaa uuden määrän.
+- Liian suuri Kulma, johon kaikki kohteet eivät mahdu, pudottaa ne, joille ei ole tilaa, ja terminaali ilmoittaa uuden määrän.
 - Toimii kaikille kohdetyypeille: jokainen kopio on alkuperäinen käännettynä keskipisteen ympäri tai siirrettynä, täsmälleen kuten [Rotate](../rotate/) ja [Move](../move/) tekisivät.
 
 ## Näppäinopas

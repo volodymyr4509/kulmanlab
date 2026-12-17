@@ -8,7 +8,7 @@ order: 6
 
 # Dimension Continue
 
-`ÖlçüSürekli` komutu, mevcut bir ölçünün **ikinci uzatma çizgisinden** yeni ölçüler zinciri oluşturur. Her yeni segment aynı ölçüm ekseni üzerinde ve temel ölçüyle aynı ölçü çizgisi kaydırmasında yerleştirilir. Tüm stil özellikleri — ok boyutu, metin yüksekliği, uzatma çizgisi uzunlukları — temel ölçüden otomatik olarak kopyalanır.
+`ÖlçüSürekli` komutu (kısaltma `dco`), mevcut bir ölçünün **ikinci uzatma çizgisinden** yeni ölçüler zincirler. Her yeni parça, temel ölçüyle aynı ölçüm ekseni üzerine ve aynı ölçü çizgisi ötelemesine yerleştirilir. Ok uçları, boyutlar, uzatma çizgisi uzunlukları, hassasiyet ve birim biçimi temel ölçüden otomatik kopyalanır; yazı tipi, kalın, italik, çerçeve ve metin boşluğu kopyalanmaz.
 
 ## Zincirleme Ölçülerin Görünümü
 
@@ -24,9 +24,9 @@ Her dikdörtgen ayrı bir `DIMENSION` nesnesidir. Aynı ölçü çizgisi konumun
 
 ## Zinciri Başlatma
 
-1. Terminale `ÖlçüSürekli` yazın veya araç çubuğundaki **Dimension Continue** düğmesine tıklayın.
+1. Terminale `ÖlçüSürekli` (veya `dco`) yazın ya da araç çubuğundaki **Ölçü sürekli** düğmesine tıklayın.
 2. **Temel sizin için seçilir** — çizimdeki son doğrusal veya hizalı ölçü; tıklama gerekmez.
-3. **Yalnızca çizimde hiç yoksa** temel bir ölçüyü tıklamanız istenir.
+3. **Yalnızca çizimde hiç yoksa** temel ölçüye tıklamanız istenir — önce doğrusal veya hizalı bir ölçü yerleştirin.
 4. **Sonraki uzatma çizgisi başlangıç noktasını tıklayın** — imleci hareket ettirdikçe önizleme yeni ölçüyü gösterir. Ya da tam koordinat için `X,Y` yazıp **Enter** tuşuna basın.
 5. Zinciri uzatmak için tıklamaya (veya yazmaya) devam edin. Yerleştirilen her ölçü otomatik olarak yeni temel olur.
 6. Zinciri tamamlamak için **Enter**, **Boşluk** veya **Escape** tuşuna basın.
@@ -38,10 +38,13 @@ Her dikdörtgen ayrı bir `DIMENSION` nesnesidir. Aynı ölçü çizgisi konumun
 | Ölçüm yönü / açısı | Evet — tüm zincir için kilitli |
 | Ölçü çizgisi kaydırması (ölçülen noktalardan mesafe) | Evet |
 | Ok boyutu | Evet |
-| Metin yüksekliği | Evet |
+| Metin yüksekliği | Evet — temel ölçünün stilindeki yükseklik, sonradan üzerinde değiştirilen değil |
 | Uzatma çizgisi kaydırması ve uzatması | Evet |
 | Metin hizalaması | Evet |
-| Stil adı | Evet |
+| Ok uçları | Evet |
+| Hassasiyet ve birim biçimi | Evet |
+| Yazı tipi, kalın, italik | Hayır — düz varsayılan metin |
+| Çerçeve ve metin boşluğu | Hayır — çerçeve yok, varsayılan boşluk |
 | Renk, çizgi türü, çizgi kalınlığı | Evet |
 | Katman | Hayır — mevcut katmanı kullanır |
 
@@ -72,7 +75,7 @@ Zincirin ortasında yön değiştirilemez. Farklı bir yönde ölçü almak içi
 | Başlangıç noktası | Son temel ölçünün ext2'sinde sabit | İstediğiniz yere tıklayın |
 | Açı | Temele kilitli | Serbest |
 | Kaydırma | Temeldan miras alınır | İmleç veya yazıyla ayarlanır |
-| Stil | Temelden miras alınır | Mevcut stil |
+| Stil | Çoğunlukla temelden devralınır | Geçerli stil |
 | En iyi | Bir sıra boyunca biriken ölçümler | İlk ölçü veya yön değiştirme |
 
 ## Yerleştirme Sonrası Etiketleri Düzenleme — simple mode
@@ -95,4 +98,4 @@ Zincirdeki her segment DXF dosyasında bağımsız bir `DIMENSION` nesnesi olara
 
 ## Ölçü stili
 
-Zincirin ilk ölçüsü normalde geçerli [ölçü stilini](../dimension-style/) kopyalar. Her devam ölçüsü temel ölçünün tüm görünümünü devralır; geçerli stil değişse bile zincir tutarlı kalır.
+Zincirdeki ilk ölçü normalde geçerli [DimensionStyle](../dimension-style/) stilini kopyalar. Her devam ölçüsü daha sonra, çalışırken geçerli stil değişse bile yukarıda listelenen özellikleri geçerli stilden değil kendi temel ölçüsünden kopyalar.

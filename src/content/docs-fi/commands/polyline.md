@@ -95,11 +95,11 @@ Valittu polylinja näyttää kaksi kahvatyyppiä:
 | Kahva | Sijainti | Mitä se tekee |
 |------|----------|--------------|
 | **Kärki** | Jokaisessa sijoitetussa pisteessä | Vedä sijoittaaksesi kyseisen kärjen uudelleen; kaikki yhdistetyt segmentit venyvät seuraamaan |
-| **Segmentin keskipiste** | Jokaisen segmentin keskus | Vedä siirtääksesi kyseisen segmentin **molemmat** päätepisteet yhdessä, säilyttäen segmentin pituuden ja kulman |
+| **Segmentin keskipiste** | Jokaisen segmentin keskus | Suorassa segmentissä vedä siirtääksesi **molemmat** päätepisteet yhdessä, säilyttäen pituuden ja kulman; kaarisegmentissä vedä taivuttaaksesi sitä |
 
-Segmentin keskipistekahva on ainutlaatuinen polylinjoille — sen avulla voit liu'uttaa yksittäistä segmenttiä sivuttain muuttamatta sen pituutta. [Line](../line/)-entiteetillä keskipistekahva sen sijaan aktivoi Move-komennon koko entiteetille.
+Segmentin keskipistekahva antaa liu'uttaa yksittäistä suoraa segmenttiä sivuttain muuttamatta sen pituutta. [Line](../line/)-entiteetillä keskipistekahva sen sijaan aktivoi Move-komennon koko entiteetille.
 
-**Kaarisegmentin** kahvat toimivat kuten suoran segmentin — päätepisteen kärjen tai segmentin keskipistekahvan vetäminen muotoilee kaarta uudelleen pitäen sen bulge-arvon (sisäkulman) vakiona ja sovittaen sen uuden sijainnin kautta, samoin kuin [Arc](../arc/)-entiteetin omat kahvat.
+**Kaarisegmentissä** päätekärjen vetäminen muotoilee kaarta uudelleen pitäen bulge-arvon (sisäkulman) ja sovittaen sen uuteen sijaintiin. Keskipistekahvan vetäminen sen sijaan taivuttaa kaarta: päätekärjet pysyvät paikoillaan ja kaari kulkee pisteen kautta, johon vedät.
 
 Yhtä "siirrä koko polylinja" -kahvaa ei ole. Siirtääksesi koko polun, käytä [Move](../move/)-komentoa.
 
@@ -108,7 +108,7 @@ Yhtä "siirrä koko polylinja" -kahvaa ei ole. Siirtääksesi koko polun, käyt�
 | Menetelmä | Käyttäytyminen |
 |--------|-----------|
 | **Napsauta** | Valitsee polylinjan, jos napsautus osuu minkä tahansa segmentin osumaetäisyyden sisään |
-| **Vedä oikealle** (tiukka) | Kaikkien kärkien on oltava laatikon sisällä |
+| **Vedä oikealle** (tiukka) | Koko polun, kaaret mukaan lukien, on oltava laatikon sisällä |
 | **Vedä vasemmalle** (risteys) | Mikä tahansa segmentti, joka leikkaa laatikon rajan, valitsee koko polylinjan |
 
 Koska polylinja on yksi entiteetti, risteysvalinta, joka koskettaa mitä tahansa segmenttiä, valitsee kaikki segmentit.
@@ -146,14 +146,13 @@ Kun polylinja on valittu, ominaisuuspaneeli näyttää:
 | Taso | `0` | Tason kohdistus |
 | Linetype | ByLayer | Nimetty viivakuvio |
 | Linetype Scale | 1 | Viivakuvion skaalauskerroin |
-| Thickness | 0 | Suulakepuristuksen paksuus |
+| Lineweight | ByLayer | Viivan leveys näytöllä ja tulosteessa |
 
 **Geometria**
 
 | Ominaisuus | Merkitys |
 |----------|---------|
 | Closed | Yhdistyykö viimeinen kärki takaisin ensimmäiseen |
-| Vertex Count | Kärkien kokonaismäärä |
 | Vertices | Kaikkien kärkien koordinaattiluettelo |
 
 ## Polyline vs Line — kumpaa käyttää
@@ -169,7 +168,7 @@ Kun polylinja on valittu, ominaisuuspaneeli näyttää:
 
 ## DXF — LWPOLYLINE-entiteetti
 
-Polylinjat tallennetaan `LWPOLYLINE`-entiteetteinä DXF-tiedostossa. Kaikki ominaisuudet — kärkien koordinaatit, close-lippu, väri, taso, linetype, linetype-mittakaava ja paksuus — säilyvät edestakaisessa matkassa ilman häviötä. [Rectangle](../rectangle/)-komennolla piirretyt suorakulmiot tallennetaan myös `LWPOLYLINE`-muodossa (suljettu, neljä kärkeä) eivätkä ole erotettavissa DXF-tasolla.
+Polylinjat tallennetaan `LWPOLYLINE`-entiteetteinä DXF-tiedostossa. Kaikki ominaisuudet — kärkien koordinaatit, close-lippu, väri, taso, linetype, linetype-mittakaava ja viivanpaksuus — säilyvät edestakaisessa matkassa ilman häviötä. [Rectangle](../rectangle/)-komennolla piirretyt suorakulmiot tallennetaan myös `LWPOLYLINE`-muodossa (suljettu, neljä kärkeä) eivätkä ole erotettavissa DXF-tasolla.
 
 Jokaisella kärjellä on myös **bulge**-arvo (DXF-ryhmäkoodi 42) — 0 suoralle segmentille seuraavaan kärkeen tai kaarevalle etumerkillinen neljänneskulman tangentti (positiivinen kaartaa vastapäivään, negatiivinen myötäpäivään). Bulge-arvot säilyvät häviöttä, joten toisen CAD-sovelluksen DXF:stä tuotu kaarisegmenttejä sisältävä polylinja piirtyy, valitaan, muokataan kahvoista, leikataan, jatketaan ja viivoitetaan täsmälleen kuten täällä Kaari-valinnalla piirretty.
 

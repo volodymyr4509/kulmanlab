@@ -96,4 +96,4 @@ Zobacz [Edytor tekstu — tryb rich](../../interface/text-editor/#tryb-rich) w c
 
 ## Zgodność z DXF
 
-KulmanLab odczytuje i zapisuje elementy `MLEADER` oraz ich nazwane rekordy `MLEADERSTYLE`. Groty, ramiona, geometria półki, tekst, przyleganie, obrót, ramka i powiązany styl są zachowywane tam, gdzie obsługuje je DXF. Wartości domyślne nowych odnośników ustawisz w [LeaderStyle](../leader-style/).
+KulmanLab odczytuje i zapisuje elementy `MULTILEADER` oraz nazwane rekordy `MLEADERSTYLE`. Groty, ramiona, geometria półki, tekst i formatowanie, przyleganie, obrót i ramka są zachowywane tam, gdzie obsługuje je DXF. Linia odniesienia nie jest powiązana z nazwanym stylem: eksportowane odnośniki odwołują się do `Standard`.

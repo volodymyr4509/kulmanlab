@@ -44,7 +44,7 @@ Click entity → press Delete key → done
 
 ## Pagbawi ng mga tinanggal na entity
 
-Puwedeng i-undo ang mga pagtanggal gamit ang [Undo](../undo/) command (i-type ang `Bawiin` o gamitin ang toolbar button). Hanggang **20 hakbang** ang puwedeng i-reverse kada file, at nananatili ang history kahit mag-reload ng page. Kung lumagpas ka na sa 20 pagtanggal nang hindi nag-save, hindi na mababawi ang mga naunang pagtanggal.
+Maa-undo ang mga pagtanggal gamit ang [Undo](../undo/) command (i-type ang `Bawiin` o gamitin ang toolbar button). Hanggang **20 hakbang** ang mababawi bawat file, at nananatili ang history kahit i-reload ang pahina. Ang pagtanggal na higit sa 20 pagbabago na ang nakalipas ay hindi na mababawi ng Undo.
 
 ## Mga suportadong entity
 

@@ -8,7 +8,7 @@ order: 4
 
 # Fit
 
-Kinakalkula ng `Ibagay` command ang bounding box ng lahat ng entity sa drawing at ina-adjust ang zoom level at pan position para makita ang bawat entity nang may maliit na margin. Ito ang pinakamabilis na paraan para mabawi ang nawalang view o mag-orient pagkatapos mag-import ng DXF file.
+Kinakalkula ng `Ibagay` command ang bounding box ng lahat ng entity sa drawing at ina-adjust ang zoom level at pan position para makita ang bawat entity nang may maliit na margin. Hindi isinasama ang mga object na itinago ng [Isolate](../isolate/) o [Hide](../hide/), kaya pinupuno ng nakahiwalay na bahagi ang view. Ito ang pinakamabilis na paraan para mabawi ang nawalang view o mag-orient pagkatapos mag-import ng DXF file.
 
 ## Pag-fit ng View
 
@@ -16,9 +16,15 @@ I-click ang **Fit** button sa toolbar o i-type ang `Ibagay` sa terminal. Agad na
 
 **I-double-click ang middle mouse button** para i-trigger ang parehong Fit operation anumang oras nang hindi kailangang i-activate ang anumang command — ang pinakamabilis na shortcut para i-reset ang nawalang view habang gumagawa.
 
+## Ano ang sinasakop ng Fit
+
+- **Model space:** lahat ng entity — o, kung may napiling object, ang seleksyon lang.
+- **Isang layout:** ang buong sheet.
+- **Layout na may napiling viewport:** ang buong model, sa loob ng viewport na iyon.
+
 ## Paano Gumagana ang Bounding Box Fit
 
-1. Hinahanap ng Fit ang axis-aligned na bounding box na sumasaklaw sa lahat ng entity (min X, max X, min Y, max Y).
+1. Sa Model space, hinahanap ng Fit ang axis-aligned bounding box na sumasaklaw sa mga entity (min X, max X, min Y, max Y).
 2. Naitatakda ang zoom level para punuin ng mas mataas o mas malapad na dimension ang canvas nang may margin.
 3. Naka-center ang view sa midpoint ng bounding box.
 

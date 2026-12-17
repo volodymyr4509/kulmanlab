@@ -29,12 +29,12 @@ Pituudet ja kulmat kirjoitetaan niin kuin nykyinen [DimensionStyle](../dimension
 
 Napsautus suljetun alueen sisällä täyttää sen ja tuo pinta-alan ja piirin kehotteeseen ja historiaan. Alue löydetään kuten [Hatch](../hatch/) sen löytää: erilliset päittäin kohtaavat viivat sulkevat alueen kuten murtoviiva, ja kaikki suljettu sen sisällä jätetään saarena pois — sen reuna lasketaan piiriin ja sen ala vähennetään.
 
-Pinta-ala on tavallinen luku neliöpiirustusyksiköissä — jalat ja tuumat eivät osaa kirjoittaa alaa — kun taas piiri seuraa yksikkömuotoa. Napsauta toisen alueen sisällä mitataksesi sen. Jos pistettä ei ympäröi mikään suljettu, terminaali kertoo syyn samoilla viesteillä kuin Hatch: no boundary found, point is not enclosed tai boundary is open.
+Pinta-ala on tavallinen luku neliöpiirustusyksiköissä — jalat ja tuumat eivät osaa kirjoittaa alaa — kun taas piiri seuraa yksikkömuotoa. Napsauta toisen alueen sisällä mitataksesi sen. Jos pistettä ei ympäröi mikään suljettu, terminaali kertoo syyn samoilla viesteillä kuin Hatch: rajaa ei löytynyt, piste ei ole suljetun alueen sisällä, raja on avoin tai raja on liian monimutkainen.
 
 ## Hyvä tietää
 
-- Se mittaa janoja, kaaria, ympyröitä, ellipsejä, murtoviivoja ja splinejä vasten; pituudet ja alat ovat tarkkoja, myös ellipseillä ja spline-käyrillä.
-- Jäädytettyjen tasojen kohteet ohitetaan; lukittujen tasojen kohteet mitataan.
+- Se mittaa janoja, kaaria, ympyröitä, ellipsejä, murtoviivoja ja splinejä vasten, myös lohkoviittausten sisäisiä; pituudet ja alat ovat tarkkoja, myös ellipseillä ja spline-käyrillä.
+- Jäädytettyjen tasojen ja [Isolate](../isolate/)- tai [Hide](../hide/)-komennolla piilotetut kohteet ohitetaan; lukittujen tasojen kohteet mitataan.
 - Suuressa piirustuksessa se katsoo vain kursorin lähellä olevaa, joten se pysyy reagoivana.
 
 ---

@@ -21,7 +21,7 @@ Komanda `ĮterptiBloką` atidaro visų brėžinio blokų peržiūrų paletę ir 
 
 ## Verta žinoti
 
-- Norėdami ištrinti bloką, spustelėkite šiukšliadėžę jo plytelėje ir patvirtinkite. Bloko, į kurį brėžinyje yra nuorodų, ištrinti negalima: jo plytelė sako **Naudojamas, negalima ištrinti**.
+- Norėdami ištrinti bloką, spustelėkite šiukšliadėžę jo plytelėje ir patvirtinkite. Bloko ištrynimo atšaukti negalima. Bloko, į kurį brėžinyje yra nuorodų, ištrinti negalima: jo plytelė sako **Naudojamas, negalima ištrinti**.
 - Brėžinys be blokų paletėje rodo **Šiame brėžinyje nėra blokų**.
 - **Escape** uždaro paletę, kai niekas nėra talpinama. Tai vienas iš prisegtų skydelių, iš kurių kairėje vienu metu rodomas tik vienas.
 

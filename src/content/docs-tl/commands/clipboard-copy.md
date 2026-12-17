@@ -23,7 +23,7 @@ Ito ang pagkakaiba nito sa [Copy](../copy/): dinodoble ng Copy ang mga entity sa
 **Buhayin muna, saka pumili** — magsimula nang walang piniling anuman:
 
 1. Pindutin ang `Ctrl+C` o i-type ang `KopyaSaClipboard` habang walang pinili.
-2. Ipinapakita ng prompt ang **pick objects to copy — Enter or Space to confirm**.
+2. Nakasulat sa prompt ang **Pumili ng mga object na kokopyahin — Enter o Space para kumpirmahin**.
 3. **Pumili ng mga bagay** — mag-click upang isali o alisin ang bawat entity sa pinili, o mag-drag upang pumili ayon sa lugar.
 4. Pindutin ang **Enter** o **Space** upang kopyahin ang pinili at lumabas.
 
@@ -39,6 +39,7 @@ Higit pa sa hubad na geometry ang dala ng laman ng clipboard, upang manatiling t
 | **Punto ng sanggunian** | Ang kaliwang ibabang sulok ng pinagsamang hangganan ng pinili — ang isinasabit ng ClipboardPaste sa cursor |
 | **Mga layer** | Tanging ang mga layer na talagang tinutukoy ng kinopyang entity, ayon sa pangalan |
 | **Mga linetype** | Tanging ang mga linetype na talagang tinutukoy ng kinopyang entity, ayon sa pangalan |
+| **Mga block** | Ang mga depinisyon ng block na iginuguhit ng mga kinopyang block reference, kasama ang mga naka-nest |
 
 Ang mga *tinutukoy* na tala lamang sa talahanayan ang sumasama sa kopya — hindi ang buong talahanayan ng layer at linetype ng pinagmulang guhit. Hindi na isinasama ang mga hatch pattern at hindi naman kailangan: ang talahanayan ng pattern ng isang guhit ay ang nakapaloob na default na hanay, at ang anumang `.pat` na na-upload mo ay nasa imbakang pang-gumagamit na ibinabahagi na sa pagitan ng mga tab, kaya ang na-paste na hatch ang mismong humahanap sa sariling pattern nito.
 
@@ -47,7 +48,7 @@ Ang mga *tinutukoy* na tala lamang sa talahanayan ang sumasama sa kopya — hind
 Kapag nagtagumpay, iniuulat ng terminal kung ilang entity ang naisulat:
 
 ```
-3 entities copied to clipboard
+Mga object na kinopya sa clipboard: 3 — idikit dito o sa ibang tab
 ```
 
 Kung tatanggihan ng browser ang pag-akses sa clipboard, ipinapakita ng terminal ang **Copy failed: clipboard access denied** at walang naisusulat. Desisyon iyon ng browser tungkol sa pahintulot, hindi kamalian ng guhit — tingnan ang [Mga pahintulot sa clipboard](#mga-pahintulot-sa-clipboard) sa ibaba.

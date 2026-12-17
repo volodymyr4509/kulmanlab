@@ -1,6 +1,6 @@
 ---
 title: "Komanda ObjectSnapSettings — braižymo nustatymai viename lange"
-description: "Komanda ObjectSnapSettings atidaro langą Braižymo nustatymai — objektų pritraukimą, kampo sekimą, smeigtukus, tinklelį, įvedamus duomenis, lasą ir rodymą — kiekvienas paaiškintas šalia sąrašo nedideliu piešiniu."
+description: "Komanda ObjectSnapSettings atidaro langą Braižymo nustatymai — objektų pritraukimą, kampo sekimą, objektų pritraukimo sekimą, tinklelį, įvedamus duomenis, lasą ir rodymą — kiekvienas paaiškintas šalia sąrašo nedideliu piešiniu."
 keywords: ["objektų pritraukimo nustatymai CAD", "liestinės pritraukimas CAD", "statmens pritraukimas CAD", "braižymo nustatymai", "object snap", "kulmanlab"]
 group: interface
 order: 9
@@ -9,7 +9,7 @@ order: 9
 
 # Object Snap Settings
 
-Komanda `PritraukimoNustatymai` atidaro langą **Braižymo nustatymai**, kuriame sukaupti visi valdymo juostos nustatymai. Kiekvienas nustatymas paaiškintas šalia sąrašo nedideliu piešiniu, nubraižytu taip, kaip jį braižo drobė. Atidarykite jį krumpliaračio mygtuku valdymo juostoje arba įveskite `PritraukimoNustatymai`. Nustatymo keitimas čia tolygus jo mygtuko perjungimui juostoje.
+Komanda `PritraukimoNustatymai` atidaro langą **Braižymo nustatymai**, kuriame sukaupti valdymo juostos braižymo nustatymai. Kiekvienas nustatymas paaiškintas šalia sąrašo nedideliu piešiniu, nubraižytu taip, kaip jį braižo drobė. Atidarykite jį krumpliaračio mygtuku valdymo juostoje arba įveskite `PritraukimoNustatymai`. Nustatymo keitimas čia tolygus jo mygtuko perjungimui juostoje. Pakeitimas matomas iškart; **OK** pakeitimus palieka, o **Atšaukti** arba lango uždarymas grąžina tai, kas buvo.
 
 ## Nustatymai
 
@@ -19,7 +19,7 @@ Lange yra keturios grupės. Grupėje **Objektų pritraukimas** kiekvienas pritra
 
 | Nustatymas | Ką daro |
 |---|---|
-| `OSNAP` | Vienu metu įjungia arba išjungia visus pritraukimus prie brėžinio: taškus, sankirtas, liestines, statmenis, lygiagretes, pratęsimus ir artimiausius taškus. Kiekvienas išlaiko savo nustatymą. Pritraukimui prie tinklelio, smeigtukams ir kampo sekimui tai neturi įtakos. Perjungiama ir klavišu **F3**. Pagal numatytuosius nustatymus įjungta. |
+| `OSNAP` | Vienu metu įjungia arba išjungia visus pritraukimus prie brėžinio: taškus, sankirtas, liestines, statmenis, lygiagretes, pratęsimus ir artimiausius taškus. Kiekvienas išlaiko savo nustatymą. Pritraukimui prie tinklelio, objektų pritraukimo sekimui ir kampo sekimui tai neturi įtakos. Perjungiama ir klavišu **F3**. Pagal numatytuosius nustatymus įjungta. |
 | `INT` | Žymeklis prisitraukia ten, kur susikerta dvi linijos, lankai, apskritimai ar kitos formos. Kai žymeklis laikomas ant kampo, jis prisitraukia ir ten, kur ta kryptis kerta ką nors nubrėžto. Pagal numatytuosius nustatymus įjungta. |
 | `TANG` | Kai linija braižoma nuo taško, nuveskite žymeklį ten, kur ji vos liestų apskritimą, lanką, elipsę ar splainą, ir jis ten prisitrauks. Veikia Linijoje, Polilinijoje ir kitose komandose bei tempiant linijos ar polilinijos galą. Pagal numatytuosius nustatymus išjungta. |
 | `PERP` | Kai linija braižoma nuo taško, priartinkite žymeklį prie linijos, lanko, apskritimo, elipsės, splaino ar polilinijos ir jis prisitrauks ten, kur nauja linija ją kerta stačiu kampu, pažymėtu žaliu stačiu kampu. Veikia Linijoje, Polilinijoje ir kitose komandose, tempiant linijos ar polilinijos galą bei per maketo vaizdo langus. Pagal numatytuosius nustatymus išjungta. |
@@ -36,8 +36,7 @@ Uždara polilinija taip pat prisitraukia prie jos apribotos srities vidurio, įv
 | Nustatymas | Ką daro |
 |---|---|
 | `ANGL` | Kai žymeklis priartėja prie vieno iš šių kampų nuo paskutinio taško, jis užsifiksuoja ta kryptimi, rodoma brūkšniniu spinduliu. Kol užfiksuotas, įveskite ilgį ir paspauskite Enter, kad taškas būtų tokiu atstumu. Kai pasiekiami keli spinduliai — kampo žingsnis, pažymėta linija, tęsinys — laimi arčiausiai žymeklio esantis. |
-| `PINS` | Akimirką palaikykite žymeklį ant pritraukimo taško, kad jį prisegtumėte; prisegtas taškas pažymimas žaliu pliusu. Prisegtas taškas skleidžia horizontalias ir vertikalias pagalbines linijas, o žymeklis prisitraukia prie jų ir jų sankirtų. |
-| `DIST` | Po `PINS`, pritemsta, kai smeigtukai išjungti. Paskutinis prisegtas taškas tampa pradiniu: kai žymeklis užsifiksuoja kampu nuo smeigtuko, įveskite ilgį ir paspauskite Enter, kad taškas būtų tokiu atstumu nuo jo. |
+| `OTRACK` | **Objektų pritraukimo sekimas.** Akimirką palaikykite žymeklį ant pritraukimo taško, kad jį prisegtumėte; jis pažymimas žaliu pliusu. Prisegtas taškas skleidžia horizontalias ir vertikalias pagalbines linijas, o žymeklis prisitraukia prie jų ir jų sankirtų. Paskutinis prisegtas taškas taip pat gali būti pradiniu: kai žymeklis užsifiksuoja kampu nuo jo, įveskite ilgį ir paspauskite Enter, kad taškas būtų tokiu atstumu nuo jo. |
 
 ### Tinklelis
 
@@ -58,10 +57,10 @@ Uždara polilinija taip pat prisitraukia prie jos apribotos srities vidurio, įv
 
 ## Valdymo juostoje
 
-`LWT`, `GRID`, `SNAP`, `ANGL`, `PINS`, `DIST`, `REL`, `LASSO` ir `LOCK` yra juostos mygtukai, nubraižyti kaip ženklai, o ne žodžiai: pilki, kol išjungti, ir akcento spalvos, kol įjungti. Užveskite žymeklį, kad pamatytumėte pavadinimą, o ties `ANGL` — ir naudojamą kampą. Šio lango žymos įvardija tuos pačius mygtukus. Objektų pritraukimai yra sąraše už mygtuko su kvadratu ir maža rankenėle jo kampe, šalia krumpliaračio; jis šviečia, kol objektų pritraukimas įjungtas. Kiekvienoje sąrašo eilutėje rodoma drobės naudojama žymė, pavadinimas ir varnelė. Skirtukas atskiria **Objektų pritraukimas**, o po juo esančios eilutės pritemsta, kai jis išjungtas. Eilutė, kuri tik be varnelės, nepritemsta; pritemsta tik tos, kurių jungiklis virš jų išjungtas. Paspauskite **F3** bet kada, net komandos viduryje ar rašydami, kad įjungtumėte ir išjungtumėte objektų pritraukimą.
+`LWT`, `GRID`, `SNAP`, `ANGL`, `REL`, `LASSO` ir `OTRACK` yra juostos mygtukai, nubraižyti kaip ženklai, o ne žodžiai: pilki, kol išjungti, ir akcento spalvos, kol įjungti. Užveskite žymeklį, kad pamatytumėte pavadinimą, o ties `ANGL` — ir naudojamą kampą. Šio lango žymos įvardija tuos pačius mygtukus. Makete, kai pažymėtas rodinio langas, juostoje pirmiausia rodomas to lango užraktas ir mastelis. Objektų pritraukimai yra sąraše už mygtuko su kvadratu ir maža rankenėle jo kampe, prieš objektų izoliavimo mygtuką ir krumpliaratį; jis šviečia, kol objektų pritraukimas įjungtas. Kiekvienoje sąrašo eilutėje rodoma drobės naudojama žymė, pavadinimas ir varnelė. Skirtukas atskiria **Objektų pritraukimas**, o po juo esančios eilutės pritemsta, kai jis išjungtas. Eilutė, kuri tik be varnelės, nepritemsta; pritemsta tik tos, kurių jungiklis virš jų išjungtas. Paspauskite **F3** bet kada, net komandos viduryje ar rašydami, kad įjungtumėte ir išjungtumėte objektų pritraukimą.
 
-Numatytieji nustatymai: objektų pritraukimas, sankirta, tinklelio rodymas, smeigtukai, atstumo sekimas ir linijų storiai įjungti; kampo sekimas prasideda nuo 45°. Pritraukimas prie tinklelio, liestinė, statmuo, lygiagretė, pratęsimas, artimiausias, santykinė įvestis ir lasas išjungti. **Atkurti numatytuosius** grąžina visus nustatymus į pradinę būseną.
+Numatytieji nustatymai: objektų pritraukimas, sankirta, tinklelio rodymas, objektų pritraukimo sekimas ir linijų storiai įjungti; kampo sekimas prasideda nuo 45°. Pritraukimas prie tinklelio, liestinė, statmuo, lygiagretė, pratęsimas, artimiausias, santykinė įvestis ir lasas išjungti. **Atkurti numatytuosius** grąžina visus nustatymus į pradinę būseną.
 
 ---
 
-*Susiję: [Vector Pins](../../interface/vector-pins/), [Distance Tracking](../../interface/distance-tracking/), [Grid & Snap](../../interface/grid-snap/), [Koordinačių įvedimas](../../interface/coordinate-entry/)*
+*Susiję: [Objektų pritraukimo sekimas](../../interface/vector-pins/), [Distance Tracking](../../interface/distance-tracking/), [Grid & Snap](../../interface/grid-snap/), [Koordinačių įvedimas](../../interface/coordinate-entry/)*

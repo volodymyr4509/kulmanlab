@@ -18,18 +18,18 @@ Duas formas de executá-lo, o mesmo padrão de [Delete](../delete/):
 
 **Selecione primeiro, depois explode** — o caminho mais rápido:
 
-1. Selecione uma ou mais polilinhas no canvas.
+1. Selecione uma ou mais polilinhas ou referências de bloco no canvas.
 2. Digite `Explodir` no terminal ou escolha **Explode** no menu suspenso do painel Edit.
 
-As polilinhas selecionadas são explodidas instantaneamente — sem etapa de confirmação separada, já que algo já está selecionado.
+As polilinhas e referências de bloco selecionadas são explodidas instantaneamente — sem etapa de confirmação separada, já que algo já está selecionado.
 
 **Ative, depois selecione**:
 
 1. Digite `Explodir` ou escolha **Explode** no menu suspenso sem nada selecionado.
 2. **Selecione polilinhas ou referências de bloco** — clique para alternar ou arraste para selecionar por área.
-3. Pressione **Enter** ou **Espaço** para confirmar e explodir as polilinhas selecionadas.
+3. Pressione **Enter** ou **Espaço** para confirmar e explodir a seleção.
 
-Durante a seleção só polilinhas e referências de bloco são pegas — clicar numa Line, num Circle ou em qualquer outra entidade não faz nada, e um arraste de área ignora todo o resto dentro ou cruzando.
+Durante a seleção só polilinhas e referências de bloco são pegas — clicar numa Line, num Circle ou em qualquer outra entidade apenas informa `Não é possível explodir este objeto`, e um arraste de área ignora todo o resto dentro ou cruzando.
 
 ## O que resulta disso
 
@@ -48,7 +48,7 @@ O explode pode ser desfeito em uma única etapa com [Undo](../undo/), como qualq
 
 | Método | Comportamento |
 |--------|---------------|
-| **Clique** | Põe ou tira da seleção a polilinha ou referência de bloco sob o cursor; clicar em outra entidade não faz nada |
+| **Clique** | Põe ou tira da seleção a polilinha ou referência de bloco sob o cursor; clicar em outra entidade não seleciona nada |
 | **Arrastar para a direita** (estrito) | Seleciona só polilinhas e referências de bloco totalmente dentro da caixa |
 | **Arrastar para a esquerda** (cruzamento) | Seleciona polilinhas e referências de bloco que cruzam a borda da caixa |
 | **Enter** / **Space** | Confirma e separa a seleção |

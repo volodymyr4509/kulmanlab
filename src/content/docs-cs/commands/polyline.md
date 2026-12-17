@@ -95,11 +95,11 @@ Vybraná polyline zobrazuje dva typy úchytů:
 | Úchyt | Poloha | Co dělá |
 |-------|--------|---------|
 | **Vrchol** | V každém umístěném bodě | Tažením přemístíte daný vrchol; všechny navazující segmenty se natáhnou, aby jej následovaly |
-| **Střed segmentu** | Střed každého segmentu | Tažením posunete **oba** koncové body daného segmentu společně, při zachování délky a úhlu segmentu |
+| **Střed segmentu** | Střed každého segmentu | U přímého segmentu tažením posunete **oba** koncové body společně při zachování délky a úhlu; u obloukového segmentu ho tažením ohnete |
 
-Úchyt středu segmentu je jedinečný pro polyline — umožňuje posunout jednotlivý segment do strany beze změny jeho délky. U [Line](../line/) naopak úchyt středu aktivuje příkaz Move pro celý objekt.
+Úchyt středu segmentu umožňuje posunout jednotlivý přímý segment do strany beze změny jeho délky. U [Line](../line/) naopak úchyt středu aktivuje příkaz Move pro celý objekt.
 
-**Obloukový segment** se chytá stejně jako přímý — tažení kteréhokoli koncového vrcholu nebo úchytu středu segmentu změní tvar oblouku, přičemž jeho vybočení (úhel oblouku) zůstane konstantní a oblouk se přizpůsobí novou polohou, stejně jako u úchytů samostatného objektu [Arc](../arc/).
+U **obloukového segmentu** tažení kteréhokoli koncového vrcholu změní tvar oblouku, přičemž jeho vybočení (úhel oblouku) zůstane konstantní a oblouk se proloží novou polohou. Tažení úchytu jeho středu místo toho oblouk ohne: oba koncové vrcholy zůstanou na místě a oblouk prochází přetaženým bodem.
 
 Neexistuje jediný úchyt „přesunout celou polyline". K přesunu celé cesty použijte příkaz [Move](../move/).
 
@@ -108,7 +108,7 @@ Neexistuje jediný úchyt „přesunout celou polyline". K přesunu celé cesty 
 | Metoda | Chování |
 |--------|---------|
 | **Klik** | Vybere polyline, pokud kliknutí padne v testovací vzdálenosti od kteréhokoli segmentu |
-| **Tažení doprava** (přísný) | Všechny vrcholy musí ležet uvnitř rámečku |
+| **Tažení doprava** (přísný) | Celá dráha včetně oblouků musí ležet uvnitř rámečku |
 | **Tažení doleva** (protínající) | Jakýkoli segment, který protíná hranici rámečku, vybere celou polyline |
 
 Protože je polyline jeden objekt, protínající výběr, který se dotkne kteréhokoli segmentu, vybere všechny segmenty.
@@ -146,14 +146,13 @@ Když je polyline vybrána, panel vlastností zobrazí:
 | Layer | `0` | Přiřazení k hladině |
 | Linetype | ByLayer | Pojmenovaný vzor typu čáry |
 | Linetype Scale | 1 | Měřítko vzoru typu čáry |
-| Thickness | 0 | Tloušťka vytažení |
+| Lineweight | ByLayer | Šířka čáry na obrazovce a v tisku |
 
 **Geometrie**
 
 | Vlastnost | Význam |
 |----------|--------|
 | Closed | Zda poslední vrchol navazuje zpět na první |
-| Vertex Count | Celkový počet vrcholů |
 | Vertices | Seznam souřadnic všech vrcholů |
 
 ## Polyline vs Line — kdy použít kterou
@@ -169,7 +168,7 @@ Když je polyline vybrána, panel vlastností zobrazí:
 
 ## DXF — objekt LWPOLYLINE
 
-Polyline se v souboru DXF ukládají jako objekty `LWPOLYLINE`. Všechny vlastnosti — souřadnice vrcholů, příznak uzavření, barva, hladina, typ čáry, měřítko typu čáry a tloušťka — se přenášejí beze ztráty. Obdélníky nakreslené příkazem [Rectangle](../rectangle/) se také ukládají jako `LWPOLYLINE` (uzavřená, čtyři vrcholy) a na úrovni DXF jsou od nich nerozeznatelné.
+Polyline se v souboru DXF ukládají jako objekty `LWPOLYLINE`. Všechny vlastnosti — souřadnice vrcholů, příznak uzavření, barva, hladina, typ čáry, měřítko typu čáry a tloušťka čáry — se přenášejí beze ztráty. Obdélníky nakreslené příkazem [Rectangle](../rectangle/) se také ukládají jako `LWPOLYLINE` (uzavřená, čtyři vrcholy) a na úrovni DXF jsou od nich nerozeznatelné.
 
 Každý vrchol nese také **vybočení (bulge)** (skupinový kód DXF 42) — 0 pro přímý segment k dalšímu vrcholu, nebo znaménkovou hodnotu vybočení odpovídající tangentě čtvrtiny úhlu pro zakřivený (kladné vybočení se stáčí proti směru hodinových ručiček, záporné po směru). Vybočení se přenášejí beze ztráty, takže polyline s obloukovými segmenty importovaná z DXF jiné CAD aplikace se vykresluje, vybírá, upravuje úchyty, ořezává, prodlužuje a šrafuje přesně jako ta, která byla nakreslena zde s volbou Oblouk.
 

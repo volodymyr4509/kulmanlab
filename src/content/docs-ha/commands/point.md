@@ -17,7 +17,7 @@ Umarnin `Ɗigo` yana sanya maki a kowane zaɓi kuma yana ci gaba da aiki har sai
    Kibiyar da ke kan wannan maɓalli (ko riƙe shi a danne) tana kuma nuna [Point Divide](../point-divide/) da [Point Interval](../point-interval/). Daga nan maɓallin yana nuna wanda ka zaɓa kuma yana fara shi idan an danna, har sai an sake loda shafin.
 
 2. **Danna** inda maki zai je, ko ka rubuta `X,Y` ka danna **Enter** don ainihin wuri. Kowane zaɓi yana sanya maki kuma tashar umarni tana rubuta haɗin kansa; umarnin yana ci gaba da aiki don na gaba.
-3. Ko kuma ka kulle alkibla daga [fil na vector](../../interface/vector-pins/) ka rubuta nisa — maki yana sauka daidai nisan nan tare da ita.
+3. Ko kuma ka kulle alkibla daga [ɗigon da aka bi](../../interface/vector-pins/) ka rubuta nisa — maki yana sauka daidai nisan nan tare da ita.
 4. Danna **Enter**, **Space** ko **Escape** don gamawa. Enter da Space suna gamawa ne kawai idan ba a rubuta komai ba.
 
 ## Yadda maki yake kama
@@ -36,4 +36,4 @@ Ana karanta maki daga DXF kuma ana rubuta su a matsayin abubuwan `POINT` tare da
 
 ---
 
-*Masu alaƙa: [Line](../line/) don shigar da haɗin kai iri ɗaya, da [Vector Pins](../../interface/vector-pins/) don sanya maki a wani nisa tare da alkibla.*
+*Masu alaƙa: [Line](../line/) don shigar da haɗin kai iri ɗaya, da [Bin kamawar abubuwa](../../interface/vector-pins/) don sanya maki a wani nisa tare da alkibla.*

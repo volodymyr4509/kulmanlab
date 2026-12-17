@@ -8,7 +8,7 @@ order: 3
 
 # Angle
 
-Lệnh `Góc` đo góc nội tại tại đỉnh được tạo bởi hai đoạn thẳng qua ba điểm bấm. Kết quả — luôn nằm trong khoảng 0° đến 180° — được hiển thị trong terminal với 4 chữ số thập phân. Đây là một trong ba lệnh đo lường — [Distance](../distance/) đo độ dài đường thẳng, và [Area](../area/) đo diện tích và chu vi của một đa giác.
+Lệnh `Góc` đo góc nội tại tại đỉnh được tạo bởi hai đoạn thẳng qua ba điểm bấm. Kết quả — luôn nằm trong khoảng 0° đến 180° — được hiển thị trong terminal với 4 chữ số thập phân. Ngoài [Measure](../measure/), lệnh đọc số đo của bản vẽ mà không cần chọn điểm, còn có hai lệnh: [Distance](../distance/) đo độ dài đường thẳng, và [Area](../area/) đo diện tích và chu vi của một đa giác.
 
 ## Cấu Trúc Phép Đo Góc
 
@@ -71,10 +71,10 @@ Thay vì bấm, nhập vị trí chính xác cho bất kỳ trong ba điểm:
 
 | Phím | Hành Động |
 |------|-----------|
-| `0`–`9`, `.`, `-` | Bắt đầu nhập tọa độ X |
+| `0`–`9`, `.`, `-` | Bắt đầu nhập tọa độ X, hoặc gõ độ dài khi con trỏ đã khóa theo một góc |
 | `,` | Khóa X và chuyển sang nhập Y |
 | `Backspace` | Xóa ký tự cuối cùng đã nhập |
-| `Enter` | Xác nhận tọa độ đã nhập |
+| `Enter` / `Space` | Xác nhận tọa độ hoặc độ dài đã nhập |
 | `Escape` | Hủy và thoát |
 
 ## Lưu Ý

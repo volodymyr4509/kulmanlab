@@ -72,7 +72,7 @@ Nustačius bazinį tašką, komanda stebi kampo sekimo žingsnį, nustatomą su 
 
 ## Move aktyvavimas iš rankenėlės
 
-Spustelėjus pasirinktos [Line](../line/) **vidurio rankenėlę**, Move paleidžiamas automatiškai, kai vidurio taškas jau nustatytas kaip bazinis taškas, o perkėlimo fazė aktyvi. Tai greičiausias būdas perkelti vieną liniją neperžengiant pasirinkimo žingsnio.
+Spustelėjus pasirinkto objekto **perkėlimo rankenėlę** — [Line](../line/) vidurį, [Circle](../circle/), [Arc](../arc/) ar [Ellipse](../ellipse/) centrą, [Text](../text/), [Point](../point/) ar bloko nuorodos įterpimo tašką arba [Hatch](../hatch/) vidurį — Move paleidžiamas automatiškai, kai ta rankenėlė jau nustatyta kaip bazinis taškas, o perkėlimo fazė aktyvi. Tai greičiausias būdas perkelti objektą neperžengiant pasirinkimo žingsnio.
 
 ## Pasirinkimas komandos metu
 

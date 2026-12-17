@@ -12,8 +12,8 @@ Arahan `PenunjukBuang` membuang satu lengan kepala anak panah daripada pelbagai 
 
 ## Membuang lengan
 
-1. Taip `PenunjukBuang` dalam terminal.
-2. **Klik pelbagai pemimpin** yang mempunyai dua atau lebih lengan. Jika pemimpin yang diklik hanya mempunyai satu lengan, terminal menunjukkan ralat dan menunggu pemilihan yang sah.
+1. Taip `PenunjukBuang` dalam terminal atau klik butang bar alat **Buang Lengan Penunjuk**.
+2. **Klik pelbagai pemimpin** yang mempunyai dua atau lebih lengan (dilangkau jika tepat satu penunjuk sebegitu sudah dipilih). Jika pemimpin yang diklik hanya mempunyai satu lengan, terminal menunjukkan ralat dan menunggu pemilihan yang sah.
 3. **Gerakkan kursor berhampiran lengan** yang ingin dibuang — lengan yang paling hampir diserlahkan dengan penanda.
 4. **Klik** untuk membuang lengan tersebut.
 
@@ -30,7 +30,7 @@ Lengan dibuang dan arahan kekal pada pemimpin yang sama, jadi anda boleh membuan
 
 ## Bagaimana lengan yang paling hampir ditentukan
 
-Arahan mengukur jarak tegak lurus dari kursor ke setiap segmen garis lengan (termasuk segmen dari titik lengan terakhir ke dogleg). Lengan dengan jarak terkecil diserlahkan dan akan dibuang semasa diklik.
+Arahan mengukur jarak dari kursor ke setiap lengan — segmen lurus dari hujungnya ke dogleg. Lengan dengan jarak terkecil ditanda pada hujungnya dan akan dibuang semasa diklik.
 
 ## Rujukan papan kekunci
 

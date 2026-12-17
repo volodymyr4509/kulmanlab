@@ -1,25 +1,25 @@
 ---
-title: Vector Pins — Snap Langs Referencelinjer i KulmanLab CAD
-description: Med Vector Pins kan du fastgøre et snap-punkt ved at holde markøren over det i et halvt sekund, og derefter følge markøren langs stiplede horisontale og vertikale referencelinjer gennem det fastgjorte punkt — justér ny geometri med eksisterende punkter uden hjælpelinjer.
+title: Objektsnapsporing — Snap Langs Referencelinjer i KulmanLab CAD
+description: Med objektsnapsporing kan du fastgøre et snap-punkt ved at holde markøren over det i et halvt sekund, og derefter følge markøren langs stiplede horisontale og vertikale referencelinjer gennem det fastgjorte punkt — justér ny geometri med eksisterende punkter uden hjælpelinjer.
 keywords: [vector pins, object snap tracking, referencelinjer, justeringssporing, snap tracking CAD, hjælpelinjer, kulmanlab]
 group: interface
 order: 2
 ---
 
-# Vector Pins
+# Objektsnapsporing
 
-**Vector Pins** er et tegnehjælpemiddel, der lader dig justere ny geometri med eksisterende punkter uden at tegne hjælpelinjer. Hold markøren over et snap-punkt i et halvt sekund for at *fastgøre* det — pin'en projicerer derefter usynlige horisontale og vertikale referencelinjer, og markøren snapper til dem, når den kommer tæt på. Det er KulmanLab CADs modstykke til object snap tracking i desktop CAD-software.
+**Objektsnapsporing** er et tegnehjælpemiddel, der lader dig justere ny geometri med eksisterende punkter uden at tegne hjælpelinjer. Hold markøren over et snap-punkt i et halvt sekund for at *fastgøre* det — pin'en projicerer derefter usynlige horisontale og vertikale referencelinjer, og markøren snapper til dem, når den kommer tæt på.
 
-Funktionen styres af **Pins**-knappen i kontrollinjen (ved siden af Grid, Snap og ANGL). Den er **slået til som standard**, og indstillingen gemmes på tværs af sessioner. Den står også under **Sporing** i vinduet [Tegneindstillinger](../../commands/object-snap-settings/).
+Funktionen styres af knappen **Objektsnapsporing** (`OTRACK`) i kontrollinjen. Den er **slået til som standard**, og indstillingen gemmes på tværs af sessioner. Den står også under **Sporing** i vinduet [Tegneindstillinger](../../commands/object-snap-settings/).
 
 ## Fastgøre et punkt
 
 1. Start en kommando, der beder om et punkt — [Line](../../commands/line/), [Circle](../../commands/circle/), [Move](../../commands/move/) og så videre.
 2. Bevæg markøren over et snap-punkt på eksisterende geometri — et endepunkt, midtpunkt eller centermarkør.
-3. **Hold markøren stille i 500 ms.** Markøren bliver til et grønt **plus** — punktet er nu fastgjort.
+3. **Hold markøren stille i 500 ms.** Et grønt **plus** vises på markøren — punktet er nu fastgjort.
 4. Gentag for at fastgøre så mange punkter du har brug for. Hver pin fortsætter med at projicere sine referencelinjer.
 
-Fastgørelse fungerer også uden for en kommando: at holde markøren over et **greb** på en markeret entitet fastgør det på samme måde.
+Fastgørelse fungerer også uden for en kommando: at holde markøren over et **greb** på en markeret entitet fastgør det på samme måde. Under en kommando kræver fastgørelse, at **Objektsnap** er slået til, da det er det, der sætter markøren på snap-punkter.
 
 ## Følge langs referencelinjer
 
@@ -42,16 +42,16 @@ Snappede koordinater hentes direkte fra pin'en, så justeringen er eksakt — in
 
 ## Snap-prioritet
 
-Almindelige geometriske snap — endepunkt, midtpunkt, centrum, skæringspunkt og de andre objektsnap — **har forrang** over pin-referencelinjer. Hvis markøren er tættere på et punktsnap end på en referencelinje, vinder punktsnappet. Pin-sporing udfylder hullerne mellem geometri, den blokerer aldrig snapning til selve geometrien.
+Geometriske snap — endepunkt, midtpunkt, centrum, skæringspunkt, tangent og vinkelret — **har forrang** over pin-referencelinjer. Hvis markøren er tættere på et punktsnap end på en referencelinje, vinder punktsnappet. Pin-sporing udfylder hullerne mellem geometri, den blokerer aldrig snapning til selve geometrien.
 
 ## Kombinere med vinkellås
 
-Vector pins fungerer sammen med vinkelsporing (**ANGL**-knappen i kontrollinjen). Når en kommando har låst markøren til en vinkelsporingsstråle:
+Objektsnapsporing fungerer sammen med vinkelsporing (**ANGL**-knappen i kontrollinjen). Når en kommando har låst markøren til en vinkelsporingsstråle:
 
 - Markøren forbliver begrænset til den låste retning.
 - Pin-snapning skifter til at målrette **skæringspunkterne mellem den låste stråle og pins referencelinjer** (kun foran strålens oprindelse).
 
-Dette besvarer spørgsmål som *"hvor krydser 45°-retningen fra mit sidste punkt højden af den cirkels centrum?"* — lås vinklen, og markøren klikker ind i krydsningspunktet. Stråle-snapning fungerer i alle kommandoer med vinkellås: Line, Polyline, Arc, Circle, Move, Copy, Area, Leader og ViewportCopy.
+Dette besvarer spørgsmål som *"hvor krydser 45°-retningen fra mit sidste punkt højden af den cirkels centrum?"* — lås vinklen, og markøren klikker ind i krydsningspunktet. Stråle-snapning fungerer i kommandoer med vinkellås, såsom Line, Polyline, Arc, Circle, Move, Copy, Area, Leader og ViewportCopy.
 
 ## Pin-livscyklus
 
@@ -60,8 +60,9 @@ Pins er beregnet til den aktuelle opgave, ikke som permanente markører. Alle pi
 | Hændelse | Hvorfor |
 |-------|-----|
 | En **ny kommando** starter | Hver operation starter med et rent sæt referencer |
+| Den kørende kommando **afsluttes** | Dens referencer er ikke længere nødvendige |
 | **Escape** trykkes | Standard annuller-alt-adfærd |
-| **Pins**-knappen slås fra | At slå funktionen fra fjerner dens tilstand |
+| **Objektsnapsporing** slås fra | At slå funktionen fra fjerner dens tilstand |
 | Skift mellem **model- og papirrum** | Pin-koordinater er specifikke for ét rum |
 
 Inden for én enkelt kommando kan du fastgøre, tegne, fastgøre igen og fortsætte — pins overlever hvert klik i en flerpunktskommando som Polyline.
@@ -78,8 +79,8 @@ Tegn en linje, der starter direkte under centrum af en cirkel:
 
 ## Bemærkninger
 
-- 500 ms-hovringen fungerer på enhver snap-markør, markøren kan nå — inklusive snap-punkter, der dukker op midt i en kommando.
-- At holde over et punkt, der allerede er fastgjort, gør ingenting; der findes ingen frigør-ved-hovring. Fjern pins med **Escape** eller ved at slå **Pins** fra.
+- 500 ms-hovringen fungerer på geometriens snap-punkter, såsom endepunkter, midtpunkter og centre — også dem, der tegnes midt i en kommando. Den fastgør ikke skærings-, tangent-, vinkelret-, nærmeste- eller gittersnap.
+- At holde over et punkt, der allerede er fastgjort, gør ingenting; der findes ingen frigør-ved-hovring. Fjern pins med **Escape** eller ved at slå **Objektsnapsporing** fra.
 - Snap-afstanden for referencelinjer er de samme 12 skærmpixels, der bruges af almindelig punktsnapning, så følelsen er konsistent ved ethvert zoomniveau.
-- Fastgjorte punkter vises som grønne plusser i stedet for deres normale snap-markører, så en nål forbliver synlig i stedet for at blive dækket af et udfyldt kvadrat.
+- Fastgjorte punkter markeres med grønne plusser. Når markøren hviler på et, vises snap-kvadratet omkring plusset.
 - Med **Forlængelse**-snappet slået til fortsætter en lige linje, der ender i et fastgjort punkt, forbi det som en prikket forlængelse, markøren kan følge.

@@ -13,9 +13,9 @@ Příkaz `ViewportCopy` zkopíruje výřez na novou pozici a zachová jeho měř
 ## Kopírování výřezu
 
 1. Přepněte na záložku papírového rozvržení.
-2. Volitelně kliknutím vyberte výřez předem.
-3. Napište `ViewportCopy` do terminálu nebo klikněte na tlačítko **Viewport Copy** v panelu nástrojů.
-4. Pokud nebyl žádný výřez vybrán předem, **klikněte na výřez**, který chcete kopírovat.
+2. Volitelně kliknutím na okraj výřezu ho vyberte předem.
+3. Napište `ViewportCopy` do terminálu nebo klikněte na tlačítko **Kopírovat výřez** v panelu výřezů vlevo.
+4. Pokud nebyl žádný výřez vybrán předem, **klikněte na okraj výřezu**, který chcete kopírovat.
 5. **Klikněte na základní bod** — vztažný bod posunutí. Nebo napište `X,Y` a stiskněte **Enter** pro přesnou souřadnici.
 6. **Klikněte na cíl** — výřez se umístí o posun základ→cíl. Nebo použijte zadání souřadnic / zámek úhlu.
 

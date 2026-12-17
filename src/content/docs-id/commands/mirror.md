@@ -89,6 +89,7 @@ Setiap tipe entitas didukung. Geometri dipantulkan melintasi sumbu secara matema
 | Polyline / Rectangle | Setiap vertex dipantulkan |
 | Text | Titik jangkar dipantulkan; string teks **tidak** dibalik |
 | Spline | Semua control vertex / titik fit dipantulkan |
+| Referensi blok | Dicerminkan sebagai satu kesatuan, sehingga teks yang digambar blok terbaca terbalik; teks atribut tetap terbaca normal |
 
 ## Mirror vs Copy
 

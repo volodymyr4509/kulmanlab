@@ -12,14 +12,14 @@ Zwei Umschalter in der Steuerleiste ermöglichen das Einblenden eines Referenzra
 
 | Schaltfläche | Funktion |
 |--------------|----------|
-| **Raster** | Zeigt ein visuelles Punkt- oder Linienraster auf der Zeichenfläche an |
-| **Einrasten** | Sperrt den Cursor auf den nächsten Rasterpunkt, wenn kein geometrischer Einrastpunkt näher ist |
+| **Raster** (*Raster anzeigen*) | Zeigt ein Linienraster auf der Zeichenfläche an |
+| **Einrasten** (*Am Raster fangen*) | Sperrt den Cursor auf den nächsten Rasterpunkt, wenn kein geometrischer Fang greift, und zeigt diese Punkte als Punktraster |
 
-Die beiden Umschalter sind unabhängig — Sie können das Raster anzeigen, ohne einzurasten, einrasten ohne das Raster anzuzeigen, oder beides zusammen verwenden.
+Die beiden Umschalter sind unabhängig: Sie können das Raster ohne Einrasten anzeigen oder bei ausgeschaltetem Raster einrasten. Solange Einrasten an ist, werden seine Punkte in jedem Fall angezeigt.
 
 ## Raster und Einrasten aktivieren
 
-Klicken Sie in der Steuerleisten-Werkzeugleiste auf **Raster** oder **Einrasten**. Der aktive Zustand wird hervorgehoben. Einstellungen werden sitzungsübergreifend gespeichert. **Raster** ist anfangs an und **Einrasten** aus. Beide stehen auch in der Gruppe **Raster** des Fensters [Zeichnungseinstellungen](../../commands/object-snap-settings/), wo auch die Objektfänge — einschließlich des Schalters **Objektfang**, **F3** — erklärt sind.
+Klicken Sie in der Steuerleiste auf die Schaltfläche **Raster anzeigen** oder **Am Raster fangen** (die Schaltflächen sind Symbole; fahren Sie darüber, um den Namen zu sehen). Der aktive Zustand wird hervorgehoben. Einstellungen werden sitzungsübergreifend gespeichert. **Raster** ist anfangs an und **Einrasten** aus. Beide stehen auch in der Gruppe **Raster** des Fensters [Zeichnungseinstellungen](../../commands/object-snap-settings/), wo auch die Objektfänge — einschließlich des Schalters **Objektfang**, **F3** — erklärt sind.
 
 Wenn **Einrasten** aktiviert ist, wechselt das Raster automatisch seine Darstellung von Linien zu **Punkten** — die Punkte markieren die exakten Positionen, auf die der Cursor einrastet.
 
@@ -45,8 +45,8 @@ Das bedeutet, Sie können mit aktiviertem Raster-Einrasten zeichnen und trotzdem
 ## Layout-Modus
 
 - **Modellraum** — Punkte oder Linien füllen den gesamten sichtbaren Zeichenflächenbereich.
-- **Layout-(Papier-)Raum** — Punkte werden auf das Papierrechteck begrenzt und reichen nicht darüber hinaus.
-- **Innerhalb eines Viewports** — Das Raster folgt dem Modell-Koordinatensystem im Maßstab des Viewports, sodass Punkte unabhängig von der Viewport-Vergrößerung auf dieselben Modelleinheiten ausgerichtet sind.
+- **Layout-(Papier-)Raum** — bei eingeschaltetem Einrasten bedecken die Punkte das Papierrechteck, in Papiereinheiten verteilt und gefangen. Nur mit Raster hat das Papier selbst kein Raster.
+- **Ansichtsfenster** — bei eingeschaltetem Raster und ausgeschaltetem Einrasten zeigt jedes Ansichtsfenster Rasterlinien in Modellkoordinaten im Maßstab des Ansichtsfensters.
 
 ## Typischer Arbeitsablauf
 

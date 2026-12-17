@@ -8,23 +8,23 @@ order: 8
 
 # Dimension Diameter
 
-`dimdiameter`-kommandot placerar ett diametermått på en båge eller cirkel. Måttlinjen sträcker sig över hela diametern — och passerar genom centrum mellan två diametralt motsatta bågpunkter — och märks `⌀ <värde>`. För att bara ange radien från centrum till en kant, använd [Dimension Radius](../dim-radius/).
+`DimensionDiameter`-kommandot (alias `ddi`) placerar ett diametermått på en båge eller cirkel. Med markören inne i cirkeln sträcker sig måttlinjen över hela diametern — genom centrum mellan två diametralt motsatta bågpunkter. Med markören utanför blir den en hänvisningslinje från den närmaste bågpunkten till etiketten. Etiketten visar `⌀<värde>`. För att bara ange radien från centrum till en kant, använd [Dimension Radius](../dim-radius/).
 
 ## Anatomin hos ett diametermått
 
 ```
-  ●──────────── ⌀ 10.00 ────────────●
+  ●──────────── ⌀10.00 ─────────────●
   (bortre bågpunkt)              (närmaste bågpunkt / textsida)
 ```
 
-- **Måttlinje** — sträcker sig över hela diametern, med pilspetsar vid båda bågskärningspunkterna.
+- **Måttlinje** — med etiketten inuti sträcker den sig över hela diametern med pilspetsar vid båda bågpunkterna; med etiketten utanför är den en hänvisningslinje med en enda pilspets vid den närmaste bågpunkten.
 - **Närmaste bågpunkt** — periferipunkten på markörsidan (där textetiketten sitter).
 - **Bortre bågpunkt** — den diametralt motsatta punkten.
 - **Etikett** — `⌀` följt av diametervärdet.
 
 ## Placera ett diametermått
 
-1. Skriv `dimdiameter` i terminalen eller klicka på **Dimension Diameter**-knappen i verktygsfältet.
+1. Skriv `DimensionDiameter` (eller `ddi`) i terminalen eller klicka på **Dimension Diameter**-knappen i verktygsfältet.
 2. **Klicka på en båge eller cirkel** för att markera den.
 3. **Flytta markören** för att rotera måttlinjen till önskad vinkel.
 4. **Klicka** för att placera måttet.
@@ -42,14 +42,14 @@ Endast **Arc**- och **Circle**-entiteter kan väljas.
 | | Dimension Diameter | Dimension Radius |
 |---|-------------------|-----------------|
 | Mäter | Full diameter (2 × radie) | Radie (centrum till kant) |
-| Måttlinje | Kant → kant genom centrum | Centrum → kant |
+| Måttlinje | Kant → kant genom centrum, eller en hänvisningslinje från bågen när etiketten är utanför | Radiell hänvisningslinje från bågen till etiketten |
 | Etikettprefix | `⌀` | `R` |
-| Pilspetsar | Två (vid båda bågpunkterna) | En (vid bågpunkten) |
+| Pilspetsar | Två med etiketten inuti, en med den utanför | En (vid bågpunkten) |
 | Bäst för | Fullständiga cirkulära hål- eller axelmått | Att ange en sida av en böjd form |
 
 ## Redigera etiketten — enkelt läge
 
-**Dubbelklicka** på ett placerat diametermått för att öppna textredigeraren i **enkelt** läge. Redigeraren är förifylld med det aktuella visade värdet (t.ex. `⌀ 10.00`) så att du kan placera markören och redigera det direkt.
+**Dubbelklicka** på ett placerat diametermått för att öppna textredigeraren i **enkelt** läge. Redigeraren är förifylld med det aktuella visade värdet (t.ex. `⌀10.00`) så att du kan placera markören och redigera det direkt.
 
 | Funktion | Beteende |
 |---------|-----------|

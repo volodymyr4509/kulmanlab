@@ -8,25 +8,25 @@ order: 7
 
 # Dimension Radius
 
-Perintah `dimradius` menempatkan dimensi radius pada busur atau lingkaran. Garis dimensi berjalan dari pusat ke titik pada lingkar dalam arah kursor, dilabeli `R <nilai>`. Untuk mengukur diameter penuh sebagai gantinya, gunakan [Dimension Diameter](../dim-diameter/).
+Perintah `DimensiRadius` (alias `dra`) menempatkan dimensi radius pada busur atau lingkaran. Kepala panah berada pada lingkar dalam arah kursor dari pusat, dan penunjuk radial menghubungkannya ke label, di dalam atau di luar lingkaran. Labelnya berbunyi `R<nilai>`. Untuk mengukur diameter penuh sebagai gantinya, gunakan [Dimension Diameter](../dim-diameter/).
 
 ## Anatomi dimensi radius
 
 ```
   ● (pusat)
    \
-    \  R 5.00
+    \  R5.00
      \
       ●────── teks (sisi kursor)
    (titik busur)
 ```
 
-- **Garis dimensi** — dari pusat melalui titik busur ke arah kursor, dengan kepala panah di busur.
+- **Garis dimensi** — penunjuk sepanjang arah radial, dari kepala panah pada busur ke kursor, dengan garis horizontal pendek yang membawa label.
 - **Label** — `R` diikuti nilai radius.
 
 ## Menempatkan dimensi radius
 
-1. Ketik `dimradius` di terminal atau klik tombol toolbar **Dimension Radius**.
+1. Ketik `DimensiRadius` (atau `dra`) di terminal atau klik tombol toolbar **Dimension Radius**.
 2. **Klik busur atau lingkaran** untuk memilihnya.
 3. **Gerakkan kursor** untuk mengorientasikan garis dimensi — titik busur mengikuti arah kursor dari pusat.
 4. **Klik** untuk menempatkan dimensi.
@@ -44,14 +44,14 @@ Hanya entitas **Arc** dan **Circle** yang dapat dipilih. Mengklik tipe entitas l
 | | Dimension Radius | Dimension Diameter |
 |---|-----------------|-------------------|
 | Mengukur | Radius (pusat ke tepi) | Diameter (tepi ke tepi melalui pusat) |
-| Garis dimensi | Pusat → titik busur | Titik busur → titik busur (melalui pusat) |
+| Garis dimensi | Penunjuk radial dari busur ke label | Melintasi lingkaran melalui pusat, atau penunjuk dari busur jika label di luar |
 | Awalan label | `R` | `⌀` |
-| Kepala panah | Satu (di titik busur) | Dua (di kedua titik busur) |
+| Kepala panah | Satu (di titik busur) | Dua jika label di dalam, satu jika di luar |
 | Terbaik untuk | Menganotasi satu sisi fitur melengkung | Menganotasi dimensi lingkaran penuh |
 
 ## Mengedit label — mode sederhana
 
-**Klik dua kali** dimensi radius yang ditempatkan untuk membuka editor teks dalam mode **sederhana**. Editor diisi terlebih dahulu dengan nilai yang dirender saat ini (mis. `R 5.00`) sehingga Anda dapat memposisikan kursor dan mengeditnya langsung.
+**Klik dua kali** dimensi radius yang ditempatkan untuk membuka editor teks dalam mode **sederhana**. Editor diisi terlebih dahulu dengan nilai yang dirender saat ini (mis. `R5.00`) sehingga Anda dapat memposisikan kursor dan mengeditnya langsung.
 
 | Fitur | Perilaku |
 |-------|---------|

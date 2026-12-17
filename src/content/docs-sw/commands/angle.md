@@ -8,7 +8,7 @@ order: 3
 
 # Angle
 
-Amri ya `Pembe` inapima pembe ya ndani kwenye kilele inayoundwa na sehemu mbili za mstari kupitia pointi tatu zilizopigiwa klik. Matokeo — daima kati ya 0° na 180° — yanaonyeshwa kwenye terminal kwa nafasi 4 za desimali. Ni moja ya amri tatu za kupima — [Distance](../distance/) inapima urefu wa mstari mnyoofu, na [Area](../area/) inapima eneo na mzunguko wa poligoni iliyofungwa.
+Amri ya `Pembe` hupima pembe ya ndani kwenye kilele kinachoundwa na sehemu mbili za mstari kupitia nukta tatu zilizobonyezwa. Matokeo — daima kati ya 0° na 180° — huonyeshwa kwenye terminal hadi tarakimu 4 za desimali. Pamoja na [Measure](../measure/), inayosoma mchoro bila nukta za kuchagua, kuna nyingine mbili: [Distance](../distance/) hupima urefu wa mstari mnyoofu, na [Area](../area/) hupima eneo lililofungwa na mzunguko wa poligoni.
 
 ## Muundo wa kipimo cha pembe
 
@@ -71,10 +71,10 @@ Badala ya kubonyeza, andika nafasi halisi kwa pointi yoyote ya tatu:
 
 | Kitufe | Kitendo |
 |--------|---------|
-| `0`–`9`, `.`, `-` | Anza uingizaji wa kuratibu ya X |
+| `0`–`9`, `.`, `-` | Anza kuingiza kuratibu X, au andika urefu kishale kikiwa kimefungwa kwenye pembe |
 | `,` | Funga X na uhamie uingizaji wa Y |
 | `Backspace` | Futa herufi ya mwisho iliyoandikwa |
-| `Enter` | Thibitisha kuratibu iliyoandikwa |
+| `Enter` / `Space` | Thibitisha kuratibu au urefu ulioandikwa |
 | `Escape` | Ghairi na uondoke |
 
 ## Maelezo

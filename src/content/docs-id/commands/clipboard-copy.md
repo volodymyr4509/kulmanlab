@@ -23,7 +23,7 @@ Inilah bedanya dengan [Copy](../copy/): Copy menggandakan entitas di dalam gamba
 **Aktifkan dulu, lalu pilih** — memulai tanpa ada yang terpilih:
 
 1. Tekan `Ctrl+C` atau ketik `SalinKePapanKlip` saat pilihan kosong.
-2. Prompt menampilkan **pick objects to copy — Enter or Space to confirm**.
+2. Prompt menampilkan **Pilih objek untuk disalin — Enter atau Spasi untuk mengonfirmasi**.
 3. **Pilih objek** — klik untuk memasukkan atau mengeluarkan entitas satu per satu, atau seret untuk memilih berdasarkan area.
 4. Tekan **Enter** atau **Space** untuk menyalin pilihan dan keluar.
 
@@ -39,6 +39,7 @@ Muatan papan klip membawa lebih dari sekadar geometri mentah, agar penempelan ke
 | **Titik acuan** | Sudut kiri bawah batas gabungan pilihan — yang ditambatkan ClipboardPaste ke kursor |
 | **Layer** | Hanya layer yang benar-benar dirujuk entitas yang disalin, berdasarkan nama |
 | **Tipe garis** | Hanya tipe garis yang benar-benar dirujuk entitas yang disalin, berdasarkan nama |
+| **Blok** | Definisi blok yang digambar oleh referensi blok yang disalin, termasuk blok bersarang |
 
 Hanya entri tabel yang *dirujuk* yang ikut bersama salinan — bukan seluruh tabel layer dan tipe garis gambar sumber. Pola arsir sama sekali tidak disertakan dan memang tidak perlu: tabel pola sebuah gambar adalah himpunan bawaan, dan berkas `.pat` apa pun yang Anda unggah tersimpan di penyimpanan per pengguna yang sudah dibagi antar tab, sehingga arsiran yang ditempel menemukan polanya sendiri.
 
@@ -47,7 +48,7 @@ Hanya entri tabel yang *dirujuk* yang ikut bersama salinan — bukan seluruh tab
 Jika berhasil, terminal melaporkan berapa entitas yang ditulis:
 
 ```
-3 entities copied to clipboard
+Objek disalin ke papan klip: 3 — tempel di sini atau di tab lain
 ```
 
 Jika peramban menolak akses papan klip, terminal menampilkan **Copy failed: clipboard access denied** dan tidak ada yang ditulis. Itu keputusan izin peramban, bukan galat gambar — lihat [Izin papan klip](#izin-papan-klip) di bawah.

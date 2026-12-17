@@ -15,7 +15,7 @@ El comando `Opciones` abre una ventana pequeña con las preferencias de la propi
 | Fila | Qué hace |
 |---|---|
 | **Tema** | Oscuro o Claro, elegido de una lista. |
-| **Color de acento** | El color de las selecciones, los botones activos y los resaltes. La muestra enseña el actual; **Elegir color…** abre un selector con diez acentos sugeridos que se leen en ambos temas, o elige el color que quieras. |
+| **Color de acento** | El color de las selecciones, los botones activos y los resaltes. La muestra enseña el actual; **Elegir color…** abre un selector con nueve acentos sugeridos que se leen en ambos temas, o elige el color que quieras. El predeterminado es azul acero; un color que ya hayas elegido se mantiene. |
 | **Idioma** | El idioma de la interfaz, cada uno mostrado con su propio nombre. |
 | **Unidades** | La unidad en la que una exportación DXF dice que está el dibujo: milímetros, centímetros, metros, pulgadas, pies o sin unidades. [Export Manager](../export-manager/) parte de ella cada vez que se abre. |
 

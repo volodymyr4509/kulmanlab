@@ -33,7 +33,7 @@ Ana yiwa katin fayil ɗin da yake buɗe a editan yanzu alama da zoben launi mai 
 
 ## Share fayil
 
-Danna alamar kwandon shara ba ya share nan take — yana kunna wani abin tabbatarwa a kan katin ("Delete this file?" tare da maɓallan **Delete** / **Cancel**), tun da sharewa dindindin ce kuma ba za a iya sokewa ba. Danna **Cancel**, danna alamar kwandon shara na wani kati, ko danna wani wuri a kan katin duk suna soke tabbatarwar da ake jira ba tare da share komai ba.
+Danna alamar kwandon shara ba ya share nan take — yana kunna wani abin tabbatarwa a kan katin ("Delete this file?" tare da maɓallan **Delete** / **Cancel**), tun da sharewa dindindin ce kuma ba za a iya sokewa ba. Danna **Cancel** yana soke tabbatarwar ba tare da share komai ba, kuma danna alamar kwandon shara na wani kati yana matsar da ita zuwa wannan katin. Yayin da ake nuna tabbatarwa, danna thumbnail ba ya buɗe komai.
 
 ## Sake wa fayil suna
 
@@ -58,7 +58,7 @@ KulmanLab yana ajiye zanen-zane a **IndexedDB**, bayanan da aka gina a cikin bur
 
 ## Loda fayil kai tsaye a farawa
 
-Idan ka buɗe KulmanLab CAD, manhajar tana loda kai tsaye **fayil ɗin da aka canza kwanan nan** daga ajiya. Ba ka bukata ka buɗe shi da hannu daga File Manager a kowane lokaci.
+Idan ka buɗe KulmanLab CAD, manhajar tana loda kai tsaye **fayil ɗin da aka canza kwanan nan** daga ajiya. Ba ka bukata ka buɗe shi da hannu daga File Manager a kowane lokaci. Idan an ajiye zane fiye da ɗaya, panel na File Manager shi ma yana buɗewa a gefensa.
 
 ## Sarrafa ajiya
 

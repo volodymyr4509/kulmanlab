@@ -13,11 +13,11 @@ Il comando `FinestraRettangolare` crea una nuova finestra di visualizzazione nel
 ## Creare una finestra di visualizzazione
 
 1. Passa a un layout carta usando la scheda in basso nella schermata.
-2. Digita `FinestraRettangolare` nel terminale o clicca il pulsante **Viewport Rectangle** nella barra degli strumenti.
+2. Digita `FinestraRettangolare` nel terminale o clicca il pulsante **Nuova finestra** nel pannello Viewport a sinistra.
 3. **Clicca il primo angolo**, oppure digita `X,Y` e premi **Invio** per una coordinata esatta.
 4. **Clicca l'angolo opposto** — la finestra di visualizzazione viene posizionata immediatamente. Anche qui è disponibile l'inserimento coordinate.
 
-La nuova finestra di visualizzazione mostra l'intero modello alla scala predefinita del layout. Usa la rotella di scorrimento dentro la finestra di visualizzazione per zoomare, o il trascinamento con il tasto centrale per spostare la vista del modello.
+La nuova finestra di visualizzazione mostra lo spazio modello centrato sulla sua origine (0,0) alla scala predefinita del layout. Con la finestra selezionata, usa la rotella di scorrimento al suo interno per zoomare, trascina con il tasto centrale per spostare la vista del modello, o esegui [Fit](../fit/) per adattarvi l'intero modello.
 
 ## Inserimento coordinate
 
@@ -39,12 +39,13 @@ In entrambi i passi degli angoli puoi digitare una coordinata esatta:
 
 ## Modificare una finestra di visualizzazione
 
-Dopo aver posizionato una finestra di visualizzazione, clicca su di essa per selezionarla:
+Dopo aver posizionato una finestra di visualizzazione, clicca sul suo bordo per selezionarla:
 
-- **Trascina i bordi o gli angoli** per ridimensionarla.
-- **Trascina il grip centrale** per spostarla.
+- **Clicca un grip di bordo o d'angolo**, sposta e clicca di nuovo per ridimensionarla.
+- **Clicca il grip centrale**, sposta e clicca di nuovo per spostarla.
+- Premi **Canc** o **Canc ←** per eliminarla.
 - Usa il **selettore di scala** nella barra di controllo per impostare una scala esatta (es. 1:50). Per inserire una scala non in elenco, digitala direttamente nel campo di input in basso nel menu — accetta formato rapporto (`1:200`, `5:1`) o un decimale puro (`0.005`), poi premi **Invio**.
-- Fai clic destro su una finestra di visualizzazione e usa **Blocca** per prevenire modifiche accidentali.
+- Usa il pulsante **Blocca scala della finestra** nella barra di controllo per prevenire modifiche accidentali: una finestra bloccata non si può ridimensionare, spostare, zoomare, traslare né eliminare.
 
 ## Note
 

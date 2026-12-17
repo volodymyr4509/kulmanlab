@@ -8,14 +8,14 @@ order: 6
 
 # Ellipse
 
-Der `Ellipse`-Befehl zeichnet eine Ellipse mit drei Klicks: einem Mittelpunkt, dem Endpunkt der ersten (Haupt-) Halbachse in beliebigem Winkel und der Länge der zweiten (Neben-) Halbachse. Die beiden Achsen stehen immer senkrecht aufeinander — die Richtung der zweiten Achse wird automatisch aus der ersten abgeleitet.
+Der `Ellipse`-Befehl zeichnet eine Ellipse mit drei Klicks: einem Mittelpunkt, dem Endpunkt der ersten Halbachse in beliebigem Winkel und der Länge der zweiten Halbachse. Jede der beiden kann die längere sein. Die beiden Achsen stehen immer senkrecht aufeinander — die Richtung der zweiten Achse wird automatisch aus der ersten abgeleitet.
 
 ## Eine Ellipse zeichnen
 
 1. Geben Sie `Ellipse` im Terminal ein oder klicken Sie auf die Schaltfläche **Ellipse** in der Symbolleiste.
 2. **Mittelpunkt klicken**, oder geben Sie `X,Y` ein und drücken Sie **Enter** für eine genaue Koordinate.
 3. **Ersten Achsenendpunkt klicken** — legt sowohl die Richtung als auch die Länge der ersten Halbachse fest. Koordinateneingabe funktioniert hier ebenfalls.
-4. **Zweite Achsenlänge festlegen** — Mauszeiger senkrecht zur ersten Achse bewegen, dann klicken oder eine Länge eingeben.
+4. **Zweite Achsenlänge festlegen** — klicken (die Länge ist der Abstand des Cursors vom Mittelpunkt) oder eine Länge eingeben.
 
 ```
                ● ← erster Achsenendpunkt (Schritt 3)
@@ -39,7 +39,7 @@ Die Ellipse wird nach Schritt 4 platziert und der Befehl endet.
 |-------|--------|
 | `0`–`9`, `.` | Ziffer zur Achsenlänge hinzufügen (zweite Achsen-Phase) |
 | `Backspace` | Zuletzt eingegebenes Zeichen löschen |
-| `Enter` | Achsenendpunkt bei der eingegebenen Länge platzieren |
+| `Enter` / `Space` | Achsenendpunkt bei der eingegebenen Länge platzieren |
 
 ## Koordinateneingabe (Mittelpunkt und erster Achsenendpunkt)
 
@@ -55,20 +55,20 @@ Die Ellipse wird nach Schritt 4 platziert und der Befehl endet.
 | `0`–`9`, `.`, `-` | X-Koordinateneingabe starten (Mittelpunkt-/erste-Achse-Phasen) oder Achsenlänge bei Winkelsperre |
 | `,` | X sperren und zu Y-Eingabe wechseln |
 | `Backspace` | Zuletzt eingegebenes Zeichen löschen |
-| `Enter` | Eingegebene Koordinate oder Länge bestätigen |
+| `Enter` / `Space` | Eingegebene Koordinate oder Länge bestätigen |
 | `Escape` | Abbrechen und zurücksetzen |
 
 ## Griffpunkt-Bearbeitung — unabhängige Achsen-Größenänderung
 
-Eine ausgewählte Ellipse zeigt fünf Griffpunkte:
+Eine ausgewählte vollständige Ellipse zeigt fünf Griffpunkte:
 
 | Griffpunkt | Anzahl | Funktion |
 |------------|--------|----------|
 | **Mitte** | 1 | Verschiebt die gesamte Ellipse; beide Achsen unverändert |
-| **Hauptachsen-Endpunkte** | 2 (gegenüberliegende Enden der längeren Achse) | Ziehen, um die Haupthalbachsenlänge zu ändern; absolute Größe der Nebenhalbachse bleibt konstant |
-| **Nebenhachsen-Endpunkte** | 2 (gegenüberliegende Enden der kürzeren Achse) | Ziehen, um die Nebenhalbachsenlänge zu ändern; Hauptachse unverändert |
+| **Endpunkte der ersten Achse** | 2 (gegenüberliegende Enden der ersten Achse) | Ziehen, um die erste Halbachse zu ändern; die zweite behält ihre Länge |
+| **Endpunkte der zweiten Achse** | 2 (gegenüberliegende Enden der zweiten Achse) | Ziehen, um die zweite Halbachse zu ändern; die erste bleibt unverändert |
 
-Haupt- und Nebenhachsen-Griffpunkte sind unabhängig — die Ellipse kann ohne erneutes Ausführen des Befehls umgeformt werden.
+Die beiden Achsen sind unabhängig — die Ellipse kann ohne erneutes Ausführen des Befehls umgeformt werden. Ein elliptischer Bogen (aus [Trim](../trim/) oder einer importierten DXF) hat außerdem an jedem seiner beiden Enden einen Griffpunkt, der dieses Ende entlang der Ellipse verschiebt.
 
 ## Ellipsen auswählen
 
@@ -88,6 +88,8 @@ Haupt- und Nebenhachsen-Griffpunkte sind unabhängig — die Ellipse kann ohne e
 | [Mirror](../mirror/) | Spiegelt den Mittelpunkt und berechnet die Hauptachsenrichtung über die Spiegelachse neu |
 | [Scale](../scale/) | Skaliert die Mittelpunktposition und multipliziert beide Halbachsenlängen mit dem Faktor |
 | [Offset](../offset/) | Erstellt eine konzentrische Ellipse, die nach außen oder innen um einen festen Abstand versetzt ist |
+| [Trim](../trim/) | Schneidet einen Teil der Ellipse zwischen Schnittpunkten weg; zurück bleibt ein elliptischer Bogen |
+| [Extend](../extend/) | Verlängert ein Ende eines elliptischen Bogens bis zu einer Begrenzung |
 | [Delete](../delete/) | Entfernt die Ellipse |
 
 ## Eigenschaften
@@ -100,15 +102,15 @@ Haupt- und Nebenhachsen-Griffpunkte sind unabhängig — die Ellipse kann ohne e
 | Ebene | `0` | Ebenenzuweisung |
 | Linientyp | ByLayer | Benanntes Linientypenmuster |
 | Linientyp-Skalierung | 1 | Skalierungsfaktor des Linientypmusters |
-| Stärke | 0 | Extrusionsstärke |
+| Linienstärke | ByLayer | Strichbreite auf dem Bildschirm und im Druck |
 
 **Geometrie**
 
 | Eigenschaft | Bedeutung |
 |-------------|-----------|
 | Mittelpunkt X / Mittelpunkt Y | Mittelpunkt der Ellipse |
-| Hauptachse X / Hauptachse Y | Vektor vom Mittelpunkt zum Hauptachsenendpunkt (kodiert sowohl Richtung als auch Länge) |
-| Achsenverhältnis | Verhältnis der Nebenhalbachse zur Haupthalbachse (0 < Verhältnis ≤ 1) |
+| Hauptachse X / Hauptachse Y | Vektor vom Mittelpunkt zum Endpunkt der ersten Achse (kodiert sowohl Richtung als auch Länge) |
+| Achsenverhältnis | Zweite Halbachse geteilt durch die erste; über 1, wenn die zweite die längere ist |
 | Startwinkel / Endwinkel | Parametrische Winkel in Grad; beide sind 0°/360° für eine vollständige Ellipse |
 
 ## Ellipse vs Circle — wann welches verwenden
@@ -123,4 +125,4 @@ Haupt- und Nebenhachsen-Griffpunkte sind unabhängig — die Ellipse kann ohne e
 
 ## DXF — ELLIPSE-Element
 
-Ellipsen werden als `ELLIPSE`-Elemente in der DXF-Datei gespeichert. Das Format speichert den Mittelpunkt, den vollständigen Hauptachsenvektor (Richtung + Länge) und das Achsenverhältnis. Drehung, Form und alle Stileigenschaften werden verlustfrei übertragen. Ein Kreis wird **nicht** als degenerierte Ellipse gespeichert — die beiden Elementtypen bleiben im DXF-Modell eigenständig.
+Ellipsen werden als `ELLIPSE`-Elemente in der DXF-Datei gespeichert. Das Format speichert den Mittelpunkt, den vollständigen Hauptachsenvektor (Richtung + Länge) und das Achsenverhältnis. Ist die zweite Achse die längere, wird sie als Hauptachse geschrieben, wie DXF es verlangt. Drehung, Form und alle Stileigenschaften werden verlustfrei übertragen. Ein Kreis wird **nicht** als degenerierte Ellipse gespeichert — die beiden Elementtypen bleiben im DXF-Modell eigenständig.

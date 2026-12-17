@@ -1,6 +1,6 @@
 ---
 title: Hatch Manager-kommando — Bläddra och ladda upp .pat-mönster
-description: Hatch Manager-kommandot öppnar en dialogruta för att bläddra bland hatch-mönster med en live swatch-förhandsvisning, och för att ladda upp dina egna .pat-mönsterfiler. Uppladdade filer sparas i webbläsaren och skuggar inbyggda mönster med samma namn.
+description: Hatch Manager-kommandot öppnar en dialogruta för att bläddra bland hatch-mönster med en live swatch-förhandsvisning, och för att ladda upp dina egna .pat-mönsterfiler. Uppladdade mönster sparas i webbläsaren och skuggar inbyggda mönster med samma namn.
 keywords: [hatch manager, anpassat hatch-mönster CAD, ladda upp pat-fil, acad.pat, hatch-mönsterbibliotek, ANSI31, kulmanlab]
 group: style
 order: 4
@@ -12,7 +12,7 @@ Kommandot `Skrafferingshanterare` öppnar en dialogruta för att bläddra bland 
 
 ## Öppna Hatch Manager
 
-Skriv `Skrafferingshanterare` i terminalen. Detta är skilt från mönsterväljaren som öppnas när du klickar på **Pattern**-chippet på en hatch — väljaren väljer ett mönster för en hatch, Hatch Manager är där du lägger till eller tar bort `.pat`-filer.
+Skriv `Skrafferingshanterare` i terminalen, eller klicka på **Skrafferingshanterare** längst ned i mönsterväljaren. Detta är skilt från mönsterväljaren som öppnas när du klickar på **Pattern**-chippet på en hatch — väljaren väljer ett mönster för en hatch, Hatch Manager är där du lägger till eller tar bort `.pat`-filer.
 
 ## Mönstergrupper
 
@@ -29,7 +29,7 @@ Klicka på vilket mönster som helst i listan (eller använd `↑`/`↓`) för a
 2. Välj en `.pat`-fil — standardformatet för hatch-mönster. En enskild fil definierar ofta många namngivna mönster samtidigt; de visas alla som separata poster i gruppen **User**, listade efter namn. Själva filen sparas inte.
 3. Mönstren sparas permanent i webbläsaren (IndexedDB) och laddas automatiskt om nästa gång du öppnar KulmanLab CAD.
 
-Att ladda upp en fil som definierar ett mönster med samma namn som ett inbyggt **skuggar** standardvärdet — detta är det stödda sättet att få Autodesks officiella mönsterdefinitioner: ladda upp en riktig `acad.pat`, så tar dess versioner av ANSI31 och de andra standardnamnen över från KulmanLabs egna approximationer.
+Att ladda upp en fil som definierar ett mönster med samma namn som ett inbyggt **skuggar** standardvärdet — detta är det stödda sättet att få officiella mönsterdefinitioner: ladda upp en riktig `acad.pat`, så tar dess versioner av ANSI31 och de andra standardnamnen över från KulmanLabs egna approximationer.
 
 Om en ritning refererar till ett mönsternamn som inte finns i ditt bibliotek — importerat från en DXF som använde ett mönster från en `acad.pat` du inte laddat upp — renderas hatchen ändå, med `ANSI31` som ersättning, i stället för att falla tillbaka till en platt, mönsterlös fyllning.
 
@@ -46,5 +46,5 @@ Klicka på **×** bredvid ett mönster i gruppen **User** för att ta bort det. 
 
 ## Relaterade kommandon
 
-- [Hatch](../hatch/) — fyller ett klickat område med det för närvarande valda mönstret
+- [Hatch](../hatch/) — fyller ett klickat område med det mönster som senast valdes i mönsterväljaren
 - [Font Manager](../font-manager/) — samma uppladdnings-/bläddringsmönster, för anpassade typsnitt istället för hatch-mönster

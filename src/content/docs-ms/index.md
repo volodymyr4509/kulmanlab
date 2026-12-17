@@ -22,7 +22,6 @@ Selamat datang ke rujukan arahan **KulmanLab CAD**. [KulmanLab CAD](https://kulm
 | [Arc](./commands/arc/) | Lukis lengkok melalui tiga titik, atau daripada mula, pusat, hujung, sudut, panjang, arah atau jejarinya |
 | [Ellipse](./commands/ellipse/) | Lukis elips mengikut pusat dan dua paksi |
 | [Hatch](./commands/hatch/) | Isi rantau yang mengelilingi titik yang diklik dengan corak |
-| [Text](./commands/text/) | Letak label teks pada kanvas |
 | [Spline CV](./commands/spline-cv/) | Lukis spline dengan meletakkan bucu kawalan |
 | [Spline Fit](./commands/spline-fit/) | Lukis spline yang melalui titik-titik yang diklik |
 | [Point](./commands/point/) | Letakkan titik pada kedudukan yang diklik atau ditaip |
@@ -58,6 +57,7 @@ Selamat datang ke rujukan arahan **KulmanLab CAD**. [KulmanLab CAD](https://kulm
 
 | Arahan | Fungsinya |
 |--------|-----------|
+| [Text](./commands/text/) | Letak label teks pada kanvas |
 | [Leader](./commands/leader/) | Lukis anotasi pelbagai pemimpin dengan kepala anak panah dan teks |
 | [LeaderAdd](./commands/leader-add/) | Tambah lengan tambahan pada pelbagai pemimpin sedia ada |
 | [LeaderRemove](./commands/leader-remove/) | Buang lengan daripada pelbagai pemimpin sedia ada |
@@ -65,7 +65,7 @@ Selamat datang ke rujukan arahan **KulmanLab CAD**. [KulmanLab CAD](https://kulm
 | [Dimension Aligned](./commands/dim-aligned/) | Tambah dimensi yang selaras dengan dua titik |
 | [Dimension Continue](./commands/dim-continue/) | Rantai dimensi baru dari yang terakhir |
 | [Dimension Radius](./commands/dim-radius/) | Tambah dimensi jejari pada bulatan atau lengkok |
-| [Dimension Diameter](./commands/dim-diameter/) | Tambah dimensi diameter pada bulatan |
+| [Dimension Diameter](./commands/dim-diameter/) | Tambah dimensi diameter pada bulatan atau lengkok |
 | [Dimension Angular](./commands/dim-angular/) | Tambah dimensi sudut pada dua garis, lengkok, atau bulatan |
 
 ## Lapisan
@@ -77,6 +77,9 @@ Selamat datang ke rujukan arahan **KulmanLab CAD**. [KulmanLab CAD](https://kulm
 | [LayerMatch](./commands/layer-match/) | Tugaskan semula entiti yang dipilih untuk memadankan lapisan entiti sumber |
 | [LayerIsolate](./commands/layer-isolate/) | Bekukan semua lapisan kecuali lapisan entiti yang dipilih |
 | [LayerUnfreezeAll](./commands/layer-unfreeze-all/) | Nyahbeku semua lapisan dalam satu langkah |
+| [Isolate](./commands/isolate/) | Sembunyikan semua kecuali objek yang anda pilih |
+| [Hide](./commands/hide/) | Sembunyikan objek yang anda pilih |
+| [Unisolate](./commands/unisolate/) | Paparkan semua yang disorokkan oleh Isolate dan Hide |
 
 ## Susun Atur
 
@@ -103,6 +106,7 @@ Selamat datang ke rujukan arahan **KulmanLab CAD**. [KulmanLab CAD](https://kulm
 | [Fit](./commands/fit/) | Muatkan semua entiti ke dalam viewport |
 | [Object Snap Settings](./commands/object-snap-settings/) | Tetapan lukisan: snap objek, penjejakan, grid dan input dalam satu tetingkap |
 | [Pilihan](./commands/options/) | Tema, warna aksen, bahasa dan unit DXF |
+| [Help](./commands/help/) | Alamat hubungan dan butiran teknikal yang diperlukan untuk laporan pepijat |
 
 ## Ukur
 
@@ -121,6 +125,7 @@ Selamat datang ke rujukan arahan **KulmanLab CAD**. [KulmanLab CAD](https://kulm
 | [Font Manager](./commands/font-manager/) | Semak imbas, pilih, dan muat naik fon TTF tersuai |
 | [FontAdd](./commands/font-add/) | Muat naik fon TTF kustom terus dari terminal |
 | [Hatch Manager](./commands/hatch-manager/) | Semak imbas pustaka corak hatch dan muat naik fail .pat |
+| [HatchAdd](./commands/hatch-add/) | Muat naik fail corak .pat daripada terminal |
 | [GayaTeks](./commands/text-style/) | Cipta dan urus gaya teks bernama untuk teks baharu |
 | [GayaPetunjuk](./commands/leader-style/) | Cipta dan urus gaya multileader bernama |
 | [GayaDimensi](./commands/dimension-style/) | Cipta dan urus gaya bernama untuk dimensi baharu |
@@ -144,7 +149,7 @@ Jika aplikasi ranap setiap kali dimulakan (contohnya, selepas bekerja dengan koo
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Ini memadamkan semua data daripada pangkalan data tempatan pelayar dan memulakan lukisan kosong baharu. Parameter `?resetKulmanLocalStorage` akan hilang dari URL secara automatik. Gunakan ini sebagai jalan terakhir apabila [WipeStorage](./commands/wipestorage/) tidak dapat diakses kerana aplikasi tidak dapat dimuatkan sama sekali.
+Ini memadamkan semua data daripada pangkalan data tempatan pelayar dan membuka lukisan contoh yang dipaparkan semasa aplikasi bermula. Parameter `?resetKulmanLocalStorage` akan hilang dari URL secara automatik. Gunakan ini sebagai jalan terakhir apabila [WipeStorage](./commands/wipestorage/) tidak dapat diakses kerana aplikasi tidak dapat dimuatkan sama sekali.
 
 ## Cara arahan berfungsi
 
@@ -161,8 +166,8 @@ Perintah yang ditaip juga menerima alias pendek standard, seperti `L` untuk Line
 Beberapa arahan edit (Move, Copy, Rotate, Mirror, Scale, Delete) berkongsi tingkah laku pemilihan yang sama:
 
 - **Klik** entiti untuk memilih atau menyahpilihnya.
-- **Seret ke kanan** (kiri ke kanan) untuk pemilihan ketat — hanya entiti yang sepenuhnya berada di dalam kotak dipilih.
-- **Seret ke kiri** (kanan ke kiri) untuk pemilihan silang — mana-mana entiti yang bersilang dengan kotak dipilih.
+- **Kotak ke kanan** (klik tempat kosong, gerakkan dari kiri ke kanan dan klik sekali lagi) untuk pemilihan ketat — hanya entiti yang sepenuhnya berada di dalam kotak dipilih.
+- **Kotak ke kiri** (kanan ke kiri) untuk pemilihan silang — mana-mana entiti yang bersilang dengan kotak dipilih.
 - Tekan **Enter** atau **Space** untuk mengesahkan pemilihan dan meneruskan ke langkah seterusnya.
 
 Apabila tiada perintah berjalan, anda juga boleh memilih dengan **laso**: tekan pada tempat kosong dan seret mengelilingi apa yang anda mahu. Dilukis ikut arah jam, ia mengambil hanya yang terletak sepenuhnya di dalam; lawan arah jam, ia turut mengambil yang disentuhnya. Ia dimatikan secara lalai: hidupkannya dengan togol **Lasso** dalam bar kawalan.

@@ -44,7 +44,7 @@ Klik entiti → tekan kekunci Delete → selesai
 
 ## Memulihkan entiti yang dipadam
 
-Pemadaman boleh dibatalkan dengan arahan [Undo](../undo/) (taip `BatalTindakan` atau gunakan butang bar alat). Sehingga **20 langkah** boleh diterbalikkan setiap fail, dan sejarah berterusan merentasi muat semula halaman. Jika anda telah melebihi 20 pemadaman tanpa menyimpan, pemadaman lebih awal tidak dapat dipulihkan.
+Pemadaman boleh dibatalkan dengan arahan [Undo](../undo/) (taip `BatalTindakan` atau gunakan butang bar alat). Sehingga **20 langkah** boleh diterbalikkan setiap fail, dan sejarah berterusan merentasi muat semula halaman. Pemadaman yang lebih daripada 20 perubahan ke belakang tidak dapat dipulihkan dengan Undo.
 
 ## Entiti yang disokong
 

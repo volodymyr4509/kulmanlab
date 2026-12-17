@@ -8,7 +8,7 @@ order: 5
 
 # Dimension Aligned
 
-Polecenie `dimaligned` umieszcza wymiar mierzący **rzeczywistą odległość prostoliniową** między dwoma punktami. Linia wymiarowa przebiega równolegle do linii łączącej dwa punkty, więc może być pod dowolnym kątem. To kluczowa różnica od [Dimension Linear](../dim-linear/), który jest ograniczony do poziomego lub pionowego.
+Polecenie `DimensionAligned` (alias `dal`) umieszcza wymiar mierzący **rzeczywistą odległość prostoliniową** między dwoma punktami. Linia wymiarowa przebiega równolegle do linii łączącej dwa punkty, więc może być pod dowolnym kątem. To kluczowa różnica od [Dimension Linear](../dim-linear/), który jest ograniczony do poziomego lub pionowego.
 
 ## Anatomia wymiaru wyrównanego
 
@@ -29,7 +29,7 @@ p1
 
 ## Umieszczanie wymiaru wyrównanego
 
-1. Wpisz `dimaligned` w terminalu lub kliknij przycisk **Wymiar wyrównany** na pasku narzędzi.
+1. Wpisz `DimensionAligned` (lub `dal`) w terminalu lub kliknij przycisk **Wymiar wyrównany** na pasku narzędzi.
 2. **Kliknij pierwszy punkt linii przedłużenia** (p1) lub wpisz `X,Y` i naciśnij **Enter** dla dokładnej współrzędnej.
 3. **Kliknij drugi punkt linii przedłużenia** (p2). Tutaj również działa wprowadzanie współrzędnych.
 4. **Przesuń kursor** na jedną stronę, aby ustawić prostopadłe odsunięcie linii wymiarowej.

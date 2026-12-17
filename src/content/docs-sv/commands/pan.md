@@ -21,6 +21,8 @@ order: 1
 
 Det snabbaste sättet att panorera: **håll ner mittenmusknappen och dra** när som helst, även när ett annat kommando är aktivt. Ingen kommandoaktivering krävs. Att släppa mittenknappen återgår till det tillstånd du befann dig i.
 
+På en layout panorerar en mittendragning som börjar inuti ett markerat, olåst visningsfönster modellen i det fönstret i stället för arket.
+
 ## Ritutrymmets kant
 
 Vyn kan inte gå längre än 10 000 000 000 (10¹⁰) ritenheter från origo i någon riktning. Att panorera eller zooma mot den kanten stoppar vyn och visar en röd linje längs den sida som trycktes, som tonar bort två sekunder efter det sista trycket.

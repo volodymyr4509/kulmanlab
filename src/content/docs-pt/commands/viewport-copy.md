@@ -13,9 +13,9 @@ O comando `CopiarJanela` copia uma viewport para uma nova posição, preservando
 ## Copiando uma viewport
 
 1. Mude para uma aba de layout papel.
-2. Opcionalmente clique em uma viewport para pré-selecioná-la.
-3. Digite `CopiarJanela` no terminal ou clique no botão **Viewport Copy** na barra de ferramentas.
-4. Se nenhuma viewport foi pré-selecionada, **clique na viewport** a copiar.
+2. Opcionalmente clique na borda de uma viewport para pré-selecioná-la.
+3. Digite `CopiarJanela` no terminal ou clique no botão **Copiar janela** no painel Janela à esquerda.
+4. Se nenhuma viewport foi pré-selecionada, **clique na borda da viewport** a copiar.
 5. **Clique no ponto base** — a referência para o deslocamento. Ou digite `X,Y` e pressione **Enter** para uma coordenada exata.
 6. **Clique no destino** — a viewport é posicionada no offset base→destino. Ou use entrada de coordenadas / travamento de ângulo.
 

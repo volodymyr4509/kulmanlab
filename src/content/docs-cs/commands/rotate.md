@@ -39,19 +39,19 @@ Příkaz `rotate` otočí vybrané objekty kolem základního bodu. Úhel otoče
 
 **Napsaný úhel** — napište číslo (ve stupních) kdykoli po umístění základního bodu. Náhled přiskočí k napsanému úhlu, zatímco můžete před stisknutím Enter dále upravovat.
 
-**Úhel kliknutím** — pokud není napsána žádná hodnota, kliknutí nastaví úhel rovný `atan2(cursorY − baseY, cursorX − baseX)` — směr od základního bodu k místu kliknutí, ve stupních.
+**Úhel kliknutím** — pokud není napsána žádná hodnota, kliknutí nastaví úhel rovný `atan2(cursorY − baseY, cursorX − baseX)` — směr od základního bodu k místu kliknutí, ve stupních. Kurzor blízko směru sledování úhlu se k tomuto úhlu přichytí.
 
 | Klávesa | Akce |
 |---------|------|
 | `0`–`9`, `.` | Připojí číslici k hodnotě úhlu |
 | `-` | Záporný úhel (pouze jako první znak) |
-| `K` | Přepne režim kopírování (před psaním jakýchkoli číslic) |
+| `K` | Přepne režim kopírování |
 | `Backspace` | Smaže poslední zadaný znak |
 | `Enter` | Použije otočení o napsaný úhel |
 
 ## Otočení kopie
 
-Stiskněte **K** ve výzvě k zadání úhlu — před psaním jakýchkoli číslic — čímž přepnete režim **Kopie**, stejný princip vložené volby, jaký používá přepínač `Oblouk` příkazu [Polyline](../polyline/). Výzva ukazuje aktuální stav jako `[Kopie=zapnuto]` / `[Kopie=vypnuto]` a dalším stisknutím **K** jej vrátíte zpět.
+Stiskněte **K** ve výzvě k zadání úhlu — před napsáním úhlu i po něm — čímž přepnete režim **Kopie**, stejný princip vložené volby, jaký používá přepínač `Oblouk` příkazu [Polyline](../polyline/). Výzva ukazuje aktuální stav jako `[Kopie=zapnuto]` / `[Kopie=vypnuto]` a dalším stisknutím **K** jej vrátíte zpět.
 
 Při zapnuté kopii použití otočení ponechá původní výběr nedotčený na místě a místo toho přidá **nové, otočené kopie** každého vybraného objektu. Při vypnuté kopii (výchozí) se výběr otočí na místě jako obvykle.
 
@@ -71,7 +71,7 @@ Běžné hodnoty: `90` = čtvrtotáčka, `180` = půlotáčka, `-90` = opačná 
 | `Enter` / `Space` | Potvrdí výběr |
 | `0`–`9`, `.`, `-` | Zahájí zadávání souřadnice X (fáze základního bodu), nebo hodnoty úhlu (fáze úhlu) |
 | `,` | Zamkne X a přejde na zadávání Y (fáze základního bodu) |
-| `K` | Přepne režim kopírování (fáze úhlu, před psaním jakýchkoli číslic) |
+| `K` | Přepne režim kopírování (fáze úhlu) |
 | `Backspace` | Smaže poslední zadaný znak |
 | `Enter` | Potvrdí souřadnici nebo použije otočení |
 | `Escape` | Zruší a resetuje |

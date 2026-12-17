@@ -58,11 +58,12 @@ Tıklamak yerine tam konum yazın:
 
 ## Tutamaç Düzenleme — Yeniden Konumlandırma
 
-Seçili bir metin etiketi, çıpa noktasında bir tutamaç gösterir:
+Seçili bir metin etiketi, çıpa noktasında bir tutamaç ve kutusunun sol ve sağ kenarlarında tutamaçlar gösterir (çıpayla çakışacak kenar tutamacı gösterilmez):
 
 | Tutamaç | Konum | Ne yapar |
 |------|----------|--------------|
-| **Çıpa** | Metnin sol altı | Sürükleyerek etiketi yeniden konumlandırır |
+| **Çıpa** | Bağlantı noktası — yeni metinde sol üst | Etiketi taşımak için sürükleyin |
+| **Sol / sağ kenar** | Kutunun her yanının ortası | Sözcük kaydırmada kullanılan referans genişliğini ayarlamak için sürükleyin |
 
 ## Metin Seçimi
 
@@ -108,13 +109,21 @@ Bir metin etiketi seçildiğinde özellikler paneli şunları gösterir:
 
 | Özellik | Anlam |
 |----------|---------|
-| İçerik | Metin dizisi (MTEXT satır içi kodlar korunur) |
-| Ek Açıklama Noktası | Hizalama kodu (1 = sol üst … 9 = sağ alt) |
+| Ek Açıklama Noktası | Metin kutusunun hangi noktasının konumda durduğu: Sol Üst … Sağ Alt |
+| Yatay hizalama | Referans genişliği içinde Sol, Orta, Sağ veya İki yana |
+| Referans genişliği | Kaydırma ve paragraf hizalaması için kullanılan genişlik; `0` belirli genişlik yok demektir |
+| Satır aralığı | Metin satırları arasına uygulanan çarpan |
+| Çerçeve | Metnin çevresine dikdörtgen çerçeve çizer |
 
 Metnin Çizgi Türü, Çizgi Türü Ölçeği veya Kalınlık özellikleri yoktur.
 
-**Özellikler** bölümü ayrıca yatay hizalama, referans genişliği, satır aralığı ve çerçeveyi gösterir.
-
 ## DXF — MTEXT nesnesi
 
-Metin etiketleri **MTEXT** olarak saklanır. Kalın ve italik `\f`, altı çizili `\L`/`\l`, üstü çizili `\K`/`\k`, karakter başına yükseklik ise `\H` kullanır. Referans genişliği, satır aralığı, paragraf hizalaması, dönüş ve ek noktası da korunur. Çerçeve, MTEXT çerçeve bayrağı ve kenarlık ölçeğiyle dışa aktarılır. Ayrıca [MetinStili](../text-style/) ve [FontManager](../font-manager/) sayfalarına bakın.
+Metin etiketleri DXF dosyasında **MTEXT** nesneleri olarak saklanır. Kalın ve italik satır içi yazı tipi değiştirme kodları (`\f`), altı çizili `\L`/`\l`, üstü çizili `\K`/`\k`, alt ve üst simge `\S` yığınları, karakter başına yükseklik ise `\H` kullanır. Referans genişliği, satır aralığı, paragraf hizalaması, dönüş ve ek noktası da korunur. Metin çerçevesi, MTEXT çerçeve bayrağı ve kenarlık ölçeğiyle dışa aktarılır.
+
+## İlgili komutlar
+
+| Komut | Ne yapar |
+|---|---|
+| [MetinStili](../text-style/) | Yeni oluşturulan Text'in kopyaladığı biçimlendirme varsayılanlarını belirler |
+| [YazıTipiYöneticisi](../font-manager/) | Text ve MetinStili için kullanılabilen yazı tiplerini yönetir |

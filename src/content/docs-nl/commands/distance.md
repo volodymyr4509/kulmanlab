@@ -8,7 +8,7 @@ order: 2
 
 # Distance
 
-Het `Afstand`-commando meet de rechte-lijn- (Euclidische) afstand tussen twee aangeklikte punten en toont het resultaat in de terminal tot 4 decimalen. Het is een van drie meetcommando's — [Angle](../angle/) meet de hoekopening bij een hoekpunt, en [Area](../area/) meet de omsloten oppervlakte en omtrek van een veelhoek.
+Het `Afstand`-commando meet de rechte-lijn- (Euclidische) afstand tussen twee aangeklikte punten en toont het resultaat in de terminal tot 4 decimalen. Naast [Measure](../measure/), dat de tekening leest zonder aangewezen punten, zijn er nog twee: [Angle](../angle/) meet de hoekopening bij een hoekpunt, en [Area](../area/) meet de omsloten oppervlakte en omtrek van een veelhoek.
 
 ## Anatomie van een afstandsmeting
 
@@ -60,10 +60,10 @@ In plaats van te klikken, kunt u een exacte positie voor beide punten typen:
 
 | Toets | Actie |
 |-----|--------|
-| `0`–`9`, `.`, `-` | X-coördinaatinvoer starten |
+| `0`–`9`, `.`, `-` | X-coördinaatinvoer starten, of typ een lengte terwijl de cursor op een hoek is vergrendeld |
 | `,` | X vergrendelen en doorgaan naar Y-invoer |
 | `Backspace` | Laatst getypte teken verwijderen |
-| `Enter` | Getypt coördinaat bevestigen |
+| `Enter` / `Space` | Getypt coördinaat of lengte bevestigen |
 | `Escape` | Annuleren en afsluiten |
 
 ## Opmerkingen

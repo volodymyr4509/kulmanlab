@@ -13,11 +13,11 @@ Komento `NäkymäikkunaSuorakulmio` luo uuden näkymäikkunan aktiiviseen paperi
 ## Näkymäikkunan luominen
 
 1. Vaihda paperiasetteluun näytön alareunan välilehden avulla.
-2. Kirjoita `NäkymäikkunaSuorakulmio` terminaaliin tai napsauta **Viewport Rectangle**-painiketta työkalurivillä.
+2. Kirjoita `NäkymäikkunaSuorakulmio` terminaaliin tai napsauta **Uusi näkymäikkuna** -painiketta vasemman reunan Viewport-paneelissa.
 3. **Napsauta ensimmäistä kulmaa**, tai kirjoita `X,Y` ja paina **Enter** tarkkaa koordinaattia varten.
 4. **Napsauta vastakkaista kulmaa** — näkymäikkuna sijoitetaan välittömästi. Koordinaattien syöttö toimii myös täällä.
 
-Uusi näkymäikkuna näyttää koko mallin asettelun oletusmittakaavassa. Käytä rullan pyöritystä näkymäikkunan sisällä zoomataksesi, tai keskiklikkaa-vedä panoroidaksesi mallinäkymää.
+Uusi näkymäikkuna näyttää mallitilan origonsa (0,0) ympärille keskitettynä asettelun oletusmittakaavassa. Kun näkymäikkuna on valittuna, zoomaa rullalla sen sisällä, panoroi mallinäkymää keskipainikkeella vetämällä tai suorita [Fit](../fit/) sovittaaksesi koko mallin.
 
 ## Koordinaattien syöttö
 
@@ -39,12 +39,13 @@ Kummassakin kulmavaiheessa voit kirjoittaa tarkan koordinaatin:
 
 ## Näkymäikkunan muokkaaminen
 
-Sijoitettuasi näkymäikkunan, napsauta sitä valitaksesi sen:
+Sijoitettuasi näkymäikkunan, napsauta sen reunaviivaa valitaksesi sen:
 
-- **Vedä reunoja tai kulmia** muuttaaksesi kokoa.
-- **Vedä keskipistekahvaa** siirtääksesi sitä.
+- **Napsauta reuna- tai kulmakahvaa**, siirrä ja napsauta uudelleen muuttaaksesi kokoa.
+- **Napsauta keskipistekahvaa**, siirrä ja napsauta uudelleen siirtääksesi sitä.
+- Poista se painamalla **Delete** tai **Backspace**.
 - Käytä **mittakaavavalitsinta** kontrollipalkissa asettaaksesi tarkan mittakaavan (esim. 1:50). Syöttääksesi mittakaavan, joka ei ole listalla, kirjoita se suoraan syöttökenttään valikon alaosassa — hyväksyy suhdemuodon (`1:200`, `5:1`) tai pelkän desimaaliluvun (`0.005`), paina sitten **Enter**.
-- Napsauta hiiren oikealla painikkeella näkymäikkunaa ja käytä **Lock**-toimintoa estääksesi vahingossa tapahtuvat muutokset.
+- Estä vahingossa tehdyt muutokset ohjauspalkin **Lukitse näkymäikkunan mittakaava** -painikkeella: lukittua näkymäikkunaa ei voi muuttaa kooltaan, siirtää, zoomata, panoroida eikä poistaa.
 
 ## Huomautuksia
 

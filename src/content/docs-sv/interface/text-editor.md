@@ -18,7 +18,7 @@ Används av: **Text** (MTEXT-etiketter) och **Multileader**-annotationer.
 
 | Funktion | Beteende |
 |---------|-----------|
-| Fet / Kursiv / Understruken / Genomstruken | Per tecken (tillämpas på markering, eller hela entiteten om ingen markering finns) |
+| Fet / Kursiv / Understruken / Genomstruken / Nedsänkt / Upphöjd | Per tecken (tillämpas på markering, eller hela entiteten om ingen markering finns) |
 | Typsnitt och Höjd | Åsidosättning per tecken, eller standard för hela entiteten |
 | Alignment (Left / Center / Right / Justify) | **Endast text** — inte tillgänglig för Multileader |
 | `Enter` | Infogar en hård radbrytning |
@@ -28,7 +28,7 @@ Används av: **Text** (MTEXT-etiketter) och **Multileader**-annotationer.
 
 ### Simple mode
 
-Används av: **Dimension Linear**, **Dimension Aligned**, **Dimension Angular**, **Dimension Radius**, **Dimension Diameter**.
+Används av: **Dimension Linear**, **Dimension Aligned**, **Dimension Angular**, **Dimension Radius**, **Dimension Diameter** och blockattribut. Tabellen nedan beskriver mått; ett blockattribut har bara höjdfältet.
 
 Editorn fylls i förväg med den aktuella måttsättningens renderade etikett så att du kan placera markören och redigera värdet direkt.
 
@@ -48,9 +48,10 @@ Editorn fylls i förväg med den aktuella måttsättningens renderade etikett s�
 | Dubbelklicka på en befintlig **Text**-entitet | Öppnar editorn igen i **rich**-läge |
 | Dubbelklicka på en befintlig **Multileader** | Öppnar editorn i **rich**-läge |
 | Dubbelklicka på en **måttsättnings**-entitet | Öppnar editorn i **simple**-läge |
-| Dubbelklicka på en **blockreferens** | Redigerar attributet under markören i läget **simple**, på en rad — Enter avslutar; värdet ändras bara för den referensen |
+| Dubbelklicka på en **blockreferens** | Redigerar attributet under markören i läget **simple**, på en rad — Enter avslutar; värdet ändras bara för den referensen. Verktygsfältet har bara höjdfältet |
 | `Escape` inuti editorn | Stänger editorn och behåller alla ändringar |
 
+| Knappen **✕**, eller ett klick på ritytan utanför texten (för ett mått, vilket klick som helst på ritytan) | Stänger redigeraren och behåller alla ändringar |
 ## Verktygsfält
 
 Verktygsfältet svävar ovanför textens avgränsningsruta och förblir förankrat vid entiteten när du panorerar eller zoomar. Kortkommandona nedan använder **Ctrl** i Windows/Linux och **Cmd** på Mac — varje knapps tooltip visar rätt tangent för din plattform.
@@ -64,6 +65,10 @@ Verktygsfältet svävar ovanför textens avgränsningsruta och förblir förankr
 | <u>U</u> | `Ctrl+U` / `Cmd+U` | Växla understruken stil |
 | ~~S~~ | `Ctrl+Shift+X` / `Cmd+Shift+X` | Växla genomstruken stil |
 
+| Nedsänkt | `Ctrl+,` / `Cmd+,` | Växla nedsänkt (endast läget **rich**) |
+| Upphöjd | `Ctrl+.` / `Cmd+.` | Växla upphöjd (endast läget **rich**) |
+
+Nedsänkt och upphöjd utesluter varandra: slår du på det ena stängs det andra av.
 **Hur växling tillämpas:**
 
 - **Med en textmarkering** — stilen tillämpas endast på exakt de markerade tecknen.
@@ -74,7 +79,7 @@ Knappen visas markerad (aktiv) när varje tecken i den aktuella markeringen — 
 
 ### Typsnitt
 
-Rullgardinsmenyn grupperar tillgängliga typsnitt i **Default** (det inbyggda sans-serif-typsnittet), **User** (dina egna uppladdade typsnitt, om några finns), **Free** (ett urval av medföljande Google Fonts) och **System** (vanliga typsnitt för operativsystemet, till exempel Helvetica, Times New Roman, Georgia, Courier New, Verdana, Tahoma, Trebuchet MS, Lucida Console och Impact).
+Rullgardinsmenyn grupperar tillgängliga typsnitt i **Default** (det inbyggda sans-serif-typsnittet), **User** (dina egna uppladdade typsnitt, om några finns), **Free** (ett urval av medföljande Google Fonts) och **System** (vanliga typsnitt för operativsystemet, till exempel Helvetica, Times New Roman, Georgia, Courier New, Arial, Verdana, Tahoma, Trebuchet MS, Lucida Console och Impact).
 
 - **Med en markering** — åsidosätter typsnittet endast för markerade tecken.
 - **Ingen markering** — tillämpar typsnittet på hela entiteten.
@@ -90,7 +95,7 @@ Talfältet ställer in **versalhöjden** (höjden på en stor bokstav) i ritenhe
 - **Med en markering** — åsidosätter höjden för markerade tecken, oberoende av entitetens grundhöjd.
 - **Ingen markering** — ändrar entitetens grundhöjd (tillämpas på alla tecken som inte har en individuell höjdåsidosättning).
 
-Fältet återspeglar höjden på tecknet till vänster om markören. Lämna det tomt för att använda entitetens standardvärde.
+Fältet återspeglar höjden på tecknet till vänster om markören och är tomt när de markerade tecknen har olika höjd. Värden under `0.01` avvisas.
 
 ### Justering
 
@@ -109,6 +114,8 @@ Fyra knappar — **Align Left** (`Ctrl+Shift+L` / `Cmd+Shift+L`), **Align Center
 | `End` | Hoppa till slutet av den aktuella hårda raden |
 | `Shift` + `←` / `→` | Utöka eller krymp markeringen |
 | `Backspace` | Ta bort tecknet till vänster (eller markeringen) |
+| Klick, `Shift`+klick eller dragning i texten | Placera markören eller markera (inte på mått) |
+| Dubbelklick på ett ord | Markera ordet (inte på mått) |
 | `Delete` | Ta bort tecknet till höger (eller markeringen) |
 | `Enter` | Infoga en radbrytning |
 | `Escape` | Stäng editorn |
@@ -132,9 +139,9 @@ I **rich mode** bevaras radbrytningar i den inklistrade texten. I **simple mode*
 
 När en textentitet har en **referensbredd** inställd, radbryts långa rader mjukt vid ordgränser för att passa inom den bredden.
 
-För att ställa in eller ändra referensbredden medan entiteten är markerad, dra i **storleksgreppen** — de tunna rektanglarna på vänster och höger kant av den streckade avgränsningsrutan. Innehållet flödar om i realtid medan du drar.
+För att ställa in eller ändra referensbredden medan entiteten är markerad, dra i **storleksgreppen** — de tunna rektanglarna på vänster och höger kant av den streckade avgränsningsrutan. En Multileader har greppet endast på sidan bort från där texten börjar. Innehållet flödar om i realtid medan du drar.
 
-Att ställa in referensbredden till noll (dra ihop greppen eller ta bort värdet i egenskapspanelen) tar bort radbrytningen och låter rader växa fritt.
+Att ställa in referensbredden till noll (dra ihop greppen, eller skriv `0` för **Referensbredd** — **Textbredd** på en Multileader — i egenskapspanelen) tar bort radbrytningen och låter rader växa fritt.
 
 ## Flerradig text
 
@@ -144,4 +151,4 @@ Hårda radbrytningar och formatering per tecken lagras med MTEXT-formatet och ö
 
 ## DXF-kompatibilitet
 
-Textetiketter lagras som **MTEXT**. Fetstil och kursiv använder `\f`, understrykning `\L`/`\l`, genomstrykning `\K`/`\k` och teckenvisa höjder `\H`. Referensbredd, radavstånd, styckejustering, rotation och fästpunkt bevaras också. Ram exporteras med MTEXT-ramflaggan och en kantskala. Se [Textstil](../../commands/text-style/) och [Teckensnittshanteraren](../../commands/font-manager/).
+Textetiketter lagras som **MTEXT**. Fetstil och kursiv använder `\f`, understrykning `\L`/`\l`, genomstrykning `\K`/`\k` nedsänkt och upphöjd text `\S`-staplar och teckenvisa höjder `\H`. Referensbredd, radavstånd, styckejustering, rotation och fästpunkt bevaras också. Ram exporteras med MTEXT-ramflaggan och en kantskala. Se [Textstil](../../commands/text-style/) och [Teckensnittshanteraren](../../commands/font-manager/).

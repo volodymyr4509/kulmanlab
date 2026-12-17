@@ -27,6 +27,7 @@ order: 22
 | **Öteleme** | Nesneler imleç − referans noktası kadar kaydırılır |
 | **Katman birleştirme** | Hedef çizimde bulunmayan, referans verilen her katman ada göre eklenir |
 | **Çizgi tipi birleştirme** | Hedef çizimde bulunmayan, referans verilen her çizgi tipi ada göre eklenir |
+| **Blok birleştirme** | Hedef çizimde olmayan blok tanımları adıyla eklenir; aynı adda bir tanım zaten varsa hedefinki kullanılır |
 | **Seçim** | Önceki seçim temizlenir ve yapıştırılan nesneler seçim hâline gelir |
 
 ### Katman ve çizgi tipi birleştirme

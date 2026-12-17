@@ -48,8 +48,8 @@ Sashin baka na polyline ba a taɓa zaɓarsa don chamfer ba — sassa madaidaita 
 
 ## Abin da umarnin ke ƙirƙira
 
-- Ƙarshen abu na farko (ko vertex na polyline) mafi kusa da mahaɗa ana motsa shi zuwa tabo **T1**, wanda yake d1 a kan abu na farko daga mahaɗa.
-- Ƙarshen abu na biyu (ko vertex na polyline) mafi kusa da mahaɗa ana motsa shi zuwa tabo **T2**, wanda yake d2 a kan abu na biyu daga mahaɗa.
+- Ƙarshen abu na farko (ko vertex na polyline) da ke ɗaya gefen mahaɗa daga inda ka danna — mafi kusa idan abubuwan ba su gicciye ba — ana motsa shi zuwa tabo **T1**, wanda yake d1 a kan abu na farko daga mahaɗa.
+- Ƙarshen abu na biyu (ko vertex na polyline) wanda aka zaɓa haka nan, ana motsa shi zuwa tabo **T2**, wanda yake d2 a kan abu na biyu daga mahaɗa.
 - Ana sanya sabon abin Line daga **T1** zuwa **T2**.
 
 Layin da aka sanya yana gado nauyin layi, launi, layer, da saitunan nauʼin layi na yanzu.
@@ -60,7 +60,7 @@ Layin da aka sanya yana gado nauyin layi, launi, layer, da saitunan nauʼin layi
 |-----|--------|
 | `0`–`9`, `.` | Ƙara lamba zuwa ƙimar nisan yanzu |
 | `Backspace` | Share tsohon harafi na ƙarshe da aka rubuta |
-| `Enter` | Tabbatar da nisan da aka rubuta ka ci gaba |
+| `Enter` / `Space` | Tabbatar da nisan da aka rubuta ka ci gaba |
 | `Escape` | Soke ka sake saita |
 
 ## Abubuwan da ake goyon baya

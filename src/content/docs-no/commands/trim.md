@@ -40,7 +40,7 @@ Kommandoen projiserer markørposisjonen på entiteten den holder over, og finner
 | Line | Opptil to kortere Line-entiteter |
 | Arc | Opptil to kortere Arc-entiteter |
 | Circle | Én [Arc](../arc/)-entitet — sirkelens lukkede form forsvinner, så den gjenværende delen lagres som en bue |
-| Ellipse | Én Ellipse-entitet med start- og sluttvinkel — den gjenværende delen forblir en Ellipse, nå delvis |
+| Ellipse | En hel ellipse etterlater én Ellipse-entitet med start- og sluttvinkel — fortsatt en Ellipse, nå delvis; en elliptisk bue etterlater opptil to |
 | Polyline (åpen) | Opptil to kortere Polyline-entiteter |
 | Polyline (lukket) / Rectangle | Én åpen Polyline-entitet — den lukkede formen forsvinner, så den gjenværende delen lagres åpen |
 | Spline | Opptil to kortere Spline-objekter — hver bit er samme kurve over en mindre del av seg selv, lagret som kontrollpunkter (tilpasningspunktene til en Fit-spline forkastes); en lukket spline etterlater én åpen bit |
@@ -65,7 +65,7 @@ Kommandoen projiserer markørposisjonen på entiteten den holder over, og finner
 | Spline | Ja — en lukket spline krever 2 eller flere skjæringspunkter; en spline kuttes også der den krysser seg selv |
 | Text, Dimension, Leader | Nei |
 
-Objektene som brukes som **kuttgrenser** kan være Line, Arc, Circle, Ellipse, Polyline eller Spline. Text-, Dimension- og Leader-objekter registrerer aldri skjæringer, så de kan heller ikke fungere som grenser.
+Objektene som brukes som **kuttgrenser** kan være Line, Arc, Circle, Ellipse, Polyline eller Spline, også de som er tegnet inne i en blokkreferanse. Text-, Dimension-, Leader-, Hatch- og Point-objekter registrerer aldri skjæringer, så de kan ikke fungere som grenser, og det kan heller ikke skjulte objekter eller objekter på et frosset lag.
 
 En Polylines **buesegmenter** (tegnet med Arc-bryteren, eller importert) trimmes akkurat som de rette segmentene — hold musepekeren over buedelen mellom to skjæringspunkter og klikk. Den trimmede kanten beholder krumningen sin; bare lengden endres.
 
@@ -73,7 +73,7 @@ En Polylines **buesegmenter** (tegnet med Arc-bryteren, eller importert) trimmes
 
 | | Trim | Extend |
 |---|------|--------|
-| Hva den gjør | Fjerner et segment av en entitet | Strekker et linjeendepunkt til en grense |
+| Hva den gjør | Fjerner et segment av en entitet | Strekker et endepunkt til en grense |
 | Utløser | Hold markøren over segmentet for å kutte | Hold markøren nær endepunktet for å forlenge |
-| Resultat | Entiteten deles eller forkortes | Linjeendepunktet flyttes til grensen |
+| Resultat | Entiteten deles eller forkortes | Endepunktet flyttes til grensen |
 | Støttede entiteter | Line, Arc, Circle, Ellipse, Polyline, Spline | Line, Arc, Ellipse, Polyline |

@@ -22,7 +22,6 @@ Karibu kwenye marejeo ya amri za **KulmanLab CAD**. [KulmanLab CAD](https://kulm
 | [Arc](./commands/arc/) | Chora tao kupitia pointi tatu, au kutoka mwanzo, kitovu, mwisho, pembe, urefu, mwelekeo au nusu kipenyo |
 | [Ellipse](./commands/ellipse/) | Chora duaradufu kwa kituo na mihimili miwili |
 | [Hatch](./commands/hatch/) | Jaza eneo linalozunguka nukta iliyobofya kwa muundo |
-| [Text](./commands/text/) | Weka lebo ya maandishi kwenye turubai |
 | [Spline CV](./commands/spline-cv/) | Chora spline kwa kuweka vipeo vya udhibiti |
 | [Spline Fit](./commands/spline-fit/) | Chora spline inayopita kupitia pointi zilizopigiwa klik |
 | [Point](./commands/point/) | Weka nukta kwenye mahali palipobofywa au palipoandikwa |
@@ -58,6 +57,7 @@ Karibu kwenye marejeo ya amri za **KulmanLab CAD**. [KulmanLab CAD](https://kulm
 
 | Amri | Inachofanya |
 |------|------------|
+| [Text](./commands/text/) | Weka lebo ya maandishi kwenye kanvasi |
 | [Leader](./commands/leader/) | Chora maelezo ya multileader yenye ncha ya mshale na maandishi |
 | [LeaderAdd](./commands/leader-add/) | Ongeza mkono wa ziada kwenye multileader iliyopo |
 | [LeaderRemove](./commands/leader-remove/) | Ondoa mkono kutoka kwenye multileader iliyopo |
@@ -65,17 +65,21 @@ Karibu kwenye marejeo ya amri za **KulmanLab CAD**. [KulmanLab CAD](https://kulm
 | [Dimension Aligned](./commands/dim-aligned/) | Ongeza kipimo kilicholingana na pointi mbili |
 | [Dimension Continue](./commands/dim-continue/) | Unganisha kipimo kipya kutoka kwa cha mwisho |
 | [Dimension Radius](./commands/dim-radius/) | Ongeza kipimo cha radi kwa duara au upinde |
-| [Dimension Diameter](./commands/dim-diameter/) | Ongeza kipimo cha kipenyo kwa duara |
+| [Dimension Diameter](./commands/dim-diameter/) | Ongeza kipimo cha kipenyo kwenye duara au tao |
 | [Dimension Angular](./commands/dim-angular/) | Ongeza kipimo cha pembe kwa mistari miwili, upinde, au duara |
 
 ## Safu
 
 | Amri | Inachofanya |
 |------|------------|
+| [LayerManager](./commands/layer-manager/) | Ongeza matabaka na uhariri kuganda, kufunga, kuchapisha, rangi, unene na aina ya mstari wa kila moja |
 | [LayerMakeCurrent](./commands/layer-make-current/) | Weka safu ya sasa ilingane na safu ya kipengele kilichopigiwa klik |
 | [LayerMatch](./commands/layer-match/) | Gawia upya vipengele vilivyochaguliwa ili vilingane na safu ya kipengele chanzo |
 | [LayerIsolate](./commands/layer-isolate/) | Ganda safu zote isipokuwa zile za vipengele vilivyochaguliwa |
 | [LayerUnfreezeAll](./commands/layer-unfreeze-all/) | Fungua safu zote zilizogandwa kwa hatua moja |
+| [Isolate](./commands/isolate/) | Ficha kila kitu isipokuwa vitu unavyochagua |
+| [Hide](./commands/hide/) | Ficha vitu unavyochagua |
+| [Unisolate](./commands/unisolate/) | Onyesha kila kilichofichwa na Isolate na Hide |
 
 ## Mipango
 
@@ -102,6 +106,7 @@ Karibu kwenye marejeo ya amri za **KulmanLab CAD**. [KulmanLab CAD](https://kulm
 | [Fit](./commands/fit/) | Ingiza vipengele vyote kwenye dirisha la kuangalia |
 | [Object Snap Settings](./commands/object-snap-settings/) | Mipangilio ya kuchora: kunasa vitu, ufuatiliaji, gridi na ingizo katika dirisha moja |
 | [Options](./commands/options/) | Mandhari, rangi ya msisitizo, lugha na kipimo cha DXF |
+| [Help](./commands/help/) | Anwani ya mawasiliano na maelezo ya kiufundi yanayohitajika na ripoti ya hitilafu |
 
 ## Pima
 
@@ -144,7 +149,7 @@ Ikiwa programu inaanguka kila inapowasha (kwa mfano, baada ya kufanya kazi na ku
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Hii inafuta kila kitu kutoka kwenye hifadhidata ya ndani ya kivinjari na kuanza mchoro mpya tupu. Kigezo cha `?resetKulmanLocalStorage` kinajiondoa kutoka kwenye URL kiotomatiki. Tumia hii kama suluhisho la mwisho wakati [WipeStorage](./commands/wipestorage/) haiwezekani kwa sababu programu haifunguki kabisa.
+Hii hufuta kila kitu kutoka hifadhidata ya ndani ya kivinjari na kufungua mchoro wa sampuli ambao programu huanza nao. Kigezo cha `?resetKulmanLocalStorage` hujiondoa chenyewe kwenye URL. Tumia hili kama njia ya mwisho pale [WipeStorage](./commands/wipestorage/) haifikiki kwa sababu programu haipakii kabisa.
 
 ## Jinsi amri zinavyofanya kazi
 
@@ -161,8 +166,8 @@ Amri zinazoandikwa pia hukubali majina mafupi ya kawaida, kama `L` kwa Line, `C`
 Amri kadhaa za kuhariri (Move, Copy, Rotate, Mirror, Scale, Delete) zinashiriki tabia ile ile ya uchaguzi:
 
 - **Bonyeza** kipengele ili kukichagua au kukiachilia.
-- **Buruta kulia** (kushoto kwenda kulia) kwa uchaguzi mkali — vipengele vilivyo ndani ya sanduku kikamilifu tu ndiyo vinavyochaguliwa.
-- **Buruta kushoto** (kulia kwenda kushoto) kwa uchaguzi wa makutano — kipengele chochote kinachokutana na sanduku kinachaguliwa.
+- **Sanduku kuelekea kulia** (bonyeza mahali patupu, sogeza kushoto kwenda kulia na ubonyeze tena) kwa uchaguzi mkali — ni vitu vilivyo ndani kikamilifu tu vinavyochaguliwa.
+- **Sanduku kuelekea kushoto** (kulia kwenda kushoto) kwa uchaguzi wa kupita — kitu chochote kinachokatana na sanduku huchaguliwa.
 - Bonyeza **Enter** au **Space** kuthibitisha uchaguzi na kuendelea na hatua inayofuata.
 
 Wakati hakuna amri inayoendelea, unaweza pia kuchagua kwa **lasso**: bonyeza mahali patupu na uburute kuzunguka unachotaka. Ikichorwa kisaa huchukua tu kilicho ndani kabisa; ikichorwa kinyume cha saa huchukua pia kile inachogusa. Kwa chaguo-msingi kimezimwa: kiwashe kwa kitufe cha **Lasso** kwenye upau wa udhibiti.

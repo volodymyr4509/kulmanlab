@@ -89,6 +89,7 @@ Alle entitetstyper støttes. Geometrien speilvendes matematisk over aksen:
 | Polyline / Rectangle | Hvert hjørne speilvendes |
 | Text | Ankerpunktet speilvendes; tekststrengen snus **ikke** |
 | Spline | Alle kontrollpunkter / tilpasningspunkter speilvendes |
+| Block reference | Speiles som en helhet, så tekst tegnet av blokken leses baklengs; attributtekst forblir lesbar |
 
 ## Mirror vs Copy
 

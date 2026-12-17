@@ -12,8 +12,8 @@ Amri ya `OndoaMkonoKiashiria` inaondoa mkono mmoja wa mshale kutoka kwa multilea
 
 ## Kuondoa mkono
 
-1. Andika `OndoaMkonoKiashiria` kwenye terminal.
-2. **Bonyeza multileader** yenye mikono miwili au zaidi. Ikiwa kiongozi kilichobonyezwa kina mkono mmoja tu, terminal inaonyesha kosa na kusubiri uteuzi sahihi.
+1. Andika `OndoaMkonoKiashiria` kwenye terminal au bonyeza kitufe cha **Ondoa mkono kiashiria** kwenye upau wa zana.
+2. **Bonyeza multileader** yenye mikono miwili au zaidi (inarukwa ikiwa moja ya namna hiyo tu tayari imechaguliwa). Ikiwa kiashiria kilichobonyezwa kina mkono mmoja tu, terminal huonyesha hitilafu na kusubiri uchaguzi halali.
 3. **Sogeza mshale karibu na mkono** unaotaka kuondoa — mkono wa karibu zaidi unawakwa na alama.
 4. **Bonyeza** kuondoa mkono huo.
 
@@ -30,7 +30,7 @@ Mkono unaondolewa na amri inabaki kwenye kiongozi kile kile, hivyo unaweza kuond
 
 ## Jinsi mkono wa karibu zaidi unavyoamuliwa
 
-Amri inapima umbali wa perpendicular kutoka kwa mshale hadi kila sehemu ya mstari wa mkono (ikijumuisha sehemu kutoka kwa pointi ya mwisho ya mkono hadi dogleg). Mkono wenye umbali mdogo zaidi unawakwa na utaondolewa ukibonyeza.
+Amri hupima umbali kutoka kishale hadi kila mkono — sehemu nyoofu kutoka ncha yake hadi kwenye dogleg. Mkono wenye umbali mdogo zaidi huwekewa alama kwenye ncha yake na utaondolewa ukibonyeza.
 
 ## Marejeo ya kibodi
 

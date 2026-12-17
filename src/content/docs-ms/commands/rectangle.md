@@ -44,7 +44,7 @@ Selain mengklik sudut kedua, tekan `D` sejurus selepas sudut pertama untuk beral
 3. **Gerakkan kursor** di sekeliling sudut pertama — segi empat tepat dipratonton secara langsung dalam kuadran (atas-kiri, atas-kanan, bawah-kiri, bawah-kanan) yang sedang dituding oleh kursor.
 4. **Klik** untuk meletakkannya pada arah tersebut.
 
-Tekan `D` sekali lagi pada langkah pemilihan arah untuk menaip semula lebar dan tinggi, sudah diisi terlebih dahulu dengan apa yang baru anda taip.
+Tekan `D` pada langkah pemilihan arah untuk mematikan Kemasukan Dimensi dan kembali memilih sudut bertentangan; tekan `D` sekali lagi untuk menaip semula lebar dan tinggi, sudah diisi terlebih dahulu dengan apa yang baru anda taip.
 
 Lebar dan tinggi diingati daripada segi empat tepat terakhir yang anda tetapkan dimensinya: pada kedua-dua gesaan, nilai sebelumnya kelihatan diisi terlebih dahulu dan sedia disahkan dengan **Enter**, atau anda boleh terus menaip untuk menggantikannya dengan nombor baharu.
 
@@ -54,8 +54,8 @@ Lebar dan tinggi diingati daripada segi empat tepat terakhir yang anda tetapkan 
 |---------|---------|
 | `0`–`9`, `.`, `-` | Mula kemasukan koordinat X, atau (dalam mod Kemasukan Dimensi) medan lebar/tinggi |
 | `,` | Kunci X dan beralih ke kemasukan Y |
-| `D` | Selepas sudut pertama: beralih ke Kemasukan Dimensi; pada langkah arah: taip semula lebar/tinggi |
-| `Enter` | Sahkan koordinat, lebar, atau tinggi yang ditaip |
+| `D` | Selepas sudut pertama, hidupkan Kemasukan Dimensi; tekan sekali lagi untuk mematikannya |
+| `Enter` / `Space` | Sahkan koordinat, lebar, atau tinggi yang ditaip |
 | `Escape` | Batal |
 
 Sisi sentiasa mendatar dan menegak — tiada penguncian sudut untuk arahan segi empat tepat.
@@ -69,7 +69,7 @@ Segi empat tepat yang dipilih menunjukkan grip di setiap bucu dan di titik tenga
 | **Sudut** | Setiap daripada 4 bucu | Seret untuk menggerakkan bucu itu; dua sisi bersebelahan meregang untuk mengikuti — sudut bertentangan kekal tetap |
 | **Tengah sisi** | Pusat setiap daripada 4 sisi | Seret untuk menterjemahkan kedua-dua titik akhir sisi tersebut bersama-sama, mengekalkan panjang dan sudut sisi |
 
-Menyeret grip sudut mengubah segi empat tepat menjadi sisi empat bukan segi empat tepat. Jika anda hanya memerlukan segi empat tepat dengan saiz berbeza, seret sudut sambil mengekalkan sisi kira-kira ortogon, atau padamkannya dan lukis yang baharu.
+Menyeret grip sudut mengubah segi empat tepat menjadi sisi empat bukan segi empat tepat. Untuk mengubah saiz segi empat tepat dan mengekalkan bentuknya, seret titik tengah sisi terus ke luar, atau gunakan [Stretch](../stretch/).
 
 ## Memilih segi empat tepat
 
@@ -94,6 +94,9 @@ Semua arahan edit poliline terpakai. Segi empat tepat ialah poliline tertutup, j
 | [Scale](../scale/) | Mengskala keempat-empat bucu secara seragam dari titik asas |
 | [Offset](../offset/) | Mencipta segi empat tepat selari (masuk atau keluar) pada jarak tetap |
 | [Trim](../trim/) | Membuang satu bahagian antara dua persilangan, meninggalkan poliline terbuka |
+| [Fillet](../fillet/) | Membundarkan sudut dengan lengkok tangen |
+| [Chamfer](../chamfer/) | Membevel sudut |
+| [Explode](../explode/) | Memecahkan segi empat tepat kepada empat garisan berasingan |
 | [Delete](../delete/) | Membuang segi empat tepat daripada lukisan |
 
 ## Sifat
@@ -108,14 +111,13 @@ Apabila segi empat tepat dipilih, panel sifat menunjukkan medan yang sama sepert
 | Layer | `0` | Tugasan lapisan |
 | Linetype | ByLayer | Corak linetype bernama |
 | Linetype Scale | 1 | Faktor skala pada corak linetype |
-| Thickness | 0 | Ketebalan ekstrusi |
+| Lineweight | ByLayer | Lebar garis pada skrin dan cetakan |
 
 **Geometri**
 
 | Sifat | Maksud |
 |-------|--------|
-| Closed | Sentiasa `true` untuk segi empat tepat |
-| Vertex Count | Sentiasa `4` untuk segi empat tepat yang tidak diubah suai |
+| Closed | `true` untuk segi empat tepat yang baru dilukis |
 | Vertices | Koordinat keempat-empat sudut |
 
 ## Rectangle berbanding Polyline berbanding Line
@@ -130,6 +132,6 @@ Apabila segi empat tepat dipilih, panel sifat menunjukkan medan yang sama sepert
 
 ## DXF — entiti LWPOLYLINE
 
-Segi empat tepat disimpan sebagai entiti `LWPOLYLINE` tertutup dengan empat bucu. Semua sifat — koordinat bucu, warna, lapisan, linetype, skala linetype, dan ketebalan — pusingan penuh tanpa kehilangan.
+Segi empat tepat disimpan sebagai entiti `LWPOLYLINE` tertutup dengan empat bucu. Semua sifat — koordinat bucu, warna, lapisan, linetype, skala linetype, dan lineweight — pusingan penuh tanpa kehilangan.
 
 Tiada jenis `RECTANGLE` khusus dalam DXF. Apabila fail dibuka semula, bentuk muncul sebagai poliline empat bucu tertutup dan bukannya segi empat tepat. Mana-mana penampil atau editor DXF yang menyokong `LWPOLYLINE` (LibreCAD, FreeCAD, dll.) akan memaparkannya dengan betul.

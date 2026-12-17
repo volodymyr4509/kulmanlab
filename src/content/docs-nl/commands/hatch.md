@@ -34,7 +34,7 @@ Het commando `Arcering` vult het gebied rond een aangeklikt punt met een patroon
 
 ## Wat een rand kan vormen
 
-Elke combinatie van deze entiteitstypen kan een rand vormen, in elke samenstelling, zolang ze kop-staart zonder enige opening aansluiten:
+Elke combinatie van deze entiteitstypen kan een rand vormen, in elke samenstelling, zolang ze zonder enige opening kop-staart aansluiten of elkaar kruisen:
 
 - [Line](../line/)
 - [Arc](../arc/)
@@ -43,11 +43,11 @@ Elke combinatie van deze entiteitstypen kan een rand vormen, in elke samenstelli
 - [Polyline](../polyline/) (open of gesloten) en [Rectangle](../rectangle/)
 - [Spline CV / Spline Fit](../spline-cv/) — elke lus van een spline die zichzelf kruist is een eigen gebied
 
-Text-, Multileader- en Dimension-entiteiten worden nooit als rand behandeld.
+Text-, Multileader-, Dimension-, Point- en andere Hatch-entiteiten worden nooit als rand behandeld. De geometrie binnen blokverwijzingen telt mee; objecten op bevroren lagen of verborgen met [Isolate](../isolate/) of [Hide](../hide/) niet.
 
 ## Eilanden
 
-Alles wat volledig gesloten is binnen het gebied dat u aanklikte — een cirkel, een gesloten polylijn, de rand van een andere hatch — wordt een **eiland**: de vulling stopt bij de rand ervan en het eiland zelf blijft leeg. Plaats een gesloten vorm binnen een andere gesloten vorm en de vulling wisselt af, gat in een vulling in een gat, volgens dezelfde binnen/buiten-regel op elk niveau.
+Alles wat volledig gesloten is binnen het gebied dat u aanklikte — een cirkel, een gesloten polylijn, lijnen die een lus sluiten — wordt een **eiland**: de vulling stopt bij de rand ervan en het eiland zelf blijft leeg. Plaats een gesloten vorm binnen een andere gesloten vorm en de vulling wisselt af, gat in een vulling in een gat, volgens dezelfde binnen/buiten-regel op elk niveau.
 
 ## Wanneer een klik mislukt
 
@@ -64,7 +64,7 @@ Het commando blijft actief na een mislukte klik — lees het bericht, corrigeer 
 
 ## Een patroon kiezen
 
-Elke nieuwe hatch begint gevuld met `ANSI31` (of welk patroon de *laatst* bewerkte hatch gebruikte) — er is geen patroonkiezer voordat u tekent. Om een ander patroon te gebruiken:
+Elke nieuwe hatch begint gevuld met `ANSI31` (of welk patroon u *het laatst koos* in de patroonkiezer) — er is geen patroonkiezer voordat u tekent. Om een ander patroon te gebruiken:
 
 1. Selecteer een bestaande hatch en open het veld **Pattern** ervan in het eigenschappenpaneel — dit opent de patroonkiezer, een raster van benoemde swatches gegroepeerd naar waar elk patroon vandaan komt.
 2. Klik op een patroon om het toe te passen — de vulling wordt onmiddellijk bijgewerkt.
@@ -95,6 +95,7 @@ Een geselecteerde hatch grijpt zijn rand op dezelfde manier waarop een Polyline 
 | **Hoek** | Verplaatst die hoek. Een rechte rand volgt exact; een boog past zichzelf opnieuw aan om door beide buren te blijven lopen; een ellips- of spline-rand kan alleen ergens op zijn eigen curve landen, dus de hoek klikt vast op het dichtstbijzijnde punt erop |
 | **Randmidden — lijn-, ellips- of spline-rand** | Schuift de hele rand; de randen aan beide zijden worden bijgesneden of verlengd om ermee verbonden te blijven |
 | **Randmidden — boogrand** | **Buigt** de boog door de cursor in plaats van deze te schuiven — beide uiteinden blijven precies waar ze waren, en verder beweegt niets in de rand |
+| **Spline-besturings- of aanpassingspunt** | Buigt die splinerand; de randen aan weerszijden gaan mee |
 | **Middelpunt** (hele hatch) | Activeert [Move](../move/) voor de hele hatch |
 
 Een sleepvoorbeeld toont de rand als een gestippelde omtrek in plaats van een volledige vulling terwijl u sleept — de oorspronkelijke vulling blijft eronder zichtbaar totdat u loslaat, omdat een voorbeeld alleen kan schilderen over wat er al is, en er nooit iets van kan verwijderen.

@@ -111,6 +111,8 @@ Linhas funcionam com [Trim](../trim/), [Extend](../extend/) e todos os comandos 
 | [Offset](../offset/) | Cria uma linha paralela a distância perpendicular fixa |
 | [Trim](../trim/) | Corta a linha nas interseções |
 | [Extend](../extend/) | Estica o endpoint mais próximo até atingir um limite |
+| [Fillet](../fillet/) | Une a linha a outro objeto com um arco tangente ou um canto vivo |
+| [Chamfer](../chamfer/) | Chanfra o canto com outra linha ou polilinha |
 | [Delete](../delete/) | Remove a linha do desenho |
 
 ## Propriedades
@@ -125,7 +127,7 @@ Quando uma linha é selecionada o painel de propriedades mostra todos os campos 
 | Camada | `0` | Atribuição de camada |
 | Tipo de linha | ByLayer | Padrão de tipo de linha nomeado |
 | Escala do tipo de linha | 1 | Fator de escala no padrão de tipo de linha |
-| Espessura | 0 | Espessura de extrusão |
+| Espessura de linha | ByLayer | Largura do traço na tela e na impressão |
 
 **Geometria**
 
@@ -148,4 +150,4 @@ Todos os campos são editáveis diretamente no painel sem executar novamente o c
 
 ## DXF — entidade LINE
 
-Linhas são salvas como entidades `LINE` no arquivo DXF. Cada propriedade — coordenadas início/fim, cor, camada, tipo de linha, escala do tipo de linha e espessura — faz round-trip sem perda. Quando você abre um DXF que contém entidades `LINE` elas se tornam objetos `Line` totalmente editáveis no editor.
+Linhas são salvas como entidades `LINE` no arquivo DXF. Cada propriedade — coordenadas início/fim, cor, camada, tipo de linha, escala do tipo de linha e espessura de linha — faz round-trip sem perda. Quando você abre um DXF que contém entidades `LINE` elas se tornam objetos `Line` totalmente editáveis no editor.

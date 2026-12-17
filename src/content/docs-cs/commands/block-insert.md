@@ -21,7 +21,7 @@ Příkaz `VložitBlok` otevře paletu náhledů všech bloků výkresu a umíst�
 
 ## Dobré vědět
 
-- Blok smažete kliknutím na koš na jeho dlaždici a potvrzením. Blok, na který jsou ve výkresu reference, smazat nelze: jeho dlaždice říká **Používá se, nelze smazat**.
+- Blok smažete kliknutím na koš na jeho dlaždici a potvrzením. Smazání bloku nelze vrátit zpět. Blok, na který jsou ve výkresu reference, smazat nelze: jeho dlaždice říká **Používá se, nelze smazat**.
 - Výkres bez bloků zobrazuje v paletě **Výkres neobsahuje žádné bloky**.
 - **Escape** zavře paletu, když se nic neumísťuje. Je to jeden z ukotvených panelů, z nichž je vlevo vždy vidět jen jeden.
 

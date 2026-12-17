@@ -12,7 +12,7 @@ El comando `HacerCapaActual` establece la **capa de dibujo actual** a la capa a 
 
 ## Uso
 
-1. Escribe `HacerCapaActual` en el terminal o haz clic en el botón **Make Current** de la barra de herramientas (icono de cuentagotas).
+1. Escribe `HacerCapaActual` en el terminal o haz clic en el botón **Hacer capa actual** del panel Capa (icono de pila de capas con una marca de verificación).
 2. **Haz clic en cualquier entidad** del lienzo.
 3. La capa actual se actualiza para coincidir con la capa de esa entidad. El comando finaliza de inmediato.
 
@@ -20,6 +20,6 @@ Si ya tienes objetos seleccionados y todos están en una misma capa, al ejecutar
 
 ## Detalles de comportamiento
 
-- Si haces clic en el lienzo vacío (sin entidad), el terminal muestra `no object found` y el comando permanece activo para que puedas intentarlo de nuevo.
+- Si haces clic en el lienzo vacío (sin entidad), el terminal muestra `No hay objeto` y el comando permanece activo para que puedas intentarlo de nuevo.
 - Solo se cambia la configuración de la capa actual — no se modifican entidades.
 - La capa actualizada se refleja en el selector de capas de la barra de herramientas.

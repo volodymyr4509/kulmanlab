@@ -8,7 +8,7 @@ order: 5
 
 # Dimension Aligned
 
-Umarnin `dimaligned` yana sanya girma-girma wanda ke auna **nisan kai tsaye na gaskiya** tsakanin tabo biyu. Layin girma-girma yana gudana daidaici da layin da ke haɗa tabo biyun, don haka zai iya kasancewa a kowace kusurwa. Wannan shine babban bambanci daga [Dimension Linear](../dim-linear/), wanda aka iyakance zuwa a kwance ko a tsaye.
+Umarnin `MaauniDaidaitacce` (gajeren suna `dal`) yana sanya girma-girma wanda ke auna **nisan kai tsaye na gaskiya** tsakanin tabo biyu. Layin girma-girma yana gudana daidaici da layin da ke haɗa tabo biyun, don haka zai iya kasancewa a kowace kusurwa. Wannan shine babban bambanci daga [Dimension Linear](../dim-linear/), wanda aka iyakance zuwa a kwance ko a tsaye.
 
 ## Yanayin girma-girma mai daidaici
 
@@ -29,7 +29,7 @@ p1
 
 ## Sanya girma-girma mai daidaici
 
-1. Rubuta `dimaligned` a tashar umarni ko danna maɓallin kayan aiki na **Dimension Aligned**.
+1. Rubuta `MaauniDaidaitacce` (ko `dal`) a tashar umarni ko danna maɓallin kayan aiki na **Dimension Aligned**.
 2. **Danna asalin layin extension na farko** (p1), ko rubuta `X,Y` ka danna **Enter** don daidaitawa madaidaiciya.
 3. **Danna asalin layin extension na biyu** (p2). Shigar da daidaitawa yana aiki a nan ma.
 4. **Motsa mai nuni** zuwa gefe ɗaya don saita motsi na hankalta na layin girma-girma.

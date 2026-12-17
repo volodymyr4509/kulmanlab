@@ -8,25 +8,25 @@ order: 7
 
 # Dimension Radius
 
-`dimradius`-kommandot placerar ett radiemått på en båge eller cirkel. Måttlinjen går från centrum till en punkt på periferin i markörens riktning, märkt `R <värde>`. För att mäta en hel diameter istället, använd [Dimension Diameter](../dim-diameter/).
+`DimensionRadius`-kommandot (alias `dra`) placerar ett radiemått på en båge eller cirkel. Pilspetsen sitter på periferin i markörens riktning från centrum, och en radiell hänvisningslinje förbinder den med etiketten, inuti eller utanför cirkeln. Etiketten visar `R<värde>`. För att mäta en hel diameter istället, använd [Dimension Diameter](../dim-diameter/).
 
 ## Anatomin hos ett radiemått
 
 ```
   ● (centrum)
    \
-    \  R 5.00
+    \  R5.00
      \
       ●────── text (markörsida)
    (bågpunkt)
 ```
 
-- **Måttlinje** — från centrum genom en bågpunkt mot markören, med en pilspets vid bågen.
+- **Måttlinje** — en hänvisningslinje längs den radiella riktningen, från pilspetsen på bågen till markören, med en kort vågrät stump som bär etiketten.
 - **Etikett** — `R` följt av radievärdet.
 
 ## Placera ett radiemått
 
-1. Skriv `dimradius` i terminalen eller klicka på **Dimension Radius**-knappen i verktygsfältet.
+1. Skriv `DimensionRadius` (eller `dra`) i terminalen eller klicka på **Dimension Radius**-knappen i verktygsfältet.
 2. **Klicka på en båge eller cirkel** för att markera den.
 3. **Flytta markören** för att rikta måttlinjen — bågpunkten följer markörens riktning från centrum.
 4. **Klicka** för att placera måttet.
@@ -44,14 +44,14 @@ Endast **Arc**- och **Circle**-entiteter kan väljas. Att klicka på någon anna
 | | Dimension Radius | Dimension Diameter |
 |---|-----------------|-------------------|
 | Mäter | Radie (centrum till kant) | Diameter (kant till kant genom centrum) |
-| Måttlinje | Centrum → bågpunkt | Bågpunkt → bågpunkt (genom centrum) |
+| Måttlinje | Radiell hänvisningslinje från bågen till etiketten | Tvärs över cirkeln genom centrum, eller en hänvisningslinje från bågen när etiketten är utanför |
 | Etikettprefix | `R` | `⌀` |
-| Pilspetsar | En (vid bågpunkten) | Två (vid båda bågpunkterna) |
+| Pilspetsar | En (vid bågpunkten) | Två med etiketten inuti, en med den utanför |
 | Bäst för | Att ange en sida av en böjd form | Att ange fullständiga cirkulära mått |
 
 ## Redigera etiketten — enkelt läge
 
-**Dubbelklicka** på ett placerat radiemått för att öppna textredigeraren i **enkelt** läge. Redigeraren är förifylld med det aktuella visade värdet (t.ex. `R 5.00`) så att du kan placera markören och redigera det direkt.
+**Dubbelklicka** på ett placerat radiemått för att öppna textredigeraren i **enkelt** läge. Redigeraren är förifylld med det aktuella visade värdet (t.ex. `R5.00`) så att du kan placera markören och redigera det direkt.
 
 | Funktion | Beteende |
 |---------|-----------|

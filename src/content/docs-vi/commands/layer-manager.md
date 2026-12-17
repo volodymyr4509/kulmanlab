@@ -22,8 +22,8 @@ Hộp thoại mở dưới dạng bảng nổi; không cần chọn gì trước
 |-----|------------------|
 | Name | Tên lớp, hiển thị chỉ đọc trong bảng (đặt một lần, khi tạo) |
 | Freeze | Ẩn các thực thể của lớp và loại chúng khỏi lựa chọn cho đến khi bỏ đóng băng |
-| Lock | Ngăn chỉnh sửa các thực thể trên lớp, mà không ẩn chúng |
-| Plot | Liệu các thực thể của lớp có được đưa vào khi in hoặc xuất PDF hay không |
+| Lock | Ngăn chọn và chỉnh sửa các thực thể trên lớp mà không ẩn chúng; chúng được vẽ mờ |
+| Plot | Liệu các thực thể của lớp có được đưa vào đầu ra của [Print Manager](../print-manager/) (PNG, JPEG, WebP hoặc PDF) hay không |
 | Color | Màu ACI của lớp — nhấp vào mẫu màu để mở bộ chọn màu |
 | Lineweight | Độ dày đường của lớp — nhấp vào chip để mở bộ chọn độ dày |
 | Linetype | Kiểu nét đứt của lớp — nhấp vào chip để mở bộ chọn kiểu đường |
@@ -36,9 +36,9 @@ Bật/tắt Freeze, Lock hoặc Plot có hiệu lực ngay lập tức — khôn
 1. Nhấp **+ Add Layer** ở cuối bảng.
 2. Gõ tên và nhấn **Enter** để xác nhận, hoặc **Escape** để hủy.
 
-Tên lớp có thể chứa chữ cái, số, khoảng trắng và `_`, `-`, `$`. Tên trống, đã được sử dụng, hoặc chứa ký tự khác sẽ bị từ chối với lỗi hiển thị ngay tại chỗ, và hàng vẫn mở để thử lại.
+Tên lớp có thể chứa chữ cái Latinh, số, khoảng trắng và `_`, `-`, `$`. Tên đã được dùng hoặc chứa ký tự khác bị từ chối với lỗi hiển thị tại chỗ, còn tên trống bị bỏ qua; trong cả hai trường hợp hàng vẫn mở để thử lại.
 
-Lớp mới bắt đầu ở trạng thái **không đóng băng, không khóa, có thể in**, với màu 7 (trắng/đen), độ dày đường Default và kiểu đường Continuous — cùng các giá trị mặc định mà [Import](../import/) gán cho lớp `0` trong một bản vẽ trống.
+Lớp mới bắt đầu ở trạng thái **không đóng băng, không khóa, có thể in**, với màu 7 (trắng/đen), độ dày đường Default và kiểu đường Continuous — cùng thiết lập mà lớp `0` có trong một [tệp mới](../new-file/).
 
 ## Xóa một lớp
 
@@ -50,7 +50,7 @@ Mỗi hàng kết thúc bằng nút **✕** để gỡ lớp khỏi bản vẽ. 
 | Lớp được gán cho ít nhất một đối tượng | Tắt — *Cannot delete: assigned to at least one entity* |
 | Lớp `0` | Không có nút nào cả |
 
-**"Đang dùng" tính trên toàn bộ bản vẽ**, không chỉ phần bạn đang nhìn. Một đối tượng nằm trên bố cục (không gian giấy) được tính hệt như một đối tượng trong không gian mô hình, nên một lớp có thể trông trống trên màn hình mà vẫn từ chối bị xóa. Lớp bị đóng băng cũng không khác: đóng băng chỉ ẩn đối tượng chứ không gỡ bỏ việc gán, vì vậy một lớp đóng băng đang chứa đối tượng vẫn không xóa được.
+**"Đang dùng" tính trên toàn bộ bản vẽ**, không chỉ phần bạn đang nhìn. Một đối tượng nằm trên bố cục (không gian giấy) được tính hệt như một đối tượng trong không gian mô hình, nên một lớp có thể trông trống trên màn hình mà vẫn từ chối bị xóa. Lớp bị đóng băng cũng không khác: đóng băng chỉ ẩn đối tượng chứ không gỡ bỏ việc gán, vì vậy một lớp đóng băng đang chứa đối tượng vẫn không xóa được. Đối tượng bên trong định nghĩa khối không được tính.
 
 Lớp `0` không bao giờ xóa được. Đó là lớp dự phòng mà mọi bản vẽ chắc chắn có, nên nút thậm chí không được vẽ ra cho nó thay vì hiển thị dạng bị tắt.
 

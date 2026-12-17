@@ -8,7 +8,7 @@ order: 4
 
 # Dimension Linear
 
-O comando `dimlinear` posiciona uma cota horizontal ou vertical entre duas origens de linhas de extensão. A linha de cota sempre corre perfeitamente horizontal ou vertical — não pode ser posicionada em ângulo arbitrário. Use [Dimension Aligned](../dim-aligned/) quando precisar de uma cota paralela a uma linha diagonal.
+O comando `DimensionLinear` (alias `dli`) posiciona uma cota horizontal ou vertical entre duas origens de linhas de extensão. A linha de cota sempre corre perfeitamente horizontal ou vertical — não pode ser posicionada em ângulo arbitrário. Use [Dimension Aligned](../dim-aligned/) quando precisar de uma cota paralela a uma linha diagonal.
 
 ## Anatomia de uma cota linear
 
@@ -25,7 +25,7 @@ O comando `dimlinear` posiciona uma cota horizontal ou vertical entre duas orige
 
 ## Posicionamento de uma cota linear
 
-1. Digite `dimlinear` no terminal ou clique no botão **Dimension Linear** na barra de ferramentas.
+1. Digite `DimensionLinear` (ou `dli`) no terminal ou clique no botão **Dimension Linear** na barra de ferramentas.
 2. **Clique na primeira origem da linha de extensão** (p1), ou digite `X,Y` e pressione **Enter** para uma coordenada exata.
 3. **Clique na segunda origem da linha de extensão** (p2). A entrada de coordenadas também funciona aqui.
 4. **Mova o cursor** para posicionar a linha de cota. A orientação é detectada automaticamente pela posição do cursor.

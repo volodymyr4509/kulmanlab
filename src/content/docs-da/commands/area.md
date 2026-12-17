@@ -8,7 +8,7 @@ order: 4
 
 # Area
 
-Kommandoen `Areal` måler det omsluttede areal og omkredsen af en polygon defineret af tre eller flere klikkede punkter, og udskriver begge resultater i terminalen med 4 decimaler. Det er den tredje målekommando, sammen med [Distance](../distance/) (ret linjelængde) og [Angle](../angle/) (indvendig vinkel ved et toppunkt).
+Kommandoen `Areal` måler det omsluttede areal og omkredsen af en polygon defineret af tre eller flere klikkede punkter, og udskriver begge resultater i terminalen med 4 decimaler. Dens søsterkommandoer er [Measure](../measure/), [Distance](../distance/) (ret linjelængde) og [Angle](../angle/) (indvendig vinkel ved et toppunkt).
 
 ## Anatomien af en arealmåling
 
@@ -85,7 +85,7 @@ I stedet for at klikke kan du indtaste en eksakt position for et hvilket som hel
 | `0`–`9`, `.`, `-` | Start X-koordinatindtastning, eller kantlængdeindtastning mens vinkellåst |
 | `,` | Lås X og gå til Y-indtastning |
 | `Backspace` | Slet sidst skrevne tegn |
-| `Enter` / `Space` | Bekræft en indtastet koordinat eller længde (kun Enter); med 3+ hjørner og ingen ventende indtastning lukkes polygonen |
+| `Enter` / `Space` | Bekræft en indtastet koordinat eller længde; med 3+ hjørner og ingen ventende indtastning lukkes polygonen |
 | `Escape` | Afslut kommandoen; hidtil placerede hjørner kasseres |
 
 ## Bemærkninger

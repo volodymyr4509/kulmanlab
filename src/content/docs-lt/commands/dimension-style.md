@@ -8,45 +8,69 @@ order: 8
 
 # MatmenųStilius
 
-Komanda atveria dialogą įvardytiems matmenų stiliams kurti, redaguoti, peržiūrėti ir pasirinkti. Nauji tiesiniai, lygiagretūs, spindulio, skersmens ir kampiniai matmenys sukūrimo metu nukopijuoja dabartinį stilių; esami matmenys su juo gyvai nesusiejami.
+Komanda `DimensionStyle` atveria dialogą įvardytiems matmenų stiliams kurti, redaguoti, peržiūrėti ir pasirinkti. Kiekvienas naujas tiesinis, lygiagretus, spindulio, skersmens ar kampinis matmuo sukūrimo metu nukopijuoja *dabartinį* stilių. Esami matmenys su stiliumi gyvai nesusiejami.
 
-## Dialogo atvėrimas
+## Matmenų stiliaus dialogo atvėrimas
 
-Terminale įveskite lokalizuotą komandą arba Annotate skydelyje spustelėkite **Matmenų stilius**. Kairėje rodomi matomi stiliai; varnelė žymi dabartinį, o pieštukas leidžia pervadinti.
+- Terminale įveskite `DimensionStyle`, **arba**
+- spustelėkite **Anotacijos** skydelio pavadinimą, kad atvertumėte jo nustatymus, tada mygtuką **Matmenų stilius**.
+
+Sąraše kairėje yra visi matomi matmenų stiliai. Varnelė žymi dabartinį stilių. Spustelėkite stilių, kad jį redaguotumėte; pieštuku šalia pavadinimo jį pervadinsite.
 
 ## Linijos ir rodyklės
 
-**Rodyklė 1 / Rodyklė 2 · Rodyklės dydis · Iškeliamosios linijos atitraukimas · Iškeliamosios linijos iškyša · Centro žymė · Centro žymės dydis**
-
-Atskirai nustatykite abi rodykles, rodyklės dydį, iškeltinių linijų poslinkį ir pratęsimą bei centro žymos tipą ir dydį (`Nėra`, `Žyma` arba `Linijos`).
+| Laukas | Ką valdo |
+|---|---|
+| Rodyklė 1 / Rodyklė 2 | Du rodyklių simboliai. Juos galima pasirinkti atskirai. |
+| Rodyklės dydis | Rodyklės dydis brėžinio vienetais. |
+| Iškeliamosios linijos atitraukimas | Tarpas tarp matuojamos geometrijos ir kiekvienos iškeliamosios linijos pradžios. |
+| Iškeliamosios linijos iškyša | Atstumas, kiek kiekviena iškeliamoji linija tęsiasi už matmens linijos. |
+| Centro žymė / Centro žymės dydis | `Nėra`, centrinė `Žymė` arba centro `Ašys` spindulio ir skersmens matmenims bei jų dydis. |
 
 ## Tekstas
 
-**Teksto stilius · Šriftas · Teksto aukštis · Tekstas rėmelyje · Teksto tarpas · Teksto prijungimas · Tekstas lygiagretus matmeniui · Tikslumas · Kampų tikslumas**
+| Laukas | Ką valdo |
+|---|---|
+| Teksto stilius | Vienkartinis greitas laukų Šriftas, Teksto aukštis, Pusjuodis, Kursyvas ir Tekstas rėmelyje užpildymas iš įvardyto [TextStyle](../text-style/). |
+| Šriftas / Teksto aukštis | Naujų matmenų šriftas ir užrašo aukštis. |
+| Pusjuodis / Kursyvas / Tekstas rėmelyje | Užrašo formatavimas ir pasirinktinis stačiakampis rėmelis. |
+| Teksto tarpas | Tarpas tarp matmens linijos ir užrašo. |
+| Teksto lygiuotė | Viena iš devynių padėčių aplink matmens liniją. |
+| Tekstas lygiagretus matmeniui | Pasuka užrašą kartu su matmens linija, užuot laikęs jį horizontalų. |
+| Vienetų formatas | Kaip rašomi ilgiai: Scientific, Decimal, Engineering, Architectural, Fractional ar System. |
+| Tikslumas | Tiesinių, lygiagrečių, spindulio ir skersmens reikšmių tikslumas, rodomas taip, kaip jį rašo ilgio vienetų formatas. |
+| Kampų vienetų formatas | Kaip rašomi kampai: Decimal Degrees, Deg/Min/Sec, Gradians ar Radians. |
+| Kampų tikslumas | Kampinių reikšmių tikslumas, rodomas taip, kaip jį rašo kampų vienetų formatas. |
 
-Teksto dalis valdo greitą užpildymą iš teksto stiliaus, šriftą, aukštį, pusjuodį, kursyvą, rėmelį, tarpą, vieną iš devynių prijungimo vietų, lygiavimą pagal matmens liniją ir tiesinį bei kampinį tikslumą. Teksto stilius reikšmes nukopijuoja vieną kartą, tai nėra gyva nuoroda.
+Teksto stilius yra greitas užpildymas, o ne gyvas ryšys. Pakeitus nukopijuotą lauką šaltinio teksto stilius nesikeičia, o vėlesni teksto stiliaus pakeitimai neatnaujina matmenų stiliaus.
 
-Peržiūra naudoja tuos pačius atvaizdavimo įrankius kaip drobė. Perjunkite tiesinį, spindulio, skersmens ir kampinį pavyzdžius, kad patikrintumėte rodykles, centro žymas, teksto vietą, tikslumą ir rėmelius.
+Peržiūra naudoja tuos pačius braižymo modulius kaip ir drobė. Prieš išsaugodami perjunkite tiesinį, spindulio, skersmens ir kampinį pavyzdžius ir patikrinkite rodykles, centro žymes, teksto vietą, tikslumą ir rėmelius.
 
-**Unit Format** ir **Angular Unit Format** nustato, kaip stilius užrašo ilgius (Scientific, Decimal, Engineering, Architectural, Fractional, System) ir kampus (Decimal Degrees, Deg/Min/Sec, Gradians, Radians). Kiekvienas yra tiesiai virš tikslumo, kuriam priklauso, o abu tikslumo sąrašai skaitomi taip, kaip juos užrašo jų formatas. Naujas matmuo abu nukopijuoja iš stiliaus.
+## Stilių kūrimas, pervadinimas ir trynimas
 
-## Stilių kūrimas ir valdymas
+- **Dubliuoti** nukopijuoja pasirinktą stilių kitu laisvu pavadinimu (`DimStyle1`, `DimStyle2`, …).
+- Pervadinkite pieštuku stiliaus eilutėje. `Standard` pervadinti negalima.
+- **Ištrinti** pašalina pasirinktą stilių tik tada, kai jis nėra nei `Standard`, nei dabartinis.
 
-**New** dubliuoja pasirinktą stilių. `Standard` negalima pervadinti ar ištrinti, taip pat negalima ištrinti dabartinio stiliaus. Pavadinimai turi būti unikalūs, netušti ir tinkami DXF. Importuoti anotatyvūs stiliai paslepiami, bet išsaugomi.
+Pavadinimai negali būti tušti, turi būti unikalūs net tarp paslėptų stilių ir tinkami DXF. Pavadinimai su `` < > / \ " : ; ? * | , = ` `` atmetami, o **Gerai** lieka išjungtas, kol kiekvieno matomo stiliaus pavadinimas netampa tinkamas.
+
+Iš DXF importuoti anotaciniai stiliai paslėpti, nes anotacinis mastelis dar nebraižomas. Jų įrašai lieka brėžinyje ir išsaugomi eksportuojant.
 
 ## Dabartinio stiliaus nustatymas
 
-**Set Current** padaro pasirinktą stilių naujų matmenų šablonu; Annotate skydelio sąrašas siūlo tą patį pasirinkimą. Reikšmės nukopijuojamos kuriant. Dimension Continue paveldi visą pagrindinio matmens išvaizdą.
+**Padaryti dabartiniu** padaro pasirinktą stilių numatytuoju būsimiems matmenims. Išskleidžiamasis sąrašas šalia **Matmenų stilius** Anotacijos skydelio nustatymuose leidžia tą patį neatveriant dialogo.
 
-## Išsaugojimas arba atmetimas
+Matmenų stilius nukopijuojamas sukūrimo metu. Redaguojant, pervadinant ar ištrinant šaltinio stilių esami matmenys nesikeičia. [Dimension Continue](../dim-continue/) didžiąją dalį išvaizdos perima iš bazinio matmens.
 
-**OK** kartu pritaiko pervadinimus, papildymus, ištrynimus, savybes ir dabartinį stilių. **Close**, fono spustelėjimas arba `Escape` atmeta pakeitimus.
+## Pakeitimų išsaugojimas
+
+Atšaukimo nėra: pakeitimai išsaugomi dirbant — kai perjungiate stilius, dubliuojate, ištrinate, nustatote dabartinį stilių ar uždarote dialogą. **Gerai**, mygtukas **✕**, spustelėjimas ant užtemdyto fono ir `Escape` visi jį uždaro ir išsaugo pakeitimus. Kol bent vieno stiliaus pavadinimas netinkamas, niekas neišsaugoma, todėl ištaisykite jį prieš uždarydami.
 
 ## DXF suderinamumas
 
-KulmanLab importuoja ir eksportuoja įvardytus `DIMSTYLE` įrašus, įskaitant atskiras rodykles, iškeltines linijas, tekstą, tikslumą, centro žymas, rėmelį, teksto stiliaus nuorodą ir anotatyvumo vėliavėlę. Importuojant pirmenybę turi konkretaus objekto `DSTYLE` perrašymai.
+KulmanLab importuoja ir eksportuoja įvardytus `DIMSTYLE` lentelės įrašus, įskaitant atskiras rodykles, rodyklės dydį, iškeliamųjų linijų atitraukimą ir iškyšą, teksto aukštį ir tarpą, teksto prijungimą ir lygiuotę, ilgių ir kampų vienetų formatą ir tikslumą, centro žymės tipą ir dydį, rėmelius, teksto stiliaus nuorodas ir anotacinę vėliavėlę. Importuojant DXF, atskiro objekto `DSTYLE` pakeitimai turi pirmenybę prieš įvardytą stilių. Šriftas, pusjuodis ir kursyvas nėra `DIMSTYLE` laukai: jie grįžta tik per susietą teksto stilių, kitą nei `Standard`, kuris juos atitinka.
 
-Eksportuojant nurodytas `STYLE` naudoja kintamą aukštį (`40 = 0`) ir paskutinį aukštį išsaugo grupėje `42`. Todėl fiksuotas teksto stiliaus aukštis neperrašo matmenų stiliaus teksto aukščio.
+Eksportuojant susieti `STYLE` įrašai naudoja kintamą aukštį (`40 = 0`), o paskutinį naudotą aukštį saugo grupėje `42`. Taip fiksuotas teksto stiliaus aukštis kitose CAD programose nepakeičia paties matmenų stiliaus teksto aukščio.
 
 ## Susijusios komandos
 

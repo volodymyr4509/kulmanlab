@@ -48,7 +48,7 @@ Nadat het middelpunt is geplaatst, bouwt het typen direct een radiuswaarde op:
 | `Backspace` | Verwijder het laatst getypte teken |
 | `Enter` | Plaats de cirkel op de getypte radius |
 
-De opgebouwde waarde wordt getoond in de terminalprompt (bijv. `Voer straal in of [Diameter=uit]: 25`). De preview toont de getypte radius, terwijl de cursor de richting van de radiuslijnmarkering bepaalt.
+De opgebouwde waarde wordt getoond in de terminalprompt (na `Voer straal in of [Diameter=uit]:`). De preview toont de getypte radius, terwijl de cursor de richting van de radiuslijnmarkering bepaalt.
 
 ## Andere manieren om een cirkel te tekenen
 
@@ -65,12 +65,12 @@ U kunt de manier ook kiezen via de pijl op de knop **Circle**, of door de knop i
 
 | Toets | Actie |
 |-----|--------|
-| `0`–`9`, `.`, `-` | Start X-coördinaatinvoer (middelpuntfase), of radiuscijfer (radiusfase) |
+| `0`–`9`, `.`, `-` | Start X-coördinaatinvoer (punten aanwijzen), of radiuscijfer (radiusprompt; geen `-`) |
 | `,` | Vergrendel X en ga naar Y-invoer (middelpuntfase) |
 | `2P`, `3P` | Overschakelen naar tekenen met 2 punten of 3 punten (eerste prompt) |
 | `D` | Een diameter opgeven in plaats van een radius (radiusprompt) |
 | `Backspace` | Verwijder laatst getypte teken |
-| `Enter` | Bevestig getypte coördinaat of radius |
+| `Enter` / `Space` | Bevestig getypte coördinaat of radius |
 | `Escape` | Annuleer en reset |
 
 ## Grip bewerken — radius aanpassen
@@ -105,6 +105,8 @@ Alle vier kardinale grips gedragen zich identiek — de nieuwe radius is gelijk 
 | [Mirror](../mirror/) | Spiegelt het middelpunt ten opzichte van de spiegelas; radius ongewijzigd |
 | [Scale](../scale/) | Schaalt de positie van het middelpunt en vermenigvuldigt de radius met de schaalfactor |
 | [Offset](../offset/) | Maakt een concentrische cirkel met een grotere of kleinere radius |
+| [Trim](../trim/) | Snijdt een deel van de cirkel weg tussen snijpunten, zodat een boog overblijft |
+| [Fillet](../fillet/) | Verbindt de cirkel met een ander object door een rakende boog |
 | [Delete](../delete/) | Verwijdert de cirkel |
 
 ## Eigenschappen
@@ -117,7 +119,7 @@ Alle vier kardinale grips gedragen zich identiek — de nieuwe radius is gelijk 
 | Layer | `0` | Laagtoewijzing |
 | Linetype | ByLayer | Naam van het lijntypepatroon |
 | Linetype Scale | 1 | Schaalfactor op het lijntypepatroon |
-| Thickness | 0 | Extrusiedikte |
+| Lineweight | ByLayer | Lijndikte op het scherm en in de afdruk |
 
 **Geometrie**
 
@@ -134,9 +136,9 @@ Alle vier kardinale grips gedragen zich identiek — de nieuwe radius is gelijk 
 | Hoe te tekenen | Middelpunt + radius | Drie punten op de curve, of [andere manieren](../arc/) |
 | Getypte invoer | Radius of diameter | Hoek, koordelengte, richting of radius, afhankelijk van de manier |
 | Grip om formaat aan te passen | 4 kardinale punten | Start- en eindpunt (hoek + radius) |
-| Maatvoering | Radius: [Dim Radius](../dim-radius/) · Diameter: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
+| Maatvoering | Radius: [Dim Radius](../dim-radius/) · Diameter: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) · [Dim Diameter](../dim-diameter/) |
 | Beste voor | Volledige gaten, boutcirkels, ronde elementen | Afrondingen, gedeeltelijke curves, gebogen paden |
 
 ## DXF — CIRCLE-entiteit
 
-Cirkels worden opgeslagen als `CIRCLE`-entiteiten in het DXF-bestand. Middelpuntcoördinaten, radius, kleur, laag, lijntype, lijntypeschaal en dikte worden allemaal zonder verlies overgezet. Elke DXF-compatibele toepassing leest deze als standaardcirkels.
+Cirkels worden opgeslagen als `CIRCLE`-entiteiten in het DXF-bestand. Middelpuntcoördinaten, radius, kleur, laag, lijntype, lijntypeschaal en lijndikte worden allemaal zonder verlies overgezet. Elke DXF-compatibele toepassing leest deze als standaardcirkels.

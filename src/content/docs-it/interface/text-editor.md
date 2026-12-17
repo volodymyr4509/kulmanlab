@@ -18,7 +18,7 @@ Usato da: **Text** (etichette MTEXT) e annotazioni **Multileader**.
 
 | Feature | Comportamento |
 |---------|--------------|
-| Bold / Italic / Underline / Strikethrough | Per carattere (applica alla selezione, o all'intera entità se nessuna selezione) |
+| Bold / Italic / Underline / Strikethrough / Subscript / Superscript | Per carattere (applica alla selezione, o all'intera entità se nessuna selezione) |
 | Font e Height | Sostituzione per carattere, o valore predefinito dell'entità |
 | Alignment (Left / Center / Right / Justify) | **Solo testo** — non disponibile per Multileader |
 | `Enter` | Inserisce un'interruzione di riga dura |
@@ -28,7 +28,7 @@ Usato da: **Text** (etichette MTEXT) e annotazioni **Multileader**.
 
 ### Simple mode
 
-Usato da: **Dimension Linear**, **Dimension Aligned**, **Dimension Angular**, **Dimension Radius**, **Dimension Diameter**.
+Usato da: **Dimension Linear**, **Dimension Aligned**, **Dimension Angular**, **Dimension Radius**, **Dimension Diameter**, e gli attributi di blocco. La tabella seguente descrive le quote; un attributo di blocco offre solo il campo altezza.
 
 L'editor è precompilato con l'etichetta visualizzata corrente della quota in modo da poter posizionare il cursore e modificare il valore direttamente.
 
@@ -48,8 +48,9 @@ L'editor è precompilato con l'etichetta visualizzata corrente della quota in mo
 | Doppio clic su un'entità **Text** esistente | Riapre l'editor in **rich** mode |
 | Doppio clic su un **Multileader** esistente | Apre l'editor in **rich** mode |
 | Doppio clic su un'entità **quota** | Apre l'editor in **simple** mode |
-| Doppio clic su un **riferimento a blocco** | Modifica l’attributo sotto il cursore in modalità **simple**, su una riga — Enter conclude; il valore cambia solo per quel riferimento |
+| Doppio clic su un **riferimento a blocco** | Modifica l’attributo sotto il cursore in modalità **simple**, su una riga — Enter conclude; il valore cambia solo per quel riferimento. La barra degli strumenti ha solo il campo altezza |
 | `Esc` all'interno dell'editor | Chiude l'editor e mantiene tutte le modifiche |
+| Pulsante **✕**, o un clic sul canvas fuori dal testo (per una quota, qualsiasi clic sul canvas) | Chiude l’editor e conserva tutte le modifiche |
 
 ## Barra degli strumenti
 
@@ -63,6 +64,10 @@ La barra degli strumenti galleggia sopra il riquadro di delimitazione del testo 
 | *I* | `Ctrl+I` / `Cmd+I` | Attiva/disattiva corsivo |
 | <u>U</u> | `Ctrl+U` / `Cmd+U` | Attiva/disattiva sottolineato |
 | ~~S~~ | `Ctrl+Shift+X` / `Cmd+Shift+X` | Attiva/disattiva barrato |
+| Pedice | `Ctrl+,` / `Cmd+,` | Attiva/disattiva il pedice (solo modalità **rich**) |
+| Apice | `Ctrl+.` / `Cmd+.` | Attiva/disattiva l'apice (solo modalità **rich**) |
+
+Pedice e apice si escludono a vicenda: attivandone uno si disattiva l'altro.
 
 **Come funziona l'attivazione:**
 
@@ -74,7 +79,7 @@ Il pulsante appare evidenziato (attivo) quando ogni carattere nella selezione co
 
 ### Font
 
-Il menu raggruppa i font disponibili in **Default** (il font sans-serif integrato), **User** (i tuoi font personalizzati caricati, se presenti), **Free** (un insieme di Google Fonts incluse) e **System** (font comuni del sistema operativo come Helvetica, Times New Roman, Georgia, Courier New, Verdana, Tahoma, Trebuchet MS, Lucida Console e Impact).
+Il menu raggruppa i font disponibili in **Default** (il font sans-serif integrato), **User** (i tuoi font personalizzati caricati, se presenti), **Free** (un insieme di Google Fonts incluse) e **System** (font comuni del sistema operativo come Helvetica, Times New Roman, Georgia, Courier New, Arial, Verdana, Tahoma, Trebuchet MS, Lucida Console e Impact).
 
 - **Con una selezione** — sostituisce il font per i soli caratteri selezionati.
 - **Nessuna selezione** — applica il font all'intera entità.
@@ -90,7 +95,7 @@ Il campo numerico imposta l'**altezza dei capitali** (altezza di una lettera mai
 - **Con una selezione** — sostituisce l'altezza per i caratteri selezionati, indipendentemente dall'altezza di base dell'entità.
 - **Nessuna selezione** — cambia l'altezza di base dell'entità (si applica a tutti i caratteri che non hanno una sostituzione di altezza individuale).
 
-Il campo riflette l'altezza del carattere a sinistra del cursore. Lascialo vuoto per usare il valore predefinito dell'entità.
+Il campo riflette l'altezza del carattere a sinistra del cursore. È vuoto quando i caratteri selezionati hanno altezze diverse. I valori inferiori a `0.01` vengono rifiutati.
 
 ### Allineamento
 
@@ -108,6 +113,8 @@ Quattro pulsanti — **Align Left** (`Ctrl+Shift+L` / `Cmd+Shift+L`), **Align Ce
 | `Home` | Salta all'inizio della riga dura corrente |
 | `End` | Salta alla fine della riga dura corrente |
 | `Shift` + `←` / `→` | Estende o riduce la selezione |
+| Clic, `Shift`+clic o trascinamento nel testo | Posiziona il cursore o seleziona (non sulle quote) |
+| Doppio clic su una parola | Seleziona la parola (non sulle quote) |
 | `Canc ←` | Elimina il carattere a sinistra (o la selezione) |
 | `Canc` | Elimina il carattere a destra (o la selezione) |
 | `Invio` | Inserisce un'interruzione di riga |
@@ -132,9 +139,9 @@ In **Rich mode**, le interruzioni di riga nel testo incollato vengono mantenute.
 
 Quando un'entità testo ha una **larghezza di riferimento** impostata, le righe lunghe vengono suddivise automaticamente ai confini delle parole per adattarsi a quella larghezza.
 
-Per impostare o cambiare la larghezza di riferimento mentre l'entità è selezionata, trascina i **grip di ridimensionamento** — i rettangoli sottili sui bordi sinistro e destro del riquadro di delimitazione tratteggiato. Il contenuto si riscalcola in tempo reale mentre trascini.
+Per impostare o cambiare la larghezza di riferimento mentre l'entità è selezionata, trascina i **grip di ridimensionamento** — i rettangoli sottili sui bordi sinistro e destro del riquadro di delimitazione tratteggiato. Un Multileader ha il grip solo sul lato opposto a quello da cui inizia il testo. Il contenuto si ridispone mentre trascini.
 
-Impostare la larghezza di riferimento a zero (trascina i grip insieme o elimina il valore nel pannello proprietà) rimuove l'a capo automatico e lascia crescere liberamente le righe.
+Impostare la larghezza di riferimento a zero (trascina i grip insieme o immetti `0` per **Larghezza di riferimento** — **Larghezza testo** su un Multileader — nel pannello proprietà) rimuove l'a capo automatico e lascia crescere liberamente le righe.
 
 ## Testo multiriga
 
@@ -144,4 +151,4 @@ Le interruzioni di riga dure e la formattazione per carattere sono memorizzate u
 
 ## Compatibilità DXF
 
-Le etichette sono memorizzate come entità **MTEXT**. Grassetto e corsivo usano `\f`, sottolineato `\L`/`\l`, barrato `\K`/`\k` e le altezze per carattere usano `\H`. Vengono conservati anche larghezza di riferimento, interlinea, allineamento del paragrafo, rotazione e punto di attacco. La cornice viene esportata con il flag MTEXT e una scala del bordo. Vedi [StileTesto](../../commands/text-style/) e [Gestione font](../../commands/font-manager/).
+Le etichette sono memorizzate come entità **MTEXT**. Grassetto e corsivo usano `\f`, sottolineato `\L`/`\l`, barrato `\K`/`\k`, pedice e apice usano pile `\S` e le altezze per carattere usano `\H`. Vengono conservati anche larghezza di riferimento, interlinea, allineamento del paragrafo, rotazione e punto di attacco. La cornice viene esportata con il flag MTEXT e una scala del bordo. Vedi [StileTesto](../../commands/text-style/) e [Gestione font](../../commands/font-manager/).

@@ -21,7 +21,7 @@ Perintah `SisipBlok` membuka palet pratonton setiap blok dalam lukisan dan melet
 
 ## Perlu diketahui
 
-- Untuk memadam blok, klik tong sampah pada jubinnya dan sahkan. Blok yang mempunyai rujukan dalam lukisan tidak boleh dipadam: jubinnya menyatakan **Sedang digunakan, tidak boleh dipadam**.
+- Untuk memadam blok, klik tong sampah pada jubinnya dan sahkan. Pemadaman blok tidak boleh dibuat asal. Blok yang mempunyai rujukan dalam lukisan tidak boleh dipadam: jubinnya menyatakan **Sedang digunakan, tidak boleh dipadam**.
 - Lukisan tanpa blok menunjukkan **Lukisan ini tiada blok** dalam palet.
 - **Escape** menutup palet apabila tiada apa yang sedang diletakkan. Ia salah satu panel berlabuh, yang dipaparkan satu demi satu di kiri.
 

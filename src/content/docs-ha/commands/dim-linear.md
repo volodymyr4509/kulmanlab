@@ -8,7 +8,7 @@ order: 4
 
 # Dimension Linear
 
-Umarnin `dimlinear` yana sanya girma-girma a kwance ko a tsaye tsakanin asalin layukan extension guda biyu. Layin girma-girma koyaushe yana gudana ko dai a kwance daidai ko a tsaye daidai — ba za a iya sanya shi a kusurwa mai sabani ba. Yi amfani da [Dimension Aligned](../dim-aligned/) idan kana bukatar girma-girma mai daidaici da layin diagonal.
+Umarnin `MaauninLayi` (gajeren suna `dli`) yana sanya girma-girma a kwance ko a tsaye tsakanin asalin layukan extension guda biyu. Layin girma-girma koyaushe yana gudana ko dai a kwance daidai ko a tsaye daidai — ba za a iya sanya shi a kusurwa mai sabani ba. Yi amfani da [Dimension Aligned](../dim-aligned/) idan kana bukatar girma-girma mai daidaici da layin diagonal.
 
 ## Yanayin girma-girma na layi
 
@@ -25,7 +25,7 @@ Umarnin `dimlinear` yana sanya girma-girma a kwance ko a tsaye tsakanin asalin l
 
 ## Sanya girma-girma na layi
 
-1. Rubuta `dimlinear` a tashar umarni ko danna maɓallin kayan aiki na **Dimension Linear**.
+1. Rubuta `MaauninLayi` (ko `dli`) a tashar umarni ko danna maɓallin kayan aiki na **Dimension Linear**.
 2. **Danna asalin layin extension na farko** (p1), ko rubuta `X,Y` ka danna **Enter** don daidaitawa madaidaiciya.
 3. **Danna asalin layin extension na biyu** (p2). Shigar da daidaitawa yana aiki a nan ma.
 4. **Motsa mai nuni** don sanya matsayin layin girma-girma. Ana gano shugabanci kai tsaye daga matsayin mai nuni.

@@ -27,6 +27,7 @@ L'aperçu est ancré par le **point de référence** de la copie — le coin inf
 | **Translation** | Les entités sont décalées de curseur − point de référence |
 | **Fusion des calques** | Tout calque référencé absent du dessin de destination est ajouté par nom |
 | **Fusion des types de ligne** | Tout type de ligne référencé absent du dessin de destination est ajouté par nom |
+| **Fusion des blocs** | Toute définition de bloc absente du dessin de destination est ajoutée par son nom ; s'il en a déjà une de ce nom, c'est la sienne qui est utilisée |
 | **Sélection** | La sélection précédente est effacée et les entités collées deviennent la sélection |
 
 ### Fusion des calques et types de ligne

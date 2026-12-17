@@ -13,11 +13,11 @@ Der `AnsichtsfensterRechteck`-Befehl erstellt einen neuen Viewport im aktiven Pa
 ## Einen Viewport erstellen
 
 1. Wechseln Sie über den Tab am unteren Bildschirmrand zu einem Papier-Layout.
-2. Geben Sie `AnsichtsfensterRechteck` im Terminal ein oder klicken Sie auf die **Viewport Rectangle**-Schaltfläche in der Werkzeugleiste.
+2. Geben Sie `AnsichtsfensterRechteck` im Terminal ein oder klicken Sie im Viewport-Panel links auf die Schaltfläche **Neues Ansichtsfenster**.
 3. **Klicken Sie die erste Ecke** an, oder geben Sie `X,Y` ein und drücken Sie **Enter** für eine exakte Koordinate.
 4. **Klicken Sie die gegenüberliegende Ecke** — der Viewport wird sofort platziert. Koordinateneingabe funktioniert hier ebenfalls.
 
-Der neue Viewport zeigt das gesamte Modell im Standard-Maßstab des Layouts. Verwenden Sie das Scrollrad innerhalb des Viewports zum Zoomen oder ziehen Sie mit der mittleren Maustaste, um die Modellansicht zu verschieben.
+Der neue Viewport zeigt den Modellbereich zentriert auf seinem Ursprung (0,0) im Standard-Maßstab des Layouts. Bei ausgewähltem Viewport zoomen Sie mit dem Scrollrad darin, verschieben die Modellansicht durch Ziehen mit der mittleren Maustaste oder führen [Fit](../fit/) aus, um das ganze Modell darin einzupassen.
 
 ## Koordinateneingabe
 
@@ -39,12 +39,13 @@ Bei jedem Eckenschritt können Sie eine exakte Koordinate eingeben:
 
 ## Einen Viewport bearbeiten
 
-Nachdem Sie einen Viewport platziert haben, klicken Sie ihn an, um ihn auszuwählen:
+Nachdem Sie einen Viewport platziert haben, klicken Sie auf seinen Rand, um ihn auszuwählen:
 
-- **Kanten oder Ecken ziehen**, um die Größe zu ändern.
-- **Mittelpunkt-Griffpunkt ziehen**, um ihn zu verschieben.
+- **Klicken Sie einen Kanten- oder Eckgriffpunkt an**, bewegen Sie die Maus und klicken Sie erneut, um die Größe zu ändern.
+- **Klicken Sie den Mittelpunkt-Griffpunkt an**, bewegen Sie die Maus und klicken Sie erneut, um ihn zu verschieben.
+- Drücken Sie **Delete** oder **Backspace**, um ihn zu löschen.
 - Den **Maßstab-Selektor** in der Steuerleiste verwenden, um einen exakten Maßstab festzulegen (z. B. 1:50). Um einen nicht in der Liste vorhandenen Maßstab einzugeben, geben Sie ihn direkt im Eingabefeld am unteren Rand des Dropdowns ein — akzeptiert Verhältnisformat (`1:200`, `5:1`) oder eine einfache Dezimalzahl (`0.005`), dann **Enter** drücken.
-- Rechtsklick auf einen Viewport und **Sperren** verwenden, um versehentliche Änderungen zu verhindern.
+- Verwenden Sie die Schaltfläche **Ansichtsfenstermaßstab sperren** in der Steuerleiste, um versehentliche Änderungen zu verhindern: ein gesperrtes Ansichtsfenster kann weder in der Größe geändert, verschoben, gezoomt, geschwenkt noch gelöscht werden.
 
 ## Hinweise
 

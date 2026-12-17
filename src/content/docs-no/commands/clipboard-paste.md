@@ -27,6 +27,7 @@ Forhåndsvisningen er forankret i kopiens **referansepunkt** — nedre venstre h
 | **Forskyvning** | Enhetene forskyves med markør − referansepunkt |
 | **Sammenslåing av lag** | Hvert refererte lag som mangler i måltegningen, legges til etter navn |
 | **Sammenslåing av linjetyper** | Hver refererte linjetype som mangler i måltegningen, legges til etter navn |
+| **Blokksammenslåing** | Alle blokkdefinisjoner som mangler i måltegningen, legges til etter navn; finnes navnet allerede, brukes måltegningens egen |
 | **Utvalg** | Det forrige utvalget tømmes, og de innlimte enhetene blir utvalget |
 
 ### Sammenslåing av lag og linjetyper

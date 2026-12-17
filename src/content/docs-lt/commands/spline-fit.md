@@ -37,9 +37,9 @@ Užuot spustelėję, įveskite tikslią bet kurio apibrėžiančio taško padėt
 | Klavišas | Veiksmas |
 |----------|----------|
 | `0`–`9`, `.`, `-` | Pradeda X koordinatės įvedimą |
-| `,` | Užrakina X ir pereina prie Y įvedimo |
+| `,` arba `Space` | Užrakina X ir pereina prie Y įvedimo |
 | `Backspace` | Ištrina paskutinį įvestą simbolį |
-| `Enter` / `Space` | Patvirtina įvestą koordinatę (tik Enter) arba užbaigia splainą, jei nevyksta joks įvedimas ir yra ≥ 2 taškai |
+| `Enter` / `Space` | Patvirtina įvestą koordinatę arba užbaigia splainą, jei nevyksta joks įvedimas ir yra ≥ 2 taškai |
 | `Escape` | Atmeta visus taškus ir išeina |
 
 ## Redagavimas rankenėlėmis — formos keitimas per apibrėžiančius taškus
@@ -66,12 +66,12 @@ Rankenėlės „perkelti visą splainą" nėra. Visam splainui perkelti naudokit
 
 | Komanda | Kas nutinka splainui |
 |---------|----------------------|
-| [Move](../move/) | Perkelia visus apibrėžiančius taškus ir perskaičiuotas CV tuo pačiu poslinkiu |
+| [Move](../move/) | Perkelia visus apibrėžiančius taškus ir CV tuo pačiu poslinkiu |
 | [Copy](../copy/) | Sukuria identišką splainą naujoje vietoje |
 | [Rotate](../rotate/) | Pasuka visus apibrėžiančius taškus aplink pasirinktą bazinį tašką |
 | [Mirror](../mirror/) | Atspindi visus apibrėžiančius taškus per atspindžio ašį |
 | [Scale](../scale/) | Vienodai keičia visų apibrėžiančių taškų mastelį nuo bazinio taško |
-| [Trim](../trim/) | Apkerpa splainą jo sankirtose — kiekvienas gabalas yra ta pati kreivė mažesniame ruože |
+| [Trim](../trim/) | Apkerpa splainą jo sankirtose — kiekvienas gabalas yra ta pati kreivė mažesniame ruože ir yra valdymo taškų splainas be apibrėžiančių taškų |
 | [Offset](../offset/) | Sukuria splainą nurodytu atstumu nuo šio |
 | [Delete](../delete/) | Pašalina splainą |
 
@@ -87,13 +87,13 @@ Splainai palaiko **Trim** ir **Offset**, bet nepalaiko **Extend**.
 | Layer | `0` | Sluoksnio priskyrimas |
 | Linetype | ByLayer | Įvardytas linijos tipo raštas |
 | Linetype Scale | 1 | Linijos tipo rašto mastelio daugiklis |
-| Thickness | 0 | Ištempimo storis |
+| Lineweight | ByLayer | Linijos storis ekrane ir spausdinant |
 
 **Geometrija**
 
 | Savybė | Reikšmė |
 |--------|---------|
-| Degree | Polinomo laipsnis — visada 3 (kubinis) |
+| Degree | Polinomo laipsnis — 3 (kubinis) splainui, nubraižytam šia komanda; importuotas splainas išlaiko savąjį |
 | Fit Points | Visų spustelėtų taškų, per kuriuos eina kreivė, koordinatės |
 | Control Vertices | Viduje apskaičiuotos CV, naudojamos kreivei atvaizduoti |
 
@@ -108,4 +108,4 @@ Splainai palaiko **Trim** ir **Offset**, bet nepalaiko **Extend**.
 
 ## DXF — SPLINE objektas (apibrėžiančių taškų forma)
 
-Fit splainai DXF faile saugomi kaip `SPLINE` objektai, išsaugant ir apibrėžiančių taškų koordinates, ir apskaičiuotas valdymo viršūnes. `splineFlag` nustatomas į `8` (fit splainas), kad perkraunanti programa žinotų, kurią taškų rinkinį rodyti kaip redaguojamas rankenėles. Visos savybės — spalva, sluoksnis, linijos tipas, linijos tipo mastelis ir storis — keliauja be praradimų. DXF programos, palaikančios fit splainus (LibreCAD, FreeCAD), rodys apibrėžiančius taškus kaip pirminius redaguojamus duomenis.
+Fit splainai DXF faile saugomi kaip `SPLINE` objektai, išsaugant ir apibrėžiančių taškų koordinates, ir apskaičiuotas valdymo viršūnes. Apibrėžiantys taškai išsaugomi perkraunant, todėl jie lieka redaguojamomis rankenėlėmis. Visos savybės — spalva, sluoksnis, linijos tipas, linijos tipo mastelis ir linijos storis — keliauja be praradimų. DXF programos, palaikančios fit splainus (LibreCAD, FreeCAD), rodys apibrėžiančius taškus kaip pirminius redaguojamus duomenis.

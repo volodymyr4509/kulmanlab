@@ -22,7 +22,7 @@ Het `LaagAlsBron`-commando wijst de laag van geselecteerde entiteiten opnieuw to
 **Eerst activeren, dan selecteren**:
 
 1. Typ `LaagAlsBron` of klik op de werkbalkknop zonder dat er iets geselecteerd is.
-2. **Kies doelobjecten** — klik om individuele entiteiten aan of uit te schakelen, of sleep om per gebied te selecteren.
+2. **Kies doelobjecten** — klik om individuele entiteiten aan of uit te schakelen, of klik op twee hoeken van een kader om per gebied te selecteren.
 3. Druk op **Enter** of **Spatie** om de selectie te bevestigen.
 4. **Klik op het bronobject** — de laag ervan wordt toegepast op alle doelobjecten.
 

@@ -1,6 +1,6 @@
 ---
 title: Font Manager komanda — nuosavų TTF šriftų įkėlimas ir valdymas
-description: Font Manager komanda atveria dialogą šriftams naršyti, peržiūrėti ir pasirinkti bei nuosavų .ttf failų įkėlimui. Įkelti šriftai išsaugomi naršyklėje ir DXF eksportuose įterpiami pagal pavadinimą.
+description: Font Manager komanda atveria dialogą šriftams naršyti ir peržiūrėti bei nuosavų .ttf failų įkėlimui. Įkelti šriftai išsaugomi naršyklėje ir DXF eksportuose įterpiami pagal pavadinimą.
 keywords: [šriftų tvarkytuvė, nuosavas šriftas CAD, ttf įkėlimas, nuosavas šrifto tipas CAD, google fonts CAD, teksto šriftas CAD, kulmanlab]
 group: style
 order: 2
@@ -8,7 +8,7 @@ order: 2
 
 # Font Manager
 
-Komanda `FontManager` atveria dialogą šriftams naršyti ir pasirinkti bei nuosavų `.ttf` failų įkėlimui, naudojamiems [Text](../text/) ir [Multileader](../leader/) objektuose.
+Komanda `FontManager` atveria dialogą šriftams naršyti ir peržiūrėti bei nuosavų `.ttf` failų įkėlimui, naudojamiems [Text](../text/) ir [Multileader](../leader/) objektuose. Norėdami pritaikyti šriftą, naudokite [teksto redaktoriaus](../../interface/text-editor/) šrifto išskleidžiamąjį sąrašą arba [TextStyle](../text-style/).
 
 ## Font Manager atvėrimas
 
@@ -22,13 +22,13 @@ Komanda `FontManager` atveria dialogą šriftams naršyti ir pasirinkti bei nuos
 | **Default** | Įtaisytasis be užraitų šriftas — visada prieinamas |
 | **User** | Jūsų pačių įkelti `.ttf` šriftai (rodoma tik kai pridėjote bent vieną) |
 | **Free** | 15 pridėtų Google Fonts (EB Garamond, Fira Code, Inter, Lato, Merriweather, Montserrat, Nunito, Open Sans, Oswald, Playfair Display, Poppins, Raleway, Roboto, Roboto Condensed, Source Code Pro) |
-| **System** | Įprasti OS šriftai (Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
+| **System** | Įprasti OS šriftai (Arial, Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
 
 Spustelėkite bet kurį sąrašo šriftą, kad peržiūrėtumėte jį dešinėje — pavadinimas, abėcėlės pavyzdys, pangrama ir skaitmenys.
 
 ## Nuosavo šrifto įkėlimas
 
-1. Spustelėkite **Add Font** dialogo apačioje (arba terminale įveskite [`FontAdd`](../font-add/), kad tiesiogiai atvertumėte failų pasirinkiklį).
+1. Spustelėkite **Pridėti .ttf šrifto failą** dialogo apačioje (arba terminale įveskite [`FontAdd`](../font-add/), kad tiesiogiai atvertumėte failų pasirinkiklį).
 2. Pasirinkite `.ttf` failą. Palaikomi tik TrueType šriftai — `.otf` ir `.woff`/`.woff2` nepalaikomi.
 3. Failo pavadinimas (be plėtinio) tampa šrifto pavadinimu grupėje **User**. Pavyzdžiui, įkėlus `MyFont.ttf` pridedamas šriftas, vadinamas `MyFont`.
 

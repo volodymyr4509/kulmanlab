@@ -8,7 +8,7 @@ order: 4
 
 # Dimension Linear
 
-Perintah `dimlinear` menempatkan dimensi horizontal atau vertikal antara dua asal garis ekstensi. Garis dimensi selalu berjalan secara horizontal atau vertikal sempurna — tidak dapat ditempatkan pada sudut arbitrer. Gunakan [Dimension Aligned](../dim-aligned/) ketika Anda perlu dimensi yang sejajar dengan garis diagonal.
+Perintah `DimensiLinear` (alias `dli`) menempatkan dimensi horizontal atau vertikal antara dua asal garis ekstensi. Garis dimensi selalu berjalan secara horizontal atau vertikal sempurna — tidak dapat ditempatkan pada sudut arbitrer. Gunakan [Dimension Aligned](../dim-aligned/) ketika Anda perlu dimensi yang sejajar dengan garis diagonal.
 
 ## Anatomi dimensi linear
 
@@ -25,7 +25,7 @@ Perintah `dimlinear` menempatkan dimensi horizontal atau vertikal antara dua asa
 
 ## Menempatkan dimensi linear
 
-1. Ketik `dimlinear` di terminal atau klik tombol toolbar **Dimension Linear**.
+1. Ketik `DimensiLinear` (atau `dli`) di terminal atau klik tombol toolbar **Dimension Linear**.
 2. **Klik asal garis ekstensi pertama** (p1), atau ketik `X,Y` dan tekan **Enter** untuk koordinat tepat.
 3. **Klik asal garis ekstensi kedua** (p2). Entri koordinat juga berfungsi di sini.
 4. **Gerakkan kursor** untuk memposisikan garis dimensi. Orientasi terdeteksi secara otomatis dari posisi kursor.

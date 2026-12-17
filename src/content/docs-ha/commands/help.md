@@ -16,7 +16,7 @@ Danna maɓallin kayan aiki na **Help** ko rubuta `Taimako` a tashar umarni. Rufe
 
 ## Abin da ke cikin taga
 
-- **Tuntuɓa** — gayyata don aiko da ra'ayoyi da rahoton kuskure, tare da adireshin imel da maɓallin **Kwafa imel**.
+- **Tuntuɓa** — gayyata don aiko da ra'ayoyi da rahoton kuskure, tare da adireshin imel; danna adireshin don kwafa shi.
 - **Bayanai** — abin da rahoto yake buƙata: siga ta ginin, burauza da cikakkiyar sigarta idan ta faɗa, tsari, girman allo da taga, harsuna, ma'ajiyar da aka yi amfani da ita, girman zane da saitunan kamawa da ake amfani da su.
 - **Kwafi bayanai** — yana kwafar waɗannan bayanai da sunaye cikin Turanci, ko da wane harshe manhajar take, a shirye don liƙawa cikin saƙo.
 

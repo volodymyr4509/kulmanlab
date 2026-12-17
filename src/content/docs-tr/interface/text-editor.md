@@ -18,7 +18,7 @@ Kullanan: **Text** (MTEXT etiketleri) ve **Multileader** ek açıklamaları.
 
 | Özellik | Davranış |
 |---------|----------|
-| Bold / Italic / Underline / Strikethrough | Karakter başına (seçime uygulanır; seçim yoksa tüm nesneye) |
+| Kalın / İtalik / Altı çizili / Üstü çizili / Alt simge / Üst simge | Karakter başına (seçime, seçim yoksa tüm nesneye uygulanır) |
 | Font ve Height | Karakter başına geçersiz kılma veya tüm nesne varsayılanı |
 | Alignment (Left / Center / Right / Justify) | **Yalnızca metin** — Multileader için kullanılamaz |
 | `Enter` | Sabit satır sonu ekler |
@@ -28,7 +28,7 @@ Kullanan: **Text** (MTEXT etiketleri) ve **Multileader** ek açıklamaları.
 
 ### Simple mode
 
-Kullanan: **Dimension Linear**, **Dimension Aligned**, **Dimension Angular**, **Dimension Radius**, **Dimension Diameter**.
+Kullananlar: **Dimension Linear**, **Dimension Aligned**, **Dimension Angular**, **Dimension Radius**, **Dimension Diameter** ve blok öznitelikleri. Aşağıdaki tablo ölçüleri anlatır; blok özniteliği yalnızca yükseklik alanını sunar.
 
 Düzenleyici, imleci konumlandırıp değeri doğrudan düzenleyebilmeniz için ölçünün mevcut görüntülenen etiketiyle önceden doldurulmuştur.
 
@@ -48,8 +48,9 @@ Düzenleyici, imleci konumlandırıp değeri doğrudan düzenleyebilmeniz için 
 | Mevcut **Text** nesnesine çift tıkla | **rich** modda düzenleyiciyi yeniden açar |
 | Mevcut **Multileader**'a çift tıkla | **rich** modda düzenleyiciyi açar |
 | **Ölçü** nesnesine çift tıkla | **simple** modda düzenleyiciyi açar |
-| Bir **blok referansına** çift tıklama | İmlecin altındaki özniteliği **simple** modda, tek satırda düzenler — Enter bitirir; değer yalnızca o referans için değişir |
+| **Blok referansına** çift tıklayın | İmlecin altındaki özniteliği **basit** modda tek satırda düzenler — Enter bitirir; değer yalnızca o referans için değişir. Araç çubuğunda yalnızca yükseklik alanı vardır |
 | Düzenleyici içinde `Escape` | Düzenleyiciyi kapatır ve tüm değişiklikleri saklar |
+| **✕** düğmesi veya metnin dışında tuvale tıklama (ölçüde herhangi bir tuval tıklaması) | Düzenleyiciyi kapatır ve tüm değişiklikleri korur |
 
 ## Araç Çubuğu
 
@@ -63,6 +64,10 @@ Araç çubuğu metnin sınırlayıcı kutusunun üzerinde yüzer ve kaydırma ve
 | *I* | `Ctrl+I` / `Cmd+I` | İtalik geçiş yap |
 | <u>U</u> | `Ctrl+U` / `Cmd+U` | Altı çizili geçiş yap |
 | ~~S~~ | `Ctrl+Shift+X` / `Cmd+Shift+X` | Üstü çizili geçiş yap |
+| Alt simge | `Ctrl+,` / `Cmd+,` | Alt simgeyi açar/kapatır (yalnızca **zengin** mod) |
+| Üst simge | `Ctrl+.` / `Cmd+.` | Üst simgeyi açar/kapatır (yalnızca **zengin** mod) |
+
+Alt ve üst simge birlikte kullanılamaz: birini açmak diğerini kapatır.
 
 **Geçişin nasıl uygulandığı:**
 
@@ -74,7 +79,7 @@ Geçerli seçimdeki — veya imleçin hemen solundaki karakterdeki — her karak
 
 ### Yazı Tipi
 
-Açılır menü, kullanılabilir yazı tiplerini **Default** (yerleşik sans-serif yazı tipi), **User** (varsa kendi yüklediğiniz yazı tipleri), **Free** (birlikte gelen Google Fonts yazı tipleri seti) ve **System** (Helvetica, Times New Roman, Georgia, Courier New, Verdana, Tahoma, Trebuchet MS, Lucida Console ve Impact gibi yaygın işletim sistemi yazı tipleri) olarak gruplar.
+Açılır liste yazı tiplerini **Varsayılan** (yerleşik sans-serif), **Kullanıcı** (varsa kendi yükledikleriniz), **Ücretsiz** (paketteki Google Fonts) ve **Sistem** (Helvetica, Times New Roman, Georgia, Courier New, Arial, Verdana, Tahoma, Trebuchet MS, Lucida Console ve Impact gibi yaygın işletim sistemi yazı tipleri) olarak gruplar.
 
 - **Seçimle** — yalnızca seçilen karakterler için yazı tipini geçersiz kılar.
 - **Seçim yok** — yazı tipini tüm nesneye uygular.
@@ -90,7 +95,7 @@ Sayı alanı, çizim birimlerinde **büyük harf yüksekliğini** (bir büyük h
 - **Seçimle** — seçilen karakterler için yüksekliği, nesnenin temel yüksekliğinden bağımsız olarak geçersiz kılar.
 - **Seçim yok** — nesnenin temel yüksekliğini değiştirir (ayrı yükseklik geçersiz kılması olmayan tüm karakterlere uygulanır).
 
-Alan, imleçin solundaki karakterin yüksekliğini yansıtır. Nesne varsayılanını kullanmak için boş bırakın.
+Alan, imlecin solundaki karakterin yüksekliğini gösterir; seçili karakterlerin yükseklikleri farklıysa boştur. `0.01` altındaki değerler reddedilir.
 
 ### Hizalama
 
@@ -108,6 +113,8 @@ Dört düğme — **Align Left** (`Ctrl+Shift+L` / `Cmd+Shift+L`), **Align Cente
 | `Home` | Geçerli sabit satırın başına atlar |
 | `End` | Geçerli sabit satırın sonuna atlar |
 | `Shift` + `←` / `→` | Seçimi genişletir veya daraltır |
+| Metinde tıklama, `Shift`+tıklama veya sürükleme | İmleci yerleştirir veya seçer (ölçülerde yok) |
+| Bir sözcüğe çift tıklama | Sözcüğü seçer (ölçülerde yok) |
 | `Backspace` | Soldaki karakteri (veya seçimi) siler |
 | `Delete` | Sağdaki karakteri (veya seçimi) siler |
 | `Enter` | Satır sonu ekler |
@@ -132,9 +139,9 @@ Kopyalama ve kesme, etkin bir metin seçimi gerektirir. Yapıştırılan metin h
 
 Bir metin nesnesinin **referans genişliği** ayarlandığında, uzun satırlar sözcük sınırlarında yumuşak kaydırma yapılarak bu genişliğe sığar.
 
-Nesne seçiliyken referans genişliğini ayarlamak veya değiştirmek için **yeniden boyutlandırma tutamaçlarını** sürükleyin — kesik çizgili sınırlayıcı kutunun sol ve sağ kenarlarındaki ince dikdörtgenler. Sürükledikçe içerik gerçek zamanlı olarak yeniden düzenlenir.
+Nesne seçiliyken referans genişliğini ayarlamak veya değiştirmek için **boyutlandırma tutamaçlarını** — kesikli sınır kutusunun sol ve sağ kenarlarındaki ince dikdörtgenleri — sürükleyin. Multileader'da tutamaç yalnızca metnin başladığı yerin karşı tarafındadır. Sürükledikçe içerik yeniden akar.
 
-Referans genişliğini sıfıra ayarlamak (tutamaçları birbirine sürüklemek veya özellikler panelindeki değeri silmek), kelime kaydırmayı kaldırır ve satırların serbestçe büyümesine izin verir.
+Referans genişliğini sıfıra ayarlamak (tutamaçları birleştirin veya özellik panelinde **Referans genişliği** — Multileader'da **Metin genişliği** — alanına `0` girin) sözcük kaydırmayı kaldırır ve satırların serbestçe uzamasını sağlar.
 
 ## Çok Satırlı Metin
 
@@ -144,4 +151,4 @@ Sabit satır sonları ve karakter başına biçimlendirme, MTEXT formatı kullan
 
 ## DXF Uyumluluğu
 
-Metin etiketleri **MTEXT** olarak saklanır. Kalın ve italik `\f`, altı çizili `\L`/`\l`, üstü çizili `\K`/`\k`, karakter başına yükseklik ise `\H` kullanır. Referans genişliği, satır aralığı, paragraf hizalaması, dönüş ve ek noktası da korunur. Çerçeve, MTEXT çerçeve bayrağı ve kenarlık ölçeğiyle dışa aktarılır. Ayrıca [MetinStili](../../commands/text-style/) ve [FontManager](../../commands/font-manager/) sayfalarına bakın.
+Metin etiketleri **MTEXT** olarak saklanır. Kalın ve italik `\f`, altı çizili `\L`/`\l`, üstü çizili `\K`/`\k`, alt ve üst simge `\S` yığınları, karakter başına yükseklik ise `\H` kullanır. Referans genişliği, satır aralığı, paragraf hizalaması, dönüş ve ek noktası da korunur. Çerçeve, MTEXT çerçeve bayrağı ve kenarlık ölçeğiyle dışa aktarılır. Ayrıca [MetinStili](../../commands/text-style/) ve [FontManager](../../commands/font-manager/) sayfalarına bakın.

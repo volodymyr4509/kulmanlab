@@ -12,14 +12,14 @@ Maɓallan sauyawa guda biyu a control bar suna barka ka sanya grid na ƙa'ida ka
 
 | Maɓalli | Abin da yake yi |
 |--------|-------------|
-| **Grid** | Yana nuna grid na ɗigo-ɗigo ko layuka a hoto a kan canvas |
-| **Snap** | Yana kulle mai nuni zuwa tabon grid mafi kusa idan babu snap na geometry mafi kusa |
+| **Grid** (*Nuna grid*) | Yana nuna grid na layuka a kan canvas |
+| **Snap** (*Manne wa grid*) | Yana kulle mai nuni zuwa tabon grid mafi kusa idan babu snap na geometry, kuma yana nuna waɗannan tabo a matsayin ɗigo |
 
-Maɓallan biyun suna aiki daban — za ka iya nuna grid ba tare da snap ba, snap ba tare da nuna grid ba, ko yin amfani da su tare.
+Maɓallan biyun suna aiki daban: za ka iya nuna grid ba tare da snap ba, ko snap tare da Grid a kashe. Idan Snap yana kunne, ana nuna ɗigonsa a kowane hali.
 
 ## Kunna grid da snap
 
-Danna **Grid** ko **Snap** a kayan aikin control bar. Ana haskaka yanayin mai aiki. Ana ajiye saitunan tsakanin zaman. **Grid** yana kunne, **Snap** kuma a kashe a farko. Duka biyun suna cikin rukunin **Grid** na taga [Saitin zane](../../commands/object-snap-settings/), kuma ana bayyana kamawar abubuwa a can ma — har da maɓallin **Kamawar abubuwa**, **F3**.
+Danna maɓallin **Nuna grid** ko **Manne wa grid** a sandar sarrafawa (maɓallan alamomi ne; riƙe mai nuni a kai don ganin sunansa). Ana haskaka yanayin mai aiki. Ana ajiye saitunan tsakanin zaman. **Grid** yana kunne, **Snap** kuma a kashe a farko. Duka biyun suna cikin rukunin **Grid** na taga [Saitin zane](../../commands/object-snap-settings/), kuma ana bayyana kamawar abubuwa a can ma — har da maɓallin **Kamawar abubuwa**, **F3**.
 
 Idan an kunna **Snap**, grid yana canza nunin kansa kai tsaye daga layuka zuwa **ɗigo-ɗigo** — ɗigo-ɗigon suna nuna tabon daidai da mai nuni zai snap zuwa gare su.
 
@@ -45,8 +45,8 @@ Wannan yana nufin za ka iya zana da snap-zuwa-grid an kunna kuma har yanzu ka sn
 ## Yanayin layout
 
 - **Model space** — ɗigo-ɗigo ko layuka suna cika dukkan yankin canvas mai gani.
-- **Layout (paper) space** — ana yanke ɗigo-ɗigo zuwa murabbaʼin takarda kuma ba su fita waje.
-- **A cikin viewport** — grid yana bin tsarin daidaitawa na model a girman viewport, don haka ɗigo-ɗigon suna daidaita da unit ɗin model iri ɗaya ba tare da la'akari da girman viewport ba.
+- **Layout (paper) space** — idan Snap yana kunne, ɗigo suna rufe murabbaʼin takarda, an raba su kuma ana manne musu a unit na takarda. Idan Grid kaɗai yake kunne, takardar kanta ba ta da grid.
+- **Viewport** — idan Grid yana kunne, Snap a kashe, kowane viewport yana nuna layukan grid a daidaitawar model a sikelin viewport.
 
 ## Tsarin aiki na yau da kullum
 

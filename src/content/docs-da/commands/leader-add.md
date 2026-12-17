@@ -12,8 +12,8 @@ Kommandoen `HenvisningTilføj` tilføjer en ny pilespidsarm på en eksisterende 
 
 ## Tilføje en arm
 
-1. Skriv `HenvisningTilføj` i terminalen.
-2. **Klik en eksisterende multileader** for at vælge den.
+1. Skriv `HenvisningTilføj` i terminalen eller klik på knappen **Tilføj henvisningsarm** i værktøjslinjen.
+2. **Klik en eksisterende multileader** for at vælge den. Hvis præcis én multileader allerede er markeret, springes dette trin over.
 3. **Klik den nye pilespids**, eller skriv `X,Y` og tryk **Enter** for en eksakt koordinat. En forhåndsvisningslinje vises fra markøren til lederens dogleg.
 
 Armen placeres, og kommandoen bliver på samme henvisning, så hvert nyt klik tilføjer endnu en arm til den. Tryk **Enter** eller **Space** for at afslutte, når mindst én arm er tilføjet, eller **Escape** når som helst. For at arbejde på en anden henvisning skal du køre kommandoen igen.
@@ -48,7 +48,7 @@ I stedet for at klikke kan du indtaste en eksakt position:
 
 ## Bemærkninger
 
-- Kun **Multileader**-entiteter kan markeres — at klikke enhver anden entitetstype gør ingenting.
+- Kun **Multileader**-entiteter kan markeres — klik på noget andet logger blot, at der ikke blev fundet nogen henvisning.
 - Den nye arm udgår fra den eksisterende dogleg; du vælger kun, hvor pilespidsen skal gå.
 - Der er ingen grænse for, hvor mange arme en multileader kan have.
 

@@ -29,12 +29,12 @@ Lengtes en hoeken worden geschreven zoals de huidige [DimensionStyle](../dimensi
 
 Een klik in een gesloten gebied vult het en zet de oppervlakte en omtrek in de prompt en de geschiedenis. Het gebied wordt gevonden zoals [Hatch](../hatch/) het vindt: losse lijnen die uiteinde aan uiteinde samenkomen sluiten een gebied net als een polylijn, en alles wat erbinnen gesloten is blijft als eiland buiten beschouwing — zijn rand telt mee in de omtrek en zijn oppervlakte wordt afgetrokken.
 
-De oppervlakte is een gewoon getal in vierkante tekeneenheden — voet en inch kunnen er geen schrijven — terwijl de omtrek de eenheidnotatie volgt. Klik in een ander gebied om het te meten. Omsluit niets gesloten het punt, dan zegt de terminal waarom, met dezelfde meldingen als Hatch: no boundary found, point is not enclosed of boundary is open.
+De oppervlakte is een gewoon getal in vierkante tekeneenheden — voet en inch kunnen er geen schrijven — terwijl de omtrek de eenheidnotatie volgt. Klik in een ander gebied om het te meten. Omsluit niets gesloten het punt, dan zegt de terminal waarom, met dezelfde meldingen als Hatch: no boundary found, point is not enclosed, boundary is open of boundary too complex.
 
 ## Goed om te weten
 
-- Het meet tegen lijnen, bogen, cirkels, ellipsen, polylijnen en splines; lengtes en oppervlakten zijn exact, ook voor ellipsen en splines.
-- Objecten op bevroren lagen worden genegeerd; objecten op vergrendelde lagen worden gemeten.
+- Het meet tegen lijnen, bogen, cirkels, ellipsen, polylijnen en splines, ook die binnen blokverwijzingen; lengtes en oppervlakten zijn exact, ook voor ellipsen en splines.
+- Objecten op bevroren lagen en met [Isolate](../isolate/) of [Hide](../hide/) verborgen objecten worden genegeerd; objecten op vergrendelde lagen worden gemeten.
 - In een grote tekening kijkt het alleen naar wat dicht bij de cursor ligt, zodat het vlot blijft.
 
 ---

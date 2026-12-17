@@ -1,93 +1,79 @@
 ---
 title: Distance Tracking — zadání přesné délky od připnutého bodu
-description: Přepínač Dist umožní, aby poslední vektorová špendlík sloužil jako kotva, od které sledování úhlu měří, takže můžete napsat přesnou délku a umístit bod v přesné vzdálenosti a úhlu od existujícího bodu — včetně prvního bodu tvaru.
-keywords: [sledování vzdálenosti CAD, zadání přesné vzdálenosti CAD, přepínač dist, sledování vzdálenosti od špendlíků, polární sledování CAD, zadání přesné délky, přímé zadání vzdálenosti, kulmanlab]
+description: Se zapnutým sledováním uchopení objektů může naposledy připnutý bod sloužit jako kotva, od které sledování úhlu měří, takže můžete napsat přesnou délku a umístit bod v přesné vzdálenosti a úhlu od existujícího bodu — včetně prvního bodu tvaru.
+keywords: [sledování vzdálenosti CAD, zadání přesné vzdálenosti CAD, sledování uchopení objektů, sledování vzdálenosti od připnutých bodů, polární sledování CAD, zadání přesné délky, přímé zadání vzdálenosti, kulmanlab]
 group: interface
 order: 3
 ---
 
 # Distance Tracking
 
-**Distance Tracking** umožňuje umístit bod napsáním přesné délky místo kliknutí. Ovládá se přepínačem **Dist** v ovládací liště, vedle [Pins](../vector-pins/) a ANGL, a je **ve výchozím stavu zapnutý**; nastavení se zachovává mezi relacemi. V okně [Nastavení kreslení](../../commands/object-snap-settings/) visí pod **Pins** a když jsou špendlíky vypnuté, zesvětlí.
+**Distance Tracking** umožňuje umístit bod napsáním přesné délky místo kliknutí. Nemá vlastní tlačítko: je součástí funkce [Sledování uchopení objektů](../vector-pins/), která je **ve výchozím stavu zapnutá** a nastavení se zachovává mezi relacemi.
 
-Přidává úzkou, ale užitečnou věc: umožňuje, aby **poslední vektorový špendlík** sloužil jako kotva, od které sledování úhlu měří. Bez něj může příkaz měřit pouze od bodu, který již sám shromáždil — což znamená, že *první* bod tvaru nemá vůbec od čeho měřit.
+Přidává úzkou, ale užitečnou věc: **naposledy připnutý bod** slouží jako kotva, od které sledování úhlu měří. Bez něj může příkaz měřit pouze od bodu, který již sám shromáždil — což znamená, že *první* bod tvaru nemá vůbec od čeho měřit.
 
-## Tři přepínače spolupracují
-
-Distance Tracking není samostatný. Než můžete napsat délku, musí být dva další přepínače ve správném stavu:
+## Dva přepínače spolupracují
 
 | Přepínač | Role |
 |----------|------|
-| **Pins** | Dodává vztažný bod. Najeďte na bod přichycení na 500 ms a připnete jej — viz [Vector Pins](../vector-pins/). |
-| **ANGL** | Dodává úhel. Sledování vzdálenosti je dostupné, až když je kurzor zamknut na úhel, takže ANGL musí být nastaveno na krok (10°, 20°, 30°, 45°, 90°, Vlastní), nikoli na Off. |
-| **Dist** | Umožňuje použít špendlík jako kotvu, nikoli jen vlastní bod příkazu. |
+| **Sledování uchopení objektů** (`OTRACK`) | Dodává referenční bod. Najetím na bod přichycení na 500 ms ho připnete — viz [Sledování uchopení objektů](../vector-pins/). |
+| **ANGL** | Dodává úhel. Délku můžete psát, jakmile je kurzor zamčený na úhlu, proto nastavte ANGL na krok (10°, 20°, 30°, 45°, 90° nebo vlastní) místo Off. |
 
-Pokud máte Pins a Dist zapnuté, ale ANGL nastavené na **Off**, nic se nestane: neexistuje zamčený směr, podél kterého by se dala měřit délka.
-
-## Jak jsou Pins a Dist spojeny
-
-Sledování vzdálenosti nedává smysl s vypnutými špendlíky, takže oba přepínače jsou udržovány v souladu:
-
-- Zapnutím **Pins** se zapne i **Dist**.
-- Vypnutím **Pins** se vypne i **Dist**.
-- Zapnutím **Dist** se zapne **Pins**, pokud nebyl zapnutý.
-- Vypnutím **Dist** zůstane **Pins** zapnutý.
-
-Dist tedy nikdy nemůže být aktivní, když jsou Pins neaktivní, ale můžete si ponechat sledování špendlíků pro zarovnání a vypnout sledování vzdálenosti — užitečné, pokud chcete vztažné čáry, ale nechcete, aby se kurzor zamykal na špendlík, když jste chtěli zamknout na vlastní poslední bod.
+S ANGL na **Off** není žádný úhlový krok, na který se zamknout, a tedy ani zamčený směr, podél kterého by se délka od připnutého bodu měřila.
 
 ## Umístění bodu v přesné vzdálenosti
 
-1. Zapněte **Pins**, **Dist** a nastavte **ANGL** na krok úhlu.
-2. Spusťte příkaz, který žádá o bod — [Line](../../commands/line/), [Circle](../../commands/circle/), [Rectangle](../../commands/rectangle/) a tak dále.
-3. **Připněte vztažný bod**: najeďte na existující bod přichycení, dokud se značka nezmění na zelený křížek.
-4. Přesuňte kurzor od špendlíku přibližně pod požadovaným úhlem. Když se přiblíží k jednomu z kroků ANGL, směr se **zamkne** — od špendlíku se objeví indikátor sledování.
-5. **Napište délku** a stiskněte **Enter** nebo **Space**. Bod se umístí přesně v této vzdálenosti od špendlíku, podél zamčeného úhlu.
+1. Zapněte **Sledování uchopení objektů** a nastavte **ANGL** na úhlový krok.
+2. Spusťte příkaz, který žádá bod — [Line](../../commands/line/), [Circle](../../commands/circle/), [Rectangle](../../commands/rectangle/) a podobně.
+3. **Připněte referenční bod**: najeďte na existující bod přichycení, dokud se na něm neobjeví zelený křížek.
+4. Odsuňte kurzor od připnutého bodu zhruba pod požadovaným úhlem. Když se přiblíží k jednomu z kroků ANGL, směr se **zamkne** — od připnutého bodu se objeví indikátor sledování.
+5. **Napište délku** a stiskněte **Enter** nebo **Space**. Bod se umístí přesně v této vzdálenosti od připnutého bodu podél zamčeného úhlu.
 
-Výzva v terminálu vám řekne, kdy můžete psát. Při zamknutí zní:
+Výzva v terminálu vám řekne, kdy můžete psát. Při zamčeném směru zní:
 
 ```
-pick start point or enter length: [ ]
+Určete počáteční bod nebo zadejte délku:
 ```
 
-a hodnota, kterou napíšete, se objeví v závorkách.
+a napsaná hodnota se objeví za ní.
 
-## Proč záleží na prvním bodu
+## Proč na prvním bodu záleží
 
-Toto je případ, který by jinak byl nemožný. Představte si, že chcete začít úsečku přesně 250 jednotek vpravo od existujícího rohu:
+To je případ, který by jinak nebyl možný. Představte si, že má úsečka začít přesně 250 jednotek vpravo od existujícího rohu:
 
 1. Spusťte [Line](../../commands/line/).
 2. Připněte existující roh.
-3. Přesouvejte vpravo, dokud se směr nezamkne na 0°.
-4. Napište `250`, stiskněte **Enter**.
+3. Posouvejte doprava, dokud se směr nezamkne na 0°.
+4. Napište `250` a stiskněte **Enter**.
 
-Úsečka nyní začíná v bodě 250 jednotek od rohu, bez konstrukční geometrie a bez počítání. Bez Dist příkaz Line dosud žádné body neshromáždil, takže není od čeho napsanou délku *měřit* — mohli byste jen přibližně kliknout, nebo nakreslit konstrukční čáru a později ji smazat.
+Úsečka teď začíná v bodě 250 jednotek od rohu, bez pomocné geometrie a bez počítání. Bez připnutí příkaz Line ještě neshromáždil žádný bod, takže není *od čeho* napsanou délku měřit — mohli byste jen kliknout přibližně, nebo nakreslit pomocnou čáru a pak ji smazat.
 
-U **druhého a dalších** bodů už příkaz má vlastní kotvu (předchozí bod) a ta se používá jako první. Špendlík se zvažuje jako alternativa, jen když vaše vlastní kotva není zamčená, takže připnutí něčeho nepřebije zámek, který již máte.
+Pro **druhý a další** body má příkaz vlastní kotvu (předchozí bod) a ta se použije jako první. Připnutý bod se bere v úvahu jako alternativa jen tehdy, když vaše vlastní kotva zamčená není, takže připnutí vám nesebere zámek, který už máte.
 
-## Psaní zamkne zámek
+## Psaní zmrazí zámek
 
-Jakmile začnete psát číslice, kotva se přestane měnit. Bod, který byl zamčen v okamžiku, kdy dopadla první číslice, zůstává kotvou, dokud nepotvrdíte nebo nevymažete pole — pohyb myši uprostřed zadávání tiše nepřepne měření na jiný špendlík nebo na vlastní bod příkazu.
+Jakmile začnete psát číslice, kotva se přestane měnit. Bod zamčený ve chvíli, kdy dopadla první číslice, zůstává kotvou, dokud hodnotu nepotvrdíte nebo pole nevymažete — pohyb myši během zadávání měření potichu nepřepne na jiný připnutý bod ani na vlastní bod příkazu.
 
 ## Přehled kláves
 
 | Klávesa | Akce |
 |---------|------|
-| `0`–`9`, `.` | Připojí k délce |
-| `-` | Záporná délka — obrátí směr podél zamčeného úhlu (pouze jako první znak) |
-| `Backspace` | Smaže poslední znak |
-| `Enter` / `Space` | Umístí bod na napsanou délku |
-| `Escape` | Zruší příkaz; zámek i napsaná hodnota se vymažou |
+| `0`–`9`, `.` | Přidat k délce |
+| `-` | Záporná délka — obrátí směr podél zamčeného úhlu (jen jako první znak) |
+| `Backspace` | Smazat poslední znak |
+| `Enter` / `Space` | Umístit bod v napsané vzdálenosti |
+| `Escape` | Zrušit příkaz; zámek i napsaná hodnota se vymažou |
 
-Psaní délky je volitelné. Při zamčeném směru můžete stále kliknout a bod se promítne na zamčený úhel.
+Psát délku je volitelné. Se zamčeným směrem můžete i kliknout a bod se promítne na zamčený úhel.
 
-## Kde funguje
+## Kde to funguje
 
-Sledování vzdálenosti je dostupné v každém příkazu, který žádá o výběr bodů:
+Distance Tracking je dostupný ve většině příkazů, které žádají výběr bodů, mimo jiné:
 
 [Line](../../commands/line/), [Polyline](../../commands/polyline/), [Arc](../../commands/arc/), [Circle](../../commands/circle/), [Ellipse](../../commands/ellipse/), [Rectangle](../../commands/rectangle/), [Spline Cv](../../commands/spline-cv/), [Spline Fit](../../commands/spline-fit/), [Leader](../../commands/leader/), [Area](../../commands/area/), [Move](../../commands/move/), [Copy](../../commands/copy/) a [ViewportCopy](../../commands/viewport-copy/).
 
 ## Viz také
 
-- [Vector Pins](../vector-pins/) — připínání bodů a sledování podél jejich vztažných čar
-- [Grid & Snap](../grid-snap/) — další pomůcky pro přesnost v ovládací liště
+- [Sledování uchopení objektů](../vector-pins/) — připínání bodů a sledování podél jejich vztažných čar
+- [Mřížka a přichytávání](../grid-snap/) — další pomůcky pro přesnost v ovládací liště
 - [Distance](../../commands/distance/) — měření existující vzdálenosti místo psaní nové

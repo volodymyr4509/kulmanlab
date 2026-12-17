@@ -1,52 +1,76 @@
 ---
-title: "Kommandot Måttstil — skapa och hantera namngivna måttstilar"
-description: "Skapa CAD-måttstilar för pilar, hjälplinjer, centrummarkeringar, text, precision, justering och DXF DIMSTYLE."
-keywords: [DimensionStyle, DIMSTYLE, CAD, DXF, KulmanLab]
+title: "Kommandot DimensionStyle — skapa och hantera namngivna måttstilar"
+description: "Skapa och hantera namngivna CAD-måttstilar för pilar, hjälplinjer, centrummarkeringar, text, precision, justering och DXF DIMSTYLE-kompatibilitet."
+keywords: [måttstil CAD, DIMSTYLE, CAD måtthanterare, måttpilar, måttprecision, centrummarkeringar, DXF-måttstil, kulmanlab]
 group: style
 order: 8
 ---
 
-# Måttstil
+# DimensionStyle
 
-Kommandot öppnar en dialogruta för att skapa, redigera, förhandsgranska och välja namngivna måttstilar. Nya linjära, justerade, radie-, diameter- och vinkelmått kopierar aktuell stil när de skapas; befintliga mått är inte direktlänkade.
+Kommandot `Måttstil` öppnar en dialogruta för att skapa, redigera, förhandsgranska och välja namngivna måttstilar. Varje nytt linjärt, justerat, radie-, diameter- eller vinkelmått kopierar den *aktuella* stilen när det skapas. Befintliga mått är inte kopplade till stilen.
 
-## Öppna dialogrutan
+## Öppna dialogrutan Måttstil
 
-Skriv det lokaliserade kommandot i terminalen eller klicka på **Måttstil** i panelen **Annotera**. Listan till vänster visar synliga stilar; en bock anger den aktuella och pennan byter namn.
+- Skriv `Måttstil` i terminalen, **eller**
+- Klicka på panelrubriken **Anteckningar** för att öppna dess inställningar och sedan på knappen **Måttstil**.
+
+Listan till vänster innehåller alla synliga måttstilar. En bock markerar den aktuella stilen. Klicka på en stil för att redigera den; använd pennan bredvid namnet för att byta namn.
 
 ## Linjer och pilar
 
-**Pil 1 / Pil 2 · Pilstorlek · Avstånd för hjälplinjer · Förlängning av hjälplinjer · Centrummarkering · Storlek på centrummarkering**
-
-Ställ in de två pilspetsarna separat, pilstorlek, hjälplinjernas avstånd och förlängning samt centrummarkeringens typ och storlek (`Ingen`, `Markering` eller `Linjer`).
+| Fält | Vad det styr |
+|---|---|
+| Pil 1 / Pil 2 | De två pilspetssymbolerna. De kan väljas oberoende av varandra. |
+| Pilstorlek | Pilspetsens storlek i ritningsenheter. |
+| Avstånd för hjälplinjer | Mellanrummet mellan den mätta geometrin och början av varje hjälplinje. |
+| Förlängning av hjälplinjer | Hur långt varje hjälplinje fortsätter förbi måttlinjen. |
+| Centrummarkering / Storlek på centrummarkering | `Ingen`, en central `Markering` eller centrum`Linjer` för radie- och diametermått, samt storleken. |
 
 ## Text
 
-**Textstil · Teckensnitt · Texthöjd · Textram · Textavstånd · Textfäste · Text justerad · Precision · Vinkelprecision**
+| Fält | Vad det styr |
+|---|---|
+| Textstil | Engångs snabbifyllning av Teckensnitt, Texthöjd, Fet, Kursiv och Textram från en namngiven [textstil](../text-style/). |
+| Teckensnitt / Texthöjd | Typsnitt och etiketthöjd för nya mått. |
+| Fet / Kursiv / Textram | Formatering av etiketten och en valfri rektangulär ram. |
+| Textavstånd | Utrymmet mellan måttlinjen och etiketten. |
+| Textjustering | Ett av nio lägen runt måttlinjen. |
+| Text justerad | Vrider etiketten med måttlinjen i stället för att hålla den vågrät. |
+| Enhetsformat | Hur längder skrivs: Vetenskaplig, Decimal, Teknisk, Arkitektonisk, Bråk eller System. |
+| Precision | Precision för linjära, justerade, radie- och diametervärden, läst så som längdenhetsformatet skriver den. |
+| Vinkelenhetsformat | Hur vinklar skrivs: Decimalgrader, Grader/minuter/sekunder, Gon eller Radianer. |
+| Vinkelprecision | Precision för vinkelvärden, läst så som vinkelenhetsformatet skriver den. |
 
-Textdelen styr snabbfyllning från textstil, teckensnitt, höjd, fet, kursiv, ram, mellanrum, en av nio fästpunkter, justering längs måttlinjen och linjär/vinkelprecision. Textstil kopierar värden en gång och är ingen direktlänk.
+Textstil är en snabbifyllning, inte en levande koppling. Att ändra ett kopierat fält ändrar inte källtextstilen, och senare ändringar av textstilen uppdaterar inte måttstilen.
 
-Förhandsgranskningen använder samma renderare som ritytan. Växla mellan linjära, radie-, diameter- och vinkelexempel för att kontrollera pilar, centrum, textläge, precision och ramar.
+Förhandsvisningen använder samma renderare som ritytan. Växla mellan linjärt, radie-, diameter- och vinkelexempel för att kontrollera pilar, centrummarkeringar, textplacering, precision och ramar innan du sparar.
 
-**Unit Format** och **Angular Unit Format** bestämmer hur en stil skriver längder (Scientific, Decimal, Engineering, Architectural, Fractional, System) och vinklar (Decimal Degrees, Deg/Min/Sec, Gradians, Radians). Var och en står precis ovanför den precision den hör till, och båda precisionslistorna läses som deras format skriver dem. En ny måttsättning kopierar båda från stilen.
+## Skapa, byta namn på och ta bort stilar
 
-## Skapa och hantera stilar
+- **Duplicera** kopierar den valda stilen under nästa lediga namn (`DimStyle1`, `DimStyle2`, …).
+- Använd pennan på stilraden för att byta namn. `Standard` kan inte byta namn.
+- **Ta bort** tar bort den valda stilen endast när den varken är `Standard` eller den aktuella stilen.
 
-**Ny** duplicerar vald stil. `Standard` kan inte byta namn eller tas bort, och aktuell stil kan inte heller tas bort. Namn måste vara unika, icke-tomma och giltiga för DXF. Importerade annotativa stilar döljs men bevaras.
+Namn får inte vara tomma, måste vara unika även bland dolda stilar och giltiga för DXF. Namn som innehåller `` < > / \ " : ; ? * | , = ` `` avvisas, och **OK** förblir inaktiv tills alla synliga stilar har ett giltigt namn.
+
+Annotativa stilar importerade från DXF är dolda eftersom annotativ skalning ännu inte renderas. Deras poster finns kvar i ritningen och bevaras vid export.
 
 ## Ange aktuell stil
 
-**Ange aktuell** gör vald stil till mall för nya mått; listan i panelen Annotera erbjuder samma val. Värden kopieras när måttet skapas. Dimension Continue ärver i stället hela utseendet från basmåttet.
+**Ange som aktuell** gör den valda stilen till standard för kommande mått. Rullgardinsmenyn bredvid **Måttstil** i panelen Anteckningars inställningar ger samma val utan att öppna dialogrutan.
 
-## Spara eller förkasta
+En måttstil kopieras när måttet skapas. Befintliga mått ändras inte när källstilen redigeras, byter namn eller tas bort. [Dimension Continue](../dim-continue/) kopierar i stället det mesta av utseendet från basmåttet.
 
-**OK** tillämpar namnbyten, tillägg, borttagningar, egenskaper och aktuell stil tillsammans. **Stäng**, klick på bakgrunden eller `Escape` förkastar ändringarna.
+## Spara ändringar
+
+Det finns ingen avbrytfunktion: ändringar sparas medan du arbetar — när du byter stil, duplicerar, tar bort, anger aktuell stil eller stänger dialogrutan. **OK**, knappen **✕**, ett klick på bakgrunden och `Escape` stänger den och behåller ändringarna. Ingenting sparas så länge något stilnamn är ogiltigt, så rätta det innan du stänger.
 
 ## DXF-kompatibilitet
 
-KulmanLab importerar och exporterar namngivna `DIMSTYLE`-poster med separata pilar, hjälplinjer, text, precision, centrum, ram, textstilsreferens och annotativ flagga. Vid import har objektspecifika `DSTYLE`-åsidosättningar företräde.
+KulmanLab importerar och exporterar namngivna `DIMSTYLE`-tabellposter, inklusive separata pilspetsar, pilstorlek, avstånd och förlängning för hjälplinjer, texthöjd och textavstånd, textfäste och textjustering, format och precision för längd- och vinkelenheter, typ och storlek på centrummarkering, ramar, textstilsreferenser och den annotativa flaggan. `DSTYLE`-åsidosättningar per entitet har företräde framför den namngivna stilen när en DXF importeras. Teckensnitt, fet och kursiv är inte `DIMSTYLE`-fält: de kommer bara tillbaka via en refererad textstil, annan än `Standard`, som matchar dem.
 
-Vid export använder refererad `STYLE` variabel höjd (`40 = 0`) och sparar senaste höjden i grupp `42`. Då kan en fast textstilshöjd inte ersätta måttstilens egen texthöjd.
+Vid export använder refererade `STYLE`-poster variabel höjd (`40 = 0`) och behåller den senast använda höjden i grupp `42`. Det hindrar att en fast textstilshöjd åsidosätter måttstilens egen texthöjd i andra CAD-program.
 
 ## Relaterade kommandon
 
@@ -56,4 +80,4 @@ Vid export använder refererad `STYLE` variabel höjd (`40 = 0`) och sparar sena
 - [Dimension Radius](../dim-radius/)
 - [Dimension Diameter](../dim-diameter/)
 - [Dimension Angular](../dim-angular/)
-- [TextStyle](../text-style/)
+- [Textstil](../text-style/)

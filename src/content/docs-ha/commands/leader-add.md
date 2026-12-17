@@ -12,8 +12,8 @@ Umarnin `ƘaraHannuNuni` yana ƙara sabon hannu na kibiya zuwa multileader da ke
 
 ## Ƙara hannu
 
-1. Rubuta `ƘaraHannuNuni` a tashar umarni.
-2. **Danna multileader da ke akwai** don zaɓe ta.
+1. Rubuta `ƘaraHannuNuni` a tashar umarni ko danna maɓallin kayan aiki na **Leader Add**.
+2. **Danna multileader da ke akwai** don zaɓe ta. Idan an riga an zaɓi multileader ɗaya daidai, ana tsallake wannan mataki.
 3. **Danna sabon ƙarshen kibiya**, ko rubuta `X,Y` ka danna **Enter** don daidaitawa madaidaiciya. Preview na layi yana nunawa daga mai nuni zuwa dogleg na leader.
 
 Ana sanya hannun kuma umarnin yana ci gaba da zama a kan leader ɗin nan, don haka kowace ƙarin zaɓa tana ƙara masa wani hannu. Danna **Enter** ko **Space** don gamawa bayan an ƙara aƙalla hannu ɗaya, ko **Escape** a kowane lokaci. Don aiki a kan wani leader daban, sake gudanar da umarnin.
@@ -48,7 +48,7 @@ Maimakon dannawa, za ka iya rubuta madaidaicin matsayi:
 
 ## Bayanan ƙari
 
-- Ana iya zaɓen abubuwan **Multileader** kaɗai — dannawa kowace irin abu daban ba ya yin komai.
+- Ana iya zaɓen abubuwan **Multileader** kaɗai — danna wani abu daban yana rubuta cewa ba a sami leader ba kawai.
 - Sabon hannu yana farawa a dogleg da ke akwai; ka zaɓi kawai inda ƙarshen kibiya zai je.
 - Babu iyaka a adadin hannayen da multileader zai iya samu.
 

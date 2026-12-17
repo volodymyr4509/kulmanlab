@@ -12,8 +12,8 @@ La commande `AjouterBrasRepère` ajoute un nouveau bras de pointe de flèche à 
 
 ## Ajouter un bras
 
-1. Tapez `AjouterBrasRepère` dans le terminal.
-2. **Cliquez sur un multirépère existant** pour le sélectionner.
+1. Tapez `AjouterBrasRepère` dans le terminal ou cliquez sur le bouton **Leader Add** de la barre d'outils.
+2. **Cliquez sur un multirépère existant** pour le sélectionner. Si exactement un multirépère est déjà sélectionné, cette étape est sautée.
 3. **Cliquez sur la nouvelle pointe de flèche**, ou tapez `X,Y` et appuyez sur **Entrée** pour une coordonnée exacte. Une ligne d'aperçu s'affiche du curseur jusqu'à la brisure du répère.
 
 Le bras est placé et la commande reste sur le même repère : chaque nouveau clic lui ajoute un autre bras. Appuyez sur **Entrée** ou **Espace** pour terminer une fois au moins un bras ajouté, ou sur **Échap** à tout moment. Pour travailler sur un autre repère, relancez la commande.
@@ -48,7 +48,7 @@ Au lieu de cliquer, vous pouvez taper une position exacte :
 
 ## Notes
 
-- Seules les entités **Multirépère** peuvent être sélectionnées — cliquer sur tout autre type d'entité ne fait rien.
+- Seules les entités **Multirépère** peuvent être sélectionnées — cliquer sur autre chose indique seulement qu'aucun répère n'a été trouvé.
 - Le nouveau bras part de la brisure existante ; vous choisissez seulement où va la pointe de flèche.
 - Il n'y a pas de limite au nombre de bras que peut avoir un multirépère.
 

@@ -48,8 +48,8 @@ Un segmento de arco de una polilínea nunca se selecciona para chamfer — solo 
 
 ## Qué crea el comando
 
-- El extremo de la primera entidad (o vértice de polilínea) más cercano a la intersección se mueve al punto **T1**, ubicado a d1 a lo largo de la primera entidad desde la intersección.
-- El extremo de la segunda entidad (o vértice de polilínea) más cercano a la intersección se mueve al punto **T2**, ubicado a d2 a lo largo de la segunda entidad desde la intersección.
+- El extremo de la primera entidad (o vértice de polilínea) en el lado de la intersección opuesto a tu clic — el más cercano, cuando las entidades no se cruzan — se mueve al punto **T1**, ubicado a d1 a lo largo de la primera entidad desde la intersección.
+- El extremo de la segunda entidad (o vértice de polilínea), elegido del mismo modo, se mueve al punto **T2**, ubicado a d2 a lo largo de la segunda entidad desde la intersección.
 - Se inserta una nueva entidad Line desde **T1** hasta **T2**.
 
 La línea insertada hereda el grosor de línea, color, capa y tipo de línea actuales.
@@ -60,7 +60,7 @@ La línea insertada hereda el grosor de línea, color, capa y tipo de línea act
 |-------|--------|
 | `0`–`9`, `.` | Agregar dígito al valor de distancia actual |
 | `Backspace` | Eliminar el último carácter escrito |
-| `Enter` | Confirmar la distancia escrita y avanzar |
+| `Enter` / `Space` | Confirmar la distancia escrita y avanzar |
 | `Escape` | Cancelar y restablecer |
 
 ## Entidades compatibles

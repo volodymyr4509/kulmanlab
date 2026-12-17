@@ -16,7 +16,7 @@ Klik op de werkbalkknop **Help** of typ `Help` in de terminal. Sluit het met **B
 
 ## Wat staat er in het venster
 
-- **Contact** — een uitnodiging om ideeën en bugmeldingen te sturen, met het e-mailadres en een knop **E-mail kopiëren**.
+- **Contact** — een uitnodiging om ideeën en bugmeldingen te sturen, met het e-mailadres; klik op het adres om het te kopiëren.
 - **Details** — wat een melding nodig heeft: de buildversie, browser en waar mogelijk de volledige versie, systeem, scherm- en venstergrootte, talen, gebruikte opslag, de grootte van de tekening en de gebruikte snapinstellingen.
 - **Details kopiëren** — kopieert die details met Engelse namen, in welke taal de app ook staat, klaar om in een bericht te plakken.
 

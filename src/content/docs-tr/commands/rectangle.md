@@ -44,7 +44,7 @@ Her iki köşe adımında da tam konum yazabilirsiniz:
 3. **İmleci** birinci köşe etrafında **hareket ettirin** — dikdörtgen, imlecin o an üzerinde bulunduğu çeyrekte (sol üst, sağ üst, sol alt, sağ alt) canlı olarak önizlenir.
 4. **Tıklayın** — o yönde yerleştirilir.
 
-Yön seçimi adımında genişlik ve yüksekliği, az önce yazdığınızla önceden doldurulmuş şekilde yeniden girmek için `B` tuşuna tekrar basın.
+Ölçü girişini kapatıp karşı köşeyi seçmeye dönmek için yön seçimi adımında `B` tuşuna basın; genişlik ve yüksekliği az önce yazdığınızla dolu olarak yeniden girmek için `B` tuşuna tekrar basın.
 
 Genişlik ve yükseklik, en son ölçülendirdiğiniz dikdörtgenden hatırlanır: her iki istemde de önceki değer önceden doldurulmuş ve **Enter** ile onaylanmaya hazır olarak görünür, ya da yeni bir sayıyla değiştirmek için doğrudan yazmaya başlayabilirsiniz.
 
@@ -54,8 +54,8 @@ Genişlik ve yükseklik, en son ölçülendirdiğiniz dikdörtgenden hatırlanı
 |-----|--------|
 | `0`–`9`, `.`, `-` | X koordinatı girişini, ya da (Ölçü Girişi modunda) genişlik/yükseklik alanını başlatır |
 | `,` | X'i kilitler ve Y girişine geçer |
-| `B` | Birinci köşeden sonra Ölçü Girişine geçer; yön adımında genişlik/yüksekliği yeniden girer |
-| `Enter` | Yazılan koordinatı, genişliği veya yüksekliği onaylar |
+| `B` | İlk köşeden sonra Ölçü girişini açar; kapatmak için tekrar basın |
+| `Enter` / `Boşluk` | Yazılan koordinatı, genişliği veya yüksekliği onaylar |
 | `Escape` | İptal eder |
 
 Kenarlar her zaman yatay ve dikeydir — dikdörtgen komutu için açı kilitleme yoktur.
@@ -69,7 +69,7 @@ Seçili bir dikdörtgen, her köşede ve her kenarın orta noktasında tutamaçl
 | **Köşe** | 4 köşenin her biri | Sürükleyerek o köşeyi taşır; iki bitişik kenar geride kalır — karşıt köşe sabit kalır |
 | **Kenar orta noktası** | 4 kenarın her birinin merkezi | Sürükleyerek o kenarın her iki ucunu birlikte ötelemek, kenarın uzunluğunu ve açısını korur |
 
-Köşe tutamacını sürüklemek dikdörtgeni dikdörtgen olmayan bir dörtgene dönüştürür. Yalnızca farklı boyutta bir dikdörtgen istiyorsanız, kenarları yaklaşık dik açıda tutarak bir köşeyi sürükleyin ya da silin ve yeni bir tane çizin.
+Bir köşe tutamacını sürüklemek dikdörtgeni dikdörtgen olmayan bir dörtgene çevirir. Dikdörtgen kalarak boyutlandırmak için bir kenar orta noktasını dik olarak dışarı sürükleyin veya [Stretch](../stretch/) kullanın.
 
 ## Dikdörtgen Seçimi
 
@@ -94,6 +94,9 @@ Tüm çoklu çizgi düzenleme komutları geçerlidir. Dikdörtgen kapalı bir ç
 | [Scale](../scale/) | Dört köşenin tamamını temel noktadan düzgün şekilde ölçekler |
 | [Offset](../offset/) | Sabit mesafede paralel (içe veya dışa) dikdörtgen oluşturur |
 | [Trim](../trim/) | İki kesişim arasındaki bölümü kaldırır ve açık bir çoklu çizgi bırakır |
+| [Fillet](../fillet/) | Bir köşeyi teğet yayla yuvarlar |
+| [Chamfer](../chamfer/) | Bir köşeye pah kırar |
+| [Explode](../explode/) | Dikdörtgeni dört ayrı çizgiye ayırır |
 | [Delete](../delete/) | Dikdörtgeni çizimden kaldırır |
 
 ## Özellikler
@@ -108,14 +111,13 @@ Bir dikdörtgen seçildiğinde özellikler paneli, herhangi bir çoklu çizgiyle
 | Katman | `0` | Katman ataması |
 | Çizgi türü | Katmana Göre | Adlandırılmış çizgi türü deseni |
 | Çizgi türü ölçeği | 1 | Çizgi türü desenindeki ölçek faktörü |
-| Kalınlık | 0 | Ekstrüzyon kalınlığı |
+| Lineweight | ByLayer | Ekranda ve baskıda çizgi kalınlığı |
 
 **Geometri**
 
 | Özellik | Anlam |
 |----------|---------|
-| Kapalı | Dikdörtgen için her zaman `true` |
-| Köşe Sayısı | Değiştirilmemiş dikdörtgen için her zaman `4` |
+| Closed | Yeni çizilen dikdörtgen için `true` |
 | Köşeler | Dört köşenin koordinatları |
 
 ## Rectangle - Polyline - Line Karşılaştırması
@@ -130,6 +132,6 @@ Bir dikdörtgen seçildiğinde özellikler paneli, herhangi bir çoklu çizgiyle
 
 ## DXF — LWPOLYLINE nesnesi
 
-Dikdörtgenler, dört köşeli kapalı `LWPOLYLINE` nesneleri olarak kaydedilir. Tüm özellikler — köşe koordinatları, renk, katman, çizgi türü, çizgi türü ölçeği ve kalınlık — kayıpsız round-trip yapar.
+Dikdörtgenler dört köşeli kapalı `LWPOLYLINE` nesnesi olarak kaydedilir. Tüm özellikler — köşe koordinatları, renk, katman, çizgi türü, çizgi türü ölçeği ve çizgi kalınlığı — kayıpsız gidip gelir.
 
 DXF'de ayrılmış `RECTANGLE` türü yoktur. Bir dosya yeniden açıldığında şekil, dikdörtgen yerine kapalı dört köşeli çoklu çizgi olarak görünür. `LWPOLYLINE`'ı destekleyen herhangi bir DXF görüntüleyici veya düzenleyici (LibreCAD, FreeCAD, vb.) bunu doğru şekilde görüntüler.

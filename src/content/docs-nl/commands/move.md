@@ -72,7 +72,7 @@ Nadat het basispunt is ingesteld, let het commando op de hoekvolgstap die met **
 
 ## Move activeren vanuit een grip
 
-Klikken op de **middelpuntgrip** van een geselecteerde [Line](../line/) start Move automatisch, met het middelpunt al ingesteld als basispunt en de verplaatsingsfase actief. Dit is de snelste manier om een enkele lijn te herpositioneren zonder de selectiestap te doorlopen.
+Klikken op de **verplaatsgrip** van een geselecteerd object — het midden van een [Line](../line/), het middelpunt van een [Circle](../circle/), [Arc](../arc/) of [Ellipse](../ellipse/), het invoegpunt van [Text](../text/), een [Point](../point/) of een blokverwijzing, of het midden van een [Hatch](../hatch/) — start Move automatisch, met die grip al ingesteld als basispunt en de verplaatsingsfase actief. Dit is de snelste manier om een object te herpositioneren zonder de selectiestap te doorlopen.
 
 ## Selectie tijdens het commando
 

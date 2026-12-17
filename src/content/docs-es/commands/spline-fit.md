@@ -37,9 +37,9 @@ En lugar de hacer clic, escribe una posición exacta para cualquier punto de aju
 | Tecla | Acción |
 |-------|--------|
 | `0`–`9`, `.`, `-` | Comenzar entrada de coordenada X |
-| `,` | Fijar X y pasar a entrada Y |
+| `,` o `Space` | Fijar X y pasar a entrada Y |
 | `Backspace` | Borrar el último carácter escrito |
-| `Enter` / `Space` | Confirmar coordenada escrita (solo Enter), o terminar la spline si no hay entrada en curso y existen ≥ 2 puntos |
+| `Enter` / `Space` | Confirmar coordenada escrita , o terminar la spline si no hay entrada en curso y existen ≥ 2 puntos |
 | `Escape` | Descartar todos los puntos y salir |
 
 ## Edición de agarres — reformar mediante puntos de ajuste
@@ -66,12 +66,12 @@ No hay un agarre de "mover toda la spline". Para trasladar la spline completa, u
 
 | Comando | Qué ocurre con la spline |
 |---------|--------------------------|
-| [Move](../move/) | Traslada todos los puntos de ajuste y los CVs recalculados con el mismo desplazamiento |
+| [Move](../move/) | Traslada todos los puntos de ajuste y los CVs con el mismo desplazamiento |
 | [Copy](../copy/) | Crea una spline idéntica en una nueva posición |
 | [Rotate](../rotate/) | Rota todos los puntos de ajuste alrededor del punto base elegido |
 | [Mirror](../mirror/) | Refleja todos los puntos de ajuste respecto al eje de simetría |
 | [Scale](../scale/) | Escala todos los puntos de ajuste uniformemente desde el punto base |
-| [Trim](../trim/) | Corta el spline en sus intersecciones: cada tramo es la misma curva sobre una parte de sí misma |
+| [Trim](../trim/) | Corta el spline en sus intersecciones: cada tramo es la misma curva sobre una parte de sí misma, y es una spline de vértices de control sin puntos de ajuste |
 | [Offset](../offset/) | Crea un spline a una distancia fija de este |
 | [Delete](../delete/) | Elimina la spline |
 
@@ -87,13 +87,13 @@ Los splines admiten **Trim** y **Offset**, pero no **Extend**.
 | Capa | `0` | Asignación de capa |
 | Linetype | ByLayer | Patrón de tipo de línea con nombre |
 | Linetype Scale | 1 | Factor de escala del patrón de tipo de línea |
-| Thickness | 0 | Grosor de extrusión |
+| Lineweight | ByLayer | Grosor de línea en pantalla y al imprimir |
 
 **Geometría**
 
 | Propiedad | Significado |
 |-----------|-------------|
-| Degree | Grado polinomial — siempre 3 (cúbico) |
+| Degree | Grado polinomial — 3 (cúbico) para una spline dibujada con este comando; una spline importada conserva el suyo |
 | Fit Points | Coordenadas de todos los puntos de paso clicados |
 | Control Vertices | CVs calculados internamente usados para renderizar la curva |
 
@@ -108,4 +108,4 @@ Los splines admiten **Trim** y **Offset**, pero no **Extend**.
 
 ## DXF — entidad SPLINE (forma de puntos de ajuste)
 
-Las splines de ajuste se guardan como entidades `SPLINE` en el archivo DXF, almacenando tanto las coordenadas de los puntos de ajuste como los vértices de control calculados. El `splineFlag` se establece en `8` (spline de puntos de ajuste) para que una aplicación que recargue el archivo sepa qué conjunto de puntos mostrar como agarres editables. Todas las propiedades — color, capa, tipo de línea, escala de tipo de línea y grosor — se conservan sin pérdida. Las aplicaciones DXF que admiten splines de puntos de ajuste (LibreCAD, FreeCAD) mostrarán los puntos de ajuste como los datos editables principales.
+Las splines de ajuste se guardan como entidades `SPLINE` en el archivo DXF, almacenando tanto las coordenadas de los puntos de ajuste como los vértices de control calculados. Los puntos de ajuste se conservan al recargar, así que siguen siendo los agarres editables. Todas las propiedades — color, capa, tipo de línea, escala de tipo de línea y grosor de línea — se conservan sin pérdida. Las aplicaciones DXF que admiten splines de puntos de ajuste (LibreCAD, FreeCAD) mostrarán los puntos de ajuste como los datos editables principales.

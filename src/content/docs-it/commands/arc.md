@@ -27,7 +27,7 @@ Per impostazione predefinita il comando `Arco` disegna un arco circolare attrave
 
 Un'anteprima a linea collega i primi due clic mentre si posiziona il terzo. Dal secondo clic in poi un'anteprima dell'arco in tempo reale segue il cursore.
 
-> **Punti collineari**: se tutti e tre i punti giacciono su una linea retta l'arco non può essere calcolato e non viene posizionata alcuna entità. Sposta il secondo punto fuori dalla linea e riprova.
+> **Punti collineari**: se tutti e tre i punti giacciono su una linea retta l'arco non può essere calcolato, non viene posizionata alcuna entità e il comando termina. Esegui di nuovo `Arco` con il secondo punto fuori dalla linea.
 
 ## Altri modi per disegnare un arco
 
@@ -64,10 +64,10 @@ In ognuno dei tre passi puoi digitare una posizione esatta invece di cliccare:
 
 | Tasto | Azione |
 |-------|--------|
-| `0`–`9`, `.`, `-` | Avvia inserimento coordinata X |
+| `0`–`9`, `.`, `-` | Avvia inserimento coordinata X, o digita il numero in un ultimo passaggio che ne accetta uno |
 | `,` | Blocca X e passa all'inserimento Y |
 | `Backspace` | Elimina l'ultimo carattere digitato |
-| `Invio` | Conferma la coordinata digitata |
+| `Invio` / `Spazio` | Conferma la coordinata o il numero digitato |
 | `C` `F` `A` `L` `D` `R` | Attivare o disattivare un’opzione: `C` Centro, `F` Fine, `A` Angolo, `L` Lunghezza, `D` Direzione, `R` Raggio |
 | `Escape` | Scarta tutti i punti posizionati ed esce |
 
@@ -78,10 +78,10 @@ Un arco selezionato espone tre grip:
 | Grip | Posizione | Funzione |
 |------|-----------|----------|
 | **Centro** | Centro geometrico della circonferenza | Sposta l'intero arco; raggio e angoli invariati |
-| **Inizio** | Primo punto finale dell'arco | Trascina per spostare l'inizio lungo la circonferenza — cambia sia l'angolo iniziale che il raggio |
-| **Fine** | Ultimo punto finale dell'arco | Trascina per spostare la fine lungo la circonferenza — cambia sia l'angolo finale che il raggio |
+| **Inizio** | Estremità all'angolo iniziale | Trascina per impostare un nuovo angolo iniziale e raggio |
+| **Fine** | Estremità all'angolo finale | Trascina per impostare un nuovo angolo finale e raggio |
 
-Trascinare un grip di inizio o fine lo riposiziona nella posizione di trascinamento e ricalcola sia l'angolo che il raggio da quella nuova posizione rispetto al centro. Il punto finale opposto resta fisso.
+Trascinare un grip di inizio o fine lo riposiziona nella posizione di trascinamento e ricalcola sia l'angolo che il raggio da quella nuova posizione rispetto al centro. Il centro e l'angolo dell'estremità opposta restano invariati, quindi l'estremità opposta si sposta verso l'interno o l'esterno con il nuovo raggio.
 
 ## Selezione degli archi
 
@@ -89,7 +89,7 @@ Trascinare un grip di inizio o fine lo riposiziona nella posizione di trasciname
 |--------|--------------|
 | **Clic** | Seleziona se il clic è vicino alla curva dell'arco (non alla corda) |
 | **Trascina a destra** (rigoroso) | I punti campione distribuiti lungo l'arco devono essere tutti all'interno del riquadro |
-| **Trascina a sinistra** (incrocio) | Qualsiasi punto campione sull'arco che cade all'interno del riquadro lo seleziona |
+| **Trascina a sinistra** (incrocio) | Qualsiasi parte dell'arco che cade all'interno del riquadro o lo attraversa lo seleziona |
 
 ## Comandi di modifica supportati
 
@@ -101,6 +101,9 @@ Trascinare un grip di inizio o fine lo riposiziona nella posizione di trasciname
 | [Mirror](../mirror/) | Riflette il centro e inverte gli angoli di inizio/fine rispetto all'asse speculare |
 | [Scale](../scale/) | Scala la posizione del centro e moltiplica il raggio per il fattore di scala |
 | [Offset](../offset/) | Crea un arco concentrico a raggio maggiore o minore, stesso intervallo angolare |
+| [Trim](../trim/) | Taglia via una parte dell'arco alle intersezioni |
+| [Extend](../extend/) | Allunga un'estremità lungo il suo cerchio fino a un limite |
+| [Fillet](../fillet/) | Unisce l'arco a un altro oggetto con un arco tangente |
 | [Delete](../delete/) | Rimuove l'arco |
 
 ## Proprietà
@@ -113,7 +116,7 @@ Trascinare un grip di inizio o fine lo riposiziona nella posizione di trasciname
 | Layer | `0` | Assegnazione layer |
 | Tipo linea | ByLayer | Pattern tipo linea con nome |
 | Scala tipo linea | 1 | Fattore di scala sul pattern tipo linea |
-| Spessore | 0 | Spessore di estrusione |
+| Lineweight | ByLayer | Spessore del tratto a schermo e in stampa |
 
 **Geometria**
 
@@ -136,4 +139,4 @@ Trascinare un grip di inizio o fine lo riposiziona nella posizione di trasciname
 
 ## DXF — entità ARC
 
-Gli archi vengono salvati come entità `ARC` nel file DXF, memorizzando coordinate centro, raggio, angolo iniziale e angolo finale. Tutte le proprietà — compreso colore, layer, tipo linea, scala tipo linea e spessore — vengono mantenute senza perdita. Qualsiasi applicazione compatibile con DXF (LibreCAD, FreeCAD, ecc.) li legge come archi standard.
+Gli archi vengono salvati come entità `ARC` nel file DXF, memorizzando coordinate centro, raggio, angolo iniziale e angolo finale. Tutte le proprietà — compreso colore, layer, tipo linea, scala tipo linea e spessore linea — vengono mantenute senza perdita. Qualsiasi applicazione compatibile con DXF (LibreCAD, FreeCAD, ecc.) li legge come archi standard.

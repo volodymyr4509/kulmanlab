@@ -8,7 +8,7 @@ order: 4
 
 # Area
 
-Komanda `area` matuoja apribotą plotą ir perimetrą daugiakampio, apibrėžto trijų ar daugiau spustelėtų taškų, ir išspausdina abu rezultatus terminale 4 skaitmenų po kablelio tikslumu. Tai trečioji matavimo komanda šalia [Distance](../distance/) (tiesios linijos ilgis) ir [Angle](../angle/) (vidinis kampas viršūnėje).
+Komanda `area` matuoja apribotą plotą ir perimetrą daugiakampio, apibrėžto trijų ar daugiau spustelėtų taškų, ir išspausdina abu rezultatus terminale 4 skaitmenų po kablelio tikslumu. Kitos matavimo komandos — [Measure](../measure/), [Distance](../distance/) (tiesios linijos ilgis) ir [Angle](../angle/) (vidinis kampas viršūnėje).
 
 ## Ploto matavimo anatomija
 
@@ -85,7 +85,7 @@ Užuot spustelėję, galite įvesti tikslią padėtį bet kuriai viršūnei:
 | `0`–`9`, `.`, `-` | Pradeda X koordinatės įvedimą arba krašto ilgio įvedimą užrakinus kampą |
 | `,` | Užrakina X ir pereina prie Y įvedimo |
 | `Backspace` | Ištrina paskutinį įvestą simbolį |
-| `Enter` / `Space` | Patvirtina įvestą koordinatę ar ilgį (tik Enter); su 3+ viršūnėmis ir be laukiančio įvedimo uždaro daugiakampį |
+| `Enter` / `Space` | Patvirtina įvestą koordinatę ar ilgį; su 3+ viršūnėmis ir be laukiančio įvedimo uždaro daugiakampį |
 | `Escape` | Užbaigia komandą; iki tol padėtos viršūnės atmetamos |
 
 ## Pastabos

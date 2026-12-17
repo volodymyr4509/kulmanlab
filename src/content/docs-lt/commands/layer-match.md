@@ -22,7 +22,7 @@ Komanda `LayerMatch` priskiria pasirinktų objektų sluoksnį pagal šaltinio ob
 **Pirmiausia aktyvuoti, tada pasirinkti**:
 
 1. Įveskite `LayerMatch` arba spustelėkite įrankių juostos mygtuką nieko nepasirinkę.
-2. **Pasirinkite tikslinius objektus** — spustelėkite, kad perjungtumėte atskirus objektus, arba tempkite, kad pasirinktumėte sritimi.
+2. **Pasirinkite tikslinius objektus** — spustelėkite, kad perjungtumėte atskirus objektus, arba spustelėkite du rėmelio kampus, kad pasirinktumėte sritimi.
 3. Paspauskite **Enter** arba **Space**, kad patvirtintumėte pasirinkimą.
 4. **Spustelėkite šaltinio objektą** — jo sluoksnis pritaikomas visiems tikslams.
 

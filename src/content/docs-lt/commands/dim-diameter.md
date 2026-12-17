@@ -8,23 +8,23 @@ order: 8
 
 # Dimension Diameter
 
-Komanda `dimdiameter` deda skersmens matmenį ant lanko ar apskritimo. Matmens linija apima visą skersmenį — eina per centrą tarp dviejų priešingų lanko taškų — ir žymima `⌀ <reikšmė>`. Jei norite pažymėti tik spindulį nuo centro iki vieno krašto, naudokite [Dimension Radius](../dim-radius/).
+Komanda `DimensionDiameter` (trumpinys `ddi`) deda skersmens matmenį ant lanko ar apskritimo. Kai žymeklis apskritimo viduje, matmens linija apima visą skersmenį — eina per centrą tarp dviejų priešingų lanko taškų. Kai žymeklis išorėje, ji tampa išnaša nuo artimojo lanko taško iki užrašo. Užrašas yra `⌀<reikšmė>`. Jei norite pažymėti tik spindulį nuo centro iki vieno krašto, naudokite [Dimension Radius](../dim-radius/).
 
 ## Skersmens matmens anatomija
 
 ```
-  ●──────────── ⌀ 10.00 ────────────●
+  ●──────────── ⌀10.00 ─────────────●
   (tolimasis lanko taškas)   (artimasis lanko taškas / teksto pusė)
 ```
 
-- **Matmens linija** — apima visą skersmenį, su rodyklėmis abiejose sankirtose su lanku.
+- **Matmens linija** — kai užrašas viduje, apima visą skersmenį su rodyklėmis abiejuose lanko taškuose; kai užrašas išorėje, išnaša su viena rodykle artimajame lanko taške.
 - **Artimasis lanko taškas** — taškas ant perimetro žymeklio pusėje (kur sėdi teksto užrašas).
 - **Tolimasis lanko taškas** — diametraliai priešingas taškas.
 - **Užrašas** — `⌀`, po kurio eina skersmens reikšmė.
 
 ## Skersmens matmens padėjimas
 
-1. Terminale įveskite `dimdiameter` arba spustelėkite įrankių juostos mygtuką **Dimension Diameter**.
+1. Terminale įveskite `DimensionDiameter` (arba `ddi`) arba spustelėkite įrankių juostos mygtuką **Dimension Diameter**.
 2. **Spustelėkite lanką ar apskritimą**, kad jį pasirinktumėte.
 3. **Perkelkite žymeklį**, kad matmens liniją pasuktumėte norimu kampu.
 4. **Spustelėkite**, kad padėtumėte matmenį.
@@ -42,14 +42,14 @@ Galima pasirinkti tik **Arc** ir **Circle** objektus.
 | | Dimension Diameter | Dimension Radius |
 |---|-------------------|-----------------|
 | Matuoja | Visą skersmenį (2 × spindulys) | Spindulį (nuo centro iki krašto) |
-| Matmens linija | Kraštas → kraštas per centrą | Centras → kraštas |
+| Matmens linija | Kraštas → kraštas per centrą arba išnaša nuo lanko, kai užrašas išorėje | Radialinė išnaša nuo lanko iki užrašo |
 | Užrašo priešdėlis | `⌀` | `R` |
-| Rodyklės | Dvi (abiejuose lanko taškuose) | Viena (lanko taške) |
+| Rodyklės | Dvi, kai užrašas viduje, viena, kai išorėje | Viena (lanko taške) |
 | Geriausiai tinka | Pilnų apvalių skylių ar velenų matmenims | Vienos lenkto elemento pusės žymėjimui |
 
 ## Užrašo redagavimas — paprastasis režimas
 
-**Dukart spustelėkite** padėtą skersmens matmenį, kad atvertumėte teksto redaktorių **paprastuoju** režimu. Redaktorius iš anksto užpildomas dabartine atvaizduota reikšme (pvz., `⌀ 10.00`), todėl galite padėti žymeklį ir ją tiesiogiai redaguoti.
+**Dukart spustelėkite** padėtą skersmens matmenį, kad atvertumėte teksto redaktorių **paprastuoju** režimu. Redaktorius iš anksto užpildomas dabartine atvaizduota reikšme (pvz., `⌀10.00`), todėl galite padėti žymeklį ir ją tiesiogiai redaguoti.
 
 | Funkcija | Elgsena |
 |----------|---------|

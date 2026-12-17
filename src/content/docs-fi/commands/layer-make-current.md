@@ -12,7 +12,7 @@ Komento `AsetaTasoNykyiseksi` asettaa **nykyisen piirustustason** vastaamaan tas
 
 ## Käyttö
 
-1. Kirjoita `AsetaTasoNykyiseksi` terminaaliin tai napsauta **Make Current**-painiketta työkalurivillä (pipettikuvake).
+1. Kirjoita `AsetaTasoNykyiseksi` terminaaliin tai napsauta **Aseta taso nykyiseksi** -painiketta Taso-paneelissa (tasopino ja valintamerkki).
 2. **Napsauta mitä tahansa entiteettiä** piirtoalueella.
 3. Nykyinen taso päivittyy vastaamaan kyseisen entiteetin tasoa. Komento päättyy välittömästi.
 
@@ -20,6 +20,6 @@ Jos sinulla on jo valittuna objekteja ja ne ovat kaikki samalla tasolla, komenno
 
 ## Käyttäytymisen yksityiskohdat
 
-- Jos napsautat tyhjää piirtoaluetta (mitään entiteettiä ei osu), terminaali näyttää `no object found` ja komento pysyy aktiivisena, jotta voit yrittää uudelleen.
+- Jos napsautat tyhjää piirtoaluetta (mitään entiteettiä ei osu), terminaali näyttää `Objektia ei löytynyt` ja komento pysyy aktiivisena, jotta voit yrittää uudelleen.
 - Vain nykyisen tason asetus muuttuu — mitään entiteettejä ei muokata.
 - Päivitetty taso näkyy tasovalitsimessa työkalurivillä.

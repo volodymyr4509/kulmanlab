@@ -8,11 +8,11 @@ order: 3
 
 # FontAdd
 
-Komanda `FontAdd` atveria jūsų sistemos failų pasirinkiklį, kad įkeltumėte nuosavą `.ttf` šriftą, iš pradžių neatvėrus [Font Manager](../font-manager/) dialogo. Tai tas pats įkėlimas, kurį paleidžia Font Manager mygtukas **Add Font** — FontAdd yra tiesiog tiesioginis kelias į jį iš terminalo.
+Komanda `FontAdd` atveria jūsų sistemos failų pasirinkiklį, kad įkeltumėte nuosavą `.ttf` šriftą, iš pradžių neatvėrus [Font Manager](../font-manager/) dialogo. Tai tas pats įkėlimas, kurį paleidžia Font Manager mygtukas **Pridėti .ttf šrifto failą** — FontAdd yra tiesiog tiesioginis kelias į jį iš terminalo.
 
 ## Šrifto įkėlimas
 
-1. Terminale įveskite `FontAdd` arba spustelėkite **Add Font** [Font Manager](../font-manager/) dialogo apačioje.
+1. Terminale įveskite `FontAdd` arba spustelėkite **Pridėti .ttf šrifto failą** [Font Manager](../font-manager/) dialogo apačioje.
 2. Sistemos pasirinkiklyje pasirinkite `.ttf` failą. Palaikomi tik TrueType šriftai — `.otf` ir `.woff`/`.woff2` nepalaikomi.
 
 Komanda baigiasi, kai tik atsidaro failų pasirinkiklis — jokio tolesnio raginimo, spustelėjimo ar terminalo įvedimo. Šriftas užregistruojamas ir pasirodo grupėje **User**, kai tik failas pasirenkamas.
@@ -31,5 +31,5 @@ FontAdd neturi savo klaviatūros sąveikos — visa komanda yra naršyklės viet
 
 | Komanda | Ką daro |
 |---------|---------|
-| [Font Manager](../font-manager/) | Naršyti, peržiūrėti, pasirinkti ir šalinti šriftus, įskaitant nuosavus įkeltus |
+| [Font Manager](../font-manager/) | Naršyti, peržiūrėti ir šalinti šriftus, įskaitant nuosavus įkeltus |
 | [Text](../text/) | Deda teksto užrašus, kuriems taikomi šriftų pasirinkimai |

@@ -12,7 +12,7 @@ Naglalagay ang `SukatAnggulo` command ng **angular dimension** arc annotation sa
 
 ## Paano I-activate
 
-I-click ang **Dimension Angular** button sa toolbar sa Anotasyon panel, o i-type ang `SukatAnggulo` sa terminal.
+I-click ang **Sukat anggulo** toolbar button sa Anotasyon panel, o i-type ang `SukatAnggulo` (o `dan`) sa terminal.
 
 ## Tatlong Input Mode
 
@@ -46,7 +46,7 @@ Hindi puwedeng bumuo ng angular dimension ang parallel na mga linya; hindi pinap
 ## Detalye ng Kilos
 
 - Palaging iginuguhit ang dimension arc sa panig ng vertex kung saan mo ito inilagay — igalaw ang cursor patawid ng vertex para lumipat sa supplementary angle.
-- Ipinapakita ang sinukat na angle sa degrees at nagra-update nang live habang gumagalaw ang cursor sa paglalagay.
+- Isinusulat ang nasukat na anggulo ayon sa angular unit format ng kasalukuyang estilo (decimal degrees bilang default) at live na nag-a-update habang ginagalaw mo ang cursor sa paglalagay.
 - Ang resultang annotation ay isang kumpletong `SukatAnggulo` entity na nakatago sa kasalukuyang layer. Ang mga appearance properties nito (arrow size, text height, extension line length) ay puwedeng i-adjust sa Properties panel.
 - Ang mga angular na sukat ay nae-export sa JSON at DXF, at sa DXF ay isinusulat bilang karaniwang `DIMENSION` entity.
 

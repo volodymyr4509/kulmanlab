@@ -33,7 +33,7 @@ Kortet för filen som för närvarande är öppen i editorn är markerat med en 
 
 ## Ta bort en fil
 
-Att klicka på papperskorgsikonen tar inte bort filen direkt — det aktiverar en bekräftelseöverlagring på det kortet ("Delete this file?" med knapparna **Delete** / **Cancel**), eftersom borttagning är permanent och inte kan ångras. Att klicka på **Cancel**, klicka på ett annat korts papperskorgsikon, eller klicka någon annanstans på kortet avbryter alla den väntande bekräftelsen utan att något tas bort.
+Att klicka på papperskorgsikonen tar inte bort filen direkt — det aktiverar en bekräftelseöverlagring på det kortet ("Delete this file?" med knapparna **Delete** / **Cancel**), eftersom borttagning är permanent och inte kan ångras. Att klicka på **Cancel** avbryter bekräftelsen utan att något tas bort, och att klicka på ett annat korts papperskorgsikon flyttar den till det kortet. Medan en bekräftelse visas öppnar ett klick på en miniatyr ingenting.
 
 ## Byta namn på en fil
 
@@ -58,7 +58,7 @@ KulmanLab sparar ritningar i **IndexedDB**, en databas inbyggd i din webbläsare
 
 ## Automatisk filinläsning vid uppstart
 
-När du öppnar KulmanLab CAD laddar appen automatiskt den **senast ändrade filen** från lagringen. Du behöver inte manuellt öppna den från File Manager varje gång.
+När du öppnar KulmanLab CAD laddar appen automatiskt den **senast ändrade filen** från lagringen. Du behöver inte manuellt öppna den från File Manager varje gång. Om fler än en ritning är sparad öppnas även File Manager-panelen bredvid.
 
 ## Hantera lagring
 

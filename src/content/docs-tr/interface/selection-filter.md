@@ -12,7 +12,7 @@ order: 7
 
 ## Filtreyi açma
 
-1. Birkaç nesne seçin — bir seçim kutusu sürükleyin, kement çizin, Shift ile tıklayın veya Ctrl+A.
+1. Birkaç nesne seçin — kutuya alın, kement çizin, tek tek tıklayın veya Ctrl+A'ya basın.
 2. Özellik panelinin başlığındaki **filtre simgesine** (huni) tıklayın.
 3. Düğmenin altında, seçim içinde gerçekten değişkenlik gösteren her özellik için bir onay listesi içeren pencere açılır.
 
@@ -28,7 +28,7 @@ Pencere, her biri geçerli seçimden canlı olarak oluşturulan en fazla beş fa
 | **Çizgi kalınlığı** | Çizgi kalınlığı değeri |
 | **Çizgi tipi** | Çizgi tipinin adı |
 
-Bir faset yalnızca seçim onun için gerçekten birden fazla farklı değer içeriyorsa görünür — hepsi aynı katmandaki on çizgiyi seçmek Katman fasetini göstermez, çünkü orayı işaretlemek hiçbir şeyi daraltmaz. Belirli bir özelliği hiç taşımayan nesneler (örneğin Hatch ve Text'in çizgi kalınlığı ya da çizgi tipi yoktur) o fasette basitçe sayılmaz — o faset yüzünden hiçbir zaman dışarıda da bırakılmazlar.
+Bir ölçüt yalnızca seçim onun için birden fazla farklı değer içeriyorsa görünür — aynı katmandaki on çizgiyi seçmek Katman ölçütünü göstermez, çünkü işaretlemek hiçbir şeyi daraltmaz. Bir özelliği hiç taşımayan nesneler (örneğin Text, Point ve blok referanslarında çizgi kalınlığı veya türü, Hatch'te çizgi türü yoktur) o ölçütte sayılmaz — ama onunla dışlanmaz da.
 
 ## Seçimi daraltma
 
@@ -42,7 +42,7 @@ Tüm işaretleri kaldırıp özgün seçimin tamamına dönmek için pencerenin 
 
 ## Özellikler panelinde değerleri düzenleme
 
-Özellikler paneline yazdığınız her değer önce denetlenir. Sayı olmayan bir şey **Bir sayı girin** ile reddedilir; kullanılamaz bir değer — 0 veya altında bir yarıçap, metin yüksekliği, satır aralığı, ölçek ya da eksen oranı — alanın altında nedeniyle reddedilir, örneğin **0 değerinden büyük olmalıdır**. Nesne, geçerli bir değer girilene dek eski değerini korur.
+Özellik panelinde yazdığınız her değer önce denetlenir. Sayı olmayan şey **Bir sayı girin** ile reddedilir; kullanılamayan değer — 0 veya altı yarıçap, metin yüksekliği, ölçek veya eksen oranı ya da 0,25–4 dışında satır aralığı — alanın altında nedeni gösterilerek reddedilir, örneğin **0 değerinden büyük olmalıdır**. Geçerli bir değer girilene kadar nesne eski değerini korur.
 
 Birden çok nesne seçiliyken panel, hepsinin ortak olarak sahip olduğu tüm alanları listeler.
 

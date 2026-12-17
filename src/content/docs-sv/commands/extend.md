@@ -34,7 +34,7 @@ Kommandot ser vilken ände markören är närmast:
 - **Line och öppen Polyline** — markören närmare slutpunkten förlänger slutet framåt; markören närmare startpunkten förlänger starten bakåt.
 - **Arc och partiell Ellipse** — markören närmare en av de vinkelmässiga ändarna får bågen att växa i den riktningen, runt samma centrum och radie (eller samma ellipsform), tills den når nästa gräns.
 
-En stråle — eller, för Arc och Ellipse, entitetens egen underliggande cirkel eller kurva — kastas från den valda änden, och den **närmaste skärningen** med någon annan entitet (exklusive entiteten själv och de ignorerade typerna) blir den nya ändpunkten.
+En stråle — eller, för Arc och Ellipse, entitetens egen underliggande cirkel eller kurva — kastas från den valda änden, och den **närmaste skärningen** med en gräns blir den nya ändpunkten (änden på en öppen polylinje kan även nå ett annat av dess egna segment).
 
 Om ingen skärning hittas i den riktningen visas ingen förhandsgranskning och ett klick gör ingenting.
 
@@ -42,10 +42,13 @@ Om ingen skärning hittas i den riktningen visas ingen förhandsgranskning och e
 
 Följande entitetstyper ignoreras som gränser — en entitet förlängs inte för att möta dem:
 
-- Text / Mtext
-- Multileader
+- Text
+- Leader
+- Dimension
+- Hatch
+- Point
 
-Alla andra typer (Line, Arc, Circle, Ellipse, Polyline, Spline, Dimension) fungerar som giltiga gränser.
+Line, Arc, Circle, Ellipse, Polyline och Spline fungerar som giltiga gränser, även sådana som ritats inuti en blockreferens. Objekt som är dolda eller ligger på ett fryst lager gör det inte.
 
 Om en Polylines första eller sista segment i sig är ett bågsegment (ritat med Arc-växeln) gör en förlängning att bågen växer längs sin egen cirkel — precis som att förlänga en fristående Arc — istället för att behandlas som ett rakt segment.
 

@@ -8,11 +8,11 @@ order: 10
 
 # Polygon
 
-Kommandot `polygon` ritar en regelbunden månghörning — alla sidor och vinklar lika — med 3 till 1024 sidor. Skriv `polygon` i terminalen. Resultatet är en **sluten `LWPOLYLINE`**, så när den är placerad beter den sig som vilken annan [Polyline](../polyline/) som helst och alla polylinjeredigeringar gäller.
+Kommandot `polygon` ritar en regelbunden månghörning — alla sidor och vinklar lika — med 3 till 1024 sidor. Skriv `polygon` i terminalen eller klicka på **Polygon** i panelen Former. Resultatet är en **sluten `LWPOLYLINE`**, så när den är placerad beter den sig som vilken annan [Polyline](../polyline/) som helst och alla polylinjeredigeringar gäller.
 
 ## Rita en polygon
 
-1. Skriv `polygon` i terminalen och ange **antal sidor** — ett heltal från 3 till 1024 — och tryck **Enter** eller **Space**. Uppmaningen är förifylld med senast använda antal (4 första gången); börja skriva för att ersätta det. Allt annat avvisas och blir kvar i uppmaningen för rättning.
+1. Starta `polygon` och ange **antal sidor** — ett heltal från 3 till 1024 — och tryck **Enter** eller **Space**. Uppmaningen är förifylld med senast använda antal (4 första gången); börja skriva för att ersätta det. Allt annat avvisas och blir kvar i uppmaningen för rättning.
 2. **Klicka på centrum**, eller skriv `X,Y` och tryck **Enter** för en exakt koordinat. Tryck `S` först för att i stället utgå från en kant (se nedan).
 3. **Klicka på radien** — polygonen förhandsvisas live — eller skriv radien och tryck **Enter** eller **Space**.
 4. Polygonen placeras och kommandot avslutas.

@@ -8,7 +8,7 @@ order: 3
 
 # Angle
 
-Il comando `Angolo` misura l'angolo interno in un vertice formato da due segmenti attraverso tre punti cliccati. Il risultato — sempre compreso tra 0° e 180° — viene visualizzato nel terminale con 4 decimali. È uno dei tre comandi di misurazione — [Distance](../distance/) misura la lunghezza in linea retta, e [Area](../area/) misura l'area racchiusa e il perimetro di un poligono.
+Il comando `Angolo` misura l'angolo interno in un vertice formato da due segmenti attraverso tre punti cliccati. Il risultato — sempre compreso tra 0° e 180° — viene visualizzato nel terminale con 4 decimali. Oltre a [Measure](../measure/), che legge il disegno senza punti cliccati, ce ne sono altri due: [Distance](../distance/) misura la lunghezza in linea retta, e [Area](../area/) misura l'area racchiusa e il perimetro di un poligono.
 
 ## Anatomia di una misurazione angolare
 
@@ -71,10 +71,10 @@ Invece di cliccare, digita una posizione esatta per uno qualsiasi dei tre punti:
 
 | Tasto | Azione |
 |-------|--------|
-| `0`–`9`, `.`, `-` | Avvia inserimento coordinata X |
+| `0`–`9`, `.`, `-` | Avvia inserimento coordinata X, o digita una lunghezza mentre il cursore è bloccato sull'angolo |
 | `,` | Blocca X e passa all'inserimento Y |
 | `Backspace` | Elimina l'ultimo carattere digitato |
-| `Invio` | Conferma la coordinata digitata |
+| `Invio` / `Spazio` | Conferma la coordinata o la lunghezza digitata |
 | `Escape` | Annulla ed esce |
 
 ## Note

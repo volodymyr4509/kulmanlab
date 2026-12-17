@@ -22,7 +22,7 @@ El comando `IgualarCapa` reasigna la capa de las entidades seleccionadas para qu
 **Activar y luego seleccionar**:
 
 1. Escribe `IgualarCapa` o haz clic en el botón de la barra de herramientas sin nada seleccionado.
-2. **Elige los objetos de destino** — haz clic para alternar entidades individuales o arrastra para seleccionar por área.
+2. **Elige los objetos de destino** — haz clic para alternar entidades individuales o haz clic en dos esquinas de un recuadro para seleccionar por área.
 3. Presiona **Enter** o **Space** para confirmar la selección.
 4. **Haz clic en el objeto fuente** — su capa se aplica a todos los destinos.
 

@@ -12,14 +12,14 @@ Dua tombol toggle di control bar memungkinkan Anda menampilkan grid referensi da
 
 | Tombol | Fungsi |
 |--------|-------------|
-| **Grid** | Menampilkan grid titik atau garis visual di kanvas |
-| **Snap** | Mengunci kursor ke titik grid terdekat ketika tidak ada snap geometri yang lebih dekat |
+| **Grid** (*Tampilkan grid*) | Menampilkan grid garis di kanvas |
+| **Snap** (*Snap ke grid*) | Mengunci kursor ke titik grid terdekat ketika tidak ada snap geometri yang berlaku, dan menampilkan titik-titik itu sebagai dot |
 
-Kedua toggle bersifat independen — Anda dapat menampilkan grid tanpa snap, snap tanpa menampilkan grid, atau menggunakan keduanya bersama-sama.
+Kedua toggle bersifat independen: Anda dapat menampilkan grid tanpa snap, atau snap dengan Grid mati. Selama Snap aktif, dot-nya tetap ditampilkan.
 
 ## Mengaktifkan grid dan snap
 
-Klik **Grid** atau **Snap** di control bar toolbar. Status aktif disorot. Pengaturan dipertahankan antar sesi. **Grid** aktif dan **Snap** mati pada awalnya. Keduanya juga ada di grup **Grid** pada jendela [Pengaturan gambar](../../commands/object-snap-settings/), dan snap objek — termasuk sakelar **Snap objek**, **F3** — juga dibahas di sana.
+Klik tombol **Tampilkan grid** atau **Snap ke grid** di bilah kontrol (tombolnya berupa tanda; arahkan kursor untuk melihat namanya). Status aktif disorot. Pengaturan dipertahankan antar sesi. **Grid** aktif dan **Snap** mati pada awalnya. Keduanya juga ada di grup **Grid** pada jendela [Pengaturan gambar](../../commands/object-snap-settings/), dan snap objek — termasuk sakelar **Snap objek**, **F3** — juga dibahas di sana.
 
 Ketika **Snap** diaktifkan, grid secara otomatis beralih tampilannya dari garis ke **titik** — titik-titik menandai titik tepat yang akan di-snap oleh kursor.
 
@@ -45,8 +45,8 @@ Ini berarti Anda dapat menggambar dengan snap ke grid diaktifkan dan masih snap 
 ## Mode layout
 
 - **Model space** — titik atau garis mengisi seluruh area kanvas yang terlihat.
-- **Layout (paper) space** — titik dipotong ke persegi panjang kertas dan tidak meluas ke luarnya.
-- **Di dalam viewport** — grid mengikuti sistem koordinat model pada skala viewport, sehingga titik sejajar dengan satuan model yang sama terlepas dari pembesaran viewport.
+- **Layout (paper) space** — dengan Snap aktif, dot menutupi persegi panjang kertas, berjarak dan menempel dalam satuan kertas. Jika hanya Grid yang aktif, kertas itu sendiri tidak memiliki grid.
+- **Viewport** — dengan Grid aktif dan Snap mati, setiap viewport menampilkan garis grid dalam koordinat model pada skala viewport.
 
 ## Alur kerja khas
 

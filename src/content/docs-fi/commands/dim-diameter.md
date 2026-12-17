@@ -8,23 +8,23 @@ order: 8
 
 # Dimension Diameter
 
-Komento `dimdiameter` sijoittaa halkaisijamitan kaarelle tai ympyrälle. Mittaviiva kattaa koko halkaisijan — kulkien keskipisteen kautta kahden vastakkaisen kaaren pisteen välillä — ja merkitään `⌀ <arvo>`. Merkitäksesi vain säteen keskipisteestä yhteen reunaan, käytä [Dimension Radius](../dim-radius/)-komentoa.
+Komento `MittaHalkaisija` (lyhenne `ddi`) sijoittaa halkaisijamitan kaarelle tai ympyrälle. Kun kohdistin on ympyrän sisällä, mittaviiva kattaa koko halkaisijan — kulkien keskipisteen kautta kahden vastakkaisen kaaren pisteen välillä. Kun kohdistin on ulkopuolella, siitä tulee viitenuoli kaaren lähimmästä pisteestä merkintään. Merkintä on `⌀<arvo>`. Merkitäksesi vain säteen keskipisteestä yhteen reunaan, käytä [Dimension Radius](../dim-radius/)-komentoa.
 
 ## Halkaisijamitan anatomia
 
 ```
-  ●──────────── ⌀ 10.00 ────────────●
+  ●──────────── ⌀10.00 ─────────────●
   (kaukainen kaaren piste)              (lähin kaaren piste / tekstin puoli)
 ```
 
-- **Mittaviiva** — kattaa koko halkaisijan, nuolenkärjillä molemmissa kaaren leikkauspisteissä.
+- **Mittaviiva** — kun merkintä on sisällä, se kattaa koko halkaisijan nuolenkärjillä molemmissa kaaren pisteissä; kun merkintä on ulkona, se on viitenuoli, jossa on yksi nuolenkärki kaaren lähimmässä pisteessä.
 - **Lähin kaaren piste** — kehän piste kohdistimen puolella (jossa tekstimerkintä sijaitsee).
 - **Kaukainen kaaren piste** — diametraalisesti vastakkainen piste.
 - **Merkintä** — `⌀` seurattuna halkaisija-arvolla.
 
 ## Halkaisijamitan sijoittaminen
 
-1. Kirjoita `dimdiameter` terminaaliin tai napsauta **Dimension Diameter**-painiketta työkalurivillä.
+1. Kirjoita `MittaHalkaisija` (tai `ddi`) terminaaliin tai napsauta **Dimension Diameter**-painiketta työkalurivillä.
 2. **Napsauta kaarta tai ympyrää** valitaksesi sen.
 3. **Siirrä kohdistinta** kiertääksesi mittaviivaa haluttuun kulmaan.
 4. **Napsauta** sijoittaaksesi mitan.
@@ -42,14 +42,14 @@ Vain **Arc**- ja **Circle**-entiteetit voidaan valita.
 | | Dimension Diameter | Dimension Radius |
 |---|-------------------|-----------------|
 | Mittaa | Täysi halkaisija (2 × säde) | Säde (keskipiste reunaan) |
-| Mittaviiva | Reuna → reuna keskipisteen kautta | Keskipiste → reuna |
+| Mittaviiva | Reuna → reuna keskipisteen kautta, tai viitenuoli kaaresta, kun merkintä on ulkona | Säteittäinen viitenuoli kaaresta merkintään |
 | Merkinnän etuliite | `⌀` | `R` |
-| Nuolenkärjet | Kaksi (molemmissa kaaren pisteissä) | Yksi (kaaren pisteessä) |
+| Nuolenkärjet | Kaksi, kun merkintä on sisällä, yksi, kun se on ulkona | Yksi (kaaren pisteessä) |
 | Paras käyttö | Täydet pyöreät reikä- tai akselimitat | Kaarevan ominaisuuden yhden puolen merkintä |
 
 ## Merkinnän muokkaaminen — yksinkertainen tila
 
-**Kaksoisnapsauta** sijoitettua halkaisijamittaa avataksesi tekstieditorin **yksinkertaisessa** tilassa. Editori on esitäytetty nykyisellä renderöidyllä arvolla (esim. `⌀ 10.00`), jotta voit sijoittaa kohdistimen ja muokata sitä suoraan.
+**Kaksoisnapsauta** sijoitettua halkaisijamittaa avataksesi tekstieditorin **yksinkertaisessa** tilassa. Editori on esitäytetty nykyisellä renderöidyllä arvolla (esim. `⌀10.00`), jotta voit sijoittaa kohdistimen ja muokata sitä suoraan.
 
 | Ominaisuus | Käyttäytyminen |
 |---------|-----------|

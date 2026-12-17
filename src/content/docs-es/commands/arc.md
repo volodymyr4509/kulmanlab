@@ -27,7 +27,7 @@ De forma predeterminada, el comando `Arco` dibuja un arco circular a través de 
 
 Una vista previa de línea conecta los dos primeros clics mientras posicionas el tercero. A partir del segundo clic, una vista previa de arco en vivo sigue el cursor.
 
-> **Puntos colineales**: si los tres puntos están en una línea recta, el arco no puede calcularse y no se coloca ninguna entidad. Mueve el segundo punto fuera de la línea e inténtalo de nuevo.
+> **Puntos colineales**: si los tres puntos están en una línea recta, el arco no puede calcularse no se coloca ninguna entidad y el comando termina. Ejecuta `Arco` de nuevo con el segundo punto fuera de la línea.
 
 ## Otras formas de dibujar un arco
 
@@ -63,10 +63,10 @@ En cualquiera de los tres pasos puedes escribir una posición exacta en lugar de
 
 | Tecla | Acción |
 |-------|--------|
-| `0`–`9`, `.`, `-` | Iniciar entrada de coordenada X |
+| `0`–`9`, `.`, `-` | Iniciar entrada de coordenada X, o escribir el número en un último paso que admita un número |
 | `,` | Bloquear X y pasar a la entrada Y |
 | `Backspace` | Eliminar el último carácter escrito |
-| `Enter` | Confirmar coordenada escrita |
+| `Enter` / `Space` | Confirmar la coordenada o el número escrito |
 | `C` `F` `A` `L` `D` `R` | Activar o desactivar una opción: `C` Center, `F` End, `A` Angle, `L` Length, `D` Direction, `R` Radius |
 | `Escape` | Descartar todos los puntos colocados y salir |
 
@@ -77,10 +77,10 @@ Un arco seleccionado expone tres puntos de control:
 | Punto de control | Posición | Qué hace |
 |------------------|----------|----------|
 | **Centro** | Centro geométrico de la circunferencia | Mueve todo el arco; el radio y los ángulos no cambian |
-| **Inicio** | Primer extremo del arco | Arrastra para mover el inicio a lo largo de la circunferencia — cambia tanto el ángulo de inicio como el radio |
-| **Fin** | Último extremo del arco | Arrastra para mover el fin a lo largo de la circunferencia — cambia tanto el ángulo de fin como el radio |
+| **Inicio** | Extremo en el ángulo de inicio | Arrastra para definir un nuevo ángulo de inicio y radio |
+| **Fin** | Extremo en el ángulo de fin | Arrastra para definir un nuevo ángulo de fin y radio |
 
-Arrastrar un punto de control de inicio o fin lo reposiciona en la ubicación de arrastre y recalcula tanto el ángulo como el radio desde esa nueva posición relativa al centro. El extremo opuesto permanece fijo.
+Arrastrar un punto de control de inicio o fin lo reposiciona en la ubicación de arrastre y recalcula tanto el ángulo como el radio desde esa nueva posición relativa al centro. El centro y el ángulo del extremo opuesto no cambian, por lo que ese extremo se desplaza hacia dentro o hacia fuera con el nuevo radio.
 
 ## Seleccionar arcos
 
@@ -88,7 +88,7 @@ Arrastrar un punto de control de inicio o fin lo reposiciona en la ubicación de
 |--------|---------------|
 | **Clic** | Selecciona si el clic cae cerca de la curva del arco (no de la cuerda) |
 | **Arrastra a la derecha** (estricto) | Los puntos de muestra distribuidos a lo largo del arco deben estar todos dentro del recuadro |
-| **Arrastra a la izquierda** (cruzado) | Cualquier punto de muestra en el arco que caiga dentro del recuadro lo selecciona |
+| **Arrastra a la izquierda** (cruzado) | Cualquier parte del arco que esté dentro del recuadro o lo cruce lo selecciona |
 
 ## Comandos de edición compatibles
 
@@ -100,6 +100,9 @@ Arrastrar un punto de control de inicio o fin lo reposiciona en la ubicación de
 | [Mirror](../mirror/) | Refleja el centro e invierte los ángulos de inicio/fin respecto al eje de simetría |
 | [Scale](../scale/) | Escala la posición del centro y multiplica el radio por el factor de escala |
 | [Offset](../offset/) | Crea un arco concéntrico con un radio mayor o menor, mismo ángulo |
+| [Trim](../trim/) | Corta una parte del arco en las intersecciones |
+| [Extend](../extend/) | Alarga un extremo a lo largo de su circunferencia hasta un borde |
+| [Fillet](../fillet/) | Une el arco a otro objeto con un arco tangente |
 | [Delete](../delete/) | Elimina el arco |
 
 ## Propiedades
@@ -112,7 +115,7 @@ Arrastrar un punto de control de inicio o fin lo reposiciona en la ubicación de
 | Capa | `0` | Asignación de capa |
 | Tipo de línea | ByLayer | Patrón de tipo de línea con nombre |
 | Escala de tipo de línea | 1 | Factor de escala del patrón de tipo de línea |
-| Grosor | 0 | Grosor de extrusión |
+| Lineweight | ByLayer | Grosor de línea en pantalla y al imprimir |
 
 **Geometría**
 
@@ -135,4 +138,4 @@ Arrastrar un punto de control de inicio o fin lo reposiciona en la ubicación de
 
 ## DXF — entidad ARC
 
-Los arcos se guardan como entidades `ARC` en el archivo DXF, almacenando coordenadas del centro, radio, ángulo de inicio y ángulo de fin. Todas las propiedades — incluyendo color, capa, tipo de línea, escala de tipo de línea y grosor — se exportan sin pérdida. Cualquier aplicación compatible con DXF (LibreCAD, FreeCAD, etc.) los lee como arcos estándar.
+Los arcos se guardan como entidades `ARC` en el archivo DXF, almacenando coordenadas del centro, radio, ángulo de inicio y ángulo de fin. Todas las propiedades — incluyendo color, capa, tipo de línea, escala de tipo de línea y grosor de línea — se exportan sin pérdida. Cualquier aplicación compatible con DXF (LibreCAD, FreeCAD, etc.) los lee como arcos estándar.

@@ -18,7 +18,7 @@ Digunakan oleh: **Text** (label MTEXT) dan anotasi **Multileader**.
 
 | Fitur | Perilaku |
 |-------|---------|
-| Bold / Italic / Underline / Strikethrough | Per karakter (berlaku untuk seleksi, atau seluruh entitas jika tidak ada seleksi) |
+| Bold / Italic / Underline / Strikethrough / Subscript / Superscript | Per karakter (berlaku untuk seleksi, atau seluruh entitas jika tidak ada seleksi) |
 | Font dan Height | Penggantian per karakter, atau default seluruh entitas |
 | Alignment (Left / Center / Right / Justify) | **Hanya teks** — tidak tersedia untuk Multileader |
 | `Enter` | Menyisipkan jeda baris keras |
@@ -28,7 +28,7 @@ Digunakan oleh: **Text** (label MTEXT) dan anotasi **Multileader**.
 
 ### Mode sederhana
 
-Digunakan oleh: **Dimension Linear**, **Dimension Aligned**, **Dimension Angular**, **Dimension Radius**, **Dimension Diameter**.
+Digunakan oleh: **Dimension Linear**, **Dimension Aligned**, **Dimension Angular**, **Dimension Radius**, **Dimension Diameter**, dan atribut blok. Tabel di bawah menjelaskan dimensi; atribut blok hanya menyediakan kolom tinggi.
 
 Editor diisi terlebih dahulu dengan label yang dirender dari dimensi saat ini sehingga Anda dapat memposisikan kursor dan mengedit nilainya langsung.
 
@@ -48,8 +48,9 @@ Editor diisi terlebih dahulu dengan label yang dirender dari dimensi saat ini se
 | Klik dua kali entitas **Text** yang ada | Membuka kembali editor dalam mode **kaya** |
 | Klik dua kali **Multileader** yang ada | Membuka editor dalam mode **kaya** |
 | Klik dua kali entitas **dimensi** | Membuka editor dalam mode **sederhana** |
-| Klik ganda pada **referensi blok** | Mengedit atribut di bawah kursor dalam mode **sederhana**, dalam satu baris — Enter menyelesaikan; nilainya berubah hanya untuk referensi itu |
+| Klik ganda pada **referensi blok** | Mengedit atribut di bawah kursor dalam mode **sederhana**, dalam satu baris — Enter menyelesaikan; nilainya berubah hanya untuk referensi itu. Toolbar hanya memiliki kolom tinggi |
 | `Escape` di dalam editor | Menutup editor dan menyimpan semua perubahan |
+| Tombol **✕**, atau klik kanvas di luar teks (untuk dimensi, klik kanvas mana pun) | Menutup editor dan menyimpan semua perubahan |
 
 ## Toolbar
 
@@ -63,6 +64,10 @@ Toolbar mengambang di atas kotak pembatas teks dan tetap terjangkar ke entitas s
 | *I* | `Ctrl+I` / `Cmd+I` | Toggle miring |
 | <u>U</u> | `Ctrl+U` / `Cmd+U` | Toggle garis bawah |
 | ~~S~~ | `Ctrl+Shift+X` / `Cmd+Shift+X` | Toggle coret |
+| Subskrip | `Ctrl+,` / `Cmd+,` | Alihkan subskrip (hanya mode **rich**) |
+| Superskrip | `Ctrl+.` / `Cmd+.` | Alihkan superskrip (hanya mode **rich**) |
+
+Subskrip dan superskrip saling eksklusif: mengaktifkan yang satu mematikan yang lain.
 
 **Cara toggle diterapkan:**
 
@@ -74,7 +79,7 @@ Tombol tampak disorot (aktif) ketika setiap karakter dalam seleksi saat ini — 
 
 ### Font
 
-Dropdown mengelompokkan typeface yang tersedia menjadi **Default** (font sans-serif bawaan), **User** (font yang Anda unggah sendiri, jika ada), **Free** (sekumpulan Google Fonts bawaan), dan **System** (font OS umum seperti Helvetica, Times New Roman, Georgia, Courier New, Verdana, Tahoma, Trebuchet MS, Lucida Console, dan Impact).
+Dropdown mengelompokkan typeface yang tersedia menjadi **Default** (font sans-serif bawaan), **User** (font yang Anda unggah sendiri, jika ada), **Free** (sekumpulan Google Fonts bawaan), dan **System** (font OS umum seperti Helvetica, Times New Roman, Georgia, Courier New, Arial, Verdana, Tahoma, Trebuchet MS, Lucida Console, dan Impact).
 
 - **Dengan seleksi** — mengganti font hanya untuk karakter yang dipilih.
 - **Tidak ada seleksi** — menerapkan font ke seluruh entitas.
@@ -90,7 +95,7 @@ Field angka mengatur **tinggi cap** (tinggi huruf kapital) dalam satuan gambar.
 - **Dengan seleksi** — mengganti tinggi untuk karakter yang dipilih, secara independen dari tinggi dasar entitas.
 - **Tidak ada seleksi** — mengubah tinggi dasar entitas (berlaku untuk semua karakter yang tidak memiliki penggantian tinggi individual).
 
-Field mencerminkan tinggi karakter di sebelah kiri kursor. Biarkan kosong untuk menggunakan default entitas.
+Field mencerminkan tinggi karakter di sebelah kiri kursor. Kolom kosong jika tinggi karakter yang dipilih berbeda-beda. Nilai di bawah `0.01` ditolak.
 
 ### Perataan
 
@@ -108,6 +113,8 @@ Empat tombol — **Align Left** (`Ctrl+Shift+L` / `Cmd+Shift+L`), **Align Center
 | `Home` | Lompat ke awal baris keras saat ini |
 | `End` | Lompat ke akhir baris keras saat ini |
 | `Shift` + `←` / `→` | Perluas atau perkecil seleksi |
+| Klik, `Shift`+klik, atau seret di dalam teks | Tempatkan caret atau pilih (tidak pada dimensi) |
+| Klik ganda pada kata | Pilih kata (tidak pada dimensi) |
 | `Backspace` | Hapus karakter di sebelah kiri (atau seleksi) |
 | `Delete` | Hapus karakter di sebelah kanan (atau seleksi) |
 | `Enter` | Sisipkan jeda baris |
@@ -132,9 +139,9 @@ Dalam **Mode kaya**, jeda baris pada teks yang ditempel dipertahankan. Dalam **M
 
 Ketika entitas teks memiliki **lebar referensi** yang diatur, baris panjang dibungkus secara lembut pada batas kata untuk muat dalam lebar tersebut.
 
-Untuk mengatur atau mengubah lebar referensi saat entitas dipilih, seret **grip ubah ukuran** — persegi panjang tipis di tepi kiri dan kanan kotak pembatas putus-putus. Konten mengalir ulang secara real time saat Anda menyeret.
+Untuk mengatur atau mengubah lebar referensi saat entitas dipilih, seret **grip ubah ukuran** — persegi panjang tipis di tepi kiri dan kanan kotak pembatas putus-putus. Multileader hanya memiliki grip di sisi yang berlawanan dengan awal teksnya. Konten mengalir ulang saat Anda menyeret.
 
-Mengatur lebar referensi ke nol (seret grip bersama atau hapus nilai di panel properti) menghapus bungkus kata dan membiarkan baris tumbuh bebas.
+Mengatur lebar referensi ke nol (seret grip bersama atau masukkan `0` untuk **Lebar Referensi** — **Lebar Teks** pada Multileader — di panel properti) menghapus bungkus kata dan membiarkan baris tumbuh bebas.
 
 ## Teks multi-baris
 
@@ -144,4 +151,4 @@ Jeda baris keras dan pemformatan per karakter disimpan menggunakan format MTEXT 
 
 ## Kompatibilitas DXF
 
-Label disimpan sebagai entitas **MTEXT**. Tebal dan miring memakai `\f`, garis bawah `\L`/`\l`, coret `\K`/`\k`, dan tinggi per karakter memakai `\H`. Lebar referensi, jarak baris, perataan paragraf, rotasi, dan titik lampiran juga dipertahankan. Bingkai diekspor dengan flag bingkai MTEXT dan skala batas. Lihat [GayaTeks](../../commands/text-style/) dan [Pengelola Font](../../commands/font-manager/).
+Label disimpan sebagai entitas **MTEXT**. Tebal dan miring memakai `\f`, garis bawah `\L`/`\l`, coret `\K`/`\k`, subskrip dan superskrip memakai tumpukan `\S`, dan tinggi per karakter memakai `\H`. Lebar referensi, jarak baris, perataan paragraf, rotasi, dan titik lampiran juga dipertahankan. Bingkai diekspor dengan flag bingkai MTEXT dan skala batas. Lihat [GayaTeks](../../commands/text-style/) dan [Pengelola Font](../../commands/font-manager/).

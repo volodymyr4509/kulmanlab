@@ -29,7 +29,7 @@ Kommandot `ArrayPolar` gör kopior av de valda objekten runt en medelpunkt, jäm
 - Vinkel och Fyll är två sätt att säga samma sak, så ändrar du det ena omformuleras det andra. Över ett helt varv stannar det sista elementet ett steg före det första; över en del av ett varv hamnar det exakt på fyllnadsvinkeln.
 - För att ändra ett tal trycker du på alternativets bokstav. Uppmaningen är förifylld med det nuvarande värdet — skriv för att ersätta det och tryck **Enter** eller **Space**; bekräftas det oförändrat förblir matrisen som den var.
 - Antal tar bara heltal; Vinkel och Fyll tar decimaler och ett inledande `-` för medurs. En vinkel eller fyllnad på 0 avvisas, liksom en vinkel över 180° eller en fyllnad över 360° — terminalen säger varför.
-- En vinkel som är för liten för alla element utelämnar de som saknar plats, och terminalen rapporterar det nya antalet.
+- En vinkel som är för stor för alla element utelämnar de som saknar plats, och terminalen rapporterar det nya antalet.
 - Fungerar på alla entitetstyper: varje kopia är originalet vridet kring medelpunkten eller flyttat, precis som [Rotate](../rotate/) och [Move](../move/) skulle göra.
 
 ## Tangentbordsöversikt

@@ -40,7 +40,7 @@ Amri inasukuma nafasi ya kishale kwenye kipande kilichoeleweka na kupata nukta z
 | Line | Hadi vipande viwili vifupi zaidi vya Line |
 | Arc | Hadi vipande viwili vifupi zaidi vya Arc |
 | Circle | Kipande kimoja cha [Arc](../arc/) — umbo lililofungwa la duara hupotea, hivyo sehemu iliyobaki huhifadhiwa kama upinde |
-| Ellipse | Kipande kimoja cha Ellipse chenye pembe ya mwanzo na mwisho — sehemu iliyobaki inabaki kuwa Ellipse, sasa ya sehemu |
+| Ellipse | Duaradufu kamili hubakiza kitu kimoja cha Ellipse chenye pembe ya mwanzo na mwisho — bado ni Ellipse, sasa isiyo kamili; tao la duaradufu hubakiza hadi viwili |
 | Polyline (iliyo wazi) | Hadi vipande viwili vifupi zaidi vya Polyline |
 | Polyline (iliyofungwa) / Rectangle | Kipande kimoja cha Polyline kilicho wazi — umbo lililofungwa hupotea, hivyo sehemu iliyobaki huhifadhiwa ikiwa wazi |
 | Spline | Hadi vitu viwili vifupi vya Spline — kila kipande ni mkunjo huo huo kwenye sehemu ndogo zaidi, kinachohifadhiwa kwa vipeo vya udhibiti (nukta za fit za spline ya Fit hutupwa); spline iliyofungwa huacha kipande kimoja wazi |
@@ -65,7 +65,7 @@ Amri inasukuma nafasi ya kishale kwenye kipande kilichoeleweka na kupata nukta z
 | Spline | Ndiyo — spline iliyofungwa inahitaji nukta 2 au zaidi za makutano; spline pia hukatwa mahali inapojikata yenyewe |
 | Text, Dimension, Leader | Hapana |
 
-Vitu vinavyotumika kama **mipaka ya kukata** vinaweza kuwa Line, Arc, Circle, Ellipse, Polyline, au Spline. Vitu vya Text, Dimension na Leader havirekodi makutano kamwe, kwa hivyo haviwezi kuwa mipaka pia.
+Vitu vinavyotumika kama **mipaka ya kukata** vinaweza kuwa Line, Arc, Circle, Ellipse, Polyline au Spline, zikiwemo zilizochorwa ndani ya rejeo la bloku. Vitu vya Text, Dimension, Leader, Hatch na Point kamwe havisajili makutano, hivyo haviwezi kuwa mipaka, wala vitu vilivyofichwa au vilivyo kwenye tabaka lililogandishwa.
 
 **Sehemu za mviringo** za Polyline (zilizochorwa kwa kigeuza Arc, au zilizoingizwa) hukatwa sawasawa na sehemu zake za moja kwa moja — elea juu ya sehemu ya mviringo kati ya makutano mawili kisha ubofye. Ukingo uliokatwa unabaki na mviringo wake; urefu wake tu ndio unabadilika.
 
@@ -73,7 +73,7 @@ Vitu vinavyotumika kama **mipaka ya kukata** vinaweza kuwa Line, Arc, Circle, El
 
 | | Trim | Extend |
 |---|------|--------|
-| Kinachofanya | Huondoa sehemu ya kipande | Hunyoosha nukta ya mwisho ya mstari hadi mpaka |
+| Kinachofanya | Huondoa sehemu ya kitu | Hurefusha ncha hadi mpaka |
 | Kichocheo | Elea juu ya sehemu ya kukata | Elea karibu na nukta ya mwisho ya kupanua |
-| Matokeo | Kipande hugawanywa au kufupishwa | Nukta ya mwisho ya mstari husogea hadi mpaka |
+| Matokeo | Kitu hugawanyika au kufupika | Ncha husogea hadi mpaka |
 | Vipande vinavyosaidiwa | Line, Arc, Circle, Ellipse, Polyline, Spline | Line, Arc, Ellipse, Polyline |

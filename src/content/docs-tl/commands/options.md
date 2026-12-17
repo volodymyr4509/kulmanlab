@@ -15,7 +15,7 @@ Binubuksan ng `options` command ang maliit na window na may sariling mga kagustu
 | Hanay | Ano ang ginagawa |
 |---|---|
 | **Tema** | Madilim o Maliwanag, pinipili mula sa listahan. |
-| **Kulay ng accent** | Ang kulay ng mga pinili, aktibong button at highlight. Ipinapakita ng sample ang kasalukuyan; binubuksan ng **Pumili ng kulay…** ang isang picker na may sampung iminumungkahing accent na mababasa sa parehong tema, o pumili ng anumang kulay na gusto mo. |
+| **Kulay ng accent** | Ang kulay ng mga pinili, aktibong button at highlight. Ipinapakita ng sample ang kasalukuyan; binubuksan ng **Pumili ng kulay…** ang picker na may siyam na iminumungkahing accent na mababasa sa parehong tema, o pumili ng anumang kulay na gusto mo. Steel blue ang default; nananatili ang kulay na pinili mo na. |
 | **Wika** | Ang wika ng interface, bawat isa ay ipinapakita sa sarili nitong pangalan. |
 | **Mga yunit** | Ang yunit na sinasabi ng DXF export na kinaroroonan ng drawing: milimetro, sentimetro, metro, pulgada, talampakan o walang yunit. Dito nagsisimula ang [Export Manager](../export-manager/) sa bawat pagbukas. |
 

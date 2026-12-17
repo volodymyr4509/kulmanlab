@@ -21,7 +21,7 @@ Polecenie `WstawBlok` otwiera paletę podglądów wszystkich bloków rysunku i u
 
 ## Warto wiedzieć
 
-- Aby usunąć blok, kliknij kosz na jego kafelku i potwierdź. Bloku, do którego są odniesienia w rysunku, nie można usunąć: jego kafelek pokazuje **W użyciu, nie można usunąć**.
+- Aby usunąć blok, kliknij kosz na jego kafelku i potwierdź. Usunięcia bloku nie można cofnąć. Bloku, do którego są odniesienia w rysunku, nie można usunąć: jego kafelek pokazuje **W użyciu, nie można usunąć**.
 - Rysunek bez bloków pokazuje w palecie **Rysunek nie zawiera bloków**.
 - **Escape** zamyka paletę, gdy nic nie jest umieszczane. To jeden z zadokowanych paneli, z których po lewej widoczny jest naraz tylko jeden.
 

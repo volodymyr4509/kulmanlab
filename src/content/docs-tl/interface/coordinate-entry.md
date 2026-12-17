@@ -1,6 +1,6 @@
 ---
 title: "Pag-input ng coordinate — eksakto, relative at polar na punto"
-description: "Saanman humingi ng punto ang isang command, i-type ito sa halip na mag-click: X,Y para sa eksaktong posisyon, @X,Y para sukatin mula sa huling punto, at distansya<anggulo para sa polar na punto. Ginagawang relative ng Rel toggle ang bawat punto na tina-type."
+description: "Kapag humihingi ng punto ang command, i-type ito sa halip na mag-click: X,Y para sa eksaktong posisyon, @X,Y para sumukat mula sa huling punto, at distansya<anggulo para sa polar na punto. Ginagawang relative ng Rel toggle ang bawat na-type na punto."
 keywords: ["CAD coordinate input", "relative coordinates CAD", "polar coordinates CAD", "coordinate entry", "kulmanlab"]
 group: interface
 order: 8
@@ -8,7 +8,7 @@ order: 8
 
 # Pag-input ng coordinate
 
-Saanman humingi ng punto ang isang command — ang simula ng isang [Line](../../commands/line/), isang sulok ng [Rectangle](../../commands/rectangle/), ang base point ng [Move](../../commands/move/), o isang grip na dina-drag mo — maaari mo itong i-type sa halip na mag-click. Magsimulang mag-type ng numero at ipapakita ng terminal ang tina-type mo; pindutin ang **Enter** o **Space** para ilagay ang punto.
+Karamihan sa mga command na humihingi ng punto — simula ng [Line](../../commands/line/), sulok ng [Rectangle](../../commands/rectangle/), base point ng [Move](../../commands/move/), o grip na hinihila mo — ay hinahayaan kang i-type ito sa halip na mag-click. May ilang click lang ang tinatanggap, gaya ng [Clipboard Paste](../../commands/clipboard-paste/), [Hatch](../../commands/hatch/) at paglalagay ng angular, radius at diameter dimension. Mag-type ng numero at ipinapakita ng terminal ang tina-type mo; pindutin ang **Enter** o **Space** para ilagay ang punto.
 
 ## Apat na paraan ng pagsulat ng punto
 
@@ -49,4 +49,4 @@ Kapag naka-lock ang cursor sa isang angle tracking ray, ang pag-type ng numero a
 
 ---
 
-*Kaugnay: [Pagsubaybay sa distansya](../distance-tracking/) para mag-type ng haba sa naka-lock na direksyon, at [Vector Pins](../vector-pins/) para sumukat mula sa naka-pin na punto.*
+*Kaugnay: [Distance Tracking](../distance-tracking/) para mag-type ng haba sa nakakandadong direksyon, at [Pagsubaybay sa pag-snap sa object](../vector-pins/) para sumukat mula sa naka-pin na punto.*

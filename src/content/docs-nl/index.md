@@ -22,7 +22,6 @@ Welkom bij de **KulmanLab CAD**-opdrachtreferentie. [KulmanLab CAD](https://kulm
 | [Arc](./commands/arc/) | Teken een boog door drie punten, of vanuit begin, middelpunt, einde, hoek, lengte, richting of straal |
 | [Ellipse](./commands/ellipse/) | Teken een ellips op basis van middelpunt en twee assen |
 | [Hatch](./commands/hatch/) | Vul het gebied rond een aangeklikt punt met een patroon |
-| [Text](./commands/text/) | Plaats een tekstlabel op het canvas |
 | [Spline CV](./commands/spline-cv/) | Teken een spline door controlepunten te plaatsen |
 | [Spline Fit](./commands/spline-fit/) | Teken een spline die door aangeklikte punten loopt |
 | [Point](./commands/point/) | Plaats punten op geklikte of getypte posities |
@@ -58,6 +57,7 @@ Welkom bij de **KulmanLab CAD**-opdrachtreferentie. [KulmanLab CAD](https://kulm
 
 | Commando | Wat het doet |
 |---------|-------------|
+| [Text](./commands/text/) | Plaats een tekstlabel op het canvas |
 | [Leader](./commands/leader/) | Teken een multileader-annotatie met pijlpunt en tekst |
 | [LeaderAdd](./commands/leader-add/) | Voeg een extra arm toe aan een bestaande multileader |
 | [LeaderRemove](./commands/leader-remove/) | Verwijder een arm van een bestaande multileader |
@@ -65,7 +65,7 @@ Welkom bij de **KulmanLab CAD**-opdrachtreferentie. [KulmanLab CAD](https://kulm
 | [Dimension Aligned](./commands/dim-aligned/) | Voeg een maatvoering toe uitgelijnd op twee punten |
 | [Dimension Continue](./commands/dim-continue/) | Ketting een nieuwe maatvoering aan de vorige |
 | [Dimension Radius](./commands/dim-radius/) | Voeg een radiusmaatvoering toe aan een cirkel of boog |
-| [Dimension Diameter](./commands/dim-diameter/) | Voeg een diametermaatvoering toe aan een cirkel |
+| [Dimension Diameter](./commands/dim-diameter/) | Voeg een diametermaatvoering toe aan een cirkel of boog |
 | [Dimension Angular](./commands/dim-angular/) | Voeg een hoekmaatvoering toe aan twee lijnen, een boog of een cirkel |
 
 ## Laag
@@ -77,6 +77,9 @@ Welkom bij de **KulmanLab CAD**-opdrachtreferentie. [KulmanLab CAD](https://kulm
 | [LayerMatch](./commands/layer-match/) | Wijs geselecteerde entiteiten opnieuw toe aan de laag van een brontentiteit |
 | [LayerIsolate](./commands/layer-isolate/) | Bevries alle lagen behalve die van de geselecteerde entiteiten |
 | [LayerUnfreezeAll](./commands/layer-unfreeze-all/) | Ontdooi alle lagen in één stap |
+| [Isolate](./commands/isolate/) | Verbergt alles behalve de objecten die u kiest |
+| [Hide](./commands/hide/) | Verbergt de objecten die u kiest |
+| [Unisolate](./commands/unisolate/) | Toont alles wat Isolate en Hide hebben weggehaald |
 
 ## Layouts
 
@@ -103,6 +106,7 @@ Welkom bij de **KulmanLab CAD**-opdrachtreferentie. [KulmanLab CAD](https://kulm
 | [Fit](./commands/fit/) | Pas alle entiteiten in de viewport |
 | [Object Snap Settings](./commands/object-snap-settings/) | Tekeninstellingen: objectsnaps, volgen, raster en invoer in één venster |
 | [Opties](./commands/options/) | Thema, accentkleur, taal en DXF-eenheid |
+| [Help](./commands/help/) | Contactadres en de technische gegevens die een foutmelding nodig heeft |
 
 ## Meten
 
@@ -145,7 +149,7 @@ Als de app bij elke opstart crasht (bijvoorbeeld na het werken met extreem grote
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Dit verwijdert alles uit de lokale database van de browser en start een nieuwe lege tekening. De parameter `?resetKulmanLocalStorage` verwijdert zichzelf automatisch uit de URL. Gebruik dit als laatste redmiddel wanneer [WipeStorage](./commands/wipestorage/) onbereikbaar is omdat de app helemaal niet laadt.
+Dit verwijdert alles uit de lokale database van de browser en opent de voorbeeldtekening waarmee de app start. De parameter `?resetKulmanLocalStorage` verwijdert zichzelf automatisch uit de URL. Gebruik dit als laatste redmiddel wanneer [WipeStorage](./commands/wipestorage/) onbereikbaar is omdat de app helemaal niet laadt.
 
 ## Hoe commando's werken
 
@@ -162,8 +166,8 @@ Getypte opdrachten accepteren ook de gangbare korte aliassen, zoals `L` voor Lin
 Verschillende bewerkingscommando's (Move, Copy, Rotate, Mirror, Scale, Delete) delen hetzelfde selectiegedrag:
 
 - **Klik** op een entiteit om deze te selecteren of te deselecteren.
-- **Sleep naar rechts** (van links naar rechts) voor strikte selectie — alleen entiteiten die volledig binnen het vak vallen, worden geselecteerd.
-- **Sleep naar links** (van rechts naar links) voor kruisende selectie — elke entiteit die het vak snijdt, wordt geselecteerd.
+- **Kader naar rechts** (klik op een lege plek, beweeg van links naar rechts en klik opnieuw) voor strikte selectie — alleen entiteiten die volledig binnen het vak vallen, worden geselecteerd.
+- **Kader naar links** (van rechts naar links) voor kruisende selectie — elke entiteit die het vak snijdt, wordt geselecteerd.
 - Druk op **Enter** of **Spatie** om de selectie te bevestigen en door te gaan naar de volgende stap.
 
 Zonder lopende opdracht kunt u ook selecteren met een **lasso**: druk op een lege plek en sleep rond wat u wilt. Met de klok mee getekend pakt hij alleen wat er helemaal binnen ligt; tegen de klok in ook wat hij raakt. Standaard staat hij uit: zet hem aan met de knop **Lasso** in de besturingsbalk.

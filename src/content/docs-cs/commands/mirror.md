@@ -89,6 +89,7 @@ Podporován je každý typ objektu. Geometrie se zrcadlí podle osy matematicky:
 | Polyline / Rectangle | Každý vrchol zrcadlen |
 | Text | Zrcadlen kotevní bod; textový řetězec se **neobrací** |
 | Spline | Všechny řídicí vrcholy / proložené body zrcadleny |
+| Reference bloku | Zrcadlí se jako celek, takže text kreslený blokem se čte obráceně; text atributů zůstává čitelný |
 
 ## Mirror vs Copy
 

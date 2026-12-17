@@ -58,11 +58,12 @@ Badala ya kubonyeza, andika nafasi sahihi:
 
 ## Uhariri wa kushika — kubadilisha nafasi
 
-Lebo ya maandishi iliyochaguliwa inaonyesha kishiko kimoja katika nukta ya nanga:
+Lebo ya maandishi iliyochaguliwa huonyesha kishiko kwenye nukta yake ya nanga na vishiko kwenye kingo za kushoto na kulia za sanduku lake (kishiko cha ukingo ambacho kingekaa juu ya nanga huachwa):
 
 | Kishiko | Mahali | Kinachofanya |
 |---------|--------|--------------|
-| **Nanga** | Chini-kushoto ya maandishi | Buruta kubadilisha nafasi ya lebo |
+| **Nanga** | Nukta ya kiambatisho — juu-kushoto kwenye maandishi mapya | Buruta kuhamisha lebo |
+| **Ukingo wa kushoto / kulia** | Katikati ya kila upande wa sanduku | Buruta kuweka upana wa rejea unaotumika kufunga maneno |
 
 ## Kuchagua maandishi
 
@@ -108,13 +109,21 @@ Lebo ya maandishi inapochaguliwa paneli ya sifa inaonyesha:
 
 | Sifa | Maana |
 |------|-------|
-| Maudhui | Mnyororo wa maandishi (msimbo wa ndani wa MTEXT umehifadhiwa) |
-| Nukta ya Ushikamanisho | Msimbo wa ulinganifu (1 = juu-kushoto … 9 = chini-kulia) |
+| Sehemu ya Kushikamanisha | Ni sehemu ipi ya kisanduku cha maandishi iko kwenye nafasi: Juu Kushoto … Chini Kulia |
+| Mpangilio mlalo | Kushoto, Katikati, Kulia au Sawazisha ndani ya upana wa marejeo |
+| Upana wa marejeo | Upana unaotumika kufunga mistari na kupanga aya; `0` inamaanisha hakuna upana uliowekwa |
+| Nafasi ya mistari | Kizidishi kinachotumika kati ya safu za maandishi |
+| Fremu | Huchora fremu ya mstatili kuzunguka maandishi |
 
 Maandishi hayana sifa za Aina ya Mstari, Kiwango cha Aina ya Mstari, au Unene.
 
-Sehemu ya **Sifa** pia huonyesha mpangilio mlalo, upana wa marejeo, nafasi ya mistari na fremu.
-
 ## DXF — kipande cha MTEXT
 
-Lebo huhifadhiwa kama vipengee vya **MTEXT**. Nzito na mlalo hutumia `\f`, mstari chini `\L`/`\l`, mstari katikati `\K`/`\k`, na urefu kwa herufi hutumia `\H`. Upana wa marejeo, nafasi ya mistari, mpangilio wa aya, mzunguko na kiambatisho pia huhifadhiwa. Fremu husafirishwa kwa alama ya fremu ya MTEXT na kipimo cha mpaka. Tazama [MtindoWaMaandishi](../text-style/) na [Kidhibiti Fonti](../font-manager/).
+Lebo huhifadhiwa kama vipengee vya **MTEXT** kwenye faili ya DXF. Nzito na mlalo hutumia misimbo ya ndani ya kubadilisha fonti (`\f`), mstari chini `\L`/`\l`, mstari katikati `\K`/`\k`, hati ya chini na juu hutumia mirundiko ya `\S`, na urefu wa kila herufi hutumia `\H`. Upana wa marejeo, nafasi ya mistari, mpangilio wa aya, mzunguko na kiambatisho pia huhifadhiwa. Fremu ya Maandishi husafirishwa kwa alama ya fremu ya MTEXT na kipimo cha mpaka.
+
+## Amri zinazohusiana
+
+| Amri | Inachofanya |
+|---|---|
+| [MtindoWaMaandishi](../text-style/) | Huweka chaguo-msingi za uumbizaji zinazonakiliwa na Maandishi mapya |
+| [KidhibitiFonti](../font-manager/) | Husimamia fonti zinazopatikana kwa Maandishi na MtindoWaMaandishi |

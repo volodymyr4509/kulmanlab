@@ -35,7 +35,7 @@ KulmanLab analizuje następujące typy elementów DXF:
 | Okrąg | `CIRCLE` | |
 | Łuk | `ARC` | |
 | Elipsa | `ELLIPSE` | |
-| Polilinia | `LWPOLYLINE` | |
+| Polilinia | `LWPOLYLINE`, `POLYLINE` | Siatki wielokątowe i wielościenne są pomijane |
 | Splajn | `SPLINE` | |
 | Punkt | `POINT` | |
 | Tekst | `TEXT`, `MTEXT` | |
@@ -46,7 +46,7 @@ KulmanLab analizuje następujące typy elementów DXF:
 | Block Reference | `INSERT` | Rysowane tak, jak zapisał je plik: z wartościami atrybutów i bez obiektów ukrytych przez stan bloku dynamicznego |
 | Solid | `SOLID` | Płaskie wypełnienie o trzech lub czterech narożnikach, jak czarne odcinki podziałki |
 
-Definicje warstw i tabele typów linii są również importowane z pliku DXF, gdy są obecne.
+Definicje warstw tabele typów linii oraz style tekstu, linii odniesienia i wymiarowania są również importowane z pliku DXF, gdy są obecne.
 
 Importowane są też układy, każdy z własnym formatem papieru, rzutniami i obiektami, a ich zakładki otwierają się w kolejności z pliku. To, co narysowano na układzie — tabliczka rysunkowa, ramka, notatki — zostaje na tym układzie, zamiast trafić do przestrzeni modelu.
 
@@ -60,7 +60,7 @@ Rysunek jest automatycznie zapisywany w pamięci przeglądarki (IndexedDB) po za
 
 ## Co dzieje się z bieżącym rysunkiem
 
-Import zastępuje bieżące płótno. Nie ma scalania ani dołączania. Jeśli masz niezapisane zmiany, najpierw [Export Manager](../export-manager/) bieżący rysunek.
+Import zastępuje bieżące płótno. Nie ma scalania ani dołączania. Otwarty wcześniej rysunek jest już zapisany w pamięci przeglądarki i można go ponownie otworzyć z [File Manager](../file-manager/).
 
 ## Przy uruchomieniu
 

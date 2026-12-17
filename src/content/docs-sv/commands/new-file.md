@@ -20,13 +20,16 @@ En nyskapad fil börjar med:
 
 - **Inga entiteter** på ritytan.
 - **Ett standardlager** med namnet `0`, vit färg och linjetypen `Continuous`.
+- **En layoutflik**, `layout1`, ett A4-ark med ett visningsfönster.
 - Ett **genererat filnamn**, `kulman.dxf` — eller `kulman (2).dxf`, `kulman (3).dxf`, … om det namnet redan är taget.
+
+Aktuellt lager, färg, linjetyp, linjetjocklek och stilar återgår till standard, oavsett vad den förra ritningen använde.
 
 Filen sparas automatiskt i webbläsarens lagring, visas i [File Manager](../file-manager/), och kan [byta namn](../file-manager/#byta-namn-på-en-fil) när som helst.
 
-## Varning — osparat arbete kasseras
+## Den förra ritningen behålls
 
-Att klicka på **New File** kasserar alla entiteter på den aktuella ritytan utan varning. Om du vill behålla den aktuella ritningen, [exportera](../export-manager/) den först.
+Att klicka på **New File** rensar ritytan utan att fråga, men ingenting går förlorat: ritningen du hade öppen är redan sparad i webbläsarens lagring och kan öppnas igen från [File Manager](../file-manager/). För att behålla en kopia utanför webbläsaren, [exportera](../export-manager/) den.
 
 ## När du ska använda New File jämfört med Import
 

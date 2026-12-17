@@ -27,7 +27,7 @@ Standardmäßig zeichnet der `Bogen`-Befehl einen Kreisbogen durch drei von Ihne
 
 Während Sie den dritten Punkt positionieren, verbindet eine Linienvorschau die ersten beiden Klicks. Ab dem zweiten Klick verfolgt eine Live-Bogenvorschau den Mauszeiger.
 
-> **Kollineare Punkte**: Wenn alle drei Punkte auf einer Geraden liegen, kann der Bogen nicht berechnet werden und es wird kein Element platziert. Verschieben Sie den zweiten Punkt von der Linie weg und versuchen Sie es erneut.
+> **Kollineare Punkte**: Wenn alle drei Punkte auf einer Geraden liegen, kann der Bogen nicht berechnet werden es wird kein Element platziert und der Befehl endet. Führen Sie `Bogen` erneut mit einem zweiten Punkt abseits der Linie aus.
 
 ## Weitere Möglichkeiten, einen Bogen zu zeichnen
 
@@ -63,10 +63,10 @@ Bei jedem der drei Schritte können Sie eine genaue Position eingeben, anstatt z
 
 | Taste | Aktion |
 |-------|--------|
-| `0`–`9`, `.`, `-` | X-Koordinateneingabe starten |
+| `0`–`9`, `.`, `-` | X-Koordinateneingabe starten oder die Zahl in einem letzten Schritt eingeben, der eine verlangt |
 | `,` | X sperren und zu Y-Eingabe wechseln |
 | `Backspace` | Zuletzt eingegebenes Zeichen löschen |
-| `Enter` | Eingegebene Koordinate bestätigen |
+| `Enter` / `Space` | Eingegebene Koordinate oder Zahl bestätigen |
 | `M` `E` `W` `L` `R` `A` | Option ein- oder ausschalten: `M` Center, `E` End, `W` Angle, `L` Length, `R` Direction, `A` Radius |
 | `Escape` | Alle platzierten Punkte verwerfen und beenden |
 
@@ -77,10 +77,10 @@ Ein ausgewählter Bogen zeigt drei Griffpunkte:
 | Griffpunkt | Position | Funktion |
 |------------|----------|----------|
 | **Mitte** | Geometrischer Mittelpunkt des Umkreises | Verschiebt den gesamten Bogen; Radius und Winkel bleiben unverändert |
-| **Start** | Erster Endpunkt des Bogens | Ziehen, um den Start entlang des Umkreises zu verschieben — ändert sowohl Startwinkel als auch Radius |
-| **Ende** | Letzter Endpunkt des Bogens | Ziehen, um das Ende entlang des Umkreises zu verschieben — ändert sowohl Endwinkel als auch Radius |
+| **Start** | Endpunkt am Startwinkel | Ziehen, um einen neuen Startwinkel und Radius festzulegen |
+| **Ende** | Endpunkt am Endwinkel | Ziehen, um einen neuen Endwinkel und Radius festzulegen |
 
-Das Ziehen eines Start- oder End-Griffpunkts positioniert ihn an die Zielposition und berechnet sowohl den Winkel als auch den Radius neu. Der gegenüberliegende Endpunkt bleibt fest.
+Das Ziehen eines Start- oder End-Griffpunkts positioniert ihn an die Zielposition und berechnet sowohl den Winkel als auch den Radius neu. Der Mittelpunkt und der Winkel des anderen Endes bleiben gleich, sodass sich der gegenüberliegende Endpunkt mit dem neuen Radius nach innen oder außen verschiebt.
 
 ## Bögen auswählen
 
@@ -88,7 +88,7 @@ Das Ziehen eines Start- oder End-Griffpunkts positioniert ihn an die Zielpositio
 |---------|-----------|
 | **Klicken** | Wählt aus, wenn der Klick nahe der Bogenkurve landet (nicht der Sehne) |
 | **Nach rechts ziehen** (streng) | Stichpunkte entlang des Bogens müssen alle innerhalb des Rahmens liegen |
-| **Nach links ziehen** (Kreuzung) | Jeder Stichpunkt am Bogen, der innerhalb des Rahmens liegt, wählt ihn aus |
+| **Nach links ziehen** (Kreuzung) | Jeder Teil des Bogens, der im Rahmen liegt oder ihn kreuzt, wählt ihn aus |
 
 ## Unterstützte Bearbeitungsbefehle
 
@@ -100,6 +100,9 @@ Das Ziehen eines Start- oder End-Griffpunkts positioniert ihn an die Zielpositio
 | [Mirror](../mirror/) | Spiegelt den Mittelpunkt und invertiert Start-/Endwinkel über die Spiegelachse |
 | [Scale](../scale/) | Skaliert die Mittelpunktposition und multipliziert den Radius mit dem Skalierungsfaktor |
 | [Offset](../offset/) | Erstellt einen konzentrischen Bogen mit größerem oder kleinerem Radius, gleicher Winkelspanne |
+| [Trim](../trim/) | Schneidet an Schnittpunkten einen Teil des Bogens weg |
+| [Extend](../extend/) | Verlängert ein Ende entlang seines Kreises bis zu einer Begrenzung |
+| [Fillet](../fillet/) | Verbindet den Bogen mit einem Tangentenbogen mit einem anderen Objekt |
 | [Delete](../delete/) | Entfernt den Bogen |
 
 ## Eigenschaften
@@ -112,7 +115,7 @@ Das Ziehen eines Start- oder End-Griffpunkts positioniert ihn an die Zielpositio
 | Ebene | `0` | Ebenenzuweisung |
 | Linientyp | ByLayer | Benanntes Linientypenmuster |
 | Linientyp-Skalierung | 1 | Skalierungsfaktor des Linientypmusters |
-| Stärke | 0 | Extrusionsstärke |
+| Linienstärke | ByLayer | Strichbreite auf dem Bildschirm und im Druck |
 
 **Geometrie**
 
@@ -135,4 +138,4 @@ Das Ziehen eines Start- oder End-Griffpunkts positioniert ihn an die Zielpositio
 
 ## DXF — ARC-Element
 
-Bögen werden als `ARC`-Elemente in der DXF-Datei gespeichert, mit Mittelpunktkoordinaten, Radius, Startwinkel und Endwinkel. Alle Eigenschaften — einschließlich Farbe, Ebene, Linientyp, Linientyp-Skalierung und Stärke — werden verlustfrei übertragen. Jede DXF-kompatible Anwendung (LibreCAD, FreeCAD usw.) liest diese als Standardbögen.
+Bögen werden als `ARC`-Elemente in der DXF-Datei gespeichert, mit Mittelpunktkoordinaten, Radius, Startwinkel und Endwinkel. Alle Eigenschaften — einschließlich Farbe, Ebene, Linientyp, Linientyp-Skalierung und Linienstärke — werden verlustfrei übertragen. Jede DXF-kompatible Anwendung (LibreCAD, FreeCAD usw.) liest diese als Standardbögen.

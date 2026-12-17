@@ -20,13 +20,16 @@ En nyoprettet fil starter med:
 
 - **Ingen entiteter** på lærredet.
 - **Ét standardlag** kaldet `0` med hvid farve og linetype `Continuous`.
+- **Én layoutfane**, `layout1`, et A4-ark med ét visningsvindue.
 - Et **genereret filnavn**, `kulman.dxf` — eller `kulman (2).dxf`, `kulman (3).dxf`, … hvis det navn allerede er taget.
+
+Det aktuelle lag, farve, linetype, linjetykkelse og stile går tilbage til deres standardværdier, uanset hvad den forrige tegning brugte.
 
 Filen gemmes automatisk i browserlagring og vises i [File Manager](../file-manager/), og kan [omdøbes](../file-manager/#omdøbning-af-en-fil) når som helst.
 
-## Advarsel — ugemt arbejde kasseres
+## Den forrige tegning bevares
 
-At klikke på **New File** kasserer alle entiteter på det aktuelle lærred uden advarsel. Hvis du vil beholde den aktuelle tegning, [eksportér](../export-manager/) den først.
+Et klik på **New File** rydder lærredet uden at spørge, men intet går tabt: den tegning, du havde åben, er allerede gemt i browserens lager og kan åbnes igen fra [File Manager](../file-manager/). Vil du have en kopi uden for browseren, så [eksportér](../export-manager/) den.
 
 ## Hvornår du bør bruge New File vs Import
 

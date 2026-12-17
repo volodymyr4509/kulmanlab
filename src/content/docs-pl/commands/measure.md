@@ -29,12 +29,12 @@ Długości i kąty zapisywane są tak, jak zapisuje je bieżący [DimensionStyle
 
 Kliknięcie wewnątrz obszaru zamkniętego wypełnia go i umieszcza jego pole i obwód w monicie i historii. Obszar znajdowany jest tak jak w [Hatch](../hatch/): osobne linie łączące się końcami zamykają obszar tak jak polilinia, a wszystko, co zamknięte w środku, pomijane jest jako wyspa — jej krawędź wlicza się do obwodu, a jej pole jest odejmowane.
 
-Pole to zwykła liczba w kwadratowych jednostkach rysunku — stopy i cale nie potrafią zapisać pola — natomiast obwód podąża za formatem jednostek. Kliknij wewnątrz innego obszaru, aby go zmierzyć. Jeśli punkt nie jest otoczony niczym zamkniętym, terminal podaje powód tymi samymi komunikatami co Hatch: no boundary found, point is not enclosed lub boundary is open.
+Pole to zwykła liczba w kwadratowych jednostkach rysunku — stopy i cale nie potrafią zapisać pola — natomiast obwód podąża za formatem jednostek. Kliknij wewnątrz innego obszaru, aby go zmierzyć. Jeśli punkt nie jest otoczony niczym zamkniętym, terminal podaje powód tymi samymi komunikatami co Hatch: no boundary found, point is not enclosed, boundary is open lub boundary too complex.
 
 ## Warto wiedzieć
 
-- Mierzy względem linii, łuków, okręgów, elips, polilinii i splajnów; długości i pola są dokładne, także dla elips i splajnów.
-- Obiekty na zamrożonych warstwach są pomijane; obiekty na zablokowanych warstwach są mierzone.
+- Mierzy względem linii, łuków, okręgów, elips, polilinii i splajnów, także tych wewnątrz odniesień do bloków; długości i pola są dokładne, także dla elips i splajnów.
+- Obiekty na zamrożonych warstwach i obiekty ukryte poleceniem [Isolate](../isolate/) lub [Hide](../hide/) są pomijane; obiekty na zablokowanych warstwach są mierzone.
 - W dużym rysunku patrzy tylko na to, co jest blisko kursora, więc pozostaje responsywne.
 
 ---

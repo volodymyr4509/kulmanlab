@@ -44,7 +44,7 @@ Spustelėti objektą → paspausti Delete → baigta
 
 ## Ištrintų objektų atkūrimas
 
-Ištrynimus galima atšaukti komanda [Undo](../undo/) (įveskite `undo` arba naudokite įrankių juostos mygtuką). Kiekvienam failui galima atšaukti iki **20 žingsnių**, o istorija išlieka perkraunant puslapį. Jei viršijote 20 ištrynimų neišsaugoję, ankstesnių ištrynimų atkurti negalima.
+Ištrynimus galima atšaukti komanda [Undo](../undo/) (įveskite `undo` arba naudokite įrankių juostos mygtuką). Kiekvienam failui galima atšaukti iki **20 žingsnių**, o istorija išlieka perkraunant puslapį. Ištrynimo, atlikto daugiau nei prieš 20 pakeitimų, komanda Undo atkurti nebegalima.
 
 ## Palaikomi objektai
 

@@ -40,7 +40,7 @@ El comando proyecta la posición del cursor sobre la entidad sobre la que se pas
 | Line | Hasta dos entidades Line más cortas |
 | Arc | Hasta dos entidades Arc más cortas |
 | Circle | Una entidad [Arc](../arc/) — la forma cerrada del círculo desaparece, por lo que la parte restante se almacena como arco |
-| Ellipse | Una entidad Ellipse con ángulo inicial y final — la parte restante sigue siendo una Ellipse, ahora parcial |
+| Ellipse | Una elipse completa deja una entidad Ellipse con ángulo inicial y final — sigue siendo una Ellipse, ahora parcial; un arco elíptico deja hasta dos |
 | Polyline (abierta) | Hasta dos entidades Polyline más cortas |
 | Polyline (cerrada) / Rectangle | Una entidad Polyline abierta — la forma cerrada desaparece, por lo que la parte restante se almacena abierta |
 | Spline | Hasta dos objetos Spline más cortos: cada tramo es la misma curva sobre una parte de sí misma, almacenada por vértices de control (los puntos de ajuste de un spline de ajuste se descartan); un spline cerrado deja un tramo abierto |
@@ -65,7 +65,7 @@ El comando proyecta la posición del cursor sobre la entidad sobre la que se pas
 | Spline | Sí — un spline cerrado requiere 2 o más puntos de intersección; un spline también se corta donde se cruza consigo mismo |
 | Text, Dimension, Leader | No |
 
-Los objetos usados como **límites de corte** pueden ser Line, Arc, Circle, Ellipse, Polyline o Spline. Los objetos Text, Dimension y Leader nunca registran intersecciones, por lo que tampoco pueden actuar como límites.
+Los objetos usados como **límites de corte** pueden ser Line, Arc, Circle, Ellipse, Polyline o Spline. También cuentan los dibujados dentro de una referencia a bloque. Los objetos Text, Dimension, Leader, Hatch y Point nunca registran intersecciones, así que no pueden actuar como límites, y tampoco los ocultos o en una capa congelada.
 
 Los **segmentos de arco** de una Polyline (dibujados con el interruptor Arc, o importados) se recortan exactamente igual que sus segmentos rectos — pasa el cursor sobre la parte del arco entre dos intersecciones y haz clic. El borde recortado conserva su curvatura; solo cambia su longitud.
 
@@ -73,7 +73,7 @@ Los **segmentos de arco** de una Polyline (dibujados con el interruptor Arc, o i
 
 | | Trim | Extend |
 |---|------|--------|
-| Qué hace | Elimina un segmento de una entidad | Estira un extremo de línea hasta un borde |
+| Qué hace | Elimina un segmento de una entidad | Estira un extremo hasta un borde |
 | Activación | Pasar cursor sobre el segmento a cortar | Pasar cursor cerca del extremo a extender |
-| Resultado | La entidad se divide o acorta | El extremo de la línea se mueve hasta el borde |
+| Resultado | La entidad se divide o acorta | El extremo se mueve hasta el borde |
 | Entidades compatibles | Line, Arc, Circle, Ellipse, Polyline, Spline | Line, Arc, Ellipse, Polyline |

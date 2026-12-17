@@ -67,6 +67,7 @@ Naciśnięcie klawisza przy pytaniu o skalowanie natychmiast stosuje wyrównanie
 |---------|-------|
 | `Enter` / `Spacja` | Potwierdź zaznaczenie i przejdź do fazy S1 |
 | `Enter` / `Spacja` (w kroku S2) | Pomiń obrót — zastosuj wyrównanie z samym przesunięciem, używając S1 i D1 |
+| `0`–`9`, `.`, `-`, `,` | Wpisz współrzędną X,Y na dowolnym z czterech kroków wskazywania punktów |
 | `T` | Zastosuj wyrównanie ze skalowaniem |
 | `N` / `Enter` (przy pytaniu o skalowanie) | Zastosuj wyrównanie bez skalowania |
 | `Escape` | Anuluj polecenie |

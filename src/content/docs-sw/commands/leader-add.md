@@ -12,8 +12,8 @@ Amri ya `OngezaMkonoKiashiria` inaongeza mkono mpya wa mshale kwenye multileader
 
 ## Kuongeza mkono
 
-1. Andika `OngezaMkonoKiashiria` kwenye terminal.
-2. **Bonyeza multileader iliyopo** kuichagua.
+1. Andika `OngezaMkonoKiashiria` kwenye terminal au bonyeza kitufe cha **Ongeza mkono kiashiria** kwenye upau wa zana.
+2. **Bonyeza multileader iliyopo** kuichagua. Ikiwa multileader moja tu tayari imechaguliwa, hatua hii inarukwa.
 3. **Bonyeza ncha mpya ya mshale**, au andika `X,Y` na bonyeza **Enter** kwa kuratibu sahihi. Mstari wa mwanga unaonyeshwa kutoka kwa mshale hadi kwenye dogleg ya kiongozi.
 
 Mkono unawekwa na amri inabaki kwenye kiongozi kile kile, hivyo kila chaguo linalofuata huongeza mkono mwingine kwake. Bonyeza **Enter** au **Space** kumaliza baada ya mkono mmoja angalau kuongezwa, au **Escape** wakati wowote. Ili kufanya kazi kwenye kiongozi kingine, endesha amri tena.
@@ -48,7 +48,7 @@ Badala ya kubonyeza, unaweza kuandika nafasi sahihi:
 
 ## Maelezo
 
-- Vitu vya **Multileader** pekee ndivyo vinavyoweza kuchaguliwa — kubonyeza aina nyingine yoyote ya kitu hakuna athari yoyote.
+- Ni vitu vya **Multileader** tu vinavyoweza kuchaguliwa — kubonyeza kitu kingine huandika tu kwamba hakuna kiashiria kilichopatikana.
 - Mkono mpya unatoka kwenye dogleg iliyopo; unachagua tu mahali ambapo ncha ya mshale inaenda.
 - Hakuna kikomo cha idadi ya mikono ambayo multileader inaweza kuwa nayo.
 

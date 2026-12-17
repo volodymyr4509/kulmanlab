@@ -1,6 +1,6 @@
 ---
 title: Font Manager Command — Mengunggah dan Mengelola Font TTF Kustom
-description: Perintah Font Manager membuka dialog untuk menjelajahi, melihat pratinjau, dan memilih font, serta untuk mengunggah file .ttf Anda sendiri. Font yang diunggah disimpan di browser dan disematkan berdasarkan nama pada ekspor DXF.
+description: Perintah Font Manager membuka dialog untuk menjelajahi, dan melihat pratinjau font, serta untuk mengunggah file .ttf Anda sendiri. Font yang diunggah disimpan di browser dan disematkan berdasarkan nama pada ekspor DXF.
 keywords: [font manager, font kustom CAD, unggah ttf, jenis huruf kustom CAD, google fonts CAD, font teks CAD, kulmanlab]
 group: style
 order: 2
@@ -8,7 +8,7 @@ order: 2
 
 # Font Manager
 
-Perintah `ManajerFont` membuka dialog untuk menjelajahi dan memilih font, serta untuk mengunggah file `.ttf` Anda sendiri untuk digunakan pada entitas [Text](../text/) dan [Multileader](../leader/).
+Perintah `ManajerFont` membuka dialog untuk menjelajahi dan melihat pratinjau font, serta untuk mengunggah file `.ttf` Anda sendiri untuk digunakan pada entitas [Text](../text/) dan [Multileader](../leader/). Untuk menerapkan font, gunakan dropdown Font di [editor teks](../../interface/text-editor/) atau sebuah [GayaTeks](../text-style/).
 
 ## Membuka Font Manager
 
@@ -22,13 +22,13 @@ Perintah `ManajerFont` membuka dialog untuk menjelajahi dan memilih font, serta 
 | **Default** | Font sans-serif bawaan — selalu tersedia |
 | **User** | Font `.ttf` yang Anda unggah sendiri (hanya ditampilkan setelah Anda menambahkan satu) |
 | **Free** | 15 Google Fonts bawaan (EB Garamond, Fira Code, Inter, Lato, Merriweather, Montserrat, Nunito, Open Sans, Oswald, Playfair Display, Poppins, Raleway, Roboto, Roboto Condensed, Source Code Pro) |
-| **System** | Font OS umum (Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
+| **System** | Font OS umum (Arial, Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
 
 Klik font mana pun dalam daftar untuk melihat pratinjaunya di sebelah kanan — nama, contoh alfabet, pangram, dan angka.
 
 ## Mengunggah font kustom
 
-1. Klik **Add Font** di footer dialog (atau ketik [`FontTambah`](../font-add/) di terminal untuk langsung membuka pemilih file).
+1. Klik **Tambah Berkas .ttf** di footer dialog (atau ketik [`FontTambah`](../font-add/) di terminal untuk langsung membuka pemilih file).
 2. Pilih file `.ttf`. Hanya font TrueType yang didukung — `.otf` dan `.woff`/`.woff2` tidak didukung.
 3. Nama file (tanpa ekstensi) menjadi nama font di grup **User**. Misalnya, mengunggah `MyFont.ttf` menambahkan font bernama `MyFont`.
 

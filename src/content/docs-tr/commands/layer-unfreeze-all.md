@@ -1,6 +1,6 @@
 ---
 title: LayerUnfreezeAll Komutu — KulmanLab CAD'de Tüm Katmanları Çöz
-description: LayerUnfreezeAll komutu, çizimdeki tüm katmanları tek adımda çözer. Genellikle LayerIsolate sonrasında tam görünürlüğü geri yüklemek için kullanılır. Kilitleme ve yazdırma bayrakları değiştirilmez.
+description: LayerUnfreezeAll komutu, çizimdeki tüm katmanların dondurulma bayrağını tek adımda temizler.
 keywords: [CAD layer unfreeze all komutu, katmanları çöz CAD, tüm katmanları göster CAD, kulmanlab]
 group: layer
 order: 5
@@ -8,21 +8,18 @@ order: 5
 
 # LayerUnfreezeAll
 
-`layer unfreeze all` komutu, çizimdeki tüm katmanları tek adımda çözer ve önceden gizlenmiş tüm katmanların görünürlüğünü geri yükler.
+`TümKatmanlarıÇöz` komutu, çizimdeki **tüm katmanların** dondurulma bayrağını anında temizler. Seçim veya onay gerekmez — tek adımda çalışır ve biter.
 
 ## Nasıl Kullanılır
 
-Terminale `layer unfreeze all` yazın veya **LayerUnfreezeAll** düğmesine basın — tüm katmanlar hemen görünür hale gelir. Nesne seçimine gerek yoktur.
+Terminale `TümKatmanlarıÇöz` yazın veya araç çubuğundaki **Tüm katmanları çöz** düğmesine (güneş simgesi) tıklayın. Dondurulmuş tüm katmanlar hemen görünür olur.
 
 ## Ne Zaman Kullanılır
 
-Genellikle [LayerIsolate](../layer-isolate/) sonrasında: odaklı düzenleme için katmanları izole edin, ardından tam görünüme dönmek için LayerUnfreezeAll çalıştırın.
+Genellikle [LayerIsolate](../layer-isolate/) sonrasında, tüm katmanları normal görünür durumlarına döndürmek için kullanılır.
 
 ## Davranış Ayrıntıları
 
-| Konu | Davranış |
-|------|---------|
-| Ne değişir | Yalnızca **Donduruldu** bayrağı → çözüldü |
-| Ne **değişmez** | **Kilitlendi** ve **Yazdır** bayrakları — değişmez |
-| Onay istemleri | Yok — komut hemen çalışır |
-| Nesne seçimi | Gerekli değil |
+- Mevcut durumlarından bağımsız olarak tüm katmanlara uygulanır.
+- Kilit veya yazdırma bayraklarını etkilemez — yalnızca dondurulma bayrağı değişir.
+- Komut hiçbir istem olmadan hemen biter.

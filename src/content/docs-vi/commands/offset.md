@@ -33,7 +33,7 @@ Sau mỗi lần đặt, lệnh quay lại bước 3 theo **cùng khoảng cách*
 | **Hình tròn** | Hình tròn đồng tâm; nhấp bên ngoài → bán kính lớn hơn, bên trong → nhỏ hơn |
 | **Cung** | Cung đồng tâm ở bán kính mới; cùng khoảng cung góc |
 | **Hình elip** | Cả hai bán trục tăng hoặc giảm theo cùng khoảng cách |
-| **Đường đa đoạn** | Mỗi đoạn được offset độc lập; các đoạn offset liền kề được viền mép tại góc |
+| **Đường đa đoạn** | Mỗi đoạn được offset độc lập; các đoạn offset liền kề được viền mép tại góc. Chỗ polyline hẹp hơn khoảng cách, kết quả có thể thành nhiều mảnh hoặc không có gì |
 | **Spline** | Đường cong chạy song song với bản gốc ở khoảng cách offset |
 
 Với **Hình tròn**, **Cung** và **Hình elip**: nếu offset vào trong làm bán kính hoặc bán trục về 0 hoặc nhỏ hơn thì offset không được áp dụng.

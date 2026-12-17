@@ -8,7 +8,7 @@ order: 2
 
 # Distance
 
-Polecenie `Odległość` mierzy odległość prostoliniową (euklidesową) między dwoma klikniętymi punktami i drukuje wynik w terminalu z dokładnością do 4 miejsc po przecinku. Jest to jedno z trzech poleceń pomiarowych — [Angle](../angle/) mierzy kąt otwierający w wierzchołku, a [Area](../area/) mierzy pole powierzchni i obwód wielokąta.
+Polecenie `Odległość` mierzy odległość prostoliniową (euklidesową) między dwoma klikniętymi punktami i drukuje wynik w terminalu z dokładnością do 4 miejsc po przecinku. Obok polecenia [Measure](../measure/), które odczytuje rysunek bez wskazywania punktów, są jeszcze dwa: [Angle](../angle/) mierzy kąt otwierający w wierzchołku, a [Area](../area/) mierzy pole powierzchni i obwód wielokąta.
 
 ## Anatomia pomiaru odległości
 
@@ -60,10 +60,10 @@ Zamiast klikać, wpisz dokładną pozycję dla dowolnego punktu:
 
 | Klawisz | Akcja |
 |---------|-------|
-| `0`–`9`, `.`, `-` | Rozpocznij wprowadzanie współrzędnej X |
+| `0`–`9`, `.`, `-` | Rozpocznij wprowadzanie współrzędnej X lub wpisz długość, gdy kursor jest zablokowany na kącie |
 | `,` | Zablokuj X i przejdź do wprowadzania Y |
 | `Backspace` | Usuń ostatnio wpisany znak |
-| `Enter` | Potwierdź wpisaną współrzędną |
+| `Enter` / `Spacja` | Potwierdź wpisaną współrzędną lub długość |
 | `Escape` | Anuluj i wyjdź |
 
 ## Uwagi

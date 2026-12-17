@@ -41,7 +41,7 @@ Po každém umístění se příkaz vrátí ke kroku 3 se **stejnou vzdálenost�
 | **Circle** | Soustředná kružnice; kliknutí vně → větší poloměr, uvnitř → menší poloměr |
 | **Arc** | Soustředný oblouk s novým poloměrem; zachován stejný úhlový rozsah |
 | **Ellipse** | Obě poloosy zvětšeny nebo zmenšeny o stejnou vzdálenost |
-| **Polyline** | Každý segment odsazen samostatně; sousední odsazené segmenty se v rozích spojí na pokosu |
+| **Polyline** | Každý segment odsazen samostatně; sousední odsazené segmenty se v rozích spojí na pokosu. Kde je polylinie užší než vzdálenost, může výsledek vyjít v několika částech, nebo vůbec |
 | **Spline** | Křivka vedoucí rovnoběžně s originálem ve vzdálenosti odsazení |
 
 U **Circle**, **Arc** a **Ellipse**: pokud by odsazení dovnitř zmenšilo jakýkoli poloměr nebo poloosu na nulu či méně, odsazení se neprovede.

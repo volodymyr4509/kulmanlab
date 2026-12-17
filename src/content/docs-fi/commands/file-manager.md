@@ -33,7 +33,7 @@ Tiedoston, joka on parhaillaan avoinna editorissa, kortti on merkitty korostusv�
 
 ## Tiedoston poistaminen
 
-Roskakorikuvakkeen napsauttaminen ei poista tiedostoa heti — se aktivoi vahvistuspeitteen kyseiselle kortille ("Delete this file?" sekä **Delete**- ja **Cancel**-painikkeet), koska poistaminen on pysyvää eikä sitä voi peruuttaa. **Cancel**-painikkeen napsauttaminen, toisen kortin roskakorikuvakkeen napsauttaminen tai napsauttaminen muualle kortilla peruuttaa odottavan vahvistuksen poistamatta mitään.
+Roskakorikuvakkeen napsauttaminen ei poista tiedostoa heti — se aktivoi vahvistuspeitteen kyseiselle kortille ("Delete this file?" sekä **Delete**- ja **Cancel**-painikkeet), koska poistaminen on pysyvää eikä sitä voi peruuttaa. **Cancel**-painikkeen napsauttaminen peruuttaa vahvistuksen poistamatta mitään, ja toisen kortin roskakorikuvakkeen napsauttaminen siirtää vahvistuksen sille kortille. Kun vahvistus näkyy, pikkukuvan napsauttaminen ei avaa mitään.
 
 ## Tiedoston uudelleennimeäminen
 
@@ -58,7 +58,7 @@ KulmanLab tallentaa piirustukset **IndexedDB**:hen, selaimeesi sisäänrakennett
 
 ## Automaattinen tiedoston lataus käynnistyksessä
 
-Kun avaat KulmanLab CAD:in, sovellus lataa automaattisesti **viimeksi muokatun tiedoston** tallennustilasta. Sinun ei tarvitse avata sitä manuaalisesti File Managerista joka kerta.
+Kun avaat KulmanLab CAD:in, sovellus lataa automaattisesti **viimeksi muokatun tiedoston** tallennustilasta. Sinun ei tarvitse avata sitä manuaalisesti File Managerista joka kerta. Jos tallennettuja piirustuksia on useampi kuin yksi, File Managerin paneeli avautuu sen viereen.
 
 ## Tallennustilan hallinta
 

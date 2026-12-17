@@ -87,9 +87,11 @@ Polyline iliyochaguliwa inaonyesha aina mbili za vishiko:
 | Kishiko | Mahali | Kinachofanya |
 |---------|--------|--------------|
 | **Ncha** | Katika kila nukta iliyowekwa | Buruta kubadilisha nafasi ya ncha hiyo; sehemu zote zilizounganishwa hupanuka kufuata |
-| **Katikati ya sehemu** | Katikati ya kila sehemu | Buruta kutafsiri **nukta zote mbili** za mwisho za sehemu hiyo pamoja, ukihifadhi urefu na pembe ya sehemu |
+| **Katikati ya sehemu** | Katikati ya kila sehemu | Kwenye sehemu nyoofu, buruta kuhamisha ncha **zote mbili** pamoja, ukihifadhi urefu na pembe ya sehemu; kwenye sehemu ya tao, buruta kuipinda |
 
-Kishiko cha katikati ya sehemu ni kipekee kwa polylines — hukuruhusu kusogeza sehemu moja pembeni bila kubadilisha urefu wake. Katika [Line](../line/), kishiko cha katikati badala yake kinawasha amri ya Move kwa kipande kizima.
+Kishiko cha katikati ya sehemu hukuruhusu kusogeza sehemu moja nyoofu pembeni bila kubadilisha urefu wake. Kwenye [Line](../line/), kishiko cha katikati badala yake huanzisha amri ya Move kwa kitu chote.
+
+Kwenye **sehemu ya tao**, kuburuta kipeo chochote cha ncha hubadilisha umbo la tao, kikishikilia bulge (pembe iliyojumuishwa) bila kubadilika na kulilinganisha upya kupitia nafasi mpya. Kuburuta kishiko chake cha katikati hulipinda tao badala yake: vipeo vyote viwili vya ncha hubaki na tao hupita kwenye nukta iliyoburutwa.
 
 Hakuna kishiko kimoja cha "hamisha polyline nzima". Kuhamisha njia nzima tumia amri ya [Move](../move/).
 
@@ -98,7 +100,7 @@ Hakuna kishiko kimoja cha "hamisha polyline nzima". Kuhamisha njia nzima tumia a
 | Njia | Tabia |
 |------|-------|
 | **Bonyeza** | Huchagua polyline kama bonyeza iko ndani ya umbali wa mtihani wa kukaribia wa sehemu yoyote |
-| **Buruta kulia** (mkali) | Ncha zote lazima ziwe ndani ya sanduku |
+| **Buruta kulia** (mkali) | Njia nzima, pamoja na matao, lazima iwe ndani ya sanduku |
 | **Buruta kushoto** (inayopita) | Sehemu yoyote inayopita mpaka wa sanduku huchagua polyline nzima |
 
 Kwa sababu polyline ni kipande kimoja, uchaguzi wa kupita unaogusa sehemu yoyote huchagua sehemu zote.
@@ -134,14 +136,13 @@ Polyline inapochaguliwa paneli ya sifa inaonyesha:
 | Safu | `0` | Ugawaji wa safu |
 | Aina ya mstari | ByLayer | Mfumo wa aina ya mstari uliopewa jina |
 | Kiwango cha Aina ya Mstari | 1 | Kiwango cha kipengele kwenye mfumo wa aina ya mstari |
-| Unene | 0 | Unene wa uchomaji |
+| Lineweight | ByLayer | Upana wa mstari kwenye skrini na kwenye uchapishaji |
 
 **Jiometri**
 
 | Sifa | Maana |
 |------|-------|
 | Imefungwa | Je, ncha ya mwisho inaunganishwa na ya kwanza |
-| Hesabu ya Ncha | Jumla ya ncha zote |
 | Ncha | Orodha ya kuratibu za ncha zote |
 
 ## Polyline dhidi ya Line — lini kutumia ipi
@@ -157,6 +158,6 @@ Polyline inapochaguliwa paneli ya sifa inaonyesha:
 
 ## DXF — kipande cha LWPOLYLINE
 
-Polylines huhifadhiwa kama vipande vya `LWPOLYLINE` katika faili ya DXF. Sifa zote — kuratibu za ncha, alama ya kufunga, rangi, safu, aina ya mstari, kiwango cha aina ya mstari, na unene — hufanywa safari ya kwenda na kurudi bila kupoteza. Mstatili uliochorwa kwa amri ya [Rectangle](../rectangle/) pia huhifadhiwa kama `LWPOLYLINE` (imefungwa, ncha nne) na haiwezi kutofautishwa katika kiwango cha DXF.
+Polyline huhifadhiwa kama vipengele vya `LWPOLYLINE` katika faili ya DXF. Sifa zote — kuratibu za vipeo, alama ya kufungwa, rangi, tabaka, aina ya mstari, kipimo cha aina ya mstari na unene wa mstari — hurudi bila kupotea. Mistatili iliyochorwa kwa amri ya [Rectangle](../rectangle/) pia huhifadhiwa kama `LWPOLYLINE` (iliyofungwa, vipeo vinne) na haitofautishiki katika ngazi ya DXF.
 
 Vipande vya `LWPOLYLINE` kutoka programu yoyote inayolingana na DXF (LibreCAD, FreeCAD, n.k.) husomwa tena kama polylines zinazoweza kuhaririwa kikamilifu katika kihariri.

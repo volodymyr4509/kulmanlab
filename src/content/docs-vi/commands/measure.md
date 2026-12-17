@@ -29,12 +29,12 @@ Lệnh `Đo` đọc bản vẽ quanh con trỏ khi bạn di chuyển nó, không
 
 Nhấp bên trong một vùng kín sẽ tô đầy nó và đặt diện tích cùng chu vi vào lời nhắc và lịch sử. Vùng được tìm như [Hatch](../hatch/) tìm: các đường rời gặp nhau đầu nối đầu khép kín một vùng giống như polyline, và mọi thứ kín bên trong bị bỏ qua như một đảo — cạnh của nó tính vào chu vi và diện tích của nó bị trừ đi.
 
-Diện tích là một số thường theo đơn vị bản vẽ bình phương — feet và inch không có cách ghi diện tích — còn chu vi theo định dạng đơn vị. Nhấp bên trong vùng khác để đo nó. Nếu không có gì kín bao quanh điểm, terminal nói lý do bằng cùng thông báo như Hatch: no boundary found, point is not enclosed hoặc boundary is open.
+Diện tích là một số thường theo đơn vị bản vẽ bình phương — feet và inch không có cách ghi diện tích — còn chu vi theo định dạng đơn vị. Nhấp bên trong vùng khác để đo nó. Nếu không có gì kín bao quanh điểm, terminal nói lý do bằng cùng thông báo như Hatch: no boundary found, point is not enclosed, boundary is open hoặc boundary too complex.
 
 ## Nên biết
 
-- Nó đo so với đường thẳng, cung, đường tròn, elip, polyline và spline; độ dài và diện tích chính xác, kể cả với elip và spline.
-- Đối tượng trên layer bị đóng băng bị bỏ qua; đối tượng trên layer bị khóa được đo.
+- Nó đo so với đường thẳng, cung, đường tròn, elip, polyline và spline, kể cả những cái bên trong tham chiếu khối; độ dài và diện tích chính xác, kể cả với elip và spline.
+- Đối tượng trên layer bị đóng băng và đối tượng bị ẩn bằng [Isolate](../isolate/) hoặc [Hide](../hide/) bị bỏ qua; đối tượng trên layer bị khóa được đo.
 - Trong bản vẽ lớn, nó chỉ nhìn những gì gần con trỏ nên vẫn phản hồi nhanh.
 
 ---

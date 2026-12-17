@@ -21,7 +21,7 @@ Klikněte na tlačítko **Match Properties** (ikona malířského válečku) v p
 1. Napište `MatchProperties` nebo klikněte na tlačítko v panelu nástrojů, když není nic předem vybráno.
 2. **Klikněte na zdrojový objekt** — ten, jehož vlastnosti chcete zkopírovat.
 3. **Klikněte na každý cílový objekt**, na který se mají zdrojové vlastnosti použít. Můžete klikat na více objektů postupně.
-4. Chcete-li vlastnosti použít na skupinu najednou, **tažením výběrového rámečku** označte cíle.
+4. Chcete-li vlastnosti použít na skupinu najednou, **kliknutím na dva rohy výběrového rámečku** obklopte cíle.
 5. Dokončíte stisknutím **Enter** nebo **Escape**.
 
 **Nejdřív vybrat zdroj, pak aktivovat:**
@@ -39,7 +39,7 @@ Co se zkopíruje, závisí na tom, co mají zdroj a cíl společného:
 | **Color**, **Layer** | Libovolnými dvěma objekty |
 | **Lineweight**, **Linetype**, **Linetype Scale** | Libovolnými dvěma z: úsečky, polylinie, kružnice, oblouky, elipsy, spliny, kóty, odkazové čáry — nemusí být stejného typu |
 
-Když jsou zdroj a cíl stejného druhu (například oba kóty), zkopírují se i vlastnosti specifické pro daný typ — výška textu, velikost šipky, nastavení přesahových čar a podobně.
+Když jsou zdroj a cíl stejného druhu (například oba kóty), zkopírují se i vlastnosti specifické pro daný typ — výška textu, velikost šipky, nastavení přesahových čar a podobně, nebo vzor, měřítko a úhel šrafy.
 
 Geometrie (souřadnice, poloměr, délka atd.) se nikdy neovlivňuje.
 
@@ -47,7 +47,7 @@ Geometrie (souřadnice, poloměr, délka atd.) se nikdy neovlivňuje.
 
 | Klávesa | Akce |
 |---------|------|
-| `Enter` / `Space` | Potvrdí výběr oblastí nebo dokončí příkaz |
+| `Enter` / `Space` | Dokončí příkaz (po výběru zdroje) |
 | `Escape` | Dokončí použití (pokud je zdroj nastaven), nebo zruší |
 
 ## Podrobnosti chování

@@ -39,19 +39,19 @@ Podgląd widma obróconychElementów podąża za kątem kursora po ustawieniu pu
 
 **Wpisany kąt** — wpisz liczbę (w stopniach) w dowolnym momencie po umieszczeniu punktu bazowego. Podgląd przyciąga do wpisanego kąta podczas dalszego dostosowywania przed naciśnięciem Enter.
 
-**Kąt kliknięcia** — jeśli nie ma wpisanej wartości, kliknięcie ustawia kąt równy `atan2(Y_kursora − Y_bazy, X_kursora − X_bazy)` — kierunek od punktu bazowego do kliknięcia, w stopniach.
+**Kąt kliknięcia** — jeśli nie ma wpisanej wartości, kliknięcie ustawia kąt równy `atan2(Y_kursora − Y_bazy, X_kursora − X_bazy)` — kierunek od punktu bazowego do kliknięcia, w stopniach. Kursor bliski kierunkowi śledzenia kąta przyciąga się do tego kąta.
 
 | Klawisz | Akcja |
 |---------|-------|
 | `0`–`9`, `.` | Dodaj cyfrę do wartości kąta |
 | `-` | Ujemny kąt (tylko jako pierwszy znak) |
-| `K` | Przełącz tryb Kopia (przed wpisaniem jakiejkolwiek cyfry) |
+| `K` | Przełącz tryb Kopia |
 | `Backspace` | Usuń ostatnio wpisany znak |
 | `Enter` | Zastosuj obrót przy wpisanym kącie |
 
 ## Obracanie kopii
 
-Naciśnij **K** przy monicie o kąt — przed wpisaniem jakiejkolwiek cyfry — aby przełączyć tryb **Kopia**, ten sam wzorzec opcji wbudowanej, którego używa opcja łuku w [Polyline](../polyline/). Monit pokazuje bieżący stan jako `[Kopia=włączony]` / `[Kopia=wyłączony]`, a ponowne naciśnięcie **K** przełącza go z powrotem.
+Naciśnij **K** przy monicie o kąt — przed wpisaniem kąta lub po nim — aby przełączyć tryb **Kopia**, ten sam wzorzec opcji wbudowanej, którego używa opcja łuku w [Polyline](../polyline/). Monit pokazuje bieżący stan jako `[Kopia=włączony]` / `[Kopia=wyłączony]`, a ponowne naciśnięcie **K** przełącza go z powrotem.
 
 Gdy Kopia jest włączona, zastosowanie obrotu pozostawia oryginalne zaznaczenie niezmienione na miejscu i zamiast tego dodaje nowe, obrócone kopie każdego zaznaczonego elementu. Gdy Kopia jest wyłączona (domyślnie), zaznaczenie obraca się w miejscu jak zwykle.
 
@@ -71,7 +71,7 @@ Typowe wartości: `90` = ćwierć obrotu, `180` = pół obrotu, `-90` = przeciwn
 | `Enter` / `Spacja` | Potwierdź zaznaczenie |
 | `0`–`9`, `.`, `-` | Rozpocznij wprowadzanie współrzędnej X (faza punktu bazowego) lub wartość kąta (faza kąta) |
 | `,` | Zablokuj X i przejdź do wprowadzania Y (faza punktu bazowego) |
-| `K` | Przełącz tryb Kopia (faza kąta, przed wpisaniem jakiejkolwiek cyfry) |
+| `K` | Przełącz tryb Kopia (faza kąta) |
 | `Backspace` | Usuń ostatnio wpisany znak |
 | `Enter` | Potwierdź współrzędną lub zastosuj obrót |
 | `Escape` | Anuluj i zresetuj |

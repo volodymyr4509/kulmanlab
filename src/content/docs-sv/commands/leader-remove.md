@@ -12,8 +12,8 @@ order: 3
 
 ## Ta bort en arm
 
-1. Skriv `TaBortHänvisningsarm` i terminalen.
-2. **Klicka på en multileader** som har två eller fler armar. Om den klickade leadern bara har en arm visar terminalen ett felmeddelande och väntar på ett giltigt val.
+1. Skriv `TaBortHänvisningsarm` i terminalen eller klicka på verktygsfältsknappen **Ta bort hänvisningsarm**.
+2. **Klicka på en multileader** som har två eller fler armar (hoppas över om exakt en sådan leader redan är markerad). Om den klickade leadern bara har en arm visar terminalen ett felmeddelande och väntar på ett giltigt val.
 3. **Flytta markören nära armen** du vill ta bort — den närmaste armen markeras med en indikator.
 4. **Klicka** för att ta bort den armen.
 
@@ -30,7 +30,7 @@ Armen tas bort och kommandot stannar på samma hänvisning, så du kan ta bort f
 
 ## Hur den närmaste armen bestäms
 
-Kommandot mäter det vinkelräta avståndet från markören till varje arms linjesegment (inklusive segmentet från armens sista punkt till dogleg-punkten). Armen med det minsta avståndet markeras och tas bort vid klick.
+Kommandot mäter avståndet från markören till varje arm — det raka segmentet från spetsen till dogleg-punkten. Armen med det minsta avståndet markeras vid spetsen och tas bort vid klick.
 
 ## Tangentbordsreferens
 

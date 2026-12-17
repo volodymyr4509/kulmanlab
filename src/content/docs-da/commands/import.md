@@ -35,7 +35,7 @@ KulmanLab fortolker følgende DXF-entitetstyper:
 | Circle | `CIRCLE` | |
 | Arc | `ARC` | |
 | Ellipse | `ELLIPSE` | |
-| Polyline | `LWPOLYLINE` | |
+| Polyline | `LWPOLYLINE`, `POLYLINE` | Polygon- og polyface-net springes over |
 | Spline | `SPLINE` | |
 | Punkt | `POINT` | |
 | Text | `TEXT`, `MTEXT` | |
@@ -46,7 +46,7 @@ KulmanLab fortolker følgende DXF-entitetstyper:
 | Block Reference | `INSERT` | Tegnes, som filen gemte den: attributværdier vises, entiteter som en dynamisk bloks tilstand skjuler, udelades |
 | Solid | `SOLID` | En flad udfyldning med tre eller fire hjørner, som de sorte felter i en målestoksbjælke |
 
-Lagdefinitioner og linetype-tabeller importeres også fra DXF-filen, når de findes.
+Lagdefinitioner, linetype-tabeller og tekst-, ledelinje- og målstile importeres også fra DXF-filen, når de findes.
 
 Layouts kommer også med, hver med sin egen papirstørrelse, sine viewports og entiteter, og fanerne åbnes i filens egen rækkefølge. Det, der er tegnet på et layout — et tegningshoved, en ramme, noter — bliver på det layout i stedet for at havne i modelrummet.
 
@@ -60,7 +60,7 @@ Tegningen gemmes automatisk i browserlagring (IndexedDB) efter import, så den v
 
 ## Hvad der sker med den aktuelle tegning
 
-Import erstatter det aktuelle lærred. Der er ingen sammenlægning eller tilføjelse. Hvis du har ugemte ændringer, [eksportér](../export-manager/) den aktuelle tegning først.
+Import erstatter det aktuelle lærred. Der er ingen sammenlægning eller tilføjelse. Den tegning, du havde åben, er allerede gemt i browserens lager og kan åbnes igen fra [File Manager](../file-manager/).
 
 ## Ved opstart
 

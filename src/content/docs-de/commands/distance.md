@@ -8,7 +8,7 @@ order: 2
 
 # Distance
 
-Der `Abstand`-Befehl misst den geradlinigen (euklidischen) Abstand zwischen zwei geklickten Punkten und gibt das Ergebnis im Terminal auf 4 Dezimalstellen aus. Es ist einer von drei Messbefehlen — [Angle](../angle/) misst die Winkelöffnung an einem Scheitelpunkt, und [Area](../area/) misst die eingeschlossene Fläche und den Umfang eines Polygons.
+Der `Abstand`-Befehl misst den geradlinigen (euklidischen) Abstand zwischen zwei geklickten Punkten und gibt das Ergebnis im Terminal auf 4 Dezimalstellen aus. Neben [Measure](../measure/), das die Zeichnung ohne angeklickte Punkte abliest, gibt es zwei weitere: [Angle](../angle/) misst die Winkelöffnung an einem Scheitelpunkt, und [Area](../area/) misst die eingeschlossene Fläche und den Umfang eines Polygons.
 
 ## Aufbau einer Abstandsmessung
 
@@ -60,10 +60,10 @@ Anstatt zu klicken, eine genaue Position für jeden der Punkte eingeben:
 
 | Taste | Aktion |
 |-------|--------|
-| `0`–`9`, `.`, `-` | X-Koordinateneingabe starten |
+| `0`–`9`, `.`, `-` | X-Koordinateneingabe starten oder eine Länge eingeben, während der Cursor winkelgerastet ist |
 | `,` | X sperren und zu Y-Eingabe wechseln |
 | `Backspace` | Zuletzt eingegebenes Zeichen löschen |
-| `Enter` | Eingegebene Koordinate bestätigen |
+| `Enter` / `Space` | Eingegebene Koordinate oder Länge bestätigen |
 | `Escape` | Abbrechen und beenden |
 
 ## Hinweise

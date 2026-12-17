@@ -8,7 +8,7 @@ order: 4
 
 # Area
 
-Het commando `Oppervlakte` meet de omsloten oppervlakte en omtrek van een polygoon bepaald door drie of meer geklikte punten, en drukt beide resultaten af in de terminal met 4 decimalen. Het is het derde meetcommando, naast [Distance](../distance/) (lengte van een rechte lijn) en [Angle](../angle/) (binnenhoek bij een hoekpunt).
+Het commando `Oppervlakte` meet de omsloten oppervlakte en omtrek van een polygoon bepaald door drie of meer geklikte punten, en drukt beide resultaten af in de terminal met 4 decimalen. Verwante commando's zijn [Measure](../measure/), [Distance](../distance/) (lengte van een rechte lijn) en [Angle](../angle/) (binnenhoek bij een hoekpunt).
 
 ## Anatomie van een oppervlaktemeting
 
@@ -85,7 +85,7 @@ In plaats van klikken kunt u een exacte positie typen voor elk hoekpunt:
 | `0`–`9`, `.`, `-` | Start X-coördinaatinvoer, of randlengte-invoer terwijl hoek vergrendeld is |
 | `,` | Vergrendel X en ga naar Y-invoer |
 | `Backspace` | Verwijder laatst getypte teken |
-| `Enter` / `Space` | Bevestig een getypte coördinaat of lengte (alleen Enter); met 3+ hoekpunten en zonder openstaande invoer wordt de polygoon gesloten |
+| `Enter` / `Space` | Bevestig een getypte coördinaat of lengte; met 3+ hoekpunten en zonder openstaande invoer wordt de polygoon gesloten |
 | `Escape` | Beëindig het commando; de tot dan toe geplaatste hoekpunten vervallen |
 
 ## Opmerkingen

@@ -15,7 +15,7 @@ Fillet bekerja pada entitas **Line, Arc, Circle, dan Polyline** — termasuk seg
 ## Menggunakan fillet
 
 1. Ketik `Fillet` di terminal atau klik tombol toolbar **Fillet**.
-2. **Ketik radius fillet** dan tekan **Enter**.
+2. **Ketik radius fillet** dan tekan **Enter**. Radius terakhir sudah terisi pada kali berikutnya — tekan **Enter** untuk memakainya, atau ketik yang baru.
 3. **Klik garis, busur, lingkaran, atau segmen polyline pertama** — bagian yang Anda klik menentukan sisi mana dari perpotongan mana pun yang dipertahankan.
 4. **Arahkan kursor ke entitas kedua** — pratinjau busur putus-putus menampilkan hasil fillet. Gerakkan kursor ke sisi yang ingin Anda pertahankan.
 5. **Klik** untuk menerapkan.
@@ -53,7 +53,7 @@ Busur yang disisipkan atau diperpanjang mewarisi pengaturan ketebalan garis, war
 
 ## Sudut tanpa sudut sebenarnya untuk dibulatkan
 
-Jika dua segmen yang dipilih sudah bertemu secara tangen di vertex bersama — sudut polyline yang lurus, atau garis yang beralih mulus ke segmen busur kelanjutan tangen — maka tidak ada sudut sebenarnya yang dapat dibulatkan oleh lingkaran mana pun. Fillet mendeteksi ini dan menolak dengan pesan `cannot fillet: no tangent circle fits there` alih-alih menggambar loop yang tidak diinginkan.
+Jika dua segmen yang dipilih sudah bertemu secara tangen di vertex bersama — sudut polyline yang lurus, atau garis yang beralih mulus ke segmen busur kelanjutan tangen — maka tidak ada sudut sebenarnya yang dapat dibulatkan oleh lingkaran mana pun. Fillet mendeteksi ini dan menolak dengan pesan `Tidak bisa fillet, tidak ada lingkaran singgung yang muat` alih-alih menggambar loop yang tidak diinginkan.
 
 ## Referensi keyboard
 

@@ -8,7 +8,7 @@ order: 4
 
 # Fit
 
-Umarnin `NunaDuka` yana lissafa akwatin dubawa na dukkan abubuwa a zanen kuma yana daidaita duka matakin zoom da matsayin pan don kowace abu ta bayyana da ɗan gefe. Shine hanya mafi sauri don dawo da kallo da ya ɓace ko daidaita kanka bayan shigo da fayil na DXF.
+Umarnin `NunaDuka` yana lissafa akwatin dubawa na dukkan abubuwa a zanen kuma yana daidaita duka matakin zoom da matsayin pan don kowace abu ta bayyana da ɗan gefe. Ana barin abubuwan da aka ɓoye da [Isolate](../isolate/) ko [Hide](../hide/), don haka ɓangaren da aka keɓe yana cika allo. Shine hanya mafi sauri don dawo da kallo da ya ɓace ko daidaita kanka bayan shigo da fayil na DXF.
 
 ## Daidaita kallon
 
@@ -16,9 +16,15 @@ Danna maɓallin kayan aiki na **Fit** ko rubuta `NunaDuka` a tashar umarni. Kall
 
 **Danna sau biyu na maɓallin tsakiya na linzamin kwamfuta** yana kunna aikin Fit iri ɗaya a kowane lokaci ba tare da kunna wani umarni ba — gajeriyar hanya mafi sauri don sake saita kallo da ya ɓace a tsakiyar zane.
 
+## Abin da Fit yake nunawa
+
+- **Model space:** kowane abu — ko, idan an zaɓi abubuwa, zaɓin kaɗai.
+- **Layout:** dukan takardar.
+- **Layout da aka zaɓi viewport:** dukan model, a cikin wannan viewport.
+
 ## Yadda daidaitawa ta akwatin dubawa ke aiki
 
-1. Fit yana samun akwatin dubawa mai daidaici da axis wanda ke rufe dukkan abubuwa (min X, max X, min Y, max Y).
+1. A Model space, Fit yana samun akwatin dubawa mai daidaici da axis wanda ke rufe abubuwan (min X, max X, min Y, max Y).
 2. Ana saita matakin zoom don girman mafi tsayi ko fadi ya cika canvas da ɗan gefe.
 3. Ana ma tsakiyar kallon a kan tsakiyar akwatin dubawa.
 

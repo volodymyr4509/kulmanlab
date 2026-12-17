@@ -85,11 +85,11 @@ Seçili çoklu çizgi iki tür tutamaç gösterir:
 | Tutamaç | Konum | Ne yapar |
 |---------|-------|----------|
 | **Köşe** | Her yerleştirilen noktada | Sürükleyerek köşeyi taşıyın; tüm bağlı segmentler uzar |
-| **Segment ortası** | Her segmentin merkezi | Sürükleyerek segmentin **her iki** uç noktasını birlikte taşıyın, uzunluğunu ve açısını koruyarak |
+| **Parça orta noktası** | Her parçanın ortası | Düz parçada **iki** ucu birlikte, uzunluk ve açıyı koruyarak taşımak için sürükleyin; yay parçasında bükmek için sürükleyin |
 
-Segment orta nokta tutamacı çoklu çizgilere özgüdür — tek bir segmentin uzunluğunu değiştirmeden yatay olarak kaydırmanızı sağlar. [Line](../line/) komutunda orta nokta tutamacı bunun yerine tüm nesne için Move komutunu etkinleştirir.
+Parça orta noktası tutamacı, tek bir düz parçayı uzunluğunu değiştirmeden yana kaydırmanızı sağlar. [Line](../line/) üzerinde orta nokta tutamacı ise tüm nesne için Move komutunu başlatır.
 
-Bir **yay segmenti** de düz segment gibi tutulur — uç köşelerden birini veya segment orta noktası tutamacını sürüklemek yayı yeniden şekillendirir; bulge değeri (kapsanan açı) sabit tutulur ve yay yeni konumdan geçecek şekilde yeniden uydurulur; [Arc](../arc/) nesnesinin kendi tutamaçlarıyla aynı davranış.
+**Yay parçasında** uç köşelerden birini sürüklemek, bulge'u (iç açıyı) sabit tutup yeni konuma uydurarak yayı yeniden şekillendirir. Orta nokta tutamacını sürüklemek ise yayı büker: iki uç köşe yerinde kalır ve yay sürüklenen noktadan geçer.
 
 Tüm çoklu çizgiyi taşımak için ayrı bir tutamaç yoktur. Tüm yolu taşımak için [Move](../move/) komutunu kullanın.
 
@@ -98,7 +98,7 @@ Tüm çoklu çizgiyi taşımak için ayrı bir tutamaç yoktur. Tüm yolu taşı
 | Yöntem | Davranış |
 |--------|----------|
 | **Tıklama** | Tıklama herhangi bir segmentin algılama alanı içindeyse seçer |
-| **Sağa sürükleme** (katı) | Tüm köşelerin çerçeve içinde olması gerekir |
+| **Sağa doğru kutu** (katı) | Yaylar dahil yolun tamamı kutunun içinde olmalıdır |
 | **Sola sürükleme** (çapraz) | Çerçeve sınırını kesen herhangi bir segment tüm çoklu çizgiyi seçer |
 
 Çoklu çizgi tek bir nesne olduğundan, herhangi bir segmente dokunan çapraz seçim tüm segmentleri seçer.
@@ -134,14 +134,13 @@ Bir çoklu çizgi segmentini kendi komşu segmenti dışında bir şeye karşı 
 | Katman | `0` | Katman ataması |
 | Çizgi türü | ByLayer | Adlandırılmış çizgi türü deseni |
 | Çizgi türü ölçeği | 1 | Çizgi türü deseni ölçek faktörü |
-| Kalınlık | 0 | Ekstrüzyon kalınlığı |
+| Lineweight | ByLayer | Ekranda ve baskıda çizgi kalınlığı |
 
 **Geometri**
 
 | Özellik | Değer |
 |---------|-------|
 | Kapalı | Son köşenin birinciye bağlanıp bağlanmadığı |
-| Köşe sayısı | Toplam köşe sayısı |
 | Köşeler | Tüm köşe koordinatlarının listesi |
 
 ## Polyline - Line Karşılaştırması — Ne Zaman Ne Kullanılır
@@ -157,7 +156,7 @@ Bir çoklu çizgi segmentini kendi komşu segmenti dışında bir şeye karşı 
 
 ## DXF — LWPOLYLINE Nesnesi
 
-Çoklu çizgiler DXF dosyasında `LWPOLYLINE` nesneleri olarak saklanır. Köşe koordinatları, kapatma bayrağı, renk, katman, çizgi türü, çizgi türü ölçeği ve kalınlık dahil tüm özellikler kayıpsız round-trip yapar. [Rectangle](../rectangle/) komutuyla çizilen dikdörtgenler de `LWPOLYLINE` (kapalı, dört köşe) olarak saklanır ve DXF seviyesinde ayırt edilemez.
+Çoklu çizgiler DXF dosyasında `LWPOLYLINE` nesnesi olarak kaydedilir. Tüm özellikler — köşe koordinatları, kapalı bayrağı, renk, katman, çizgi türü, çizgi türü ölçeği ve çizgi kalınlığı — kayıpsız gidip gelir. [Rectangle](../rectangle/) komutuyla çizilen dikdörtgenler de `LWPOLYLINE` (kapalı, dört köşe) olarak kaydedilir ve DXF düzeyinde ayırt edilemez.
 
 Her köşe ayrıca bir **bulge** (DXF grup kodu 42) taşır — sonraki köşeye düz segment için 0, eğri segment için işaretli çeyrek açı tanjantı değeri (pozitif değer saat yönünün tersine, negatif saat yönünde döner). Bulge değerleri kayıpsız round-trip yapar; böylece başka bir CAD uygulamasının DXF'inden içe aktarılan yay segmentli bir çoklu çizgi, burada Yay seçeneğiyle çizilmiş gibi görüntülenir, seçilir, tutamaçla düzenlenir, kırpılır, uzatılır ve taranır.
 

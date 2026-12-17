@@ -22,7 +22,6 @@ Barka da zuwa jerin umarni na **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 | [Arc](./commands/arc/) | Zana baka ta tabo uku, ko daga farkonsa, tsakiya, ƙarshe, kusurwa, tsawo, alkibla ko radius |
 | [Ellipse](./commands/ellipse/) | Zana ellipse ta tsakiya da axes biyu |
 | [Hatch](./commands/hatch/) | Cika yankin da ke kewaye da wurin da aka danna da pattern |
-| [Text](./commands/text/) | Sanya alamar rubutu a kan canvas |
 | [Spline CV](./commands/spline-cv/) | Zana spline ta sanya control vertices |
 | [Spline Fit](./commands/spline-fit/) | Zana spline wanda ke wucewa ta tabon da aka danna |
 | [Point](./commands/point/) | Sanya maki a wuraren da aka danna ko aka rubuta |
@@ -58,6 +57,7 @@ Barka da zuwa jerin umarni na **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 
 | Umarni | Abin da yake yi |
 |---------|-------------|
+| [Text](./commands/text/) | Sanya alamar rubutu a kan canvas |
 | [Leader](./commands/leader/) | Zana bayanin multileader tare da kibiya da rubutu |
 | [LeaderAdd](./commands/leader-add/) | Ƙara ƙarin hannu zuwa multileader da ke akwai |
 | [LeaderRemove](./commands/leader-remove/) | Cire hannu daga multileader da ke akwai |
@@ -65,7 +65,7 @@ Barka da zuwa jerin umarni na **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 | [Dimension Aligned](./commands/dim-aligned/) | Ƙara girma-girma mai daidaici da tabo biyu |
 | [Dimension Continue](./commands/dim-continue/) | Sarƙa sabuwar girma-girma daga ta ƙarshe |
 | [Dimension Radius](./commands/dim-radius/) | Ƙara girma-girma na radius ga daʼira ko baka |
-| [Dimension Diameter](./commands/dim-diameter/) | Ƙara girma-girma na diameter ga daʼira |
+| [Dimension Diameter](./commands/dim-diameter/) | Ƙara girma-girma na diameter ga daʼira ko baka |
 | [Dimension Angular](./commands/dim-angular/) | Ƙara girma-girma na angular ga layi biyu, baka, ko daʼira |
 
 ## Layer
@@ -77,6 +77,9 @@ Barka da zuwa jerin umarni na **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 | [LayerMatch](./commands/layer-match/) | Sake sanya abubuwan da aka zaɓa don su dace da layer na wani abu na tushe |
 | [LayerIsolate](./commands/layer-isolate/) | Daskare dukkan layers sai waɗanda na abubuwan da aka zaɓa |
 | [LayerUnfreezeAll](./commands/layer-unfreeze-all/) | Cire daskarewa daga dukkan layers a mataki ɗaya |
+| [Isolate](./commands/isolate/) | Ɓoye komai banda abubuwan da ka zaɓa |
+| [Hide](./commands/hide/) | Ɓoye abubuwan da ka zaɓa |
+| [Unisolate](./commands/unisolate/) | Nuna duk abin da Isolate da Hide suka ɓoye |
 
 ## Layouts
 
@@ -103,6 +106,7 @@ Barka da zuwa jerin umarni na **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 | [Fit](./commands/fit/) | Daidaita dukkan abubuwa cikin viewport |
 | [Object Snap Settings](./commands/object-snap-settings/) | Saitin zane: kamawar abubuwa, bibiya, grid da shigarwa a taga ɗaya |
 | [Options](./commands/options/) | Jigo, launin haske, harshe da raka'ar DXF |
+| [Help](./commands/help/) | Adireshin tuntuɓa da bayanan fasaha da rahoton kuskure yake buƙata |
 
 ## Awo
 
@@ -145,7 +149,7 @@ Idan manhajar take durkushewa a kowace farawa (misali, bayan aiki da matsayi mai
 https://kulmanlab.com/?resetKulmanLocalStorage
 ```
 
-Wannan yana share komai daga bayanan gida na burauza kuma yana farawa sabon zane mai tsabta. Sigar `?resetKulmanLocalStorage` tana cire kanta daga URL kai tsaye. Yi amfani da wannan a matsayin makoma ta ƙarshe idan [WipeStorage](./commands/wipestorage/) ba a iya samu ba domin manhajar ba za ta loda ko kaɗan ba.
+Wannan yana share komai daga bayanan gida na burauza kuma yana buɗe zanen misali da manhajar take farawa da shi. Sigar `?resetKulmanLocalStorage` tana cire kanta daga URL kai tsaye. Yi amfani da wannan a matsayin makoma ta ƙarshe idan [WipeStorage](./commands/wipestorage/) ba a iya samu ba domin manhajar ba za ta loda ko kaɗan ba.
 
 ## Yadda umarni ke aiki
 
@@ -162,8 +166,8 @@ Umarnin da ake rubutawa suna karɓar gajerun sunaye na yau da kullum, kamar `L` 
 Wasu umarnin gyara (Move, Copy, Rotate, Mirror, Scale, Delete) suna raba hali iri ɗaya na zaɓi:
 
 - **Danna** wani abu don zaɓe shi ko soke zaɓinsa.
-- **Ja dama** (daga hagu zuwa dama) don zaɓi mai tsauri — kawai abubuwan da suke cikin akwatin gaba ɗaya ake zaɓarsu.
-- **Ja hagu** (daga dama zuwa hagu) don zaɓi mai haɗuwa — kowane abu da ya taɓa akwatin ana zaɓarsa.
+- **Akwati zuwa dama** (danna wuri mara komai, matsa daga hagu zuwa dama ka sake dannawa) don zaɓi mai tsauri — kawai abubuwan da suke cikin akwatin gaba ɗaya ake zaɓarsu.
+- **Akwati zuwa hagu** (daga dama zuwa hagu) don zaɓi mai haɗuwa — kowane abu da ya taɓa akwatin ana zaɓarsa.
 - Danna **Enter** ko **Space** don tabbatar da zaɓi ka ci gaba zuwa mataki na gaba.
 
 Idan babu umarnin da ke gudana, za ka iya kuma zaɓe da **lasso**: danna wuri marar komai ka ja zagaye abin da kake so. Idan aka zana shi bisa agogo yana ɗaukar abin da ke ciki gaba ɗaya kawai; idan saɓanin agogo yana ɗaukar har abin da ya taɓa. A tsohuwar saiti a kashe yake: kunna shi da maɓallin **Lasso** a sandar sarrafawa.

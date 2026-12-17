@@ -41,7 +41,7 @@ Après chaque placement, la commande revient à l'étape 3 à la **même distanc
 | **Circle** | Cercle concentrique ; clic à l'extérieur → rayon plus grand, à l'intérieur → rayon plus petit |
 | **Arc** | Arc concentrique à un nouveau rayon ; même étendue angulaire préservée |
 | **Ellipse** | Les deux demi-axes augmentés ou diminués de la même distance |
-| **Polyline** | Chaque segment décalé indépendamment ; les segments d'offset adjacents sont ongletés aux coins |
+| **Polyline** | Chaque segment décalé indépendamment ; les segments d'offset adjacents sont ongletés aux coins. Là où la polyligne est plus étroite que la distance, le résultat peut sortir en plusieurs morceaux, ou pas du tout |
 | **Spline** | Courbe parallèle à l'originale à la distance de décalage |
 
 Pour **Circle**, **Arc**, et **Ellipse** : si l'offset vers l'intérieur réduit un rayon ou demi-axe à zéro ou moins, l'offset n'est pas appliqué.

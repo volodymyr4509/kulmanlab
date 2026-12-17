@@ -22,7 +22,7 @@ Perintah `LapisanSamakan` menetapkan ulang layer entitas yang dipilih agar sesua
 **Aktifkan, lalu pilih**:
 
 1. Ketik `LapisanSamakan` atau klik tombol toolbar tanpa ada yang dipilih.
-2. **Pilih objek target** — klik untuk mengalihkan entitas individual atau seret untuk memilih berdasarkan area.
+2. **Pilih objek target** — klik untuk mengalihkan entitas individual atau klik dua sudut kotak untuk memilih berdasarkan area.
 3. Tekan **Enter** atau **Space** untuk mengonfirmasi seleksi.
 4. **Klik objek sumber** — layer-nya diterapkan ke semua target.
 

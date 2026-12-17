@@ -12,8 +12,8 @@ order: 3
 
 ## Kol Kaldırma
 
-1. Terminale `KılavuzKolunuSil` yazın.
-2. İki veya daha fazla kollu **çok segmentli göstergeye tıklayın**. Tıklanan göstergenin yalnızca bir kolu varsa, terminal hata gösterir ve doğru seçimi bekler.
+1. Terminale `KılavuzKolunuSil` yazın veya araç çubuğundaki **Kılavuz kolunu sil** düğmesine tıklayın.
+2. İki veya daha fazla kolu olan **bir multileader'a tıklayın** (böyle tam bir tanesi zaten seçiliyse atlanır). Tıklanan kılavuzun tek kolu varsa terminal hata gösterir ve geçerli bir seçim bekler.
 3. **İmleci kaldırmak istediğiniz kola yaklaştırın** — en yakın kol işaretleyiciyle vurgulanır.
 4. **Tıklayın** ve o kolu kaldırın.
 
@@ -30,7 +30,7 @@ Kol kaldırılır ve komut aynı kılavuzda kalır; böylece onun başka kollar�
 
 ## En Yakın Kolun Belirlenmesi
 
-Komut, imlecten her kolun segmentlerine (son kol noktasından geçiş bölgesine olan segment dahil) dik mesafeyi ölçer. En küçük mesafeli kol vurgulanır ve tıklandığında kaldırılır.
+Komut, imleçten her kola — ucundan dirseğe uzanan düz parçaya — olan mesafeyi ölçer. En yakın kol ucunda işaretlenir ve tıklayınca silinir.
 
 ## Klavye Referansı
 

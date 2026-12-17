@@ -8,7 +8,7 @@ order: 6
 
 # Dimension Continue
 
-Perintah `dimcontinue` merantai dimensi baru dari **garis ekstensi kedua** dimensi yang ada. Setiap segmen baru ditempatkan sepanjang sumbu pengukuran yang sama dan pada offset garis dimensi yang sama dengan basis. Semua properti gaya — ukuran panah, tinggi teks, panjang garis ekstensi — disalin dari basis secara otomatis.
+Perintah `DimensiLanjut` (alias `dco`) merantai dimensi baru dari **garis ekstensi kedua** dimensi yang ada. Setiap segmen baru ditempatkan sepanjang sumbu pengukuran yang sama dan pada offset garis dimensi yang sama dengan basis. Kepala panah, ukuran, panjang garis ekstensi, presisi, dan format satuan disalin dari basis secara otomatis; font, tebal, miring, bingkai, dan jarak teks tidak.
 
 ## Tampilan dimensi yang dirantai
 
@@ -24,9 +24,9 @@ Setiap persegi panjang adalah entitas `DIMENSION` terpisah. Mereka berbagi posis
 
 ## Memulai rantai
 
-1. Ketik `dimcontinue` di terminal atau klik tombol toolbar **Dimension Continue**.
+1. Ketik `DimensiLanjut` (atau `dco`) di terminal atau klik tombol toolbar **Dimension Continue**.
 2. **Basis dipilihkan untuk Anda** — dimensi linear atau sejajar terakhir dalam gambar, tanpa perlu klik.
-3. **Hanya jika gambar tidak punya satu pun**, Anda diminta mengklik dimensi basis.
+3. **Hanya jika gambar tidak punya satu pun**, Anda diminta mengklik dimensi basis — tempatkan dulu dimensi linear atau sejajar.
 4. **Klik asal garis ekstensi berikutnya** — pratinjau menampilkan dimensi baru saat Anda menggerakkan kursor. Atau ketik `X,Y` dan tekan **Enter** untuk koordinat tepat.
 5. Terus klik (atau ketik) untuk memperpanjang rantai. Setiap dimensi yang ditempatkan secara otomatis menjadi basis baru.
 6. Tekan **Enter**, **Space**, atau **Escape** untuk menyelesaikan rantai.
@@ -38,10 +38,13 @@ Setiap persegi panjang adalah entitas `DIMENSION` terpisah. Mereka berbagi posis
 | Arah / sudut pengukuran | Ya — terkunci untuk seluruh rantai |
 | Offset garis dimensi (jarak dari titik yang diukur) | Ya |
 | Ukuran panah | Ya |
-| Tinggi teks | Ya |
+| Tinggi teks | Ya — tinggi gaya milik basis, bukan yang diubah pada basis setelahnya |
 | Offset dan ekstensi garis ekstensi | Ya |
 | Penyelarasan teks | Ya |
-| Nama gaya | Ya |
+| Kepala panah | Ya |
+| Presisi dan format satuan | Ya |
+| Font, tebal, miring | Tidak — teks default polos |
+| Bingkai dan jarak teks | Tidak — tanpa bingkai, jarak default |
 | Warna, tipe garis, ketebalan garis | Ya |
 | Layer | Tidak — menggunakan layer saat ini |
 
@@ -72,7 +75,7 @@ Anda tidak dapat mengubah arah di tengah rantai. Mulai [Dimension Linear](../dim
 | Titik awal | Tetap pada ekst2 basis terakhir | Klik di mana saja |
 | Sudut | Terkunci ke basis | Bebas |
 | Offset | Diwarisi dari basis | Ditetapkan oleh kursor atau diketik |
-| Gaya | Diwarisi dari basis | Gaya saat ini |
+| Gaya | Sebagian besar diwarisi dari basis | Gaya saat ini |
 | Terbaik untuk | Pengukuran kumulatif sepanjang baris | Dimensi pertama atau mengubah arah |
 
 ## Mengedit label setelah penempatan — mode sederhana
@@ -95,4 +98,4 @@ Setiap segmen dalam rantai disimpan sebagai entitas `DIMENSION` independen dalam
 
 ## Gaya dimensi
 
-Dimensi pertama dalam rangkaian biasanya menyalin [gaya dimensi](../dimension-style/) aktif. Setiap lanjutan lalu mewarisi seluruh tampilan dimensi dasar, sehingga rangkaian tetap konsisten meskipun gaya aktif berubah.
+Dimensi pertama dalam rangkaian biasanya menyalin [gaya dimensi](../dimension-style/) aktif. Setiap lanjutan lalu menyalin properti yang tercantum di atas dari dimensi dasarnya, bukan dari gaya aktif, meskipun gaya aktif berubah.

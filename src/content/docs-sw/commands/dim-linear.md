@@ -8,7 +8,7 @@ order: 4
 
 # Dimension Linear
 
-Amri ya `dimlinear` huweka kipimo cha usawa au wima kati ya asili mbili za mistari ya upanuzi. Mstari wa kipimo daima unakwenda kwa usawa kabisa au wima kabisa — hauwezi kuwekwa kwa pembe yoyote. Tumia [Dimension Aligned](../dim-aligned/) unapohitaji kipimo sambamba na mstari wa mwingiliano.
+Amri ya `KipimoMstari` (jina fupi `dli`) huweka kipimo cha usawa au wima kati ya asili mbili za mistari ya upanuzi. Mstari wa kipimo daima unakwenda kwa usawa kabisa au wima kabisa — hauwezi kuwekwa kwa pembe yoyote. Tumia [Dimension Aligned](../dim-aligned/) unapohitaji kipimo sambamba na mstari ulioinama.
 
 ## Muundo wa kipimo cha mstari
 
@@ -25,7 +25,7 @@ Amri ya `dimlinear` huweka kipimo cha usawa au wima kati ya asili mbili za mista
 
 ## Kuweka kipimo cha mstari
 
-1. Andika `dimlinear` kwenye terminal au bonyeza kitufe cha **Dimension Linear** kwenye upau wa zana.
+1. Andika `KipimoMstari` (au `dli`) kwenye terminal au bonyeza kitufe cha **Kipimo mstari** kwenye upau wa zana.
 2. **Bonyeza asili ya kwanza ya mstari wa upanuzi** (p1), au andika `X,Y` na ubonyeze **Enter** kwa uratibu sahihi.
 3. **Bonyeza asili ya pili ya mstari wa upanuzi** (p2). Uingizaji wa uratibu unafanya kazi hapa pia.
 4. **Sogeza kishale** kuweka nafasi ya mstari wa kipimo. Mwelekeo hugunduliwa kiotomatiki kutoka nafasi ya kishale.

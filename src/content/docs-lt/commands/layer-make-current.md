@@ -12,7 +12,7 @@ Komanda `LayerMakeCurrent` nustato **dabartinį braižymo sluoksnį** pagal sluo
 
 ## Naudojimas
 
-1. Terminale įveskite `LayerMakeCurrent` arba spustelėkite įrankių juostos mygtuką **Make Current** (lašintuvo piktograma).
+1. Terminale įveskite `LayerMakeCurrent` arba spustelėkite mygtuką **Sluoksnį padaryti dabartiniu** (sluoksnių šūsnies su varnele piktograma) skydelyje Layer.
 2. **Spustelėkite bet kurį objektą** drobėje.
 3. Dabartinis sluoksnis pakeičiamas pagal to objekto sluoksnį. Komanda iškart baigiasi.
 
@@ -20,6 +20,6 @@ Jei jau esate pasirinkę objektus ir visi jie yra viename sluoksnyje, paleista k
 
 ## Elgsenos detalės
 
-- Jei spustelėjate ant tuščios drobės (nepataikote į jokį objektą), terminalas parodo `no object found`, o komanda lieka aktyvi, kad galėtumėte bandyti dar kartą.
+- Jei spustelėjate ant tuščios drobės (nepataikote į jokį objektą), terminalas parodo `Nerasta jokio objekto`, o komanda lieka aktyvi, kad galėtumėte bandyti dar kartą.
 - Keičiamas tik dabartinio sluoksnio nustatymas — jokie objektai nekeičiami.
 - Atnaujintas sluoksnis atsispindi įrankių juostos sluoksnio pasirinkiklyje.

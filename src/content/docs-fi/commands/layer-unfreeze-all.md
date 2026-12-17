@@ -12,7 +12,7 @@ Komento `SulataKaikkiTasot` poistaa jäädytyslipun **jokaiselta tasolta** piiru
 
 ## Käyttö
 
-Kirjoita `SulataKaikkiTasot` terminaaliin tai napsauta **Unfreeze All**-painiketta työkalurivillä (aurinkokuvake). Kaikki jäädytetyt tasot muuttuvat näkyviksi välittömästi.
+Kirjoita `SulataKaikkiTasot` terminaaliin tai napsauta **Sulata kaikki tasot** -painiketta työkalurivillä (aurinkokuvake). Kaikki jäädytetyt tasot muuttuvat näkyviksi välittömästi.
 
 ## Milloin käyttää
 

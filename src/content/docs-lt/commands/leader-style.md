@@ -13,7 +13,7 @@ Komanda `LeaderStyle` atveria dialogą įvardytiems išnašų stiliams kurti, re
 ## Leader Style dialogo atvėrimas
 
 - Terminale įveskite `LeaderStyle`, **arba**
-- spustelėkite mygtuką **Leader Style** Annotate skydelyje.
+- spustelėkite **Annotate** skydelio pavadinimą, kad atvertumėte jo nustatymus, tada mygtuką **Leader Style**.
 
 Sąrašas kairėje apima kiekvieną matomą išnašos stilių. Varnelė žymi dabartinį stilių. Spustelėkite stilių, kad jį redaguotumėte; pieštuku šalia jo pavadinimo jį pervadinkite.
 
@@ -43,32 +43,32 @@ Peržiūra naudoja tą patį daugiašakės išnašos atvaizdavimo įrankį kaip 
 
 ## Stilių kūrimas, pervadinimas ir ištrynimas
 
-- **New** dubliuoja pasirinktą stilių pagal kitą laisvą pavadinimą (`Leader1`, `Leader2`, …).
+- **Dubliuoti** nukopijuoja pasirinktą stilių pagal kitą laisvą pavadinimą (`Leader1`, `Leader2`, …).
 - Naudokite pieštuką stiliaus eilutėje, kad jį pervadintumėte. `Standard` pervadinti negalima.
 - **Delete** pašalina pasirinktą stilių tik tada, kai jis nėra nei `Standard`, nei dabartinis stilius.
 
-Pavadinimai turi būti netušti, unikalūs net tarp paslėptų stilių ir tinkami DXF. Pavadinimai, turintys `< > / \ " : ; ? * | , = \``, atmetami, o **OK** lieka išjungtas, kol kiekvienas matomas stilius neturi tinkamo pavadinimo.
+Pavadinimai turi būti netušti, unikalūs net tarp paslėptų stilių ir tinkami DXF. Pavadinimai, turintys `` < > / \ " : ; ? * | , = ` ``, atmetami, o **OK** lieka išjungtas, kol kiekvienas matomas stilius neturi tinkamo pavadinimo.
 
-Anotatyvūs stiliai, importuoti iš DXF, šiuo metu paslėpti, nes anotatyvus mastelio keitimas dar neatvaizduojamas. Jų įrašai lieka brėžinyje ir įrašomi atgal nepakeisti, nebent matoma stilių lentelė kitaip išsaugoma.
+Anotatyvūs stiliai, importuoti iš DXF, šiuo metu paslėpti, nes anotatyvus mastelio keitimas dar neatvaizduojamas. Jų įrašai lieka brėžinyje ir yra išsaugomi.
 
 ## Dabartinio stiliaus nustatymas
 
-**Set Current** padaro pasirinktą stilių numatytuoju būsimoms išnašoms. Išskleidžiamasis meniu šalia **Leader Style** Annotate skydelyje suteikia tą patį pasirinkimą neatidarant dialogo.
+**Set Current** padaro pasirinktą stilių numatytuoju būsimoms išnašoms. Išskleidžiamasis meniu šalia **Leader Style** Annotate skydelio nustatymuose suteikia tą patį pasirinkimą neatidarant dialogo.
 
 Išnašos stilius nukopijuojamas sukūrimo metu. Esamos išnašos nėra gyvai susietos ir nekinta, kai stilius redaguojamas, pervadinamas ar ištrinamas.
 
-## Pakeitimų išsaugojimas ar atmetimas
+## Pakeitimų išsaugojimas
 
-Visi redagavimai atliekami su kopijomis. **OK** kartu pritaiko pervadinimus, pridėjimus, ištrynimus, savybių pakeitimus ir dabartinio stiliaus pasirinkimą. **Close**, lango uždarymo mygtukas, spustelėjimas ant fono ar `Escape` juos atmeta.
+Atšaukimo nėra: pakeitimai išsaugomi jums dirbant — kai perjungiate stilius, dubliuojate, šalinate, nustatote dabartinį stilių ar uždarote dialogą. **OK**, mygtukas **✕**, spustelėjimas ant fono ir `Escape` jį uždaro ir palieka pakeitimus. Kol kurio nors stiliaus pavadinimas netinkamas, niekas neišsaugoma, todėl prieš uždarydami jį pataisykite.
 
 | Klavišas | Veiksmas |
 |----------|----------|
 | `↑` / `↓` | Naršyti stilių sąrašą, kai fokusas ne įvesties lauke |
-| `Escape` | Atmeta pakeitimus ir uždaro dialogą |
+| `Escape` | Uždaro dialogą, palikdamas pakeitimus |
 
 ## DXF suderinamumas
 
-KulmanLab importuoja ir eksportuoja `MLEADERSTYLE` įrašus. Pavadinimas, rodyklė, rodyklės dydis, lentynėlės tarpas, teksto aukštis, teksto prijungimas, rėmelis ir anotatyvumo vėliavėlė keliauja kaip įvardyto stiliaus laukai. Eksportuojant grupė `342` nurodo TextStyle, kurio šriftas, pusjuodis, kursyvas ir aukštis atitinka LeaderStyle, grįžtant prie `Standard`, kai joks stilius neatitinka. Ši DXF nuoroda nepadaro programos greito užpildymo gyva nuoroda. Vienas Text Attachment nustatymas rašomas ir į kairįjį, ir į dešinįjį prijungimo laukus, todėl lieka teisingas, kai išnaša pakeičia pusę.
+KulmanLab importuoja ir eksportuoja `MLEADERSTYLE` įrašus. Pavadinimas, rodyklė, rodyklės dydis, lentynėlės tarpas, teksto aukštis, teksto prijungimas, rėmelis ir anotatyvumo vėliavėlė keliauja kaip įvardyto stiliaus laukai. Eksportuojant grupė `342` nurodo TextStyle, kurio šriftas, pusjuodis, kursyvas ir aukštis atitinka LeaderStyle, grįžtant prie `Standard`, kai joks stilius neatitinka. Ši DXF nuoroda nepadaro programos greito užpildymo gyva nuoroda. Text Rotation stiliaus įraše nesaugomas. Vienas Text Attachment nustatymas rašomas ir į kairįjį, ir į dešinįjį prijungimo laukus, todėl lieka teisingas, kai išnaša pakeičia pusę.
 
 ## Susijusios komandos
 

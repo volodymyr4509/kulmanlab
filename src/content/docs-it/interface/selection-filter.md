@@ -12,7 +12,7 @@ Selezionare molte entità insieme apre il pannello proprietà nella sua vista a 
 
 ## Aprire il filtro
 
-1. Seleziona più entità — trascina un riquadro di selezione, disegna un lazo, Maiusc+clic o Ctrl+A.
+1. Seleziona più entità — racchiudile in un riquadro, disegna un lazo, cliccale una per una o premi Ctrl+A.
 2. Fai clic sull'**icona di filtro** (imbuto) nell'intestazione del pannello proprietà.
 3. Sotto il pulsante si apre una finestra con un elenco di spunta per ogni proprietà che varia realmente all'interno della selezione.
 
@@ -28,7 +28,7 @@ La finestra può mostrare fino a cinque faccette, ciascuna costruita dal vivo a 
 | **Spessore linea** | Valore dello spessore di linea |
 | **Tipo di linea** | Nome del tipo di linea |
 
-Una faccetta compare solo se la selezione contiene davvero più di un valore distinto per essa — selezionando dieci linee tutte sullo stesso layer non comparirà la faccetta Layer, perché spuntarla non restringerebbe nulla. Le entità che non possiedono affatto una data proprietà (Hatch e Text, per esempio, non hanno spessore né tipo di linea) semplicemente non vengono conteggiate in quella faccetta — e da essa non vengono mai nemmeno escluse.
+Una faccetta compare solo se la selezione contiene davvero più di un valore distinto per essa — selezionando dieci linee tutte sullo stesso layer non comparirà la faccetta Layer, perché spuntarla non restringerebbe nulla. Le entità che non possiedono affatto una data proprietà (Text, Point e i riferimenti a blocco non hanno spessore né tipo di linea, e Hatch non ha tipo di linea, per esempio) semplicemente non vengono conteggiate in quella faccetta — e da essa non vengono mai nemmeno escluse.
 
 ## Restringere la selezione
 
@@ -42,7 +42,7 @@ Usa il comando di reimpostazione della finestra per togliere tutte le spunte e t
 
 ## Modificare i valori nel pannello delle proprietà
 
-Ogni valore digitato nel pannello delle proprietà viene prima controllato. Ciò che non è un numero viene rifiutato con **Immettere un numero**, e un valore inutilizzabile — un raggio, un’altezza del testo, un’interlinea, una scala o un rapporto d’assi pari o inferiore a 0 — viene rifiutato con il motivo mostrato sotto il campo, ad esempio **Deve essere maggiore di 0**. L’entità mantiene il vecchio valore finché non se ne inserisce uno valido.
+Ogni valore digitato nel pannello delle proprietà viene prima controllato. Ciò che non è un numero viene rifiutato con **Immettere un numero**, e un valore inutilizzabile — un raggio, un’altezza del testo, una scala o un rapporto d’assi pari o inferiore a 0, o un’interlinea fuori dall’intervallo da 0,25 a 4 — viene rifiutato con il motivo mostrato sotto il campo, ad esempio **Deve essere maggiore di 0**. L’entità mantiene il vecchio valore finché non se ne inserisce uno valido.
 
 Con più entità selezionate, il pannello elenca tutti i campi che hanno in comune.
 

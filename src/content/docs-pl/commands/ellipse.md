@@ -8,14 +8,14 @@ order: 6
 
 # Ellipse
 
-Polecenie `Elipsa` rysuje elipsę za pomocą trzech kliknięć: punkt środkowy, punkt końcowy pierwszej (głównej) półosi pod dowolnym kątem i długość drugiej (pobocznej) półosi. Obie osie są zawsze do siebie prostopadłe — kierunek drugiej osi jest wyprowadzany automatycznie z pierwszej.
+Polecenie `Elipsa` rysuje elipsę za pomocą trzech kliknięć: punkt środkowy, punkt końcowy pierwszej półosi pod dowolnym kątem i długość drugiej półosi. Dłuższa może być dowolna z nich. Obie osie są zawsze do siebie prostopadłe — kierunek drugiej osi jest wyprowadzany automatycznie z pierwszej.
 
 ## Rysowanie elipsy
 
 1. Wpisz `Elipsa` w terminalu lub kliknij przycisk **Elipsa** na pasku narzędzi.
 2. **Kliknij punkt środkowy** lub wpisz `X,Y` i naciśnij **Enter** dla dokładnej współrzędnej.
 3. **Kliknij punkt końcowy pierwszej osi** — ustawia zarówno kierunek, jak i długość pierwszej półosi. Tutaj również działa wprowadzanie współrzędnych.
-4. **Ustaw długość drugiej osi** — przesuń kursor prostopadle do pierwszej osi, a następnie kliknij lub wpisz długość.
+4. **Ustaw długość drugiej osi** — kliknij (długością jest odległość kursora od środka) lub wpisz długość.
 
 ```
                ● ← punkt końcowy pierwszej osi (krok 3)
@@ -39,7 +39,7 @@ Elipsa jest umieszczana po kroku 4 i polecenie kończy się.
 |---------|-------|
 | `0`–`9`, `.` | Dodaj cyfrę do długości osi (faza drugiej osi) |
 | `Backspace` | Usuń ostatnio wpisany znak |
-| `Enter` | Umieść punkt końcowy osi przy wpisanej długości |
+| `Enter` / `Spacja` | Umieść punkt końcowy osi przy wpisanej długości |
 
 ## Wprowadzanie współrzędnych (środek i punkt końcowy pierwszej osi)
 
@@ -55,20 +55,20 @@ Elipsa jest umieszczana po kroku 4 i polecenie kończy się.
 | `0`–`9`, `.`, `-` | Rozpocznij wprowadzanie współrzędnej X (fazy środka/pierwszej osi) lub długość osi przy zablokowanym kącie |
 | `,` | Zablokuj X i przejdź do wprowadzania Y |
 | `Backspace` | Usuń ostatnio wpisany znak |
-| `Enter` | Potwierdź wpisaną współrzędną lub długość |
+| `Enter` / `Spacja` | Potwierdź wpisaną współrzędną lub długość |
 | `Escape` | Anuluj i zresetuj |
 
 ## Edycja uchwytów — niezależna zmiana rozmiaru osi
 
-Zaznaczona elipsa eksponuje pięć uchwytów:
+Zaznaczona pełna elipsa eksponuje pięć uchwytów:
 
 | Uchwyt | Liczba | Co robi |
 |--------|--------|---------|
 | **Środek** | 1 | Przesuwa całą elipsę; obie osie bez zmian |
-| **Punkty końcowe głównej osi** | 2 (przeciwne końce dłuższej osi) | Przeciągnij, aby zmienić długość głównej półosi; absolutny rozmiar pobocznej osi pozostaje stały |
-| **Punkty końcowe pobocznej osi** | 2 (przeciwne końce krótszej osi) | Przeciągnij, aby zmienić długość pobocznej półosi; główna oś bez zmian |
+| **Punkty końcowe pierwszej osi** | 2 (przeciwne końce pierwszej osi) | Przeciągnij, aby zmienić pierwszą półoś; druga zachowuje długość |
+| **Punkty końcowe drugiej osi** | 2 (przeciwne końce drugiej osi) | Przeciągnij, aby zmienić drugą półoś; pierwsza bez zmian |
 
-Uchwyty głównej i pobocznej osi są niezależne — możesz zmienić kształt elipsy bez ponownego uruchamiania polecenia.
+Obie osie są niezależne — możesz zmienić kształt elipsy bez ponownego uruchamiania polecenia. Łuk eliptyczny (z [Trim](../trim/) lub z importowanego DXF) ma też uchwyt na każdym z dwóch końców, który przesuwa ten koniec wzdłuż elipsy.
 
 ## Zaznaczanie elips
 
@@ -88,6 +88,8 @@ Uchwyty głównej i pobocznej osi są niezależne — możesz zmienić kształt 
 | [Mirror](../mirror/) | Odbija środek i przelicza kierunek głównej osi przez oś odbicia |
 | [Scale](../scale/) | Skaluje pozycję środka i mnoży obie długości półosi przez współczynnik |
 | [Offset](../offset/) | Tworzy współśrodkową elipsę odsuniętą na zewnątrz lub do wewnątrz o stałą odległość |
+| [Trim](../trim/) | Odcina część elipsy między przecięciami, pozostawiając łuk eliptyczny |
+| [Extend](../extend/) | Wydłuża koniec łuku eliptycznego do granicy |
 | [Delete](../delete/) | Usuwa elipsę |
 
 ## Właściwości
@@ -100,15 +102,15 @@ Uchwyty głównej i pobocznej osi są niezależne — możesz zmienić kształt 
 | Warstwa | `0` | Przypisanie warstwy |
 | Typ linii | ByLayer | Wzór nazwanego typu linii |
 | Skala typu linii | 1 | Współczynnik skali wzoru typu linii |
-| Grubość | 0 | Grubość wyciągnięcia |
+| Grubość linii | ByLayer | Szerokość kreski na ekranie i na wydruku |
 
 **Geometria**
 
 | Właściwość | Znaczenie |
 |------------|-----------|
 | Środek X / Środek Y | Środek elipsy |
-| Główna oś X / Główna oś Y | Wektor od środka do punktu końcowego głównej osi (koduje zarówno kierunek, jak i długość) |
-| Stosunek osi | Stosunek pobocznej półosi do głównej półosi (0 < stosunek ≤ 1) |
+| Główna oś X / Główna oś Y | Wektor od środka do punktu końcowego pierwszej osi (koduje zarówno kierunek, jak i długość) |
+| Stosunek osi | Druga półoś podzielona przez pierwszą; powyżej 1, gdy druga jest dłuższa |
 | Kąt początku / Kąt końca | Kąty parametryczne w stopniach; oba to 0°/360° dla pełnej elipsy |
 
 ## Elipsa a Okrąg — kiedy którego używać
@@ -123,4 +125,4 @@ Uchwyty głównej i pobocznej osi są niezależne — możesz zmienić kształt 
 
 ## DXF — element ELLIPSE
 
-Elipsy zapisywane są jako elementy `ELLIPSE` w pliku DXF. Format przechowuje punkt środkowy, pełny wektor głównej osi (kierunek + długość) i stosunek osi. Obrót, kształt i wszystkie właściwości stylu zachowywane są bez utraty danych. Okrąg **nie** jest przechowywany jako zdegenerowana elipsa — oba typy elementów pozostają odrębne w modelu DXF.
+Elipsy zapisywane są jako elementy `ELLIPSE` w pliku DXF. Format przechowuje punkt środkowy, pełny wektor głównej osi (kierunek + długość) i stosunek osi. Jeśli dłuższa jest druga oś, zapisywana jest jako oś główna, zgodnie z wymogiem DXF. Obrót, kształt i wszystkie właściwości stylu zachowywane są bez utraty danych. Okrąg **nie** jest przechowywany jako zdegenerowana elipsa — oba typy elementów pozostają odrębne w modelu DXF.

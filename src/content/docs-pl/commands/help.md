@@ -16,7 +16,7 @@ Kliknij przycisk **Help** na pasku narzędzi lub wpisz `help` w terminalu. Zamkn
 
 ## Co jest w oknie
 
-- **Kontakt** — zaproszenie do wysyłania pomysłów i zgłoszeń błędów, z adresem e-mail i przyciskiem **Kopiuj adres e-mail**.
+- **Kontakt** — zaproszenie do wysyłania pomysłów i zgłoszeń błędów, z adresem e-mail; kliknij adres, aby go skopiować.
 - **Szczegóły** — to, czego potrzebuje zgłoszenie: wersja kompilacji, przeglądarka i jej pełna wersja, jeśli ją podaje, system, rozmiar ekranu i okna, języki, zajęte miejsce, rozmiar rysunku i używane ustawienia przyciągania.
 - **Kopiuj szczegóły** — kopiuje te szczegóły z angielskimi nazwami, niezależnie od języka aplikacji, gotowe do wklejenia do wiadomości.
 

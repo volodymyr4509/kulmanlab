@@ -8,7 +8,7 @@ order: 4
 
 # Fit
 
-Der `Einpassen`-Befehl berechnet das Begrenzungsrechteck aller Elemente in der Zeichnung und passt sowohl Zoomstufe als auch Verschiebungsposition so an, dass jedes Element mit einem kleinen Rand sichtbar ist. Es ist der schnellste Weg, eine verlorene Ansicht wiederzufinden oder sich nach dem Importieren einer DXF-Datei zu orientieren.
+Der `Einpassen`-Befehl berechnet das Begrenzungsrechteck aller Elemente in der Zeichnung und passt sowohl Zoomstufe als auch Verschiebungsposition so an, dass jedes Element mit einem kleinen Rand sichtbar ist. Es ist der schnellste Weg, eine verlorene Ansicht wiederzufinden oder sich nach dem Importieren einer DXF-Datei zu orientieren. Mit [Isolate](../isolate/) oder [Hide](../hide/) ausgeblendete Objekte werden nicht berücksichtigt, sodass ein isolierter Teil die Ansicht füllt.
 
 ## Die Ansicht einpassen
 
@@ -16,9 +16,15 @@ Klicken Sie auf die Schaltfläche **Fit** in der Symbolleiste oder geben Sie `Ei
 
 **Doppelklick auf die mittlere Maustaste** löst denselben Fit-Vorgang jederzeit aus, ohne einen Befehl zu aktivieren — die schnellste Tastenkombination, um eine verlorene Ansicht beim Zeichnen zurückzusetzen.
 
+## Was Fit einpasst
+
+- **Modellbereich:** alle Elemente — oder, wenn Objekte ausgewählt sind, nur die Auswahl.
+- **Ein Layout:** das ganze Blatt.
+- **Ein Layout mit ausgewähltem Ansichtsfenster:** das ganze Modell innerhalb dieses Ansichtsfensters.
+
 ## So funktioniert die Begrenzungsrechteck-Anpassung
 
-1. Fit findet das achsenparallele Begrenzungsrechteck aller Elemente (min X, max X, min Y, max Y).
+1. Im Modellbereich findet Fit das achsenparallele Begrenzungsrechteck der Elemente (min X, max X, min Y, max Y).
 2. Die Zoomstufe wird so eingestellt, dass die höhere oder breitere Dimension die Zeichenfläche mit einem Rand füllt.
 3. Die Ansicht wird am Mittelpunkt des Begrenzungsrechtecks zentriert.
 

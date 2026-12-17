@@ -8,11 +8,11 @@ order: 4
 
 # Administrador de Impresión
 
-El comando `GestorDeImpresión` abre el **Administrador de Impresión** — una ventana de exportación dedicada con un lienzo de vista previa en tiempo real, selector de formato (PNG / JPEG / WebP / PDF), un selector de Estilo (Default / Monochrome / Blueprint) y recorte opcional de área. Nada se envía a una impresora física; el resultado se descarga como archivo.
+El comando `GestorDeImpresión` abre el **Administrador de Impresión** — una ventana de exportación dedicada con un lienzo de vista previa en tiempo real, selector de formato (PNG / JPEG / WebP / PDF), un selector de Estilo (Default / Monochrome / Blueprint) y recorte opcional de área. Nada se envía a una impresora física; el resultado se descarga como archivo. Los objetos ocultos con [Isolate](../isolate/) o [Hide](../hide/) no se imprimen, y el área de ajuste total de la ventana los deja fuera, de modo que una parte aislada llena la página.
 
 ## Abrir el Administrador de Impresión
 
-Haz clic en el botón **Print** de la barra de herramientas o escribe `GestorDeImpresión` en el terminal. El Administrador de Impresión se abre de inmediato mostrando una vista previa del viewport actual.
+Haz clic en el botón **Gestor de impresión** de la barra de herramientas, escribe `GestorDeImpresión` en el terminal o pulsa `Ctrl`+`P` (`Cmd`+`P` en macOS). El Administrador de Impresión se abre de inmediato con una vista previa del [área de exportación](#elegir-un-área-de-exportación-personalizada).
 
 La vista previa se renderiza mediante exactamente la misma ruta de código, a exactamente la misma resolución en píxeles, que el archivo que finalmente exportarás — cambiar la Calidad, el Estilo o el área de exportación vuelve a renderizar la vista previa de inmediato, así que lo que ves es lo que se descarga, no una aproximación.
 
@@ -20,7 +20,7 @@ La vista previa se renderiza mediante exactamente la misma ruta de código, a ex
 
 La ventana tiene dos paneles:
 - **Barra lateral izquierda** — todos los controles de exportación.
-- **Panel derecho** — lienzo de vista previa en tiempo real que se actualiza al cambiar la configuración.
+- **Panel derecho** — lienzo de vista previa en tiempo real que se actualiza al cambiar la configuración. Usa la rueda para hacer zoom sobre él y arrastra para desplazar la vista; solo cambia la vista previa, no la exportación.
 
 ### Controles de la barra lateral
 
@@ -31,6 +31,7 @@ La ventana tiene dos paneles:
 | Lista desplegable **Style** | Default, Monochrome o Blueprint — ver *Estilos de impresión* más abajo. Monochrome por defecto para una salida de impresión limpia |
 | Lista desplegable **Format** | PNG, JPEG, WebP o PDF |
 | Botón **Export** | Genera y descarga el archivo |
+| Botón **Cancelar** | Cierra el Print Manager |
 
 ## Estilos de impresión
 
@@ -57,7 +58,7 @@ El menú desplegable **Quality** define el DPI al que se renderiza la exportaci�
 
 En papel grande, los DPI se reducen justo lo necesario para que la hoja quepa en un lienzo del navegador, así el trazado nunca sale en blanco: A1 en Max se traza a 568 DPI y A0 a 401. Los DPI que aparecen junto al desplegable Quality son los que se usan realmente, y a partir de ellos se calculan los grosores de línea y el tamaño de página del PDF.
 
-Una Calidad más alta produce una imagen más grande y nítida al mismo tamaño físico — los grosores de línea escalan junto con la resolución, por lo que una línea mantiene el mismo grosor *físico* en papel en cualquier ajuste de Calidad, en lugar de verse más delgada al aumentar el DPI. La única excepción es una línea capilar (grosor `0`), convencionalmente definida como "la línea más delgada que el dispositivo de salida puede dibujar" — permanece con un ancho fijo de 1 píxel en cualquier nivel de Calidad, igual que se comporta en el lienzo en vivo.
+Una Calidad más alta produce una imagen más grande y nítida al mismo tamaño físico — los grosores de línea escalan junto con la resolución, por lo que una línea mantiene el mismo grosor *físico* en papel en cualquier ajuste de Calidad, en lugar de verse más delgada al aumentar el DPI. Las líneas capilares (grosor `0`) y las de grosor Default escalan del mismo modo. Con **Mostrar grosores de línea** desactivado en la barra de control, las líneas se dibujan con un ancho fino fijo en píxeles que no escala con la Calidad.
 
 Cambiar la Calidad vuelve a renderizar la vista previa de inmediato, para que veas la nitidez real (y el compromiso de tamaño de archivo) antes de exportar.
 
@@ -73,7 +74,7 @@ Presiona `Escape` durante la selección de área para cancelar y restaurar el á
 
 El lienzo de vista previa se redimensiona dinámicamente para coincidir con la **relación de aspecto exacta** del área seleccionada, por lo que la vista previa es precisa a nivel de píxel.
 
-El área elegida se recuerda por separado para el espacio Modelo y para cada presentación hasta que recargues la página.
+El área elegida se recuerda por separado para el espacio Modelo y para cada presentación hasta que abras otro dibujo o recargues la página.
 
 ## Formatos de exportación
 
@@ -88,10 +89,10 @@ El archivo exportado se llama `kulman-<número>.<ext>` —el número es el momen
 
 ## Resolución y fondo de exportación
 
-- **Exportación de espacio modelo / viewport**: limitada a 2000 × 2000 píxeles con la calidad Normal predeterminada (150 DPI), escalada proporcionalmente al área seleccionada; el límite también escala con la Calidad — Draft tiene un límite más bajo, Presentation y Max uno más alto (hasta 8000 × 8000 en Max/600 DPI).
-- **Exportación de layout (espacio de papel)**: dimensionada directamente a partir de las dimensiones de papel del layout al DPI seleccionado — p. ej. una hoja A4 (210 × 297 mm) a calidad Normal se exporta a aproximadamente 1240 × 1754 px — por lo que no está sujeta al límite de 2000 px del viewport.
+- **Exportación de espacio modelo**: el lado más largo del área elegida mide 2000 píxeles con la calidad Normal predeterminada (150 DPI) y el otro sigue sus proporciones. Esto escala con la Calidad — 960 en Draft, 4000 en Presentation, 8000 en Max.
+- **Exportación de layout (espacio de papel)**: dimensionada directamente a partir de las dimensiones de papel del layout al DPI seleccionado — p. ej. una hoja A4 (210 × 297 mm) a calidad Normal se exporta a aproximadamente 1240 × 1754 px — por lo que el tamaño en píxeles del espacio modelo no se aplica.
 - El fondo sigue el **Style** de impresión seleccionado — blanco para Default y Monochrome, azul prusia profundo para Blueprint (ver *Estilos de impresión* arriba).
-- Las capas marcadas como **no trazables** se excluyen de la exportación.
+- Las capas marcadas como **no trazables** se excluyen de la exportación, salvo los objetos del modelo vistos a través de la ventana de una presentación.
 
 ## Referencia de teclado
 

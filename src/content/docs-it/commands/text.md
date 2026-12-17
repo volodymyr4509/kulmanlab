@@ -58,11 +58,12 @@ Invece di cliccare, digita una posizione esatta:
 
 ## Modifica con grip — riposizionamento
 
-Un'etichetta di testo selezionata espone un grip nel punto di ancoraggio:
+Un'etichetta di testo selezionata espone un grip nel punto di ancoraggio e grip sui bordi sinistro e destro del riquadro (un grip di bordo che coinciderebbe con l'ancoraggio non viene mostrato):
 
 | Grip | Posizione | Funzione |
 |------|-----------|---------|
-| **Ancoraggio** | In basso a sinistra del testo | Trascina per riposizionare l'etichetta |
+| **Ancoraggio** | Il punto di aggancio — in alto a sinistra nel nuovo testo | Trascina per riposizionare l'etichetta |
+| **Bordo sinistro / destro** | Al centro di ogni lato del riquadro | Trascina per impostare la larghezza di riferimento usata per l'a capo automatico |
 
 ## Selezione del testo
 
@@ -85,8 +86,44 @@ Un'etichetta di testo selezionata espone un grip nel punto di ancoraggio:
 
 Il testo non supporta **Offset**, **Trim** o **Extend**.
 
-La sezione **Proprietà** include anche allineamento orizzontale, larghezza di riferimento, interlinea e cornice.
+## Proprietà
+
+Quando un'etichetta di testo è selezionata, il pannello delle proprietà mostra:
+
+**Generale**
+
+| Proprietà | Predefinito | Significato |
+|----------|---------|---------|
+| Color | 256 (ByLayer) | Indice colore ACI |
+| Layer | `0` | Assegnazione del layer |
+
+**Geometria**
+
+| Proprietà | Significato |
+|----------|---------|
+| Position X / Position Y | Coordinate del punto di ancoraggio |
+| Height | Altezza base del testo in unità di disegno, copiata dallo StileTesto corrente alla creazione |
+| Rotation Degree | Rotazione antioraria in gradi |
+
+**Proprietà**
+
+| Proprietà | Significato |
+|----------|---------|
+| Attachment Point | Quale punto del riquadro di testo sta nella posizione: Top Left … Bottom Right |
+| Horizontal Alignment | Left, Center, Right o Justify entro la larghezza di riferimento |
+| Reference Width | Larghezza usata per l'a capo e l'allineamento del paragrafo; `0` significa nessuna larghezza esplicita |
+| Line Spacing | Moltiplicatore applicato tra le righe di testo |
+| Frame | Disegna una cornice rettangolare attorno al testo |
+
+Il testo non ha le proprietà Linetype, Linetype Scale o Thickness.
 
 ## DXF — entità MTEXT
 
-Le etichette sono memorizzate come entità **MTEXT**. Grassetto e corsivo usano `\f`, sottolineato `\L`/`\l`, barrato `\K`/`\k` e le altezze per carattere usano `\H`. Vengono conservati anche larghezza di riferimento, interlinea, allineamento del paragrafo, rotazione e punto di attacco. La cornice viene esportata con il flag MTEXT e una scala del bordo. Vedi [StileTesto](../text-style/) e [Gestione font](../font-manager/).
+Le etichette sono memorizzate come entità **MTEXT**. Grassetto e corsivo usano `\f`, sottolineato `\L`/`\l`, barrato `\K`/`\k`, pedice e apice usano pile `\S` e le altezze per carattere usano `\H`. Vengono conservati anche larghezza di riferimento, interlinea, allineamento del paragrafo, rotazione e punto di attacco. La cornice viene esportata con il flag MTEXT e una scala del bordo.
+
+## Comandi correlati
+
+| Comando | Cosa fa |
+|---|---|
+| [TextStyle](../text-style/) | Imposta la formattazione copiata dal nuovo testo |
+| [FontManager](../font-manager/) | Gestisce i font disponibili per Text e TextStyle |

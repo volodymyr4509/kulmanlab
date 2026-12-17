@@ -39,19 +39,19 @@ Un aperçu fantôme en direct des entités pivotées suit l'angle du curseur une
 
 **Angle saisi** — tapez un nombre (en degrés) à n'importe quel moment après que le point de base est placé. L'aperçu se cale sur l'angle saisi pendant que vous continuez à ajuster avant d'appuyer sur Entrée.
 
-**Angle par clic** — si aucune valeur n'est saisie, cliquer définit l'angle égal à `atan2(curseurY − baseY, curseurX − baseX)` — la direction du point de base vers le clic, en degrés.
+**Angle par clic** — si aucune valeur n'est saisie, cliquer définit l'angle égal à `atan2(curseurY − baseY, curseurX − baseX)` — la direction du point de base vers le clic, en degrés. Un curseur proche d'une direction de repérage angulaire s'accroche à cet angle.
 
 | Touche | Action |
 |--------|--------|
 | `0`–`9`, `.` | Ajouter un chiffre à la valeur d'angle |
 | `-` | Angle négatif (premier caractère uniquement) |
-| `C` | Basculer le mode Copie (avant de saisir un chiffre) |
+| `C` | Basculer le mode Copie |
 | `Retour arrière` | Supprimer le dernier caractère saisi |
 | `Entrée` | Appliquer la rotation à l'angle saisi |
 
 ## Faire pivoter une copie
 
-Appuyez sur **C** à l'invite d'angle — avant de saisir un chiffre — pour basculer le mode **Copie**, le même modèle d'option en ligne que l'option `Arc` de [Polyline](../polyline/) utilise. L'invite affiche l'état actuel sous la forme `[Copie=activé]` / `[Copie=désactivé]`, et appuyer à nouveau sur **C** le fait basculer en arrière.
+Appuyez sur **C** à l'invite d'angle — avant ou après avoir saisi l'angle —  pour basculer le mode **Copie**, le même modèle d'option en ligne que l'option `Arc` de [Polyline](../polyline/) utilise. L'invite affiche l'état actuel sous la forme `[Copie=activé]` / `[Copie=désactivé]`, et appuyer à nouveau sur **C** le fait basculer en arrière.
 
 Avec Copie activée, appliquer la rotation laisse la sélection originale intacte à sa place et ajoute à la place de nouvelles copies pivotées de chaque entité sélectionnée. Avec Copie désactivée (par défaut), la sélection pivote sur place comme d'habitude.
 
@@ -71,7 +71,7 @@ Valeurs courantes : `90` = quart de tour, `180` = demi-tour, `-90` = quart de to
 | `Entrée` / `Espace` | Confirmer la sélection |
 | `0`–`9`, `.`, `-` | Démarrer la saisie de coordonnée X (phase point de base), ou valeur d'angle (phase angle) |
 | `,` | Verrouiller X et passer à la saisie Y (phase point de base) |
-| `C` | Basculer le mode Copie (phase angle, avant de saisir un chiffre) |
+| `C` | Basculer le mode Copie (phase angle) |
 | `Retour arrière` | Supprimer le dernier caractère saisi |
 | `Entrée` | Confirmer la coordonnée ou appliquer la rotation |
 | `Échap` | Annuler et réinitialiser |

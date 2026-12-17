@@ -1,6 +1,6 @@
 ---
 title: Linetype-valitsin — Hallitse Viivakuvioita KulmanLab CAD:issa
-description: KulmanLab CAD -työkalurivin linetype-valitsin asettaa viivakuvion, jota käytetään kaikkiin uusiin piirrettyihin entiteetteihin. Tukee kaikkia nykyisestä DXF-tiedostosta ladattuja linetyyppejä sekä sisäänrakennettuja vaihtoehtoja ByLayer, ByBlock ja Continuous.
+description: KulmanLab CAD -työkalurivin linetype-valitsin asettaa viivakuvion, jota käytetään kaikkiin uusiin piirrettyihin entiteetteihin. Tukee kaikkia nykyisestä DXF-tiedostosta ladattuja linetyyppejä sekä sisäänrakennettuja viivatyyppejä Tason mukaan (ByLayer) ja Continuous.
 keywords: [CAD linetype, viivakuvio, katkoviiva, DXF linetype, ByLayer linetype, kulmanlab]
 group: interface
 order: 4
@@ -15,9 +15,8 @@ order: 4
 | Arvo | Merkitys |
 |-------|---------|
 | **From Layer** | Entiteetti perii tasolle määritetyn linetyypin. Näkyy DXF:ssä muodossa `ByLayer`. |
-| **ByBlock** | Entiteetti perii sen lohkon linetyypin, johon se kuuluu. Ei näkyvää vaikutusta lohkon ulkopuolella. |
 | **Continuous** | Yhtenäinen katkeamaton viiva — ei viivakuviota. |
-| **Nimetyt linetyypit** | Mikä tahansa nykyisestä DXF-tiedostosta ladattu linetyyppi (esim. `DASHED`, `CENTER`, `HIDDEN`, `PHANTOM` jne.). Valikko näyttää suoran esikatselun jokaisesta kuviosta ja sen määritysmerkkijonosta. |
+| **Nimetyt linetyypit** | Mikä tahansa piirustuksen katkoviivatyyppi (esim. `DASHED`, `CENTER`, `HIDDEN`, `PHANTOM` jne.). Valikko näyttää suoran esikatselun jokaisesta kuviosta ja sen määritysmerkkijonosta. |
 
 ## Miten se vaikuttaa
 
@@ -31,10 +30,10 @@ Jokaisella entiteetillä on myös **Linetype Scale** -ominaisuus (oletus `1`). V
 
 ## Käytettävissä olevat linetyypit
 
-Valikossa näkyvät vain linetyypit, jotka ovat nykyisessä ladatussa DXF-tiedostossa. Vasta luotu tiedosto sisältää vain vaihtoehdot `ByLayer`, `ByBlock` ja `Continuous`. Kun tuot DXF-tiedoston, kaikki tiedoston `$LTYPE`-taulukossa määritellyt linetyypit tulevat käyttöön.
+Valikossa näkyvät nykyisen piirustuksen linetyypit. Uudessa piirustuksessa on jo vakiosarja — `ACAD_ISO02W100`–`ACAD_ISO15W100` sekä `BORDER`, `CENTER`, `DASHDOT`, `DASHED`, `DIVIDE`, `DOT`, `HIDDEN` ja `PHANTOM` koossa `2` ja `X2`. Kun tuot DXF:n, sen `LTYPE`-taulukon linetyypit tulevat ensin ja niiden jälkeen ne vakiotyypit, joita tiedosto ei nimeä.
 
-Jos tarvitset tietyn linetyypin (esim. `DASHED2`), joka ei ole listalla, tuo DXF-tiedosto, joka sisältää sen — linetyyppi näkyy silloin valitsimessa nykyisen istunnon ajan.
+Jos tarvitset linetyypin, joka ei ole listalla, tuo DXF-tiedosto, joka sisältää sen — se näkyy valitsimessa kyseisessä piirustuksessa.
 
 ## DXF-yhteensopivuus
 
-Linetype-nimet tallennetaan merkkijonoina entiteettitietueisiin. `ByLayer` ja `ByBlock` ovat standardeja DXF-erikoisarvoja. Kaikki nimetyt linetyypit ja niiden viivakuviot säilyvät tarkasti viennissä ja kestävät täyden edestakaisen matkan ilman häviötä LibreCADissa, FreeCADissa ja muissa DXF-yhteensopivissa sovelluksissa.
+Linetype-nimet tallennetaan merkkijonoina entiteettitietueisiin. `ByLayer` ja `ByBlock` ovat standardeja DXF-erikoisarvoja. Nimetyt linetyypit ja niiden viiva-, väli- ja pistekuviot säilyvät viennissä. Yhdistettyyn linetyyppiin upotetut muodot tai teksti eivät säily.

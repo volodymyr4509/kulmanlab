@@ -8,11 +8,11 @@ order: 4
 
 # Print Manager
 
-Il comando `GestoreStampa` apre il **Print Manager** — una finestra di esportazione dedicata con canvas di anteprima live, selettore di formato (PNG / JPEG / WebP / PDF), un selettore di Stile di stampa (Default / Monochrome / Blueprint) e ritaglio area opzionale. Nulla viene inviato a una stampante fisica; l'output viene scaricato come file.
+Il comando `GestoreStampa` apre il **Print Manager** — una finestra di esportazione dedicata con canvas di anteprima live, selettore di formato (PNG / JPEG / WebP / PDF), un selettore di Stile di stampa (Default / Monochrome / Blueprint) e ritaglio area opzionale. Nulla viene inviato a una stampante fisica; l'output viene scaricato come file. Gli oggetti nascosti con [Isolate](../isolate/) o [Hide](../hide/) non vengono stampati, e l'area "adatta tutto" della finestra li esclude, così una parte isolata riempie la pagina.
 
 ## Aprire il Print Manager
 
-Clicca il pulsante **Print** nella barra degli strumenti o digita `GestoreStampa` nel terminale. Il Print Manager si apre immediatamente mostrando un'anteprima del viewport corrente.
+Clicca il pulsante **Gestore stampa** nella barra degli strumenti, digita `GestoreStampa` nel terminale o premi `Ctrl`+`P` (`Cmd`+`P` su macOS). Il Print Manager si apre immediatamente con un'anteprima dell'[area di esportazione](#selezione-di-unarea-di-esportazione-personalizzata).
 
 L'anteprima viene renderizzata attraverso esattamente lo stesso percorso di codice, alla stessa identica risoluzione in pixel, del file che alla fine esporterai — cambiare Qualità, Stile o l'area di esportazione ri-renderizza subito l'anteprima, quindi ciò che vedi è ciò che viene scaricato, non un'approssimazione.
 
@@ -20,7 +20,7 @@ L'anteprima viene renderizzata attraverso esattamente lo stesso percorso di codi
 
 La finestra ha due pannelli:
 - **Barra laterale sinistra** — tutti i controlli di esportazione.
-- **Pannello destro** — canvas di anteprima live che si aggiorna al cambio delle impostazioni.
+- **Pannello destro** — canvas di anteprima live che si aggiorna al cambio delle impostazioni. Scorri sopra di esso per zoomare e trascina per spostare; questo cambia solo l'anteprima, non l'esportazione.
 
 ### Controlli della barra laterale
 
@@ -31,6 +31,7 @@ La finestra ha due pannelli:
 | Menu a tendina **Style** | Default, Monochrome o Blueprint — vedi *Stili di stampa* sotto. Monochrome per impostazione predefinita per un output di stampa pulito |
 | Menu a tendina **Format** | PNG, JPEG, WebP o PDF |
 | Pulsante **Export** | Genera e scarica il file |
+| Pulsante **Annulla** | Chiude il Print Manager |
 
 ## Stili di stampa
 
@@ -57,7 +58,7 @@ Il menu a tendina **Quality** imposta il DPI a cui viene renderizzata l'esportaz
 
 Su carta grande i DPI vengono abbassati quanto basta perché il foglio stia in un’unica tela del browser, così la stampa non esce mai vuota: A1 in Max viene stampato a 568 DPI e A0 a 401. I DPI mostrati accanto al menu Quality sono quelli effettivamente usati, e da essi si ricavano gli spessori di linea e il formato della pagina PDF.
 
-Una Qualità più alta produce un'immagine più grande e nitida alla stessa dimensione fisica — gli spessori delle linee si scalano insieme alla risoluzione, quindi una linea mantiene lo stesso spessore *fisico* su carta a qualsiasi impostazione di Qualità, invece di apparire più sottile all'aumentare del DPI. L'unica eccezione è una linea sottile (spessore `0`), convenzionalmente definita come "la linea più sottile che il dispositivo di output può disegnare" — resta a una larghezza fissa di 1 pixel a qualsiasi livello di Qualità, come si comporta sul canvas live.
+Una Qualità più alta produce un'immagine più grande e nitida alla stessa dimensione fisica — gli spessori delle linee si scalano insieme alla risoluzione, quindi una linea mantiene lo stesso spessore *fisico* su carta a qualsiasi impostazione di Qualità, invece di apparire più sottile all'aumentare del DPI. Le linee capillari (spessore `0`) e quelle con spessore Default si scalano allo stesso modo. Con **Mostra spessori linea** disattivato nella barra di controllo, le linee sono invece disegnate con una larghezza sottile fissa in pixel che non si scala con la Qualità.
 
 Cambiare la Qualità ri-renderizza immediatamente l'anteprima, così vedi la nitidezza reale (e il compromesso sulla dimensione del file) prima di esportare.
 
@@ -73,7 +74,7 @@ Premi `Esc` durante la selezione dell'area per annullare e ripristinare l'area p
 
 Il canvas di anteprima si ridimensiona dinamicamente per corrispondere al **rapporto d'aspetto esatto** dell'area selezionata, in modo che l'anteprima sia accurata al pixel.
 
-L'area scelta viene ricordata separatamente per lo spazio Modello e per ogni layout fino al ricaricamento della pagina.
+L'area scelta viene ricordata separatamente per lo spazio Modello e per ogni layout finché non apri un altro disegno o ricarichi la pagina.
 
 ## Formati di esportazione
 
@@ -88,10 +89,10 @@ Il file esportato si chiama `kulman-<numero>.<est>` — il numero è l’istante
 
 ## Risoluzione e sfondo di esportazione
 
-- **Esportazione model space / viewport**: limitata a 2000 × 2000 pixel alla Qualità Normal predefinita (150 DPI), scalata proporzionalmente all'area selezionata; anche il limite si scala con la Qualità — Draft ha un limite inferiore, Presentation e Max un limite superiore (fino a 8000 × 8000 a Max/600 DPI).
-- **Esportazione layout (spazio carta)**: dimensionata direttamente dalle dimensioni carta del layout al DPI selezionato — es. un foglio A4 (210 × 297 mm) a Qualità Normal esporta a circa 1240 × 1754 px — quindi non è soggetta al limite di 2000 px del viewport.
+- **Esportazione dallo spazio Modello**: il lato più lungo dell'area selezionata è di 2000 pixel alla Qualità Normal predefinita (150 DPI), e l'altro lato segue le sue proporzioni. Questo si scala con la Qualità — 960 con Draft, 4000 con Presentation, 8000 con Max.
+- **Esportazione layout (spazio carta)**: dimensionata direttamente dalle dimensioni carta del layout al DPI selezionato — es. un foglio A4 (210 × 297 mm) a Qualità Normal esporta a circa 1240 × 1754 px — quindi la dimensione in pixel dello spazio Modello non si applica.
 - Lo sfondo segue lo **Style** di stampa selezionato — bianco per Default e Monochrome, blu Prussia profondo per Blueprint (vedi *Stili di stampa* sopra).
-- I livelli contrassegnati come **non-plotting** sono esclusi dall'esportazione.
+- I livelli contrassegnati come **non-plotting** sono esclusi dall'esportazione, tranne gli oggetti del modello visti attraverso il viewport di un layout.
 
 ## Riferimento tastiera
 

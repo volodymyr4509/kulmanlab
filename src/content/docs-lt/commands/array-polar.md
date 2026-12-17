@@ -29,7 +29,7 @@ Komanda `ArrayPolar` sukuria pasirinktų objektų kopijas aplink centro tašką,
 - Kampas ir Užpildymas yra du to paties pasakymo būdai, todėl pakeitus vieną, kitas perrašomas. Per visą apsisukimą paskutinis elementas sustoja vienu žingsniu prieš pirmąjį; per apsisukimo dalį jis patenka tiksliai į užpildymo kampą.
 - Norėdami pakeisti skaičių, paspauskite jo parinkties raidę. Raginimas iš anksto užpildytas dabartine reikšme — įveskite, kad ją pakeistumėte, ir paspauskite **Enter** arba **Space**; patvirtinus nepakeistą, masyvas lieka toks, koks buvo.
 - Elementai priima tik sveikuosius skaičius; Kampas ir Užpildymas priima dešimtainius ir pradžioje `-` pagal laikrodžio rodyklę. 0 kampas ar užpildymas atmetamas, taip pat kampas virš 180° ar užpildymas virš 360° — terminalas pasako kodėl.
-- Per mažas Kampas, kuriame netelpa visi elementai, išmeta tuos, kuriems nėra vietos, o terminalas praneša naują skaičių.
+- Per didelis Kampas, kuriame netelpa visi elementai, išmeta tuos, kuriems nėra vietos, o terminalas praneša naują skaičių.
 - Veikia su visais objektų tipais: kiekviena kopija yra originalas, pasuktas apie centrą ar perkeltas, lygiai taip, kaip tai darytų [Rotate](../rotate/) ir [Move](../move/).
 
 ## Klavišų nuoroda

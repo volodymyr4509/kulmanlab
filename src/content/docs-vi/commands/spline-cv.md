@@ -11,15 +11,38 @@ Lệnh `SplineĐiểmĐiềuKhiển` vẽ một **B-spline bậc ba** bằng cá
 
 ## Vẽ spline bằng điểm kiểm soát
 
-1. Gõ `SplineĐiểmĐiềuKhiển` trong terminal hoặc nhấp nút **Spline CV** trên thanh công cụ.
-2. **Nhấp để đặt điểm kiểm soát** — mỗi lần nhấp thêm một điểm.
+1. Gõ `SplineĐiểmĐiềuKhiển` trong terminal hoặc nhấp nút **Spline Control Vertices** trên thanh công cụ.
+2. **Nhấp để đặt điểm kiểm soát** — mỗi lần nhấp thêm một điểm. Hoặc gõ `X,Y` rồi nhấn **Enter** để nhập tọa độ chính xác.
 3. Nhấn **Enter** hoặc **Space** để kết thúc (yêu cầu ít nhất 2 điểm).
+
+```
+  CV ●         ● CV
+      \       /
+       \     /    ← đường cong bị hút về các CV
+        \   /         nhưng không đi qua chúng
+  CV ●   ●   ● CV (đầu/cuối: đường cong chạm tại đây)
+```
 
 Bản xem trước trực tiếp cập nhật khi bạn di chuyển con trỏ. Nhấn **Escape** để loại bỏ tất cả điểm đã đặt và thoát.
 
 ## Nhập tọa độ
 
-Thay vì nhấp, gõ vị trí chính xác cho bất kỳ điểm nào: gõ X, nhấn `,`, gõ Y, nhấn **Enter**.
+Thay vì nhấp, gõ vị trí chính xác cho bất kỳ điểm kiểm soát nào:
+
+1. Gõ giá trị X.
+2. Nhấn `,` — terminal hiển thị `[X], [Y{cursor}]`.
+3. Gõ giá trị Y.
+4. Nhấn **Enter** để đặt điểm.
+
+## Tham khảo phím tắt
+
+| Phím | Hành động |
+|------|-----------|
+| `0`–`9`, `.`, `-` | Bắt đầu nhập tọa độ X |
+| `,` hoặc `Space` | Khóa X và chuyển sang nhập Y |
+| `Backspace` | Xóa ký tự cuối |
+| `Enter` / `Space` | Xác nhận tọa độ đã gõ, hoặc kết thúc spline nếu không có nhập liệu và ≥ 2 điểm tồn tại |
+| `Escape` | Loại bỏ tất cả điểm và thoát |
 
 ## Chỉnh sửa điểm kéo — định hình lại qua điểm kiểm soát
 
@@ -54,6 +77,26 @@ Không có điểm kéo "di chuyển cả spline". Để dời cả spline, dùn
 
 Spline hỗ trợ **Trim** và **Offset**, nhưng không hỗ trợ **Extend**.
 
+## Thuộc tính
+
+**Chung**
+
+| Thuộc tính | Mặc định | Ý nghĩa |
+|------------|----------|---------|
+| Color | 256 (ByLayer) | Chỉ số màu ACI |
+| Layer | `0` | Lớp được gán |
+| Linetype | ByLayer | Mẫu kiểu đường có tên |
+| Linetype Scale | 1 | Hệ số tỉ lệ cho mẫu kiểu đường |
+| Lineweight | ByLayer | Độ rộng nét trên màn hình và khi in |
+
+**Hình học**
+
+| Thuộc tính | Ý nghĩa |
+|------------|---------|
+| Degree | Bậc đa thức — 3 (bậc ba) với spline vẽ bằng lệnh này; spline nhập vào giữ bậc của nó |
+| Control Vertices | Tọa độ mọi CV |
+| Fit Points | Trống với spline CV; chỉ có ở spline qua điểm |
+
 ## Spline CV vs Spline Fit — cái nào dùng
 
 | | Spline CV | Spline Fit |
@@ -63,28 +106,6 @@ Spline hỗ trợ **Trim** và **Offset**, nhưng không hỗ trợ **Extend**.
 | Tác dụng chỉnh sửa điểm kéo | CV di chuyển → đường cong bị hút | Điểm khớp di chuyển → đường cong được tái nội suy |
 | Tốt nhất cho | Đường cong thẩm mỹ mượt mà, đường tự do | Đường cong phải chạm tọa độ cụ thể |
 
-## Tham khảo phím tắt
-
-| Phím | Hành động |
-|------|-----------|
-| `0`–`9`, `.`, `-` | Bắt đầu nhập tọa độ X |
-| `,` | Khóa X và chuyển sang nhập Y |
-| `Backspace` | Xóa ký tự cuối |
-| `Enter` / `Space` | Xác nhận tọa độ đã gõ (chỉ Enter), hoặc kết thúc spline nếu không có nhập liệu và ≥ 2 điểm tồn tại |
-| `Escape` | Loại bỏ tất cả điểm và thoát |
-
-## Thuộc tính
-
-**Chung**: Color (256, ByLayer), Layer (`0`), Linetype (ByLayer), Linetype Scale (1), Thickness (0).
-
-**Hình học**
-
-| Thuộc tính | Ý nghĩa |
-|------------|---------|
-| Degree | Bậc đa thức — luôn là 3 (bậc ba) |
-| Control Vertices | Tọa độ mọi CV |
-| Fit Points | Trống với spline CV; chỉ có ở spline qua điểm |
-
 ## DXF — thực thể SPLINE (dạng điểm kiểm soát)
 
-Spline CV được lưu dưới dạng thực thể `SPLINE` trong tệp DXF, lưu trữ bậc, vector nút và tất cả tọa độ điểm kiểm soát. `splineFlag` được đặt là `9` (spline CV) để dạng được bảo toàn khi tải lại.
+Spline CV được lưu dưới dạng thực thể `SPLINE` trong tệp DXF, lưu bậc, vector nút và tọa độ mọi điểm kiểm soát. Mọi thuộc tính — màu, lớp, kiểu đường, tỉ lệ kiểu đường và độ dày nét — được bảo toàn. Dạng được giữ khi tải lại, vì spline CV không mang điểm khớp. Mọi ứng dụng DXF hỗ trợ `SPLINE` với dữ liệu CV đều đọc đúng.

@@ -27,6 +27,7 @@ Samfurin yana ɗaure da **wurin dubawa** na kwafin — kusurwar ƙasa ta hagu ta
 | **Motsi** | Ana motsa abubuwan da nisan alamar linzami − wurin dubawa |
 | **Haɗa yadudduka** | Duk yadudduka da aka ambata amma ba sa cikin zanen da ake nufi ana ƙara su bisa suna |
 | **Haɗa nau'ikan layi** | Duk nau'ikan layi da aka ambata amma ba sa cikin zanen da ake nufi ana ƙara su bisa suna |
+| **Haɗa bulo** | Duk wata ma'anar bulo da zanen da ake liƙawa bai da ita ana ƙara ta da suna; idan yana da mai wannan suna, nasa ake amfani da shi |
 | **Zaɓi** | Ana share zaɓin da ya gabata kuma abubuwan da aka manna su ne suka zama zaɓi |
 
 ### Haɗa yadudduka da nau'ikan layi

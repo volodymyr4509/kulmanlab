@@ -8,7 +8,7 @@ order: 4
 
 # Dimension Linear
 
-Příkaz `dimlinear` umístí vodorovnou nebo svislou kótu mezi dva počátky rozměrových čar. Kótovací čára vede vždy dokonale vodorovně nebo dokonale svisle — nelze ji umístit pod libovolným úhlem. Potřebujete-li kótu rovnoběžnou s šikmou úsečkou, použijte [Dimension Aligned](../dim-aligned/).
+Příkaz `DimensionLinear` (alias `dli`) umístí vodorovnou nebo svislou kótu mezi dva počátky rozměrových čar. Kótovací čára vede vždy dokonale vodorovně nebo dokonale svisle — nelze ji umístit pod libovolným úhlem. Potřebujete-li kótu rovnoběžnou s šikmou úsečkou, použijte [Dimension Aligned](../dim-aligned/).
 
 ## Anatomie lineární kóty
 
@@ -25,7 +25,7 @@ Příkaz `dimlinear` umístí vodorovnou nebo svislou kótu mezi dva počátky r
 
 ## Umístění lineární kóty
 
-1. Napište `dimlinear` do terminálu nebo klikněte na tlačítko **Dimension Linear** v panelu nástrojů.
+1. Napište `DimensionLinear` (nebo `dli`) do terminálu nebo klikněte na tlačítko **Dimension Linear** v panelu nástrojů.
 2. **Klikněte na počátek první rozměrové čáry** (p1), nebo napište `X,Y` a stiskněte **Enter** pro přesnou souřadnici.
 3. **Klikněte na počátek druhé rozměrové čáry** (p2). Zadávání souřadnic funguje i zde.
 4. **Přesuňte kurzor** a umístěte kótovací čáru. Orientace se určí automaticky podle polohy kurzoru.

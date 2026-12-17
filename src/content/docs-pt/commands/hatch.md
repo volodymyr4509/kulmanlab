@@ -34,7 +34,7 @@ O comando `Hachura` preenche a região que envolve um ponto clicado com um padr�
 
 ## O que pode formar um contorno
 
-Qualquer combinação destes tipos de entidade pode formar um contorno, em qualquer combinação, desde que se conectem ponta a ponta sem nenhuma lacuna:
+Qualquer combinação destes tipos de entidade pode formar um contorno, em qualquer combinação, desde que se encontrem ponta a ponta ou se cruzem, sem nenhuma lacuna:
 
 - [Line](../line/)
 - [Arc](../arc/)
@@ -43,11 +43,11 @@ Qualquer combinação destes tipos de entidade pode formar um contorno, em qualq
 - [Polyline](../polyline/) (aberta ou fechada) e [Rectangle](../rectangle/)
 - [Spline CV / Spline Fit](../spline-cv/) — cada laço de uma spline que cruza a si mesma é uma região própria
 
-As entidades Text, Multileader e Dimension nunca são tratadas como contornos.
+As entidades Text, Multileader, Dimension, Point e outros Hatch nunca são tratadas como contornos. A geometria dentro de referências de bloco conta; objetos em camadas congeladas ou ocultos com [Isolate](../isolate/) ou [Hide](../hide/) não.
 
 ## Ilhas
 
-Tudo o que está completamente fechado dentro da região que você clicou — um círculo, uma polilinha fechada, o contorno de outro hatch — se torna uma **ilha**: o preenchimento para na sua borda e a própria ilha permanece vazia. Coloque uma forma fechada dentro de outra forma fechada e o preenchimento se alterna, buraco dentro de um preenchimento dentro de um buraco, seguindo a mesma regra dentro/fora em cada nível.
+Tudo o que está completamente fechado dentro da região que você clicou — um círculo, uma polilinha fechada, linhas que fecham um laço — se torna uma **ilha**: o preenchimento para na sua borda e a própria ilha permanece vazia. Coloque uma forma fechada dentro de outra forma fechada e o preenchimento se alterna, buraco dentro de um preenchimento dentro de um buraco, seguindo a mesma regra dentro/fora em cada nível.
 
 ## Quando uma seleção falha
 
@@ -64,7 +64,7 @@ O comando permanece ativo após uma seleção falhada — leia a mensagem, corri
 
 ## Escolhendo um padrão
 
-Todo novo hatch começa preenchido com `ANSI31` (ou qualquer padrão que o *último* hatch que você editou usava) — não há seletor de padrão antes de desenhar. Para usar um padrão diferente:
+Todo novo hatch começa preenchido com `ANSI31` (ou o padrão que você *escolheu por último* no seletor de padrões) — não há seletor de padrão antes de desenhar. Para usar um padrão diferente:
 
 1. Selecione um hatch existente e abra seu campo **Pattern** no painel de propriedades — isso abre o seletor de padrões, uma grade de amostras nomeadas agrupadas por origem de cada padrão.
 2. Clique em um padrão para aplicá-lo — o preenchimento é atualizado instantaneamente.
@@ -95,6 +95,7 @@ Um hatch selecionado agarra seu contorno da mesma forma que uma Polyline agarra 
 | **Canto** | Move esse canto. Uma borda reta segue exatamente; um arco se reajusta para continuar passando por ambos os vizinhos; uma borda de elipse ou spline só pode pousar em algum lugar na sua própria curva, então o canto se prende ao ponto mais próximo nela |
 | **Meio da borda — borda de linha, elipse ou spline** | Desliza toda a borda; as bordas de ambos os lados são cortadas ou estendidas para permanecerem unidas a ela |
 | **Meio da borda — borda de arco** | **Curva** o arco através do cursor em vez de deslizá-lo — ambas as extremidades permanecem exatamente onde estavam, e nada mais no contorno se move |
+| **Ponto de controle ou de ajuste de spline** | Curva essa aresta spline; as arestas de cada lado acompanham |
 | **Centro** (hatch inteiro) | Ativa [Move](../move/) para todo o hatch |
 
 Uma pré-visualização de arraste exibe o contorno como um contorno tracejado em vez de um preenchimento sólido enquanto você arrasta — o preenchimento original permanece visível por baixo até você soltar, já que uma pré-visualização só pode pintar sobre o que já existe, nunca remover nada dele.

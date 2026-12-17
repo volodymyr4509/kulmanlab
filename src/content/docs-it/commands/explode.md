@@ -18,18 +18,18 @@ Due modi per eseguirlo, lo stesso schema di [Delete](../delete/):
 
 **Seleziona prima, poi esplodi** — il percorso più veloce:
 
-1. Seleziona una o più polilinee sul canvas.
+1. Seleziona una o più polilinee o riferimenti a blocco sul canvas.
 2. Digita `Esplodi` nel terminale o scegli **Explode** dal menu a discesa del pannello Edit.
 
-Le polilinee selezionate vengono esplose istantaneamente — nessun passaggio di conferma separato, poiché qualcosa è già selezionato.
+Le polilinee e i riferimenti a blocco selezionati vengono esplosi istantaneamente — nessun passaggio di conferma separato, poiché qualcosa è già selezionato.
 
 **Attiva, poi seleziona**:
 
 1. Digita `Esplodi` o scegli **Explode** dal menu a discesa senza nulla selezionato.
 2. **Seleziona polilinee o riferimenti a blocco** — fai clic per alternare o trascina per selezionare per area.
-3. Premi **Invio** o **Spazio** per confermare ed esplodere le polilinee selezionate.
+3. Premi **Invio** o **Spazio** per confermare ed esplodere la selezione.
 
-Durante la selezione vengono presi solo polilinee e riferimenti a blocco: un clic su una Line, un Circle o qualsiasi altra entità non fa nulla, e un trascinamento d’area ignora tutto il resto all’interno o che lo attraversa.
+Durante la selezione vengono presi solo polilinee e riferimenti a blocco: un clic su una Line, un Circle o qualsiasi altra entità segnala soltanto `Impossibile esplodere questo oggetto`, e un trascinamento d’area ignora tutto il resto all’interno o che lo attraversa.
 
 ## Cosa ne esce
 
@@ -48,7 +48,7 @@ L'esplosione è annullabile in un solo passaggio con [Undo](../undo/), come qual
 
 | Metodo | Comportamento |
 |--------|---------------|
-| **Clic** | Aggiunge o toglie dalla selezione la polilinea o il riferimento a blocco sotto il cursore; un clic su un’altra entità non fa nulla |
+| **Clic** | Aggiunge o toglie dalla selezione la polilinea o il riferimento a blocco sotto il cursore; un clic su un’altra entità non seleziona nulla |
 | **Trascina a destra** (rigido) | Seleziona solo polilinee e riferimenti a blocco interamente nel riquadro |
 | **Trascina a sinistra** (intersezione) | Seleziona polilinee e riferimenti a blocco che intersecano il bordo del riquadro |
 | **Enter** / **Space** | Conferma e scompone la selezione |

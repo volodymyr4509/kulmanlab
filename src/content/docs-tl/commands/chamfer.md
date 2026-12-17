@@ -48,8 +48,8 @@ Ang arc segment ng polyline ay hindi kailanman pinipili para sa chamfer — stra
 
 ## Ano ang Ginagawa ng Command
 
-- Ang endpoint (o polyline vertex) ng unang entity na pinakamalapit sa intersection ay inilipat papunta sa punto **T1**, na nasa distansyang d1 mula sa intersection sa unang entity.
-- Ang endpoint (o polyline vertex) ng ikalawang entity na pinakamalapit sa intersection ay inilipat papunta sa punto **T2**, na nasa distansyang d2 mula sa intersection sa ikalawang entity.
+- Ang endpoint ng unang entity (o vertex ng polyline) na nasa kabilang panig ng interseksyon mula sa iyong click — ang mas malapit kapag hindi nagtatawid ang mga entity — ay inililipat sa puntong **T1**, na nasa layong d1 sa kahabaan ng unang entity mula sa interseksyon.
+- Ang endpoint ng ikalawang entity (o vertex ng polyline), na pinili sa parehong paraan, ay inililipat sa puntong **T2**, na nasa layong d2 sa kahabaan ng ikalawang entity mula sa interseksyon.
 - May bagong Line entity na isinisingit mula sa **T1** papunta sa **T2**.
 
 Minamana ng isinisingit na linya ang kasalukuyang lineweight, color, layer, at linetype settings.
@@ -60,7 +60,7 @@ Minamana ng isinisingit na linya ang kasalukuyang lineweight, color, layer, at l
 |-----|--------|
 | `0`–`9`, `.` | Idagdag ang digit sa kasalukuyang distance value |
 | `Backspace` | Tanggalin ang huling na-type na character |
-| `Enter` | Kumpirmahin ang na-type na distansya at magpatuloy |
+| `Enter` / `Space` | Kumpirmahin ang na-type na distansya at magpatuloy |
 | `Escape` | Kanselahin at mag-reset |
 
 ## Supported na mga Entity

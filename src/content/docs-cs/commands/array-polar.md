@@ -29,7 +29,7 @@ Příkaz `ArrayPolar` vytvoří kopie vybraných objektů kolem středového bod
 - Úhel a Výplň jsou dva způsoby, jak říct totéž, takže změna jednoho přepíše druhé. Po celém kruhu se poslední položka zastaví o krok před první; po části kruhu dopadne přesně na úhel výplně.
 - Chcete-li změnit číslo, stiskněte písmeno jeho volby. Výzva je předvyplněna aktuální hodnotou — psaním ji nahradíte a potvrdíte **Enter** nebo **Space**; potvrzení beze změny nechá pole, jak bylo.
 - Počet bere jen celá čísla; Úhel a Výplň desetinná čísla a úvodní `-` pro směr po hodinách. Úhel nebo výplň 0 se odmítne, stejně jako úhel nad 180° či výplň nad 360° — terminál řekne proč.
-- Příliš malý Úhel, do něhož se nevejdou všechny položky, vynechá ty bez místa a terminál oznámí nový počet.
+- Příliš velký Úhel, do něhož se nevejdou všechny položky, vynechá ty bez místa a terminál oznámí nový počet.
 - Funguje na všechny typy objektů: každá kopie je originál otočený kolem středu, nebo přesunutý, přesně jako by to udělal [Rotate](../rotate/) a [Move](../move/).
 
 ## Přehled kláves

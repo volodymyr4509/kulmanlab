@@ -1,6 +1,6 @@
 ---
 title: "ObjectSnapSettings-Befehl — Zeichnungseinstellungen in einem Fenster"
-description: "Der Befehl ObjectSnapSettings öffnet das Fenster Zeichnungseinstellungen — Objektfang, Winkelverfolgung, Pins, Raster, getippte Eingabe, Lasso und Anzeige — jede neben der Liste mit einer kleinen Zeichnung erklärt."
+description: "Der Befehl ObjectSnapSettings öffnet das Fenster Zeichnungseinstellungen — Objektfang, Winkelverfolgung, Objektfangspuren, Raster, getippte Eingabe, Lasso und Anzeige — jede neben der Liste mit einer kleinen Zeichnung erklärt."
 keywords: ["Objektfang-Einstellungen CAD", "Tangentenfang CAD", "Lotfang CAD", "Zeichnungseinstellungen", "object snap", "kulmanlab"]
 group: interface
 order: 9
@@ -9,7 +9,7 @@ order: 9
 
 # Object Snap Settings
 
-Der Befehl `Objektfangeinstellungen` öffnet das Fenster **Zeichnungseinstellungen**, das alle Einstellungen der Steuerleiste enthält. Jede Einstellung wird neben der Liste mit einer kleinen Zeichnung erklärt, die so gezeichnet ist, wie die Zeichenfläche sie zeichnet. Öffnen Sie es mit der Zahnrad-Schaltfläche in der Steuerleiste oder tippen Sie `Objektfangeinstellungen`. Eine hier geänderte Einstellung entspricht dem Umschalten ihrer Schaltfläche in der Leiste.
+Der Befehl `Objektfangeinstellungen` öffnet das Fenster **Zeichnungseinstellungen**, das die Zeichnungseinstellungen der Steuerleiste enthält. Jede Einstellung wird neben der Liste mit einer kleinen Zeichnung erklärt, die so gezeichnet ist, wie die Zeichenfläche sie zeichnet. Öffnen Sie es mit der Zahnrad-Schaltfläche in der Steuerleiste oder tippen Sie `Objektfangeinstellungen`. Eine hier geänderte Einstellung entspricht dem Umschalten ihrer Schaltfläche in der Leiste und wirkt sofort; **OK** behält die Änderungen, **Abbrechen** oder Schließen des Fensters stellt den vorherigen Stand wieder her.
 
 ## Die Einstellungen
 
@@ -19,7 +19,7 @@ Das Fenster hat vier Gruppen. Unter **Objektfang** steht jeder Fang eingerückt 
 
 | Einstellung | Was sie bewirkt |
 |---|---|
-| `OSNAP` | Schaltet alle Fänge an der Zeichnung auf einmal ein oder aus: Punkte, Schnittpunkte, Tangenten, Lote, Parallelen, Verlängerungen und nächste Punkte. Jeder behält seine eigene Einstellung. Rasterfang, Pins und Winkelverfolgung bleiben unberührt. Wird auch mit **F3** umgeschaltet. Standardmäßig an. |
+| `OSNAP` | Schaltet alle Fänge an der Zeichnung auf einmal ein oder aus: Punkte, Schnittpunkte, Tangenten, Lote, Parallelen, Verlängerungen und nächste Punkte. Jeder behält seine eigene Einstellung. Rasterfang, Objektfangspuren und Winkelverfolgung bleiben unberührt. Wird auch mit **F3** umgeschaltet. Standardmäßig an. |
 | `INT` | Der Cursor rastet dort ein, wo sich zwei Linien, Bögen, Kreise oder andere Formen kreuzen. Wird er auf einem Winkel gehalten, rastet er auch dort ein, wo diese Richtung etwas Gezeichnetes kreuzt. Standardmäßig an. |
 | `TANG` | Während eine Linie von einem Punkt aus gezeichnet wird, rastet der Cursor dort ein, wo sie einen Kreis, Bogen, eine Ellipse oder einen Spline gerade berührt. Funktioniert in Linie, Polylinie und anderen Befehlen sowie beim Ziehen eines Linien- oder Polylinienendes. Standardmäßig aus. |
 | `PERP` | Während eine Linie von einem Punkt aus gezeichnet wird, den Cursor in die Nähe einer Linie, eines Bogens, Kreises, einer Ellipse, eines Splines oder einer Polylinie führen: Er rastet dort ein, wo die neue Linie sie im rechten Winkel trifft, gekennzeichnet durch einen grünen rechten Winkel. Funktioniert in Linie, Polylinie und anderen Befehlen, beim Ziehen des Endes einer Linie oder Polylinie und durch Layout-Ansichtsfenster hindurch. Standardmäßig aus. |
@@ -36,8 +36,7 @@ Diese Fänge konkurrieren nach Abstand: Der dem Cursor nächste gewinnt. Ein Lot
 | Einstellung | Was sie bewirkt |
 |---|---|
 | `ANGL` | Kommt der Cursor einem dieser Winkel vom letzten Punkt nahe, rastet er in diese Richtung ein, gezeigt als gestrichelter Strahl. Solange er eingerastet ist, eine Länge eingeben und Enter drücken, um den Punkt in diesem Abstand zu setzen. Sind mehrere Strahlen in Reichweite — eine Winkelstufe, eine markierte Linie, eine Verlängerung —, gewinnt der dem Cursor nächste. |
-| `PINS` | Den Cursor kurz auf einem Fangpunkt ruhen lassen, um ihn anzuheften; er wird mit einem grünen Plus markiert. Ein angehefteter Punkt sendet waagerechte und senkrechte Hilfslinien aus; der Cursor rastet auf ihnen und an ihren Schnittpunkten ein. |
-| `DIST` | Unter `PINS` und ausgeblasst, solange Pins aus sind. Der zuletzt angeheftete Punkt dient als Startpunkt: Rastet der Cursor in einem Winkel vom Pin ein, eine Länge eingeben und Enter drücken, um den Punkt in diesem Abstand zu setzen. |
+| `OTRACK` | **Objektfangspuren.** Den Cursor kurz auf einem Fangpunkt ruhen lassen, um ihn anzuheften; er wird mit einem grünen Plus markiert. Ein angehefteter Punkt sendet waagerechte und senkrechte Hilfslinien aus; der Cursor rastet auf ihnen und an ihren Schnittpunkten ein. Der zuletzt angeheftete Punkt kann außerdem als Startpunkt dienen: Rastet der Cursor in einem Winkel von ihm ein, eine Länge eingeben und Enter drücken, um den Punkt in diesem Abstand zu setzen. |
 
 ### Raster
 
@@ -58,10 +57,10 @@ Diese Fänge konkurrieren nach Abstand: Der dem Cursor nächste gewinnt. Ein Lot
 
 ## In der Steuerleiste
 
-`LWT`, `GRID`, `SNAP`, `ANGL`, `PINS`, `DIST`, `REL`, `LASSO` und `LOCK` sind Schaltflächen in der Leiste, als Zeichen statt als Wörter gezeichnet: grau, wenn aus, in der Akzentfarbe, wenn an. Fahren Sie mit der Maus darüber, um den Namen zu sehen, bei `ANGL` auch den verwendeten Winkel. Die Kürzel in diesem Fenster benennen dieselben Schaltflächen. Die Objektfänge liegen in einer Liste hinter der Schaltfläche mit einem Quadrat und einem kleinen Griff an der Ecke, neben dem Zahnrad; sie leuchtet, solange der Objektfang an ist. Jede Zeile der Liste zeigt die Markierung, die die Zeichenfläche dafür verwendet, ihren Namen und ein Häkchen. Eine Trennlinie setzt **Objektfang** ab, und die Zeilen darunter blassen aus, solange er aus ist. Eine Zeile, bei der nur das Häkchen entfernt ist, blasst nicht aus; das tun nur Zeilen, deren übergeordneter Schalter aus ist. Drücken Sie jederzeit **F3**, auch mitten in einem Befehl oder beim Tippen, um den Objektfang ein- und auszuschalten.
+`LWT`, `GRID`, `SNAP`, `ANGL`, `REL`, `LASSO` und `OTRACK` sind Schaltflächen in der Leiste, als Zeichen statt als Wörter gezeichnet: grau, wenn aus, in der Akzentfarbe, wenn an. Fahren Sie mit der Maus darüber, um den Namen zu sehen, bei `ANGL` auch den verwendeten Winkel. Die Kürzel in diesem Fenster benennen dieselben Schaltflächen. In einem Layout mit ausgewähltem Ansichtsfenster stehen dessen Sperre und Maßstab zuerst in der Leiste. Die Objektfänge liegen in einer Liste hinter der Schaltfläche mit einem Quadrat und einem kleinen Griff an der Ecke, vor der Schaltfläche zur Objektisolierung und dem Zahnrad; sie leuchtet, solange der Objektfang an ist. Jede Zeile der Liste zeigt die Markierung, die die Zeichenfläche dafür verwendet, ihren Namen und ein Häkchen. Eine Trennlinie setzt **Objektfang** ab, und die Zeilen darunter blassen aus, solange er aus ist. Eine Zeile, bei der nur das Häkchen entfernt ist, blasst nicht aus; das tun nur Zeilen, deren übergeordneter Schalter aus ist. Drücken Sie jederzeit **F3**, auch mitten in einem Befehl oder beim Tippen, um den Objektfang ein- und auszuschalten.
 
-Standardwerte: Objektfang, Schnittpunkt, Rasteranzeige, Pins, Abstandsverfolgung und Linienstärken sind an; die Winkelverfolgung startet bei 45°. Rasterfang, Tangente, Lot, Parallele, Verlängerung, Nächster, relative Eingabe und Lasso sind aus. **Auf Standard zurücksetzen** setzt alle Einstellungen auf ihren Anfangszustand zurück.
+Standardwerte: Objektfang, Schnittpunkt, Rasteranzeige, Objektfangspuren und Linienstärken sind an; die Winkelverfolgung startet bei 45°. Rasterfang, Tangente, Lot, Parallele, Verlängerung, Nächster, relative Eingabe und Lasso sind aus. **Auf Standard zurücksetzen** setzt alle Einstellungen auf ihren Anfangszustand zurück.
 
 ---
 
-*Verwandt: [Vector Pins](../../interface/vector-pins/), [Abstandsverfolgung](../../interface/distance-tracking/), [Raster & Einrasten](../../interface/grid-snap/), [Koordinateneingabe](../../interface/coordinate-entry/)*
+*Verwandt: [Objektfangspuren](../../interface/vector-pins/), [Abstandsverfolgung](../../interface/distance-tracking/), [Raster & Einrasten](../../interface/grid-snap/), [Koordinateneingabe](../../interface/coordinate-entry/)*

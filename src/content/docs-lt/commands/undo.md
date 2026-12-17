@@ -23,12 +23,12 @@ Kiekvienas iškvietimas atšaukia vieną užfiksuotą veiksmą. Iškvieskite kel
 | Detalė | Reikšmė |
 |--------|---------|
 | Žingsnių kiekvienam failui | Iki **20** |
-| Saugykla | Naršyklė (IndexedDB / localStorage), pagal failo pavadinimą |
+| Saugykla | Naršyklė (IndexedDB), pagal failo pavadinimą |
 | Išlieka perkraunant puslapį | Taip — istorija atkuriama vėl atvėrus failą |
 | Naujas veiksmas po atšaukimo | Išvalo visus redo įrašus prieš dabartinę padėtį |
 | Seniausias įrašas kai pilna | Atmetamas, kad atsirastų vietos naujausiam pakeitimui |
 
-Užfiksuojamas kiekvienas objektų pakeitimas: naujų objektų braižymas, objektų ištrynimas, galų redagavimas rankenėlėmis, Move, Rotate, Scale, Mirror, Trim, Extend ir Offset taikymas — visi sukuria istorijos įrašus.
+Užfiksuojamas kiekvienas objektų pakeitimas: naujų objektų braižymas, objektų ištrynimas, galų redagavimas rankenėlėmis, Move, Rotate, Scale, Mirror, Trim, Extend ir Offset taikymas — visi sukuria istorijos įrašus. Maketų ir jų rodinio langų pakeitimai taip pat įrašomi; sluoksnių, linijų tipų ir stilių pakeitimai – ne.
 
 ## Undo ir Redo
 

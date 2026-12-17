@@ -44,7 +44,7 @@ Sen sijaan, että napsauttaisit toista kulmaa, paina `M` heti ensimmäisen kulma
 3. **Siirrä kohdistinta** ensimmäisen kulman ympärillä — suorakulmio esikatsellaan elävästi siinä neljänneksessä (ylävasen, yläoikea, alavasen, alaoikea), jonka päällä kohdistin kulloinkin on.
 4. **Napsauta** sijoittaaksesi sen kyseiseen suuntaan.
 
-Paina `M` uudelleen suunnanvalintavaiheessa syöttääksesi leveyden ja korkeuden uudelleen, valmiiksi täytettynä juuri kirjoittamallasi.
+Paina `M` suunnanvalintavaiheessa sulkeaksesi Mittojen syötön ja palataksesi vastakkaisen kulman valintaan; paina `M` uudelleen syöttääksesi leveyden ja korkeuden taas, valmiiksi täytettynä juuri kirjoittamallasi.
 
 Leveys ja korkeus muistetaan viimeksi mitoitetusta suorakulmiosta: molemmissa kehotteissa edellinen arvo näkyy valmiiksi täytettynä ja valmiina vahvistettavaksi **Enter**-näppäimellä, tai voit vain alkaa kirjoittaa korvataksesi sen uudella luvulla.
 
@@ -54,8 +54,8 @@ Leveys ja korkeus muistetaan viimeksi mitoitetusta suorakulmiosta: molemmissa ke
 |-----|--------|
 | `0`–`9`, `.`, `-` | Aloita X-koordinaatin syöttö, tai (Mittojen syöttö -tilassa) leveys-/korkeuskenttä |
 | `,` | Lukitse X ja siirry Y:n syöttöön |
-| `M` | Ensimmäisen kulman jälkeen: vaihda Mittojen syöttöön; suunnanvalintavaiheessa: syötä leveys/korkeus uudelleen |
-| `Enter` | Vahvista kirjoitettu koordinaatti, leveys tai korkeus |
+| `M` | Ensimmäisen kulman jälkeen: kytke Mittojen syöttö päälle; paina uudelleen kytkeäksesi sen pois |
+| `Enter` / `Space` | Vahvista kirjoitettu koordinaatti, leveys tai korkeus |
 | `Escape` | Peruuta |
 
 Sivut ovat aina vaaka- ja pystysuoria — rectangle-komennolle ei ole kulmalukitusta.
@@ -69,7 +69,7 @@ Valittu suorakulmio näyttää kahvat jokaisessa kulmassa ja jokaisen sivun kesk
 | **Kulma** | Jokainen 4 kärjestä | Vedä siirtääksesi kyseisen kärjen; kaksi viereistä sivua venyy seuraamaan — vastakkainen kulma pysyy kiinteänä |
 | **Sivun keskipiste** | Jokaisen 4 sivun keskus | Vedä siirtääksesi kyseisen sivun molempia päätepisteitä yhdessä, säilyttäen sivun pituuden ja kulman |
 
-Kulmakahvan vetäminen muuttaa suorakulmion muuksi kuin suorakulmaiseksi nelikulmioksi. Jos tarvitset vain eri kokoisen suorakulmion, vedä kulmaa pitäen sivut suunnilleen ortogonaalisina, tai poista se ja piirrä uusi.
+Kulmakahvan vetäminen muuttaa suorakulmion muuksi kuin suorakulmaiseksi nelikulmioksi. Muuttaaksesi kokoa niin, että muoto pysyy suorakulmiona, vedä sivun keskipistettä suoraan ulospäin tai käytä [Stretch](../stretch/)-komentoa.
 
 ## Suorakulmioiden valitseminen
 
@@ -94,6 +94,9 @@ Kaikki polylinjan muokkauskomennot pätevät. Suorakulmio on suljettu polylinja,
 | [Scale](../scale/) | Skaalaa kaikkia neljää kärkeä yhtenäisesti perustepisteestä |
 | [Offset](../offset/) | Luo rinnakkaisen (sisään- tai ulospäin suuntautuvan) suorakulmion kiinteällä etäisyydellä |
 | [Trim](../trim/) | Poistaa kahden leikkauspisteen välisen osan, jolloin jää avoin polylinja |
+| [Fillet](../fillet/) | Pyöristää kulman tangentiaalisella kaarella |
+| [Chamfer](../chamfer/) | Viistää kulman |
+| [Explode](../explode/) | Hajottaa suorakulmion neljäksi erilliseksi viivaksi |
 | [Delete](../delete/) | Poistaa suorakulmion piirustuksesta |
 
 ## Ominaisuudet
@@ -108,14 +111,13 @@ Kun suorakulmio on valittu, ominaisuuspaneeli näyttää samat kentät kuin mik�
 | Taso | `0` | Tason kohdistus |
 | Linetype | ByLayer | Nimetty viivakuvio |
 | Linetype Scale | 1 | Viivakuvion skaalauskerroin |
-| Thickness | 0 | Suulakepuristuksen paksuus |
+| Lineweight | ByLayer | Viivan leveys näytöllä ja tulosteessa |
 
 **Geometria**
 
 | Ominaisuus | Merkitys |
 |----------|---------|
-| Closed | Aina `true` suorakulmiolle |
-| Vertex Count | Aina `4` muokkaamattomalle suorakulmiolle |
+| Closed | `true` vastapiirretylle suorakulmiolle |
 | Vertices | Kaikkien neljän kulman koordinaatit |
 
 ## Rectangle vs Polyline vs Line
@@ -130,6 +132,6 @@ Kun suorakulmio on valittu, ominaisuuspaneeli näyttää samat kentät kuin mik�
 
 ## DXF — LWPOLYLINE-entiteetti
 
-Suorakulmiot tallennetaan suljettuina `LWPOLYLINE`-entiteetteinä, joissa on neljä kärkeä. Kaikki ominaisuudet — kärkien koordinaatit, väri, taso, linetype, linetype-mittakaava ja paksuus — säilyvät edestakaisessa matkassa ilman häviötä.
+Suorakulmiot tallennetaan suljettuina `LWPOLYLINE`-entiteetteinä, joissa on neljä kärkeä. Kaikki ominaisuudet — kärkien koordinaatit, väri, taso, linetype, linetype-mittakaava ja viivanpaksuus — säilyvät edestakaisessa matkassa ilman häviötä.
 
 DXF:ssä ei ole omistettua `RECTANGLE`-tyyppiä. Kun tiedosto avataan uudelleen, muoto näkyy suljettuna neljän kärjen polylinjana suorakulmion sijaan. Mikä tahansa DXF-katselin tai -editori, joka tukee `LWPOLYLINE`-muotoa (LibreCAD, FreeCAD jne.), näyttää sen oikein.

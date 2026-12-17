@@ -1,6 +1,6 @@
 ---
 title: 线型工具栏选择器 — 在 KulmanLab CAD 中控制虚线样式
-description: KulmanLab CAD 工具栏中的线型选择器设置应用于所有新绘制图元的虚线样式。支持从当前 DXF 文件加载的所有线型，以及内置的随层、随块和连续选项。
+description: KulmanLab CAD 工具栏中的线型选择器设置应用于所有新绘制图元的虚线样式。支持从当前 DXF 文件加载的所有线型，以及内置的 From Layer (ByLayer) 和 Continuous。
 keywords: [CAD 线型, 虚线样式, 虚线, DXF 线型, 随层线型, kulmanlab]
 group: interface
 order: 4
@@ -15,9 +15,8 @@ order: 4
 | 值 | 含义 |
 |-------|---------|
 | **随层** | 图元继承其图层上定义的线型。在 DXF 中显示为 `ByLayer`。 |
-| **随块** | 图元继承其所属块的线型。在块外没有可见效果。 |
 | **连续** | 实线 — 无虚线样式。 |
-| **命名线型** | 从当前 DXF 文件加载的任何线型（例如 `DASHED`、`CENTER`、`HIDDEN`、`PHANTOM`……）。下拉菜单显示每种样式的实时预览及其定义字符串。 |
+| **命名线型** | 图纸中的任意虚线线型（例如 `DASHED`、`CENTER`、`HIDDEN`、`PHANTOM`……）。下拉菜单显示每种样式的实时预览及其定义字符串。 |
 
 ## 适用方式
 
@@ -31,10 +30,10 @@ order: 4
 
 ## 可用线型
 
-下拉菜单仅列出当前加载的 DXF 文件中存在的线型。新创建的文件只包含 `ByLayer`、`ByBlock` 和 `Continuous`。导入 DXF 时，文件的 `$LTYPE` 表中定义的所有线型都变为可用。
+下拉菜单列出当前图纸的线型。新图纸已带有标准集——`ACAD_ISO02W100` 到 `ACAD_ISO15W100`，以及 `BORDER`、`CENTER`、`DASHDOT`、`DASHED`、`DIVIDE`、`DOT`、`HIDDEN` 和 `PHANTOM` 及其 `2` 和 `X2` 尺寸。导入 DXF 时，其 `LTYPE` 表中的线型排在前面，之后是文件未命名的标准线型。
 
-如果需要列表中没有的特定线型（例如 `DASHED2`），请导入包含该线型的 DXF 文件 — 该线型将在当前会话的选择器中出现。
+如果需要列表中没有的线型，请导入包含它的 DXF 文件——之后它会出现在该图纸的选择器中。
 
 ## DXF 兼容性
 
-线型名称以字符串形式存储在图元记录中。`ByLayer` 和 `ByBlock` 是标准 DXF 哨兵值。所有命名线型及其虚线样式在导出时完整保留，并在 LibreCAD、FreeCAD 和其他支持 DXF 的应用程序中往返转换无损。
+线型名称以字符串形式存储在图元记录中。`ByLayer` 和 `ByBlock` 是标准 DXF 哨兵值。命名线型及其划、空和点样式在导出时保留。嵌入复杂线型中的形或文字不保留。

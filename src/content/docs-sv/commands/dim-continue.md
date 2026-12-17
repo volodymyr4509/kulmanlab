@@ -8,7 +8,7 @@ order: 6
 
 # Dimension Continue
 
-`MåttFortsatt`-kommandot kedjar nya mått från den **andra hjälplinjen** i ett befintligt mått. Varje nytt segment placeras längs samma mätaxel och med samma måttlinjeavstånd som basen. Alla stilegenskaper — pilstorlek, texthöjd, hjälplinjelängder — kopieras automatiskt från basen.
+`MåttFortsatt`-kommandot (alias `dco`) kedjar nya mått från den **andra hjälplinjen** i ett befintligt mått. Varje nytt segment placeras längs samma mätaxel och med samma måttlinjeavstånd som basen. Pilspetsar, storlekar, hjälplinjelängder, precision och enhetsformat kopieras automatiskt från basen; teckensnitt, fet, kursiv, ram och textavstånd gör det inte.
 
 ## Så ser kedjade mått ut
 
@@ -24,9 +24,9 @@ Varje rektangel är en separat `DIMENSION`-entitet. De delar samma måttlinjepos
 
 ## Starta en kedja
 
-1. Skriv `MåttFortsatt` i terminalen eller klicka på **Dimension Continue**-knappen i verktygsfältet.
+1. Skriv `MåttFortsatt` (eller `dco`) i terminalen eller klicka på **Dimension Continue**-knappen i verktygsfältet.
 2. **Basen väljs åt dig** — det senaste linjära eller inriktade måttet i ritningen, utan att något klick behövs.
-3. **Bara om ritningen saknar mått** ombeds du klicka på ett basmått.
+3. **Bara om ritningen saknar mått** ombeds du klicka på ett basmått — placera först ett linjärt eller justerat mått.
 4. **Klicka på nästa hjälplinjeursprung** — en förhandsvisning visar det nya måttet medan du rör markören. Eller skriv `X,Y` och tryck **Enter** för en exakt koordinat.
 5. Fortsätt klicka (eller skriva) för att förlänga kedjan. Varje placerat mått blir automatiskt den nya basen.
 6. Tryck **Enter**, **Space** eller **Escape** för att avsluta kedjan.
@@ -38,10 +38,13 @@ Varje rektangel är en separat `DIMENSION`-entitet. De delar samma måttlinjepos
 | Mätriktning / vinkel | Ja — låst för hela kedjan |
 | Måttlinjeavstånd (avstånd från uppmätta punkter) | Ja |
 | Pilstorlek | Ja |
-| Texthöjd | Ja |
+| Texthöjd | Ja — basmåttets stilhöjd, inte en som ändrats på det efteråt |
 | Hjälplinjeavstånd och förlängning | Ja |
 | Textjustering | Ja |
-| Stilnamn | Ja |
+| Pilspetsar | Ja |
+| Precision och enhetsformat | Ja |
+| Teckensnitt, fet, kursiv | Nej — vanlig standardtext |
+| Ram och textavstånd | Nej — ingen ram, standardavstånd |
 | Färg, linjetyp, linjebredd | Ja |
 | Lager | Nej — använder aktuellt lager |
 
@@ -72,7 +75,7 @@ Du kan inte ändra riktning mitt i kedjan. Starta ett nytt [Dimension Linear](..
 | Startpunkt | Fast vid senaste basens ext2 | Klicka var som helst |
 | Vinkel | Låst till bas | Fri |
 | Avstånd | Ärvs från bas | Sätts av markör eller inskriven |
-| Stil | Ärvs från bas | Aktuell stil |
+| Stil | Ärvs till största delen från bas | Aktuell stil |
 | Bäst för | Kumulativa mätningar längs en rad | Första måttet eller byte av riktning |
 
 ## Redigera etiketter efter placering — enkelt läge
@@ -95,4 +98,4 @@ Varje segment i kedjan lagras som en oberoende `DIMENSION`-entitet i DXF-filen. 
 
 ## Måttstil
 
-Det första måttet i en kedja kopierar normalt aktuell [måttstil](../dimension-style/). Varje fortsättning ärver sedan basmåttets fullständiga utseende, så kedjan förblir enhetlig även om aktuell stil ändras.
+Det första måttet i en kedja kopierar normalt aktuell [måttstil](../dimension-style/). Varje fortsättning kopierar sedan egenskaperna ovan från basmåttet i stället för från aktuell stil, även om aktuell stil ändras.

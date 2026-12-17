@@ -72,7 +72,7 @@ Po ustawieniu punktu bazowego polecenie obserwuje krok śledzenia kąta ustawion
 
 ## Aktywowanie Przesuń z uchwytu
 
-Kliknięcie **uchwytu punktu środkowego** zaznaczonej [Line](../line/) automatycznie uruchamia Przesuń, z punktem środkowym już ustawionym jako punkt bazowy i aktywną fazą przesunięcia. Jest to najszybszy sposób na repozycjonowanie pojedynczej linii bez przechodzenia przez krok zaznaczania.
+Kliknięcie **uchwytu przesuwania** zaznaczonego obiektu — punktu środkowego [Line](../line/), środka [Circle](../circle/), [Arc](../arc/) lub [Ellipse](../ellipse/), punktu wstawienia [Text](../text/), [Point](../point/) lub odniesienia do bloku albo środka [Hatch](../hatch/) — automatycznie uruchamia Przesuń, z tym uchwytem już ustawionym jako punkt bazowy i aktywną fazą przesunięcia. Jest to najszybszy sposób na repozycjonowanie obiektu bez przechodzenia przez krok zaznaczania.
 
 ## Zaznaczanie podczas polecenia
 

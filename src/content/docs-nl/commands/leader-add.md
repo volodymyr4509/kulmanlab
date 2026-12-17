@@ -12,8 +12,8 @@ Het `VerwijsarmToevoegen`-commando voegt een nieuwe pijlpuntarm toe aan een best
 
 ## Een arm toevoegen
 
-1. Typ `VerwijsarmToevoegen` in de terminal.
-2. **Klik op een bestaande multileader** om deze te selecteren.
+1. Typ `VerwijsarmToevoegen` in de terminal of klik op de werkbalkknop **Verwijsarm toevoegen**.
+2. **Klik op een bestaande multileader** om deze te selecteren. Als er al precies één multileader is geselecteerd, wordt deze stap overgeslagen.
 3. **Klik de nieuwe pijlpunt-tip**, of typ `X,Y` en druk op **Enter** voor een exacte coördinaat. Een previewlijn loopt van de cursor naar de dogleg van de leader.
 
 De arm wordt geplaatst en het commando blijft bij dezelfde leader, dus elke volgende klik voegt er nog een arm aan toe. Druk op **Enter** of **Spatie** om te voltooien zodra er minstens één arm is toegevoegd, of op elk moment op **Escape**. Voer het commando opnieuw uit om aan een andere leader te werken.
@@ -48,7 +48,7 @@ In plaats van klikken kunt u een exacte positie typen:
 
 ## Opmerkingen
 
-- Alleen **Multileader**-entiteiten kunnen worden geselecteerd — klikken op een ander entiteitstype doet niets.
+- Alleen **Multileader**-entiteiten kunnen worden geselecteerd — klikken op iets anders meldt alleen dat er geen leader is gevonden.
 - De nieuwe arm ontstaat bij de bestaande dogleg; u kiest alleen waar de pijlpunt-tip komt.
 - Er is geen limiet aan het aantal armen dat een multileader kan hebben.
 

@@ -12,7 +12,7 @@ Der Befehl `AlleLayerTauen` entfernt das Eingefroren-Flag von **allen Layern** d
 
 ## Verwendung
 
-Geben Sie `AlleLayerTauen` im Terminal ein oder klicken Sie auf die Schaltfläche **Unfreeze All** in der Symbolleiste (Sonnen-Symbol). Alle eingefrorenen Layer werden sofort sichtbar.
+Geben Sie `AlleLayerTauen` im Terminal ein oder klicken Sie auf die Schaltfläche **Alle Layer tauen** in der Symbolleiste (Sonnen-Symbol). Alle eingefrorenen Layer werden sofort sichtbar.
 
 ## Wann zu verwenden
 

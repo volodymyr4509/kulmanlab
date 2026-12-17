@@ -8,7 +8,7 @@ order: 4
 
 # Dimension Linear
 
-Komento `dimlinear` sijoittaa vaaka- tai pystysuoran mitan kahden apuviivan lähtöpisteen välille. Mittaviiva kulkee aina joko täysin vaaka- tai täysin pystysuoraan — sitä ei voi sijoittaa mielivaltaiseen kulmaan. Käytä [Dimension Aligned](../dim-aligned/)-komentoa, kun tarvitset mitan, joka on samansuuntainen diagonaalisen linjan kanssa.
+Komento `MittaLineaarinen` (lyhenne `dli`) sijoittaa vaaka- tai pystysuoran mitan kahden apuviivan lähtöpisteen välille. Mittaviiva kulkee aina joko täysin vaaka- tai täysin pystysuoraan — sitä ei voi sijoittaa mielivaltaiseen kulmaan. Käytä [Dimension Aligned](../dim-aligned/)-komentoa, kun tarvitset mitan, joka on samansuuntainen diagonaalisen linjan kanssa.
 
 ## Lineaarisen mitan anatomia
 
@@ -25,7 +25,7 @@ Komento `dimlinear` sijoittaa vaaka- tai pystysuoran mitan kahden apuviivan läh
 
 ## Lineaarisen mitan sijoittaminen
 
-1. Kirjoita `dimlinear` terminaaliin tai napsauta **Dimension Linear**-painiketta työkalurivillä.
+1. Kirjoita `MittaLineaarinen` (tai `dli`) terminaaliin tai napsauta **Dimension Linear**-painiketta työkalurivillä.
 2. **Napsauta ensimmäisen apuviivan lähtöpistettä** (p1), tai kirjoita `X,Y` ja paina **Enter** tarkkaa koordinaattia varten.
 3. **Napsauta toisen apuviivan lähtöpistettä** (p2). Koordinaattien syöttö toimii myös täällä.
 4. **Siirrä kohdistinta** sijoittaaksesi mittaviivan. Suunta havaitaan automaattisesti kohdistimen sijainnista.

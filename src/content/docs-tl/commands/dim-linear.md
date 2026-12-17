@@ -8,7 +8,7 @@ order: 4
 
 # Dimension Linear
 
-Naglalagay ang `dimlinear` command ng horizontal o vertical na dimension sa pagitan ng dalawang extension-line origin. Palaging tuwid na horizontal o tuwid na vertical ang takbo ng dimension line — hindi ito puwedeng ilagay sa arbitrary na angle. Gamitin ang [Dimension Aligned](../dim-aligned/) kapag kailangan mo ng dimension na parallel sa isang diagonal na linya.
+Ang `SukatLinyar` command (alias `dli`) ay naglalagay ng horizontal o vertical na dimension sa pagitan ng dalawang extension-line origin. Palaging tuwid na horizontal o tuwid na vertical ang dimension line — hindi ito mailalagay sa anumang anggulo. Gamitin ang [Dimension Aligned](../dim-aligned/) kapag kailangan mo ng dimension na parallel sa isang pahilis na linya.
 
 ## Anatomiya ng Linear Dimension
 
@@ -25,7 +25,7 @@ Naglalagay ang `dimlinear` command ng horizontal o vertical na dimension sa pagi
 
 ## Paglalagay ng Linear Dimension
 
-1. I-type ang `dimlinear` sa terminal o i-click ang **Dimension Linear** button sa toolbar.
+1. I-type ang `SukatLinyar` (o `dli`) sa terminal o i-click ang **Sukat linyar** toolbar button.
 2. **I-click ang unang extension line origin** (p1), o i-type ang `X,Y` at pindutin ang **Enter** para sa eksaktong coordinate.
 3. **I-click ang ikalawang extension line origin** (p2). Gumagana rin dito ang coordinate entry.
 4. **Igalaw ang cursor** para i-position ang dimension line. Automatic na nade-detect ang orientation base sa posisyon ng cursor.

@@ -12,7 +12,7 @@ El comando `CotaAngular` coloca una anotación de **cota angular** en arco en el
 
 ## Cómo activar
 
-Haz clic en el botón **Dimension Angular** de la barra de herramientas en el panel de Anotaciones, o escribe `CotaAngular` en el terminal.
+Haz clic en el botón **Dimension Angular** de la barra de herramientas en el panel de Anotaciones, o escribe `CotaAngular` (o `dan`) en el terminal.
 
 ## Tres modos de entrada
 
@@ -46,7 +46,7 @@ Las líneas paralelas no pueden formar una cota angular; el comando ignora el se
 ## Detalles de comportamiento
 
 - El arco de cota siempre se dibuja en el lado del vértice donde lo colocas — mueve el cursor al otro lado del vértice para cambiar al ángulo suplementario.
-- El ángulo medido se muestra en grados y se actualiza en vivo mientras mueves el cursor durante la colocación.
+- El ángulo medido se escribe en el formato de unidades angulares del estilo actual (grados decimales por defecto) y se actualiza en vivo mientras mueves el cursor durante la colocación.
 - La anotación resultante es una entidad `CotaAngular` completa almacenada en la capa actual. Sus propiedades de apariencia (tamaño de flecha, altura de texto, longitud de línea de extensión) se pueden ajustar en el panel de Propiedades.
 - Las cotas angulares se exportan tanto a JSON como a DXF, y en DXF se escriben como entidades `DIMENSION` estándar.
 

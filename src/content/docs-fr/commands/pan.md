@@ -21,6 +21,8 @@ La commande `Panoramique` entre dans un mode de glisser persistant pour déplace
 
 La façon la plus rapide de déplacer : **maintenez le bouton central de la souris enfoncé et faites glisser** à tout moment, même pendant qu'une autre commande est active. Aucune activation de commande n'est nécessaire. Relâcher le bouton central revient à l'état précédent.
 
+Sur une présentation, un glissement du bouton central qui commence à l'intérieur d'une fenêtre sélectionnée et non verrouillée déplace le modèle dans cette fenêtre au lieu de la feuille.
+
 ## Le bord de l'espace de dessin
 
 La vue ne peut pas s'éloigner de plus de 10 000 000 000 (10¹⁰) unités de dessin de l'origine, dans aucune direction. Un panoramique ou un zoom contre ce bord arrête la vue et affiche une ligne rouge le long du côté poussé, qui s'estompe deux secondes après la dernière poussée.

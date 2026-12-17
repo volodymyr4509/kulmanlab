@@ -27,7 +27,7 @@ Kwa chaguo-msingi, amri ya `Tao` inachora upinde wa mduara kupitia pointi tatu u
 
 Hakikisho la mstari linaunganisha klik mbili za kwanza unaposimamisha ya tatu. Kutoka kwa klik ya pili kuendelea hakikisho la upinde hai linafuatilia kishale.
 
-> **Pointi zilizo mstari**: ikiwa pointi zote tatu ziko kwenye mstari wa moja kwa moja, upinde hauwezi kokotolewa na hakuna kipengele kinachowekwa. Sogeza pointi ya pili mbali na mstari na ujaribu tena.
+> **Nukta zilizo kwenye mstari mmoja**: nukta zote tatu zikiwa kwenye mstari mnyoofu tao haliwezi kukokotolewa, hakuna kitu kinachowekwa na amri inaisha. Endesha `arc` tena ukiweka nukta ya pili nje ya mstari huo.
 
 ## Njia nyingine za kuchora tao
 
@@ -64,10 +64,10 @@ Katika hatua yoyote ya tatu unaweza kuandika nafasi halisi badala ya kubonyeza:
 
 | Kitufe | Kitendo |
 |--------|---------|
-| `0`–`9`, `.`, `-` | Anza uingizaji wa kuratibu ya X |
+| `0`–`9`, `.`, `-` | Anza kuingiza kuratibu X, au andika nambari katika hatua ya mwisho inayoipokea |
 | `,` | Funga X na uhamie uingizaji wa Y |
 | `Backspace` | Futa herufi ya mwisho iliyoandikwa |
-| `Enter` | Thibitisha kuratibu iliyoandikwa |
+| `Enter` / `Space` | Thibitisha kuratibu au nambari iliyoandikwa |
 | `K` `M` `P` `U` `N` | Washa au zima chaguo: `K` Kitovu, `M` Mwisho au Mwelekeo (kulingana na kiashiria), `P` Pembe, `U` Urefu, `N` Nusukipenyo |
 | `Escape` | Tupa pointi zote zilizowekwa na uondoke |
 
@@ -78,10 +78,10 @@ Upinde uliochaguliwa unaonyesha vipeo vitatu:
 | Kipeo | Nafasi | Kinachofanya |
 |-------|--------|--------------|
 | **Center** | Kituo cha kijiometri cha circumcircle | Husongesha upinde wote; radi na pembe hazibadiliki |
-| **Start** | Ncha ya kwanza kwenye upinde | Buruta ili kusongesha mwanzo kando ya circumcircle — hubadilisha pembe ya mwanzo na radi |
-| **End** | Ncha ya mwisho kwenye upinde | Buruta ili kusongesha mwisho kando ya circumcircle — hubadilisha pembe ya mwisho na radi |
+| **Mwanzo** | Mwisho ulio kwenye pembe ya mwanzo | Buruta kuweka pembe mpya ya mwanzo na nusukipenyo |
+| **Mwisho** | Mwisho ulio kwenye pembe ya mwisho | Buruta kuweka pembe mpya ya mwisho na nusukipenyo |
 
-Kuburuta kipeo cha mwanzo au mwisho kukihamisha hadi mahali pa kuburuta na kukokotoa upya pembe na radi kutoka nafasi hiyo mpya kuhusu kituo. Ncha ya kinyume inabaki imara.
+Kuburuta kishiko cha mwanzo au cha mwisho hukihamishia pale unapoburuta na kukokotoa upya pembe na nusukipenyo kutoka nafasi hiyo mpya kuhusiana na kitovu. Kitovu na pembe ya mwisho wa upande wa pili hubaki zilezile, hivyo mwisho wa upande wa pili husogea ndani au nje pamoja na nusukipenyo kipya.
 
 ## Kuchagua upinde
 
@@ -89,7 +89,7 @@ Kuburuta kipeo cha mwanzo au mwisho kukihamisha hadi mahali pa kuburuta na kukok
 |------|-------|
 | **Bonyeza** | Huchagua ikiwa klik inashuka karibu na mkondo wa upinde (si kamba) |
 | **Buruta kulia** (mkali) | Pointi za sampuli zilizosambazwa kando ya upinde lazima zote ziwe ndani ya sanduku |
-| **Buruta kushoto** (makutano) | Pointi yoyote ya sampuli kwenye upinde inayoanguka ndani ya sanduku huuchagua |
+| **Buruta kushoto** (inayopita) | Sehemu yoyote ya tao iliyo ndani ya sanduku au inayolikata hulichagua |
 
 ## Amri za uhariri zinazosaidiwa
 
@@ -101,6 +101,9 @@ Kuburuta kipeo cha mwanzo au mwisho kukihamisha hadi mahali pa kuburuta na kukok
 | [Mirror](../mirror/) | Huakisi kituo na kubadilisha pembe za mwanzo/mwisho upande wa pili wa mhimili wa kioo |
 | [Scale](../scale/) | Hupima ukubwa wa nafasi ya kituo na kuzidisha radi kwa kiwango cha ukubwa |
 | [Offset](../offset/) | Huunda upinde mseto kwa radi kubwa au ndogo, upeo wa pembe sawa |
+| [Trim](../trim/) | Hukata sehemu ya tao kwenye makutano |
+| [Extend](../extend/) | Hurefusha mwisho kufuata duara lake hadi mpaka |
+| [Fillet](../fillet/) | Huunganisha tao na kitu kingine kwa tao tanjenti |
 | [Delete](../delete/) | Huondoa upinde |
 
 ## Mali
@@ -113,7 +116,7 @@ Kuburuta kipeo cha mwanzo au mwisho kukihamisha hadi mahali pa kuburuta na kukok
 | Layer | `0` | Ugawaji wa safu |
 | Linetype | ByLayer | Muundo wa aina ya mstari uliopewa jina |
 | Linetype Scale | 1 | Kiwango cha ukubwa kwenye muundo wa aina ya mstari |
-| Thickness | 0 | Unene wa kuchomeka |
+| Lineweight | ByLayer | Upana wa mstari kwenye skrini na kwenye uchapishaji |
 
 **Jiometri**
 
@@ -136,4 +139,4 @@ Kuburuta kipeo cha mwanzo au mwisho kukihamisha hadi mahali pa kuburuta na kukok
 
 ## DXF — kipengele cha ARC
 
-Upinde huhifadhiwa kama vipengele vya `ARC` katika faili ya DXF, vikihifadhi kuratibu za kituo, radi, pembe ya mwanzo, na pembe ya mwisho. Mali zote — ikiwa ni pamoja na rangi, safu, aina ya mstari, kiwango cha aina ya mstari, na unene — huzunguka bila kupoteza. Programu yoyote inayolingana na DXF (LibreCAD, FreeCAD, n.k.) inasoma hizi kama upinde wa kawaida.
+Matao huhifadhiwa kama vipengele vya `ARC` katika faili ya DXF, yakihifadhi kuratibu za kitovu, nusukipenyo, pembe ya mwanzo na pembe ya mwisho. Sifa zote — zikiwemo rangi, tabaka, aina ya mstari, kipimo cha aina ya mstari na unene wa mstari — hurudi bila kupotea. Programu yoyote inayoendana na DXF (LibreCAD, FreeCAD, n.k.) huyasoma kama matao ya kawaida.

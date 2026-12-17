@@ -44,7 +44,7 @@ Kliknij element → naciśnij Delete → gotowe
 
 ## Odzyskiwanie usuniętych elementów
 
-Usunięcia można cofnąć poleceniem [Undo](../undo/) (wpisz `CofnijAkcję` lub użyj przycisku paska narzędzi). Można odwrócić maksymalnie **20 kroków** na plik, a historia jest zachowywana po ponownym załadowaniu strony. Jeśli przekroczono 20 usunięć bez zapisania, wcześniejszych usunięć nie można odzyskać.
+Usunięcia można cofnąć poleceniem [Undo](../undo/) (wpisz `CofnijAkcję` lub użyj przycisku paska narzędzi). Można odwrócić maksymalnie **20 kroków** na plik, a historia jest zachowywana po ponownym załadowaniu strony. Usunięcia dalszego niż 20 zmian wstecz nie można odzyskać poleceniem Undo.
 
 ## Obsługiwane elementy
 

@@ -1,25 +1,25 @@
 ---
-title: "Vector Pins — Fäst längs referenslinjer genom nålade punkter"
-description: "Vector Pins låter dig nåla fast en fästpunkt genom att hålla markören över den i en halv sekund, och sedan spåra markören längs streckade horisontella och vertikala referenslinjer genom den nålade punkten — rikta in ny geometri mot befintliga punkter utan konstruktionslinjer."
+title: "Objektsnäppspårning — Fäst längs referenslinjer genom nålade punkter"
+description: "Objektsnäppspårning låter dig nåla fast en fästpunkt genom att hålla markören över den i en halv sekund, och sedan spåra markören längs streckade horisontella och vertikala referenslinjer genom den nålade punkten — rikta in ny geometri mot befintliga punkter utan konstruktionslinjer."
 keywords: [vector pins, objektfästspårning, referenslinjer, inriktningsspårning, fästspårning CAD, konstruktionslinjer, kulmanlab]
 group: interface
 order: 2
 ---
 
-# Vector Pins
+# Objektsnäppspårning
 
-**Vector Pins** är ett rithjälpmedel som låter dig rikta in ny geometri mot befintliga punkter utan att rita konstruktionslinjer. Håll markören över en fästpunkt i en halv sekund för att *nåla fast* den — nålen projicerar sedan osynliga horisontella och vertikala referenslinjer, och markören fäster på dem så fort den kommer nära. Det är KulmanLab CAD:s motsvarighet till objektfästspårning i skrivbords-CAD-program.
+**Objektsnäppspårning** är ett rithjälpmedel som låter dig rikta in ny geometri mot befintliga punkter utan att rita konstruktionslinjer. Håll markören över en fästpunkt i en halv sekund för att *nåla fast* den — nålen projicerar sedan osynliga horisontella och vertikala referenslinjer, och markören fäster på dem så fort den kommer nära.
 
-Funktionen styrs av **Pins**-knappen i kontrollfältet (bredvid Grid, Snap och ANGL). Den är **på som standard**, och inställningen bevaras mellan sessioner. Den finns också under **Spårning** i fönstret [Ritinställningar](../../commands/object-snap-settings/).
+Funktionen styrs av knappen **Objektsnäppspårning** (`OTRACK`) i kontrollfältet. Den är **på som standard**, och inställningen bevaras mellan sessioner. Den finns också under **Spårning** i fönstret [Ritinställningar](../../commands/object-snap-settings/).
 
 ## Nåla fast en punkt
 
 1. Starta ett kommando som ber om en punkt — [Line](../../commands/line/), [Circle](../../commands/circle/), [Move](../../commands/move/) och så vidare.
 2. Flytta markören över en fästpunkt på befintlig geometri — en ändpunkts-, mittpunkts- eller centrummarkör.
-3. **Håll markören stilla i 500 ms.** Markören förvandlas till ett grönt **plustecken** — punkten är nu fastnålad.
+3. **Håll markören stilla i 500 ms.** Ett grönt **plustecken** visas på markören — punkten är nu fastnålad.
 4. Upprepa för att nåla fast så många punkter du behöver. Varje nål fortsätter att projicera sina referenslinjer.
 
-Nålning fungerar även utanför kommandon: att hovra över ett **grepp** på en vald entitet nålar fast det på samma sätt.
+Nålning fungerar även utanför kommandon: att hovra över ett **grepp** på en vald entitet nålar fast det på samma sätt. Under ett kommando kräver nålning att **Objektsnäpp** är på, eftersom det är det som placerar markören på fästpunkter.
 
 ## Spårning längs referenslinjerna
 
@@ -42,16 +42,16 @@ De fästa koordinaterna hämtas direkt från nålen, så inriktningen är exakt 
 
 ## Fästprioritet
 
-Vanliga geometrifästen — ändpunkt, mittpunkt, centrum, skärningspunkt och de andra objektfästena — **har företräde** framför nålarnas referenslinjer. Om markören är närmare ett punktfäste än en referenslinje vinner punktfästet. Nålspårningen fyller luckorna mellan geometrin; den blockerar aldrig fästning mot själva geometrin.
+Vanliga geometrifästen — ändpunkt, mittpunkt, centrum, skärningspunkt, tangent och vinkelrät — **har företräde** framför nålarnas referenslinjer. Om markören är närmare ett punktfäste än en referenslinje vinner punktfästet. Nålspårningen fyller luckorna mellan geometrin; den blockerar aldrig fästning mot själva geometrin.
 
 ## Kombinera med vinkellås
 
-Vector pins samarbetar med vinkelspårning (**ANGL**-knappen i kontrollfältet). När ett kommando har låst markören till en vinkelspårningsstråle:
+Objektsnäppspårning samarbetar med vinkelspårning (**ANGL**-knappen i kontrollfältet). När ett kommando har låst markören till en vinkelspårningsstråle:
 
 - Markören förblir begränsad till den låsta riktningen.
 - Nålfästningen övergår till att sikta på **skärningspunkterna mellan den låsta strålen och nålarnas referenslinjer** (endast framför strålens ursprung).
 
-Detta besvarar frågor som *"var korsar 45°-riktningen från min senaste punkt höjden på den där cirkelns centrum?"* — lås vinkeln, så klickar markören fast i korsningspunkten. Strålfästning fungerar i alla kommandon med vinkellås: Line, Polyline, Arc, Circle, Move, Copy, Area, Leader och ViewportCopy.
+Detta besvarar frågor som *"var korsar 45°-riktningen från min senaste punkt höjden på den där cirkelns centrum?"* — lås vinkeln, så klickar markören fast i korsningspunkten. Strålfästning fungerar i kommandon med vinkellås, till exempel Line, Polyline, Arc, Circle, Move, Copy, Area, Leader och ViewportCopy.
 
 ## Nålarnas livscykel
 
@@ -61,7 +61,8 @@ Nålar är avsedda för den pågående operationen, inte som permanenta marköre
 |----------|--------|
 | Ett **nytt kommando** startar | Varje operation börjar med en ren uppsättning referenser |
 | **Escape** trycks | Standardbeteende för avbryt-allt |
-| **Pins**-knappen stängs av | Att stänga av funktionen tar bort dess tillstånd |
+| Det pågående kommandot **avslutas** | Dess referenser behövs inte längre |
+| **Objektsnäppspårning** stängs av | Att stänga av funktionen tar bort dess tillstånd |
 | Byte mellan **modell- och pappersutrymme** | Nålkoordinater hör till ett utrymme |
 
 Inom ett och samma kommando kan du nåla, rita, nåla igen och fortsätta — nålarna överlever varje klick i ett flerpunktskommando som Polyline.
@@ -78,8 +79,8 @@ Rita en linje som börjar rakt under en cirkels centrum:
 
 ## Anmärkningar
 
-- 500 ms-hovringen fungerar på varje fästmarkör som markören kan nå — inklusive fästpunkter som dyker upp mitt i ett kommando.
-- Att hovra över en redan fastnålad punkt gör ingenting; det finns ingen avnålning via hovring. Rensa nålar med **Escape** eller genom att stänga av **Pins**.
+- 500 ms-hovringen fungerar på geometrins fästpunkter, som ändpunkter, mittpunkter och centrum — även geometri som ritas mitt i ett kommando. Den nålar inte skärnings-, tangent-, vinkelräta, närmaste- eller rutnätsfästen.
+- Att hovra över en redan fastnålad punkt gör ingenting; det finns ingen avnålning via hovring. Rensa nålar med **Escape** eller genom att stänga av **Objektsnäppspårning**.
 - Fästavståndet för referenslinjer är samma 12 skärmpixlar som används av vanlig punktfästning, så känslan är konsekvent på alla zoomnivåer.
-- Fastnålade punkter ritas som gröna plustecken i stället för sina vanliga fästmarkörer, så att en nål förblir synlig i stället för att döljas av en fylld kvadrat.
+- Fastnålade punkter markeras med gröna plustecken. Medan markören vilar på en visas fästkvadraten runt plustecknet.
 - Med fästet **Förlängning** på fortsätter en rak linje som slutar i en fastnålad punkt förbi den som en prickad förlängning som markören kan följa.

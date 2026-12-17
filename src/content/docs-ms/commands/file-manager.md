@@ -33,7 +33,7 @@ Kad bagi fail yang sedang dibuka dalam editor ditandakan dengan gelang berwarna 
 
 ## Memadam fail
 
-Mengklik ikon tong sampah tidak terus memadam — ia mengaktifkan lapisan pengesahan pada kad tersebut ("Delete this file?" dengan butang **Delete** / **Cancel**), memandangkan pemadaman adalah kekal dan tidak boleh dibatalkan. Mengklik **Cancel**, mengklik ikon tong sampah pada kad lain, atau mengklik di tempat lain pada kad tersebut semuanya membatalkan pengesahan yang belum selesai tanpa memadam apa-apa.
+Mengklik ikon tong sampah tidak terus memadam — ia mengaktifkan lapisan pengesahan pada kad tersebut ("Delete this file?" dengan butang **Delete** / **Cancel**), memandangkan pemadaman adalah kekal dan tidak boleh dibatalkan. Mengklik **Cancel** membatalkan pengesahan tanpa memadam apa-apa, dan mengklik ikon tong sampah pada kad lain memindahkannya ke kad itu. Semasa pengesahan dipaparkan, mengklik imej kecil tidak membuka apa-apa.
 
 ## Menamakan semula fail
 
@@ -58,7 +58,7 @@ KulmanLab menyimpan lukisan ke **IndexedDB**, pangkalan data yang terbina dalam 
 
 ## Pemuatan fail automatik semasa permulaan
 
-Apabila anda membuka KulmanLab CAD, aplikasi secara automatik memuatkan **fail yang paling baru diubah suai** daripada storan. Anda tidak perlu membukanya secara manual daripada File Manager setiap kali.
+Apabila anda membuka KulmanLab CAD, aplikasi secara automatik memuatkan **fail yang paling baru diubah suai** daripada storan. Anda tidak perlu membukanya secara manual daripada File Manager setiap kali. Jika lebih daripada satu lukisan disimpan, panel File Manager turut dibuka di sebelahnya.
 
 ## Mengurus storan
 

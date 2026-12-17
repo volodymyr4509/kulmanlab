@@ -8,7 +8,7 @@ order: 6
 
 # Dimension Continue
 
-Der `dimcontinue`-Befehl verkettet neue Bemaßungen ab der **zweiten Maßhilfslinie** einer vorhandenen Bemaßung. Jedes neue Segment wird entlang der gleichen Messachse und im gleichen Bemaßungslinienversatz wie die Basisbemaßung platziert. Alle Stileigenschaften — Pfeilgröße, Texthöhe, Maßhilfslinienlängen — werden automatisch von der Basis übernommen.
+Der Befehl `FortgesetzteBemaßung` (Alias `dco`) verkettet neue Bemaßungen ab der **zweiten Maßhilfslinie** einer vorhandenen Bemaßung. Jedes neue Segment wird entlang der gleichen Messachse und im gleichen Bemaßungslinienversatz wie die Basisbemaßung platziert. Pfeilspitzen, Größen, Maßhilfslinienlängen, Genauigkeit und Einheitenformat werden automatisch von der Basis übernommen; Schrift, Fett, Kursiv, Rahmen und Textabstand nicht.
 
 ## So sehen verkettete Bemaßungen aus
 
@@ -24,9 +24,9 @@ Jedes Rechteck ist ein separates `DIMENSION`-Element. Sie teilen die gleiche Bem
 
 ## Eine Kette starten
 
-1. Geben Sie `dimcontinue` im Terminal ein oder klicken Sie auf die Schaltfläche **Dimension Continue** in der Symbolleiste.
+1. Geben Sie `FortgesetzteBemaßung` (oder `dco`) im Terminal ein oder klicken Sie auf die Schaltfläche **Dimension Continue** in der Symbolleiste.
 2. **Die Basis wird für Sie gewählt** — die letzte lineare oder ausgerichtete Bemaßung der Zeichnung, ohne Klick.
-3. **Nur wenn die Zeichnung keine enthält**, werden Sie aufgefordert, eine Basisbemaßung anzuklicken.
+3. **Nur wenn die Zeichnung keine enthält**, werden Sie aufgefordert, eine Basisbemaßung anzuklicken — platzieren Sie zuerst eine lineare oder ausgerichtete.
 4. **Nächsten Maßhilfslinien-Ursprung klicken** — eine Vorschau zeigt die neue Bemaßung während der Mausbewegung. Oder geben Sie `X,Y` ein und drücken Sie **Enter** für eine genaue Koordinate.
 5. Weiterklicken (oder eingeben), um die Kette zu verlängern. Jede platzierte Bemaßung wird automatisch zur neuen Basis.
 6. **Enter**, **Space** oder **Escape** drücken, um die Kette zu beenden.
@@ -38,10 +38,13 @@ Jedes Rechteck ist ein separates `DIMENSION`-Element. Sie teilen die gleiche Bem
 | Messrichtung / Winkel | Ja — für die gesamte Kette gesperrt |
 | Bemaßungslinienversatz (Abstand von den gemessenen Punkten) | Ja |
 | Pfeilgröße | Ja |
-| Texthöhe | Ja |
+| Texthöhe | Ja — die Stilhöhe der Basis, nicht eine nachträglich an ihr geänderte |
 | Maßhilfslinienversatz und -verlängerung | Ja |
 | Textausrichtung | Ja |
-| Stilname | Ja |
+| Pfeilspitzen | Ja |
+| Genauigkeit und Einheitenformat | Ja |
+| Schrift, Fett, Kursiv | Nein — einfacher Standardtext |
+| Rahmen und Textabstand | Nein — kein Rahmen, Standardabstand |
 | Farbe, Linientyp, Linienstärke | Ja |
 | Ebene | Nein — verwendet die aktuelle Ebene |
 
@@ -72,7 +75,7 @@ Die Richtung kann nicht mitten in der Kette geändert werden. Starten Sie eine n
 | Startpunkt | Fixiert an letzter Basis-ext2 | Beliebig klicken |
 | Winkel | Auf Basis gesperrt | Frei |
 | Versatz | Von Basis übernommen | Durch Mauszeiger oder Eingabe festgelegt |
-| Stil | Von Basis übernommen | Aktueller Stil |
+| Stil | Größtenteils von der Basis übernommen | Aktueller Stil |
 | Geeignet für | Kumulative Messungen entlang einer Reihe | Erste Bemaßung oder Richtungswechsel |
 
 ## Beschriftungen nach der Platzierung bearbeiten — simple mode
@@ -95,4 +98,4 @@ Jedes Segment in der Kette wird als unabhängiges `DIMENSION`-Element in der DXF
 
 ## Bemaßungsstil
 
-Die erste Bemaßung einer Kette kopiert normalerweise den aktuellen [Bemaßungsstil](../dimension-style/). Jede Fortsetzung übernimmt anschließend das vollständige Aussehen ihrer Basisbemaßung, sodass die Kette auch bei einem Wechsel des aktuellen Stils einheitlich bleibt.
+Die erste Bemaßung einer Kette kopiert normalerweise den aktuellen [Bemaßungsstil](../dimension-style/). Jede Fortsetzung kopiert anschließend die oben aufgeführten Eigenschaften von ihrer Basisbemaßung statt vom aktuellen Stil, auch wenn sich der aktuelle Stil während der Arbeit ändert.

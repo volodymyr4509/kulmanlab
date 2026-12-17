@@ -48,8 +48,8 @@ Un segmento ad arco di una polilinea non viene mai selezionato per lo smusso —
 
 ## Cosa crea il comando
 
-- Il punto finale della prima entità (o vertice della polilinea) più vicino all'intersezione viene spostato al punto **T1**, situato a d1 lungo la prima entità dall'intersezione.
-- Il punto finale della seconda entità (o vertice della polilinea) più vicino all'intersezione viene spostato al punto **T2**, situato a d2 lungo la seconda entità dall'intersezione.
+- Il punto finale della prima entità (o vertice della polilinea) dalla parte dell'intersezione opposta al tuo clic — quello più vicino quando le entità non si incrociano — viene spostato al punto **T1**, situato a d1 lungo la prima entità dall'intersezione.
+- Il punto finale della seconda entità (o vertice della polilinea), scelto allo stesso modo, viene spostato al punto **T2**, situato a d2 lungo la seconda entità dall'intersezione.
 - Una nuova entità Line viene inserita da **T1** a **T2**.
 
 La linea inserita eredita le impostazioni correnti di peso linea, colore, layer e tipo linea.
@@ -60,7 +60,7 @@ La linea inserita eredita le impostazioni correnti di peso linea, colore, layer 
 |-------|--------|
 | `0`–`9`, `.` | Aggiunge cifra al valore distanza corrente |
 | `Backspace` | Elimina l'ultimo carattere digitato |
-| `Invio` | Conferma la distanza digitata e avanza |
+| `Invio` / `Spazio` | Conferma la distanza digitata e avanza |
 | `Escape` | Annulla e reimposta |
 
 ## Entità supportate

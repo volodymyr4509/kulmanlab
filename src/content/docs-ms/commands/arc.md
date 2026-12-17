@@ -27,7 +27,7 @@ Secara lalai, arahan `Busur` melukis lengkok bulatan melalui tiga titik yang and
 
 Pratonton garis menghubungkan dua klik pertama semasa anda meletakkan yang ketiga. Dari klik kedua, pratonton lengkok langsung mengikuti kursor.
 
-> **Titik sejajar**: jika ketiga-tiga titik terletak pada garis lurus, lengkok tidak dapat dikira dan tiada entiti diletakkan. Gerakkan titik kedua jauh dari garis dan cuba lagi.
+> **Titik sejajar**: jika ketiga-tiga titik terletak pada garis lurus, lengkok tidak dapat dikira tiada entiti diletakkan dan arahan tamat. Jalankan `arc` semula dengan titik kedua di luar garis.
 
 ## Cara lain melukis arka
 
@@ -64,10 +64,10 @@ Pada mana-mana tiga langkah anda boleh menaip kedudukan tepat dan bukannya mengk
 
 | Kekunci | Tindakan |
 |---------|---------|
-| `0`–`9`, `.`, `-` | Mula kemasukan koordinat X |
+| `0`–`9`, `.`, `-` | Mula kemasukan koordinat X, atau taip nombor pada langkah terakhir yang menerimanya |
 | `,` | Kunci X dan beralih ke kemasukan Y |
 | `Backspace` | Padam aksara terakhir yang ditaip |
-| `Enter` | Sahkan koordinat yang ditaip |
+| `Enter` / `Space` | Sahkan koordinat atau nombor yang ditaip |
 | `P` `A` `S` `J` | Hidupkan atau matikan pilihan pada gesaan yang menunjukkannya: `P` Pusat atau Panjang, `A` Akhir atau Arah, `S` Sudut, `J` Jejari |
 | `Escape` | Buang semua titik yang diletakkan dan keluar |
 
@@ -78,10 +78,10 @@ Lengkok yang dipilih mendedahkan tiga grip:
 | Grip | Kedudukan | Fungsinya |
 |------|-----------|-----------|
 | **Pusat** | Pusat geometri circumcircle | Menggerakkan keseluruhan lengkok; jejari dan sudut tidak berubah |
-| **Mula** | Titik akhir pertama pada lengkok | Seret untuk menggerakkan mula sepanjang circumcircle — mengubah sudut mula dan jejari |
-| **Akhir** | Titik akhir terakhir pada lengkok | Seret untuk menggerakkan akhir sepanjang circumcircle — mengubah sudut akhir dan jejari |
+| **Mula** | Titik akhir pada sudut mula | Seret untuk menetapkan sudut mula dan jejari baharu |
+| **Akhir** | Titik akhir pada sudut akhir | Seret untuk menetapkan sudut akhir dan jejari baharu |
 
-Menyeret grip mula atau akhir mengubah kedudukannya ke lokasi seret dan mengira semula sudut dan jejari dari kedudukan baru relatif kepada pusat. Titik akhir bertentangan kekal tetap.
+Menyeret grip mula atau akhir mengubah kedudukannya ke lokasi seret dan mengira semula sudut dan jejari dari kedudukan baru relatif kepada pusat. Pusat dan sudut hujung bertentangan kekal sama, jadi titik akhir bertentangan bergerak ke dalam atau ke luar mengikut jejari baharu.
 
 ## Memilih lengkok
 
@@ -89,7 +89,7 @@ Menyeret grip mula atau akhir mengubah kedudukannya ke lokasi seret dan mengira 
 |--------|-------------|
 | **Klik** | Memilih jika klik jatuh berhampiran kelengkungan lengkok (bukan perentas) |
 | **Seret kanan** (ketat) | Titik sampel yang diedarkan sepanjang lengkok mesti semua berada di dalam kotak |
-| **Seret kiri** (silang) | Mana-mana titik sampel pada lengkok yang jatuh di dalam kotak memilihnya |
+| **Seret kiri** (silang) | Mana-mana bahagian lengkok yang jatuh di dalam atau melintasi kotak memilihnya |
 
 ## Arahan edit yang disokong
 
@@ -101,6 +101,9 @@ Menyeret grip mula atau akhir mengubah kedudukannya ke lokasi seret dan mengira 
 | [Mirror](../mirror/) | Mencerminkan pusat dan membalikkan sudut mula/akhir merentasi paksi cermin |
 | [Scale](../scale/) | Mengskala kedudukan pusat dan mendarab jejari dengan faktor skala |
 | [Offset](../offset/) | Mencipta lengkok konsentrik pada jejari lebih besar atau lebih kecil, rentang sudut sama |
+| [Trim](../trim/) | Memotong sebahagian lengkok pada persilangan |
+| [Extend](../extend/) | Memanjangkan satu hujung mengikut bulatannya hingga ke sempadan |
+| [Fillet](../fillet/) | Menyambung lengkok kepada objek lain dengan lengkok tangen |
 | [Delete](../delete/) | Membuang lengkok |
 
 ## Sifat
@@ -113,7 +116,7 @@ Menyeret grip mula atau akhir mengubah kedudukannya ke lokasi seret dan mengira 
 | Layer | `0` | Tugasan lapisan |
 | Linetype | ByLayer | Corak linetype bernama |
 | Linetype Scale | 1 | Faktor skala pada corak linetype |
-| Thickness | 0 | Ketebalan ekstrusi |
+| Lineweight | ByLayer | Lebar garis pada skrin dan cetakan |
 
 **Geometri**
 
@@ -136,4 +139,4 @@ Menyeret grip mula atau akhir mengubah kedudukannya ke lokasi seret dan mengira 
 
 ## DXF — entiti ARC
 
-Lengkok disimpan sebagai entiti `ARC` dalam fail DXF, menyimpan koordinat pusat, jejari, sudut mula, dan sudut akhir. Semua sifat — termasuk warna, lapisan, linetype, skala linetype, dan ketebalan — pusingan penuh tanpa kehilangan. Mana-mana aplikasi serasi DXF (LibreCAD, FreeCAD, dll.) membaca ini sebagai lengkok standard.
+Lengkok disimpan sebagai entiti `ARC` dalam fail DXF, menyimpan koordinat pusat, jejari, sudut mula, dan sudut akhir. Semua sifat — termasuk warna, lapisan, linetype, skala linetype, dan lineweight — pusingan penuh tanpa kehilangan. Mana-mana aplikasi serasi DXF (LibreCAD, FreeCAD, dll.) membaca ini sebagai lengkok standard.

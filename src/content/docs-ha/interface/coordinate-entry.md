@@ -1,6 +1,6 @@
 ---
 title: "Shigar da coordinates — rubuta maki daidai, na dangi da na polar"
-description: "Duk inda umarni ya nemi maki, rubuta shi maimakon dannawa: X,Y don wuri daidai, @X,Y don aunawa daga maki na ƙarshe, da nisa<kusurwa don maki na polar. Maɓallin Rel yana sa kowane maki da aka rubuta ya fara a matsayin na dangi."
+description: "Inda umarni ya nemi maki,  rubuta shi maimakon dannawa: X,Y don wuri daidai, @X,Y don aunawa daga maki na ƙarshe, da nisa<kusurwa don maki na polar. Maɓallin Rel yana sa kowane maki da aka rubuta ya fara a matsayin na dangi."
 keywords: ["shigar da coordinates CAD", "coordinates na dangi CAD", "coordinates na polar CAD", "coordinate entry", "kulmanlab"]
 group: interface
 order: 8
@@ -8,7 +8,7 @@ order: 8
 
 # Shigar da coordinates
 
-Duk inda umarni ya nemi maki — farkon [Line](../../commands/line/), kusurwar [Rectangle](../../commands/rectangle/), maki na tushe na [Move](../../commands/move/), ko grip da kake ja — za ka iya rubuta shi maimakon dannawa. Fara rubuta lamba kuma tashar umarni tana nuna abin da kake rubutawa; danna **Enter** ko **Space** don sanya maki.
+Yawancin umarnin da ke neman maki — farkon [Line](../../commands/line/), kusurwar [Rectangle](../../commands/rectangle/), maki na tushe na [Move](../../commands/move/), ko grip da kake ja — suna ba ka damar rubuta shi maimakon dannawa. Kaɗan suna karɓar dannawa kawai, ciki har da [Liƙa daga allo](../../commands/clipboard-paste/), [Hatch](../../commands/hatch/) da sanya ma'aunin kusurwa, radius da diameter. Fara rubuta lamba kuma tashar umarni tana nuna abin da kake rubutawa; danna **Enter** ko **Space** don sanya maki.
 
 ## Hanyoyi huɗu na rubuta maki
 
@@ -49,4 +49,4 @@ Idan kibiya ta kulle a kan hasken bin diddigin kusurwa, rubuta lamba yana ba da 
 
 ---
 
-*Masu alaƙa: [Binciken nisa](../distance-tracking/) don rubuta tsawo tare da hanyar da aka kulle, da [Vector Pins](../vector-pins/) don aunawa daga makin da aka maƙala.*
+*Masu alaƙa: [Binciken nisa](../distance-tracking/) don rubuta tsawo tare da hanyar da aka kulle, da [Bin kamawar abubuwa](../vector-pins/) don aunawa daga makin da aka maƙala.*

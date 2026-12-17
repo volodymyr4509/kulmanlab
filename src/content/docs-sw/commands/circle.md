@@ -43,6 +43,8 @@ Badala ya kubonyeza kituo, andika nafasi halisi:
 | Andika radi | Andika nambari (kwa mfano `50`) na ubonyeze **Enter** |
 | Radi hasi | Hairuhusiwi; ingiza tena thamani chanya |
 
+Thamani iliyokusanywa huonyeshwa kwenye kiashiria cha terminal (baada ya `Ingiza nusukipenyo au [Kipenyo (D)=imezimwa]:`). Hakikisho husasishwa kuonyesha nusukipenyo kilichoandikwa huku kishale kikidhibiti mwelekeo wa alama ya mstari wa nusukipenyo.
+
 ## Njia nyingine za kuchora duara
 
 | Njia | Jinsi | Kisha chagua |
@@ -58,12 +60,12 @@ Unaweza pia kuchagua njia kutoka mshale kwenye kitufe cha **Circle**, au kwa kus
 
 | Kitufe | Kitendo |
 |--------|---------|
-| `0`–`9`, `.`, `-` | Anza uingizaji wa kuratibu ya X au thamani ya radi |
+| `0`–`9`, `.`, `-` | Anza kuingiza kuratibu X (kuchagua nukta), au tarakimu ya nusukipenyo (kiashiria cha nusukipenyo; hakuna `-`) |
 | `,` | Funga X na uhamie uingizaji wa Y (kwa kuratibu ya kituo) |
 | `2P`, `3P` | Badilisha kwenda njia ya Nukta 2 au Nukta 3 (kiashiria cha kwanza) |
 | `D` | Toa kipenyo badala ya nusu kipenyo (kiashiria cha nusu kipenyo) |
 | `Backspace` | Futa herufi ya mwisho iliyoandikwa |
-| `Enter` | Thibitisha kuratibu au radi iliyoandikwa |
+| `Enter` / `Space` | Thibitisha kuratibu au nusukipenyo kilichoandikwa |
 | `Escape` | Ghairi na uondoke |
 
 ## Uhariri wa kipeo — kubadilisha ukubwa wa radi kwa kuburuta
@@ -98,6 +100,8 @@ Kuburuta kipeo chochote cha kardinali (Left, Right, Top, Bottom) hubadilisha rad
 | [Mirror](../mirror/) | Huakisi nafasi ya kituo; radi haibadiliki |
 | [Scale](../scale/) | Hupima ukubwa wa nafasi ya kituo na kuzidisha radi kwa kiwango cha ukubwa |
 | [Offset](../offset/) | Huunda duara mseto kwa radi kubwa au ndogo |
+| [Trim](../trim/) | Hukata sehemu ya duara kati ya makutano, na kubakiza tao |
+| [Fillet](../fillet/) | Huunganisha duara na kitu kingine kwa tao tanjenti |
 | [Delete](../delete/) | Huondoa duara |
 
 ## Mali
@@ -110,7 +114,7 @@ Kuburuta kipeo chochote cha kardinali (Left, Right, Top, Bottom) hubadilisha rad
 | Layer | `0` | Ugawaji wa safu |
 | Linetype | ByLayer | Muundo wa aina ya mstari uliopewa jina |
 | Linetype Scale | 1 | Kiwango cha ukubwa kwenye muundo wa aina ya mstari |
-| Thickness | 0 | Unene wa kuchomeka |
+| Lineweight | ByLayer | Upana wa mstari kwenye skrini na kwenye uchapishaji |
 
 **Jiometri**
 
@@ -126,10 +130,10 @@ Kuburuta kipeo chochote cha kardinali (Left, Right, Top, Bottom) hubadilisha rad
 | Upeo | 360° kamili | Sehemu — kutoka pointi ya kwanza hadi ya tatu |
 | Uingizaji | Kituo + radi | Pointi tatu kwenye mkondo, au [njia nyingine](../arc/) |
 | Uingizaji wa maandishi | Nusu kipenyo au kipenyo | Pembe, urefu wa chodi, nusu kipenyo au mwelekeo, kulingana na njia |
-| Kipimo | Radius: [Dim Radius](../dim-radius/) · Diameter: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
+| Kipimo | Nusukipenyo: [Dim Radius](../dim-radius/) · Kipenyo: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) · [Dim Diameter](../dim-diameter/) |
 | Kubadilisha ukubwa baada ya kuweka | Buruta kipeo chochote cha kardinali | Buruta vipeo vya mwanzo/mwisho |
 | Bora zaidi kwa | Mashimo kamili, vipengele vya mviringo | Vipande vya pembe, kona za mviringo |
 
 ## DXF — kipengele cha CIRCLE
 
-Duara huhifadhiwa kama vipengele vya `CIRCLE` katika faili ya DXF, vikihifadhi kuratibu za kituo na radi. Mali zote — ikiwa ni pamoja na rangi, safu, aina ya mstari, kiwango cha aina ya mstari, na unene — huzunguka bila kupoteza. Programu yoyote inayolingana na DXF (LibreCAD, FreeCAD, n.k.) inasoma hizi kama duara la kawaida.
+Maduara huhifadhiwa kama vipengele vya `CIRCLE` katika faili ya DXF. Kuratibu za kitovu, nusukipenyo, rangi, tabaka, aina ya mstari, kipimo cha aina ya mstari na unene wa mstari vyote hurudi bila kupotea. Programu yoyote inayoendana na DXF huyasoma kama maduara ya kawaida.

@@ -1,6 +1,6 @@
 ---
 title: Font Manager — Téléverser et Gérer des Polices TTF Personnalisées
-description: La commande Font Manager ouvre un dialogue pour parcourir, prévisualiser et sélectionner des polices, et pour téléverser vos propres fichiers .ttf. Les polices téléversées sont enregistrées dans le navigateur et intégrées par leur nom dans les exports DXF.
+description: La commande Font Manager ouvre un dialogue pour parcourir, prévisualiser des polices, et pour téléverser vos propres fichiers .ttf. Les polices téléversées sont enregistrées dans le navigateur et intégrées par leur nom dans les exports DXF.
 keywords: [font manager, police personnalisée CAO, téléverser ttf, typographie personnalisée CAO, google fonts CAO, police de texte CAO, kulmanlab]
 group: style
 order: 2
@@ -8,7 +8,7 @@ order: 2
 
 # Font Manager
 
-La commande `GestionnairePolices` ouvre un dialogue pour parcourir et sélectionner des polices, et pour téléverser vos propres fichiers `.ttf` à utiliser dans les entités [Text](../text/) et [Multileader](../leader/).
+La commande `GestionnairePolices` ouvre un dialogue pour parcourir et prévisualiser des polices, et pour téléverser vos propres fichiers `.ttf` à utiliser dans les entités [Text](../text/) et [Multileader](../leader/). Pour appliquer une police, utilisez la liste Font de l'[éditeur de texte](../../interface/text-editor/) ou un [StyleTexte](../text-style/).
 
 ## Ouvrir le Font Manager
 
@@ -22,13 +22,13 @@ La commande `GestionnairePolices` ouvre un dialogue pour parcourir et sélection
 | **Default** | La police sans-serif intégrée — toujours disponible |
 | **User** | Vos propres polices `.ttf` téléversées (affiché uniquement une fois que vous en avez ajouté une) |
 | **Free** | 15 Google Fonts regroupées (EB Garamond, Fira Code, Inter, Lato, Merriweather, Montserrat, Nunito, Open Sans, Oswald, Playfair Display, Poppins, Raleway, Roboto, Roboto Condensed, Source Code Pro) |
-| **System** | Polices courantes du système d'exploitation (Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
+| **System** | Polices courantes du système d'exploitation (Arial, Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
 
 Cliquez sur n'importe quelle police de la liste pour afficher son aperçu à droite — nom, échantillon de l'alphabet, un pangramme et des chiffres.
 
 ## Téléverser une police personnalisée
 
-1. Cliquez sur **Add Font** en bas du dialogue (ou tapez [`AjouterPolice`](../font-add/) dans le terminal pour ouvrir directement le sélecteur de fichiers).
+1. Cliquez sur **Ajouter un fichier .ttf** en bas du dialogue (ou tapez [`AjouterPolice`](../font-add/) dans le terminal pour ouvrir directement le sélecteur de fichiers).
 2. Choisissez un fichier `.ttf`. Seules les polices TrueType sont prises en charge — `.otf` et `.woff`/`.woff2` ne le sont pas.
 3. Le nom du fichier (sans l'extension) devient le nom de la police dans le groupe **User**. Par exemple, téléverser `MyFont.ttf` ajoute une police nommée `MyFont`.
 

@@ -13,9 +13,9 @@ Il comando `CopiaFinestra` copia una finestra di visualizzazione in una nuova po
 ## Copiare una finestra di visualizzazione
 
 1. Passa a una scheda di layout carta.
-2. Facoltativamente clicca una finestra di visualizzazione per preselezionarla.
-3. Digita `CopiaFinestra` nel terminale o clicca il pulsante **Viewport Copy** nella barra degli strumenti.
-4. Se nessuna finestra di visualizzazione era preselezionata, **clicca la finestra di visualizzazione** da copiare.
+2. Facoltativamente clicca il bordo di una finestra di visualizzazione per preselezionarla.
+3. Digita `CopiaFinestra` nel terminale o clicca il pulsante **Copia finestra** nel pannello Viewport a sinistra.
+4. Se nessuna finestra di visualizzazione era preselezionata, **clicca il bordo della finestra di visualizzazione** da copiare.
 5. **Clicca il punto base** — il riferimento per lo spostamento. Oppure digita `X,Y` e premi **Invio** per una coordinata esatta.
 6. **Clicca la destinazione** — la finestra di visualizzazione viene posizionata all'offset base→destinazione. Oppure usa l'inserimento coordinate / blocco angolo.
 

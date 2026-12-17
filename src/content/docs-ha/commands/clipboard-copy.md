@@ -23,7 +23,7 @@ Wannan ita ce bambancin da [Copy](../copy/): Copy yana ninka abubuwa a cikin zan
 **Kunna da farko, sannan ka zaɓa** — farawa ba tare da an zaɓi komai ba:
 
 1. Danna `Ctrl+C` ko ka rubuta `KwafaZuwaAllo` yayin da babu abin da aka zaɓa.
-2. Umarnin yana nuna **pick objects to copy — Enter or Space to confirm**.
+2. Umarnin yana nuna **Zaɓi abubuwan da za a kwafa — Enter ko Space don tabbatarwa**.
 3. **Zaɓi abubuwa** — danna don shigar da abu ɗaya cikin zaɓi ko fitar da shi, ko ja don zaɓa ta yanki.
 4. Danna **Enter** ko **Space** don kwafe zaɓin sannan ka fita.
 
@@ -39,6 +39,7 @@ Abin da ke kan allon kwafe yana ɗauke da fiye da siffofi kawai, domin mannawa a
 | **Wurin dubawa** | Kusurwar ƙasa ta hagu ta iyakar haɗaɗɗiya ta zaɓin — abin da ClipboardPaste ke haɗawa da alamar linzami |
 | **Yadudduka** | Kawai yadudduka da abubuwan da aka kwafe suke ambata da gaske, bisa suna |
 | **Nau'ikan layi** | Kawai nau'ikan layi da abubuwan da aka kwafe suke ambata da gaske, bisa suna |
+| **Bulo-bulo** | Ma'anonin bulo da bayanan bulo da aka kwafa suke zana, har da waɗanda ke cikin juna |
 
 Abubuwan da ke tafiya tare da kwafin su ne shigarwar tebur *da aka ambata* kawai — ba dukkan teburin yadudduka da nau'ikan layi na zanen tushe ba. Ba a haɗa zanukan cikawa ko kaɗan kuma ba a buƙatarsu: teburin zanuka na wani zane shi ne saitin asali da aka gina ciki, kuma duk fayilolin `.pat` da ka ɗora suna cikin ma'ajiyar kowane mai amfani wadda tuni ake raba ta tsakanin shafuka, don haka cikawar da aka manna tana samun zanenta da kanta.
 
@@ -47,7 +48,7 @@ Abubuwan da ke tafiya tare da kwafin su ne shigarwar tebur *da aka ambata* kawai
 Idan ya yi nasara, tashar umarni tana bayar da rahoton adadin abubuwan da aka rubuta:
 
 ```
-3 entities copied to clipboard
+3 entity(s) copied to clipboard — paste here or in another tab
 ```
 
 Idan burauza ta ƙi ba da damar shiga allon kwafe, tashar umarni tana nuna **Copy failed: clipboard access denied** kuma ba a rubuta komai ba. Wannan shawarar izini ce ta burauza, ba kuskuren zane ba — duba [Izinin allon kwafe](#izinin-allon-kwafe) a ƙasa.

@@ -15,7 +15,7 @@ Nhấp nút **Help** trên thanh công cụ hoặc gõ `help` trong terminal. Đ
 
 ## Trong cửa sổ có gì
 
-- **Liên hệ** — lời mời gửi ý tưởng và báo lỗi, kèm địa chỉ email và nút **Sao chép email**.
+- **Liên hệ** — lời mời gửi ý tưởng và báo lỗi, kèm địa chỉ email; nhấp vào địa chỉ để sao chép.
 - **Chi tiết** — những gì một báo cáo cần: phiên bản build, trình duyệt và phiên bản đầy đủ của nó khi nó cho biết, hệ thống, kích thước màn hình và cửa sổ, ngôn ngữ, dung lượng đã dùng, kích thước bản vẽ và các bắt điểm đang dùng.
 - **Sao chép chi tiết** — sao chép các chi tiết đó với tên tiếng Anh, dù ứng dụng đang ở ngôn ngữ nào, sẵn sàng dán vào tin nhắn.
 

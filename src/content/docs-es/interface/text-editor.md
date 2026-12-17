@@ -18,7 +18,7 @@ Usado por: **Text** (etiquetas MTEXT) y anotaciones **Multileader**.
 
 | Feature | Comportamiento |
 |---------|---------------|
-| Bold / Italic / Underline / Strikethrough | Por carácter (aplica a la selección, o a toda la entidad si no hay selección) |
+| Bold / Italic / Underline / Strikethrough / Subíndice / Superíndice | Por carácter (aplica a la selección, o a toda la entidad si no hay selección) |
 | Font y Height | Anulación por carácter, o valor predeterminado de toda la entidad |
 | Alignment (Left / Center / Right / Justify) | **Solo texto** — no disponible para Multileader |
 | `Enter` | Inserta un salto de línea duro |
@@ -28,7 +28,7 @@ Usado por: **Text** (etiquetas MTEXT) y anotaciones **Multileader**.
 
 ### Simple mode
 
-Usado por: **Dimension Linear**, **Dimension Aligned**, **Dimension Angular**, **Dimension Radius**, **Dimension Diameter**.
+Usado por: **Dimension Linear**, **Dimension Aligned**, **Dimension Angular**, **Dimension Radius**, **Dimension Diameter**, y los atributos de bloque. La tabla siguiente describe las cotas; un atributo de bloque solo tiene el campo de altura.
 
 El editor se precarga con la etiqueta renderizada actual de la cota para que puedas posicionar el cursor y editar el valor directamente.
 
@@ -48,8 +48,9 @@ El editor se precarga con la etiqueta renderizada actual de la cota para que pue
 | Doble clic en una entidad **Text** existente | Reabre el editor en **rich** mode |
 | Doble clic en un **Multileader** existente | Abre el editor en **rich** mode |
 | Doble clic en una entidad de **cota** | Abre el editor en **simple** mode |
-| Doble clic en una **referencia a bloque** | Edita el atributo bajo el cursor en modo **simple**, en una sola línea: Enter termina y el valor cambia solo para esa referencia |
+| Doble clic en una **referencia a bloque** | Edita el atributo bajo el cursor en modo **simple**, en una sola línea: Enter termina y el valor cambia solo para esa referencia. La barra de herramientas solo tiene el campo de altura |
 | `Escape` dentro del editor | Cierra el editor y guarda todos los cambios |
+| Botón **✕**, o clic en el lienzo fuera del texto (en una cota, cualquier clic en el lienzo) | Cierra el editor y conserva todos los cambios |
 
 ## Barra de herramientas
 
@@ -63,6 +64,10 @@ La barra de herramientas flota sobre el cuadro delimitador del texto y permanece
 | *I* | `Ctrl+I` / `Cmd+I` | Alternar cursiva |
 | <u>U</u> | `Ctrl+U` / `Cmd+U` | Alternar subrayado |
 | ~~S~~ | `Ctrl+Shift+X` / `Cmd+Shift+X` | Alternar tachado |
+| Subíndice | `Ctrl+,` / `Cmd+,` | Alternar subíndice (solo modo **rich**) |
+| Superíndice | `Ctrl+.` / `Cmd+.` | Alternar superíndice (solo modo **rich**) |
+
+Subíndice y superíndice se excluyen entre sí: activar uno desactiva el otro.
 
 **Cómo se aplica la alternancia:**
 
@@ -74,7 +79,7 @@ El botón aparece resaltado (activo) cuando todos los caracteres de la selecció
 
 ### Fuente
 
-El desplegable agrupa las fuentes disponibles en **Default** (la fuente sans-serif integrada), **User** (tus propias fuentes subidas, si las tienes), **Free** (un conjunto de Google Fonts incluidas) y **System** (fuentes comunes del sistema operativo como Helvetica, Times New Roman, Georgia, Courier New, Verdana, Tahoma, Trebuchet MS, Lucida Console e Impact).
+El desplegable agrupa las fuentes disponibles en **Default** (la fuente sans-serif integrada), **User** (tus propias fuentes subidas, si las tienes), **Free** (un conjunto de Google Fonts incluidas) y **System** (fuentes comunes del sistema operativo como Helvetica, Times New Roman, Georgia, Courier New, Arial, Verdana, Tahoma, Trebuchet MS, Lucida Console e Impact).
 
 - **Con una selección** — anula la fuente solo para los caracteres seleccionados.
 - **Sin selección** — aplica la fuente a toda la entidad.
@@ -90,7 +95,7 @@ El campo numérico establece la **altura de caja** (altura de una letra mayúscu
 - **Con una selección** — anula la altura para los caracteres seleccionados, independientemente de la altura base de la entidad.
 - **Sin selección** — cambia la altura base de la entidad (se aplica a todos los caracteres que no tienen una anulación de altura individual).
 
-El campo refleja la altura del carácter a la izquierda del cursor. Déjalo en blanco para usar el valor predeterminado de la entidad.
+El campo refleja la altura del carácter a la izquierda del cursor. Está en blanco cuando los caracteres seleccionados tienen alturas distintas. Los valores inferiores a `0.01` se rechazan.
 
 ### Alineación
 
@@ -108,6 +113,8 @@ Cuatro botones — **Align Left** (`Ctrl+Shift+L` / `Cmd+Shift+L`), **Align Cent
 | `Home` | Saltar al inicio de la línea dura actual |
 | `End` | Saltar al final de la línea dura actual |
 | `Shift` + `←` / `→` | Extender o reducir la selección |
+| Clic, `Shift`+clic o arrastre en el texto | Colocar el cursor o seleccionar (no en cotas) |
+| Doble clic en una palabra | Seleccionar la palabra (no en cotas) |
 | `Backspace` | Borrar el carácter a la izquierda (o la selección) |
 | `Delete` | Borrar el carácter a la derecha (o la selección) |
 | `Enter` | Insertar un salto de línea |
@@ -132,9 +139,9 @@ En **Rich mode**, los saltos de línea en el texto pegado se conservan. En **Sim
 
 Cuando una entidad de texto tiene un **ancho de referencia** establecido, las líneas largas se ajustan automáticamente en los límites de las palabras para caber dentro de ese ancho.
 
-Para establecer o cambiar el ancho de referencia mientras la entidad está seleccionada, arrastra los **agarres de redimensionamiento** — los rectángulos delgados en los bordes izquierdo y derecho del cuadro delimitador discontinuo. El contenido se redistribuye en tiempo real mientras arrastras.
+Para establecer o cambiar el ancho de referencia mientras la entidad está seleccionada, arrastra los **agarres de redimensionamiento** — los rectángulos delgados en los bordes izquierdo y derecho del cuadro delimitador discontinuo. Una directriz solo tiene un agarre en el lado opuesto al comienzo de su texto. El contenido se redistribuye mientras arrastras.
 
-Establecer el ancho de referencia en cero (arrastra los agarres juntos o elimina el valor en el panel de propiedades) elimina el ajuste de línea y permite que las líneas crezcan libremente.
+Establecer el ancho de referencia en cero (arrastra los agarres juntos o introduce `0` en **Ancho de referencia** — **Ancho de texto** en una directriz — en el panel de propiedades) elimina el ajuste de línea y permite que las líneas crezcan libremente.
 
 ## Texto multilínea
 
@@ -144,4 +151,4 @@ Los saltos de línea duros y el formato por carácter se almacenan usando el for
 
 ## Compatibilidad con DXF
 
-Las etiquetas se guardan como entidades **MTEXT**. Negrita y cursiva usan `\f`, subrayado `\L`/`\l`, tachado `\K`/`\k` y las alturas por carácter usan `\H`. También se conservan la anchura de referencia, el interlineado, la alineación de párrafo, la rotación y el punto de enlace. El marco se exporta con el indicador de marco MTEXT y una escala de borde. Consulte [EstiloTexto](../../commands/text-style/) y [Administrador de fuentes](../../commands/font-manager/).
+Las etiquetas se guardan como entidades **MTEXT**. Negrita y cursiva usan `\f`, subrayado `\L`/`\l`, tachado `\K`/`\k`, los subíndices y superíndices apilados `\S` y las alturas por carácter usan `\H`. También se conservan la anchura de referencia, el interlineado, la alineación de párrafo, la rotación y el punto de enlace. El marco se exporta con el indicador de marco MTEXT y una escala de borde. Consulte [EstiloTexto](../../commands/text-style/) y [Administrador de fuentes](../../commands/font-manager/).

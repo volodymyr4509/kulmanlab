@@ -8,14 +8,14 @@ order: 6
 
 # Ellipse
 
-`Ellips`-kommandot ritar en ellips med tre klick: en centrumpunkt, ändpunkten på den första (stora) halvaxeln i valfri vinkel, och längden på den andra (lilla) halvaxeln. De två axlarna är alltid vinkelräta mot varandra — den andra axelns riktning härleds automatiskt från den första.
+`Ellips`-kommandot ritar en ellips med tre klick: en centrumpunkt, ändpunkten på den första halvaxeln i valfri vinkel, och längden på den andra halvaxeln. Vilken som helst av dem kan vara längst. De två axlarna är alltid vinkelräta mot varandra — den andra axelns riktning härleds automatiskt från den första.
 
 ## Rita en ellips
 
 1. Skriv `Ellips` i terminalen eller klicka på **Ellipse**-knappen i verktygsfältet.
 2. **Klicka på centrumpunkten**, eller skriv `X,Y` och tryck **Enter** för en exakt koordinat.
 3. **Klicka på den första axelns ändpunkt** — anger både riktning och längd för den första halvaxeln. Koordinatinmatning fungerar även här.
-4. **Ange den andra axelns längd** — flytta markören vinkelrätt mot den första axeln och klicka eller skriv en längd.
+4. **Ange den andra axelns längd** — klicka (längden är markörens avstånd från centrum) eller skriv en längd.
 
 ```
                ● ← first axis endpoint (step 3)
@@ -39,7 +39,7 @@ Ellipsen placeras efter steg 4 och kommandot avslutas.
 |-----|--------|
 | `0`–`9`, `.` | Lägg till siffra till axellängden (andra axelns fas) |
 | `Backspace` | Ta bort det senast skrivna tecknet |
-| `Enter` | Placera axelns ändpunkt på den skrivna längden |
+| `Enter` / `Space` | Placera axelns ändpunkt på den skrivna längden |
 
 ## Koordinatinmatning (centrum och första axelns ändpunkt)
 
@@ -55,20 +55,20 @@ Ellipsen placeras efter steg 4 och kommandot avslutas.
 | `0`–`9`, `.`, `-` | Starta X-koordinatinmatning (centrum-/första axelns fas), eller axellängd vid vinkellåsning |
 | `,` | Lås X och gå till Y-inmatning |
 | `Backspace` | Ta bort senast skrivna tecken |
-| `Enter` | Bekräfta inmatad koordinat eller längd |
+| `Enter` / `Space` | Bekräfta inmatad koordinat eller längd |
 | `Escape` | Avbryt och återställ |
 
 ## Redigera med grepp — oberoende axelstorlek
 
-En vald ellips visar fem grepp:
+En vald hel ellips visar fem grepp:
 
 | Grepp | Antal | Vad det gör |
 |------|-------|--------------|
 | **Center** | 1 | Flyttar hela ellipsen; båda axlarna oförändrade |
-| **Storaxelns ändpunkter** | 2 (motstående ändar av den längre axeln) | Dra för att ändra storaxelns halvaxellängd; lillaxelns absoluta storlek förblir konstant |
-| **Lillaxelns ändpunkter** | 2 (motstående ändar av den kortare axeln) | Dra för att ändra lillaxelns halvaxellängd; storaxeln oförändrad |
+| **Första axelns ändpunkter** | 2 (motstående ändar av den första axeln) | Dra för att ändra den första halvaxeln; den andra behåller sin längd |
+| **Andra axelns ändpunkter** | 2 (motstående ändar av den andra axeln) | Dra för att ändra den andra halvaxeln; den första är oförändrad |
 
-Stor- och lillaxelns grepp är oberoende — du kan omforma ellipsen utan att köra kommandot på nytt.
+De två axlarna är oberoende — du kan omforma ellipsen utan att köra kommandot på nytt. En elliptisk båge (från [Trim](../trim/) eller en importerad DXF) har även ett grepp på var och en av sina två ändar, som flyttar den änden längs ellipsen.
 
 ## Markera ellipser
 
@@ -88,6 +88,8 @@ Stor- och lillaxelns grepp är oberoende — du kan omforma ellipsen utan att k�
 | [Mirror](../mirror/) | Speglar centrum och räknar om storaxelns riktning över spegelaxeln |
 | [Scale](../scale/) | Skalar centrumpositionen och multiplicerar båda halvaxellängderna med faktorn |
 | [Offset](../offset/) | Skapar en koncentrisk ellips förskjuten utåt eller inåt med ett fast avstånd |
+| [Trim](../trim/) | Klipper bort en del av ellipsen mellan skärningar och lämnar en elliptisk båge |
+| [Extend](../extend/) | Förlänger en ände av en elliptisk båge till en gräns |
 | [Delete](../delete/) | Tar bort ellipsen |
 
 ## Egenskaper
@@ -100,15 +102,15 @@ Stor- och lillaxelns grepp är oberoende — du kan omforma ellipsen utan att k�
 | Layer | `0` | Lagertilldelning |
 | Linetype | ByLayer | Namngivet linjetypsmönster |
 | Linetype Scale | 1 | Skalfaktor för linjetypsmönstret |
-| Thickness | 0 | Extruderingstjocklek |
+| Linjetjocklek | ByLayer | Streckets bredd på skärmen och i utskrift |
 
 **Geometri**
 
 | Egenskap | Betydelse |
 |----------|---------|
 | Center X / Center Y | Ellipsens centrum |
-| Major Axis X / Major Axis Y | Vektor från centrum till storaxelns ändpunkt (kodar både riktning och längd) |
-| Axis Ratio | Förhållandet mellan lillaxelns och storaxelns halvaxel (0 < förhållande ≤ 1) |
+| Major Axis X / Major Axis Y | Vektor från centrum till den första axelns ändpunkt (kodar både riktning och längd) |
+| Axis Ratio | Den andra halvaxeln delad med den första; över 1 när den andra är längst |
 | Start Angle / End Angle | Parametriska vinklar i grader; båda är 0°/360° för en fullständig ellips |
 
 ## Ellipse vs Circle — vilken ska du använda
@@ -123,4 +125,4 @@ Stor- och lillaxelns grepp är oberoende — du kan omforma ellipsen utan att k�
 
 ## DXF — ELLIPSE-entitet
 
-Ellipser sparas som `ELLIPSE`-entiteter i DXF-filen. Formatet lagrar centrumpunkten, den fullständiga storaxelvektorn (riktning + längd) och axelförhållandet. Rotation, form och alla stilegenskaper bevaras helt vid export och import. En cirkel lagras **inte** som en degenererad ellips — de två entitetstyperna förblir åtskilda i DXF-modellen.
+Ellipser sparas som `ELLIPSE`-entiteter i DXF-filen. Formatet lagrar centrumpunkten, den fullständiga storaxelvektorn (riktning + längd) och axelförhållandet. Om den andra axeln är längst skrivs den som storaxel, vilket DXF kräver. Rotation, form och alla stilegenskaper bevaras helt vid export och import. En cirkel lagras **inte** som en degenererad ellips — de två entitetstyperna förblir åtskilda i DXF-modellen.

@@ -8,11 +8,11 @@ order: 4
 
 # Print Manager
 
-Lệnh `QuảnLýIn` mở **Print Manager** — cửa sổ xuất chuyên dụng với canvas xem trước trực tiếp, bộ chọn định dạng (PNG / JPEG / WebP / PDF), bộ chọn Style (Default / Monochrome / Blueprint) và cắt vùng tùy chọn. Không có gì được gửi đến máy in vật lý; đầu ra được tải xuống dưới dạng tệp.
+Lệnh `QuảnLýIn` mở **Print Manager** — cửa sổ xuất chuyên dụng với canvas xem trước trực tiếp, bộ chọn định dạng (PNG / JPEG / WebP / PDF), bộ chọn Style (Default / Monochrome / Blueprint) và cắt vùng tùy chọn. Không có gì được gửi đến máy in vật lý; đầu ra được tải xuống dưới dạng tệp. Đối tượng bị ẩn bằng [Isolate](../isolate/) hoặc [Hide](../hide/) không được in, và vùng vừa toàn bộ của cửa sổ cũng bỏ qua chúng, nên phần được cô lập lấp đầy trang.
 
 ## Mở Print Manager
 
-Nhấp nút **Print** trên thanh công cụ hoặc gõ `QuảnLýIn` trong terminal. Print Manager mở ngay lập tức hiển thị bản xem trước của khung nhìn hiện tại.
+Nhấp nút **Print Manager** trên thanh công cụ, gõ `QuảnLýIn` trong terminal, hoặc nhấn `Ctrl`+`P` (`Cmd`+`P` trên macOS). Print Manager mở ngay lập tức với bản xem trước vùng xuất.
 
 Bản xem trước được kết xuất qua chính xác cùng một đường dẫn mã, ở chính xác cùng độ phân giải pixel, như tệp mà cuối cùng bạn sẽ xuất — thay đổi Quality, Style, hoặc vùng xuất sẽ kết xuất lại bản xem trước ngay lập tức, vì vậy những gì bạn thấy chính là những gì được tải xuống, không phải một ước lượng gần đúng.
 
@@ -20,7 +20,7 @@ Bản xem trước được kết xuất qua chính xác cùng một đường d
 
 Cửa sổ có hai bảng:
 - **Thanh bên trái** — tất cả điều khiển xuất.
-- **Bảng phải** — canvas xem trước trực tiếp cập nhật khi bạn thay đổi cài đặt.
+- **Bảng phải** — canvas xem trước trực tiếp cập nhật khi bạn thay đổi cài đặt. Cuộn trên đó để phóng to và kéo để di chuyển; chỉ bản xem trước thay đổi, không ảnh hưởng tệp xuất.
 
 ### Điều khiển thanh bên
 
@@ -31,6 +31,7 @@ Cửa sổ có hai bảng:
 | Dropdown **Style** | Default, Monochrome, hoặc Blueprint — xem *Kiểu in* bên dưới. Monochrome theo mặc định để có kết quả in sạch |
 | Dropdown **Format** | PNG, JPEG, WebP hoặc PDF |
 | Nút **Export** | Tạo và tải xuống tệp |
+| Nút **Hủy** | Đóng Print Manager |
 
 ## Kiểu in
 
@@ -57,7 +58,7 @@ Menu thả xuống **Quality** đặt DPI mà bản xuất được kết xuất
 
 Với khổ giấy lớn, DPI được hạ vừa đủ để tờ giấy nằm gọn trong một canvas của trình duyệt, nên bản in không bao giờ bị trống: A1 ở Max được in ở 568 DPI và A0 ở 401. DPI hiển thị cạnh menu Quality là giá trị thực sự được dùng, và độ dày nét cùng khổ trang PDF được tính từ đó.
 
-Quality cao hơn tạo ra hình ảnh lớn hơn, sắc nét hơn ở cùng kích thước vật lý — độ dày đường thay đổi theo độ phân giải, vì vậy một đường giữ nguyên độ dày *vật lý* trên giấy ở bất kỳ cài đặt Quality nào, thay vì trông mỏng hơn khi DPI tăng. Ngoại lệ duy nhất là đường tóc (độ dày đường `0`), thường được định nghĩa là "đường mỏng nhất mà thiết bị xuất có thể vẽ" — nó vẫn giữ chiều rộng cố định 1 pixel ở mọi mức Quality, đúng như cách nó hoạt động trên canvas trực tiếp.
+Quality cao hơn tạo ra hình ảnh lớn hơn, sắc nét hơn ở cùng kích thước vật lý — độ dày đường thay đổi theo độ phân giải, vì vậy một đường giữ nguyên độ dày *vật lý* trên giấy ở bất kỳ cài đặt Quality nào, thay vì trông mỏng hơn khi DPI tăng. Đường tóc (độ dày `0`) và đường có độ dày Default cũng được chia tỉ lệ như vậy. Khi **Hiện độ dày nét** trên thanh điều khiển tắt, các đường được vẽ với độ rộng mảnh cố định tính bằng pixel, không đổi theo Quality.
 
 Thay đổi Quality sẽ kết xuất lại bản xem trước ngay lập tức, để bạn thấy độ sắc nét thực tế (và sự đánh đổi về kích thước tệp) trước khi xuất.
 
@@ -88,10 +89,10 @@ Tệp xuất có tên `kulman-<số>.<đuôi>` — số là thời điểm xuấ
 
 ## Độ phân giải và nền xuất
 
-- **Xuất model space / viewport**: giới hạn ở 2000 × 2000 pixel ở Quality Normal mặc định (150 DPI), chia tỉ lệ theo tỉ lệ của vùng đã chọn; giới hạn này cũng thay đổi theo Quality — Draft thấp hơn, Presentation và Max cao hơn (lên đến 8000 × 8000 ở Max/600 DPI).
-- **Xuất layout (không gian giấy)**: có kích thước trực tiếp từ kích thước giấy của layout ở DPI đã chọn — ví dụ tờ A4 (210 × 297 mm) ở Quality Normal xuất ra khoảng 1240 × 1754 px — nên không bị giới hạn 2000 px của viewport.
+- **Xuất model space**: cạnh dài của vùng đã chọn là 2000 pixel ở Quality Normal mặc định (150 DPI), cạnh kia theo tỉ lệ. Con số này đổi theo Quality — Draft 960, Presentation 4000, Max 8000.
+- **Xuất layout (không gian giấy)**: có kích thước trực tiếp từ kích thước giấy của layout ở DPI đã chọn — ví dụ tờ A4 (210 × 297 mm) ở Quality Normal xuất ra khoảng 1240 × 1754 px — nên kích thước pixel của model space không áp dụng ở đây.
 - Nền theo **Style** in đã chọn — trắng cho Default và Monochrome, xanh Phổ đậm cho Blueprint (xem *Kiểu in* ở trên).
-- Các lớp được đánh dấu là **không in** bị loại trừ khỏi xuất.
+- Các lớp được đánh dấu là **không in** bị loại trừ khỏi xuất, trừ đối tượng mô hình nhìn thấy qua viewport của layout.
 
 ## Tham khảo phím tắt
 

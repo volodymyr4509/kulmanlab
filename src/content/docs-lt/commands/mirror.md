@@ -89,6 +89,7 @@ Palaikomas kiekvienas objekto tipas. Geometrija atspindima per ašį matematišk
 | Polyline / Rectangle | Kiekviena viršūnė atspindima |
 | Text | Atspindimas inkaro taškas; teksto eilutė **neapverčiama** |
 | Spline | Visos valdymo viršūnės / apibrėžiantys taškai atspindimi |
+| Block reference | Atspindima kaip visuma, todėl bloko braižomas tekstas skaitomas atvirkščiai; atributų tekstas lieka įskaitomas |
 
 ## Mirror ir Copy
 

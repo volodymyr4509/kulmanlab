@@ -22,7 +22,7 @@ Polecenie `WarstwaJakWeWzorcu` przypisuje warstwę zaznaczonych elementów tak, 
 **Aktywuj, a następnie zaznacz**:
 
 1. Wpisz `WarstwaJakWeWzorcu` lub kliknij przycisk paska narzędzi bez niczego zaznaczonego.
-2. **Wybierz elementy docelowe** — kliknij, aby przełączać poszczególne elementy, lub przeciągnij, aby zaznaczyć obszarem.
+2. **Wybierz elementy docelowe** — kliknij, aby przełączać poszczególne elementy, lub kliknij dwa narożniki ramki, aby zaznaczyć obszarem.
 3. Naciśnij **Enter** lub **Spację**, aby potwierdzić zaznaczenie.
 4. **Kliknij obiekt źródłowy** — jego warstwa jest stosowana do wszystkich elementów docelowych.
 

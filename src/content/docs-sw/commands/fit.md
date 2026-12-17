@@ -8,7 +8,7 @@ order: 4
 
 # Fit
 
-Amri ya `OnyeshaYote` huhesabu sanduku la mpaka wa viumbe vyote katika mchoro na kurekebisha kiwango cha kukuza na nafasi ya kusongesha ili kila kiumbe kionekane kwa ukingo mdogo. Ni njia ya haraka zaidi ya kupata upya mtazamo uliopotea au kujiorientisha baada ya kuingiza faili ya DXF.
+Amri ya `OnyeshaYote` huhesabu sanduku la mpaka wa viumbe vyote katika mchoro na kurekebisha kiwango cha kukuza na nafasi ya kusongesha ili kila kiumbe kionekane kwa ukingo mdogo. Vitu vilivyofichwa kwa [Isolate](../isolate/) au [Hide](../hide/) huachwa, kwa hivyo sehemu iliyotengwa hujaza mwonekano. Ni njia ya haraka zaidi ya kupata upya mtazamo uliopotea au kujiorientisha baada ya kuingiza faili ya DXF.
 
 ## Kurekebisha mtazamo
 
@@ -16,9 +16,15 @@ Bonyeza kitufe cha **Fit** kwenye upau wa zana au andika `OnyeshaYote` kwenye te
 
 **Kubonyeza mara mbili kitufe cha kati cha kipanya** huanzisha operesheni ile ile ya Fit wakati wowote bila kuanzisha amri yoyote — njia ya haraka zaidi ya kuweka upya mtazamo uliopotea wakati wa kuchora.
 
+## Kile Fit inachoonyesha
+
+- **Nafasi ya Model:** kila kitu — au, vitu vikiwa vimechaguliwa, uchaguzi tu.
+- **Mpangilio:** karatasi nzima.
+- **Mpangilio wenye dirisha lililochaguliwa:** model nzima, ndani ya dirisha hilo.
+
 ## Jinsi sanduku la mpaka linavyofanya kazi
 
-1. Fit hutafuta sanduku la mpaka lililofungwa kwa mhimili wa viumbe vyote (X ndogo, X kubwa, Y ndogo, Y kubwa).
+1. Katika nafasi ya Model, Fit hupata sanduku linalolingana na mihimili linalozingira vitu (min X, max X, min Y, max Y).
 2. Kiwango cha kukuza kimewekwa ili kipimo kirefu au kipana zaidi kijaze turubai kwa ukingo.
 3. Mtazamo umewekwa katikati ya sehemu ya kati ya sanduku la mpaka.
 

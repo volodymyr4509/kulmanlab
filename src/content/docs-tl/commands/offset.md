@@ -41,7 +41,7 @@ Pagkatapos ng bawat paglagay, babalik ang command sa step 3 sa **parehong distan
 | **Circle** | Concentric circle; mag-click sa labas → mas malaking radius, sa loob → mas maliit na radius |
 | **Arc** | Concentric arc sa bagong radius; napapanatili ang parehong angular span |
 | **Ellipse** | Pareho ang semi-axes na dinadagdagan o binabawasan ng parehong distansya |
-| **Polyline** | Bawat segment ay independiyenteng na-offset; ang mga katabing offset segment ay mitered sa mga sulok |
+| **Polyline** | Hiwalay na ino-offset ang bawat segment; mina-miter sa mga sulok ang magkatabing segment. Kung mas makitid ang polyline kaysa sa distansya, maaaring lumabas na ilang piraso ang resulta, o wala |
 | **Spline** | Kurbang tumatakbo nang parallel sa orihinal sa distansya ng offset |
 
 Para sa **Circle**, **Arc**, at **Ellipse**: kung ang inward offset ay magpapababa sa anumang radius o semi-axis hanggang zero o mas mababa pa, hindi ia-apply ang offset.

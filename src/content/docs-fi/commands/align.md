@@ -67,6 +67,7 @@ Näppäimen painaminen skaalauskysymyksessä soveltaa kohdistuksen välittömäs
 |-----|--------|
 | `Enter` / `Space` | Vahvista valinta ja siirry S1-vaiheeseen |
 | `Enter` / `Space` (S2-vaiheessa) | Ohita kierto — sovella vain siirto käyttäen S1:tä ja D1:tä |
+| `0`–`9`, `.`, `-`, `,` | Kirjoita X,Y-koordinaatti missä tahansa neljästä pistevaiheesta |
 | `K` | Sovella kohdistus skaalauksella |
 | `E` / `Enter` (skaalauskysymyksessä) | Sovella kohdistus ilman skaalausta |
 | `Escape` | Peruuta komento |

@@ -12,14 +12,14 @@ Du perjungiami mygtukai valdymo juostoje leidžia uždėti atskaitos tinklelį i
 
 | Mygtukas | Ką daro |
 |----------|---------|
-| **Grid** | Rodo drobėje regimą taškų ar linijų tinklelį |
-| **Snap** | Užrakina žymeklį prie artimiausio tinklelio taško, kai nėra artimesnio geometrijos prisitraukimo |
+| **Grid** (*Rodyti tinklelį*) | Rodo drobėje linijų tinklelį |
+| **Snap** (*Pritraukti prie tinklelio*) | Užrakina žymeklį prie artimiausio tinklelio taško, kai netaikomas joks geometrijos pritraukimas, ir rodo tuos taškus |
 
-Abu jungikliai nepriklausomi — galite rodyti tinklelį be prisitraukimo, prisitraukti nerodydami tinklelio arba naudoti abu kartu.
+Abu jungikliai nepriklausomi: galite rodyti tinklelį be pritraukimo arba pritraukti, kai Grid išjungtas. Kol Snap įjungtas, jo taškai rodomi bet kuriuo atveju.
 
 ## Tinklelio ir prisitraukimo įjungimas
 
-Spustelėkite **Grid** arba **Snap** valdymo juostos įrankių juostoje. Aktyvi būsena paryškinama. Nustatymai išlieka tarp sesijų. **Grid** iš pradžių įjungtas, o **Snap** išjungtas. Abu rasite ir lango [Braižymo nustatymai](../../commands/object-snap-settings/) grupėje **Tinklelis**, o ten aprašyti ir objektų pritraukimai, įskaitant jungiklį **Objektų pritraukimas**, **F3**.
+Spustelėkite mygtuką **Rodyti tinklelį** arba **Pritraukti prie tinklelio** valdymo juostoje (mygtukai yra ženklai; užveskite žymeklį, kad pamatytumėte pavadinimą). Aktyvi būsena paryškinama. Nustatymai išlieka tarp sesijų. **Grid** iš pradžių įjungtas, o **Snap** išjungtas. Abu rasite ir lango [Braižymo nustatymai](../../commands/object-snap-settings/) grupėje **Tinklelis**, o ten aprašyti ir objektų pritraukimai, įskaitant jungiklį **Objektų pritraukimas**, **F3**.
 
 Kai įjungtas **Snap**, tinklelis automatiškai perjungia savo rodymą iš linijų į **taškus** — taškai žymi tikslias vietas, prie kurių prisitrauks žymeklis.
 
@@ -45,8 +45,8 @@ Tai reiškia, kad galite braižyti su įjungtu prisitraukimu prie tinklelio ir v
 ## Maketo režimas
 
 - **Modelio erdvė** — taškai ar linijos užpildo visą matomą drobės sritį.
-- **Maketo (popieriaus) erdvė** — taškai apkerpami iki popieriaus stačiakampio ir neišeina už jo.
-- **Vaizdo lango viduje** — tinklelis seka modelio koordinačių sistemą vaizdo lango masteliu, todėl taškai sutampa su tais pačiais modelio vienetais nepriklausomai nuo vaizdo lango didinimo.
+- **Maketo (popieriaus) erdvė** — kai Snap įjungtas, taškai uždengia popieriaus stačiakampį, o jų žingsnis ir pritraukimas skaičiuojami popieriaus vienetais. Kai įjungtas tik Grid, pats popierius tinklelio neturi.
+- **Vaizdo langai** — kai Grid įjungtas, o Snap išjungtas, kiekvienas vaizdo langas rodo tinklelio linijas modelio koordinatėmis vaizdo lango masteliu.
 
 ## Tipinė darbo eiga
 

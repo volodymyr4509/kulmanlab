@@ -44,7 +44,7 @@ Haz clic en la entidad → presiona la tecla Delete → listo
 
 ## Recuperar entidades eliminadas
 
-Las eliminaciones son deshacibles con el comando [Undo](../undo/) (escribe `Deshacer` o usa el botón de la barra de herramientas). Se pueden revertir hasta **20 pasos** por archivo, y el historial persiste entre recargas de página. Si has superado 20 eliminaciones sin guardar, las eliminaciones anteriores no se pueden recuperar.
+Las eliminaciones son deshacibles con el comando [Undo](../undo/) (escribe `Deshacer` o usa el botón de la barra de herramientas). Se pueden revertir hasta **20 pasos** por archivo, y el historial persiste entre recargas de página. Una eliminación hecha hace más de 20 cambios ya no se puede recuperar con Undo.
 
 ## Entidades compatibles
 

@@ -30,11 +30,12 @@ Daftar **Gaya** punya tiga baris: gaya teks, gaya leader, dan gaya dimensi. Meng
 - **Satu pilihan berlaku untuk kedua format.** Yang centangnya Anda hilangkan ditinggalkan, baik Anda mengklik **Ekspor JSON** maupun **Ekspor DXF**.
 - **Kotak centang di judul daftar** mencentang atau menghilangkan centang seluruh daftar.
 - **Jumlahnya adalah cuplikan.** Diambil saat popup terbuka. Tutup dan buka lagi untuk menyegarkan.
+- **Daftar Entity mencakup ruang model.** Daftar ini hanya menghitung dan menyaring entitas ruang model. Apa pun yang digambar di layout, atau di dalam definisi blok, masuk ke file apa pun yang dicentang.
 - **Tidak ada yang dihapus.** Menghilangkan centang hanya membentuk berkas hasil ekspor; gambarnya sendiri tidak tersentuh.
 
 **DimensiLinear** mencakup dimensi linear, sejajar, dan berlanjut: satu tipe entitas yang dibuat oleh tiga perintah berbeda. Dimensi radius, diameter, dan sudut masing-masing punya barisnya sendiri.
 
-Untuk berkas potong, hilangkan centang Teks, baris-baris dimensi, Penunjuk, dan Arsir lalu klik **Ekspor DXF**, sehingga hanya geometri potong yang tersisa — lihat [menyiapkan DXF untuk pemotongan laser](/id/blog/prepare-dxf-for-laser-cutting/).
+Untuk berkas potong, hilangkan centang Teks, baris-baris dimensi, Penunjuk, dan Arsir lalu klik **Ekspor DXF**, sehingga di ruang model hanya geometri potong yang tersisa — lihat [menyiapkan DXF untuk pemotongan laser](/id/blog/prepare-dxf-for-laser-cutting/).
 
 ## Memilih format
 
@@ -59,6 +60,7 @@ Setiap jenis entitas disertakan:
 - Leaders (multileaders)
 - Hatches, termasuk pola, skala, sudut, dan titik asalnya
 - Layers dan Linetypes
+- Layout beserta viewport-nya, serta gaya teks, penunjuk, dan dimensi
 - Solid dan referensi blok, beserta blok yang digambarnya
 
 ### Ekspor DXF

@@ -12,14 +12,14 @@ May dalawang toggle button sa control bar na nagbibigay-daan sa iyo na mag-overl
 
 | Button | Ano ang ginagawa nito |
 |--------|-------------|
-| **Grid** | Nagpapakita ng visual na dot o line grid sa canvas |
-| **Snap** | Nagla-lock sa cursor papunta sa pinakamalapit na grid point kapag walang mas malapit na geometry snap |
+| **Grid** (*Ipakita ang grid*) | Nagpapakita ng line grid sa canvas |
+| **Snap** (*Idikit sa grid*) | Ikinakandado ang cursor sa pinakamalapit na grid point kapag walang snap ng heometriya, at ipinapakita ang mga puntong iyon bilang tuldok |
 
-Independiyente ang dalawang toggle — puwede mong ipakita ang grid nang walang snapping, mag-snap nang walang ipinapakitang grid, o gamitin ang dalawa nang sabay.
+Malaya ang dalawang toggle: maipapakita ang grid nang walang snap, o mag-snap nang naka-off ang Grid. Habang naka-on ang Snap, lumalabas ang mga tuldok nito sa alinmang kaso.
 
 ## Pag-enable ng Grid at Snap
 
-I-click ang **Grid** o **Snap** sa control bar toolbar. Naka-highlight ang active state. Napapanatili ang mga setting sa mga susunod na session. Naka-on ang **Grid** at naka-off ang **Snap** sa simula. Parehong nasa grupong **Grid** ng window ng [Mga setting ng pagguhit](../../commands/object-snap-settings/), at ang mga object snap — kasama ang switch na **Object snap**, **F3** — ay saklaw din doon.
+I-click ang button na **Ipakita ang grid** o **Idikit sa grid** sa control bar (mga senyas ang button; i-hover para makita ang pangalan). Naka-highlight ang aktibong state. Nananatili ang mga setting sa mga session. Sa simula, naka-on ang **Grid** at naka-off ang **Snap**. Pareho ring nasa grupong **Grid** ng window ng [Drafting Settings](../../commands/object-snap-settings/), at doon din tinatalakay ang mga object snap — pati ang switch na **Pag-snap sa object**, **F3**.
 
 Kapag naka-enable ang **Snap**, awtomatikong nagpapalit ang display ng grid mula sa lines papunta sa **dots** — minamarkahan ng mga dots ang eksaktong mga punto kung saan mag-s-snap ang cursor.
 
@@ -45,8 +45,8 @@ Ibig sabihin, puwede kang gumuhit nang naka-enable ang snap-to-grid at mag-snap 
 ## Layout mode
 
 - **Model space** — pinupuno ng mga dots o lines ang buong visible na canvas area.
-- **Layout (paper) space** — naka-clip ang mga dots sa paper rectangle at hindi lumalampas dito.
-- **Sa loob ng viewport** — sinusunod ng grid ang model coordinate system sa scale ng viewport, kaya naka-align ang mga dots sa parehong model units anuman ang viewport magnification.
+- **Layout (papel) space** — kapag naka-on ang Snap, sinasakop ng mga tuldok ang parihaba ng papel, na may pagitan at snap sa paper unit. Kapag Grid lang ang naka-on, walang grid ang papel mismo.
+- **Mga viewport** — kapag naka-on ang Grid at naka-off ang Snap, nagpapakita ang bawat viewport ng mga linya ng grid sa model coordinates ayon sa scale ng viewport.
 
 ## Karaniwang Workflow
 

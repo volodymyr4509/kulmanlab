@@ -41,7 +41,7 @@ Después de cada colocación, el comando vuelve al paso 3 con la **misma distanc
 | **Circle** | Círculo concéntrico; clic fuera → radio mayor, dentro → radio menor |
 | **Arc** | Arco concéntrico a un nuevo radio; mismo arco angular conservado |
 | **Ellipse** | Ambos semiejes aumentados o reducidos por la misma distancia |
-| **Polyline** | Cada segmento desplazado independientemente; los segmentos desplazados adyacentes se ensamblan en las esquinas |
+| **Polyline** | Cada segmento desplazado independientemente; los segmentos desplazados adyacentes se ensamblan en las esquinas. Donde la polilínea es más estrecha que la distancia, el resultado puede salir en varias piezas o no salir |
 | **Spline** | Curva paralela a la original a la distancia de desfase |
 
 Para **Circle**, **Arc** y **Ellipse**: si el desplazamiento hacia adentro reduciría cualquier radio o semieje a cero o menos, el desplazamiento no se aplica.

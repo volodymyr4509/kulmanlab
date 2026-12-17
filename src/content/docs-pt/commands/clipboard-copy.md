@@ -23,7 +23,7 @@ O comando `CopiarÁreaTransferência` grava as entidades selecionadas na sua **�
 **Ativar e depois selecionar** — começar sem nada selecionado:
 
 1. Pressione `Ctrl+C` ou digite `CopiarÁreaTransferência` com a seleção vazia.
-2. O prompt mostra **pick objects to copy — Enter or Space to confirm**.
+2. O prompt mostra **Selecione os objetos a copiar — Enter ou Espaço para confirmar**.
 3. **Selecione os objetos** — clique para alternar entidades individuais, ou arraste para selecionar por área.
 4. Pressione **Enter** ou **Space** para copiar a seleção e sair.
 
@@ -39,6 +39,7 @@ O conteúdo da área de transferência carrega mais do que geometria pura, para 
 | **Ponto de referência** | O canto inferior esquerdo dos limites combinados da seleção — o que o ClipboardPaste ancora ao cursor |
 | **Camadas** | Apenas as camadas efetivamente referenciadas pelas entidades copiadas, por nome |
 | **Tipos de linha** | Apenas os tipos de linha efetivamente referenciados pelas entidades copiadas, por nome |
+| **Blocos** | As definições dos blocos que as referências de bloco copiadas desenham, incluindo os aninhados |
 
 Somente entradas de tabela *referenciadas* viajam com a cópia — não as tabelas inteiras de camadas e tipos de linha do desenho de origem. Padrões de hachura não são incluídos e nem precisam: a tabela de padrões de um desenho é o conjunto padrão embutido, e os arquivos `.pat` que você tenha enviado ficam num repositório por usuário já compartilhado entre abas, então uma hachura colada resolve o próprio padrão.
 
@@ -47,7 +48,7 @@ Somente entradas de tabela *referenciadas* viajam com a cópia — não as tabel
 Em caso de sucesso, o terminal informa quantas entidades foram gravadas:
 
 ```
-3 entities copied to clipboard
+Objetos copiados para a área de transferência: 3 — cole aqui ou em outra aba
 ```
 
 Se o navegador recusar o acesso à área de transferência, o terminal mostra **Copy failed: clipboard access denied** e nada é gravado. É uma decisão de permissão do navegador, não um erro do desenho — veja [Permissões da área de transferência](#permissões-da-área-de-transferência) abaixo.

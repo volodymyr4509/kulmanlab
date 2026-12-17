@@ -8,22 +8,22 @@ order: 0
 
 # Text
 
-Arahan `Teks` meletakkan label teks berbilang baris. Selepas anda mengklik kedudukan pada kanvas, editor popup terbuka dalam mod **kaya** — anda boleh menaip kandungan, menggunakan tebal/italik/garis bawah/strikethrough setiap aksara, menukar fon dan ketinggian, dan memasukkan pemecahan baris. Tekan **Escape** untuk komit dan tutup editor.
+Arahan `Teks` meletakkan label teks berbilang baris. Selepas anda mengklik kedudukan pada kanvas, editor popup dibuka dalam mod **kaya** — anda boleh menaip kandungan, menggunakan tebal/condong/garis bawah/garis lorek bagi setiap aksara, menukar fon dan tinggi, serta memasukkan pemisah baris. Tekan **Escape** untuk komit dan menutup editor.
 
-Lihat halaman [Text Editor](../../interface/text-editor/) untuk rujukan editor penuh, termasuk perbandingan mod **kaya** dan **mudah**.
+Lihat halaman [Editor Teks](../../interface/text-editor/) untuk rujukan penuh editor, termasuk perbandingan mod **kaya** dan **ringkas**.
 
 ## Meletakkan label teks
 
-1. Taip `Teks` dalam terminal atau klik butang bar alat **Text**.
+1. Taip `Teks` dalam terminal atau klik butang bar alat **Teks**.
 2. **Klik kedudukan sauh** pada kanvas. Atau taip `X,Y` dan tekan **Enter** untuk koordinat tepat.
-3. **Popup editor teks** terbuka di atas label baharu. Taip kandungan anda.
-4. Tekan **Escape** untuk komit label dan tutup editor.
+3. **Popup editor teks** dibuka di atas label baharu. Taip kandungan anda.
+4. Tekan **Escape** untuk komit label dan menutup editor.
 
-Teks baharu menyalin fon, tinggi, tebal, condong, jarak baris, penjajaran mendatar dan bingkai daripada [GayaTeks](../text-style/) semasa. Gaya terbina dalam `Standard` menggunakan tinggi **1 unit lukisan** dan penjajaran kiri.
+Teks baharu menyalin fon, tinggi, tebal, condong, jarak baris, penjajaran mendatar dan bingkai daripada [TextStyle](../text-style/) semasa. Gaya terbina `Standard` menggunakan tinggi **1 unit lukisan** dan penjajaran Kiri.
 
 ## Mengedit label sedia ada
 
-**Klik dua kali** mana-mana label teks pada kanvas untuk membuka semula editor untuk label tersebut.
+**Klik dua kali** mana-mana label teks pada kanvas untuk membuka semula editor bagi label itu.
 
 ## Kemasukan koordinat untuk sauh
 
@@ -39,51 +39,52 @@ Daripada mengklik, taip kedudukan tepat:
 **Fasa sauh**
 
 | Kekunci | Tindakan |
-|---------|---------|
-| `0`–`9`, `.`, `-` | Mula kemasukan koordinat X |
+|---|---|
+| `0`–`9`, `.`, `-` | Mulakan kemasukan koordinat X |
 | `,` | Kunci X dan beralih ke kemasukan Y |
-| `Backspace` | Padam aksara terakhir yang ditaip |
+| `Backspace` | Padam aksara terakhir ditaip |
 | `Enter` | Sahkan koordinat yang ditaip |
 
-**Fasa editor teks** (lihat [Text Editor](../../interface/text-editor/) untuk rujukan penuh)
+**Fasa editor teks** (lihat [Editor Teks](../../interface/text-editor/) untuk rujukan penuh)
 
 | Kekunci | Tindakan |
-|---------|---------|
-| Mana-mana aksara boleh cetak | Masukkan pada kursor |
-| `Backspace` / `Delete` | Padam aksara bersebelahan atau pemilihan |
-| `Enter` | Masukkan pemecahan baris |
-| `←` / `→` | Gerakkan tanda sisip |
-| `Home` / `End` | Lompat ke mula / akhir baris keras |
+|---|---|
+| Sebarang aksara boleh cetak | Sisip pada kursor |
+| `Backspace` / `Delete` | Padam aksara bersebelahan atau pilihan |
+| `Enter` | Sisip pemisah baris |
+| `←` / `→` | Gerakkan karet |
+| `Home` / `End` | Lompat ke permulaan / penghujung baris keras |
 | `Escape` | Komit dan tutup editor |
 
-## Pengeditan grip — mengubah kedudukan
+## Pengeditan grip — menukar kedudukan
 
-Label teks yang dipilih mendedahkan satu grip pada titik sauh:
+Label teks yang dipilih menunjukkan grip pada titik sauhnya dan grip pada tepi kiri dan kanan kotaknya (grip tepi yang akan bertindih dengan sauh ditinggalkan):
 
-| Grip | Kedudukan | Fungsinya |
-|------|-----------|-----------|
-| **Sauh** | Bawah-kiri teks | Seret untuk mengubah kedudukan label |
+| Grip | Kedudukan | Apa yang dilakukan |
+|---|---|---|
+| **Anchor** | Titik lekatan — kiri atas pada teks baharu | Seret untuk menukar kedudukan label |
+| **Tepi kiri / kanan** | Tengah setiap sisi kotak | Seret untuk menetapkan lebar rujukan bagi lipatan perkataan |
 
 ## Memilih teks
 
 | Kaedah | Tingkah laku |
-|--------|-------------|
-| **Klik** | Memilih jika klik jatuh di dalam kotak sempadan berputar teks |
-| **Seret kanan** (ketat) | Keempat-empat sudut kotak sempadan mesti berada di dalam kawasan pemilihan |
-| **Seret kiri** (silang) | Mana-mana pertindihan antara kotak sempadan teks dan kawasan pemilihan memilihnya |
+|---|---|
+| **Klik** | Memilih jika klik berada dalam kotak sempadan berputar teks |
+| **Seret ke kanan** (ketat) | Keempat-empat sudut kotak sempadan mesti berada dalam kawasan pemilihan |
+| **Seret ke kiri** (silang) | Mana-mana pertindihan antara kotak sempadan teks dan kawasan pemilihan memilihnya |
 
 ## Arahan edit yang disokong
 
 | Arahan | Apa yang berlaku pada teks |
-|--------|-----------------------------|
+|---|---|
 | [Move](../move/) | Menggerakkan titik sauh |
-| [Copy](../copy/) | Mencipta label yang sama di kedudukan baru |
-| [Rotate](../rotate/) | Memutar kedudukan sauh dan menambah sudut ke Darjah Putaran |
-| [Mirror](../mirror/) | Mencerminkan titik sauh merentasi paksi cermin (rentetan teks tidak dibalikkan) |
-| [Scale](../scale/) | Mengskala kedudukan sauh dan mendarab ketinggian dengan faktor skala |
+| [Copy](../copy/) | Mencipta label serupa pada kedudukan baharu |
+| [Rotate](../rotate/) | Memutar kedudukan sauh dan menambah sudut pada Sudut Putaran |
+| [Mirror](../mirror/) | Memantulkan titik sauh merentasi paksi cermin (rentetan teks tidak diterbalikkan) |
+| [Scale](../scale/) | Menskala kedudukan sauh dan mendarab tinggi dengan faktor skala |
 | [Delete](../delete/) | Membuang label |
 
-Teks tidak menyokong **Offset**, **Trim**, atau **Extend**.
+Teks tidak menyokong **Offset**, **Trim** atau **Extend**.
 
 ## Sifat
 
@@ -92,29 +93,37 @@ Apabila label teks dipilih, panel sifat menunjukkan:
 **Umum**
 
 | Sifat | Lalai | Maksud |
-|-------|-------|--------|
-| Color | 256 (ByLayer) | Indeks warna ACI |
-| Layer | `0` | Tugasan lapisan |
+|---|---|---|
+| Warna | 256 (ByLayer) | Indeks warna ACI |
+| Lapisan | `0` | Penetapan lapisan |
 
 **Geometri**
 
 | Sifat | Maksud |
-|-------|--------|
-| Position X / Position Y | Koordinat titik sauh |
-| Height | Tinggi asas dalam unit lukisan, disalin daripada GayaTeks semasa ketika dicipta |
-| Rotation Degree | Putaran lawan arah jam dalam darjah |
+|---|---|
+| Kedudukan X / Kedudukan Y | Koordinat titik sauh |
+| Tinggi | Tinggi teks asas dalam unit lukisan, disalin daripada TextStyle semasa ketika dicipta |
+| Sudut Putaran | Putaran lawan arah jam dalam darjah |
 
 **Sifat**
 
 | Sifat | Maksud |
-|-------|--------|
-| Content | Rentetan teks (kod inline MTEXT dipelihara) |
-| Attachment Point | Kod penjajaran (1 = atas-kiri … 9 = bawah-kanan) |
+|---|---|
+| Titik Lekatan | Titik kotak teks yang berada pada kedudukan: Top Left … Bottom Right |
+| Penjajaran Mendatar | Kiri, Tengah, Kanan atau Penuh dalam lebar rujukan |
+| Lebar Rujukan | Lebar untuk lipatan dan penjajaran perenggan; `0` bermakna tiada lebar jelas |
+| Jarak Baris | Pengganda antara baris teks |
+| Bingkai | Melukis bingkai segi empat tepat di sekeliling teks |
 
-Teks tidak mempunyai sifat Linetype, Linetype Scale, atau Thickness.
-
-Bahagian **Sifat** turut memaparkan penjajaran mendatar, lebar rujukan, jarak baris dan bingkai.
+Teks tidak mempunyai sifat Jenis Garis, Skala Jenis Garis atau lineweight.
 
 ## DXF — entiti MTEXT
 
-Label disimpan sebagai entiti **MTEXT**. Tebal dan condong menggunakan `\f`, garis bawah `\L`/`\l`, coret `\K`/`\k`, dan tinggi setiap aksara menggunakan `\H`. Lebar rujukan, jarak baris, penjajaran perenggan, putaran dan lampiran turut dikekalkan. Bingkai dieksport dengan bendera bingkai MTEXT dan skala sempadan. Lihat [GayaTeks](../text-style/) dan [Pengurus Fon](../font-manager/).
+Label teks disimpan sebagai entiti **MTEXT** dalam fail DXF. Tebal dan condong menggunakan kod pertukaran fon sebaris (`\f`), garis bawah menggunakan `\L`/`\l`, garis lorek menggunakan `\K`/`\k`, subskrip dan superskrip menggunakan tindanan `\S`, dan tindanan tinggi setiap aksara menggunakan `\H`. Lebar rujukan, jarak baris, penjajaran perenggan, putaran dan lekatan turut dikekalkan. Bingkai Teks dieksport dengan bendera bingkai MTEXT dan skala sempadan.
+
+## Perintah berkaitan
+
+| Arahan | Fungsinya |
+|---|---|
+| [TextStyle](../text-style/) | Menetapkan lalai pemformatan yang disalin oleh Teks yang baharu dicipta |
+| [FontManager](../font-manager/) | Mengurus fon yang tersedia kepada Teks dan TextStyle |

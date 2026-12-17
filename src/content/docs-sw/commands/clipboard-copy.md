@@ -23,7 +23,7 @@ Hii ndiyo tofauti na [Copy](../copy/): Copy hunakili vitu ndani ya mchoro wa sas
 **Anzisha kwanza, kisha chagua** — kuanza bila kuchagua chochote:
 
 1. Bonyeza `Ctrl+C` au andika `NakiliKwenyeUbao` wakati hakuna kilichochaguliwa.
-2. Kidokezo huonyesha **pick objects to copy — Enter or Space to confirm**.
+2. Kiashiria kinasomeka **Chagua vitu vya kunakili — Enter au Space kuthibitisha**.
 3. **Chagua vitu** — bofya kuweka au kuondoa vitu mmoja mmoja kwenye uteuzi, au buruta kuchagua kwa eneo.
 4. Bonyeza **Enter** au **Space** kunakili uteuzi na kutoka.
 
@@ -39,6 +39,7 @@ Kilichomo kwenye ubao wa kunakili hubeba zaidi ya jiometri peke yake, ili kuband
 | **Kipimo cha marejeo** | Kona ya chini kushoto ya mipaka ya pamoja ya uteuzi — ndicho ClipboardPaste hukiunganisha na kishale |
 | **Tabaka** | Ni tabaka tu ambayo vitu vilivyonakiliwa vinavirejelea kikweli, kwa jina |
 | **Aina za mistari** | Ni aina za mistari tu ambazo vitu vilivyonakiliwa vinavirejelea kikweli, kwa jina |
+| **Bloku** | Fafanuzi za bloku zinazochorwa na marejeo ya bloku yaliyonakiliwa, zikiwemo zilizo ndani ya nyingine |
 
 Ni maingizo ya jedwali *yaliyorejelewa* pekee yanayosafiri na nakala — si majedwali kamili ya tabaka na aina za mistari ya mchoro asilia. Mifumo ya kivuli haibebwi kabisa wala haihitaji: jedwali la mifumo la mchoro ni seti chaguo-msingi iliyojengwa ndani, na faili zozote za `.pat` ulizopakia ziko kwenye hifadhi ya kila mtumiaji ambayo tayari inashirikiwa kati ya vichupo, hivyo kivuli kilichobandikwa hujitafutia mfumo wake.
 
@@ -47,7 +48,7 @@ Ni maingizo ya jedwali *yaliyorejelewa* pekee yanayosafiri na nakala — si maje
 Ikifanikiwa, terminali huripoti idadi ya vitu vilivyoandikwa:
 
 ```
-3 entities copied to clipboard
+Vitu vilivyonakiliwa kwenye ubao wa kunakili: 3 — bandika hapa au kwenye kichupo kingine
 ```
 
 Kama kivinjari kikikataa ufikiaji wa ubao wa kunakili, terminali huonyesha **Copy failed: clipboard access denied** na hakuna kinachoandikwa. Hii ni uamuzi wa ruhusa wa kivinjari, si hitilafu ya mchoro — angalia [Ruhusa za ubao wa kunakili](#ruhusa-za-ubao-wa-kunakili) hapa chini.

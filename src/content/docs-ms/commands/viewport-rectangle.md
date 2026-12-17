@@ -13,11 +13,11 @@ Arahan `ViewportSegiEmpat` mencipta viewport baharu dalam susun atur kertas akti
 ## Mencipta viewport
 
 1. Tukar ke susun atur kertas menggunakan tab di bahagian bawah skrin.
-2. Taip `ViewportSegiEmpat` dalam terminal atau klik butang bar alat **Viewport Rectangle**.
+2. Taip `ViewportSegiEmpat` dalam terminal atau klik butang **Viewport baharu** dalam panel Viewport di sebelah kiri.
 3. **Klik sudut pertama**, atau taip `X,Y` dan tekan **Enter** untuk koordinat tepat.
 4. **Klik sudut bertentangan** — viewport diletakkan serta-merta. Kemasukan koordinat juga berfungsi di sini.
 
-Viewport baharu menunjukkan model penuh pada skala lalai susun atur. Gunakan roda tatal di dalam viewport untuk zum, atau seret tengah untuk menggerakkan pandangan model.
+Viewport baharu menunjukkan ruang model berpusat pada asalannya (0,0) pada skala lalai susun atur. Dengan viewport dipilih, gunakan roda tatal di dalamnya untuk zum, seret butang tengah untuk menyorot pandangan model, atau jalankan [Fit](../fit/) untuk memuatkan seluruh model ke dalamnya.
 
 ## Kemasukan koordinat
 
@@ -39,12 +39,13 @@ Pada mana-mana langkah sudut anda boleh menaip koordinat tepat:
 
 ## Mengedit viewport
 
-Selepas meletakkan viewport, klik padanya untuk memilih:
+Selepas meletakkan viewport, klik sempadannya untuk memilihnya:
 
-- **Seret tepi atau sudut** untuk mengubah saiz.
-- **Seret grip pusat** untuk menggerakkannya.
+- **Klik grip tepi atau sudut**, gerakkan, dan klik sekali lagi untuk mengubah saiz.
+- **Klik grip pusat**, gerakkan, dan klik sekali lagi untuk menggerakkannya.
+- Tekan **Delete** atau **Backspace** untuk memadamnya.
 - Gunakan **pemilih skala** dalam bar kawalan untuk menetapkan skala tepat (cth. 1:50). Untuk memasukkan skala yang tidak ada dalam senarai, taipnya terus dalam medan input di bahagian bawah dropdown — menerima format nisbah (`1:200`, `5:1`) atau perpuluhan biasa (`0.005`), kemudian tekan **Enter**.
-- Klik kanan viewport dan gunakan **Lock** untuk mencegah perubahan tidak sengaja.
+- Gunakan butang **Kunci skala viewport** di bar kawalan untuk mencegah perubahan tidak sengaja: viewport yang dikunci tidak boleh diubah saiz, digerakkan, dizum, disorot atau dipadam.
 
 ## Nota
 

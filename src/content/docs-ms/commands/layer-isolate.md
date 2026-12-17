@@ -21,7 +21,7 @@ Arahan `LapisanAsingkan` membekukan setiap lapisan **kecuali** yang dimiliki obj
 **Aktifkan, kemudian pilih**:
 
 1. Taip `LapisanAsingkan` atau klik butang bar alat.
-2. **Pilih objek** — klik entiti individu atau seret untuk memilih mengikut kawasan.
+2. **Pilih objek** — klik entiti individu atau klik dua bucu kotak untuk memilih mengikut kawasan.
 3. Tekan **Enter** atau **Space** untuk mengesahkan — pengasingan digunakan.
 
 ## Rujukan papan kekunci

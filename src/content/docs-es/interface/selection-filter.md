@@ -12,7 +12,7 @@ Seleccionar muchas entidades a la vez abre el panel de propiedades en su vista d
 
 ## Abrir el filtro
 
-1. Selecciona varias entidades: arrastra un recuadro de selección, dibuja un lazo, haz Mayús+clic o pulsa Ctrl+A.
+1. Selecciona varias entidades: enciérralas en un recuadro, dibuja un lazo, haz clic una a una o pulsa Ctrl+A.
 2. Haga clic en el **icono de filtro** (embudo) de la cabecera del panel de propiedades.
 3. Debajo del botón se abre una ventana con una lista de verificación por cada propiedad que realmente varía dentro de la selección.
 
@@ -28,7 +28,7 @@ La ventana puede mostrar hasta cinco facetas, cada una construida en vivo a part
 | **Grosor de línea** | Valor del grosor de línea |
 | **Tipo de línea** | Nombre del tipo de línea |
 
-Una faceta solo aparece si la selección contiene realmente más de un valor distinto para ella — seleccionar diez líneas todas en la misma capa no mostrará la faceta Capa, porque marcarla no acotaría nada. Las entidades que no llevan una propiedad dada (Hatch y Text, por ejemplo, no tienen grosor ni tipo de línea) simplemente no cuentan para esa faceta — y tampoco quedan nunca excluidas por ella.
+Una faceta solo aparece si la selección contiene realmente más de un valor distinto para ella — seleccionar diez líneas todas en la misma capa no mostrará la faceta Capa, porque marcarla no acotaría nada. Las entidades que no llevan una propiedad dada (Text, Point y las referencias a bloque, por ejemplo, no tienen grosor ni tipo de línea, y Hatch no tiene tipo de línea) simplemente no cuentan para esa faceta — y tampoco quedan nunca excluidas por ella.
 
 ## Acotar la selección
 
@@ -42,7 +42,7 @@ Use el control de reinicio de la ventana para desmarcar todas las casillas y vol
 
 ## Editar valores en el panel de propiedades
 
-Cada valor que escribes en el panel de propiedades se comprueba antes. Lo que no es un número se rechaza con **Introduce un número**, y un valor inutilizable —un radio, altura de texto, interlineado, escala o relación de ejes de 0 o menos— se rechaza con el motivo bajo el campo, como **Debe ser mayor que 0**. La entidad conserva su valor anterior hasta que se escribe uno válido.
+Cada valor que escribes en el panel de propiedades se comprueba antes. Lo que no es un número se rechaza con **Introduce un número**, y un valor inutilizable —un radio, altura de texto, escala o relación de ejes de 0 o menos, o un interlineado fuera de 0.25 a 4— se rechaza con el motivo bajo el campo, como **Debe ser mayor que 0**. La entidad conserva su valor anterior hasta que se escribe uno válido.
 
 Con varias entidades seleccionadas, el panel enumera todos los campos que comparten.
 

@@ -48,7 +48,7 @@ Dopo aver posizionato il centro, digitare costruisce immediatamente un valore di
 | `Backspace` | Elimina l'ultimo carattere digitato |
 | `Invio` | Posiziona il cerchio al raggio digitato |
 
-Il valore accumulato viene mostrato nel prompt del terminale (es. `enter radius of circle: 25`). L'anteprima si aggiorna per mostrare il raggio digitato mentre il cursore controlla la direzione del marcatore della linea di raggio.
+Il valore accumulato viene mostrato nel prompt del terminale (dopo `Immettere il raggio o [Diametro=disattivato]:`). L'anteprima si aggiorna per mostrare il raggio digitato mentre il cursore controlla la direzione del marcatore della linea di raggio.
 
 ## Altri modi per disegnare un cerchio
 
@@ -65,12 +65,12 @@ Puoi scegliere il modo anche dalla freccia sul pulsante **Cerchio**, o tenendo p
 
 | Tasto | Azione |
 |-------|--------|
-| `0`–`9`, `.`, `-` | Avvia inserimento coordinata X (fase centro), o cifra raggio (fase raggio) |
+| `0`–`9`, `.`, `-` | Avvia inserimento coordinata X (scelta di punti), o cifra del raggio (prompt del raggio; senza `-`) |
 | `,` | Blocca X e passa all'inserimento Y (fase centro) |
 | `2P`, `3P` | Passa al modo a 2 o a 3 punti (primo prompt) |
 | `D` | Indica un diametro invece di un raggio (prompt del raggio) |
 | `Backspace` | Elimina l'ultimo carattere digitato |
-| `Invio` | Conferma coordinata o raggio digitato |
+| `Invio` / `Spazio` | Conferma coordinata o raggio digitato |
 | `Escape` | Annulla e reimposta |
 
 ## Modifica con i grip — ridimensionamento del raggio
@@ -105,6 +105,8 @@ Tutti e quattro i grip cardinali si comportano in modo identico — il nuovo rag
 | [Mirror](../mirror/) | Riflette il centro rispetto all'asse speculare; raggio invariato |
 | [Scale](../scale/) | Scala la posizione del centro e moltiplica il raggio per il fattore di scala |
 | [Offset](../offset/) | Crea un cerchio concentrico a raggio maggiore o minore |
+| [Trim](../trim/) | Taglia via una parte del cerchio tra le intersezioni, lasciando un arco |
+| [Fillet](../fillet/) | Unisce il cerchio a un altro oggetto con un arco tangente |
 | [Delete](../delete/) | Rimuove il cerchio |
 
 ## Proprietà
@@ -117,7 +119,7 @@ Tutti e quattro i grip cardinali si comportano in modo identico — il nuovo rag
 | Layer | `0` | Assegnazione layer |
 | Tipo linea | ByLayer | Pattern tipo linea con nome |
 | Scala tipo linea | 1 | Fattore di scala sul pattern tipo linea |
-| Spessore | 0 | Spessore di estrusione |
+| Lineweight | ByLayer | Spessore del tratto a schermo e in stampa |
 
 **Geometria**
 
@@ -134,9 +136,9 @@ Tutti e quattro i grip cardinali si comportano in modo identico — il nuovo rag
 | Come disegnare | Centro + raggio | Tre punti sulla curva, o [altri modi](../arc/) |
 | Input digitato | Raggio o diametro | Angolo, lunghezza della corda, raggio o direzione, secondo il modo |
 | Grip ridimensionamento | 4 punti cardinali | Punti di inizio e fine (angolo + raggio) |
-| Quotatura | Raggio: [Dim Radius](../dim-radius/) · Diametro: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
+| Quotatura | Raggio: [Dim Radius](../dim-radius/) · Diametro: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) · [Dim Diameter](../dim-diameter/) |
 | Ideale per | Fori completi, cerchi di bulloni, elementi rotondi | Raccordi, curve parziali, percorsi curvilinei |
 
 ## DXF — entità CIRCLE
 
-I cerchi vengono salvati come entità `CIRCLE` nel file DXF. Coordinate centro, raggio, colore, layer, tipo linea, scala tipo linea e spessore vengono tutti mantenuti senza perdita. Qualsiasi applicazione compatibile con DXF li legge come cerchi standard.
+I cerchi vengono salvati come entità `CIRCLE` nel file DXF. Coordinate centro, raggio, colore, layer, tipo linea, scala tipo linea e spessore linea vengono tutti mantenuti senza perdita. Qualsiasi applicazione compatibile con DXF li legge come cerchi standard.

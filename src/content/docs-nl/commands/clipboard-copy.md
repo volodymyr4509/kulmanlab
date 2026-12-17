@@ -23,7 +23,7 @@ Dat is het verschil met [Copy](../copy/): Copy dupliceert entiteiten binnen de h
 **Activeren, dan selecteren** — starten zonder selectie:
 
 1. Druk op `Ctrl+C` of typ `KopiërenNaarKlembord` met een lege selectie.
-2. De prompt toont **pick objects to copy — Enter or Space to confirm**.
+2. De prompt toont **Selecteer objecten om te kopiëren — Enter of Spatie om te bevestigen**.
 3. **Selecteer objecten** — klik om afzonderlijke entiteiten in of uit de selectie te halen, of sleep om per gebied te selecteren.
 4. Druk op **Enter** of **Space** om de selectie te kopiëren en af te sluiten.
 
@@ -39,6 +39,7 @@ De klembordinhoud draagt meer dan kale geometrie, zodat plakken in een vreemde t
 | **Referentiepunt** | De linkeronderhoek van de gecombineerde begrenzing van de selectie — daar haakt ClipboardPaste de cursor aan |
 | **Lagen** | Alleen de lagen waarnaar de gekopieerde entiteiten daadwerkelijk verwijzen, op naam |
 | **Lijntypen** | Alleen de lijntypen waarnaar de gekopieerde entiteiten daadwerkelijk verwijzen, op naam |
+| **Blokken** | De definities van de blokken die de gekopieerde blokverwijzingen tekenen, inclusief geneste |
 
 Alleen *verwezen* tabelvermeldingen reizen mee — niet de volledige lagen- en lijntypetabellen van de brontekening. Arceerpatronen worden helemaal niet meegegeven en dat hoeft ook niet: de patroontabel van een tekening is de ingebouwde standaardset, en `.pat`-bestanden die je hebt geüpload staan in een opslag per gebruiker die al tussen tabbladen gedeeld wordt, dus een geplakte arcering vindt zelf haar patroon.
 
@@ -47,7 +48,7 @@ Alleen *verwezen* tabelvermeldingen reizen mee — niet de volledige lagen- en l
 Bij succes meldt de terminal hoeveel entiteiten geschreven zijn:
 
 ```
-3 entities copied to clipboard
+Objecten naar klembord gekopieerd: 3 — plak hier of in een ander tabblad
 ```
 
 Weigert de browser toegang tot het klembord, dan toont de terminal **Copy failed: clipboard access denied** en wordt er niets geschreven. Dat is een toestemmingsbeslissing van de browser, geen tekeningfout — zie [Klembordtoestemmingen](#klembordtoestemmingen) hieronder.

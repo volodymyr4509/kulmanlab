@@ -8,23 +8,23 @@ order: 8
 
 # Dimension Diameter
 
-Polecenie `dimdiameter` umieszcza wymiar średnicy na łuku lub okręgu. Linia wymiarowa obejmuje pełną średnicę — przechodząc przez środek między dwoma diametralnie przeciwnymi punktami łuku — i jest oznaczona `⌀ <wartość>`. Aby opisać tylko promień od środka do jednej krawędzi, użyj [Dimension Radius](../dim-radius/).
+Polecenie `DimensionDiameter` (alias `ddi`) umieszcza wymiar średnicy na łuku lub okręgu. Gdy kursor jest wewnątrz okręgu, linia wymiarowa obejmuje pełną średnicę — przechodząc przez środek między dwoma diametralnie przeciwnymi punktami łuku. Gdy kursor jest na zewnątrz, staje się linią odniesienia od bliższego punktu łuku do etykiety. Etykieta ma postać `⌀<wartość>`. Aby opisać tylko promień od środka do jednej krawędzi, użyj [Dimension Radius](../dim-radius/).
 
 ## Anatomia wymiaru średnicy
 
 ```
-  ●──────────── ⌀ 10.00 ────────────●
+  ●──────────── ⌀10.00 ─────────────●
   (daleki punkt łuku)              (bliski punkt łuku / strona tekstu)
 ```
 
-- **Linia wymiarowa** — obejmuje pełną średnicę z grotami strzałek przy obu punktach przecięcia z łukiem.
+- **Linia wymiarowa** — z etykietą wewnątrz obejmuje pełną średnicę z grotami przy obu punktach łuku; z etykietą na zewnątrz jest linią odniesienia z jednym grotem przy bliższym punkcie łuku.
 - **Bliski punkt łuku** — punkt obwodu po stronie kursora (gdzie umieszczona jest etykieta tekstowa).
 - **Daleki punkt łuku** — punkt diametralnie przeciwny.
 - **Etykieta** — `⌀` po której następuje wartość średnicy.
 
 ## Umieszczanie wymiaru średnicy
 
-1. Wpisz `dimdiameter` w terminalu lub kliknij przycisk **Wymiar średnicy** na pasku narzędzi.
+1. Wpisz `DimensionDiameter` (lub `ddi`) w terminalu lub kliknij przycisk **Wymiar średnicy** na pasku narzędzi.
 2. **Kliknij łuk lub okrąg**, aby go zaznaczyć.
 3. **Przesuń kursor**, aby obrócić linię wymiarową pod żądany kąt.
 4. **Kliknij**, aby umieścić wymiar.
@@ -42,14 +42,14 @@ Można zaznaczać tylko elementy **Łuk** i **Okrąg**.
 | | Wymiar średnicy | Wymiar promienia |
 |---|-------------------|-----------------|
 | Mierzy | Pełna średnica (2 × promień) | Promień (od środka do krawędzi) |
-| Linia wymiarowa | Krawędź → krawędź przez środek | Środek → krawędź |
+| Linia wymiarowa | Krawędź → krawędź przez środek lub linia odniesienia od łuku, gdy etykieta jest na zewnątrz | Promieniowa linia odniesienia od łuku do etykiety |
 | Prefiks etykiety | `⌀` | `R` |
-| Groty strzałek | Dwa (przy obu punktach łuku) | Jeden (przy punkcie łuku) |
+| Groty strzałek | Dwa z etykietą wewnątrz, jeden z etykietą na zewnątrz | Jeden (przy punkcie łuku) |
 | Najlepsze do | Pełne wymiary okrągłego otworu lub wału | Opisywanie jednej strony zakrzywionej cechy |
 
 ## Edytowanie etykiety — tryb simple
 
-**Dwukrotnie kliknij** umieszczony wymiar średnicy, aby otworzyć edytor tekstu w trybie **simple**. Edytor jest wstępnie wypełniony bieżącą wyrenderowaną wartością (np. `⌀ 10.00`), dzięki czemu możesz ustawić kursor i edytować ją bezpośrednio.
+**Dwukrotnie kliknij** umieszczony wymiar średnicy, aby otworzyć edytor tekstu w trybie **simple**. Edytor jest wstępnie wypełniony bieżącą wyrenderowaną wartością (np. `⌀10.00`), dzięki czemu możesz ustawić kursor i edytować ją bezpośrednio.
 
 | Funkcja | Zachowanie |
 |---------|-----------|

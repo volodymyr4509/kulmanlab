@@ -96,4 +96,4 @@ Tingnan ang [Text Editor — rich mode](../../interface/text-editor/#rich-mode) 
 
 ## Pagiging tugma sa DXF
 
-Binabasa at isinusulat ng KulmanLab ang mga `MLEADER` entity at ang mga pinangalanang `MLEADERSTYLE` record. Napapanatili ang ulo ng palaso, mga braso, landing geometry, teksto, kabit, pag-ikot, kuwadro at kaugnay na estilo kapag sinusuportahan ng DXF. Pamahalaan ang default ng bagong panuro sa [LeaderStyle](../leader-style/).
+Binabasa at isinusulat ng KulmanLab ang mga `MULTILEADER` entity at mga pinangalanang `MLEADERSTYLE` record. Napapanatili ang mga arrowhead, braso, heometriya ng landing, teksto at pag-format nito, attachment, rotation at frame kung saan sinusuportahan ng DXF. Hindi nakaugnay ang leader sa isang pinangalanang estilo: `Standard` ang tinutukoy ng mga na-export na leader.

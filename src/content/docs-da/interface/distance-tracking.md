@@ -1,55 +1,41 @@
 ---
 title: Afstandssporing — Skriv en præcis længde fra et fastgjort punkt
-description: Dist-knappen lader den nyeste vektornål fungere som det anker, vinkelsporingen måler fra, så du kan skrive en præcis længde og placere et punkt i nøjagtig afstand og vinkel fra et eksisterende punkt — også formens første punkt.
-keywords: [afstandsindtastning CAD, skrive præcis længde CAD, Dist-knap, afstandssporing fra nåle, polær sporing CAD, direkte afstandsindtastning, kulmanlab]
+description: Med objektsnapsporing slået til kan det senest fastgjorte punkt fungere som det anker, vinkelsporingen måler fra, så du kan skrive en præcis længde og placere et punkt i nøjagtig afstand og vinkel fra et eksisterende punkt — også formens første punkt.
+keywords: [afstandssporing CAD, skrive præcis længde CAD, objektsnapsporing, afstandssporing fra fastgjorte punkter, polær sporing CAD, præcis længdeindtastning, direkte afstandsindtastning, kulmanlab]
 group: interface
 order: 3
 ---
 
 # Afstandssporing
 
-**Afstandssporing** lader dig placere et punkt ved at skrive en præcis længde i stedet for at klikke. Den styres af knappen **Dist** i kontrollinjen, ved siden af [Pins](../vector-pins/) og ANGL, og er **slået til som standard**, hvor indstillingen bevares mellem sessioner. I vinduet [Tegneindstillinger](../../commands/object-snap-settings/) hænger den under **Pins** og bliver svag, mens nåle er slået fra.
+**Afstandssporing** lader dig placere et punkt ved at skrive en præcis længde i stedet for at klikke. Den har ingen egen knap: den er en del af [Objektsnapsporing](../vector-pins/), som er **slået til som standard**, hvor indstillingen bevares mellem sessioner.
 
-Det, den tilføjer, er snævert, men nyttigt: den lader den **nyeste vektornål** fungere som det anker, vinkelsporingen måler fra. Uden den kan en kommando kun måle fra et punkt, den allerede selv har indsamlet — hvilket betyder, at formens *første* punkt slet intet har at måle fra.
+Det, den tilføjer, er snævert, men nyttigt: det **senest fastgjorte punkt** fungerer som et anker, vinkelsporingen måler fra. Uden det kan en kommando kun måle fra et punkt, den allerede selv har indsamlet — hvilket betyder, at formens *første* punkt slet intet har at måle fra.
 
-## De tre knapper arbejder sammen
-
-Afstandssporing står ikke alene. To andre knapper skal være i den rigtige tilstand, før du kan skrive en længde:
+## De to knapper arbejder sammen
 
 | Knap | Rolle |
 |------|-------|
-| **Pins** | Leverer referencepunktet. Hold markøren over et fangpunkt i 500 ms for at fastgøre det — se [Vector Pins](../vector-pins/). |
-| **ANGL** | Leverer vinklen. Afstandssporing bliver først tilgængelig, når markøren er vinkellåst, så ANGL skal være sat til et trin (10°, 20°, 30°, 45°, 90°, Tilpasset) og ikke til Off. |
-| **Dist** | Tillader, at nålen bruges som anker i stedet for kun kommandoens eget punkt. |
+| **Objektsnapsporing** (`OTRACK`) | Leverer referencepunktet. Hold markøren over et snap-punkt i 500 ms for at fastgøre det — se [Objektsnapsporing](../vector-pins/). |
+| **ANGL** | Leverer vinklen. Du kan skrive en længde, når markøren er vinkellåst, så sæt ANGL til et trin (10°, 20°, 30°, 45°, 90° eller et brugerdefineret) i stedet for Off. |
 
-Med Pins og Dist slået til, men ANGL på **Off**, sker der ingenting: der er ingen låst retning at måle en længde langs.
-
-## Hvordan Pins og Dist hænger sammen
-
-Afstandssporing er meningsløs med nålene slået fra, så de to knapper følges ad:
-
-- **Slå Pins til** slår også **Dist til**.
-- **Slå Pins fra** slår også **Dist fra**.
-- **Slå Dist til** slår **Pins til**, hvis det ikke allerede var.
-- **Slå Dist fra** lader **Pins forblive slået til**.
-
-Dist kan altså aldrig være aktiv, mens Pins er inaktiv, men du kan beholde nålesporingen til opretning og slå afstandssporingen fra — praktisk, når du vil have referencelinjer uden at markøren låser til en nål, mens du sigtede efter dit eget seneste punkt.
+Med ANGL på **Off** er der intet vinkeltrin at låse på og dermed ingen låst retning at måle en længde langs fra det fastgjorte punkt.
 
 ## Placering af et punkt i præcis afstand
 
-1. Slå **Pins** og **Dist** til, og sæt **ANGL** til et vinkeltrin.
+1. Slå **Objektsnapsporing** til, og sæt **ANGL** til et vinkeltrin.
 2. Start en kommando, der beder om et punkt — [Line](../../commands/line/), [Circle](../../commands/circle/), [Rectangle](../../commands/rectangle/) og så videre.
-3. **Fastgør et referencepunkt**: hold markøren over et eksisterende fangpunkt, til markeringen bliver et grønt plus.
-4. Før markøren væk fra nålen, cirka i den ønskede vinkel. Når den nærmer sig et af ANGL-trinnene, **låses** retningen — der vises en sporingsindikator fra nålen.
-5. **Skriv længden**, og tryk **Enter** eller **Space**. Punktet placeres præcis så langt fra nålen, langs den låste vinkel.
+3. **Fastgør et referencepunkt**: hold markøren over et eksisterende snap-punkt, til der vises et grønt plus på det.
+4. Før markøren væk fra det fastgjorte punkt, cirka i den ønskede vinkel. Når den nærmer sig et af ANGL-trinnene, **låses** retningen — der vises en sporingsindikator fra det fastgjorte punkt.
+5. **Skriv længden**, og tryk **Enter** eller **Space**. Punktet placeres præcis så langt fra det fastgjorte punkt, langs den låste vinkel.
 
 Prompten i terminalen fortæller, hvornår du kan skrive. I låst tilstand lyder den:
 
 ```
-pick start point or enter length: [ ]
+Vælg startpunkt eller indtast længde:
 ```
 
-og den værdi, du skriver, vises inde i klammerne.
+og den værdi, du skriver, vises efter den.
 
 ## Hvorfor det første punkt betyder noget
 
@@ -60,13 +46,13 @@ Det er tilfældet, som ellers ville være umuligt. Antag, at en linje skal begyn
 3. Bevæg dig til højre, indtil retningen låser ved 0°.
 4. Skriv `250`, og tryk **Enter**.
 
-Linjen begynder nu 250 enheder fra hjørnet, uden hjælpegeometri og uden hovedregning. Uden Dist har kommandoen Line endnu ikke indsamlet noget punkt, så der er intet at måle en skrevet længde *fra* — du kunne kun klikke omtrentligt eller trække en hjælpelinje og slette den bagefter.
+Linjen begynder nu 250 enheder fra hjørnet, uden hjælpegeometri og uden hovedregning. Uden det fastgjorte punkt har kommandoen Line endnu ikke indsamlet noget punkt, så der er intet at måle en skrevet længde *fra* — du kunne kun klikke omtrentligt eller trække en hjælpelinje og slette den bagefter.
 
-For det **andet og de følgende** punkter har kommandoen allerede sit eget anker (det foregående punkt), og det bruges først. Nålen tages kun i brug som alternativ, når dit eget anker ikke er låst, så det at fastgøre noget kaprer ikke en låsning, du allerede har.
+For det **andet og de følgende** punkter har kommandoen allerede sit eget anker (det foregående punkt), og det bruges først. Det fastgjorte punkt tages kun i brug som alternativ, når dit eget anker ikke er låst, så det at fastgøre noget kaprer ikke en låsning, du allerede har.
 
 ## At skrive fryser låsningen
 
-Så snart du begynder at taste cifre, holder ankeret op med at ændre sig. Uanset hvilket punkt der var låst, da det første ciffer kom, forbliver det ankeret, indtil du bekræfter eller tømmer feltet — at bevæge musen midt i indtastningen flytter ikke stille målingen til en anden nål eller til kommandoens eget punkt.
+Så snart du begynder at taste cifre, holder ankeret op med at ændre sig. Uanset hvilket punkt der var låst, da det første ciffer kom, forbliver det ankeret, indtil du bekræfter eller tømmer feltet — at bevæge musen midt i indtastningen flytter ikke stille målingen til et andet fastgjort punkt eller til kommandoens eget punkt.
 
 ## Tastaturoversigt
 
@@ -82,12 +68,12 @@ At skrive en længde er valgfrit. Med retningen låst kan du stadig klikke, og p
 
 ## Hvor det virker
 
-Afstandssporing er tilgængelig i alle kommandoer, der beder dig udpege punkter:
+Afstandssporing er tilgængelig i de fleste kommandoer, der beder dig udpege punkter, blandt andet:
 
 [Line](../../commands/line/), [Polyline](../../commands/polyline/), [Arc](../../commands/arc/), [Circle](../../commands/circle/), [Ellipse](../../commands/ellipse/), [Rectangle](../../commands/rectangle/), [Spline Cv](../../commands/spline-cv/), [Spline Fit](../../commands/spline-fit/), [Leader](../../commands/leader/), [Area](../../commands/area/), [Move](../../commands/move/), [Copy](../../commands/copy/) og [ViewportCopy](../../commands/viewport-copy/).
 
 ## Se også
 
-- [Vector Pins](../vector-pins/) — at fastgøre punkter og spore langs deres referencelinjer
+- [Objektsnapsporing](../vector-pins/) — at fastgøre punkter og spore langs deres referencelinjer
 - [Grid & Snap](../grid-snap/) — de øvrige præcisionshjælpemidler i kontrollinjen
 - [Distance](../../commands/distance/) — at måle en eksisterende afstand i stedet for at skrive en ny

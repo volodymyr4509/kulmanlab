@@ -15,7 +15,7 @@ Fillet werkt op **Line-, Arc-, Circle- en Polyline**-entiteiten — inclusief de
 ## Fillet gebruiken
 
 1. Typ `Afronden` in de terminal of klik op de **Fillet**-werkbalkknop.
-2. **Typ de fillet-straal** en druk op **Enter**.
+2. **Typ de fillet-straal** en druk op **Enter**. De laatste straal staat de volgende keer al ingevuld — druk op **Enter** om hem te nemen, of typ een nieuwe.
 3. **Klik op de eerste lijn, boog, cirkel of polylijnsegment** — het deel waarop u klikt, bepaalt welke kant van een eventueel snijpunt wordt behouden.
 4. **Beweeg over de tweede entiteit** — een gestreepte boogpreview toont de resulterende fillet. Beweeg de cursor naar de kant die u wilt behouden.
 5. **Klik** om toe te passen.

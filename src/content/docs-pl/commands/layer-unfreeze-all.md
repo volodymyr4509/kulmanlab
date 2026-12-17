@@ -12,7 +12,7 @@ Polecenie `WarstwaOdmroźWszystkie` natychmiast usuwa flagę zamrożenia na **ka
 
 ## Użytkowanie
 
-Wpisz `WarstwaOdmroźWszystkie` w terminalu lub kliknij przycisk **Odmroź wszystkie** na pasku narzędzi (ikona słońca). Wszystkie zamrożone warstwy natychmiast stają się widoczne.
+Wpisz `WarstwaOdmroźWszystkie` w terminalu lub kliknij przycisk **Odmroź wszystkie warstwy** na pasku narzędzi (ikona słońca). Wszystkie zamrożone warstwy natychmiast stają się widoczne.
 
 ## Kiedy używać
 

@@ -30,11 +30,12 @@ Sąraše **Stilius** yra trys eilutės: teksto stiliai, išnašų stiliai ir mat
 - **Vienas pasirinkimas galioja abiem formatams.** Tai, nuo ko nuėmėte žymėjimą, praleidžiama ir spustelėjus **Eksportuoti JSON**, ir **Eksportuoti DXF**.
 - **Žymimasis langelis sąrašo antraštėje** pažymi arba atžymi visą sąrašą.
 - **Kiekiai yra momentinė nuotrauka.** Jie paimami atidarius langą. Uždarykite ir vėl atverkite, kad juos atnaujintumėte.
+- **Sąrašas Entity apima modelio erdvę.** Jis skaičiuoja ir filtruoja tik modelio erdvės objektus. Viskas, kas nubraižyta makete ar bloko apibrėžime, patenka į failą, kad ir kas būtų pažymėta.
 - **Nieko neištrinama.** Žymėjimo nuėmimas formuoja tik eksportuojamą failą — pats brėžinys lieka nepaliestas.
 
 Eilutė **Matmuo** apima linijinius, lygiagrečius ir grandininius matmenis: tai vienas objekto tipas, sukuriamas trijų skirtingų komandų. Spindulio, skersmens ir kampiniai matmenys turi savo eilutes.
 
-Būtent tai padaro pjovimo failo paruošimą paprastą. Nuimkite žymėjimą nuo teksto, matmenų eilučių, išnašų ir brūkšniuočių, ir **Eksportuoti DXF** duoda pjovimo geometriją ir nieko daugiau — žr. [DXF paruošimas lazeriniam pjovimui](/lt/blog/prepare-dxf-for-laser-cutting/).
+Būtent tai padaro pjovimo failo paruošimą paprastą. Nuimkite žymėjimą nuo teksto, matmenų eilučių, išnašų ir brūkšniuočių, ir po **Eksportuoti DXF** modelio erdvėje lieka tik pjovimo geometrija — žr. [DXF paruošimas lazeriniam pjovimui](/lt/blog/prepare-dxf-for-laser-cutting/).
 
 ## Formato pasirinkimas
 
@@ -59,6 +60,7 @@ Būtent tai padaro pjovimo failo paruošimą paprastą. Nuimkite žymėjimą nuo
 - Leaders (daugiašakės išnašos)
 - Brūkšniuotės, įskaitant jų raštą, mastelį, kampą ir pradžios tašką
 - Sluoksniai ir linijų tipai
+- Maketai su jų rodinio langais, taip pat teksto, išnašų ir matmenų stiliai
 - Užpildai ir blokų nuorodos kartu su blokais, kuriuos jos braižo
 
 ### DXF eksportas

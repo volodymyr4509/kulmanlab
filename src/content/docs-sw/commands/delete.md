@@ -39,11 +39,10 @@ Bonyeza kipengele → bonyeza Delete → imekamilika
 | **Buruta kulia** (mkali) | Chagua vipengele vilivyo ndani ya sanduku kikamilifu |
 | **Buruta kushoto** (makutano) | Chagua vipengele vyovyote vinavyoingiliana na sanduku |
 | **Enter** / **Space** / **Delete** | Thibitisha uchaguzi na ufute |
-| **Escape** | Ghairi bila kufuta chochote |
 
 ## Kurejesha vipengele vilivyofutwa
 
-Ufutaji unaweza kutenduliwa kwa [Undo](../undo/) (andika `Tendua` au tumia kitufe cha upau wa zana). Hadi **hatua 20** zinaweza kutenduliwa kwa kila faili, na historia hudumu baada ya kupakia upya ukurasa. Ufutaji wa zamani kuliko hizo hauwezi kurejeshwa.
+Ufutaji unaweza kutenduliwa kwa amri ya [Undo](../undo/) (andika `Tendua` au tumia kitufe cha upau wa zana). Hadi **hatua 20** zinaweza kurudishwa kwa kila faili, na historia hubaki hata ukipakia ukurasa upya. Ufutaji ulio zaidi ya mabadiliko 20 nyuma hauwezi kurejeshwa kwa Undo.
 
 ## Vipengele vinavyosaidiwa
 

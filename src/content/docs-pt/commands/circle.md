@@ -48,7 +48,7 @@ Após o centro ser posicionado, digitar constrói imediatamente um valor de raio
 | `Backspace` | Apaga o último caractere digitado |
 | `Enter` | Posiciona o círculo no raio digitado |
 
-O valor acumulado é mostrado no prompt do terminal (ex.: `enter radius of circle: 25`). A pré-visualização atualiza para mostrar o raio digitado enquanto o cursor controla a direção do marcador da linha de raio.
+O valor acumulado é mostrado no prompt do terminal (depois de `Digite o raio ou [Diâmetro=desativado]:`). A pré-visualização atualiza para mostrar o raio digitado enquanto o cursor controla a direção do marcador da linha de raio.
 
 ## Outras formas de desenhar um círculo
 
@@ -65,12 +65,12 @@ Também é possível escolher a forma pela seta no botão **Circle**, ou mantend
 
 | Tecla | Ação |
 |-------|------|
-| `0`–`9`, `.`, `-` | Inicia entrada de coordenada X (fase centro), ou dígito de raio (fase raio) |
+| `0`–`9`, `.`, `-` | Inicia entrada de coordenada X (escolha de pontos), ou dígito de raio (prompt de raio; sem `-`) |
 | `,` | Bloqueia X e passa para entrada Y (fase centro) |
 | `2P`, `3P` | Muda para a forma de 2 pontos ou de 3 pontos (primeiro prompt) |
 | `D` | Informa um diâmetro em vez de um raio (prompt do raio) |
 | `Backspace` | Apaga o último caractere digitado |
-| `Enter` | Confirma coordenada ou raio digitado |
+| `Enter` / `Espaço` | Confirma coordenada ou raio digitado |
 | `Escape` | Cancela e reinicia |
 
 ## Edição com grips — redimensionamento do raio
@@ -105,6 +105,8 @@ Todos os quatro grips cardinais se comportam de forma idêntica — o novo raio 
 | [Mirror](../mirror/) | Reflete o centro em relação ao eixo especular; raio inalterado |
 | [Scale](../scale/) | Escala a posição do centro e multiplica o raio pelo fator de escala |
 | [Offset](../offset/) | Cria um círculo concêntrico a raio maior ou menor |
+| [Trim](../trim/) | Corta parte do círculo entre interseções, deixando um arco |
+| [Fillet](../fillet/) | Une o círculo a outro objeto com um arco tangente |
 | [Delete](../delete/) | Remove o círculo |
 
 ## Propriedades
@@ -117,7 +119,7 @@ Todos os quatro grips cardinais se comportam de forma idêntica — o novo raio 
 | Camada | `0` | Atribuição de camada |
 | Tipo de linha | ByLayer | Padrão de tipo de linha com nome |
 | Escala do tipo de linha | 1 | Fator de escala no padrão de tipo de linha |
-| Espessura | 0 | Espessura de extrusão |
+| Espessura de linha | ByLayer | Largura do traço na tela e na impressão |
 
 **Geometria**
 
@@ -134,9 +136,9 @@ Todos os quatro grips cardinais se comportam de forma idêntica — o novo raio 
 | Como desenhar | Centro + raio | Três pontos na curva, ou [outras formas](../arc/) |
 | Entrada digitada | Raio ou diâmetro | Ângulo, comprimento da corda, raio ou direção, conforme a forma |
 | Grip de redimensionamento | 4 pontos cardinais | Pontos de início e fim (ângulo + raio) |
-| Cotagem | Raio: [Dim Radius](../dim-radius/) · Diâmetro: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) |
+| Cotagem | Raio: [Dim Radius](../dim-radius/) · Diâmetro: [Dim Diameter](../dim-diameter/) | [Dim Radius](../dim-radius/) · [Dim Diameter](../dim-diameter/) |
 | Ideal para | Furos completos, círculos de parafusos, elementos redondos | Chanfros, curvas parciais, percursos curvos |
 
 ## DXF — entidade CIRCLE
 
-Os círculos são salvos como entidades `CIRCLE` no arquivo DXF. Coordenadas do centro, raio, cor, camada, tipo de linha, escala do tipo de linha e espessura são todos mantidos sem perda. Qualquer aplicação compatível com DXF os lê como círculos padrão.
+Os círculos são salvos como entidades `CIRCLE` no arquivo DXF. Coordenadas do centro, raio, cor, camada, tipo de linha, escala do tipo de linha e espessura de linha são todos mantidos sem perda. Qualquer aplicação compatível com DXF os lê como círculos padrão.

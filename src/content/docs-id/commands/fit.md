@@ -8,7 +8,7 @@ order: 4
 
 # Fit
 
-Perintah `Paskan` menghitung kotak pembatas semua entitas dalam gambar dan menyesuaikan tingkat zoom dan posisi pan sehingga setiap entitas terlihat dengan margin kecil. Ini adalah cara tercepat untuk memulihkan tampilan yang hilang atau mengorientasikan diri setelah mengimpor file DXF.
+Perintah `Paskan` menghitung kotak pembatas semua entitas dalam gambar dan menyesuaikan tingkat zoom dan posisi pan sehingga setiap entitas terlihat dengan margin kecil. Objek yang disembunyikan dengan [Isolate](../isolate/) atau [Hide](../hide/) tidak disertakan, sehingga bagian yang diisolasi memenuhi tampilan. Ini adalah cara tercepat untuk memulihkan tampilan yang hilang atau mengorientasikan diri setelah mengimpor file DXF.
 
 ## Menyesuaikan tampilan
 
@@ -16,9 +16,15 @@ Klik tombol toolbar **Fit** atau ketik `Paskan` di terminal. Tampilan menyesuaik
 
 **Klik ganda tombol mouse tengah** memicu operasi Fit yang sama kapan saja tanpa mengaktifkan perintah apa pun — pintasan tercepat untuk mengatur ulang tampilan yang hilang di tengah menggambar.
 
+## Apa yang dibingkai Fit
+
+- **Ruang model:** semua entitas — atau, jika ada objek terpilih, hanya pilihan tersebut.
+- **Layout:** seluruh lembar.
+- **Layout dengan viewport terpilih:** seluruh model, di dalam viewport tersebut.
+
 ## Cara penyesuaian kotak pembatas bekerja
 
-1. Fit menemukan kotak pembatas yang sejajar sumbu yang meliputi semua entitas (min X, max X, min Y, max Y).
+1. Di ruang model, Fit menemukan kotak pembatas yang sejajar sumbu yang meliputi entitas (min X, max X, min Y, max Y).
 2. Tingkat zoom diatur sehingga dimensi yang lebih tinggi atau lebih lebar mengisi kanvas dengan margin.
 3. Tampilan dipusatkan pada titik tengah kotak pembatas.
 

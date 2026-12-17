@@ -22,7 +22,7 @@ Umarnin `DaidaitaMataki` yana sake sanya layer na abubuwan da aka zaɓa don su d
 **Kunna, sannan zaɓi**:
 
 1. Rubuta `DaidaitaMataki` ko danna maɓallin kayan aiki ba tare da zaɓi ba.
-2. **Zaɓi abubuwan manufa** — danna don canza zaɓi na abubuwa daban-daban ko ja don zaɓi ta yanki.
+2. **Zaɓi abubuwan manufa** — danna don canza zaɓi na abubuwa daban-daban ko danna kusurwoyi biyu na akwati don zaɓi ta yanki.
 3. Danna **Enter** ko **Space** don tabbatar da zaɓi.
 4. **Danna abin tushe** — ana amfani da layer ɗinsa akan dukkan manufofin.
 

@@ -1,6 +1,6 @@
 ---
 title: "Inserimento coordinate — digitare punti esatti, relativi e polari"
-description: "Ovunque un comando chieda un punto, digitalo invece di fare clic: X,Y per una posizione esatta, @X,Y per misurare dall’ultimo punto e distanza<angolo per un punto polare. L’interruttore Rel rende relativo ogni punto digitato."
+description: "Quando un comando chiede un punto, digitalo invece di fare clic: X,Y per una posizione esatta, @X,Y per misurare dall’ultimo punto e distanza<angolo per un punto polare. L’interruttore Rel rende relativo ogni punto digitato."
 keywords: ["inserimento coordinate CAD", "coordinate relative CAD", "coordinate polari CAD", "coordinate entry", "kulmanlab"]
 group: interface
 order: 8
@@ -8,7 +8,7 @@ order: 8
 
 # Inserimento coordinate
 
-Ovunque un comando chieda un punto — l’inizio di una [Line](../../commands/line/), un angolo di un [Rectangle](../../commands/rectangle/), il punto base di un [Move](../../commands/move/) o un grip che stai trascinando — puoi digitarlo invece di fare clic. Inizia a digitare un numero e il terminale mostra ciò che scrivi; premi **Enter** o **Space** per posizionare il punto.
+La maggior parte dei comandi che chiedono un punto — l’inizio di una [Line](../../commands/line/), un angolo di un [Rectangle](../../commands/rectangle/), il punto base di un [Move](../../commands/move/) o un grip che stai trascinando — permette di digitarlo invece di fare clic. Alcuni accettano solo il clic, tra cui [Clipboard Paste](../../commands/clipboard-paste/), [Hatch](../../commands/hatch/) e il posizionamento delle quote angolari, di raggio e di diametro. Inizia a digitare un numero e il terminale mostra ciò che scrivi; premi **Enter** o **Space** per posizionare il punto.
 
 ## Quattro modi di scrivere un punto
 
@@ -49,4 +49,4 @@ Quando il cursore è bloccato su un raggio di tracciamento angolare, digitare un
 
 ---
 
-*Correlati: [Tracciamento della distanza](../distance-tracking/) per digitare una lunghezza lungo una direzione bloccata, e [Vector Pins](../vector-pins/) per misurare da un punto fissato.*
+*Correlati: [Tracciamento della distanza](../distance-tracking/) per digitare una lunghezza lungo una direzione bloccata, e [Puntamento snap ad oggetto](../vector-pins/) per misurare da un punto fissato.*

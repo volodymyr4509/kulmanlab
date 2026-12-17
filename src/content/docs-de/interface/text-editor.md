@@ -18,7 +18,7 @@ Verwendet von: **Text** (MTEXT-Beschriftungen) und **Multileader**-Annotationen.
 
 | Feature | Verhalten |
 |---------|-----------|
-| Bold / Italic / Underline / Strikethrough | Zeichenweise (gilt für Auswahl oder gesamte Entität wenn keine Auswahl) |
+| Bold / Italic / Underline / Strikethrough / Tiefgestellt / Hochgestellt | Zeichenweise (gilt für Auswahl oder gesamte Entität wenn keine Auswahl) |
 | Font und Height | Zeichenweise Überschreibung oder Entitätsstandard |
 | Alignment (Left / Center / Right / Justify) | **Nur Text** — nicht verfügbar für Multileader |
 | `Enter` | Fügt einen harten Zeilenumbruch ein |
@@ -28,7 +28,7 @@ Verwendet von: **Text** (MTEXT-Beschriftungen) und **Multileader**-Annotationen.
 
 ### Simple mode
 
-Verwendet von: **Dimension Linear**, **Dimension Aligned**, **Dimension Angular**, **Dimension Radius**, **Dimension Diameter**.
+Verwendet von: **Dimension Linear**, **Dimension Aligned**, **Dimension Angular**, **Dimension Radius**, **Dimension Diameter** und von Blockattributen. Die folgende Tabelle beschreibt Bemaßungen; ein Blockattribut bietet nur das Höhenfeld.
 
 Der Editor ist mit der aktuellen Bemaßungsbeschriftung vorbelegt, sodass Sie den Cursor positionieren und den Wert direkt bearbeiten können.
 
@@ -48,8 +48,9 @@ Der Editor ist mit der aktuellen Bemaßungsbeschriftung vorbelegt, sodass Sie de
 | Auf eine vorhandene **Text**-Entität doppelklicken | Öffnet den Editor im **rich** mode erneut |
 | Auf einen vorhandenen **Multileader** doppelklicken | Öffnet den Editor im **rich** mode |
 | Auf eine **Bemaßungs**-Entität doppelklicken | Öffnet den Editor im **simple** mode |
-| Doppelklick auf eine **Blockreferenz** | Bearbeitet das Attribut unter dem Cursor im Modus **simple**, einzeilig — Enter beendet; der Wert ändert sich nur für diese Referenz |
+| Doppelklick auf eine **Blockreferenz** | Bearbeitet das Attribut unter dem Cursor im Modus **simple**, einzeilig — Enter beendet; der Wert ändert sich nur für diese Referenz. Die Werkzeugleiste hat nur das Höhenfeld |
 | `Escape` im Editor | Schließt den Editor und behält alle Änderungen bei |
+| Schaltfläche **✕** oder ein Klick auf die Zeichenfläche außerhalb des Textes (bei einer Bemaßung jeder Klick auf die Zeichenfläche) | Schließt den Editor und behält alle Änderungen bei |
 
 ## Werkzeugleiste
 
@@ -63,6 +64,10 @@ Die Werkzeugleiste schwebt über dem Begrenzungsrahmen des Textes und bleibt bei
 | *I* | `Strg+I` / `Cmd+I` | Kursiv umschalten |
 | <u>U</u> | `Strg+U` / `Cmd+U` | Unterstrichen umschalten |
 | ~~S~~ | `Strg+Umschalt+X` / `Cmd+Umschalt+X` | Durchgestrichen umschalten |
+| Tiefgestellt | `Strg+,` / `Cmd+,` | Tiefstellung umschalten (nur Modus **rich**) |
+| Hochgestellt | `Strg+.` / `Cmd+.` | Hochstellung umschalten (nur Modus **rich**) |
+
+Tief- und Hochstellung schließen sich gegenseitig aus: Das Einschalten der einen schaltet die andere aus.
 
 **Wie das Umschalten angewendet wird:**
 
@@ -74,7 +79,7 @@ Die Schaltfläche erscheint hervorgehoben (aktiv), wenn jedes Zeichen in der akt
 
 ### Schriftart
 
-Das Dropdown gruppiert die verfügbaren Schriftarten in **Default** (die integrierte Sans-Serif-Schriftart), **User** (Ihre eigenen hochgeladenen Schriftarten, sofern vorhanden), **Free** (eine Auswahl gebündelter Google Fonts) und **System** (gängige Betriebssystem-Schriftarten wie Helvetica, Times New Roman, Georgia, Courier New, Verdana, Tahoma, Trebuchet MS, Lucida Console und Impact).
+Das Dropdown gruppiert die verfügbaren Schriftarten in **Default** (die integrierte Sans-Serif-Schriftart), **User** (Ihre eigenen hochgeladenen Schriftarten, sofern vorhanden), **Free** (eine Auswahl gebündelter Google Fonts) und **System** (gängige Betriebssystem-Schriftarten wie Helvetica, Times New Roman, Georgia, Courier New, Arial, Verdana, Tahoma, Trebuchet MS, Lucida Console und Impact).
 
 - **Mit einer Auswahl** — überschreibt die Schriftart nur für die ausgewählten Zeichen.
 - **Keine Auswahl** — wendet die Schriftart auf die gesamte Entität an.
@@ -90,7 +95,7 @@ Das Zahlenfeld legt die **Versalhöhe** (Höhe eines Großbuchstabens) in Zeichn
 - **Mit einer Auswahl** — überschreibt die Höhe für die ausgewählten Zeichen, unabhängig von der Basishöhe der Entität.
 - **Keine Auswahl** — ändert die Basishöhe der Entität (gilt für alle Zeichen ohne individuelle Höhenüberschreibung).
 
-Das Feld zeigt die Höhe des Zeichens links vom Cursor an. Lassen Sie es leer, um den Entitätsstandard zu verwenden.
+Das Feld zeigt die Höhe des Zeichens links vom Cursor an. Es ist leer, wenn die ausgewählten Zeichen unterschiedliche Höhen haben. Werte unter `0.01` werden abgelehnt.
 
 ### Ausrichtung
 
@@ -108,6 +113,8 @@ Vier Schaltflächen — **Align Left** (`Strg+Umschalt+L` / `Cmd+Umschalt+L`), *
 | `Home` | Zum Anfang der aktuellen harten Zeile springen |
 | `End` | Zum Ende der aktuellen harten Zeile springen |
 | `Shift` + `←` / `→` | Auswahl erweitern oder verkleinern |
+| Klick, `Shift`+Klick oder Ziehen im Text | Cursor setzen oder markieren (nicht bei Bemaßungen) |
+| Doppelklick auf ein Wort | Das Wort markieren (nicht bei Bemaßungen) |
 | `Backspace` | Zeichen links löschen (oder die Auswahl) |
 | `Delete` | Zeichen rechts löschen (oder die Auswahl) |
 | `Enter` | Zeilenumbruch einfügen |
@@ -132,9 +139,9 @@ Im **Rich mode** bleiben Zeilenumbrüche im eingefügten Text erhalten. Im **Sim
 
 Wenn eine Text-Entität eine **Referenzbreite** festgelegt hat, werden lange Zeilen an Wortgrenzen weich umgebrochen, um in diese Breite zu passen.
 
-Um die Referenzbreite festzulegen oder zu ändern, während die Entität ausgewählt ist, ziehen Sie die **Größenänderungs-Griffpunkte** — die schmalen Rechtecke an den linken und rechten Kanten des gestrichelten Begrenzungsrahmens. Der Inhalt wird beim Ziehen in Echtzeit neu angeordnet.
+Um die Referenzbreite festzulegen oder zu ändern, während die Entität ausgewählt ist, ziehen Sie die **Größenänderungs-Griffpunkte** — die schmalen Rechtecke an den linken und rechten Kanten des gestrichelten Begrenzungsrahmens. Eine Mehrfachführungslinie hat den Griffpunkt nur auf der Seite, die dem Textbeginn gegenüberliegt. Der Inhalt wird beim Ziehen neu angeordnet.
 
-Das Setzen der Referenzbreite auf null (Griffpunkte zusammenziehen oder den Wert im Eigenschaftenpanel löschen) entfernt den Zeilenumbruch und lässt Zeilen frei wachsen.
+Das Setzen der Referenzbreite auf null (Griffpunkte zusammenziehen oder im Eigenschaftenpanel `0` für **Referenzbreite** — bei einer Mehrfachführungslinie **Textbreite** — eingeben) entfernt den Zeilenumbruch und lässt Zeilen frei wachsen.
 
 ## Mehrzeiliger Text
 
@@ -144,4 +151,4 @@ Harte Zeilenumbrüche und zeichenweise Formatierung werden im MTEXT-Format gespe
 
 ## DXF-Kompatibilität
 
-Textbeschriftungen werden als **MTEXT** gespeichert. Fett und Kursiv verwenden `\f`, Unterstreichen `\L`/`\l`, Durchstreichen `\K`/`\k` und zeichenweise Höhen `\H`. Referenzbreite, Zeilenabstand, Absatzausrichtung, Drehung und Anheftung werden ebenfalls rundgeführt. Ein Textrahmen wird mit dem MTEXT-Rahmenflag und einem Randmaßstab exportiert. Siehe auch [Textstil](../../commands/text-style/) und [Schriftartenmanager](../../commands/font-manager/).
+Textbeschriftungen werden als **MTEXT** gespeichert. Fett und Kursiv verwenden `\f`, Unterstreichen `\L`/`\l`, Durchstreichen `\K`/`\k`, Tief- und Hochstellung `\S`-Stapel und zeichenweise Höhen `\H`. Referenzbreite, Zeilenabstand, Absatzausrichtung, Drehung und Anheftung werden ebenfalls rundgeführt. Ein Textrahmen wird mit dem MTEXT-Rahmenflag und einem Randmaßstab exportiert. Siehe auch [Textstil](../../commands/text-style/) und [Schriftartenmanager](../../commands/font-manager/).

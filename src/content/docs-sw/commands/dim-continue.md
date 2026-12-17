@@ -8,7 +8,7 @@ order: 6
 
 # Dimension Continue
 
-Amri ya `dimcontinue` inaunganisha vipimo vipya kutoka kwa **mstari wa pili wa upanuzi** wa kipimo kilichopo. Kila sehemu mpya imewekwa kwenye mhimili sawa wa kipimo na kwa mwelekeo sawa wa mstari wa kipimo kama msingi. Sifa zote za mtindo — ukubwa wa mshale, urefu wa maandishi, urefu wa mistari ya upanuzi — zinanakiliwa kutoka kwa msingi kiotomatiki.
+Amri ya `KipimoEndelevu` (jina fupi `dco`) huunganisha vipimo vipya kutoka **mstari wa pili wa upanuzi** wa kipimo kilichopo. Kila sehemu mpya huwekwa kwenye mhimili uleule wa kipimo na umbali uleule wa mstari wa kipimo kama wa msingi. Vichwa vya mishale, ukubwa, urefu wa mistari ya upanuzi, usahihi na umbizo la kitengo hunakiliwa kutoka kwa msingi moja kwa moja; fonti, herufi nzito, italiki, fremu na pengo la maandishi hazinakiliwi.
 
 ## Jinsi vipimo vilivyounganishwa vinavyoonekana
 
@@ -24,9 +24,9 @@ Kila mstatili ni kipengele tofauti cha `DIMENSION`. Zinashiriki nafasi sawa ya m
 
 ## Kuanza mnyororo
 
-1. Andika `dimcontinue` kwenye terminal au bonyeza kitufe cha **Dimension Continue** kwenye upau wa zana.
+1. Andika `KipimoEndelevu` (au `dco`) kwenye terminal au bonyeza kitufe cha **Kipimo endelevu** kwenye upau wa zana.
 2. **Msingi huchaguliwa kwa ajili yako** — kipimo cha mwisho cha mstari au kilichopangwa kwenye mchoro, bila kubonyeza.
-3. **Ikiwa tu mchoro hauna kipimo kama hicho** ndipo unaombwa kubonyeza kipimo cha msingi.
+3. **Iwapo tu mchoro hauna chochote** ndipo unaombwa kubonyeza kipimo cha msingi — weka kwanza kipimo cha mstari au kilichopangwa.
 4. **Bonyeza asili ya mstari wa upanuzi unaofuata** — muhtasari unaonyesha kipimo kipya unapasogeza mshale. Au andika `X,Y` na bonyeza **Enter** kwa kuratibu sahihi.
 5. Endelea kubonyeza (au kuandika) ili kupanua mnyororo. Kila kipimo kilichowekwa kinakuwa msingi mpya kiotomatiki.
 6. Bonyeza **Enter**, **Space**, au **Escape** ili kumaliza mnyororo.
@@ -38,10 +38,13 @@ Kila mstatili ni kipengele tofauti cha `DIMENSION`. Zinashiriki nafasi sawa ya m
 | Mwelekeo wa kipimo / pembe | Ndiyo — imefungwa kwa mnyororo wote |
 | Mwelekeo wa mstari wa kipimo (umbali kutoka kwa pointi zilizopimwa) | Ndiyo |
 | Ukubwa wa mshale | Ndiyo |
-| Urefu wa maandishi | Ndiyo |
+| Urefu wa maandishi | Ndiyo — urefu wa mtindo wa msingi, si ule uliobadilishwa juu yake baadaye |
 | Mwelekeo na upanuzi wa mstari wa upanuzi | Ndiyo |
 | Upangaji wa maandishi | Ndiyo |
-| Jina la mtindo | Ndiyo |
+| Vichwa vya mishale | Ndiyo |
+| Usahihi na umbizo la kitengo | Ndiyo |
+| Fonti, nzito, italiki | Hapana — maandishi ya kawaida ya chaguo-msingi |
+| Fremu na pengo la maandishi | Hapana — hakuna fremu, pengo la chaguo-msingi |
 | Rangi, aina ya mstari, uzito wa mstari | Ndiyo |
 | Safu | Hapana — inatumia safu ya sasa |
 
@@ -72,7 +75,7 @@ Huwezi kubadilisha mwelekeo katikati ya mnyororo. Anza [Dimension Linear](../dim
 | Pointi ya kuanza | Imefungwa kwenye ext2 ya msingi wa mwisho | Bonyeza popote |
 | Pembe | Imefungwa kwenye msingi | Huru |
 | Mwelekeo | Unarithiwa kutoka kwa msingi | Umewekwa na mshale au kuandikwa |
-| Mtindo | Unarithiwa kutoka kwa msingi | Mtindo wa sasa |
+| Mtindo | Kwa sehemu kubwa hurithiwa kutoka kwa msingi | Mtindo wa sasa |
 | Bora kwa | Vipimo vya mkusanyo kando ya safu | Kipimo cha kwanza au kubadilisha mwelekeo |
 
 ## Kuhariri lebo baada ya kuwekwa — hali rahisi
@@ -95,4 +98,4 @@ Kila sehemu katika mnyororo imehifadhiwa kama kipengele huru cha `DIMENSION` kat
 
 ## Mtindo wa kipimo
 
-Kipimo cha kwanza katika mnyororo kwa kawaida hunakili [mtindo wa kipimo](../dimension-style/) wa sasa. Kila mwendelezo hurithi mwonekano mzima wa kipimo msingi, hivyo mnyororo hubaki sawa hata mtindo wa sasa ukibadilika.
+Kipimo cha kwanza katika mnyororo kwa kawaida hunakili [DimensionStyle](../dimension-style/) ya sasa. Kisha kila mwendelezo hunakili sifa zilizoorodheshwa hapo juu kutoka kwa kipimo chake cha msingi badala ya kutoka kwa mtindo wa sasa, hata mtindo wa sasa ukibadilika unapofanya kazi.

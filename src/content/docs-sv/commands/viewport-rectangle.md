@@ -13,11 +13,11 @@ order: 1
 ## Skapa en viewport
 
 1. Växla till ett papperslayout med hjälp av fliken längst ner på skärmen.
-2. Skriv `VisningsfönsterRektangel` i terminalen eller klicka på verktygsfältsknappen **Viewport Rectangle**.
+2. Skriv `VisningsfönsterRektangel` i terminalen eller klicka på knappen **Nytt visningsfönster** i panelen Visningsfönster till vänster.
 3. **Klicka på det första hörnet**, eller skriv `X,Y` och tryck **Enter** för en exakt koordinat.
 4. **Klicka på det motstående hörnet** — viewporten placeras omedelbart. Koordinatinmatning fungerar även här.
 
-Den nya viewporten visar hela modellen i layoutets standardskala. Använd scrollhjulet inuti viewporten för att zooma, eller mittenklicka och dra för att panorera modellvyn.
+Den nya viewporten visar modellrymden centrerad på dess origo (0,0) i layouternas standardskala. Med viewporten markerad, använd scrollhjulet inuti den för att zooma, mittendra för att panorera modellvyn, eller kör [Fit](../fit/) för att passa in hela modellen i den.
 
 ## Koordinatinmatning
 
@@ -39,12 +39,13 @@ Vid vart och ett av hörnstegen kan du skriva en exakt koordinat:
 
 ## Redigera en viewport
 
-Efter att en viewport har placerats, klicka på den för att markera den:
+Efter att en viewport har placerats, klicka på dess kant för att markera den:
 
-- **Dra i kanterna eller hörnen** för att ändra storlek.
-- **Dra i mittgreppet** för att flytta den.
+- **Klicka på ett kant- eller hörngrepp**, flytta och klicka igen för att ändra storlek.
+- **Klicka på mittgreppet**, flytta och klicka igen för att flytta den.
+- Tryck **Delete** eller **Backspace** för att ta bort den.
 - Använd **skalväljaren** i kontrollfältet för att ställa in en exakt skala (t.ex. 1:50). För att ange en skala som inte finns i listan, skriv den direkt i inmatningsfältet längst ner i listrutan — accepterar förhållandeformat (`1:200`, `5:1`) eller ett vanligt decimaltal (`0.005`), tryck sedan **Enter**.
-- Högerklicka på en viewport och använd **Lås** för att förhindra oavsiktliga ändringar.
+- Använd knappen **Lås skala för visningsfönster** i kontrollfältet för att förhindra oavsiktliga ändringar: ett låst visningsfönster kan inte storleksändras, flyttas, zoomas, panoreras eller tas bort.
 
 ## Anteckningar
 

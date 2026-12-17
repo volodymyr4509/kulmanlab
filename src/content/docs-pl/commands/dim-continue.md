@@ -8,7 +8,7 @@ order: 6
 
 # Dimension Continue
 
-Polecenie `WymiarCiągły` łączy nowe wymiary od **drugiej linii przedłużenia** istniejącego wymiaru. Każdy nowy segment jest umieszczany wzdłuż tej samej osi pomiarowej i przy tym samym odsunięciu linii wymiarowej co baza. Wszystkie właściwości stylu — rozmiar strzałki, wysokość tekstu, długości linii przedłużenia — są automatycznie kopiowane z bazy.
+Polecenie `WymiarCiągły` (alias `dco`) łączy nowe wymiary od **drugiej linii przedłużenia** istniejącego wymiaru. Każdy nowy segment jest umieszczany wzdłuż tej samej osi pomiarowej i przy tym samym odsunięciu linii wymiarowej co baza. Groty, rozmiary, długości linii przedłużenia, dokładność i format jednostek są automatycznie kopiowane z bazy; czcionka, pogrubienie, kursywa, ramka i odstęp tekstu — nie.
 
 ## Jak wyglądają łańcuchowe wymiary
 
@@ -24,9 +24,9 @@ Każdy prostokąt to oddzielny element `DIMENSION`. Dzielą tę samą pozycję l
 
 ## Rozpoczynanie łańcucha
 
-1. Wpisz `WymiarCiągły` w terminalu lub kliknij przycisk **Wymiar kontynuowany** na pasku narzędzi.
+1. Wpisz `WymiarCiągły` (lub `dco`) w terminalu lub kliknij przycisk **Wymiar kontynuowany** na pasku narzędzi.
 2. **Baza jest wybierana za Ciebie** — to ostatni wymiar liniowy lub wyrównany na rysunku, bez klikania.
-3. **Tylko gdy rysunek nie ma żadnego** pojawia się prośba o kliknięcie wymiaru bazowego.
+3. **Tylko gdy rysunek nie ma żadnego** pojawia się prośba o kliknięcie wymiaru bazowego — najpierw umieść wymiar liniowy lub wyrównany.
 4. **Kliknij następny punkt linii przedłużenia** — podgląd pokazuje nowy wymiar podczas przesuwania kursora. Lub wpisz `X,Y` i naciśnij **Enter** dla dokładnej współrzędnej.
 5. Kontynuuj klikanie (lub wpisywanie), aby przedłużyć łańcuch. Każdy umieszczony wymiar automatycznie staje się nową bazą.
 6. Naciśnij **Enter**, **Spację** lub **Escape**, aby zakończyć łańcuch.
@@ -38,10 +38,13 @@ Każdy prostokąt to oddzielny element `DIMENSION`. Dzielą tę samą pozycję l
 | Kierunek/kąt pomiaru | Tak — zablokowany przez cały łańcuch |
 | Odsunięcie linii wymiarowej (odległość od mierzonych punktów) | Tak |
 | Rozmiar strzałki | Tak |
-| Wysokość tekstu | Tak |
+| Wysokość tekstu | Tak — wysokość ze stylu bazy, nie ta zmieniona na niej później |
 | Odsunięcie i przedłużenie linii przedłużenia | Tak |
 | Wyrównanie tekstu | Tak |
-| Nazwa stylu | Tak |
+| Groty strzałek | Tak |
+| Dokładność i format jednostek | Tak |
+| Czcionka, pogrubienie, kursywa | Nie — zwykły tekst domyślny |
+| Ramka i odstęp tekstu | Nie — bez ramki, domyślny odstęp |
 | Kolor, typ linii, grubość linii | Tak |
 | Warstwa | Nie — używana jest bieżąca warstwa |
 
@@ -72,7 +75,7 @@ Nie możesz zmienić kierunku w środku łańcucha. Uruchom nowy [Dimension Line
 | Punkt startowy | Zablokowany do ext2 ostatniej bazy | Kliknij gdziekolwiek |
 | Kąt | Zablokowany do bazy | Swobodny |
 | Odsunięcie | Dziedziczone z bazy | Ustawiane kursorem lub wpisywane |
-| Styl | Dziedziczone z bazy | Bieżący styl |
+| Styl | W większości dziedziczony z bazy | Bieżący styl |
 | Najlepsze do | Pomiary skumulowane wzdłuż rzędu | Pierwszy wymiar lub zmiana kierunku |
 
 ## Edytowanie etykiet po umieszczeniu — tryb simple
@@ -95,4 +98,4 @@ Każdy segment w łańcuchu jest przechowywany jako niezależny element `DIMENSI
 
 ## Styl wymiaru
 
-Pierwszy wymiar w łańcuchu zwykle kopiuje bieżący [styl wymiaru](../dimension-style/). Każda kontynuacja dziedziczy pełny wygląd wymiaru bazowego, dzięki czemu łańcuch pozostaje spójny po zmianie stylu bieżącego.
+Pierwszy wymiar w łańcuchu zwykle kopiuje bieżący [styl wymiaru](../dimension-style/). Każda kontynuacja kopiuje następnie wymienione wyżej właściwości z wymiaru bazowego, a nie z bieżącego stylu, nawet jeśli bieżący styl się zmieni.

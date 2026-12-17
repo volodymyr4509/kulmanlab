@@ -58,11 +58,12 @@ Alih-alih mengklik, ketik posisi tepat:
 
 ## Pengeditan grip — memposisikan ulang
 
-Label teks yang dipilih memperlihatkan satu grip di titik jangkar:
+Label teks yang dipilih memperlihatkan grip di titik jangkarnya serta grip di tepi kiri dan kanan kotaknya (grip tepi yang akan berimpit dengan jangkar tidak ditampilkan):
 
 | Grip | Posisi | Fungsi |
 |------|----------|--------------|
-| **Anchor** | Kiri bawah teks | Seret untuk memposisikan ulang label |
+| **Anchor** | Titik lampiran — kiri atas pada teks baru | Seret untuk memposisikan ulang label |
+| **Tepi kiri / kanan** | Tengah setiap sisi kotak | Seret untuk menetapkan lebar referensi yang dipakai untuk bungkus kata |
 
 ## Memilih teks
 
@@ -108,13 +109,21 @@ Ketika label teks dipilih, panel properti menampilkan:
 
 | Properti | Arti |
 |----------|---------|
-| Content | String teks (kode inline MTEXT dipertahankan) |
-| Attachment Point | Kode penyelarasan (1 = kiri atas … 9 = kanan bawah) |
+| Attachment Point | Titik kotak teks mana yang berada di posisi: Top Left … Bottom Right |
+| Horizontal Alignment | Left, Center, Right, atau Justify di dalam lebar referensi |
+| Reference Width | Lebar yang dipakai untuk pembungkusan dan perataan paragraf; `0` berarti tanpa lebar eksplisit |
+| Line Spacing | Pengali yang diterapkan di antara baris teks |
+| Frame | Menggambar bingkai persegi panjang di sekeliling teks |
 
 Teks tidak memiliki properti Linetype, Linetype Scale, atau Thickness.
 
-Bagian **Properties** juga menampilkan perataan horizontal, lebar referensi, jarak baris, dan bingkai.
-
 ## DXF — entitas MTEXT
 
-Label disimpan sebagai entitas **MTEXT**. Tebal dan miring memakai `\f`, garis bawah `\L`/`\l`, coret `\K`/`\k`, dan tinggi per karakter memakai `\H`. Lebar referensi, jarak baris, perataan paragraf, rotasi, dan titik lampiran juga dipertahankan. Bingkai diekspor dengan flag bingkai MTEXT dan skala batas. Lihat [GayaTeks](../text-style/) dan [Pengelola Font](../font-manager/).
+Label disimpan sebagai entitas **MTEXT**. Tebal dan miring memakai `\f`, garis bawah `\L`/`\l`, coret `\K`/`\k`, subskrip dan superskrip memakai tumpukan `\S`, dan tinggi per karakter memakai `\H`. Lebar referensi, jarak baris, perataan paragraf, rotasi, dan titik lampiran juga dipertahankan. Bingkai diekspor dengan flag bingkai MTEXT dan skala batas.
+
+## Perintah terkait
+
+| Perintah | Fungsi |
+|---|---|
+| [TextStyle](../text-style/) | Menetapkan default pemformatan yang disalin Teks baru |
+| [FontManager](../font-manager/) | Mengelola font yang tersedia untuk Text dan TextStyle |

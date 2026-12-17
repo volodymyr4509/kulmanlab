@@ -8,7 +8,7 @@ order: 4
 
 # Area
 
-Der `Fläche`-Befehl misst die eingeschlossene Fläche und den Umfang eines Polygons aus drei oder mehr geklickten Punkten und gibt beide Ergebnisse im Terminal auf 4 Dezimalstellen aus. Es ist der dritte Messbefehl neben [Distance](../distance/) (geradlinige Länge) und [Angle](../angle/) (Innenwinkel an einem Scheitelpunkt).
+Der `Fläche`-Befehl misst die eingeschlossene Fläche und den Umfang eines Polygons aus drei oder mehr geklickten Punkten und gibt beide Ergebnisse im Terminal auf 4 Dezimalstellen aus. Seine Geschwisterbefehle sind [Measure](../measure/), [Distance](../distance/) (geradlinige Länge) und [Angle](../angle/) (Innenwinkel an einem Scheitelpunkt).
 
 ## Aufbau einer Flächenmessung
 
@@ -85,7 +85,7 @@ Anstatt zu klicken, eine genaue Position für jeden Eckpunkt eingeben:
 | `0`–`9`, `.`, `-` | X-Koordinateneingabe starten, oder Kantenlängeneingabe bei aktiver Winkelsperre |
 | `,` | X sperren und zu Y-Eingabe wechseln |
 | `Backspace` | Zuletzt eingegebenes Zeichen löschen |
-| `Enter` / `Space` | Eingegebene Koordinate oder Länge bestätigen (nur Enter); schließt bei 3+ Eckpunkten ohne ausstehende Eingabe das Polygon |
+| `Enter` / `Space` | Eingegebene Koordinate oder Länge bestätigen; schließt bei 3+ Eckpunkten ohne ausstehende Eingabe das Polygon |
 | `Escape` | Den Befehl beenden; bisher platzierte Eckpunkte werden verworfen |
 
 ## Hinweise

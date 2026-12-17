@@ -97,4 +97,4 @@ Duba [Naʼurar Gyaran Rubutu — rich mode](../../interface/text-editor/#yanayin
 
 ## Dacewar DXF
 
-KulmanLab yana karantawa da rubuta abubuwan `MLEADER` da bayanan `MLEADERSTYLE` masu suna. Ana adana kawunan kibiyoyi, hannaye, jiometrin sauka, rubutu, maƙalawa, juyawa, firam da salon da aka haɗa inda DXF ke tallafa musu. Sarrafa tsoffin ƙimomin sabbin jagorori da [LeaderStyle](../leader-style/).
+KulmanLab yana karantawa da rubuta abubuwan `MULTILEADER` da bayanan `MLEADERSTYLE` masu suna. Ana adana kawunan kibiyoyi, hannaye, jiometrin sauka, rubutu, maƙalawa, juyawa da firam inda DXF ke tallafa musu. Leader ba a haɗa shi da salo mai suna: leaders da aka fitar suna nuni ga `Standard`. Sarrafa tsoffin ƙimomin sabbin jagorori da [LeaderStyle](../leader-style/).

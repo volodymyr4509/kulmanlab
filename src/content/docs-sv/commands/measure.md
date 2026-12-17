@@ -29,12 +29,12 @@ Längder och vinklar skrivs som gällande [DimensionStyle](../dimension-style/) 
 
 Ett klick inuti ett slutet område fyller det och lägger dess area och omkrets i uppmaningen och historiken. Området hittas som [Hatch](../hatch/) hittar ett: separata linjer som möts ände mot ände sluter ett område precis som en polylinje, och allt slutet inuti lämnas utanför som en ö — dess kant räknas med i omkretsen och dess area dras av.
 
-Arean är ett vanligt tal i kvadratiska ritningsenheter — fot och tum kan inte skriva en area — medan omkretsen följer enhetsformatet. Klicka inuti ett annat område för att mäta det. Om inget slutet omger punkten säger terminalen varför, med samma meddelanden som Hatch: no boundary found, point is not enclosed eller boundary is open.
+Arean är ett vanligt tal i kvadratiska ritningsenheter — fot och tum kan inte skriva en area — medan omkretsen följer enhetsformatet. Klicka inuti ett annat område för att mäta det. Om inget slutet omger punkten säger terminalen varför, med samma meddelanden som Hatch: no boundary found, point is not enclosed, boundary is open eller boundary too complex.
 
 ## Bra att veta
 
-- Det mäter mot linjer, bågar, cirklar, ellipser, polylinjer och splines; längder och areor är exakta, även för ellipser och splines.
-- Objekt på frysta lager ignoreras; objekt på låsta lager mäts.
+- Det mäter mot linjer, bågar, cirklar, ellipser, polylinjer och splines, även de inuti blockreferenser; längder och areor är exakta, även för ellipser och splines.
+- Objekt på frysta lager och objekt dolda med [Isolate](../isolate/) eller [Hide](../hide/) ignoreras; objekt på låsta lager mäts.
 - I en stor ritning tittar det bara på det som är nära markören, så det förblir snabbt.
 
 ---

@@ -21,7 +21,7 @@ Bonyeza kitufe cha upau wa zana cha **Match Properties** (aikoni ya rolari ya ra
 1. Andika `NakiliSifa` au bonyeza kitufe cha upau wa zana bila chochote kilichochaguliwa awali.
 2. **Bonyeza kipengele cha chanzo** — kile ambacho sifa zake unataka kunakili.
 3. **Bonyeza kila kipengele cha lengwa** kutumia sifa za chanzo. Unaweza kubonyeza vipengele vingi moja baada ya jingine.
-4. Kutumia kwa kikundi kimoja kwa wakati mmoja, **buruta sanduku la uteuzi** juu ya vitu vya lengwa.
+4. Kutumia kwa kundi kwa mara moja, **bonyeza kona mbili za sanduku la uchaguzi** kuzunguka malengo.
 5. Bonyeza **Enter** au **Escape** kumaliza.
 
 **Chagua chanzo kwanza, kisha anzisha:**
@@ -39,7 +39,7 @@ Kinachonakiliwa kinategemea kile ambacho chanzo na lengwa vinashiriki:
 | **Rangi**, **Safu** | Vipengele viwili vyovyote |
 | **Uzito wa mstari**, **Aina ya mstari**, **Kiwango cha aina ya mstari** | Viwili vyovyote kati ya: mistari, polylines, duara, tao, duaradufu, spline, vipimo, leader — si lazima viwe aina moja |
 
-Chanzo na lengwa vinapokuwa vya aina moja (kwa mfano vyote viwili ni vipimo), sifa zao za aina mahususi pia hunakiliwa — urefu wa maandishi, ukubwa wa mshale, mipangilio ya mstari wa upanuzi na kadhalika.
+Chanzo na lengo vikiwa vya aina moja (vyote vipimo, kwa mfano), sifa maalum za aina hiyo hunakiliwa pia — urefu wa maandishi, ukubwa wa mshale, mipangilio ya mistari ya upanuzi na kadhalika, au muundo, kipimo na pembe ya hatch.
 
 Jiometri (kuratibu, radius, urefu, n.k.) haiathiriwi kamwe.
 
@@ -47,7 +47,7 @@ Jiometri (kuratibu, radius, urefu, n.k.) haiathiriwi kamwe.
 
 | Kitufe | Kitendo |
 |--------|---------|
-| `Enter` / `Space` | Thibitisha uteuzi wa eneo au maliza amri |
+| `Enter` / `Space` | Maliza amri (chanzo kikiwa kimechaguliwa) |
 | `Escape` | Maliza kutumia (kama chanzo kimewekwa) au ghairi |
 
 ## Maelezo ya tabia

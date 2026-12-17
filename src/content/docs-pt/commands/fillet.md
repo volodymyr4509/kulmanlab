@@ -15,7 +15,7 @@ O Fillet funciona com entidades **Line, Arc, Circle e Polyline** — incluindo o
 ## Usar fillet
 
 1. Digite `Concordar` no terminal ou clique no botão **Fillet** na barra de ferramentas.
-2. **Digite o raio do filete** e pressione **Enter**.
+2. **Digite o raio do filete** e pressione **Enter**. O último raio vem preenchido na próxima vez — pressione **Enter** para aceitá-lo ou digite um novo.
 3. **Clique na primeira linha, arco, círculo ou segmento de polilinha** — a porção que você clica determina qual lado de qualquer interseção é mantido.
 4. **Passe o cursor sobre a segunda entidade** — uma pré-visualização de arco tracejado mostra o filete resultante. Mova o cursor para o lado que deseja manter.
 5. **Clique** para aplicar.
@@ -53,7 +53,7 @@ O arco inserido ou estendido herda as configurações atuais de espessura de lin
 
 ## Cantos sem um ângulo real para arredondar
 
-Se os dois segmentos escolhidos já se encontram tangencialmente em um vértice compartilhado — um canto de polilinha reto, ou uma linha que se prolonga suavemente em um segmento de arco de continuação tangencial — não há um canto real que um círculo possa arredondar. O Fillet detecta isso e recusa com `cannot fillet: no tangent circle fits there` em vez de traçar um laço indesejado.
+Se os dois segmentos escolhidos já se encontram tangencialmente em um vértice compartilhado — um canto de polilinha reto, ou uma linha que se prolonga suavemente em um segmento de arco de continuação tangencial — não há um canto real que um círculo possa arredondar. O Fillet detecta isso e recusa com `Não é possível concordar, nenhum círculo tangente cabe aqui` em vez de traçar um laço indesejado.
 
 ## Referência de teclado
 

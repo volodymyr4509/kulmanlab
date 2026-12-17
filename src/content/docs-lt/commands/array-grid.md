@@ -77,7 +77,7 @@ Naujos kopijos pridedamos į brėžinį ir komanda išeina — pradinis pasirink
 | | Array Grid | Copy |
 |---|-----------|------|
 | Taškų rinkimas | Jokio — eilutės, stulpeliai ir atstumai įvedami | Bazinis taškas ir paskirtis spustelimi (ar įvedami) |
-| Sukuriamos kopijos | Eilutės × stulpeliai − 1 | Tiksliai 1 kiekvienam kopijavimo veiksmui |
+| Sukuriamos kopijos | Eilutės × stulpeliai − 1 | Po vieną rinkinį kiekvienai pasirinktai paskirties vietai |
 | Išdėstymas | Taisyklingas stačiakampis tinklelis | Bet kur, bet kokiu poslinkiu |
 | Geriausiai tinka | Vieneto kartojimui taisyklingu raštu (skylės, plytelės, tvirtinimo detalės) | Vienam dublikatui savavališkoje vietoje |
 

@@ -17,7 +17,7 @@ Kommandot `Punkt` placerar en punkt vid varje val och förblir aktivt tills du t
    Pilen på den knappen (eller att hålla den nedtryckt) visar även [Point Divide](../point-divide/) och [Point Interval](../point-interval/). Knappen visar sedan det du valde och startar det med ett klick, tills sidan laddas om.
 
 2. **Klicka** där punkten ska vara, eller skriv `X,Y` och tryck **Enter** för en exakt position. Varje val placerar en punkt och terminalen loggar dess koordinater; kommandot förblir aktivt för nästa.
-3. Eller lås en riktning från en [vektornål](../../interface/vector-pins/) och skriv ett avstånd — punkten landar exakt så långt längs den.
+3. Eller lås en riktning från en [spårad punkt](../../interface/vector-pins/) och skriv ett avstånd — punkten landar exakt så långt längs den.
 4. Tryck **Enter**, **Space** eller **Escape** för att avsluta. Enter och Space avslutar bara när inget skrivs.
 
 ## Hur en punkt ser ut
@@ -36,4 +36,4 @@ Punkter läses från och skrivs till DXF som `POINT`-entiteter med position, fä
 
 ---
 
-*Relaterat: [Line](../line/) för samma koordinatinmatning och [Vector Pins](../../interface/vector-pins/) för att placera en punkt ett visst avstånd längs en riktning.*
+*Relaterat: [Line](../line/) för samma koordinatinmatning och [Objektsnäppspårning](../../interface/vector-pins/) för att placera en punkt ett visst avstånd längs en riktning.*

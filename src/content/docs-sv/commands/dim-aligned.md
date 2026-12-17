@@ -8,7 +8,7 @@ order: 5
 
 # Dimension Aligned
 
-`dimaligned`-kommandot placerar ett mått som mäter det **verkliga raka avståndet** mellan två punkter. Måttlinjen går parallellt med linjen som förbinder de två punkterna, så den kan ligga i valfri vinkel. Detta är den viktigaste skillnaden mot [Dimension Linear](../dim-linear/), som är begränsat till horisontellt eller vertikalt.
+`DimensionAligned`-kommandot (alias `dal`) placerar ett mått som mäter det **verkliga raka avståndet** mellan två punkter. Måttlinjen går parallellt med linjen som förbinder de två punkterna, så den kan ligga i valfri vinkel. Detta är den viktigaste skillnaden mot [Dimension Linear](../dim-linear/), som är begränsat till horisontellt eller vertikalt.
 
 ## Anatomi av ett justerat mått
 
@@ -29,7 +29,7 @@ p1
 
 ## Placera ett justerat mått
 
-1. Skriv `dimaligned` i terminalen eller klicka på **Dimension Aligned**-knappen i verktygsfältet.
+1. Skriv `DimensionAligned` (eller `dal`) i terminalen eller klicka på **Dimension Aligned**-knappen i verktygsfältet.
 2. **Klicka på det första hjälplinjeursprunget** (p1), eller skriv `X,Y` och tryck **Enter** för en exakt koordinat.
 3. **Klicka på det andra hjälplinjeursprunget** (p2). Koordinatinmatning fungerar även här.
 4. **Flytta markören** åt ena sidan för att ställa in måttlinjens vinkelräta förskjutning.

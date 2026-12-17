@@ -15,7 +15,7 @@ Komento `Asetukset` avaa pienen ikkunan sovelluksen omilla asetuksilla. Avaa se 
 | Rivi | Mitä se tekee |
 |---|---|
 | **Teema** | Tumma tai Vaalea, valitaan luettelosta. |
-| **Korostusväri** | Valintojen, aktiivisten painikkeiden ja korostusten väri. Näyte näyttää nykyisen; **Valitse väri…** avaa valitsimen, jossa on kymmenen ehdotettua korostusta, jotka erottuvat molemmilla teemoilla, tai valitse mikä tahansa väri. |
+| **Korostusväri** | Valintojen, aktiivisten painikkeiden ja korostusten väri. Näyte näyttää nykyisen; **Valitse väri…** avaa valitsimen, jossa on yhdeksän ehdotettua korostusta, jotka erottuvat molemmilla teemoilla, tai valitse mikä tahansa väri. Oletus on teräksensininen; jo valitsemasi väri säilyy. |
 | **Kieli** | Käyttöliittymän kieli, kukin omalla nimellään. |
 | **Yksiköt** | Yksikkö, jossa DXF-vienti ilmoittaa piirustuksen olevan: millimetrit, senttimetrit, metrit, tuumat, jalat tai ei yksikköä. [Export Manager](../export-manager/) aloittaa siitä aina, kun se avataan. |
 

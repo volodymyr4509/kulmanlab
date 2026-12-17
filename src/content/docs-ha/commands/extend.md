@@ -34,7 +34,7 @@ Umarnin yana duba wace ƙarshen mai nuni ya fi kusa da ita:
 - **Line da Polyline mai buɗewa** — mai nuni ya fi kusa da ƙarshen yana tsawaita ƙarshen gaba; mai nuni ya fi kusa da farkon yana tsawaita farkon baya.
 - **Arc da Ellipse na sashi** — mai nuni ya fi kusa da ɗaya daga cikin ƙarshen kusurwa yana sa bakan ya girma a wannan shugabancin, kewaye da tsakiya da radius ɗaya (ko siffar ellipse ɗaya), har sai ya kai iyaka na gaba.
 
-Ana harbe radiyo — ko, ga Arc da Ellipse, da'ira ko lanƙwasa na asali na kanta abin — daga ƙarshen da aka zaɓa, kuma **mahaɗa mafi kusa** tare da wani abu daban (ban da abin da kansa da nauʼukan da aka yi banza da su) ya zama sabon ƙarshe.
+Ana harbe radiyo — ko, ga Arc da Ellipse, da'ira ko lanƙwasa na asali na kanta abin — daga ƙarshen da aka zaɓa, kuma **mahaɗa mafi kusa** da wata iyaka ya zama sabon ƙarshe (ƙarshen polyline mai buɗewa zai iya kaiwa ga wani sashi nasa).
 
 Idan babu mahaɗa da aka samu a wannan shugabanci, babu preview da ke bayyana kuma dannawa ba ya yin komai.
 
@@ -42,10 +42,13 @@ Idan babu mahaɗa da aka samu a wannan shugabanci, babu preview da ke bayyana ku
 
 Nauʼukan abubuwa masu zuwa ana yin banza da su a matsayin iyaka — abu ba ya tsawaitawa don haɗuwa da su:
 
-- Text / Mtext
-- Multileader
+- Text
+- Leader
+- Dimension
+- Hatch
+- Point
 
-Dukkan sauran nauʼukan (Line, Arc, Circle, Ellipse, Polyline, Spline, Dimension) suna aiki a matsayin iyakoki masu inganci.
+Lines, Arcs, Circles, Ellipses, Polylines da Splines suna aiki a matsayin iyakoki masu inganci, har da waɗanda aka zana a cikin block reference. Abubuwan da aka ɓoye ko a kan layer da aka daskarar ba sa zama iyaka.
 
 Idan sashi na farko ko na ƙarshe na Polyline shi kansa baka ne (wanda aka zana da sauyawa Arc), tsawaita shi yana sa bakan ya girma tare da da'irarsa — daidai yadda ake tsawaita Arc mai zaman kansa — maimakon a bi da shi a matsayin sashi madaidaici.
 
@@ -75,4 +78,4 @@ Idan sashi na farko ko na ƙarshe na Polyline shi kansa baka ne (wanda aka zana 
 | Abin da yake yi | Yana tsawaita ƙarshen abu zuwa iyaka | Yana cire sashen abu |
 | Kunnawa | Riƙe kusa da ƙarshen don tsawaita | Riƙe a kan sashen don yanke |
 | Sakamako | Ƙarshen yana motsawa waje | Abu yana rabuwa ko guntuwa |
-| Abubuwan da ake goyon baya | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline |
+| Abubuwan da ake goyon baya | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline, Spline |

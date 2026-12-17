@@ -111,6 +111,8 @@ Les lignes fonctionnent avec [Trim](../trim/), [Extend](../extend/) et toutes le
 | [Offset](../offset/) | Crée une ligne parallèle à une distance perpendiculaire fixe |
 | [Trim](../trim/) | Coupe la ligne aux intersections |
 | [Extend](../extend/) | Étire le point final le plus proche jusqu'à atteindre une limite |
+| [Raccord](../fillet/) | Relie la ligne à un autre objet par un arc tangent ou un angle vif |
+| [Chanfrein](../chamfer/) | Biseaute l'angle avec une autre ligne ou polyligne |
 | [Delete](../delete/) | Supprime la ligne du dessin |
 
 ## Propriétés
@@ -123,7 +125,7 @@ Les lignes fonctionnent avec [Trim](../trim/), [Extend](../extend/) et toutes le
 | Calque | `0` | Affectation de calque |
 | Type de ligne | ByLayer | Motif de type de ligne nommé |
 | Échelle type de ligne | 1 | Facteur d'échelle du motif |
-| Épaisseur | 0 | Épaisseur d'extrusion |
+| Épaisseur de ligne | ByLayer | Épaisseur du trait à l'écran et à l'impression |
 
 **Géométrie**
 
@@ -144,4 +146,4 @@ Les lignes fonctionnent avec [Trim](../trim/), [Extend](../extend/) et toutes le
 
 ## DXF — entité LINE
 
-Les lignes sont enregistrées comme entités `LINE` dans le fichier DXF. Chaque propriété — coordonnées de départ/fin, couleur, calque, type de ligne, échelle de type de ligne et épaisseur — fait l'aller-retour sans perte. Lorsque vous ouvrez un DXF contenant des entités `LINE`, elles deviennent des objets `Line` entièrement éditables dans l'éditeur.
+Les lignes sont enregistrées comme entités `LINE` dans le fichier DXF. Chaque propriété — coordonnées de départ/fin, couleur, calque, type de ligne, échelle de type de ligne et épaisseur de ligne —  fait l'aller-retour sans perte. Lorsque vous ouvrez un DXF contenant des entités `LINE`, elles deviennent des objets `Line` entièrement éditables dans l'éditeur.

@@ -17,7 +17,7 @@ Il comando `Punto` posiziona un punto a ogni scelta e resta attivo finché non p
    La freccia su quel pulsante (o tenerlo premuto) elenca anche [Point Divide](../point-divide/) e [Point Interval](../point-interval/). Il pulsante mostra quindi il comando scelto e lo avvia con un clic, finché la pagina non viene ricaricata.
 
 2. **Fai clic** dove va il punto, oppure digita `X,Y` e premi **Enter** per una posizione esatta. Ogni scelta posiziona un punto e il terminale ne registra le coordinate; il comando resta attivo per il successivo.
-3. Oppure blocca una direzione da un [pin vettoriale](../../interface/vector-pins/) e digita una distanza: il punto cade esattamente a quella distanza lungo di essa.
+3. Oppure blocca una direzione da un [punto tracciato](../../interface/vector-pins/) e digita una distanza: il punto cade esattamente a quella distanza lungo di essa.
 4. Premi **Enter**, **Space** o **Escape** per terminare. Enter e Space terminano solo quando non si sta digitando nulla.
 
 ## Come appare un punto
@@ -36,4 +36,4 @@ I punti vengono letti e scritti in DXF come entità `POINT` con posizione, color
 
 ---
 
-*Correlati: [Line](../line/) per lo stesso inserimento di coordinate e [Vector Pins](../../interface/vector-pins/) per posizionare un punto a una distanza fissa lungo una direzione.*
+*Correlati: [Line](../line/) per lo stesso inserimento di coordinate e [Puntamento snap ad oggetto](../../interface/vector-pins/) per posizionare un punto a una distanza fissa lungo una direzione.*

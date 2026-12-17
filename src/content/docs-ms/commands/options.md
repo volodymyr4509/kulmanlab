@@ -15,7 +15,7 @@ Perintah `Pilihan` membuka tetingkap kecil dengan keutamaan aplikasi itu sendiri
 | Baris | Fungsinya |
 |---|---|
 | **Tema** | Gelap atau Cerah, dipilih daripada senarai. |
-| **Warna aksen** | Warna pemilihan, butang aktif dan sorotan. Sampel menunjukkan warna semasa; **Pilih warna…** membuka pemilih dengan sepuluh aksen cadangan yang jelas pada kedua-dua tema, atau pilih mana-mana warna yang anda suka. |
+| **Warna aksen** | Warna pemilihan, butang aktif dan sorotan. Sampel menunjukkan warna semasa; **Pilih warna…** membuka pemilih dengan sepuluh aksen cadangan yang jelas pada kedua-dua tema, atau pilih mana-mana warna yang anda suka. Lalainya biru keluli; warna yang telah anda pilih kekal. |
 | **Bahasa** | Bahasa antara muka, masing-masing dipaparkan dengan namanya sendiri. |
 | **Unit** | Unit yang dinyatakan oleh eksport DXF bagi lukisan: milimeter, sentimeter, meter, inci, kaki atau tanpa unit. [Export Manager](../export-manager/) bermula daripadanya setiap kali ia dibuka. |
 

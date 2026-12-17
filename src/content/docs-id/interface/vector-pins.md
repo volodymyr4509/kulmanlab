@@ -1,25 +1,25 @@
 ---
-title: Vector Pins — Snap Sepanjang Garis Referensi Titik Disematkan
-description: Vector Pins memungkinkan Anda menyematkan titik snap dengan mengarahkan kursor ke atasnya selama setengah detik, lalu melacak kursor di sepanjang garis referensi horizontal dan vertikal putus-putus yang melewati titik yang disematkan — sejajarkan geometri baru dengan titik yang ada tanpa garis konstruksi.
+title: Pelacakan Snap Objek — Snap Sepanjang Garis Referensi Titik Disematkan
+description: Pelacakan snap objek memungkinkan Anda menyematkan titik snap dengan mengarahkan kursor ke atasnya selama setengah detik, lalu melacak kursor di sepanjang garis referensi horizontal dan vertikal putus-putus yang melewati titik yang disematkan — sejajarkan geometri baru dengan titik yang ada tanpa garis konstruksi.
 keywords: [vector pins, pelacakan snap objek, garis referensi, pelacakan perataan, pelacakan snap CAD, garis konstruksi, kulmanlab]
 group: interface
 order: 2
 ---
 
-# Vector Pins
+# Pelacakan Snap Objek
 
-**Vector Pins** adalah alat bantu menggambar yang memungkinkan Anda menyejajarkan geometri baru dengan titik yang ada tanpa menggambar garis konstruksi. Arahkan kursor ke titik snap selama setengah detik untuk *menyematkannya* — pin kemudian memproyeksikan garis referensi horizontal dan vertikal yang tak terlihat, dan kursor menempel padanya setiap kali mendekat. Ini adalah padanan pelacakan snap objek aplikasi CAD desktop di KulmanLab CAD.
+**Pelacakan snap objek** adalah alat bantu menggambar yang memungkinkan Anda menyejajarkan geometri baru dengan titik yang ada tanpa menggambar garis konstruksi. Arahkan kursor ke titik snap selama setengah detik untuk *menyematkannya* — pin kemudian memproyeksikan garis referensi horizontal dan vertikal yang tak terlihat, dan kursor menempel padanya setiap kali mendekat.
 
-Fitur ini dikendalikan oleh tombol **Pins** di bilah kontrol (di samping Grid, Snap, dan ANGL). Fitur ini **aktif secara default**, dan pengaturannya bertahan antar sesi. Fitur ini juga tercantum di bawah **Pelacakan** pada jendela [Pengaturan gambar](../../commands/object-snap-settings/).
+Fitur ini dikendalikan oleh tombol **Pelacakan snap objek** (`OTRACK`) di bilah kontrol. Fitur ini **aktif secara default**, dan pengaturannya bertahan antar sesi. Fitur ini juga tercantum di bawah **Pelacakan** pada jendela [Pengaturan gambar](../../commands/object-snap-settings/).
 
 ## Menyematkan titik
 
 1. Mulai perintah yang meminta titik — [Line](../../commands/line/), [Circle](../../commands/circle/), [Move](../../commands/move/), dan seterusnya.
 2. Gerakkan kursor ke titik snap dari geometri yang ada — penanda titik ujung, titik tengah, atau pusat.
-3. **Tahan kursor diam selama 500 ms.** Penanda berubah menjadi **plus** hijau — titik kini tersemat.
+3. **Tahan kursor diam selama 500 ms.** **Plus** hijau muncul pada penanda — titik kini tersemat.
 4. Ulangi untuk menyematkan sebanyak yang Anda butuhkan. Setiap pin terus memproyeksikan garis referensinya.
 
-Penyematan juga bekerja di luar perintah: mengarahkan kursor ke **grip** entitas yang dipilih menyematkannya dengan cara yang sama.
+Penyematan juga bekerja di luar perintah: mengarahkan kursor ke **grip** entitas yang dipilih menyematkannya dengan cara yang sama. Selama perintah berjalan, penyematan membutuhkan **Snap objek** aktif, karena itulah yang menempatkan kursor pada titik snap.
 
 ## Pelacakan di sepanjang garis referensi
 
@@ -42,16 +42,16 @@ Koordinat yang tersnap diambil langsung dari pin, sehingga perataannya persis �
 
 ## Prioritas snap
 
-Snap geometri biasa — titik ujung, titik tengah, pusat, perpotongan, dan snap objek lainnya — **lebih diutamakan** daripada garis referensi pin. Jika kursor lebih dekat ke snap titik daripada ke garis referensi, snap titik menang. Pelacakan pin mengisi celah di antara geometri; ia tidak pernah menghalangi snap ke geometri itu sendiri.
+Snap geometri — titik ujung, titik tengah, pusat, perpotongan, garis singgung, dan tegak lurus — **lebih diutamakan** daripada garis referensi pin. Jika kursor lebih dekat ke snap titik daripada ke garis referensi, snap titik menang. Pelacakan pin mengisi celah di antara geometri; ia tidak pernah menghalangi snap ke geometri itu sendiri.
 
 ## Menggabungkan dengan kunci sudut
 
-Vector pins bekerja bersama pelacakan sudut (tombol **ANGL** di bilah kontrol). Ketika sebuah perintah telah mengunci kursor pada sinar pelacakan sudut:
+Pelacakan snap objek bekerja bersama pelacakan sudut (tombol **ANGL** di bilah kontrol). Ketika sebuah perintah telah mengunci kursor pada sinar pelacakan sudut:
 
 - Kursor tetap terbatas pada arah yang terkunci.
 - Snap pin beralih menargetkan **perpotongan sinar terkunci dengan garis referensi pin** (hanya di depan titik asal sinar).
 
-Ini menjawab pertanyaan seperti *"di mana arah 45° dari titik terakhir saya memotong ketinggian pusat lingkaran itu?"* — kunci sudutnya, dan kursor terkunci di titik persilangan. Snap sinar bekerja di setiap perintah dengan kunci sudut: Line, Polyline, Arc, Circle, Move, Copy, Area, Leader, dan ViewportCopy.
+Ini menjawab pertanyaan seperti *"di mana arah 45° dari titik terakhir saya memotong ketinggian pusat lingkaran itu?"* — kunci sudutnya, dan kursor terkunci di titik persilangan. Snap sinar bekerja di perintah dengan kunci sudut, seperti Line, Polyline, Arc, Circle, Move, Copy, Area, Leader, dan ViewportCopy.
 
 ## Siklus hidup pin
 
@@ -60,8 +60,9 @@ Pin dimaksudkan untuk operasi yang sedang berjalan, bukan sebagai penanda perman
 | Peristiwa | Alasan |
 |-----------|--------|
 | **Perintah baru** dijalankan | Setiap operasi dimulai dengan kumpulan referensi yang bersih |
+| Perintah yang berjalan **selesai** | Acuannya tidak diperlukan lagi |
 | **Escape** ditekan | Perilaku standar batalkan-semuanya |
-| Tombol **Pins** dimatikan | Mematikan fitur menghapus statusnya |
+| **Pelacakan snap objek** dimatikan | Mematikan fitur menghapus statusnya |
 | Beralih antara **ruang model dan kertas** | Koordinat pin khusus untuk satu ruang |
 
 Dalam satu perintah Anda dapat menyematkan, menggambar, menyematkan lagi, dan terus melanjutkan — pin bertahan di setiap klik perintah multi-titik seperti Polyline.
@@ -78,8 +79,8 @@ Menggambar garis yang dimulai tepat di bawah pusat lingkaran:
 
 ## Catatan
 
-- Penantian 500 ms bekerja pada penanda snap mana pun yang dapat dijangkau kursor — termasuk titik snap yang muncul di tengah perintah.
-- Mengarahkan kursor ke titik yang sudah disematkan tidak melakukan apa pun; tidak ada pelepasan pin lewat hover. Hapus pin dengan **Escape** atau dengan mematikan **Pins**.
+- Penantian 500 ms bekerja pada titik snap geometri, seperti titik ujung, titik tengah, dan pusat — termasuk yang digambar di tengah perintah. Ia tidak menyematkan snap perpotongan, garis singgung, tegak lurus, terdekat, atau grid.
+- Mengarahkan kursor ke titik yang sudah disematkan tidak melakukan apa pun; tidak ada pelepasan pin lewat hover. Hapus pin dengan **Escape** atau dengan mematikan **Pelacakan snap objek**.
 - Jarak snap untuk garis referensi sama dengan 12 piksel layar yang digunakan snap titik biasa, sehingga rasanya konsisten di tingkat zoom mana pun.
-- Titik yang disematkan digambar sebagai plus hijau menggantikan penanda snap biasanya, sehingga pin tetap terlihat dan tidak tertutup persegi penuh.
+- Titik yang disematkan ditandai dengan plus hijau. Saat kursor berada di atasnya, persegi snap tampil di sekeliling plus.
 - Dengan snap **Perpanjangan** aktif, garis lurus yang berakhir di titik yang disematkan berlanjut melewatinya sebagai perpanjangan bertitik yang bisa diikuti kursor.

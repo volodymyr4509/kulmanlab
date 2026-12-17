@@ -8,23 +8,23 @@ order: 8
 
 # Dimension Diameter
 
-Naglalagay ang `dimdiameter` command ng diameter dimension sa isang arc o circle. Ang dimension line ay sumasaklaw sa buong diameter — dumaraan sa center sa pagitan ng dalawang diametrically opposite na arc points — at may label na `⌀ <value>`. Para markahan lang ang radius mula sa center papunta sa isang gilid, gamitin ang [Dimension Radius](../dim-radius/).
+Ang `SukatDiyametro` command (alias `ddi`) ay naglalagay ng diameter dimension sa arc o bilog. Kapag nasa loob ng bilog ang cursor, tinatawid ng dimension line ang buong diameter — dumadaan sa center sa pagitan ng dalawang magkatapat na punto ng arc. Kapag nasa labas ang cursor, nagiging leader ito mula sa malapit na punto ng arc papunta sa label. Ang label ay `⌀<value>`. Para radius lang mula center hanggang isang gilid ang lagyan ng anotasyon, gamitin ang [Dimension Radius](../dim-radius/).
 
 ## Anatomiya ng Diameter Dimension
 
 ```
-  ●──────────── ⌀ 10.00 ────────────●
+  ●──────────── ⌀10.00 ─────────────●
   (far arc point)              (near arc point / text side)
 ```
 
-- **Dimension line** — sumasaklaw sa buong diameter, na may arrowheads sa dalawang arc-intersection points.
+- **Dimension line** — kapag nasa loob ang label, tinatawid ang buong diameter na may arrowhead sa parehong punto ng arc; kapag nasa labas ang label, isang leader na may iisang arrowhead sa malapit na punto ng arc.
 - **Near arc point** — ang circumference point sa panig ng cursor (kung saan nakalagay ang text label).
 - **Far arc point** — ang diametrically opposite na punto.
 - **Label** — `⌀` na sinusundan ng diameter value.
 
 ## Paglalagay ng Diameter Dimension
 
-1. I-type ang `dimdiameter` sa terminal o i-click ang **Dimension Diameter** button sa toolbar.
+1. I-type ang `SukatDiyametro` (o `ddi`) sa terminal o i-click ang **Sukat diyametro** toolbar button.
 2. **I-click ang isang arc o circle** para piliin ito.
 3. **Igalaw ang cursor** para i-rotate ang dimension line sa gustong angle.
 4. **I-click** para ilagay ang dimension.
@@ -42,14 +42,14 @@ Tanging **Arc** at **Circle** entities lang ang puwedeng piliin.
 | | Dimension Diameter | Dimension Radius |
 |---|-------------------|-----------------|
 | Sinusukat | Buong diameter (2 × radius) | Radius (center papunta sa edge) |
-| Dimension line | Edge → edge sa pamamagitan ng center | Center → edge |
+| Dimension line | Gilid → gilid sa gitna ng center, o leader mula sa arc kapag nasa labas ang label | Radial na leader mula sa arc papunta sa label |
 | Label prefix | `⌀` | `R` |
-| Arrowheads | Dalawa (sa dalawang arc points) | Isa (sa arc point) |
+| Mga arrowhead | Dalawa kapag nasa loob ang label, isa kapag nasa labas | Isa (sa punto ng arc) |
 | Pinakamainam para sa | Buong circular hole o shaft dimensions | Pagmamarka ng isang panig ng curved feature |
 
 ## Pag-edit ng Label — simple mode
 
-**I-double-click** ang nailagay na diameter dimension para buksan ang text editor sa **simple** mode. Naka-preload na ang editor ng kasalukuyang rendered value (hal. `⌀ 10.00`) para direktang mailagay ang cursor at ma-edit ito.
+**I-double-click** ang nailagay na diameter dimension para buksan ang text editor sa **simple** mode. Paunang nakalagay sa editor ang kasalukuyang ipinapakitang value (hal. `⌀10.00`) para mailagay mo ang cursor at direktang i-edit ito.
 
 | Feature | Kilos |
 |---------|-----------|

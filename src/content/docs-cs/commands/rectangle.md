@@ -44,7 +44,7 @@ Místo kliknutí na druhý roh stiskněte `R` hned po prvním rohu, čímž pře
 3. **Přesouvejte kurzor** kolem prvního rohu — obdélník se živě zobrazuje v tom ze čtyř kvadrantů (vlevo nahoru, vpravo nahoru, vlevo dolů, vpravo dolů), nad kterým je kurzor.
 4. **Kliknutím** jej v tomto směru umístíte.
 
-Dalším stisknutím `R` v kroku výběru směru znovu zadáte šířku a výšku, předvyplněné tím, co jste právě napsali.
+Stisknutím `R` v kroku výběru směru vypnete zadávání rozměrů a vrátíte se k výběru protilehlého rohu; dalším stisknutím `R` znovu zadáte šířku a výšku, předvyplněné tím, co jste právě napsali.
 
 Šířka a výška se pamatují z posledního obdélníku, který jste zadali rozměry: v obou výzvách se předchozí hodnota objeví předvyplněná a připravená k potvrzení klávesou **Enter**, nebo můžete začít psát a nahradit ji novým číslem.
 
@@ -54,8 +54,8 @@ Dalším stisknutím `R` v kroku výběru směru znovu zadáte šířku a výšk
 |---------|------|
 | `0`–`9`, `.`, `-` | Zahájí zadávání souřadnice X, nebo (v režimu Rozměry) pole šířky/výšky |
 | `,` | Zamkne X a přejde na zadávání Y |
-| `R` | Po prvním rohu přepne na zadání rozměrů; v kroku výběru směru znovu zadá šířku/výšku |
-| `Enter` | Potvrdí napsanou souřadnici, šířku nebo výšku |
+| `R` | Po prvním rohu zapne zadávání rozměrů; dalším stisknutím ho vypnete |
+| `Enter` / `Space` | Potvrdí napsanou souřadnici, šířku nebo výšku |
 | `Escape` | Zruší |
 
 Strany jsou vždy vodorovné a svislé — pro příkaz rectangle neexistuje zamykání úhlu.
@@ -69,7 +69,7 @@ Vybraný obdélník zobrazuje úchyty v každém vrcholu a ve středu každé st
 | **Roh** | Každý ze 4 vrcholů | Tažením přemístíte daný vrchol; dvě sousední strany se natáhnou, aby jej následovaly — protilehlý roh zůstane pevný |
 | **Střed strany** | Střed každé ze 4 stran | Tažením posunete oba koncové body dané strany společně, při zachování délky a úhlu strany |
 
-Tažení úchytu rohu změní obdélník na nepravoúhlý čtyřúhelník. Pokud potřebujete jen obdélník jiné velikosti, táhněte roh tak, aby strany zůstaly přibližně ortogonální, nebo jej smažte a nakreslete nový.
+Tažení úchytu rohu změní obdélník na nepravoúhlý čtyřúhelník. Chcete-li změnit velikost obdélníku a zachovat jeho pravoúhlost, táhněte střed strany přímo ven, nebo použijte [Stretch](../stretch/).
 
 ## Výběr obdélníků
 
@@ -94,6 +94,9 @@ Platí všechny editační příkazy polyline. Obdélník je uzavřená polyline
 | [Scale](../scale/) | Rovnoměrně změní měřítko všech čtyř vrcholů od základního bodu |
 | [Offset](../offset/) | Vytvoří rovnoběžný (zmenšený nebo zvětšený) obdélník v pevné vzdálenosti |
 | [Trim](../trim/) | Odstraní úsek mezi dvěma průsečíky a zanechá otevřenou polyline |
+| [Fillet](../fillet/) | Zaoblí roh tečným obloukem |
+| [Chamfer](../chamfer/) | Zkosí roh |
+| [Explode](../explode/) | Rozloží obdélník na čtyři samostatné úsečky |
 | [Delete](../delete/) | Odstraní obdélník z výkresu |
 
 ## Vlastnosti
@@ -108,14 +111,13 @@ Když je obdélník vybrán, panel vlastností zobrazí stejná pole jako u jak�
 | Layer | `0` | Přiřazení k hladině |
 | Linetype | ByLayer | Pojmenovaný vzor typu čáry |
 | Linetype Scale | 1 | Měřítko vzoru typu čáry |
-| Thickness | 0 | Tloušťka vytažení |
+| Lineweight | ByLayer | Šířka čáry na obrazovce a v tisku |
 
 **Geometrie**
 
 | Vlastnost | Význam |
 |----------|--------|
-| Closed | U obdélníku vždy `true` |
-| Vertex Count | U neupraveného obdélníku vždy `4` |
+| Closed | U nově nakresleného obdélníku `true` |
 | Vertices | Souřadnice všech čtyř rohů |
 
 ## Rectangle vs Polyline vs Line
@@ -130,6 +132,6 @@ Když je obdélník vybrán, panel vlastností zobrazí stejná pole jako u jak�
 
 ## DXF — objekt LWPOLYLINE
 
-Obdélníky se ukládají jako uzavřené objekty `LWPOLYLINE` se čtyřmi vrcholy. Všechny vlastnosti — souřadnice vrcholů, barva, hladina, typ čáry, měřítko typu čáry a tloušťka — se přenášejí beze ztráty.
+Obdélníky se ukládají jako uzavřené objekty `LWPOLYLINE` se čtyřmi vrcholy. Všechny vlastnosti — souřadnice vrcholů, barva, hladina, typ čáry, měřítko typu čáry a tloušťka čáry — se přenášejí beze ztráty.
 
 V DXF neexistuje vyhrazený typ `RECTANGLE`. Když se soubor znovu otevře, tvar se objeví jako uzavřená čtyřvrcholová polyline, nikoli jako obdélník. Každý prohlížeč či editor DXF, který podporuje `LWPOLYLINE` (LibreCAD, FreeCAD apod.), jej zobrazí správně.

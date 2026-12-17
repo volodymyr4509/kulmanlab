@@ -12,7 +12,7 @@ El comando `DescongelarTodasLasCapas` elimina el indicador de congelación en **
 
 ## Uso
 
-Escribe `DescongelarTodasLasCapas` en el terminal o haz clic en el botón **Unfreeze All** de la barra de herramientas (icono de sol). Todas las capas congeladas se vuelven visibles de inmediato.
+Escribe `DescongelarTodasLasCapas` en el terminal o haz clic en el botón **Descongelar todas las capas** de la barra de herramientas (icono de sol). Todas las capas congeladas se vuelven visibles de inmediato.
 
 ## Cuándo usarlo
 

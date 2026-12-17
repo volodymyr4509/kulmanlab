@@ -21,7 +21,7 @@ Komento `EristäTaso` jäädyttää jokaisen tason **paitsi** ne, jotka kuuluvat
 **Aktivoi, valitse sitten**:
 
 1. Kirjoita `EristäTaso` tai napsauta työkalurivin painiketta.
-2. **Valitse objektit** — napsauta yksittäisiä entiteettejä tai vedä valitaksesi alueen mukaan.
+2. **Valitse objektit** — napsauta yksittäisiä entiteettejä tai valitse alue napsauttamalla laatikon kahta kulmaa.
 3. Paina **Enter** tai **Space** vahvistaaksesi — eristys sovelletaan.
 
 ## Näppäinreferenssi

@@ -8,7 +8,7 @@ order: 3
 
 # Angle
 
-Polecenie `Kąt` mierzy kąt wewnętrzny w wierzchołku utworzonym przez dwa odcinki linii przechodzące przez trzy kliknięte punkty. Wynik — zawsze między 0° a 180° — wyświetlany jest w terminalu z dokładnością do 4 miejsc po przecinku. Jest to jedno z trzech poleceń pomiarowych — [Distance](../distance/) mierzy długość prostoliniową, a [Area](../area/) mierzy pole powierzchni i obwód wielokąta.
+Polecenie `Kąt` mierzy kąt wewnętrzny w wierzchołku utworzonym przez dwa odcinki linii przechodzące przez trzy kliknięte punkty. Wynik — zawsze między 0° a 180° — wyświetlany jest w terminalu z dokładnością do 4 miejsc po przecinku. Obok polecenia [Measure](../measure/), które odczytuje rysunek bez wskazywania punktów, są jeszcze dwa: [Distance](../distance/) mierzy długość prostoliniową, a [Area](../area/) mierzy pole powierzchni i obwód wielokąta.
 
 ## Anatomia pomiaru kąta
 
@@ -71,10 +71,10 @@ Zamiast klikania, wpisz dokładną pozycję dla dowolnego z trzech punktów:
 
 | Klawisz | Akcja |
 |---------|-------|
-| `0`–`9`, `.`, `-` | Rozpocznij wprowadzanie współrzędnej X |
+| `0`–`9`, `.`, `-` | Rozpocznij wprowadzanie współrzędnej X lub wpisz długość, gdy kursor jest zablokowany na kącie |
 | `,` | Zablokuj X i przejdź do wprowadzania Y |
 | `Backspace` | Usuń ostatnio wpisany znak |
-| `Enter` | Potwierdź wpisaną współrzędną |
+| `Enter` / `Spacja` | Potwierdź wpisaną współrzędną lub długość |
 | `Escape` | Anuluj i wyjdź |
 
 ## Uwagi

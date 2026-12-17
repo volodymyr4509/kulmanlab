@@ -22,7 +22,7 @@ order: 3
 **Aktivera, markera sedan**:
 
 1. Skriv `SättLagerSomKällans` eller klicka på verktygsfältsknappen utan att något är markerat.
-2. **Välj målobjekt** — klicka för att växla enskilda entiteter, eller dra för att markera efter område.
+2. **Välj målobjekt** — klicka för att växla enskilda entiteter, eller klicka på två hörn av en ruta för att markera efter område.
 3. Tryck **Enter** eller **Space** för att bekräfta markeringen.
 4. **Klicka på källobjektet** — dess lager appliceras på alla mål.
 

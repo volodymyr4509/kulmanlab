@@ -1,6 +1,6 @@
 ---
 title: Arahan Font Manager — Muat Naik dan Urus Fon TTF Kustom
-description: Arahan Font Manager membuka dialog untuk melayari, pratonton, dan memilih fon, serta untuk memuat naik fail .ttf anda sendiri. Fon yang dimuat naik disimpan dalam pelayar dan disematkan mengikut nama dalam eksport DXF.
+description: Arahan Font Manager membuka dialog untuk melayari dan pratonton fon, serta untuk memuat naik fail .ttf anda sendiri. Fon yang dimuat naik disimpan dalam pelayar dan disematkan mengikut nama dalam eksport DXF.
 keywords: [font manager, fon kustom CAD, muat naik ttf, taip muka kustom CAD, google fonts CAD, fon teks CAD, kulmanlab]
 group: style
 order: 2
@@ -8,7 +8,7 @@ order: 2
 
 # Font Manager
 
-Arahan `PengurusFon` membuka dialog untuk melayari dan memilih fon, serta untuk memuat naik fail `.ttf` anda sendiri untuk digunakan pada entiti [Text](../text/) dan [Multileader](../leader/).
+Arahan `PengurusFon` membuka dialog untuk melayari dan pratonton fon, serta untuk memuat naik fail `.ttf` anda sendiri untuk digunakan pada entiti [Text](../text/) dan [Multileader](../leader/). Untuk menggunakan fon, gunakan menu lungsur Fon dalam [editor teks](../../interface/text-editor/) atau [TextStyle](../text-style/).
 
 ## Membuka Font Manager
 
@@ -22,13 +22,13 @@ Arahan `PengurusFon` membuka dialog untuk melayari dan memilih fon, serta untuk 
 | **Default** | Fon sans-serif terbina dalam — sentiasa tersedia |
 | **User** | Fon `.ttf` yang anda muat naik sendiri (hanya dipaparkan setelah anda menambah satu) |
 | **Free** | 15 Google Fonts terbina dalam (EB Garamond, Fira Code, Inter, Lato, Merriweather, Montserrat, Nunito, Open Sans, Oswald, Playfair Display, Poppins, Raleway, Roboto, Roboto Condensed, Source Code Pro) |
-| **System** | Fon OS biasa (Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
+| **System** | Fon OS biasa (Arial, Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
 
 Klik mana-mana fon dalam senarai untuk pratonton di sebelah kanan — nama, sampel abjad, ayat pangram, dan digit.
 
 ## Memuat naik fon kustom
 
-1. Klik **Add Font** pada footer dialog (atau taip [`FonTambah`](../font-add/) dalam terminal untuk membuka pemilih fail secara terus).
+1. Klik **Tambah Fail .ttf** pada footer dialog (atau taip [`FonTambah`](../font-add/) dalam terminal untuk membuka pemilih fail secara terus).
 2. Pilih fail `.ttf`. Hanya fon TrueType disokong — `.otf` dan `.woff`/`.woff2` tidak disokong.
 3. Nama fail (tanpa sambungan) menjadi nama fon dalam kumpulan **User**. Sebagai contoh, memuat naik `MyFont.ttf` menambah fon bernama `MyFont`.
 

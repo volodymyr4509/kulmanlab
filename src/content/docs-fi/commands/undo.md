@@ -23,12 +23,12 @@ Jokainen kutsu peruuttaa yhden tallennetun toiminnon. Kutsu sitä toistuvasti as
 | Yksityiskohta | Arvo |
 |--------|-------|
 | Askeleita tiedostoa kohden | Enintään **20** |
-| Tallennus | Selain (IndexedDB / localStorage), tiedostonimen mukaan |
+| Tallennus | Selain (IndexedDB), tiedostonimen mukaan |
 | Säilyy sivun uudelleenlatauksessa | Kyllä — historia palautetaan, kun avaat tiedoston uudelleen |
 | Uusi toiminto kumoamisen jälkeen | Tyhjentää kaikki nykyisen sijainnin edessä olevat redo-merkinnät |
 | Vanhin merkintä kun täynnä | Poistetaan tehdäkseen tilaa uusimmalle muutokselle |
 
-Jokainen entiteetin muutos tallennetaan: uusien entiteettien piirtäminen, entiteettien poistaminen, päätepisteiden kahvamuokkaus, Move-, Rotate-, Scale-, Mirror-, Trim-, Extend- ja Offset-komentojen soveltaminen luovat kaikki historiamerkintöjä.
+Jokainen entiteetin muutos tallennetaan: uusien entiteettien piirtäminen, entiteettien poistaminen, päätepisteiden kahvamuokkaus, Move-, Rotate-, Scale-, Mirror-, Trim-, Extend- ja Offset-komentojen soveltaminen luovat kaikki historiamerkintöjä. Myös asettelujen ja näkymäikkunoiden muutokset tallennetaan; tasojen, viivatyyppien ja tyylien muutoksia ei.
 
 ## Undo vs Redo
 

@@ -12,7 +12,7 @@ order: 2
 
 ## Användning
 
-1. Skriv `GörLagerAktuellt` i terminalen eller klicka på verktygsfältsknappen **Make Current** (pipettikon).
+1. Skriv `GörLagerAktuellt` i terminalen eller klicka på knappen **Gör lager aktuellt** (ikon med förbockad lagerstapel) i lagerpanelen.
 2. **Klicka på valfri entitet** på ritytan.
 3. Det aktuella lagret uppdateras så att det matchar den entitetens lager. Kommandot avslutas omedelbart.
 
@@ -20,6 +20,6 @@ Om du redan har objekt markerade och alla ligger på ett och samma lager blir de
 
 ## Beteendedetaljer
 
-- Om du klickar på tom rityta (ingen entitet träffas) visar terminalen `no object found` och kommandot förblir aktivt så att du kan försöka igen.
+- Om du klickar på tom rityta (ingen entitet träffas) visar terminalen `Hittade inget objekt` och kommandot förblir aktivt så att du kan försöka igen.
 - Endast inställningen för aktuellt lager ändras — inga entiteter ändras.
 - Det uppdaterade lagret återspeglas i lagerväljaren i verktygsfältet.

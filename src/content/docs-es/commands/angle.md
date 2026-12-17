@@ -8,7 +8,7 @@ order: 3
 
 # Angle
 
-El comando `Ángulo` mide el ángulo interior en un vértice formado por dos segmentos de línea a través de tres puntos seleccionados. El resultado — siempre entre 0° y 180° — se muestra en el terminal con 4 decimales. Es uno de los tres comandos de medición — [Distance](../distance/) mide la longitud en línea recta, y [Area](../area/) mide el área encerrada y el perímetro de un polígono.
+El comando `Ángulo` mide el ángulo interior en un vértice formado por dos segmentos de línea a través de tres puntos seleccionados. El resultado — siempre entre 0° y 180° — se muestra en el terminal con 4 decimales. Además de [Measure](../measure/), que lee el dibujo sin que elijas puntos, hay otros dos: [Distance](../distance/) mide la longitud en línea recta, y [Area](../area/) mide el área encerrada y el perímetro de un polígono.
 
 ## Anatomía de una medición de ángulo
 
@@ -71,10 +71,10 @@ En lugar de hacer clic, escribe una posición exacta para cualquiera de los tres
 
 | Tecla | Acción |
 |-------|--------|
-| `0`–`9`, `.`, `-` | Iniciar entrada de coordenada X |
+| `0`–`9`, `.`, `-` | Iniciar entrada de coordenada X, o escribir una longitud mientras el cursor está bloqueado en un ángulo |
 | `,` | Bloquear X y pasar a la entrada Y |
 | `Backspace` | Eliminar el último carácter escrito |
-| `Enter` | Confirmar coordenada escrita |
+| `Enter` / `Space` | Confirmar la coordenada o longitud escrita |
 | `Escape` | Cancelar y salir |
 
 ## Notas

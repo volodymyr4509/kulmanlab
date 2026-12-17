@@ -21,7 +21,7 @@ Klik tombol toolbar **Match Properties** (ikon roller cat) di panel Garis, atau 
 1. Ketik `SalinProperti` atau klik tombol toolbar tanpa ada yang dipilih sebelumnya.
 2. **Klik entitas sumber** — yang propertinya ingin Anda salin.
 3. **Klik setiap entitas target** untuk menerapkan properti sumber. Anda dapat mengklik beberapa entitas satu per satu.
-4. Untuk menerapkan ke grup sekaligus, **seret kotak seleksi** di atas target.
+4. Untuk menerapkan ke grup sekaligus, **klik dua sudut kotak seleksi** di sekeliling target.
 5. Tekan **Enter** atau **Escape** untuk selesai.
 
 **Pra-pilih sumber, kemudian aktifkan:**
@@ -39,7 +39,7 @@ Apa yang disalin bergantung pada kesamaan sumber dan target:
 | **Color**, **Layer** | Dua entitas apa pun |
 | **Lineweight**, **Linetype**, **Linetype Scale** | Dua mana pun dari: garis, polyline, lingkaran, busur, elips, spline, dimensi, leader — tidak harus bertipe sama |
 
-Ketika sumber dan target sejenis (misalnya keduanya dimensi), properti khusus tipenya juga disalin — tinggi teks, ukuran panah, pengaturan garis ekstensi, dan semacamnya.
+Ketika sumber dan target sejenis (misalnya keduanya dimensi), properti khusus tipenya juga disalin — tinggi teks, ukuran panah, pengaturan garis ekstensi, dan semacamnya, atau pola, skala, dan sudut sebuah hatch.
 
 Geometri (koordinat, radius, panjang, dll.) tidak pernah dipengaruhi.
 
@@ -47,7 +47,7 @@ Geometri (koordinat, radius, panjang, dll.) tidak pernah dipengaruhi.
 
 | Tombol | Aksi |
 |-----|--------|
-| `Enter` / `Space` | Konfirmasi seleksi area atau selesaikan perintah |
+| `Enter` / `Space` | Selesaikan perintah (setelah sumber dipilih) |
 | `Escape` | Selesai menerapkan (jika sumber ditetapkan) atau batal |
 
 ## Detail perilaku

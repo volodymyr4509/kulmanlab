@@ -12,7 +12,7 @@ Umarnin `SplineMakinSarrafawa` yana zana **B-spline mai cubic** ta sanya control
 
 ## Zana spline ta control vertices
 
-1. Rubuta `SplineMakinSarrafawa` a tashar umarni ko danna maɓallin kayan aiki na **Spline CV**.
+1. Rubuta `SplineMakinSarrafawa` a tashar umarni ko danna maɓallin kayan aiki na **Spline ta makin sarrafawa**.
 2. **Danna don sanya control vertices** — kowace dannawa yana ƙara vertex. Ko rubuta `X,Y` ka danna **Enter** don daidaitawa madaidaiciya.
 3. Danna **Enter** ko **Space** don kammalawa (ana bukatar aƙalla vertices 2).
 
@@ -40,9 +40,9 @@ Maimakon dannawa, rubuta madaidaicin matsayi ga kowace control vertex:
 | Maɓalli | Aiki |
 |-----|--------|
 | `0`–`9`, `.`, `-` | Fara shigar da daidaitawar X |
-| `,` | Kulle X ka koma shigar da Y |
+| `,` ko `Space` | Kulle X ka koma shigar da Y |
 | `Backspace` | Share tsohon harafi na ƙarshe da aka rubuta |
-| `Enter` / `Space` | Tabbatar da daidaitawar da aka rubuta (Enter kawai), ko kammala spline idan babu shigarwa a tsari kuma ≥ vertices 2 sun kasance |
+| `Enter` / `Space` | Tabbatar da daidaitawar da aka rubuta, ko kammala spline idan babu shigarwa a tsari kuma ≥ vertices 2 sun kasance |
 | `Escape` | Kawar da dukkan vertices ka fita |
 
 ## Gyaran grip — sake tsarawa ta control vertices
@@ -88,13 +88,13 @@ Spline suna goyon bayan **Trim** da **Offset**, amma ba **Extend** ba.
 | Layer | `0` | Sanya layer |
 | Nauʼin layi | ByLayer | Tsarin nauʼin layi mai suna |
 | Girman nauʼin layi | 1 | Abin da aka canza girman tsarin nauʼin layi |
-| Kauri | 0 | Kaurin extrusion |
+| Kaurin layi | ByLayer | Faɗin layi a allo da wajen bugawa |
 
 **Geometry**
 
 | Abu | Ma'ana |
 |----------|---------|
-| Degree | Digiri na polynomial — koyaushe 3 (cubic) |
+| Degree | Digiri na polynomial — 3 (cubic) ga spline da aka zana da wannan umarni; spline da aka shigo da shi yana riƙe nasa |
 | Control Vertices | Daidaitawar dukkan CVs |
 | Fit Points | Babu-kome ga CV splines; ana cika shi ga fit-point splines kaɗai |
 
@@ -109,4 +109,4 @@ Spline suna goyon bayan **Trim** da **Offset**, amma ba **Extend** ba.
 
 ## DXF — Abin SPLINE (siffar control-vertex)
 
-CV splines ana ajiye su a matsayin abubuwan `SPLINE` a fayil ɗin DXF, suna ajiye digiri, knot vector, da dukkan daidaitawar control vertex. Dukkan abubuwan — launi, layer, nauʼin layi, girman nauʼin layi, da kauri — suna juyawa ba tare da asara ba. Ana saita `splineFlag` zuwa `9` (CV spline) don haka sifar ta wanzu a sake loda. Kowace manhajar DXF wanda ke goyon bayan abubuwan `SPLINE` tare da bayanan CV yana karanta waɗannan daidai.
+CV splines ana ajiye su a matsayin abubuwan `SPLINE` a fayil ɗin DXF, suna ajiye digiri, knot vector, da dukkan daidaitawar control vertex. Dukkan abubuwan — launi, layer, nauʼin layi, girman nauʼin layi, da kaurin layi —  suna juyawa ba tare da asara ba. Sifar tana wanzuwa a sake loda, domin spline na CV ba ya ɗauke da fit points. Kowace manhajar DXF wanda ke goyon bayan abubuwan `SPLINE` tare da bayanan CV yana karanta waɗannan daidai.

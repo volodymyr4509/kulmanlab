@@ -95,11 +95,11 @@ En markeret polylinje viser to typer greb:
 | Greb | Position | Hvad den gør |
 |------|----------|--------------|
 | **Hjørne** | Ved hvert placeret punkt | Træk for at genplacere det hjørne; alle forbundne segmenter strækker sig for at følge |
-| **Segmentmidtpunkt** | Centrum af hvert segment | Træk for at forskyde **begge** endepunkter af det segment sammen, og bevare segmentets længde og vinkel |
+| **Segmentmidtpunkt** | Centrum af hvert segment | På et lige segment: træk for at forskyde **begge** endepunkter sammen med bevaret længde og vinkel; på et buesegment: træk for at bøje det |
 
-Segmentmidtpunkt-grebet er unikt for polylinjer — det lader dig glide et enkelt segment sidelæns uden at ændre dets længde. På en [Line](../line/) aktiverer midtpunktgrebet i stedet Move-kommandoen for hele entiteten.
+Segmentmidtpunkt-grebet lader dig glide et enkelt lige segment sidelæns uden at ændre dets længde. På en [Line](../line/) aktiverer midtpunktgrebet i stedet Move-kommandoen for hele entiteten.
 
-Et **buesegment** har greb på samme måde som et lige — trækker du et endehjørne eller segmentmidtpunktgrebet, omformes buen, idet dens bulge (centervinkel) holdes konstant og tilpasses gennem den nye position, ligesom en [Arc](../arc/)-entitets egne greb.
+På et **buesegment** omformer træk i et endehjørne buen, idet dens bulge (centervinkel) holdes konstant og tilpasses gennem den nye position. Træk i dets midtpunktgreb bøjer i stedet buen: begge endehjørner bliver, hvor de er, og buen går gennem det trukne punkt.
 
 Der findes ikke noget enkelt "flyt hele polylinjen"-greb. For at flytte hele banen, brug [Move](../move/)-kommandoen.
 
@@ -108,7 +108,7 @@ Der findes ikke noget enkelt "flyt hele polylinjen"-greb. For at flytte hele ban
 | Metode | Adfærd |
 |--------|-----------|
 | **Klik** | Markerer polylinjen, hvis klikket lander inden for treffafstand af et hvilket som helst segment |
-| **Træk mod højre** (streng) | Alle hjørner skal falde inde i boksen |
+| **Træk mod højre** (streng) | Hele banen, buer iberegnet, skal falde inde i boksen |
 | **Træk mod venstre** (krydsning) | Ethvert segment der krydser boksens kant markerer hele polylinjen |
 
 Fordi en polylinje er én entitet, markerer en krydsningsmarkering, der rører et hvilket som helst segment, alle segmenter.
@@ -146,14 +146,13 @@ Når en polylinje er markeret, viser egenskabspanelet:
 | Lag | `0` | Lagtilhørsforhold |
 | Linetype | ByLayer | Navngivet stregmønster |
 | Linetype Scale | 1 | Skaleringsfaktor for stregmønsteret |
-| Thickness | 0 | Ekstruderingstykkelse |
+| Lineweight | ByLayer | Stregbredde på skærm og i udskrift |
 
 **Geometri**
 
 | Egenskab | Betydning |
 |----------|---------|
 | Closed | Om det sidste hjørne forbindes tilbage til det første |
-| Vertex Count | Samlet antal hjørner |
 | Vertices | Koordinatliste for alle hjørner |
 
 ## Polyline vs Line — hvad du bør bruge
@@ -169,7 +168,7 @@ Når en polylinje er markeret, viser egenskabspanelet:
 
 ## DXF — LWPOLYLINE-entitet
 
-Polylinjer gemmes som `LWPOLYLINE`-entiteter i DXF-filen. Alle egenskaber — hjørnekoordinater, close-flag, farve, lag, linetype, linetype-skala og tykkelse — overlever en rundtur uden tab. Rektangler tegnet med [Rectangle](../rectangle/)-kommandoen gemmes også som `LWPOLYLINE` (lukket, fire hjørner) og kan ikke skelnes på DXF-niveau.
+Polylinjer gemmes som `LWPOLYLINE`-entiteter i DXF-filen. Alle egenskaber — hjørnekoordinater, close-flag, farve, lag, linetype, linetype-skala og linjetykkelse — overlever en rundtur uden tab. Rektangler tegnet med [Rectangle](../rectangle/)-kommandoen gemmes også som `LWPOLYLINE` (lukket, fire hjørner) og kan ikke skelnes på DXF-niveau.
 
 Hvert hjørne bærer også en **bulge** (DXF-gruppekode 42) — 0 for et lige segment til næste hjørne, eller den fortegnsbestemte tangens af en fjerdedel af vinklen for et buet (positiv går mod uret, negativ med uret). Bulge-værdier overlever en rundtur uden tab, så en polylinje med buesegmenter importeret fra et andet CAD-program vises, markeres, grebredigeres, trimmes, forlænges og skraveres præcis som en tegnet her med Bue-valget.
 

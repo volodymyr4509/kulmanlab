@@ -8,14 +8,14 @@ order: 6
 
 # Ellipse
 
-Amri ya `Duaradufu` huchora duaradufu kwa kutumia mibonyezo mitatu: pointi ya kituo, mwisho wa nusu-mhimili wa kwanza (mkubwa) kwa pembe yoyote, na urefu wa nusu-mhimili wa pili (mdogo). Mihimili miwili daima iko perpendicular kwa kila mmoja — mwelekeo wa mhimili wa pili hupatikana kiotomatiki kutoka wa kwanza.
+Amri ya `Duaradufu` huchora duaradufu kwa mibonyezo mitatu: nukta ya kitovu, mwisho wa nusu-mhimili wa kwanza kwa pembe yoyote, na urefu wa nusu-mhimili wa pili. Wowote kati yake unaweza kuwa mrefu zaidi. Mihimili miwili daima ni mraba kwa kila mmoja — mwelekeo wa mhimili wa pili hupatikana moja kwa moja kutoka wa kwanza.
 
 ## Kuchora duaradufu
 
 1. Andika `Duaradufu` kwenye terminal au bonyeza kitufe cha **Ellipse** kwenye upau wa zana.
 2. **Bonyeza pointi ya kituo**, au andika `X,Y` na ubonyeze **Enter** kwa uratibu sahihi.
 3. **Bonyeza mwisho wa mhimili wa kwanza** — huweka mwelekeo na urefu wa nusu-mhimili wa kwanza. Uingizaji wa uratibu unafanya kazi hapa pia.
-4. **Weka urefu wa mhimili wa pili** — sogeza kishale perpendicular kwa mhimili wa kwanza, kisha bonyeza au andika urefu.
+4. **Weka urefu wa mhimili wa pili** — bonyeza (urefu ni umbali wa kishale kutoka kitovu) au andika urefu.
 
 ```
                ● ← mwisho wa mhimili wa kwanza (hatua ya 3)
@@ -39,7 +39,7 @@ Duaradufu huwekwa baada ya hatua ya 4 na amri inatoka.
 |-----|--------|
 | `0`–`9`, `.` | Ongeza tarakimu kwenye urefu wa mhimili (awamu ya mhimili wa pili) |
 | `Backspace` | Futa herufi ya mwisho iliyochapishwa |
-| `Enter` | Weka mwisho wa mhimili kwa urefu uliochapishwa |
+| `Enter` / `Space` | Weka mwisho wa mhimili kwa urefu ulioandikwa |
 
 ## Uingizaji wa uratibu (kituo na mwisho wa mhimili wa kwanza)
 
@@ -55,20 +55,20 @@ Duaradufu huwekwa baada ya hatua ya 4 na amri inatoka.
 | `0`–`9`, `.`, `-` | Anza uingizaji wa uratibu wa X (awamu za kituo/mhimili wa kwanza), au urefu wa mhimili ukiwa umelindwa pembe |
 | `,` | Linda X na endelea na uingizaji wa Y |
 | `Backspace` | Futa herufi ya mwisho iliyochapishwa |
-| `Enter` | Thibitisha uratibu au urefu uliochapishwa |
+| `Enter` / `Space` | Thibitisha kuratibu au urefu ulioandikwa |
 | `Escape` | Ghairi na upya |
 
 ## Uhariri wa mpini — kubadilisha ukubwa wa mhimili kwa uhuru
 
-Duaradufu iliyochaguliwa huonyesha vipini vitano:
+Duaradufu kamili iliyochaguliwa huonyesha vishiko vitano:
 
 | Mpini | Idadi | Unachofanya |
 |------|-------|--------------|
 | **Kituo** | 1 | Huhamisha duaradufu nzima; mihimili yote haibadiliki |
-| **Mwisho wa mhimili mkubwa** | 2 (ncha mbili kinyume cha mhimili mrefu) | Buruta kubadilisha urefu wa nusu-mhimili mkubwa; ukubwa halisi wa mhimili mdogo unabaki imara |
-| **Mwisho wa mhimili mdogo** | 2 (ncha mbili kinyume cha mhimili mfupi) | Buruta kubadilisha urefu wa nusu-mhimili mdogo; mhimili mkubwa haubadiliki |
+| **Ncha za mhimili wa kwanza** | 2 (ncha zinazotazamana za mhimili wa kwanza) | Buruta kubadilisha ukubwa wa nusu-mhimili wa kwanza; wa pili hubaki na urefu wake |
+| **Ncha za mhimili wa pili** | 2 (ncha zinazotazamana za mhimili wa pili) | Buruta kubadilisha ukubwa wa nusu-mhimili wa pili; wa kwanza haubadiliki |
 
-Vipini vya mhimili mkubwa na mdogo ni huru — unaweza kubadilisha umbo la duaradufu bila kuendesha amri tena.
+Mihimili miwili inajitegemea — unaweza kubadilisha umbo la duaradufu bila kuendesha amri tena. Tao la duaradufu (kutoka [Trim](../trim/) au DXF iliyoingizwa) pia lina kishiko kwenye kila ncha yake mbili, kinachosogeza ncha hiyo kufuata duaradufu.
 
 ## Kuchagua duaradufu
 
@@ -88,6 +88,8 @@ Vipini vya mhimili mkubwa na mdogo ni huru — unaweza kubadilisha umbo la duara
 | [Mirror](../mirror/) | Huakisi kituo na kuhesabu upya mwelekeo wa mhimili mkubwa kwenye mhimili wa kioo |
 | [Scale](../scale/) | Hupanua nafasi ya kituo na kuzidisha urefu wa nusu-mihimili yote kwa kipengele |
 | [Offset](../offset/) | Huunda duaradufu ya muunganiko iliyowekwa nje au ndani kwa umbali maalum |
+| [Trim](../trim/) | Hukata sehemu ya duaradufu kati ya makutano, na kubakiza tao la duaradufu |
+| [Extend](../extend/) | Hurefusha ncha ya tao la duaradufu hadi mpaka |
 | [Delete](../delete/) | Huondoa duaradufu |
 
 ## Sifa
@@ -100,15 +102,15 @@ Vipini vya mhimili mkubwa na mdogo ni huru — unaweza kubadilisha umbo la duara
 | Tabaka | `0` | Ugawaji wa tabaka |
 | Aina ya mstari | ByLayer | Mfumo wa aina ya mstari uliopewa jina |
 | Kiwango cha Aina ya Mstari | 1 | Kipengele cha kiwango kwenye mfumo wa aina ya mstari |
-| Unene | 0 | Unene wa utokezaji |
+| Lineweight | ByLayer | Upana wa mstari kwenye skrini na kwenye uchapishaji |
 
 **Jiometri**
 
 | Sifa | Maana |
 |----------|---------|
 | Kituo X / Kituo Y | Kituo cha duaradufu |
-| Mhimili Mkubwa X / Mhimili Mkubwa Y | Vektа kutoka kituo hadi mwisho wa mhimili mkubwa (inajumuisha mwelekeo na urefu) |
-| Uwiano wa Mhimili | Uwiano wa nusu-mhimili mdogo kwa mkubwa (0 < uwiano ≤ 1) |
+| Major Axis X / Major Axis Y | Vekta kutoka kitovu hadi mwisho wa mhimili wa kwanza (inabeba mwelekeo na urefu) |
+| Axis Ratio | Nusu-mhimili wa pili ukigawanywa kwa wa kwanza; zaidi ya 1 wa pili unapokuwa mrefu zaidi |
 | Pembe ya Mwanzo / Pembe ya Mwisho | Pembe za kiparamita kwa digrii; zote ni 0°/360° kwa duaradufu kamili |
 
 ## Ellipse dhidi ya Circle — lini utumie lipi
@@ -123,4 +125,4 @@ Vipini vya mhimili mkubwa na mdogo ni huru — unaweza kubadilisha umbo la duara
 
 ## DXF — kiumbe cha ELLIPSE
 
-Duaradufu huhifadhiwa kama viumbe vya `ELLIPSE` kwenye faili la DXF. Muundo huhifadhi pointi ya kituo, vektа kamili ya mhimili mkubwa (mwelekeo + urefu), na uwiano wa mhimili. Kuzungusha, umbo, na sifa zote za mtindo huhifadhiwa bila kupoteza data. Duara **haihifadhiwi** kama duaradufu iliyoshuka — aina mbili za viumbe zinabaki tofauti katika muundo wa DXF.
+Duaradufu huhifadhiwa kama vipengele vya `ELLIPSE` katika faili ya DXF. Umbizo huhifadhi nukta ya kitovu, vekta kamili ya mhimili mkuu (mwelekeo + urefu) na uwiano wa mihimili. Mhimili wa pili ukiwa mrefu zaidi, huandikwa kama mhimili mkuu, kama DXF inavyotaka. Mzunguko, umbo na sifa zote za mtindo hurudi bila kupotea. Duara **halihifadhiwi** kama duaradufu — aina hizo mbili za vitu hubaki tofauti katika muundo wa DXF.

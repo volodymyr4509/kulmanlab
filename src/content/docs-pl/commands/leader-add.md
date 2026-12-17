@@ -12,8 +12,8 @@ Polecenie `OdnośnikDodaj` dodaje nowe ramię z grotem do istniejącej linii wie
 
 ## Dodawanie ramienia
 
-1. Wpisz `OdnośnikDodaj` w terminalu.
-2. **Kliknij istniejącą linię wielokierunkową**, aby ją zaznaczyć.
+1. Wpisz `OdnośnikDodaj` w terminalu lub kliknij przycisk **Dodaj ramię odnośnika** na pasku narzędzi.
+2. **Kliknij istniejącą linię wielokierunkową**, aby ją zaznaczyć. Jeśli zaznaczona jest już dokładnie jedna linia wielokierunkowa, ten krok jest pomijany.
 3. **Kliknij nowy grot strzałki** lub wpisz `X,Y` i naciśnij **Enter** dla dokładnej współrzędnej. Linia podglądu pokazuje od kursora do doglegs linii prowadzącej.
 
 Ramię jest umieszczane, a polecenie pozostaje przy tym samym odnośniku, więc każde kolejne wskazanie dodaje mu następne ramię. Naciśnij **Enter** lub **Spację**, aby zakończyć po dodaniu co najmniej jednego ramienia, albo **Escape** w dowolnym momencie. Aby pracować z innym odnośnikiem, uruchom polecenie ponownie.
@@ -48,7 +48,7 @@ Zamiast klikać możesz wpisać dokładną pozycję:
 
 ## Uwagi
 
-- Można zaznaczać tylko elementy **Linia wielokierunkowa** — kliknięcie jakiegokolwiek innego typu elementu nic nie robi.
+- Można zaznaczać tylko elementy **Linia wielokierunkowa** — kliknięcie czegokolwiek innego tylko zapisuje w terminalu, że nie znaleziono linii odniesienia.
 - Nowe ramię pochodzi z istniejącego doglegs; wybierasz tylko miejsce, gdzie trafia grot.
 - Nie ma limitu liczby ramion, które może mieć linia wielokierunkowa.
 

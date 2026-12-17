@@ -12,14 +12,14 @@ Kaksi kytkintä ohjauspalkissa antavat sinun asettaa viiteruudukon piirtoalueell
 
 | Painike | Mitä se tekee |
 |--------|-------------|
-| **Grid** | Näyttää visuaalisen piste- tai viivaruudukon piirtoalueella |
-| **Snap** | Lukitsee kohdistimen lähimpään ruudukon pisteeseen, kun mikään geometrinen tarttumakohde ei ole lähempänä |
+| **Grid** (*Näytä ruudukko*) | Näyttää viivaruudukon piirtoalueella |
+| **Snap** (*Tartu ruudukkoon*) | Lukitsee kohdistimen lähimpään ruudukon pisteeseen, kun mikään geometrinen tartunta ei päde, ja näyttää nuo pisteet |
 
-Kaksi kytkintä ovat riippumattomia toisistaan — voit näyttää ruudukon tarttumatta siihen, tarttua ilman ruudukon näyttämistä, tai käyttää molempia yhdessä.
+Kaksi painiketta ovat riippumattomia: voit näyttää ruudukon ilman tarttumista tai tarttua Grid pois päältä. Kun Snap on päällä, sen pisteet näkyvät joka tapauksessa.
 
 ## Ruudukon ja tarttumisen ottaminen käyttöön
 
-Napsauta **Grid**- tai **Snap**-painiketta työkalurivillä. Aktiivinen tila korostetaan. Asetukset säilyvät istuntojen välillä. **Grid** on aluksi päällä ja **Snap** pois päältä. Molemmat ovat myös [Piirtoasetukset](../../commands/object-snap-settings/)-ikkunan **Ruudukko**-ryhmässä, jossa selitetään myös objektitartunnat, mukaan lukien **Objektien kohdistus** -kytkin, **F3**.
+Napsauta ohjauspalkin **Näytä ruudukko**- tai **Tartu ruudukkoon** -painiketta (painikkeet ovat merkkejä; näet nimen viemällä osoittimen päälle). Aktiivinen tila korostetaan. Asetukset säilyvät istuntojen välillä. **Grid** on aluksi päällä ja **Snap** pois päältä. Molemmat ovat myös [Piirtoasetukset](../../commands/object-snap-settings/)-ikkunan **Ruudukko**-ryhmässä, jossa selitetään myös objektitartunnat, mukaan lukien **Objektien kohdistus** -kytkin, **F3**.
 
 Kun **Snap** on käytössä, ruudukko vaihtaa automaattisesti näytön viivoista **pisteiksi** — pisteet merkitsevät tarkat kohdat, joihin kohdistin tarttuu.
 
@@ -45,8 +45,8 @@ Tämä tarkoittaa, että voit piirtää ruudukkoon tarttuminen käytössä ja si
 ## Asettelutila
 
 - **Mallitila** — pisteet tai viivat täyttävät koko näkyvän piirtoalueen.
-- **Asettelu (paperi)tila** — pisteet rajataan paperisuorakulmion sisään eivätkä ulotu sen ulkopuolelle.
-- **Näkymäikkunan sisällä** — ruudukko seuraa mallin koordinaatistoa näkymäikkunan mittakaavassa, joten pisteet kohdistuvat samoihin malliyksiköihin näkymäikkunan suurennuksesta riippumatta.
+- **Asettelu (paperi)tila** — kun Snap on päällä, pisteet peittävät paperisuorakulmion, ja niiden väli ja tarttuminen ovat paperiyksiköissä. Pelkällä Gridillä paperilla ei ole ruudukkoa.
+- **Näkymäikkunat** — kun Grid on päällä ja Snap pois, jokainen näkymäikkuna näyttää ruudukkoviivat mallikoordinaateissa näkymäikkunan mittakaavassa.
 
 ## Tyypillinen työnkulku
 

@@ -89,6 +89,7 @@ Tous les types d'entités sont supportés. La géométrie est réfléchie par ra
 | Polyline / Rectangle | Chaque sommet réfléchi |
 | Text | Point d'ancrage réfléchi ; la chaîne de texte n'est **pas** inversée |
 | Spline | Tous les sommets de contrôle / points d'ajustement réfléchis |
+| Référence de bloc | Réfléchie comme un tout : le texte dessiné par le bloc se lit à l'envers ; le texte des attributs reste lisible |
 
 ## Mirror vs Copy
 

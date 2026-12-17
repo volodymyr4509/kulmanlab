@@ -8,7 +8,7 @@ order: 4
 
 # Fit
 
-Il comando `Adatta` calcola il riquadro di delimitazione di tutte le entità nel disegno e regola sia il livello di zoom che la posizione di pan in modo che ogni entità sia visibile con un piccolo margine. È il modo più veloce per recuperare una vista persa o orientarsi dopo aver importato un file DXF.
+Il comando `Adatta` calcola il riquadro di delimitazione di tutte le entità nel disegno e regola sia il livello di zoom che la posizione di pan in modo che ogni entità sia visibile con un piccolo margine. Gli oggetti nascosti con [Isolate](../isolate/) o [Hide](../hide/) sono esclusi, così una parte isolata riempie la vista. È il modo più veloce per recuperare una vista persa o orientarsi dopo aver importato un file DXF.
 
 ## Adattare la vista
 
@@ -16,9 +16,15 @@ Clicca il pulsante **Fit** nella barra degli strumenti o digita `Adatta` nel ter
 
 **Il doppio clic con il tasto centrale del mouse** attiva la stessa operazione Fit in qualsiasi momento senza attivare alcun comando — il modo più veloce per ripristinare una vista persa durante il disegno.
 
+## Cosa inquadra Fit
+
+- **Spazio modello:** tutte le entità — oppure, se ci sono oggetti selezionati, solo la selezione.
+- **Un layout:** l'intero foglio.
+- **Un layout con un viewport selezionato:** l'intero modello, dentro quel viewport.
+
 ## Come funziona l'adattamento al riquadro di delimitazione
 
-1. Fit trova il riquadro di delimitazione allineato agli assi che racchiude tutte le entità (min X, max X, min Y, max Y).
+1. Nello spazio modello, Fit trova il riquadro di delimitazione allineato agli assi che racchiude le entità (min X, max X, min Y, max Y).
 2. Il livello di zoom viene impostato in modo che la dimensione più alta o più larga riempia il canvas con un margine.
 3. La vista viene centrata sul punto medio del riquadro di delimitazione.
 

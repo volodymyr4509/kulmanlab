@@ -1,6 +1,6 @@
 ---
 title: Příkaz Font Manager — nahrávání a správa vlastních písem TTF
-description: Příkaz Font Manager otevře dialog pro procházení, náhled a výběr písem a pro nahrávání vlastních souborů .ttf. Nahraná písma se ukládají v prohlížeči a při exportu do DXF se vkládají podle názvu.
+description: Příkaz Font Manager otevře dialog pro procházení, a náhled písem a pro nahrávání vlastních souborů .ttf. Nahraná písma se ukládají v prohlížeči a při exportu do DXF se vkládají podle názvu.
 keywords: [správce písem, vlastní písmo CAD, nahrání ttf, vlastní typ písma CAD, google fonts CAD, písmo textu CAD, kulmanlab]
 group: style
 order: 2
@@ -8,7 +8,7 @@ order: 2
 
 # Font Manager
 
-Příkaz `FontManager` otevře dialog pro procházení a výběr písem a pro nahrávání vlastních souborů `.ttf` k použití v objektech [Text](../text/) a [Multileader](../leader/).
+Příkaz `FontManager` otevře dialog pro procházení a náhled písem a pro nahrávání vlastních souborů `.ttf` k použití v objektech [Text](../text/) a [Multileader](../leader/). Písmo použijete v rozevíracím seznamu Font [textového editoru](../../interface/text-editor/) nebo přes [TextStyle](../text-style/).
 
 ## Otevření Font Manageru
 
@@ -22,13 +22,13 @@ Příkaz `FontManager` otevře dialog pro procházení a výběr písem a pro na
 | **Default** | Vestavěné bezpatkové písmo — vždy dostupné |
 | **User** | Vaše vlastní nahraná písma `.ttf` (zobrazí se, až nějaké přidáte) |
 | **Free** | 15 přibalených písem Google Fonts (EB Garamond, Fira Code, Inter, Lato, Merriweather, Montserrat, Nunito, Open Sans, Oswald, Playfair Display, Poppins, Raleway, Roboto, Roboto Condensed, Source Code Pro) |
-| **System** | Běžná systémová písma (Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
+| **System** | Běžná systémová písma (Arial, Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
 
 Kliknutím na libovolné písmo v seznamu si jej zobrazíte v náhledu vpravo — název, ukázku abecedy, pangram a číslice.
 
 ## Nahrání vlastního písma
 
-1. Klikněte na **Add Font** v patičce dialogu (nebo napište [`FontAdd`](../font-add/) do terminálu pro přímé otevření dialogu výběru souboru).
+1. Klikněte na **Přidat soubor písma .ttf** v patičce dialogu (nebo napište [`FontAdd`](../font-add/) do terminálu pro přímé otevření dialogu výběru souboru).
 2. Vyberte soubor `.ttf`. Podporována jsou pouze písma TrueType — `.otf` a `.woff`/`.woff2` ne.
 3. Název souboru (bez přípony) se stane názvem písma ve skupině **User**. Například nahráním `MyFont.ttf` se přidá písmo s názvem `MyFont`.
 

@@ -8,23 +8,23 @@ order: 8
 
 # Dimension Diameter
 
-`dimdiameter` komutu, bir yay veya daire üzerine çap ölçüsü yerleştirir. Ölçü çizgisi tam çapı kapsar — merkez üzerinden geçerek iki diametrically karşıt yay noktası arasında — ve `⌀ <değer>` olarak etiketlenir. Merkez ile bir kenar arasındaki yarıçapı işaretlemek için [Dimension Radius](../dim-radius/) kullanın.
+`ÖlçüÇap` komutu (kısaltma `ddi`), bir yay veya daireye çap ölçüsü yerleştirir. İmleç dairenin içindeyken ölçü çizgisi çapın tamamını kaplar — merkezden geçerek yayın karşılıklı iki noktası arasında uzanır. İmleç dışarıdayken yakın yay noktasından etikete giden bir kılavuza dönüşür. Etiket `⌀<değer>` şeklindedir. Yalnızca merkezden bir kenara yarıçapı belirtmek için [Dimension Radius](../dim-radius/) kullanın.
 
 ## Çap Ölçüsünün Anatomisi
 
 ```
-  ●──────────── ⌀ 10.00 ────────────●
+  ●──────────── ⌀10.00 ─────────────●
   (uzak yay noktası)              (yakın yay noktası / metin tarafı)
 ```
 
-- **Ölçü çizgisi** — tam çapı kapsar; her iki yay kesişim noktasında ok uçları bulunur.
+- **Ölçü çizgisi** — etiket içerideyken iki yay noktasında ok uçlarıyla çapın tamamını kaplar; etiket dışarıdayken yakın yay noktasında tek ok uçlu bir kılavuzdur.
 - **Yakın yay noktası** — imleç tarafındaki çevre noktası (metin etiketinin bulunduğu yer).
 - **Uzak yay noktası** — diametrically karşıt nokta.
 - **Etiket** — `⌀` sembolü ardından çap değeri.
 
 ## Çap Ölçüsü Yerleştirme
 
-1. Terminale `dimdiameter` yazın veya araç çubuğundaki **Dimension Diameter** düğmesine tıklayın.
+1. Terminale `ÖlçüÇap` (veya `ddi`) yazın ya da araç çubuğundaki **Ölçü çap** düğmesine tıklayın.
 2. Seçmek için **bir yay veya daireyi tıklayın**.
 3. **İmleci hareket ettirerek** ölçü çizgisini istenen açıya döndürün.
 4. Ölçüyü yerleştirmek için **tıklayın**.
@@ -42,14 +42,14 @@ Yalnızca **Yay** ve **Daire** nesneleri seçilebilir.
 | | Dimension Diameter | Dimension Radius |
 |---|-------------------|-----------------|
 | Ölçtüğü | Tam çap (2 × yarıçap) | Yarıçap (merkez ile kenar arası) |
-| Ölçü çizgisi | Merkez üzerinden kenar → kenar | Merkez → kenar |
+| Ölçü çizgisi | Merkezden geçerek kenardan kenara, veya etiket dışarıdayken yaydan kılavuz | Yaydan etikete radyal kılavuz |
 | Etiket öneki | `⌀` | `R` |
-| Ok uçları | İki tane (her iki yay noktasında) | Bir tane (yay noktasında) |
+| Ok uçları | Etiket içerideyken iki, dışarıdayken bir | Bir (yay noktasında) |
 | En iyi | Tam dairesel delik veya mil ölçüleri | Eğrisel bir özelliğin bir tarafını işaretleme |
 
 ## Etiketi Düzenleme — simple mode
 
-Yerleştirilen çap ölçüsüne **çift tıklayarak** metin düzenleyiciyi **simple** modda açın. Düzenleyici, geçerli görüntülenen değerle (ör. `⌀ 10.00`) önceden doldurulmuştur; imleci konumlandırıp doğrudan düzenleyebilirsiniz.
+Yerleştirilmiş bir çap ölçüsüne **çift tıklayarak** metin düzenleyiciyi **basit** modda açın. Düzenleyici gösterilen güncel değerle (örn. `⌀10.00`) önceden doldurulur; imleci yerleştirip doğrudan düzenleyebilirsiniz.
 
 | Özellik | Davranış |
 |---------|----------|

@@ -8,7 +8,7 @@ order: 6
 
 # Dimension Continue
 
-Příkaz `dimcontinue` řetězí nové kóty od **druhé rozměrové čáry** existující kóty. Každý nový segment se umístí podél stejné měřicí osy a se stejným odsazením kótovací čáry jako základ. Všechny vlastnosti stylu — velikost šipky, výška textu, délky rozměrových čar — se ze základu zkopírují automaticky.
+Příkaz `DimensionContinue` (alias `dco`) řetězí nové kóty od **druhé rozměrové čáry** existující kóty. Každý nový segment se umístí podél stejné měřicí osy a se stejným odsazením kótovací čáry jako základ. Šipky, velikosti, délky rozměrových čar, přesnost a formát jednotek se ze základu zkopírují automaticky; písmo, tučné, kurzíva, rámeček a mezera textu nikoli.
 
 ## Jak vypadají zřetězené kóty
 
@@ -24,9 +24,9 @@ Každý obdélník je samostatný objekt `DIMENSION`. Sdílejí stejnou polohu k
 
 ## Zahájení řetězu
 
-1. Napište `dimcontinue` do terminálu nebo klikněte na tlačítko **Dimension Continue** v panelu nástrojů.
+1. Napište `DimensionContinue` (nebo `dco`) do terminálu nebo klikněte na tlačítko **Dimension Continue** v panelu nástrojů.
 2. **Základ se vybere za vás** — poslední lineární nebo zarovnaná kóta ve výkresu, bez klikání.
-3. **Jen když ve výkresu žádná není**, budete vyzváni ke kliknutí na základní kótu.
+3. **Jen když ve výkresu žádná není**, budete vyzváni ke kliknutí na základní kótu — nejprve umístěte lineární nebo zarovnanou.
 4. **Klikněte na počátek další rozměrové čáry** — při pohybu kurzoru náhled ukazuje novou kótu. Nebo napište `X,Y` a stiskněte **Enter** pro přesnou souřadnici.
 5. Dalším klikáním (nebo psaním) řetěz prodlužujete. Každá umístěná kóta se automaticky stane novým základem.
 6. Řetěz dokončíte stisknutím **Enter**, **Space** nebo **Escape**.
@@ -38,10 +38,13 @@ Každý obdélník je samostatný objekt `DIMENSION`. Sdílejí stejnou polohu k
 | Směr / úhel měření | Ano — zamčeno pro celý řetěz |
 | Odsazení kótovací čáry (vzdálenost od měřených bodů) | Ano |
 | Velikost šipky | Ano |
-| Výška textu | Ano |
+| Výška textu | Ano — výška ze stylu základu, ne ta, kterou na něm někdo později změnil |
 | Odsazení a přesah rozměrových čar | Ano |
 | Zarovnání textu | Ano |
-| Název stylu | Ano |
+| Šipky | Ano |
+| Přesnost a formát jednotek | Ano |
+| Písmo, tučné, kurzíva | Ne — prostý výchozí text |
+| Rámeček a mezera textu | Ne — bez rámečku, výchozí mezera |
 | Barva, typ čáry, tloušťka čáry | Ano |
 | Hladina | Ne — použije se aktuální hladina |
 
@@ -72,7 +75,7 @@ Uprostřed řetězu směr změnit nelze. Chcete-li kótovat v jiném směru, zah
 | Výchozí bod | Pevně v ext2 posledního základu | Klik kamkoli |
 | Úhel | Zamčen k základu | Volný |
 | Odsazení | Zděděno ze základu | Nastaveno kurzorem nebo zadáním |
-| Styl | Zděděn ze základu | Aktuální styl |
+| Styl | Většinou zděděn ze základu | Aktuální styl |
 | Nejvhodnější pro | Kumulativní měření podél řady | První kótu nebo změnu směru |
 
 ## Úprava popisků po umístění — jednoduchý režim
@@ -95,4 +98,4 @@ Každý segment řetězu se v souboru DXF ukládá jako samostatný objekt `DIME
 
 ## Kótovací styl
 
-První kóta v řetězci obvykle zkopíruje aktuální [kótovací styl](../dimension-style/). Každé pokračování pak zdědí celý vzhled základní kóty, takže řetězec zůstane jednotný i po změně aktuálního stylu.
+První kóta v řetězci obvykle zkopíruje aktuální [kótovací styl](../dimension-style/). Každé pokračování pak kopíruje výše uvedené vlastnosti ze své základní kóty, nikoli z aktuálního stylu, i když se aktuální styl během práce změní.

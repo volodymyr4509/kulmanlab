@@ -1,6 +1,6 @@
 ---
 title: Font Manager कमांड — कस्टम TTF फ़ॉन्ट अपलोड और प्रबंधित करें
-description: Font Manager कमांड फ़ॉन्ट ब्राउज़ करने, पूर्वावलोकन करने और चुनने के लिए, और अपनी खुद की .ttf फ़ाइलें अपलोड करने के लिए एक डायलॉग खोलती है। अपलोड किए गए फ़ॉन्ट ब्राउज़र में सेव होते हैं और DXF एक्सपोर्ट में नाम से एम्बेड होते हैं।
+description: Font Manager कमांड फ़ॉन्ट ब्राउज़ करने, और पूर्वावलोकन करने के लिए, और अपनी खुद की .ttf फ़ाइलें अपलोड करने के लिए एक डायलॉग खोलती है। अपलोड किए गए फ़ॉन्ट ब्राउज़र में सेव होते हैं और DXF एक्सपोर्ट में नाम से एम्बेड होते हैं।
 keywords: [फ़ॉन्ट मैनेजर, कस्टम फ़ॉन्ट CAD, TTF अपलोड करें, कस्टम टाइपफेस CAD, google fonts CAD, टेक्स्ट फ़ॉन्ट CAD, kulmanlab]
 group: style
 order: 2
@@ -8,7 +8,7 @@ order: 2
 
 # Font Manager
 
-`FontManager` कमांड [Text](../text/) और [Multileader](../leader/) ऑब्जेक्ट में उपयोग के लिए फ़ॉन्ट ब्राउज़ करने और चुनने के लिए, और अपनी खुद की `.ttf` फ़ाइलें अपलोड करने के लिए एक डायलॉग खोलती है।
+`FontManager` कमांड [Text](../text/) और [Multileader](../leader/) ऑब्जेक्ट में उपयोग के लिए फ़ॉन्ट ब्राउज़ करने और पूर्वावलोकन करने के लिए, और अपनी खुद की `.ttf` फ़ाइलें अपलोड करने के लिए एक डायलॉग खोलती है। कोई फ़ॉन्ट लागू करने के लिए [टेक्स्ट एडिटर](../../interface/text-editor/) के Font ड्रॉपडाउन या [TextStyle](../text-style/) का उपयोग करें।
 
 ## Font Manager खोलना
 
@@ -22,13 +22,13 @@ order: 2
 | **Default** | बिल्ट-इन सैन्स-सेरिफ़ फ़ॉन्ट — हमेशा उपलब्ध |
 | **User** | आपके अपने अपलोड किए गए `.ttf` फ़ॉन्ट (केवल एक जोड़ने के बाद ही दिखते हैं) |
 | **Free** | 15 बंडल किए गए Google Fonts (EB Garamond, Fira Code, Inter, Lato, Merriweather, Montserrat, Nunito, Open Sans, Oswald, Playfair Display, Poppins, Raleway, Roboto, Roboto Condensed, Source Code Pro) |
-| **System** | सामान्य OS फ़ॉन्ट (Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
+| **System** | सामान्य OS फ़ॉन्ट (Arial, Courier New, Georgia, Helvetica, Impact, Lucida Console, Tahoma, Times New Roman, Trebuchet MS, Verdana) |
 
 सूची में किसी भी फ़ॉन्ट पर क्लिक करके उसे दाईं ओर पूर्वावलोकन करें — नाम, अक्षर नमूना, एक पैनग्राम, और अंक।
 
 ## कस्टम फ़ॉन्ट अपलोड करना
 
-1. डायलॉग के फ़ुटर में **Add Font** पर क्लिक करें (या फ़ाइल पिकर सीधे खोलने के लिए टर्मिनल में [`FontAdd`](../font-add/) टाइप करें)।
+1. डायलॉग के फ़ुटर में **.ttf फ़ॉन्ट फ़ाइल जोड़ें** पर क्लिक करें (या फ़ाइल पिकर सीधे खोलने के लिए टर्मिनल में [`FontAdd`](../font-add/) टाइप करें)।
 2. एक `.ttf` फ़ाइल चुनें। केवल TrueType फ़ॉन्ट समर्थित हैं — `.otf` और `.woff`/`.woff2` समर्थित नहीं हैं।
 3. फ़ाइल का नाम (एक्सटेंशन के बिना) **User** समूह में फ़ॉन्ट का नाम बन जाता है। उदाहरण के लिए, `MyFont.ttf` अपलोड करने से `MyFont` नाम का एक फ़ॉन्ट जुड़ता है।
 

@@ -21,7 +21,7 @@ Amri ya `IngizaBloku` hufungua palette ya hakikisho za kila kizuizi kwenye mchor
 
 ## Mambo ya kujua
 
-- Kufuta kizuizi, bofya pipa la taka kwenye kigae chake na uthibitishe. Kizuizi chenye marejeleo kwenye mchoro hakiwezi kufutwa: kigae chake husema **Inatumika, haiwezi kufutwa**.
+- Kufuta bloku, bonyeza pipa kwenye kigae chake na uthibitishe. Ufutaji wa bloku hauwezi kutenduliwa. Bloku yenye marejeo kwenye mchoro haiwezi kufutwa: kigae chake kinasema **Inatumika, haiwezi kufutwa**.
 - Mchoro usio na vizuizi huonyesha **Mchoro huu hauna bloku** kwenye palette.
 - **Escape** hufunga palette wakati hakuna kinachowekwa. Ni mojawapo ya paneli zilizopachikwa, ambazo huonyeshwa moja baada ya nyingine kushoto.
 

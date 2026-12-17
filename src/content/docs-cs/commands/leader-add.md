@@ -12,8 +12,8 @@ Příkaz `LeaderAdd` přidá nové rameno se šipkou k existující vícenásobn
 
 ## Přidání ramene
 
-1. Napište `LeaderAdd` do terminálu.
-2. **Kliknutím na existující multileader** jej vyberte.
+1. Napište `LeaderAdd` do terminálu nebo klikněte na tlačítko **Přidat rameno odkazu** v panelu nástrojů.
+2. **Kliknutím na existující multileader** jej vyberte. Je-li už vybrán právě jeden multileader, tento krok se přeskočí.
 3. **Klikněte na novou špičku šipky**, nebo napište `X,Y` a stiskněte **Enter** pro přesnou souřadnici. Náhledová úsečka vede od kurzoru k zalomení odkazové čáry.
 
 Rameno se umístí a příkaz zůstane u téže odkazové čáry, takže každý další výběr k ní přidá další rameno. Po přidání alespoň jednoho ramene dokončíte stisknutím **Enter** nebo **Space**, nebo kdykoli stisknete **Escape**. Chcete-li pracovat s jinou odkazovou čárou, spusťte příkaz znovu.
@@ -48,7 +48,7 @@ Místo klikání můžete napsat přesnou polohu:
 
 ## Poznámky
 
-- Vybrat lze pouze objekty **Multileader** — kliknutí na jakýkoli jiný typ objektu nic neudělá.
+- Vybrat lze pouze objekty **Multileader** — kliknutí na cokoli jiného jen zapíše, že nebyl nalezen žádný odkaz.
 - Nové rameno vychází z existujícího zalomení; vybíráte pouze to, kam se má umístit špička šipky.
 - Počet ramen multileaderu není omezen.
 

@@ -12,8 +12,8 @@ order: 2
 
 ## Lägga till en arm
 
-1. Skriv `LäggTillHänvisningsarm` i terminalen.
-2. **Klicka på en befintlig multileader** för att markera den.
+1. Skriv `LäggTillHänvisningsarm` i terminalen eller klicka på verktygsfältsknappen **Lägg till hänvisningsarm**.
+2. **Klicka på en befintlig multileader** för att markera den. Om exakt en multileader redan är markerad hoppas detta steg över.
 3. **Klicka på den nya pilspetsen**, eller skriv `X,Y` och tryck **Enter** för en exakt koordinat. En förhandsvisningslinje visas från markören till leaderns dogleg-punkt.
 
 Armen placeras och kommandot stannar på samma hänvisning, så varje ytterligare klick lägger till en arm till på den. Tryck **Enter** eller **Space** för att avsluta när minst en arm har lagts till, eller **Escape** när som helst. Kör kommandot igen för att arbeta med en annan hänvisning.
@@ -48,7 +48,7 @@ Istället för att klicka kan du skriva en exakt position:
 
 ## Anteckningar
 
-- Endast **Multileader**-entiteter kan väljas — att klicka på någon annan entitetstyp gör ingenting.
+- Endast **Multileader**-entiteter kan väljas — att klicka på något annat loggar bara att ingen leader hittades.
 - Den nya armen utgår från den befintliga dogleg-punkten; du väljer bara var pilspetsen ska placeras.
 - Det finns ingen gräns för hur många armar en multileader kan ha.
 

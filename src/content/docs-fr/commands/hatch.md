@@ -34,7 +34,7 @@ La commande `Hachure` remplit la région entourant un point cliqué avec un moti
 
 ## Ce qui peut former un contour
 
-Toute combinaison de ces types d'entités peut former un contour, dans n'importe quelle combinaison, tant qu'elles se connectent bout à bout sans aucun espace :
+Toute combinaison de ces types d'entités peut former un contour, dans n'importe quelle combinaison, tant qu'elles se rejoignent bout à bout ou se croisent, sans aucun espace :
 
 - [Line](../line/)
 - [Arc](../arc/)
@@ -43,11 +43,11 @@ Toute combinaison de ces types d'entités peut former un contour, dans n'importe
 - [Polyline](../polyline/) (ouverte ou fermée) et [Rectangle](../rectangle/)
 - [Spline CV / Spline Fit](../spline-cv/) — chaque boucle d'une spline qui se croise elle-même forme une région à part
 
-Les entités Text, Multileader et Dimension ne sont jamais traitées comme des contours.
+Les entités Text, Multileader, Dimension, Point et les autres entités Hatch ne sont jamais traitées comme des contours. La géométrie à l'intérieur des références de bloc compte ; pas les objets sur des calques gelés ou masqués avec [Isoler](../isolate/) ou [Masquer](../hide/).
 
 ## Îles
 
-Tout ce qui est entièrement fermé à l'intérieur de la région que vous avez cliquée — un cercle, une polyligne fermée, le contour d'un autre hatch — devient une **île** : le remplissage s'arrête à son bord et l'île elle-même reste vide. Placez une forme fermée à l'intérieur d'une autre forme fermée et le remplissage alterne, trou dans un remplissage dans un trou, en suivant la même règle intérieur/extérieur à chaque niveau.
+Tout ce qui est entièrement fermé à l'intérieur de la région que vous avez cliquée — un cercle, une polyligne fermée, des lignes qui ferment une boucle — devient une **île** : le remplissage s'arrête à son bord et l'île elle-même reste vide. Placez une forme fermée à l'intérieur d'une autre forme fermée et le remplissage alterne, trou dans un remplissage dans un trou, en suivant la même règle intérieur/extérieur à chaque niveau.
 
 ## Quand une sélection échoue
 
@@ -64,7 +64,7 @@ La commande reste active après un échec de sélection — lisez le message, co
 
 ## Choisir un motif
 
-Chaque nouveau hatch commence rempli avec `ANSI31` (ou quel que soit le motif utilisé par le *dernier* hatch que vous avez modifié) — il n'y a pas de sélecteur de motif avant de dessiner. Pour utiliser un motif différent :
+Chaque nouveau hatch commence rempli avec `ANSI31` (ou le motif que vous avez *choisi en dernier* dans le sélecteur de motifs) — il n'y a pas de sélecteur de motif avant de dessiner. Pour utiliser un motif différent :
 
 1. Sélectionnez un hatch existant et ouvrez son champ **Pattern** dans le panneau de propriétés — cela ouvre le sélecteur de motifs, une grille d'échantillons nommés groupés selon leur origine.
 2. Cliquez sur un motif pour l'appliquer — le remplissage se met à jour immédiatement.
@@ -95,6 +95,7 @@ Un hatch sélectionné saisit son contour de la même façon qu'une Polyline sai
 | **Coin** | Déplace ce coin. Un bord droit suit exactement ; un arc se réajuste pour continuer à passer par ses deux voisins ; un bord d'ellipse ou de spline ne peut atterrir que quelque part sur sa propre courbe, donc le coin se cale sur le point le plus proche dessus |
 | **Milieu de bord — bord de ligne, ellipse ou spline** | Fait glisser tout le bord ; les bords des deux côtés sont coupés ou étendus pour rester joints à lui |
 | **Milieu de bord — bord d'arc** | **Cambre** l'arc à travers le curseur au lieu de le faire glisser — les deux extrémités restent exactement où elles étaient, et rien d'autre dans le contour ne bouge |
+| **Point de contrôle ou de passage d'une spline** | Courbe ce bord spline ; les bords de part et d'autre suivent |
 | **Centre** (tout le hatch) | Active [Move](../move/) pour tout le hatch |
 
 Un aperçu de glissement affiche le contour comme un contour en pointillés au lieu d'un remplissage solide pendant que vous faites glisser — le remplissage d'origine reste visible en dessous jusqu'à ce que vous relâchiez, car un aperçu ne peut que peindre par-dessus ce qui existe déjà, jamais en retirer quoi que ce soit.

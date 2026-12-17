@@ -7,7 +7,7 @@ order: 4
 
 # Dimension Linear
 
-Lệnh `dimlinear` đặt kích thước ngang hoặc dọc giữa hai điểm gốc gióng. Đường kích thước luôn chạy hoàn toàn ngang hoặc dọc — không thể đặt theo góc tùy ý. Dùng [Dimension Aligned](../dim-aligned/) khi cần kích thước song song với đường chéo.
+Lệnh `DimensionLinear` (bí danh `dli`) đặt kích thước ngang hoặc dọc giữa hai điểm gốc gióng. Đường kích thước luôn chạy hoàn toàn ngang hoặc dọc — không thể đặt theo góc tùy ý. Dùng [Dimension Aligned](../dim-aligned/) khi cần kích thước song song với đường chéo.
 
 ## Cấu trúc kích thước tuyến tính
 
@@ -24,7 +24,7 @@ Lệnh `dimlinear` đặt kích thước ngang hoặc dọc giữa hai điểm g
 
 ## Đặt kích thước tuyến tính
 
-1. Gõ `dimlinear` trong terminal hoặc nhấp nút **Dimension Linear** trên thanh công cụ.
+1. Gõ `DimensionLinear` (hoặc `dli`) trong terminal hoặc nhấp nút **Dimension Linear** trên thanh công cụ.
 2. **Nhấp điểm gốc gióng đầu tiên** (p1), hoặc gõ `X,Y` rồi nhấn **Enter**.
 3. **Nhấp điểm gốc gióng thứ hai** (p2). Có thể nhập tọa độ tương tự.
 4. **Di chuyển con trỏ** để định vị đường kích thước. Hướng được phát hiện tự động từ vị trí con trỏ.
@@ -92,7 +92,6 @@ Xem [Trình Soạn Thảo Văn Bản — chế độ đơn giản](../../interfa
 ## DXF — thực thể DIMENSION
 
 Kích thước tuyến tính được lưu dưới dạng thực thể `DIMENSION` với `rotationDeg` được đặt là `0` (ngang) hoặc `90` (dọc). Tất cả thuộc tính được lưu trữ đầy đủ và không bị mất.
-
 
 ## Định dạng đơn vị và độ chính xác
 

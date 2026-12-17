@@ -34,7 +34,7 @@ Příkaz sleduje, ke kterému konci je kurzor blíž:
 - **Line a otevřená Polyline** — kurzor blíž koncovému bodu prodlouží konec dopředu; kurzor blíž počátečnímu bodu prodlouží začátek dozadu.
 - **Arc a částečná Ellipse** — kurzor blíž jednomu úhlovému konci rozšíří oblouk v tomto směru, po stejném středu a poloměru (nebo stejném tvaru elipsy), dokud nenarazí na další hranici.
 
-Z vybraného konce se vyšle paprsek — u Arc a Ellipse podkladová kružnice nebo křivka samotného objektu — a **nejbližší průsečík** s jakýmkoli jiným objektem (kromě samotného objektu a ignorovaných typů) se stane novým koncovým bodem.
+Z vybraného konce se vyšle paprsek — u Arc a Ellipse podkladová kružnice nebo křivka samotného objektu — a **nejbližší průsečík** s hranicí se stane novým koncovým bodem (konec otevřené polylinie může dosáhnout i na jiný její vlastní segment).
 
 Pokud v daném směru žádný průsečík není, náhled se nezobrazí a kliknutí nic neudělá.
 
@@ -42,10 +42,13 @@ Pokud v daném směru žádný průsečík není, náhled se nezobrazí a kliknu
 
 Následující typy objektů se jako hranice ignorují — objekt se k nim neprodlužuje:
 
-- Text / Mtext
-- Multileader
+- Text
+- Leader
+- Dimension
+- Hatch
+- Point
 
-Všechny ostatní typy (Line, Arc, Circle, Ellipse, Polyline, Spline, Dimension) slouží jako platné hranice.
+Jako platné hranice slouží Line, Arc, Circle, Ellipse, Polyline a Spline, včetně těch nakreslených uvnitř reference bloku. Objekty skryté nebo na zmrazené hladině nikoli.
 
 Pokud je **první nebo poslední segment** [Polyline](../polyline/) sám obloukovým segmentem (nakresleným pomocí přepínače Arc), jeho prodloužení rozšíří oblouk po jeho vlastní kružnici — stejně jako prodloužení samostatného [Arc](../arc/) — místo aby se s ním zacházelo jako s přímým segmentem.
 
@@ -75,4 +78,4 @@ Pokud je **první nebo poslední segment** [Polyline](../polyline/) sám oblouko
 | Co dělá | Natáhne koncový bod objektu k hranici | Odstraní segment objektu |
 | Spouštěč | Najetí k natahovanému koncovému bodu | Najetí na segment k ořezání |
 | Výsledek | Koncový bod se posune ven | Objekt se rozdělí nebo zkrátí |
-| Podporované objekty | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline |
+| Podporované objekty | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline, Spline |

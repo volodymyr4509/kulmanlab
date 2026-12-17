@@ -34,7 +34,7 @@ Komento katsoo, kumpaa päätä kohdistin on lähempänä:
 - **Line ja avoin Polyline** — kohdistin lähempänä loppupistettä jatkaa loppua eteenpäin; kohdistin lähempänä alkupistettä jatkaa alkua taaksepäin.
 - **Arc ja osittainen Ellipse** — kohdistin lähempänä jompaakumpaa kulmapäätä saa kaaren kasvamaan siihen suuntaan, saman keskipisteen ja säteen (tai saman ellipsimuodon) ympärillä, kunnes se saavuttaa seuraavan rajan.
 
-Säde — tai Arc- ja Ellipse-entiteeteillä entiteetin oma taustalla oleva ympyrä tai käyrä — heitetään valitusta päästä, ja **lähin leikkauspiste** minkä tahansa toisen entiteetin kanssa (paitsi itse entiteetti ja jätetyt tyypit) tulee uudeksi päätepisteeksi.
+Säde — tai Arc- ja Ellipse-entiteeteillä entiteetin oma taustalla oleva ympyrä tai käyrä — heitetään valitusta päästä, ja **lähin leikkauspiste** rajan kanssa tulee uudeksi päätepisteeksi (avoimen polylinjan pää voi ulottua myös sen omaan toiseen segmenttiin).
 
 Jos leikkauspistettä ei löydy siihen suuntaan, esikatselua ei näytetä ja napsauttaminen ei tee mitään.
 
@@ -44,8 +44,11 @@ Seuraavia entiteettityyppejä ei huomioida rajoina — entiteetti ei jatku niit�
 
 - Text / Mtext
 - Multileader
+- Dimension
+- Hatch
+- Point
 
-Kaikki muut tyypit (Line, Arc, Circle, Ellipse, Polyline, Spline, Dimension) toimivat kelvollisina rajoina.
+Line, Arc, Circle, Ellipse, Polyline ja Spline toimivat kelvollisina rajoina, myös lohkoviittauksen sisään piirretyt. Piilotetut tai jäädytetyllä tasolla olevat objektit eivät.
 
 Jos Polylinen ensimmäinen tai viimeinen segmentti on itsessään kaarisegmentti (piirretty Arc-kytkimellä), sen jatkaminen kasvattaa kaarta sen omaa ympyrää pitkin — aivan kuten itsenäisen Arc-elementin jatkaminen — sen sijaan, että sitä käsiteltäisiin suorana segmenttinä.
 
@@ -75,4 +78,4 @@ Jos Polylinen ensimmäinen tai viimeinen segmentti on itsessään kaarisegmentti
 | Mitä se tekee | Jatkaa entiteetin päätepisteen rajaan | Poistaa entiteetin segmentin |
 | Laukaisin | Pidä kohdistinta lähellä päätepistettä jatkaaksesi | Pidä kohdistinta segmentin päällä leikataksesi |
 | Tulos | Päätepiste siirtyy ulospäin | Entiteetti jakautuu tai lyhenee |
-| Tuetut entiteetit | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline |
+| Tuetut entiteetit | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline, Spline |

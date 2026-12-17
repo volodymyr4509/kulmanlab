@@ -8,7 +8,7 @@ order: 3
 
 # Angle
 
-Kommandoen `Vinkel` måler innvendig vinkel ved et toppunkt dannet av to linjesegmenter gjennom tre klikkede punkter. Resultatet — alltid mellom 0° og 180° — vises i terminalen med 4 desimaler. Det er én av tre målekommandoer — [Distance](../distance/) måler rett linjelengde, og [Area](../area/) måler omsluttet areal og omkrets for en polygon.
+Kommandoen `Vinkel` måler innvendig vinkel ved et toppunkt dannet av to linjesegmenter gjennom tre klikkede punkter. Resultatet — alltid mellom 0° og 180° — vises i terminalen med 4 desimaler. I tillegg til [Measure](../measure/), som leser tegningen uten utpekte punkter, finnes det to til: [Distance](../distance/) måler rett linjelengde, og [Area](../area/) måler omsluttet areal og omkrets for en polygon.
 
 ## Anatomien til en vinkelmåling
 
@@ -71,10 +71,10 @@ I stedet for å klikke kan du skrive inn en eksakt posisjon for noen av de tre p
 
 | Tast | Handling |
 |-----|--------|
-| `0`–`9`, `.`, `-` | Start X-koordinatinntasting |
+| `0`–`9`, `.`, `-` | Start X-koordinatinntasting, eller skriv en lengde mens markøren er vinkellåst |
 | `,` | Lås X og gå til Y-inntasting |
 | `Backspace` | Slett sist skrevne tegn |
-| `Enter` | Bekreft skrevet koordinat |
+| `Enter` / `Space` | Bekreft skrevet koordinat eller lengde |
 | `Escape` | Avbryt og avslutt |
 
 ## Merknader

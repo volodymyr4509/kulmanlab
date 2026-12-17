@@ -23,7 +23,7 @@ To właśnie różnica względem [Copy](../copy/): Copy powiela obiekty wewnątr
 **Uruchom, potem zaznacz** — start bez zaznaczenia:
 
 1. Naciśnij `Ctrl+C` albo wpisz `KopiujDoSchowka` przy pustym zaznaczeniu.
-2. Monit pokazuje **pick objects to copy — Enter or Space to confirm**.
+2. Monit pokazuje **Wskaż obiekty do skopiowania — Enter lub Spacja, aby zatwierdzić**.
 3. **Zaznacz obiekty** — klikaj, aby dodawać i usuwać pojedyncze obiekty, albo przeciągnij, by zaznaczyć obszarem.
 4. Naciśnij **Enter** lub **Space**, aby skopiować zaznaczenie i zakończyć.
 
@@ -39,6 +39,7 @@ Zawartość schowka niesie coś więcej niż samą geometrię, aby wklejenie do 
 | **Punkt odniesienia** | Lewy dolny narożnik łącznego obrysu zaznaczenia — to jego ClipboardPaste zaczepia pod kursorem |
 | **Warstwy** | Tylko te warstwy, do których skopiowane obiekty faktycznie się odwołują, po nazwie |
 | **Rodzaje linii** | Tylko te rodzaje linii, do których skopiowane obiekty faktycznie się odwołują, po nazwie |
+| **Bloki** | Definicje bloków rysowanych przez skopiowane odniesienia do bloków, łącznie z zagnieżdżonymi |
 
 Z kopią podróżują wyłącznie *przywoływane* wpisy tabel, a nie całe tabele warstw i rodzajów linii rysunku źródłowego. Wzory kreskowania nie są dołączane i nie muszą być: tabela wzorów rysunku to wbudowany zestaw domyślny, a wgrane przez ciebie pliki `.pat` leżą w magazynie użytkownika współdzielonym już między kartami, więc wklejone kreskowanie samo odnajduje swój wzór.
 
@@ -47,7 +48,7 @@ Z kopią podróżują wyłącznie *przywoływane* wpisy tabel, a nie całe tabel
 Po powodzeniu terminal podaje, ile obiektów zapisano:
 
 ```
-3 entities copied to clipboard
+Skopiowano obiektów do schowka: 3 — wklej tutaj lub w innej karcie
 ```
 
 Jeśli przeglądarka odmówi dostępu do schowka, terminal pokaże **Copy failed: clipboard access denied** i nic nie zostanie zapisane. To decyzja uprawnień przeglądarki, nie błąd rysunku — zobacz [Uprawnienia schowka](#uprawnienia-schowka) poniżej.

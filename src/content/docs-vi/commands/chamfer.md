@@ -46,8 +46,8 @@ Một đoạn cung của polyline không bao giờ được chọn để chamfer
 
 ## Lệnh Tạo Ra Gì
 
-- Điểm cuối của thực thể đầu tiên gần giao điểm nhất được di chuyển đến điểm **T1**, nằm cách giao điểm d1 dọc theo thực thể đầu tiên.
-- Điểm cuối của thực thể thứ hai gần giao điểm nhất được di chuyển đến điểm **T2**, nằm cách giao điểm d2 dọc theo thực thể thứ hai.
+- Điểm cuối (hoặc đỉnh polyline) của thực thể đầu tiên nằm phía bên kia giao điểm so với chỗ bạn nhấp — hoặc đầu gần hơn khi hai thực thể không cắt nhau — được di chuyển đến điểm **T1**, nằm cách giao điểm d1 dọc theo thực thể đầu tiên.
+- Điểm cuối (hoặc đỉnh polyline) của thực thể thứ hai, được chọn theo cùng cách, được di chuyển đến điểm **T2**, nằm cách giao điểm d2 dọc theo thực thể thứ hai.
 - Một thực thể Line mới được chèn từ **T1** đến **T2**.
 
 Đường được chèn vào kế thừa cài đặt độ dày đường, màu sắc, lớp và kiểu đường hiện tại.
@@ -58,7 +58,7 @@ Một đoạn cung của polyline không bao giờ được chọn để chamfer
 |------|-----------|
 | `0`–`9`, `.` | Thêm chữ số vào giá trị khoảng cách hiện tại |
 | `Backspace` | Xóa ký tự cuối cùng đã nhập |
-| `Enter` | Xác nhận khoảng cách đã nhập và tiếp tục |
+| `Enter` / `Space` | Xác nhận khoảng cách đã nhập và tiếp tục |
 | `Escape` | Hủy và đặt lại |
 
 ## Thực Thể Được Hỗ Trợ

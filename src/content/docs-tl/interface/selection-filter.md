@@ -12,7 +12,7 @@ Ang pagpili ng maraming entity nang sabay ay nagbubukas sa property panel sa vie
 
 ## Pagbubukas ng filter
 
-1. Pumili ng ilang entity — mag-drag ng selection box, gumuhit ng lasso, Shift-click o Ctrl+A.
+1. Pumili ng ilang entity — ikahon, gumuhit ng lasso, i-click isa-isa, o pindutin ang Ctrl+A.
 2. I-click ang **icon ng filter** (embudo) sa ulo ng property panel.
 3. May bubukas na popup sa ilalim ng pindutan, na may checklist para sa bawat katangiang talagang nag-iiba sa loob ng seleksyon.
 
@@ -28,7 +28,7 @@ Hanggang limang faset ang maipapakita ng popup, bawat isa ay binubuo nang buhay 
 | **Lineweight** | Halaga ng lineweight |
 | **Linetype** | Pangalan ng linetype |
 
-Lumilitaw lamang ang isang faset kung ang seleksyon ay talagang may higit sa isang natatanging halaga para dito — ang pagpili ng sampung linyang pawang nasa iisang layer ay hindi magpapakita ng faset na Layer, dahil ang paglalagay ng tsek doon ay walang mapapaliit. Ang mga entity na wala talagang taglay na isang katangian (halimbawa, ang Hatch at Text ay walang lineweight ni linetype) ay basta hindi binibilang sa faset na iyon — at hindi rin sila kailanman naisasantabi nito.
+Lumalabas lang ang facet kung higit sa isang magkaibang value ang talagang nasa seleksyon — ang pagpili ng sampung linyang nasa iisang layer ay hindi magpapakita ng Layer facet, dahil wala itong mapapaliit. Ang mga entity na walang ganoong property (walang lineweight o linetype ang Text, Point at block reference, at walang linetype ang Hatch, halimbawa) ay hindi lang binibilang sa facet na iyon — hindi rin sila inaalis nito.
 
 ## Pagpapaliit ng seleksyon
 
@@ -42,7 +42,7 @@ Gamitin ang reset na kontrol ng popup upang alisin ang lahat ng tsek at bumalik 
 
 ## Pag-edit ng mga halaga sa property panel
 
-Bawat halagang tina-type mo sa property panel ay sinusuri muna. Ang hindi numero ay tinatanggihan nang may **Ilagay ang numero**, at ang halagang hindi magagamit — radius, taas ng text, line spacing, scale o axis ratio na 0 o mas mababa — ay tinatanggihan nang may dahilan sa ilalim ng field, gaya ng **Dapat mas malaki sa 0**. Pinapanatili ng entity ang dating halaga hanggang makapaglagay ng wasto.
+Sinusuri muna ang bawat value na tina-type mo sa property panel. Tinatanggihan ng **Ilagay ang numero** ang hindi numero, at ang value na hindi magagamit — radius, taas ng teksto, scale o axis ratio na 0 o mas mababa, o line spacing na labas sa 0.25 hanggang 4 — ay tinatanggihan na may dahilan sa ilalim ng field, gaya ng **Dapat mas malaki sa 0**. Pinananatili ng entity ang dating value hanggang may mailagay na balido.
 
 Kapag maraming entity ang napili, inililista ng panel ang bawat field na pare-pareho sa kanila.
 

@@ -15,7 +15,7 @@ Fillet funguje na objektech **Line, Arc, Circle a Polyline** — včetně přím
 ## Použití příkazu fillet
 
 1. Napište `fillet` do terminálu nebo klikněte na tlačítko **Fillet** v panelu nástrojů.
-2. **Napište poloměr zaoblení** a stiskněte **Enter**.
+2. **Napište poloměr zaoblení** a stiskněte **Enter**. Poslední poloměr se příště předvyplní — potvrďte ho klávesou **Enter**, nebo napište nový.
 3. **Klikněte na první úsečku, oblouk, kružnici nebo segment polyline** — část, na kterou kliknete, určuje, která strana případného průsečíku se ponechá.
 4. **Najeďte kurzorem na druhý objekt** — přerušovaný náhled oblouku ukáže výsledné zaoblení. Kurzor přesuňte na stranu, kterou chcete ponechat.
 5. **Kliknutím** zaoblení použijete.

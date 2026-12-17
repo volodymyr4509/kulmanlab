@@ -34,7 +34,7 @@ Het commando kijkt welk uiteinde zich dichter bij de cursor bevindt:
 - **Line en open Polyline** — cursor dichter bij het eindpunt verlengt het einde voorwaarts; cursor dichter bij het startpunt verlengt het begin achterwaarts.
 - **Arc en gedeeltelijke Ellipse** — cursor dichter bij een van de hoekuiteinden laat de boog in die richting groeien, rond hetzelfde middelpunt en dezelfde straal (of dezelfde ellipsvorm), tot deze de volgende rand bereikt.
 
-Er wordt een straal — of, voor Arc en Ellipse, de eigen onderliggende cirkel of curve van de entiteit — uitgezonden vanaf het gekozen uiteinde, en het **dichtstbijzijnde snijpunt** met een andere entiteit (met uitzondering van de entiteit zelf en de genegeerde typen) wordt het nieuwe eindpunt.
+Er wordt een straal — of, voor Arc en Ellipse, de eigen onderliggende cirkel of curve van de entiteit — uitgezonden vanaf het gekozen uiteinde, en het **dichtstbijzijnde snijpunt** met een grens wordt het nieuwe eindpunt (het uiteinde van een open polylijn kan ook een ander eigen segment bereiken).
 
 Als er in die richting geen snijpunt wordt gevonden, verschijnt er geen preview en heeft klikken geen effect.
 
@@ -42,10 +42,13 @@ Als er in die richting geen snijpunt wordt gevonden, verschijnt er geen preview 
 
 De volgende entiteittypen worden genegeerd als rand — een entiteit verlengt niet naar deze toe:
 
-- Text / Mtext
-- Multileader
+- Text
+- Leader
+- Dimension
+- Hatch
+- Point
 
-Alle andere typen (Line, Arc, Circle, Ellipse, Polyline, Spline, Dimension) fungeren als geldige randen.
+Line, Arc, Circle, Ellipse, Polyline en Spline fungeren als geldige randen, ook als ze binnen een blokverwijzing zijn getekend. Verborgen objecten of objecten op een bevroren laag niet.
 
 Als het eerste of laatste segment van een Polyline zelf een boogsegment is (getekend met de Arc-schakelaar), laat verlengen de boog langs zijn eigen cirkel groeien — net zoals bij het verlengen van een op zichzelf staande Arc — in plaats van het als een recht segment te behandelen.
 
@@ -75,4 +78,4 @@ Als het eerste of laatste segment van een Polyline zelf een boogsegment is (gete
 | Wat het doet | Verlengt het eindpunt van een entiteit tot een rand | Verwijdert een segment van een entiteit |
 | Trigger | Beweeg de cursor bij het eindpunt om te verlengen | Beweeg de cursor over het segment om te knippen |
 | Resultaat | Eindpunt beweegt naar buiten | Entiteit wordt gesplitst of verkort |
-| Ondersteunde entiteiten | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline |
+| Ondersteunde entiteiten | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline, Spline |

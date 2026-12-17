@@ -7,14 +7,14 @@ order: 6
 
 # Ellipse
 
-Lệnh `HìnhElip` vẽ một hình elip sử dụng ba lần nhấp: điểm tâm, điểm cuối của bán trục đầu tiên (lớn) theo bất kỳ góc nào, và độ dài của bán trục thứ hai (nhỏ). Hai trục luôn vuông góc với nhau — hướng trục thứ hai được tự động suy ra từ trục đầu tiên.
+Lệnh `HìnhElip` vẽ một hình elip sử dụng ba lần nhấp: điểm tâm, điểm cuối của bán trục đầu tiên theo bất kỳ góc nào, và độ dài của bán trục thứ hai. Trục nào cũng có thể là trục dài hơn. Hai trục luôn vuông góc với nhau — hướng trục thứ hai được tự động suy ra từ trục đầu tiên.
 
 ## Vẽ hình elip
 
 1. Gõ `HìnhElip` trong terminal hoặc nhấp nút **Ellipse** trên thanh công cụ.
 2. **Nhấp điểm tâm**, hoặc gõ `X,Y` rồi nhấn **Enter** để nhập tọa độ chính xác.
 3. **Nhấp điểm cuối trục đầu tiên** — đặt cả hướng và độ dài của bán trục đầu tiên.
-4. **Đặt độ dài trục thứ hai** — di chuyển con trỏ vuông góc với trục đầu tiên, sau đó nhấp hoặc gõ độ dài.
+4. **Đặt độ dài trục thứ hai** — nhấp (độ dài là khoảng cách từ con trỏ đến tâm) hoặc gõ độ dài.
 
 ```
                ● ← điểm cuối trục đầu tiên (bước 3)
@@ -38,7 +38,7 @@ Hình elip được đặt sau bước 4 và lệnh kết thúc.
 |------|-----------|
 | `0`–`9`, `.` | Thêm chữ số vào độ dài trục (giai đoạn trục thứ hai) |
 | `Backspace` | Xóa ký tự đã gõ cuối cùng |
-| `Enter` | Đặt điểm cuối trục theo độ dài đã gõ |
+| `Enter` / `Space` | Đặt điểm cuối trục theo độ dài đã gõ |
 
 ## Nhập tọa độ (tâm và điểm cuối trục đầu tiên)
 
@@ -49,15 +49,15 @@ Hình elip được đặt sau bước 4 và lệnh kết thúc.
 
 ## Chỉnh sửa điểm kéo — thay đổi kích thước trục độc lập
 
-Một hình elip được chọn có năm điểm kéo:
+Một hình elip đầy đủ được chọn có năm điểm kéo:
 
 | Điểm kéo | Số lượng | Tác dụng |
 |----------|----------|---------|
 | **Tâm** | 1 | Di chuyển toàn bộ hình elip; cả hai trục không đổi |
-| **Điểm cuối trục lớn** | 2 (hai đầu đối diện của trục dài hơn) | Kéo để thay đổi kích thước bán trục lớn |
-| **Điểm cuối trục nhỏ** | 2 (hai đầu đối diện của trục ngắn hơn) | Kéo để thay đổi kích thước bán trục nhỏ |
+| **Điểm cuối trục thứ nhất** | 2 (hai đầu đối diện của trục thứ nhất) | Kéo để đổi bán trục thứ nhất; trục thứ hai giữ độ dài |
+| **Điểm cuối trục thứ hai** | 2 (hai đầu đối diện của trục thứ hai) | Kéo để đổi bán trục thứ hai; trục thứ nhất không đổi |
 
-Điểm kéo trục lớn và trục nhỏ độc lập với nhau — bạn có thể đổi hình dạng elip mà không cần chạy lại lệnh.
+Hai trục độc lập — bạn có thể đổi hình dạng elip mà không cần chạy lại lệnh. Cung elip (từ [Trim](../trim/) hoặc DXF nhập vào) còn có một điểm kéo ở mỗi đầu, di chuyển đầu đó dọc theo elip.
 
 ## Tham khảo phím tắt
 
@@ -87,6 +87,8 @@ Một hình elip được chọn có năm điểm kéo:
 | [Mirror](../mirror/) | Phản chiếu tâm và tính lại hướng trục lớn |
 | [Scale](../scale/) | Chia tỉ lệ vị trí tâm và nhân cả hai bán trục |
 | [Offset](../offset/) | Tạo hình elip đồng tâm lệch ra ngoài hoặc vào trong |
+| [Trim](../trim/) | Cắt bỏ một phần giữa các giao điểm, để lại cung elip |
+| [Extend](../extend/) | Kéo dài một đầu của cung elip đến ranh giới |
 | [Delete](../delete/) | Xóa hình elip |
 
 ## Thuộc tính
@@ -99,15 +101,15 @@ Một hình elip được chọn có năm điểm kéo:
 | Lớp | `0` | Gán lớp |
 | Kiểu nét | ByLayer | Kiểu đường nét có tên |
 | Tỷ lệ kiểu nét | 1 | Hệ số tỉ lệ của kiểu đường nét |
-| Thickness | 0 | Độ dày đùn |
+| Lineweight | ByLayer | Độ rộng nét trên màn hình và khi in |
 
 **Hình học**
 
 | Thuộc tính | Ý nghĩa |
 |------------|---------|
 | Tâm X / Tâm Y | Tâm của hình elip |
-| Trục lớn X / Trục lớn Y | Vector từ tâm đến điểm cuối trục lớn (mã hóa cả hướng và độ dài) |
-| Tỷ lệ trục | Tỉ số giữa bán trục nhỏ và bán trục lớn (0 < tỉ số ≤ 1) |
+| Trục lớn X / Trục lớn Y | Vector từ tâm đến điểm cuối trục thứ nhất (mã hóa cả hướng và độ dài) |
+| Tỷ lệ trục | Bán trục thứ hai chia cho bán trục thứ nhất; lớn hơn 1 khi trục thứ hai dài hơn |
 | Góc bắt đầu / Góc kết thúc | Góc tham số tính bằng độ; là 0°/360° với hình elip đầy đủ |
 
 ## Ellipse vs Circle — khi nào dùng cái nào
@@ -122,4 +124,4 @@ Một hình elip được chọn có năm điểm kéo:
 
 ## DXF — thực thể ELLIPSE
 
-Hình elip được lưu dưới dạng thực thể `ELLIPSE` trong tệp DXF. Định dạng lưu trữ điểm tâm, vector trục lớn đầy đủ (hướng + độ dài), và tỉ lệ trục. Xoay, hình dạng và tất cả thuộc tính kiểu dáng được lưu trữ đầy đủ.
+Hình elip được lưu dưới dạng thực thể `ELLIPSE` trong tệp DXF. Định dạng lưu trữ điểm tâm, vector trục lớn đầy đủ (hướng + độ dài), và tỉ lệ trục. Nếu trục thứ hai dài hơn, nó được ghi làm trục lớn theo yêu cầu của DXF. Xoay, hình dạng và tất cả thuộc tính kiểu dáng được lưu trữ đầy đủ.

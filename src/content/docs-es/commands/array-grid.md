@@ -77,7 +77,7 @@ Las nuevas copias se agregan al dibujo y el comando termina — la selección or
 | | Array Grid | Copy |
 |---|-----------|------|
 | Selección de puntos | Ninguna — filas, columnas y espaciado se escriben | Se hace clic (o se escribe) en el punto base y el destino |
-| Copias creadas | Filas × columnas − 1 | Exactamente 1 por operación de copia |
+| Copias creadas | Filas × columnas − 1 | Un juego por cada destino elegido |
 | Disposición | Cuadrícula rectangular regular | En cualquier lugar, a cualquier desplazamiento |
 | Mejor para | Repetir una unidad en un patrón regular (agujeros, baldosas, sujetadores) | Un solo duplicado en una posición arbitraria |
 

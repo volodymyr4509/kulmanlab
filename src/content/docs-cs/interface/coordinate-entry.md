@@ -8,7 +8,7 @@ order: 8
 
 # Zadávání souřadnic
 
-Kdekoli příkaz žádá bod — začátek [Line](../../commands/line/), roh [Rectangle](../../commands/rectangle/), základní bod [Move](../../commands/move/) nebo úchyt, který táhnete — můžete ho napsat místo kliknutí. Začněte psát číslo a terminál ukáže, co píšete; bod umístíte klávesou **Enter** nebo **Space**.
+Většina příkazů, které žádají bod — začátek [Line](../../commands/line/), roh [Rectangle](../../commands/rectangle/), základní bod [Move](../../commands/move/) nebo úchyt, který táhnete — vám ho dovolí napsat místo kliknutí. Několik jich přijímá jen kliknutí, mezi nimi [Clipboard Paste](../../commands/clipboard-paste/), [Hatch](../../commands/hatch/) a umístění úhlových, poloměrových a průměrových kót. Začněte psát číslo a terminál ukáže, co píšete; bod umístíte klávesou **Enter** nebo **Space**.
 
 ## Čtyři způsoby zápisu bodu
 
@@ -49,4 +49,4 @@ Když je kurzor zamčený na paprsku sledování úhlu, napsané číslo dává 
 
 ---
 
-*Související: [Distance Tracking](../distance-tracking/) pro psaní délky podél zamčeného směru a [Vector Pins](../vector-pins/) pro měření od připnutého bodu.*
+*Související: [Distance Tracking](../distance-tracking/) pro psaní délky podél zamčeného směru a [Sledování uchopení objektů](../vector-pins/) pro měření od připnutého bodu.*

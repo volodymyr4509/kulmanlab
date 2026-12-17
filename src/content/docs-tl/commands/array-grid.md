@@ -77,7 +77,7 @@ Idinaragdag ang mga bagong kopya sa drawing at lumalabas ang command — nili-cl
 | | Array Grid | Copy |
 |---|-----------|------|
 | Pagpili ng point | Wala — ini-type ang row, column, at espasyo | Ang base point at destination ay kina-click (o ini-type) |
-| Mga nagawang kopya | Row × Column − 1 | Eksaktong 1 bawat copy operation |
+| Mga kopyang nalilikha | Rows × columns − 1 | Isang set bawat piniling destinasyon |
 | Layout | Regular na rectangular grid | Kahit saan, sa anumang offset |
 | Pinakaangkop para sa | Pag-uulit ng isang unit sa regular na pattern (butas, tile, fastener) | Isang solong duplicate sa sarbitraryong posisyon |
 

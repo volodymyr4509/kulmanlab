@@ -12,7 +12,7 @@ Nililinis ng `TunawinLahatLayer` command ang frozen flag sa **bawat layer** sa d
 
 ## Paggamit
 
-I-type ang `TunawinLahatLayer` sa terminal o i-click ang **Unfreeze All** toolbar button (sun icon). Agad na magiging visible ang lahat ng frozen layers.
+I-type ang `TunawinLahatLayer` sa terminal o i-click ang **Tunawin ang lahat ng layer** toolbar button (sun icon). Agad na nagiging visible ang lahat ng frozen layer.
 
 ## Kailan Gagamitin
 

@@ -8,7 +8,7 @@ order: 4
 
 # Fit
 
-O comando `Ajustar` calcula o retângulo delimitador de todas as entidades no desenho e ajusta tanto o nível de zoom quanto a posição de pan para que cada entidade seja visível com uma pequena margem. É a maneira mais rápida de recuperar uma vista perdida ou se orientar após importar um arquivo DXF.
+O comando `Ajustar` calcula o retângulo delimitador de todas as entidades no desenho e ajusta tanto o nível de zoom quanto a posição de pan para que cada entidade seja visível com uma pequena margem. É a maneira mais rápida de recuperar uma vista perdida ou se orientar após importar um arquivo DXF. Objetos ocultos com [Isolate](../isolate/) ou [Hide](../hide/) ficam de fora, portanto uma parte isolada preenche a vista.
 
 ## Ajustar a vista
 
@@ -16,9 +16,15 @@ Clique no botão **Fit** na barra de ferramentas ou digite `Ajustar` no terminal
 
 **Clique duplo no botão central do mouse** aciona a mesma operação Fit a qualquer momento sem ativar nenhum comando — o atalho mais rápido para redefinir uma vista perdida no meio do desenho.
 
+## O que o Fit enquadra
+
+- **Espaço do modelo:** todas as entidades — ou, se houver objetos selecionados, apenas a seleção.
+- **Um layout:** a folha inteira.
+- **Um layout com uma janela selecionada:** o modelo inteiro, dentro dessa janela.
+
 ## Como funciona o ajuste ao retângulo delimitador
 
-1. Fit encontra o retângulo delimitador alinhado ao eixo que envolve todas as entidades (min X, max X, min Y, max Y).
+1. No espaço do modelo, o Fit encontra o retângulo delimitador alinhado ao eixo que envolve as entidades (min X, max X, min Y, max Y).
 2. O nível de zoom é definido para que a dimensão mais alta ou mais larga preencha o canvas com uma margem.
 3. A vista é centralizada no ponto médio do retângulo delimitador.
 

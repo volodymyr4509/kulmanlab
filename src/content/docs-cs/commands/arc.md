@@ -27,7 +27,7 @@ Ve výchozím stavu příkaz `arc` kreslí kruhový oblouk procházející třem
 
 Úsečkový náhled spojuje první dvě kliknutí, zatímco umísťujete třetí. Od druhého kliknutí dál sleduje kurzor živý náhled oblouku.
 
-> **Kolineární body**: pokud všechny tři body leží na přímce, oblouk nelze vypočítat a žádný objekt se neumístí. Posuňte druhý bod mimo přímku a zkuste to znovu.
+> **Kolineární body**: pokud všechny tři body leží na přímce, oblouk nelze vypočítat, žádný objekt se neumístí a příkaz skončí. Spusťte `arc` znovu s druhým bodem mimo přímku.
 
 ## Další způsoby kreslení oblouku
 
@@ -64,10 +64,10 @@ V kterémkoli ze tří kroků můžete místo klikání napsat přesnou polohu:
 
 | Klávesa | Akce |
 |---------|------|
-| `0`–`9`, `.`, `-` | Zahájí zadávání souřadnice X |
+| `0`–`9`, `.`, `-` | Zahájí zadávání souřadnice X, nebo zadání čísla v posledním kroku, který ho přijímá |
 | `,` | Zamkne X a přejde na zadávání Y |
 | `Backspace` | Smaže poslední zadaný znak |
-| `Enter` | Potvrdí zadanou souřadnici |
+| `Enter` / `Space` | Potvrdí zadanou souřadnici nebo číslo |
 | `S` `K` `U` `D` `P` | Zapnutí nebo vypnutí volby: `S` Střed, `K` Konec, `U` Úhel, `D` Délka, `S` Směr, `P` Poloměr |
 | `Escape` | Zahodí všechny umístěné body a ukončí příkaz |
 
@@ -78,10 +78,10 @@ Vybraný oblouk zobrazuje tři úchyty:
 | Úchyt | Poloha | Co dělá |
 |-------|--------|---------|
 | **Center** | Geometrický střed opsané kružnice | Přesune celý oblouk; poloměr a úhly zůstanou beze změny |
-| **Start** | První koncový bod na oblouku | Přetažením posunete začátek po opsané kružnici — mění počáteční úhel i poloměr |
-| **End** | Poslední koncový bod na oblouku | Přetažením posunete konec po opsané kružnici — mění koncový úhel i poloměr |
+| **Start** | Koncový bod v počátečním úhlu | Přetažením nastavíte nový počáteční úhel a poloměr |
+| **End** | Koncový bod v koncovém úhlu | Přetažením nastavíte nový koncový úhel a poloměr |
 
-Přetažení úchytu začátku nebo konce jej přemístí na místo tažení a znovu vypočítá úhel i poloměr z této nové polohy vzhledem ke středu. Protilehlý koncový bod zůstane pevný.
+Přetažení úchytu začátku nebo konce jej přemístí na místo tažení a znovu vypočítá úhel i poloměr z této nové polohy vzhledem ke středu. Střed a úhel protilehlého konce zůstávají stejné, takže se protilehlý koncový bod posune s novým poloměrem dovnitř nebo ven.
 
 ## Výběr oblouků
 
@@ -89,7 +89,7 @@ Přetažení úchytu začátku nebo konce jej přemístí na místo tažení a z
 |--------|---------|
 | **Klik** | Vybere, pokud klik dopadne blízko křivky oblouku (nikoli tětivy) |
 | **Tažení doprava** (přísný výběr) | Všechny vzorkovací body rozmístěné podél oblouku musí ležet uvnitř rámečku |
-| **Tažení doleva** (výběr křížením) | Oblouk vybere jakýkoli vzorkovací bod, který padne dovnitř rámečku |
+| **Tažení doleva** (výběr křížením) | Oblouk vybere jakákoli jeho část, která leží uvnitř rámečku nebo ho protíná |
 
 ## Podporované editační příkazy
 
@@ -101,6 +101,9 @@ Přetažení úchytu začátku nebo konce jej přemístí na místo tažení a z
 | [Mirror](../mirror/) | Zrcadlí střed a převrátí počáteční/koncový úhel podle osy zrcadlení |
 | [Scale](../scale/) | Změní polohu středu a vynásobí poloměr činitelem měřítka |
 | [Offset](../offset/) | Vytvoří soustřednou obloukovou čáru s větším nebo menším poloměrem, se stejným rozsahem úhlu |
+| [Trim](../trim/) | Odřízne část oblouku v průsečících |
+| [Extend](../extend/) | Prodlouží konec po jeho kružnici k hranici |
+| [Fillet](../fillet/) | Spojí oblouk s jiným objektem tečným obloukem |
 | [Delete](../delete/) | Odstraní oblouk |
 
 ## Vlastnosti
@@ -113,7 +116,7 @@ Přetažení úchytu začátku nebo konce jej přemístí na místo tažení a z
 | Layer | `0` | Přiřazení do hladiny |
 | Linetype | ByLayer | Pojmenovaný vzor typu čáry |
 | Linetype Scale | 1 | Činitel měřítka vzoru typu čáry |
-| Thickness | 0 | Tloušťka vytažení |
+| Lineweight | ByLayer | Šířka čáry na obrazovce a v tisku |
 
 **Geometrie**
 
@@ -136,4 +139,4 @@ Přetažení úchytu začátku nebo konce jej přemístí na místo tažení a z
 
 ## DXF — objekt ARC
 
-Oblouky se do souboru DXF ukládají jako objekty `ARC` se souřadnicemi středu, poloměrem, počátečním a koncovým úhlem. Všechny vlastnosti — včetně barvy, hladiny, typu čáry, měřítka typu čáry a tloušťky — se přenášejí beze ztráty. Jakákoli aplikace kompatibilní s DXF (LibreCAD, FreeCAD atd.) je čte jako standardní oblouky.
+Oblouky se do souboru DXF ukládají jako objekty `ARC` se souřadnicemi středu, poloměrem, počátečním a koncovým úhlem. Všechny vlastnosti — včetně barvy, hladiny, typu čáry, měřítka typu čáry a tloušťky čáry — se přenášejí beze ztráty. Jakákoli aplikace kompatibilní s DXF (LibreCAD, FreeCAD atd.) je čte jako standardní oblouky.

@@ -23,12 +23,12 @@ Ogni invocazione inverte un'azione registrata. Invocalo ripetutamente per tornar
 | Dettaglio | Valore |
 |-----------|--------|
 | Step per file | Fino a **20** |
-| Archiviazione | Browser (IndexedDB / localStorage), per nome file |
+| Archiviazione | Browser (IndexedDB), per nome file |
 | Sopravvive al ricaricamento della pagina | Sì — la cronologia viene ripristinata quando riapri il file |
 | Nuova azione dopo undo | Cancella tutte le voci di redo prima della posizione corrente |
 | Voce più vecchia quando piena | Eliminata per fare spazio alla modifica più recente |
 
-Ogni mutazione di entità viene registrata: disegnare nuove entità, eliminare entità, modificare endpoint con grip, applicare Move, Rotate, Scale, Mirror, Trim, Extend e Offset creano tutti voci nella cronologia.
+Ogni mutazione di entità viene registrata: disegnare nuove entità, eliminare entità, modificare endpoint con grip, applicare Move, Rotate, Scale, Mirror, Trim, Extend e Offset creano tutti voci nella cronologia. Vengono registrate anche le modifiche ai layout e ai loro viewport; quelle a layer, tipi di linea e stili no.
 
 ## Undo vs Redo
 

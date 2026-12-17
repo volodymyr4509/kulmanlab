@@ -8,11 +8,11 @@ order: 4
 
 # Gestionnaire d'impression
 
-La commande `GestionnaireImpression` ouvre le **Gestionnaire d'impression** — une fenêtre d'export dédiée avec un canevas d'aperçu en temps réel, un sélecteur de format (PNG / JPEG / WebP / PDF), un sélecteur de Style (Default / Monochrome / Blueprint) et un recadrage de zone optionnel. Rien n'est envoyé à une imprimante physique ; le résultat est téléchargé comme fichier.
+La commande `GestionnaireImpression` ouvre le **Gestionnaire d'impression** — une fenêtre d'export dédiée avec un canevas d'aperçu en temps réel, un sélecteur de format (PNG / JPEG / WebP / PDF), un sélecteur de Style (Default / Monochrome / Blueprint) et un recadrage de zone optionnel. Rien n'est envoyé à une imprimante physique ; le résultat est téléchargé comme fichier. Les objets masqués avec [Isolate](../isolate/) ou [Hide](../hide/) ne sont pas imprimés, et la zone « tout ajuster » de la fenêtre les laisse de côté, de sorte qu'une partie isolée remplit la page.
 
 ## Ouvrir le Gestionnaire d'impression
 
-Cliquez sur le bouton **Print** dans la barre d'outils ou tapez `GestionnaireImpression` dans le terminal. Le Gestionnaire d'impression s'ouvre immédiatement en affichant un aperçu du viewport actuel.
+Cliquez sur le bouton **Gestionnaire d'impression** dans la barre d'outils, tapez `GestionnaireImpression` dans le terminal, ou appuyez sur `Ctrl`+`P` (`Cmd`+`P` sous macOS). Le Gestionnaire d'impression s'ouvre immédiatement avec un aperçu de la [zone d'export](#selecting-a-custom-export-area).
 
 L'aperçu est rendu exactement via le même chemin de code, à exactement la même résolution en pixels, que le fichier que vous finirez par exporter — changer la Qualité, le Style ou la zone d'export re-rend immédiatement l'aperçu, donc ce que vous voyez est ce qui est téléchargé, pas une approximation.
 
@@ -20,7 +20,7 @@ L'aperçu est rendu exactement via le même chemin de code, à exactement la mê
 
 La fenêtre a deux panneaux :
 - **Barre latérale gauche** — tous les contrôles d'export.
-- **Panneau droit** — canevas d'aperçu en temps réel qui se met à jour lors des changements de paramètres.
+- **Panneau droit** — canevas d'aperçu en temps réel qui se met à jour lors des changements de paramètres. Faites défiler au-dessus pour zoomer et faites glisser pour déplacer ; cela ne change que l'aperçu, pas l'export.
 
 ### Contrôles de la barre latérale
 
@@ -31,6 +31,7 @@ La fenêtre a deux panneaux :
 | Liste déroulante **Style** | Default, Monochrome ou Blueprint — voir *Styles d'impression* ci-dessous. Monochrome par défaut pour un rendu d'impression propre |
 | Liste déroulante **Format** | PNG, JPEG, WebP ou PDF |
 | Bouton **Export** | Génère et télécharge le fichier |
+| Bouton **Annuler** | Ferme le Gestionnaire d'impression |
 
 ## Styles d'impression
 
@@ -57,7 +58,7 @@ Le menu déroulant **Qualité** définit le DPI auquel l'export est rendu :
 
 Sur un grand format, la résolution est abaissée juste assez pour que la feuille tienne dans un seul canevas du navigateur, si bien que le tracé ne sort jamais vide : A1 en Max est tracé à 568 DPI et A0 à 401. La résolution affichée à côté de la liste Quality est celle réellement utilisée, et les épaisseurs de ligne comme la taille de page du PDF en sont déduites.
 
-Une Qualité plus élevée produit une image plus grande et plus nette à la même taille physique — les épaisseurs de trait s'adaptent avec la résolution, de sorte qu'un trait garde la même épaisseur *physique* sur papier à tout réglage de Qualité, au lieu de paraître plus fin quand le DPI augmente. La seule exception est un trait fin (épaisseur `0`), conventionnellement défini comme « le trait le plus fin que le périphérique de sortie puisse tracer » — il reste à une largeur fixe de 1 pixel à tout niveau de Qualité, exactement comme il se comporte sur le canevas en direct.
+Une Qualité plus élevée produit une image plus grande et plus nette à la même taille physique — les épaisseurs de trait s'adaptent avec la résolution, de sorte qu'un trait garde la même épaisseur *physique* sur papier à tout réglage de Qualité, au lieu de paraître plus fin quand le DPI augmente. Les traits fins (épaisseur `0`) et les traits à l'épaisseur par défaut s'adaptent de la même façon. Avec **Afficher les épaisseurs de ligne** désactivé dans la barre de contrôle, les traits sont au contraire dessinés à une fine largeur fixe en pixels qui ne s'adapte pas à la Qualité.
 
 Changer la Qualité re-rend immédiatement l'aperçu, afin que vous voyiez la netteté réelle (et le compromis de taille de fichier) avant d'exporter.
 
@@ -73,7 +74,7 @@ Appuyez sur `Échap` pendant la sélection de zone pour annuler et restaurer la 
 
 Le canevas d'aperçu se redimensionne dynamiquement pour correspondre au **rapport d'aspect exact** de la zone sélectionnée, de sorte que l'aperçu est précis au pixel près.
 
-La zone choisie est mémorisée séparément pour l'espace objet et pour chaque présentation jusqu'au rechargement de la page.
+La zone choisie est mémorisée séparément pour l'espace objet et pour chaque présentation jusqu'à l'ouverture d'un autre dessin ou au rechargement de la page.
 
 ## Formats d'export
 
@@ -88,10 +89,10 @@ Le fichier exporté s’appelle `kulman-<nombre>.<ext>` — le nombre est l’he
 
 ## Résolution et fond d'export
 
-- **Export de l'espace modèle / viewport** : limité à 2000 × 2000 pixels à la Qualité Normal par défaut (150 DPI), mis à l'échelle proportionnellement à la zone sélectionnée ; la limite évolue aussi avec la Qualité — Draft a une limite plus basse, Presentation et Max une limite plus haute (jusqu'à 8000 × 8000 en Max/600 DPI).
-- **Export de layout (espace papier)** : dimensionné directement à partir des dimensions papier du layout au DPI sélectionné — p. ex. une feuille A4 (210 × 297 mm) à Qualité Normal s'exporte à environ 1240 × 1754 px — elle n'est donc pas soumise à la limite de 2000 px du viewport.
+- **Export de l'espace modèle** : le plus grand côté de la zone sélectionnée fait 2000 pixels à la Qualité Normal par défaut (150 DPI), et l'autre côté suit ses proportions. Cela évolue avec la Qualité — 960 en Draft, 4000 en Presentation, 8000 en Max.
+- **Export de layout (espace papier)** : dimensionné directement à partir des dimensions papier du layout au DPI sélectionné — p. ex. une feuille A4 (210 × 297 mm) à Qualité Normal s'exporte à environ 1240 × 1754 px — la taille en pixels de l'espace modèle ne s'applique donc pas.
 - Le fond suit le **Style** d'impression sélectionné — blanc pour Default et Monochrome, bleu de Prusse profond pour Blueprint (voir *Styles d'impression* ci-dessus).
-- Les calques marqués comme **non traçables** sont exclus de l'export.
+- Les calques marqués comme **non traçables** sont exclus de l'export, sauf pour les objets du modèle vus à travers la fenêtre d'une présentation.
 
 ## Référence clavier
 

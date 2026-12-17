@@ -16,7 +16,7 @@ Klicken Sie auf die Schaltfläche **Help** in der Symbolleiste oder geben Sie `H
 
 ## Inhalt des Fensters
 
-- **Kontakt** — eine Einladung, Ideen und Fehlerberichte zu senden, mit der E-Mail-Adresse und einer Schaltfläche **E-Mail kopieren**.
+- **Kontakt** — eine Einladung, Ideen und Fehlerberichte zu senden, mit der E-Mail-Adresse; klicken Sie auf die Adresse, um sie zu kopieren.
 - **Details** — was ein Bericht braucht: die Build-Version, Browser und seine vollständige Version, wo er sie verrät, System, Bildschirm- und Fenstergröße, Sprachen, belegter Speicher, die Größe der Zeichnung und die verwendeten Fangeinstellungen.
 - **Details kopieren** — kopiert diese Details mit englischen Namen, in welcher Sprache die App auch läuft, bereit zum Einfügen in eine Nachricht.
 

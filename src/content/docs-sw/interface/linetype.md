@@ -1,6 +1,6 @@
 ---
 title: "Linetype Toolbar Picker — Control Dash Patterns in KulmanLab CAD"
-description: "Kichaguo cha aina ya mstari kwenye upau wa zana wa KulmanLab CAD huweka mfumo wa deshi unaotumiwa kwa vipande vyote vipya unavyochora. Inasaidia aina zote za mstari zilizopakiwa kutoka faili ya DXF ya sasa pamoja na chaguo za ByLayer, ByBlock, na Continuous zilizojengwa ndani."
+description: Kichaguzi cha aina ya mstari kwenye upau wa zana wa KulmanLab CAD huweka muundo wa vistari unaotumika kwa vitu vyote vipya. Kinaunga mkono aina zote za mistari zilizopakiwa kutoka faili ya DXF ya sasa pamoja na zilizojengewa ndani, Kutoka tabaka (ByLayer) na Continuous.
 keywords: [CAD linetype, dash pattern, dashed line, DXF linetype, ByLayer linetype, kulmanlab]
 group: interface
 order: 4
@@ -15,9 +15,8 @@ Chipu ya **aina ya mstari** kwenye upau wa zana inadhibiti mfumo wa deshi uliowe
 | Thamani | Maana |
 |---------|-------|
 | **From Layer** | Kipande hurith aina ya mstari iliyofafanuliwa kwenye safu yake. Inaonyeshwa kama `ByLayer` katika DXF. |
-| **ByBlock** | Kipande hurith aina ya mstari ya kizuizi kinachomiliki. Haina athari inayoonekana nje ya kizuizi. |
 | **Continuous** | Mstari mzima usiovunjika — hakuna mfumo wa deshi. |
-| **Aina za mstari zilizopewa jina** | Aina yoyote ya mstari iliyopakiwa kutoka faili ya DXF ya sasa (mfano `DASHED`, `CENTER`, `HIDDEN`, `PHANTOM`, …). Menyu ya kuchagua inaonyesha hakiki ya moja kwa moja ya kila mfumo na mnyororo wake wa ufafanuzi. |
+| **Aina za mistari zenye majina** | Aina yoyote ya mstari wenye vistari iliyo kwenye mchoro (k.m. `DASHED`, `CENTER`, `HIDDEN`, `PHANTOM`, …). Menyu huonyesha hakikisho hai la kila muundo na mfuatano wa ufafanuzi wake. |
 
 ## Jinsi inavyotumika
 
@@ -31,10 +30,10 @@ Kila kipande pia kina sifa ya **Kiwango cha Aina ya Mstari** (chaguo-msingi `1`)
 
 ## Aina za mstari zinazopatikana
 
-Menyu ya kuchagua inaorodhesha tu aina za mstari zilizopo katika faili ya DXF iliyopakiwa kwa sasa. Faili iliyoundwa upya ina `ByLayer`, `ByBlock`, na `Continuous` tu. Ukiagiza DXF, aina zote za mstari zilizofafanuliwa katika jedwali la `$LTYPE` la faili huwa zinapatikana.
+Menyu huorodhesha aina za mistari za mchoro wa sasa. Mchoro mpya tayari una seti ya kawaida — `ACAD_ISO02W100` hadi `ACAD_ISO15W100`, na `BORDER`, `CENTER`, `DASHDOT`, `DASHED`, `DIVIDE`, `DOT`, `HIDDEN` na `PHANTOM` pamoja na ukubwa wake wa `2` na `X2`. Unapoingiza DXF, aina za mistari katika jedwali lake la `LTYPE` huja kwanza, zikifuatwa na za kawaida ambazo faili haizitaji.
 
-Ukihitaji aina maalum ya mstari (mfano `DASHED2`) ambayo haipo kwenye orodha, agiza faili ya DXF inayoiwa — aina ya mstari itaonekana kwenye kichaguo kwa kikao cha sasa.
+Ukihitaji aina ya mstari ambayo haimo kwenye orodha, ingiza faili ya DXF iliyo nayo — kisha aina hiyo itaonekana kwenye kichaguzi kwa mchoro huo.
 
 ## Uoanifu wa DXF
 
-Majina ya aina ya mstari huhifadhiwa kama minyororo katika rekodi za vipande. `ByLayer` na `ByBlock` ni thamani za kistari za kawaida za DXF. Aina zote za mstari na mifumo yao ya deshi huhifadhiwa hasa wakati wa kusafirisha na hufanywa safari ya kwenda na kurudi bila kupoteza katika LibreCAD, FreeCAD, na programu nyingine zinazooana na DXF.
+Majina ya aina za mistari huhifadhiwa kama mifuatano katika rekodi za vitu. `ByLayer` na `ByBlock` ni thamani maalum za kawaida za DXF. Aina za mistari zenye majina na miundo yake ya vistari, mapengo na vitone huhifadhiwa wakati wa kusafirisha. Maumbo au maandishi yaliyopachikwa katika aina changamano ya mstari hayahifadhiwi.

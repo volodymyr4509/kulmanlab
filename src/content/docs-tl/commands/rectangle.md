@@ -44,7 +44,7 @@ Sa halip na i-click ang ikalawang sulok, pindutin ang `S` kaagad pagkatapos ng u
 3. **Igalaw ang cursor** sa paligid ng unang sulok — na-p-preview nang live ang rectangle sa quadrant (upper-left, upper-right, lower-left, lower-right) kung saan naroon ang cursor.
 4. **I-click** para ilagay ito sa direksyong iyon.
 
-Pindutin ulit ang `S` sa hakbang ng pagpili ng direksyon para muling i-type ang width at height, na paunang puno na ng kaka-type mo lang.
+Pindutin ang `S` sa hakbang ng pagpili ng direksyon para i-off ang Dimension entry at bumalik sa pagpili ng kasalungat na sulok; pindutin ulit ang `S` para muling ilagay ang width at height, na nakalagay na ang kaka-type mo.
 
 Naaalala ang width at height mula sa huling rectangle na binigyan mo ng dimension: sa parehong prompt, makikitang paunang puno na ang naunang value at handang kumpirmahin gamit ang **Enter**, o puwede ka nang mag-type para palitan ito ng bagong numero.
 
@@ -54,8 +54,8 @@ Naaalala ang width at height mula sa huling rectangle na binigyan mo ng dimensio
 |-----|--------|
 | `0`–`9`, `.`, `-` | Simulan ang X coordinate entry, o (sa Dimension Entry mode) ang width/height field |
 | `,` | I-lock ang X at lumipat sa Y entry |
-| `S` | Pagkatapos ng unang sulok: lumipat sa Dimension Entry; sa hakbang ng direksyon: muling i-type ang width/height |
-| `Enter` | Kumpirmahin ang na-type na coordinate, width, o height |
+| `S` | Pagkatapos ng unang sulok, i-on ang Dimension entry; pindutin muli para i-off |
+| `Enter` / `Space` | Kumpirmahin ang na-type na coordinate, width o height |
 | `Escape` | Kanselahin |
 
 Palaging horizontal at vertical ang mga gilid — walang angle locking para sa rectangle command.
@@ -69,7 +69,7 @@ Ipinapakita ng napiling rectangle ang mga grip sa bawat vertex at sa midpoint ng
 | **Corner** | Bawat isa sa 4 na vertex | I-drag para ilipat ang vertex na iyon; sumusunod ang dalawang katabing gilid — nananatiling nakapirmi ang kasalungat na sulok |
 | **Side midpoint** | Gitna ng bawat isa sa 4 na gilid | I-drag para isabay na ilipat ang dalawang endpoint ng gilid na iyon, habang napapanatili ang haba at angle ng gilid |
 
-Kapag ni-drag ang corner grip, magiging non-rectangular na quadrilateral ang rectangle. Kung kailangan mo lang ng rectangle na may ibang laki, i-drag ang isang sulok habang pinapanatili ang mga gilid na medyo orthogonal, o burahin ito at gumuhit ng bago.
+Ang pag-drag sa corner grip ay ginagawang hindi parihabang quadrilateral ang parihaba. Para baguhin ang laki at manatiling parihaba, i-drag nang diretso palabas ang midpoint ng gilid, o gamitin ang [Stretch](../stretch/).
 
 ## Pagpili ng mga Rectangle
 
@@ -94,6 +94,9 @@ Applicable dito ang lahat ng polyline edit command. Saradong polyline ang rectan
 | [Scale](../scale/) | Pantay na sinu-scale ang lahat ng apat na vertex mula sa base point |
 | [Offset](../offset/) | Gumagawa ng parallel na rectangle (inset o outset) sa fixed na distansya |
 | [Trim](../trim/) | Inaalis ang bahagi sa pagitan ng dalawang intersection, na nag-iiwan ng bukas na polyline |
+| [Fillet](../fillet/) | Binibilog ang sulok gamit ang tangent na arc |
+| [Chamfer](../chamfer/) | Binebevel ang sulok |
+| [Explode](../explode/) | Hinahati ang parihaba sa apat na magkakahiwalay na linya |
 | [Delete](../delete/) | Tinatanggal ang rectangle sa drawing |
 
 ## Properties
@@ -108,14 +111,13 @@ Kapag napili ang rectangle, ipinapakita ng properties panel ang parehong mga fie
 | Layer | `0` | Layer assignment |
 | Linetype | ByLayer | Named linetype pattern |
 | Linetype Scale | 1 | Scale factor ng linetype pattern |
-| Thickness | 0 | Extrusion thickness |
+| Lineweight | ByLayer | Kapal ng stroke sa screen at sa print |
 
 **Geometry**
 
 | Property | Kahulugan |
 |----------|---------|
-| Closed | Palaging `true` para sa rectangle |
-| Vertex Count | Palaging `4` para sa hindi pa binagong rectangle |
+| Closed | `true` para sa bagong guhit na parihaba |
 | Vertices | Coordinates ng lahat ng apat na sulok |
 
 ## Rectangle kumpara sa Polyline kumpara sa Line
@@ -130,6 +132,6 @@ Kapag napili ang rectangle, ipinapakita ng properties panel ang parehong mga fie
 
 ## DXF — LWPOLYLINE Entity
 
-Nase-save ang mga rectangle bilang closed `LWPOLYLINE` entities na may apat na vertex. Lahat ng properties — vertex coordinates, color, layer, linetype, linetype scale, at thickness — nagra-round-trip nang walang nawawala.
+Sine-save ang mga parihaba bilang saradong `LWPOLYLINE` entity na may apat na vertex. Lahat ng property — coordinates ng vertex, kulay, layer, linetype, linetype scale at lineweight — ay naibabalik nang walang nawawala.
 
 Walang dedikadong `RECTANGLE` type sa DXF. Kapag binuksan muli ang file, lalabas ang hugis bilang closed four-vertex polyline sa halip na rectangle. Anumang DXF viewer o editor na sumusuporta sa `LWPOLYLINE` (LibreCAD, FreeCAD, atbp.) ang tama ang pagpapakita nito.

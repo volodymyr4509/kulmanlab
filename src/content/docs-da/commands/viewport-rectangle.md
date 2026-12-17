@@ -13,11 +13,11 @@ Kommandoen `VisningsvindueRektangel` opretter en ny viewport i det aktive papirl
 ## Oprette en viewport
 
 1. Skift til et papirlayout ved hjælp af fanen nederst på skærmen.
-2. Skriv `VisningsvindueRektangel` i terminalen eller klik på **Viewport Rectangle**-knappen i værktøjslinjen.
+2. Skriv `VisningsvindueRektangel` i terminalen eller klik på **Nyt visningsvindue**-knappen i visningsvinduespanelet til venstre.
 3. **Klik det første hjørne**, eller skriv `X,Y` og tryk **Enter** for en eksakt koordinat.
 4. **Klik det modsatte hjørne** — viewporten placeres med det samme. Koordinatindtastning fungerer også her.
 
-Den nye viewport viser hele modellen i layoutets standardskala. Brug rullehjulet inden i viewporten for at zoome, eller midterklik-træk for at panorere modelvisningen.
+Det nye visningsvindue viser modelrummet centreret på dets origo (0,0) i layoutets standardskala. Med visningsvinduet markeret kan du zoome med rullehjulet inden i det, panorere modelvisningen med midterklik-træk eller køre [Fit](../fit/) for at tilpasse hele modellen i det.
 
 ## Koordinatindtastning
 
@@ -39,12 +39,13 @@ Ved hvert hjørnetrin kan du indtaste en eksakt koordinat:
 
 ## Redigere en viewport
 
-Efter at have placeret en viewport, klik den for at markere den:
+Efter at have placeret et visningsvindue klikker du på dets kant for at markere det:
 
-- **Træk kanterne eller hjørnerne** for at ændre størrelse.
-- **Træk centergrebet** for at flytte den.
+- **Klik på et kant- eller hjørnegreb**, flyt, og klik igen for at ændre størrelse.
+- **Klik på centergrebet**, flyt, og klik igen for at flytte det.
+- Tryk **Delete** eller **Backspace** for at slette det.
 - Brug **skalavælgeren** i kontrollinjen til at sætte en eksakt skala (f.eks. 1:50). For at indtaste en skala, der ikke er på listen, skriv den direkte i inputfeltet nederst i rullemenuen — accepterer forholdsformat (`1:200`, `5:1`) eller et almindeligt decimaltal (`0.005`), tryk derefter **Enter**.
-- Højreklik en viewport og brug **Lock** for at forhindre utilsigtede ændringer.
+- Brug knappen **Lås visningsvinduets skala** i kontrollinjen for at forhindre utilsigtede ændringer: et låst visningsvindue kan ikke ændres i størrelse, flyttes, zoomes, panoreres eller slettes.
 
 ## Bemærkninger
 

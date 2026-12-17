@@ -27,6 +27,7 @@ L'anteprima è ancorata al **punto di riferimento** della copia — l'angolo inf
 | **Traslazione** | Le entità sono spostate di cursore − punto di riferimento |
 | **Unione dei layer** | Ogni layer referenziato che manca nel disegno di destinazione viene aggiunto per nome |
 | **Unione dei tipi di linea** | Ogni tipo di linea referenziato che manca nel disegno di destinazione viene aggiunto per nome |
+| **Unione dei blocchi** | Ogni definizione di blocco che manca nel disegno di destinazione viene aggiunta per nome; se ne esiste già una con quel nome, si usa la sua |
 | **Selezione** | La selezione precedente viene azzerata e le entità incollate diventano la selezione |
 
 ### Unione di layer e tipi di linea

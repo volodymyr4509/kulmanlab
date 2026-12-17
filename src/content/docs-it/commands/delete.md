@@ -44,7 +44,7 @@ Clicca entità → premi Canc → fatto
 
 ## Recupero delle entità eliminate
 
-Le eliminazioni sono annullabili con il comando [Undo](../undo/) (digita `Annulla` o usa il pulsante nella barra degli strumenti). È possibile annullare fino a **20 passaggi** per file, e la cronologia persiste tra i ricaricamenti della pagina. Se hai superato 20 eliminazioni senza salvare, le eliminazioni precedenti non possono essere recuperate.
+Le eliminazioni sono annullabili con il comando [Undo](../undo/) (digita `Annulla` o usa il pulsante nella barra degli strumenti). È possibile annullare fino a **20 passaggi** per file, e la cronologia persiste tra i ricaricamenti della pagina. Un'eliminazione che risale a più di 20 modifiche fa non può essere recuperata con Undo.
 
 ## Entità supportate
 

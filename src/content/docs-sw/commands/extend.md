@@ -34,7 +34,7 @@ Amri inaangalia ni mwisho gani kishale kiko karibu nazo:
 - **Line na Polyline iliyo wazi** — kishale kiko karibu zaidi na pointi ya mwisho hunyoosha mwisho mbele; kishale kiko karibu zaidi na pointi ya mwanzo hunyoosha mwanzo nyuma.
 - **Arc na Ellipse ya sehemu** — kishale kiko karibu zaidi na mmoja wa miisho ya pembe hufanya upinde ukue katika mwelekeo huo, ukizunguka kituo na radi sawa (au umbo sawa la duaradufu), hadi kufikia mpaka unaofuata.
 
-Mwali — au, kwa Arc na Ellipse, duara au mkondo wa msingi wa kipande chenyewe — hutupwa kutoka mwisho uliochaguliwa, na **makutano ya karibu zaidi** na kipande kingine chochote (isipokuwa kipande chenyewe na aina zilizopuuzwa) unakuwa mwisho mpya.
+Mwale — au, kwa Arc na Ellipse, duara au mkondo wa kitu chenyewe — hurushwa kutoka ncha iliyochaguliwa, na **makutano ya karibu zaidi** na mpaka huwa ncha mpya (ncha ya polyline iliyo wazi inaweza pia kufikia sehemu nyingine yake yenyewe).
 
 Ikiwa hakuna makutano yanayopatikana katika mwelekeo huo, hakuna hakikisho linaloonekana na kubonyeza hakufanyi chochote.
 
@@ -42,10 +42,13 @@ Ikiwa hakuna makutano yanayopatikana katika mwelekeo huo, hakuna hakikisho linal
 
 Aina zifuatazo za vipande hupuuzwa kama mipaka — kipande hakinyooshwi kukutana nazo:
 
-- Text / Mtext
-- Multileader
+- Text
+- Leader
+- Dimension
+- Hatch
+- Point
 
-Aina zingine zote (Line, Arc, Circle, Ellipse, Polyline, Spline, Dimension) hutumika kama mipaka halali.
+Lines, Arcs, Circles, Ellipses, Polylines na Splines ni mipaka halali, zikiwemo zilizochorwa ndani ya rejeo la bloku. Vitu vilivyofichwa au vilivyo kwenye tabaka lililogandishwa sivyo.
 
 Ikiwa sehemu ya kwanza au ya mwisho ya Polyline yenyewe ni sehemu ya mviringo (iliyochorwa kwa kigeuza Arc), kuinyoosha hukuza mviringo kando ya duara lake — sawa na kunyoosha Arc inayojitegemea — badala ya kuishughulikia kama sehemu ya moja kwa moja.
 
@@ -75,4 +78,4 @@ Ikiwa sehemu ya kwanza au ya mwisho ya Polyline yenyewe ni sehemu ya mviringo (i
 | Kinachofanyika | Hunyoosha mwisho wa kipande hadi mpaka | Huondoa sehemu ya kipande |
 | Kichocheo | Egemea karibu na mwisho wa kunyoosha | Egemea juu ya sehemu ya kukata |
 | Matokeo | Mwisho unahamia nje | Kipande kinagawanywa au kufupishwa |
-| Vipande vinavyotumika | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline |
+| Vitu vinavyoungwa mkono | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline, Spline |

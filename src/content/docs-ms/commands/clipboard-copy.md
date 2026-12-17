@@ -23,7 +23,7 @@ Inilah bezanya dengan [Copy](../copy/): Copy menggandakan entiti di dalam lukisa
 **Aktifkan dahulu, kemudian pilih** — bermula tanpa apa-apa yang dipilih:
 
 1. Tekan `Ctrl+C` atau taip `SalinKePapanKeratan` semasa pilihan kosong.
-2. Gesaan memaparkan **pick objects to copy — Enter or Space to confirm**.
+2. Gesaan memaparkan **Pilih objek untuk disalin — Enter atau Space untuk mengesahkan**.
 3. **Pilih objek** — klik untuk memasukkan atau mengeluarkan entiti satu per satu, atau seret untuk memilih mengikut kawasan.
 4. Tekan **Enter** atau **Space** untuk menyalin pilihan dan keluar.
 
@@ -39,6 +39,7 @@ Muatan papan keratan membawa lebih daripada sekadar geometri, supaya tampalan ke
 | **Titik rujukan** | Sudut kiri bawah sempadan gabungan pilihan — yang ditambat ClipboardPaste pada kursor |
 | **Lapisan** | Hanya lapisan yang benar-benar dirujuk oleh entiti yang disalin, mengikut nama |
 | **Jenis garisan** | Hanya jenis garisan yang benar-benar dirujuk oleh entiti yang disalin, mengikut nama |
+| **Blok** | Definisi blok yang dilukis oleh rujukan blok yang disalin, termasuk yang bersarang |
 
 Hanya catatan jadual yang *dirujuk* mengiringi salinan — bukan keseluruhan jadual lapisan dan jenis garisan lukisan sumber. Corak lorekan langsung tidak dibungkus dan memang tidak perlu: jadual corak sesebuah lukisan ialah set lalai terbina, manakala fail `.pat` yang anda muat naik berada dalam simpanan setiap pengguna yang sememangnya dikongsi antara tab, jadi lorekan yang ditampal mencari coraknya sendiri.
 
@@ -47,7 +48,7 @@ Hanya catatan jadual yang *dirujuk* mengiringi salinan — bukan keseluruhan jad
 Jika berjaya, terminal melaporkan berapa banyak entiti telah ditulis:
 
 ```
-3 entities copied to clipboard
+Objek disalin ke papan keratan: 3 — tampal di sini atau di tab lain
 ```
 
 Jika pelayar menolak akses papan keratan, terminal memaparkan **Copy failed: clipboard access denied** dan tiada apa-apa ditulis. Itu keputusan kebenaran pelayar, bukan ralat lukisan — lihat [Kebenaran papan keratan](#kebenaran-papan-keratan) di bawah.

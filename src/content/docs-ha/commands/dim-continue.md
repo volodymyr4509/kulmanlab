@@ -8,7 +8,7 @@ order: 6
 
 # Dimension Continue
 
-Umarnin `dimcontinue` yana sarƙar sabbin girma-girma daga **layin extension na biyu** na girma-girma da ke akwai. Ana sanya kowane sabon sashi a kan axis na awo iri ɗaya kuma a motsi na layin girma-girma iri ɗaya kamar tushe. Ana kwafi dukkan abubuwan salo — girman kibiya, tsayin rubutu, tsawon layukan extension — daga tushe kai tsaye.
+Umarnin `MaauniCiGaba` (gajeren suna `dco`) yana sarƙar sabbin girma-girma daga **layin extension na biyu** na girma-girma da ke akwai. Ana sanya kowane sabon sashi a kan axis na awo iri ɗaya kuma a motsi na layin girma-girma iri ɗaya kamar tushe. Ana kwafin kan kibiya, girma, tsawon layukan extension, daidaito da tsarin raka'a daga tushe kai tsaye; font, mai kauri, mai karkata, firam da tazarar rubutu ba a kwafa su.
 
 ## Yadda girma-girma masu sarƙa suke kama
 
@@ -24,9 +24,9 @@ Kowace murabbaʼi abin `DIMENSION` daban ne. Suna raba matsayin layin girma-girm
 
 ## Fara sarƙa
 
-1. Rubuta `dimcontinue` a tashar umarni ko danna maɓallin kayan aiki na **Dimension Continue**.
+1. Rubuta `MaauniCiGaba` (ko `dco`) a tashar umarni ko danna maɓallin kayan aiki na **Dimension Continue**.
 2. **Ana zaɓar maka tushen** — girma-girma na layi ko daidaitacce na ƙarshe a zanen, ba tare da bukatar dannawa ba.
-3. **Sai idan zanen ba shi da ko ɗaya** ake tambayarka ka danna girma-girma tushe.
+3. **Sai idan zanen ba shi da ko ɗaya** ake tambayarka ka danna girma-girma tushe — da farko ka sanya ɗaya mai layi ko daidaitacce.
 4. **Danna asalin layin extension na gaba** — preview yana nuna sabon girma-girma yayin da kake motsa mai nuni. Ko rubuta `X,Y` ka danna **Enter** don daidaitawa madaidaiciya.
 5. Ci gaba da dannawa (ko rubutu) don tsawaita sarƙa. Kowace girma-girma da aka sanya ta zama sabon tushe kai tsaye.
 6. Danna **Enter**, **Space**, ko **Escape** don kammala sarƙa.
@@ -38,10 +38,13 @@ Kowace murabbaʼi abin `DIMENSION` daban ne. Suna raba matsayin layin girma-girm
 | Shugabanci/kusurwar awo | Eh — an kulle ga dukkan sarƙa |
 | Motsi na layin girma-girma (nisa daga tabon da ake aunawa) | Eh |
 | Girman kibiya | Eh |
-| Tsayin rubutu | Eh |
+| Tsayin rubutu | Eh — na salon tushe, ba wanda aka canja a kansa daga baya ba |
 | Motsi da tsawon layin extension | Eh |
 | Daidaiton rubutu | Eh |
-| Sunan salo | Eh |
+| Kan kibiya | Eh |
+| Daidaito da tsarin raka'a | Eh |
+| Font, mai kauri, mai karkata | A'a — rubutu na asali kawai |
+| Firam da tazarar rubutu | A'a — babu firam, tazara ta asali |
 | Launi, nauʼin layi, kaurin layi | Eh |
 | Layer | Aʼa — yana amfani da layer na yanzu |
 
@@ -72,7 +75,7 @@ Ba za ka iya canza shugabanci a tsakiyar sarƙa ba. Fara sabon [Dimension Linear
 | Tabon farawa | An kwaɓe a ext2 na tushe na ƙarshe | Danna a ko'ina |
 | Kusurwa | An kulle zuwa tushe | Kyauta |
 | Motsi | An gada daga tushe | An saita ta mai nuni ko rubutu |
-| Salo | An gada daga tushe | Salo na yanzu |
+| Salo | Galibi an gada daga tushe | Salo na yanzu |
 | Mafi kyau don | Awo masu tarawa a jere | Girma-girma na farko ko canza shugabanci |
 
 ## Gyara alamomi bayan sanyawa — simple mode
@@ -95,4 +98,4 @@ Kowane sashi a sarƙar ana ajiye shi a matsayin abin `DIMENSION` mai zaman kansa
 
 ## Salon aunawa
 
-Ma’auni na farko a sarka yawanci yana kwafin [salon aunawa](../dimension-style/) na yanzu. Kowace ci gaba tana gado cikakken kamannin ma’aunin tushe, don sarkar ta kasance ɗaya ko da salon yanzu ya sauya.
+Ma’auni na farko a sarka yawanci yana kwafin [salon aunawa](../dimension-style/) na yanzu. Daga nan kowace ci gaba tana kwafin abubuwan da aka jera a sama daga ma'aunin tushe maimakon salon yanzu, ko da salon yanzu ya sauya yayin da kake aiki.

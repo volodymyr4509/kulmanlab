@@ -17,7 +17,7 @@ Komanda `Taškas` deda tašką kiekvieno pasirinkimo metu ir lieka aktyvi, kol p
    Šio mygtuko rodyklė (arba nuspaustas mygtukas) taip pat rodo [Point Divide](../point-divide/) ir [Point Interval](../point-interval/). Tada mygtukas rodo pasirinktą komandą ir paleidžia ją spustelėjus, kol puslapis įkeliamas iš naujo.
 
 2. **Spustelėkite**, kur turi būti taškas, arba įveskite `X,Y` ir paspauskite **Enter** tiksliai padėčiai. Kiekvienas pasirinkimas deda tašką, o terminalas įrašo jo koordinates; komanda lieka aktyvi kitam taškui.
-3. Arba užrakinkite kryptį nuo [vektorinio smeigtuko](../../interface/vector-pins/) ir įveskite atstumą — taškas nusileidžia lygiai tokiu atstumu išilgai jos.
+3. Arba užrakinkite kryptį nuo [susekto taško](../../interface/vector-pins/) ir įveskite atstumą — taškas nusileidžia lygiai tokiu atstumu išilgai jos.
 4. Norėdami baigti, paspauskite **Enter**, **Space** arba **Escape**. Enter ir Space baigia tik tada, kai nieko neįvedama.
 
 ## Kaip atrodo taškas
@@ -36,4 +36,4 @@ Taškai skaitomi iš DXF ir rašomi į jį kaip `POINT` objektai su padėtimi, s
 
 ---
 
-*Susiję: [Line](../line/) — tas pats koordinačių įvedimas, ir [Vector Pins](../../interface/vector-pins/) — taško dėjimas nustatytu atstumu išilgai krypties.*
+*Susiję: [Line](../line/) — tas pats koordinačių įvedimas, ir [Objektų pritraukimo sekimas](../../interface/vector-pins/) — taško dėjimas nustatytu atstumu išilgai krypties.*

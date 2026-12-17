@@ -1,6 +1,6 @@
 ---
 title: "Kemasukan koordinat — taip titik tepat, relatif dan polar"
-description: "Di mana sahaja perintah meminta titik, taip dan bukan klik: X,Y untuk kedudukan tepat, @X,Y untuk mengukur dari titik terakhir, dan jarak<sudut untuk titik polar. Togol Rel menjadikan setiap titik yang ditaip bermula relatif."
+description: "Apabila perintah meminta titik, taip dan bukan klik: X,Y untuk kedudukan tepat, @X,Y untuk mengukur dari titik terakhir, dan jarak<sudut untuk titik polar. Togol Rel menjadikan setiap titik yang ditaip bermula relatif."
 keywords: ["kemasukan koordinat CAD", "koordinat relatif CAD", "koordinat polar CAD", "coordinate entry", "kulmanlab"]
 group: interface
 order: 8
@@ -8,7 +8,7 @@ order: 8
 
 # Kemasukan koordinat
 
-Di mana sahaja perintah meminta titik — permulaan [Line](../../commands/line/), bucu [Rectangle](../../commands/rectangle/), titik asas [Move](../../commands/move/), atau grip yang anda seret — anda boleh menaipnya dan bukan mengklik. Mula taip nombor dan terminal memaparkan apa yang ditaip; tekan **Enter** atau **Space** untuk meletakkan titik.
+Kebanyakan perintah yang meminta titik — permulaan [Line](../../commands/line/), bucu [Rectangle](../../commands/rectangle/), titik asas [Move](../../commands/move/), atau grip yang anda seret — membenarkan anda menaipnya dan bukan mengklik. Sebilangan kecil hanya menerima klik, antaranya [Clipboard Paste](../../commands/clipboard-paste/), [Hatch](../../commands/hatch/) dan peletakan dimensi sudut, jejari dan diameter. Mula taip nombor dan terminal memaparkan apa yang ditaip; tekan **Enter** atau **Space** untuk meletakkan titik.
 
 ## Empat cara menulis titik
 
@@ -49,4 +49,4 @@ Apabila kursor dikunci pada sinar penjejakan sudut, menaip nombor memberi jarak 
 
 ---
 
-*Berkaitan: [Penjejakan jarak](../distance-tracking/) untuk menaip panjang di sepanjang arah yang dikunci, dan [Vector Pins](../vector-pins/) untuk mengukur dari titik yang dipin.*
+*Berkaitan: [Penjejakan jarak](../distance-tracking/) untuk menaip panjang di sepanjang arah yang dikunci, dan [Penjejakan snap objek](../vector-pins/) untuk mengukur dari titik yang dipin.*

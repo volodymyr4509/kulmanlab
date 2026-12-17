@@ -35,7 +35,7 @@ KulmanLab jäsentää seuraavat DXF-entiteettityypit:
 | Circle | `CIRCLE` | |
 | Arc | `ARC` | |
 | Ellipse | `ELLIPSE` | |
-| Polyline | `LWPOLYLINE` | |
+| Polyline | `LWPOLYLINE`, `POLYLINE` | Monikulmio- ja monitahoverkot ohitetaan |
 | Spline | `SPLINE` | |
 | Piste | `POINT` | |
 | Text | `TEXT`, `MTEXT` | |
@@ -46,7 +46,7 @@ KulmanLab jäsentää seuraavat DXF-entiteettityypit:
 | Block Reference | `INSERT` | Piirretään niin kuin tiedosto sen tallensi: attribuuttien arvot näkyvät, dynaamisen lohkon tilan piilottamat entiteetit jätetään pois |
 | Solid | `SOLID` | Kolmi- tai nelikulmainen tasainen täyttö, kuten mittakaavapalkin mustat osat |
 
-Tasomääritykset ja linetype-taulukot tuodaan myös DXF-tiedostosta, kun niitä on olemassa.
+Tasomääritykset, linetype-taulukot sekä teksti-, viitenuoli- ja mittatyylit tuodaan myös DXF-tiedostosta, kun niitä on olemassa.
 
 Myös layoutit tuodaan, kukin omalla paperikoollaan, näkymäikkunoillaan ja entiteeteillään, ja niiden välilehdet avautuvat tiedoston omassa järjestyksessä. Layoutiin piirretty — nimiö, kehys, huomautukset — pysyy siinä layoutissa eikä päädy mallitilaan.
 
@@ -60,7 +60,7 @@ Piirustus tallennetaan automaattisesti selaimen tallennustilaan (IndexedDB) tuon
 
 ## Mitä nykyiselle piirustukselle tapahtuu
 
-Tuominen korvaa nykyisen piirtoalueen. Yhdistämistä tai lisäämistä ei tapahdu. Jos sinulla on tallentamattomia muutoksia, [vie](../export-manager/) nykyinen piirustus ensin.
+Tuominen korvaa nykyisen piirtoalueen. Yhdistämistä tai lisäämistä ei tapahdu. Avoinna ollut piirustus on jo tallennettu selaimen tallennustilaan, ja sen voi avata uudelleen [File Managerista](../file-manager/).
 
 ## Käynnistyksessä
 

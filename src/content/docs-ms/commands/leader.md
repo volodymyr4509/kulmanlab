@@ -96,4 +96,4 @@ Lihat [Text Editor — mod kaya](../../interface/text-editor/#mod-kaya) untuk ru
 
 ## Keserasian DXF
 
-KulmanLab membaca dan menulis entiti `MLEADER` serta rekod `MLEADERSTYLE` bernama. Mata anak panah, lengan, geometri pendaratan, teks, lekatan, putaran, bingkai dan gaya berkaitan dikekalkan apabila disokong DXF. Urus nilai lalai penunjuk baharu melalui [LeaderStyle](../leader-style/).
+KulmanLab membaca dan menulis entiti `MULTILEADER` serta rekod `MLEADERSTYLE` bernama. Kepala anak panah, lengan, geometri pendaratan, kandungan dan pemformatan teks, lampiran, putaran dan bingkai dikekalkan setakat yang disokong oleh DXF. Penunjuk tidak dipautkan kepada gaya bernama: penunjuk yang dieksport merujuk `Standard`.

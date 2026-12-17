@@ -13,9 +13,9 @@ order: 2
 ## Görünüm penceresi kopyalama
 
 1. Bir kâğıt yerleşimi sekmesine geçin.
-2. İsterseniz önceden seçmek için bir görünüm penceresine tıklayın.
-3. Terminale `GörünümPenceresiKopyala` yazın veya araç çubuğundaki **Görünüm penceresini kopyala** düğmesine tıklayın.
-4. Önceden seçilen yoksa kopyalanacak **görünüm penceresine tıklayın**.
+2. İsterseniz önceden seçmek için bir görünüm penceresinin kenarlığına tıklayın.
+3. Terminale `GörünümPenceresiKopyala` yazın veya soldaki Viewport panelinde **Görünüm penceresini kopyala** düğmesine tıklayın.
+4. Önceden pencere seçilmediyse kopyalanacak **pencerenin kenarlığına tıklayın**.
 5. **Temel noktaya tıklayın** — yer değiştirmenin referansı. Ya da kesin koordinat için `X,Y` yazıp **Enter** tuşuna basın.
 6. **Hedefe tıklayın** — görünüm penceresi temel→hedef kaymasına yerleştirilir. Koordinat girişi veya açı kilidi de kullanılabilir.
 

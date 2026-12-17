@@ -37,9 +37,9 @@ Sa halip na mag-click, mag-type ng eksaktong posisyon para sa anumang fit point:
 | Key | Aksyon |
 |-----|--------|
 | `0`–`9`, `.`, `-` | Simulan ang X coordinate entry |
-| `,` | I-lock ang X at lumipat sa Y entry |
+| `,` o `Space` | I-lock ang X at lumipat sa pagpasok ng Y |
 | `Backspace` | Burahin ang huling na-type na character |
-| `Enter` / `Space` | Kumpirmahin ang na-type na coordinate (Enter lang), o tapusin ang spline kung walang isinasagawang input at mayroon nang ≥ 2 punto |
+| `Enter` / `Space` | Kumpirmahin ang na-type na coordinate, o tapusin ang spline kung walang input na isinasagawa at may ≥ 2 punto |
 | `Escape` | Itapon ang lahat ng punto at magsara |
 
 ## Grip Editing — Pagbabago ng Hugis sa Pamamagitan ng Fit Points
@@ -66,12 +66,12 @@ Walang grip para sa "ilipat ang buong spline." Para ilipat ang kabuuang spline, 
 
 | Command | Ano ang mangyayari sa spline |
 |---------|---------------------------|
-| [Move](../move/) | Inililipat ang lahat ng fit point at ang muling kinalkulang CV sa parehong displacement |
+| [Move](../move/) | Inililipat ang lahat ng fit point at CV sa parehong displacement |
 | [Copy](../copy/) | Gumagawa ng identikal na spline sa bagong posisyon |
 | [Rotate](../rotate/) | Iniikot ang lahat ng fit point sa paligid ng piniling base point |
 | [Mirror](../mirror/) | Sinasalamin ang lahat ng fit point sa kabilang panig ng mirror axis |
 | [Scale](../scale/) | Pantay na sinu-scale ang lahat ng fit point mula sa base point |
-| [Trim](../trim/) | Pinuputol ang spline sa mga intersection nito — bawat piraso ay ang parehong kurba sa mas maliit na bahagi nito |
+| [Trim](../trim/) | Pinuputol ang spline sa mga interseksyon nito — bawat piraso ay parehong kurba sa mas maikling bahagi, at isang control-vertex spline na walang fit point |
 | [Offset](../offset/) | Gumagawa ng spline sa takdang distansya mula rito |
 | [Delete](../delete/) | Tinatanggal ang spline |
 
@@ -87,13 +87,13 @@ Sinusuportahan ng mga spline ang **Trim** at **Offset**, ngunit hindi ang **Exte
 | Layer | `0` | Layer assignment |
 | Linetype | ByLayer | Named linetype pattern |
 | Linetype Scale | 1 | Scale factor ng linetype pattern |
-| Thickness | 0 | Extrusion thickness |
+| Lineweight | ByLayer | Kapal ng stroke sa screen at sa print |
 
 **Geometry**
 
 | Property | Kahulugan |
 |----------|---------|
-| Degree | Polynomial degree — palaging 3 (cubic) |
+| Degree | Degree ng polynomial — 3 (cubic) para sa spline na iginuhit ng command na ito; pinananatili ng na-import na spline ang sarili nito |
 | Fit Points | Coordinates ng lahat ng na-click na pass-through na punto |
 | Control Vertices | Sa loob na kinalkulang CV na ginagamit para i-render ang curve |
 
@@ -108,4 +108,4 @@ Sinusuportahan ng mga spline ang **Trim** at **Offset**, ngunit hindi ang **Exte
 
 ## DXF — SPLINE Entity (Fit-Point na Form)
 
-Nase-save ang mga fit spline bilang `SPLINE` entities sa DXF file, na iniimbak ang parehong fit point coordinates at ang kinalkulang control vertices. Naka-set ang `splineFlag` sa `8` (fit-point spline) para malaman ng application na nag-re-reload kung aling set ng puntos ang ipapakita bilang editable na grips. Lahat ng properties — color, layer, linetype, linetype scale, at thickness — nagra-round-trip nang walang nawawala. Ang mga DXF application na sumusuporta sa fit-point na spline (LibreCAD, FreeCAD) ay ipapakita ang fit points bilang pangunahing editable na data.
+Sine-save ang mga fit spline bilang `SPLINE` entity sa DXF file, na nag-iimbak ng coordinates ng fit point at ng mga nakalkulang control vertex. Napapanatili ang mga fit point sa pag-reload, kaya sila pa rin ang mae-edit na grip. Lahat ng property — kulay, layer, linetype, linetype scale at lineweight — ay naibabalik nang walang nawawala. Ipinapakita ng mga DXF application na sumusuporta sa fit-point spline (LibreCAD, FreeCAD) ang mga fit point bilang pangunahing mae-edit na data.

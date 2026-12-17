@@ -1,6 +1,6 @@
 ---
 title: Hatch Manager-kommando — Bla gjennom og last opp .pat-mønstre
-description: Hatch Manager-kommandoen åpner en dialog for å bla gjennom hatch-mønstre med en live swatch-forhåndsvisning, og for å laste opp dine egne .pat-mønsterfiler. Opplastede filer lagres i nettleseren og overskygger innebygde mønstre med samme navn.
+description: Hatch Manager-kommandoen åpner en dialog for å bla gjennom hatch-mønstre med en live swatch-forhåndsvisning, og for å laste opp dine egne .pat-mønsterfiler. Opplastede mønstre lagres i nettleseren og overskygger innebygde mønstre med samme navn.
 keywords: [hatch manager, tilpasset hatch-mønster CAD, last opp pat-fil, acad.pat, hatch-mønsterbibliotek, ANSI31, kulmanlab]
 group: style
 order: 4
@@ -12,7 +12,7 @@ Kommandoen `Skraveringsbehandler` åpner en dialog for å bla gjennom hatch-møn
 
 ## Åpne Hatch Manager
 
-Skriv `Skraveringsbehandler` i terminalen. Dette er atskilt fra mønstervelgeren som åpnes når du klikker på **Pattern**-chipen til en hatch — velgeren velger et mønster for én hatch, Hatch Manager er der du legger til eller fjerner `.pat`-filer.
+Skriv `Skraveringsbehandler` i terminalen, eller klikk **Skraveringsbehandler** nederst i mønstervelgeren. Dette er atskilt fra mønstervelgeren som åpnes når du klikker på **Pattern**-chipen til en hatch — velgeren velger et mønster for én hatch, Hatch Manager er der du legger til eller fjerner `.pat`-filer.
 
 ## Mønstergrupper
 
@@ -29,7 +29,7 @@ Klikk på et hvilket som helst mønster i listen (eller bruk `↑`/`↓`) for å
 2. Velg en `.pat`-fil — det vanlige hatch-mønsterformatet. En enkelt fil definerer ofte mange navngitte mønstre samtidig; de vises alle som separate oppføringer i gruppen **User**, listet etter navn. Selve filen tas ikke vare på.
 3. Mønstrene lagres permanent i nettleseren (IndexedDB) og lastes automatisk inn på nytt neste gang du åpner KulmanLab CAD.
 
-Å laste opp en fil som definerer et mønster med samme navn som et innebygd, **overskygger** standarden — dette er den støttede måten å få Autodesks offisielle mønsterdefinisjoner på: last opp en ekte `acad.pat`, og versjonene dens av ANSI31 og de andre standardnavnene overtar fra KulmanLabs egne tilnærminger.
+Å laste opp en fil som definerer et mønster med samme navn som et innebygd, **overskygger** standarden — dette er den støttede måten å få autoritative mønsterdefinisjoner på: last opp en ekte `acad.pat`, og versjonene dens av ANSI31 og de andre standardnavnene overtar fra KulmanLabs egne tilnærminger.
 
 Hvis en tegning refererer til et mønsternavn som ikke finnes i biblioteket ditt — importert fra en DXF som brukte et mønster fra en `acad.pat` du ikke har lastet opp — gjengis hatchen likevel, med `ANSI31` som erstatning, i stedet for å falle tilbake til en flat, mønsterløs fylling.
 
@@ -46,5 +46,5 @@ Klikk på **×** ved siden av et mønster i **User**-gruppen for å fjerne det. 
 
 ## Relaterte kommandoer
 
-- [Hatch](../hatch/) — fyller et klikket område med det for øyeblikket valgte mønsteret
+- [Hatch](../hatch/) — fyller et klikket område med mønsteret sist valgt i mønstervelgeren
 - [Font Manager](../font-manager/) — samme opplastings-/blaingsmønster, for tilpassede skrifttyper i stedet for hatch-mønstre

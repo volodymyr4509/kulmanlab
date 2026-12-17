@@ -12,7 +12,7 @@ Komanda `DimensionAngular` padeda brėžinyje **kampinio matmens** lanko anotaci
 
 ## Kaip aktyvuoti
 
-Spustelėkite įrankių juostos mygtuką **Dimension Angular** Annotate skydelyje arba terminale įveskite `DimensionAngular`.
+Spustelėkite įrankių juostos mygtuką **Dimension Angular** Annotate skydelyje arba terminale įveskite `DimensionAngular` (arba `dan`).
 
 ## Trys įvesties režimai
 
@@ -46,7 +46,7 @@ Lygiagrečios linijos negali sudaryti kampinio matmens; jei linijos nesikerta, k
 ## Elgsenos detalės
 
 - Matmens lankas visada braižomas toje viršūnės pusėje, kurioje jį padedate — perkelkite žymeklį per viršūnę, kad persijungtumėte į papildomą kampą.
-- Išmatuotas kampas rodomas laipsniais ir atsinaujina gyvai judinant žymeklį padedant.
+- Išmatuotas kampas užrašomas dabartinio stiliaus kampų vienetų formatu (numatytai dešimtainiais laipsniais) ir atsinaujina gyvai judinant žymeklį padedant.
 - Gauta anotacija yra pilnas `DimensionAngular` objektas, saugomas dabartiniame sluoksnyje. Jo išvaizdos savybes (rodyklės dydis, teksto aukštis, pratęsimo linijos ilgis) galima koreguoti Properties skydelyje.
 - Kampiniai matmenys eksportuojami tiek į JSON, tiek į DXF, DXF rašomi kaip standartiniai `DIMENSION` objektai.
 

@@ -13,9 +13,9 @@ Umarnin `KwafaTagarKallo` yana kwafin viewport zuwa sabon matsayi, yana kiyaye g
 ## Kwafin viewport
 
 1. Sauya zuwa lasifikar layout na takarda.
-2. Idan kana so, danna viewport don zaɓen ta tukuna.
-3. Rubuta `KwafaTagarKallo` a tashar umarni ko danna maɓallin kayan aiki na **Viewport Copy**.
-4. Idan ba a zaɓi viewport tukuna ba, **danna viewport** don kwafi.
+2. Idan kana so, danna iyakar viewport don zaɓen ta tukuna.
+3. Rubuta `KwafaTagarKallo` a tashar umarni ko danna maɓallin **Kwafa tagar kallo** a panel ɗin Tagar kallo a hagu.
+4. Idan ba a zaɓi viewport tukuna ba, **danna iyakar viewport** don kwafi.
 5. **Danna tabon tushe** — ma'anar don motsi. Ko rubuta `X,Y` ka danna **Enter** don daidaitawa madaidaiciya.
 6. **Danna manufa** — ana sanya viewport a nisan tushe→manufa. Ko yi amfani da shigar da daidaitawa / kulle-kusurwa.
 

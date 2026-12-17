@@ -23,8 +23,8 @@ Het dialoogvenster opent als een zwevend paneel; er hoeft vooraf niets geselecte
 |-------|---------------------|
 | Name | De naam van de laag, alleen-lezen weergegeven in de tabel (eenmalig ingesteld bij het aanmaken) |
 | Freeze | Verbergt de entiteiten van de laag en sluit ze uit van selectie tot ze wordt ontdooid |
-| Lock | Voorkomt dat entiteiten op de laag worden bewerkt, zonder ze te verbergen |
-| Plot | Of de entiteiten van de laag worden opgenomen bij afdrukken of exporteren naar PDF |
+| Lock | Voorkomt dat entiteiten op de laag worden geselecteerd of bewerkt, zonder ze te verbergen; ze worden vervaagd getekend |
+| Plot | Of de entiteiten van de laag in de uitvoer van [Print Manager](../print-manager/) komen (PNG, JPEG, WebP of PDF) |
 | Color | De ACI-kleur van de laag — klik op het kleurvlak om de kleurkiezer te openen |
 | Lineweight | De lijndikte van de laag — klik op de chip om de lijndiktekiezer te openen |
 | Linetype | Het streepjespatroon van de laag — klik op de chip om de lijntypekiezer te openen |
@@ -37,9 +37,9 @@ Freeze, Lock of Plot omschakelen heeft direct effect — er is geen aparte opsla
 1. Klik op **+ Add Layer** onderaan de tabel.
 2. Typ een naam en druk op **Enter** om te bevestigen, of **Escape** om te annuleren.
 
-Laagnamen mogen letters, cijfers, spaties en `_`, `-`, `$` bevatten. Een lege naam, een naam die al in gebruik is, of een naam met een ander teken wordt afgewezen met een inline foutmelding, en de rij blijft open voor een nieuwe poging.
+Laagnamen mogen Latijnse letters, cijfers, spaties en `_`, `-`, `$` bevatten. Een naam die al in gebruik is of een ander teken bevat, wordt afgewezen met een inline foutmelding, en een lege naam wordt genegeerd; in beide gevallen blijft de rij open voor een nieuwe poging.
 
-Nieuwe lagen starten **ontdooid, ontgrendeld, plotbaar**, met kleur 7 (wit/zwart), lijndikte Default en lijntype Continuous — dezelfde standaardwaarden die [Import](../import/) toekent aan laag `0` in een lege tekening.
+Nieuwe lagen starten **ontdooid, ontgrendeld, plotbaar**, met kleur 7 (wit/zwart), lijndikte Default en lijntype Continuous — dezelfde instellingen als laag `0` in een [nieuw bestand](../new-file/).
 
 ## Een laag verwijderen
 
@@ -51,7 +51,7 @@ Elke rij eindigt met een **✕**-knop die de laag uit de tekening haalt. Verwijd
 | De laag is aan minstens één entiteit toegewezen | Uitgeschakeld — *Cannot delete: assigned to at least one entity* |
 | Laag `0` | Helemaal geen knop |
 
-**"In gebruik" geldt voor de hele tekening**, niet alleen voor wat je op dat moment ziet. Een entiteit op een layout (papierruimte) telt precies zo zwaar als een in modelruimte, dus een laag kan op het scherm leeg lijken en zich toch niet laten verwijderen. Bevroren lagen vormen geen uitzondering: bevriezen verbergt entiteiten maar heft hun toewijzing niet op, dus een bevroren laag met entiteiten blijft onverwijderbaar.
+**"In gebruik" geldt voor de hele tekening**, niet alleen voor wat je op dat moment ziet. Een entiteit op een layout (papierruimte) telt precies zo zwaar als een in modelruimte, dus een laag kan op het scherm leeg lijken en zich toch niet laten verwijderen. Bevroren lagen vormen geen uitzondering: bevriezen verbergt entiteiten maar heft hun toewijzing niet op, dus een bevroren laag met entiteiten blijft onverwijderbaar. Entiteiten binnen blokdefinities tellen niet mee.
 
 Laag `0` kan nooit verwijderd worden. Het is de terugvallaag die elke tekening gegarandeerd heeft, dus de knop wordt er helemaal niet voor getekend in plaats van uitgeschakeld getoond.
 

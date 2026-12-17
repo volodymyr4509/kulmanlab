@@ -8,11 +8,11 @@ order: 10
 
 # Polygon
 
-Kommandoen `polygon` tegner en regulær polygon — alle sider og vinkler er ens — med 3 til 1024 sider. Skriv `polygon` i terminalen. Resultatet er en **lukket `LWPOLYLINE`**, så når den er placeret, opfører den sig som enhver anden [Polyline](../polyline/), og alle polylinje-redigeringer gælder.
+Kommandoen `polygon` tegner en regulær polygon — alle sider og vinkler er ens — med 3 til 1024 sider. Skriv `polygon` i terminalen eller klik på **Polygon** i figurpanelet. Resultatet er en **lukket `LWPOLYLINE`**, så når den er placeret, opfører den sig som enhver anden [Polyline](../polyline/), og alle polylinje-redigeringer gælder.
 
 ## Tegn en polygon
 
-1. Skriv `polygon` i terminalen og indtast **antal sider** — et helt tal fra 3 til 1024 — og tryk **Enter** eller **Space**. Prompten er forudfyldt med det sidst brugte antal (4 første gang); begynd at skrive for at erstatte det. Alt andet afvises og bliver stående i prompten, så du kan rette.
+1. Start `polygon` og indtast **antal sider** — et helt tal fra 3 til 1024 — og tryk **Enter** eller **Space**. Prompten er forudfyldt med det sidst brugte antal (4 første gang); begynd at skrive for at erstatte det. Alt andet afvises og bliver stående i prompten, så du kan rette.
 2. **Klik på centrum**, eller skriv `X,Y` og tryk **Enter** for en nøjagtig koordinat. Tryk `S` først for i stedet at starte fra en kant (se nedenfor).
 3. **Klik på radius** — polygonen vises live — eller skriv radius og tryk **Enter** eller **Space**.
 4. Polygonen placeres, og kommandoen afsluttes.

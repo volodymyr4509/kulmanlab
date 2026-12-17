@@ -12,8 +12,8 @@ O comando `AdicionarBraçoChamada` adiciona um novo braço com ponta de seta a u
 
 ## Adicionando um braço
 
-1. Digite `AdicionarBraçoChamada` no terminal.
-2. **Clique em um multileader existente** para selecioná-lo.
+1. Digite `AdicionarBraçoChamada` no terminal ou clique no botão **Adicionar braço chamada** na barra de ferramentas.
+2. **Clique em um multileader existente** para selecioná-lo. Se exatamente um multileader já estiver selecionado, este passo é ignorado.
 3. **Clique na nova ponta da seta**, ou digite `X,Y` e pressione **Enter** para uma coordenada exata. Uma linha de prévia é exibida do cursor ao dogleg do leader.
 
 O braço é posicionado e o comando permanece na mesma chamada, então cada novo ponto acrescenta outro braço a ela. Pressione **Enter** ou **Espaço** para terminar depois de adicionar pelo menos um braço, ou **Escape** a qualquer momento. Para trabalhar em outra chamada, execute o comando novamente.
@@ -48,7 +48,7 @@ Em vez de clicar, você pode digitar uma posição exata:
 
 ## Notas
 
-- Apenas entidades **Multileader** podem ser selecionadas — clicar em qualquer outro tipo de entidade não faz nada.
+- Apenas entidades **Multileader** podem ser selecionadas — clicar em qualquer outra coisa apenas registra que nenhum leader foi encontrado.
 - O novo braço parte do dogleg existente; você escolhe apenas onde vai a ponta da seta.
 - Não há limite para o número de braços que um multileader pode ter.
 

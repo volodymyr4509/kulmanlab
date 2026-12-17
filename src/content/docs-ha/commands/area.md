@@ -8,7 +8,7 @@ order: 4
 
 # Area
 
-Umarnin `Fili` yana auna fili da kewaye na polygon da aka bayyana ta tabo uku ko fiye da aka danna, kuma yana buga sakamako biyu a tashar umarni har zuwa lambobi 4 bayan digit. Shine umarnin awo na uku, tare da [Distance](../distance/) (tsawon layi madaidaici) da [Angle](../angle/) (kusurwar ciki a wata kusurwa).
+Umarnin `Fili` yana auna fili da kewaye na polygon da aka bayyana ta tabo uku ko fiye da aka danna, kuma yana buga sakamako biyu a tashar umarni har zuwa lambobi 4 bayan digit. Umarnin da ke tare da shi su ne [Auna](../measure/),  [Distance](../distance/) (tsawon layi madaidaici) da [Angle](../angle/) (kusurwar ciki a wata kusurwa).
 
 ## Yanayin auna fili
 
@@ -85,7 +85,7 @@ Maimakon dannawa, rubuta madaidaicin matsayi ga kowace vertex:
 | `0`–`9`, `.`, `-` | Fara shigar da daidaitawar X, ko shigarwar tsawon gefe yayin kulle-kusurwa |
 | `,` | Kulle X ka koma shigar da Y |
 | `Backspace` | Share tsohon harafi na ƙarshe da aka rubuta |
-| `Enter` / `Space` | Tabbatar da daidaitawa ko tsawo da aka rubuta (Enter kawai); da vertices 3+ ba tare da shigarwar da ke jira ba, yana rufe polygon |
+| `Enter` / `Space` | Tabbatar da daidaitawa ko tsawo da aka rubuta; da vertices 3+ ba tare da shigarwar da ke jira ba, yana rufe polygon |
 | `Escape` | Kammala umarnin; ana watsar da vertices da aka sanya zuwa yanzu |
 
 ## Bayanan ƙari

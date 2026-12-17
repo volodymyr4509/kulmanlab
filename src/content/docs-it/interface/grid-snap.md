@@ -12,14 +12,14 @@ Due pulsanti nella barra di controllo consentono di sovrapporre una griglia di r
 
 | Pulsante | Cosa fa |
 |----------|---------|
-| **Griglia** | Mostra una griglia visiva a punti o linee sul canvas |
-| **Snap** | Blocca il cursore al punto della griglia più vicino quando nessuno snap geometrico è più vicino |
+| **Griglia** (*Mostra griglia*) | Mostra una griglia di linee sul canvas |
+| **Snap** (*Snap alla griglia*) | Blocca il cursore al punto della griglia più vicino quando non si applica alcuno snap geometrico, e mostra quei punti come puntini |
 
-I due pulsanti sono indipendenti — puoi mostrare la griglia senza snap, fare snap senza mostrare la griglia, o usarli entrambi insieme.
+I due pulsanti sono indipendenti: puoi mostrare la griglia senza snap, o fare snap con Griglia disattivata. Finché Snap è attivo, i suoi puntini vengono mostrati in ogni caso.
 
 ## Abilitare griglia e snap
 
-Clicca **Griglia** o **Snap** nella barra di controllo. Lo stato attivo è evidenziato. Le impostazioni persistono tra le sessioni. **Griglia** è attiva e **Snap** disattivato all'inizio. Entrambi si trovano anche nel gruppo **Griglia** della finestra [Impostazioni disegno](../../commands/object-snap-settings/), dove sono trattati anche gli snap ad oggetto, compreso l'interruttore **Snap ad oggetto**, **F3**.
+Clicca il pulsante **Mostra griglia** o **Snap alla griglia** nella barra di controllo (i pulsanti sono simboli; passaci sopra per vederne il nome). Lo stato attivo è evidenziato. Le impostazioni persistono tra le sessioni. **Griglia** è attiva e **Snap** disattivato all'inizio. Entrambi si trovano anche nel gruppo **Griglia** della finestra [Impostazioni disegno](../../commands/object-snap-settings/), dove sono trattati anche gli snap ad oggetto, compreso l'interruttore **Snap ad oggetto**, **F3**.
 
 Quando lo **Snap** è attivo, la griglia passa automaticamente dalla visualizzazione a linee a **punti** — i punti segnano i punti esatti su cui il cursore si aggancerà.
 
@@ -45,8 +45,8 @@ Questo significa che puoi disegnare con lo snap alla griglia attivo e comunque a
 ## Modalità layout
 
 - **Spazio modello** — i punti o le linee riempiono l'intera area del canvas visibile.
-- **Spazio layout (carta)** — i punti sono ritagliati al rettangolo del foglio e non si estendono oltre.
-- **All'interno di una finestra di visualizzazione** — la griglia segue il sistema di coordinate del modello alla scala della finestra, quindi i punti si allineano alle stesse unità modello indipendentemente dall'ingrandimento della finestra.
+- **Spazio layout (carta)** — con Snap attivo, i puntini coprono il rettangolo del foglio, spaziati e agganciati in unità carta. Con la sola Griglia attiva, il foglio non ha griglia.
+- **Finestre di visualizzazione** — con Griglia attiva e Snap disattivato, ogni finestra mostra linee di griglia in coordinate modello alla scala della finestra.
 
 ## Flusso di lavoro tipico
 

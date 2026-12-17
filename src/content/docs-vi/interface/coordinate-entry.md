@@ -1,6 +1,6 @@
 ---
 title: "Nhập tọa độ — gõ điểm chính xác, tương đối và cực"
-description: "Bất cứ khi nào một lệnh hỏi điểm, hãy gõ thay vì nhấp: X,Y cho vị trí chính xác, @X,Y để đo từ điểm cuối, và khoảng cách<góc cho điểm cực. Nút Rel làm mọi điểm gõ vào bắt đầu ở dạng tương đối."
+description: "Khi một lệnh hỏi điểm, hãy gõ thay vì nhấp: X,Y cho vị trí chính xác, @X,Y để đo từ điểm cuối, và khoảng cách<góc cho điểm cực. Nút Rel làm mọi điểm gõ vào bắt đầu ở dạng tương đối."
 keywords: ["nhập tọa độ CAD", "tọa độ tương đối CAD", "tọa độ cực CAD", "coordinate entry", "kulmanlab"]
 group: interface
 order: 8
@@ -8,7 +8,7 @@ order: 8
 
 # Nhập tọa độ
 
-Bất cứ khi nào một lệnh hỏi điểm — điểm đầu của [Line](../../commands/line/), góc của [Rectangle](../../commands/rectangle/), điểm gốc của [Move](../../commands/move/), hay một grip bạn đang kéo — bạn đều có thể gõ thay vì nhấp. Bắt đầu gõ một số và terminal hiển thị những gì bạn gõ; nhấn **Enter** hoặc **Space** để đặt điểm.
+Hầu hết các lệnh hỏi điểm — điểm đầu của [Line](../../commands/line/), góc của [Rectangle](../../commands/rectangle/), điểm gốc của [Move](../../commands/move/), hay một grip bạn đang kéo — đều cho phép gõ thay vì nhấp. Một số ít chỉ nhận nhấp chuột, như [Clipboard Paste](../../commands/clipboard-paste/), [Hatch](../../commands/hatch/) và việc đặt kích thước góc, bán kính, đường kính. Bắt đầu gõ một số và terminal hiển thị những gì bạn gõ; nhấn **Enter** hoặc **Space** để đặt điểm.
 
 ## Bốn cách viết một điểm
 
@@ -49,4 +49,4 @@ Khi con trỏ bị khóa vào một tia theo dõi góc, gõ một số cho kho�
 
 ---
 
-*Liên quan: [Theo dõi khoảng cách](../distance-tracking/) để gõ độ dài dọc theo hướng đã khóa, và [Vector Pins](../vector-pins/) để đo từ một điểm đã ghim.*
+*Liên quan: [Theo dõi khoảng cách](../distance-tracking/) để gõ độ dài dọc theo hướng đã khóa, và [Theo dõi bắt điểm đối tượng](../vector-pins/) để đo từ một điểm đã ghim.*

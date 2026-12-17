@@ -1,6 +1,6 @@
 ---
 title: Selector de Tipo de Línea — Controlar Patrones de Guiones
-description: El selector de tipo de línea en la barra de herramientas de KulmanLab CAD establece el patrón de guiones aplicado a todas las nuevas entidades dibujadas. Admite todos los tipos de línea cargados desde el archivo DXF actual más las opciones integradas ByLayer, ByBlock y Continuous.
+description: El selector de tipo de línea en la barra de herramientas de KulmanLab CAD establece el patrón de guiones aplicado a todas las nuevas entidades dibujadas. Admite todos los tipos de línea cargados desde el archivo DXF actual más los tipos integrados PorCapa (ByLayer) y Continuous.
 keywords: [tipo de línea CAD, patrón de guiones, línea discontinua, tipo de línea DXF, tipo de línea ByLayer, kulmanlab]
 group: interface
 order: 4
@@ -15,9 +15,8 @@ El chip de **linetype** en la barra de herramientas controla el patrón de guion
 | Valor | Significado |
 |-------|-------------|
 | **From Layer** | La entidad hereda el tipo de línea definido en su capa. Se muestra como `ByLayer` en DXF. |
-| **ByBlock** | La entidad hereda el tipo de línea del bloque al que pertenece. No tiene efecto visible fuera de un bloque. |
 | **Continuous** | Línea sólida continua — sin patrón de guiones. |
-| **Tipos de línea con nombre** | Cualquier tipo de línea cargado desde el archivo DXF actual (p. ej. `DASHED`, `CENTER`, `HIDDEN`, `PHANTOM`, …). El desplegable muestra una vista previa en vivo de cada patrón y su cadena de definición. |
+| **Tipos de línea con nombre** | Cualquier tipo de línea discontinuo del dibujo (p. ej. `DASHED`, `CENTER`, `HIDDEN`, `PHANTOM`, …). El desplegable muestra una vista previa en vivo de cada patrón y su cadena de definición. |
 
 ## Cómo se aplica
 
@@ -31,10 +30,10 @@ Cada entidad también tiene una propiedad **Linetype Scale** (predeterminado `1`
 
 ## Tipos de línea disponibles
 
-El desplegable lista solo los tipos de línea presentes en el archivo DXF cargado actualmente. Un archivo recién creado contiene solo `ByLayer`, `ByBlock` y `Continuous`. Al importar un archivo DXF, todos los tipos de línea definidos en la tabla `$LTYPE` del archivo quedan disponibles.
+El desplegable lista los tipos de línea del dibujo actual. Un dibujo nuevo ya tiene el conjunto estándar — de `ACAD_ISO02W100` a `ACAD_ISO15W100`, y `BORDER`, `CENTER`, `DASHDOT`, `DASHED`, `DIVIDE`, `DOT`, `HIDDEN` y `PHANTOM` con sus tamaños `2` y `X2`. Al importar un DXF, los tipos de línea de su tabla `LTYPE` van primero, seguidos de los estándar que el archivo no nombra.
 
-Si necesitas un tipo de línea específico (p. ej. `DASHED2`) que no está en la lista, importa un archivo DXF que lo contenga — el tipo de línea aparecerá entonces en el selector para la sesión actual.
+Si necesitas un tipo de línea que no está en la lista, importa un archivo DXF que lo contenga — aparecerá en el selector para ese dibujo.
 
 ## Compatibilidad con DXF
 
-Los nombres de tipos de línea se almacenan como cadenas en los registros de entidades. `ByLayer` y `ByBlock` son los valores centinela estándar de DXF. Todos los tipos de línea con nombre y sus patrones de guiones se conservan exactamente al exportar y se conservan sin pérdida en LibreCAD, FreeCAD y otras aplicaciones compatibles con DXF.
+Los nombres de tipos de línea se almacenan como cadenas en los registros de entidades. `ByLayer` y `ByBlock` son los valores centinela estándar de DXF. Los tipos de línea con nombre y sus patrones de guiones, huecos y puntos se conservan al exportar. Las formas o el texto incrustados en un tipo de línea complejo no.

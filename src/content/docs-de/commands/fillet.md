@@ -15,7 +15,7 @@ Fillet funktioniert mit **Line-, Arc-, Circle- und Polyline**-Elementen — eins
 ## Fillet verwenden
 
 1. Geben Sie `Abrunden` im Terminal ein oder klicken Sie auf die Schaltfläche **Fillet** in der Symbolleiste.
-2. **Fillet-Radius eingeben** und **Enter** drücken.
+2. **Fillet-Radius eingeben** und **Enter** drücken. Beim nächsten Mal ist der letzte Radius vorausgefüllt — drücken Sie **Enter**, um ihn zu übernehmen, oder geben Sie einen neuen ein.
 3. **Erste Linie, Bogen, Kreis oder Polylinien-Segment klicken** — der geklickte Bereich bestimmt, welche Seite eines Schnittpunkts behalten wird.
 4. **Über das zweite Element hovern** — eine gestrichelte Bogenvorschau zeigt das resultierende Fillet. Bewegen Sie den Mauszeiger auf die Seite, die Sie behalten möchten.
 5. **Klicken**, um anzuwenden.
@@ -53,7 +53,7 @@ Der eingefügte oder verlängerte Bogen übernimmt die aktuellen Einstellungen f
 
 ## Ecken ohne echten Winkel zum Abrunden
 
-Wenn sich die beiden gewählten Segmente an einem gemeinsamen Eckpunkt bereits tangential treffen — eine gerade Polylinien-Ecke, oder eine Linie, die glatt in ein tangential fortgesetztes Bogensegment übergeht — gibt es keine echte Ecke, die ein Kreis abrunden könnte. Fillet erkennt dies und verweigert die Aktion mit `cannot fillet: no tangent circle fits there`, anstatt eine unerwünschte Schleife zu zeichnen.
+Wenn sich die beiden gewählten Segmente an einem gemeinsamen Eckpunkt bereits tangential treffen — eine gerade Polylinien-Ecke, oder eine Linie, die glatt in ein tangential fortgesetztes Bogensegment übergeht — gibt es keine echte Ecke, die ein Kreis abrunden könnte. Fillet erkennt dies und verweigert die Aktion mit `Abrunden nicht möglich, hier passt kein Tangentenkreis`, anstatt eine unerwünschte Schleife zu zeichnen.
 
 ## Tastaturübersicht
 

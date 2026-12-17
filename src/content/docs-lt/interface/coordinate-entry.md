@@ -1,6 +1,6 @@
 ---
 title: "Koordinačių įvedimas — tikslūs, santykiniai ir poliniai taškai"
-description: "Kur komanda prašo taško, įveskite jį užuot spustelėję: X,Y tiksliai padėčiai, @X,Y matuoti nuo paskutinio taško ir atstumas<kampas poliniam taškui. Jungiklis Rel kiekvieną įvestą tašką pradeda kaip santykinį."
+description: "Ten, kur komanda prašo taško, įveskite jį užuot spustelėję: X,Y tiksliai padėčiai, @X,Y matuoti nuo paskutinio taško ir atstumas<kampas poliniam taškui. Jungiklis Rel kiekvieną įvestą tašką pradeda kaip santykinį."
 keywords: ["koordinačių įvedimas CAD", "santykinės koordinatės CAD", "polinės koordinatės CAD", "coordinate entry", "kulmanlab"]
 group: interface
 order: 8
@@ -8,7 +8,7 @@ order: 8
 
 # Koordinačių įvedimas
 
-Kur komanda prašo taško — [Line](../../commands/line/) pradžios, [Rectangle](../../commands/rectangle/) kampo, [Move](../../commands/move/) bazinio taško ar rankenėlės, kurią tempiate — galite jį įvesti užuot spustelėję. Pradėkite rašyti skaičių, ir terminalas rodys, ką rašote; paspauskite **Enter** arba **Space**, kad padėtumėte tašką.
+Dauguma komandų, prašančių taško — [Line](../../commands/line/) pradžios, [Rectangle](../../commands/rectangle/) kampo, [Move](../../commands/move/) bazinio taško ar rankenėlės, kurią tempiate — leidžia jį įvesti užuot spustelėjus. Kelios priima tik spustelėjimą, tarp jų [Clipboard Paste](../../commands/clipboard-paste/), [Hatch](../../commands/hatch/) ir kampinių, spindulio bei skersmens matmenų padėjimas. Pradėkite rašyti skaičių, ir terminalas rodys, ką rašote; paspauskite **Enter** arba **Space**, kad padėtumėte tašką.
 
 ## Keturi būdai užrašyti tašką
 
@@ -49,4 +49,4 @@ Kai žymeklis užrakintas kampo sekimo spindulyje, įvestas skaičius reiškia a
 
 ---
 
-*Susiję: [Distance Tracking](../distance-tracking/) ilgiui įvesti užrakinta kryptimi ir [Vector Pins](../vector-pins/) matuoti nuo prisegto taško.*
+*Susiję: [Distance Tracking](../distance-tracking/) ilgiui įvesti užrakinta kryptimi ir [Objektų pritraukimo sekimas](../vector-pins/) matuoti nuo prisegto taško.*

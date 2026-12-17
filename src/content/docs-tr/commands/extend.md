@@ -34,7 +34,7 @@ Komut, imlecin hangi uca daha yakın olduğuna bakar:
 - **Line ve açık Polyline** — imleç bitiş noktasına daha yakınsa uç ileri uzatılır; imleç başlangıç noktasına daha yakınsa başlangıç geriye uzatılır.
 - **Arc ve kısmi Ellipse** — imleç açısal uçlardan birine daha yakınsa, yay o yönde aynı merkez ve yarıçap (veya aynı elips şekli) etrafında bir sonraki sınıra ulaşana kadar büyür.
 
-Seçilen uçtan bir ışın — Arc ve Ellipse için nesnenin kendi altındaki daire veya eğrisi — yayılır ve başka herhangi bir nesneyle (nesnenin kendisi ve yok sayılan türler hariç) oluşan **en yakın kesişim** yeni uç nokta olur.
+Seçilen uçtan bir ışın — Arc ve Ellipse için nesnenin kendi dairesi veya eğrisi — gönderilir ve bir sınırla **en yakın kesişim** yeni uç nokta olur (açık bir çoklu çizginin ucu kendi başka bir parçasına da ulaşabilir).
 
 O yönde kesişim bulunamazsa, önizleme görünmez ve tıklamak hiçbir şey yapmaz.
 
@@ -42,10 +42,13 @@ O yönde kesişim bulunamazsa, önizleme görünmez ve tıklamak hiçbir şey ya
 
 Aşağıdaki nesne türleri sınır olarak yok sayılır — bir nesne bunlarla karşılaşmak için uzanmaz:
 
-- Metin / Mtext
-- Çoklu Gösterge
+- Text
+- Leader
+- Dimension
+- Hatch
+- Point
 
-Diğer tüm türler (Line, Arc, Circle, Ellipse, Polyline, Spline, Dimension) geçerli sınır olarak işlev görür.
+Line, Arc, Circle, Ellipse, Polyline ve Spline nesneleri, blok referansı içinde çizilenler dahil geçerli sınırdır. Gizlenmiş veya dondurulmuş katmandaki nesneler değildir.
 
 Bir Polyline'ın ilk veya son segmenti kendisi bir yay segmenti ise (Arc anahtarıyla çizilmiş), onu uzatmak, yayı kendi çemberi boyunca büyütür — bağımsız bir Arc'ı uzatmakla aynı şekilde — düz bir segment gibi ele almak yerine.
 
@@ -75,4 +78,4 @@ Bir Polyline'ın ilk veya son segmenti kendisi bir yay segmenti ise (Arc anahtar
 | Ne yapar | Bir nesnenin ucunu sınıra uzatır | Bir nesnenin segmentini kaldırır |
 | Tetikleyici | Uzatılacak ucun yakınına gel | Kesilecek segmentin üzerine gel |
 | Sonuç | Uç nokta dışa doğru hareket eder | Nesne bölünür veya kısalır |
-| Desteklenen nesneler | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline |
+| Desteklenen nesneler | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline, Spline |

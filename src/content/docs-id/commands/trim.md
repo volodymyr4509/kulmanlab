@@ -40,7 +40,7 @@ Perintah memproyeksikan posisi kursor ke entitas yang di-hover dan menemukan sem
 | Line | Hingga dua entitas Line yang lebih pendek |
 | Arc | Hingga dua entitas Arc yang lebih pendek |
 | Circle | Satu entitas [Arc](../arc/) — bentuk tertutup lingkaran hilang, sehingga bagian yang tersisa disimpan sebagai busur |
-| Ellipse | Satu entitas Ellipse dengan sudut awal dan akhir — bagian yang tersisa tetap berupa Ellipse, sekarang parsial |
+| Ellipse | Elips penuh menyisakan satu entitas Ellipse dengan sudut awal dan akhir — tetap Ellipse, sekarang parsial; busur elips menyisakan hingga dua |
 | Polyline (terbuka) | Hingga dua entitas Polyline yang lebih pendek |
 | Polyline (tertutup) / Rectangle | Satu entitas Polyline terbuka — bentuk tertutup hilang, sehingga bagian yang tersisa disimpan terbuka |
 | Spline | Hingga dua objek Spline yang lebih pendek — setiap potongan adalah kurva yang sama pada bagian yang lebih kecil, disimpan dengan simpul kontrol (titik fit dari spline Fit dibuang); spline tertutup menyisakan satu potongan terbuka |
@@ -65,7 +65,7 @@ Perintah memproyeksikan posisi kursor ke entitas yang di-hover dan menemukan sem
 | Spline | Ya — spline tertutup memerlukan 2 atau lebih titik perpotongan; spline juga dipotong di tempat ia bersilang dengan dirinya sendiri |
 | Text, Dimension, Leader | Tidak |
 
-Objek yang digunakan sebagai **batas pemotongan** dapat berupa Line, Arc, Circle, Ellipse, Polyline, atau Spline. Objek Text, Dimension, dan Leader tidak pernah mencatat perpotongan, sehingga tidak dapat menjadi batas juga.
+Objek yang digunakan sebagai **batas pemotongan** dapat berupa Line, Arc, Circle, Ellipse, Polyline, atau Spline, termasuk yang digambar di dalam referensi blok. Objek Text, Dimension, Leader, Hatch, dan Point tidak pernah mencatat perpotongan, sehingga tidak dapat menjadi batas, begitu pula objek yang disembunyikan atau berada di layer yang dibekukan.
 
 **Segmen busur** Polyline (digambar dengan sakelar Arc, atau diimpor) dipotong persis seperti segmen lurusnya — arahkan kursor ke bagian busur di antara dua perpotongan lalu klik. Tepi yang dipotong mempertahankan kelengkungannya; hanya panjangnya yang berubah.
 
@@ -73,7 +73,7 @@ Objek yang digunakan sebagai **batas pemotongan** dapat berupa Line, Arc, Circle
 
 | | Trim | Extend |
 |---|------|--------|
-| Fungsi | Menghapus segmen entitas | Meregangkan titik akhir garis ke batas |
+| Fungsi | Menghapus segmen entitas | Meregangkan titik akhir ke batas |
 | Pemicu | Arahkan kursor ke segmen yang akan dipotong | Arahkan kursor dekat titik akhir yang akan diperpanjang |
-| Hasil | Entitas terpecah atau memendek | Titik akhir garis berpindah ke batas |
+| Hasil | Entitas terpecah atau memendek | Titik akhir berpindah ke batas |
 | Entitas yang didukung | Line, Arc, Circle, Ellipse, Polyline, Spline | Line, Arc, Ellipse, Polyline |

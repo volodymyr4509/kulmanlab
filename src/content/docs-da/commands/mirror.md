@@ -89,6 +89,7 @@ Alle entitetstyper understøttes. Geometri reflekteres matematisk over aksen:
 | Polyline / Rectangle | Hvert hjørne reflekteres |
 | Text | Ankerpunktet reflekteres; tekststrengen vendes **ikke** |
 | Spline | Alle kontrolpunkter / fit-punkter reflekteres |
+| Blokreference | Spejles som en helhed, så tekst tegnet af blokken læses spejlvendt; attributtekst forbliver læselig |
 
 ## Mirror vs Copy
 

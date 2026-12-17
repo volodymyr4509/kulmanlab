@@ -49,4 +49,4 @@ När markören är låst till en vinkelspårningsstråle ger ett inskrivet tal e
 
 ---
 
-*Relaterat: [Avståndsspårning](../distance-tracking/) för att skriva en längd längs en låst riktning, och [Vector Pins](../vector-pins/) för att mäta från en fäst punkt.*
+*Relaterat: [Avståndsspårning](../distance-tracking/) för att skriva en längd längs en låst riktning, och [Objektsnäppspårning](../vector-pins/) för att mäta från en fäst punkt.*

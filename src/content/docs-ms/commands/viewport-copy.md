@@ -13,9 +13,9 @@ Arahan `ViewportSalin` menyalin viewport ke kedudukan baru, mengekalkan skala da
 ## Menyalin viewport
 
 1. Tukar ke tab susun atur kertas.
-2. Pilih viewport dahulu secara pilihan.
-3. Taip `ViewportSalin` dalam terminal atau klik butang bar alat **Viewport Copy**.
-4. Jika tiada viewport dipra-pilih, **klik viewport** untuk disalin.
+2. Secara pilihan, klik sempadan viewport untuk memilihnya dahulu.
+3. Taip `ViewportSalin` dalam terminal atau klik butang **Salin viewport** dalam panel Viewport di sebelah kiri.
+4. Jika tiada viewport dipilih terlebih dahulu, **klik sempadan viewport** untuk disalin.
 5. **Klik titik asas** — rujukan untuk anjakan. Atau taip `X,Y` dan tekan **Enter** untuk koordinat tepat.
 6. **Klik destinasi** — viewport diletakkan pada offset asas→destinasi. Atau gunakan kemasukan koordinat / kunci sudut.
 

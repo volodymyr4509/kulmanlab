@@ -8,7 +8,7 @@ order: 4
 
 # Dimension Linear
 
-`dimlinear` komutu, iki uzatma çizgisi başlangıç noktası arasında yatay veya dikey ölçü yerleştirir. Ölçü çizgisi her zaman tam yatay veya tam dikey uzanır — keyfi bir açıda yerleştirilemez. Köşegen bir çizgiye paralel ölçü gerektiğinde [Dimension Aligned](../dim-aligned/) kullanın.
+`ÖlçüDoğrusal` komutu (kısaltma `dli`), iki uzatma çizgisi başlangıcı arasına yatay veya dikey ölçü yerleştirir. Ölçü çizgisi her zaman tam yatay veya tam dikeydir — keyfi bir açıda yerleştirilemez. Çapraz bir çizgiye paralel ölçü gerektiğinde [Dimension Aligned](../dim-aligned/) kullanın.
 
 ## Doğrusal Ölçünün Anatomisi
 
@@ -25,7 +25,7 @@ order: 4
 
 ## Doğrusal Ölçü Yerleştirme
 
-1. Terminale `dimlinear` yazın veya araç çubuğundaki **Dimension Linear** düğmesine tıklayın.
+1. Terminale `ÖlçüDoğrusal` (veya `dli`) yazın ya da araç çubuğundaki **Ölçü doğrusal** düğmesine tıklayın.
 2. **Birinci uzatma çizgisi başlangıç noktasını tıklayın** (p1) veya tam koordinat için `X,Y` yazıp **Enter** tuşuna basın.
 3. **İkinci uzatma çizgisi başlangıç noktasını tıklayın** (p2). Koordinat girişi burada da çalışır.
 4. **İmleci hareket ettirerek** ölçü çizgisini konumlandırın. Yönelim, imleç konumundan otomatik olarak algılanır.

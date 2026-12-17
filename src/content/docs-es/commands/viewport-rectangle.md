@@ -13,11 +13,11 @@ El comando `VentanaRectangular` crea una nueva ventana gráfica en el diseño de
 ## Crear una ventana gráfica
 
 1. Cambia a un diseño de papel usando la pestaña en la parte inferior de la pantalla.
-2. Escribe `VentanaRectangular` en el terminal o haz clic en el botón de la barra de herramientas **Viewport Rectangle**.
+2. Escribe `VentanaRectangular` en el terminal o haz clic en el botón **Nueva ventana** del panel Viewport, a la izquierda.
 3. **Haz clic en la primera esquina**, o escribe `X,Y` y pulsa **Enter** para una coordenada exacta.
 4. **Haz clic en la esquina opuesta** — la ventana gráfica se coloca inmediatamente. La entrada de coordenadas también funciona aquí.
 
-La nueva ventana gráfica muestra el modelo completo a la escala predeterminada del diseño. Usa la rueda del ratón dentro de la ventana gráfica para hacer zoom, o arrastra con el botón central para desplazar la vista del modelo.
+La nueva ventana gráfica muestra el espacio modelo centrado en su origen (0,0) a la escala predeterminada de la presentación. Con la ventana seleccionada, usa la rueda del ratón dentro de ella para hacer zoom, arrastra con el botón central para desplazar la vista del modelo o ejecuta [Fit](../fit/) para encajar el modelo completo.
 
 ## Entrada de coordenadas
 
@@ -39,12 +39,13 @@ En cualquier paso de esquina puedes escribir una coordenada exacta:
 
 ## Editar una ventana gráfica
 
-Después de colocar una ventana gráfica, haz clic en ella para seleccionarla:
+Después de colocar una ventana gráfica, haz clic en su borde para seleccionarla:
 
-- **Arrastra los bordes o esquinas** para cambiar el tamaño.
-- **Arrastra el agarre central** para moverla.
+- **Haz clic en un agarre de borde o esquina**, mueve y vuelve a hacer clic para cambiar el tamaño.
+- **Haz clic en el agarre central**, mueve y vuelve a hacer clic para moverla.
+- Pulsa **Delete** o **Backspace** para eliminarla.
 - Usa el **selector de escala** en la barra de control para establecer una escala exacta (p. ej. 1:50). Para introducir una escala que no esté en la lista, escríbela directamente en el campo de entrada en la parte inferior del desplegable — acepta formato de proporción (`1:200`, `5:1`) o un decimal simple (`0.005`), luego pulsa **Enter**.
-- Haz clic derecho en una ventana gráfica y usa **Lock** para evitar cambios accidentales.
+- Usa el botón **Bloquear escala de la ventana** de la barra de control para evitar cambios accidentales: una ventana bloqueada no se puede redimensionar, mover, ampliar, desplazar ni eliminar.
 
 ## Notas
 

@@ -8,11 +8,11 @@ order: 4
 
 # Print Manager
 
-Amri ya `KidhibitiUchapishaji` inafungua **Print Manager** — dirisha la maalum la kusafirisha lenye kanvasi ya hakiki ya moja kwa moja, kichaguo cha muundo (PNG / JPEG / WebP / PDF), kichaguo cha Style (Default / Monochrome / Blueprint), na upunguzaji wa eneo la hiari. Hakuna kinachopelekwa kwa printa halisi; matokeo hupakuliwa kama faili.
+Amri ya `KidhibitiUchapishaji` inafungua **Print Manager** — dirisha la maalum la kusafirisha lenye kanvasi ya hakiki ya moja kwa moja, kichaguo cha muundo (PNG / JPEG / WebP / PDF), kichaguo cha Style (Default / Monochrome / Blueprint), na upunguzaji wa eneo la hiari. Hakuna kinachopelekwa kwa printa halisi; matokeo hupakuliwa kama faili. Vitu vilivyofichwa kwa [Isolate](../isolate/) au [Hide](../hide/) havichapishwi, na eneo la kutosheleza vyote la dirisha huviacha, kwa hivyo sehemu iliyotengwa hujaza ukurasa.
 
 ## Kufungua Print Manager
 
-Bonyeza kitufe cha **Print** kwenye upau wa zana au andika `KidhibitiUchapishaji` kwenye terminal. Print Manager hufunguka mara moja ukionyesha hakiki ya muonekano wa sasa.
+Bonyeza kitufe cha **Kidhibiti uchapishaji** kwenye upau wa zana, andika `KidhibitiUchapishaji` kwenye terminal, au bonyeza `Ctrl`+`P` (`Cmd`+`P` kwenye macOS). Print Manager hufunguka mara moja na hakikisho la [eneo la kusafirisha](#selecting-a-custom-export-area).
 
 Hakiki hutolewa kupitia njia ile ile ya code, kwa azimio lile lile la pikseli, kama faili utakayosafirisha mwishoni — kubadilisha Quality, Style, au eneo la kusafirisha hurenderi upya hakiki papo hapo, hivyo unachokiona ndicho kinachopakuliwa, si makadirio yake.
 
@@ -20,7 +20,7 @@ Hakiki hutolewa kupitia njia ile ile ya code, kwa azimio lile lile la pikseli, k
 
 Dirisha lina paneli mbili:
 - **Upande wa kushoto** — udhibiti wote wa kusafirisha.
-- **Paneli ya kulia** — kanvasi ya hakiki ya moja kwa moja inayosasishwa unavyobadilisha mipangilio.
+- **Paneli ya kulia** — kanvasi ya hakikisho hai inayosasishwa unapobadilisha mipangilio. Sogeza gurudumu juu yake kukuza na buruta kusogeza; hii hubadilisha hakikisho tu, si usafirishaji.
 
 ### Udhibiti wa upande
 
@@ -31,6 +31,7 @@ Dirisha lina paneli mbili:
 | Kishuka cha **Style** | Default, Monochrome, au Blueprint — angalia *Mitindo ya kuchapisha* hapa chini. Monochrome kwa chaguo-msingi kwa matokeo safi ya kuchapisha |
 | Menyu ya **Format** | PNG, JPEG, WebP, au PDF |
 | Kitufe cha **Export** | Tengeneza na upakue faili |
+| Kitufe cha **Ghairi** | Funga Print Manager |
 
 ## Mitindo ya kuchapisha
 
@@ -57,7 +58,7 @@ Kishuka cha **Quality** huweka DPI ambayo usafirishaji hurenderiwa:
 
 Kwenye karatasi kubwa DPI hupunguzwa kiasi cha kutosha tu ili karatasi itoshee kwenye turubai moja ya kivinjari, hivyo uchapishaji haupatikani tupu kamwe: A1 kwa Max huchapishwa kwa 568 DPI na A0 kwa 401. DPI inayoonyeshwa kando ya menyu ya Quality ndiyo inayotumika kweli, na unene wa mistari na ukubwa wa ukurasa wa PDF hukokotolewa kutoka kwake.
 
-Ubora wa juu zaidi hutoa picha kubwa na kali zaidi kwa saizi ile ile halisi — unene wa mistari hupima pamoja na azimio, hivyo mstari hudumisha unene ule ule *halisi* kwenye karatasi katika mpangilio wowote wa Quality, badala ya kuonekana mwembamba zaidi DPI inapoongezeka. Isipokuwa pekee ni mstari mwembamba (unene wa mstari `0`), ambao kwa kawaida hufafanuliwa kama "mstari mwembamba zaidi ambao kifaa cha matokeo kinaweza kuchora" — hubaki na upana thabiti wa pikseli 1 katika kiwango chochote cha Quality, sawasawa na jinsi unavyofanya kwenye kanvasi ya moja kwa moja.
+Ubora wa juu hutoa picha kubwa na kali zaidi kwa ukubwa uleule halisi — unene wa mistari huongezeka pamoja na azimio, hivyo mstari hubaki na unene uleule *halisi* kwenye karatasi kwa mpangilio wowote wa Ubora badala ya kuonekana mwembamba DPI inapoongezeka. Mistari myembamba mno (unene `0`) na mistari ya unene Chaguo-msingi hukuzwa kwa njia hiyohiyo. **Onyesha unene wa mistari** ukiwa umezimwa kwenye upau wa udhibiti, mistari huchorwa kwa upana mwembamba wa pikseli usiobadilika kulingana na Ubora.
 
 Kubadilisha Quality hurenderi upya hakiki mara moja, hivyo unaona ukali halisi (na mzani wa saizi ya faili) kabla ya kusafirisha.
 
@@ -73,7 +74,7 @@ Bonyeza `Escape` wakati wa uchaguzi wa eneo kufuta na kurejesha eneo la awali.
 
 Kanvasi ya hakiki inabadilisha ukubwa wake kwa nguvu kulingana na **uwiano sahihi wa upande** wa eneo lililochaguliwa, hivyo hakiki ni sahihi kwa pikseli.
 
-Eneo lililochaguliwa hukumbukwa kivyake kwa nafasi ya Model na kwa kila mpangilio hadi upakie ukurasa upya.
+Eneo lililochaguliwa hukumbukwa kivyake kwa nafasi ya Model na kwa kila mpangilio hadi ufungue mchoro mwingine au upakie ukurasa upya.
 
 ## Muundo wa kusafirisha
 
@@ -88,10 +89,10 @@ Faili iliyosafirishwa huitwa `kulman-<nambari>.<kiendelezi>` — nambari ni waka
 
 ## Azimio la kusafirisha na mandharinyuma
 
-- **Kusafirisha model space / viewport**: kikomo cha pikseli 2000 × 2000 kwenye Quality chaguo-msingi ya Normal (150 DPI), iliyopimwa kwa uwiano kwa eneo lililochaguliwa; kikomo pia hupima kulingana na Quality — Draft ina kikomo cha chini, Presentation na Max vina kikomo cha juu (hadi pikseli 8000 × 8000 kwenye Max/600 DPI).
-- **Kusafirisha muundo (nafasi ya karatasi)**: hupimwa moja kwa moja kutoka vipimo vya karatasi ya muundo kwa DPI iliyochaguliwa — mfano karatasi ya A4 (mm 210 × 297) kwenye Quality ya Normal husafirishwa kwa takriban pikseli 1240 × 1754 — hivyo haiko chini ya kikomo cha pikseli 2000 cha viewport.
+- **Usafirishaji wa nafasi ya Model**: upande mrefu wa eneo lililochaguliwa ni pikseli 2000 kwa Ubora wa chaguo-msingi Kawaida (150 DPI), na upande mwingine hufuata uwiano wake. Hii hukua pamoja na Ubora — 960 kwa Rasimu, 4000 kwa Uwasilishaji, 8000 kwa Upeo.
+- **Usafirishaji wa mpangilio (nafasi ya karatasi)**: ukubwa hutokana moja kwa moja na vipimo vya karatasi vya mpangilio kwa DPI iliyochaguliwa — k.m. karatasi ya A4 (210 × 297 mm) kwa ubora wa Kawaida husafirishwa kwa takriban 1240 × 1754 px — hivyo ukubwa wa pikseli wa nafasi ya Model hauhusiki.
 - Mandharinyuma hufuata **Style** ya kuchapisha iliyochaguliwa — nyeupe kwa Default na Monochrome, bluu ya Prussia ya kina kwa Blueprint (angalia *Mitindo ya kuchapisha* hapo juu).
-- Safu zilizowekwa alama ya **kutochapisha** hazijumuishwi katika usafirishaji.
+- Tabaka zilizowekwa alama ya **kutochapishwa** haziingii kwenye usafirishaji, isipokuwa vitu vya model vinavyoonekana kupitia dirisha la mpangilio.
 
 ## Marejeo ya kibodi
 

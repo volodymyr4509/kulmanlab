@@ -89,6 +89,7 @@ Alla entitetstyper stöds. Geometrin reflekteras matematiskt över axeln:
 | Polyline / Rectangle | Varje hörnpunkt speglas |
 | Text | Ankarpunkt speglas; textsträngen skrivs **inte** om i omvänd ordning |
 | Spline | Alla kontrollpunkter/anpassningspunkter speglas |
+| Blockreferens | Speglas som helhet, så text som blocket ritar blir spegelvänd; attributtext förblir läsbar |
 
 ## Mirror jämfört med Copy
 

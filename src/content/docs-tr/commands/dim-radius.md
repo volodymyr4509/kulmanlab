@@ -8,25 +8,25 @@ order: 7
 
 # Dimension Radius
 
-`dimradius` komutu, bir yay veya daire üzerine yarıçap ölçüsü yerleştirir. Ölçü çizgisi merkezden imleç yönünde çevredeki bir noktaya uzanır ve `R <değer>` olarak etiketlenir. Tam çapı ölçmek için [Dimension Diameter](../dim-diameter/) kullanın.
+`ÖlçüYarıçap` komutu (kısaltma `dra`), bir yay veya daireye yarıçap ölçüsü yerleştirir. Ok ucu, merkezden imleç yönünde çevrenin üzerinde durur ve radyal bir kılavuz onu dairenin içindeki veya dışındaki etikete bağlar. Etiket `R<değer>` şeklindedir. Çapın tamamını ölçmek için [Dimension Diameter](../dim-diameter/) kullanın.
 
 ## Yarıçap Ölçüsünün Anatomisi
 
 ```
   ● (merkez)
    \
-    \  R 5.00
+    \  R5.00
      \
       ●────── metin (imleç tarafı)
    (yay noktası)
 ```
 
-- **Ölçü çizgisi** — merkezden yay üzerindeki bir noktaya imleç yönünde uzanır; yay üzerinde ok ucu bulunur.
+- **Ölçü çizgisi** — radyal yönde, yaydaki ok ucundan imlece uzanan ve etiketi taşıyan kısa yatay bir uca sahip kılavuz.
 - **Etiket** — `R` sembolü ardından yarıçap değeri.
 
 ## Yarıçap Ölçüsü Yerleştirme
 
-1. Terminale `dimradius` yazın veya araç çubuğundaki **Dimension Radius** düğmesine tıklayın.
+1. Terminale `ÖlçüYarıçap` (veya `dra`) yazın ya da araç çubuğundaki **Ölçü yarıçap** düğmesine tıklayın.
 2. Seçmek için **bir yay veya daireyi tıklayın**.
 3. **İmleci hareket ettirerek** ölçü çizgisini yönlendirin — yay noktası imleç yönünü merkezden takip eder.
 4. Ölçüyü yerleştirmek için **tıklayın**.
@@ -44,14 +44,14 @@ Yalnızca **Yay** ve **Daire** nesneleri seçilebilir. Başka bir nesne türün�
 | | Dimension Radius | Dimension Diameter |
 |---|-----------------|-------------------|
 | Ölçtüğü | Yarıçap (merkez ile kenar arası) | Çap (merkez üzerinden kenar ile kenar arası) |
-| Ölçü çizgisi | Merkez → yay noktası | Yay noktası → yay noktası (merkez üzerinden) |
+| Ölçü çizgisi | Yaydan etikete radyal kılavuz | Merkezden geçerek daire boyunca, veya etiket dışarıdayken yaydan kılavuz |
 | Etiket öneki | `R` | `⌀` |
-| Ok uçları | Bir tane (yay noktasında) | İki tane (her iki yay noktasında) |
+| Ok uçları | Bir (yay noktasında) | Etiket içerideyken iki, dışarıdayken bir |
 | En iyi | Eğrisel bir özelliğin bir tarafını işaretleme | Tam dairesel ölçüleri işaretleme |
 
 ## Etiketi Düzenleme — simple mode
 
-Yerleştirilen yarıçap ölçüsüne **çift tıklayarak** metin düzenleyiciyi **simple** modda açın. Düzenleyici, geçerli görüntülenen değerle (ör. `R 5.00`) önceden doldurulmuştur; imleci konumlandırıp doğrudan düzenleyebilirsiniz.
+Yerleştirilmiş bir yarıçap ölçüsüne **çift tıklayarak** metin düzenleyiciyi **basit** modda açın. Düzenleyici gösterilen güncel değerle (örn. `R5.00`) önceden doldurulur; imleci yerleştirip doğrudan düzenleyebilirsiniz.
 
 | Özellik | Davranış |
 |---------|----------|

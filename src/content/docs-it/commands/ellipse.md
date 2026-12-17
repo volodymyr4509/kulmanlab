@@ -8,14 +8,14 @@ order: 6
 
 # Ellipse
 
-Il comando `Ellisse` disegna un'ellisse usando tre clic: un punto centrale, il punto finale del primo semiasse (maggiore) in qualsiasi angolazione, e la lunghezza del secondo semiasse (minore). I due assi sono sempre perpendicolari l'uno all'altro — la direzione del secondo asse viene derivata automaticamente dal primo.
+Il comando `Ellisse` disegna un'ellisse usando tre clic: un punto centrale, il punto finale del primo semiasse in qualsiasi angolazione, e la lunghezza del secondo semiasse. Il più lungo può essere l'uno o l'altro. I due assi sono sempre perpendicolari l'uno all'altro — la direzione del secondo asse viene derivata automaticamente dal primo.
 
 ## Disegnare un'ellisse
 
 1. Digita `Ellisse` nel terminale o clicca il pulsante **Ellipse** nella barra degli strumenti.
 2. **Clicca il punto centrale**, oppure digita `X,Y` e premi **Invio** per una coordinata esatta.
 3. **Clicca il punto finale del primo asse** — imposta sia la direzione che la lunghezza del primo semiasse. L'inserimento di coordinate funziona anche qui.
-4. **Imposta la lunghezza del secondo asse** — sposta il cursore perpendicolare al primo asse, poi clicca o digita una lunghezza.
+4. **Imposta la lunghezza del secondo asse** — clicca (la lunghezza è la distanza del cursore dal centro) o digita una lunghezza.
 
 ```
                ● ← punto finale primo asse (passo 3)
@@ -39,7 +39,7 @@ L'ellisse viene posizionata dopo il passo 4 e il comando termina.
 |-------|--------|
 | `0`–`9`, `.` | Aggiunge cifra alla lunghezza dell'asse (fase secondo asse) |
 | `Backspace` | Elimina l'ultimo carattere digitato |
-| `Invio` | Posiziona il punto finale dell'asse alla lunghezza digitata |
+| `Invio` / `Spazio` | Posiziona il punto finale dell'asse alla lunghezza digitata |
 
 ## Inserimento coordinate (centro e punto finale primo asse)
 
@@ -55,20 +55,20 @@ L'ellisse viene posizionata dopo il passo 4 e il comando termina.
 | `0`–`9`, `.`, `-` | Avvia inserimento coordinata X (fasi centro/primo asse), o lunghezza asse con blocco angolare attivo |
 | `,` | Blocca X e passa all'inserimento Y |
 | `Backspace` | Elimina l'ultimo carattere digitato |
-| `Invio` | Conferma coordinata o lunghezza digitata |
+| `Invio` / `Spazio` | Conferma coordinata o lunghezza digitata |
 | `Escape` | Annulla e reimposta |
 
 ## Modifica con i grip — ridimensionamento indipendente degli assi
 
-Un'ellisse selezionata espone cinque grip:
+Un'ellisse completa selezionata espone cinque grip:
 
 | Grip | Conteggio | Funzione |
 |------|-----------|----------|
 | **Centro** | 1 | Sposta l'intera ellisse; entrambi gli assi invariati |
-| **Punti finali asse maggiore** | 2 (estremità opposte dell'asse più lungo) | Trascina per ridimensionare la lunghezza del semiasse maggiore; la dimensione assoluta del semiasse minore resta costante |
-| **Punti finali asse minore** | 2 (estremità opposte dell'asse più corto) | Trascina per ridimensionare la lunghezza del semiasse minore; l'asse maggiore invariato |
+| **Punti finali del primo asse** | 2 (estremità opposte del primo asse) | Trascina per ridimensionare il primo semiasse; il secondo mantiene la sua lunghezza |
+| **Punti finali del secondo asse** | 2 (estremità opposte del secondo asse) | Trascina per ridimensionare il secondo semiasse; il primo resta invariato |
 
-I grip degli assi maggiore e minore sono indipendenti — puoi ridisegnare l'ellisse senza rieseguire il comando.
+I due assi sono indipendenti — puoi ridisegnare l'ellisse senza rieseguire il comando. Un arco ellittico (ottenuto con [Trim](../trim/) o da un DXF importato) ha anche un grip su ciascuna delle due estremità, che sposta quell'estremità lungo l'ellisse.
 
 ## Selezione delle ellissi
 
@@ -88,6 +88,8 @@ I grip degli assi maggiore e minore sono indipendenti — puoi ridisegnare l'ell
 | [Mirror](../mirror/) | Riflette il centro e ricalcola la direzione dell'asse maggiore rispetto all'asse speculare |
 | [Scale](../scale/) | Scala la posizione del centro e moltiplica le lunghezze di entrambi i semiassi per il fattore |
 | [Offset](../offset/) | Crea un'ellisse concentrica spostata verso l'esterno o l'interno di una distanza fissa |
+| [Trim](../trim/) | Taglia via una parte dell'ellisse tra le intersezioni, lasciando un arco ellittico |
+| [Extend](../extend/) | Allunga un'estremità di un arco ellittico fino a un limite |
 | [Delete](../delete/) | Rimuove l'ellisse |
 
 ## Proprietà
@@ -100,15 +102,15 @@ I grip degli assi maggiore e minore sono indipendenti — puoi ridisegnare l'ell
 | Layer | `0` | Assegnazione layer |
 | Tipo linea | ByLayer | Pattern tipo linea con nome |
 | Scala tipo linea | 1 | Fattore di scala sul pattern tipo linea |
-| Spessore | 0 | Spessore di estrusione |
+| Lineweight | ByLayer | Spessore del tratto a schermo e in stampa |
 
 **Geometria**
 
 | Proprietà | Significato |
 |-----------|-------------|
 | Centro X / Centro Y | Centro dell'ellisse |
-| Asse maggiore X / Asse maggiore Y | Vettore dal centro al punto finale dell'asse maggiore (codifica sia direzione che lunghezza) |
-| Rapporto assi | Rapporto del semiasse minore rispetto al semiasse maggiore (0 < rapporto ≤ 1) |
+| Asse maggiore X / Asse maggiore Y | Vettore dal centro al punto finale del primo asse (codifica sia direzione che lunghezza) |
+| Rapporto assi | Secondo semiasse diviso per il primo; maggiore di 1 quando il secondo è il più lungo |
 | Angolo iniziale / Angolo finale | Angoli parametrici in gradi; entrambi 0°/360° per un'ellisse completa |
 
 ## Ellipse vs Circle — quando usare quale
@@ -123,4 +125,4 @@ I grip degli assi maggiore e minore sono indipendenti — puoi ridisegnare l'ell
 
 ## DXF — entità ELLIPSE
 
-Le ellissi vengono salvate come entità `ELLIPSE` nel file DXF. Il formato memorizza il punto centrale, l'intero vettore dell'asse maggiore (direzione + lunghezza) e il rapporto degli assi. Rotazione, forma e tutte le proprietà di stile vengono mantenute senza perdita. Un cerchio **non** viene memorizzato come un'ellisse degenere — i due tipi di entità rimangono distinti nel modello DXF.
+Le ellissi vengono salvate come entità `ELLIPSE` nel file DXF. Il formato memorizza il punto centrale, l'intero vettore dell'asse maggiore (direzione + lunghezza) e il rapporto degli assi. Se il secondo asse è il più lungo, viene scritto come asse maggiore, come richiede il DXF. Rotazione, forma e tutte le proprietà di stile vengono mantenute senza perdita. Un cerchio **non** viene memorizzato come un'ellisse degenere — i due tipi di entità rimangono distinti nel modello DXF.

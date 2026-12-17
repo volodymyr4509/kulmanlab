@@ -44,7 +44,7 @@ I stedet for at klikke et andet hjørne, tryk `M` lige efter det første hjørne
 3. **Flyt markøren** rundt om det første hjørne — rektanglet vises live i den kvadrant (øverst til venstre, øverst til højre, nederst til venstre, nederst til højre), som markøren aktuelt er over.
 4. **Klik** for at placere det i den retning.
 
-Tryk `M` igen ved retningsvalgstrinnet for at genindtaste bredde og højde, forudfyldt med det, du lige har skrevet.
+Tryk `M` ved retningsvalgstrinnet for at slå Målindtastning fra og gå tilbage til at vælge det modsatte hjørne; tryk `M` igen for at genindtaste bredde og højde, forudfyldt med det, du lige har skrevet.
 
 Bredden og højden huskes fra det seneste rektangel, du målsatte: ved begge prompter vises den forrige værdi forudfyldt og klar til at bekræftes med **Enter**, eller du kan bare begynde at skrive for at erstatte den med et nyt tal.
 
@@ -54,8 +54,8 @@ Bredden og højden huskes fra det seneste rektangel, du målsatte: ved begge pro
 |-----|--------|
 | `0`–`9`, `.`, `-` | Start X-koordinatindtastning, eller (i Målindtastning-tilstand) bredde-/højdefeltet |
 | `,` | Lås X og gå til Y-indtastning |
-| `M` | Efter det første hjørne: skift til Målindtastning; ved retningstrinnet: genindtast bredde/højde |
-| `Enter` | Bekræft indtastet koordinat, bredde eller højde |
+| `M` | Efter det første hjørne: slår Målindtastning til; tryk igen for at slå det fra |
+| `Enter` / `Space` | Bekræft indtastet koordinat, bredde eller højde |
 | `Escape` | Annullér |
 
 Siderne er altid horisontale og vertikale — der er ingen vinkellås for rectangle-kommandoen.
@@ -69,7 +69,7 @@ Et markeret rektangel viser greb ved hvert hjørne og ved midtpunktet af hver si
 | **Hjørne** | Hvert af de 4 hjørner | Træk for at flytte det hjørne; de to tilstødende sider strækker sig for at følge — det modsatte hjørne forbliver fast |
 | **Sidemidtpunkt** | Centrum af hver af de 4 sider | Træk for at forskyde begge endepunkter af den side sammen, og bevare sidens længde og vinkel |
 
-At trække et hjørnegreb gør rektanglet til en ikke-rektangulær firkant. Hvis du kun har brug for et rektangel i en anden størrelse, træk et hjørne mens du holder siderne nogenlunde ortogonale, eller slet det og tegn et nyt.
+At trække et hjørnegreb gør rektanglet til en ikke-rektangulær firkant. Vil du ændre størrelsen og beholde et rektangel, så træk et sidemidtpunkt lige udad, eller brug [Stretch](../stretch/).
 
 ## Markere rektangler
 
@@ -94,6 +94,9 @@ Alle polylinje-redigeringskommandoer gælder. Et rektangel er en lukket polylinj
 | [Scale](../scale/) | Skalerer alle fire hjørner ensartet fra basispunktet |
 | [Offset](../offset/) | Opretter et parallelt (indad- eller udadgående) rektangel i en fast afstand |
 | [Trim](../trim/) | Fjerner et stykke mellem to skæringspunkter og efterlader en åben polylinje |
+| [Fillet](../fillet/) | Afrunder et hjørne med en tangentbue |
+| [Chamfer](../chamfer/) | Affaser et hjørne |
+| [Explode](../explode/) | Opdeler rektanglet i fire separate linjer |
 | [Delete](../delete/) | Fjerner rektanglet fra tegningen |
 
 ## Egenskaber
@@ -108,14 +111,13 @@ Når et rektangel er markeret, viser egenskabspanelet de samme felter som en hvi
 | Lag | `0` | Lagtilhørsforhold |
 | Linetype | ByLayer | Navngivet stregmønster |
 | Linetype Scale | 1 | Skaleringsfaktor for stregmønsteret |
-| Thickness | 0 | Ekstruderingstykkelse |
+| Lineweight | ByLayer | Stregbredde på skærm og i udskrift |
 
 **Geometri**
 
 | Egenskab | Betydning |
 |----------|---------|
-| Closed | Altid `true` for et rektangel |
-| Vertex Count | Altid `4` for et umodificeret rektangel |
+| Closed | `true` for et nytegnet rektangel |
 | Vertices | Koordinater for alle fire hjørner |
 
 ## Rectangle vs Polyline vs Line
@@ -130,6 +132,6 @@ Når et rektangel er markeret, viser egenskabspanelet de samme felter som en hvi
 
 ## DXF — LWPOLYLINE-entitet
 
-Rektangler gemmes som lukkede `LWPOLYLINE`-entiteter med fire hjørner. Alle egenskaber — hjørnekoordinater, farve, lag, linetype, linetype-skala og tykkelse — overlever en rundtur uden tab.
+Rektangler gemmes som lukkede `LWPOLYLINE`-entiteter med fire hjørner. Alle egenskaber — hjørnekoordinater, farve, lag, linetype, linetype-skala og linjetykkelse — overlever en rundtur uden tab.
 
 Der findes ingen dedikeret `RECTANGLE`-type i DXF. Når en fil genåbnes, vises formen som en lukket firehjørne-polylinje i stedet for et rektangel. Enhver DXF-visning eller -editor der understøtter `LWPOLYLINE` (LibreCAD, FreeCAD osv.) vil vise den korrekt.

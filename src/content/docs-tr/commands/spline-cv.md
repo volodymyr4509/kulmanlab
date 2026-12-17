@@ -12,7 +12,7 @@ order: 8
 
 ## Kontrol Noktalarıyla Spline Çizimi
 
-1. Terminale `SplineKontrolNoktaları` yazın veya araç çubuğundaki **Spline CV** düğmesine tıklayın.
+1. Terminale `SplineKontrolNoktaları` yazın veya araç çubuğundaki **Kontrol noktalarıyla spline** düğmesine tıklayın.
 2. **Kontrol noktaları yerleştirmek için tıklayın** — her tıklama bir köşe ekler. Ya da tam koordinat için `X,Y` yazıp **Enter** tuşuna basın.
 3. Bitirmek için **Enter** veya **Boşluk** tuşuna basın (en az 2 köşe gereklidir).
 
@@ -40,9 +40,9 @@ Tıklamak yerine herhangi bir kontrol noktası için tam konumu yazın:
 | Tuş | İşlem |
 |-----|--------|
 | `0`–`9`, `.`, `-` | X koordinatı girişini başlatır |
-| `,` | X'i kilitler ve Y girişine geçer |
+| `,` veya `Boşluk` | X'i kilitler ve Y girişine geçer |
 | `Backspace` | Son girilen karakteri siler |
-| `Enter` / `Boşluk` | Yazılan koordinatı onaylar (yalnızca Enter) veya giriş yapılmıyorsa ve ≥ 2 köşe varsa spline'ı bitirir |
+| `Enter` / `Boşluk` | Yazılan koordinatı onaylar veya giriş yoksa ve ≥ 2 köşe varsa spline'ı bitirir |
 | `Escape` | Tüm köşeleri atar ve çıkar |
 
 ## Tutamaç Düzenleme — Kontrol Noktaları Aracılığıyla Yeniden Şekillendirme
@@ -88,13 +88,13 @@ Spline'lar **Trim** ve **Offset**'i destekler, ancak **Extend**'i desteklemez.
 | Katman | `0` | Katman ataması |
 | Çizgi türü | Katmana Göre | Adlandırılmış çizgi türü deseni |
 | Çizgi türü ölçeği | 1 | Çizgi türü desenindeki ölçek faktörü |
-| Kalınlık | 0 | Ekstrüzyon kalınlığı |
+| Lineweight | ByLayer | Ekranda ve baskıda çizgi kalınlığı |
 
 **Geometri**
 
 | Özellik | Anlam |
 |----------|---------|
-| Derece | Polinom derecesi — her zaman 3 (kübik) |
+| Degree | Polinom derecesi — bu komutla çizilen spline için 3 (kübik); içe aktarılan spline kendi derecesini korur |
 | Kontrol Noktaları | Tüm CV'lerin koordinatları |
 | Uyum Noktaları | CV spline'lar için boş; yalnızca uyum noktalı spline'lar için doldurulur |
 
@@ -109,4 +109,4 @@ Spline'lar **Trim** ve **Offset**'i destekler, ancak **Extend**'i desteklemez.
 
 ## DXF — SPLINE nesnesi (kontrol noktası biçimi)
 
-CV spline'lar DXF dosyasında `SPLINE` nesneleri olarak kaydedilir; derece, düğüm vektörü ve tüm kontrol noktası koordinatları saklanır. Tüm özellikler — renk, katman, çizgi türü, çizgi türü ölçeği ve kalınlık — kayıpsız round-trip yapar. `splineFlag`, `9` (CV spline) olarak ayarlanır, böylece biçim yeniden yüklemede korunur. CV verisine sahip `SPLINE` nesnelerini destekleyen herhangi bir DXF uygulaması bunları doğru şekilde okur.
+CV spline'ları DXF dosyasında derece, düğüm vektörü ve tüm kontrol noktası koordinatları saklanarak `SPLINE` nesnesi olarak kaydedilir. Tüm özellikler — renk, katman, çizgi türü, çizgi türü ölçeği ve çizgi kalınlığı — kayıpsız gidip gelir. CV spline geçiş noktası taşımadığı için biçim yeniden yüklemede korunur. CV verili `SPLINE` nesnelerini destekleyen her DXF uygulaması bunları doğru okur.

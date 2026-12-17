@@ -12,7 +12,7 @@ Memilih banyak entitas sekaligus membuka panel properti dalam tampilan seleksi g
 
 ## Membuka filter
 
-1. Pilih beberapa entitas — seret kotak seleksi, gambar laso, Shift-klik, atau Ctrl+A.
+1. Pilih beberapa entitas — kurung dengan kotak, gambar laso, klik satu per satu, atau tekan Ctrl+A.
 2. Klik **ikon filter** (corong) di kepala panel properti.
 3. Sebuah jendela terbuka di bawah tombol, berisi daftar centang untuk setiap properti yang memang bervariasi di dalam seleksi.
 
@@ -28,7 +28,7 @@ Jendela dapat menampilkan hingga lima faset, masing-masing disusun langsung dari
 | **Ketebalan garis** | Nilai ketebalan garis |
 | **Tipe garis** | Nama tipe garis |
 
-Sebuah faset hanya muncul bila seleksi memang memuat lebih dari satu nilai berbeda untuknya — memilih sepuluh garis yang semuanya berada di layer yang sama tidak akan memunculkan faset Layer, karena mencentangnya tak akan mempersempit apa pun. Entitas yang sama sekali tidak membawa properti tertentu (Hatch dan Text, misalnya, tidak punya ketebalan maupun tipe garis) sekadar tidak dihitung pada faset itu — dan tidak pernah pula tersingkir karenanya.
+Sebuah faset hanya muncul bila seleksi memang memuat lebih dari satu nilai berbeda untuknya — memilih sepuluh garis yang semuanya berada di layer yang sama tidak akan memunculkan faset Layer, karena mencentangnya tak akan mempersempit apa pun. Entitas yang sama sekali tidak membawa properti tertentu (Text, Point, dan referensi blok tidak punya ketebalan maupun tipe garis, dan Hatch tidak punya tipe garis, misalnya) sekadar tidak dihitung pada faset itu — dan tidak pernah pula tersingkir karenanya.
 
 ## Mempersempit seleksi
 
@@ -42,7 +42,7 @@ Gunakan kontrol reset pada jendela untuk mengosongkan semua centang dan kembali 
 
 ## Mengedit nilai di panel properti
 
-Setiap nilai yang Anda ketik di panel properti diperiksa lebih dulu. Yang bukan angka ditolak dengan **Ketik angka**, dan nilai yang tak bisa dipakai — jari-jari, tinggi teks, spasi baris, skala, atau rasio sumbu 0 atau kurang — ditolak dengan alasan di bawah kolom, misalnya **Harus lebih besar dari 0**. Entitas mempertahankan nilai lamanya sampai nilai yang valid dimasukkan.
+Setiap nilai yang Anda ketik di panel properti diperiksa lebih dulu. Yang bukan angka ditolak dengan **Ketik angka**, dan nilai yang tak bisa dipakai — jari-jari, tinggi teks, skala, atau rasio sumbu 0 atau kurang, atau spasi baris di luar 0.25 hingga 4 — ditolak dengan alasan di bawah kolom, misalnya **Harus lebih besar dari 0**. Entitas mempertahankan nilai lamanya sampai nilai yang valid dimasukkan.
 
 Saat beberapa entitas dipilih, panel mendaftar semua kolom yang sama-sama mereka miliki.
 

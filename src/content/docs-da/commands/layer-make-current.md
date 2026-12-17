@@ -12,7 +12,7 @@ Kommandoen `LagGørAktuelt` sætter det **aktuelle tegnelag** til, hvilket lag d
 
 ## Brug
 
-1. Skriv `LagGørAktuelt` i terminalen eller klik på **Make Current**-knappen i værktøjslinjen (pipetteikon).
+1. Skriv `LagGørAktuelt` i terminalen eller klik på knappen **Gør lag aktuelt** (ikon med en afkrydset lagstak) i lagpanelet.
 2. **Klik en hvilken som helst entitet** på lærredet.
 3. Det aktuelle lag opdateres til at matche den entitets lag. Kommandoen afsluttes straks.
 

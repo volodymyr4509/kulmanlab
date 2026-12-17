@@ -21,7 +21,7 @@ Nagfe-freeze ang `IhiwalayLayer` command sa bawat layer **maliban** sa mga kabil
 **I-activate muna, pagkatapos pumili**:
 
 1. I-type ang `IhiwalayLayer` o i-click ang toolbar button.
-2. **Pumili ng objects** — mag-click sa individual entities o mag-drag para pumili ayon sa area.
+2. **Pumili ng mga object** — i-click ang bawat entity, o i-click ang dalawang sulok ng kahon para pumili ayon sa lugar.
 3. Pindutin ang **Enter** o **Space** para kumpirmahin — ilalapat ang isolation.
 
 ## Keyboard reference

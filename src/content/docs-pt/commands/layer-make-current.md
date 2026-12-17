@@ -12,7 +12,7 @@ O comando `TornarCamadaAtual` define a **camada de desenho atual** para a camada
 
 ## Uso
 
-1. Digite `TornarCamadaAtual` no terminal ou clique no botão **Make Current** na barra de ferramentas (ícone de conta-gotas).
+1. Digite `TornarCamadaAtual` no terminal ou clique no botão **Tornar camada atual** (ícone de pilha de camadas marcada) no painel de camadas.
 2. **Clique em qualquer entidade** no canvas.
 3. A camada atual é atualizada para corresponder à camada dessa entidade. O comando termina imediatamente.
 
@@ -20,6 +20,6 @@ Se você já tiver objetos selecionados e todos estiverem em uma mesma camada, e
 
 ## Detalhes de comportamento
 
-- Se você clicar no canvas vazio (nenhuma entidade encontrada), o terminal mostra `nenhum objeto encontrado` e o comando permanece ativo para que você possa tentar novamente.
+- Se você clicar no canvas vazio (nenhuma entidade encontrada), o terminal mostra `Nenhum objeto encontrado` e o comando permanece ativo para que você possa tentar novamente.
 - Apenas a configuração da camada atual é alterada — nenhuma entidade é modificada.
 - A camada atualizada é refletida no seletor de camadas na barra de ferramentas.

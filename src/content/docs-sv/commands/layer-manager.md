@@ -23,8 +23,8 @@ Dialogrutan öppnas som en flytande panel; inget behöver vara markerat i förv�
 |--------|----------------|
 | Name | Lagrets namn, visas skrivskyddat i tabellen (anges en gång, vid skapandet) |
 | Freeze | Döljer lagrets entiteter och utesluter dem från markering tills det fryses upp |
-| Lock | Förhindrar redigering av entiteter på lagret, utan att dölja dem |
-| Plot | Om lagrets entiteter inkluderas vid utskrift eller PDF-export |
+| Lock | Förhindrar att entiteter på lagret markeras eller redigeras, utan att dölja dem; de ritas nedtonade |
+| Plot | Om lagrets entiteter tas med i utdata från [Utskriftshanteraren](../print-manager/) (PNG, JPEG, WebP eller PDF) |
 | Color | Lagrets ACI-färg — klicka på färgrutan för att öppna färgväljaren |
 | Lineweight | Lagrets linjebredd — klicka på chippen för att öppna linjebreddsväljaren |
 | Linetype | Lagrets streckmönster — klicka på chippen för att öppna linjetypsväljaren |
@@ -37,9 +37,9 @@ Att slå på/av Freeze, Lock eller Plot får omedelbar effekt — det finns inge
 1. Klicka på **+ Add Layer** längst ner i tabellen.
 2. Skriv ett namn och tryck på **Enter** för att bekräfta, eller **Escape** för att avbryta.
 
-Lagernamn får innehålla bokstäver, siffror, mellanslag samt `_`, `-`, `$`. Ett namn som är tomt, redan används, eller innehåller något annat tecken avvisas med ett infogat felmeddelande, och raden förblir öppen för ett nytt försök.
+Lagernamn får innehålla latinska bokstäver, siffror, mellanslag samt `_`, `-`, `$`. Ett namn som redan används eller innehåller något annat tecken avvisas med ett infogat felmeddelande, och ett tomt namn ignoreras; i båda fallen förblir raden öppen för ett nytt försök.
 
-Nya lager börjar som **ofrysta, olåsta, plottbara**, med färg 7 (vit/svart), linjebredd Default och linjetyp Continuous — samma standardvärden som [Import](../import/) tilldelar lager `0` i en tom ritning.
+Nya lager börjar som **ofrysta, olåsta, plottbara**, med färg 7 (vit/svart), linjebredd Default och linjetyp Continuous — samma inställningar som lager `0` har i en [ny fil](../new-file/).
 
 ## Ta bort ett lager
 
@@ -51,7 +51,7 @@ Varje rad avslutas med en **✕**-knapp som tar bort lagret ur ritningen. Bortta
 | Lagret är tilldelat minst en entitet | Inaktiverad — *Cannot delete: assigned to at least one entity* |
 | Lager `0` | Ingen knapp alls |
 
-**"Används" gäller hela ritningen**, inte bara det du tittar på. En entitet som ligger på en layout (pappersrymd) räknas precis lika mycket som en i modellrymden, så ett lager kan se tomt ut på skärmen och ändå vägra att tas bort. Frysta lager är inget undantag: frysning döljer entiteter men tar inte bort deras tilldelning, så ett fryst lager som håller entiteter förblir omöjligt att ta bort.
+**"Används" gäller hela ritningen**, inte bara det du tittar på. En entitet som ligger på en layout (pappersrymd) räknas precis lika mycket som en i modellrymden, så ett lager kan se tomt ut på skärmen och ändå vägra att tas bort. Frysta lager är inget undantag: frysning döljer entiteter men tar inte bort deras tilldelning, så ett fryst lager som håller entiteter förblir omöjligt att ta bort. Entiteter inuti blockdefinitioner räknas inte.
 
 Lager `0` kan aldrig tas bort. Det är reservlagret som varje ritning garanterat har, så knappen ritas helt enkelt inte ut för det i stället för att visas inaktiverad.
 

@@ -87,11 +87,11 @@ Une polyligne sélectionnée affiche deux types de poignées :
 | Poignée | Position | Ce qu'elle fait |
 |---------|----------|----------------|
 | **Sommet** | À chaque point placé | Faites glisser pour repositionner ce sommet ; tous les segments connectés s'étirent pour suivre |
-| **Milieu de segment** | Centre de chaque segment | Faites glisser pour translater **les deux** extrémités de ce segment ensemble, en conservant la longueur et l'angle du segment intact |
+| **Milieu de segment** | Centre de chaque segment | Sur un segment droit, faites glisser pour translater **les deux** extrémités de ce segment ensemble, en conservant la longueur et l'angle du segment intact ; sur un segment d'arc, faites glisser pour le courber |
 
-La poignée de milieu de segment est propre aux polylignes — elle permet de faire glisser un segment individuel latéralement sans changer sa longueur. Sur une [Line](../line/), la poignée de point médian active plutôt la commande Move pour l'entité entière.
+La poignée de milieu de segment permet de faire glisser un segment droit individuel latéralement sans changer sa longueur. Sur une [Line](../line/), la poignée de point médian active plutôt la commande Move pour l'entité entière.
 
-Un **segment d'arc** a les mêmes poignées qu'un segment droit — faire glisser un sommet d'extrémité ou la poignée de milieu remodèle l'arc, en gardant son bulge (angle inclus) et en le réajustant par la nouvelle position, comme le font les poignées d'une entité [Arc](../arc/).
+Sur un **segment d'arc**, faire glisser l'un des sommets d'extrémité remodèle l'arc, en gardant son bulge (angle inclus) constant et en le réajustant par la nouvelle position. Faire glisser sa poignée de milieu courbe plutôt l'arc : les deux sommets d'extrémité restent en place et l'arc passe par le point glissé.
 
 Il n'y a pas de poignée unique "déplacer toute la polyligne". Pour déplacer tout le chemin, utilisez la commande [Move](../move/).
 
@@ -100,7 +100,7 @@ Il n'y a pas de poignée unique "déplacer toute la polyligne". Pour déplacer t
 | Méthode | Comportement |
 |---------|-------------|
 | **Clic** | Sélectionne la polyligne si le clic atterrit à distance de test du clic d'un segment |
-| **Glisser à droite** (strict) | Tous les sommets doivent être à l'intérieur du cadre |
+| **Glisser à droite** (strict) | Tout le tracé, arcs compris, doit être à l'intérieur du cadre |
 | **Glisser à gauche** (croisement) | Tout segment qui croise la limite du cadre sélectionne toute la polyligne |
 
 Parce qu'une polyligne est une seule entité, une sélection par croisement qui touche un segment sélectionne tous les segments.
@@ -138,14 +138,13 @@ Quand une polyligne est sélectionnée, le panneau des propriétés affiche :
 | Layer | `0` | Attribution de calque |
 | Linetype | ByLayer | Motif de type de ligne nommé |
 | Linetype Scale | 1 | Facteur d'échelle sur le motif de type de ligne |
-| Thickness | 0 | Épaisseur d'extrusion |
+| Épaisseur de ligne | ByLayer | Épaisseur du trait à l'écran et à l'impression |
 
 **Géométrie**
 
 | Propriété | Signification |
 |-----------|---------------|
 | Closed | Si le dernier sommet se connecte au premier |
-| Vertex Count | Nombre total de sommets |
 | Vertices | Liste de coordonnées de tous les sommets |
 
 ## Polyline vs Line — quand utiliser laquelle
@@ -161,7 +160,7 @@ Quand une polyligne est sélectionnée, le panneau des propriétés affiche :
 
 ## DXF — entité LWPOLYLINE
 
-Les polylignes sont enregistrées comme entités `LWPOLYLINE` dans le fichier DXF. Toutes les propriétés — coordonnées des sommets, indicateur de fermeture, couleur, calque, type de ligne, échelle de type de ligne et épaisseur — font l'aller-retour sans perte. Les rectangles dessinés avec la commande [Rectangle](../rectangle/) sont également enregistrés comme `LWPOLYLINE` (fermé, quatre sommets) et sont indiscernables au niveau DXF.
+Les polylignes sont enregistrées comme entités `LWPOLYLINE` dans le fichier DXF. Toutes les propriétés — coordonnées des sommets, indicateur de fermeture, couleur, calque, type de ligne, échelle de type de ligne et épaisseur de ligne —  font l'aller-retour sans perte. Les rectangles dessinés avec la commande [Rectangle](../rectangle/) sont également enregistrés comme `LWPOLYLINE` (fermé, quatre sommets) et sont indiscernables au niveau DXF.
 
 Chaque sommet porte aussi un **bulge** (code de groupe DXF 42) — 0 pour un segment droit vers le sommet suivant, ou la valeur signée (tangente du quart de l'angle) pour un segment courbe (positif en sens antihoraire, négatif en sens horaire). Les bulges font l'aller-retour sans perte : une polyligne avec arcs importée du DXF d'une autre application s'affiche, se sélectionne, s'édite par poignées, s'ajuste, se prolonge et se hachure exactement comme une polyligne tracée ici avec l'option Arc.
 

@@ -48,8 +48,8 @@ Um segmento de arco de uma polilinha nunca é selecionado para chanfro — apena
 
 ## O que o comando cria
 
-- O ponto final da primeira entidade (ou vértice da polilinha) mais próximo da interseção é movido para o ponto **T1**, localizado a d1 ao longo da primeira entidade a partir da interseção.
-- O ponto final da segunda entidade (ou vértice da polilinha) mais próximo da interseção é movido para o ponto **T2**, localizado a d2 ao longo da segunda entidade a partir da interseção.
+- O ponto final da primeira entidade (ou vértice da polilinha) do lado da interseção oposto ao seu clique — o mais próximo quando as entidades não se cruzam — é movido para o ponto **T1**, localizado a d1 ao longo da primeira entidade a partir da interseção.
+- O ponto final da segunda entidade (ou vértice da polilinha), escolhido da mesma forma, é movido para o ponto **T2**, localizado a d2 ao longo da segunda entidade a partir da interseção.
 - Uma nova entidade Line é inserida de **T1** a **T2**.
 
 A linha inserida herda as configurações atuais de espessura de linha, cor, camada e tipo de linha.
@@ -60,7 +60,7 @@ A linha inserida herda as configurações atuais de espessura de linha, cor, cam
 |-------|------|
 | `0`–`9`, `.` | Acrescenta dígito ao valor de distância atual |
 | `Backspace` | Apaga o último caractere digitado |
-| `Enter` | Confirma a distância digitada e avança |
+| `Enter` / `Espaço` | Confirma a distância digitada e avança |
 | `Escape` | Cancela e reinicia |
 
 ## Entidades suportadas

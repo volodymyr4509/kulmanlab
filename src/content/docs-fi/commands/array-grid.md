@@ -77,7 +77,7 @@ Uudet kopiot lisätään piirustukseen ja komento päättyy — alkuperäinen va
 | | Array Grid | Copy |
 |---|-----------|------|
 | Pisteiden napsauttaminen | Ei — rivit, sarakkeet ja väli kirjoitetaan | Perustepiste ja kohde napsautetaan (tai kirjoitetaan) |
-| Luodut kopiot | Rivit × sarakkeet − 1 | Tarkalleen 1 per kopiointitoiminto |
+| Luodut kopiot | Rivit × sarakkeet − 1 | Yksi sarja jokaista valittua kohdetta kohti |
 | Asettelu | Säännöllinen suorakulmainen ruudukko | Missä tahansa, millä tahansa etäisyydellä |
 | Paras käyttö | Yksikön toistaminen säännöllisessä kuviossa (reiät, laatat, kiinnikkeet) | Yksittäinen kopio mielivaltaisessa sijainnissa |
 

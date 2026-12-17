@@ -21,7 +21,7 @@ El comando `AislarCapa` congela todas las capas **excepto** las que pertenecen a
 **Activar y luego seleccionar**:
 
 1. Escribe `AislarCapa` o haz clic en el botón de la barra de herramientas.
-2. **Elige objetos** — haz clic en entidades individuales o arrastra para seleccionar por área.
+2. **Elige objetos** — haz clic en entidades individuales o haz clic en dos esquinas de un recuadro para seleccionar por área.
 3. Presiona **Enter** o **Space** para confirmar — se aplica el aislamiento.
 
 ## Referencia de teclado

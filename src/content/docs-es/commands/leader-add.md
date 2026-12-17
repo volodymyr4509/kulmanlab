@@ -12,8 +12,8 @@ El comando `AñadirBrazoDirectriz` añade un nuevo brazo de punta de flecha a un
 
 ## Añadir un brazo
 
-1. Escribe `AñadirBrazoDirectriz` en el terminal.
-2. **Haz clic en una multireferencia existente** para seleccionarla.
+1. Escribe `AñadirBrazoDirectriz` en el terminal o haz clic en el botón **Añadir brazo directriz**.
+2. **Haz clic en una multireferencia existente** para seleccionarla. Si ya hay exactamente una seleccionada, este paso se omite.
 3. **Haz clic en la nueva punta de flecha**, o escribe `X,Y` y presiona **Enter** para una coordenada exacta. Una línea de vista previa se muestra desde el cursor hasta el quiebre de la referencia.
 
 El brazo se coloca y el comando sigue en la misma referencia, así que cada nueva selección le añade otro brazo. Presiona **Enter** o **Space** para terminar una vez añadido al menos un brazo, o **Escape** en cualquier momento. Para trabajar con otra referencia, ejecuta el comando de nuevo.
@@ -48,7 +48,7 @@ En lugar de hacer clic, puedes escribir una posición exacta:
 
 ## Notas
 
-- Solo se pueden seleccionar entidades **Multireferencia** — hacer clic en cualquier otro tipo de entidad no hace nada.
+- Solo se pueden seleccionar entidades **Multireferencia** — hacer clic en cualquier otra cosa solo registra que no se encontró ninguna directriz.
 - El nuevo brazo se origina en el quiebre existente; solo eliges dónde va la punta de flecha.
 - No hay límite en el número de brazos que puede tener una multireferencia.
 

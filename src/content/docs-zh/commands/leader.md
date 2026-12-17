@@ -96,4 +96,4 @@ order: 1
 
 ## DXF 兼容性
 
-KulmanLab 可读写 `MLEADER` 图元及其命名的 `MLEADERSTYLE` 记录。DXF 支持的箭头、引线臂、基线几何、文字、附着方式、旋转、边框和关联样式均会保留。使用 [LeaderStyle](../leader-style/) 管理新引线的默认值。
+KulmanLab 可读写 `MULTILEADER` 图元及命名的 `MLEADERSTYLE` 记录。在 DXF 支持的范围内，箭头、引线臂、基线几何、文字内容和格式、附着方式、旋转和边框均会保留。引线不与命名样式关联：导出的引线引用 `Standard`。使用 [LeaderStyle](../leader-style/) 管理新引线的默认值。

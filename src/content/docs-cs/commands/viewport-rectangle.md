@@ -13,11 +13,11 @@ Příkaz `ViewportRectangle` vytvoří nový výřez v aktivním papírovém roz
 ## Vytvoření výřezu
 
 1. Přepněte na papírové rozvržení pomocí záložky ve spodní části obrazovky.
-2. Napište `ViewportRectangle` do terminálu nebo klikněte na tlačítko **Viewport Rectangle** v panelu nástrojů.
+2. Napište `ViewportRectangle` do terminálu nebo klikněte na tlačítko **Nový výřez** v panelu výřezů vlevo.
 3. **Klikněte na první roh**, nebo napište `X,Y` a stiskněte **Enter** pro přesnou souřadnici.
 4. **Klikněte na protilehlý roh** — výřez se okamžitě umístí. Zadávání souřadnic funguje i zde.
 
-Nový výřez zobrazuje celý model ve výchozím měřítku rozvržení. Kolečkem myši uvnitř výřezu přibližujete, tažením prostředním tlačítkem posouváte pohled na model.
+Nový výřez zobrazuje modelový prostor vystředěný na jeho počátek (0,0) ve výchozím měřítku rozvržení. S vybraným výřezem přibližujete kolečkem myši uvnitř něj, tažením prostředním tlačítkem posouváte pohled na model, nebo spusťte [Fit](../fit/), aby se do něj vešel celý model.
 
 ## Zadávání souřadnic
 
@@ -39,12 +39,13 @@ V kterémkoli kroku rohu můžete napsat přesnou souřadnici:
 
 ## Úprava výřezu
 
-Po umístění výřezu na něj kliknutím vyberete:
+Po umístění výřezu ho vyberete kliknutím na jeho okraj:
 
-- **Tažením hran nebo rohů** změníte velikost.
-- **Tažením středového úchytu** jej přesunete.
+- Velikost změníte tak, že **kliknete na úchyt hrany nebo rohu**, posunete a kliknete znovu.
+- Přesunete ho tak, že **kliknete na středový úchyt**, posunete a kliknete znovu.
+- Smažete ho klávesou **Delete** nebo **Backspace**.
 - Pomocí **výběru měřítka** v ovládací liště nastavíte přesné měřítko (např. 1:50). Chcete-li zadat měřítko, které v seznamu není, napište je přímo do vstupního pole ve spodní části rozbalovací nabídky — přijímá formát poměru (`1:200`, `5:1`) nebo prosté desetinné číslo (`0.005`), poté stiskněte **Enter**.
-- Klikněte pravým tlačítkem na výřez a pomocí **Lock** zabráníte nechtěným změnám.
+- Nechtěným změnám zabráníte tlačítkem **Zamknout měřítko výřezu** v ovládací liště: zamčený výřez nelze měnit co do velikosti, přesouvat, přibližovat, posouvat ani smazat.
 
 ## Poznámky
 

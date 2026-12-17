@@ -33,7 +33,7 @@ La tarjeta del archivo que está actualmente abierto en el editor se marca con u
 
 ## Eliminar un archivo
 
-Hacer clic en el icono de papelera no elimina de inmediato — activa una capa de confirmación sobre esa tarjeta ("Delete this file?" con los botones **Delete** / **Cancel**), ya que la eliminación es permanente y no se puede deshacer. Hacer clic en **Cancel**, en el icono de papelera de otra tarjeta, o en cualquier otro lugar de la tarjeta descarta la confirmación pendiente sin eliminar nada.
+Hacer clic en el icono de papelera no elimina de inmediato — activa una capa de confirmación sobre esa tarjeta ("Delete this file?" con los botones **Delete** / **Cancel**), ya que la eliminación es permanente y no se puede deshacer. Hacer clic en **Cancel** descarta la confirmación sin eliminar nada, y hacer clic en el icono de papelera de otra tarjeta la traslada a esa tarjeta. Mientras hay una confirmación visible, hacer clic en una miniatura no abre nada.
 
 ## Renombrar un archivo
 
@@ -58,7 +58,7 @@ KulmanLab guarda los dibujos en **IndexedDB**, una base de datos integrada en tu
 
 ## Carga automática de archivos al iniciar
 
-Al abrir KulmanLab CAD, la aplicación carga automáticamente el **archivo modificado más recientemente** del almacenamiento. No necesitas abrirlo manualmente desde el File Manager cada vez.
+Al abrir KulmanLab CAD, la aplicación carga automáticamente el **archivo modificado más recientemente** del almacenamiento. No necesitas abrirlo manualmente desde el File Manager cada vez. Si hay más de un dibujo guardado, el panel del File Manager se abre junto a él.
 
 ## Gestionar el almacenamiento
 

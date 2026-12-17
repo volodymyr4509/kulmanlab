@@ -8,7 +8,7 @@ order: 2
 
 # Distance
 
-Umarnin `Nisa` yana auna nisan layi madaidaici (Euclidean) tsakanin tabo biyu da aka danna kuma yana buga sakamako a tashar umarni har zuwa lambobi 4 bayan digit. Yana ɗaya daga cikin umarnin awo guda uku — [Angle](../angle/) yana auna buɗewar kusurwa a wata kusurwa, kuma [Area](../area/) yana auna fili da kewaye na polygon da aka rufe.
+Umarnin `Nisa` yana auna nisan layi madaidaici (Euclidean) tsakanin tabo biyu da aka danna kuma yana buga sakamako a tashar umarni har zuwa lambobi 4 bayan digit. Baya ga [Auna](../measure/), wanda ke karanta zane ba tare da an zaɓi wurare ba, akwai wasu biyu:  [Angle](../angle/) yana auna buɗewar kusurwa a wata kusurwa, kuma [Area](../area/) yana auna fili da kewaye na polygon da aka rufe.
 
 ## Yanayin auna nisa
 
@@ -60,10 +60,10 @@ Maimakon dannawa, rubuta madaidaicin matsayi ga kowace tabo:
 
 | Maɓalli | Aiki |
 |-----|--------|
-| `0`–`9`, `.`, `-` | Fara shigar da daidaitawar X |
+| `0`–`9`, `.`, `-` | Fara shigar da daidaitawar X, ko rubuta tsawo yayin da kibiya take kulle a kusurwa |
 | `,` | Kulle X ka koma shigar da Y |
 | `Backspace` | Share tsohon harafi na ƙarshe da aka rubuta |
-| `Enter` | Tabbatar da daidaitawar da aka rubuta |
+| `Enter` / `Space` | Tabbatar da daidaitawa ko tsawon da aka rubuta |
 | `Escape` | Soke ka fita |
 
 ## Bayanan ƙari

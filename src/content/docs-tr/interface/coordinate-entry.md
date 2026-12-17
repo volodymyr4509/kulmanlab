@@ -1,6 +1,6 @@
 ---
 title: "Koordinat girişi — kesin, göreli ve kutupsal noktaları yazın"
-description: "Bir komut nokta istediğinde tıklamak yerine yazın: kesin konum için X,Y, son noktadan ölçmek için @X,Y ve kutupsal nokta için mesafe<açı. Rel düğmesi yazılan her noktayı göreli başlatır."
+description: "Bir komut nokta istediğinde tıklamak yerine yazın: kesin konum için X,Y, son noktadan ölçmek için @X,Y, kutupsal nokta için mesafe<açı. Rel anahtarı yazılan her noktayı göreli başlatır."
 keywords: ["koordinat girişi CAD", "göreli koordinatlar CAD", "kutupsal koordinatlar CAD", "coordinate entry", "kulmanlab"]
 group: interface
 order: 8
@@ -8,7 +8,7 @@ order: 8
 
 # Koordinat girişi
 
-Bir komut nokta istediğinde — bir [Line](../../commands/line/) başlangıcı, bir [Rectangle](../../commands/rectangle/) köşesi, bir [Move](../../commands/move/) taban noktası ya da sürüklediğiniz bir tutamaç — tıklamak yerine yazabilirsiniz. Bir sayı yazmaya başlayın, terminal yazdığınızı gösterir; noktayı yerleştirmek için **Enter** veya **Space**'e basın.
+Nokta isteyen komutların çoğu — bir [Line](../../commands/line/) başlangıcı, bir [Rectangle](../../commands/rectangle/) köşesi, bir [Move](../../commands/move/) temel noktası veya sürüklediğiniz tutamaç — tıklamak yerine yazmanıza izin verir. Birkaçı yalnızca tıklama alır; bunlar arasında [Clipboard Paste](../../commands/clipboard-paste/), [Hatch](../../commands/hatch/) ve açı, yarıçap ve çap ölçülerinin yerleştirilmesi vardır. Bir sayı yazmaya başlayın, terminal yazdığınızı gösterir; noktayı yerleştirmek için **Enter** veya **Boşluk** tuşuna basın.
 
 ## Bir noktayı yazmanın dört yolu
 
@@ -49,4 +49,4 @@ Sayı olarak okunamayan bir nokta, düzeltmeniz için terminalde kalır. Yazıla
 
 ---
 
-*İlgili: kilitli bir yön boyunca uzunluk yazmak için [Mesafe takibi](../distance-tracking/) ve sabitlenmiş bir noktadan ölçmek için [Vector Pins](../vector-pins/).*
+*İlgili: kilitli yön boyunca uzunluk yazmak için [Distance Tracking](../distance-tracking/), iğnelenmiş noktadan ölçmek için [Nesne yakalama izleme](../vector-pins/).*

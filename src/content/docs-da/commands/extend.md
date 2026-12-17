@@ -34,7 +34,7 @@ Kommandoen ser på, hvilken ende markøren er tættest på:
 - **Line og åben Polyline** — markør tættere på slutpunktet forlænger slutningen fremad; markør tættere på startpunktet forlænger starten bagud.
 - **Arc og delvis Ellipse** — markør tættere på en af de vinklede ender får buen til at vokse i den retning, omkring samme centrum og radius (eller samme ellipseform), indtil den når den næste grænse.
 
-En stråle — eller, for Arc og Ellipse, entitetens egen underliggende cirkel eller kurve — kastes fra den valgte ende, og det **nærmeste skæringspunkt** med en hvilken som helst anden entitet (undtagen entiteten selv og de ignorerede typer) bliver det nye endepunkt.
+En stråle — eller, for Arc og Ellipse, entitetens egen underliggende cirkel eller kurve — kastes fra den valgte ende, og det **nærmeste skæringspunkt** med en grænse bliver det nye endepunkt (enden af en åben polylinje kan også nå et andet af dens egne segmenter).
 
 Hvis intet skæringspunkt findes i den retning, vises ingen forhåndsvisning, og et klik gør ingenting.
 
@@ -42,10 +42,13 @@ Hvis intet skæringspunkt findes i den retning, vises ingen forhåndsvisning, og
 
 Følgende entitetstyper ignoreres som grænser — en entitet forlænges ikke for at møde dem:
 
-- Text / Mtext
-- Multileader
+- Text
+- Leader
+- Dimension
+- Hatch
+- Point
 
-Alle andre typer (Line, Arc, Circle, Ellipse, Polyline, Spline, Dimension) fungerer som gyldige grænser.
+Line, Arc, Circle, Ellipse, Polyline og Spline fungerer som gyldige grænser, også dem der er tegnet inde i en blokreference. Objekter, der er skjult eller ligger på et frosset lag, gør ikke.
 
 Hvis en Polylines første eller sidste segment selv er et buesegment (tegnet med Bue-valget), får en forlængelse buen til at vokse langs sin egen cirkel — nøjagtig som at forlænge en selvstændig Arc — i stedet for at blive behandlet som et lige segment.
 
@@ -75,4 +78,4 @@ Hvis en Polylines første eller sidste segment selv er et buesegment (tegnet med
 | Hvad den gør | Forlænger en entitets endepunkt til en grænse | Fjerner et segment af en entitet |
 | Udløser | Hold markøren nær endepunktet for at forlænge | Hold markøren over segmentet for at skære |
 | Resultat | Endepunktet flytter sig udad | Entiteten deles eller forkortes |
-| Understøttede entiteter | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline |
+| Understøttede entiteter | Line, Arc, Ellipse, Polyline | Line, Arc, Circle, Ellipse, Polyline, Spline |

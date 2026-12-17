@@ -1,6 +1,6 @@
 ---
 title: Pemilih Linetype di Toolbar — Mengontrol Pola Garis Putus-Putus
-description: Pemilih tipe garis di toolbar KulmanLab CAD mengatur pola garis putus-putus yang diterapkan ke semua entitas yang baru digambar. Mendukung semua tipe garis yang dimuat dari file DXF saat ini ditambah opsi bawaan ByLayer, ByBlock, dan Continuous.
+description: Pemilih tipe garis di toolbar KulmanLab CAD mengatur pola garis putus-putus yang diterapkan ke semua entitas yang baru digambar. Mendukung semua tipe garis yang dimuat dari file DXF saat ini ditambah tipe garis bawaan, From Layer (ByLayer), dan Continuous.
 keywords: [CAD tipe garis, pola garis putus, garis putus-putus, DXF tipe garis, ByLayer tipe garis, kulmanlab]
 group: interface
 order: 4
@@ -15,9 +15,8 @@ Chip **linetype** di toolbar mengontrol pola garis putus-putus yang ditetapkan k
 | Nilai | Arti |
 |-------|---------|
 | **From Layer** | Entitas mewarisi tipe garis yang ditentukan pada layer-nya. Ditampilkan sebagai `ByLayer` dalam DXF. |
-| **ByBlock** | Entitas mewarisi tipe garis dari blok tempatnya berada. Tidak memiliki efek visual di luar blok. |
 | **Continuous** | Garis solid tanpa putus — tidak ada pola garis putus. |
-| **Tipe garis bernama** | Tipe garis mana pun yang dimuat dari file DXF saat ini (mis. `DASHED`, `CENTER`, `HIDDEN`, `PHANTOM`, …). Dropdown menampilkan pratinjau langsung dari setiap pola dan string definisinya. |
+| **Tipe garis bernama** | Tipe garis putus-putus apa pun di dalam gambar (mis. `DASHED`, `CENTER`, `HIDDEN`, `PHANTOM`, …). Dropdown menampilkan pratinjau langsung dari setiap pola dan string definisinya. |
 
 ## Cara penerapannya
 
@@ -31,10 +30,10 @@ Setiap entitas juga memiliki properti **Linetype Scale** (default `1`). Pola gar
 
 ## Tipe garis yang tersedia
 
-Dropdown hanya mencantumkan tipe garis yang ada dalam file DXF yang sedang dimuat. File yang baru dibuat hanya berisi `ByLayer`, `ByBlock`, dan `Continuous`. Ketika Anda mengimpor DXF, semua tipe garis yang ditentukan dalam tabel `$LTYPE` file menjadi tersedia.
+Dropdown mencantumkan tipe garis milik gambar saat ini. Gambar baru sudah memiliki set standar — `ACAD_ISO02W100` hingga `ACAD_ISO15W100`, serta `BORDER`, `CENTER`, `DASHDOT`, `DASHED`, `DIVIDE`, `DOT`, `HIDDEN`, dan `PHANTOM` beserta ukuran `2` dan `X2`-nya. Saat Anda mengimpor DXF, tipe garis dalam tabel `LTYPE`-nya muncul lebih dulu, diikuti tipe standar yang tidak disebut file tersebut.
 
-Jika Anda memerlukan tipe garis tertentu (mis. `DASHED2`) yang tidak ada dalam daftar, impor file DXF yang berisinya — tipe garis tersebut kemudian akan muncul dalam pemilih untuk sesi saat ini.
+Jika Anda memerlukan tipe garis yang tidak ada dalam daftar, impor file DXF yang berisinya — tipe garis tersebut kemudian muncul dalam pemilih untuk gambar itu.
 
 ## Kompatibilitas DXF
 
-Nama tipe garis disimpan sebagai string dalam rekaman entitas. `ByLayer` dan `ByBlock` adalah nilai sentinel DXF standar. Semua tipe garis bernama dan pola garis putusnya dipertahankan tepat saat diekspor dan dapat dipertukarkan tanpa kehilangan data di LibreCAD, FreeCAD, dan aplikasi lain yang kompatibel dengan DXF.
+Nama tipe garis disimpan sebagai string dalam rekaman entitas. `ByLayer` dan `ByBlock` adalah nilai sentinel DXF standar. Tipe garis bernama beserta pola garis, celah, dan titiknya dipertahankan saat diekspor. Bentuk atau teks yang tertanam dalam tipe garis kompleks tidak.

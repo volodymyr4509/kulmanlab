@@ -8,7 +8,7 @@ order: 5
 
 # Dimension Aligned
 
-Příkaz `dimaligned` umístí kótu, která měří **skutečnou přímou vzdálenost** mezi dvěma body. Kótovací čára vede rovnoběžně s přímkou spojující oba body, takže může mít libovolný úhel. To je klíčový rozdíl oproti [Dimension Linear](../dim-linear/), která je omezena na vodorovný nebo svislý směr.
+Příkaz `DimensionAligned` (alias `dal`) umístí kótu, která měří **skutečnou přímou vzdálenost** mezi dvěma body. Kótovací čára vede rovnoběžně s přímkou spojující oba body, takže může mít libovolný úhel. To je klíčový rozdíl oproti [Dimension Linear](../dim-linear/), která je omezena na vodorovný nebo svislý směr.
 
 ## Anatomie zarovnané kóty
 
@@ -29,7 +29,7 @@ p1
 
 ## Umístění zarovnané kóty
 
-1. Napište `dimaligned` do terminálu nebo klikněte na tlačítko **Dimension Aligned** v panelu nástrojů.
+1. Napište `DimensionAligned` (nebo `dal`) do terminálu nebo klikněte na tlačítko **Dimension Aligned** v panelu nástrojů.
 2. **Klikněte na počátek první rozměrové čáry** (p1), nebo napište `X,Y` a stiskněte **Enter** pro přesnou souřadnici.
 3. **Klikněte na počátek druhé rozměrové čáry** (p2). Zadávání souřadnic funguje i zde.
 4. **Přesuňte kurzor** na jednu stranu a nastavte kolmé odsazení kótovací čáry.

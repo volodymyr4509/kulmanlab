@@ -35,7 +35,7 @@ KulmanLab yana fassara nauʼukan abubuwan DXF masu zuwa:
 | Circle | `CIRCLE` | |
 | Arc | `ARC` | |
 | Ellipse | `ELLIPSE` | |
-| Polyline | `LWPOLYLINE` | |
+| Polyline | `LWPOLYLINE`, `POLYLINE` | Ana tsallake polygon da polyface mesh |
 | Spline | `SPLINE` | |
 | Ɗigo | `POINT` | |
 | Text | `TEXT`, `MTEXT` | |
@@ -46,7 +46,7 @@ KulmanLab yana fassara nauʼukan abubuwan DXF masu zuwa:
 | Block Reference | `INSERT` | Ana zana shi kamar yadda fayil ya adana: ana nuna ƙimar attributes, ana barin abubuwan da yanayin dynamic block ke ɓoyewa |
 | Solid | `SOLID` | Cikawa mai faɗi mai kusurwa uku ko huɗu, kamar baƙaƙen sassan scale bar |
 
-Ana kuma shigo da ma'anonin layer da tebur na nauʼukan layi daga fayil ɗin DXF idan sun kasance.
+Ana kuma shigo da ma'anonin layer , tebur na nauʼukan layi, da salon rubutu, na jagora da na aunawa daga fayil ɗin DXF idan sun kasance.
 
 Ana kuma shigo da layouts, kowanne da girman takardarsa, viewports da abubuwansa, kuma shafukansu suna buɗewa a tsarin fayil ɗin kansa. Abin da aka zana a kan layout — title block, iyaka, bayanai — yana zama a kan wannan layout maimakon ya koma model space.
 
@@ -60,7 +60,7 @@ Ana ajiye zanen kai tsaye zuwa ajiyar burauza (IndexedDB) bayan shigarwa, don ha
 
 ## Abin da ke faruwa da zanen na yanzu
 
-Shigarwa yana maye gurbin canvas na yanzu. Babu haɗuwa ko ƙarawa. Idan kana da canje-canje da ba a ajiye ba, [fitar](../export-manager/) da zanen na yanzu tukuna.
+Shigarwa yana maye gurbin canvas na yanzu. Babu haɗuwa ko ƙarawa. An riga an ajiye zanen da ka buɗe a ajiyar burauza kuma za a iya sake buɗe shi daga [File Manager](../file-manager/).
 
 ## A farawa
 

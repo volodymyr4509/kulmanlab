@@ -58,11 +58,12 @@ Statt zu klicken, geben Sie eine exakte Position ein:
 
 ## Griffpunkt-Bearbeitung — Neupositionierung
 
-Eine ausgewählte Textbeschriftung zeigt einen Griffpunkt am Ankerpunkt:
+Eine ausgewählte Textbeschriftung zeigt einen Griffpunkt an ihrem Ankerpunkt und Griffpunkte am linken und rechten Rand ihres Rahmens (ein Randgriffpunkt, der mit dem Anker zusammenfallen würde, entfällt):
 
 | Griffpunkt | Position | Funktion |
 |------------|----------|----------|
-| **Anker** | Unten-links des Textes | Ziehen zum Neupositionieren der Beschriftung |
+| **Anker** | Der Anheftungspunkt — bei neuem Text oben links | Ziehen zum Neupositionieren der Beschriftung |
+| **Linker / rechter Rand** | Mitte jeder Seite des Rahmens | Ziehen, um die Referenzbreite für den Zeilenumbruch festzulegen |
 
 ## Text auswählen
 
@@ -108,13 +109,22 @@ Wenn eine Textbeschriftung ausgewählt ist, zeigt das Eigenschaftenpanel:
 
 | Eigenschaft | Bedeutung |
 |-------------|-----------|
-| Inhalt | Die Textzeichenkette (MTEXT-Inline-Codes erhalten) |
-| Einfügepunkt | Ausrichtungscode (1 = oben-links … 9 = unten-rechts) |
+| Einfügepunkt | Welcher Punkt des Textrahmens auf der Position liegt: Oben links … Unten rechts |
+| Horizontale Ausrichtung | Links, Zentriert, Rechts oder Blocksatz innerhalb der Referenzbreite |
+| Referenzbreite | Breite für Umbruch und Absatzausrichtung; `0` bedeutet keine feste Breite |
+| Zeilenabstand | Multiplikator für den Abstand zwischen Textzeilen |
+| Rahmen | Zeichnet einen rechteckigen Rahmen um den Text |
 
 Text hat keine Linientyp-, Linientyp-Skalierungs- oder Stärke-Eigenschaften.
 
-Unter **Eigenschaften** stehen außerdem horizontale Ausrichtung, Referenzbreite, Zeilenabstand und Rahmen zur Verfügung.
 
 ## DXF — MTEXT-Entität
 
-Textbeschriftungen werden als **MTEXT** gespeichert. Fett und Kursiv verwenden `\f`, Unterstreichen `\L`/`\l`, Durchstreichen `\K`/`\k` und zeichenweise Höhen `\H`. Referenzbreite, Zeilenabstand, Absatzausrichtung, Drehung und Anheftung werden ebenfalls rundgeführt. Ein Textrahmen wird mit dem MTEXT-Rahmenflag und einem Randmaßstab exportiert. Siehe auch [Textstil](../text-style/) und [Schriftartenmanager](../font-manager/).
+Textbeschriftungen werden als **MTEXT**-Entitäten in der DXF-Datei gespeichert. Fett und Kursiv verwenden Inline-Schriftwechselcodes (`\f`), Unterstreichen `\L`/`\l`, Durchstreichen `\K`/`\k`, Tief- und Hochstellung `\S`-Stapel und zeichenweise Höhen `\H`. Referenzbreite, Zeilenabstand, Absatzausrichtung, Drehung und Anheftung bleiben ebenfalls erhalten. Ein Textrahmen wird mit dem MTEXT-Rahmenflag und einem Randmaßstab exportiert.
+
+## Verwandte Befehle
+
+| Befehl | Funktion |
+|---|---|
+| [TextStyle](../text-style/) | Legt die Formatierungsvorgaben fest, die neu erstellter Text kopiert |
+| [FontManager](../font-manager/) | Verwaltet die für Text und TextStyle verfügbaren Schriftarten |

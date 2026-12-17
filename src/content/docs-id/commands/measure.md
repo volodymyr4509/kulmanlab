@@ -29,12 +29,12 @@ Panjang dan sudut ditulis seperti yang ditulis [DimensionStyle](../dimension-sty
 
 Klik di dalam area tertutup mengisinya dan menaruh luas serta kelilingnya di prompt dan riwayat. Wilayah ditemukan seperti [Hatch](../hatch/) menemukannya: garis terpisah yang bertemu ujung ke ujung menutup area seperti polyline, dan apa pun yang tertutup di dalamnya dikecualikan sebagai pulau — tepinya dihitung dalam keliling dan luasnya dikurangkan.
 
-Luas adalah angka biasa dalam satuan gambar persegi — kaki dan inci tidak punya cara menulisnya — sedangkan keliling mengikuti format satuan. Klik di dalam area lain untuk mengukurnya. Jika tidak ada yang tertutup mengelilingi titik, terminal menyebutkan alasannya dengan pesan yang sama seperti Hatch: no boundary found, point is not enclosed, atau boundary is open.
+Luas adalah angka biasa dalam satuan gambar persegi — kaki dan inci tidak punya cara menulisnya — sedangkan keliling mengikuti format satuan. Klik di dalam area lain untuk mengukurnya. Jika tidak ada yang tertutup mengelilingi titik, terminal menyebutkan alasannya dengan pesan yang sama seperti Hatch: Tidak ada batas, Titik tidak berada dalam area tertutup, Batas terbuka, atau Batas terlalu rumit.
 
 ## Perlu diketahui
 
-- Perintah ini mengukur terhadap garis, busur, lingkaran, elips, polyline, dan spline; panjang dan luas akurat, termasuk untuk elips dan spline.
-- Objek pada layer yang dibekukan diabaikan; objek pada layer yang dikunci diukur.
+- Perintah ini mengukur terhadap garis, busur, lingkaran, elips, polyline, dan spline, termasuk yang ada di dalam referensi blok; panjang dan luas akurat, termasuk untuk elips dan spline.
+- Objek pada layer yang dibekukan dan objek yang disembunyikan dengan [Isolate](../isolate/) atau [Hide](../hide/) diabaikan; objek pada layer yang dikunci diukur.
 - Pada gambar besar ia hanya melihat yang dekat dengan kursor, sehingga tetap responsif.
 
 ---

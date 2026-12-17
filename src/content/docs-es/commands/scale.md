@@ -34,7 +34,7 @@ El comando `Escalar` redimensiona las entidades seleccionadas uniformemente alre
 
 ## Escribir el factor de escala
 
-Después de colocar el punto base, el terminal muestra `enter scale factor:` y espera la entrada del teclado:
+Después de colocar el punto base, el terminal muestra `Introduce el factor de escala o [Copia=desactivado]:` y espera la entrada del teclado:
 
 | Tecla | Acción |
 |-------|--------|

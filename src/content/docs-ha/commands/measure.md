@@ -29,12 +29,12 @@ Ana rubuta tsawo da kusurwoyi kamar yadda [DimensionStyle](../dimension-style/) 
 
 Danna cikin yankin da aka rufe yana cika shi kuma yana sanya filinsa da kewayensa a cikin umarni da tarihi. Ana samo yankin kamar yadda [Hatch](../hatch/) yake samo shi: layuka daban-daban da ke haɗuwa ƙarshe da ƙarshe suna rufe yanki kamar polyline, kuma duk abin da aka rufe a cikinsa ana bar shi a matsayin tsibiri — gefensa yana cikin kewayen kuma ana cire filinsa.
 
-Filin lamba ce ta yau da kullum a murabba'in naúrorin zane — ƙafa da inci ba su da hanyar rubuta fili — yayin da kewayen yake bin tsarin naúra. Danna cikin wani yanki don auna shi. Idan babu abin da aka rufe da ke kewaye da wurin, tashar umarni tana faɗin dalili da saƙonnin Hatch iri ɗaya: no boundary found, point is not enclosed ko boundary is open.
+Filin lamba ce ta yau da kullum a murabba'in naúrorin zane — ƙafa da inci ba su da hanyar rubuta fili — yayin da kewayen yake bin tsarin naúra. Danna cikin wani yanki don auna shi. Idan babu abin da aka rufe da ke kewaye da wurin, tashar umarni tana faɗin dalili da saƙonnin Hatch iri ɗaya: no boundary found, point is not enclosed, boundary is open, ko boundary too complex.
 
 ## Abin da ya kamata ka sani
 
-- Yana aunawa da layuka, baka, da'ira, ellipse, polyline da splines; tsawo da fili daidai ne, har ga ellipse da splines.
-- Ana watsi da abubuwa a kan layer da aka daskare; ana auna abubuwa a kan layer da aka kulle.
+- Yana aunawa da layuka, baka, da'ira, ellipse, polyline da splines, har da waɗanda ke cikin block reference; tsawo da fili daidai ne, har ga ellipse da splines.
+- Ana watsi da abubuwa a kan layer da aka daskare da abubuwan da aka ɓoye da [Isolate](../isolate/) ko [Hide](../hide/); ana auna abubuwa a kan layer da aka kulle.
 - A cikin babban zane yana kallon abin da ke kusa da siginar kawai, don haka yana ci gaba da amsawa da sauri.
 
 ---

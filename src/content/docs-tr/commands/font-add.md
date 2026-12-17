@@ -8,11 +8,11 @@ order: 3
 
 # FontAdd
 
-`YazıTipiEkle` komutu, önce [Font Manager](../font-manager/) iletişim kutusunu açmadan özel bir `.ttf` yazı tipi yüklemek için sistemin dosya seçicisini açar. Bu, Font Manager'daki **Add Font** düğmesinin tetiklediği yüklemenin aynısıdır — FontAdd sadece terminalden oraya doğrudan bir yoldur.
+`YazıTipiEkle` komutu, önce [Font Manager](../font-manager/) iletişim kutusunu açmadan özel bir `.ttf` yazı tipi yüklemek için sistemin dosya seçicisini açar. Font Manager'ın **.ttf dosyası ekle** düğmesinin başlattığı yüklemenin aynısıdır — FontAdd yalnızca ona terminalden doğrudan ulaşmanın yoludur.
 
 ## Yazı tipi yükleme
 
-1. Terminale `YazıTipiEkle` yazın veya [Font Manager](../font-manager/) iletişim kutusunun altındaki **Add Font**'a tıklayın.
+1. Terminale `YazıTipiEkle` yazın veya [Font Manager](../font-manager/) iletişim kutusunun altındaki **.ttf dosyası ekle** düğmesine tıklayın.
 2. Sistem seçicisinde bir `.ttf` dosyası seçin. Yalnızca TrueType yazı tipleri desteklenir — `.otf` ve `.woff`/`.woff2` desteklenmez.
 
 Dosya seçici açılır açılmaz komut tamamlanır — ardından başka bir tıklama veya terminal girişi gelmez. Dosya seçilir seçilmez yazı tipi kaydedilir ve **User** grubunda görünür.
@@ -31,5 +31,5 @@ FontAdd'ın kendine ait bir klavye etkileşimi yoktur — komutun tamamı taray�
 
 | Komut | Ne yapar |
 |-------|----------|
-| [Font Manager](../font-manager/) | Kendi yüklemeleriniz dahil yazı tiplerine göz atın, önizleyin, seçin ve kaldırın |
+| [Font Manager](../font-manager/) | Özel yüklemeler dahil yazı tiplerine göz atın, önizleyin ve kaldırın |
 | [Text](../text/) | Yazı tipi seçimlerinin uygulandığı metin etiketlerini yerleştirir |

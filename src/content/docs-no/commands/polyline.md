@@ -85,11 +85,11 @@ En markert polylinje viser to typer grep:
 | Grep | Posisjon | Hva den gjør |
 |------|----------|--------------|
 | **Hjørne** | Ved hvert plasserte punkt | Dra for å omplassere det hjørnet; alle tilkoblede segmenter strekker seg for å følge |
-| **Segmentmidtpunkt** | Senter av hvert segment | Dra for å forskyve **begge** endepunktene til det segmentet sammen, og beholde segmentets lengde og vinkel intakt |
+| **Segmentmidtpunkt** | Senter av hvert segment | På et rett segment: dra for å forskyve **begge** endepunktene sammen og beholde lengde og vinkel; på et buesegment: dra for å bøye det |
 
-Segmentmidtpunkt-grepet er unikt for polylinjer — det lar deg gli et enkelt segment sidelengs uten å endre lengden. På en [Line](../line/) aktiverer midtpunktgrepet i stedet Move-kommandoen for hele entiteten.
+Segmentmidtpunkt-grepet lar deg skyve et enkelt rett segment sidelengs uten å endre lengden. På en [Line](../line/) aktiverer midtpunktgrepet i stedet Move-kommandoen for hele entiteten.
 
-Et **buesegment** har grep på samme måte som et rett — å dra et av endehjørnene eller segmentmidtpunktgrepet omformer buen, holder bulgen (den innesluttede vinkelen) konstant og tilpasser den på nytt gjennom den nye posisjonen, slik grepene til en [Arc](../arc/)-entitet gjør.
+På et **buesegment** omformer draing av et av endehjørnene buen, der bulgen (den innesluttede vinkelen) holdes konstant og buen tilpasses på nytt gjennom den nye posisjonen. Draing av midtpunktgrepet bøyer i stedet buen: begge endehjørnene blir stående, og buen går gjennom punktet du drar til.
 
 Det finnes ikke noe enkelt "flytt hele polylinjen"-grep. For å flytte hele banen, bruk [Move](../move/)-kommandoen.
 
@@ -98,7 +98,7 @@ Det finnes ikke noe enkelt "flytt hele polylinjen"-grep. For å flytte hele bane
 | Metode | Oppførsel |
 |--------|-----------|
 | **Klikk** | Markerer polylinjen hvis klikket lander innenfor treffavstand for et hvilket som helst segment |
-| **Dra til høyre** (streng) | Alle hjørner må falle inni boksen |
+| **Dra til høyre** (streng) | Hele banen, buer medregnet, må falle inni boksen |
 | **Dra til venstre** (krysning) | Ethvert segment som krysser boksens kant markerer hele polylinjen |
 
 Fordi en polylinje er én entitet, markerer en krysningsmarkering som berører et hvilket som helst segment alle segmentene.
@@ -136,14 +136,13 @@ Når en polylinje er markert, viser egenskapspanelet:
 | Lag | `0` | Lagtilhørighet |
 | Linetype | ByLayer | Navngitt strekmønster |
 | Linetype Scale | 1 | Skaleringsfaktor for strekmønsteret |
-| Thickness | 0 | Ekstruderingstykkelse |
+| Lineweight | ByLayer | Strekbredde på skjermen og i utskrift |
 
 **Geometri**
 
 | Egenskap | Betydning |
 |----------|---------|
 | Closed | Om det siste hjørnet kobles tilbake til det første |
-| Vertex Count | Totalt antall hjørner |
 | Vertices | Koordinatliste for alle hjørner |
 
 ## Polyline vs Line — hva du bør bruke
@@ -159,7 +158,7 @@ Når en polylinje er markert, viser egenskapspanelet:
 
 ## DXF — LWPOLYLINE-entitet
 
-Polylinjer lagres som `LWPOLYLINE`-entiteter i DXF-filen. Alle egenskaper — hjørnekoordinater, close-flagg, farge, lag, linetype, linetype-skala og tykkelse — overlever en rundtur uten tap. Rektangler tegnet med [Rectangle](../rectangle/)-kommandoen lagres også som `LWPOLYLINE` (lukket, fire hjørner) og er umulige å skille fra på DXF-nivå.
+Polylinjer lagres som `LWPOLYLINE`-entiteter i DXF-filen. Alle egenskaper — hjørnekoordinater, close-flagg, farge, lag, linetype, linetype-skala og lineweight — overlever en rundtur uten tap. Rektangler tegnet med [Rectangle](../rectangle/)-kommandoen lagres også som `LWPOLYLINE` (lukket, fire hjørner) og er umulige å skille fra på DXF-nivå.
 
 Hvert hjørne har også en **bulge** (DXF-gruppekode 42) — 0 for et rett segment til neste hjørne, eller bulgeverdien med fortegn (tangens til en fjerdedel av vinkelen) for et buet (positiv går mot klokken, negativ med klokken). Bulger overlever en rundtur uten tap, så en polylinje med buesegmenter importert fra DXF fra et annet CAD-program vises, markeres, grep-redigeres, trimmes, forlenges og skraveres akkurat som en tegnet her.
 
