@@ -1,7 +1,7 @@
 ---
-title: "Asetukset-komento — teema, korostusväri, kieli ja DXF-yksiköt"
-description: "Asetukset-komento avaa pienen ikkunan sovelluksen omille asetuksille — teema, korostusväri, kieli ja DXF-yksikkö — jotka tulevat voimaan heti ja tallentuvat sinulle, eivät piirustuskohtaisesti."
-keywords: ["CAD-asetukset", "tumma tila CAD", "korostusväri", "vaihda kieli CAD", "DXF-yksiköt", "kulmanlab"]
+title: "Asetukset-komento — teema, korostusväri, hehku osoitettaessa, kieli ja DXF-yksiköt"
+description: "Asetukset-komento avaa pienen ikkunan sovelluksen omille asetuksille — teema, korostusväri, hehku osoitettaessa, kieli ja DXF-yksikkö — jotka tulevat voimaan heti ja tallentuvat sinulle, eivät piirustuskohtaisesti."
+keywords: ["CAD-asetukset", "tumma tila CAD", "korostusväri", "korostus osoitettaessa", "vaihda kieli CAD", "DXF-yksiköt", "kulmanlab"]
 group: overview
 order: 3
 ---
@@ -12,10 +12,20 @@ Komento `Asetukset` avaa pienen ikkunan sovelluksen omilla asetuksilla. Avaa se 
 
 ## Asetukset
 
+Ikkunassa on kaksi ryhmää, **Ulkoasu** ja **Yleiset**.
+
+### Ulkoasu
+
 | Rivi | Mitä se tekee |
 |---|---|
 | **Teema** | Tumma tai Vaalea, valitaan luettelosta. |
 | **Korostusväri** | Valintojen, aktiivisten painikkeiden ja korostusten väri. Näyte näyttää nykyisen; **Valitse väri…** avaa valitsimen, jossa on yhdeksän ehdotettua korostusta, jotka erottuvat molemmilla teemoilla, tai valitse mikä tahansa väri. Oletus on teräksensininen; jo valitsemasi väri säilyy. |
+| **Hehku osoitettaessa** | Kytkin, oletuksena päällä. Kun mikään komento ei ole käynnissä, se, minkä osoittimen alla oleva napsautus valitsisi, piirretään hieman paksumpana; kun tämä on päällä, se myös hehkuu valintavärillä, jotta näet, mitä olet valitsemassa. Pois päältä se vain paksunee. |
+
+### Yleiset
+
+| Rivi | Mitä se tekee |
+|---|---|
 | **Kieli** | Käyttöliittymän kieli, kukin omalla nimellään. |
 | **Yksiköt** | Yksikkö, jossa DXF-vienti ilmoittaa piirustuksen olevan: millimetrit, senttimetrit, metrit, tuumat, jalat tai ei yksikköä. [Export Manager](../export-manager/) aloittaa siitä aina, kun se avataan. |
 

@@ -105,7 +105,7 @@ order: 1
 | [Zoom Out](./commands/zoom-out/) | ビューポートを縮小する |
 | [Fit](./commands/fit/) | すべてのエンティティをビューポートに収める |
 | [Object Snap Settings](./commands/object-snap-settings/) | 作図補助設定：オブジェクトスナップ、トラッキング、グリッド、入力を 1 つのウィンドウで |
-| [Options](./commands/options/) | テーマ、アクセントカラー、言語、DXF の単位 |
+| [Options](./commands/options/) | テーマ、アクセントカラー、ホバー時の光彩、言語、DXF の単位 |
 | [Help](./commands/help/) | 連絡先アドレスと、不具合報告に必要な技術情報 |
 
 ## 計測
@@ -134,11 +134,12 @@ order: 1
 
 | コマンド | 機能 |
 |---------|------|
-| [Import](./commands/import/) | DXF または JSON 図面ファイルを開く |
+| [Import](./commands/import/) | DXF または JSON 図面ファイルを開く（コンピュータまたは Google ドライブから） |
 | [New File](./commands/new-file/) | 空白の新しい図面を開始する |
 | [File Manager](./commands/file-manager/) | ブラウザに保存された図面を参照、名前変更、または削除する |
 | [Print Manager](./commands/print-manager/) | 図面エリアを画像または PDF としてエクスポートする |
-| [Export Manager](./commands/export-manager/) | 図面を DXF または JSON でダウンロードする |
+| [Share](./commands/share/) | 図面のコピーを開くリンクを、Google ドライブ経由で作る |
+| [Export Manager](./commands/export-manager/) | 図面を DXF または JSON で、コンピュータまたは Google ドライブに保存する |
 | [WipeStorage](./commands/wipestorage/) | ブラウザストレージからすべての図面を削除する |
 
 ## 復旧

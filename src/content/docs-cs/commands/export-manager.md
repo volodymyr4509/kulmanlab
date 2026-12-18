@@ -1,23 +1,25 @@
 ---
-title: Export Manager — stažení výkresů jako DXF nebo JSON v KulmanLab CAD
-description: "Stáhněte aktuální výkres jako DXF nebo JSON a zaškrtněte, které typy objektů a styly se zahrnou. Oba obsahují geometrii, text, kóty, odkazové čáry, šrafy, výplně SOLID a reference bloků, a také hladiny a typy čar."
-keywords: [export DXF, export CAD souboru, stažení DXF v prohlížeči, uložení DXF online, export JSON CAD, export KulmanLab, stažení CAD souboru, DXF export, uložení výkresu do souboru, stažení DXF]
+title: Export Manager — uložení výkresů jako DXF nebo JSON do počítače nebo na Google Drive
+description: "Uložte aktuální výkres jako DXF nebo JSON do počítače nebo na vlastní Google Drive a zaškrtněte, které typy objektů a styly se zahrnou. Oba obsahují geometrii, text, kóty, odkazové čáry, šrafy, výplně SOLID a reference bloků, a také hladiny a typy čar."
+keywords: [export DXF, uložení DXF na Google Drive, export na Google Drive, export CAD souboru, stažení DXF v prohlížeči, uložení DXF online, export JSON CAD, export KulmanLab, stažení CAD souboru, DXF export, uložení výkresu do souboru, stažení DXF]
 group: file
 order: 6
 ---
 
 # Export Manager
 
-Příkaz `exportmanager` stáhne aktuální výkres do vašeho souborového systému, jako **DXF** pro kompatibilitu s jinými CAD nástroji, nebo jako **JSON** pro uložení bez ztráty informací v rámci KulmanLab CAD. O obsahu souboru rozhoduje jeden seznam se zaškrtávacími políčky.
+Příkaz `exportmanager` uloží aktuální výkres jako **DXF** pro kompatibilitu s jinými CAD nástroji, nebo jako **JSON** pro uložení bez ztráty informací v rámci KulmanLab CAD. Jde buď do vašeho počítače jako stažený soubor, nebo do složky KulmanLab na vašem vlastním [Google Drive](#uložení-na-google-drive). O obsahu souboru rozhoduje jeden seznam se zaškrtávacími políčky.
 
 ## Jak exportovat
 
 1. Klikněte na tlačítko **Export** v panelu souborů (ikona stahování), nebo napište `exportmanager` do terminálu.
-2. Otevře se vyskakovací okno **Správce exportu** se seznamem typů objektů výkresu a seznamem jeho stylů, každý řádek se zaškrtávacím políčkem a počtem.
-3. Odškrtněte vše, co chcete vynechat. Na začátku je vše zaškrtnuto.
-4. Klikněte na **Exportovat JSON** nebo **Exportovat DXF**. Soubor se stáhne do výchozí složky stahování a okno se zavře.
+2. Otevře se okno **Správce exportu**. Vlevo jsou karty **Formát** a **Uložit do**; vpravo pod nadpisem **Vyberte, co zahrnout** je seznam typů objektů výkresu a seznam jeho stylů, každý řádek se zaškrtávacím políčkem a počtem. Řádek nad nimi uvádí například *12 z 12 objektů*.
+3. Pod **Formát** vyberte **DXF** nebo **JSON** a zkontrolujte seznam **Jednotky** vedle něj.
+4. Pod **Uložit do** vyberte **Tento počítač** nebo **Google Drive**.
+5. Odškrtněte vše, co chcete vynechat. Na začátku je vše zaškrtnuto.
+6. Klikněte na **Exportovat**. Okno se zavře, jakmile se soubor stáhne nebo uloží na Drive.
 
-Stisknutím `Escape` okno zavřete bez exportu.
+Stisknutím `Escape`, kliknutím na **Zrušit** nebo ✕, případně kliknutím mimo okno jej zavřete bez exportu. Okno má vždy stejnou velikost, ať vyberete jakýkoli formát nebo cíl. **Formát** a **Uložit do** se pamatují pro příště; nový návštěvník začíná na JSON a Google Drive.
 
 ## Výběr toho, co exportovat
 
@@ -27,7 +29,7 @@ Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text �
 
 Seznam **Styl** má tři řádky: styly textu, styly odkazů a kótovací styly. Odškrtnutí některého ponechá v souboru jen jeho vestavěné styly, například `Standard`.
 
-- **Jeden výběr platí pro oba formáty.** Co odškrtnete, se vynechá, ať kliknete na **Exportovat JSON** nebo **Exportovat DXF**.
+- **Jeden výběr platí pro oba formáty.** Co odškrtnete, se vynechá, ať je formát **JSON**, nebo **DXF**.
 - **Políčko v záhlaví seznamu** zaškrtne nebo odškrtne celý seznam.
 - **Počty jsou momentka.** Zjišťují se při otevření okna. Zavřete a znovu otevřete pro jejich obnovení.
 - **Seznam Entity se týká modelového prostoru.** Počítá a filtruje jen objekty modelového prostoru. Cokoli nakreslené na rozvržení nebo uvnitř definice bloku se do souboru dostane bez ohledu na zaškrtnutí.
@@ -35,9 +37,11 @@ Seznam **Styl** má tři řádky: styly textu, styly odkazů a kótovací styly.
 
 **Linear Dimensions** zahrnují lineární, zarovnané a navazující kóty: jde o jeden typ objektu vytvářený třemi různými příkazy. Kóty poloměru, průměru a úhlu mají každá svůj vlastní řádek.
 
-Díky tomu je příprava řezného souboru snadná. Odškrtněte Text, řádky kót, Leaders a Hatches a **Exportovat DXF** ponechá v modelovém prostoru jen řezanou geometrii — viz [příprava DXF pro laserové řezání](/cs/blog/prepare-dxf-for-laser-cutting/).
+Díky tomu je příprava řezného souboru snadná. Odškrtněte Text, řádky kót, Leaders a Hatches a export jako **DXF** ponechá v modelovém prostoru jen řezanou geometrii — viz [příprava DXF pro laserové řezání](/cs/blog/prepare-dxf-for-laser-cutting/).
 
 ## Výběr formátu
+
+Přepínač **Formát** nahoře v levém sloupci určuje typ souboru pro jediné tlačítko **Exportovat**.
 
 | Formát | Přípona | Nejvhodnější pro | Omezení |
 |--------|---------|------------------|---------|
@@ -47,6 +51,29 @@ Díky tomu je příprava řezného souboru snadná. Odškrtněte Text, řádky k
 **Kdy použít JSON:** kdykoli chcete uložit úplnou kopii své práce. JSON je nativní formát KulmanLab a zachovává každý objekt přesně — včetně kót, odkazových čar, šraf a všech dat hladin.
 
 **Kdy použít DXF:** když potřebujete výkres předat někomu, kdo používá jinou CAD aplikaci. Exportovaný soubor používá formát DXF AC1032 a lze jej otevřít ve většině nástrojů podporujících DXF.
+
+## Uložení na Google Drive
+
+Pod **Uložit do** vyberte **Google Drive** a soubor se místo stažení uloží na váš vlastní Drive. Poznámka pod volbou říká, kam půjde.
+
+- **Složka KulmanLab.** Soubor skončí ve složce s názvem KulmanLab na vašem Drivu. KulmanLab žádá Google jen o přístup k souborům, které sám uloží (oprávnění `drive.file`), takže se nedostane k ničemu jinému na vašem Drivu.
+- **Opětovné uložení soubor aktualizuje.** Když stejný výkres exportujete ve stejném formátu znovu, přepíše se jeho soubor na Drivu, místo aby vznikla kopie. DXF a JSON jednoho výkresu jsou dva samostatné soubory.
+- **Přihlášení.** Poprvé Google otevře přihlašovací okno a požádá o tento přístup. Poté KulmanLab přístup znovu používá, dokud platí, takže se ptá méně často. Jeho přístup můžete kdykoli odebrat v oprávněních svého účtu Google.
+- **Hotovo.** Terminál ohlásí *Uloženo na Google Drive* s názvem souboru.
+
+Pokud uložení selže, vedle **Exportovat** se objeví zpráva a okno zůstane otevřené, abyste mohli zkusit znovu:
+
+| Zpráva | Co dělat |
+|---|---|
+| Přístup k Google Drive nebyl povolen | Okno Google jste zavřeli nebo odmítli. Exportujte znovu a přístup povolte. |
+| Okno přihlášení Google bylo zablokováno | Povolte pro tento web vyskakovací okna a zkuste to znovu. |
+| Na Google Drive se nepodařilo uložit | Zkontrolujte připojení a zkuste to znovu. |
+
+Vyberte místo toho **Tento počítač** a prohlížeč soubor stáhne, obvykle do složky Stažené soubory, a každý export vytvoří nový soubor.
+
+:::note Není dostupné všude
+Na Google se z některých zemí nelze dostat. Tam je karta **Uložit do** skrytá a Export Manager jen stahuje.
+:::
 
 ## Co se exportuje v jednotlivých formátech
 
@@ -80,13 +107,15 @@ Soubor se zapisuje jako DXF AC1032, takže výkres exportovaný z KulmanLab se v
 
 Co s ním pak která přijímající aplikace udělá, se stále liší — podpora DXF se mezi nástroji liší a starší nástroj může ignorovat objekty, které novější přečte. Pokud musí výkres vypadat všude stejně, [Print Manager](../print-manager/) jej zachytí jako PDF nebo obrázek.
 
-## Jednotky DXF
+## Jednotky
 
-Seznam **Jednotky DXF** pod seznamy určuje, jakou jednotku soubor deklaruje: Milimetry (výchozí), Centimetry, Metry, Palce, Stopy nebo Bez jednotek. Čísla se zapisují přesně tak, jak jsou nakreslena; mění se jen deklarovaná jednotka, podle níž laserová řezačka nebo jiný CAD nástroj určí velikost dílu. Seznam začíná u řádku **Jednotky** v [Možnostech](../options/) při každém otevření Správce exportu; jednotka vybraná zde platí jen pro tento export a další začíná zase z Možností.
+Seznam **Jednotky** pod **Formát** určuje, jakou jednotku DXF deklaruje: Milimetry (výchozí), Centimetry, Metry, Palce, Stopy nebo Bez jednotek. Čísla se zapisují přesně tak, jak jsou nakreslena; mění se jen deklarovaná jednotka, podle níž laserová řezačka nebo jiný CAD nástroj určí velikost dílu. Zobrazuje se i u JSON, ale jednotka se zapisuje jen do DXF.
+
+Seznam začíná u řádku **Jednotky** v [Možnostech](../options/) při každém otevření Správce exportu; jednotka vybraná zde platí jen pro tento export a další začíná zase z Možností.
 
 ## Název exportovaného souboru
 
-Stažený soubor nese název aktuálního souboru výkresu (např. `myplan.json`) s příponou změněnou podle zvoleného formátu. Výkres, který nikdy nebyl pojmenován, se exportuje jako `drawing.dxf` nebo `drawing.json`.
+Soubor nese název aktuálního souboru výkresu (např. `myplan.json`) s příponou změněnou podle zvoleného formátu, ať se stáhne, nebo uloží na Drive. Výkres, který nikdy nebyl pojmenován, se exportuje jako `drawing.dxf` nebo `drawing.json`.
 
 ## Rozdíl mezi Export Manager a Print Manager
 
@@ -101,6 +130,7 @@ Stažený soubor nese název aktuálního souboru výkresu (např. `myplan.json`
 
 ## Související příkazy
 
-- [Import](../import/) — otevření souboru DXF nebo JSON
+- [Import](../import/) — otevření souboru DXF nebo JSON z počítače nebo z Google Drive
+- [Share](../share/) — vytvoření odkazu, který otevře kopii výkresu
 - [Print Manager](../print-manager/) — export plátna jako PNG, JPEG, WebP nebo PDF obrázku
 - [File Manager](../file-manager/) — procházení výkresů uložených v úložišti prohlížeče

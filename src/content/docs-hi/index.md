@@ -105,7 +105,7 @@ order: 1
 | [Zoom Out](./commands/zoom-out/) | व्यूपोर्ट को ज़ूम आउट करें |
 | [Fit](./commands/fit/) | सभी ऑब्जेक्ट को व्यूपोर्ट में फ़िट करें |
 | [Object Snap Settings](./commands/object-snap-settings/) | ड्राफ्टिंग सेटिंग्स: ऑब्जेक्ट स्नैप, ट्रैकिंग, ग्रिड और इनपुट एक ही विंडो में |
-| [Options](./commands/options/) | थीम, एक्सेंट रंग, भाषा और DXF इकाई |
+| [Options](./commands/options/) | थीम, एक्सेंट रंग, होवर पर चमक, भाषा और DXF इकाई |
 | [Help](./commands/help/) | संपर्क पता और बग रिपोर्ट के लिए ज़रूरी तकनीकी विवरण |
 
 ## माप
@@ -134,11 +134,12 @@ order: 1
 
 | कमांड | क्या करती है |
 |---------|-------------|
-| [Import](./commands/import/) | DXF या JSON ड्राइंग फ़ाइल खोलें |
+| [Import](./commands/import/) | DXF या JSON ड्राइंग फ़ाइल खोलें, अपने कंप्यूटर या Google Drive से |
 | [New File](./commands/new-file/) | नई खाली ड्राइंग शुरू करें |
 | [File Manager](./commands/file-manager/) | अपने ब्राउज़र में सेव ड्राइंग ब्राउज़ करें, नाम बदलें, या डिलीट करें |
 | [Print Manager](./commands/print-manager/) | ड्राइंग क्षेत्र को इमेज या PDF के रूप में निर्यात करें |
-| [Export Manager](./commands/export-manager/) | ड्राइंग को DXF या JSON के रूप में डाउनलोड करें |
+| [Share](./commands/share/) | ऐसा लिंक बनाएँ जो ड्राइंग की कॉपी खोले, Google Drive के ज़रिए |
+| [Export Manager](./commands/export-manager/) | ड्राइंग को DXF या JSON के रूप में अपने कंप्यूटर या Google Drive में सहेजें |
 | [WipeStorage](./commands/wipestorage/) | ब्राउज़र स्टोरेज से सभी ड्राइंग साफ़ करें |
 
 ## रिकवरी

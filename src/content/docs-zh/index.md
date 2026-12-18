@@ -105,7 +105,7 @@ order: 1
 | [Zoom Out](./commands/zoom-out/) | 缩小视口 |
 | [Fit](./commands/fit/) | 将所有图元适应到视口中 |
 | [Object Snap Settings](./commands/object-snap-settings/) | 草图设置：对象捕捉、追踪、栅格和输入集中在一个窗口 |
-| [Options](./commands/options/) | 主题、强调色、语言和 DXF 单位 |
+| [Options](./commands/options/) | 主题、强调色、悬停发光、语言和 DXF 单位 |
 | [Help](./commands/help/) | 联系方式和提交错误报告所需的技术信息 |
 
 ## 测量
@@ -134,11 +134,12 @@ order: 1
 
 | 命令 | 功能 |
 |---------|-------------|
-| [Import](./commands/import/) | 打开 DXF 或 JSON 图形文件 |
+| [Import](./commands/import/) | 打开 DXF 或 JSON 图形文件，来自你的电脑或 Google Drive |
 | [New File](./commands/new-file/) | 开始一个全新的空白图形 |
 | [File Manager](./commands/file-manager/) | 浏览、重命名或删除保存在浏览器中的图形 |
 | [Print Manager](./commands/print-manager/) | 将图形区域导出为图像或 PDF |
-| [Export Manager](./commands/export-manager/) | 以 DXF 或 JSON 格式下载图形 |
+| [Share](./commands/share/) | 通过 Google Drive 生成一个打开图形副本的链接 |
+| [Export Manager](./commands/export-manager/) | 将图形保存为 DXF 或 JSON，到你的电脑或 Google Drive |
 | [Wipe Storage](./commands/wipestorage/) | 清除浏览器存储中的所有图形 |
 
 ## 恢复

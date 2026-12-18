@@ -105,7 +105,7 @@ order: 1
 | [Zoom Out](./commands/zoom-out/) | Görünümü uzaklaştırır |
 | [Fit](./commands/fit/) | Tüm nesneleri görünüm penceresine sığdırır |
 | [Object Snap Settings](./commands/object-snap-settings/) | Çizim ayarları: nesne yakalama, izleme, ızgara ve giriş tek pencerede |
-| [Options](./commands/options/) | Tema, vurgu rengi, dil ve DXF birimi |
+| [Options](./commands/options/) | Tema, vurgu rengi, üzerine gelince parlama, dil ve DXF birimi |
 | [Help](./commands/help/) | İletişim adresi ve hata bildiriminin gerektirdiği teknik ayrıntılar |
 
 ## Ölçüm
@@ -134,11 +134,12 @@ order: 1
 
 | Komut | Ne yapar |
 |-------|----------|
-| [Import](./commands/import/) | DXF veya JSON çizim dosyası açar |
+| [Import](./commands/import/) | Bilgisayarınızdan veya Google Drive’dan DXF ya da JSON çizim dosyası açar |
 | [New File](./commands/new-file/) | Yeni boş çizim başlatır |
 | [File Manager](./commands/file-manager/) | Tarayıcınızda kayıtlı çizimlere göz atın, adlarını değiştirin veya silin |
 | [Print Manager](./commands/print-manager/) | Çizim alanını resim veya PDF olarak dışa aktarır |
-| [Export Manager](./commands/export-manager/) | Çizimi DXF veya JSON formatında indirir |
+| [Share](./commands/share/) | Çizimin bir kopyasını açan bir bağlantı oluşturur, Google Drive üzerinden |
+| [Export Manager](./commands/export-manager/) | Çizimi DXF veya JSON olarak bilgisayarınıza ya da Google Drive’a kaydeder |
 | [Wipe Storage](./commands/wipestorage/) | Tarayıcı deposundan tüm çizimleri temizler |
 
 ## Kurtarma

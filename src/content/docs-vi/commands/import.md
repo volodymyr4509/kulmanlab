@@ -1,21 +1,33 @@
 ---
-title: Import — Mở Tệp DXF hoặc JSON trong KulmanLab CAD
-description: "Dùng lệnh Import để mở tệp DXF hoặc JSON của KulmanLab trong KulmanLab CAD. Hỗ trợ đường thẳng, đường tròn, cung, elip, polyline, spline, điểm, văn bản, kích thước, đường dẫn, mặt cắt, solid và tham chiếu khối."
+title: "Import — Mở tệp DXF hoặc JSON từ máy tính hoặc Google Drive"
+description: "Dùng lệnh Import để mở tệp DXF hoặc JSON của KulmanLab từ máy tính hoặc Google Drive trong KulmanLab CAD. Hỗ trợ đường thẳng, hình tròn, cung, ellipse, polyline, spline, điểm, văn bản, kích thước, đường dẫn, mặt cắt, solid và tham chiếu khối."
 group: file
 order: 1
 ---
 
 # Import
 
-Lệnh **Import** tải một bản vẽ hiện có từ hệ thống tệp cục bộ vào KulmanLab CAD. Cả định dạng **DXF** tiêu chuẩn và định dạng **JSON** của KulmanLab đều được hỗ trợ.
+Lệnh **Import** tải một bản vẽ có sẵn vào KulmanLab CAD, từ máy tính của bạn hoặc từ Google Drive của bạn. Cả định dạng **DXF** tiêu chuẩn và định dạng **JSON** riêng của KulmanLab đều được hỗ trợ.
 
 ## Cách nhập tệp
 
-1. Nhấp nút **Import** trên thanh công cụ (biểu tượng thư mục) trong bảng File ở đầu màn hình.
-2. Hộp chọn tệp của trình duyệt mở ra. Điều hướng đến tệp bản vẽ và chọn nó.
+1. Nhấp nút **Import** trên thanh công cụ (biểu tượng thư mục) trong bảng File ở đầu màn hình. Một menu nhỏ mở ra với hai mục: **Từ máy tính này** và **Từ Google Drive**.
+2. Chọn **Từ máy tính này**, hoặc gõ `Nhập` trong terminal. Trình chọn tệp của trình duyệt mở ra. Duyệt đến tệp bản vẽ của bạn và chọn nó.
 3. Bản vẽ tải lên canvas và khung nhìn tự động vừa khung tất cả thực thể. Với tệp lớn, một thanh quét chạy dưới thanh công cụ cho đến khi bản vẽ xuất hiện.
 
 Ngoài ra, bạn có thể kéo và thả tệp trực tiếp lên canvas.
+
+## Nhập từ Google Drive
+
+Chọn **Từ Google Drive** trong menu Import, hoặc gõ `NhậpTừGoogleDrive` trong terminal.
+
+1. Lần đầu, Google mở cửa sổ đăng nhập xin quyền truy cập. KulmanLab chỉ xin các tệp do chính nó mở hoặc lưu, không bao giờ xin phần còn lại của Drive.
+2. Trình chọn tệp riêng của Google hiện các tệp DXF và JSON trong **My Drive** và **Shared with me**. Chọn một tệp.
+3. Tệp được tải xuống và nhập đúng như một tệp từ máy tính của bạn — cùng định dạng, cùng cách đặt tên, cùng thanh tải. Bản gốc trong Drive chỉ được đọc, không bao giờ bị thay đổi.
+
+Tệp DXF mà Drive lưu dưới một loại tệp chung sẽ không được liệt kê; hãy tải nó xuống và nhập **từ máy tính này**.
+
+Nếu nhập không thành công, terminal cho biết lý do: *Không mở được tệp từ Google Drive — hãy kiểm tra kết nối rồi thử lại*, hoặc *Tệp này không còn trên Google Drive* khi nó đã bị di chuyển hoặc xóa. Ở nơi không thể truy cập Google, nút Import bỏ qua menu và đi thẳng đến trình chọn tệp.
 
 ## Định dạng tệp được hỗ trợ
 
@@ -51,7 +63,7 @@ Các thực thể sử dụng loại DXF không được hỗ trợ sẽ bị b�
 
 ## Đặt tên tệp và lưu trữ
 
-Tệp được nhập giữ nguyên tên gốc. Nếu tên đó đã được dùng bởi một bản vẽ đã lưu khác, một hậu tố kiểu Finder/Explorer sẽ được tự động thêm vào (`myplan (2)`, `myplan (3)`, …) để mục hiện có không bao giờ bị ghi đè. Bạn có thể đổi tên tệp sau đó từ [File Manager](../file-manager/#đổi-tên-một-tệp). Bản vẽ tự động được lưu vào bộ nhớ trình duyệt (IndexedDB) sau khi nhập, xuất hiện trong bảng [File Manager](../file-manager/) và tồn tại qua các lần tải lại trang.
+Tệp được nhập giữ nguyên tên gốc. Nếu tên đó đã được dùng bởi một bản vẽ đã lưu khác, một hậu tố kiểu Finder/Explorer sẽ được tự động thêm vào (`myplan (2)`, `myplan (3)`, …) để mục hiện có không bao giờ bị ghi đè. Bạn có thể đổi tên tệp sau đó từ [File Manager](../file-manager/#đổi-tên-một-tệp). Bản vẽ tự động được lưu vào bộ nhớ trình duyệt (IndexedDB) sau khi nhập, xuất hiện trong bảng [File Manager](../file-manager/) và tồn tại qua các lần tải lại trang. Nếu trình duyệt không thể lưu (bộ nhớ đầy hoặc bị chặn), terminal cảnh báo một lần rằng các thay đổi sẽ mất khi đóng thẻ, và khuyên xuất bản vẽ để giữ lại công việc.
 
 ## Điều gì xảy ra với bản vẽ hiện tại
 
@@ -71,6 +83,7 @@ KulmanLab tự động mở lại tệp được chỉnh sửa gần nhất khi 
 
 ## Các lệnh liên quan
 
-- [Export Manager](../export-manager/) — tải bản vẽ hiện tại dưới dạng DXF hoặc JSON
+- [Export Manager](../export-manager/) — lưu bản vẽ hiện tại dưới dạng DXF hoặc JSON, vào máy tính hoặc Google Drive
+- [Chia sẻ](../share/) — gửi liên kết mở một bản sao của bản vẽ
 - [File Manager](../file-manager/) — duyệt và khôi phục bản vẽ đã lưu trong trình duyệt
 - [New File](../new-file/) — bắt đầu bản vẽ trắng

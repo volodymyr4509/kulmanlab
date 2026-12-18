@@ -105,7 +105,7 @@ Välkommen till **KulmanLab CAD**-kommandoreferensen. [KulmanLab CAD](https://ku
 | [Zoom Out](./commands/zoom-out/) | Zooma ut viewporten |
 | [Fit](./commands/fit/) | Anpassa alla entiteter till viewporten |
 | [Object Snap Settings](./commands/object-snap-settings/) | Ritinställningar: objektfästen, spårning, rutnät och inmatning i ett fönster |
-| [Alternativ](./commands/options/) | Tema, accentfärg, språk och DXF-enhet |
+| [Alternativ](./commands/options/) | Tema, accentfärg, glöd vid hovring, språk och DXF-enhet |
 | [Help](./commands/help/) | Kontaktadress och de tekniska uppgifter en felrapport behöver |
 
 ## Mät
@@ -134,11 +134,12 @@ Välkommen till **KulmanLab CAD**-kommandoreferensen. [KulmanLab CAD](https://ku
 
 | Kommando | Vad det gör |
 |---------|-------------|
-| [Import](./commands/import/) | Öppna en DXF- eller JSON-ritfil |
+| [Import](./commands/import/) | Öppna en DXF- eller JSON-ritfil, från datorn eller Google Drive |
 | [New File](./commands/new-file/) | Starta en ny tom ritning |
 | [File Manager](./commands/file-manager/) | Bläddra bland, byt namn på eller ta bort ritningar sparade i webbläsaren |
 | [Print Manager](./commands/print-manager/) | Exportera ett ritningsområde som en bild eller PDF |
-| [Export Manager](./commands/export-manager/) | Ladda ner ritningen som DXF eller JSON |
+| [Dela](./commands/share/) | Skapa en länk som öppnar en kopia av ritningen, via Google Drive |
+| [Export Manager](./commands/export-manager/) | Spara ritningen som DXF eller JSON, på datorn eller i Google Drive |
 | [WipeStorage](./commands/wipestorage/) | Rensa alla ritningar från webbläsarens lagring |
 
 ## Återställning

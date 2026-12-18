@@ -50,7 +50,7 @@ Tecken som inte är giltiga i ett filnamn (`\ / : * ? " < > |`) tas bort automat
 
 KulmanLab sparar ritningar i **IndexedDB**, en databas inbyggd i din webbläsare:
 
-- Filer lagras **endast lokalt på din enhet** — inget laddas upp till en server.
+- Filer lagras **lokalt på din enhet**. Inget laddas upp om du inte väljer Google Drive i [Export Manager](../export-manager/) eller [Dela](../share/).
 - Varje webbläsare och enhet har sin egen oberoende lagring. En ritning som sparats i Chrome på en dator visas inte i Firefox, eller på en annan enhet.
 - Denna lagring **kan raderas utan förvarning** — genom att rensa webbplatsdata eller webbhistorik, brist på diskutrymme, användning av ett privat/inkognitofönster, ominstallation av webbläsare eller operativsystem, eller byte av enhet. Ingen av dessa situationer ger dig en chans att återställa det som fanns där.
 

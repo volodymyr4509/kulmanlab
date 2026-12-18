@@ -105,7 +105,7 @@ order: 1
 | [Zoom Out](./commands/zoom-out/) | 뷰포트 축소 |
 | [Fit](./commands/fit/) | 모든 객체가 뷰포트에 맞게 조정 |
 | [Object Snap Settings](./commands/object-snap-settings/) | 제도 설정: 객체 스냅, 추적, 그리드, 입력을 한 창에서 |
-| [Options](./commands/options/) | 테마, 강조 색상, 언어, DXF 단위 |
+| [Options](./commands/options/) | 테마, 강조 색상, 마우스 오버 광채, 언어, DXF 단위 |
 | [Help](./commands/help/) | 연락처 주소와 버그 제보에 필요한 기술 정보 |
 
 ## 측정
@@ -134,11 +134,12 @@ order: 1
 
 | 명령어 | 기능 |
 |--------|------|
-| [Import](./commands/import/) | DXF 또는 JSON 도면 파일 열기 |
+| [Import](./commands/import/) | 컴퓨터나 Google 드라이브에서 DXF 또는 JSON 도면 파일 열기 |
 | [New File](./commands/new-file/) | 새 빈 도면 시작 |
 | [File Manager](./commands/file-manager/) | 브라우저에 저장된 도면 찾아보기, 이름 변경, 또는 삭제 |
 | [Print Manager](./commands/print-manager/) | 도면 영역을 이미지 또는 PDF로 내보내기 |
-| [Export Manager](./commands/export-manager/) | 도면을 DXF 또는 JSON으로 다운로드 |
+| [Share](./commands/share/) | Google 드라이브를 통해 도면의 사본을 여는 링크 만들기 |
+| [Export Manager](./commands/export-manager/) | 도면을 DXF 또는 JSON으로 컴퓨터나 Google 드라이브에 저장 |
 | [Wipe Storage](./commands/wipestorage/) | 브라우저 저장소에서 모든 도면 지우기 |
 
 ## 복구

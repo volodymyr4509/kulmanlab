@@ -1,23 +1,25 @@
 ---
-title: Export Manager — Pakua Michoro kama DXF au JSON
-description: "Pakua mchoro wa sasa kama DXF au JSON, ukitia alama aina za vitu na mitindo inayoingia. Zote mbili hubeba jiometri, maandishi, vipimo, leader, hatch, solidi na marejeleo ya vizuizi, pamoja na safu na aina za mistari."
-keywords: [hamisha DXF, hamisha faili ya CAD, pakua DXF kivinjari, hifadhi DXF mtandaoni, hamisha JSON CAD, uhamishaji wa KulmanLab, pakua faili ya CAD, uhamishaji wa DXF, hifadhi mchoro kwenye faili, upakuaji wa DXF]
+title: Export Manager — Hifadhi Michoro kama DXF au JSON kwenye Kompyuta Yako au Google Drive
+description: "Hifadhi mchoro wa sasa kama DXF au JSON, kwenye kompyuta yako au kwenye Hifadhi yako ya Google, ukitia alama aina za vitu na mitindo inayoingia. Zote mbili hubeba jiometri, maandishi, vipimo, leader, hatch, solidi na marejeleo ya vizuizi, pamoja na safu na aina za mistari."
+keywords: [hamisha DXF, hifadhi DXF kwenye Google Drive, hamisha kwenye Google Drive, hamisha faili ya CAD, pakua DXF kivinjari, hifadhi DXF mtandaoni, hamisha JSON CAD, uhamishaji wa KulmanLab, pakua faili ya CAD, uhamishaji wa DXF, hifadhi mchoro kwenye faili, upakuaji wa DXF]
 group: file
 order: 6
 ---
 
 # Export Manager
 
-Amri `KidhibitiUhamishaji` hupakua mchoro wa sasa kwenye mfumo wako wa faili, kama **DXF** kwa uoanifu na zana nyingine za CAD au kama **JSON** kwa kuhifadhi kamili ndani ya KulmanLab CAD. Orodha moja ya alama huamua kinachoingia kwenye faili.
+Amri `KidhibitiUhamishaji` huhifadhi mchoro wa sasa kama **DXF** kwa uoanifu na zana nyingine za CAD au kama **JSON** kwa kuhifadhi kamili ndani ya KulmanLab CAD. Huenda kwenye kompyuta yako kama upakuaji, au kwenye folda ya KulmanLab katika [Hifadhi yako ya Google](#kuhifadhi-kwenye-google-drive). Orodha moja ya alama huamua kinachoingia kwenye faili.
 
 ## Jinsi ya kuhamisha
 
-1. Bonyeza kitufe cha **Export** kwenye upau wa zana (aikoni ya kupakua) katika paneli ya faili, au andika `KidhibitiUhamishaji` kwenye terminal.
-2. Dirisha la **Export Manager** hufunguka likiwa na orodha ya aina za vitu vya mchoro na orodha ya mitindo yake, kila safu ikiwa na kisanduku cha kutia alama na idadi.
-3. Ondoa alama kwa kile unachotaka kuacha. Mwanzoni vyote vina alama.
-4. Bofya **Hamisha nje JSON** au **Hamisha nje DXF**. Faili hupakuliwa kwenye folda yako ya kawaida na dirisha hufungwa.
+1. Bonyeza kitufe cha **Hamisha nje** kwenye upau wa zana (aikoni ya kupakua) katika paneli ya faili, au andika `KidhibitiUhamishaji` kwenye terminal.
+2. Dirisha la **Export Manager** hufunguka. Upande wa kushoto kuna kadi za **Muundo** na **Hifadhi kwenye**; upande wa kulia, chini ya **Chagua vya kujumuisha**, kuna orodha ya aina za vitu vya mchoro na orodha ya mitindo yake, kila safu ikiwa na kisanduku cha kutia alama na idadi. Mstari ulio juu yake husomeka, kwa mfano, *12 kati ya vitu 12*.
+3. Chagua **DXF** au **JSON** chini ya **Muundo**, kisha angalia orodha ya **Vipimo** kando yake.
+4. Chini ya **Hifadhi kwenye**, chagua **Kompyuta hii** au **Hifadhi ya Google**.
+5. Ondoa alama kwa kile unachotaka kuacha. Mwanzoni vyote vina alama.
+6. Bofya **Hamisha nje**. Dirisha hufungwa faili inapokuwa imepakuliwa au kuhifadhiwa kwenye Drive.
 
-Bonyeza `Escape` kufunga popup bila kuhamisha.
+Bonyeza `Escape`, bofya **Ghairi** au ✕, au bofya nje ya dirisha ili kulifunga bila kuhamisha. Dirisha hubaki na ukubwa mmoja iwe unachagua muundo gani au mahali gani pa kuhifadhi. **Muundo** na **Hifadhi kwenye** hukumbukwa kwa mara ijayo; mgeni wa mara ya kwanza huanzia JSON na Hifadhi ya Google.
 
 ## Kuchagua kitakachohamishwa
 
@@ -27,7 +29,7 @@ Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text �
 
 Orodha ya **Mtindo** ina safu tatu: mitindo ya maandishi, mitindo ya leader na mitindo ya vipimo. Kuondoa alama kwenye mmoja huacha tu mitindo yake iliyojengwa ndani, kama `Standard`, kwenye faili.
 
-- **Chaguo moja linahudumia miundo yote miwili.** Unachoondoa alama huachwa iwe unabofya **Hamisha nje JSON** au **Hamisha nje DXF**.
+- **Chaguo moja linahudumia miundo yote miwili.** Unachoondoa alama huachwa iwe muundo ni **JSON** au **DXF**.
 - **Kisanduku kwenye kichwa cha orodha** hutia au kuondoa alama kwenye orodha nzima.
 - **Idadi ni picha ya wakati mmoja.** Huchukuliwa dirisha linapofunguka. Funga na ufungue tena ili kuzihuisha.
 - **Orodha ya Entity inahusu nafasi ya Model.** Huhesabu na kuchuja vitu vya nafasi ya Model tu. Chochote kilichochorwa kwenye mpangilio, au ndani ya ufafanuzi wa bloku, huingia kwenye faili bila kujali ulichotia tiki.
@@ -35,9 +37,11 @@ Orodha ya **Mtindo** ina safu tatu: mitindo ya maandishi, mitindo ya leader na m
 
 **Linear Dimensions** hujumuisha vipimo vya mstari, vilivyopangwa na vinavyoendelea: aina moja ya kitu inayoundwa na amri tatu tofauti. Nusukipenyo, kipenyo na pembe kila kimoja kina safu yake.
 
-Hivi ndivyo faili ya kukata inavyokuwa rahisi. Ondoa tiki kwenye Text, safu za vipimo, Leaders na Hatches, na **Hamisha nje DXF** huacha jiometri ya kukata peke yake katika nafasi ya Model — angalia [kuandaa DXF kwa ukataji wa leza](/blog/prepare-dxf-for-laser-cutting/).
+Hivi ndivyo faili ya kukata inavyokuwa rahisi. Ondoa tiki kwenye Text, safu za vipimo, Leaders na Hatches, na kuhamisha kama **DXF** huacha jiometri ya kukata peke yake katika nafasi ya Model — angalia [kuandaa DXF kwa ukataji wa leza](/blog/prepare-dxf-for-laser-cutting/).
 
 ## Kuchagua muundo
+
+Swichi ya **Muundo** juu ya safu ya kushoto huchagua aina ya faili kwa kitufe kimoja cha **Hamisha nje**.
 
 | Muundo | Kiambishi | Bora kwa | Vikwazo |
 |--------|-----------|----------|---------|
@@ -47,6 +51,29 @@ Hivi ndivyo faili ya kukata inavyokuwa rahisi. Ondoa tiki kwenye Text, safu za v
 **Wakati wa kutumia JSON:** wakati wowote unapotaka kuhifadhi nakala kamili ya kazi yako. JSON ni muundo asili wa KulmanLab na unadumisha kila entiti kwa usahihi — ikiwa ni pamoja na dimensions, leaders, hatches, na data zote za layer.
 
 **Wakati wa kutumia DXF:** unapohitaji kukabidhi mchoro kwa mtu anayetumia programu nyingine ya CAD. Faili iliyohamishwa hutumia muundo wa DXF wa AC1032 na inaweza kufunguliwa katika zana nyingi zinazolingana na DXF.
+
+## Kuhifadhi kwenye Google Drive
+
+Chini ya **Hifadhi kwenye**, chagua **Hifadhi ya Google** ili kuweka faili kwenye Drive yako mwenyewe badala ya kuipakua. Maelezo chini ya chaguo husema inakoenda.
+
+- **Folda ya KulmanLab.** Faili hutua kwenye folda iitwayo KulmanLab katika Drive yako. KulmanLab huomba Google ufikiaji wa faili inazohifadhi yenyewe tu (ruhusa ya `drive.file`), kwa hiyo haiwezi kufikia kingine chochote kwenye Drive yako.
+- **Kuhifadhi tena husasisha faili.** Kuhamisha mchoro uleule kwa muundo uleule tena huandika upya faili yake ya Drive badala ya kuongeza nakala. DXF na JSON za mchoro mmoja ni faili mbili tofauti.
+- **Kuingia.** Mara ya kwanza, Google hufungua dirisha la kuingia likiomba ufikiaji huo. Baada ya hapo KulmanLab hutumia tena ufikiaji huo ukidumu, kwa hiyo huulizwi mara chache. Unaweza kuondoa ufikiaji wake wakati wowote katika ruhusa za akaunti yako ya Google.
+- **Ikikamilika.** Terminal huripoti *Imehifadhiwa kwenye Hifadhi ya Google* pamoja na jina la faili.
+
+Kuhifadhi kukishindikana, ujumbe huonekana kando ya **Hamisha nje** na dirisha hubaki wazi ili ujaribu tena:
+
+| Ujumbe | Cha kufanya |
+|---|---|
+| Ufikiaji wa Hifadhi ya Google haukuruhusiwa | Ulifunga au ulikataa dirisha la Google. Hamisha tena na uruhusu ufikiaji. |
+| Dirisha la kuingia la Google limezuiwa | Ruhusu madirisha ibukizi kwa tovuti hii, kisha ujaribu tena. |
+| Imeshindwa kuhifadhi kwenye Hifadhi ya Google | Kagua muunganisho wako kisha ujaribu tena. |
+
+Chagua **Kompyuta hii** badala yake na kivinjari hupakua faili, kwa kawaida kwenye folda ya Vipakuliwa, na kila uhamishaji hutengeneza faili jipya.
+
+:::note Haipatikani kila mahali
+Google haipatikani kutoka nchi fulani. Huko kadi ya **Hifadhi kwenye** hufichwa na Export Manager hupakua tu.
+:::
 
 ## Kinachohamishwa kwa kila muundo
 
@@ -80,13 +107,15 @@ Faili huandikwa kama DXF ya AC1032, hivyo mchoro uliohamishwa kutoka KulmanLab h
 
 Kile ambacho kila programu inayopokea hufanya nacho baadaye bado hutofautiana — uwezo wa DXF hutofautiana kati ya zana, na ya zamani inaweza kupuuza vitu ambavyo mpya huvisoma. Kama mchoro lazima uonekane vilevile kila mahali, [Print Manager](../print-manager/) huunasa kama PDF au picha badala yake.
 
-## Vipimo vya DXF
+## Vipimo
 
-Orodha ya **Vipimo vya DXF** chini ya orodha hizo inasema faili linatangaza kipimo gani: Milimita (chaguo-msingi), Sentimita, Mita, Inchi, Futi au Bila kipimo. Nambari huandikwa hasa kama zilivyochorwa; kipimo kinachotangazwa pekee ndicho hubadilika, na ndicho mashine ya kukata kwa leza au zana nyingine ya CAD husoma kupima kipande. Orodha huanza kutoka safu ya **Vipimo** katika [Chaguo](../options/) kila Export Manager inapofunguka; kipimo kilichochaguliwa hapa ni cha usafirishaji huo tu, na unaofuata huanza tena kutoka Chaguo.
+Orodha ya **Vipimo** chini ya **Muundo** inasema DXF inatangaza kipimo gani: milimita (chaguo-msingi), sentimita, mita, inchi, futi au bila kipimo. Nambari huandikwa hasa kama zilivyochorwa; kipimo kinachotangazwa pekee ndicho hubadilika, na ndicho mashine ya kukata kwa leza au zana nyingine ya CAD husoma kupima kipande. Pia huonyeshwa kwa JSON, lakini ni DXF pekee huandikwa kwa kipimo.
+
+Orodha huanza kutoka safu ya **Vipimo** katika [Chaguo](../options/) kila Export Manager inapofunguka; kipimo kilichochaguliwa hapa ni cha uhamishaji huo tu, na unaofuata huanza tena kutoka Chaguo.
 
 ## Jina la faili iliyohamishwa
 
-Faili iliyopakuliwa inaitwa kulingana na faili ya mchoro wa sasa (mfano `myplan.json`). Kiambishi hubadilika kulingana na muundo uliochaguliwa. Mchoro ambao haujawahi kupewa jina huhamishwa kama `drawing.dxf` au `drawing.json`.
+Faili inaitwa kulingana na faili ya mchoro wa sasa (mfano `myplan.json`), kiambishi kikibadilishwa kulingana na muundo uliochaguliwa, iwe inapakuliwa au inahifadhiwa kwenye Drive. Mchoro ambao haujawahi kupewa jina huhamishwa kama `drawing.dxf` au `drawing.json`.
 
 ## Tofauti kati ya Export Manager na Print Manager
 
@@ -101,6 +130,7 @@ Tumia **Export Manager** unapohitaji faili inayoweza kuhaririwa. Tumia [Print Ma
 
 ## Amri zinazohusiana
 
-- [Import](../import/) — fungua faili ya DXF au JSON
+- [Import](../import/) — fungua faili ya DXF au JSON, kutoka kompyuta yako au Google Drive
+- [Share](../share/) — tengeneza kiungo kinachofungua nakala ya mchoro
 - [Print Manager](../print-manager/) — hamisha kanvasi kama picha ya PNG, JPEG, WebP, au PDF
 - [File Manager](../file-manager/) — vinjari michoro iliyohifadhiwa katika hifadhi ya kivinjari

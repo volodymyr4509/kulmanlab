@@ -50,7 +50,7 @@ Znaky, které nejsou v názvu souboru platné (`\ / : * ? " < > |`), se během p
 
 KulmanLab ukládá výkresy do **IndexedDB**, databáze zabudované ve vašem prohlížeči:
 
-- Soubory jsou uloženy **pouze lokálně na vašem zařízení** — na žádný server se nic nenahrává.
+- Soubory jsou uloženy **lokálně na vašem zařízení**. Nic se nenahrává, pokud v [Export Manageru](../export-manager/) nebo ve [Sdílení](../share/) nezvolíte Google Drive.
 - Každý prohlížeč a zařízení má své vlastní nezávislé úložiště. Výkres uložený v Chrome na jednom počítači se neobjeví ve Firefoxu ani na jiném stroji.
 - Toto úložiště **lze bez varování vymazat** — smazáním dat webu nebo historie prohlížení, nedostatkem místa na disku, použitím anonymního okna, přeinstalováním prohlížeče či systému, nebo přechodem na jiné zařízení. Žádná z těchto situací vám nedá šanci obnovit, co tam bylo.
 

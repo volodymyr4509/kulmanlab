@@ -105,7 +105,7 @@ order: 1
 | [Zoom Out](./commands/zoom-out/) | تصغير إطار العرض |
 | [Fit](./commands/fit/) | احتواء جميع العناصر في إطار العرض |
 | [Object Snap Settings](./commands/object-snap-settings/) | إعدادات الرسم: التقاط الكائنات والتتبع والشبكة والإدخال في نافذة واحدة |
-| [Options](./commands/options/) | السمة ولون التمييز واللغة ووحدة DXF |
+| [Options](./commands/options/) | السمة ولون التمييز والتوهج عند التمرير واللغة ووحدة DXF |
 | [Help](./commands/help/) | عنوان التواصل والتفاصيل التقنية التي يحتاجها تقرير الخطأ |
 
 ## القياس
@@ -134,11 +134,12 @@ order: 1
 
 | الأمر | ما يفعله |
 |-------|----------|
-| [Import](./commands/import/) | فتح ملف رسم DXF أو JSON |
+| [Import](./commands/import/) | فتح ملف رسم DXF أو JSON، من حاسوبك أو من Google Drive |
 | [New File](./commands/new-file/) | بدء رسم فارغ جديد |
 | [File Manager](./commands/file-manager/) | تصفح الرسومات المحفوظة في متصفحك أو إعادة تسميتها أو حذفها |
 | [Print Manager](./commands/print-manager/) | تصدير منطقة رسم كصورة أو PDF |
-| [Export Manager](./commands/export-manager/) | تنزيل الرسم بصيغة DXF أو JSON |
+| [Share](./commands/share/) | إنشاء رابط يفتح نسخة من الرسم، عبر Google Drive |
+| [Export Manager](./commands/export-manager/) | حفظ الرسم بصيغة DXF أو JSON، على حاسوبك أو في Google Drive |
 | [Wipe Storage](./commands/wipestorage/) | مسح جميع الرسومات من تخزين المتصفح |
 
 ## الاسترداد

@@ -105,7 +105,7 @@ Sveiki atvykę į **KulmanLab CAD** komandų žinyną. [KulmanLab CAD](https://k
 | [Zoom Out](./commands/zoom-out/) | Nutolina vaizdą |
 | [Fit](./commands/fit/) | Pritaiko visus objektus lange |
 | [Object Snap Settings](./commands/object-snap-settings/) | Braižymo nustatymai: objektų pritraukimai, sekimas, tinklelis ir įvestis viename lange |
-| [Parinktys](./commands/options/) | Tema, akcento spalva, kalba ir DXF vienetas |
+| [Parinktys](./commands/options/) | Tema, akcento spalva, švytėjimas užvedus, kalba ir DXF vienetas |
 | [Help](./commands/help/) | Kontaktinis adresas ir techniniai duomenys, kurių reikia pranešant apie klaidą |
 
 ## Measure
@@ -134,11 +134,12 @@ Sveiki atvykę į **KulmanLab CAD** komandų žinyną. [KulmanLab CAD](https://k
 
 | Komanda | Ką daro |
 |---------|---------|
-| [Import](./commands/import/) | Atveria DXF ar JSON brėžinio failą |
+| [Import](./commands/import/) | Atveria DXF ar JSON brėžinio failą iš kompiuterio arba Google Drive |
 | [New File](./commands/new-file/) | Pradeda naują tuščią brėžinį |
 | [File Manager](./commands/file-manager/) | Naršo, pervadina ar ištrina naršyklėje išsaugotus brėžinius |
 | [Print Manager](./commands/print-manager/) | Eksportuoja brėžinio sritį kaip vaizdą ar PDF |
-| [Export Manager](./commands/export-manager/) | Atsisiunčia brėžinį kaip DXF ar JSON |
+| [Share](./commands/share/) | Sukuria nuorodą, atveriančią brėžinio kopiją, per Google Drive |
+| [Export Manager](./commands/export-manager/) | Įrašo brėžinį kaip DXF ar JSON į kompiuterį arba Google Drive |
 | [WipeStorage](./commands/wipestorage/) | Išvalo visus brėžinius iš naršyklės saugyklos |
 
 ## Atkūrimas

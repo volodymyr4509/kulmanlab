@@ -105,7 +105,7 @@ Selamat datang di referensi perintah **KulmanLab CAD**. [KulmanLab CAD](https://
 | [Zoom Out](./commands/zoom-out/) | Memperkecil tampilan viewport |
 | [Fit](./commands/fit/) | Menampilkan semua entitas dalam viewport |
 | [Object Snap Settings](./commands/object-snap-settings/) | Pengaturan gambar: snap objek, pelacakan, grid, dan input dalam satu jendela |
-| [Options](./commands/options/) | Tema, warna aksen, bahasa, dan satuan DXF |
+| [Options](./commands/options/) | Tema, warna aksen, cahaya saat diarahkan, bahasa, dan satuan DXF |
 | [Help](./commands/help/) | Alamat kontak dan detail teknis yang dibutuhkan laporan bug |
 
 ## Ukur
@@ -134,11 +134,12 @@ Selamat datang di referensi perintah **KulmanLab CAD**. [KulmanLab CAD](https://
 
 | Perintah | Fungsi |
 |---------|-------------|
-| [Import](./commands/import/) | Membuka file gambar DXF atau JSON |
+| [Import](./commands/import/) | Membuka file gambar DXF atau JSON, dari komputer Anda atau Google Drive |
 | [New File](./commands/new-file/) | Memulai gambar kosong yang baru |
 | [File Manager](./commands/file-manager/) | Menjelajahi, mengganti nama, atau menghapus gambar yang tersimpan di browser Anda |
 | [Print Manager](./commands/print-manager/) | Mengekspor area gambar sebagai gambar atau PDF |
-| [Export Manager](./commands/export-manager/) | Mengunduh gambar sebagai DXF atau JSON |
+| [Share](./commands/share/) | Membuat tautan yang membuka salinan gambar, lewat Google Drive |
+| [Export Manager](./commands/export-manager/) | Menyimpan gambar sebagai DXF atau JSON, ke komputer Anda atau Google Drive |
 | [WipeStorage](./commands/wipestorage/) | Menghapus semua gambar dari penyimpanan browser |
 
 ## Pemulihan

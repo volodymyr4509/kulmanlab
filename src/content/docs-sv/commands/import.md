@@ -1,22 +1,34 @@
 ---
-title: Import — Öppna DXF- eller JSON-filer i KulmanLab CAD
-description: "Använd kommandot Import för att öppna DXF- eller KulmanLab JSON-filer i KulmanLab CAD. Stöder linjer, cirklar, bågar, ellipser, polylinjer, splines, punkter, text, mått, ledare, skrafferingar, solider och blockreferenser."
-keywords: [importera DXF-fil, öppna DXF i webbläsaren, importera CAD-fil online, öppna DXF-fil, DXF-visare webbläsare, importera JSON CAD, KulmanLab import, gratis CAD DXF-visare, ladda ritning, DXF till webbläsaren]
+title: Import — Öppna DXF- eller JSON-filer från datorn eller Google Drive
+description: "Använd kommandot Import för att öppna DXF- eller KulmanLab JSON-filer från din dator eller Google Drive i KulmanLab CAD. Stöder linjer, cirklar, bågar, ellipser, polylinjer, splines, punkter, text, mått, ledare, skrafferingar, solider och blockreferenser."
+keywords: [importera DXF-fil, importera från Google Drive, öppna DXF i webbläsaren, importera CAD-fil online, öppna DXF-fil, DXF-visare webbläsare, importera JSON CAD, KulmanLab import, gratis CAD DXF-visare, ladda ritning, DXF till webbläsaren]
 group: file
 order: 1
 ---
 
 # Import
 
-**Import**-kommandot laddar en befintlig ritning från ditt lokala filsystem till KulmanLab CAD. Både standardformatet **DXF** och KulmanLabs eget **JSON**-format stöds.
+**Import**-kommandot laddar en befintlig ritning till KulmanLab CAD, från din dator eller din Google Drive. Både standardformatet **DXF** och KulmanLabs eget **JSON**-format stöds.
 
 ## Så här importerar du en fil
 
-1. Klicka på verktygsfältsknappen **Import** (mappikon) i File-panelen högst upp på skärmen.
-2. Webbläsarens filväljare öppnas. Navigera till din ritningsfil och välj den.
+1. Klicka på verktygsfältsknappen **Import** (mappikon) i File-panelen högst upp på skärmen. En liten meny öppnas med två val: **Från den här datorn** och **Från Google Drive**.
+2. Välj **Från den här datorn**, eller skriv `Importera` i terminalen. Webbläsarens filväljare öppnas. Navigera till din ritningsfil och välj den.
 3. Ritningen laddas in på ritytan och vyporten anpassas automatiskt efter alla entiteter. För stora filer sveper en stapel under verktygsfältet tills ritningen visas.
 
 Alternativt kan du dra och släppa en fil direkt på ritytan.
+
+## Importera från Google Drive
+
+Välj **Från Google Drive** i Import-menyn, eller skriv `GoogleDriveImport` i terminalen.
+
+1. Första gången öppnar Google ett inloggningsfönster som ber om åtkomst. KulmanLab ber bara om de filer det själv öppnar eller sparar, aldrig om resten av din Drive.
+2. Googles egen filväljare visar DXF- och JSON-filerna under **Min enhet** och **Delat med mig**. Välj en.
+3. Filen laddas ned och importeras precis som en fil från din dator — samma format, samma namngivning, samma laddningsstapel. Originalet i Drive läses bara, och ändras aldrig.
+
+En DXF som Drive lagrar under en allmän filtyp visas inte i listan; ladda ner den och importera den **från den här datorn** i stället.
+
+Om importen misslyckas säger terminalen varför: *Det gick inte att öppna filen från Google Drive — kontrollera anslutningen och försök igen*, eller *Filen finns inte längre i Google Drive* när den flyttats eller raderats. Där Google inte kan nås hoppar Import-knappen över menyn och går direkt till filväljaren.
 
 ## Filformat som stöds
 
@@ -56,7 +68,7 @@ Entiteter som använder DXF-typer som inte stöds hoppas över — resten av rit
 
 Den importerade filen behåller sitt ursprungliga namn. Om det namnet redan används av en annan sparad ritning läggs ett Finder/Explorer-liknande suffix till automatiskt (`myplan (2)`, `myplan (3)`, …) så att den befintliga posten aldrig skrivs över. Du kan byta namn på filen efteråt från [File Manager](../file-manager/#byta-namn-på-en-fil).
 
-Ritningen sparas automatiskt i webbläsarens lagring (IndexedDB) efter importen, så den visas i panelen [File Manager](../file-manager/) och överlever sidladdningar.
+Ritningen sparas automatiskt i webbläsarens lagring (IndexedDB) efter importen, så den visas i panelen [File Manager](../file-manager/) och överlever sidladdningar. Om webbläsaren inte kan lagra den (lagringen är full eller blockerad) varnar terminalen en gång för att dina ändringar går förlorade när fliken stängs, och uppmanar dig att exportera ritningen för att behålla ditt arbete.
 
 ## Vad som händer med den aktuella ritningen
 
@@ -76,6 +88,7 @@ KulmanLab öppnar automatiskt den senast redigerade filen när sidan laddas. Om 
 
 ## Relaterade kommandon
 
-- [Export Manager](../export-manager/) — ladda ner den aktuella ritningen som DXF eller JSON
+- [Export Manager](../export-manager/) — spara den aktuella ritningen som DXF eller JSON, på din dator eller i Google Drive
+- [Dela](../share/) — skicka en länk som öppnar en kopia av ritningen
 - [File Manager](../file-manager/) — bläddra bland och återställ ritningar sparade i webbläsaren
 - [New File](../new-file/) — starta en tom ritning

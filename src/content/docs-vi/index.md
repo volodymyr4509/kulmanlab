@@ -105,7 +105,7 @@ Chào mừng bạn đến với tài liệu tham khảo lệnh **KulmanLab CAD**
 | [Zoom Out](./commands/zoom-out/) | Thu nhỏ khung nhìn |
 | [Fit](./commands/fit/) | Vừa khít tất cả đối tượng vào khung nhìn |
 | [Object Snap Settings](./commands/object-snap-settings/) | Cài đặt vẽ: bắt điểm đối tượng, theo dõi, lưới và nhập liệu trong một cửa sổ |
-| [Options](./commands/options/) | Giao diện, màu nhấn, ngôn ngữ và đơn vị DXF |
+| [Options](./commands/options/) | Giao diện, màu nhấn, phát sáng khi di chuột, ngôn ngữ và đơn vị DXF |
 | [Help](./commands/help/) | Địa chỉ liên hệ và thông tin kỹ thuật cần cho báo lỗi |
 
 ## Đo Lường
@@ -134,11 +134,12 @@ Chào mừng bạn đến với tài liệu tham khảo lệnh **KulmanLab CAD**
 
 | Lệnh | Chức năng |
 |------|-----------|
-| [Import](./commands/import/) | Mở tệp bản vẽ DXF hoặc JSON |
+| [Import](./commands/import/) | Mở tệp bản vẽ DXF hoặc JSON, từ máy tính hoặc Google Drive |
 | [New File](./commands/new-file/) | Bắt đầu bản vẽ trống mới |
 | [File Manager](./commands/file-manager/) | Duyệt, đổi tên, hoặc xóa bản vẽ đã lưu trong trình duyệt của bạn |
 | [Print Manager](./commands/print-manager/) | Xuất vùng bản vẽ dưới dạng hình ảnh hoặc PDF |
-| [Export Manager](./commands/export-manager/) | Tải xuống bản vẽ dưới dạng DXF hoặc JSON |
+| [Share](./commands/share/) | Tạo liên kết mở một bản sao của bản vẽ, qua Google Drive |
+| [Export Manager](./commands/export-manager/) | Lưu bản vẽ dưới dạng DXF hoặc JSON, vào máy tính hoặc Google Drive |
 | [WipeStorage](./commands/wipestorage/) | Xóa tất cả bản vẽ khỏi bộ nhớ trình duyệt |
 
 ## Khôi Phục

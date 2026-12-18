@@ -1,7 +1,7 @@
 ---
-title: "Optionen-Befehl — Design, Akzentfarbe, Sprache und DXF-Einheiten"
-description: "Der Befehl Optionen öffnet ein kleines Fenster für die eigenen Einstellungen der App — Design, Akzentfarbe, Sprache und DXF-Einheit — die sofort wirken und für Sie gespeichert werden, nicht pro Zeichnung."
-keywords: ["CAD-Optionen", "Dunkelmodus CAD", "Akzentfarbe", "Sprache CAD ändern", "DXF-Einheiten", "kulmanlab"]
+title: "Optionen-Befehl — Design, Akzentfarbe, Leuchten beim Überfahren, Sprache und DXF-Einheiten"
+description: "Der Befehl Optionen öffnet ein kleines Fenster für die eigenen Einstellungen der App — Design, Akzentfarbe, Leuchten beim Überfahren, Sprache und DXF-Einheit — die sofort wirken und für Sie gespeichert werden, nicht pro Zeichnung."
+keywords: ["CAD-Optionen", "Dunkelmodus CAD", "Akzentfarbe", "Hervorhebung beim Überfahren", "Sprache CAD ändern", "DXF-Einheiten", "kulmanlab"]
 group: overview
 order: 3
 ---
@@ -12,10 +12,20 @@ Der Befehl `Optionen` öffnet ein kleines Fenster mit den eigenen Einstellungen 
 
 ## Die Einstellungen
 
+Das Fenster hat zwei Gruppen, **Darstellung** und **Allgemein**.
+
+### Darstellung
+
 | Zeile | Was sie bewirkt |
 |---|---|
 | **Design** | Dunkel oder Hell, aus einer Liste gewählt. |
 | **Akzentfarbe** | Die Farbe von Auswahlen, aktiven Schaltflächen und Hervorhebungen. Das Muster zeigt die aktuelle; **Farbe wählen…** öffnet eine Auswahl mit neun vorgeschlagenen Akzenten, die auf beiden Designs lesbar sind, oder wählen Sie eine beliebige Farbe. Die Standardfarbe ist Stahlblau; eine bereits gewählte Farbe bleibt erhalten. |
+| **Leuchten beim Überfahren** | Ein Schalter, standardmäßig ein. Läuft kein Befehl, wird alles, was ein Klick unter dem Cursor auswählen würde, etwas dicker gezeichnet; ist dies ein, leuchtet es zusätzlich in der Auswahlfarbe, sodass Sie sehen, was Sie gleich wählen. Aus, wird es nur dicker. |
+
+### Allgemein
+
+| Zeile | Was sie bewirkt |
+|---|---|
 | **Sprache** | Die Sprache der Oberfläche, jede unter ihrem eigenen Namen angezeigt. |
 | **Einheiten** | Die Einheit, in der laut DXF-Export die Zeichnung vorliegt: Millimeter, Zentimeter, Meter, Zoll, Fuß oder ohne Einheit. Der [Export Manager](../export-manager/) beginnt bei jedem Öffnen damit. |
 

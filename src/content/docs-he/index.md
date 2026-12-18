@@ -105,7 +105,7 @@ order: 1
 | [Zoom Out](./commands/zoom-out/) | הקטנת התצוגה של חלון התצוגה |
 | [Fit](./commands/fit/) | התאמת כל הישויות לתוך חלון התצוגה |
 | [Object Snap Settings](./commands/object-snap-settings/) | הגדרות שרטוט: הצמדה לאובייקטים, מעקב, רשת וקלט בחלון אחד |
-| [Options](./commands/options/) | ערכת נושא, צבע הדגשה, שפה ויחידת DXF |
+| [Options](./commands/options/) | ערכת נושא, צבע הדגשה, זוהר במעבר עכבר, שפה ויחידת DXF |
 | [Help](./commands/help/) | כתובת ליצירת קשר והפרטים הטכניים שדיווח על תקלה צריך |
 
 ## מדידה
@@ -134,11 +134,12 @@ order: 1
 
 | פקודה | מה היא עושה |
 |---------|-------------|
-| [Import](./commands/import/) | פתיחת קובץ שרטוט DXF או JSON |
+| [Import](./commands/import/) | פתיחת קובץ שרטוט DXF או JSON, מהמחשב או מ-Google Drive |
 | [New File](./commands/new-file/) | התחלת שרטוט ריק חדש |
 | [File Manager](./commands/file-manager/) | עיון, שינוי שם או מחיקה של שרטוטים השמורים בדפדפן שלכם |
 | [Print Manager](./commands/print-manager/) | ייצוא אזור שרטוט כתמונה או PDF |
-| [Export Manager](./commands/export-manager/) | הורדת השרטוט כ-DXF או JSON |
+| [Share](./commands/share/) | יצירת קישור שפותח עותק של השרטוט, דרך Google Drive |
+| [Export Manager](./commands/export-manager/) | שמירת השרטוט כ-DXF או JSON, במחשב או ב-Google Drive |
 | [WipeStorage](./commands/wipestorage/) | ניקוי כל השרטוטים מאחסון הדפדפן |
 
 ## שחזור

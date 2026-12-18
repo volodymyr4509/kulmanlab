@@ -1,7 +1,7 @@
 ---
-title: "Options Komutu — Tema, Vurgu Rengi, Dil ve DXF Birimleri"
-description: "Options komutu, uygulamanın kendi tercihleri için küçük bir pencere açar — tema, vurgu rengi, dil ve DXF birimi — hemen uygulanır ve çizime değil sizin için saklanır."
-keywords: ["CAD seçenekleri", "karanlık mod CAD", "vurgu rengi", "CAD dil değiştirme", "DXF birimleri", "kulmanlab"]
+title: "Options Komutu — Tema, Vurgu Rengi, Üzerine Gelince Parlama, Dil ve DXF Birimleri"
+description: "Options komutu, uygulamanın kendi tercihleri için küçük bir pencere açar — tema, vurgu rengi, üzerine gelince parlama, dil ve DXF birimi — hemen uygulanır ve çizime değil sizin için saklanır."
+keywords: ["CAD seçenekleri", "karanlık mod CAD", "vurgu rengi", "üzerine gelince vurgu", "CAD dil değiştirme", "DXF birimleri", "kulmanlab"]
 group: overview
 order: 3
 ---
@@ -12,10 +12,20 @@ order: 3
 
 ## Tercihler
 
+Pencerenin iki grubu vardır: **Görünüm** ve **Genel**.
+
+### Görünüm
+
 | Satır | Ne yapar |
 |---|---|
 | **Tema** | Koyu veya Açık, bir listeden seçilir. |
 | **Vurgu rengi** | Seçimlerin, etkin düğmelerin ve vurguların rengi. Örnek geçerli rengi gösterir; **Renk seç…** her iki temada okunan dokuz önerilen vurgu içeren bir seçici açar ya da istediğiniz rengi seçin. Varsayılan çelik mavisidir; önceden seçtiğiniz renk kalır. |
+| **Üzerine gelince parlama** | Varsayılan olarak açık olan bir anahtar. Hiçbir komut çalışmıyorken imlecin altına yapılan bir tıklamanın seçeceği şey biraz daha kalın çizilir; bu açıkken ayrıca seçim renginde parlar, böylece neyi seçmek üzere olduğunuzu görürsünüz. Kapalıyken yalnızca kalınlaşır. |
+
+### Genel
+
+| Satır | Ne yapar |
+|---|---|
 | **Dil** | Arayüzün dili; her biri kendi adıyla gösterilir. |
 | **Birimler** | Bir DXF dışa aktarımının çizimin hangi birimde olduğunu söylediği birim: milimetre, santimetre, metre, inç, fit veya birimsiz. [Export Manager](../export-manager/) her açılışında bundan başlar. |
 

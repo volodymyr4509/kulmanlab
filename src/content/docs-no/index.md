@@ -105,7 +105,7 @@ Velkommen til **KulmanLab CAD**s kommandoreferanse. [KulmanLab CAD](https://kulm
 | [Zoom Out](./commands/zoom-out/) | Zoom ut viewporten |
 | [Fit](./commands/fit/) | Tilpass alle entiteter til viewporten |
 | [Object Snap Settings](./commands/object-snap-settings/) | Tegneinnstillinger: objektfest, sporing, rutenett og inndata i ett vindu |
-| [Alternativer](./commands/options/) | Tema, aksentfarge, språk og DXF-enhet |
+| [Alternativer](./commands/options/) | Tema, aksentfarge, glød ved peking, språk og DXF-enhet |
 | [Help](./commands/help/) | Kontaktadresse og de tekniske detaljene en feilrapport trenger |
 
 ## Mål
@@ -134,11 +134,12 @@ Velkommen til **KulmanLab CAD**s kommandoreferanse. [KulmanLab CAD](https://kulm
 
 | Kommando | Hva den gjør |
 |---------|-------------|
-| [Import](./commands/import/) | Åpne en DXF- eller JSON-tegnefil |
+| [Import](./commands/import/) | Åpne en DXF- eller JSON-tegnefil, fra datamaskinen din eller Google Disk |
 | [New File](./commands/new-file/) | Start en ny, tom tegning |
 | [File Manager](./commands/file-manager/) | Bla gjennom, omdøp eller slett tegninger lagret i nettleseren din |
 | [Print Manager](./commands/print-manager/) | Eksporter et tegningsområde som et bilde eller PDF |
-| [Export Manager](./commands/export-manager/) | Last ned tegningen som DXF eller JSON |
+| [Share](./commands/share/) | Lag en lenke som åpner en kopi av tegningen, via Google Disk |
+| [Export Manager](./commands/export-manager/) | Lagre tegningen som DXF eller JSON, på datamaskinen din eller i Google Disk |
 | [WipeStorage](./commands/wipestorage/) | Fjern alle tegninger fra nettleserlagring |
 
 ## Gjenoppretting

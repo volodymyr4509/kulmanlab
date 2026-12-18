@@ -105,7 +105,7 @@ Bienvenido a la referencia de comandos de **KulmanLab CAD**. [KulmanLab CAD](htt
 | [Zoom Out](./commands/zoom-out/) | Aleja la ventana gráfica |
 | [Fit](./commands/fit/) | Ajusta todas las entidades a la ventana gráfica |
 | [Object Snap Settings](./commands/object-snap-settings/) | Parámetros de dibujo: referencias a objetos, rastreo, rejilla y entrada en una sola ventana |
-| [Options](./commands/options/) | Tema, color de acento, idioma y unidad DXF |
+| [Options](./commands/options/) | Tema, color de acento, resplandor al pasar, idioma y unidad DXF |
 | [Help](./commands/help/) | Dirección de contacto y los datos técnicos que necesita un informe de errores |
 
 ## Medir
@@ -134,11 +134,12 @@ Bienvenido a la referencia de comandos de **KulmanLab CAD**. [KulmanLab CAD](htt
 
 | Comando | Qué hace |
 |---------|----------|
-| [Import](./commands/import/) | Abre un archivo de dibujo DXF o JSON |
+| [Import](./commands/import/) | Abre un archivo de dibujo DXF o JSON, desde tu equipo o desde Google Drive |
 | [New File](./commands/new-file/) | Inicia un dibujo en blanco nuevo |
 | [File Manager](./commands/file-manager/) | Navega, renombra o elimina dibujos guardados en tu navegador |
 | [Print Manager](./commands/print-manager/) | Exporta un área de dibujo como imagen o PDF |
-| [Export Manager](./commands/export-manager/) | Descarga el dibujo como DXF o JSON |
+| [Share](./commands/share/) | Crea un enlace que abre una copia del dibujo, mediante Google Drive |
+| [Export Manager](./commands/export-manager/) | Guarda el dibujo como DXF o JSON, en tu equipo o en Google Drive |
 | [WipeStorage](./commands/wipestorage/) | Borra todos los dibujos del almacenamiento del navegador |
 
 ## Recuperación

@@ -105,7 +105,7 @@ Witaj w dokumentacji poleceń **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 | [Zoom Out](./commands/zoom-out/) | Pomniejsza widok |
 | [Fit](./commands/fit/) | Dopasowuje wszystkie elementy do widoku |
 | [Object Snap Settings](./commands/object-snap-settings/) | Ustawienia rysowania: przyciąganie do obiektów, śledzenie, siatka i wprowadzanie w jednym oknie |
-| [Opcje](./commands/options/) | Motyw, kolor akcentu, język i jednostka DXF |
+| [Opcje](./commands/options/) | Motyw, kolor akcentu, poświata po najechaniu, język i jednostka DXF |
 | [Help](./commands/help/) | Adres kontaktowy i szczegóły techniczne potrzebne w zgłoszeniu błędu |
 
 ## Pomiary
@@ -134,11 +134,12 @@ Witaj w dokumentacji poleceń **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 
 | Polecenie | Co robi |
 |-----------|---------|
-| [Import](./commands/import/) | Otwiera plik rysunku DXF lub JSON |
+| [Import](./commands/import/) | Otwiera plik rysunku DXF lub JSON, z komputera albo Dysku Google |
 | [New File](./commands/new-file/) | Tworzy nowy pusty rysunek |
 | [File Manager](./commands/file-manager/) | Przeglądaj, zmieniaj nazwę lub usuwaj rysunki zapisane w przeglądarce |
 | [Print Manager](./commands/print-manager/) | Eksportuje obszar rysunku jako obraz lub PDF |
-| [Export Manager](./commands/export-manager/) | Pobiera rysunek jako DXF lub JSON |
+| [Udostępnij](./commands/share/) | Tworzy link otwierający kopię rysunku, przez Dysk Google |
+| [Export Manager](./commands/export-manager/) | Zapisuje rysunek jako DXF lub JSON, na komputerze albo Dysku Google |
 | [Wipe Storage](./commands/wipestorage/) | Usuwa wszystkie rysunki z pamięci przeglądarki |
 
 ## Odzyskiwanie

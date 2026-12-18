@@ -105,7 +105,7 @@ Tervetuloa **KulmanLab CAD**:in komentoreferenssiin. [KulmanLab CAD](https://kul
 | [Zoom Out](./commands/zoom-out/) | Loitonna näkymäikkunaa |
 | [Fit](./commands/fit/) | Sovita kaikki entiteetit näkymäikkunaan |
 | [Object Snap Settings](./commands/object-snap-settings/) | Piirtoasetukset: objektien kohdistus, seuranta, ruudukko ja syöttö yhdessä ikkunassa |
-| [Options](./commands/options/) | Teema, korostusväri, kieli ja DXF-yksikkö |
+| [Options](./commands/options/) | Teema, korostusväri, hehku osoitettaessa, kieli ja DXF-yksikkö |
 | [Help](./commands/help/) | Yhteysosoite ja virheraporttiin tarvittavat tekniset tiedot |
 
 ## Mittaus
@@ -134,11 +134,12 @@ Tervetuloa **KulmanLab CAD**:in komentoreferenssiin. [KulmanLab CAD](https://kul
 
 | Komento | Mitä se tekee |
 |---------|-------------|
-| [Import](./commands/import/) | Avaa DXF- tai JSON-piirustustiedosto |
+| [Import](./commands/import/) | Avaa DXF- tai JSON-piirustustiedosto tietokoneeltasi tai Google Drivesta |
 | [New File](./commands/new-file/) | Aloita uusi, tyhjä piirustus |
 | [File Manager](./commands/file-manager/) | Selaa, nimeä uudelleen tai poista selaimeen tallennettuja piirustuksia |
 | [Print Manager](./commands/print-manager/) | Vie piirustusalue kuvana tai PDF-tiedostona |
-| [Export Manager](./commands/export-manager/) | Lataa piirustus DXF- tai JSON-muodossa |
+| [Share](./commands/share/) | Tekee linkin, joka avaa kopion piirustuksesta, Google Driven kautta |
+| [Export Manager](./commands/export-manager/) | Tallentaa piirustuksen DXF- tai JSON-muodossa tietokoneellesi tai Google Driveen |
 | [WipeStorage](./commands/wipestorage/) | Poista kaikki piirustukset selaimen tallennustilasta |
 
 ## Palautuminen

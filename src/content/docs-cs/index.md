@@ -105,7 +105,7 @@ Vítejte v přehledu příkazů **KulmanLab CAD**. [KulmanLab CAD](https://kulma
 | [Zoom Out](./commands/zoom-out/) | Oddálí okno |
 | [Fit](./commands/fit/) | Přizpůsobí okno všem objektům |
 | [Object Snap Settings](./commands/object-snap-settings/) | Nastavení kreslení: uchopení objektů, trasování, mřížka a vstup v jednom okně |
-| [Options](./commands/options/) | Motiv, barva zvýraznění, jazyk a jednotka DXF |
+| [Options](./commands/options/) | Motiv, barva zvýraznění, záře při najetí, jazyk a jednotka DXF |
 | [Help](./commands/help/) | Kontaktní adresa a technické údaje potřebné pro hlášení chyby |
 
 ## Measure
@@ -134,11 +134,12 @@ Vítejte v přehledu příkazů **KulmanLab CAD**. [KulmanLab CAD](https://kulma
 
 | Příkaz | Co dělá |
 |--------|---------|
-| [Import](./commands/import/) | Otevře soubor výkresu DXF nebo JSON |
+| [Import](./commands/import/) | Otevře soubor výkresu DXF nebo JSON, z počítače nebo z Google Drive |
 | [New File](./commands/new-file/) | Zahájí nový prázdný výkres |
 | [File Manager](./commands/file-manager/) | Prochází, přejmenovává nebo maže výkresy uložené v prohlížeči |
 | [Print Manager](./commands/print-manager/) | Exportuje oblast výkresu jako obrázek nebo PDF |
-| [Export Manager](./commands/export-manager/) | Stáhne výkres jako DXF nebo JSON |
+| [Share](./commands/share/) | Vytvoří odkaz, který otevře kopii výkresu, přes Google Drive |
+| [Export Manager](./commands/export-manager/) | Uloží výkres jako DXF nebo JSON, do počítače nebo na Google Drive |
 | [WipeStorage](./commands/wipestorage/) | Vymaže všechny výkresy z úložiště prohlížeče |
 
 ## Obnovení

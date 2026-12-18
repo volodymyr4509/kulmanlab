@@ -1,23 +1,25 @@
 ---
-title: "Export Manager — Sauke Zane a matsayin DXF ko JSON"
-description: "Sauke zanen yanzu a matsayin DXF ko JSON, kana zaɓar nau'ikan abubuwa da salon da za su shiga. Dukansu suna ɗauke da geometry, rubutu, girma-girma, leader, hatch, solid da block references, tare da layers da linetypes."
-keywords: [fitar da DXF, fitar da fayil na CAD, sauke DXF ta burauza, adana DXF ta kan layi, fitar da JSON CAD, fitarwar KulmanLab, sauke fayil na CAD, fitar da DXF, adana zane a fayil, sauke DXF]
+title: "Export Manager — Ajiye Zane a matsayin DXF ko JSON a Kwamfutarka ko Google Drive"
+description: "Ajiye zanen yanzu a matsayin DXF ko JSON, a kwamfutarka ko a Google Drive ɗinka, kana zaɓar nau'ikan abubuwa da salon da za su shiga. Dukansu suna ɗauke da geometry, rubutu, girma-girma, leader, hatch, solid da block references, tare da layers da linetypes."
+keywords: [fitar da DXF, ajiye DXF a Google Drive, fitar zuwa Google Drive, fitar da fayil na CAD, sauke DXF ta burauza, adana DXF ta kan layi, fitar da JSON CAD, fitarwar KulmanLab, sauke fayil na CAD, fitar da DXF, adana zane a fayil, sauke DXF]
 group: file
 order: 6
 ---
 
 # Export Manager
 
-Umarnin `SarrafaFitarwa` yana sauke zanen yanzu zuwa tsarin fayilolinka, a matsayin **DXF** don daidaituwa da sauran kayan aikin CAD ko **JSON** don ajiya cikakke a cikin KulmanLab CAD. Jerin zaɓi guda ɗaya ne ke yanke shawarar abin da zai shiga fayil ɗin.
+Umarnin `SarrafaFitarwa` yana adana zanen yanzu a matsayin **DXF** don daidaituwa da sauran kayan aikin CAD ko **JSON** don ajiya cikakke a cikin KulmanLab CAD. Yana tafiya zuwa kwamfutarka a matsayin saukewa, ko zuwa babban fayil na KulmanLab a [Google Drive](#ajiya-a-google-drive) ɗinka. Jerin zaɓi guda ɗaya ne ke yanke shawarar abin da zai shiga fayil ɗin.
 
 ## Yadda ake fitarwa
 
 1. Danna maɓallin **Export** na kayan aiki (aikon sauke) a cikin panel na fayil, ko rubuta `SarrafaFitarwa` a tashar umarni.
-2. Taga **Sarrafa fitarwa** tana buɗewa da jerin nau'ikan abubuwan zanen da jerin salonsa, kowane layi da akwatin zaɓi da adadi.
-3. Cire alamar daga abin da ba ka so. Tun farko duk suna da alama.
-4. Danna **Fitar da JSON** ko **Fitar da DXF**. Fayil ɗin yana saukowa cikin babban fayil ɗin saukewa kuma taga tana rufewa.
+2. Taga **Sarrafa fitarwa** tana buɗewa. A hagu akwai katunan **Tsari** da **Ajiye a**; a dama, ƙarƙashin **Zaɓi abin da za a haɗa**, akwai jerin nau'ikan abubuwan zanen da jerin salonsa, kowane layi da akwatin zaɓi da adadi. Layi a samansu yana karantawa, misali, *12 daga cikin abubuwa 12*.
+3. Zaɓi **DXF** ko **JSON** ƙarƙashin **Tsari**, ka duba jerin **Ma'auni** kusa da shi.
+4. Ƙarƙashin **Ajiye a**, zaɓi **Wannan kwamfuta** ko **Google Drive**.
+5. Cire alamar daga abin da ba ka so. Tun farko duk suna da alama.
+6. Danna **Fitar**. Taga tana rufewa da zarar an sauke fayil ɗin ko an adana shi a Drive.
 
-Danna `Escape` don rufe popup ɗin ba tare da fitarwa ba.
+Danna `Escape`, danna **Soke** ko ✕, ko danna a wajen taga don rufe ta ba tare da fitarwa ba. Taga tana riƙe girma ɗaya ko wane tsari ko wuri ka zaɓa. Ana tuna **Tsari** da **Ajiye a** na gaba; sabon mai ziyara yana farawa da JSON da Google Drive.
 
 ## Zaɓar abin da za a fitar
 
@@ -27,7 +29,7 @@ Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text �
 
 Jerin **Salo** yana da layuka uku: salon rubutu, salon leader da salon aunawa. Cire alamar ɗaya yana barin salonsa na asali kawai, kamar `Standard`, a fayil ɗin.
 
-- **Zaɓi ɗaya yana yi wa tsari biyun aiki.** Abin da ka cire wa alama ana barinsa ko ka danna **Fitar da JSON** ko **Fitar da DXF**.
+- **Zaɓi ɗaya yana yi wa tsari biyun aiki.** Abin da ka cire wa alama ana barinsa ko tsarin **JSON** ne ko **DXF**.
 - **Akwatin zaɓi a kan taken jerin** yana sa ko cire alama ga dukkan jerin.
 - **Adadin hoto ne na lokaci ɗaya.** Ana ɗauka lokacin buɗe taga. Rufe ka sake buɗewa domin sabuntawa.
 - **Jerin Entity ya shafi model space ne.** Yana ƙirga kuma yana tace abubuwan model space kawai. Duk abin da aka zana a layout, ko cikin ma'anar block, yana shiga fayil ɗin ko me aka yi wa alama.
@@ -35,9 +37,11 @@ Jerin **Salo** yana da layuka uku: salon rubutu, salon leader da salon aunawa. C
 
 **Linear Dimensions** ya haɗa da ma'aunin madaidaici, na jeri da na ci gaba: nau'i ɗaya da umarni uku daban-daban ke ƙirƙira. Radius, diamita da kusurwa kowanne yana da layinsa.
 
-Domin fayil ɗin yankewa, cire alamar Text, layukan ma'auni, Leaders da Hatches sannan ka danna **Fitar da DXF**, geometry na yankewa kaɗai zai rage a model space —  duba [shirya DXF domin yankewa da laser](/ha/blog/prepare-dxf-for-laser-cutting/).
+Domin fayil ɗin yankewa, cire alamar Text, layukan ma'auni, Leaders da Hatches sannan ka fitar a matsayin **DXF**, geometry na yankewa kaɗai zai rage a model space —  duba [shirya DXF domin yankewa da laser](/ha/blog/prepare-dxf-for-laser-cutting/).
 
 ## Zaɓen tsari
+
+Maɓallin sauyawa na **Tsari** a saman ginshiƙin hagu yana zaɓar nau'in fayil don maɓallin **Fitar** guda ɗaya.
 
 | Tsari | Ƙari | Mafi kyau don | Iyakoki |
 |-------|------|----------------|---------|
@@ -47,6 +51,29 @@ Domin fayil ɗin yankewa, cire alamar Text, layukan ma'auni, Leaders da Hatches 
 **Yaushe za a yi amfani da JSON:** duk lokacin da kake son ajiye cikakkiyar kwafin aikinka. JSON shine tsarin asali na KulmanLab kuma yana dawwamar da kowace entity daidai — ciki har da Dimensions, Leaders, Hatches, da duk bayanan Layer.
 
 **Yaushe za a yi amfani da DXF:** lokacin da kake buƙatar mika zanen ga wani wanda ke amfani da wata manhajar CAD. Fayil ɗin da aka fitar yana amfani da tsarin DXF na AC1032 kuma ana iya buɗe shi a mafi yawan kayan aikin da suka dace da DXF.
+
+## Ajiya a Google Drive
+
+Ƙarƙashin **Ajiye a**, zaɓi **Google Drive** don sanya fayil ɗin a Drive ɗinka maimakon sauke shi. Bayani a ƙarƙashin zaɓin yana faɗin inda yake tafiya.
+
+- **Babban fayil na KulmanLab.** Fayil ɗin yana sauka a babban fayil mai suna KulmanLab a Drive ɗinka. KulmanLab yana neman izinin Google ne kawai don isa ga fayilolin da shi da kansa ya ajiye (izinin `drive.file`), don haka ba zai iya isa ga wani abu dabam a Drive ɗinka ba.
+- **Sake ajiyewa yana sabunta fayil ɗin.** Sake fitar da zane guda a tsari guda yana rubuta a kan fayil ɗinsa na Drive maimakon ƙara kwafi. DXF da JSON na zane guda fayiloli ne biyu daban.
+- **Shiga.** A karon farko, Google yana buɗe taga shiga da ke neman wannan izini. Bayan haka KulmanLab yana sake amfani da izinin muddin yana nan, don haka ana tambayarka da ƙasa. Za ka iya cire izininsa a kowane lokaci a izinin asusun Google ɗinka.
+- **Idan an gama.** Tashar umarni tana bayar da rahoton *An ajiye a Google Drive* tare da sunan fayil.
+
+Idan ajiyewa ya gaza, saƙo yana bayyana kusa da **Fitar** kuma taga tana ci gaba da buɗewa don ka sake gwadawa:
+
+| Saƙo | Abin da za a yi |
+|---|---|
+| Ba a ba da izinin shiga Google Drive ba | Ka rufe ko ka ƙi taga Google. Sake fitarwa ka ba da izini. |
+| An toshe tagar shiga Google | Ba da izinin taga masu tasowa ga wannan shafin, sannan a sake gwadawa. |
+| Ba a iya ajiyewa a Google Drive ba | Duba haɗin intanet sannan a sake gwadawa. |
+
+Zaɓi **Wannan kwamfuta** maimakon haka kuma burauza tana sauke fayil ɗin, yawanci zuwa babban fayil ɗin Downloads, kuma kowace fitarwa tana yin sabon fayil.
+
+:::note Ba ya samuwa a ko'ina
+Ba a iya isa ga Google daga wasu ƙasashe. A can ana ɓoye katin **Ajiye a** kuma Export Manager yana saukewa kawai.
+:::
 
 ## Abin da ake fitarwa a kowane tsari
 
@@ -80,13 +107,15 @@ Ana rubuta fayil ɗin a matsayin DXF na AC1032, don haka zanen da aka fitar daga
 
 Abin da kowace manhajar da ta karɓa za ta yi da shi kuma ya bambanta — goyon bayan DXF ya sha bamban tsakanin kayan aiki, kuma tsohuwar na iya ƙyale abubuwan da sabuwar take karantawa. Idan dole zane ya zama iri ɗaya a ko'ina, [Print Manager](../print-manager/) yana ɗaukarsa a matsayin PDF ko hoto maimakon haka.
 
-## Ma'aunin DXF
+## Ma'auni
 
-Jerin **Ma'aunin DXF** da ke ƙarƙashin jerukan yana faɗin raka'ar da fayil ɗin ke ayyanawa: **Milimita** (tsoho), **Santimita**, **Mita**, **Inci**, **Ƙafa** ko **Babu ma'auni**. Ana rubuta lambobin daidai kamar yadda aka zana; raka'ar da aka ayyana kaɗai ke canzawa, ita ce abin da na'urar yankan laser ko wani kayan aikin CAD ke karantawa don auna girman sashin. Jerin yana farawa daga layin **Raka'a** a cikin [Zaɓuɓɓuka](../options/) duk lokacin da Export Manager ya buɗe; raka'ar da aka zaɓa a nan ta wannan fitarwar ce kaɗai, kuma ta gaba tana farawa daga Zaɓuɓɓuka kuma.
+Jerin **Ma'auni** da ke ƙarƙashin **Tsari** yana faɗin raka'ar da DXF ke ayyanawa: **Milimita** (tsoho), **Santimita**, **Mita**, **Inci**, **Ƙafa** ko **Babu ma'auni**. Ana rubuta lambobin daidai kamar yadda aka zana; raka'ar da aka ayyana kaɗai ke canzawa, ita ce abin da na'urar yankan laser ko wani kayan aikin CAD ke karantawa don auna girman sashin. Ana nuna shi ga JSON ma, amma DXF kaɗai ake rubutawa da raka'a.
+
+Jerin yana farawa daga layin **Raka'a** a cikin [Zaɓuɓɓuka](../options/) duk lokacin da Export Manager ya buɗe; raka'ar da aka zaɓa a nan ta wannan fitarwar ce kaɗai, kuma ta gaba tana farawa daga Zaɓuɓɓuka kuma.
 
 ## Sunan fayil ɗin da aka fitar
 
-Ana sanya wa fayil ɗin da aka sauke suna bisa fayil ɗin zane na yanzu (misali `myplan.json`). Ƙarin yana canzawa don ya dace da tsarin da aka zaɓa. Zanen da ba a taɓa ba shi suna ba yana fita da sunan `drawing.dxf` ko `drawing.json`.
+Ana sanya wa fayil ɗin suna bisa fayil ɗin zane na yanzu (misali `myplan.json`), kuma ƙarin yana canzawa don ya dace da tsarin da aka zaɓa, ko an sauke shi ko an adana shi a Drive. Zanen da ba a taɓa ba shi suna ba yana fita da sunan `drawing.dxf` ko `drawing.json`.
 
 ## Bambanci tsakanin Export Manager da Print Manager
 
@@ -101,6 +130,7 @@ Yi amfani da **Export Manager** lokacin da kake buƙatar fayil da za a iya gyara
 
 ## Umarnin da suka shafi wannan
 
-- [Import](../import/) — buɗe fayil na DXF ko JSON
+- [Import](../import/) — buɗe fayil na DXF ko JSON, daga kwamfutarka ko Google Drive
+- [Raba](../share/) — yi hanyar haɗin da ke buɗe kwafin zanen
 - [Print Manager](../print-manager/) — fitar da canvas a matsayin hoton PNG, JPEG, WebP, ko PDF
 - [File Manager](../file-manager/) — bincika zane-zanen da aka ajiye a cikin ajiyar burauza

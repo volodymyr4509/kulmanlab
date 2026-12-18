@@ -105,7 +105,7 @@ order: 1
 | [Zoom Out](./commands/zoom-out/) | ویوپورٹ زوم آؤٹ کریں |
 | [Fit](./commands/fit/) | ویوپورٹ میں تمام اشیاء فٹ کریں |
 | [Object Snap Settings](./commands/object-snap-settings/) | ڈرافٹنگ ترتیبات: آبجیکٹ اسنیپ، ٹریکنگ، گرڈ اور ان پٹ ایک ونڈو میں |
-| [Options](./commands/options/) | تھیم، نمایاں رنگ، زبان اور DXF اکائی |
+| [Options](./commands/options/) | تھیم، نمایاں رنگ، ہوور پر چمک، زبان اور DXF اکائی |
 | [Help](./commands/help/) | رابطے کا پتہ اور خرابی کی رپورٹ کے لیے درکار تکنیکی تفصیلات |
 
 ## پیمائش
@@ -134,11 +134,12 @@ order: 1
 
 | کمانڈ | یہ کیا کرتا ہے |
 |---------|-------------|
-| [Import](./commands/import/) | DXF یا JSON ڈرائنگ فائل کھولیں |
+| [Import](./commands/import/) | DXF یا JSON ڈرائنگ فائل کھولیں، اپنے کمپیوٹر یا Google Drive سے |
 | [New File](./commands/new-file/) | نئی خالی ڈرائنگ شروع کریں |
 | [File Manager](./commands/file-manager/) | اپنے براؤزر میں محفوظ ڈرائنگز کو براؤز کریں، نام تبدیل کریں، یا حذف کریں |
 | [Print Manager](./commands/print-manager/) | ڈرائنگ کا علاقہ تصویر یا PDF کے طور پر برآمد کریں |
-| [Export Manager](./commands/export-manager/) | ڈرائنگ کو DXF یا JSON کے طور پر ڈاؤن لوڈ کریں |
+| [Share](./commands/share/) | ڈرائنگ کی کاپی کھولنے والا لنک بنائیں، Google Drive کے ذریعے |
+| [Export Manager](./commands/export-manager/) | ڈرائنگ کو DXF یا JSON کے طور پر اپنے کمپیوٹر یا Google Drive میں محفوظ کریں |
 | [WipeStorage](./commands/wipestorage/) | براؤزر اسٹوریج سے تمام ڈرائنگز صاف کریں |
 
 ## بازیابی

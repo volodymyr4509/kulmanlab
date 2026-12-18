@@ -1,7 +1,7 @@
 ---
-title: "Amri ya Chaguo — Mandhari, Rangi ya Msisitizo, Lugha na Vipimo vya DXF"
-description: "Amri ya Chaguo hufungua dirisha dogo la mapendeleo ya programu yenyewe — mandhari, rangi ya msisitizo, lugha na kipimo cha DXF — yanayotumika mara moja na kuhifadhiwa kwa ajili yako, si kwa kila mchoro."
-keywords: ["chaguo za CAD", "hali ya giza CAD", "rangi ya msisitizo", "badilisha lugha CAD", "vipimo vya DXF", "kulmanlab"]
+title: "Amri ya Chaguo — Mandhari, Rangi ya Msisitizo, Mng’ao ukielea, Lugha na Vipimo vya DXF"
+description: "Amri ya Chaguo hufungua dirisha dogo la mapendeleo ya programu yenyewe — mandhari, rangi ya msisitizo, mng’ao ukielea, lugha na kipimo cha DXF — yanayotumika mara moja na kuhifadhiwa kwa ajili yako, si kwa kila mchoro."
+keywords: ["chaguo za CAD", "hali ya giza CAD", "rangi ya msisitizo", "mwangaza wa kuelea", "badilisha lugha CAD", "vipimo vya DXF", "kulmanlab"]
 group: overview
 order: 3
 ---
@@ -12,10 +12,20 @@ Amri ya `Chaguo` hufungua dirisha dogo lenye mapendeleo ya programu yenyewe. Lif
 
 ## Mapendeleo
 
+Dirisha lina vikundi viwili, **Mwonekano** na **Jumla**.
+
+### Mwonekano
+
 | Safu | Inafanya nini |
 |---|---|
 | **Mandhari** | Giza au Mwangaza, vinachaguliwa kutoka kwenye orodha. |
 | **Rangi ya msisitizo** | Rangi ya uchaguzi, vitufe hai na mambo yanayoangaziwa. Sampuli huonyesha ya sasa; **Chagua rangi…** hufungua kichagua chenye rangi tisa za msisitizo zilizopendekezwa zinazosomeka kwenye mandhari zote mbili, au chagua rangi yoyote unayopenda. Chaguo-msingi ni bluu ya chuma; rangi uliyokwisha chagua hubaki. |
+| **Mng’ao ukielea** | Swichi, iliyowashwa kwa chaguo-msingi. Wakati hakuna amri inayoendeshwa, chochote ambacho kubofya chini ya kielekezi kingechagua huchorwa kwa unene zaidi kidogo; ikiwa imewashwa, pia huangaza kwa rangi ya uteuzi, ili uone kile unachokaribia kuchagua. Ikizimwa, hunenepa tu. |
+
+### Jumla
+
+| Safu | Inafanya nini |
+|---|---|
 | **Lugha** | Lugha ya kiolesura, kila moja ikionyeshwa kwa jina lake lenyewe. |
 | **Vipimo** | Kipimo ambacho usafirishaji wa DXF unasema mchoro uko ndani yake: milimita, sentimita, mita, inchi, futi au bila kipimo. [Export Manager](../export-manager/) huanzia hapa kila unapofunguka. |
 

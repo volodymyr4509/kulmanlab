@@ -105,7 +105,7 @@ order: 1
 | [Zoom Out](./commands/zoom-out/) | ভিউপোর্ট জুম আউট করুন |
 | [Fit](./commands/fit/) | ভিউপোর্টে সমস্ত সত্তা ফিট করুন |
 | [Object Snap Settings](./commands/object-snap-settings/) | ড্রাফটিং সেটিংস: অবজেক্ট স্ন্যাপ, ট্র্যাকিং, গ্রিড ও ইনপুট এক উইন্ডোতে |
-| [Options](./commands/options/) | থিম, অ্যাকসেন্ট রং, ভাষা ও DXF একক |
+| [Options](./commands/options/) | থিম, অ্যাকসেন্ট রং, হোভারে আভা, ভাষা ও DXF একক |
 | [Help](./commands/help/) | যোগাযোগের ঠিকানা এবং বাগ রিপোর্টের জন্য প্রয়োজনীয় প্রযুক্তিগত তথ্য |
 
 ## পরিমাপ
@@ -134,11 +134,12 @@ order: 1
 
 | কমান্ড | এটি কী করে |
 |---------|-------------|
-| [Import](./commands/import/) | একটি DXF বা JSON ড্রয়িং ফাইল খুলুন |
+| [Import](./commands/import/) | একটি DXF বা JSON ড্রয়িং ফাইল খুলুন, আপনার কম্পিউটার বা Google Drive থেকে |
 | [New File](./commands/new-file/) | একটি নতুন ফাঁকা ড্রয়িং শুরু করুন |
 | [File Manager](./commands/file-manager/) | আপনার ব্রাউজারে সংরক্ষিত ড্রয়িং ব্রাউজ করুন, নাম পরিবর্তন করুন, বা মুছুন |
 | [Print Manager](./commands/print-manager/) | একটি ড্রয়িং এলাকা ছবি বা PDF হিসেবে এক্সপোর্ট করুন |
-| [Export Manager](./commands/export-manager/) | ড্রয়িংটি DXF বা JSON হিসেবে ডাউনলোড করুন |
+| [Share](./commands/share/) | এমন লিংক বানান যা ড্রয়িংয়ের একটি কপি খোলে, Google Drive-এর মাধ্যমে |
+| [Export Manager](./commands/export-manager/) | ড্রয়িংটি DXF বা JSON হিসেবে আপনার কম্পিউটারে বা Google Drive-এ সংরক্ষণ করুন |
 | [WipeStorage](./commands/wipestorage/) | ব্রাউজার স্টোরেজ থেকে সমস্ত ড্রয়িং মুছুন |
 
 ## পুনরুদ্ধার

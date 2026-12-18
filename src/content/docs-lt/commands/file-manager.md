@@ -50,7 +50,7 @@ Simboliai, netinkami failo pavadinime (`\ / : * ? " < > |`), renkant automatišk
 
 KulmanLab išsaugo brėžinius **IndexedDB** — jūsų naršyklėje įtaisytoje duomenų bazėje:
 
-- Failai saugomi **tik vietoje jūsų įrenginyje** — nieko neįkeliama į serverį.
+- Failai saugomi **vietoje jūsų įrenginyje**. Nieko neįkeliama, nebent [Export Manager](../export-manager/) ar [Share](../share/) pasirinktumėte Google Drive.
 - Kiekviena naršyklė ir įrenginys turi savo nepriklausomą saugyklą. Brėžinys, išsaugotas Chrome viename kompiuteryje, nepasirodo Firefox ar kitame įrenginyje.
 - Ši saugykla **gali būti išvalyta be įspėjimo** — išvalius svetainės duomenis ar naršymo istoriją, pritrūkus vietos diske, naudojant privatų/inkognito langą, perinstaliavus naršyklę ar OS arba pakeitus įrenginį. Nė vienas iš šių atvejų nesuteikia galimybės atkurti to, kas ten buvo.
 

@@ -105,7 +105,7 @@ Velkommen til **KulmanLab CAD**s kommandoreference. [KulmanLab CAD](https://kulm
 | [Zoom Out](./commands/zoom-out/) | Zoom ud på viewporten |
 | [Fit](./commands/fit/) | Tilpas alle entiteter til viewporten |
 | [Object Snap Settings](./commands/object-snap-settings/) | Tegneindstillinger: objektsnap, sporing, gitter og input i ét vindue |
-| [Options](./commands/options/) | Tema, accentfarve, sprog og DXF-enhed |
+| [Options](./commands/options/) | Tema, accentfarve, glød ved hover, sprog og DXF-enhed |
 | [Help](./commands/help/) | Kontaktadresse og de tekniske oplysninger, en fejlrapport kræver |
 
 ## Mål
@@ -134,11 +134,12 @@ Velkommen til **KulmanLab CAD**s kommandoreference. [KulmanLab CAD](https://kulm
 
 | Kommando | Hvad den gør |
 |---------|-------------|
-| [Import](./commands/import/) | Åbn en DXF- eller JSON-tegnefil |
+| [Import](./commands/import/) | Åbn en DXF- eller JSON-tegnefil, fra din computer eller Google Drev |
 | [New File](./commands/new-file/) | Start en ny, tom tegning |
 | [File Manager](./commands/file-manager/) | Gennemse, omdøb eller slet tegninger gemt i din browser |
 | [Print Manager](./commands/print-manager/) | Eksportér et tegningsområde som et billede eller PDF |
-| [Export Manager](./commands/export-manager/) | Download tegningen som DXF eller JSON |
+| [Share](./commands/share/) | Lav et link, der åbner en kopi af tegningen, via Google Drev |
+| [Export Manager](./commands/export-manager/) | Gem tegningen som DXF eller JSON, på din computer eller i Google Drev |
 | [WipeStorage](./commands/wipestorage/) | Fjern alle tegninger fra browserlagring |
 
 ## Gendannelse

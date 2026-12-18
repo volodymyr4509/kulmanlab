@@ -105,7 +105,7 @@ Benvenuto nel riferimento comandi di **KulmanLab CAD**. [KulmanLab CAD](https://
 | [Zoom Out](./commands/zoom-out/) | Esegue lo zoom indietro nella finestra di visualizzazione |
 | [Fit](./commands/fit/) | Adatta tutte le entità nella finestra di visualizzazione |
 | [Object Snap Settings](./commands/object-snap-settings/) | Impostazioni disegno: snap ad oggetto, puntamento, griglia e input in un'unica finestra |
-| [Options](./commands/options/) | Tema, colore di risalto, lingua e unità DXF |
+| [Options](./commands/options/) | Tema, colore di risalto, bagliore al passaggio, lingua e unità DXF |
 | [Help](./commands/help/) | Indirizzo di contatto e dettagli tecnici necessari per segnalare un bug |
 
 ## Misura
@@ -134,11 +134,12 @@ Benvenuto nel riferimento comandi di **KulmanLab CAD**. [KulmanLab CAD](https://
 
 | Comando | Cosa fa |
 |---------|---------|
-| [Import](./commands/import/) | Apre un file di disegno DXF o JSON |
+| [Import](./commands/import/) | Apre un file di disegno DXF o JSON, dal computer o da Google Drive |
 | [New File](./commands/new-file/) | Avvia un nuovo disegno vuoto |
 | [File Manager](./commands/file-manager/) | Sfoglia, rinomina o elimina i disegni salvati nel browser |
 | [Print Manager](./commands/print-manager/) | Esporta un'area del disegno come immagine o PDF |
-| [Export Manager](./commands/export-manager/) | Scarica il disegno come DXF o JSON |
+| [Share](./commands/share/) | Crea un link che apre una copia del disegno, tramite Google Drive |
+| [Export Manager](./commands/export-manager/) | Salva il disegno come DXF o JSON, sul computer o su Google Drive |
 | [Wipe Storage](./commands/wipestorage/) | Cancella tutti i disegni dall'archivio del browser |
 
 ## Ripristino

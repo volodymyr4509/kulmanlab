@@ -50,7 +50,7 @@ Tekens die niet geldig zijn in een bestandsnaam (`\ / : * ? " < > |`) worden aut
 
 KulmanLab slaat tekeningen op in **IndexedDB**, een database die ingebouwd is in uw browser:
 
-- Bestanden worden **uitsluitend lokaal op uw apparaat** opgeslagen — er wordt niets naar een server geüpload.
+- Bestanden worden **lokaal op uw apparaat** opgeslagen. Er wordt niets geüpload, tenzij u Google Drive kiest in [Export Manager](../export-manager/) of [Share](../share/).
 - Elke browser en elk apparaat heeft zijn eigen onafhankelijke opslag. Een tekening die is opgeslagen in Chrome op de ene computer verschijnt niet in Firefox, of op een andere machine.
 - Deze opslag **kan zonder waarschuwing worden gewist** — door sitegegevens of browsegeschiedenis te wissen, door weinig schijfruimte, door gebruik van een privé-/incognitovenster, door de browser of het besturingssysteem opnieuw te installeren, of door van apparaat te wisselen. Geen van deze gevallen geeft u de kans om te herstellen wat er stond.
 

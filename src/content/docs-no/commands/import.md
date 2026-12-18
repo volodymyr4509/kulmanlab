@@ -1,22 +1,34 @@
 ---
-title: Import — Åpne DXF- eller JSON-filer i KulmanLab CAD
-description: "Bruk kommandoen Import for å åpne DXF- eller KulmanLab JSON-filer i KulmanLab CAD. Støtter linjer, sirkler, buer, ellipser, polylinjer, splines, punkter, tekst, mål, ledere, skravurer, solider og blokkreferanser."
-keywords: [importer DXF-fil, åpne DXF i nettleser, importer CAD-fil online, åpne DXF-fil, DXF-visning nettleser, importer JSON CAD, KulmanLab import, gratis CAD DXF-visning, last inn tegning, DXF til nettleser]
+title: Import — Åpne DXF- eller JSON-filer fra datamaskinen eller Google Disk
+description: "Bruk kommandoen Import for å åpne DXF- eller KulmanLab JSON-filer fra datamaskinen din eller Google Disk i KulmanLab CAD. Støtter linjer, sirkler, buer, ellipser, polylinjer, splines, punkter, tekst, mål, ledere, skravurer, solider og blokkreferanser."
+keywords: [importer DXF-fil, importer fra Google Drive, åpne DXF i nettleser, importer CAD-fil online, åpne DXF-fil, DXF-visning nettleser, importer JSON CAD, KulmanLab import, gratis CAD DXF-visning, last inn tegning, DXF til nettleser]
 group: file
 order: 1
 ---
 
 # Import
 
-Kommandoen **Import** laster en eksisterende tegning fra det lokale filsystemet ditt inn i KulmanLab CAD. Både standard **DXF**-formatet og KulmanLabs eget **JSON**-format støttes.
+Kommandoen **Import** laster en eksisterende tegning inn i KulmanLab CAD, fra datamaskinen din eller fra Google Disk. Både standard **DXF**-formatet og KulmanLabs eget **JSON**-format støttes.
 
 ## Slik importerer du en fil
 
-1. Klikk på **Import**-knappen (mappeikon) i File-panelet øverst på skjermen.
-2. Nettleserens filvelger åpnes. Naviger til tegnefilen din og velg den.
+1. Klikk på **Import**-knappen (mappeikon) i File-panelet øverst på skjermen. En liten meny åpnes med to valg: **Fra denne datamaskinen** og **Fra Google Disk**.
+2. Velg **Fra denne datamaskinen**, eller skriv `Importer` i terminalen. Nettleserens filvelger åpnes. Naviger til tegnefilen din og velg den.
 3. Tegningen lastes inn på lerretet, og viewporten tilpasser alle entiteter automatisk. For store filer sveiper en stolpe under verktøylinjen til tegningen vises.
 
 Alternativt kan du dra og slippe en fil direkte på lerretet.
+
+## Importere fra Google Disk
+
+Velg **Fra Google Disk** i Import-menyen, eller skriv `GoogleDiskImport` i terminalen.
+
+1. Første gang åpner Google et påloggingsvindu som ber om tilgang. KulmanLab ber bare om filene det selv åpner eller lagrer, aldri resten av Disken din.
+2. Googles egen filvelger viser DXF- og JSON-filene i **My Drive** og **Shared with me**. Velg en.
+3. Filen lastes ned og importeres akkurat som en fil fra datamaskinen din — samme formater, samme navngiving, samme innlastingsstolpe. Originalen i Disk blir bare lest, aldri endret.
+
+En DXF som Disk lagrer under en generisk filtype, vises ikke i listen; last den ned og importer den **fra denne datamaskinen** i stedet.
+
+Mislykkes importen, sier terminalen hvorfor: *Kunne ikke åpne filen fra Google Disk — sjekk tilkoblingen og prøv igjen*, eller *Den filen finnes ikke lenger i Google Disk* når den er flyttet eller slettet. Der Google ikke kan nås, hopper Import-knappen over menyen og går rett til filvelgeren.
 
 ## Støttede filformater
 
@@ -56,7 +68,7 @@ Entiteter som bruker DXF-typer som ikke støttes, hoppes over — resten av tegn
 
 Den importerte filen beholder sitt opprinnelige navn. Hvis navnet allerede er i bruk av en annen lagret tegning, legges det automatisk til et Finder/Explorer-stil suffiks (`myplan (2)`, `myplan (3)`, …) slik at den eksisterende oppføringen aldri overskrives. Du kan omdøpe filen i etterkant fra [File Manager](../file-manager/#omdøpe-en-fil).
 
-Tegningen lagres automatisk til nettleserlagring (IndexedDB) etter import, slik at den vises i [File Manager](../file-manager/)-panelet og overlever sideinnlastinger.
+Tegningen lagres automatisk til nettleserlagring (IndexedDB) etter import, slik at den vises i [File Manager](../file-manager/)-panelet og overlever sideinnlastinger. Hvis nettleseren ikke kan lagre den (lagringen er full eller blokkert), advarer terminalen én gang om at endringene dine går tapt når fanen lukkes, og ber deg eksportere tegningen for å beholde arbeidet ditt.
 
 ## Hva som skjer med gjeldende tegning
 
@@ -76,6 +88,7 @@ KulmanLab åpner automatisk den sist redigerte filen på nytt når siden lastes 
 
 ## Relaterte kommandoer
 
-- [Export Manager](../export-manager/) — last ned gjeldende tegning som DXF eller JSON
+- [Export Manager](../export-manager/) — lagre gjeldende tegning som DXF eller JSON, på datamaskinen din eller i Google Disk
+- [Share](../share/) — send en lenke som åpner en kopi av tegningen
 - [File Manager](../file-manager/) — bla gjennom og gjenopprett tegninger lagret i nettleseren
 - [New File](../new-file/) — start en tom tegning

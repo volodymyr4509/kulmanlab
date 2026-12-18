@@ -1,7 +1,7 @@
 ---
-title: "Comando Opciones — tema, color de acento, idioma y unidades DXF"
-description: "El comando Opciones abre una ventana pequeña con las preferencias de la propia aplicación — tema, color de acento, idioma y unidad DXF — que se aplican al instante y se guardan para ti, no por dibujo."
-keywords: ["opciones CAD", "modo oscuro CAD", "color de acento", "cambiar idioma CAD", "unidades DXF", "kulmanlab"]
+title: "Comando Opciones — tema, color de acento, resplandor al pasar, idioma y unidades DXF"
+description: "El comando Opciones abre una ventana pequeña con las preferencias de la propia aplicación — tema, color de acento, resplandor al pasar, idioma y unidad DXF — que se aplican al instante y se guardan para ti, no por dibujo."
+keywords: ["opciones CAD", "modo oscuro CAD", "color de acento", "resaltado al pasar", "cambiar idioma CAD", "unidades DXF", "kulmanlab"]
 group: overview
 order: 3
 ---
@@ -12,10 +12,20 @@ El comando `Opciones` abre una ventana pequeña con las preferencias de la propi
 
 ## Las preferencias
 
+La ventana tiene dos grupos, **Apariencia** y **General**.
+
+### Apariencia
+
 | Fila | Qué hace |
 |---|---|
 | **Tema** | Oscuro o Claro, elegido de una lista. |
 | **Color de acento** | El color de las selecciones, los botones activos y los resaltes. La muestra enseña el actual; **Elegir color…** abre un selector con nueve acentos sugeridos que se leen en ambos temas, o elige el color que quieras. El predeterminado es azul acero; un color que ya hayas elegido se mantiene. |
+| **Resplandor al pasar** | Un interruptor, activado por defecto. Sin ningún comando en marcha, lo que seleccionaría un clic bajo el cursor se dibuja algo más grueso; con esto activado, además brilla con el color de selección, para que veas qué vas a elegir. Desactivado, solo se engrosa. |
+
+### General
+
+| Fila | Qué hace |
+|---|---|
 | **Idioma** | El idioma de la interfaz, cada uno mostrado con su propio nombre. |
 | **Unidades** | La unidad en la que una exportación DXF dice que está el dibujo: milímetros, centímetros, metros, pulgadas, pies o sin unidades. [Export Manager](../export-manager/) parte de ella cada vez que se abre. |
 

@@ -1,7 +1,7 @@
 ---
-title: "Příkaz Možnosti — motiv, barva zvýraznění, jazyk a jednotky DXF"
-description: "Příkaz Možnosti otevře malé okno s vlastními předvolbami aplikace — motiv, barva zvýraznění, jazyk a jednotka DXF — které se projeví okamžitě a uloží se pro vás, ne pro každý výkres."
-keywords: ["možnosti CAD", "tmavý režim CAD", "barva zvýraznění", "změna jazyka CAD", "jednotky DXF", "kulmanlab"]
+title: "Příkaz Možnosti — motiv, barva zvýraznění, záře při najetí, jazyk a jednotky DXF"
+description: "Příkaz Možnosti otevře malé okno s vlastními předvolbami aplikace — motiv, barva zvýraznění, záře při najetí, jazyk a jednotka DXF — které se projeví okamžitě a uloží se pro vás, ne pro každý výkres."
+keywords: ["možnosti CAD", "tmavý režim CAD", "barva zvýraznění", "zvýraznění při najetí", "změna jazyka CAD", "jednotky DXF", "kulmanlab"]
 group: overview
 order: 3
 ---
@@ -12,10 +12,20 @@ Příkaz `Možnosti` otevře malé okno s vlastními předvolbami aplikace. Otev
 
 ## Předvolby
 
+Okno má dvě skupiny, **Vzhled** a **Obecné**.
+
+### Vzhled
+
 | Řádek | Co dělá |
 |---|---|
 | **Motiv** | Tmavý nebo Světlý, vybraný ze seznamu. |
 | **Barva zvýraznění** | Barva výběrů, aktivních tlačítek a zvýraznění. Vzorek ukazuje aktuální barvu; **Vybrat barvu…** otevře výběr s devíti navrženými barvami, které jsou čitelné v obou motivech, nebo zvolte libovolnou barvu. Výchozí je ocelově modrá; barva, kterou jste si už vybrali, zůstane. |
+| **Záře při najetí** | Přepínač, ve výchozím stavu zapnutý. Když neběží žádný příkaz, vše, co by klik pod kurzorem vybral, se vykreslí o něco tlustší; při zapnutí také září barvou výběru, takže vidíte, co se chystáte vybrat. Vypnuto se jen ztluští. |
+
+### Obecné
+
+| Řádek | Co dělá |
+|---|---|
 | **Jazyk** | Jazyk rozhraní, každý uvedený pod vlastním názvem. |
 | **Jednotky** | Jednotka, ve které export DXF uvádí, že je výkres: milimetry, centimetry, metry, palce, stopy nebo bez jednotek. [Export Manager](../export-manager/) z ní vychází při každém otevření. |
 

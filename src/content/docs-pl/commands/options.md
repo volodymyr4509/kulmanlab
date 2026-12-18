@@ -1,7 +1,7 @@
 ---
-title: "Polecenie Opcje — motyw, kolor akcentu, język i jednostki DXF"
-description: "Polecenie Opcje otwiera małe okno z własnymi preferencjami aplikacji — motywem, kolorem akcentu, językiem i jednostką DXF — stosowanymi od razu i zapamiętanymi dla Ciebie, a nie dla rysunku."
-keywords: ["opcje CAD", "tryb ciemny CAD", "kolor akcentu", "zmiana języka CAD", "jednostki DXF", "kulmanlab"]
+title: "Polecenie Opcje — motyw, kolor akcentu, poświata po najechaniu, język i jednostki DXF"
+description: "Polecenie Opcje otwiera małe okno z własnymi preferencjami aplikacji — motywem, kolorem akcentu, poświatą po najechaniu, językiem i jednostką DXF — stosowanymi od razu i zapamiętanymi dla Ciebie, a nie dla rysunku."
+keywords: ["opcje CAD", "tryb ciemny CAD", "kolor akcentu", "podświetlenie po najechaniu", "zmiana języka CAD", "jednostki DXF", "kulmanlab"]
 group: overview
 order: 3
 ---
@@ -12,10 +12,20 @@ Polecenie `Opcje` otwiera małe okno z własnymi preferencjami aplikacji. Otwór
 
 ## Preferencje
 
+Okno ma dwie grupy, **Wygląd** i **Ogólne**.
+
+### Wygląd
+
 | Wiersz | Co robi |
 |---|---|
 | **Motyw** | Ciemny lub Jasny, wybierany z listy. |
 | **Kolor akcentu** | Kolor zaznaczeń, aktywnych przycisków i wyróżnień. Próbka pokazuje bieżący; **Wybierz kolor…** otwiera selektor z dziewięcioma proponowanymi akcentami czytelnymi w obu motywach albo wybierz dowolny kolor. Domyślny jest stalowoniebieski; wybrany wcześniej kolor zostaje. |
+| **Poświata po najechaniu** | Przełącznik, domyślnie włączony. Gdy nie działa żadne polecenie, wszystko, co zaznaczyłoby kliknięcie pod kursorem, jest rysowane nieco grubiej; po włączeniu świeci też kolorem zaznaczenia, więc widzisz, co zaraz wybierzesz. Wyłączony tylko pogrubia. |
+
+### Ogólne
+
+| Wiersz | Co robi |
+|---|---|
 | **Język** | Język interfejsu, każdy pokazany pod własną nazwą. |
 | **Jednostki** | Jednostka, którą eksport DXF podaje dla rysunku: milimetry, centymetry, metry, cale, stopy lub bez jednostek. [Menedżer eksportu](../export-manager/) zaczyna od niej za każdym razem, gdy się otwiera. |
 

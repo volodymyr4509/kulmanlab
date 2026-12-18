@@ -50,7 +50,7 @@ Haruffan da ba su dace a sunan fayil ba (`\ / : * ? " < > |`) ana cire su kai ts
 
 KulmanLab yana ajiye zanen-zane a **IndexedDB**, bayanan da aka gina a cikin burauzarka:
 
-- Ana ajiye fayiloli **a gida a naʼurarka kaɗai** — ba a loda komai zuwa wani uwar garke ba.
+- Ana ajiye fayiloli **a gida a naʼurarka**. Ba a loda komai sai ka zaɓi Google Drive a [Export Manager](../export-manager/) ko [Raba](../share/).
 - Kowace burauza da naʼura suna da ajiyarsu mai zaman kansa. Zane da aka ajiye a Chrome a kwamfuta ɗaya ba zai bayyana a Firefox ba, ko a wata naʼura.
 - Ana iya share wannan ajiya **ba tare da gargaɗi ba** — ta hanyar sharewar bayanan shafi ko tarihin lilo, rashin sarari a diski, amfani da taga mai zaman kansa/incognito, sake shigar da burauza ko OS, ko canza naʼura. Babu ɗayan waɗannan da zai baka dama ka dawo da abin da ke can.
 

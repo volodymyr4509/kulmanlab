@@ -50,7 +50,7 @@ Tegn, der ikke er gyldige i et filnavn (`\ / : * ? " < > |`), fjernes automatisk
 
 KulmanLab gemmer tegninger i **IndexedDB**, en database indbygget i din browser:
 
-- Filer gemmes **kun lokalt på din enhed** — intet uploades til en server.
+- Filer gemmes **lokalt på din enhed**. Intet uploades, medmindre du vælger Google Drev i [Export Manager](../export-manager/) eller [Share](../share/).
 - Hver browser og enhed har sin egen uafhængige lagring. En tegning gemt i Chrome på én computer vises ikke i Firefox eller på en anden maskine.
 - Denne lagring **kan blive ryddet uden varsel** — ved rydning af webstedsdata eller browserhistorik, ved lav diskplads, ved brug af et privat/inkognitovindue, ved geninstallation af browseren eller styresystemet, eller ved skift af enhed. Ingen af disse giver dig mulighed for at gendanne det, der var der.
 

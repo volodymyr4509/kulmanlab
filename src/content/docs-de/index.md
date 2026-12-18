@@ -105,7 +105,7 @@ Willkommen bei der **KulmanLab CAD** Befehlsreferenz. [KulmanLab CAD](https://ku
 | [Zoom Out](./commands/zoom-out/) | Ansichtsfenster verkleinern |
 | [Fit](./commands/fit/) | Alle Elemente in das Ansichtsfenster einpassen |
 | [Object Snap Settings](./commands/object-snap-settings/) | Zeichnungseinstellungen: Objektfang, Spurverfolgung, Raster und Eingabe in einem Fenster |
-| [Options](./commands/options/) | Design, Akzentfarbe, Sprache und DXF-Einheit |
+| [Options](./commands/options/) | Design, Akzentfarbe, Leuchten beim Überfahren, Sprache und DXF-Einheit |
 | [Help](./commands/help/) | Kontaktadresse und die technischen Angaben, die ein Fehlerbericht braucht |
 
 ## Messen
@@ -134,11 +134,12 @@ Willkommen bei der **KulmanLab CAD** Befehlsreferenz. [KulmanLab CAD](https://ku
 
 | Befehl | Funktion |
 |--------|----------|
-| [Import](./commands/import/) | DXF- oder JSON-Zeichnungsdatei öffnen |
+| [Import](./commands/import/) | DXF- oder JSON-Zeichnungsdatei öffnen, von Ihrem Computer oder aus Google Drive |
 | [New File](./commands/new-file/) | Neue leere Zeichnung beginnen |
 | [File Manager](./commands/file-manager/) | Im Browser gespeicherte Zeichnungen durchsuchen, umbenennen oder löschen |
 | [Print Manager](./commands/print-manager/) | Zeichnungsbereich als Bild oder PDF exportieren |
-| [Export Manager](./commands/export-manager/) | Zeichnung als DXF oder JSON herunterladen |
+| [Share](./commands/share/) | Einen Link erstellen, der eine Kopie der Zeichnung öffnet, über Google Drive |
+| [Export Manager](./commands/export-manager/) | Zeichnung als DXF oder JSON speichern, auf Ihrem Computer oder in Google Drive |
 | [WipeStorage](./commands/wipestorage/) | Alle Zeichnungen aus dem Browser-Speicher löschen |
 
 ## Wiederherstellung

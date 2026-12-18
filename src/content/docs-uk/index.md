@@ -105,7 +105,7 @@ order: 1
 | [Zoom Out](./commands/zoom-out/) | Зменшити масштаб огляду |
 | [Fit](./commands/fit/) | Вмістити всі об'єкти у вікно перегляду |
 | [Object Snap Settings](./commands/object-snap-settings/) | Налаштування креслення: об'єктна прив'язка, відстеження, сітка й введення в одному вікні |
-| [Options](./commands/options/) | Тема, колір акценту, мова й одиниця DXF |
+| [Options](./commands/options/) | Тема, колір акценту, світіння при наведенні, мова й одиниця DXF |
 | [Help](./commands/help/) | Адреса для зв'язку й технічні дані, потрібні для звіту про помилку |
 
 ## Вимірювання
@@ -134,11 +134,12 @@ order: 1
 
 | Команда | Що робить |
 |---------|-----------|
-| [Import](./commands/import/) | Відкрити DXF або JSON файл кресленика |
+| [Import](./commands/import/) | Відкрити DXF або JSON файл кресленика — з комп'ютера чи Google Drive |
 | [New File](./commands/new-file/) | Розпочати новий порожній кресленик |
 | [File Manager](./commands/file-manager/) | Переглядайте, перейменовуйте або видаляйте креслення, збережені у браузері |
 | [Print Manager](./commands/print-manager/) | Експортувати область кресленика як зображення або PDF |
-| [Export Manager](./commands/export-manager/) | Завантажити кресленик у форматі DXF або JSON |
+| [Share](./commands/share/) | Створити посилання, що відкриває копію кресленика, через Google Drive |
+| [Export Manager](./commands/export-manager/) | Зберегти кресленик як DXF або JSON — на комп'ютер чи Google Drive |
 | [Wipe Storage](./commands/wipestorage/) | Очистити всі кресленики зі сховища браузера |
 
 ## Відновлення

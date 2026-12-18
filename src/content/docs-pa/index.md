@@ -105,7 +105,7 @@ order: 1
 | [Zoom Out](./commands/zoom-out/) | ਵਿਊਪੋਰਟ ਨੂੰ ਜ਼ੂਮ ਆਊਟ ਕਰੋ |
 | [Fit](./commands/fit/) | ਸਾਰੀਆਂ ਇਕਾਈਆਂ ਨੂੰ ਵਿਊਪੋਰਟ ਵਿੱਚ ਫਿੱਟ ਕਰੋ |
 | [Object Snap Settings](./commands/object-snap-settings/) | ਡਰਾਫਟਿੰਗ ਸੈਟਿੰਗਾਂ: ਆਬਜੈਕਟ ਸਨੈਪ, ਟਰੈਕਿੰਗ, ਗ੍ਰਿਡ ਅਤੇ ਇਨਪੁਟ ਇੱਕ ਵਿੰਡੋ ਵਿੱਚ |
-| [ਵਿਕਲਪ](./commands/options/) | ਥੀਮ, ਐਕਸੈਂਟ ਰੰਗ, ਭਾਸ਼ਾ ਅਤੇ DXF ਇਕਾਈ |
+| [ਵਿਕਲਪ](./commands/options/) | ਥੀਮ, ਐਕਸੈਂਟ ਰੰਗ, ਹੋਵਰ ਤੇ ਚਮਕ, ਭਾਸ਼ਾ ਅਤੇ DXF ਇਕਾਈ |
 | [Help](./commands/help/) | ਸੰਪਰਕ ਪਤਾ ਅਤੇ ਬੱਗ ਰਿਪੋਰਟ ਲਈ ਲੋੜੀਂਦੇ ਤਕਨੀਕੀ ਵੇਰਵੇ |
 
 ## ਮਾਪ
@@ -134,11 +134,12 @@ order: 1
 
 | ਕਮਾਂਡ | ਇਹ ਕੀ ਕਰਦੀ ਹੈ |
 |---------|-------------|
-| [Import](./commands/import/) | DXF ਜਾਂ JSON ਡਰਾਇੰਗ ਫ਼ਾਈਲ ਖੋਲ੍ਹੋ |
+| [Import](./commands/import/) | DXF ਜਾਂ JSON ਡਰਾਇੰਗ ਫ਼ਾਈਲ ਖੋਲ੍ਹੋ, ਕੰਪਿਊਟਰ ਜਾਂ Google Drive ਤੋਂ |
 | [New File](./commands/new-file/) | ਨਵੀਂ ਖਾਲੀ ਡਰਾਇੰਗ ਸ਼ੁਰੂ ਕਰੋ |
 | [File Manager](./commands/file-manager/) | ਆਪਣੇ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਸੇਵ ਡਰਾਇੰਗਾਂ ਨੂੰ ਬ੍ਰਾਊਜ਼ ਕਰੋ, ਨਾਮ ਬਦਲੋ, ਜਾਂ ਮਿਟਾਓ |
 | [Print Manager](./commands/print-manager/) | ਡਰਾਇੰਗ ਖੇਤਰ ਨੂੰ ਚਿੱਤਰ ਜਾਂ PDF ਵਜੋਂ ਐਕਸਪੋਰਟ ਕਰੋ |
-| [Export Manager](./commands/export-manager/) | ਡਰਾਇੰਗ ਨੂੰ DXF ਜਾਂ JSON ਵਜੋਂ ਡਾਊਨਲੋਡ ਕਰੋ |
+| [Share](./commands/share/) | Google Drive ਰਾਹੀਂ ਡਰਾਇੰਗ ਦੀ ਕਾਪੀ ਖੋਲ੍ਹਣ ਵਾਲਾ ਲਿੰਕ ਬਣਾਓ |
+| [Export Manager](./commands/export-manager/) | ਡਰਾਇੰਗ ਨੂੰ DXF ਜਾਂ JSON ਵਜੋਂ ਕੰਪਿਊਟਰ ਜਾਂ Google Drive ਵਿੱਚ ਸੇਵ ਕਰੋ |
 | [WipeStorage](./commands/wipestorage/) | ਬ੍ਰਾਊਜ਼ਰ ਸਟੋਰੇਜ ਵਿੱਚੋਂ ਸਾਰੀਆਂ ਡਰਾਇੰਗਾਂ ਸਾਫ਼ ਕਰੋ |
 
 ## ਰਿਕਵਰੀ

@@ -1,22 +1,34 @@
 ---
-title: Import — DXF- of JSON-bestanden Openen in KulmanLab CAD
-description: "Gebruik de opdracht Import om DXF- of KulmanLab JSON-bestanden te openen in KulmanLab CAD. Ondersteunt lijnen, cirkels, bogen, ellipsen, polylijnen, splines, punten, tekst, maten, leaders, arceringen, solids en blokverwijzingen."
-keywords: [DXF-bestand importeren, DXF openen in browser, CAD-bestand online importeren, DXF-bestand openen, DXF-viewer browser, JSON CAD importeren, KulmanLab import, gratis CAD DXF-viewer, tekening laden, DXF naar browser]
+title: Import — DXF- of JSON-bestanden Openen vanaf uw computer of uit Google Drive
+description: "Gebruik de opdracht Import om DXF- of KulmanLab JSON-bestanden vanaf uw computer of uit Google Drive te openen in KulmanLab CAD. Ondersteunt lijnen, cirkels, bogen, ellipsen, polylijnen, splines, punten, tekst, maten, leaders, arceringen, solids en blokverwijzingen."
+keywords: [DXF-bestand importeren, importeren uit Google Drive, DXF openen in browser, CAD-bestand online importeren, DXF-bestand openen, DXF-viewer browser, JSON CAD importeren, KulmanLab import, gratis CAD DXF-viewer, tekening laden, DXF naar browser]
 group: file
 order: 1
 ---
 
 # Import
 
-Het **Import**-commando laadt een bestaande tekening vanaf uw lokale bestandssysteem in KulmanLab CAD. Zowel het standaard **DXF**-formaat als KulmanLab's eigen **JSON**-formaat worden ondersteund.
+Het **Import**-commando laadt een bestaande tekening in KulmanLab CAD, vanaf uw computer of uit uw Google Drive. Zowel het standaard **DXF**-formaat als KulmanLab's eigen **JSON**-formaat worden ondersteund.
 
 ## Een bestand importeren
 
-1. Klik op de werkbalkknop **Import** (mapicoon) in het Bestand-paneel bovenaan het scherm.
-2. De bestandskiezer van uw browser opent. Navigeer naar uw tekenbestand en selecteer het.
+1. Klik op de werkbalkknop **Import** (mapicoon) in het Bestand-paneel bovenaan het scherm. Er opent een klein menu met twee items: **Vanaf deze computer** en **Uit Google Drive**.
+2. Kies **Vanaf deze computer**, of typ `Importeren` in de terminal. De bestandskiezer van uw browser opent. Navigeer naar uw tekenbestand en selecteer het.
 3. De tekening laadt op het canvas en de viewport past zich automatisch aan alle entiteiten aan. Bij grote bestanden loopt er een balk onder de werkbalk heen en weer totdat de tekening verschijnt.
 
 U kunt ook een bestand rechtstreeks naar het canvas slepen en neerzetten.
+
+## Importeren uit Google Drive
+
+Kies **Uit Google Drive** in het Import-menu, of typ `GoogleDriveImport` in de terminal.
+
+1. De eerste keer opent Google een aanmeldvenster dat om toegang vraagt. KulmanLab vraagt alleen om de bestanden die het zelf opent of opslaat, nooit om de rest van uw Drive.
+2. De eigen bestandskiezer van Google toont de DXF- en JSON-bestanden in **My Drive** en **Shared with me**. Kies er een.
+3. Het bestand wordt gedownload en geïmporteerd precies als een bestand van uw computer — dezelfde formaten, dezelfde naamgeving, dezelfde laadbalk. Het origineel in Drive wordt alleen gelezen, nooit gewijzigd.
+
+Een DXF die Drive onder een algemeen bestandstype bewaart, wordt niet getoond; download het en importeer het **vanaf deze computer**.
+
+Als het importeren mislukt, zegt de terminal waarom: *Het bestand kon niet uit Google Drive worden geopend — controleer je verbinding en probeer het opnieuw*, of *Dat bestand staat niet meer in Google Drive* wanneer het is verplaatst of verwijderd. Waar Google niet bereikbaar is, slaat de knop Import het menu over en gaat meteen naar de bestandskiezer.
 
 ## Ondersteunde bestandsformaten
 
@@ -56,7 +68,7 @@ Entiteiten die niet-ondersteunde DXF-typen gebruiken, worden overgeslagen — de
 
 Het geïmporteerde bestand behoudt zijn oorspronkelijke naam. Als die naam al door een ander opgeslagen tekening wordt gebruikt, wordt automatisch een achtervoegsel in Finder/Verkenner-stijl toegevoegd (`myplan (2)`, `myplan (3)`, …), zodat de bestaande vermelding nooit wordt overschreven. U kunt het bestand achteraf hernoemen via [File Manager](../file-manager/#een-bestand-hernoemen).
 
-De tekening wordt na het importeren automatisch opgeslagen in de browseropslag (IndexedDB), zodat deze verschijnt in het paneel [File Manager](../file-manager/) en paginaherladingen overleeft.
+De tekening wordt na het importeren automatisch opgeslagen in de browseropslag (IndexedDB), zodat deze verschijnt in het paneel [File Manager](../file-manager/) en paginaherladingen overleeft. Kan de browser de tekening niet opslaan (de opslag is vol of geblokkeerd), dan waarschuwt de terminal eenmalig dat uw wijzigingen verloren gaan zodra het tabblad sluit, en dat u de tekening moet exporteren om uw werk te bewaren.
 
 ## Wat er met de huidige tekening gebeurt
 
@@ -76,6 +88,7 @@ KulmanLab opent automatisch het meest recent bewerkte bestand opnieuw wanneer de
 
 ## Gerelateerde commando's
 
-- [Export Manager](../export-manager/) — download de huidige tekening als DXF of JSON
+- [Export Manager](../export-manager/) — sla de huidige tekening op als DXF of JSON, op uw computer of in Google Drive
+- [Share](../share/) — stuur een link die een kopie van de tekening opent
 - [File Manager](../file-manager/) — blader door en herstel tekeningen die in de browser zijn opgeslagen
 - [New File](../new-file/) — start een lege tekening

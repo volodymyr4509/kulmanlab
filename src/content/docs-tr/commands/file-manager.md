@@ -50,7 +50,7 @@ Bir dosya adında geçerli olmayan karakterler (`\ / : * ? " < > |`) yazarken ot
 
 KulmanLab, çizimleri tarayıcınıza yerleşik bir veritabanı olan **IndexedDB**'ye kaydeder:
 
-- Dosyalar yalnızca **cihazınızda yerel olarak** saklanır — hiçbir şey bir sunucuya yüklenmez.
+- Dosyalar **cihazınızda yerel olarak** saklanır. [Export Manager](../export-manager/) veya [Share](../share/) içinde Google Drive’ı seçmediğiniz sürece hiçbir şey yüklenmez.
 - Her tarayıcı ve cihazın kendi bağımsız deposu vardır. Bir bilgisayarda Chrome'da kaydedilen bir çizim Firefox'ta veya başka bir makinede görünmez.
 - Bu depo **uyarı vermeden temizlenebilir** — site verilerini veya tarama geçmişini temizleyerek, disk alanının azalmasıyla, gizli/gizli tarama penceresi kullanarak, tarayıcıyı veya işletim sistemini yeniden yükleyerek ya da cihaz değiştirerek. Bunların hiçbiri orada olanı kurtarma şansı vermez.
 

@@ -1,7 +1,7 @@
 ---
-title: "Commande Options — Thème, couleur d’accent, langue et unités DXF"
-description: "La commande Options ouvre une petite fenêtre pour les préférences de l’application — thème, couleur d’accent, langue et unité DXF — appliquées aussitôt et conservées pour vous, pas par dessin."
-keywords: ["options CAO", "mode sombre CAO", "couleur d’accent", "changer la langue CAO", "unités DXF", "kulmanlab"]
+title: "Commande Options — Thème, couleur d’accent, halo au survol, langue et unités DXF"
+description: "La commande Options ouvre une petite fenêtre pour les préférences de l’application — thème, couleur d’accent, halo au survol, langue et unité DXF — appliquées aussitôt et conservées pour vous, pas par dessin."
+keywords: ["options CAO", "mode sombre CAO", "couleur d’accent", "surbrillance au survol", "changer la langue CAO", "unités DXF", "kulmanlab"]
 group: overview
 order: 3
 ---
@@ -12,10 +12,20 @@ La commande `options` (ou `op`) ouvre une petite fenêtre avec les préférences
 
 ## Les préférences
 
+La fenêtre a deux groupes, **Apparence** et **Général**.
+
+### Apparence
+
 | Ligne | Ce qu’elle fait |
 |---|---|
 | **Thème** | Sombre ou Clair, à choisir dans une liste. |
 | **Couleur d’accent** | La couleur des sélections, des boutons actifs et des surbrillances. L’échantillon montre la couleur actuelle ; **Choisir une couleur…** ouvre un sélecteur avec neuf accents suggérés qui se lisent sur les deux thèmes, ou choisissez la couleur de votre choix. La couleur par défaut est le bleu acier ; une couleur déjà choisie est conservée. |
+| **Halo au survol** | Un interrupteur, activé par défaut. Quand aucune commande n'est en cours, ce qu'un clic sous le curseur sélectionnerait est dessiné un peu plus épais ; activé, il brille aussi dans la couleur de sélection, pour voir ce que vous allez choisir. Désactivé, il ne fait que s'épaissir. |
+
+### Général
+
+| Ligne | Ce qu’elle fait |
+|---|---|
 | **Langue** | La langue de l’interface, chacune affichée sous son propre nom. |
 | **Unités** | L’unité dans laquelle un export DXF déclare le dessin : millimètres, centimètres, mètres, pouces, pieds ou sans unité. Le [Gestionnaire d'exportation](../export-manager/) en part à chaque ouverture. |
 

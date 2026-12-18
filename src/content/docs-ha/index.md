@@ -105,7 +105,7 @@ Barka da zuwa jerin umarni na **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 | [Zoom Out](./commands/zoom-out/) | Rage zom na viewport |
 | [Fit](./commands/fit/) | Daidaita dukkan abubuwa cikin viewport |
 | [Object Snap Settings](./commands/object-snap-settings/) | Saitin zane: kamawar abubuwa, bibiya, grid da shigarwa a taga ɗaya |
-| [Options](./commands/options/) | Jigo, launin haske, harshe da raka'ar DXF |
+| [Options](./commands/options/) | Jigo, launin haske, haske idan an shawagi, harshe da raka'ar DXF |
 | [Help](./commands/help/) | Adireshin tuntuɓa da bayanan fasaha da rahoton kuskure yake buƙata |
 
 ## Awo
@@ -134,11 +134,12 @@ Barka da zuwa jerin umarni na **KulmanLab CAD**. [KulmanLab CAD](https://kulmanl
 
 | Umarni | Abin da yake yi |
 |---------|-------------|
-| [Import](./commands/import/) | Buɗe fayilin zane na DXF ko JSON |
+| [Import](./commands/import/) | Buɗe fayilin zane na DXF ko JSON, daga kwamfutarka ko Google Drive |
 | [New File](./commands/new-file/) | Fara sabon zane mai tsabta |
 | [File Manager](./commands/file-manager/) | Bincika, sake suna, ko share zanen-zanen da aka ajiye a burauzarka |
 | [Print Manager](./commands/print-manager/) | Fitar da yankin zane a matsayin hoto ko PDF |
-| [Export Manager](./commands/export-manager/) | Sauke zanen a matsayin DXF ko JSON |
+| [Raba](./commands/share/) | Yi hanyar haɗin da ke buɗe kwafin zanen, ta Google Drive |
+| [Export Manager](./commands/export-manager/) | Adana zanen a matsayin DXF ko JSON, a kwamfutarka ko Google Drive |
 | [WipeStorage](./commands/wipestorage/) | Share dukkan zanen-zane daga ajiyar burauza |
 
 ## Farfaɗowa

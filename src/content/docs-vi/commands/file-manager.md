@@ -50,7 +50,7 @@ Các ký tự không hợp lệ trong tên tệp (`\ / : * ? " < > |`) sẽ tự
 
 KulmanLab lưu bản vẽ vào **IndexedDB**, một cơ sở dữ liệu được tích hợp sẵn trong trình duyệt của bạn:
 
-- Tệp chỉ được lưu **cục bộ trên thiết bị của bạn** — không có gì được tải lên máy chủ.
+- Tệp được lưu **cục bộ trên thiết bị của bạn**. Không có gì được tải lên trừ khi bạn chọn Google Drive trong [Export Manager](../export-manager/) hoặc [Chia sẻ](../share/).
 - Mỗi trình duyệt và thiết bị có bộ lưu trữ độc lập riêng. Một bản vẽ được lưu trong Chrome trên một máy tính sẽ không xuất hiện trong Firefox, hay trên một máy khác.
 - Bộ lưu trữ này **có thể bị xóa mà không có cảnh báo** — do xóa dữ liệu trang web hoặc lịch sử duyệt web, hết dung lượng ổ đĩa, dùng cửa sổ riêng tư/ẩn danh, cài lại trình duyệt hoặc hệ điều hành, hoặc chuyển sang thiết bị khác. Không có trường hợp nào trong số này cho bạn cơ hội khôi phục lại những gì đã có.
 

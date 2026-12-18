@@ -1,22 +1,34 @@
 ---
-title: Import — Buɗe Fayilolin DXF ko JSON a KulmanLab CAD
-description: "Yi amfani da umarnin Import don buɗe fayilolin DXF ko KulmanLab JSON a KulmanLab CAD. Yana goyon bayan layuka, da'irori, baka, ellipse, polyline, spline, maki, rubutu, girma-girma, leader, hatch, solid da block references."
-keywords: [shigo da fayil na DXF, buɗe DXF a burauza, shigo da fayil na CAD ta kan layi, buɗe fayil na DXF, mai kallon DXF na burauza, shigo da JSON CAD, KulmanLab import, mai kallon DXF na CAD kyauta, loda zane, DXF zuwa burauza]
+title: Import — Buɗe Fayilolin DXF ko JSON daga Kwamfutarka ko Google Drive
+description: "Yi amfani da umarnin Import don buɗe fayilolin DXF ko KulmanLab JSON daga kwamfutarka ko Google Drive a KulmanLab CAD. Yana goyon bayan layuka, da'irori, baka, ellipse, polyline, spline, maki, rubutu, girma-girma, leader, hatch, solid da block references."
+keywords: [shigo da fayil na DXF, shigo daga Google Drive, buɗe DXF a burauza, shigo da fayil na CAD ta kan layi, buɗe fayil na DXF, mai kallon DXF na burauza, shigo da JSON CAD, KulmanLab import, mai kallon DXF na CAD kyauta, loda zane, DXF zuwa burauza]
 group: file
 order: 1
 ---
 
 # Import
 
-Umarnin **Import** yana loda zane da ke akwai daga tsarin fayil na gida naka zuwa KulmanLab CAD. Ana goyon bayan duka tsarin **DXF** na yau da kullum da tsarin **JSON** na kanta na KulmanLab.
+Umarnin **Import** yana loda zane da ke akwai zuwa KulmanLab CAD, daga kwamfutarka ko daga Google Drive ɗinka. Ana goyon bayan duka tsarin **DXF** na yau da kullum da tsarin **JSON** na kanta na KulmanLab.
 
 ## Yadda za a shigo da fayil
 
-1. Danna maɓallin kayan aiki na **Import** (alamar folder) a panel na File a saman allo.
-2. Mai zaɓen fayil na burauzarka yana buɗewa. Bincika zuwa fayil ɗin zanenka ka zaɓe shi.
+1. Danna maɓallin kayan aiki na **Import** (alamar folder) a panel na File a saman allo. Ƙaramin menu yana buɗewa da abubuwa biyu: **Daga wannan kwamfutar** da **Daga Google Drive**.
+2. Zaɓi **Daga wannan kwamfutar**, ko rubuta `Shigo` a tashar umarni. Mai zaɓen fayil na burauzarka yana buɗewa. Bincika zuwa fayil ɗin zanenka ka zaɓe shi.
 3. Zanen yana loda a kan canvas kuma viewport yana daidaita dukkan abubuwa kai tsaye. Ga manyan fayiloli, sanda tana shawagi a ƙarƙashin kayan aiki har sai zanen ya bayyana.
 
 Ko kuma, za ka iya ja da jefa fayil kai tsaye a kan canvas.
+
+## Shigo daga Google Drive
+
+Zaɓi **Daga Google Drive** a menu na Import, ko rubuta `ShigoDagaGoogleDrive` a tashar umarni.
+
+1. A karon farko, Google yana buɗe taga shiga da ke neman izini. KulmanLab yana neman fayilolin da shi da kansa yake buɗewa ko ajiyewa kawai, ba sauran Drive ɗinka ba.
+2. Mai zaɓen fayil na Google yana nuna fayilolin DXF da JSON a **Drive na** da **An raba da ni**. Zaɓi ɗaya.
+3. Ana sauke fayil ɗin a shigo da shi daidai kamar fayil daga kwamfutarka — tsari guda, suna guda, sandar loda guda. Ainihin fayil ɗin da ke Drive ana karanta shi kawai, ba a taɓa canza shi ba.
+
+DXF da Drive ke adanawa a ƙarƙashin nau'in fayil na gama-gari ba a lissafa shi; sauke shi ka shigo da shi **daga wannan kwamfutar** maimakon haka.
+
+Idan shigarwa ta gaza, tashar umarni tana faɗin dalili: *Ba a iya buɗe fayil ɗin daga Google Drive ba — duba haɗinka ka sake gwadawa*, ko *Wannan fayil ɗin ba ya cikin Google Drive kuma* idan an mayar da shi wani wuri ko an share shi. A inda ba a iya isa ga Google, maɓallin Import yana tsallake menu ya tafi kai tsaye zuwa mai zaɓen fayil.
 
 ## Tsarin fayil da ake goyon baya
 
@@ -56,7 +68,7 @@ Ana tsallake abubuwan da ke amfani da nauʼukan DXF marasa goyon baya — sauran
 
 Fayil ɗin da aka shigo da shi yana riƙe da sunansa na asali. Idan an riga an yi amfani da wannan suna ta wani zane da aka ajiye, ana ƙara wani ƙari irin na Finder/Explorer kai tsaye (`myplan (2)`, `myplan (3)`, …) don kada a rubuta a kan abin da ke can. Za ka iya sake wa fayil suna daga baya daga [File Manager](../file-manager/#sake-wa-fayil-suna).
 
-Ana ajiye zanen kai tsaye zuwa ajiyar burauza (IndexedDB) bayan shigarwa, don haka yana bayyana a panel na [File Manager](../file-manager/) kuma yana wanzuwa bayan rananan-shafi.
+Ana ajiye zanen kai tsaye zuwa ajiyar burauza (IndexedDB) bayan shigarwa, don haka yana bayyana a panel na [File Manager](../file-manager/) kuma yana wanzuwa bayan rananan-shafi. Idan burauza ba za ta iya adana shi ba (ajiyarta ta cika ko an toshe ta), tashar umarni tana yin gargaɗi sau ɗaya cewa canje-canjenka za su ɓace idan an rufe shafin, kuma ta ce ka fitar da zanen don ka riƙe aikinka.
 
 ## Abin da ke faruwa da zanen na yanzu
 
@@ -76,6 +88,7 @@ KulmanLab yana sake buɗe fayil ɗin da aka gyara kwanan nan kai tsaye idan shaf
 
 ## Umarni masu alaƙa
 
-- [Export Manager](../export-manager/) — sauke zanen na yanzu a matsayin DXF ko JSON
+- [Export Manager](../export-manager/) — adana zanen na yanzu a matsayin DXF ko JSON, a kwamfutarka ko Google Drive
+- [Raba](../share/) — aika hanyar haɗin da ke buɗe kwafin zanen
 - [File Manager](../file-manager/) — bincika kuma mayar da zanen-zanen da aka ajiye a burauza
 - [New File](../new-file/) — fara zane mai tsabta

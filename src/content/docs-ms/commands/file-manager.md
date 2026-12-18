@@ -50,7 +50,7 @@ Aksara yang tidak sah dalam nama fail (`\ / : * ? " < > |`) dibuang secara autom
 
 KulmanLab menyimpan lukisan ke **IndexedDB**, pangkalan data yang terbina dalam pelayar anda:
 
-- Fail disimpan **secara tempatan pada peranti anda sahaja** — tiada apa yang dimuat naik ke mana-mana pelayan.
+- Fail disimpan **secara setempat pada peranti anda**. Tiada apa dimuat naik melainkan anda memilih Google Drive dalam [Export Manager](../export-manager/) atau [Share](../share/).
 - Setiap pelayar dan peranti mempunyai storan bebas mereka sendiri. Lukisan yang disimpan dalam Chrome pada satu komputer tidak muncul dalam Firefox, atau pada mesin lain.
 - Storan ini **boleh dikosongkan tanpa amaran** — dengan mengosongkan data tapak atau sejarah pelayaran, kehabisan ruang cakera, menggunakan tetingkap peribadi/inkognito, memasang semula pelayar atau OS, atau menukar peranti. Tiada satu pun daripada situasi ini memberi anda peluang untuk memulihkan apa yang ada di sana.
 

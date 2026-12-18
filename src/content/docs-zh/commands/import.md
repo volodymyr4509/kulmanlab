@@ -1,22 +1,34 @@
 ---
-title: Import — 在 KulmanLab CAD 中打开 DXF 或 JSON 文件
-description: "使用 Import 命令在 KulmanLab CAD 中打开 DXF 或 KulmanLab JSON 文件。支持直线、圆、圆弧、椭圆、多段线、样条曲线、点、文字、标注、引线、填充、实体填充和块参照。"
-keywords: [导入 DXF 文件, 在浏览器中打开 DXF, 在线导入 CAD 文件, 打开 DXF 文件, DXF 浏览器查看器, 导入 JSON CAD, KulmanLab 导入, 免费 CAD DXF 查看器, 加载图形, DXF 到浏览器, kulmanlab]
+title: "Import — 从你的电脑或 Google Drive 打开 DXF 或 JSON 文件"
+description: "使用 Import 命令在 KulmanLab CAD 中打开来自你的电脑或 Google Drive 的 DXF 或 KulmanLab JSON 文件。支持直线、圆、圆弧、椭圆、多段线、样条曲线、点、文字、标注、引线、填充、实体填充和块参照。"
+keywords: [导入 DXF 文件, 从 Google Drive 导入, 在浏览器中打开 DXF, 在线导入 CAD 文件, 打开 DXF 文件, 浏览器 DXF 查看器, 导入 JSON CAD, KulmanLab import, 免费 CAD DXF 查看器, 加载图形, DXF 到浏览器]
 group: file
 order: 1
 ---
 
 # Import
 
-**导入**命令从您的本地文件系统将现有图形加载到 KulmanLab CAD 中。支持标准 **DXF** 格式和 KulmanLab 的原生 **JSON** 格式。
+**Import** 命令把已有图形载入 KulmanLab CAD，来源可以是你的电脑，也可以是你的 Google Drive。标准的 **DXF** 格式和 KulmanLab 自己的 **JSON** 格式均受支持。
 
 ## 如何导入文件
 
-1. 单击屏幕顶部文件面板中的**导入**工具栏按钮（文件夹图标）。
-2. 浏览器文件选择器打开。导航到您的图形文件并选择它。
+1. 点击屏幕顶部 File 面板中的 **Import** 工具栏按钮（文件夹图标）。会打开一个有两项的小菜单：**从这台电脑**和**从 Google Drive**。
+2. 选择**从这台电脑**，或在命令行中输入 `import`。浏览器的文件选择器随即打开。浏览到你的图形文件并选中它。
 3. 图形加载到画布上，视口自动适应所有图元。对于大文件，在图形出现之前工具栏下方会有一条进度条来回扫动。
 
 或者，您可以将文件直接拖放到画布上。
+
+## 从 Google Drive 导入
+
+在 Import 菜单中选择**从 Google Drive**，或在命令行中输入 `importgoogledrive`。
+
+1. 首次使用时，Google 会打开登录窗口请求访问权限。KulmanLab 只申请它自己打开或保存的文件，绝不会申请你云端硬盘中的其余内容。
+2. Google 自己的文件选择器会列出 **My Drive** 和 **Shared with me** 中的 DXF 和 JSON 文件。选择其中一个。
+3. 文件会被下载并导入，方式与来自你电脑的文件完全相同——相同的格式、相同的命名、相同的加载条。云端硬盘中的原文件只会被读取，绝不会被修改。
+
+Drive 以通用文件类型存储的 DXF 不会被列出；请先下载，再**从这台电脑**导入。
+
+如果导入失败，命令行会说明原因：*无法从 Google Drive 打开该文件：请检查网络连接后重试*，或在文件被移动或删除时提示*该文件已不在 Google Drive 中*。在无法访问 Google 的地区，Import 按钮会跳过菜单，直接打开文件选择器。
 
 ## 支持的文件格式
 
@@ -56,7 +68,7 @@ DXF 文件中存在的图层定义和线型表，以及文字、引线和标注�
 
 导入的文件会保留其原始名称。如果该名称已被另一个已保存的图形使用，系统会自动添加类似 Finder/资源管理器风格的后缀（`myplan (2)`、`myplan (3)`，……），确保现有条目永远不会被覆盖。您之后可以从 [File Manager](../file-manager/#重命名文件) 重命名该文件。
 
-导入后，图形自动保存到浏览器存储（IndexedDB），因此它出现在 [File Manager](../file-manager/) 面板中并在页面重新加载后仍然存在。
+导入后，图形自动保存到浏览器存储（IndexedDB），因此它出现在 [File Manager](../file-manager/) 面板中并在页面重新加载后仍然存在。 如果浏览器无法存储它（存储空间已满或被阻止），命令行会警告一次：关闭标签页后你的更改将会丢失，并建议导出图纸以保留你的工作。
 
 ## 对当前图形的影响
 
@@ -76,6 +88,7 @@ DXF 文件中存在的图层定义和线型表，以及文字、引线和标注�
 
 ## 相关命令
 
-- [Export Manager](../export-manager/) — 将当前图形下载为 DXF 或 JSON
+- [Export Manager](../export-manager/) — 将当前图形保存为 DXF 或 JSON，到你的电脑或 Google Drive
+- [Share](../share/) — 发送一个打开图纸副本的链接
 - [File Manager](../file-manager/) — 浏览并恢复保存在浏览器中的图形
 - [New File](../new-file/) — 开始空白图形

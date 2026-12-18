@@ -105,7 +105,7 @@ order: 1
 | [Zoom Out](./commands/zoom-out/) | Σμίκρυνση του viewport |
 | [Fit](./commands/fit/) | Προσαρμόζει όλα τα αντικείμενα στο viewport |
 | [Object Snap Settings](./commands/object-snap-settings/) | Ρυθμίσεις σχεδίασης: έλξη αντικειμένων, ανίχνευση, πλέγμα και είσοδος σε ένα παράθυρο |
-| [Options](./commands/options/) | Θέμα, χρώμα έμφασης, γλώσσα και μονάδα DXF |
+| [Options](./commands/options/) | Θέμα, χρώμα έμφασης, λάμψη στο πέρασμα, γλώσσα και μονάδα DXF |
 | [Help](./commands/help/) | Διεύθυνση επικοινωνίας και τα τεχνικά στοιχεία που χρειάζεται μια αναφορά σφάλματος |
 
 ## Μέτρηση
@@ -134,11 +134,12 @@ order: 1
 
 | Εντολή | Τι κάνει |
 |--------|----------|
-| [Import](./commands/import/) | Ανοίγει αρχείο DXF ή JSON |
+| [Import](./commands/import/) | Ανοίγει αρχείο DXF ή JSON, από τον υπολογιστή σας ή από το Google Drive |
 | [New File](./commands/new-file/) | Ξεκινά ένα νέο κενό σχέδιο |
 | [File Manager](./commands/file-manager/) | Περιήγηση, μετονομασία ή διαγραφή σχεδίων αποθηκευμένων στο πρόγραμμα περιήγησης |
 | [Print Manager](./commands/print-manager/) | Εξάγει περιοχή σχεδίου ως εικόνα ή PDF |
-| [Export Manager](./commands/export-manager/) | Κατεβάζει το σχέδιο ως DXF ή JSON |
+| [Share](./commands/share/) | Δημιουργεί σύνδεσμο που ανοίγει αντίγραφο του σχεδίου, μέσω Google Drive |
+| [Export Manager](./commands/export-manager/) | Αποθηκεύει το σχέδιο ως DXF ή JSON, στον υπολογιστή σας ή στο Google Drive |
 | [WipeStorage](./commands/wipestorage/) | Διαγράφει όλα τα σχέδια από την αποθήκευση του browser |
 
 ## Ανάκτηση

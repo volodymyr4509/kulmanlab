@@ -50,7 +50,7 @@ Les caractères non valides dans un nom de fichier (`\ / : * ? " < > |`) sont su
 
 KulmanLab sauvegarde les dessins dans **IndexedDB**, une base de données intégrée à votre navigateur :
 
-- Les fichiers sont stockés **localement sur votre appareil uniquement** — rien n'est envoyé vers un serveur.
+- Les fichiers sont stockés **localement sur votre appareil**. Rien n'est envoyé, sauf si vous choisissez Google Drive dans le [Gestionnaire d'exportation](../export-manager/) ou [Partager](../share/).
 - Chaque navigateur et appareil a son propre stockage indépendant. Un dessin sauvegardé dans Chrome sur un ordinateur n'apparaîtra pas dans Firefox, ni sur un autre appareil.
 - Ce stockage **peut être effacé sans avertissement** — en effaçant les données du site ou l'historique de navigation, en cas de manque d'espace disque, en utilisant une fenêtre privée/incognito, en réinstallant le navigateur ou le système d'exploitation, ou en changeant d'appareil. Aucune de ces situations ne vous donne la chance de récupérer ce qui s'y trouvait.
 

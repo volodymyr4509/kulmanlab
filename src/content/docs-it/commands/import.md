@@ -1,22 +1,34 @@
 ---
-title: Import — Apri File DXF o JSON in KulmanLab CAD
-description: "Usa il comando Import per aprire file DXF o JSON di KulmanLab in KulmanLab CAD. Supporta linee, cerchi, archi, ellissi, polilinee, spline, punti, testo, quote, guide, tratteggi, solidi e riferimenti a blocco."
-keywords: [importa file DXF, apri DXF nel browser, importa file CAD online, apri file DXF, visualizzatore DXF browser, importa JSON CAD, KulmanLab import, carica disegno]
+title: Import — Apri File DXF o JSON dal Computer o da Google Drive
+description: "Usa il comando Import per aprire file DXF o JSON di KulmanLab dal tuo computer o da Google Drive in KulmanLab CAD. Supporta linee, cerchi, archi, ellissi, polilinee, spline, punti, testo, quote, guide, tratteggi, solidi e riferimenti a blocco."
+keywords: [importa file DXF, importa da Google Drive, apri DXF nel browser, importa file CAD online, apri file DXF, visualizzatore DXF browser, importa JSON CAD, KulmanLab import, carica disegno]
 group: file
 order: 1
 ---
 
 # Import
 
-Il comando **Import** carica un disegno esistente dal tuo file system locale in KulmanLab CAD. Sono supportati sia il formato **DXF** standard che il formato **JSON** nativo di KulmanLab.
+Il comando **Import** carica un disegno esistente in KulmanLab CAD, dal tuo computer o dal tuo Google Drive. Sono supportati sia il formato **DXF** standard che il formato **JSON** nativo di KulmanLab.
 
 ## Come importare un file
 
-1. Clicca il pulsante **Import** nella barra degli strumenti (icona cartella) nel pannello File in cima allo schermo.
-2. Si apre il selettore file del browser. Naviga al tuo file di disegno e selezionalo.
+1. Clicca il pulsante **Import** nella barra degli strumenti (icona cartella) nel pannello File in cima allo schermo. Si apre un piccolo menu con due voci: **Da questo computer** e **Da Google Drive**.
+2. Scegli **Da questo computer**, oppure digita `Importa` nel terminale. Si apre il selettore file del browser. Naviga al tuo file di disegno e selezionalo.
 3. Il disegno viene caricato sul canvas e la viewport si adatta automaticamente a tutte le entità. Per i file grandi una barra scorre sotto la barra degli strumenti finché il disegno non appare.
 
 In alternativa, puoi trascinare e rilasciare un file direttamente sul canvas.
+
+## Importare da Google Drive
+
+Scegli **Da Google Drive** nel menu Import, oppure digita `ImportaGoogleDrive` nel terminale.
+
+1. La prima volta Google apre una finestra di accesso che chiede l'autorizzazione. KulmanLab chiede solo i file che apre o salva da sé, mai il resto del tuo Drive.
+2. Il selettore file di Google mostra i file DXF e JSON in **My Drive** e **Shared with me**. Scegline uno.
+3. Il file viene scaricato e importato esattamente come un file dal tuo computer — stessi formati, stessi nomi, stessa barra di caricamento. L'originale su Drive viene solo letto, mai modificato.
+
+Un DXF che Drive memorizza con un tipo di file generico non compare nell'elenco; scaricalo e importalo **da questo computer**.
+
+Se l'importazione fallisce, il terminale ne dice il motivo: *Impossibile aprire il file da Google Drive: controlla la connessione e riprova*, oppure *Il file non è più disponibile su Google Drive* quando è stato spostato o eliminato. Dove Google non è raggiungibile, il pulsante Import salta il menu e apre direttamente il selettore file.
 
 ## Formati di file supportati
 
@@ -56,7 +68,7 @@ Le entità che usano tipi DXF non supportati vengono ignorate — il resto del d
 
 Il file importato mantiene il suo nome originale. Se quel nome è già usato da un altro disegno salvato, viene aggiunto automaticamente un suffisso in stile Finder/Explorer (`miopiano (2)`, `miopiano (3)`, …), così la voce esistente non viene mai sovrascritta. Puoi rinominare il file in seguito dal [File Manager](../file-manager/#rinominare-un-file).
 
-Il disegno viene automaticamente salvato nell'archivio del browser (IndexedDB) dopo l'importazione, quindi appare nel pannello [File Manager](../file-manager/) e sopravvive ai ricaricamenti della pagina.
+Il disegno viene automaticamente salvato nell'archivio del browser (IndexedDB) dopo l'importazione, quindi appare nel pannello [File Manager](../file-manager/) e sopravvive ai ricaricamenti della pagina. Se il browser non riesce a memorizzarlo (l’archiviazione è piena o bloccata), il terminale avvisa una sola volta che le modifiche andranno perse alla chiusura della scheda e di esportare il disegno per conservare il lavoro.
 
 ## Cosa succede al disegno corrente
 
@@ -76,6 +88,7 @@ KulmanLab riapre automaticamente il file più recentemente modificato quando la 
 
 ## Comandi correlati
 
-- [Export Manager](../export-manager/) — scarica il disegno corrente come DXF o JSON
+- [Export Manager](../export-manager/) — salva il disegno corrente come DXF o JSON, sul computer o su Google Drive
+- [Share](../share/) — invia un link che apre una copia del disegno
 - [File Manager](../file-manager/) — sfoglia e ripristina i disegni salvati nel browser
 - [New File](../new-file/) — inizia un disegno vuoto

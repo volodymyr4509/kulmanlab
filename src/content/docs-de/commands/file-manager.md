@@ -50,7 +50,7 @@ Zeichen, die in einem Dateinamen nicht zulässig sind (`\ / : * ? " < > |`), wer
 
 KulmanLab speichert Zeichnungen in **IndexedDB**, einer in Ihren Browser eingebauten Datenbank:
 
-- Dateien werden **ausschließlich lokal auf Ihrem Gerät** gespeichert — nichts wird auf einen Server hochgeladen.
+- Dateien werden **lokal auf Ihrem Gerät** gespeichert. Nichts wird hochgeladen, es sei denn, Sie wählen Google Drive im [Export Manager](../export-manager/) oder bei [Teilen](../share/).
 - Jeder Browser und jedes Gerät hat seinen eigenen unabhängigen Speicher. Eine in Chrome auf einem Computer gespeicherte Zeichnung erscheint nicht in Firefox oder auf einem anderen Gerät.
 - Dieser Speicher **kann ohne Vorwarnung gelöscht werden** — durch das Löschen von Websitedaten oder des Browserverlaufs, bei knappem Speicherplatz, in einem privaten Fenster/Inkognito-Fenster, bei einer Neuinstallation des Browsers oder Betriebssystems, oder beim Wechsel des Geräts. Keiner dieser Fälle gibt Ihnen die Möglichkeit, das Verlorene wiederherzustellen.
 

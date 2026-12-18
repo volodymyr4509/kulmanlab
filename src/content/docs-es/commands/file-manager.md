@@ -50,7 +50,7 @@ Los caracteres que no son válidos en un nombre de archivo (`\ / : * ? " < > |`)
 
 KulmanLab guarda los dibujos en **IndexedDB**, una base de datos integrada en tu navegador:
 
-- Los archivos se almacenan **únicamente de forma local en tu dispositivo** — nada se sube a un servidor.
+- Los archivos se almacenan **de forma local en tu dispositivo**. No se sube nada, salvo que elijas Google Drive en [Export Manager](../export-manager/) o [Share](../share/).
 - Cada navegador y dispositivo tiene su propio almacenamiento independiente. Un dibujo guardado en Chrome en un ordenador no aparece en Firefox, ni en otra máquina.
 - Este almacenamiento **puede borrarse sin previo aviso** — al borrar datos del sitio o el historial de navegación, quedarse sin espacio en disco, usar una ventana privada/de incógnito, reinstalar el navegador o el sistema operativo, o cambiar de dispositivo. Ninguno de estos casos te da la oportunidad de recuperar lo que había.
 

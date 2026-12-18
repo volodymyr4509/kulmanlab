@@ -105,7 +105,7 @@ order: 1
 | [Zoom Out](./commands/zoom-out/) | ย่อพื้นที่แสดงผล |
 | [Fit](./commands/fit/) | จัดวัตถุทั้งหมดให้พอดีกับพื้นที่แสดงผล |
 | [Object Snap Settings](./commands/object-snap-settings/) | การตั้งค่าการเขียนแบบ: สแนปวัตถุ การติดตาม กริด และการป้อนข้อมูลในหน้าต่างเดียว |
-| [Options](./commands/options/) | ธีม สีเน้น ภาษา และหน่วย DXF |
+| [Options](./commands/options/) | ธีม สีเน้น เรืองแสงเมื่อชี้ ภาษา และหน่วย DXF |
 | [Help](./commands/help/) | ที่อยู่ติดต่อและรายละเอียดทางเทคนิคที่รายงานข้อผิดพลาดต้องใช้ |
 
 ## วัดขนาด
@@ -134,11 +134,12 @@ order: 1
 
 | คำสั่ง | สิ่งที่ทำ |
 |---------|-----------|
-| [Import](./commands/import/) | เปิดไฟล์ภาพวาด DXF หรือ JSON |
+| [Import](./commands/import/) | เปิดไฟล์ภาพวาด DXF หรือ JSON จากคอมพิวเตอร์ของคุณหรือ Google Drive |
 | [New File](./commands/new-file/) | เริ่มภาพวาดเปล่าใหม่ |
 | [File Manager](./commands/file-manager/) | เรียกดู เปลี่ยนชื่อ หรือลบภาพวาดที่บันทึกในเบราว์เซอร์ของคุณ |
 | [Print Manager](./commands/print-manager/) | ส่งออกพื้นที่ภาพวาดเป็นรูปภาพหรือ PDF |
-| [Export Manager](./commands/export-manager/) | ดาวน์โหลดภาพวาดเป็น DXF หรือ JSON |
+| [Share](./commands/share/) | สร้างลิงก์ที่เปิดสำเนาของภาพวาด ผ่าน Google Drive |
+| [Export Manager](./commands/export-manager/) | บันทึกภาพวาดเป็น DXF หรือ JSON ลงคอมพิวเตอร์ของคุณหรือ Google Drive |
 | [WipeStorage](./commands/wipestorage/) | ล้างภาพวาดทั้งหมดจากหน่วยความจำเบราว์เซอร์ |
 
 ## การกู้คืน

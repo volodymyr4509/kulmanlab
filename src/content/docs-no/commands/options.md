@@ -1,7 +1,7 @@
 ---
-title: "Kommandoen Alternativer — tema, aksentfarge, språk og DXF-enheter"
-description: "Kommandoen Alternativer åpner et lite vindu for appens egne innstillinger — tema, aksentfarge, språk og DXF-enheten — brukt med en gang og lagret for deg, ikke per tegning."
-keywords: ["CAD-alternativer", "mørk modus CAD", "aksentfarge", "bytte språk CAD", "DXF-enheter", "kulmanlab"]
+title: "Kommandoen Alternativer — tema, aksentfarge, glød ved peking, språk og DXF-enheter"
+description: "Kommandoen Alternativer åpner et lite vindu for appens egne innstillinger — tema, aksentfarge, glød ved peking, språk og DXF-enheten — brukt med en gang og lagret for deg, ikke per tegning."
+keywords: ["CAD-alternativer", "mørk modus CAD", "aksentfarge", "utheving ved peking", "bytte språk CAD", "DXF-enheter", "kulmanlab"]
 group: overview
 order: 3
 ---
@@ -12,10 +12,20 @@ Kommandoen `Alternativer` åpner et lite vindu med appens egne innstillinger. Å
 
 ## Innstillingene
 
+Vinduet har to grupper, **Utseende** og **Generelt**.
+
+### Utseende
+
 | Rad | Hva den gjør |
 |---|---|
 | **Tema** | Mørkt eller Lyst, valgt fra en liste. |
 | **Aksentfarge** | Fargen på markeringer, aktive knapper og utheving. Prøven viser den gjeldende; **Velg farge…** åpner en velger med ti foreslåtte aksenter som er lesbare på begge temaene, eller velg hvilken farge du vil. Standard er stålblå; en farge du allerede har valgt, beholdes. |
+| **Glød ved peking** | En bryter, på som standard. Når ingen kommando kjører, tegnes alt et klikk under pekeren ville markert litt tykkere; med denne på gløder det også i markeringsfargen, så du ser hva du er i ferd med å velge. Av blir det bare tykkere. |
+
+### Generelt
+
+| Rad | Hva den gjør |
+|---|---|
 | **Språk** | Språket i grensesnittet, hvert vist under sitt eget navn. |
 | **Enheter** | Enheten en DXF-eksport oppgir for tegningen: millimeter, centimeter, meter, tommer, fot eller uten enhet. [Eksportbehandler](../export-manager/) starter fra den hver gang den åpnes. |
 

@@ -87,6 +87,7 @@ export const commandNames: Record<Lang, Record<string, string>> = {
     "WipeStorage": "WipeStorage"
   },
   "de": {
+    "Share": "Teilen",
     "Help": "Hilfe",
     "Options": "Optionen",
     "Isolate": "ObjekteIsolieren",
@@ -170,6 +171,7 @@ export const commandNames: Record<Lang, Record<string, string>> = {
     "WipeStorage": "SpeicherLeeren"
   },
   "es": {
+    "Share": "Compartir",
     "Help": "Ayuda",
     "Options": "Opciones",
     "Isolate": "AislarObjetos",
@@ -253,6 +255,7 @@ export const commandNames: Record<Lang, Record<string, string>> = {
     "WipeStorage": "BorrarAlmacenamiento"
   },
   "fr": {
+    "Share": "Partager",
     "Help": "Aide",
     "Options": "Options",
     "Isolate": "IsolerObjets",
@@ -336,6 +339,7 @@ export const commandNames: Record<Lang, Record<string, string>> = {
     "WipeStorage": "ViderStockage"
   },
   "it": {
+    "Share": "Condividi",
     "Help": "Aiuto",
     "Options": "Opzioni",
     "Isolate": "IsolaOggetti",
@@ -419,6 +423,7 @@ export const commandNames: Record<Lang, Record<string, string>> = {
     "WipeStorage": "SvuotaArchivio"
   },
   "pt": {
+    "Share": "Compartilhar",
     "Help": "Ajuda",
     "Options": "Opções",
     "Isolate": "IsolarObjetos",
@@ -502,6 +507,7 @@ export const commandNames: Record<Lang, Record<string, string>> = {
     "WipeStorage": "LimparArmazenamento"
   },
   "uk": {
+    "Share": "Поділитися",
     "Help": "Довідка",
     "Options": "Параметри",
     "Isolate": "Ізолювати",
@@ -585,6 +591,7 @@ export const commandNames: Record<Lang, Record<string, string>> = {
     "WipeStorage": "ОчиститиСховище"
   },
   "tr": {
+    "Share": "Paylaş",
     "Help": "Yardım",
     "Options": "Seçenekler",
     "Isolate": "NesneleriYalıt",
@@ -668,6 +675,7 @@ export const commandNames: Record<Lang, Record<string, string>> = {
     "WipeStorage": "DepolamayıTemizle"
   },
   "zh": {
+    "Share": "Share 分享",
     "Help": "Help 帮助",
     "Options": "选项",
     "Isolate": "Isolate 隔离对象",
@@ -751,6 +759,7 @@ export const commandNames: Record<Lang, Record<string, string>> = {
     "WipeStorage": "WipeStorage 清除存储"
   },
   "hi": {
+    "Share": "Share साझा",
     "Help": "Help सहायता",
     "Options": "विकल्प",
     "Isolate": "Isolate वस्तुएँअलगकरें",
@@ -834,6 +843,7 @@ export const commandNames: Record<Lang, Record<string, string>> = {
     "WipeStorage": "WipeStorage संग्रहसाफ़करें"
   },
   "ar": {
+    "Share": "مشاركة",
     "Help": "مساعدة",
     "Options": "خيارات",
     "Isolate": "عزلالعناصر",
@@ -917,6 +927,7 @@ export const commandNames: Record<Lang, Record<string, string>> = {
     "WipeStorage": "مسحالتخزين"
   },
   "id": {
+    "Share": "Bagikan",
     "Help": "Bantuan",
     "Options": "Opsi",
     "Isolate": "IsolasiObjek",
@@ -1000,6 +1011,7 @@ export const commandNames: Record<Lang, Record<string, string>> = {
     "WipeStorage": "HapusPenyimpanan"
   },
   "ja": {
+    "Share": "Share 共有",
     "Help": "Help ヘルプ",
     "Options": "オプション",
     "Isolate": "Isolate オブジェクトを選択表示",
@@ -1083,6 +1095,7 @@ export const commandNames: Record<Lang, Record<string, string>> = {
     "WipeStorage": "WipeStorage ストレージを消去"
   },
   "pl": {
+    "Share": "Udostępnij",
     "Help": "Pomoc",
     "Options": "Opcje",
     "Isolate": "IzolujObiekty",
@@ -1166,6 +1179,7 @@ export const commandNames: Record<Lang, Record<string, string>> = {
     "WipeStorage": "WyczyśćPamięć"
   },
   "ko": {
+    "Share": "Share 공유",
     "Help": "Help 도움말",
     "Options": "옵션",
     "Isolate": "Isolate 객체 분리",
@@ -1249,6 +1263,7 @@ export const commandNames: Record<Lang, Record<string, string>> = {
     "WipeStorage": "WipeStorage 저장소 지우기"
   },
   "vi": {
+    "Share": "ChiaSẻ",
     "Help": "TrợGiúp",
     "Options": "Tùy chọn",
     "Isolate": "CôLậpĐốiTượng",
@@ -1332,6 +1347,7 @@ export const commandNames: Record<Lang, Record<string, string>> = {
     "WipeStorage": "XóaBộNhớ"
   },
   "th": {
+    "Share": "Share แชร์",
     "Help": "Help วิธีใช้",
     "Options": "ตัวเลือก",
     "Isolate": "Isolate แยกวัตถุ",
@@ -1415,6 +1431,7 @@ export const commandNames: Record<Lang, Record<string, string>> = {
     "WipeStorage": "WipeStorage ล้าง พื้นที่จัดเก็บ"
   },
   "ms": {
+    "Share": "Kongsi",
     "Help": "Bantuan",
     "Options": "Pilihan",
     "Isolate": "AsingkanObjek",
@@ -1498,6 +1515,7 @@ export const commandNames: Record<Lang, Record<string, string>> = {
     "WipeStorage": "PadamStoran"
   },
   "bn": {
+    "Share": "Share শেয়ার",
     "Help": "Help সহায়তা",
     "Options": "অপশন",
     "Isolate": "Isolate অবজেক্ট আলাদা করুন",
@@ -1581,6 +1599,7 @@ export const commandNames: Record<Lang, Record<string, string>> = {
     "WipeStorage": "WipeStorage মুছুন স্টোরেজ"
   },
   "sw": {
+    "Share": "Shiriki",
     "Help": "Msaada",
     "Options": "Chaguo",
     "Isolate": "TengaVitu",
@@ -1664,6 +1683,7 @@ export const commandNames: Record<Lang, Record<string, string>> = {
     "WipeStorage": "FutaHifadhi"
   },
   "ur": {
+    "Share": "شیئر",
     "Help": "مدد",
     "Options": "اختیارات",
     "Isolate": "اشیاالگکریں",
@@ -1747,6 +1767,7 @@ export const commandNames: Record<Lang, Record<string, string>> = {
     "WipeStorage": "ذخیرہصاف"
   },
   "el": {
+    "Share": "Κοινοποίηση",
     "Help": "Βοήθεια",
     "Options": "Επιλογές",
     "Isolate": "ΑπομόνωσηΑντικειμένων",
@@ -1830,6 +1851,7 @@ export const commandNames: Record<Lang, Record<string, string>> = {
     "WipeStorage": "ΕκκαθάρισηΑποθήκευσης"
   },
   "pa": {
+    "Share": "Share ਸਾਂਝਾ",
     "Help": "Help ਮਦਦ",
     "Options": "ਵਿਕਲਪ",
     "Isolate": "Isolate ਆਬਜੈਕਟ ਅਲੱਗ ਕਰੋ",
@@ -1913,6 +1935,7 @@ export const commandNames: Record<Lang, Record<string, string>> = {
     "WipeStorage": "WipeStorage ਮਿਟਾਓ ਸਟੋਰੇਜ"
   },
   "sv": {
+    "Share": "Dela",
     "Help": "Hjälp",
     "Options": "Alternativ",
     "Isolate": "IsoleraObjekt",
@@ -1996,6 +2019,7 @@ export const commandNames: Record<Lang, Record<string, string>> = {
     "WipeStorage": "RensaLagring"
   },
   "tl": {
+    "Share": "Ibahagi",
     "Help": "Tulong",
     "Options": "Mga Opsyon",
     "Isolate": "IhiwalayObject",
@@ -2079,6 +2103,7 @@ export const commandNames: Record<Lang, Record<string, string>> = {
     "WipeStorage": "BurahinImbakan"
   },
   "nl": {
+    "Share": "Delen",
     "Help": "Help",
     "Options": "Opties",
     "Isolate": "ObjectenIsoleren",
@@ -2162,6 +2187,7 @@ export const commandNames: Record<Lang, Record<string, string>> = {
     "WipeStorage": "OpslagWissen"
   },
   "he": {
+    "Share": "שיתוף",
     "Help": "עזרה",
     "Options": "אפשרויות",
     "Isolate": "בידודאובייקטים",
@@ -2245,6 +2271,7 @@ export const commandNames: Record<Lang, Record<string, string>> = {
     "WipeStorage": "ניקויאחסון"
   },
   "ha": {
+    "Share": "Raba",
     "Help": "Taimako",
     "Options": "Zaɓuɓɓuka",
     "Isolate": "KeɓeAbubuwa",
@@ -2328,6 +2355,7 @@ export const commandNames: Record<Lang, Record<string, string>> = {
     "WipeStorage": "GogeAjiya"
   },
   "no": {
+    "Share": "Del",
     "Help": "Hjelp",
     "Options": "Alternativer",
     "Isolate": "IsolerObjekter",
@@ -2411,6 +2439,7 @@ export const commandNames: Record<Lang, Record<string, string>> = {
     "WipeStorage": "TømLager"
   },
   "da": {
+    "Share": "Del",
     "Help": "Hjælp",
     "Options": "Indstillinger",
     "Isolate": "IsolerObjekter",
@@ -2494,6 +2523,7 @@ export const commandNames: Record<Lang, Record<string, string>> = {
     "WipeStorage": "RydLager"
   },
   "fi": {
+    "Share": "Jaa",
     "Help": "Ohje",
     "Options": "Asetukset",
     "Isolate": "EristäObjektit",
@@ -2577,6 +2607,7 @@ export const commandNames: Record<Lang, Record<string, string>> = {
     "WipeStorage": "TyhjennäTallennustila"
   },
   "cs": {
+    "Share": "Sdílet",
     "Help": "Nápověda",
     "Options": "Možnosti",
     "Isolate": "IzolovatObjekty",
@@ -2660,6 +2691,7 @@ export const commandNames: Record<Lang, Record<string, string>> = {
     "WipeStorage": "VymazatÚložiště"
   },
   "lt": {
+    "Share": "Bendrinti",
     "Help": "Pagalba",
     "Options": "Parinktys",
     "Isolate": "IzoliuotiObjektus",

@@ -29,7 +29,7 @@ Lines · Circles · Arcs · Ellipses · Polylines · Splines · Points · Text �
 
 The **Style** list has three rows: text styles, leader styles and dimension styles. Unticking one leaves only its built-in styles, such as `Standard`, in the file.
 
-- **One selection serves both formats.** What you untick is left out whether you click **Export JSON** or **Export DXF**.
+- **One selection serves both formats.** What you untick is left out whether the format is **JSON** or **DXF**.
 - **The checkbox in a list's header** ticks or unticks the whole list.
 - **The counts are a snapshot.** They are taken when the popup opens. Close and reopen to refresh them.
 - **The Entity list covers model space.** It counts and filters model-space entities only. Whatever is drawn on a layout, or inside a block definition, goes into the file whatever is ticked.
@@ -37,7 +37,7 @@ The **Style** list has three rows: text styles, leader styles and dimension styl
 
 **Linear Dimensions** covers linear, aligned, and continued dimensions: they are one entity type created by three different commands. Radius, diameter, and angular dimensions each get their own row.
 
-This is what makes a cut file straightforward. Untick Text, the dimension rows, Leaders, and Hatches, and **Export DXF** leaves only cut geometry in model space — see [preparing a DXF for laser cutting](/blog/prepare-dxf-for-laser-cutting/).
+This is what makes a cut file straightforward. Untick Text, the dimension rows, Leaders, and Hatches, and exporting as **DXF** leaves only cut geometry in model space — see [preparing a DXF for laser cutting](/blog/prepare-dxf-for-laser-cutting/).
 
 ## Choosing a format
 

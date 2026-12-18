@@ -105,7 +105,7 @@ Karibu kwenye marejeo ya amri za **KulmanLab CAD**. [KulmanLab CAD](https://kulm
 | [Zoom Out](./commands/zoom-out/) | Rejesha nyuma dirisha la kuangalia |
 | [Fit](./commands/fit/) | Ingiza vipengele vyote kwenye dirisha la kuangalia |
 | [Object Snap Settings](./commands/object-snap-settings/) | Mipangilio ya kuchora: kunasa vitu, ufuatiliaji, gridi na ingizo katika dirisha moja |
-| [Options](./commands/options/) | Mandhari, rangi ya msisitizo, lugha na kipimo cha DXF |
+| [Options](./commands/options/) | Mandhari, rangi ya msisitizo, mng’ao ukielea, lugha na kipimo cha DXF |
 | [Help](./commands/help/) | Anwani ya mawasiliano na maelezo ya kiufundi yanayohitajika na ripoti ya hitilafu |
 
 ## Pima
@@ -134,11 +134,12 @@ Karibu kwenye marejeo ya amri za **KulmanLab CAD**. [KulmanLab CAD](https://kulm
 
 | Amri | Inachofanya |
 |------|------------|
-| [Import](./commands/import/) | Fungua faili ya mchoro ya DXF au JSON |
+| [Import](./commands/import/) | Fungua faili ya mchoro ya DXF au JSON, kutoka kompyuta yako au Google Drive |
 | [New File](./commands/new-file/) | Anza mchoro mpya tupu |
 | [File Manager](./commands/file-manager/) | Vinjari, badilisha jina, au futa michoro iliyohifadhiwa kwenye kivinjari chako |
 | [Print Manager](./commands/print-manager/) | Safirisha eneo la mchoro kama picha au PDF |
-| [Export Manager](./commands/export-manager/) | Pakua mchoro kama DXF au JSON |
+| [Share](./commands/share/) | Tengeneza kiungo kinachofungua nakala ya mchoro, kupitia Google Drive |
+| [Export Manager](./commands/export-manager/) | Hifadhi mchoro kama DXF au JSON, kwenye kompyuta yako au Google Drive |
 | [WipeStorage](./commands/wipestorage/) | Futa michoro yote kutoka kwenye hifadhi ya kivinjari |
 
 ## Uokoaji

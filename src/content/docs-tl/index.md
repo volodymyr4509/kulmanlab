@@ -105,7 +105,7 @@ Maligayang pagdating sa command reference ng **KulmanLab CAD**. Ang [KulmanLab C
 | [Zoom Out](./commands/zoom-out/) | I-zoom out ang viewport |
 | [Fit](./commands/fit/) | I-fit ang lahat ng entity sa viewport |
 | [Object Snap Settings](./commands/object-snap-settings/) | Mga setting ng pagguhit: object snap, tracking, grid at input sa iisang window |
-| [Options](./commands/options/) | Tema, kulay ng accent, wika at yunit ng DXF |
+| [Options](./commands/options/) | Tema, kulay ng accent, liwanag kapag tinapatan, wika at yunit ng DXF |
 | [Help](./commands/help/) | Contact address at ang mga teknikal na detalyeng kailangan ng ulat ng bug |
 
 ## Pagsukat
@@ -134,11 +134,12 @@ Maligayang pagdating sa command reference ng **KulmanLab CAD**. Ang [KulmanLab C
 
 | Command | Ano ang ginagawa nito |
 |---------|-------------|
-| [Import](./commands/import/) | Buksan ang DXF o JSON drawing file |
+| [Import](./commands/import/) | Buksan ang DXF o JSON drawing file, mula sa iyong computer o Google Drive |
 | [New File](./commands/new-file/) | Simulan ang bagong blangkong drawing |
 | [File Manager](./commands/file-manager/) | Mag-browse, magpalit ng pangalan, o magbura ng mga drawing na naka-save sa iyong browser |
 | [Print Manager](./commands/print-manager/) | I-export ang drawing area bilang image o PDF |
-| [Export Manager](./commands/export-manager/) | I-download ang drawing bilang DXF o JSON |
+| [Share](./commands/share/) | Gumawa ng link na nagbubukas ng kopya ng drawing, sa pamamagitan ng Google Drive |
+| [Export Manager](./commands/export-manager/) | I-save ang drawing bilang DXF o JSON, sa iyong computer o Google Drive |
 | [WipeStorage](./commands/wipestorage/) | Burahin ang lahat ng drawing mula sa browser storage |
 
 ## Pagbawi

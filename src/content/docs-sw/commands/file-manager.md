@@ -50,7 +50,7 @@ Herufi ambazo si sahihi katika jina la faili (`\ / : * ? " < > |`) huondolewa ki
 
 KulmanLab inahifadhi michoro kwenye **IndexedDB**, hifadhidata iliyojengwa ndani ya kivinjari chako:
 
-- Faili zimehifadhiwa **ndani ya kifaa chako pekee** — hakuna kinachopakuliwa kwenye seva.
+- Faili zimehifadhiwa **ndani ya kifaa chako**. Hakuna kinachopakiwa isipokuwa ukichagua Google Drive katika [Export Manager](../export-manager/) au [Share](../share/).
 - Kila kivinjari na kifaa kina hifadhi yake ya kujitegemea. Mchoro uliohifadhiwa kwenye Chrome katika kompyuta moja hautaonekana kwenye Firefox, au kwenye kifaa kingine.
 - Hifadhi hii **inaweza kufutwa bila onyo** — kwa kufuta data ya tovuti au historia ya kuvinjari, kukosa nafasi ya diski, kutumia dirisha la faragha/incognito, kusakinisha upya kivinjari au mfumo wa uendeshaji, au kubadilisha kifaa. Hakuna hali yoyote kati ya hizi inayokupa nafasi ya kurejesha kilichokuwepo hapo.
 

@@ -50,7 +50,7 @@ Caracteres inválidos em um nome de arquivo (`\ / : * ? " < > |`) são removidos
 
 O KulmanLab salva desenhos no **IndexedDB**, um banco de dados embutido no seu navegador:
 
-- Os arquivos são armazenados **apenas localmente no seu dispositivo** — nada é enviado a um servidor.
+- Os arquivos são armazenados **localmente no seu dispositivo**. Nada é enviado, a menos que você escolha o Google Drive no [Export Manager](../export-manager/) ou em [Compartilhar](../share/).
 - Cada navegador e dispositivo tem seu próprio armazenamento independente. Um desenho salvo no Chrome em um computador não aparecerá no Firefox, nem em outro dispositivo.
 - Este armazenamento **pode ser apagado sem aviso** — ao limpar os dados do site ou o histórico de navegação, por falta de espaço em disco, ao usar uma janela privada/anônima, ao reinstalar o navegador ou o sistema operacional, ou ao trocar de dispositivo. Nenhuma dessas situações lhe dá a chance de recuperar o que estava lá.
 

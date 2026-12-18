@@ -50,7 +50,7 @@ Merkit, jotka eivät kelpaa tiedostonimessä (`\ / : * ? " < > |`), poistetaan a
 
 KulmanLab tallentaa piirustukset **IndexedDB**:hen, selaimeesi sisäänrakennettuun tietokantaan:
 
-- Tiedostot tallennetaan **vain paikallisesti laitteellesi** — mitään ei ladata palvelimelle.
+- Tiedostot tallennetaan **paikallisesti laitteellesi**. Mitään ei ladata, ellet valitse Google Drivea [Export Managerissa](../export-manager/) tai [Jaa](../share/)-komennossa.
 - Jokaisella selaimella ja laitteella on oma itsenäinen tallennustila. Yhdellä tietokoneella Chromessa tallennettu piirustus ei näy Firefoxissa tai toisella laitteella.
 - Tämä tallennustila **voi tyhjentyä ilman varoitusta** — sivustotietojen tai selaushistorian tyhjentämisen, levytilan vähyyden, yksityisen/incognito-ikkunan käytön, selaimen tai käyttöjärjestelmän uudelleenasennuksen, tai laitteen vaihtamisen vuoksi. Mikään näistä ei anna sinulle mahdollisuutta palauttaa sitä, mitä siellä oli.
 

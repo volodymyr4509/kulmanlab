@@ -50,7 +50,7 @@ Karakter yang tidak valid dalam nama file (`\ / : * ? " < > |`) dihapus secara o
 
 KulmanLab menyimpan gambar ke **IndexedDB**, sebuah database yang terpasang di browser Anda:
 
-- File disimpan **secara lokal di perangkat Anda saja** — tidak ada yang diunggah ke server.
+- File disimpan **secara lokal di perangkat Anda**. Tidak ada yang diunggah kecuali Anda memilih Google Drive di [Export Manager](../export-manager/) atau [Share](../share/).
 - Setiap browser dan perangkat memiliki penyimpanan independennya sendiri. Gambar yang disimpan di Chrome pada satu komputer tidak akan muncul di Firefox, atau di perangkat lain.
 - Penyimpanan ini **dapat terhapus tanpa peringatan** — dengan menghapus data situs atau riwayat penjelajahan, kehabisan ruang disk, menggunakan jendela privat/incognito, menginstal ulang browser atau OS, atau berganti perangkat. Tidak satu pun dari situasi ini memberi Anda kesempatan untuk memulihkan apa yang ada di sana.
 

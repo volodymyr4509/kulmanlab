@@ -105,7 +105,7 @@ Welkom bij de **KulmanLab CAD**-opdrachtreferentie. [KulmanLab CAD](https://kulm
 | [Zoom Out](./commands/zoom-out/) | Zoom uit op de viewport |
 | [Fit](./commands/fit/) | Pas alle entiteiten in de viewport |
 | [Object Snap Settings](./commands/object-snap-settings/) | Tekeninstellingen: objectsnaps, volgen, raster en invoer in één venster |
-| [Opties](./commands/options/) | Thema, accentkleur, taal en DXF-eenheid |
+| [Opties](./commands/options/) | Thema, accentkleur, gloed bij aanwijzen, taal en DXF-eenheid |
 | [Help](./commands/help/) | Contactadres en de technische gegevens die een foutmelding nodig heeft |
 
 ## Meten
@@ -134,11 +134,12 @@ Welkom bij de **KulmanLab CAD**-opdrachtreferentie. [KulmanLab CAD](https://kulm
 
 | Commando | Wat het doet |
 |---------|-------------|
-| [Import](./commands/import/) | Open een DXF- of JSON-tekenbestand |
+| [Import](./commands/import/) | Open een DXF- of JSON-tekenbestand, vanaf uw computer of uit Google Drive |
 | [New File](./commands/new-file/) | Start een nieuwe lege tekening |
 | [File Manager](./commands/file-manager/) | Blader door, hernoem of verwijder tekeningen die zijn opgeslagen in uw browser |
 | [Print Manager](./commands/print-manager/) | Exporteer een tekengebied als afbeelding of PDF |
-| [Export Manager](./commands/export-manager/) | Download de tekening als DXF of JSON |
+| [Share](./commands/share/) | Maak een link die een kopie van de tekening opent, via Google Drive |
+| [Export Manager](./commands/export-manager/) | Sla de tekening op als DXF of JSON, op uw computer of in Google Drive |
 | [WipeStorage](./commands/wipestorage/) | Wis alle tekeningen uit de browseropslag |
 
 ## Herstel

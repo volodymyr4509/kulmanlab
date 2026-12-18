@@ -1,7 +1,7 @@
 ---
-title: "Umarnin Options — Jigo, launin haske, harshe da raka’ar DXF"
-description: "Umarnin Options yana buɗe ƙaramar taga don abubuwan da manhajar take so — jigo, launin haske, harshe da raka’ar DXF — ana amfani da su nan take kuma ana ajiye maka su, ba a kowane zane ba."
-keywords: ["zaɓuɓɓukan CAD", "yanayin duhu CAD", "launin haske", "canza harshe CAD", "raka’ar DXF", "kulmanlab"]
+title: "Umarnin Options — Jigo, launin haske, haske idan an shawagi, harshe da raka’ar DXF"
+description: "Umarnin Options yana buɗe ƙaramar taga don abubuwan da manhajar take so — jigo, launin haske, haske idan an shawagi, harshe da raka’ar DXF — ana amfani da su nan take kuma ana ajiye maka su, ba a kowane zane ba."
+keywords: ["zaɓuɓɓukan CAD", "yanayin duhu CAD", "launin haske", "haskaka abu idan an shawagi", "canza harshe CAD", "raka’ar DXF", "kulmanlab"]
 group: overview
 order: 3
 ---
@@ -12,10 +12,20 @@ Umarnin `Zaɓuɓɓuka` (ko `op`) yana buɗe ƙaramar taga mai abubuwan da manhaj
 
 ## Abubuwan da ake so
 
+Taga tana da rukuni biyu, **Kamanni** da **Gaba ɗaya**.
+
+### Kamanni
+
 | Layi | Abin da yake yi |
 |---|---|
 | **Jigo** | Duhu ko Haske, ana zaɓa daga jeri. |
 | **Launin haske** | Launin zaɓuka, maɓallan da ke aiki da abubuwan da aka haskaka. Samfurin yana nuna na yanzu; **Zaɓi launi…** yana buɗe mai zaɓa mai launuka tara da aka ba da shawara waɗanda ake gani a jigogin biyu, ko ka zaɓi duk launin da kake so. Na asali shi ne shuɗin ƙarfe; launin da ka riga ka zaɓa yana nan. |
+| **Haske idan an shawagi** | Maɓalli, a kunne tun farko. Idan babu umarni da ke aiki, duk abin da danna a ƙarƙashin siginar zai zaɓa ana zana shi da ɗan kauri; idan wannan ya kunna yana kuma haske da launin zaɓi, don ka ga abin da za ka zaɓa. A kashe, yana yin kauri kawai. |
+
+### Gaba ɗaya
+
+| Layi | Abin da yake yi |
+|---|---|
 | **Harshe** | Harshen mahaɗa, kowanne an nuna shi da sunansa. |
 | **Raka’a** | Raka’ar da fitarwar DXF take cewa zanen yana ciki: milimita, santimita, mita, inci, ƙafa ko babu ma’auni. [Export Manager](../export-manager/) yana farawa daga ita duk lokacin da ya buɗe. |
 

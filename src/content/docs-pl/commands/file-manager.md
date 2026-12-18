@@ -50,7 +50,7 @@ Znaki niedozwolone w nazwie pliku (`\ / : * ? " < > |`) są automatycznie usuwan
 
 KulmanLab zapisuje rysunki w **IndexedDB**, bazie danych wbudowanej w Twoją przeglądarkę:
 
-- Pliki są przechowywane **wyłącznie lokalnie na Twoim urządzeniu** — nic nie jest przesyłane na serwer.
+- Pliki są przechowywane **lokalnie na Twoim urządzeniu**. Nic nie jest przesyłane, chyba że wybierzesz Dysk Google w [Export Manager](../export-manager/) lub w [Udostępnij](../share/).
 - Każda przeglądarka i urządzenie mają własną, niezależną pamięć. Rysunek zapisany w Chrome na jednym komputerze nie pojawi się w Firefoksie ani na innym urządzeniu.
 - Ta pamięć **może zostać wyczyszczona bez ostrzeżenia** — poprzez czyszczenie danych witryny lub historii przeglądania, brak miejsca na dysku, korzystanie z okna prywatnego/incognito, ponowną instalację przeglądarki lub systemu operacyjnego, albo zmianę urządzenia. Żadna z tych sytuacji nie daje szansy na odzyskanie tego, co tam było.
 

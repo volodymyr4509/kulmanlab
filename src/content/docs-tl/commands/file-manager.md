@@ -50,7 +50,7 @@ Ang mga character na hindi valid sa pangalan ng file (`\ / : * ? " < > |`) ay aw
 
 Sino-save ng KulmanLab ang mga drawing sa **IndexedDB**, isang database na built-in sa iyong browser:
 
-- Naka-store ang mga file **lokal lang sa iyong device** — walang ina-upload sa anumang server.
+- Naka-store ang mga file **lokal sa iyong device**. Walang ina-upload maliban kung pipiliin mo ang Google Drive sa [Export Manager](../export-manager/) o [Share](../share/).
 - Ang bawat browser at device ay may sariling independiyenteng storage. Ang isang drawing na na-save sa Chrome sa isang computer ay hindi lumalabas sa Firefox, o sa ibang makina.
 - Ang storage na ito ay **puwedeng mabura nang walang babala** — sa pamamagitan ng pag-clear ng site data o browsing history, pagkaubos ng disk space, paggamit ng private/incognito window, muling pag-install ng browser o OS, o paglipat ng device. Wala sa mga ito ang nagbibigay sa iyo ng pagkakataong mabawi ang nawala.
 
