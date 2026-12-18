@@ -3,6 +3,7 @@ import type { Lang } from './translations';
 
 export const commandNames: Record<Lang, Record<string, string>> = {
   "en": {
+    "Share": "Share",
     "Help": "Help",
     "Options": "Options",
     "Isolate": "Isolate",

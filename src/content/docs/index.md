@@ -105,7 +105,7 @@ Welcome to the **KulmanLab CAD** command reference. [KulmanLab CAD](https://kulm
 | [Zoom Out](./commands/zoom-out/) | Zoom the viewport out |
 | [Fit](./commands/fit/) | Fit all entities into the viewport |
 | [Object Snap Settings](./commands/object-snap-settings/) | Drafting settings: object snaps, tracking, grid and input in one window |
-| [Options](./commands/options/) | Theme, accent colour, language and DXF unit |
+| [Options](./commands/options/) | Theme, accent colour, hover glow, language and DXF unit |
 | [Help](./commands/help/) | Contact address and the technical details a bug report needs |
 
 ## Measure
@@ -134,11 +134,12 @@ Welcome to the **KulmanLab CAD** command reference. [KulmanLab CAD](https://kulm
 
 | Command | What it does |
 |---------|-------------|
-| [Import](./commands/import/) | Open a DXF or JSON drawing file |
+| [Import](./commands/import/) | Open a DXF or JSON drawing file, from your computer or Google Drive |
 | [New File](./commands/new-file/) | Start a fresh blank drawing |
 | [File Manager](./commands/file-manager/) | Browse, rename, or delete drawings saved in your browser |
 | [Print Manager](./commands/print-manager/) | Export a drawing area as an image or PDF |
-| [Export Manager](./commands/export-manager/) | Download the drawing as DXF or JSON |
+| [Share](./commands/share/) | Make a link that opens a copy of the drawing, via Google Drive |
+| [Export Manager](./commands/export-manager/) | Save the drawing as DXF or JSON, to your computer or Google Drive |
 | [WipeStorage](./commands/wipestorage/) | Clear all drawings from browser storage |
 
 ## Recovery

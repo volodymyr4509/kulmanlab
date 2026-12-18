@@ -50,7 +50,7 @@ Characters that aren't valid in a file name (`\ / : * ? " < > |`) are stripped a
 
 KulmanLab saves drawings to **IndexedDB**, a database built into your browser:
 
-- Files are stored **locally on your device only** — nothing is uploaded to a server.
+- Files are stored **locally on your device**. Nothing is uploaded unless you choose Google Drive in [Export Manager](../export-manager/) or [Share](../share/).
 - Each browser and device has its own independent storage. A drawing saved in Chrome on one computer does not appear in Firefox, or on another machine.
 - This storage **can be cleared without warning** — by clearing site data or browsing history, running low on disk space, using a private/incognito window, reinstalling the browser or OS, or switching devices. None of these give you a chance to recover what was there.
 

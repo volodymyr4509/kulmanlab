@@ -2269,19 +2269,85 @@ The explode is undoable as a single step with [Undo](https://kulmanlab.com/docs/
 
 ---
 
+<!-- Source: /docs/commands/share/ -->
+# Share
+
+The `share` command makes a link to the current drawing. Turn **Link sharing** on and KulmanLab saves the drawing to your Google Drive and gives you a link; anyone who opens it gets **a copy of their own** in their browser, with no sign-in. Nothing they change reaches your drawing.
+
+## How to share a drawing
+
+1. Click **Share via Google Drive** at the top right of the screen, or type `share` in the terminal. The **Share** window opens.
+2. Turn **Link sharing** on. The first time, Google opens a sign-in window asking for access to the files KulmanLab saves in your Drive.
+3. KulmanLab saves the drawing and shows the link. Click **Copy** and send it to whoever should see the drawing.
+
+Close the window with the ✕, by clicking outside it, or with `Escape`. The link keeps working after the window is closed.
+
+## What the window shows
+
+- **The drawing.** Its file name, with counts of its **Objects**, **Layers** and **Layouts** and its **Size**, so you can see what is being shared.
+- **Link sharing.** The switch. Off, the drawing is not shared. On, anyone with the link can open a copy.
+- **A short explanation.** The drawing is saved as a file in the KulmanLab folder of your Google Drive, and KulmanLab can see only the files it saved there itself. People open the link in KulmanLab with no sign-in, each gets a copy of their own, and turning sharing off or deleting the file stops the link from opening the drawing.
+- **Sync status and the link,** once sharing is on (below).
+
+## Keeping the link up to date
+
+A link opens the drawing **as it was when you last synced**, not as it is now. Once sharing is on, the window says *Synced with Google Drive* with the time, and compares the file with your drawing by its content:
+
+| Message | Meaning |
+|---|---|
+| The link opens the drawing as it is now | Nothing has changed since the last sync. |
+| The drawing has changed since. Sync now to share the changes. | You have edited it. The **Sync now** button becomes the highlighted one. |
+
+Click **Sync now** to save the drawing to the same Drive file again. The link itself never changes.
+
+The file is a JSON of the drawing, the same file [Export Manager](https://kulmanlab.com/docs/export-manager/) writes to Drive when you export that drawing as JSON, so exporting there also updates what the link opens.
+
+## What the other person sees
+
+Opening the link loads KulmanLab, reads the file from Drive, and keeps it as a **new drawing in their own browser**. The terminal tells them: *Opened <file>, shared with you: it is your own copy in this browser, and the original is not changed.* The address bar goes back to the app's own address, and the drawing is saved in their [File Manager](https://kulmanlab.com/docs/file-manager/) like any other.
+
+A link pasted into a tab where KulmanLab is already open opens the drawing there too. If the link was turned off or the file deleted, they get a warning, *The shared drawing can no longer be opened*, and their most recent drawing opens as usual. If their connection fails the warning says to check it and open the link again.
+
+## Stopping sharing
+
+Turn **Link sharing** off, or delete the file from your Google Drive. The link stops opening the drawing. Copies people already made stay theirs.
+
+## When sharing fails
+
+| Message | What to do |
+|---|---|
+| Google did not allow a public link for this file | Work and school Google accounts often block sharing outside the organization. Use a personal account, or [export](https://kulmanlab.com/docs/export-manager/) the file and send it instead. |
+| Google Drive access was not allowed | You closed or declined Google's window. Turn the switch on again and allow access. |
+| The Google sign-in window was blocked | Allow pop-ups for the site, then try again. |
+
+## Good to know
+
+- The file in Drive is set to **anyone with the link can view**. Share the link only with people who should see the drawing.
+- Sharing needs Google. In countries where Google can't be reached, the Share button and the `share` command are not shown.
+
+## Related commands
+
+- [Export Manager](https://kulmanlab.com/docs/export-manager/) — save a DXF or JSON to your computer or Google Drive
+- [Import](https://kulmanlab.com/docs/import/) — open a drawing from your computer or Google Drive
+- [File Manager](https://kulmanlab.com/docs/file-manager/) — drawings saved in your browser, including shared copies you opened
+
+---
+
 <!-- Source: /docs/commands/export-manager/ -->
 # Export Manager
 
-The `exportmanager` command downloads the current drawing to your file system, as **DXF** for compatibility with other CAD tools or as **JSON** for full-fidelity saves within KulmanLab CAD. One checklist decides what goes into the file.
+The `exportmanager` command saves the current drawing as **DXF** for compatibility with other CAD tools or as **JSON** for full-fidelity saves within KulmanLab CAD. It goes to your computer as a download, or to a KulmanLab folder in your own [Google Drive](#saving-to-google-drive). One checklist decides what goes into the file.
 
 ## How to export
 
 1. Click the **Export** toolbar button (download icon) in the File panel, or type `exportmanager` in the terminal.
-2. The **Export Manager** popup opens with a list of the drawing's entity types and a list of its styles, each row with a checkbox and a count.
-3. Untick anything you want left out. Everything starts ticked.
-4. Click **Export JSON** or **Export DXF**. The file downloads to your default downloads folder and the popup closes.
+2. The **Export Manager** window opens. On the left are the **Format** and **Save to** cards; on the right, under **Choose what to include**, is a list of the drawing's entity types and a list of its styles, each row with a checkbox and a count. A line above them reads, for example, *12 of 12 objects*.
+3. Pick **DXF** or **JSON** under **Format**, and check the **Units** list beside it.
+4. Under **Save to**, pick **This computer** or **Google Drive**.
+5. Untick anything you want left out. Everything starts ticked.
+6. Click **Export**. The window closes once the file has been downloaded or saved to Drive.
 
-Press `Escape` to close the popup without exporting.
+Press `Escape`, click **Cancel** or the ✕, or click outside the window to close it without exporting. The window keeps one size whichever format or destination you pick. **Format** and **Save to** are remembered for next time; a first-time visitor starts on JSON and Google Drive.
 
 ## Choosing what to export
 
@@ -2303,6 +2369,8 @@ This is what makes a cut file straightforward. Untick Text, the dimension rows, 
 
 ## Choosing a format
 
+The **Format** switch at the top of the left column picks the file type for the single **Export** button.
+
 | Format | Extension | Best for | Limitations |
 |--------|-----------|----------|-------------|
 | **JSON** *(native)* | `.json` | Saving work to reopen in KulmanLab CAD | Not compatible with other CAD tools |
@@ -2311,6 +2379,29 @@ This is what makes a cut file straightforward. Untick Text, the dimension rows, 
 **When to use JSON:** anytime you want to save a complete copy of your work. JSON is KulmanLab's native format and preserves every entity exactly — including dimensions, leaders, hatches, and all layer data.
 
 **When to use DXF:** when you need to hand off the drawing to someone using another CAD application. The exported file uses AC1032 DXF format and can be opened in most DXF-compatible tools.
+
+## Saving to Google Drive
+
+Under **Save to**, choose **Google Drive** to put the file in your own Drive instead of downloading it. A note under the choice says where it goes.
+
+- **A KulmanLab folder.** The file lands in a folder named KulmanLab in your Drive. KulmanLab asks Google only for access to files it saves itself (the `drive.file` permission), so it can reach nothing else in your Drive.
+- **Saving again updates the file.** Exporting the same drawing in the same format again overwrites its Drive file instead of adding a copy. A DXF and a JSON of one drawing are two separate files.
+- **Signing in.** The first time, Google opens a sign-in window asking for that access. After that KulmanLab reuses the access while it lasts, so you are asked less often. You can remove its access at any time in your Google account's permissions.
+- **When it is done.** The terminal reports *Saved to Google Drive* with the file name.
+
+If saving fails, a message appears beside **Export** and the window stays open so you can try again:
+
+| Message | What to do |
+|---|---|
+| Google Drive access was not allowed | You closed or declined Google's window. Export again and allow access. |
+| The Google sign-in window was blocked | Allow pop-ups for the site, then try again. |
+| Could not save to Google Drive | Check your connection and try again. |
+
+Choose **This computer** instead and the browser downloads the file, usually into its Downloads folder, and each export makes a new file.
+
+:::note Not available everywhere
+Google can't be reached from some countries. There the **Save to** card is hidden and the Export Manager only downloads.
+:::
 
 ## What is exported per format
 
@@ -2344,13 +2435,15 @@ The file is written as AC1032 DXF, so a drawing exported from KulmanLab opens wi
 
 What each receiving application then does with it still varies — DXF support differs between tools, and an older one may ignore entities a newer one reads. If a drawing has to look identical everywhere, [Print Manager](https://kulmanlab.com/docs/print-manager/) captures it as a PDF or image instead.
 
-## DXF units
+## Units
 
-The **DXF units** list under the lists says which unit the file declares: millimeters (the default), centimeters, meters, inches, feet or unitless. The numbers are written exactly as drawn; only the declared unit changes, which is what a laser cutter or another CAD tool reads to size the part. The list starts from the **Units** row in [Options](https://kulmanlab.com/docs/options/) each time Export Manager opens; a unit picked here is for that export only, and the next one starts from Options again.
+The **Units** list under **Format** says which unit a DXF declares: millimeters (the default), centimeters, meters, inches, feet or unitless. The numbers are written exactly as drawn; only the declared unit changes, which is what a laser cutter or another CAD tool reads to size the part. It is shown for JSON too, but only a DXF is written in a unit.
+
+The list starts from the **Units** row in [Options](https://kulmanlab.com/docs/options/) each time Export Manager opens; a unit picked here is for that export only, and the next one starts from Options again.
 
 ## Exported file name
 
-The downloaded file is named after the current drawing file (e.g. `myplan.json`), with the extension changed to match the chosen format. A drawing that has never been named exports as `drawing.dxf` or `drawing.json`.
+The file is named after the current drawing file (e.g. `myplan.json`), with the extension changed to match the chosen format, whether it is downloaded or saved to Drive. A drawing that has never been named exports as `drawing.dxf` or `drawing.json`.
 
 ## Difference between Export Manager and Print Manager
 
@@ -2365,7 +2458,8 @@ Use **Export Manager** when you need an editable file. Use [Print Manager](https
 
 ## Related commands
 
-- [Import](https://kulmanlab.com/docs/import/) — open a DXF or JSON file
+- [Import](https://kulmanlab.com/docs/import/) — open a DXF or JSON file, from your computer or Google Drive
+- [Share](https://kulmanlab.com/docs/share/) — make a link that opens a copy of the drawing
 - [Print Manager](https://kulmanlab.com/docs/print-manager/) — export the canvas as a PNG, JPEG, WebP, or PDF image
 - [File Manager](https://kulmanlab.com/docs/file-manager/) — browse drawings saved in browser storage
 
@@ -2493,7 +2587,7 @@ Characters that aren't valid in a file name (`\ / : * ? " < > |`) are stripped a
 
 KulmanLab saves drawings to **IndexedDB**, a database built into your browser:
 
-- Files are stored **locally on your device only** — nothing is uploaded to a server.
+- Files are stored **locally on your device**. Nothing is uploaded unless you choose Google Drive in [Export Manager](https://kulmanlab.com/docs/export-manager/) or [Share](https://kulmanlab.com/docs/share/).
 - Each browser and device has its own independent storage. A drawing saved in Chrome on one computer does not appear in Firefox, or on another machine.
 - This storage **can be cleared without warning** — by clearing site data or browsing history, running low on disk space, using a private/incognito window, reinstalling the browser or OS, or switching devices. None of these give you a chance to recover what was there.
 
@@ -2958,15 +3052,27 @@ We read every message.
 <!-- Source: /docs/commands/import/ -->
 # Import
 
-The **Import** command loads an existing drawing from your local file system into KulmanLab CAD. Both the standard **DXF** format and KulmanLab's own **JSON** format are supported.
+The **Import** command loads an existing drawing into KulmanLab CAD, from your computer or from your Google Drive. Both the standard **DXF** format and KulmanLab's own **JSON** format are supported.
 
 ## How to import a file
 
-1. Click the **Import** toolbar button (folder icon) in the File panel at the top of the screen.
-2. Your browser's file picker opens. Navigate to your drawing file and select it.
+1. Click the **Import** toolbar button (folder icon) in the File panel at the top of the screen. A small menu opens with two items: **From this computer** and **From Google Drive**.
+2. Pick **From this computer**, or type `import` in the terminal. Your browser's file picker opens. Navigate to your drawing file and select it.
 3. The drawing loads onto the canvas and the viewport fits all entities automatically. For large files a bar sweeps under the toolbar until the drawing appears.
 
 Alternatively, you can drag and drop a file directly onto the canvas.
+
+## Importing from Google Drive
+
+Pick **From Google Drive** in the Import menu, or type `importgoogledrive` in the terminal.
+
+1. The first time, Google opens a sign-in window asking for access. KulmanLab asks only for the files it opens or saves itself, never the rest of your Drive.
+2. Google's own file picker shows the DXF and JSON files in **My Drive** and **Shared with me**. Pick one.
+3. The file is downloaded and imported exactly like a file from your computer — same formats, same naming, same loading bar. The original in Drive is only read, never changed.
+
+A DXF that Drive stores under a generic file type isn't listed; download it and import it **from this computer** instead.
+
+If the import fails, the terminal says why: *Could not open the file from Google Drive — check your connection and try again*, or *That file is no longer available in Google Drive* when it was moved or deleted. Where Google can't be reached, the Import button skips the menu and goes straight to the file picker.
 
 ## Supported file formats
 
@@ -3006,7 +3112,7 @@ Entities that use unsupported DXF types are skipped — the rest of the drawing 
 
 The imported file keeps its original name. If that name is already used by another saved drawing, a Finder/Explorer-style suffix is appended automatically (`myplan (2)`, `myplan (3)`, …) so the existing entry is never overwritten. You can rename the file afterwards from the [File Manager](https://kulmanlab.com/docs/file-manager/#renaming-a-file).
 
-The drawing is automatically saved to browser storage (IndexedDB) after import, so it appears in the [File Manager](https://kulmanlab.com/docs/file-manager/) panel and survives page reloads.
+The drawing is automatically saved to browser storage (IndexedDB) after import, so it appears in the [File Manager](https://kulmanlab.com/docs/file-manager/) panel and survives page reloads. If the browser can't store it (its storage is full or blocked), the terminal warns once that your changes will be lost when the tab closes, and to export the drawing to keep your work.
 
 ## What happens to the current drawing
 
@@ -3026,7 +3132,8 @@ KulmanLab automatically reopens the most recently edited file when the page load
 
 ## Related commands
 
-- [Export Manager](https://kulmanlab.com/docs/export-manager/) — download the current drawing as DXF or JSON
+- [Export Manager](https://kulmanlab.com/docs/export-manager/) — save the current drawing as DXF or JSON, to your computer or Google Drive
+- [Share](https://kulmanlab.com/docs/share/) — send a link that opens a copy of the drawing
 - [File Manager](https://kulmanlab.com/docs/file-manager/) — browse and restore drawings saved in the browser
 - [New File](https://kulmanlab.com/docs/new-file/) — start a blank drawing
 
@@ -4213,10 +4320,20 @@ The `options` command opens a small window with the app's own preferences. Open 
 
 ## The preferences
 
+The window has two groups, **Appearance** and **General**.
+
+### Appearance
+
 | Row | What it does |
 |---|---|
 | **Theme** | Dark or Light, picked from a list. |
 | **Accent color** | The colour of selections, active buttons and highlights. The sample shows the current one; **Pick color…** opens a picker with nine suggested accents that read on both themes, or choose any colour you like. The default is steel blue; a colour you already chose stays. |
+| **Glow on hover** | A switch, on by default. With no command running, whatever a click under the cursor would select is drawn slightly thicker; with this on it also glows in the selection colour, so you can see what you are about to pick. Off, it only thickens. |
+
+### General
+
+| Row | What it does |
+|---|---|
 | **Language** | The language of the interface, each shown under its own name. |
 | **Units** | The unit a DXF export says the drawing is in: millimeters, centimeters, meters, inches, feet or unitless. [Export Manager](https://kulmanlab.com/docs/export-manager/) starts from it each time it opens. |
 
@@ -6455,7 +6572,7 @@ Welcome to the **KulmanLab CAD** command reference. [KulmanLab CAD](https://kulm
 | [Zoom Out](https://kulmanlab.com/docs/commands/zoom-out/) | Zoom the viewport out |
 | [Fit](https://kulmanlab.com/docs/commands/fit/) | Fit all entities into the viewport |
 | [Object Snap Settings](https://kulmanlab.com/docs/commands/object-snap-settings/) | Drafting settings: object snaps, tracking, grid and input in one window |
-| [Options](https://kulmanlab.com/docs/commands/options/) | Theme, accent colour, language and DXF unit |
+| [Options](https://kulmanlab.com/docs/commands/options/) | Theme, accent colour, hover glow, language and DXF unit |
 | [Help](https://kulmanlab.com/docs/commands/help/) | Contact address and the technical details a bug report needs |
 
 ## Measure
@@ -6484,11 +6601,12 @@ Welcome to the **KulmanLab CAD** command reference. [KulmanLab CAD](https://kulm
 
 | Command | What it does |
 |---------|-------------|
-| [Import](https://kulmanlab.com/docs/commands/import/) | Open a DXF or JSON drawing file |
+| [Import](https://kulmanlab.com/docs/commands/import/) | Open a DXF or JSON drawing file, from your computer or Google Drive |
 | [New File](https://kulmanlab.com/docs/commands/new-file/) | Start a fresh blank drawing |
 | [File Manager](https://kulmanlab.com/docs/commands/file-manager/) | Browse, rename, or delete drawings saved in your browser |
 | [Print Manager](https://kulmanlab.com/docs/commands/print-manager/) | Export a drawing area as an image or PDF |
-| [Export Manager](https://kulmanlab.com/docs/commands/export-manager/) | Download the drawing as DXF or JSON |
+| [Share](https://kulmanlab.com/docs/commands/share/) | Make a link that opens a copy of the drawing, via Google Drive |
+| [Export Manager](https://kulmanlab.com/docs/commands/export-manager/) | Save the drawing as DXF or JSON, to your computer or Google Drive |
 | [WipeStorage](https://kulmanlab.com/docs/commands/wipestorage/) | Clear all drawings from browser storage |
 
 ## Recovery
