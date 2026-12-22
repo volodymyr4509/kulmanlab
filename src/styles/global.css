@@ -36,5 +36,7 @@
 .prose th { color: #f1f5f9; font-weight: 600; text-align: left; padding: 0.625rem 0.875rem; }
 .prose td { padding: 0.625rem 0.875rem; border-bottom: 1px solid #1e293b; vertical-align: top; }
 .prose tr:last-child td { border-bottom: none; }
+/* A table wider than a phone scrolls by itself instead of moving the whole page. */
+@media (max-width: 767px) { .prose table { display: block; overflow-x: auto; } }
 
 .prose blockquote { border-left: 3px solid #407EA7; margin: 1.5rem 0; padding: 0.5rem 1.25rem; color: #94a3b8; background: #0f172a; border-radius: 0 6px 6px 0; }

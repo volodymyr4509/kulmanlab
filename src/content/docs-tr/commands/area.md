@@ -90,7 +90,7 @@ Tıklamak yerine herhangi bir köşe noktası için tam konumu yazın:
 
 ## Notlar
 
-- Alan, [ayakkabı bağı (shoelace) formülü](https://tr.wikipedia.org/wiki/Ayakkab%C4%B1_ba%C4%9F%C4%B1_form%C3%BCl%C3%BC) ile hesaplanır ve tıklama sırasından bağımsız olarak her zaman pozitif bir değer olarak bildirilir.
+- Alan, [ayakkabı bağı (shoelace) formülü](https://en.wikipedia.org/wiki/Shoelace_formula) ile hesaplanır ve tıklama sırasından bağımsız olarak her zaman pozitif bir değer olarak bildirilir.
 - Kendini kesen çokgenler (kesişen kenarlar) yine de sayısal bir sonuç üretir, ancak değer görsel olarak kaplanan bölgeyle eşleşmeyebilir — anlamlı bir alan için kesişmeyen bir tıklama sırası koruyun.
 - Sonuçlar yalnızca **terminalde ve tuval üzerinde geçici bir vurgu olarak** gösterilir — çizime kalıcı hiçbir şey eklenmez.
 - Distance ve Angle gibi Area da kendiliğinden yeni bir ölçüm başlatmaz — başka bir çokgen ölçmek için `Alan` komutunu tekrar çalıştırın.

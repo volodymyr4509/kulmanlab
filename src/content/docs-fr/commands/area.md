@@ -90,7 +90,7 @@ Au lieu de cliquer, tapez une position exacte pour n'importe quel sommet :
 
 ## Remarques
 
-- L'aire est calculée avec la [formule du lacet](https://fr.wikipedia.org/wiki/Formule_du_lacet) et est toujours indiquée comme une valeur positive, quel que soit l'ordre des clics.
+- L'aire est calculée avec la [formule du lacet](https://fr.wikipedia.org/wiki/Aire_alg%C3%A9brique_d%27un_polygone) et est toujours indiquée comme une valeur positive, quel que soit l'ordre des clics.
 - Les polygones auto-intersectants (arêtes qui se croisent) produisent tout de même un résultat numérique, mais la valeur peut ne pas correspondre à la région visuellement délimitée — évitez les croisements pour une aire significative.
 - Les résultats sont affichés uniquement dans le **terminal et comme surlignage temporaire sur le canevas** — rien n'est ajouté au dessin de façon permanente.
 - Comme Distance et Angle, Area ne démarre pas de nouvelle mesure d'elle-même — relancez `Aire` pour mesurer un autre polygone.
