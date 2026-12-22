@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="4" fill="#4A8580"/>
-  <line x1="0" y1="16" x2="32" y2="16" stroke="white" stroke-width="1"/>
-  <line x1="16" y1="0" x2="16" y2="32" stroke="white" stroke-width="1"/>
-  <path d="M 8.5,8.5 L 14.5,8.5 M 8.5,8.5 L 8.5,14.5 M 23.5,8.5 L 17.5,8.5 M 23.5,8.5 L 23.5,14.5 M 8.5,23.5 L 14.5,23.5 M 8.5,23.5 L 8.5,17.5 M 23.5,23.5 L 17.5,23.5 M 23.5,23.5 L 23.5,17.5"
-        fill="none" stroke="white" stroke-width="1.5" stroke-linecap="butt"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img"><title>KulmanLab</title>
+<rect width="100" height="100" rx="18" fill="#212830"/>
+<path fill="#FFFFFF" fill-rule="evenodd" d="M19.695 15L34.207 15L34.207 34.687A95.183 95.183 0 0 0 19.695 53.516Z"/>
+<path fill="#FFFFFF" fill-rule="evenodd" d="M85 85L55.514 53.246A67.012 67.012 0 0 0 46.094 64.429L65.196 85Z"/>
+<path fill="#407EA7" fill-rule="evenodd" d="M15 85A88.354 88.354 0 0 1 85 15L85 29.835A73.841 73.841 0 0 0 29.835 85Z"/>
 </svg>
