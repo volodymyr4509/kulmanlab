@@ -273,7 +273,7 @@ It is designed for engineers, architects, and technical illustrators who need a 
 - Coordinate entry wherever a point is asked: X,Y, @X,Y relative to the last point, and distance<angle polar points such as @100<90; a Rel toggle in the control bar makes typed points relative by default
 - Object Snap Settings: one window, opened by a gear in the control bar, with every control bar setting explained beside the list with a drawing; includes tangent snap (off by default) and a custom angle-tracking step from 1° to 180°
 - Vector pins with distance tracking: pin a snap point, lock a direction with angle tracking, then type an exact length (the Dist toggle) — places even the first point of a shape at a precise distance from an existing point
-- Themes: dark mode by default, teal (#4A8580) accent
+- Themes: dark mode by default, steel blue (#407EA7) accent by default, or any colour you pick
 
 ## Workflow
 

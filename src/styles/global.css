@@ -5,9 +5,9 @@
    paints on the first frame, and the ten locales whose scripts no Latin webfont
    covers are no worse off than the rest. */
 @theme {
-  --color-brand: #4A8580;
-  --color-brand-light: #5fa39d;
-  --color-brand-dark: #376360;
+  --color-brand: #407EA7;
+  --color-brand-light: #5A98C0;
+  --color-brand-dark: #326282;
 }
 
 /* Docs prose styles */
@@ -19,15 +19,15 @@
 .prose h4 { color: #e2e8f0; font-size: 1rem; font-weight: 600; margin: 1.5rem 0 0.5rem; }
 
 .prose p { margin: 1rem 0; }
-.prose a { color: #4A8580; text-decoration: underline; text-decoration-color: #4A858066; text-underline-offset: 2px; }
-.prose a:hover { color: #5fa39d; }
+.prose a { color: #407EA7; text-decoration: underline; text-decoration-color: #407EA766; text-underline-offset: 2px; }
+.prose a:hover { color: #5A98C0; }
 .prose strong { color: #f1f5f9; font-weight: 600; }
 
 .prose ul { list-style: disc; padding-left: 1.5rem; margin: 1rem 0; }
 .prose ol { list-style: decimal; padding-left: 1.5rem; margin: 1rem 0; }
 .prose li { margin: 0.375rem 0; }
 
-.prose code { color: #7dd3c8; background: #0f172a; border: 1px solid #1e293b; border-radius: 4px; padding: 0.1em 0.4em; font-size: 0.875em; font-family: ui-monospace, monospace; }
+.prose code { color: #7DB4D3; background: #0f172a; border: 1px solid #1e293b; border-radius: 4px; padding: 0.1em 0.4em; font-size: 0.875em; font-family: ui-monospace, monospace; }
 .prose pre { background: #0f172a; border: 1px solid #1e293b; border-radius: 8px; padding: 1.25rem 1.5rem; overflow-x: auto; margin: 1.5rem 0; }
 .prose pre code { background: none; border: none; padding: 0; color: #94a3b8; font-size: 0.875rem; }
 
@@ -37,4 +37,4 @@
 .prose td { padding: 0.625rem 0.875rem; border-bottom: 1px solid #1e293b; vertical-align: top; }
 .prose tr:last-child td { border-bottom: none; }
 
-.prose blockquote { border-left: 3px solid #4A8580; margin: 1.5rem 0; padding: 0.5rem 1.25rem; color: #94a3b8; background: #0f172a; border-radius: 0 6px 6px 0; }
+.prose blockquote { border-left: 3px solid #407EA7; margin: 1.5rem 0; padding: 0.5rem 1.25rem; color: #94a3b8; background: #0f172a; border-radius: 0 6px 6px 0; }
