@@ -104,7 +104,7 @@ Nic ke stažení, nic k licencování na počítač a stejný nástroj na jakém
 
 ### KulmanLab
 
-Náš vlastní nástroj, takže tuto část čtěte s tímto vědomím. KulmanLab je bezplatný 2D CAD editor, který běží celý v prohlížeči. Výkresy se ukládají do místního úložiště vašeho prohlížeče, nikoli na server — nic se nikam nenahrává.
+Náš vlastní nástroj, takže tuto část čtěte s tímto vědomím. KulmanLab je bezplatný 2D CAD editor, který běží celý v prohlížeči. Výkresy se ukládají do místního úložiště vašeho prohlížeče, nikoli na server.
 
 **Silné stránky:**
 
@@ -114,7 +114,7 @@ Náš vlastní nástroj, takže tuto část čtěte s tímto vědomím. KulmanLa
 - Hladiny se zmrazením, zámkem, izolací, barvou, typem čáry a tloušťkou čáry; objektové přichytávání; úpravy úchyty s psaným přesným posunutím.
 - Rozvržení v papírovém prostoru s výřezy a nastavením stránky, poté tisk nebo export do PDF/PNG — včetně monochromatických a blueprint stylů tisku.
 - Kompletní výměna přes DXF: text, kóty, odkazové čáry i šrafy přežijí export, nejen holá geometrie, takže anotovaný výkres může jít zpět tomu, kdo jej poslal.
-- Soubory váš počítač neopustí, což záleží, pokud jsou vaše výkresy pod NDA. Po prvním načtení funguje offline.
+- Nic se nenahrává, pokud se sami nerozhodnete to uložit nebo sdílet přes Google Drive. Jakmile je aplikace otevřená, funguje dál i bez připojení k internetu.
 
 **Slabé stránky:**
 

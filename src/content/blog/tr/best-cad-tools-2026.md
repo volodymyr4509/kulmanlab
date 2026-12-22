@@ -104,7 +104,7 @@ LibreCAD'in aslen ayrıldığı proje; hâlâ etkin biçimde geliştiriliyor. Co
 
 ### KulmanLab
 
-Bu bizim kendi aracımız, dolayısıyla bu bölümü bunu akılda tutarak okuyun. KulmanLab, tümüyle tarayıcıda çalışan ücretsiz bir 2B CAD editörü. Çizimler sunucuya değil, tarayıcınızın yerel deposuna kaydedilir — hiçbir yere hiçbir şey yüklenmez.
+Bu bizim kendi aracımız, dolayısıyla bu bölümü bunu akılda tutarak okuyun. KulmanLab, tümüyle tarayıcıda çalışan ücretsiz bir 2B CAD editörü. Çizimler sunucuya değil, tarayıcınızın yerel deposuna kaydedilir.
 
 **Güçlü yanları:**
 
@@ -114,7 +114,7 @@ Bu bizim kendi aracımız, dolayısıyla bu bölümü bunu akılda tutarak okuyu
 - Dondurma, kilitleme, yalıtma, renk, çizgi tipi ve çizgi kalınlığıyla katmanlar; nesne yakalama; klavyeden girilen tam ötelemeyle tutamak düzenleme.
 - Görünüm pencereli ve sayfa ayarlı kâğıt alanı yerleşimleri, ardından yazdırma veya PDF/PNG dışa aktarma — tek renk ve mavi kopya baskı stilleri dahil.
 - Eksiksiz bir DXF gidiş dönüşü: yalnızca çıplak geometri değil, metin, ölçüler, kılavuz çizgileri ve taramalar da dışa aktarımdan sağ çıkar; böylece açıklamalı bir çizim, onu gönderene geri gidebilir.
-- Dosyalar makinenizden hiç çıkmaz; çizimleriniz gizlilik sözleşmesi kapsamındaysa bu önemlidir. İlk yüklemeden sonra çevrimdışı çalışır.
+- Google Drive üzerinden kaydetmeyi veya paylaşmayı seçmediğiniz sürece hiçbir şey yüklenmez. Uygulama bir kez açıldıktan sonra internet bağlantısı olmadan da çalışmaya devam eder.
 
 **Zayıf yanları:**
 

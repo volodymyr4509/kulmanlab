@@ -28,7 +28,7 @@ const sections = [
       },
       {
         q: 'Does it work offline?',
-        a: 'Yes. After the first load the app is cached and runs entirely without an internet connection. Your drawings are stored locally so nothing requires a server.',
+        a: 'Partly. Once open, the app keeps working without an internet connection. You need a connection to open or reload it, and to use Google Drive.',
       },
     ],
   },
@@ -38,7 +38,7 @@ const sections = [
     items: [
       {
         q: 'Where are my drawings stored?',
-        a: 'In your browser\'s IndexedDB — on your own device. Nothing is ever uploaded to a server. Each browser on each device has its own independent storage.',
+        a: 'In your browser\'s IndexedDB — on your own device. Nothing is uploaded unless you choose to save or share it through Google Drive. Each browser on each device has its own independent storage.',
       },
       {
         q: 'What happens if I clear my browser data?',
@@ -76,7 +76,7 @@ const sections = [
       },
       {
         q: 'Is real-time collaboration supported?',
-        a: 'Not currently. KulmanLab is a single-user tool and drawings stay local. Cloud sync and collaboration are outside the current scope.',
+        a: 'Not currently. KulmanLab is a single-user tool, but you can share a drawing by link through Google Drive; whoever opens it gets their own copy.',
       },
     ],
   },
@@ -104,7 +104,7 @@ const sections = [
     items: [
       {
         q: 'Does KulmanLab collect my drawing data?',
-        a: 'No. Your drawings stay in your browser and are never sent anywhere. KulmanLab uses Google Analytics for anonymous usage metrics (page views, session counts) — no drawing content is involved.',
+        a: 'No. Nothing is uploaded unless you choose to save or share it through Google Drive. KulmanLab uses Google Analytics for anonymous usage metrics (page views, session counts) — no drawing content is involved.',
       },
       {
         q: 'Are cookies used?',

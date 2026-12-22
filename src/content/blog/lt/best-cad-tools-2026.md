@@ -104,7 +104,7 @@ Nieko atsisiųsti, nieko licencijuoti kiekvienam kompiuteriui, ir tas pats įran
 
 ### KulmanLab
 
-Mūsų pačių įrankis, todėl skaitykite šį skyrių turėdami tai omenyje. KulmanLab yra nemokamas 2D CAD redaktorius, veikiantis visiškai naršyklėje. Brėžiniai saugomi jūsų naršyklės vietinėje saugykloje, o ne serveryje — niekas niekur neįkeliama.
+Mūsų pačių įrankis, todėl skaitykite šį skyrių turėdami tai omenyje. KulmanLab yra nemokamas 2D CAD redaktorius, veikiantis visiškai naršyklėje. Brėžiniai saugomi jūsų naršyklės vietinėje saugykloje, o ne serveryje.
 
 **Stiprybės:**
 
@@ -114,7 +114,7 @@ Mūsų pačių įrankis, todėl skaitykite šį skyrių turėdami tai omenyje. K
 - Sluoksniai su užšaldymu, užrakinimu, izoliavimu, spalva, linijos tipu ir linijos storiu; objektų prisitraukimas; redagavimas rankenėlėmis su įvestu tiksliu poslinkiu.
 - Popieriaus erdvės maketai su vaizdo langais ir puslapio nustatymu, tada spausdinimas ar eksportas į PDF/PNG — įskaitant vienspalvius ir blueprint spausdinimo stilius.
 - Pilnas DXF kelias tam ir atgal: tekstas, matmenys, išnašos ir brūkšniuotės visi išlieka po eksporto, ne tik nuoga geometrija, todėl anotuotas brėžinys gali keliauti atgal tam, kas jį atsiuntė.
-- Failai nepalieka jūsų kompiuterio, o tai svarbu, jei jūsų brėžiniai saugomi pagal NDA. Po pirmo įkėlimo veikia neprisijungus.
+- Niekas neįkeliama, nebent patys nuspręsite tai išsaugoti ar bendrinti per „Google Drive“. Atidaryta programa toliau veikia ir be interneto ryšio.
 
 **Silpnybės:**
 

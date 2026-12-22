@@ -208,14 +208,14 @@ FAQ (HA): https://kulmanlab.com/ha/faq/
 
 # About KulmanLab
 
-KulmanLab is a free, browser-based 2D CAD editor. No installation, no account, no data uploaded. Open the URL and start drawing — your files stay in your browser's IndexedDB on your own device.
+KulmanLab is a free, browser-based 2D CAD editor. No installation, no account. Open the URL and start drawing — your files stay in your browser's IndexedDB on your own device.
 
 ## Key facts
 
 - **Free**: no subscription, no credit card, no hidden plan
 - **No account**: no login or sign-up required
-- **Works offline**: cached after first load, no server needed
-- **Privacy**: drawings never leave your device; Google Analytics used for anonymous usage metrics; the app is funded by ads via Google AdSense, with a region-scoped consent banner (Google Consent Mode v2) for the EEA, UK, and Switzerland — errors (not drawings or personal data) are reported anonymously to Sentry — see https://kulmanlab.com/privacy/
+- **Offline**: once open, the app keeps working without an internet connection; opening or reloading it needs one
+- **Privacy**: drawings stay on your device unless you save or share them through Google Drive; Google Analytics and Cloudflare Web Analytics are used for anonymous usage metrics; the app is funded by ads via Google AdSense, with a region-scoped consent banner (Google Consent Mode v2) for the EEA, UK, and Switzerland — errors (not drawings or personal data) are reported anonymously to Sentry — see https://kulmanlab.com/privacy/
 - **DXF compatible**: reads and writes AC1032 DXF, compatible with LibreCAD, QCAD, BricsCAD, FreeCAD
 - **Desktop browsers only**: Chrome, Firefox, Safari, Edge — mobile not currently supported
 
@@ -253,7 +253,7 @@ KulmanLab is a free, browser-based 2D CAD editor. No installation, no account, n
 - DWG format (proprietary binary — export DXF from your source app instead)
 - Xrefs
 - Parametric constraints
-- Real-time collaboration (single-user, local only)
+- Real-time collaboration (single-user)
 
 ## Frequently asked questions
 
@@ -261,7 +261,7 @@ KulmanLab is a free, browser-based 2D CAD editor. No installation, no account, n
 No. KulmanLab supports DXF, not DWG. Most desktop CAD apps can export DXF — export from your source app first.
 
 **Where are my drawings stored?**
-In your browser's IndexedDB on your own device. Nothing is uploaded to a server.
+In your browser's IndexedDB on your own device. Nothing is uploaded unless you choose to save or share it through Google Drive.
 
 **What happens if I clear my browser data?**
 Saved drawings are lost. Export a DXF copy of anything important before clearing browser storage.
@@ -276,10 +276,10 @@ Yes. AC1032 DXF opens correctly in LibreCAD, QCAD, BricsCAD, FreeCAD, and any DX
 For 2D drafting — yes. It has a full command terminal, layers, snapping, dimensions, grip editing, and DXF compatibility. It does not support 3D, xrefs, or parametric constraints.
 
 **Is real-time collaboration supported?**
-Not currently. KulmanLab is a single-user tool.
+Not currently. KulmanLab is a single-user tool, but you can share a drawing by link through Google Drive; whoever opens it gets their own copy.
 
 **Does KulmanLab collect drawing data?**
-No. Drawings stay in the browser. Google Analytics collects anonymous usage metrics, and the app shows ads via Google AdSense — neither ever sees drawing content. Full policy: https://kulmanlab.com/privacy/
+No. Nothing is uploaded unless you choose to save or share it through Google Drive. Google Analytics and Cloudflare Web Analytics collect anonymous usage metrics, and the app shows ads via Google AdSense — none of them ever sees drawing content. Full policy: https://kulmanlab.com/privacy/
 
 ## Comparison with alternatives
 
@@ -288,7 +288,7 @@ No. Drawings stay in the browser. Google Analytics collects anonymous usage metr
 | Runs in browser | Yes | No | No | No | Yes |
 | Free | Yes | Yes | Community | No | Free plan |
 | No account required | Yes | Yes | Yes | No | No |
-| Works offline | Yes | Yes | Yes | Yes | No |
+| Works offline | Once open | Yes | Yes | Yes | No |
 | Files stay local | Yes | Yes | Yes | Yes | No |
 | Command terminal | Yes | Yes | Yes | Yes | No |
 | Layout / paper space | Yes | No | No | Yes | Yes |

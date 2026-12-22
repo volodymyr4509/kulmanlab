@@ -104,7 +104,7 @@ Ingenting å laste ned, ingenting å lisensiere per maskin, og samme verktøy p�
 
 ### KulmanLab
 
-Vårt eget verktøy, så les dette avsnittet med det i bakhodet. KulmanLab er en gratis 2D-CAD-editor som kjører helt i nettleseren. Tegninger lagres i nettleserens lokale lagring, ikke på en server — ingenting lastes opp noe sted.
+Vårt eget verktøy, så les dette avsnittet med det i bakhodet. KulmanLab er en gratis 2D-CAD-editor som kjører helt i nettleseren. Tegninger lagres i nettleserens lokale lagring, ikke på en server.
 
 **Styrker:**
 
@@ -114,7 +114,7 @@ Vårt eget verktøy, så les dette avsnittet med det i bakhodet. KulmanLab er en
 - Lag med frysing, låsing, isolering, farge, linjetype og linjetykkelse; objektfeste; håndtaksredigering med nøyaktig innskrevet forskyvning.
 - Papirromoppsett med visningsvinduer og sideoppsett, deretter utskrift eller eksport til PDF/PNG — inkludert utskriftsstilene monokrom og blåkopi.
 - En fullstendig DXF-rundtur: tekst, mål, henvisninger og skravering overlever alle eksporten, ikke bare den bare geometrien, så en påtegnet tegning kan gå tilbake til den som sendte den.
-- Filene forlater aldri maskinen din, noe som betyr noe hvis tegningene dine er underlagt taushetsplikt. Etter første lasting fungerer det uten nett.
+- Ingenting lastes opp med mindre du velger å lagre eller dele det via Google Drive. Når appen først er åpen, fortsetter den å fungere uten internettforbindelse.
 
 **Svakheter:**
 

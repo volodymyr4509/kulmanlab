@@ -104,7 +104,7 @@ Ei mitään ladattavaa, ei konekohtaisia lisenssejä, ja sama työkalu millä ta
 
 ### KulmanLab
 
-Oma työkalumme, joten lue tämä osio se mielessä. KulmanLab on ilmainen 2D-CAD-editori, joka toimii kokonaan selaimessa. Piirustukset tallennetaan selaimen paikalliseen tallennustilaan, ei palvelimelle — mitään ei ladata minnekään.
+Oma työkalumme, joten lue tämä osio se mielessä. KulmanLab on ilmainen 2D-CAD-editori, joka toimii kokonaan selaimessa. Piirustukset tallennetaan selaimen paikalliseen tallennustilaan, ei palvelimelle.
 
 **Vahvuudet:**
 
@@ -114,7 +114,7 @@ Oma työkalumme, joten lue tämä osio se mielessä. KulmanLab on ilmainen 2D-CA
 - Tasot jäädytyksellä, lukituksella, eristyksellä, värillä, viivatyypillä ja viivanpaksuudella; kohdetartunta; kahvamuokkaus tarkalla näppäillyllä siirtymällä.
 - Paperitilan asettelut näyttöikkunoineen ja sivuasetuksineen, ja siitä tulostus tai vienti PDF/PNG-muotoon — mukaan lukien yksivärinen ja sinikopiotyylinen tulostus.
 - Täysi DXF-edestakaismatka: teksti, mitat, osoitusviivat ja rasteroinnit selviävät kaikki viennistä, eivät vain paljas geometria, joten merkinnöillä varustettu piirustus voi palata lähettäjälleen.
-- Tiedostot eivät koskaan poistu koneeltasi, millä on merkitystä jos piirustuksesi ovat salassapitosopimuksen alaisia. Ensimmäisen latauksen jälkeen se toimii verkotta.
+- Mitään ei ladata verkkoon, ellet itse päätä tallentaa tai jakaa sitä Google Driven kautta. Kun sovellus on kerran avattu, se toimii edelleen ilman internetyhteyttä.
 
 **Heikkoudet:**
 

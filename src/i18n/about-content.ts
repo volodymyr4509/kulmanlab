@@ -11,7 +11,7 @@ export type AboutContent = {
 export const aboutContent: Record<string, AboutContent> = {
   en: {
     title: 'About KulmanLab — the story behind the free browser CAD',
-    desc: 'KulmanLab is a one-person project: a civil engineer turned backend developer building the fast, free 2D CAD he always wanted. No accounts, no uploads, no servers.',
+    desc: 'KulmanLab is a one-person project: a civil engineer turned backend developer building the fast, free 2D CAD he always wanted. No accounts, no servers.',
     heading: 'About KulmanLab',
     subtitle: 'A one-person project, built the slow way.',
     sections: [
@@ -30,7 +30,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: 'What I believe a CAD tool should be',
         ps: [
-          'Free, instant, and private. KulmanLab has no accounts, no uploads, and no server behind it — your drawings are processed and stored entirely on your own device, and the app keeps working offline. Nothing to install, nothing to subscribe to, nothing to hand over. The details are in the <a href="/privacy/">privacy policy</a>, which is short because there is genuinely little to tell.',
+          'Free, instant, and private. KulmanLab has no accounts, and your drawings are processed and stored on your own device. Nothing is uploaded unless you choose to save or share it through Google Drive. Nothing to install, nothing to subscribe to, nothing to hand over. The details are in the <a href="/privacy/">privacy policy</a>, which is short because there is genuinely little to tell.',
           'It is deliberately a focused tool: fast 2D drafting with a command terminal, layers, dimensions, and honest DXF import/export — not a replacement for a full desktop CAD suite. If you cut things on CNC or laser machines, or need quick technical sketches for a lab report, it was built with you in mind.',
         ],
       },
@@ -51,7 +51,7 @@ export const aboutContent: Record<string, AboutContent> = {
 
   de: {
     title: 'Über KulmanLab — die Geschichte des kostenlosen CAD',
-    desc: 'KulmanLab ist ein Ein-Personen-Projekt: ein Bauingenieur, der Backend-Entwickler wurde und das schnelle, kostenlose 2D-CAD baut, das er sich immer gewünscht hat. Keine Konten, keine Uploads, keine Server.',
+    desc: 'KulmanLab ist ein Ein-Personen-Projekt: ein Bauingenieur, der Backend-Entwickler wurde und das schnelle, kostenlose 2D-CAD baut, das er sich immer gewünscht hat. Keine Konten, keine Server.',
     heading: 'Über KulmanLab',
     subtitle: 'Ein Ein-Personen-Projekt, in Ruhe gebaut.',
     sections: [
@@ -70,7 +70,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: 'Was ein CAD-Werkzeug meiner Meinung nach sein sollte',
         ps: [
-          'Kostenlos, sofort verfügbar und privat. KulmanLab hat keine Konten, keine Uploads und keinen Server dahinter — Ihre Zeichnungen werden vollständig auf Ihrem eigenen Gerät verarbeitet und gespeichert, und die App funktioniert auch offline. Nichts zu installieren, nichts zu abonnieren, nichts herzugeben. Die Details stehen in der <a href="/de/privacy/">Datenschutzerklärung</a> — sie ist kurz, weil es wirklich wenig zu erzählen gibt.',
+          'Kostenlos, sofort verfügbar und privat. KulmanLab hat keine Konten, und Ihre Zeichnungen werden auf Ihrem eigenen Gerät verarbeitet und gespeichert. Es wird nichts hochgeladen, es sei denn, Sie speichern oder teilen es selbst über Google Drive. Nichts zu installieren, nichts zu abonnieren, nichts herzugeben. Die Details stehen in der <a href="/de/privacy/">Datenschutzerklärung</a> — sie ist kurz, weil es wirklich wenig zu erzählen gibt.',
           'Es ist bewusst ein fokussiertes Werkzeug: schnelles 2D-Zeichnen mit Befehlsterminal, Ebenen, Bemaßungen und ehrlichem DXF-Import/-Export — kein Ersatz für eine vollständige Desktop-CAD-Suite. Wenn Sie Dinge auf CNC- oder Lasermaschinen schneiden oder schnelle technische Skizzen für einen Laborbericht brauchen, wurde es für Sie gebaut.',
         ],
       },
@@ -91,7 +91,7 @@ export const aboutContent: Record<string, AboutContent> = {
 
   es: {
     title: 'Acerca de KulmanLab — la historia del CAD gratuito',
-    desc: 'KulmanLab es un proyecto de una sola persona: un ingeniero civil convertido en desarrollador backend que construye el CAD 2D rápido y gratuito que siempre quiso. Sin cuentas, sin subidas, sin servidores.',
+    desc: 'KulmanLab es un proyecto de una sola persona: un ingeniero civil convertido en desarrollador backend que construye el CAD 2D rápido y gratuito que siempre quiso. Sin cuentas, sin servidores.',
     heading: 'Acerca de KulmanLab',
     subtitle: 'Un proyecto de una sola persona, construido sin prisa.',
     sections: [
@@ -110,7 +110,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: 'Lo que creo que debe ser una herramienta CAD',
         ps: [
-          'Gratuita, instantánea y privada. KulmanLab no tiene cuentas, ni subidas, ni servidor detrás: tus dibujos se procesan y almacenan por completo en tu propio dispositivo, y la app sigue funcionando sin conexión. Nada que instalar, nada a lo que suscribirse, nada que entregar. Los detalles están en la <a href="/es/privacy/">política de privacidad</a>, que es corta porque realmente hay poco que contar.',
+          'Gratuita, instantánea y privada. KulmanLab no tiene cuentas, y tus dibujos se procesan y almacenan en tu propio dispositivo. No se sube nada salvo que decidas guardarlo o compartirlo mediante Google Drive. Nada que instalar, nada a lo que suscribirse, nada que entregar. Los detalles están en la <a href="/es/privacy/">política de privacidad</a>, que es corta porque realmente hay poco que contar.',
           'Es deliberadamente una herramienta enfocada: dibujo 2D rápido con terminal de comandos, capas, cotas e importación/exportación DXF honesta — no un sustituto de una suite CAD de escritorio completa. Si cortas piezas en máquinas CNC o láser, o necesitas bocetos técnicos rápidos para un informe de laboratorio, se construyó pensando en ti.',
         ],
       },
@@ -131,7 +131,7 @@ export const aboutContent: Record<string, AboutContent> = {
 
   fr: {
     title: 'À propos de KulmanLab — l\'histoire de la CAO gratuite',
-    desc: 'KulmanLab est le projet d\'une seule personne : un ingénieur civil devenu développeur backend qui construit la CAO 2D rapide et gratuite dont il a toujours rêvé. Pas de comptes, pas de téléversements, pas de serveurs.',
+    desc: "KulmanLab est le projet d'une seule personne : un ingénieur civil devenu développeur backend qui construit la CAO 2D rapide et gratuite dont il a toujours rêvé. Pas de comptes, pas de serveurs.",
     heading: 'À propos de KulmanLab',
     subtitle: 'Le projet d\'une seule personne, construit sans se presser.',
     sections: [
@@ -150,7 +150,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: 'Ce qu\'un outil de CAO devrait être, selon moi',
         ps: [
-          'Gratuit, instantané et privé. KulmanLab n\'a ni comptes, ni téléversements, ni serveur derrière : vos dessins sont traités et stockés entièrement sur votre propre appareil, et l\'application continue de fonctionner hors ligne. Rien à installer, rien à souscrire, rien à céder. Les détails sont dans la <a href="/fr/privacy/">politique de confidentialité</a>, qui est courte parce qu\'il y a vraiment peu à dire.',
+          "Gratuit, instantané et privé. KulmanLab n'a pas de comptes, et vos dessins sont traités et stockés sur votre propre appareil. Rien n'est envoyé en ligne, sauf si vous choisissez de l'enregistrer ou de le partager via Google Drive. Rien à installer, rien à souscrire, rien à céder. Les détails sont dans la <a href=\"/fr/privacy/\">politique de confidentialité</a>, qui est courte parce qu'il y a vraiment peu à dire.",
           'C\'est délibérément un outil ciblé : du dessin 2D rapide avec un terminal de commandes, des calques, des cotations et un import/export DXF honnête — pas un remplaçant d\'une suite CAO de bureau complète. Si vous découpez des pièces sur des machines CNC ou laser, ou s\'il vous faut des croquis techniques rapides pour un rapport de TP, il a été construit pour vous.',
         ],
       },
@@ -171,7 +171,7 @@ export const aboutContent: Record<string, AboutContent> = {
 
   it: {
     title: 'Informazioni su KulmanLab — la storia del CAD gratuito',
-    desc: 'KulmanLab è il progetto di una sola persona: un ingegnere civile diventato sviluppatore backend che costruisce il CAD 2D veloce e gratuito che ha sempre desiderato. Niente account, niente upload, niente server.',
+    desc: 'KulmanLab è il progetto di una sola persona: un ingegnere civile diventato sviluppatore backend che costruisce il CAD 2D veloce e gratuito che ha sempre desiderato. Niente account, niente server.',
     heading: 'Informazioni su KulmanLab',
     subtitle: 'Il progetto di una sola persona, costruito con calma.',
     sections: [
@@ -190,7 +190,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: 'Come credo debba essere uno strumento CAD',
         ps: [
-          'Gratuito, immediato e privato. KulmanLab non ha account, né upload, né un server dietro: i tuoi disegni vengono elaborati e salvati interamente sul tuo dispositivo, e l\'app continua a funzionare offline. Niente da installare, niente abbonamenti, niente da consegnare. I dettagli sono nell\'<a href="/it/privacy/">informativa sulla privacy</a>, che è breve perché c\'è davvero poco da raccontare.',
+          "Gratuito, immediato e privato. KulmanLab non ha account, e i tuoi disegni vengono elaborati e salvati sul tuo dispositivo. Nulla viene caricato online, a meno che tu non scelga di salvarlo o condividerlo tramite Google Drive. Niente da installare, niente abbonamenti, niente da consegnare. I dettagli sono nell'<a href=\"/it/privacy/\">informativa sulla privacy</a>, che è breve perché c'è davvero poco da raccontare.",
           'È volutamente uno strumento mirato: disegno 2D veloce con terminale dei comandi, layer, quote e un import/export DXF onesto — non un sostituto di una suite CAD desktop completa. Se tagli pezzi con macchine CNC o laser, o ti servono schizzi tecnici rapidi per una relazione di laboratorio, è stato costruito pensando a te.',
         ],
       },
@@ -211,7 +211,7 @@ export const aboutContent: Record<string, AboutContent> = {
 
   pt: {
     title: 'Sobre o KulmanLab — a história do CAD gratuito',
-    desc: 'O KulmanLab é um projeto de uma pessoa só: um engenheiro civil que virou desenvolvedor backend e constrói o CAD 2D rápido e gratuito que sempre quis. Sem contas, sem uploads, sem servidores.',
+    desc: 'O KulmanLab é um projeto de uma pessoa só: um engenheiro civil que virou desenvolvedor backend e constrói o CAD 2D rápido e gratuito que sempre quis. Sem contas, sem servidores.',
     heading: 'Sobre o KulmanLab',
     subtitle: 'Um projeto de uma pessoa só, construído sem pressa.',
     sections: [
@@ -230,7 +230,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: 'O que acredito que uma ferramenta CAD deve ser',
         ps: [
-          'Gratuita, instantânea e privada. O KulmanLab não tem contas, nem uploads, nem servidor por trás: seus desenhos são processados e armazenados inteiramente no seu próprio dispositivo, e o app continua funcionando offline. Nada para instalar, nada para assinar, nada para entregar. Os detalhes estão na <a href="/pt/privacy/">política de privacidade</a>, que é curta porque realmente há pouco a contar.',
+          'Gratuita, instantânea e privada. O KulmanLab não tem contas, e seus desenhos são processados e armazenados no seu próprio dispositivo. Nada é enviado, a menos que você escolha salvar ou compartilhar pelo Google Drive. Nada para instalar, nada para assinar, nada para entregar. Os detalhes estão na <a href="/pt/privacy/">política de privacidade</a>, que é curta porque realmente há pouco a contar.',
           'É deliberadamente uma ferramenta focada: desenho 2D rápido com terminal de comandos, camadas, cotas e importação/exportação DXF honesta — não um substituto de uma suíte CAD de desktop completa. Se você corta peças em máquinas CNC ou a laser, ou precisa de esboços técnicos rápidos para um relatório de laboratório, ele foi feito pensando em você.',
         ],
       },
@@ -251,7 +251,7 @@ export const aboutContent: Record<string, AboutContent> = {
 
   uk: {
     title: 'Про KulmanLab — історія безкоштовного CAD у браузері',
-    desc: 'KulmanLab — проєкт однієї людини: інженер-будівельник, що став бекенд-розробником і створює швидкий безкоштовний 2D CAD, про який завжди мріяв. Без облікових записів, без завантажень, без серверів.',
+    desc: 'KulmanLab — проєкт однієї людини: інженер-будівельник, що став бекенд-розробником і створює швидкий безкоштовний 2D CAD, про який завжди мріяв. Без облікових записів, без серверів.',
     heading: 'Про KulmanLab',
     subtitle: 'Проєкт однієї людини, створений без поспіху.',
     sections: [
@@ -270,7 +270,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: 'Яким, на мою думку, має бути CAD-інструмент',
         ps: [
-          'Безкоштовним, миттєвим і приватним. У KulmanLab немає облікових записів, завантажень на сервер і самого сервера — ваші креслення обробляються та зберігаються цілком на вашому пристрої, а застосунок працює й офлайн. Нічого встановлювати, ні на що підписуватися, нічого віддавати. Деталі — у <a href="/uk/privacy/">політиці конфіденційності</a>, яка коротка, бо розповідати справді майже нічого.',
+          'Безкоштовним, миттєвим і приватним. У KulmanLab немає облікових записів, а ваші креслення обробляються та зберігаються на вашому пристрої. Нічого не вивантажується, якщо ви самі не вирішите зберегти чи поширити це через Google Drive. Нічого встановлювати, ні на що підписуватися, нічого віддавати. Деталі — у <a href="/uk/privacy/">політиці конфіденційності</a>, яка коротка, бо розповідати справді майже нічого.',
           'Це свідомо сфокусований інструмент: швидке 2D-креслення з командним терміналом, шарами, розмірами та чесним імпортом/експортом DXF — не заміна повноцінного настільного CAD-пакета. Якщо ви ріжете деталі на верстатах з ЧПК чи лазерних верстатах або вам потрібні швидкі технічні ескізи для лабораторної роботи — він створений саме для вас.',
         ],
       },
@@ -291,7 +291,7 @@ export const aboutContent: Record<string, AboutContent> = {
 
   tr: {
     title: 'KulmanLab Hakkında — ücretsiz tarayıcı CAD\'in hikâyesi',
-    desc: 'KulmanLab tek kişilik bir proje: backend geliştiricisi olan bir inşaat mühendisinin her zaman istediği hızlı, ücretsiz 2D CAD. Hesap yok, yükleme yok, sunucu yok.',
+    desc: 'KulmanLab tek kişilik bir proje: backend geliştiricisi olan bir inşaat mühendisinin her zaman istediği hızlı, ücretsiz 2D CAD. Hesap yok, sunucu yok.',
     heading: 'KulmanLab Hakkında',
     subtitle: 'Tek kişilik, acele etmeden geliştirilen bir proje.',
     sections: [
@@ -310,7 +310,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: 'Bence bir CAD aracı nasıl olmalı',
         ps: [
-          'Ücretsiz, anında ve gizliliğe saygılı. KulmanLab\'de hesap, yükleme ve arkasında sunucu yok — çizimleriniz tamamen kendi cihazınızda işlenir ve saklanır, uygulama çevrimdışı da çalışmaya devam eder. Kurulacak bir şey yok, abone olunacak bir şey yok, teslim edilecek bir şey yok. Ayrıntılar <a href="/tr/privacy/">gizlilik politikasında</a> — kısa, çünkü anlatılacak gerçekten az şey var.',
+          "Ücretsiz, anında ve gizliliğe saygılı. KulmanLab'de hesap yoktur ve çizimleriniz kendi cihazınızda işlenir ve saklanır. Google Drive üzerinden kaydetmeyi veya paylaşmayı seçmediğiniz sürece hiçbir şey yüklenmez. Kurulacak bir şey yok, abone olunacak bir şey yok, teslim edilecek bir şey yok. Ayrıntılar <a href=\"/tr/privacy/\">gizlilik politikasında</a> — kısa, çünkü anlatılacak gerçekten az şey var.",
           'Bilinçli olarak odaklı bir araç: komut terminali, katmanlar, ölçülendirme ve dürüst DXF içe/dışa aktarma ile hızlı 2D çizim — tam bir masaüstü CAD paketinin yerine geçmez. CNC veya lazer makinelerinde parça kesiyorsanız ya da laboratuvar raporu için hızlı teknik eskizlere ihtiyacınız varsa, sizin için yapıldı.',
         ],
       },
@@ -331,7 +331,7 @@ export const aboutContent: Record<string, AboutContent> = {
 
   zh: {
     title: '关于 KulmanLab — 免费浏览器 CAD 背后的故事',
-    desc: 'KulmanLab 是一个单人项目：一位转行做后端开发的土木工程师，打造他一直想要的快速、免费的 2D CAD。无账户、无上传、无服务器。',
+    desc: 'KulmanLab 是一个单人项目：一位转行做后端开发的土木工程师，打造他一直想要的快速、免费的 2D CAD。无账户、无服务器。',
     heading: '关于 KulmanLab',
     subtitle: '一个人的项目，慢慢打磨。',
     sections: [
@@ -350,7 +350,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: '我心目中的 CAD 工具',
         ps: [
-          '免费、即开即用、尊重隐私。KulmanLab 没有账户、没有上传、背后也没有服务器——你的图纸完全在你自己的设备上处理和存储，应用离线也能照常工作。无需安装，无需订阅，无需交出任何东西。详情见<a href="/zh/privacy/">隐私政策</a>——它很短，因为真的没什么可讲的。',
+          '免费、即开即用、尊重隐私。KulmanLab 没有账户，图纸在你自己的设备上处理和存储。除非您选择通过 Google Drive 保存或分享，否则不会上传任何内容。无需安装，无需订阅，无需交出任何东西。详情见<a href="/zh/privacy/">隐私政策</a>——它很短，因为真的没什么可讲的。',
           '它有意做成一个专注的工具：带命令终端、图层、标注和可靠 DXF 导入/导出的快速 2D 制图——而不是完整桌面 CAD 套件的替代品。如果你用 CNC 或激光机床切割零件，或者需要为实验报告快速画技术草图，它就是为你打造的。',
         ],
       },
@@ -371,7 +371,7 @@ export const aboutContent: Record<string, AboutContent> = {
 
   hi: {
     title: 'KulmanLab के बारे में — मुफ़्त ब्राउज़र CAD के पीछे की कहानी',
-    desc: 'KulmanLab एक व्यक्ति का प्रोजेक्ट है: बैकएंड डेवलपर बने एक सिविल इंजीनियर का, जो वह तेज़, मुफ़्त 2D CAD बना रहा है जो उसे हमेशा चाहिए था। न खाते, न अपलोड, न सर्वर।',
+    desc: 'KulmanLab एक व्यक्ति का प्रोजेक्ट है: बैकएंड डेवलपर बने एक सिविल इंजीनियर का, जो वह तेज़, मुफ़्त 2D CAD बना रहा है जो उसे हमेशा चाहिए था। न खाते, न सर्वर।',
     heading: 'KulmanLab के बारे में',
     subtitle: 'एक व्यक्ति का प्रोजेक्ट, बिना जल्दबाज़ी के बनाया गया।',
     sections: [
@@ -390,7 +390,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: 'मेरी नज़र में CAD टूल कैसा होना चाहिए',
         ps: [
-          'मुफ़्त, तुरंत उपलब्ध और निजी। KulmanLab में न खाते हैं, न अपलोड, न पीछे कोई सर्वर — आपकी ड्रॉइंग पूरी तरह आपके अपने डिवाइस पर प्रोसेस और सेव होती हैं, और ऐप ऑफ़लाइन भी चलता रहता है। कुछ इंस्टॉल नहीं करना, किसी सदस्यता की ज़रूरत नहीं, कुछ सौंपना नहीं। विवरण <a href="/hi/privacy/">गोपनीयता नीति</a> में हैं — वह छोटी है, क्योंकि बताने को सचमुच बहुत कम है।',
+          'मुफ़्त, तुरंत उपलब्ध और निजी। KulmanLab में कोई खाता नहीं है, और आपकी ड्रॉइंग आपके अपने डिवाइस पर प्रोसेस और सेव होती हैं। जब तक आप Google Drive के ज़रिए सहेजना या साझा करना न चुनें, कुछ भी अपलोड नहीं होता। कुछ इंस्टॉल नहीं करना, किसी सदस्यता की ज़रूरत नहीं, कुछ सौंपना नहीं। विवरण <a href="/hi/privacy/">गोपनीयता नीति</a> में हैं — वह छोटी है, क्योंकि बताने को सचमुच बहुत कम है।',
           'यह जान-बूझकर एक केंद्रित टूल है: कमांड टर्मिनल, लेयर, डाइमेंशन और ईमानदार DXF आयात/निर्यात के साथ तेज़ 2D ड्राफ़्टिंग — किसी पूर्ण डेस्कटॉप CAD सुइट का विकल्प नहीं। अगर आप CNC या लेज़र मशीनों पर चीज़ें काटते हैं, या लैब रिपोर्ट के लिए झटपट तकनीकी स्केच चाहिए, तो यह आपके लिए ही बना है।',
         ],
       },
@@ -411,7 +411,7 @@ export const aboutContent: Record<string, AboutContent> = {
 
   ar: {
     title: 'حول KulmanLab — القصة وراء برنامج CAD المجاني في المتصفح',
-    desc: 'KulmanLab مشروع شخص واحد: مهندس مدني تحوّل إلى مطوّر خلفي يبني برنامج CAD ثنائي الأبعاد السريع والمجاني الذي طالما أراده. بلا حسابات، بلا رفع ملفات، بلا خوادم.',
+    desc: 'KulmanLab مشروع شخص واحد: مهندس مدني تحوّل إلى مطوّر خلفي يبني برنامج CAD ثنائي الأبعاد السريع والمجاني الذي طالما أراده. بلا حسابات، بلا خوادم.',
     heading: 'حول KulmanLab',
     subtitle: 'مشروع شخص واحد، بُني على مهل.',
     sections: [
@@ -430,7 +430,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: 'كيف يجب أن تكون أداة CAD برأيي',
         ps: [
-          'مجانية وفورية وخاصة. لا حسابات في KulmanLab ولا رفع ملفات ولا خادم خلفه — رسوماتك تُعالَج وتُخزَّن بالكامل على جهازك، والتطبيق يواصل العمل دون اتصال. لا شيء للتثبيت، ولا اشتراكات، ولا شيء تسلّمه لأحد. التفاصيل في <a href="/ar/privacy/">سياسة الخصوصية</a> — وهي قصيرة لأنه لا يوجد فعلًا الكثير ليُقال.',
+          'مجانية وفورية وخاصة. لا حسابات في KulmanLab، ورسوماتك تُعالَج وتُخزَّن على جهازك. لا يُرفع أي شيء ما لم تختر حفظه أو مشاركته عبر Google Drive. لا شيء للتثبيت، ولا اشتراكات، ولا شيء تسلّمه لأحد. التفاصيل في <a href="/ar/privacy/">سياسة الخصوصية</a> — وهي قصيرة لأنه لا يوجد فعلًا الكثير ليُقال.',
           'هي عن قصد أداة مركّزة: رسم ثنائي الأبعاد سريع مع طرفية أوامر وطبقات وأبعاد واستيراد/تصدير DXF أمين — لا بديلًا عن حزمة CAD مكتبية كاملة. إن كنت تقطع القطع على ماكينات CNC أو الليزر، أو تحتاج إلى رسومات تقنية سريعة لتقرير مختبر، فقد بُنيت من أجلك.',
         ],
       },
@@ -451,7 +451,7 @@ export const aboutContent: Record<string, AboutContent> = {
 
   id: {
     title: 'Tentang KulmanLab — kisah di balik CAD gratis di browser',
-    desc: 'KulmanLab adalah proyek satu orang: insinyur sipil yang menjadi pengembang backend dan membangun CAD 2D cepat dan gratis yang selalu ia inginkan. Tanpa akun, tanpa unggahan, tanpa server.',
+    desc: 'KulmanLab adalah proyek satu orang: insinyur sipil yang menjadi pengembang backend dan membangun CAD 2D cepat dan gratis yang selalu ia inginkan. Tanpa akun, tanpa server.',
     heading: 'Tentang KulmanLab',
     subtitle: 'Proyek satu orang, dibangun tanpa terburu-buru.',
     sections: [
@@ -470,7 +470,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: 'Seperti apa seharusnya alat CAD menurut saya',
         ps: [
-          'Gratis, instan, dan privat. KulmanLab tidak punya akun, tidak ada unggahan, dan tidak ada server di baliknya — gambar Anda diproses dan disimpan sepenuhnya di perangkat Anda sendiri, dan aplikasi tetap bekerja secara offline. Tidak ada yang diinstal, tidak ada langganan, tidak ada yang diserahkan. Detailnya ada di <a href="/id/privacy/">kebijakan privasi</a>, yang singkat karena memang hampir tidak ada yang perlu diceritakan.',
+          'Gratis, instan, dan privat. KulmanLab tidak punya akun, dan gambar Anda diproses serta disimpan di perangkat Anda sendiri. Tidak ada yang diunggah kecuali Anda memilih menyimpan atau membagikannya melalui Google Drive. Tidak ada yang diinstal, tidak ada langganan, tidak ada yang diserahkan. Detailnya ada di <a href="/id/privacy/">kebijakan privasi</a>, yang singkat karena memang hampir tidak ada yang perlu diceritakan.',
           'Ini sengaja dibuat sebagai alat yang fokus: penggambaran 2D cepat dengan terminal perintah, layer, dimensi, dan impor/ekspor DXF yang jujur — bukan pengganti paket CAD desktop lengkap. Jika Anda memotong benda dengan mesin CNC atau laser, atau butuh sketsa teknis cepat untuk laporan praktikum, alat ini dibuat untuk Anda.',
         ],
       },
@@ -491,7 +491,7 @@ export const aboutContent: Record<string, AboutContent> = {
 
   ja: {
     title: 'KulmanLab について — 無料ブラウザ CAD の背景にある物語',
-    desc: 'KulmanLab は個人プロジェクトです。バックエンド開発者に転身した土木エンジニアが、ずっと欲しかった高速・無料の 2D CAD を作っています。アカウント不要、アップロードなし、サーバーなし。',
+    desc: 'KulmanLab は個人プロジェクトです。バックエンド開発者に転身した土木エンジニアが、ずっと欲しかった高速・無料の 2D CAD を作っています。アカウント不要、サーバーなし。',
     heading: 'KulmanLab について',
     subtitle: 'ひとりで、じっくり作っているプロジェクト。',
     sections: [
@@ -510,7 +510,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: 'CAD ツールはこうあるべきだと思う',
         ps: [
-          '無料で、すぐ使えて、プライベートであること。KulmanLab にはアカウントもアップロードも、背後のサーバーもありません。図面はすべてあなたのデバイス上で処理・保存され、アプリはオフラインでも動き続けます。インストールするものも、購読するものも、差し出すものもありません。詳しくは<a href="/ja/privacy/">プライバシーポリシー</a>を——本当に語ることが少ないので、短い文書です。',
+          '無料で、すぐ使えて、プライベートであること。KulmanLab にアカウントはなく、図面はあなたのデバイス上で処理・保存されます。Google ドライブでの保存や共有を選ばない限り、何もアップロードされません。インストールするものも、購読するものも、差し出すものもありません。詳しくは<a href="/ja/privacy/">プライバシーポリシー</a>を——本当に語ることが少ないので、短い文書です。',
           '意図的に的を絞ったツールです。コマンドターミナル、レイヤー、寸法、誠実な DXF 入出力を備えた高速な 2D 製図——フル機能のデスクトップ CAD スイートの代替ではありません。CNC やレーザー加工機で部品を切り出す人、実験レポート用に技術スケッチを手早く描きたい人のために作られています。',
         ],
       },
@@ -531,7 +531,7 @@ export const aboutContent: Record<string, AboutContent> = {
 
   pl: {
     title: 'O KulmanLab — historia darmowego CAD-a w przeglądarce',
-    desc: 'KulmanLab to projekt jednej osoby: inżyniera budownictwa, który został programistą backendu i buduje szybki, darmowy CAD 2D, o jakim zawsze marzył. Bez kont, bez wysyłania plików, bez serwerów.',
+    desc: 'KulmanLab to projekt jednej osoby: inżyniera budownictwa, który został programistą backendu i buduje szybki, darmowy CAD 2D, o jakim zawsze marzył. Bez kont, bez serwerów.',
     heading: 'O KulmanLab',
     subtitle: 'Projekt jednej osoby, budowany bez pośpiechu.',
     sections: [
@@ -550,7 +550,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: 'Jakie moim zdaniem powinno być narzędzie CAD',
         ps: [
-          'Darmowe, natychmiastowe i prywatne. KulmanLab nie ma kont, wysyłania plików ani serwera — Twoje rysunki są przetwarzane i przechowywane w całości na Twoim urządzeniu, a aplikacja działa także offline. Nic do instalowania, żadnych subskrypcji, niczego nie trzeba oddawać. Szczegóły znajdziesz w <a href="/pl/privacy/">polityce prywatności</a> — jest krótka, bo naprawdę niewiele jest do opowiedzenia.',
+          'Darmowe, natychmiastowe i prywatne. KulmanLab nie ma kont, a Twoje rysunki są przetwarzane i przechowywane na Twoim urządzeniu. Nic nie jest przesyłane, chyba że zdecydujesz się zapisać lub udostępnić to przez Google Drive. Nic do instalowania, żadnych subskrypcji, niczego nie trzeba oddawać. Szczegóły znajdziesz w <a href="/pl/privacy/">polityce prywatności</a> — jest krótka, bo naprawdę niewiele jest do opowiedzenia.',
           'To celowo wyspecjalizowane narzędzie: szybkie kreślenie 2D z terminalem poleceń, warstwami, wymiarami i uczciwym importem/eksportem DXF — a nie zamiennik pełnego desktopowego pakietu CAD. Jeśli wycinasz elementy na maszynach CNC lub laserowych albo potrzebujesz szybkich szkiców technicznych do sprawozdania z laboratorium, powstało z myślą o Tobie.',
         ],
       },
@@ -571,7 +571,7 @@ export const aboutContent: Record<string, AboutContent> = {
 
   ko: {
     title: 'KulmanLab 소개 — 무료 브라우저 CAD 뒤에 숨은 이야기',
-    desc: 'KulmanLab은 1인 프로젝트입니다. 백엔드 개발자가 된 토목 엔지니어가 늘 원하던 빠르고 무료인 2D CAD를 만들고 있습니다. 계정 없음, 업로드 없음, 서버 없음.',
+    desc: 'KulmanLab은 1인 프로젝트입니다. 백엔드 개발자가 된 토목 엔지니어가 늘 원하던 빠르고 무료인 2D CAD를 만들고 있습니다. 계정 없음, 서버 없음.',
     heading: 'KulmanLab 소개',
     subtitle: '한 사람이 서두르지 않고 만들어 가는 프로젝트.',
     sections: [
@@ -590,7 +590,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: '제가 생각하는 CAD 도구의 모습',
         ps: [
-          '무료이고, 즉시 쓸 수 있고, 프라이버시를 지키는 것. KulmanLab에는 계정도, 업로드도, 뒤에서 돌아가는 서버도 없습니다. 도면은 전부 사용자 기기에서 처리되고 저장되며, 앱은 오프라인에서도 계속 작동합니다. 설치할 것도, 구독할 것도, 넘겨줄 것도 없습니다. 자세한 내용은 <a href="/ko/privacy/">개인정보 처리방침</a>에 있습니다 — 정말로 말할 게 별로 없어서 짧습니다.',
+          '무료이고, 즉시 쓸 수 있고, 프라이버시를 지키는 것. KulmanLab에는 계정이 없으며, 도면은 사용자 기기에서 처리되고 저장됩니다. Google Drive로 저장하거나 공유하기로 선택하지 않는 한 아무것도 업로드되지 않습니다. 설치할 것도, 구독할 것도, 넘겨줄 것도 없습니다. 자세한 내용은 <a href="/ko/privacy/">개인정보 처리방침</a>에 있습니다 — 정말로 말할 게 별로 없어서 짧습니다.',
           '의도적으로 집중된 도구입니다. 명령 터미널, 레이어, 치수, 정직한 DXF 가져오기/내보내기를 갖춘 빠른 2D 제도 — 완전한 데스크톱 CAD 제품군의 대체재가 아닙니다. CNC나 레이저 가공기로 부품을 자르거나, 실험 보고서용 기술 스케치를 빠르게 그려야 한다면, 바로 당신을 위해 만들어졌습니다.',
         ],
       },
@@ -611,7 +611,7 @@ export const aboutContent: Record<string, AboutContent> = {
 
   vi: {
     title: 'Về KulmanLab — câu chuyện đằng sau CAD miễn phí trên trình duyệt',
-    desc: 'KulmanLab là dự án của một người: một kỹ sư xây dựng chuyển nghề làm lập trình viên backend, xây dựng công cụ CAD 2D nhanh, miễn phí mà anh luôn mong muốn. Không tài khoản, không tải lên, không máy chủ.',
+    desc: 'KulmanLab là dự án của một người: một kỹ sư xây dựng chuyển nghề làm lập trình viên backend, xây dựng công cụ CAD 2D nhanh, miễn phí mà anh luôn mong muốn. Không tài khoản, không máy chủ.',
     heading: 'Về KulmanLab',
     subtitle: 'Dự án của một người, được xây dựng không vội vàng.',
     sections: [
@@ -630,7 +630,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: 'Tôi tin một công cụ CAD nên như thế nào',
         ps: [
-          'Miễn phí, tức thì và riêng tư. KulmanLab không có tài khoản, không tải lên, không máy chủ phía sau — bản vẽ của bạn được xử lý và lưu trữ hoàn toàn trên thiết bị của bạn, và ứng dụng vẫn hoạt động khi ngoại tuyến. Không phải cài gì, không phải đăng ký gì, không phải giao nộp gì. Chi tiết nằm trong <a href="/vi/privacy/">chính sách quyền riêng tư</a> — nó ngắn vì thật sự chẳng có mấy điều để kể.',
+          'Miễn phí, tức thì và riêng tư. KulmanLab không có tài khoản, và bản vẽ của bạn được xử lý và lưu trữ trên thiết bị của bạn. Không có gì được tải lên trừ khi bạn chọn lưu hoặc chia sẻ qua Google Drive. Không phải cài gì, không phải đăng ký gì, không phải giao nộp gì. Chi tiết nằm trong <a href="/vi/privacy/">chính sách quyền riêng tư</a> — nó ngắn vì thật sự chẳng có mấy điều để kể.',
           'Đây là công cụ có chủ đích tập trung: vẽ 2D nhanh với terminal lệnh, lớp (layer), kích thước và nhập/xuất DXF trung thực — không phải sản phẩm thay thế cho một bộ CAD đầy đủ trên máy tính. Nếu bạn cắt vật liệu bằng máy CNC hay laser, hoặc cần phác thảo kỹ thuật nhanh cho báo cáo thí nghiệm, nó được làm ra dành cho bạn.',
         ],
       },
@@ -651,7 +651,7 @@ export const aboutContent: Record<string, AboutContent> = {
 
   th: {
     title: 'เกี่ยวกับ KulmanLab — เรื่องราวเบื้องหลัง CAD ฟรีในเบราว์เซอร์',
-    desc: 'KulmanLab คือโปรเจกต์ของคนคนเดียว: วิศวกรโยธาที่ผันตัวมาเป็นนักพัฒนา backend และกำลังสร้าง CAD 2D ที่รวดเร็วและฟรีอย่างที่เขาต้องการมาตลอด ไม่มีบัญชี ไม่มีการอัปโหลด ไม่มีเซิร์ฟเวอร์',
+    desc: 'KulmanLab คือโปรเจกต์ของคนคนเดียว: วิศวกรโยธาที่ผันตัวมาเป็นนักพัฒนา backend และกำลังสร้าง CAD 2D ที่รวดเร็วและฟรีอย่างที่เขาต้องการมาตลอด ไม่มีบัญชี ไม่มีเซิร์ฟเวอร์',
     heading: 'เกี่ยวกับ KulmanLab',
     subtitle: 'โปรเจกต์ของคนคนเดียว ค่อย ๆ สร้างอย่างไม่รีบร้อน',
     sections: [
@@ -670,7 +670,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: 'เครื่องมือ CAD ควรเป็นอย่างไรในความคิดของผม',
         ps: [
-          'ฟรี ใช้ได้ทันที และเป็นส่วนตัว KulmanLab ไม่มีบัญชี ไม่มีการอัปโหลด และไม่มีเซิร์ฟเวอร์อยู่เบื้องหลัง — แบบเขียนของคุณถูกประมวลผลและจัดเก็บทั้งหมดบนอุปกรณ์ของคุณเอง และแอปยังทำงานแบบออฟไลน์ได้ ไม่ต้องติดตั้งอะไร ไม่ต้องสมัครสมาชิกอะไร ไม่ต้องมอบอะไรให้ใคร รายละเอียดอยู่ใน<a href="/th/privacy/">นโยบายความเป็นส่วนตัว</a> ซึ่งสั้นมากเพราะแทบไม่มีอะไรต้องเล่าจริง ๆ',
+          'ฟรี ใช้ได้ทันที และเป็นส่วนตัว KulmanLab ไม่มีบัญชี และแบบเขียนของคุณถูกประมวลผลและจัดเก็บบนอุปกรณ์ของคุณเอง จะไม่มีสิ่งใดถูกอัปโหลด เว้นแต่คุณเลือกบันทึกหรือแชร์ผ่าน Google ไดรฟ์ ไม่ต้องติดตั้งอะไร ไม่ต้องสมัครสมาชิกอะไร ไม่ต้องมอบอะไรให้ใคร รายละเอียดอยู่ใน<a href="/th/privacy/">นโยบายความเป็นส่วนตัว</a> ซึ่งสั้นมากเพราะแทบไม่มีอะไรต้องเล่าจริง ๆ',
           'มันตั้งใจให้เป็นเครื่องมือที่โฟกัส: เขียนแบบ 2D อย่างรวดเร็วด้วยเทอร์มินัลคำสั่ง เลเยอร์ เส้นบอกขนาด และการนำเข้า/ส่งออก DXF ที่ตรงไปตรงมา — ไม่ใช่สิ่งทดแทนชุดซอฟต์แวร์ CAD เดสก์ท็อปเต็มรูปแบบ ถ้าคุณตัดชิ้นงานด้วยเครื่อง CNC หรือเลเซอร์ หรือต้องการภาพร่างทางเทคนิคอย่างรวดเร็วสำหรับรายงานแล็บ มันถูกสร้างมาเพื่อคุณ',
         ],
       },
@@ -691,7 +691,7 @@ export const aboutContent: Record<string, AboutContent> = {
 
   ms: {
     title: 'Perihal KulmanLab — kisah di sebalik CAD percuma dalam pelayar',
-    desc: 'KulmanLab ialah projek seorang diri: jurutera awam yang menjadi pembangun backend, membina CAD 2D yang pantas dan percuma yang selama ini diimpikannya. Tiada akaun, tiada muat naik, tiada pelayan.',
+    desc: 'KulmanLab ialah projek seorang diri: jurutera awam yang menjadi pembangun backend, membina CAD 2D yang pantas dan percuma yang selama ini diimpikannya. Tiada akaun, tiada pelayan.',
     heading: 'Perihal KulmanLab',
     subtitle: 'Projek seorang diri, dibina tanpa tergesa-gesa.',
     sections: [
@@ -710,7 +710,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: 'Bagaimana alat CAD sepatutnya, pada pendapat saya',
         ps: [
-          'Percuma, serta-merta dan peribadi. KulmanLab tiada akaun, tiada muat naik dan tiada pelayan di belakangnya — lukisan anda diproses dan disimpan sepenuhnya pada peranti anda sendiri, dan aplikasi terus berfungsi di luar talian. Tiada apa yang perlu dipasang, tiada langganan, tiada apa yang perlu diserahkan. Butirannya ada dalam <a href="/ms/privacy/">dasar privasi</a>, yang ringkas kerana memang tidak banyak yang perlu diceritakan.',
+          'Percuma, serta-merta dan peribadi. KulmanLab tiada akaun, dan lukisan anda diproses serta disimpan pada peranti anda sendiri. Tiada apa yang dimuat naik melainkan anda memilih untuk menyimpan atau berkongsinya melalui Google Drive. Tiada apa yang perlu dipasang, tiada langganan, tiada apa yang perlu diserahkan. Butirannya ada dalam <a href="/ms/privacy/">dasar privasi</a>, yang ringkas kerana memang tidak banyak yang perlu diceritakan.',
           'Ia sengaja dibuat sebagai alat yang fokus: lukisan 2D pantas dengan terminal perintah, lapisan, dimensi dan import/eksport DXF yang jujur — bukan pengganti suite CAD desktop yang lengkap. Jika anda memotong bahan dengan mesin CNC atau laser, atau memerlukan lakaran teknikal pantas untuk laporan makmal, ia dibina untuk anda.',
         ],
       },
@@ -731,7 +731,7 @@ export const aboutContent: Record<string, AboutContent> = {
 
   bn: {
     title: 'KulmanLab সম্পর্কে — ব্রাউজারের বিনামূল্যের CAD-এর পেছনের গল্প',
-    desc: 'KulmanLab এক ব্যক্তির প্রকল্প: ব্যাকএন্ড ডেভেলপার হয়ে ওঠা এক পুরকৌশলী, যিনি সেই দ্রুত, বিনামূল্যের 2D CAD তৈরি করছেন যা তিনি সবসময় চেয়েছিলেন। কোনো অ্যাকাউন্ট নেই, আপলোড নেই, সার্ভার নেই।',
+    desc: 'KulmanLab এক ব্যক্তির প্রকল্প: ব্যাকএন্ড ডেভেলপার হয়ে ওঠা এক পুরকৌশলী, যিনি সেই দ্রুত, বিনামূল্যের 2D CAD তৈরি করছেন যা তিনি সবসময় চেয়েছিলেন। কোনো অ্যাকাউন্ট নেই, সার্ভার নেই।',
     heading: 'KulmanLab সম্পর্কে',
     subtitle: 'এক ব্যক্তির প্রকল্প, ধীরে-সুস্থে গড়ে তোলা।',
     sections: [
@@ -750,7 +750,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: 'আমার মতে CAD টুল যেমন হওয়া উচিত',
         ps: [
-          'বিনামূল্যের, তাৎক্ষণিক এবং গোপনীয়তা-বান্ধব। KulmanLab-এ অ্যাকাউন্ট নেই, আপলোড নেই, পেছনে সার্ভারও নেই — আপনার অঙ্কন সম্পূর্ণ আপনার নিজের ডিভাইসে প্রক্রিয়া ও সংরক্ষণ হয়, আর অ্যাপটি অফলাইনেও চলতে থাকে। ইনস্টল করার কিছু নেই, সাবস্ক্রাইব করার কিছু নেই, কাউকে কিছু দেওয়ারও নেই। বিস্তারিত <a href="/bn/privacy/">গোপনীয়তা নীতিতে</a> — সেটি ছোট, কারণ বলার মতো সত্যিই বেশি কিছু নেই।',
+          'বিনামূল্যের, তাৎক্ষণিক এবং গোপনীয়তা-বান্ধব। KulmanLab-এ কোনো অ্যাকাউন্ট নেই, আর আপনার অঙ্কন আপনার নিজের ডিভাইসে প্রক্রিয়া ও সংরক্ষণ হয়। আপনি Google Drive-এর মাধ্যমে সংরক্ষণ বা শেয়ার করতে না চাইলে কিছুই আপলোড হয় না। ইনস্টল করার কিছু নেই, সাবস্ক্রাইব করার কিছু নেই, কাউকে কিছু দেওয়ারও নেই। বিস্তারিত <a href="/bn/privacy/">গোপনীয়তা নীতিতে</a> — সেটি ছোট, কারণ বলার মতো সত্যিই বেশি কিছু নেই।',
           'এটি ইচ্ছাকৃতভাবে একটি ফোকাসড টুল: কমান্ড টার্মিনাল, লেয়ার, ডাইমেনশন আর সৎ DXF আমদানি/রপ্তানিসহ দ্রুত 2D ড্রাফটিং — কোনো পূর্ণাঙ্গ ডেস্কটপ CAD স্যুটের বিকল্প নয়। আপনি যদি CNC বা লেজার মেশিনে জিনিস কাটেন, কিংবা ল্যাব রিপোর্টের জন্য দ্রুত প্রযুক্তিগত স্কেচ দরকার হয়, এটি আপনার কথা ভেবেই তৈরি।',
         ],
       },
@@ -771,7 +771,7 @@ export const aboutContent: Record<string, AboutContent> = {
 
   sw: {
     title: 'Kuhusu KulmanLab — hadithi nyuma ya CAD ya bure kwenye kivinjari',
-    desc: 'KulmanLab ni mradi wa mtu mmoja: mhandisi wa ujenzi aliyegeuka mtengenezaji wa backend, akijenga CAD ya 2D ya haraka na ya bure aliyoitamani siku zote. Hakuna akaunti, hakuna kupakia, hakuna seva.',
+    desc: 'KulmanLab ni mradi wa mtu mmoja: mhandisi wa ujenzi aliyegeuka mtengenezaji wa backend, akijenga CAD ya 2D ya haraka na ya bure aliyoitamani siku zote. Hakuna akaunti, hakuna seva.',
     heading: 'Kuhusu KulmanLab',
     subtitle: 'Mradi wa mtu mmoja, uliojengwa bila haraka.',
     sections: [
@@ -790,7 +790,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: 'Ninavyoamini chombo cha CAD kinapaswa kuwa',
         ps: [
-          'Bure, cha papo hapo, na cha faragha. KulmanLab haina akaunti, haina upakiaji, wala seva nyuma yake — michoro yako inachakatwa na kuhifadhiwa kikamilifu kwenye kifaa chako mwenyewe, na programu inaendelea kufanya kazi bila mtandao. Hakuna cha kusakinisha, hakuna cha kujiunga, hakuna cha kukabidhi. Maelezo yako katika <a href="/sw/privacy/">sera ya faragha</a>, ambayo ni fupi kwa sababu kwa kweli hakuna mengi ya kusimulia.',
+          'Bure, cha papo hapo, na cha faragha. KulmanLab haina akaunti, na michoro yako inachakatwa na kuhifadhiwa kwenye kifaa chako mwenyewe. Hakuna kinachopakiwa isipokuwa uchague kukihifadhi au kukishiriki kupitia Google Drive. Hakuna cha kusakinisha, hakuna cha kujiunga, hakuna cha kukabidhi. Maelezo yako katika <a href="/sw/privacy/">sera ya faragha</a>, ambayo ni fupi kwa sababu kwa kweli hakuna mengi ya kusimulia.',
           'Ni chombo kilicholengwa kwa makusudi: uchoraji wa 2D wa haraka wenye terminali ya amri, tabaka, vipimo, na uingizaji/utoaji wa DXF wa uaminifu — si mbadala wa kifurushi kamili cha CAD cha kompyuta. Ikiwa unakata vitu kwa mashine za CNC au leza, au unahitaji michoro ya kiufundi ya haraka kwa ripoti ya maabara, kilijengwa kwa ajili yako.',
         ],
       },
@@ -811,7 +811,7 @@ export const aboutContent: Record<string, AboutContent> = {
 
   ur: {
     title: 'KulmanLab کا تعارف — براؤزر کے مفت CAD کے پیچھے کی کہانی',
-    desc: 'KulmanLab ایک فرد کا منصوبہ ہے: ایک سول انجینئر جو بیک اینڈ ڈیویلپر بنا اور وہ تیز، مفت 2D CAD بنا رہا ہے جس کی اسے ہمیشہ خواہش تھی۔ نہ اکاؤنٹ، نہ اپ لوڈ، نہ سرور۔',
+    desc: 'KulmanLab ایک فرد کا منصوبہ ہے: ایک سول انجینئر جو بیک اینڈ ڈیویلپر بنا اور وہ تیز، مفت 2D CAD بنا رہا ہے جس کی اسے ہمیشہ خواہش تھی۔ نہ اکاؤنٹ، نہ سرور۔',
     heading: 'KulmanLab کا تعارف',
     subtitle: 'ایک فرد کا منصوبہ، بغیر جلد بازی کے بنایا گیا۔',
     sections: [
@@ -830,7 +830,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: 'میرے خیال میں CAD ٹول کیسا ہونا چاہیے',
         ps: [
-          'مفت، فوری اور نجی۔ KulmanLab میں نہ اکاؤنٹ ہیں، نہ اپ لوڈ، نہ پیچھے کوئی سرور — آپ کی ڈرائنگز مکمل طور پر آپ کے اپنے آلے پر پروسیس اور محفوظ ہوتی ہیں، اور ایپ آف لائن بھی چلتی رہتی ہے۔ نہ کچھ انسٹال کرنا، نہ کسی سبسکرپشن کی ضرورت، نہ کچھ حوالے کرنا۔ تفصیلات <a href="/ur/privacy/">رازداری کی پالیسی</a> میں ہیں — وہ مختصر ہے، کیونکہ بتانے کو واقعی بہت کم ہے۔',
+          'مفت، فوری اور نجی۔ KulmanLab میں کوئی اکاؤنٹ نہیں، اور آپ کی ڈرائنگز آپ کے اپنے آلے پر پروسیس اور محفوظ ہوتی ہیں۔ جب تک آپ Google Drive کے ذریعے محفوظ یا شیئر کرنا نہ چاہیں، کچھ بھی اپ لوڈ نہیں ہوتا۔ نہ کچھ انسٹال کرنا، نہ کسی سبسکرپشن کی ضرورت، نہ کچھ حوالے کرنا۔ تفصیلات <a href="/ur/privacy/">رازداری کی پالیسی</a> میں ہیں — وہ مختصر ہے، کیونکہ بتانے کو واقعی بہت کم ہے۔',
           'یہ جان بوجھ کر ایک مرکوز اوزار ہے: کمانڈ ٹرمینل، لیئرز، ڈائمینشنز اور ایمان دار DXF درآمد/برآمد کے ساتھ تیز 2D ڈرافٹنگ — کسی مکمل ڈیسک ٹاپ CAD سوٹ کا متبادل نہیں۔ اگر آپ CNC یا لیزر مشینوں پر چیزیں کاٹتے ہیں، یا لیب رپورٹ کے لیے جلدی تکنیکی خاکے چاہییں، تو یہ آپ ہی کے لیے بنایا گیا ہے۔',
         ],
       },
@@ -851,7 +851,7 @@ export const aboutContent: Record<string, AboutContent> = {
 
   el: {
     title: 'Σχετικά με το KulmanLab — η ιστορία του δωρεάν CAD',
-    desc: 'Το KulmanLab είναι έργο ενός ανθρώπου: ενός πολιτικού μηχανικού που έγινε backend developer και φτιάχνει το γρήγορο, δωρεάν 2D CAD που πάντα ήθελε. Χωρίς λογαριασμούς, χωρίς μεταφορτώσεις, χωρίς διακομιστές.',
+    desc: 'Το KulmanLab είναι έργο ενός ανθρώπου: ενός πολιτικού μηχανικού που έγινε backend developer και φτιάχνει το γρήγορο, δωρεάν 2D CAD που πάντα ήθελε. Χωρίς λογαριασμούς, χωρίς διακομιστές.',
     heading: 'Σχετικά με το KulmanLab',
     subtitle: 'Έργο ενός ανθρώπου, χτισμένο χωρίς βιασύνη.',
     sections: [
@@ -870,7 +870,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: 'Πώς πιστεύω ότι πρέπει να είναι ένα εργαλείο CAD',
         ps: [
-          'Δωρεάν, άμεσο και ιδιωτικό. Το KulmanLab δεν έχει λογαριασμούς, μεταφορτώσεις ούτε διακομιστή από πίσω — τα σχέδιά σας επεξεργάζονται και αποθηκεύονται εξ ολοκλήρου στη δική σας συσκευή, και η εφαρμογή συνεχίζει να λειτουργεί εκτός σύνδεσης. Τίποτα για εγκατάσταση, τίποτα για συνδρομή, τίποτα να παραδώσετε. Οι λεπτομέρειες βρίσκονται στην <a href="/el/privacy/">πολιτική απορρήτου</a>, που είναι σύντομη επειδή ειλικρινά δεν υπάρχουν πολλά να πούμε.',
+          'Δωρεάν, άμεσο και ιδιωτικό. Το KulmanLab δεν έχει λογαριασμούς, και τα σχέδιά σας επεξεργάζονται και αποθηκεύονται στη δική σας συσκευή. Τίποτα δεν ανεβαίνει, εκτός αν επιλέξετε να το αποθηκεύσετε ή να το μοιραστείτε μέσω Google Drive. Τίποτα για εγκατάσταση, τίποτα για συνδρομή, τίποτα να παραδώσετε. Οι λεπτομέρειες βρίσκονται στην <a href="/el/privacy/">πολιτική απορρήτου</a>, που είναι σύντομη επειδή ειλικρινά δεν υπάρχουν πολλά να πούμε.',
           'Είναι σκόπιμα ένα εστιασμένο εργαλείο: γρήγορη 2D σχεδίαση με τερματικό εντολών, επίπεδα, διαστάσεις και έντιμη εισαγωγή/εξαγωγή DXF — όχι αντικαταστάτης μιας πλήρους σουίτας CAD υπολογιστή. Αν κόβετε κομμάτια σε μηχανές CNC ή λέιζερ, ή χρειάζεστε γρήγορα τεχνικά σκίτσα για μια εργαστηριακή αναφορά, φτιάχτηκε για εσάς.',
         ],
       },
@@ -891,7 +891,7 @@ export const aboutContent: Record<string, AboutContent> = {
 
   pa: {
     title: 'KulmanLab ਬਾਰੇ — ਮੁਫ਼ਤ ਬ੍ਰਾਊਜ਼ਰ CAD ਦੇ ਪਿੱਛੇ ਦੀ ਕਹਾਣੀ',
-    desc: 'KulmanLab ਇੱਕ ਵਿਅਕਤੀ ਦਾ ਪ੍ਰੋਜੈਕਟ ਹੈ: ਬੈਕਐਂਡ ਡਿਵੈਲਪਰ ਬਣਿਆ ਇੱਕ ਸਿਵਲ ਇੰਜੀਨੀਅਰ, ਜੋ ਉਹ ਤੇਜ਼, ਮੁਫ਼ਤ 2D CAD ਬਣਾ ਰਿਹਾ ਹੈ ਜੋ ਉਸਨੂੰ ਹਮੇਸ਼ਾ ਚਾਹੀਦਾ ਸੀ। ਨਾ ਖਾਤੇ, ਨਾ ਅੱਪਲੋਡ, ਨਾ ਸਰਵਰ।',
+    desc: 'KulmanLab ਇੱਕ ਵਿਅਕਤੀ ਦਾ ਪ੍ਰੋਜੈਕਟ ਹੈ: ਬੈਕਐਂਡ ਡਿਵੈਲਪਰ ਬਣਿਆ ਇੱਕ ਸਿਵਲ ਇੰਜੀਨੀਅਰ, ਜੋ ਉਹ ਤੇਜ਼, ਮੁਫ਼ਤ 2D CAD ਬਣਾ ਰਿਹਾ ਹੈ ਜੋ ਉਸਨੂੰ ਹਮੇਸ਼ਾ ਚਾਹੀਦਾ ਸੀ। ਨਾ ਖਾਤੇ, ਨਾ ਸਰਵਰ।',
     heading: 'KulmanLab ਬਾਰੇ',
     subtitle: 'ਇੱਕ ਵਿਅਕਤੀ ਦਾ ਪ੍ਰੋਜੈਕਟ, ਬਿਨਾਂ ਕਾਹਲੀ ਦੇ ਬਣਾਇਆ ਗਿਆ।',
     sections: [
@@ -910,7 +910,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: 'ਮੇਰੇ ਖਿਆਲ ਵਿੱਚ CAD ਟੂਲ ਕਿਹੋ ਜਿਹਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ',
         ps: [
-          'ਮੁਫ਼ਤ, ਤੁਰੰਤ ਅਤੇ ਨਿੱਜੀ। KulmanLab ਵਿੱਚ ਨਾ ਖਾਤੇ ਹਨ, ਨਾ ਅੱਪਲੋਡ, ਨਾ ਪਿੱਛੇ ਕੋਈ ਸਰਵਰ — ਤੁਹਾਡੀਆਂ ਡਰਾਇੰਗਾਂ ਪੂਰੀ ਤਰ੍ਹਾਂ ਤੁਹਾਡੀ ਆਪਣੀ ਡਿਵਾਈਸ ਤੇ ਪ੍ਰੋਸੈਸ ਅਤੇ ਸਟੋਰ ਹੁੰਦੀਆਂ ਹਨ, ਅਤੇ ਐਪ ਔਫਲਾਈਨ ਵੀ ਚੱਲਦੀ ਰਹਿੰਦੀ ਹੈ। ਕੁਝ ਇੰਸਟਾਲ ਨਹੀਂ ਕਰਨਾ, ਕੋਈ ਸਬਸਕ੍ਰਿਪਸ਼ਨ ਨਹੀਂ, ਕੁਝ ਸੌਂਪਣਾ ਨਹੀਂ। ਵੇਰਵੇ <a href="/pa/privacy/">ਪਰਦੇਦਾਰੀ ਨੀਤੀ</a> ਵਿੱਚ ਹਨ — ਉਹ ਛੋਟੀ ਹੈ, ਕਿਉਂਕਿ ਦੱਸਣ ਲਈ ਸੱਚਮੁੱਚ ਬਹੁਤ ਘੱਟ ਹੈ।',
+          'ਮੁਫ਼ਤ, ਤੁਰੰਤ ਅਤੇ ਨਿੱਜੀ। KulmanLab ਵਿੱਚ ਕੋਈ ਖਾਤਾ ਨਹੀਂ, ਅਤੇ ਤੁਹਾਡੀਆਂ ਡਰਾਇੰਗਾਂ ਤੁਹਾਡੀ ਆਪਣੀ ਡਿਵਾਈਸ ਤੇ ਪ੍ਰੋਸੈਸ ਅਤੇ ਸਟੋਰ ਹੁੰਦੀਆਂ ਹਨ। ਜਦੋਂ ਤੱਕ ਤੁਸੀਂ Google Drive ਰਾਹੀਂ ਸੰਭਾਲਣਾ ਜਾਂ ਸਾਂਝਾ ਕਰਨਾ ਨਾ ਚੁਣੋ, ਕੁਝ ਵੀ ਅੱਪਲੋਡ ਨਹੀਂ ਹੁੰਦਾ। ਕੁਝ ਇੰਸਟਾਲ ਨਹੀਂ ਕਰਨਾ, ਕੋਈ ਸਬਸਕ੍ਰਿਪਸ਼ਨ ਨਹੀਂ, ਕੁਝ ਸੌਂਪਣਾ ਨਹੀਂ। ਵੇਰਵੇ <a href="/pa/privacy/">ਪਰਦੇਦਾਰੀ ਨੀਤੀ</a> ਵਿੱਚ ਹਨ — ਉਹ ਛੋਟੀ ਹੈ, ਕਿਉਂਕਿ ਦੱਸਣ ਲਈ ਸੱਚਮੁੱਚ ਬਹੁਤ ਘੱਟ ਹੈ।',
           'ਇਹ ਜਾਣ-ਬੁੱਝ ਕੇ ਇੱਕ ਕੇਂਦਰਿਤ ਟੂਲ ਹੈ: ਕਮਾਂਡ ਟਰਮੀਨਲ, ਲੇਅਰਾਂ, ਮਾਪਾਂ ਅਤੇ ਇਮਾਨਦਾਰ DXF ਆਯਾਤ/ਨਿਰਯਾਤ ਨਾਲ ਤੇਜ਼ 2D ਡਰਾਫਟਿੰਗ — ਕਿਸੇ ਪੂਰੇ ਡੈਸਕਟਾਪ CAD ਸੂਟ ਦਾ ਬਦਲ ਨਹੀਂ। ਜੇ ਤੁਸੀਂ CNC ਜਾਂ ਲੇਜ਼ਰ ਮਸ਼ੀਨਾਂ ਤੇ ਚੀਜ਼ਾਂ ਕੱਟਦੇ ਹੋ, ਜਾਂ ਲੈਬ ਰਿਪੋਰਟ ਲਈ ਝਟਪਟ ਤਕਨੀਕੀ ਸਕੈਚ ਚਾਹੀਦੇ ਹਨ, ਤਾਂ ਇਹ ਤੁਹਾਡੇ ਲਈ ਹੀ ਬਣਾਇਆ ਗਿਆ ਹੈ।',
         ],
       },
@@ -931,7 +931,7 @@ export const aboutContent: Record<string, AboutContent> = {
 
   sv: {
     title: 'Om KulmanLab — historien bakom den kostnadsfria webbläsar-CAD:en',
-    desc: 'KulmanLab är ett enmansprojekt: en civilingenjör som blev backend-utvecklare och bygger den snabba, kostnadsfria 2D-CAD han alltid velat ha. Inga konton, inga uppladdningar, inga servrar.',
+    desc: 'KulmanLab är ett enmansprojekt: en civilingenjör som blev backend-utvecklare och bygger den snabba, kostnadsfria 2D-CAD han alltid velat ha. Inga konton, inga servrar.',
     heading: 'Om KulmanLab',
     subtitle: 'Ett enmansprojekt, byggt utan brådska.',
     sections: [
@@ -950,7 +950,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: 'Vad jag tycker att ett CAD-verktyg ska vara',
         ps: [
-          'Gratis, omedelbart och privat. KulmanLab har inga konton, inga uppladdningar och ingen server bakom sig — dina ritningar bearbetas och lagras helt på din egen enhet, och appen fortsätter fungera offline. Inget att installera, inget att prenumerera på, inget att lämna ifrån sig. Detaljerna finns i <a href="/sv/privacy/">integritetspolicyn</a>, som är kort eftersom det ärligt talat finns väldigt lite att berätta.',
+          'Gratis, omedelbart och privat. KulmanLab har inga konton, och dina ritningar bearbetas och lagras på din egen enhet. Ingenting laddas upp om du inte själv väljer att spara eller dela det via Google Drive. Inget att installera, inget att prenumerera på, inget att lämna ifrån sig. Detaljerna finns i <a href="/sv/privacy/">integritetspolicyn</a>, som är kort eftersom det ärligt talat finns väldigt lite att berätta.',
           'Det är medvetet ett fokuserat verktyg: snabb 2D-ritning med kommandoterminal, lager, mått och ärlig DXF-import/-export — inte en ersättning för en komplett CAD-svit på datorn. Om du skär detaljer på CNC- eller lasermaskiner, eller behöver snabba tekniska skisser till en labbrapport, byggdes det med dig i åtanke.',
         ],
       },
@@ -971,7 +971,7 @@ export const aboutContent: Record<string, AboutContent> = {
 
   tl: {
     title: 'Tungkol sa KulmanLab — ang kuwento ng libreng CAD',
-    desc: 'Ang KulmanLab ay proyekto ng isang tao: isang civil engineer na naging backend developer at gumagawa ng mabilis at libreng 2D CAD na matagal na niyang gusto. Walang account, walang upload, walang server.',
+    desc: 'Ang KulmanLab ay proyekto ng isang tao: isang civil engineer na naging backend developer at gumagawa ng mabilis at libreng 2D CAD na matagal na niyang gusto. Walang account, walang server.',
     heading: 'Tungkol sa KulmanLab',
     subtitle: 'Proyekto ng isang tao, ginawa nang dahan-dahan.',
     sections: [
@@ -990,7 +990,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: 'Kung ano dapat ang isang CAD tool, sa paniniwala ko',
         ps: [
-          'Libre, agaran, at pribado. Walang account ang KulmanLab, walang upload, at walang server sa likod nito — ang iyong mga drawing ay pinoproseso at iniimbak nang buo sa sarili mong device, at patuloy na gumagana ang app kahit offline. Walang ii-install, walang sususkribihan, walang isusuko. Nasa <a href="/tl/privacy/">patakaran sa privacy</a> ang mga detalye — maikli ito dahil talagang kaunti lang ang maikukuwento.',
+          'Libre, agaran, at pribado. Walang account ang KulmanLab, at ang iyong mga drawing ay pinoproseso at iniimbak sa sarili mong device. Walang ina-upload maliban kung pipiliin mong i-save o ibahagi ito sa pamamagitan ng Google Drive. Walang ii-install, walang sususkribihan, walang isusuko. Nasa <a href="/tl/privacy/">patakaran sa privacy</a> ang mga detalye — maikli ito dahil talagang kaunti lang ang maikukuwento.',
           'Sadya itong nakatuong tool: mabilis na 2D drafting na may command terminal, mga layer, dimensyon, at tapat na DXF import/export — hindi kapalit ng isang buong desktop na CAD suite. Kung nagpuputol ka ng mga bagay sa CNC o laser machine, o kailangan mo ng mabilis na teknikal na sketch para sa lab report, para sa iyo ito ginawa.',
         ],
       },
@@ -1011,7 +1011,7 @@ export const aboutContent: Record<string, AboutContent> = {
 
   nl: {
     title: 'Over KulmanLab — het verhaal achter de gratis browser-CAD',
-    desc: 'KulmanLab is een eenmansproject: een burgerlijk ingenieur die backend-ontwikkelaar werd en de snelle, gratis 2D-CAD bouwt die hij altijd wilde. Geen accounts, geen uploads, geen servers.',
+    desc: 'KulmanLab is een eenmansproject: een burgerlijk ingenieur die backend-ontwikkelaar werd en de snelle, gratis 2D-CAD bouwt die hij altijd wilde. Geen accounts, geen servers.',
     heading: 'Over KulmanLab',
     subtitle: 'Een eenmansproject, op de langzame manier gebouwd.',
     sections: [
@@ -1030,7 +1030,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: 'Wat ik vind dat een CAD-gereedschap moet zijn',
         ps: [
-          'Gratis, direct en privé. KulmanLab heeft geen accounts, geen uploads en geen server erachter — uw tekeningen worden volledig op uw eigen apparaat verwerkt en opgeslagen, en de app blijft offline werken. Niets te installeren, niets waarop u moet abonneren, niets om af te staan. De details staan in het <a href="/nl/privacy/">privacybeleid</a>, dat kort is omdat er echt weinig te vertellen valt.',
+          'Gratis, direct en privé. KulmanLab heeft geen accounts, en uw tekeningen worden op uw eigen apparaat verwerkt en opgeslagen. Er wordt niets geüpload, tenzij u ervoor kiest het via Google Drive op te slaan of te delen. Niets te installeren, niets waarop u moet abonneren, niets om af te staan. De details staan in het <a href="/nl/privacy/">privacybeleid</a>, dat kort is omdat er echt weinig te vertellen valt.',
           'Het is bewust een gericht gereedschap: snel 2D-tekenwerk met een opdrachtterminal, lagen, maatvoering en eerlijke DXF-import/-export — geen vervanging voor een volledige desktop-CAD-suite. Als u dingen snijdt op CNC- of lasermachines, of snel technische schetsen nodig heeft voor een labverslag, is het met u in gedachten gebouwd.',
         ],
       },
@@ -1051,7 +1051,7 @@ export const aboutContent: Record<string, AboutContent> = {
 
   he: {
     title: 'אודות KulmanLab — הסיפור מאחורי ה-CAD החינמי בדפדפן',
-    desc: 'KulmanLab הוא פרויקט של אדם אחד: מהנדס אזרחי שהפך למפתח backend ובונה את ה-CAD הדו-ממדי המהיר והחינמי שתמיד רצה. ללא חשבונות, ללא העלאות, ללא שרתים.',
+    desc: 'KulmanLab הוא פרויקט של אדם אחד: מהנדס אזרחי שהפך למפתח backend ובונה את ה-CAD הדו-ממדי המהיר והחינמי שתמיד רצה. ללא חשבונות, ללא שרתים.',
     heading: 'אודות KulmanLab',
     subtitle: 'פרויקט של אדם אחד, שנבנה בקצב איטי.',
     sections: [
@@ -1070,7 +1070,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: 'מה אני מאמין שכלי CAD צריך להיות',
         ps: [
-          'חינמי, מיידי ופרטי. ל-KulmanLab אין חשבונות, אין העלאות ואין שרת מאחוריו — השרטוטים שלכם מעובדים ונשמרים לחלוטין על המכשיר שלכם, והאפליקציה ממשיכה לפעול גם ללא חיבור לאינטרנט. אין מה להתקין, אין למה להירשם, אין מה למסור. הפרטים נמצאים ב<a href="/he/privacy/">מדיניות הפרטיות</a>, שהיא קצרה כי באמת אין הרבה לספר.',
+          'חינמי, מיידי ופרטי. ל-KulmanLab אין חשבונות, והשרטוטים שלכם מעובדים ונשמרים על המכשיר שלכם. שום דבר לא מועלה אלא אם תבחרו לשמור או לשתף אותו דרך Google Drive. אין מה להתקין, אין למה להירשם, אין מה למסור. הפרטים נמצאים ב<a href="/he/privacy/">מדיניות הפרטיות</a>, שהיא קצרה כי באמת אין הרבה לספר.',
           'זהו כלי ממוקד בכוונה: שרטוט דו-ממדי מהיר עם מסוף פקודות, שכבות, מידות וייבוא/ייצוא DXF כן — לא תחליף לחבילת CAD שולחנית מלאה. אם אתם חותכים דברים במכונות CNC או לייזר, או צריכים סקיצות טכניות מהירות לדוח מעבדה, הוא נבנה עם המחשבה עליכם.',
         ],
       },
@@ -1091,7 +1091,7 @@ export const aboutContent: Record<string, AboutContent> = {
 
   ha: {
     title: 'Game da KulmanLab — labarin bayan CAD ta burauza kyauta',
-    desc: 'KulmanLab aiki ne na mutum ɗaya: injiniyan gine-gine wanda ya zama mai haɓaka backend yana gina CAD na 2D mai sauri, kyauta wanda koyaushe yake so. Babu asusu, babu loda, babu uwar garke.',
+    desc: 'KulmanLab aiki ne na mutum ɗaya: injiniyan gine-gine wanda ya zama mai haɓaka backend yana gina CAD na 2D mai sauri, kyauta wanda koyaushe yake so. Babu asusu, babu uwar garke.',
     heading: 'Game da KulmanLab',
     subtitle: 'Aiki na mutum ɗaya, wanda aka gina a hankali.',
     sections: [
@@ -1110,7 +1110,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: 'Abin da nake gaskata kayan aikin CAD ya kamata ya kasance',
         ps: [
-          'Kyauta, nan take, da sirri. KulmanLab ba shi da asusu, loda, ko uwar garke a bayansa — ana sarrafa da ajiye zanen-zanenka gaba ɗaya a naʼurarka, kuma manhajar tana ci gaba da aiki ba tare da intanet ba. Babu abin da za a shigar, babu abin da za a biya kuɗi na wata-wata, babu abin da za a bayar. Cikakkun bayanai suna nan a <a href="/ha/privacy/">manufar sirri</a>, wadda take gajera domin da gaske babu abin da za a faɗa da yawa.',
+          'Kyauta, nan take, da sirri. KulmanLab ba shi da asusu, kuma ana sarrafa da ajiye zanen-zanenka a naʼurarka. Ba a loda komai sai dai idan ka zaɓi ajiye shi ko raba shi ta Google Drive. Babu abin da za a shigar, babu abin da za a biya kuɗi na wata-wata, babu abin da za a bayar. Cikakkun bayanai suna nan a <a href="/ha/privacy/">manufar sirri</a>, wadda take gajera domin da gaske babu abin da za a faɗa da yawa.',
           'Da gangan aka mayar da hankali kan wannan kayan aiki: zane na 2D mai sauri tare da tashar umarni, layers, girma-girma, da shigo/fitar da DXF na gaskiya — ba maye gurbin cikakken tsarin CAD na tebur ba. Idan kana yankan abubuwa a injinan CNC ko laser, ko kana bukatar zane-zanen fasaha masu sauri don rahoton dakin gwaje-gwaje, an gina shi da kai a zuciya.',
         ],
       },
@@ -1131,7 +1131,7 @@ export const aboutContent: Record<string, AboutContent> = {
 
   no: {
     title: 'Om KulmanLab — historien bak den gratis nettleser-CAD-en',
-    desc: 'KulmanLab er et enmannsprosjekt: en byggingeniør som ble backend-utvikler og bygger den raske, gratis 2D-CAD-en han alltid ønsket seg. Ingen kontoer, ingen opplastinger, ingen servere.',
+    desc: 'KulmanLab er et enmannsprosjekt: en byggingeniør som ble backend-utvikler og bygger den raske, gratis 2D-CAD-en han alltid ønsket seg. Ingen kontoer, ingen servere.',
     heading: 'Om KulmanLab',
     subtitle: 'Et enmannsprosjekt, bygget den langsomme veien.',
     sections: [
@@ -1150,7 +1150,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: 'Hva jeg tror et CAD-verktøy bør være',
         ps: [
-          'Gratis, øyeblikkelig og privat. KulmanLab har ingen kontoer, ingen opplastinger, og ingen server bak seg — tegningene dine behandles og lagres helt på din egen enhet, og appen fortsetter å fungere uten internett. Ingenting å installere, ingenting å abonnere på, ingenting å overlevere. Detaljene finnes i <a href="/no/privacy/">personvernerklæringen</a>, som er kort fordi det genuint er lite å fortelle.',
+          'Gratis, øyeblikkelig og privat. KulmanLab har ingen kontoer, og tegningene dine behandles og lagres på din egen enhet. Ingenting lastes opp med mindre du velger å lagre eller dele det via Google Drive. Ingenting å installere, ingenting å abonnere på, ingenting å overlevere. Detaljene finnes i <a href="/no/privacy/">personvernerklæringen</a>, som er kort fordi det genuint er lite å fortelle.',
           'Det er bevisst et fokusert verktøy: rask 2D-tegning med en kommandoterminal, lag, mål og ærlig DXF-import/eksport — ikke en erstatning for en full desktop CAD-suite. Hvis du kutter ting på CNC- eller lasermaskiner, eller trenger raske tekniske skisser til en laboratorierapport, ble det bygget med deg i tankene.',
         ],
       },
@@ -1171,7 +1171,7 @@ export const aboutContent: Record<string, AboutContent> = {
 
   da: {
     title: 'Om KulmanLab — historien bag den gratis browser-CAD',
-    desc: 'KulmanLab er et enmandsprojekt: en bygningsingeniør der blev backend-udvikler og bygger den hurtige, gratis 2D-CAD han altid ønskede sig. Ingen konti, ingen uploads, ingen servere.',
+    desc: 'KulmanLab er et enmandsprojekt: en bygningsingeniør der blev backend-udvikler og bygger den hurtige, gratis 2D-CAD han altid ønskede sig. Ingen konti, ingen servere.',
     heading: 'Om KulmanLab',
     subtitle: 'Et enmandsprojekt, bygget den langsomme vej.',
     sections: [
@@ -1190,7 +1190,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: 'Hvad jeg mener et CAD-værktøj bør være',
         ps: [
-          'Gratis, øjeblikkeligt og privat. KulmanLab har ingen konti, ingen uploads, og ingen server bag sig — dine tegninger behandles og gemmes helt på din egen enhed, og appen fortsætter med at fungere offline. Intet at installere, intet at abonnere på, intet at overdrage. Detaljerne findes i <a href="/da/privacy/">privatlivspolitikken</a>, som er kort, fordi der genuint er lidt at fortælle.',
+          'Gratis, øjeblikkeligt og privat. KulmanLab har ingen konti, og dine tegninger behandles og gemmes på din egen enhed. Intet uploades, medmindre du vælger at gemme eller dele det via Google Drive. Intet at installere, intet at abonnere på, intet at overdrage. Detaljerne findes i <a href="/da/privacy/">privatlivspolitikken</a>, som er kort, fordi der genuint er lidt at fortælle.',
           'Det er bevidst et fokuseret værktøj: hurtig 2D-tegning med en kommandoterminal, lag, mål og ærlig DXF-import/eksport — ikke en erstatning for en fuld desktop CAD-suite. Hvis du skærer ting på CNC- eller lasermaskiner, eller har brug for hurtige tekniske skitser til en laboratorierapport, blev det bygget med dig i tankerne.',
         ],
       },
@@ -1211,7 +1211,7 @@ export const aboutContent: Record<string, AboutContent> = {
 
   fi: {
     title: 'Tietoa KulmanLabista — tarina ilmaisen selain-CAD:in takana',
-    desc: 'KulmanLab on yhden hengen projekti: rakennusinsinööri, josta tuli backend-kehittäjä, rakentamassa nopeaa, ilmaista 2D-CAD:ia jota hän aina halusi. Ei tilejä, ei latauksia, ei palvelimia.',
+    desc: 'KulmanLab on yhden hengen projekti: rakennusinsinööri, josta tuli backend-kehittäjä, rakentamassa nopeaa, ilmaista 2D-CAD:ia jota hän aina halusi. Ei tilejä, ei palvelimia.',
     heading: 'Tietoa KulmanLabista',
     subtitle: 'Yhden hengen projekti, rakennettu hitaasti.',
     sections: [
@@ -1230,7 +1230,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: 'Mitä uskon CAD-työkalun tulisi olla',
         ps: [
-          'Ilmainen, välitön ja yksityinen. KulmanLabissa ei ole tilejä, latauksia, eikä palvelinta sen takana — piirustuksesi käsitellään ja tallennetaan kokonaan omalle laitteellesi, ja sovellus jatkaa toimimista offline-tilassa. Ei mitään asennettavaa, ei mitään tilattavaa, ei mitään luovutettavaa. Yksityiskohdat löytyvät <a href="/fi/privacy/">tietosuojakäytännöstä</a>, joka on lyhyt koska kerrottavaa on aidosti vähän.',
+          'Ilmainen, välitön ja yksityinen. KulmanLabissa ei ole tilejä, ja piirustuksesi käsitellään ja tallennetaan omalla laitteellasi. Mitään ei ladata verkkoon, ellet itse päätä tallentaa tai jakaa sitä Google Driven kautta. Ei mitään asennettavaa, ei mitään tilattavaa, ei mitään luovutettavaa. Yksityiskohdat löytyvät <a href="/fi/privacy/">tietosuojakäytännöstä</a>, joka on lyhyt koska kerrottavaa on aidosti vähän.',
           'Se on tarkoituksella keskittynyt työkalu: nopea 2D-suunnittelu komentoterminaalilla, tasoilla, mitoilla ja rehellisellä DXF-tuonnilla/-viennillä — ei korvike täydelle työpöytä-CAD-sarjalle. Jos leikkaat asioita CNC- tai laserkoneilla, tai tarvitset nopeita teknisiä luonnoksia laboratorioraporttiin, se rakennettiin ajatellen sinua.',
         ],
       },
@@ -1251,7 +1251,7 @@ export const aboutContent: Record<string, AboutContent> = {
 
   cs: {
     title: 'O KulmanLab — příběh za bezplatným CAD v prohlížeči',
-    desc: 'KulmanLab je projekt jednoho člověka: stavební inženýr, který se stal backendovým vývojářem, si staví rychlé a bezplatné 2D CAD, jaké vždy chtěl. Žádné účty, žádné nahrávání, žádné servery.',
+    desc: 'KulmanLab je projekt jednoho člověka: stavební inženýr, který se stal backendovým vývojářem, si staví rychlé a bezplatné 2D CAD, jaké vždy chtěl. Žádné účty, žádné servery.',
     heading: 'O KulmanLab',
     subtitle: 'Projekt jednoho člověka, budovaný pomalou cestou.',
     sections: [
@@ -1270,7 +1270,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: 'Jaký by podle mě měl CAD nástroj být',
         ps: [
-          'Bezplatný, okamžitý a soukromý. KulmanLab nemá žádné účty, žádné nahrávání a žádný server — vaše výkresy se zpracovávají a ukládají výhradně ve vašem zařízení a aplikace funguje i offline. Nic k instalaci, nic k předplacení, nic k předání. Podrobnosti jsou v <a href="/cs/privacy/">zásadách ochrany soukromí</a>, které jsou krátké, protože o čem vyprávět, opravdu moc není.',
+          'Bezplatný, okamžitý a soukromý. KulmanLab nemá žádné účty a vaše výkresy se zpracovávají a ukládají ve vašem zařízení. Nic se nenahrává, pokud se sami nerozhodnete to uložit nebo sdílet přes Google Drive. Nic k instalaci, nic k předplacení, nic k předání. Podrobnosti jsou v <a href="/cs/privacy/">zásadách ochrany soukromí</a>, které jsou krátké, protože o čem vyprávět, opravdu moc není.',
           'Je to záměrně specializovaný nástroj: rychlé 2D rýsování s příkazovým terminálem, hladinami, kótami a poctivým importem a exportem DXF — ne náhrada plnohodnotného desktopového CAD balíku. Pokud řežete na CNC nebo laserových strojích, nebo potřebujete rychlé technické skici do laboratorního protokolu, byl vytvořen právě pro vás.',
         ],
       },
@@ -1290,7 +1290,7 @@ export const aboutContent: Record<string, AboutContent> = {
   },
   lt: {
     title: 'Apie KulmanLab — istorija už nemokamo naršyklinio CAD',
-    desc: 'KulmanLab yra vieno žmogaus projektas: statybos inžinierius, tapęs backend programuotoju, kuria greitą ir nemokamą 2D CAD, apie kurį visada svajojo. Jokių paskyrų, jokių įkėlimų, jokių serverių.',
+    desc: 'KulmanLab yra vieno žmogaus projektas: statybos inžinierius, tapęs backend programuotoju, kuria greitą ir nemokamą 2D CAD, apie kurį visada svajojo. Jokių paskyrų, jokių serverių.',
     heading: 'Apie KulmanLab',
     subtitle: 'Vieno žmogaus projektas, kuriamas lėtuoju būdu.',
     sections: [
@@ -1309,7 +1309,7 @@ export const aboutContent: Record<string, AboutContent> = {
       {
         h: 'Koks, mano manymu, turi būti CAD įrankis',
         ps: [
-          'Nemokamas, momentinis ir privatus. KulmanLab neturi paskyrų, įkėlimų ir serverio — jūsų brėžiniai apdorojami ir saugomi tik jūsų įrenginyje, o programa veikia ir neprisijungus. Nieko nereikia diegti, nieko prenumeruoti, nieko atiduoti. Išsamiau — <a href="/lt/privacy/">privatumo politikoje</a>, kuri trumpa, nes iš tiesų nėra ką pasakoti.',
+          'Nemokamas, momentinis ir privatus. KulmanLab neturi paskyrų, o jūsų brėžiniai apdorojami ir saugomi jūsų pačių įrenginyje. Niekas neįkeliama, nebent patys nuspręsite tai išsaugoti ar bendrinti per „Google Drive“. Nieko nereikia diegti, nieko prenumeruoti, nieko atiduoti. Išsamiau — <a href="/lt/privacy/">privatumo politikoje</a>, kuri trumpa, nes iš tiesų nėra ką pasakoti.',
           'Tai sąmoningai specializuotas įrankis: greita 2D braižyba su komandų terminalu, sluoksniais, matmenimis ir sąžiningu DXF importu bei eksportu — ne pilno darbalaukio CAD paketo pakaitalas. Jei pjaustote CNC ar lazerinėmis staklėmis arba jums reikia greitų techninių eskizų laboratorinio darbo ataskaitai, jis sukurtas galvojant apie jus.',
         ],
       },

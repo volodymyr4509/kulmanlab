@@ -104,7 +104,7 @@ Tidak ada yang diunduh, tidak ada lisensi per mesin, dan alat yang sama di kompu
 
 ### KulmanLab
 
-Ini alat kami sendiri, jadi bacalah bagian ini dengan mengingat hal itu. KulmanLab adalah editor CAD 2D gratis yang berjalan sepenuhnya di browser. Gambar disimpan di penyimpanan lokal browser Anda, bukan di server — tidak ada yang diunggah ke mana pun.
+Ini alat kami sendiri, jadi bacalah bagian ini dengan mengingat hal itu. KulmanLab adalah editor CAD 2D gratis yang berjalan sepenuhnya di browser. Gambar disimpan di penyimpanan lokal browser Anda, bukan di server.
 
 **Kelebihan:**
 
@@ -114,7 +114,7 @@ Ini alat kami sendiri, jadi bacalah bagian ini dengan mengingat hal itu. KulmanL
 - Layer dengan bekukan, kunci, isolasi, warna, jenis garis, dan tebal garis; snap objek; penyuntingan grip dengan perpindahan tepat yang diketik.
 - Tata letak ruang kertas dengan viewport dan pengaturan halaman, lalu cetak atau ekspor ke PDF/PNG — termasuk gaya cetak monokrom dan cetak biru.
 - Perjalanan pulang pergi DXF yang utuh: teks, dimensi, leader, dan arsiran semuanya selamat melewati ekspor, bukan cuma geometri telanjang, jadi gambar beranotasi bisa dikirim balik ke pengirimnya.
-- Berkas tidak pernah meninggalkan mesin Anda, yang penting jika gambar Anda terikat perjanjian kerahasiaan. Setelah pemuatan pertama, ia bekerja luring.
+- Tidak ada yang diunggah kecuali Anda memilih menyimpan atau membagikannya melalui Google Drive. Setelah dibuka, aplikasi tetap berjalan tanpa koneksi internet.
 
 **Kekurangan:**
 

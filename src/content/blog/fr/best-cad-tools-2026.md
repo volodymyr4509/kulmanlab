@@ -104,7 +104,7 @@ Rien à télécharger, rien à licencier par machine, et le même outil sur n'im
 
 ### KulmanLab
 
-C'est notre propre outil, lisez donc cette section en le gardant à l'esprit. KulmanLab est un éditeur CAO 2D gratuit qui fonctionne entièrement dans le navigateur. Les dessins sont enregistrés dans le stockage local de votre navigateur, pas sur un serveur — rien n'est envoyé nulle part.
+C'est notre propre outil, lisez donc cette section en le gardant à l'esprit. KulmanLab est un éditeur CAO 2D gratuit qui fonctionne entièrement dans le navigateur. Les dessins sont enregistrés dans le stockage local de votre navigateur, pas sur un serveur.
 
 **Forces :**
 
@@ -114,7 +114,7 @@ C'est notre propre outil, lisez donc cette section en le gardant à l'esprit. Ku
 - Calques avec gel, verrouillage, isolation, couleur, type et épaisseur de ligne ; accrochage aux objets ; édition par poignées avec déplacement exact saisi au clavier.
 - Présentations en espace papier avec fenêtres et mise en page, puis impression ou export en PDF/PNG — y compris les styles d'impression monochrome et bleu de plan.
 - Un aller-retour DXF complet : le texte, les cotations, les lignes de repère et les hachures survivent tous à l'export, pas seulement la géométrie nue, si bien qu'un dessin annoté peut repartir vers celui qui l'a envoyé.
-- Les fichiers ne quittent jamais votre machine, ce qui compte si vos dessins sont sous NDA. Après le premier chargement, l'outil fonctionne hors ligne.
+- Rien n'est envoyé en ligne, sauf si vous choisissez de l'enregistrer ou de le partager via Google Drive. Une fois ouverte, l'application continue de fonctionner sans connexion internet.
 
 **Faiblesses :**
 

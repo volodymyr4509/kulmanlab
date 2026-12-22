@@ -104,7 +104,7 @@ Niets te downloaden, niets per machine te licentiëren, en dezelfde tool op elke
 
 ### KulmanLab
 
-Onze eigen tool, dus lees dit onderdeel met dat in gedachten. KulmanLab is een gratis 2D-CAD-editor die volledig in de browser draait. Tekeningen worden opgeslagen in de lokale opslag van je browser, niet op een server — er wordt niets ergens heen geüpload.
+Onze eigen tool, dus lees dit onderdeel met dat in gedachten. KulmanLab is een gratis 2D-CAD-editor die volledig in de browser draait. Tekeningen worden opgeslagen in de lokale opslag van je browser, niet op een server.
 
 **Sterke punten:**
 
@@ -114,7 +114,7 @@ Onze eigen tool, dus lees dit onderdeel met dat in gedachten. KulmanLab is een g
 - Lagen met bevriezen, vergrendelen, isoleren, kleur, lijntype en lijndikte; objectsnapping; grip-bewerking met exacte getypte verplaatsing.
 - Papierruimte-layouts met viewports en pagina-instelling, en daarna afdrukken of exporteren naar PDF/PNG — inclusief de afdrukstijlen monochroom en blauwdruk.
 - Een volledige DXF-rondgang: tekst, maatvoering, leaders en arceringen overleven allemaal de export, niet alleen de kale geometrie, zodat een geannoteerde tekening terug kan naar wie haar stuurde.
-- Bestanden verlaten je machine nooit, wat telt als je tekeningen onder NDA vallen. Na de eerste keer laden werkt het offline.
+- Er wordt niets geüpload, tenzij u ervoor kiest het via Google Drive op te slaan of te delen. Eenmaal geopend blijft de app werken zonder internetverbinding.
 
 **Zwakke punten:**
 

@@ -104,7 +104,7 @@ Nic do pobrania, nic do licencjonowania na maszynę i to samo narzędzie na każ
 
 ### KulmanLab
 
-To nasze własne narzędzie, więc czytaj ten fragment z tą świadomością. KulmanLab to darmowy edytor CAD 2D działający w całości w przeglądarce. Rysunki są zapisywane w pamięci lokalnej przeglądarki, nie na serwerze — nic nigdzie nie jest wysyłane.
+To nasze własne narzędzie, więc czytaj ten fragment z tą świadomością. KulmanLab to darmowy edytor CAD 2D działający w całości w przeglądarce. Rysunki są zapisywane w pamięci lokalnej przeglądarki, nie na serwerze.
 
 **Mocne strony:**
 
@@ -114,7 +114,7 @@ To nasze własne narzędzie, więc czytaj ten fragment z tą świadomością. Ku
 - Warstwy z zamrażaniem, blokowaniem, izolowaniem, kolorem, rodzajem i grubością linii; przyciąganie do obiektów; edycja uchwytami z dokładnym wpisywanym przesunięciem.
 - Układy w przestrzeni papieru z rzutniami i ustawieniami strony, a potem druk lub eksport do PDF/PNG — łącznie ze stylami druku monochromatycznym i „niebieski nadruk".
 - Pełna podróż DXF w obie strony: tekst, wymiary, odnośniki i kreskowania przechodzą przez eksport w całości, nie tylko naga geometria, więc opisany rysunek może wrócić do tego, kto go przysłał.
-- Pliki nigdy nie opuszczają twojej maszyny, co ma znaczenie, jeśli twoje rysunki są objęte NDA. Po pierwszym wczytaniu działa offline.
+- Nic nie jest przesyłane, chyba że zdecydujesz się zapisać lub udostępnić to przez Google Drive. Po otwarciu aplikacja działa dalej bez połączenia z internetem.
 
 **Słabe strony:**
 

@@ -104,7 +104,7 @@ Tiada apa untuk dimuat turun, tiada lesen bagi setiap mesin, dan alat yang sama 
 
 ### KulmanLab
 
-Ini alat kami sendiri, jadi bacalah bahagian ini dengan mengingati hal itu. KulmanLab ialah editor CAD 2D percuma yang berjalan sepenuhnya dalam pelayar. Lukisan disimpan dalam storan setempat pelayar anda, bukan pada pelayan — tiada apa yang dimuat naik ke mana-mana.
+Ini alat kami sendiri, jadi bacalah bahagian ini dengan mengingati hal itu. KulmanLab ialah editor CAD 2D percuma yang berjalan sepenuhnya dalam pelayar. Lukisan disimpan dalam storan setempat pelayar anda, bukan pada pelayan.
 
 **Kekuatan:**
 
@@ -114,7 +114,7 @@ Ini alat kami sendiri, jadi bacalah bahagian ini dengan mengingati hal itu. Kulm
 - Lapisan dengan bekukan, kunci, asingkan, warna, jenis garisan dan ketebalan garisan; snap objek; suntingan cengkam dengan sesaran tepat yang ditaip.
 - Susun atur ruang kertas dengan viewport dan tetapan halaman, kemudian cetak atau eksport ke PDF/PNG — termasuk gaya cetakan monokrom dan cetak biru.
 - Perjalanan pergi balik DXF yang lengkap: teks, dimensi, penunjuk dan lorekan semuanya kekal melepasi eksport, bukan sekadar geometri kosong, jadi lukisan beranotasi boleh dihantar semula kepada penghantarnya.
-- Fail tidak pernah meninggalkan mesin anda, yang penting jika lukisan anda tertakluk kepada perjanjian kerahsiaan. Selepas muatan pertama ia berfungsi luar talian.
+- Tiada apa yang dimuat naik melainkan anda memilih untuk menyimpan atau berkongsinya melalui Google Drive. Setelah dibuka, aplikasi terus berfungsi tanpa sambungan internet.
 
 **Kelemahan:**
 

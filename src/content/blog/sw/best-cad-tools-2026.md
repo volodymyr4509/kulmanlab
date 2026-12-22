@@ -104,7 +104,7 @@ Hakuna cha kupakua, hakuna leseni kwa kila kompyuta, na ni zana ileile kwenye ko
 
 ### KulmanLab
 
-Ni zana yetu wenyewe, hivyo soma sehemu hii ukiwa na hilo akilini. KulmanLab ni kihariri cha CAD cha 2D cha bure kinachofanya kazi kikamilifu ndani ya kivinjari. Michoro huhifadhiwa kwenye hifadhi ya ndani ya kivinjari chako, si kwenye seva — hakuna kinachopakiwa popote.
+Ni zana yetu wenyewe, hivyo soma sehemu hii ukiwa na hilo akilini. KulmanLab ni kihariri cha CAD cha 2D cha bure kinachofanya kazi kikamilifu ndani ya kivinjari. Michoro huhifadhiwa kwenye hifadhi ya ndani ya kivinjari chako, si kwenye seva.
 
 **Nguvu:**
 
@@ -114,7 +114,7 @@ Ni zana yetu wenyewe, hivyo soma sehemu hii ukiwa na hilo akilini. KulmanLab ni 
 - Tabaka zenye kugandisha, kufunga, kutenga, rangi, aina ya mstari na unene wa mstari; unasaji wa vitu; uhariri kwa vishikizo na uhamishaji kamili ulioandikwa.
 - Mipangilio ya nafasi ya karatasi yenye madirisha ya kuonyesha na mipangilio ya ukurasa, kisha kuchapa au kuhamisha kwenda PDF/PNG — pamoja na mitindo ya kuchapa ya rangi moja na ya buluu ya ramani.
 - Safari kamili ya DXF ya kwenda na kurudi: maandishi, vipimo, mistari ya uelekezi na uwekaji mistari wa kujaza vyote hunusurika uhamishaji, si jiometri tupu tu, hivyo mchoro wenye maelezo waweza kurudishwa kwa aliyeutuma.
-- Mafaili hayaondoki kamwe kwenye kompyuta yako, jambo linalo maana kama michoro yako iko chini ya mkataba wa siri. Baada ya kupakia mara ya kwanza, inafanya kazi bila mtandao.
+- Hakuna kinachopakiwa isipokuwa uchague kukihifadhi au kukishiriki kupitia Google Drive. Ikishafunguliwa, programu inaendelea kufanya kazi bila muunganisho wa intaneti.
 
 **Udhaifu:**
 

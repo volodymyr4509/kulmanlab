@@ -233,7 +233,7 @@
 
 ## Description
 
-KulmanLab is a professional-grade 2D CAD editor that runs entirely in the browser. There is nothing to install — open the URL and start drawing. All geometry is stored in your browser's IndexedDB; no file is ever sent to a server. The app works offline after the first load.
+KulmanLab is a professional-grade 2D CAD editor that runs entirely in the browser. There is nothing to install — open the URL and start drawing. All geometry is stored in your browser's IndexedDB; nothing is uploaded unless you choose to save or share it through Google Drive. Once open, the app keeps working without an internet connection. You need a connection to open or reload it, and to use Google Drive.
 
 It is designed for engineers, architects, and technical illustrators who need a capable DXF-compatible tool without the friction of desktop software or the privacy concerns of cloud CAD platforms.
 
@@ -293,10 +293,10 @@ No. There is no login, no sign-up, and no email required. Open the app and start
 Any modern desktop browser — Chrome, Firefox, Safari, and Edge all work. KulmanLab is desktop-only; mobile and tablet are not currently supported.
 
 **Does it work offline?**
-Yes. After the first load the app is cached and runs entirely without an internet connection. Your drawings are stored locally so nothing requires a server.
+Partly. Once open, the app keeps working without an internet connection. You need a connection to open or reload it, and to use Google Drive.
 
 **Where are my drawings stored?**
-In your browser's IndexedDB — on your own device. Nothing is ever uploaded to a server. Each browser on each device has its own independent storage.
+In your browser's IndexedDB — on your own device. Nothing is uploaded unless you choose to save or share it through Google Drive. Each browser on each device has its own independent storage.
 
 **What happens if I clear my browser data?**
 Your saved drawings will be lost. Always export a JSON copy of anything important before clearing browser storage.
@@ -320,7 +320,7 @@ Linear, aligned, radius, diameter, angular, and continue dimensions. All stored 
 Yes. Select any entity to reveal grip handles at key points — endpoints, midpoints, centers, arc ends. Drag to reshape directly on the canvas, or type a value while dragging for exact placement.
 
 **Is real-time collaboration supported?**
-Not currently. KulmanLab is a single-user tool and drawings stay local. Cloud sync and collaboration are outside the current scope.
+Not currently. KulmanLab is a single-user tool, but you can share a drawing by link through Google Drive; whoever opens it gets their own copy.
 
 **Are KulmanLab DXF files compatible with other CAD software?**
 Yes. KulmanLab reads and writes AC1032 DXF — a widely supported version. Files open correctly in LibreCAD, QCAD, BricsCAD, FreeCAD, and any other DXF-capable tool.
@@ -344,7 +344,7 @@ Cookies are used for Google Analytics, which collects anonymous usage metrics (p
 | Runs in browser | Yes | No | No | No | No | Yes | Yes |
 | Free | Yes | Yes | Community | No | No | Free plan | No |
 | No account required | Yes | Yes | Yes | No | No | No | No |
-| Works offline | Yes | Yes | Yes | Yes | 30d check | No | No |
+| Works offline | Once open | Yes | Yes | Yes | 30d check | No | No |
 | Files stay local | Yes | Yes | Yes | Yes | Yes | No | No |
 | Command terminal | Yes | Yes | Yes | Yes | Yes | No | Yes |
 | Layout / paper space | Yes | No | No | Yes | Yes | Yes | Yes |
@@ -361,7 +361,7 @@ Cookies are used for Google Analytics, which collects anonymous usage metrics (p
 
 ## Privacy
 
-KulmanLab collects no drawing data. Your DXF files and canvas state are stored locally in IndexedDB — never uploaded. Google Analytics is used for anonymous usage metrics (page views, session counts), and the app is funded by ads served through Google AdSense. A region-scoped consent banner (Google Consent Mode v2) asks for opt-in before Analytics or ad cookies are set in the EEA, UK, and Switzerland. Errors (not drawings or personal data) are reported anonymously to Sentry so bugs can be fixed. No account, no login, no server-side storage. Full details: https://kulmanlab.com/privacy/
+KulmanLab collects no drawing data. Your DXF files and canvas state are stored locally in IndexedDB. Nothing is uploaded unless you choose to save or share it through Google Drive. Google Analytics is used for anonymous usage metrics (page views, session counts), and the app is funded by ads served through Google AdSense. A region-scoped consent banner (Google Consent Mode v2) asks for opt-in before Analytics or ad cookies are set in the EEA, UK, and Switzerland. Errors (not drawings or personal data) are reported anonymously to Sentry so bugs can be fixed. Cloudflare, which hosts the site and the app, also counts visits, without cookies. No account, no login, no server-side storage. Full details: https://kulmanlab.com/privacy/
 
 ## Release cadence
 

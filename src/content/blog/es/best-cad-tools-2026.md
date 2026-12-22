@@ -104,7 +104,7 @@ Nada que descargar, nada que licenciar por máquina y la misma herramienta en cu
 
 ### KulmanLab
 
-Es nuestra propia herramienta, así que lee esta sección teniéndolo en cuenta. KulmanLab es un editor CAD 2D gratuito que funciona íntegramente en el navegador. Los dibujos se guardan en el almacenamiento local de tu navegador, no en un servidor — no se sube nada a ninguna parte.
+Es nuestra propia herramienta, así que lee esta sección teniéndolo en cuenta. KulmanLab es un editor CAD 2D gratuito que funciona íntegramente en el navegador. Los dibujos se guardan en el almacenamiento local de tu navegador, no en un servidor.
 
 **Fortalezas:**
 
@@ -114,7 +114,7 @@ Es nuestra propia herramienta, así que lee esta sección teniéndolo en cuenta.
 - Capas con inutilizar, bloquear, aislar, color, tipo de línea y grosor de línea; referencia a objetos; edición con pinzamientos y desplazamiento exacto escrito.
 - Presentaciones en espacio papel con ventanas gráficas y configuración de página, y después impresión o exportación a PDF/PNG — incluidos los estilos de impresión monocromo y plano azul.
 - Un ida y vuelta DXF completo: el texto, las cotas, las directrices y los sombreados sobreviven todos a la exportación, no solo la geometría desnuda, así que un plano anotado puede volver a quien lo envió.
-- Los archivos nunca salen de tu máquina, lo que importa si tus dibujos están bajo NDA. Tras la primera carga funciona sin conexión.
+- No se sube nada salvo que decidas guardarlo o compartirlo mediante Google Drive. Una vez abierta, la app sigue funcionando sin conexión a internet.
 
 **Debilidades:**
 

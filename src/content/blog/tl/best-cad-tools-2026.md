@@ -104,7 +104,7 @@ Walang ida-download, walang lisensyang bawat makina, at pareho ang kasangkapan s
 
 ### KulmanLab
 
-Amin mismong kasangkapan ito, kaya basahin ang bahaging ito nang nasa isip iyon. Ang KulmanLab ay libreng 2D CAD editor na tumatakbo nang buo sa loob ng browser. Nakaimbak ang mga guhit sa lokal na imbakan ng iyong browser, hindi sa isang server — walang ina-upload kahit saan.
+Amin mismong kasangkapan ito, kaya basahin ang bahaging ito nang nasa isip iyon. Ang KulmanLab ay libreng 2D CAD editor na tumatakbo nang buo sa loob ng browser. Nakaimbak ang mga guhit sa lokal na imbakan ng iyong browser, hindi sa isang server.
 
 **Kalakasan:**
 
@@ -114,7 +114,7 @@ Amin mismong kasangkapan ito, kaya basahin ang bahaging ito nang nasa isip iyon.
 - Layer na may freeze, lock, isolate, kulay, linetype, at lineweight; object snapping; grip editing na may eksaktong itinatype na paglipat.
 - Mga layout sa paper space na may viewport at page setup, saka i-print o i-export sa PDF/PNG — kasama ang monochrome at blueprint na estilo ng pag-print.
 - Buong balikang biyahe ng DXF: hindi lang hubad na heometriya — ang teksto, sukat, leader at hatch ay nakakaligtas lahat sa pag-export, kaya maibabalik ang isang guhit na may anotasyon sa nagpadala nito.
-- Hindi kailanman umaalis sa makina mo ang mga file, mahalaga ito kung nasa ilalim ng NDA ang iyong mga guhit. Pagkatapos ng unang pag-load, gumagana ito nang offline.
+- Walang ina-upload maliban kung pipiliin mong i-save o ibahagi ito sa pamamagitan ng Google Drive. Kapag nakabukas na, patuloy na gumagana ang app kahit walang internet connection.
 
 **Kahinaan:**
 

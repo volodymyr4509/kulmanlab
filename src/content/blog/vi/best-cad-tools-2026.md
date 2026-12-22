@@ -104,7 +104,7 @@ Không có gì để tải, không cần bản quyền theo máy, và vẫn là 
 
 ### KulmanLab
 
-Đây là công cụ của chính chúng tôi, nên hãy đọc phần này với lưu ý đó. KulmanLab là trình chỉnh sửa CAD 2D miễn phí chạy hoàn toàn trong trình duyệt. Bản vẽ được lưu trong bộ nhớ cục bộ của trình duyệt chứ không phải trên máy chủ — không có gì được tải lên đâu cả.
+Đây là công cụ của chính chúng tôi, nên hãy đọc phần này với lưu ý đó. KulmanLab là trình chỉnh sửa CAD 2D miễn phí chạy hoàn toàn trong trình duyệt. Bản vẽ được lưu trong bộ nhớ cục bộ của trình duyệt chứ không phải trên máy chủ.
 
 **Điểm mạnh:**
 
@@ -114,7 +114,7 @@ Không có gì để tải, không cần bản quyền theo máy, và vẫn là 
 - Lớp với đóng băng, khóa, cô lập, màu, kiểu nét và bề dày nét; bắt điểm đối tượng; chỉnh bằng điểm nắm với khoảng dời chính xác nhập từ bàn phím.
 - Bố cục không gian giấy với khung nhìn và thiết lập trang, rồi in hoặc xuất PDF/PNG — gồm cả kiểu in đơn sắc và bản vẽ xanh.
 - Một vòng DXF trọn vẹn: không chỉ hình học trơ, mà chữ, kích thước, đường dẫn chú thích và mặt cắt gạch đều sống sót qua bước xuất, nên bản vẽ có chú giải có thể quay lại với người đã gửi nó.
-- Tệp không bao giờ rời khỏi máy bạn, điều này quan trọng nếu bản vẽ của bạn thuộc diện bảo mật. Sau lần tải đầu tiên, nó hoạt động ngoại tuyến.
+- Không có gì được tải lên trừ khi bạn chọn lưu hoặc chia sẻ qua Google Drive. Khi đã mở, ứng dụng vẫn tiếp tục hoạt động mà không cần kết nối internet.
 
 **Điểm yếu:**
 

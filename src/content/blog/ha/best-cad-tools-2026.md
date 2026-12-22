@@ -104,7 +104,7 @@ Babu abin sauke, babu lasisi ga kowace kwamfuta, kuma kayan aiki iri ɗaya a kow
 
 ### KulmanLab
 
-Kayan aikinmu ne, don haka karanta wannan sashe da tuna hakan. KulmanLab editan CAD ne na 2D kyauta wanda ke aiki gaba ɗaya a cikin burauza. Ana adana zane-zane a ma'ajiyar cikin gida ta burauzarka, ba a uwar garke ba — babu abin da ake ɗorawa ko'ina.
+Kayan aikinmu ne, don haka karanta wannan sashe da tuna hakan. KulmanLab editan CAD ne na 2D kyauta wanda ke aiki gaba ɗaya a cikin burauza. Ana adana zane-zane a ma'ajiyar cikin gida ta burauzarka, ba a uwar garke ba.
 
 **Ƙarfi:**
 
@@ -114,7 +114,7 @@ Kayan aikinmu ne, don haka karanta wannan sashe da tuna hakan. KulmanLab editan 
 - Matakai masu daskarewa, kullewa, keɓewa, launi, nau'in layi da kaurin layi; manne wa abubuwa; gyara ta hannaye tare da matsawa daidai da aka rubuta.
 - Tsare-tsaren sararin takarda tare da tagogin kallo da saitin shafi, sannan bugawa ko fitarwa zuwa PDF/PNG — har da salon bugawa na launi ɗaya da na shuɗin zane.
 - Cikakkiyar tafiya ta DXF zuwa da dawowa: rubutu, ma'auni, layukan nuni da lallausan zane duk suna tsira daga fitarwa, ba siffofi kawai ba, don haka zanen da ke da bayanai zai iya komawa ga wanda ya aiko da shi.
-- Fayiloli ba sa barin kwamfutarka ko kaɗan, wanda hakan yana da muhimmanci idan zane-zanenka na ƙarƙashin yarjejeniyar sirri ne. Bayan ɗaukar farko yana aiki ba tare da intanet ba.
+- Ba a loda komai sai dai idan ka zaɓi ajiye shi ko raba shi ta Google Drive. Da zarar an buɗe ta, manhajar tana ci gaba da aiki ba tare da haɗin intanet ba.
 
 **Rauni:**
 

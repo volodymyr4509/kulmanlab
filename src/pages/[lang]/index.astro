@@ -429,7 +429,7 @@ const canonical = `https://kulmanlab.com/${lang}/`;
               { label: t['compare.row.no_install'], vals: ['yes', 'no',  'no',        'no',  'no',  'yes',       'yes'] },
               { label: t['compare.row.free'],       vals: ['yes', 'yes', 'community', 'no',  'no',  'free plan', 'no'] },
               { label: t['compare.row.no_account'], vals: ['yes', 'yes', 'yes',       'no',  'no',  'no',        'no'] },
-              { label: t['compare.row.offline'],    vals: ['yes', 'yes', 'yes',       'yes', '30d check', 'no',   'no'] },
+              { label: t['compare.row.offline'],    vals: ['once open', 'yes', 'yes',       'yes', '30d check', 'no',   'no'] },
             ].map((row, ri) => (
               <div class={`grid grid-cols-[2fr_1.1fr_1fr_1fr_1fr_1fr_1fr_1fr] border-b border-slate-800 ${ri % 2 === 1 ? 'bg-slate-900/40' : ''}`}>
                 <div class="flex items-center px-5 py-3.5 text-sm text-slate-300">{row.label}</div>
@@ -458,7 +458,6 @@ const canonical = `https://kulmanlab.com/${lang}/`;
 
             {[
               { label: t['compare.row.local_files'], vals: ['yes', 'yes', 'yes', 'yes', 'yes', 'no', 'no'] },
-              { label: t['compare.row.no_cloud'],    vals: ['yes', 'yes', 'yes', 'yes', 'yes', 'no', 'no'] },
             ].map((row, ri) => (
               <div class={`grid grid-cols-[2fr_1.1fr_1fr_1fr_1fr_1fr_1fr_1fr] border-b border-slate-800 ${ri % 2 === 1 ? 'bg-slate-900/40' : ''}`}>
                 <div class="flex items-center px-5 py-3.5 text-sm text-slate-300">{row.label}</div>
