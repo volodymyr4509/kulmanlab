@@ -1,5 +1,5 @@
 ---
-title: "Ufuatiliaji wa kunasa kwa vitu — Mistari ya Marejeo kwa Nukta Zilizobandikwa"
+title: "Ufuatiliaji wa kunasa — Mistari kwa Nukta Zilizobandikwa"
 description: "Ufuatiliaji wa kunasa kwa vitu hukuruhusu kubandika nukta ya kunasa kwa kuelea juu yake nusu sekunde, kisha kufuatilia kishale kufuata mistari ya rejea ya mlalo na wima yenye vistari inayopita kwenye nukta iliyobandikwa — panga jiometri mpya na nukta zilizopo bila mistari ya ujenzi."
 keywords: [vector pins, ufuatiliaji wa ulekezaji wa vitu, mistari ya marejeleo, ufuatiliaji wa upangaji, ufuatiliaji wa ulekezaji CAD, mistari ya ujenzi, kulmanlab]
 group: interface

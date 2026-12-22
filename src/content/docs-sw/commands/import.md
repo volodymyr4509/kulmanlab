@@ -1,5 +1,5 @@
 ---
-title: Import — Fungua Faili za DXF au JSON kutoka Kompyuta Yako au Google Drive
+title: "Import — Fungua Faili za DXF au JSON"
 description: "Tumia amri ya Import kufungua faili za DXF au JSON za KulmanLab kutoka kompyuta yako au Google Drive katika KulmanLab CAD. Inaauni mistari, duara, tao, elipsi, polyline, spline, nukta, maandishi, vipimo, leader, hatch, solidi na marejeleo ya vizuizi."
 keywords: [import DXF file, import from Google Drive, open DXF in browser, import CAD file online, open DXF file, DXF viewer browser, import JSON CAD, KulmanLab import, free CAD DXF viewer, load drawing, DXF to browser]
 group: file

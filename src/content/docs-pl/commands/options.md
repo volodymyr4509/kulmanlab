@@ -1,5 +1,5 @@
 ---
-title: "Polecenie Opcje — motyw, kolor akcentu, poświata po najechaniu, język i jednostki DXF"
+title: "Polecenie Opcje — motyw, kolory, język i jednostki DXF"
 description: "Polecenie Opcje otwiera małe okno z własnymi preferencjami aplikacji — motywem, kolorem akcentu, poświatą po najechaniu, językiem i jednostką DXF — stosowanymi od razu i zapamiętanymi dla Ciebie, a nie dla rysunku."
 keywords: ["opcje CAD", "tryb ciemny CAD", "kolor akcentu", "podświetlenie po najechaniu", "zmiana języka CAD", "jednostki DXF", "kulmanlab"]
 group: overview

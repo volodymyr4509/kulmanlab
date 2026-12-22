@@ -1,5 +1,5 @@
 ---
-title: "Comando EstiloGuía — crear y administrar estilos de directriz con nombre"
+title: "Comando EstiloGuía — crear estilos de directriz con nombre"
 description: "Crea y administra estilos de directriz CAD: flecha, tamaño, separación, anclaje del texto, rotación, fuente, altura y marco."
 keywords: [estilo de directriz CAD, estilo multidirectriz, MLEADERSTYLE, punta de flecha CAD, anclaje de texto, DXF, kulmanlab]
 group: style

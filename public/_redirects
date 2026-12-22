@@ -23,3 +23,9 @@
 /docs/commands/change-print-area/        /docs/commands/print-manager/   301
 /:lang/docs/commands/change-print-area   /:lang/docs/commands/print-manager/   301
 /:lang/docs/commands/change-print-area/  /:lang/docs/commands/print-manager/   301
+
+# The changelog page was removed.
+/changelog          /docs/   301
+/changelog/         /docs/   301
+/:lang/changelog    /:lang/docs/   301
+/:lang/changelog/   /:lang/docs/   301

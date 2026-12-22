@@ -1,5 +1,5 @@
 ---
-title: Import — Avaa DXF- tai JSON-tiedostoja tietokoneeltasi tai Google Drivesta
+title: "Import — Avaa DXF- tai JSON-tiedostoja"
 description: "Avaa Import-komennolla DXF- tai KulmanLab JSON -tiedostoja tietokoneeltasi tai Google Drivesta KulmanLab CADissa. Tukee viivoja, ympyröitä, kaaria, ellipsejä, murtoviivoja, splinejä, pisteitä, tekstiä, mittoja, johtoviivoja, viivoituksia, solideja ja lohkoviittauksia."
 keywords: [tuo DXF-tiedosto, tuo Google Drivesta, avaa DXF selaimessa, tuo CAD-tiedosto verkossa, avaa DXF-tiedosto, DXF-katselin selaimessa, tuo JSON CAD, KulmanLab tuonti, ilmainen CAD DXF-katselin, lataa piirustus, DXF selaimeen]
 group: file

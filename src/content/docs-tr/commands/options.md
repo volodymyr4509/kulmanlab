@@ -1,5 +1,5 @@
 ---
-title: "Options Komutu — Tema, Vurgu Rengi, Üzerine Gelince Parlama, Dil ve DXF Birimleri"
+title: "Options Komutu — Tema, Renkler, Dil ve DXF Birimleri"
 description: "Options komutu, uygulamanın kendi tercihleri için küçük bir pencere açar — tema, vurgu rengi, üzerine gelince parlama, dil ve DXF birimi — hemen uygulanır ve çizime değil sizin için saklanır."
 keywords: ["CAD seçenekleri", "karanlık mod CAD", "vurgu rengi", "üzerine gelince vurgu", "CAD dil değiştirme", "DXF birimleri", "kulmanlab"]
 group: overview

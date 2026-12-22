@@ -1,5 +1,5 @@
 ---
-title: Export Manager — Tallenna piirustuksia DXF- tai JSON-muodossa tietokoneellesi tai Google Driveen
+title: "Export Manager — Tallenna piirustuksia DXF- tai JSON-muodossa"
 description: "Tallenna nykyinen piirustus DXF- tai JSON-muodossa tietokoneellesi tai omaan Google Driveesi ja valitse, mitkä entiteettityypit ja tyylit tulevat mukaan. Molemmissa on geometria, teksti, mitat, johtoviivat, viivoitukset, solidit ja lohkoviittaukset sekä tasot ja viivatyypit."
 keywords: [vie DXF, tallenna DXF Google Driveen, vie Google Driveen, vie CAD-tiedosto, lataa DXF selaimessa, tallenna DXF verkossa, vie JSON CAD, KulmanLab vienti, lataa CAD-tiedosto, DXF-vienti, tallenna piirustus tiedostoon, DXF-lataus]
 group: file

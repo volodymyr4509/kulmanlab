@@ -1,5 +1,5 @@
 ---
-title: "Partager — Envoyer un lien qui ouvre une copie de votre dessin via Google Drive"
+title: "Partager — Envoyer votre dessin par lien Google Drive"
 description: "La fenêtre Partager enregistre le dessin dans votre Google Drive et crée un lien. Toute personne disposant du lien ouvre sa propre copie dans KulmanLab, sans connexion, et votre dessin ne change jamais."
 keywords: [partager dessin CAO, partager lien DXF, partager dessin en ligne, partage CAO Google Drive, envoyer lien fichier CAO, partage KulmanLab, voir dessin CAO par lien, partage par lien]
 group: file

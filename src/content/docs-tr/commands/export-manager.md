@@ -1,5 +1,5 @@
 ---
-title: Export Manager — Çizimleri DXF veya JSON Olarak Bilgisayarınıza ya da Google Drive’a Kaydedin
+title: "Export Manager — Çizimleri DXF veya JSON Olarak Kaydedin"
 description: "Geçerli çizimi DXF veya JSON olarak bilgisayarınıza ya da kendi Google Drive’ınıza kaydedin; hangi nesne türlerinin ve stillerin gireceğini işaretleyin. İkisi de geometri, metin, ölçüler, açıklama çizgileri, taramalar, dolgulu katılar ve blok referanslarıyla birlikte katmanları ve çizgi tiplerini taşır."
 keywords: [DXF dışa aktar, DXF’yi Google Drive’a kaydet, Google Drive’a dışa aktar, CAD dosyası dışa aktar, tarayıcıda DXF indir, DXF online kaydet, JSON CAD dışa aktar, KulmanLab dışa aktarma, CAD dosyası indir, DXF dışa aktarma, çizimi dosyaya kaydet, DXF indirme]
 group: file

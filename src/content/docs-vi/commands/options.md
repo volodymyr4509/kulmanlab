@@ -1,5 +1,5 @@
 ---
-title: "Lệnh Options — Giao diện, màu nhấn, phát sáng khi di chuột, ngôn ngữ và đơn vị DXF"
+title: "Lệnh Options — Giao diện, màu sắc, ngôn ngữ và đơn vị DXF"
 description: "Lệnh Options mở một cửa sổ nhỏ cho các tùy chọn riêng của ứng dụng — giao diện, màu nhấn, phát sáng khi di chuột, ngôn ngữ và đơn vị DXF — áp dụng ngay và được lưu cho bạn, không theo từng bản vẽ."
 keywords: ["tùy chọn CAD", "chế độ tối CAD", "màu nhấn", "làm nổi khi di chuột", "đổi ngôn ngữ CAD", "đơn vị DXF", "kulmanlab"]
 group: overview

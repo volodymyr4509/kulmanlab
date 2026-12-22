@@ -1,5 +1,5 @@
 ---
-title: "Příkaz Možnosti — motiv, barva zvýraznění, záře při najetí, jazyk a jednotky DXF"
+title: "Příkaz Možnosti — motiv, barvy, jazyk a jednotky DXF"
 description: "Příkaz Možnosti otevře malé okno s vlastními předvolbami aplikace — motiv, barva zvýraznění, záře při najetí, jazyk a jednotka DXF — které se projeví okamžitě a uloží se pro vás, ne pro každý výkres."
 keywords: ["možnosti CAD", "tmavý režim CAD", "barva zvýraznění", "zvýraznění při najetí", "změna jazyka CAD", "jednotky DXF", "kulmanlab"]
 group: overview

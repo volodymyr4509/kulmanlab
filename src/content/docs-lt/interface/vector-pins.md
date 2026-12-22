@@ -1,5 +1,5 @@
 ---
-title: "Objektų pritraukimo sekimas — pritraukimas prie linijų per prisegtus taškus"
+title: "Objektų pritraukimo sekimas — linijos per prisegtus taškus"
 description: Objektų pritraukimo sekimas leidžia prisegti prisitraukimo tašką užvedus žymeklį pusei sekundės, tada sekti žymeklį brūkšninėmis horizontaliomis ir vertikaliomis atskaitos linijomis per prisegtą tašką — sulygiuokite naują geometriją su esamais taškais be konstrukcinių linijų.
 keywords: [vektoriniai smeigtukai, objektų prisitraukimo sekimas, atskaitos linijos, lygiavimo sekimas, prisitraukimo sekimas CAD, konstrukcinės linijos, kulmanlab]
 group: interface

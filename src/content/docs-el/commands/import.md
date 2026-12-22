@@ -1,5 +1,5 @@
 ---
-title: Import — Άνοιγμα Αρχείων DXF ή JSON από τον Υπολογιστή σας ή από το Google Drive
+title: "Import — Άνοιγμα Αρχείων DXF ή JSON"
 description: "Χρησιμοποιήστε την εντολή Import για να ανοίξετε αρχεία DXF ή JSON του KulmanLab από τον υπολογιστή σας ή από το Google Drive στο KulmanLab CAD. Υποστηρίζει γραμμές, κύκλους, τόξα, ελλείψεις, πολυγραμμές, splines, σημεία, κείμενο, διαστάσεις, οδηγούς, διαγραμμίσεις, συμπαγή και αναφορές μπλοκ."
 keywords: [εισαγωγή αρχείου DXF, εισαγωγή από το Google Drive, άνοιγμα DXF σε browser, εισαγωγή αρχείου CAD online, άνοιγμα αρχείου DXF, DXF viewer browser, εισαγωγή JSON CAD, KulmanLab import, δωρεάν CAD DXF viewer, φόρτωση σχεδίου, DXF σε browser]
 group: file

@@ -1,5 +1,5 @@
 ---
-title: "Utos na TapusinPaghihiwalay — Ipakita ang Lahat ng Itinago ng IhiwalayObject at ItagoObject"
+title: "Utos na TapusinPaghihiwalay — Ipakita Muli ang mga Nakatago"
 description: "Ipinapakita muli ng TapusinPaghihiwalay command ang bawat object na inalis sa paningin ng IhiwalayObject at ItagoObject."
 keywords: ["unisolate CAD", "ipakita ang nakatagong object", "tapusin ang paghihiwalay", "kulmanlab"]
 group: layer

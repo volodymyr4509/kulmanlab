@@ -1,5 +1,5 @@
 ---
-title: "LiderStili komutu — adlandırılmış kılavuz stilleri oluşturma ve yönetme"
+title: "LiderStili komutu — adlandırılmış kılavuz stilleri"
 description: "Ok ucu, ok boyutu, iniş boşluğu, metin bağlantısı, dönüş, yazı tipi, yükseklik, biçimlendirme ve çerçeve varsayılanlarıyla adlandırılmış CAD kılavuz stilleri oluşturun ve yönetin."
 keywords: [CAD kılavuz stili, multileader stili, MLEADERSTYLE, CAD ok ucu stili, kılavuz metin bağlantısı, iniş boşluğu, DXF kılavuz stili, kulmanlab]
 group: style

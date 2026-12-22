@@ -1,5 +1,5 @@
 ---
-title: Share — Google Drive ile Çiziminizin Kopyasını Açan Bir Bağlantı Gönderin
+title: "Share — Çiziminizi Google Drive Bağlantısıyla Gönderin"
 description: "Share penceresi çizimi Google Drive’ınıza kaydeder ve bir bağlantı oluşturur. Bağlantıya sahip herkes oturum açmadan KulmanLab’de kendi kopyasını açar ve çiziminiz asla değişmez."
 keywords: [CAD çizimi paylaş, DXF bağlantısı paylaş, çizimi çevrimiçi paylaş, Google Drive ile CAD paylaşımı, CAD dosyası bağlantısı gönder, KulmanLab paylaş, bağlantıyla CAD çizimi görüntüle, bağlantıyla paylaşım]
 group: file

@@ -1,5 +1,5 @@
 ---
-title: "Comando LeaderStyle — criar e gerenciar estilos de linha de chamada nomeados"
+title: "Comando LeaderStyle — criar estilos de linha de chamada"
 description: "Crie e gerencie estilos de linha de chamada CAD nomeados com ponta de seta, tamanho, afastamento do patamar, fixação do texto, rotação, fonte, altura, formatação e moldura."
 keywords: [estilo de linha de chamada CAD, estilo multileader, MLEADERSTYLE, ponta de seta CAD, fixação do texto, afastamento do patamar, estilo de linha de chamada DXF, kulmanlab]
 group: style

@@ -1,5 +1,5 @@
 ---
-title: "Compartir — Envía un enlace que abre una copia de tu dibujo mediante Google Drive"
+title: "Compartir — Envía tu dibujo con un enlace de Google Drive"
 description: "La ventana Compartir guarda el dibujo en tu Google Drive y crea un enlace. Cualquiera con el enlace abre una copia propia en KulmanLab, sin iniciar sesión, y tu dibujo nunca cambia."
 keywords: [compartir dibujo CAD, compartir enlace DXF, compartir dibujo en línea, compartir CAD con Google Drive, enviar archivo CAD con enlace, compartir KulmanLab, ver dibujo CAD con enlace, compartir con enlace]
 group: file

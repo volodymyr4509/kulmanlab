@@ -1,5 +1,5 @@
 ---
-title: "Export Manager — Ajiye Zane a matsayin DXF ko JSON a Kwamfutarka ko Google Drive"
+title: "Export Manager — Ajiye Zane a matsayin DXF ko JSON"
 description: "Ajiye zanen yanzu a matsayin DXF ko JSON, a kwamfutarka ko a Google Drive ɗinka, kana zaɓar nau'ikan abubuwa da salon da za su shiga. Dukansu suna ɗauke da geometry, rubutu, girma-girma, leader, hatch, solid da block references, tare da layers da linetypes."
 keywords: [fitar da DXF, ajiye DXF a Google Drive, fitar zuwa Google Drive, fitar da fayil na CAD, sauke DXF ta burauza, adana DXF ta kan layi, fitar da JSON CAD, fitarwar KulmanLab, sauke fayil na CAD, fitar da DXF, adana zane a fayil, sauke DXF]
 group: file

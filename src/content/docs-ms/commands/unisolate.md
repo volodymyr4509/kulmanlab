@@ -1,5 +1,5 @@
 ---
-title: "Arahan Unisolate — paparkan semua yang disorokkan oleh Isolate dan Hide"
+title: "Arahan Unisolate — paparkan semula objek tersembunyi"
 description: "Arahan Unisolate memaparkan semula setiap objek yang disorokkan oleh Isolate dan Hide."
 keywords: [unisolate CAD, paparkan objek tersembunyi, tamatkan pengasingan, kulmanlab]
 group: layer

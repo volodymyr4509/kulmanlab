@@ -10,7 +10,8 @@
   document.addEventListener('click', (e) => {
     const el = (e.target as Element).closest<HTMLElement>('[data-ga-event]');
     if (!el) return;
-    track(el.dataset.gaEvent!, { source: el.dataset.gaSource ?? 'unknown' });
+    // Not `source`: Analytics reads that name as the visit's traffic source and overwrites it.
+    track(el.dataset.gaEvent!, { cta_location: el.dataset.gaSource ?? 'unknown' });
   });
 
   // 2. Outbound link tracking

@@ -1,5 +1,5 @@
 ---
-title: "Comando TerminaIsolamento — Mostrare tutto ciò che Isolate e Hide hanno nascosto"
+title: "Comando TerminaIsolamento — Mostrare gli oggetti nascosti"
 description: "Il comando Unisolate mostra di nuovo ogni oggetto che Isolate e Hide hanno tolto dalla vista."
 keywords: ["unisolate CAD", "mostrare oggetti nascosti", "terminare isolamento", "kulmanlab"]
 group: layer

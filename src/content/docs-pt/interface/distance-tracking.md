@@ -1,5 +1,5 @@
 ---
-title: "Rastreamento de distância — digite um comprimento exato a partir de um ponto fixado"
+title: "Rastreamento de distância — digite um comprimento exato"
 description: "Com o rastreamento de snap de objeto ligado, o último ponto fixado pode servir de âncora para o rastreamento angular, para que você digite um comprimento exato e coloque um ponto a uma distância e ângulo precisos de um ponto existente — inclusive o primeiro ponto de uma forma."
 keywords: [rastreamento de distância CAD, digitar distância exata CAD, rastreamento de snap de objeto, distância a partir de pinos, rastreamento polar CAD, entrada de comprimento exato, entrada direta de distância, kulmanlab]
 group: interface

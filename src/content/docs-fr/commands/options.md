@@ -1,5 +1,5 @@
 ---
-title: "Commande Options — Thème, couleur d’accent, halo au survol, langue et unités DXF"
+title: "Commande Options — Thème, couleurs, langue et unités DXF"
 description: "La commande Options ouvre une petite fenêtre pour les préférences de l’application — thème, couleur d’accent, halo au survol, langue et unité DXF — appliquées aussitôt et conservées pour vous, pas par dessin."
 keywords: ["options CAO", "mode sombre CAO", "couleur d’accent", "surbrillance au survol", "changer la langue CAO", "unités DXF", "kulmanlab"]
 group: overview

@@ -1,5 +1,5 @@
 ---
-title: Import — DXF- oder JSON-Dateien von Ihrem Computer oder aus Google Drive öffnen
+title: "Import — DXF- oder JSON-Dateien öffnen"
 description: "Mit dem Befehl Import öffnen Sie DXF- oder KulmanLab-JSON-Dateien von Ihrem Computer oder aus Google Drive in KulmanLab CAD. Unterstützt Linien, Kreise, Bögen, Ellipsen, Polylinien, Splines, Punkte, Text, Bemaßungen, Führungslinien, Schraffuren, Solids und Blockreferenzen."
 keywords: [DXF-Datei importieren, aus Google Drive importieren, DXF im Browser öffnen, CAD-Datei online importieren, DXF-Datei öffnen, DXF-Viewer Browser, JSON CAD importieren, KulmanLab import, kostenloser CAD DXF-Viewer, Zeichnung laden, DXF im Browser]
 group: file

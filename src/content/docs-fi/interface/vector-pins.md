@@ -1,5 +1,5 @@
 ---
-title: Objektikohdistuksen seuranta — Tartu viitelinjoihin kiinnitettyjen pisteiden kautta
+title: "Objektikohdistuksen seuranta — Tartu kiinnitettyihin pisteisiin"
 description: Objektikohdistuksen seuranta antaa sinun kiinnittää tarttumapisteen pitämällä kohdistinta sen päällä puoli sekuntia, ja seurata sitten kohdistinta katkoviivaisia vaaka- ja pystysuoria viitelinjoja pitkin kiinnitetyn pisteen kautta — kohdista uutta geometriaa olemassa oleviin pisteisiin ilman apuviivoja.
 keywords: [vector pins, object snap tracking, viitelinjat, kohdistuksen seuranta, snap tracking CAD, apuviivat, kulmanlab]
 group: interface

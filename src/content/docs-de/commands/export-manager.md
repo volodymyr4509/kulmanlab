@@ -1,5 +1,5 @@
 ---
-title: Export-Manager — Zeichnungen als DXF oder JSON auf Ihrem Computer oder in Google Drive speichern
+title: "Export-Manager — Zeichnungen als DXF oder JSON speichern"
 description: "Speichern Sie die aktuelle Zeichnung als DXF oder JSON, auf Ihrem Computer oder in Ihrem eigenen Google Drive, und haken Sie an, welche Entitätstypen und Stile hineinsollen. Beide enthalten Geometrie, Text, Bemaßungen, Führungslinien, Schraffuren, Solids und Blockreferenzen sowie Layer und Linientypen."
 keywords: [DXF exportieren, DXF in Google Drive speichern, in Google Drive exportieren, CAD-Datei exportieren, DXF im Browser herunterladen, DXF online speichern, JSON-CAD exportieren, KulmanLab Export, CAD-Datei herunterladen, DXF-Export, Zeichnung in Datei speichern, DXF-Download]
 group: file

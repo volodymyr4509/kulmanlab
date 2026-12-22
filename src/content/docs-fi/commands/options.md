@@ -1,5 +1,5 @@
 ---
-title: "Asetukset-komento — teema, korostusväri, hehku osoitettaessa, kieli ja DXF-yksiköt"
+title: "Asetukset-komento — teema, värit, kieli ja DXF-yksiköt"
 description: "Asetukset-komento avaa pienen ikkunan sovelluksen omille asetuksille — teema, korostusväri, hehku osoitettaessa, kieli ja DXF-yksikkö — jotka tulevat voimaan heti ja tallentuvat sinulle, eivät piirustuskohtaisesti."
 keywords: ["CAD-asetukset", "tumma tila CAD", "korostusväri", "korostus osoitettaessa", "vaihda kieli CAD", "DXF-yksiköt", "kulmanlab"]
 group: overview

@@ -1,5 +1,5 @@
 ---
-title: "Share — Skicka en länk som öppnar en kopia av ritningen via Google Drive"
+title: "Share — Skicka ritningen med en länk via Google Drive"
 description: "Fönstret Dela sparar ritningen i din Google Drive och skapar en länk. Alla som har länken öppnar en egen kopia i KulmanLab, utan inloggning, och din ritning ändras aldrig."
 keywords: [dela CAD-ritning, DXF-länk, dela ritning online, Google Drive CAD delning, skicka länk till CAD-fil, KulmanLab dela, visa CAD-ritning via länk, delning via länk]
 group: file

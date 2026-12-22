@@ -1,5 +1,5 @@
 ---
-title: Export Manager — brėžinių įrašymas kaip DXF ar JSON į kompiuterį arba Google Drive
+title: "Export Manager — brėžinių įrašymas kaip DXF ar JSON"
 description: "Įrašykite dabartinį brėžinį kaip DXF arba JSON į savo kompiuterį ar savo Google Drive, pažymėdami, kurie objektų tipai ir stiliai pateks į failą. Abu formatai turi geometriją, tekstą, matmenis, išnašas, užbrūkšniavimus, užpildus ir blokų nuorodas, taip pat sluoksnius ir linijų tipus."
 keywords: [eksportuoti DXF, įrašyti DXF į Google Drive, eksportas į Google Drive, CAD failo eksportas, atsisiųsti DXF naršyklėje, išsaugoti DXF internete, eksportuoti JSON CAD, KulmanLab eksportas, CAD failo atsisiuntimas, DXF eksportas, brėžinio išsaugojimas į failą, DXF atsisiuntimas]
 group: file

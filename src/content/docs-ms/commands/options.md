@@ -1,5 +1,5 @@
 ---
-title: "Perintah Pilihan — tema, warna aksen, cahaya semasa dilayang, bahasa dan unit DXF"
+title: "Perintah Pilihan — tema, warna, bahasa dan unit DXF"
 description: "Perintah Pilihan membuka tetingkap kecil untuk keutamaan aplikasi sendiri — tema, warna aksen, cahaya semasa dilayang, bahasa dan unit DXF — digunakan serta-merta dan disimpan untuk anda, bukan bagi setiap lukisan."
 keywords: ["pilihan CAD", "mod gelap CAD", "warna aksen", "sorotan semasa dilayang", "tukar bahasa CAD", "unit DXF", "kulmanlab"]
 group: overview

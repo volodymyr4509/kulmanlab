@@ -1,5 +1,5 @@
 ---
-title: Rastreo de referencia a objetos — Ajustar a Líneas de Referencia por Puntos Fijados
+title: "Rastreo de referencia a objetos — Ajustar por Puntos Fijados"
 description: El rastreo de referencia a objetos permite fijar un punto de ajuste manteniendo el cursor sobre él medio segundo, y luego rastrear el cursor a lo largo de líneas de referencia horizontales y verticales discontinuas que pasan por el punto fijado — alinea geometría nueva con puntos existentes sin líneas de construcción.
 keywords: [vector pins, rastreo de referencia a objetos, líneas de referencia, rastreo de alineación, rastreo de ajuste CAD, líneas de construcción, kulmanlab]
 group: interface

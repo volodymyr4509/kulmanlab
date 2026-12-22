@@ -1,5 +1,5 @@
 ---
-title: Export Manager — Spara ritningar som DXF eller JSON på datorn eller i Google Drive
+title: "Export Manager — Spara ritningar som DXF eller JSON"
 description: "Spara den aktuella ritningen som DXF eller JSON, på din dator eller i din egen Google Drive, och bocka för vilka entitetstyper och stilar som ska med. Båda innehåller geometri, text, mått, ledare, skrafferingar, solider och blockreferenser, samt lager och linjetyper."
 keywords: [exportera DXF, spara DXF i Google Drive, exportera till Google Drive, exportera CAD-fil, ladda ner DXF webbläsare, spara DXF online, exportera JSON CAD, KulmanLab export, ladda ner CAD-fil, DXF-export, spara ritning som fil, DXF-nedladdning]
 group: file

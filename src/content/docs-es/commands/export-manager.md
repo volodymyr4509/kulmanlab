@@ -1,5 +1,5 @@
 ---
-title: Administrador de Exportación — Guardar Dibujos como DXF o JSON en tu Equipo o en Google Drive
+title: "Administrador de Exportación — Guardar Dibujos como DXF o JSON"
 description: "Guarda el dibujo actual como DXF o JSON, en tu equipo o en tu propio Google Drive, marcando qué tipos de entidad y estilos entran. Ambos incluyen geometría, texto, cotas, directrices, sombreados, sólidos y referencias a bloque, además de capas y tipos de línea."
 keywords: [exportar DXF, guardar DXF en Google Drive, exportar a Google Drive, exportar archivo CAD, descargar DXF navegador, guardar DXF online, exportar JSON CAD, exportar KulmanLab, descargar archivo CAD, exportar DXF, guardar dibujo en archivo, descargar DXF]
 group: file

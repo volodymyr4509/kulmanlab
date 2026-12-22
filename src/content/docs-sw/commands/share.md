@@ -1,5 +1,5 @@
 ---
-title: Share — Tuma Kiungo Kinachofungua Nakala ya Mchoro Wako kupitia Google Drive
+title: "Share — Tuma Mchoro Wako kwa Kiungo cha Google Drive"
 description: "Dirisha la Share huhifadhi mchoro kwenye Google Drive yako na kutengeneza kiungo. Yeyote mwenye kiungo hufungua nakala yake mwenyewe katika KulmanLab, bila kuingia, na mchoro wako haubadiliki kamwe."
 keywords: [shiriki mchoro wa CAD, shiriki kiungo cha DXF, shiriki mchoro mtandaoni, kushiriki CAD kupitia Google Drive, tuma kiungo cha faili ya CAD, KulmanLab kushiriki, tazama mchoro wa CAD kwa kiungo, kushiriki kwa kiungo]
 group: file

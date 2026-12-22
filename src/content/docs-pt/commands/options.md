@@ -1,5 +1,5 @@
 ---
-title: "Comando Opções — tema, cor de destaque, brilho ao passar, idioma e unidades DXF"
+title: "Comando Opções — tema, cores, idioma e unidades DXF"
 description: "O comando Opções abre uma pequena janela com as preferências do próprio aplicativo — tema, cor de destaque, brilho ao passar, idioma e a unidade DXF — aplicadas na hora e guardadas para você, não por desenho."
 keywords: ["opções CAD", "modo escuro CAD", "cor de destaque", "destaque ao passar o mouse", "mudar idioma CAD", "unidades DXF", "kulmanlab"]
 group: overview

@@ -1,5 +1,5 @@
 ---
-title: "Optionen-Befehl — Design, Akzentfarbe, Leuchten beim Überfahren, Sprache und DXF-Einheiten"
+title: "Optionen-Befehl — Design, Farben, Sprache und DXF-Einheiten"
 description: "Der Befehl Optionen öffnet ein kleines Fenster für die eigenen Einstellungen der App — Design, Akzentfarbe, Leuchten beim Überfahren, Sprache und DXF-Einheit — die sofort wirken und für Sie gespeichert werden, nicht pro Zeichnung."
 keywords: ["CAD-Optionen", "Dunkelmodus CAD", "Akzentfarbe", "Hervorhebung beim Überfahren", "Sprache CAD ändern", "DXF-Einheiten", "kulmanlab"]
 group: overview

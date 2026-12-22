@@ -1,5 +1,5 @@
 ---
-title: "Options Command — Tema, Kulay ng Accent, Liwanag kapag Tinapatan, Wika at mga Yunit ng DXF"
+title: "Options Command — Tema, Kulay, Wika at mga Yunit ng DXF"
 description: "Binubuksan ng Options command ang maliit na window para sa sariling mga kagustuhan ng app — tema, kulay ng accent, liwanag kapag tinapatan, wika at yunit ng DXF — na agad na naaaplay at itinatabi para sa iyo, hindi bawat drawing."
 keywords: ["CAD options", "dark mode CAD", "kulay ng accent", "hover highlight", "palitan ang wika CAD", "mga yunit ng DXF", "kulmanlab"]
 group: overview

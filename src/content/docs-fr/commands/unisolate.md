@@ -1,5 +1,5 @@
 ---
-title: "Commande TerminerIsolement — Réafficher tout ce qu'Isolate et Hide ont mis de côté"
+title: "Commande TerminerIsolement — Réafficher les objets masqués"
 description: "La commande TerminerIsolement réaffiche tous les objets qu'Isolate et Hide ont mis hors de vue."
 keywords: ["fin d'isolement CAO", "afficher les objets masqués", "terminer l'isolement", "kulmanlab"]
 group: layer

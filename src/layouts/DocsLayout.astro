@@ -2,6 +2,8 @@
 import Layout from './Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
+import RelatedPosts from '../components/RelatedPosts.astro';
+import { postsForDocs } from '../utils/related';
 import type { Lang } from '../i18n/translations';
 import { translations } from '../i18n/translations';
 import { commandNames } from '../i18n/command-names.ts';
@@ -186,6 +188,16 @@ const sidebar = [
   { title: s.overview, items: itemsForGroup('overview') },
   ...groupOrder.map(group => ({ title: groupTitles[group], items: itemsForGroup(group) })),
 ];
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { name: t['blog.home'], item: `https://kulmanlab.com${lang === 'en' ? '/' : `/${lang}/`}` },
+    { name: s.ref, item: `https://kulmanlab.com${base}/` },
+    ...(entrySlug ? [{ name: labelFor(entrySlug, title), item: canonical }] : []),
+  ].map((crumb, i) => ({ '@type': 'ListItem', position: i + 1, ...crumb })),
+};
 ---
 
 <Layout
@@ -196,6 +208,7 @@ const sidebar = [
   lang={lang}
   ogType="article"
   alternates={alternates}
+  jsonLd={jsonLd}
 >
 
     <SiteHeader active="docs" lang={lang} docsSlug={entrySlug} />
@@ -271,6 +284,7 @@ const sidebar = [
         <article class="prose max-w-3xl">
           <slot />
         </article>
+        <RelatedPosts lang={lang} slugs={postsForDocs(entrySlug)} />
       </main>
 
     </div>

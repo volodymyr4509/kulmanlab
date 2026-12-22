@@ -1,5 +1,5 @@
 ---
-title: "Polecenie LeaderStyle — tworzenie i zarządzanie nazwanymi stylami linii odniesienia"
+title: "Polecenie LeaderStyle — style linii odniesienia"
 description: "Twórz i zarządzaj nazwanymi stylami linii odniesienia CAD: grot, rozmiar strzałki, odstęp półki, przyleganie tekstu, obrót, czcionka, wysokość, formatowanie i ramka."
 keywords: [styl linii odniesienia CAD, styl multileader, MLEADERSTYLE, grot strzałki CAD, przyleganie tekstu, odstęp półki, styl linii odniesienia DXF, kulmanlab]
 group: style

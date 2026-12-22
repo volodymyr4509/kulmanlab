@@ -1,5 +1,5 @@
 ---
-title: "Export Manager — Lưu Bản vẽ dưới dạng DXF hoặc JSON vào máy tính hoặc Google Drive"
+title: "Export Manager — Lưu Bản vẽ dưới dạng DXF hoặc JSON"
 description: "Lưu bản vẽ hiện tại dưới dạng DXF hoặc JSON, vào máy tính hoặc Google Drive của riêng bạn, đánh dấu loại thực thể và kiểu nào được đưa vào. Cả hai đều chứa hình học, văn bản, kích thước, đường dẫn, mặt cắt, solid và tham chiếu khối, cùng layer và kiểu đường."
 keywords: [xuất DXF, lưu DXF vào Google Drive, xuất sang Google Drive, xuất tệp CAD, tải DXF trình duyệt, lưu DXF trực tuyến, xuất JSON CAD, xuất KulmanLab, tải tệp CAD, xuất DXF, lưu bản vẽ vào tệp, tải DXF]
 group: file

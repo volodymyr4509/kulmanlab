@@ -1,5 +1,5 @@
 ---
-title: "Amri ya MtindoWaKipimo — Unda na Udhibiti Mitindo ya Vipimo Yenye Majina"
+title: "Amri ya MtindoWaKipimo — Dhibiti Mitindo ya Vipimo"
 description: "Unda na udhibiti mitindo ya vipimo vya CAD yenye majina kwa mishale, mistari saidizi, alama za kitovu, maandishi, usahihi, mpangilio na upatanifu wa DXF DIMSTYLE."
 keywords: [mtindo wa kipimo CAD, DIMSTYLE, kidhibiti vipimo CAD, mishale ya vipimo, usahihi wa vipimo, alama za kitovu, mtindo wa kipimo DXF, kulmanlab]
 group: style

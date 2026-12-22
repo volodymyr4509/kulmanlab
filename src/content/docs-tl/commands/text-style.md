@@ -1,5 +1,5 @@
 ---
-title: "Utos na EstiloNgTeksto — Gumawa at Pamahalaan ang mga Pinangalanang Estilo ng Teksto"
+title: "Utos na EstiloNgTeksto — Pamahalaan ang mga Estilo ng Teksto"
 description: "Gumawa at pamahalaan ang mga pinangalanang CAD text style na may default na font, taas, makapal, pahilig, pagitan ng linya, pagkakahanay at kuwadro. Ginagamit ng bagong Text ang kasalukuyang estilo."
 keywords: [text style CAD, estilo ng font CAD, pinangalanang estilo ng teksto, text style manager, makapal pahilig CAD, kuwadro ng teksto, pagitan ng linya, pagkakahanay ng teksto, DXF text style, kulmanlab]
 group: style

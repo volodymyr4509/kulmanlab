@@ -1,0 +1,29 @@
+---
+// Loads and plays only once scrolled to, and stays still for readers who ask for less motion.
+---
+<video
+  data-demo
+  class="w-full"
+  width="1240"
+  height="720"
+  poster="/images/demo-poster.webp"
+  aria-label="KulmanLab — drawing geometry in the browser"
+  preload="none"
+  muted
+  loop
+  playsinline
+  controls
+>
+  <source src="/images/demo.mp4" type="video/mp4" />
+</video>
+
+<script>
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  for (const video of document.querySelectorAll<HTMLVideoElement>('video[data-demo]')) {
+    if (still) continue;
+    new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) video.play().catch(() => { /* the controls are there to start it */ });
+      else video.pause();
+    }, { threshold: 0.25 }).observe(video);
+  }
+</script>

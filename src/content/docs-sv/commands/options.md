@@ -1,5 +1,5 @@
 ---
-title: "Kommandot Alternativ — tema, accentfärg, glöd vid hovring, språk och DXF-enheter"
+title: "Kommandot Alternativ — tema, färger, språk och DXF-enheter"
 description: "Kommandot Alternativ öppnar ett litet fönster för appens egna inställningar — tema, accentfärg, glöd vid hovring, språk och DXF-enheten — som används direkt och sparas åt dig, inte per ritning."
 keywords: ["CAD-alternativ", "mörkt läge CAD", "accentfärg", "markering vid hovring", "byta språk CAD", "DXF-enheter", "kulmanlab"]
 group: overview

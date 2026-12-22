@@ -1,5 +1,5 @@
 ---
-title: "Opties-commando — thema, accentkleur, gloed bij aanwijzen, taal en DXF-eenheden"
+title: "Opties-commando — thema, kleuren, taal en DXF-eenheden"
 description: "Het commando Opties opent een klein venster voor de eigen voorkeuren van de app — thema, accentkleur, gloed bij aanwijzen, taal en de DXF-eenheid — direct toegepast en voor jou bewaard, niet per tekening."
 keywords: ["CAD-opties", "donkere modus CAD", "accentkleur", "markering bij aanwijzen", "taal wijzigen CAD", "DXF-eenheden", "kulmanlab"]
 group: overview

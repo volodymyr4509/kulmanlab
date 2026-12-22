@@ -1,5 +1,5 @@
 ---
-title: Export Manager — Gem tegninger som DXF eller JSON på din computer eller i Google Drev
+title: "Export Manager — Gem tegninger som DXF eller JSON"
 description: "Gem den aktuelle tegning som DXF eller JSON, på din computer eller i dit eget Google Drev, og sæt flueben ved de entitetstyper og typografier, der skal med. Begge indeholder geometri, tekst, mål, ledere, skraveringer, solider og blokreferencer samt lag og linjetyper."
 keywords: [eksportér DXF, gem DXF i Google Drev, eksportér til Google Drev, eksportér CAD-fil, download DXF i browser, gem DXF online, eksportér JSON CAD, KulmanLab eksport, download CAD-fil, DXF-eksport, gem tegning som fil, DXF-download]
 group: file

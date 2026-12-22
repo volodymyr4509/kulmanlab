@@ -1,5 +1,5 @@
 ---
-title: "Comando Opciones — tema, color de acento, resplandor al pasar, idioma y unidades DXF"
+title: "Comando Opciones — tema, colores, idioma y unidades DXF"
 description: "El comando Opciones abre una ventana pequeña con las preferencias de la propia aplicación — tema, color de acento, resplandor al pasar, idioma y unidad DXF — que se aplican al instante y se guardan para ti, no por dibujo."
 keywords: ["opciones CAD", "modo oscuro CAD", "color de acento", "resaltado al pasar", "cambiar idioma CAD", "unidades DXF", "kulmanlab"]
 group: overview

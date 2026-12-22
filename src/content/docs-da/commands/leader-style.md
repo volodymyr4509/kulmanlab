@@ -1,5 +1,5 @@
 ---
-title: "Kommandoen Ledelinjestil — opret og administrer navngivne ledelinjestile"
+title: "Kommandoen Ledelinjestil — opret navngivne ledelinjestile"
 description: "Opret og administrer navngivne CAD-ledelinjestile med pilespids, pilestørrelse, afsatsafstand, tekstfastgørelse, rotation, skrifttype, højde, formatering og ramme."
 keywords: [ledelinjestil CAD, multileader-stil, MLEADERSTYLE, pilespids CAD, tekstfastgørelse, afsatsafstand, DXF-ledelinjestil, kulmanlab]
 group: style

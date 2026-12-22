@@ -1,5 +1,5 @@
 ---
-title: Share — Magpadala ng Link na Nagbubukas ng Kopya ng Iyong Drawing sa Pamamagitan ng Google Drive
+title: "Share — Ipadala ang Drawing gamit ang Link ng Google Drive"
 description: "Sine-save ng Share window ang drawing sa iyong Google Drive at gumagawa ng link. Sinumang may link ay nagbubukas ng sarili nilang kopya sa KulmanLab, nang walang sign-in, at hindi kailanman nagbabago ang iyong drawing."
 keywords: [ibahagi ang CAD drawing, ibahagi ang DXF link, ibahagi ang drawing online, pagbabahagi ng CAD sa Google Drive, magpadala ng link ng CAD file, KulmanLab share, tingnan ang CAD drawing gamit ang link, pagbabahagi gamit ang link]
 group: file

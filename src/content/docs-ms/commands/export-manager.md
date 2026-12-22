@@ -1,5 +1,5 @@
 ---
-title: Export Manager — Simpan Lukisan sebagai DXF atau JSON ke Komputer atau Google Drive Anda
+title: "Export Manager — Simpan Lukisan sebagai DXF atau JSON"
 description: "Simpan lukisan semasa sebagai DXF atau JSON, ke komputer anda atau Google Drive anda sendiri, dengan menandakan jenis entiti dan gaya yang dimasukkan. Kedua-duanya membawa geometri, teks, dimensi, leader, lorekan, solid dan rujukan blok, serta lapisan dan jenis garisan."
 keywords: [eksport DXF, simpan DXF ke Google Drive, eksport ke Google Drive, eksport fail CAD, muat turun DXF pelayar, simpan DXF dalam talian, eksport JSON CAD, eksport KulmanLab, muat turun fail CAD, eksport DXF, simpan lukisan ke fail, muat turun DXF]
 group: file

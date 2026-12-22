@@ -1,5 +1,5 @@
 ---
-title: "Amri ya Chaguo — Mandhari, Rangi ya Msisitizo, Mng’ao ukielea, Lugha na Vipimo vya DXF"
+title: "Amri ya Chaguo — Mandhari, Rangi, Lugha na Vipimo vya DXF"
 description: "Amri ya Chaguo hufungua dirisha dogo la mapendeleo ya programu yenyewe — mandhari, rangi ya msisitizo, mng’ao ukielea, lugha na kipimo cha DXF — yanayotumika mara moja na kuhifadhiwa kwa ajili yako, si kwa kila mchoro."
 keywords: ["chaguo za CAD", "hali ya giza CAD", "rangi ya msisitizo", "mwangaza wa kuelea", "badilisha lugha CAD", "vipimo vya DXF", "kulmanlab"]
 group: overview

@@ -1,5 +1,5 @@
 ---
-title: "Options Command — Theme, Accent Colour, Hover Glow, Language and DXF Units"
+title: "Options Command — Theme, Colours, Language and DXF Units"
 description: "The Options command opens a small window for the app's own preferences — theme, accent colour, glow on hover, language and the DXF unit — applied at once and kept for you, not per drawing."
 keywords: ["CAD options", "dark mode CAD", "accent colour", "hover highlight", "change language CAD", "DXF units", "kulmanlab"]
 group: overview

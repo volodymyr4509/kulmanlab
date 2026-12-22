@@ -1,5 +1,5 @@
 ---
-title: "Amri ya MtindoWaKiongozi — Unda na Udhibiti Mitindo ya Viashiria Yenye Majina"
+title: "Amri ya MtindoWaKiongozi — Dhibiti Mitindo ya Viashiria"
 description: "Unda na udhibiti mitindo ya viashiria vya CAD yenye majina kwa chaguo-msingi za mshale, ukubwa wa mshale, pengo la kutua, kiambatisho cha maandishi, mzunguko, fonti, urefu, uumbizaji na fremu."
 keywords: [mtindo wa kiashiria CAD, mtindo wa multileader, MLEADERSTYLE, mshale wa CAD, kiambatisho cha maandishi, pengo la kutua, mtindo wa kiashiria DXF, kulmanlab]
 group: style

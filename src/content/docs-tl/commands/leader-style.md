@@ -1,5 +1,5 @@
 ---
-title: "Utos na EstiloNgLeader — Gumawa at Pamahalaan ang mga Pinangalanang Estilo ng Leader"
+title: "Utos na EstiloNgLeader — Pamahalaan ang mga Estilo ng Leader"
 description: "Gumawa at pamahalaan ang mga pinangalanang CAD leader style na may default na palaso, laki ng palaso, landing gap, attachment ng teksto, rotation, font, taas, format at kuwadro."
 keywords: [leader style CAD, multileader style, MLEADERSTYLE, estilo ng palaso CAD, attachment ng teksto ng leader, landing gap, DXF leader style, kulmanlab]
 group: style

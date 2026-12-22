@@ -1,5 +1,5 @@
 ---
-title: Share — Send en lenke som åpner en kopi av tegningen din via Google Disk
+title: "Share — Send tegningen din med en lenke via Google Disk"
 description: "Delingsvinduet lagrer tegningen i din Google Disk og lager en lenke. Alle med lenken åpner sin egen kopi i KulmanLab, uten innlogging, og tegningen din endres aldri."
 keywords: [dele CAD-tegning, dele DXF-lenke, dele tegning online, Google Disk CAD-deling, sende lenke til CAD-fil, KulmanLab deling, se CAD-tegning via lenke, deling via lenke]
 group: file

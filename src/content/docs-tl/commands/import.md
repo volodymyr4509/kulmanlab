@@ -1,5 +1,5 @@
 ---
-title: Import — Buksan ang mga DXF o JSON File mula sa Iyong Computer o Google Drive
+title: "Import — Buksan ang mga DXF o JSON File"
 description: "Gamitin ang Import command para buksan ang mga DXF o KulmanLab JSON file mula sa iyong computer o Google Drive sa KulmanLab CAD. Sinusuportahan ang mga linya, bilog, arko, ellipse, polyline, spline, punto, text, dimension, leader, hatch, solid at block reference."
 keywords: [i-import ang DXF file, i-import mula sa Google Drive, buksan ang DXF sa browser, i-import ang CAD file online, buksan ang DXF file, DXF viewer browser, i-import ang JSON CAD, KulmanLab import, libreng CAD DXF viewer, i-load ang drawing, DXF papunta sa browser]
 group: file

@@ -1,5 +1,5 @@
 ---
-title: "Comando Options — Tema, colore di risalto, bagliore al passaggio, lingua e unità DXF"
+title: "Comando Options — Tema, colori, lingua e unità DXF"
 description: "Il comando Options apre una piccola finestra per le preferenze dell’app — tema, colore di risalto, bagliore al passaggio, lingua e unità DXF — applicate subito e conservate per te, non per disegno."
 keywords: ["opzioni CAD", "modalità scura CAD", "colore di risalto", "evidenziazione al passaggio", "cambiare lingua CAD", "unità DXF", "kulmanlab"]
 group: overview

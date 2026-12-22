@@ -1,5 +1,5 @@
 ---
-title: Export Manager — Lagre tegninger som DXF eller JSON på datamaskinen eller i Google Disk
+title: "Export Manager — Lagre tegninger som DXF eller JSON"
 description: "Lagre gjeldende tegning som DXF eller JSON, på datamaskinen din eller i din egen Google Disk, og huk av hvilke entitetstyper og stiler som skal med. Begge inneholder geometri, tekst, mål, ledere, skravurer, solider og blokkreferanser, samt lag og linjetyper."
 keywords: [eksporter DXF, lagre DXF i Google Disk, eksporter til Google Drive, eksporter CAD-fil, last ned DXF nettleser, lagre DXF online, eksporter JSON CAD, KulmanLab eksport, last ned CAD-fil, DXF-eksport, lagre tegning som fil, DXF-nedlasting]
 group: file

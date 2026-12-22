@@ -1,5 +1,5 @@
 ---
-title: Export Manager — Zapisuj rysunki jako DXF lub JSON na komputerze lub Dysku Google
+title: "Export Manager — Zapisuj rysunki jako DXF lub JSON"
 description: "Zapisz bieżący rysunek jako DXF lub JSON na komputerze albo na własnym Dysku Google, zaznaczając, które typy obiektów i style mają trafić do pliku. Oba zawierają geometrię, tekst, wymiary, odnośniki, kreskowania, bryły i odniesienia do bloków, a także warstwy i rodzaje linii."
 keywords: [eksport DXF, zapis DXF na Dysk Google, eksport na Dysk Google, eksport pliku CAD, pobierz DXF przeglądarka, zapisz DXF online, eksport JSON CAD, eksport KulmanLab, pobierz plik CAD, eksport DXF, zapisz rysunek do pliku, pobieranie DXF]
 group: file

@@ -1,5 +1,5 @@
 ---
-title: Share — Hantar Pautan yang Membuka Salinan Lukisan Anda melalui Google Drive
+title: "Share — Hantar Lukisan Anda dengan Pautan Google Drive"
 description: "Tetingkap Kongsi menyimpan lukisan ke Google Drive anda dan membuat pautan. Sesiapa yang mempunyai pautan membuka salinan sendiri dalam KulmanLab, tanpa log masuk, dan lukisan anda tidak pernah berubah."
 keywords: [kongsi lukisan CAD, kongsi pautan DXF, kongsi lukisan dalam talian, perkongsian CAD Google Drive, hantar pautan fail CAD, perkongsian KulmanLab, lihat lukisan CAD melalui pautan, perkongsian pautan]
 group: file

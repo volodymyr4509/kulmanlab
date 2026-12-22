@@ -1,5 +1,5 @@
 ---
-title: "Pagsubaybay sa pag-snap sa object — Mag-snap sa Reference Line ng Naka-pin na Punto"
+title: "Pagsubaybay sa pag-snap — Mga Linya sa Naka-pin na Punto"
 description: "Hinahayaan ka ng pagsubaybay sa pag-snap sa object na mag-pin ng snap point sa pag-hover nang kalahating segundo, pagkatapos ay subaybayan ang cursor sa mga dashed na pahalang at patayong reference line na dumadaan sa naka-pin na punto — ihanay ang bagong geometry sa mga umiiral na punto nang walang construction line."
 keywords: [vector pins, object snap tracking, mga reference line, pagsubaybay ng paghahanay, snap tracking CAD, mga construction line, kulmanlab]
 group: interface

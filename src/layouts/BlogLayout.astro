@@ -2,6 +2,8 @@
 import Layout from './Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
+import RelatedPosts from '../components/RelatedPosts.astro';
+import { postsForPost } from '../utils/related';
 import type { Lang } from '../i18n/translations';
 import { translations } from '../i18n/translations';
 import { blogAlternates, formatDate, isoDate, postCanonical, blogIndexUrl } from '../utils/blog';
@@ -118,6 +120,8 @@ const jsonLd = [
         class="inline-block rounded-lg bg-brand px-5 py-2.5 text-sm font-medium text-white hover:bg-brand-light transition-colors"
       >{t['nav.launch']}</a>
     </div>
+
+    <RelatedPosts lang={lang} slugs={postsForPost(slug)} />
 
     <div class="mt-10">
       <a href={blogIndexUrl(lang)} class="text-sm text-slate-500 hover:text-slate-300 transition-colors">&larr; {t['blog.allposts']}</a>

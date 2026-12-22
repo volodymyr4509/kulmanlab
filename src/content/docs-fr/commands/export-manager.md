@@ -1,5 +1,5 @@
 ---
-title: Gestionnaire d'exportation — Enregistrer des Dessins en DXF ou JSON sur votre ordinateur ou Google Drive
+title: "Gestionnaire d'exportation — Enregistrer en DXF ou JSON"
 description: "Enregistrez le dessin courant en DXF ou JSON, sur votre ordinateur ou dans votre propre Google Drive, en cochant les types d’entités et les styles à inclure. Les deux contiennent géométrie, texte, cotes, repères, hachures, solides et références de bloc, ainsi que calques et types de ligne."
 keywords: [exporter DXF, enregistrer DXF dans Google Drive, exporter vers Google Drive, exporter fichier CAO, télécharger DXF navigateur, enregistrer DXF en ligne, exporter JSON CAO, export KulmanLab, télécharger fichier CAO, export DXF, enregistrer dessin en fichier, téléchargement DXF]
 group: file

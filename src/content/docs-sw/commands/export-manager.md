@@ -1,5 +1,5 @@
 ---
-title: Export Manager — Hifadhi Michoro kama DXF au JSON kwenye Kompyuta Yako au Google Drive
+title: "Export Manager — Hifadhi Michoro kama DXF au JSON"
 description: "Hifadhi mchoro wa sasa kama DXF au JSON, kwenye kompyuta yako au kwenye Hifadhi yako ya Google, ukitia alama aina za vitu na mitindo inayoingia. Zote mbili hubeba jiometri, maandishi, vipimo, leader, hatch, solidi na marejeleo ya vizuizi, pamoja na safu na aina za mistari."
 keywords: [hamisha DXF, hifadhi DXF kwenye Google Drive, hamisha kwenye Google Drive, hamisha faili ya CAD, pakua DXF kivinjari, hifadhi DXF mtandaoni, hamisha JSON CAD, uhamishaji wa KulmanLab, pakua faili ya CAD, uhamishaji wa DXF, hifadhi mchoro kwenye faili, upakuaji wa DXF]
 group: file

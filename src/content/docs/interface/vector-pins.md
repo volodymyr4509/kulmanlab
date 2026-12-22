@@ -1,5 +1,5 @@
 ---
-title: Object Snap Tracking — Snap Along Reference Lines Through Pinned Points
+title: "Object Snap Tracking — Snap Along Lines Through Pinned Points"
 description: Object snap tracking lets you pin a snap point by hovering it for half a second, then track the cursor along dashed horizontal and vertical reference lines through the pinned point — align new geometry with existing points without construction lines.
 keywords: [vector pins, object snap tracking, reference lines, alignment tracking, snap tracking CAD, construction lines, kulmanlab]
 group: interface

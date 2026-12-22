@@ -1,5 +1,5 @@
 ---
-title: Share — Invia un Link che Apre una Copia del Tuo Disegno tramite Google Drive
+title: "Share — Invia il Tuo Disegno con un Link di Google Drive"
 description: "La finestra Share salva il disegno sul tuo Google Drive e crea un link. Chiunque abbia il link apre una propria copia in KulmanLab, senza accedere, e il tuo disegno non cambia mai."
 keywords: [condividere disegno CAD, condividere link DXF, condividere disegno online, condivisione CAD Google Drive, inviare link file CAD, KulmanLab share, vedere disegno CAD da link, condivisione tramite link]
 group: file

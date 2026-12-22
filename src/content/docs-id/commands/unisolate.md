@@ -1,5 +1,5 @@
 ---
-title: "Perintah AkhiriIsolasi — Menampilkan semua yang disembunyikan Isolate dan Hide"
+title: "Perintah AkhiriIsolasi — Tampilkan kembali objek tersembunyi"
 description: "Perintah Unisolate menampilkan lagi setiap objek yang disembunyikan Isolate dan Hide."
 keywords: ["unisolate CAD", "tampilkan objek tersembunyi", "akhiri isolasi", "kulmanlab"]
 group: layer

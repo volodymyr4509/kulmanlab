@@ -1,5 +1,5 @@
 ---
-title: "Comando ObjectSnapSettings — Le impostazioni disegno in una sola finestra"
+title: "Comando ObjectSnapSettings — Le impostazioni disegno"
 description: "Il comando ObjectSnapSettings apre la finestra Impostazioni disegno — snap ad oggetto, tracciamento angolare, puntamento snap ad oggetto, griglia, input digitato, lazo e visualizzazione —, ognuna spiegata accanto all’elenco con un piccolo disegno."
 keywords: ["impostazioni snap ad oggetto CAD", "snap tangente CAD", "snap perpendicolare CAD", "impostazioni disegno", "object snap", "kulmanlab"]
 group: interface

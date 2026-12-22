@@ -1,5 +1,5 @@
 ---
-title: Import — Bilgisayarınızdan veya Google Drive’dan DXF ya da JSON Dosyası Açın
+title: "Import — DXF ya da JSON Dosyası Açın"
 description: "KulmanLab CAD’de DXF veya KulmanLab JSON dosyalarını bilgisayarınızdan ya da Google Drive’dan açmak için Import komutunu kullanın. Çizgi, daire, yay, elips, polyline, spline, nokta, metin, ölçü, açıklama çizgisi, tarama, dolgulu katı ve blok referanslarını destekler."
 keywords: [DXF dosyasını içe aktar, Google Drive’dan içe aktar, tarayıcıda DXF aç, çevrimiçi CAD dosyası içe aktar, DXF dosyası aç, DXF görüntüleyici tarayıcı, JSON CAD içe aktar, KulmanLab import, ücretsiz CAD DXF görüntüleyici, çizim yükle, DXF tarayıcıya]
 group: file

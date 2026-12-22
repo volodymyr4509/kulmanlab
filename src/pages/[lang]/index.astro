@@ -2,6 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import SiteHeader from '../../components/SiteHeader.astro';
 import SiteFooter from '../../components/SiteFooter.astro';
+import DemoVideo from '../../components/DemoVideo.astro';
 import type { Lang } from '../../i18n/translations';
 import { translations } from '../../i18n/translations';
 import { LANGS_NO_EN, buildAlternates, localeUrl } from '../../i18n/utils';
@@ -208,9 +209,9 @@ const canonical = `https://kulmanlab.com/${lang}/`;
                 <!-- Carousel -->
                 <div class="relative overflow-hidden">
                   <div id="carousel-track" class="flex transition-transform duration-500 ease-in-out">
-                    <img src="/images/app-screenshot.webp" alt="KulmanLab CAD — bolt drawing with dimensions" width="2722" height="1658" fetchpriority="high" class="w-full flex-shrink-0" />
-                    <img src="/images/app-screenshot-3.webp" alt="KulmanLab CAD — bolt drawing with layout tabs" width="2756" height="1650" class="w-full flex-shrink-0" loading="lazy" />
-                    <img src="/images/app-screenshot-2.webp" alt="KulmanLab CAD — print layout view" width="2726" height="1672" class="w-full flex-shrink-0" loading="lazy" />
+                    <img src="/images/app-model-dark.webp" alt="KulmanLab CAD — mounting plate drawing with dimensions" width="2720" height="1656" fetchpriority="high" class="w-full flex-shrink-0" />
+                    <img src="/images/app-model-light.webp" alt="KulmanLab CAD — the same drawing in the light theme" width="2720" height="1656" class="w-full flex-shrink-0" loading="lazy" />
+                    <img src="/images/app-layout.webp" alt="KulmanLab CAD — print layout with a title block" width="2720" height="1656" class="w-full flex-shrink-0" loading="lazy" />
                   </div>
 
                   <!-- Prev / Next buttons -->
@@ -357,14 +358,7 @@ const canonical = `https://kulmanlab.com/${lang}/`;
                 <div class="flex-1 text-center text-xs text-slate-500">app.kulmanlab.com</div>
                 <div class="w-12 flex-shrink-0"></div>
               </div>
-              <img
-                src="/images/demo.gif"
-                alt="KulmanLab — drawing geometry in the browser"
-                width="1240"
-                height="720"
-                class="w-full"
-                loading="lazy"
-              />
+              <DemoVideo />
             </div>
           </div>
         </div>

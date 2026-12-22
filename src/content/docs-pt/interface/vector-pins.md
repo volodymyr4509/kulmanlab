@@ -1,5 +1,5 @@
 ---
-title: Rastreamento de snap de objeto — Encaixar em Linhas de Referência de Pontos Fixados
+title: "Rastreamento de snap de objeto — Linhas por Pontos Fixados"
 description: O rastreamento de snap de objeto permite fixar um ponto de encaixe pairando sobre ele por meio segundo, e depois seguir o cursor ao longo de linhas de referência horizontais e verticais tracejadas que passam pelo ponto fixado — alinhe geometria nova com pontos existentes sem linhas de construção.
 keywords: [vector pins, rastreio de encaixe a objetos, linhas de referência, rastreio de alinhamento, rastreio de encaixe CAD, linhas de construção, kulmanlab]
 group: interface

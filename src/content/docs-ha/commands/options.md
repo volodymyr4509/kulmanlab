@@ -1,5 +1,5 @@
 ---
-title: "Umarnin Options — Jigo, launin haske, haske idan an shawagi, harshe da raka’ar DXF"
+title: "Umarnin Options — Jigo, launuka, harshe da raka’ar DXF"
 description: "Umarnin Options yana buɗe ƙaramar taga don abubuwan da manhajar take so — jigo, launin haske, haske idan an shawagi, harshe da raka’ar DXF — ana amfani da su nan take kuma ana ajiye maka su, ba a kowane zane ba."
 keywords: ["zaɓuɓɓukan CAD", "yanayin duhu CAD", "launin haske", "haskaka abu idan an shawagi", "canza harshe CAD", "raka’ar DXF", "kulmanlab"]
 group: overview

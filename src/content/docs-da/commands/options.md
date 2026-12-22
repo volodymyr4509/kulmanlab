@@ -1,5 +1,5 @@
 ---
-title: "Kommandoen Indstillinger — tema, accentfarve, glød ved hover, sprog og DXF-enheder"
+title: "Kommandoen Indstillinger — tema, farver, sprog og DXF-enheder"
 description: "Kommandoen Indstillinger åbner et lille vindue til appens egne præferencer — tema, accentfarve, glød ved hover, sprog og DXF-enhed — som træder i kraft med det samme og gemmes til dig, ikke pr. tegning."
 keywords: ["CAD-indstillinger", "mørk tilstand CAD", "accentfarve", "fremhævning ved hover", "skift sprog CAD", "DXF-enheder", "kulmanlab"]
 group: overview

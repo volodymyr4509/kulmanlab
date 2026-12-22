@@ -1,5 +1,5 @@
 ---
-title: "Komanda Parinktys — tema, akcento spalva, švytėjimas užvedus, kalba ir DXF vienetai"
+title: "Komanda Parinktys — tema, spalvos, kalba ir DXF vienetai"
 description: "Komanda Parinktys atidaro nedidelį langą programos nuostatoms — temai, akcento spalvai, švytėjimui užvedus, kalbai ir DXF vienetui. Pakeitimai taikomi iš karto ir įsimenami jums, o ne atskiram brėžiniui."
 keywords: ["CAD parinktys", "tamsus režimas CAD", "akcento spalva", "paryškinimas užvedus", "keisti kalbą CAD", "DXF vienetai", "kulmanlab"]
 group: overview

@@ -1,5 +1,5 @@
 ---
-title: "Perintah Options — Tema, Warna Aksen, Cahaya Saat Diarahkan, Bahasa, dan Satuan DXF"
+title: "Perintah Options — Tema, Warna, Bahasa, dan Satuan DXF"
 description: "Perintah Options membuka jendela kecil untuk preferensi aplikasi sendiri — tema, warna aksen, cahaya saat diarahkan, bahasa, dan satuan DXF — diterapkan seketika dan disimpan untuk Anda, bukan per gambar."
 keywords: ["opsi CAD", "mode gelap CAD", "warna aksen", "sorotan saat diarahkan", "ganti bahasa CAD", "satuan DXF", "kulmanlab"]
 group: overview

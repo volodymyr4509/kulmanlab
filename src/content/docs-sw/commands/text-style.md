@@ -1,5 +1,5 @@
 ---
-title: "Amri ya MtindoWaMaandishi — Unda na Udhibiti Mitindo ya Maandishi Yenye Majina"
+title: "Amri ya MtindoWaMaandishi — Dhibiti Mitindo ya Maandishi"
 description: "Unda na udhibiti mitindo ya maandishi ya CAD yenye majina kwa chaguo-msingi za fonti, urefu, nzito, mlalo, nafasi ya mistari, mpangilio na fremu. Maandishi mapya hutumia mtindo wa sasa."
 keywords: [mtindo wa maandishi CAD, mtindo wa fonti CAD, kidhibiti mitindo ya maandishi, maandishi nzito mlalo CAD, fremu ya maandishi, nafasi ya mistari, mpangilio wa maandishi, mtindo wa maandishi DXF, kulmanlab]
 group: style

@@ -1,5 +1,5 @@
 ---
-title: Share — Stuur een link die een kopie van je tekening opent via Google Drive
+title: "Share — Stuur je tekening met een link via Google Drive"
 description: "Het venster Delen slaat de tekening op in je Google Drive en maakt een link. Iedereen met de link opent een eigen kopie in KulmanLab, zonder inloggen, en jouw tekening verandert nooit."
 keywords: [CAD-tekening delen, DXF-link delen, tekening online delen, Google Drive CAD delen, link naar CAD-bestand sturen, KulmanLab delen, CAD-tekening bekijken via link, delen via link]
 group: file

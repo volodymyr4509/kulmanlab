@@ -1,5 +1,5 @@
 ---
-title: "Amri ya MalizaKutenga — Onyesha Kila Kilichofichwa na TengaVitu na FichaVitu"
+title: "Amri ya MalizaKutenga — Onyesha Tena Vitu Vilivyofichwa"
 description: "Amri ya MalizaKutenga huonyesha tena kila kitu ambacho TengaVitu na FichaVitu vilikificha."
 keywords: ["maliza kutenga CAD", "onyesha vitu vilivyofichwa", "maliza kutenga vitu", "kulmanlab"]
 group: layer

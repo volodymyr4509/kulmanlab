@@ -1,5 +1,5 @@
 ---
-title: "Teilen — Einen Link senden, der eine Kopie Ihrer Zeichnung öffnet, über Google Drive"
+title: "Teilen — Zeichnung per Link über Google Drive senden"
 description: "Das Fenster Teilen speichert die Zeichnung in Ihrem Google Drive und erstellt einen Link. Jeder mit dem Link öffnet in KulmanLab eine eigene Kopie, ohne Anmeldung, und Ihre Zeichnung ändert sich nie."
 keywords: [CAD-Zeichnung teilen, DXF-Link teilen, Zeichnung online teilen, Google Drive CAD teilen, CAD-Datei per Link senden, KulmanLab teilen, CAD-Zeichnung per Link ansehen, Per Link teilen]
 group: file

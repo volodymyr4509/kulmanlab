@@ -1,5 +1,5 @@
 ---
-title: Export Manager — Tekeningen opslaan als DXF of JSON op je computer of in Google Drive
+title: "Export Manager — Tekeningen opslaan als DXF of JSON"
 description: "Sla de huidige tekening op als DXF of JSON, op je computer of in je eigen Google Drive, en vink aan welke entiteitstypen en stijlen erin gaan. Beide bevatten geometrie, tekst, maten, leaders, arceringen, solids en blokverwijzingen, plus lagen en lijntypes."
 keywords: [DXF exporteren, DXF opslaan in Google Drive, exporteren naar Google Drive, CAD-bestand exporteren, DXF downloaden in browser, DXF online opslaan, JSON CAD exporteren, KulmanLab export, CAD-bestand downloaden, DXF-export, tekening opslaan als bestand, DXF-download]
 group: file

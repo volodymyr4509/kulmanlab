@@ -1,5 +1,5 @@
 ---
-title: "Kommandoen Alternativer — tema, aksentfarge, glød ved peking, språk og DXF-enheter"
+title: "Kommandoen Alternativer — tema, farger, språk og DXF-enheter"
 description: "Kommandoen Alternativer åpner et lite vindu for appens egne innstillinger — tema, aksentfarge, glød ved peking, språk og DXF-enheten — brukt med en gang og lagret for deg, ikke per tegning."
 keywords: ["CAD-alternativer", "mørk modus CAD", "aksentfarge", "utheving ved peking", "bytte språk CAD", "DXF-enheter", "kulmanlab"]
 group: overview

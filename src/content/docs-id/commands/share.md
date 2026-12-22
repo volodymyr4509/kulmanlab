@@ -1,5 +1,5 @@
 ---
-title: Share — Kirim Tautan yang Membuka Salinan Gambar Anda lewat Google Drive
+title: "Share — Kirim Gambar Anda dengan Tautan Google Drive"
 description: "Jendela Share menyimpan gambar ke Google Drive Anda dan membuat tautan. Siapa pun yang memiliki tautan membuka salinannya sendiri di KulmanLab, tanpa masuk akun, dan gambar Anda tidak pernah berubah."
 keywords: [bagikan gambar CAD, bagikan tautan DXF, bagikan gambar online, bagikan CAD Google Drive, kirim tautan file CAD, KulmanLab share, lihat gambar CAD lewat tautan, berbagi lewat tautan]
 group: file

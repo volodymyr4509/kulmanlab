@@ -1,5 +1,5 @@
 ---
-title: "Jaa — Lähetä linkki, joka avaa kopion piirustuksestasi Google Driven kautta"
+title: "Jaa — Lähetä piirustus linkkinä Google Driven kautta"
 description: "Jaa-ikkuna tallentaa piirustuksen Google Driveesi ja tekee siitä linkin. Kuka tahansa, jolla on linkki, avaa KulmanLabissa oman kopionsa ilman kirjautumista, eikä piirustuksesi muutu koskaan."
 keywords: [jaa CAD-piirustus, jaa DXF-linkki, jaa piirustus verkossa, Google Drive CAD jakaminen, lähetä CAD-tiedosto linkillä, KulmanLab jako, katsele CAD-piirustusta linkillä, linkkijako]
 group: file

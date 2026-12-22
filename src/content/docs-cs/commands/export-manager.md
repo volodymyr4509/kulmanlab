@@ -1,5 +1,5 @@
 ---
-title: Export Manager — uložení výkresů jako DXF nebo JSON do počítače nebo na Google Drive
+title: "Export Manager — uložení výkresů jako DXF nebo JSON"
 description: "Uložte aktuální výkres jako DXF nebo JSON do počítače nebo na vlastní Google Drive a zaškrtněte, které typy objektů a styly se zahrnou. Oba obsahují geometrii, text, kóty, odkazové čáry, šrafy, výplně SOLID a reference bloků, a také hladiny a typy čar."
 keywords: [export DXF, uložení DXF na Google Drive, export na Google Drive, export CAD souboru, stažení DXF v prohlížeči, uložení DXF online, export JSON CAD, export KulmanLab, stažení CAD souboru, DXF export, uložení výkresu do souboru, stažení DXF]
 group: file

@@ -1,5 +1,5 @@
 ---
-title: "Commande ObjectSnapSettings — Les paramètres de dessin dans une seule fenêtre"
+title: "Commande ObjectSnapSettings — Les paramètres de dessin"
 description: "La commande ObjectSnapSettings ouvre la fenêtre Paramètres de dessin — accrochages aux objets, repérage angulaire, repérage par accrochage aux objets, grille, saisie, lasso et affichage —, chacun expliqué à côté de la liste par un petit dessin."
 keywords: ["réglages d’accrochage aux objets CAO", "accrochage tangent CAO", "accrochage perpendiculaire CAO", "paramètres de dessin", "object snap", "kulmanlab"]
 group: interface

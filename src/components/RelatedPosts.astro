@@ -1,0 +1,35 @@
+---
+import { getEntry } from 'astro:content';
+import type { Lang } from '../i18n/translations';
+import { translations } from '../i18n/translations';
+import { postUrl, splitId } from '../utils/blog';
+
+interface Props {
+  lang: Lang;
+  slugs: string[];
+}
+
+const { lang, slugs } = Astro.props;
+const t = translations[lang] ?? translations['en'];
+// Looked up one by one: loading the whole blog on every docs page slows the build badly.
+const found = await Promise.all(slugs.map(slug => getEntry('blog', `${lang}/${slug}`)));
+const posts = found
+  .filter(e => e && !e.data.draft)
+  .map(e => ({ slug: splitId(e.id).slug, data: e.data }));
+---
+
+{posts.length > 0 && (
+  <section class="mt-16 max-w-3xl border-t border-slate-800 pt-8">
+    <h2 class="mb-4 text-lg font-semibold text-slate-100">{t['blog.related']}</h2>
+    <ul class="space-y-3">
+      {posts.map(p => (
+        <li>
+          <a href={postUrl(lang, p.slug)} class="block rounded-lg border border-slate-800 px-5 py-4 transition-colors hover:border-brand">
+            <span class="block font-medium text-slate-200">{p.data.title}</span>
+            <span class="mt-1 block text-sm leading-relaxed text-slate-500">{p.data.description}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+)}

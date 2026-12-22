@@ -1,5 +1,5 @@
 ---
-title: "Polecenie DimensionStyle — tworzenie i zarządzanie nazwanymi stylami wymiarów"
+title: "Polecenie DimensionStyle — zarządzanie stylami wymiarów"
 description: "Twórz i zarządzaj nazwanymi stylami wymiarów CAD: strzałki, linie pomocnicze, znaczniki środka, tekst, dokładność, wyrównanie i zgodność z DXF DIMSTYLE."
 keywords: [styl wymiarów CAD, DIMSTYLE, menedżer wymiarów CAD, strzałki wymiarowe, dokładność wymiarów, znaczniki środka, styl wymiarów DXF, kulmanlab]
 group: style
